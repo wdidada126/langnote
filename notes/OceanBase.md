@@ -332,3 +332,46 @@ POC 不应只运行单表 TPS。至少验证：
 - **Paxos 能否解决端到端一致性？** 只能解决副本共识/复制；消息、第三方支付和跨库流程还需幂等、outbox、对账和补偿。
 
 学习顺序：先阅读 [数据库综合笔记](../db/db.md)、[Paxos](paxos.md) 和 [X-Engine](X-Engine.md) 建立事务与存储背景；再用 OBClient/ODP 建立三副本测试集群，创建 tenant、分区表和索引；接着观察 LS、事务、执行计划、备份恢复与 OMS；最后以一个订单或账务迁移案例完成建模、压测、故障演练和数据对账。能够写清“数据如何分布、事务如何提交、故障如何恢复、迁移如何验证”，才算掌握 OceanBase，而不是只记住参数名。
+
+## 按照年份的更新历史 年份 版本 功能点
+
+2021-2026 年的主线：2021 年 6 月正式开源（3.1 社区版）；4.0 提出“单机分布式一体化”，突破分布式数据库单机部署与成本瓶颈；V4 后事务提交与复制的单元由分区上移为 LS（日志流）；4.3 补齐 AP 能力（基于 LSM-Tree 的行列混存列式引擎、新向量化引擎、物化视图）；4.3.5 是首个面向 AP 的 LTS；4.4.2 将交易、分析与 AI 一体化作为目标。治理上强调 100% 根自研、不基于开源内核二次开发。
+
+### 2021
+
+- 正式开源并开放社区版源码（2021-06-01 开源发布会）；3.1.0_CE_BP1（2021-06-22）。
+- 同年 TPC-H 30,000GB 规格 15.26M QphH 成绩登顶；此前 2020 年 TPC-C 7.07 亿 tpmC 刷新世界纪录（2019 年纪录为 6088 万 tpmC）。
+
+### 2022
+
+- 4.0.0_CE（2022-11-01）：单机分布式一体化架构，小规格单机部署具备分布式数据库能力，主打降本与易用；也是 2020 年 7.07 亿 tpmC 架构成果的产品化落地。
+
+### 2023
+
+- 3.1.5_CE（2023-04-17）：3.x 线末期维护版本。
+- 4.1.0_CE（2023-04-03）：V4.x 首个里程碑版本，支持仲裁副本（Arbitration Replica）以更低成本提供容灾投票。
+- 4.2.0_CE（2023-08-30）：引入旁路导入（绕过 SQL 层直接写入 data 文件）提升数据导入效率；4.2.1 随后于 2023 年 9 月发布。
+
+### 2024
+
+- 4.3（2024-04-20 第二届开发者大会发布 4.3.0 Beta）：推出全新列式存储引擎（基于 LSM-Tree 的行存列存一体化），新向量化引擎 2.0（基于 Column 数据格式），物化视图，支持 S3 备份介质、租户克隆与 Online DDL 扩展。
+- 4.3.1 Beta（2024-05-17）。
+
+### 2025
+
+- 4.3.5：面向 AP 的首个 LTS 版本（仓库记录 V4.3.5_CE_BP2_HF4 发布于 2025-08-20），增强嵌套物化视图、全文与向量索引、ORC 外表与 Parquet/ORC 导出、SPM 与优化器能力。
+
+### 2026
+
+- 4.4.2 LTS（2026-04-03 官方博客）：定位交易、分析与 AI 一体化数据库，内核在数据管理、兼容性、安全与诊断上继续增强；同期对外形态包括 OceanBase AI Lakebase 与开源的 AI 原生检索产品 seekdb。
+
+## 版本 知识点 论文
+
+自研顶会论文：《OceanBase: A 707 Million tpmC Distributed Relational Database System》（Zhenkun Yang 等，PVLDB 15(12):3385-3397，VLDB 2022 工业赛道，获 Artifacts Available 徽章），系统阐述存储引擎与事务处理引擎如何支撑 1500 多台服务器集群的 TPC-C 世界纪录；2026 年 OceanBase Bacchus（基于 OceanBase 的生产级存算分离共享存储架构）论文亦入选 PVLDB。
+
+- Paxos 多数派日志复制 -> LS 多副本以 Paxos 同步 redo 日志，多数派持久化即提交，RPO=0、单 zone 故障 RTO<30 秒 -> 《Paxos Made Simple》，Leslie Lamport，ACM TOCS，2000（工程化对应《Paxos Made Live》，Tushar Chandra 等，OSDI，2007）。
+- LSM-Tree 两级存储 -> 内存 MemTable 承接增量写入、磁盘 SSTable 保存基线数据，靠转储与每日合并/major compaction 回收空间，规避随机写盘对 SSD 的伤害 -> 《The Log-Structured Merge-Tree (LSM-Tree)》，Patrick O'Neil 等，Acta Informatica，1996。
+- 无阻塞分布式提交 -> 跨 LS/跨节点事务结合 Paxos 复制预提交状态，消除分布式两阶段提交的阻塞点 -> 《Consensus on Transaction Commit》，Jim Gray、Leslie Lamport，ACM TODS，2004。
+- 列存与向量化（4.3 起）-> 行列混存一体化 + 基于 Column 格式描述的向量化执行，支撑 AP 宽表实时分析 -> 借鉴 X100 向量化引擎 -> 《MonetDB/X100: Hyper-Pipelining Query Execution》，Peter Boncz 等，CIDR，2005。
+
+总结：OceanBase 的内核叙事是 “Paxos 多数派 + LSM-Tree 存储优化 + 无阻塞 2PC + 自研列存向量化”，顶会论文以 VLDB 2022 的 TPC-C 系统论文为核心代表作。

@@ -43,3 +43,42 @@ https://github.com/apache/hbase
 git clone -b rel/2.5.7 https://github.com/apache/hbase.git
 cd hbase
 mvn clean install -DskipTests
+
+## 按照年份的更新历史 年份 版本 功能点
+
+近6年 HBase 的演进主线：2.2/2.3/2.4 三条线以稳定性、HBCK2 与 MTTR 打磨为主；2.5/2.6 转向安全（TLS）、运维（备份恢复、纠删码、Prometheus）增强；2026 年 3.0.0 正式 GA，全面转向 JDK17、同步复制与新可观测体系。
+
+### 2020
+
+- 2.3.0（2020-07）：JDK11 初步支持；Hadoop 升至 2.10.0/3.1.2、ZooKeeper 升至 3.5.7；客户端连接 ZooKeeper 变为可选（MasterRegistry，HBASE-18095）；新增 TinyLFU BlockCache 与持久内存 BucketCache；MTTR 改进（WAL 直接拆分为 HFile）。
+- 2.4.0（2020-12）：2.x 线第五个 minor 版本，以稳定性与可靠性提升为主，2.4 线此后作为长期维护分支持续发布补丁。
+- 2.2.6（2020-03）：2.2 线后期的维护版本，此后 2.2 线逐步进入 EOL。
+
+### 2022
+
+- 2.5.0（2022-09）：2.5 线首个版本，日志框架迁移到 log4j2（2.5 仅支持 log4j2），聚焦稳定性与可运维性改进；2.4 线并行维护（如 2.4.14 于同期发布）。
+
+### 2023
+
+- 2.5.5（2023-06）：2.5 线补丁版本；同期 2.4.17（2023-04）继续维护 2.4 线。
+
+### 2024
+
+- 2.6.0（2024-05）：2.6 线首个版本，约 560 个 issue；内置全量/增量备份恢复（Backup/Restore）；RPC 原生 TLS 加密与双向认证；支持 HDFS 纠删码（EC）存储表数据目录；配额（Quotas）多项改进；引入 StoreFileTracker 元数据化跟踪 Store 文件列表；Prometheus metrics 端点；SnapshotProcedure/FlushProcedure 过程化改造；移除 XZ 压缩支持。
+- 2.4.18（2024-05）：2.4 线最后一个版本，随后 2.4 线 EOL。
+
+### 2025–2026
+
+- 3.0.0（2026-08）：3.x 线首个 GA，含自 2.0.0 以来 5000+ 修复；仅支持 JDK17（放弃 JDK8/11）；新增同步复制（Synchronous Replication）；OpenTelemetry 链路追踪（替换 HTrace）；分布式 MOB compaction；备份恢复功能转正；复制 peer/队列存储可脱离 ZooKeeper（改用文件系统与 HBase 表）；不再支持 Hadoop 2.x；RSGroup balancer 移入核心；日志迁移 log4j2。（3.0.0-beta-1 早在 2024-01 发布，GA 历经多轮 ITBLL 大规模测试后推出。）
+
+## 版本 知识点 论文
+
+论文情况：HBase 是 Google Bigtable 论文的开源实现，最直接对应 Bigtable（OSDI 2006）；其存储引擎的 LSM 理论源自 LSM-Tree 论文——需注意该文实际发表于期刊 Acta Informatica（Springer，1996），并非 VLDB 会议论文，引用时应写期刊出处。
+
+- Region 与 Range 分区 -> 表按 rowkey 连续区间切分为 Region，由 Master 调度分配到 RegionServer，支持自动分裂与负载均衡 -> Bigtable: A Distributed Storage System for Structured Data，Fay Chang 等，OSDI，2006。
+- LSM 写入引擎 -> 写 WAL 后进入 MemStore，flush 生成不可变 HFile，后台 Compaction 合并，读取多路归并 -> The Log-Structured Merge-Tree (LSM-Tree)，Patrick O'Neil 等，Acta Informatica，1996。
+- WAL 预写日志 -> 先持久化日志再写 MemStore，RegionServer 宕机后通过 WAL split 回放恢复数据 -> Bigtable: A Distributed Storage System for Structured Data，OSDI，2006。
+- ZooKeeper 协调 -> 负责 meta 表定位、Master 选举与 RegionServer 活性检测，2.3 起客户端可经 MasterRegistry 绕开 ZK -> ZooKeeper: Wait-free coordination for Internet-scale systems，Patrick Hunt 等，USENIX ATC，2010。
+- HDFS 存储底座 -> HFile 与 WAL 存于 HDFS，借助多副本/纠删码获得持久性（3.x 支持表目录 EC） -> The Google File System，Sanjay Ghemawat 等，SOSP，2003。
+
+总结：HBase 的核心机制几乎都能在 Bigtable 论文中找到原型，工程实现则以 LSM-Tree、ZooKeeper、GFS 等经典论文为基础演化而来。

@@ -666,7 +666,6 @@ Apache Curator
 Curator是Netflix公司开源的一套Zookeeper客户端框架，和ZkClient一样，解决了非常底层的细节开发工作，包括连接重连、反复注册Watcher和NodeExistsException异常等。目前已经成为 Apache 的顶级项目。
 
 其特点：
-
 - Apache 的开源项目
 - 解决Watch注册一次就会失效的问题
 - 提供一套Fluent风格的 API 更加简单易用
@@ -674,6 +673,8 @@ Curator是Netflix公司开源的一套Zookeeper客户端框架，和ZkClient一�
 - 提供常用的ZooKeeper工具类
 - 编程风格更舒服
 除此之外，Curator中还提供了Zookeeper各种应用场景（Recipe，如共享锁服务、Master选举机制和分布式计算器等）的抽象封装。
+
+
 
 
 
@@ -707,5 +708,38 @@ Curator是Netflix公司开源的一套Zookeeper客户端框架，和ZkClient一�
         </dependency>
 ```
 
+## 按照年份的更新历史 年份 版本 功能点
+
+近六年 ZooKeeper 的演进主线是构建体系现代化与安全加固：3.5 分支转正、3.6 引入动态重配置与多线程提交、3.8 完成日志框架迁移，3.9 强化 TLS 与可观测性；老分支 3.5/3.6/3.7 相继 EOL。
+
+### 2019
+- 3.5.5（2019年5月）：3.5 分支首个稳定版：动态重配置、容器/TTL 节点、AdminServer、Maven 构建迁移、四字命令白名单（4lw.commands.whitelist）。
+
+### 2020
+- 3.6.0（2020年3月）：本地会话（local sessions）、Container/TTL 节点、仲裁协议 SSL、可移除 watcher 的 API、多线程 CommitProcessor、Netty 4.1。
+
+### 2021
+- 3.7.0（2021年3月）：Java API 内嵌启动 ZK 服务器（ZOOKEEPER-3874）、配额强制执行（ZOOKEEPER-3301）、多个 SASL superUser、C 客户端 SASL 支持。
+
+### 2022
+- 3.8.0（2022年3月）：日志框架由 Log4j1 迁移至 Logback、Prometheus 指标优化、官方支持 JDK17、恢复 OSGI 支持；同年 3.5 分支 6 月 EOL，3.6.4（2022年12月）为 3.6 末版。
+
+### 2023
+- 3.9.0（2023年8月）：AdminServer 快照流式导出 API（ZOOKEEPER-4570）、WatchEvent 携带触发它的 zxid（ZOOKEEPER-4655）、TLS 信任/密钥库动态加载、Netty TCNative OpenSSL 支持、SyncRequestProcessor 性能改进。
+
+### 2024-2026
+- 3.8.4（2024年3月）等 bugfix 版本；3.7 分支 2024年2月 EOL；截至 2026 年 9 月，当前版本 3.9.6、稳定版 3.8.7。
+
+## 版本 知识点 论文
+
+ZooKeeper 有自研论文：《ZooKeeper: Wait-free coordination for Internet-scale systems》（Hunt、Konar、Junqueira、Reed，USENIX ATC 2010）系统阐述其整体设计；ZAB 协议的完整论文是《Zab: High-performance broadcast for primary-backup systems》（Junqueira、Reed、Serafini，IEEE DSN 2011）；另有 Andre Medeiros 2012 年的技术报告《ZooKeeper's atomic broadcast protocol: Theory and practice》（非正式发表）。其思想源头是 Google 的 Chubby 锁服务。
+
+- ZAB 原子广播 -> leader 以 proposal-ack-commit 两阶段广播事务，epoch 防脑裂，zxid 保证全序 -> 《Zab: High-performance broadcast for primary-backup systems》（DSN 2011）。
+- FastLeader 选举 -> 基于 zxid 与投票多数派选主，思想可追溯 Lamport 逻辑时钟 -> 《Time, Clocks, and the Ordering of Events in a Distributed System》（Leslie Lamport，CACM 1978）。
+- Watch 机制 -> 客户端一次性注册、服务端变更时触发式轻量通知 -> 《ZooKeeper: Wait-free coordination for Internet-scale systems》（USENIX ATC 2010）。
+- 会话与临时节点 -> session 心跳维持、超时自动清理 ephemeral 节点，支撑服务注册与分布式锁 -> 《The Chubby lock service for loosely-coupled distributed systems》（Mike Burrows，OSDI 2006）。
+- 一致性读与 sync() -> 读可由 follower 服务，sync() 强制经 leader 获得最新读，思想与 Raft 的 ReadIndex 相近 -> 《In Search of an Understandable Consensus Algorithm》（Ongaro & Ousterhout，USENIX ATC 2014）。
+
+总结：ZooKeeper 以 ZAB（类 Paxos/Raft 的主备广播协议）为核心，与 Chubby、Raft 共同构成分布式协调领域的经典谱系。
 
 

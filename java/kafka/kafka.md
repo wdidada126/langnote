@@ -1141,3 +1141,50 @@ kafka.common.KafkaException: Wrong request type 18
             <artifactId>kafka-clients</artifactId>
             <version>2.0.1</version>
         </dependency>
+
+## 按照年份的更新历史 年份 版本 功能点
+
+近六年（2020-2026）Kafka 的演进主线是"去 ZooKeeper 化"与存储解耦：KRaft（KIP-500）从 2.8 早期访问、3.3 生产就绪，到 4.0 彻底移除 ZooKeeper 模式；分级存储（KIP-405）自 3.6 引入、3.9 转正；新消费者组再平衡协议（KIP-848）自 3.7 预览、4.0 GA。
+
+### 2020
+- 2.6.0（2020年8月）：Java 11+ 默认启用 TLSv1.3；Kafka Streams 平滑扩容与 emit on change；Kafka Connect 支持为 source 连接器自动建 topic；内置 ZooKeeper 升至 3.5.8。
+- 2.7.0（2020年12月）：引入核心 Raft 模块（KIP-595）；特性版本门控与滚动升级（KIP-584）；topic 创建/删除限流（KIP-599）；继续推进 ZooKeeper 移除（KIP-554）。
+
+### 2021
+- 2.8.0（2021年4月）：KRaft 早期访问，可脱离 ZooKeeper 启动（KIP-500）；幂等生产者默认开启最强投递保证（KIP-679）；Broker 连接创建速率限制（KIP-612）。
+- 3.0.0（2021年9月）：KRaft 预览版；内置 ZooKeeper 升至 3.6.3；移除废弃 API，kafka-topics 等工具改用 --bootstrap-server。
+
+### 2022
+- 3.1.0（2022年1月）/3.2.0（2022年5月）：KRaft 与客户端、Streams 持续完善。
+- 3.3.0（2022年9月）：KRaft 正式生产就绪（KIP-833）；支持 KRaft 到 KRaft 升级（KIP-778）；严格均匀粘性分区器（KIP-794）；控制器仲裁健康监控（KIP-835）。
+
+### 2023
+- 3.4.0（2023年2月）：ZooKeeper 到 KRaft 迁移早期访问。
+- 3.5.0（2023年6月）：ZooKeeper 模式正式弃用；KRaft 支持 SCRAM。
+- 3.6.0（2023年10月）：分级存储早期访问（KIP-405）；ZK 迁移转 GA。
+
+### 2024
+- 3.7.0（2024年3月）：KRaft 下 JBOD 支持（KIP-858，早期访问）；新消费者组再平衡协议预览（KIP-848）。
+- 3.8.0（2024年7月）：分级存储与 ZK 迁移链路持续完善。
+- 3.9.0（2024年11月）：KRaft 控制器仲裁成员动态变更（KIP-853）；分级存储标记生产可用（KIP-405）；最后一个支持 ZooKeeper 模式的大版本。
+
+### 2025
+- 4.0.0（2025年3月）：彻底移除 ZooKeeper 模式，仅支持 KRaft；KIP-848 新消费者再平衡协议 GA；基线升级至 Java 17。
+- 4.1.0（2025年9月）：常规特性与修复。
+
+### 2026
+- 4.2.0（2026年2月）：共享组（share groups）生产可用；Kafka Streams 再平衡 GA。
+- 4.3.0（2026年5月）：多项新特性与修复（4.3.1 于 6 月修复 Streams RocksDB 原生内存泄漏等关键问题）。
+
+## 版本 知识点 论文
+
+Kafka 没有发表于顶会的官方论文：起源论文《Kafka: a Distributed Messaging System for Log Processing》（Narkhede、Rao、Kreps）发表于 2011 年 NetDB 研讨会（与 OSDI 2011 同期），仅是 workshop 论文；Jay Kreps 的长文《The Log: What every software engineer should know about real-time data's unifying abstraction》（2013，技术博客）影响深远但非会议论文；重大设计以 KIP 设计文档沉淀（如 KIP-500），不构成论文。
+
+- ISR 副本同步 -> leader 维护与自身保持同步的副本集合，仅 ISR 成员可当选 leader，滞后超限即被剔除 -> 多数派表决思想对应《Paxos Made Simple》（Leslie Lamport，2002）与《In Search of an Understandable Consensus Algorithm》（Ongaro & Ousterhout，USENIX ATC 2014）。
+- KRaft 元数据管理 -> 集群元数据作为事件日志由 Raft 仲裁复制，取代 ZooKeeper -> 《In Search of an Understandable Consensus Algorithm》（USENIX ATC 2014）。
+- 日志分段与稀疏索引 -> 分区日志切分为 segment，配 .index/.timeindex 稀疏索引支持二分定位 -> Kafka 起源论文（NetDB 2011）。
+- 消费者组协调 -> Broker 端 GroupCoordinator 统一管理组成员，位移存于 __consumer_offsets 内部主题 -> 日志统一抽象对应《The Log》（Kreps，2013）。
+- 事务与幂等生产 -> PID 加序列号实现幂等，事务协调器以两阶段提交实现跨分区原子写 -> 《Consensus on Transaction Commit》（Jim Gray & Leslie Lamport，ACM TODS 2006）。
+- 曾依赖的 ZooKeeper watch -> controller 经一次性 watch 感知元数据变化，其延迟与状态不一致问题直接催生 KIP-500 -> 《ZooKeeper: Wait-free coordination for Internet-scale systems》（Hunt 等，USENIX ATC 2010）。
+
+总结：Kafka 的核心机制多源自工程实践并经 KIP 演进，其一致性根基与 Paxos、Raft、Chubby 等分布式协调经典一脉相承。

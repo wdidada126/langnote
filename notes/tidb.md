@@ -242,3 +242,48 @@ TiFlash 部署完成后并不会自动同步数据，而需要手动指定需要
 你可以使用 TiDB 或者 TiSpark 读取 TiFlash，TiDB 适合用于中等规模的 OLAP 计算，而 TiSpark 适合大规模的 OLAP 计算，你可以根据自己的场景和使用习惯自行选择。
 
 https://docs.pingcap.com/zh/tidb/stable/tiflash-overview
+
+## 按照年份的更新历史 年份 版本 功能点
+
+2020-2026 年的主线：4.0 以 "TiKV 行存 + TiFlash 列存" 确立实时 HTAP；5.0 引入 TiFlash MPP 并行分析与聚簇索引；此后采用 LTS（长期支持）+ DMR 双轨发版，LTS 承担生产替换节奏；8.x 重点解决超大规模集群（百万级表千万级 Region）稳定性、资源管控与 SQL 低延迟；云侧从 TiDB Cloud 发展到 Serverless，2026 年起官网公告中已出现 BYOC、Filesystem 与 PostgreSQL 兼容的 TiDB Cloud Starter 公测。
+
+### 2020
+
+- 4.0 GA（2020-05-28）：TiFlash 列存引擎正式提供，行存 TiKV 与同步到 TiFlash 的列存副本共同构成实时 HTAP；引入 TiUP 一键式集群运维工具；提供 TiDB Cloud 云服务起点。
+- 4.0 系列长期维护至 4.0.16（2021 年末仍有发布）。
+
+### 2021
+
+- 5.0（2021-04-07 GA）：TiFlash 引入 MPP 计算架构，复杂 OLAP 计划可在 TiFlash 并行执行；支持聚簇索引；引入异步提交（Async Commit）等事务加速机制，官方称在 TPC-C/Sysbench 上获得显著 OLTP 性能提升。
+- 后续 5.1（2021-06）、5.4（2022-02）持续打磨兼容性与稳定性。
+
+### 2022
+
+- 6.1 首次成为 LTS（2022-06-13），资源管控（Resource Control，按资源组限制 SQL 消耗）以实验特性引入；6.3（2022-09-30）起分区表默认动态裁剪模式；6.5 LTS（2022-12-29）强化 HTAP 与数据安全能力。
+
+### 2023
+
+- 7.1 LTS（2023-05-31）、7.5 LTS（2023-12）继续以 LTS 汇聚特性；7.6（2023-12）实验引入 Active PD Follower，允许 PD follower 分担 Region 信息查询，为超大规模集群扩展 PD 服务打下基础。
+
+### 2024
+
+- 8.1 LTS（2024-05-31）：TiDB Binlog 之后默认链路转向 TiCDC/PITR 的过渡完成度提升。
+- 8.4（2024-10）：引入向量搜索（向量数据类型与向量索引，实验特性）；分区表全局索引成为正式功能；实例级执行计划缓存（实验特性）。
+- 8.5 LTS（2024-12-19）：外键约束 GA；TiKV 引入 MVCC 内存引擎（IME）加速多版本扫描；Active PD Follower GA；加速建表 GA；快照与日志备份支持客户端加密 GA。
+
+### 2025-2026
+
+- 8.5.x LTS 持续维护（如 8.5.8 发布于 2026-08-27）。
+- 2026 年 TiDB Cloud 官方公告 BYOC、TiDB Cloud Filesystem 与 PostgreSQL 兼容的 TiDB Cloud Starter 进入公测。
+
+## 版本 知识点 论文
+
+自研顶会论文：PingCAP 团队的《TiDB: A Raft-based HTAP Database》入选 VLDB 2020（PVLDB 13(12)），是业界第一篇描述实时 HTAP 分布式数据库工业实现的论文，正文同时阐述 Raft 复制、TiFlash 列存同步与 HTAP 执行设计。
+
+- Raft 多副本一致性 -> TiKV 以 Region（默认 3 副本）为单位做 Raft 日志复制与多数派提交，自动选主与故障转移 -> 《In Search of an Understandable Consensus Algorithm》（Raft），Diego Ongaro、John Ousterhout，USENIX ATC，2014。
+- 中心化 TSO 全局时钟 -> PD 提供单调递增时间戳，为分布式事务提供一致性快照与线性一致读的排序基准 -> 《Spanner: Google's Globally-Distributed Database》，James C. Corbett 等，OSDI，2012。
+- 分布式事务快照隔离 -> 采用 Percolator 式 primary/secondary 锁与两阶段提交 -> 《Large-scale Incremental Processing Using Distributed Transactions and Notifications》，Daniel Peng、Frank Dabek，OSDI，2010。
+- TiFlash 列存同步 -> TiFlash 以 Raft Learner 身份异步复制行存 region 数据并转为列存，做到读写互不阻塞 -> 对应 TiDB 自研 VLDB 2020 论文。
+- Cascades 优化器 -> TiDB 自 5.0 起基于 Cascades 风格规则重写优化器 -> 《The Cascades Framework for Query Optimization》，Goetz Graefe，IEEE Data Engineering Bulletin，1995。
+
+总结：TiDB 的技术骨架是 "Raft 共识 + Percolator 事务 + Spanner 式中央时钟 + X100 之后的 MPP 列存扩展"，顶会论文以 VLDB 2020 为标志性成果。

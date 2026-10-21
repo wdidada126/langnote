@@ -309,3 +309,35 @@ Cassandra 4将内置的 quartz 调度器升级到 2.3 版,提供更多的新特�
 如:演进后的集群拓扑结构、内置的库存管理功能等。
 总的来说,Cassandra 4在原有稳定基础上,提供了一系列优化和新功能。
 尤其是支持插件式存储引擎、多数据模型、改进的网络层等,都带来了不小的提升。
+
+（注：上节"Cassandra 4 新特性"中部分内容如 STCS 一致性算法、全局序列号等并非官方 Release Notes 中的事实，引用时请以 cassandra.apache.org 官方文档为准。）
+
+## 按照年份的更新历史 年份 版本 功能点
+
+近6年 Cassandra 的演进主线：3.11 线进入纯维护并最终 EOL；4.0 建立以密集 QA（故障注入、属性测试、回放对比）为基础的稳定性基线并确立约12个月发布周期；4.1 走向云原生与可插拔化；5.0 引入 SAI 与向量检索，宣布 AI-ready，同时终结 3.x。
+
+### 2020–2021
+
+- 3.11 线（3.11.0 于 2017-06 发布）：2020–2024 期间仅发布补丁维护版本，2024-09 随 5.0 发布正式宣布 3.0/3.11 EOL。
+- 4.0.0（2021-07）：1000+ bug 修复，项目史上测试最充分的版本（属性测试/模糊测试、回放测试、升级对比、故障注入）；Zero Copy Streaming 使扩缩容数据流提速最高 5 倍；增量反熵修复（incremental repair）重写，全量修复不再需要反压缩准备阶段；Virtual Tables 可通过 CQL 暴露系统指标与配置；Java 11 + ZGC 降低 GC 停顿；新增审计日志与 Full Query Logging；支持 Zstd 按表压缩。
+
+### 2022
+
+- 4.1.0（2022-12）：Guardrails 框架（对表数量、集合大小、ALLOW FILTERING 等设软/硬限制）；Paxos v2 与 Paxos repair（LWT 更安全且减少 WAN 往返）；可插拔 memtable API；全新配置格式；分区 denylist（屏蔽问题大分区）；SSTable 全局唯一标识符；原生传输限速；客户端口令哈希。
+
+### 2024
+
+- 5.0.0（2024-09）：Storage-Attached Indexes（SAI，挂在 SSTable 生命周期上的新二级索引实现，替代原 Secondary Index）；向量检索（新增 vector 类型、similarity_cosine 等函数、基于 jvector 的 ANN 查询）；Trie Memtables 与 Trie SSTables（BTI 格式，改善内存与查找效率）；统一压缩策略 UCS（统一 leveled/tiered/TWCS 场景）；JDK17 支持；动态数据脱敏（DDM）；CIDR authorizer、可插拔 crypto provider；TTL 上限扩展至 2106 年；Azure snitch、大分区排查工具 sstablepartitions；同时宣布 3.x EOL。
+
+## 版本 知识点 论文
+
+论文情况：Cassandra 没有正式发表于顶会的官方论文。业界普遍引用的是 Facebook 内部技术笔记 "Cassandra - A Decentralized Structured Storage System"（Avinash Lakshman、Prashant Malik，2009），它不是会议/期刊论文，引用时应如实标注；Cassandra 的理论渊源分别是 Dynamo（SOSP 2007）与 Bigtable（OSDI 2006）。
+
+- 一致性哈希与虚拟节点 -> 令牌环加 vnodes 将 token 空间切成小块随机分配，节点增减只迁移相邻区间数据，避免全集群重平衡 -> Dynamo: Amazon's Highly Available Key-value Store，Giuseppe DeCandia 等，SOSP，2007。
+- 可调一致性 -> 每次读写按 W+R>N 组合选择 ONE/QUORUM/ALL 等级别，在一致性与可用性之间权衡 -> 同上，Dynamo，SOSP，2007。
+- 轻量级事务（LWT）-> 基于 Paxos 实现线性一致性的 compare-and-set，4.1 的 Paxos v2 减少消息轮次并保证 safe range movement 的线性化 -> Paxos Made Simple，Leslie Lamport，SIGACT News，2001。
+- Gossip 集群状态传播 -> 节点周期性随机交换状态，最终全网收敛，去中心化无单点 -> Epidemic Algorithms for Replicated Database Maintenance，Alan Demers 等，PODC，1987。
+- LSM 存储与 tombstone -> 写路径 WAL+MemStore+可合并 SSTable，删除以墓碑标记并在 GC grace 后由 compaction 清除 -> The Log-Structured Merge-Tree (LSM-Tree)，Patrick O'Neil 等，Acta Informatica，1996；删除即 mutation 的语义见 Bigtable（OSDI，2006）。
+- 反熵修复 -> 用 Merkle 树逐 token 区间比对副本差异，只同步不一致数据 -> A Certified Digital Signature，Ralph Merkle，CRYPTO，1989（Dynamo 论文将其用于反熵）。
+
+总结：Cassandra 等于 Dynamo 的无中心分布式架构加上 Bigtable/LSM 的单机存储引擎，其知识体系要靠这几篇经典论文支撑，引用"官方论文"时务必区分内部笔记与正式发表。

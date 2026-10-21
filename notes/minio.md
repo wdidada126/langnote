@@ -466,3 +466,54 @@ Bucket Notification 可以在对象创建、删除、复制完成/失败等事�
 - [桶复制](https://docs.min.io/aistor/administration/replication/bucket-replication/)
 - [生命周期管理](https://docs.min.io/aistor/administration/object-lifecycle-management/)
 - [事件通知](https://docs.min.io/aistor/administration/notifications/)
+
+## 按照年份的更新历史 年份 版本 功能点
+
+MinIO 采用滚动日期命名（RELEASE.2020-xx-xx），自 2020 年以来始终维持高速发版节奏。近年演进主线是：后端从旧 XL/FS 双轨收敛到统一的纠删码后端（xl.meta 单文件元数据），随后补齐站点复制、池化扩缩容（decommission/rebalance）、批量作业（Batch Framework）与节点间通信重构（WebSocket grid），并在 2024 年后转向 AI 场景（企业版形成独立的 AIStor 产品线，社区版持续作为 AGPL 上游）。
+
+下面按年份梳理主要版本（均来自 GitHub minio/minio 官方 Release Notes、MinIO 官方下载目录 dl.min.io 与官方博客等可确认来源）。
+
+### 2020 年
+
+- RELEASE.2020-05-28（2020-05）：桶元数据迁移为单文件存储；纠删码后端成为对象锁定（Object Lock）与版本控制的前提，弃用 FS 模式下的对象锁定；改进生命周期与磁盘信息获取。
+- RELEASE.2020-11-06（2020-11）：ListObject 元数据缓存（metacache）落地，大幅降低大目录列举开销；支持纠删码后端 O_DIRECT 读；IAM 稳定性改进。
+- RELEASE.2020-11-25（2020-11）：支持 ILM transition（对象生命周期分层转移）与 delete marker 复制；复制支持对象 tag 与 retention 元数据的同步。
+
+### 2021 年
+
+- RELEASE.2021-05-11（2021-05）：引入云分层（cloud tiering），可将对象按 ILM 规则转移到远端 MinIO/S3/Azure/GCS 等远端存储；IAM/配置数据改用 KMS 加密存储；默认开启 SSE-KMS 自动加密；Prometheus 集群级指标与 Grafana 看板升级。
+- RELEASE.2021-09-23（2021-09）：站点复制能力扩展到 2 个以上集群；事件目标版本兼容性收紧等改进。
+
+### 2022 年
+
+- RELEASE.2022-01-25（2022-01）：第一个支持池退役（Decommission）的版本；站点复制（Site Replication）进入可用阶段并支持编辑端点、凭据，同步全部 IAM 用户/组；大规模盘场景启动速度提升 3-4 倍；特定读取场景可关闭 O_DIRECT。
+- RELEASE.2022-06-02（2022-06）：引入单盘 XL（Single Drive XL）实现，单盘部署与纠删码模式共用同一套元数据与代码路径。
+- RELEASE.2022-10-29（2022-10）：两个及以上池的再平衡（Pool Rebalance）功能落地；彻底移除 NAS 网关与遗留 FS 模式，产品重心完全转向分布式纠删码后端。
+
+### 2023 年
+
+- RELEASE.2023-05-04（2023-05）：Batch Framework（2022-10 起由 mc 引入）在此版本支持以服务端作业方式批量复制到任意 S3 兼容对象存储，绕开客户端网络瓶颈，并发历重试。
+- RELEASE.2023-12-02（2023-12）：节点间通信重构为主用 WebSocket 的网格（grid），面向数百上千节点规模扩展；新增分布式内存元数据缓存加速 HeadObject 等热路径；Batch 框架支持 snowball 打包复制与批量过期（batch expiration）。
+
+### 2024 年
+
+- AIStor 发布（企业版，2024-11）：面向 AI 数据基础设施的新产品线，包含 AIHub（私有 Hugging Face 兼容模型仓库）、新全局控制台、S3 over RDMA 支持，并新增 promptObject API（将存储从 PUT/GET 范式扩展为 PUT/PROMPT）。
+- 社区版 RELEASE.2024-xx 系列持续每月发版，重点在自愈、复制 checksum 类型对齐与规则引擎等稳定性与合规改进。
+
+### 2025 年至 2026 年
+
+- 2025-05：AIStor 独立为单独二进制与商业订阅（MinIO Object Store 继续保持 AGPL v3 上游），新增 Catalog（GraphQL 对象元数据检索）、MinIO Firewall、内置 KMS、分布式内存 Cache 与 Observability 套件。
+- 社区版保持月度节奏（如 RELEASE.2025-09-07 及 RELEASE.2026 系列，见 dl.min.io 官方发布目录），聚焦 OIDC claim 方式、站点复制、rebalance、控制台与内核依赖的持续修整。具体新功能以当期 Release Notes 为准。
+
+## 版本 知识点 论文
+
+MinIO 团队没有发表过代表性的同行评审论文，其设计理念主要通过官方博客、Release Notes 与文档传播；底层思想大多可在分布式存储经典文献中找到对应。以下是可确认的核心知识点：
+
+- 纠删码数据保护（EC:M） -> 对象切分为数据分片与 RS 校验分片，可用性由纠删集的读写 quorum 而非节点数决定 -> 对应领域经典论文：Reed–Solomon Codes，I. S. Reed、G. Solomon，Journal of the Society for Industrial and Applied Mathematics，1960。
+- 去中心化 S3 命名空间与池化扩容 -> 以 server pool 纵向加节点形成单一命名空间，配 rebalance/decommission 控制容量与负载 -> 对应领域经典论文：The Google File System，Ghemawat、Gobioff、Leung，SOSP，2003。
+- 单文件对象元数据（xl.meta）与小对象内联 -> 借鉴日志结构的写路径思想减少随机 IO -> 对应领域经典论文：The Design and Implementation of a Log-Structured File System，Rosenblum、Ousterhout，ACM Transactions on Computer Systems（源自 SOSP 1991/1992），1992。
+- 读写 quorum 与一致性 -> 严格按可用分片数判定读写权限，工程实现，无直接论文支撑 -> 对应领域经典论文：In Search of an Understandable Consensus Algorithm (Raft)，Ongaro、Ousterhout，USENIX ATC，2014（作为分布式一致性思想的通用参考）。
+- 桶/站点复制的最终一致语义 -> 异步复制带来的延迟/冲突交给版本与删除标记语义处理 -> 对应领域经典论文：Dynamo: Amazon's Highly Available Key-value Store，DeCandia 等，SOSP，2007。
+- S3 API 兼容层 -> 复刻 AWS S3 的桶/对象/版本/保留语义，设计源自 AWS 的公开服务定义 -> 可参考 Amazon S3 官方设计文档（AWS，2006 年上线至今），以及 Facebook 面向对象数据存储的经典论文 Finding a Similar Photo ("Needle") in a Haystack（Beaver 等，OSDI，2010）。
+
+总结：MinIO 用纠删码、去中心化架构与全套 S3 语义构建了开源对象存储的事实标准，其工程决策大多能从 GFS、Dynamo、Raft 等经典论文中找到思想源头，但产品本身没有形成学术论文，学习路径应以官方文档与 Release Notes 加经典分布式存储文献相结合。
