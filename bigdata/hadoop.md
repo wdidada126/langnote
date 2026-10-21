@@ -64,3 +64,37 @@ Spark™: A fast and general compute engine for Hadoop data. Spark provides a si
 Submarine: A unified AI platform which allows engineers and data scientists to run Machine Learning and Deep Learning workload in distributed cluster.
 Tez™: A generalized data-flow programming framework, built on Hadoop YARN, which provides a powerful and flexible engine to execute an arbitrary DAG of tasks to process data for both batch and interactive use-cases. Tez is being adopted by Hive™, Pig™ and other frameworks in the Hadoop ecosystem, and also by other commercial software (e.g. ETL tools), to replace Hadoop™ MapReduce as the underlying execution engine.
 ZooKeeper™: A high-performance coordination service for distributed applications.
+
+## 按照年份的更新历史 年份 版本 功能点
+
+近六年 Hadoop 的演进主线：3.3 线（2020–2023）作为长期稳定支线持续维护，3.4 线（2024 起）聚焦云对象存储——S3A 全面迁移 AWS SDK v2、DataNode 锁细化、YARN Federation 增强，并进行大规模传递性 CVE 整治；2026 年推出 3.4 线维护版与全新 3.5.0 支线。
+
+### 2020–2022
+- 3.3.0（2020-07）：3.3 支线首个版本，包含 YARN、HDFS 纠删码与 RBF 的大量增强及依赖升级。
+- 3.3.1（2021-06）、3.3.2（2022-03）：以缺陷修复与安全整改为主的维护版本。
+
+### 2023
+- 3.3.5（2023-03）：大规模依赖升级以压降传递性 CVE；修复 ABFS 读流的关键缺陷；新增面向云存储的 Vectored IO API；首次发布 Arm64 二进制。
+- 3.3.6（2023-06）：3.3 线最终版本（含 117 项变更）；开始随发布物提供 SBOM 工件；RBF 支持基于 MySQL 的 token 存储；将 recoverLease、setSafeMode、isFileClosed 等 HDFS 专用 API 上移至 Hadoop Common 以规范 FileSystem 接口。
+
+### 2024
+- 3.4.0（2024-03）：3.4 支线首版，含 2888 项变更：S3A 升级到 AWS SDK v2；DataNode 将 FsDatasetImpl 单锁拆分为卷粒度锁；改进 YARN Federation 与 Capacity Scheduler；增强 RBF 与纠删码；修复大量传递性 CVE。
+- 3.4.1（2024-10）：新增 Bulk Delete 批量删除 API；提供不含 AWS SDK 的 lean 发行包（体积约减半）；完成 SDK v2 迁移稳固并支持 S3 Express One Zone；ABFS 支持固定 SAS token，宣布 WASB 驱动弃用。
+
+### 2025
+- 3.4.2（2025-08）：S3A 支持 S3 条件写与 analytics accelerator 输入流；此后仅提供 lean 发行包；为安全原因升级 Avro 1.11.4 与 Jetty 版本；YARN 时间线服务仅支持 HBase 2。
+
+### 2026
+- 3.4.3（2026-02）：3.4 支线维护版，提供 aarch64 二进制。
+- 3.5.0（2026-04）：全新 3.5 支线首个版本，提供 aarch64 二进制。
+
+## 版本 知识点 论文
+
+自研顶会论文情况：Hadoop 项目的核心亲历者论文是《The Hadoop Distributed File System》（Shvachko 等，IEEE MSST，2010）与《Apache Hadoop YARN: Yet Another Resource Negotiator》（Vavilapalli 等，ACM SoCC，2013）；需注意项目并未在 OSDI 发表 HDFS 论文——OSDI 2004 的 MapReduce 与 SOSP 2003 的 GFS 是 Google 论文，仅作为 Hadoop 的架构蓝本。
+
+- HDFS 架构与容错 -> NameNode 集中管理元数据，DataNode 依赖块副本、心跳与租约机制实现容错与流式数据访问 -> 《The Hadoop Distributed File System》，Konstantin Shvachko 等，IEEE MSST，2010（架构蓝本《The Google File System》，Sanjay Ghemawat 等，SOSP，2003）
+- MapReduce 计算模型 -> Map 产出键值对、经 shuffle 排序聚合后交给 Reduce，框架托管容错与调度 -> 《MapReduce: Simplified Data Processing on Large Clusters》，Jeffrey Dean、Sanjay Ghemawat，OSDI，2004
+- YARN 两层资源调度 -> ResourceManager 专职资源分配，编程模型解耦为运行在容器中的 ApplicationMaster，支撑 Spark、Tez 等多框架 -> 《Apache Hadoop YARN: Yet Another Resource Negotiator》，Vinod Kumar Vavilapalli 等，ACM SoCC，2013
+- HDFS 纠删码存储 -> 以 Reed–Solomon 纠删码替代三副本，在同等容错下将存储开销降低约 50% -> 《A Tutorial on Reed-Solomon Coding for Fault-Tolerance in RAID-like Systems》，James S. Plank，Software: Practice and Experience，1997
+
+总结：Hadoop 的学术脉络从 Google 三驾马车（GFS、MapReduce）的技术蓝本，落到工程团队的 MSST/SoCC 亲历论文上，与 Hive 的 PVLDB/ICDE 论文共同构成 Hadoop 生态的经典文献基线。

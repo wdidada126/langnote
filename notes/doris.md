@@ -83,3 +83,38 @@ https://doris.apache.org/zh-CN/download/
 
 Flink Doris Connector
 Spark Doris Connector
+
+## 按照年份的更新历史 年份 版本 功能点
+
+Apache Doris 源自百度内部的 Palo 项目（2017 年开源、2018 年捐赠 Apache、2022 年 6 月毕业成为顶级项目），近五年演进主线明确：先是完成查询引擎的全面向量化与 Pipeline 化改造（1.x-2.0），随后打通湖仓与联邦查询（1.2-2.1），再走向存算分离的云原生架构（3.x），2025 年起开始承载混合检索与向量检索等 AI 场景（4.x）。一个版本号的判断标准是：偶数位小版本（如 2.1、3.1）多为功能特性收口的长线维护版本。
+
+### 2022
+- 1.1.x（2022）：毕业后的首个 LTS 主线，以 FE/BE 两个自研模块简化架构，形成副本自动均衡、自动修复的存储体系，为后续大版本提供稳定底座。
+- 1.2.0（2022-12）：引入 Multi-Catalog 多目录联邦查询，无需迁移数据即可对接 Hive/Iceberg/JDBC 等外部数据源；发布倒排索引支持日志级全文检索，bitmap 相关能力面向用户画像持续强化。
+
+### 2023
+- 2.0.x（2023-08 起）：全面向量化执行引擎成为默认，引入 Pipeline 执行引擎替代老引擎；支持行列混存以匹配单表高并发点查场景；倒排索引能力与日志检索场景进一步打磨。2.0 系列（如 2.0.4/2024-01、2.0.15/2024-09）是当时落地最广的版本线。
+
+### 2024
+- 2.1.0（2024-03）：湖仓一体能力成型，Iceberg/Hudi/Paimon/Hive 外表查询带本地缓存与元数据加速；引入异步多表物化视图与分区原子替换；增加 Workload 资源隔离能力。
+- 3.0.0（2024-08）：正式发布存算分离（计算存储解耦）模式，支持多计算集群物理隔离、读写负载分离，数据可下沉到对象存储弹性扩展（3.0.1/2024-08、3.0.3/2024-12 持续打磨）。
+
+### 2025
+- 3.1.x（2025-09 起）：为 VARIANT 动态列引入稀疏列（Sparse Column）与 Schema 模板设计，让日志、JSON 等超大动态字段更紧凑；增强 Iceberg/Paimon 湖仓桥接与异步物化视图。
+- 4.0.0（2025-10）：进入 AI 混合检索时代，原生推出 ANN 向量索引与 AI Functions，全文检索、标量谓词与向量相似度可在单一 SQL 内组合执行；官方宣称向向量检索/AI Functions 输出、湖仓全线打通 Hugging Face 与 OneLake 等数据源。
+
+### 2026
+- 4.1.x（2026-04 起）：Python UDF/UDAF/UDTF、Workload 策略、zstd Stream Load 压缩等相继上线；4.1.5（2026-10）补充 Hive 静态分区覆写、自定义倒排分词分词器、Routine Load 与物化视图的计算组绑定等能力。
+
+## 版本 知识点 论文
+
+Apache Doris 属于工业界开源项目（源自百度 Palo 团队），没有公认发表于数据库领域顶级会议的经典自研论文；其架构实是通过吸收既有学术与工业成果搭建的，经典论文的落点主要在执行引擎与存储层。
+
+- MPP 架构（无共享资源争用）-> 多节点各自独立内存/磁盘，数据按分布键并行执行 -> 《Gamma - A High Performance Dataflow Database Machine》（David J. DeWitt 等，VLDB 1986）
+- 列式存储 -> 按列存数据可极大压缩与谓词下推 -> 《C-Store: A Column-oriented DBMS》（M. Stonebraker 等，VLDB 2005）
+- 向量化执行 -> 按列批量处理减少虚函数开销并利用 SIMD -> 《MonetDB/X100: Hyper-Pipelined Query Execution》（Peter Boncz 等，CIDR 2005）
+- Pipeline 执行模型 -> 摆脱 Volcano 迭代器逐 Tuple 调用开销，算子间以批为粒度流水线并行 -> 《Volcano—An Extensible and Parallel Query Evaluation System》（Goetz Graefe，IEEE TKDE 1994）
+- 表数据 LSM + 后台 Compaction -> 增量写入为段文件、异步合并最小化写放大 -> 《The Log-Structured Merge-Tree (LSM-Tree)》（Patrick O'Neil 等，ACM Acta Informatica 1996）
+- FE 元数据高可用 -> FE 集群通过类 Paxos（BDBJE）选举、复制元数据保证一致性 -> 《The Part-Time Parliament》（Leslie Lamport，ACM TOCS 1998）
+
+一句话总结：Apache Doris 是把 30 余年 OLAP 数据库领域"列存 + 向量化 + MPP + LSM"经典论文成果工程化、再叠加自研联邦查询与实时数仓落地经验演进出的实时分析型数据仓库。

@@ -60,3 +60,38 @@ v1.18.1
 
 ## 讨论
 https://issues.apache.org/jira/projects/FLINK/issues/FLINK-34522?filter=allopenissues
+
+## 按照年份的更新历史 年份 版本 功能点
+
+近6年的演进主线是：1.10 完成 Blink 双引擎融合并推向流批一体 SQL，1.15 前后完成 DataStream API 稳定化与流式 SQL 生产化，1.19/1.20 进入 Flink 2.0 前的 API 收敛期，2025 年起进入 2.x 时代（DataStream API v2、移除 Scala API 与大量弃用接口）。以下依据 Flink 官方博客公告与下载页整理，仅列可确认事实。
+
+### 2020
+- Flink 1.10（2020年2月11日）：Blink 集成完成，Flink SQL 流式硬ening、生产级 Hive 集成与 TPC-DS 全量覆盖，原生 Kubernetes 预览，PyFlink 大幅推进。
+- Flink 1.11（2020年7月）：统一的流批 SQL 连接器、自适应调度器预览、原生 PyFlink。
+### 2021
+- Flink 1.12（2020年12月发布，官方列表归档于12月）：DataStream 批处理执行模式增强、高级 batch shuffle 原型、State Processor API 强化为状态管理工具。
+- Flink 1.13（2021年5月）：Flink SQL 产品化收官，统一 Catalog API、自适应调度器继续强化。
+- Flink 1.14（2021年9月）：DataStream API 相关治理收尾、状态后端与检查点机制进一步打磨。
+### 2022
+- Flink 1.15（2022年5月）：DataStream API 稳定与弃用接口分层清洗，State TTL 机制增强。
+- Flink 1.16（2022年10月）：持续打磨流批一体 SQL 与连接器生态。
+### 2023-2024
+- Flink 1.17（2023年3月）： Runtime 性能与可观测性增强。
+- Flink 1.18（2023年10月）：SQL 与连接器持续完善，支持 Java 11/17 之上的新特性整理。
+- Flink 1.19（2024年3月）：正式弃用 Scala API 等旧接口，为 2.0 铺路。
+- Flink 1.20（2024年8月2日）：2.0 前最后一个 1.x 小版本，进一步清理弃用 API。
+### 2025
+- Flink 2.0（2025年3月）：主版本切换，DataStream API v2、移除 Scala API 与大量历史弃用接口。
+
+## 版本 知识点 论文
+
+自研顶会论文方面：Flink 前身 Stratosphere 的设计见于 VLDB Journal 2014；其状态管理机制有 VLDB 2017（PVLDB Vol.10 No.12）专文，是目前 Flink 最权威的系统论文；另外有 arXiv 技术报告描述 checkpoint 快照协议（非顶会正式发表）。核心知识点如下：
+
+- 分布式快照 checkpoint -> 基于 barrier 的异步分布式快照，pipeline 化实现全局一致状态、不停流 -> Lightweight Asynchronous Snapshots for Distributed Dataflows, Paris Carbone 等, arXiv 技术报告, 2015（领域经典参照 Distributed Snapshots: Determining Global States of Distributed Systems, K. Mani Chandy 与 Leslie Lamport, ACM TOCS, 1985）。
+- 状态管理与容错 -> 显式声明状态、分区化后端与回滚恢复支撑 exactly-once -> State Management in Apache Flink, Paris Carbone, Stephan Ewen, Gyula Fóra, Seif Haridi, Stefan Richter, Kostas Tzoumas, PVLDB, 2017。
+- 事件时间与 watermark -> 用水位线刻画事件时间进度，支持乱序窗口计算 -> 领域经典参照 MillWheel: Fault-Tolerant Stream Processing at Internet Scale, Tyler Akidau 等, OSDI, 2013。
+- 流批一体编程模型 -> 数据流图统一表达有界/无界计算 -> The Stratosphere Platform for Big Data Analytics, Alexander Alexandrov 等, The VLDB Journal, 2014。
+- 端到端 exactly-once -> 两阶段提交 sink 事务提交；出处领域经典参照 The Transaction Concept: Virtues and Limitations, Jim Gray, VLDB, 1981。
+- 流式 SQL 优化 -> 基于 Apache Calcite 的规则优化器承载 SQL 前端（Calcite 思想上承 Cascades，Goetz Graefe, 1995 Microsoft Research 技术报告，无顶会正式论文）。
+
+总结：Flink 是少数把核心 checkpoint 机制写成 PVLDB 论文的流引擎，事件时间、分布式快照与两阶段提交共同构成其 exactly-once 流处理的学术根基。

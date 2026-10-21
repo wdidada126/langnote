@@ -119,3 +119,32 @@ Ubuntu 24 完全支持 Spark 3.2.1
 不需要配置任何复杂文件
 运行模式：本地单机模式（local [*]），适合学习、测试、开发
 
+## 按照年份的更新历史 年份 版本 功能点
+
+2020年至今，Spark 的演进主线是：3.0 系列以自适应查询执行（AQE）和动态分区裁剪重塑引擎性能，中段逐步把 pandas API、Spark Connect、云原生（Kubernetes）纳入一等公民，4.0 则默认开启 ANSI 模式并引入 VARIANT 类型，向 SQL 标准与湖仓一体靠拢。以下依据 Apache Spark 官方 News 与 Release 页面整理，仅列可确认事实。
+
+### 2020
+- Spark 3.0（2020年6月，官方正式发布日为6月18日公告、归档为6月初）：重构自适应查询执行（AQE）、动态分区裁剪（DPP）、ANSI SQL 方言支持、Python 3 生态完善。
+### 2021
+- Spark 3.1（2021年3月，首个发布版本为 3.1.1）：Kubernetes 支持进入 GA，ANSI 模式错误语义强化。
+- Spark 3.2（2021年10月）：AQE 默认开启，发布 pandas API on Spark，Structured Streaming 引入 RocksDB 状态存储与会话窗口。
+### 2022
+- Spark 3.3（2022年6月）：bloom filter 运行时过滤器、统一错误类（error classes）体系。
+### 2023
+- Spark 3.4（2023年4月）：引入 Spark Connect 客户端-服务器架构预览、参数化 SQL、DEFAULT 列。
+- Spark 3.5（2023年9月）：Spark Connect 扩展至 Scala/Go 客户端并覆盖更多场景，Arrow 加速的 Python UDF、Python UDTF、HyperLogLog SQL 函数。
+### 2025
+- Spark 4.0（2025年5月）：ANSI 模式默认开启、VARIANT 数据类型、SQL UDF 与 pipe 语法、Arbitrary State API v2，Spark Connect 提供 1.5MB 轻量 Python 客户端。
+
+## 版本 知识点 论文
+
+自研顶会论文方面：Spark 起源于 UC Berkeley AMPLab，源于 NSDI 2012 的 RDD 论文；SQL 层有 SIGMOD 2015 的 Spark SQL 系统论文；商业闭源引擎 Photon 也发于 SIGMOD 2022，且 Spark 于 2022 年获 SIGMOD Systems Award。核心知识点如下：
+
+- RDD 与血统（Lineage）容错 -> 通过记录 RDD 间的粗粒度转换血统（lineage）实现容错与内存计算重算 -> Resilient Distributed Datasets, Matei Zaharia 等, NSDI, 2012（领域经典参照 MapReduce, Jeffrey Dean 与 Sanjay Ghemawat, OSDI, 2004）。
+- Catalyst 优化器 -> 基于 Scala 的规则+代价混合优化框架，与 Volcano/Cascades 一脉相承 -> Spark SQL: Relational Data Processing in Spark, Michael Armbrust 等, SIGMOD, 2015（领域经典参照 The Volcano Optimizer Generator, Goetz Graefe 与 Kevin McKenna, ICDE, 1993 及 Cascades, Goetz Graefe, 1995 微软技术报告）。
+- Structured Streaming -> 以无界表为编程抽象、微批/连续处理统一模型 -> Discretized Streams: An Efficient and Fault-Tolerant Model for Stream Processing on Large Clusters, Matei Zaharia 等, HotCloud, 2012。
+- Photon 向量化执行 -> 以向量化替代全阶段代码生成提升湖仓 SQL 性能 -> Photon: A Fast Query Engine for Lakehouse Systems, Alexander Behm 等, SIGMOD, 2022。
+- Tungsten 执行引擎 -> 堆外二进制内存与全阶段代码生成消除虚函数与 GC 开销 -> 散见于 Spark 源码与 Spark Summit 技术报告，无独立顶会论文。
+
+总结：从 RDD 论文的血统容错，到 Catalyst 承袭 Volcano/Cascades 的优化器谱系，再到 Photon 的向量化湖仓引擎，Spark 是学术工程化闭环最完整的开源计算引擎之一。
+
