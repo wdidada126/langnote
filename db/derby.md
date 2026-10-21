@@ -664,6 +664,36 @@ derby.log不覆盖，在后面继续写，如何实现
 10.13不支持derby.stream.error.append参数，支持derby.infolog.append=true 
 
 idea vm option里面设置
-
 ## sql优化bnl算法，derby是否实现
+
 问derby开源社区
+
+## 按照年份的更新历史 年份 版本 功能点
+
+近年演进主线：Derby 自 10.14（2018年3月）之后进入低维护节奏，10.15/10.16/10.17 三个 release family 以 JDK 跟进（Java 9→17→21）、JPMS 模块化与安全修复为主线，功能性创新基本停滞；代码仍托管在 Apache SVN，保持纯 Java 嵌入式引擎形态；2023 年 10 月 10.17.1.0 至今无新版本发布。
+
+### 2018-2020
+- 10.15.0.0（2018年末）：核心新特性为 JPMS 模块化重构，Derby 按模块重新打包并新增必须的 derbyshared.jar；要求 Java 9 及以上、JDBC 4.2。
+- 10.15.1.3（2019年3月）：10.15 系列首个补丁版本，修复模块化相关回归。
+- 10.15.2.0（2020年2月）：10.15 系列补丁终版，含常规缺陷修复。
+
+### 2022
+- 10.16.1.1（2022年5月）：编译目标是 Java 17 字节码，不再运行于 Java 16 及更早 JVM；因 JEP 411 弃用 SecurityManager（DERBY-7138），不再支持 SecurityManager，需要它的应用须停留旧版本；构建脚本现代化的多项整理（DERBY-7040 等）。
+
+### 2023
+- 10.17.1.0（2023年10月）：主要新特性为支持 Java SE 21（JDBC 4.2）；修复 DERBY-7147，即 CVE-2022-46337（LDAP 认证用户名注入，可绕过认证造成拒绝服务）。
+
+### 2024至今
+- 无新版本发布，项目处于最低限度维护状态；用户按 Java 版本选择对应分支：10.15（Java 8/11）、10.16（Java 17）、10.17（Java 21）。
+
+## 版本 知识点 论文
+
+论文情况：Derby 没有以自身名义发表的数据库系统论文，其渊源为 IBM 于 2004 年贡献给 Apache 的 Cloudscape（前身更早为 Cloudscape Inc. 1996 年的商用 Java DB），工程体系由 IBM Press 专著《Apache Derby -- Off to the Races: Includes Details of IBM Cloudscape》（2005）系统记录；其底层机制对应下列领域经典。
+
+- B-tree 索引 -> 索引以 B-tree 组织、配合堆表数据页，支持键定位与范围扫描 -> 《Organization and Maintenance of Large Ordered Indices》，R. Bayer、E. McCreight，Acta Informatica，1972。
+- WAL/undo-redo 恢复 -> 事务提交前先写日志，崩溃后用 redo/undo 重放恢复 -> 《ARIES: A Transaction Recovery Method Supporting Fine-Granularity Locking and Partial Rollbacks Using Write-Ahead Logging》，C. Mohan 等，ACM TODS，1992。
+- 多粒度锁 -> 行级 S/X 锁与意向锁 IS/IX/SIX 构成多粒度封锁（笔记中相容矩阵即源于此） -> 《Granularity of Locks and Degrees of Consistency in a Shared Data Base》，J. N. Gray 等，Modelling in Data Base Management Systems（North-Holland），1976。
+- 混合并发控制（锁+快照隔离） -> 10.3 起在锁机制之上引入版本与快照隔离，属混合并发设计，工程实现为主，直接对应上述 1976 年封锁模型与 MVCC 系列工作。
+- 双运行模式 -> EmbeddedDriver 同进程嵌入与 ClientDriver 走 DRDA 网络协议，属工程实现，无对应经典论文。
+
+总结：Derby 是教科书式的 Java 关系数据库实现，其历史价值在于把 B-tree、WAL、多粒度锁等经典机制完整地用纯 Java 复现，而其近年的主线只是跟随 Java 虚拟机版本与安全合规。

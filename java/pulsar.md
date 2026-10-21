@@ -365,3 +365,51 @@ Pulsar = RabbitMQ 的灵活队列 + Kafka 的高吞吐流 + 原生多租户 + �
 - 异地多活、灾备
 
 要不要我帮你整理一份 Pulsar、Kafka、RocketMQ、RabbitMQ 核心特性对比表，方便你快速选型？
+
+## 按照年份的更新历史
+
+Pulsar 2020-2026 的主线是"2.x 功能高速迭代 -> 3.0/4.0/5.0 三个 LTS 收敛"：3.0（2023-05）换新 Broker 内核与可扩展负载管理，4.0（2024-10）强化 QoS 与负载均衡，5.0（2026-10）为新一代 LTS；元数据、数据存储、限流等组件高度可插拔化（Oxia 等即为此类提案的成果）。
+
+### 2020
+- 2.5.0-2.5.2（2020-01 至 2020-05）与 2.6.0-2.6.2（2020-07 至 2020-11）：小步快跑的多语言客户端与稳定性迭代。
+- 2.7.0（2020-11-30）：开启 2.7 稳定线。
+
+### 2021
+- 2.7.1-2.7.5、2.8.0-2.8.2、2.9.0（2021 年密集发布，约 9 个版本）：围绕海量 Topic 与多租户场景持续打磨 Broker 与客户端。
+
+### 2022
+- 2.8.3-2.9.5、2.10.0-2.10.3：2.x 双 minor 并行维护，PIP 提案机制（PIPs per release 见官方 release notes）已成为固定的功能演进节奏。
+
+### 2023
+- 2.11.0-2.11.2（2023-01 至 2023-07）：2.x 尾声维护。
+- 3.0.0（2023-05，LTS）：新内核 + 可扩展负载管理器（Extensible Load Manager），内存与延迟表现显著改善。
+- 3.1.0（2023-08）：PIP-255 分区分配策略可插拔、PIP-278 topic 压缩服务可插拔。
+
+### 2024
+- 3.2.0（2023 年末发布）：PIP-322 统一 token bucket 限流、PIP-313 强制退订、PIP-312 Functions 状态存储可插拔。
+- 3.3.0（2024-05）：PIP-324 Alpine + Java 21 安全镜像运行时、PIP-342 客户端 OpenTelemetry 指标、PIP-335 Oxia 元数据插件。
+- 4.0.0（2024-10-21，LTS）：PIP-379 Key_Shared Draining Hashes 改进 Key_Shared 有序性、PIP-364 AvgShedder 新负载均衡算法、PIP-366/368/370 元数据配置与地理复制增强。
+
+### 2025
+- 4.1（2025-09）：延续负载管理与客户端细节优化。
+
+### 2026
+- 4.2（2026-03）；
+- 5.0.0（2026-10-05，新 LTS）。
+
+## 版本 知识点 论文
+
+论文情况：Pulsar 系统本身没有自研顶会论文；其学术源头在 Yahoo! 阶段的 BookKeeper/ZooKeeper 工作：
+- A Simple Totally Ordered Broadcast Protocol（Flavio P. Junqueira、Benjamin Reed，LADIS 2008，即 Zab 协议）；
+- ZooKeeper: Wait-free Coordination for Internet-scale Systems（Patrick Hunt、Mahadev Konar、Flavio P. Junqueira、Benjamin Reed，USENIX ATC 2010）；
+- Durability with BookKeeper（Junqueira、Ivan Kelly、Reed，LADIS 2012）。
+需要更正：并不存在 "FAST 2011 BookKeeper 论文" 或 "Generalized File and Directory..." 那篇，BookKeeper 相关发表集中在 LADIS 系列。
+
+知识点：
+1. 存算分离与分层分片 -> Broker 无状态、Topic 切成 ledger 分片写到多个 bookie，扩缩容不迁移数据 -> The Google File System（Ghemawat、Gobioff、Leung，SOSP 2003，分片+三副本思想）。
+2. ledger 读写 quorum（E 写 Qw 读 Qr，2Qw > E + Qr）-> thin quorum 读写保证持久性与可用性 -> Weighted Voting for Replicated Data（Gifford，SOSP 1979）。
+3. journal/ledger append-only 追加 -> 日志式持久化 -> The Design and Implementation of a Log-Structured File System（Rosenblum, Ousterhout，SOSP 1991）。
+4. 元数据与协调 -> 默认 ZooKeeper，后支持 Oxia / Pulsar 元数据插件 -> ZooKeeper: Wait-free Coordination for Internet-scale Systems（Hunt 等，USENIX ATC 2010）。
+5. 订阅与负载（Key_Shared 按 hash range 消费、AvgShedder 均衡）-> 一致性哈希思想 -> Consistent Hashing and Random Trees（Karger 等，STOC 1997）。
+
+总结：Pulsar 的学术根基在 Yahoo! 时期的 BookKeeper/Zab 一致性理论，工程打磨则来自 Twitter/腾讯/阿里等大规模实践；其论文数量虽少，但存算分离的每个设计环节都能对应一篇分布式领域经典论文。

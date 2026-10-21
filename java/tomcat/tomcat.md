@@ -446,3 +446,56 @@ org.apache.tomcat.util.net.SocketProcessorBase 实现Runnable接口
 
 在apr模式下，Tomcat将以JNI(Java Native Interface)的形式调用Apache HTTP服务器的核心动态链接库来处理文件读取或网络传输操作，从而大大提高Tomcat对静态文件的处理性能。Tomcat apr是在Tomcat上运行高并发应用的首选模式。
 https://blog.csdn.net/weixin_39778417/article/details/88946533
+
+## 按照年份的更新历史 年份 版本 功能点
+
+2020-2026 年 Tomcat 的演进主线有三条：一是 Java EE 向 Jakarta EE 迁移，javax.* 包名改为 jakarta.*，形成 9.0.x（Java EE 8）、10.0.x/10.1.x（Jakarta EE 9/10）、11.0.x（Jakarta EE 11）三条并行维护线；二是接入 JDK 21 虚拟线程（Project Loom）与 FFM/Panama OpenSSL；三是保持月度发布节奏，持续修复 HTTP/2 与 multipart 相关安全漏洞。以下信息均来自 Apache 官方公告与 tomcat.apache.org 新闻页。
+
+### 2020
+
+- Tomcat 10.0.0（beta，2020-12）：首个面向 Jakarta EE 9 的 beta，javax.* 全面改为 jakarta.*；APR 原生 AJP/HTTP 连接器废弃，Tomcat Native 仅保留为 NIO/NIO2 下的 OpenSSL 支持。
+- Tomcat 10.0.0-M9（2020-10）：为 JAR 归档查找增加 bloom filter 加速应用部署；重构 HTTP/2 已关闭流的处理以降低堆占用。
+- Tomcat 9.0.31（2020-02）：修复 Ghostcat AJP 漏洞 CVE-2020-1938。
+
+### 2021
+
+- Tomcat 10.0.2（2021-02）：10.0.x 分支首个稳定版，实现 Jakarta EE 9（Servlet 5.0）。
+- Tomcat 10.0.14（2021-12）：Jakarta EE 9 稳定更新线，持续月度滚动。
+
+### 2022
+
+- Tomcat 10.1.0（2022-09-26）：首个面向 Jakarta EE 10（Servlet 6.0）的稳定版；支持经需要认证的 HTTP 正向代理建立 WebSocket 连接。
+- Tomcat 10.1.0-M14（2022-04）：类加载器加固，缓解 Spring Framework 漏洞 CVE-2022-22965 的 war 部署利用路径。
+- Tomcat 10.1.1（2022-10）：修复 HTTP/2 与 NIO2 组合下的异常超时；按 RFC 7230 拒绝畸形 Content-Length 请求。
+
+### 2023
+
+- Tomcat 9.0.76（2023-06）：新增 RateLimitFilter 缓解 DoS 与暴力破解；新增基于虚拟线程的 StandardVirtualThreadExecutor（要求 Java 21+）。
+
+### 2024
+
+- Tomcat 11.0.0（2024-10-09）：首个 Jakarta EE 11 主版本（Servlet 6.1）；正式支持虚拟线程；TLS 密钥证书可零停机自动重载（便于对接 Let's Encrypt）；通过 Java FFM API 访问 OpenSSL。ASF 官方于 2024-10-07 发布公告，同时纪念代码进入 ASF 仓库 25 周年。
+- Tomcat 9.0.85 / 10.1.18（2024-01）：修复 NIO2 连接器的虚拟线程支持；支持 cookie 的 partitioned 属性。
+- Tomcat 11.0.2（2024-12-09）：WebDAV 与默认 Servlet 支持基于 SHA-1 的强 ETag；RateLimitFilter 支持 RateLimit 头字段（RFC 草案）。
+
+### 2025
+
+- Tomcat 11.0.6（2025-04-09）：Jakarta EE 11 平台规范定稿后的稳定发布；新增 ExactRateLimiter 精确限流；修复 FFM OpenSSL 多处问题。
+- Tomcat 11.0.8 / 11.0.9（2025-06/07）：Connector 新增 multipart 处理细粒度控制属性；maxPartCount 默认值由 10 提升到 50；HTTP/2 多项改进。
+- 2025 年集中修复 multipart 与 HTTP/2 stream reset 等 DoS 类 CVE（如 CVE-2025-48976/48988/48989/53506），三个分支同步发布。
+
+### 2026
+
+- 9.0.x、10.1.x、11.0.x 三线延续月度发布，11.0.x 已推进到 11.0.2x；tomcat-coyote-ffm 模块相关 CVE（如 CVE-2026-29145）在后续版本修复。
+
+## 版本 知识点 论文
+
+Tomcat 项目本身没有自研顶会论文，它的"学术身份"是 Servlet/JSP 规范的参考实现，规范渊源为：Servlet 1.0（1997）、JSR-154（Servlet 2.4，2003）、JSR-315（Servlet 3.0，2009，引入异步与可插拔机制）、JSR-340（Servlet 3.1，2013）、JSR-369（Servlet 4.0/HTTP/2，2017），以及 Eclipse 域下的 Jakarta Servlet 6.0/6.1（2022/2024）；JCP/Jakarta 规范文档即其"官方论文"。其并发架构则直接继承事件驱动服务器领域的经典文献。
+
+- Connector 的 NIO/NIO2 事件驱动 I/O -> Poller 线程对 Selector 就绪事件做分发，避免每连接一线程 -> Reactor: An Object Behavioral Pattern for Concurrent Event Demultiplexing and Event Handler Dispatching，Douglas C. Schmidt，PLoP 1995（收入 POSA2，2000）
+- NIO2 异步模式 -> 完成通知回调而非就绪轮询 -> Proactor: An Object Behavioral Pattern for Dispatching and Demultiplexing Asynchronous Event Notifications，Irfan Pyarali、Douglas Schmidt 等，PLoP 1998
+- Servlet 3.0 起的 AsyncContext 异步处理 -> 把请求处理从容器工作线程剥离，由回调续接 -> SEDA: An Architecture for Well-Conditioned, Scalable Internet-Service，Matt Welsh、David Culler、Eric Brewer，SOSP 2001
+- 自定义类加载器打破双亲委派 -> WebappClassLoader 优先本地加载实现 Web 应用隔离与热部署 -> Dynamic Class Loading in the Java Virtual Machine，Sheng Liang、Gilad Bracha，OOPSLA 1998
+- 集群会话 DeltaManager 增量复制 -> 只广播会话变更字段，经组播/传染协议收敛 -> Epidemic Algorithms for Replicated Database Maintenance，Alan Demers 等，PODC 1987
+
+总结：Tomcat 是规范驱动的工程实现，无自研学术论文；其 I/O 模型、异步处理、类隔离与会话复制均可在 Reactor/Proactor/SEDA/类加载与流行病复制等经典文献中找到理论原型。

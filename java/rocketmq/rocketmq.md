@@ -2147,3 +2147,48 @@ file:///G:/code_repos/rocketmq/logging/target/site/apidocs/index.html
 
 ### 全x健康用了
 消息不要太大，否则耗时
+
+## 按照年份的更新历史
+
+RocketMQ 2020-2026 走"4.x 维护 + 5.x 云原生重写"双轨：4.x 至 4.9.8（2024-03）终止支持；5.0（2022-09）引入 Proxy 无状态代理层与 gRPC 接入，5.1 落地分层存储，5.3 系列完成 RocksDB Pop 消费与 ACL 2.0 切换。
+
+### 2020
+- 4.6.1（2020-02）、4.7.0（2020-03）、4.7.1（2020-06）、4.8.0（2020-12）：以缺陷修复与稳定性提升为主。
+
+### 2021
+- 4.9.0（2021-06）、4.9.1（2021-08）、4.9.2（2021-10）：继续稳定性与文档完善。
+
+### 2022
+- 5.0.0（2022-09-22 正式发布）：Proxy/Store 完全分离的云原生代理架构、gRPC 多语言客户端接入，正式提供 Pop（弹性的 push-pull 弹性消费）能力，延续事务消息等金融级特性；4.9.3/4.9.4 同年继续维护 4.x。
+
+### 2023
+- 5.1.0（2023-02-16）：RIP-57 分层存储（Tiered Storage）落地；
+- 5.1.1-5.1.4（2023-05 至 2023-10）：Proxy 与消费动作的多轮迭代；
+- 4.9.5-4.9.7：4.x 尾声维护。
+
+### 2024
+- 5.2.0（2024-02-19）、5.3.0（2024-07-10）、5.3.1（2024-09-26）：无状态 Proxy 相关能力与消费实现的持续增强；
+- 4.9.8（2024-03-01）后官方正式停止对 4.x 生产支持。
+
+### 2025
+- 5.3.2（2025-03-08）：基于 RocksDB 全新实现 Pop 消费（ConsumeQueue 换 RocksDB 存储）；
+- 5.3.3（2025-05-06）：移除 ACL 1.0，全面切换 ACL 2.0；
+- 5.3.4（2025-11-26）、5.4.0（2025-12-24，含两个新特性）。
+
+### 2026
+- 5.5.0（2026-04-10）、5.5.1（2026-08-20）：官方将 RocketMQ 定位为"AI-native 异步通信引擎"，继续服务器（serverless）化与模型/Agent 场景的演进。
+
+## 版本 知识点 论文
+
+论文情况：需要更正，"RocketMQ 有 SIGMOD 2023 论文"的说法不成立，经检索 ACM DL 未发现该文献。可确认的学术发表集中在 ACM FSE 工业界 track：
+- Designing for Scalability: Building a Universal Serverless Messaging Architecture with Apache RocketMQ（Alibaba Cloud，FSE 2025 Companion，DOI 10.1145/3696630.3728536）；
+- RocketMQ-A2A: Reliable Session-Level Replayable Event Streams for Large-Scale Multi-Agent Collaboration（Alibaba Cloud，FSE 2026 Industry Track，DOI 10.1145/3803437.3805231，已开源 LiteTopic/RocketMQ-A2A 到主仓）。
+
+知识点：
+1. 混布 CommitLog + MappedByteBuffer -> 全部队列共享一条顺序追加的物理日志，消费队列按位置索引，发送走 mmap 零拷贝 -> 与 Kafka 的顺序写日志/零拷贝思路一致 -> Kafka: A Distributed Messaging System for Log Processing（Kreps、Narkhede、Rao，NetDB 2011）。
+2. DLedger 主从复制 -> 用 Raft 多数派日志实现 Broker 自动选主，切换期间消息不丢 -> In Search of an Understandable Consensus Algorithm（Diego Ongaro、John Ousterhout，USENIX ATC 2014）。
+3. 无状态 NameServer -> 轻量弱一致路由注册、不依赖强协调服务 -> 与强一致元数据服务对照 -> The Chubby Lock Service for Loosely-Coupled Distributed Systems（Mike Burrows，OSDI 2006）。
+4. 分布式事务消息（half message + 本地事务回查）-> 两阶段提交的工程化版本 -> Notes on Data Base Operating Systems 中的 2PC（Jim Gray，1978）。
+5. 基于 sharding key 的顺序消息 -> 生产者 hash 到固定队列 + 队列级 FIFO -> 一致性哈希 -> Consistent Hashing and Random Trees（Karger 等，STOC 1997）。
+
+总结：RocketMQ 是"金融业务约束 + 阿里云工业实践"催化出的系统，直接对标的学术传承仍是 Kafka/Raft 一脉；2024-2026 年它通过 FSE 等工业界会议回补了学术话语权。

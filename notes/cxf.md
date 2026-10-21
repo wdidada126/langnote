@@ -858,3 +858,30 @@ wsdlToServiceInfo.generateWSDI(serviceInfo, "MyWebService.wsdi");
 
 其中`${cxf.version}`是CXF框架的版本号。
 
+## 按照年份的更新历史 年份 版本 功能点
+
+近六年演进主线：CXF 的主要工作都围绕 JDK 与 Jakarta EE 基线迁移展开——3.5.x 仍以 Java 8 为基线并支持 Java 17（是最后一个支持 Java 8 的分支），3.6.x 把基线升到 JDK 11 但保持 javax 命名空间（Jakarta EE 8），4.0.x 切换到 jakarta 命名空间（Jakarta EE 9.1）并支持 Spring 6/Spring Boot 3；4.1/4.2 为当前主线，补丁版本持续处理 CVE 与依赖升级。3.5.x 已于 3.5.11（2025-03）终止。
+
+### 2021—2022
+- CXF 3.5.0（2021-12）：支持 Java 17；引入 Apache HttpClient 5 异步客户端传输、服务端 HTTP/2 支持、JUnit 5 支持；WSS4J 升到 2.4.x；Spring Boot 2.6/Spring Framework 5.3 基线；明确 3.5 为最后支持 Java 8 的分支。
+- CXF 3.4.x 后期（3.4.9—3.4.10，2022）：Java 8 基线下的维护版本。
+- CXF 4.0.0（2022-12）：Jakarta EE 9.1 支持，javax.* 全面迁移为 jakarta.*；升级 Jetty 11、WSS4J 3.0、Tomcat 10.1；支持 Spring Framework 6/Spring Boot 3；移除 OSGi、Swagger 1.x 与 ActiveMQ 5.x 支持。注意 4.0.0 早于 3.6.0 发布，两线并行。
+
+### 2023
+- CXF 3.6.0（2023-05）：Jakarta EE 8（javax 命名空间）下的 JDK 11 基线版本，依赖全面升级。
+- CXF 3.5.x—4.0.x 补丁（3.5.6/3.6.1/4.0.1 至年底）：持续修复 JIRA 问题与 CVE。
+
+### 2024—2026
+- CXF 4.1.0（2024-12）：4.x 新分支启用，4.1.1 于 2025-03 跟进。
+- CXF 4.2.0 起（2026-02）：新系列 4.2.x 上线（4.2.1—4.2.3 已发布）；3.6.x/4.0.x/4.1.x 等多线并行维护，补丁版本（如 3.6.8/4.0.9/4.1.3，2025-07；3.6.12/4.1.8/4.2.3，2026-07）集中修复 JWT/OAuth/JMS 相关 CVE。
+
+## 版本 知识点 论文
+
+论文情况：Apache CXF 由 IONA 的 Celtix 与 XFire 合并而来，属于 WS 标准实现型工程，官方没有自研顶会论文；其教学质量最高的"论文"其实是 W3C/OASIS/JCP 标准文本与 REST 领域的经典学术文献，对应关系如下。
+- JAX-WS frontend 与 WSDL/SOAP 绑定 -> @WebService 注解 code-first 或 WSDL contract-first 定义服务，方法对应 wsdl:operation，SOAP 消息按命名空间路由 -> 标准：《JSR-224: Java API for XML-Based Web Services (JAX-WS)》（JCP，2006）与《WSDL 1.1》（W3C Note，2001）。
+- 拦截器管道（Phase/PhaseInterceptorChain）-> 入站出站消息按 Phase 串联拦截器， fault 时逆序回滚 -> 经典：Gamma 等《Design Patterns: Elements of Reusable Object-Oriented Software》（Addison-Wesley，1994）中的 Chain of Responsibility；Kiczales 等《Aspect-Oriented Programming》（OOPSLA，1997）。
+- Bus 架构与可插拔 transport/binding -> Bus 聚合服务工厂、传输（HTTP/JMS/Servlet）、绑定（SOAP/JSON）等能力，DAC 可替换默认组件 -> 通用经典同上《Design Patterns》（1994）。
+- JAX-RS frontend 与 REST 风格 -> 同一 bus 下以 JAX-RS 实现 REST 服务，资源即 URI -> Fielding《Architectural Styles and the Design of Network-based Software Architectures》（UC Irvine 博士论文，2000）。
+- WS-Security/WS-* 栈 -> 依赖 WSS4J 实现 WS-Security、WS-Trust 等 OASIS 规范 -> 标准：《WS-Security 1.1》（OASIS Standard，2006）。
+总结：CXF 的知识点应映射到 Web 服务标准（JSR-224、WSDL、WS-Security）与经典设计文献（GoF 1994、Fielding 2000），项目本身无自研学术论文。
+

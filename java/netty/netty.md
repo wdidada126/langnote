@@ -4095,5 +4095,52 @@ DefaultChannelPromise实现类
 
 [抓到 Netty 一个隐藏很深的内存泄露 Bug | 详解 Recycler 对象池的精妙设计与实现](https://xie.infoq.cn/article/ea5c220d79a131a2fbe57f142)
 
+## 按照年份的更新历史 年份 版本 功能点
+
+需要如实说明：Netty 并不是 Apache 基金会项目，而是由 Trustin Lee 发起、依托 netty.io 社区（早期在 JBoss 下孵化，包名 org.jboss.netty，后迁至 io.netty，主要贡献方包括 Red Hat）维护的社区项目，许可证为 Apache License 2.0。Netty 5 曾在 2015 年被官方放弃，主线长期停留在 4.1.x（4.1.0.Final 于 2016-05 发布）；2020-2026 年的格局是"4.1 超长维护 + 4.2 重构转正 + 孵化器先行"，官方新闻页（netty.io/news）与 GitHub releases 可逐条核对。
+
+### 2020
+
+- 4.1.x 月度小版本持续滚动（4.1.44 至 4.1.49）；修复 Content-Length 相关 HTTP 请求走私漏洞 CVE-2020-7238 等。
+
+### 2021
+
+- 4.1.59（2021-03 前后）：修复临时文件信息泄漏 CVE-2021-21290；同批修复 Bzip2/Snappy 解码器越界 CVE-2021-37136/37137。
+- 4.1.71（2021-12）：修复 HTTP 请求走私 CVE-2021-43797。
+
+### 2022
+
+- 4.1.77（2022-01）：修复 multipart 相关 CVE-2022-24823；4.1.x 全年推进到 4.1.86（2022-12）。
+
+### 2023
+
+- 孵化器模块大年：netty-incubator-transport-io_uring、Codec/Quic、Codec/HTTP3、Codec/OHTTP 密集发版（Quic 0.0.45–0.0.55 等）。
+- 4.1.100（2023-10）：包含 HTTP/2 大流量滥用防护（CVE-2023-4586）。
+
+### 2024
+
+- 4.2.0.Alpha1（2024-06-12）：引入 MultiThreadIoEventLoopGroup 与 IoHandler，将事件循环与具体传输解耦（可注入 Nio/Epoll/KQueue/io_uring 的 IoHandlerFactory）；宣布 io_uring 将转正；全年推进 Alpha1 至 Alpha5、Beta1、RC1。
+
+### 2025
+
+- 4.2.0.Final（2025-04-03）：AdaptiveByteBufAllocator 成为默认分配器（4.1 中为实验性，自动调优且为虚拟线程友好）；MultiThreadIoEventLoopGroup 正式落地；io_uring 从孵化器毕业为一等传输模块（需 JDK9+）；4.1 转为仅接收 bug 修复。
+
+### 2026
+
+- 4.2.19.Final 与 4.1.139.Final（2026-10-06）：一次性修复 16 项安全通告（HAProxy 解析器失步、HTTP/1.1 请求走私、HTTP/2 与多个 codec 的无限资源消耗、io_uring use-after-free 等），因 CVE 基础设施拥堵暂以通告形式发布。
+- 2026-09-09 官方公告：Netty 4.1 将于 2027-07-01 终止支持（EOL），建议全部升级到 4.2。
+
+## 版本 知识点 论文
+
+Netty 无自研顶会论文：它是社区工程框架，核心成果是代码、用户指南与 API 文档，而非学术发表；官方与作者（Trustin Lee 的公开演讲）明确引用事件驱动服务器经典文献来解释其设计。其历次大版本演进（Reactor 线程模型、流水线、时间轮、池化内存）均可在下述论文中找到原型。
+
+- 主从 Reactor 线程模型（boss/worker EventLoopGroup） -> 每个 EventLoop 单线程串行处理绑定其上的全部 Channel，boss 负责接入、worker 负责读写 -> Reactor: An Object Behavioral Pattern for Concurrent Event Demultiplexing and Event Handler Dispatching，Douglas C. Schmidt，PLoP 1995（收入 POSA2，2000）
+- ChannelPipeline 事件流水线与异步回调 -> 入站/出站事件在 Handler 链上有序流转，业务可切到独立 EventExecutor -> SEDA: An Architecture for Well-Conditioned, Scalable Internet-Service，Matt Welsh、David Culler、Eric Brewer，SOSP 2001
+- PooledByteBufAllocator 池化内存 -> jemalloc 式 chunk/page/subpage 分级与线程本地 arena -> The Slab Allocator: An Object-Caching Kernel Memory Allocator，Jeff Bonwick，USENIX Summer 1994
+- HashedWheelTimer 时间轮定时器 -> 轮次加槽位的近似定时，插入删除 O(1) -> Hashed and Hierarchical Timing Wheels: Data Structures for the Efficient Implementation of a Timer Facility，George Varghese、Tony Lauck，SOSP 1987 / IEEE Transactions on Networking 1997
+- io.netty.buffer.search 字节流查找 -> 内置 KMP、Bitap、Aho-Corasick 三种经典串匹配算法 -> Fast Pattern Matching in Strings，Knuth、Morris、Pratt，SIAM Journal on Computing 1977；Efficient string matching: An aid to bibliographic search，Aho、Corasick，CACM 1975
+
+总结：Netty 是"工程强、论文零"的社区项目，其设计正确地站在 Reactor、SEDA、Slab 分配器、时间轮与串匹配等系统经典之上，4.2 的转正则标志它已把 io_uring、虚拟线程等新一代 OS/JVM 能力纳入主线。
+
 
 

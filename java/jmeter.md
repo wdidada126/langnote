@@ -140,3 +140,33 @@ Args：接口报文，根据API文档填写，如上图所示，添加输入行�
 ②、paramValue：基础包装类和基础小类型直接使用值，例如：int为1，boolean为true等，自定义类与List或者Map等使用json格式数据；
 
 https://github.com/thubbo/jmeter-plugins-for-apache-dubbo/wiki/%E7%94%A8%E6%88%B7%E6%8C%87%E5%8D%97
+
+## 按照年份的更新历史 年份 版本 功能点
+
+近年演进主线：5.3~5.6.x 期间 JMeter 以 UI 现代化（Darklaf）、log4j2 系列安全升级、开放（到达率式）负载模型与代码化 DSL 实验为主；5.6.3（2024-01）发布后官方长期未再发版，截至 2026-10 它仍是最新正式版本，官方提示下一个大版本将要求 Java 17。
+
+### 2020
+- 5.3（2020-05）：引入 Darklaf Look and Feel，新增 IntelliJ/Darcula/Solarized 等明暗主题；大幅改进树形缩进等 UX 细节。
+- 5.4（2020-12）：Darklaf 成为默认主题；升级 HTTP4 采样器相关依赖。
+### 2021
+- 5.4.1（2021-01）：缺陷修复为主。
+- 5.4.2 / 5.4.3（2021-12）：应 Log4Shell 紧急将内置 log4j2 升至 2.16.0/2.17.0，修复 CVE-2021-44228 / CVE-2021-45105。
+### 2022
+- 5.5（2022-06）：支持 Java 17，log4j2 升至 2.17.2；新增实验性 Open Model Thread Group，可用 rate(5/sec) 等表达式按到达率定义负载画像；提供 jmeter.regex.engine=java 以 Java 正则引擎替代 Oro（实验性）；部分核心代码引入 Kotlin。
+### 2023
+- 5.6（2023-06）：实验性 JMeter DSL（Kotlin/Java DSL）可纯代码构建测试计划；升级 commons-text 修复其相关风险 CVE-2022-42889；继续完善 Open Model Thread Group。
+- 5.6.1（2023-07-10）：修复非 GUI 模式线程组无限运行、HTTP 采样器默认编码改为 UTF-8 等。
+- 5.6.2（2023-07-11）：修复 Maven 传递依赖解析问题，并附带 commons-text 安全升级。
+### 2024~2026
+- 5.6.3（2024-01）：修复汇总报告 min 统计为 0（#6043）；Constant Timer / Constant Throughput Timer / Precise Throughput Timer 支持变量；构建要求 Java 17、测试迁移至 JUnit 5；改进以代码方式创建测试计划的 API。
+- 截至 2026-10 无更新正式版发布；有第三方站点预告 6.0，但 Apache 官方发布目录中最新仍为 5.6.3。
+
+## 版本 知识点 论文
+
+论文情况：JMeter 是开源压测工具，官方未发表以 JMeter 为主题的经典论文；其工程设计对应负载测试与工作负载建模领域的研究文献。
+
+- 分布式压测（master/slave） -> Master 通过 RMI 驱动多台注入节点执行同一 .jmx，经批量/异步 SampleSender 汇总采样结果 -> Jiang, Hassan, "A Survey on Load Testing of Large-Scale Software Systems", IEEE TSE, 2015。
+- 闭环与开环负载模型 -> 传统 Thread Group 为并发数控制（闭环），5.5 引入的 Open Model Thread Group 按到达率建模（开环），更贴近真实用户行为 -> Menasce, "Load Testing of Web Sites", IEEE Internet Computing, 2002。
+- HTML 报告与 APDEX -> Dashboard 将响应时间、吞吐率聚合为 APDEX 满意度指标 -> Apdex Alliance, "Apdex: Measuring User Satisfaction", 行业标准 v1.1, 2005（非学术论文，为业界度量规范）。
+
+总结：理解 JMeter 的理论背景可从"负载测试工程综述 + 开环负载建模"两篇文献切入，分布式压测与统计报告属于工程标准实践而非学术命题。

@@ -1928,3 +1928,35 @@ Windows 10
 判断jdk版本
 os版本
 之前testjdk8版本，windows系统上好好的，mac系统上不行
+
+## 按照年份的更新历史 年份 版本 功能点
+
+近六年演进主线：3.8.x 系列以供应链安全收紧为主（3.8.1 起默认封禁外部 HTTP 仓库，防仓库投毒）；3.9.x（2023 起）切换到 Maven Resolver 原生 HTTP 传输并引入共享/拆分/链式本地仓库等特性；4.0 线自 2022 年底进入 alpha，逐步要求 Java 17、改造 POM 模型，截至 2026-09 仍处于 rc 阶段（4.0.0-rc-7，2026-09-24），未发布 GA。3.9.x 与新增的 3.10.x 是当前维护线。
+
+### 2020—2021
+- Maven 3.6.3（2019-11）为 3.8 之前的上一代主线。
+- Maven 3.8.1（2021-04）：默认禁止访问外部 http:// 仓库与镜像，修复 CVE-2021-26291 等仓库劫持注入风险。
+- Maven 3.8.2—3.8.4（2021-08 至 2021-11）：修复构建插件与依赖解析回归，改进错误提示。
+
+### 2022
+- Maven 3.8.5/3.8.6/3.8.7（2022-03/06/12）：以修复为主的常规维护版本。
+- 4.0.0-alpha-2（2022-10）：Maven 4 线启动，探索 POM 模型改造。
+
+### 2023
+- Maven 3.9.0（2023-01-31）：最低要求 Java 8；Resolver 传输由 Wagon 切换为原生 HTTP；新增共享/拆分/链式本地仓库、BF 收集器（并行下载 POM）、trustedChecksums 可信校验和、MAVEN_ARGS 环境变量；对弃用插件/参数给出告警。
+- Maven 3.9.1—3.9.6（2023-03 至 2023-12）：回归修复与依赖升级，3.8.8 同期发布。
+
+### 2024—2026
+- Maven 3.9.7—3.9.16（2024-05 至 2026-05）：持续维护，3.8.9（2025-06）为 3.8 系列末版。
+- Maven 4.0.0：alpha/beta（2022-12 至 2024-10）、rc-1（2024-11）至 rc-7（2026-09-24）；要求运行时 Java 17，引入 Resolver 2.x、新 artifact 类型（classpath-jar/modular-jar 等）、Build POM 与 Consumer POM 分离。
+- 新增 3.10.x 维护线（首个版本 2026-10 上线归档）。
+
+## 版本 知识点 论文
+
+论文情况：Maven 是 Apache 基金会的工程构建工具，官方没有自研顶会论文，其设计思想主要记录在官方文档、《Maven: The Definitive Guide》等资料中；学术界对其的讨论集中于构建系统与软件供应链研究，可引用的对应经典如下。
+- POM 与 Super POM（约定优于配置）-> 项目用 XML 模型声明坐标与依赖，继承 Super POM 获得标准目录结构与默认生命周期 -> Feldman《Make — A Program for Maintaining Computer Programs》（Software: Practice and Experience，1979，声明式构建工具开山之作）。
+- 依赖调解与传递依赖 -> 依赖树按"最短路径优先"选版本，dependencyManagement 统一钉版本 -> Peyton Jones 等《Build Systems à la Carte》（ICFP/Haskell Symposium，2018，用类型化 Task/Repository 抽象统一建模构建系统的依赖调度）。
+- 生命周期与插件绑定 -> validate 到 deploy 的固定阶段，Mojo 绑定在阶段上执行 -> 同上《Build Systems à la Carte》（ICFP 2018）。
+- 仓库体系与供应链安全 -> 本地/远程/镜像仓库与校验和校验，3.8.1 起封禁明文 HTTP 仓库对抗中间人投毒 -> Ohm 等《Backstabber's Packet Collection: A Review of Open Source Software Supply Chain Attacks》（DIMVA，2020）。
+- Maven Wrapper -> 通过脚本与网络按项目固定 mvn 版本，保证构建可复现 -> 通用经典同 Feldman《Make》（1979）的"可重复构建"思想。
+总结：Maven 的学术映射以声明式构建（Make、Build Systems à la Carte）和软件供应链安全（DIMVA 2020）两条经典线索为宜，工具本身无自研论文。

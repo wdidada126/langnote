@@ -802,3 +802,37 @@ MySQLSessionDAO
 org.apache.shiro.session.mgt.eis.SessionDAO
 
 org.apache.shiro.mgt.SubjectDAO
+
+## 按照年份的更新历史 年份 版本 功能点
+
+近年演进主线：1.x 分支（1.6~1.13）密集修复 Spring Controller 路径匹配、RememberMe 反序列化等认证绕过类 CVE；2.0（2024-02）完成向 Java 11 + Jakarta EE 10 + Spring Boot 3 的迁移，并改用 Argon2/BCrypt 默认散列；此后进入 2.x 维护与 3.0（要求 Java 17）过渡，截至 2026-10 最新为 3.0.1（2026-08）。
+
+### 2020
+- 1.6.0（2020-08）：修复 Spring Controller 路径处理导致的认证绕过（CVE-2020-13933）；升级 Spring 等依赖。
+- 1.7.0（2020-10）：修复路径校验相关的认证绕过（CVE-2020-17510），增强通配符路径匹配处理。
+### 2021
+- 1.7.1（2021-01）：修复凭据为空时的认证绕过（CVE-2020-17523）。
+- 1.8.0（2021-08）：加固认证与会话实现；后续修复由 1.9/1.10 线跟进。
+### 2022
+- 1.9.0（2022-03）：依赖升级与 API 清理；1.9.1（2022-06）修复 RegExUtils 相关漏洞（CVE-2022-32532）。
+- 1.10.0（2022-10）：修复 RememberMe Cookie 相关键反序列化漏洞（CVE-2022-40664）；1.10.1（2022-11）跟进修补。
+### 2023
+- 1.11.0（2023-01）：修复 Spring PathMatcher 相关漏洞（CVE-2023-22602）。
+- 1.12.0（2023-07）：修复 Subject 混淆漏洞（CVE-2023-34478）；同年 2.0.0-alpha-1~4 系列预览 Jakarta 迁移。
+- 1.13.0（2023-11）：1.x 最终版本，修复 CVE-2023-46750。
+### 2024
+- 2.0.0（2024-02）：首个 2.x 正式版：最低 JDK 11；新增 shiro-jakarta-ee 集成模块并在 Jakarta EE 10 与 Java EE 8 双命名空间下可用；支持 Spring Boot 3.x；默认密码散列改为 Argon2/BCrypt；支持会话过期后的表单自动重提交。2.0.1（2024-05）、2.0.2（2024-11）跟进修复。
+### 2025~2026
+- 2.0.3~2.0.6（2025）：维护性修复（2.0.6 于 2025-11 发布）。
+- 2.1.0（2026-02）：2.2.0/2.2.1（2026-05/06）：要求 Java 11+ 的更新分支。3.0.0（2026-06）：要求 Java 17+ 的主版本；3.0.1（2026-08）修补。
+- 截至 2026-10，官方宣布 v1（2024）、v2（2026-06）均已 EOL，推荐 3.x。
+
+## 版本 知识点 论文
+
+论文情况：Shiro 是工程实践型安全框架，官方未发布以 Shiro 本身为主题的研究论文；其认证/授权/密码组件可对应访问控制与口令散列领域的经典文献。
+
+- Realm 与 Subject 链 -> SecurityManager 协调多个可插拔 Realm（JDBC/LDAP/INI）完成认证与授权，Subject 是面向应用的门面对象 -> Sandhu, Coyne, Feinstein, Youman, "Role-Based Access Control Models", IEEE Computer, 1996（Shiro 角色/细粒度权限体系的 RBAC 理论来源）。
+- RememberMe 与会话管理 -> 基于序列化 Cookie 记忆用户身份，SessionDAO 抽象支持 Redis/DB 等外部存储实现集群共享 -> Provos, Mazieres, "A Future-Adaptable Password Scheme", USENIX ATC, 1999（bcrypt；Shiro 2.0 起将其作为默认散列之一）。
+- 默认密码散列升级 -> Shiro 2.0 将默认散列从简单哈希改为 Argon2/BCrypt 等内存困难算法，抵御 GPU 暴力破解 -> Biryukov, Dinu, Khovratovich, "Argon2: New Generation of Memory-Hard Functions for Password Hashing and Other Applications", IEEE EuroS&P, 2016。
+
+总结：Shiro 的代码演进本身没有对应学术发表，理解它最好从 RBAC 访问控制模型和口令散列算法两条经典文献线入手。
