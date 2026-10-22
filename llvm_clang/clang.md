@@ -566,3 +566,38 @@ https://llvm.org/docs/GettingStarted.html#getting-the-source-code-and-building-l
 
 ## releases/version/版本
 同 llvm.md
+
+## 按照年份的更新历史
+
+Clang 与 LLVM 同仓库、同半年节奏发版："Clang x.y" 与 "LLVM x.y" 版本号一一对应，由 LLVM Foundation 治理下的 GitHub llvm/llvm-project 统一托管。近年演进主线有三条：语言标准上从 C++17/C++20 推进到 C++23 与 C23，并向 C++2c（C++26）、C2y 前置探索；工具生态上 clangd/clang-format/clang-tidy 随版本快速成熟，成为 IDE 服务器主流；同时编译器架构完成 New Pass Manager 与 opaque 指针迁移。此外社区中曾有 hipSYCL（后更名为 OpenSYCL/AdaptiveCpp）等基于 Clang/LLVM 的独立 SYCL 实现，属生态项目而非 LLVM 官方子项目。
+
+### 2020
+- Clang 10（2020-03)：协程/概念等 C++20 特性继续稳定（协程 TS 自 Clang 5.0 起实现，C++20 转正后逐步对齐标准）。
+- Clang 11（2020-10）：C++20 支持（constexpr、模板等一致性）持续提升；调试信息设施完善。
+### 2021
+- Clang 12（2021-04）：整体 C++20 一致性大幅推进；语言与 ABI 细节修复。
+- Clang 13（2021-10）：C++20 模块实现继续完善；clangd/clang-tidy 等配套工具能力增强。
+### 2022
+- Clang 14（2022-03）：落地 C23 扩展类型 `_BitInt`；继续 C++20 收尾与 C++2b 起步。
+- Clang 15（2022-09）：C2x（后为 C23）支持增强，配套 clang-tidy 检查器持续增多。
+### 2023
+- Clang 16（2023-03）：默认语言标准改为 C++17（gnu++17）；C++23 支持大步推进。
+- Clang 17（2023-09）：诊断与 constexpr 能力增强；clangd 补充在嵌提示（inlay hints）等 LSP 能力。
+### 2024
+- Clang 18（2024-03）：优化管线（New Pass Manager）完善，编译速度与代码质量提升。
+- Clang 19（2024-09）：更多 C++ 特性与属性支持，诊断（如 lifetimebound 相关警告系列）继续细化。
+### 2025
+- Clang 20（2025-03）：补齐 C23（如 N3029 改进的普通枚举、N3030 枚举增强）并开始 C2y 工作。
+- Clang 21（2025-08）：支持 C++2c（C++26）与 C2y 早期特性（P2719R5 类型感知分配函数、`__builtin_structured_binding_size` 等）；Intel AVX10 移除 256 位档。
+
+## 版本 知识点 论文
+
+论文情况：Clang 没有一篇独立的"Clang 论文"作为正典，其架构以官方文档（Clang 的 Internal Manual、"Clang - a C language family frontend for LLVM" 页面）为准；关于 Clang 最直接可引用的文献仍是 Lattner 与 Adve 的 "LLVM: A Compilation Framework for Lifelong Program Analysis & Transformation"（CGO 2004，其中说明了前端、IR、后端三段式设计）与 Lattner 等的 MLIR 论文（CGO 2021）。检索未发现"某作者在 OOPSLA 2012 发表 Clang/LLVM 架构论文"的可信证据，故不采信；如需引 SDL/IoT 类 MLIR 应用方向，需另行核实具体论文，MLIR 原始动机是 ML/张量与异构硬件编译。
+
+- 前端三段式架构（词法/解析/语义 -> AST -> 降级为 IR）-> Clang 以库形态提供 parser、Sema、CodeGen，便于嵌入 IDE 与静态分析 -> Lattner & Adve，CGO 2004（含前端思想的系统性描述）。
+- AST 与诊断 -> 精确 SourceLocation + 细粒度 AST 节点支撑高质量报错与重构工具（clang-tidy/clangd）-> 无单一经典论文，以 Clang Internal Manual 架构文档为准（如实在写，不虚构引文）。
+- libclang 与工具化 -> 将编译器封装为 C API/工具库，驱动代码补全、重构与静态分析 -> 参考文献仍循 CGO 2004 主张的"重用编译器基础设施"理念。
+- Sema/template 实例化 -> 两阶段查找与依赖表达式延迟实例化支撑 C++20/23/26 兼容层 -> 可引用 C++ 标准演进文档（WG21 提案如 P2719R5）而非论文。
+- 与 MLIR 的衔接 -> ClangCodegen/异构前端可经降级进入 MLIR dialect（flang/加速器生态的路径）-> Lattner 等，"MLIR: Scaling Compiler Infrastructure for Domain Specific Computation"，CGO 2021。
+
+总结：Clang 的可靠技术脉络来自官方架构文档加 CGO 2004/CGO 2021 两篇基础设施论文，语言演进则以各版本 Release Notes 与 WG21 提案为准。

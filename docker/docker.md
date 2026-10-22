@@ -366,3 +366,35 @@ http://f1361db2.m.daocloud.io
 ## 代码仓库
 
 ## 源代码编译
+
+## 按照年份的更新历史
+
+近年 Docker 演进主线：构建体系全面转向 BuildKit/Buildx，Compose 从 Python 写的 1.x 迁移到 Go 写的 v2 并以 CLI 插件形式分发；2019 年 Docker 将企业业务出售给 Mirantis 后回归开发者产品。2021 年 8 月 Docker 宣布 Docker Desktop 订阅制改革：员工超过 250 人或年收入超过 1000 万美元的企业需购买 Pro/Team/Business 订阅（现有用户宽限至 2022 年 1 月 31 日），而个人、教育、小型企业与开源项目仍可免费；Docker Engine 与 Moby 项目许可证未变，Linux 上使用 Engine 一直免费，Windows/macOS 用户也可用 Rancher Desktop、Podman Desktop 或开源自建方案替代。2025 年 11 月又发布了 Engine 29。
+
+### 2020
+- 20.10（2020-12）：最后一个 CalVer 大版本；新增 cgroups v2 支持；rootless 模式与 RUN --mount 移出实验期；新增 docker scan 命令（由 Snyk 提供镜像漏洞扫描）。
+
+### 2023
+- 23.0（2023-02）：版本号由 CalVer 改为 SemVer；docker build 默认使用 BuildKit；Buildx、Compose v2 拆分为独立插件包（docker-buildx-plugin、docker-compose-plugin）。
+- 24.0（2023-05）：以组件捆绑更新（containerd v1.6、Buildx v0.10.x）与 API/网络修复为主的常规大版本，共发布 24.0.0-24.0.9。
+
+### 2024
+- 25.0（2024-01）：新增容器 MAC 地址管理与保留策略（曾引发 25.0.0 重复 MAC 问题，25.0.2/26.0 修正）；内核 5.12+ 上递归子挂载随只读挂载正确变只读；修复 CVE-2024-24557、CVE-2024-29018 等安全漏洞。
+- 26.0（2024-03）：修复 internal 网络 DNS 数据外泄漏洞 CVE-2024-29018 收尾；仅在分配了 IPv4 的接口禁用 IPv6（CVE-2024-32473）。
+- 27.0（2024-06）：以安全修复与 containerd v1.7、runc 更新等组件升级为主的支持线，2025-05 结束维护。
+
+### 2025
+- 28.0（2025-02）：官方明确 Engine 28 是最后一个支持树莓派 32 位（armhf）的大版本，自 29 起停止。
+
+## 版本 知识点 论文
+
+论文情况核实：OSDI 2016 上并无纯 Docker 性能论文，常被误挂在 OSDI 2016 名下的 "Slacker: Fast Distribution with Lazy Docker Containers"（Harter 等）实为 USENIX FAST 2016 论文；OSDI 2016 可确认的容器论文是 "SCONE: Secure Linux Containers with Intel SGX"（Arnautov 等，OSDI 2016，pp.689-703）。ACM Queue 的 Docker 论文可确认为 "A Decade of Docker Containers"（David J. Scott、Anil Madhavapeddy 等，ACM Queue 2025，转载于 Communications of the ACM 第 69 卷第 3 期，2026 年 3 月，DOI 10.1145/3761803）；早期入门论文为 "Docker: Lightweight Linux Containers for Consistent Development and Deployment"（Dirk Merkel，Linux Journal，2014）。
+
+知识点：
+- namespaces/cgroups -> Linux 内核用 namespace 隔离进程视图（pid/net/mnt/uts/ipc/user 等）、用 cgroup 限额 CPU/内存/IO，容器本质是带资源配额的受限进程 -> Soltesz 等, "Container-based Operating System Virtualization: A Scalable, High-Performance Alternative to Hypervisors"（EuroSys 2007）；Linux man-pages cgroups(7)、namespaces(7)。
+- OverlayFS 分层镜像 -> 只读镜像层叠加，容器在其上挂一层可写层做写时复制 -> Harter 等, "Slacker: Fast Distribution with Lazy Docker Containers"（USENIX FAST 2016）。
+- daemon-shim-runc 进程链 -> dockerd 经 containerd 与每容器一个 shim 进程托管 stdio，runc 按 OCI Runtime Spec 拉起真实进程 -> OCI Runtime Specification（Open Container Initiative, 2015 起）。
+- 安全沙箱与加固 -> seccomp 默认系统调用过滤、rootless daemon 与用户命名空间组合提升隔离 -> Arnautov 等, "SCONE: Secure Linux Containers with Intel SGX"（OSDI 2016）可作强化隔离参考。
+- 镜像分发 -> 镜像层化与 lazy pull 拉取让容器启动时间趋近进程启动 -> Slacker（FAST 2016）亦证明了懒加载分发的收益。
+
+总结：Docker 的本质是把 Solaris Zones/LXC 式操作系统虚拟化工程化并配上标准镜像与 API，其性能与隔离特性可由上述 OSDI/SOSP/FAST 一线的系统论文与内核机制文档完整追溯。

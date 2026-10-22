@@ -841,4 +841,48 @@ nginx: [error] open() "/var/run/nginx.pid" failed (2: No such file or directory)
 
 ngx里面红黑树实现得多漂亮，简直是c的典范
 
+## 按照年份的更新历史 年份 版本 功能点
+
+近六年 nginx 的演进主线是协议升级与安全默认值收紧：HTTP/2 支持从连接级细化到按 server 启用并默认启用 TLSv1.3；2023 年引入实验性 HTTP/3（QUIC）并在 2024-2026 年持续性能化；mainline 与 stable 双轨制不变（每年 4 月左右各切一次 stable 分支）。以下依据 nginx.org 官方 CHANGES 与新闻页。
+
+### 2020 年（1.19.x mainline）
+- 1.19.x 系列（2020-05 起发布）：客户端 SSL 证书 OCSP 校验；新增 ssl_reject_handshake、ssl_conf_command 指令；用 lingering_close、keepalive_requests 等指令改进 HTTP/2 连接处理；新增 keepalive_time；mail 代理支持 PROXY protocol；stream 模块支持 set 指令。
+
+### 2021 年（1.20.x stable / 1.21.x mainline）
+- 1.20.0（2021-04-20）：stable 分支，汇总 1.19.x 全部特性。
+- 1.20.1 与 1.21.0（2021-05-25）：修复 resolver 单字节越界写入漏洞 CVE-2021-23017。
+- 1.21.4（2021-11-02）：stream 新增 ssl_alpn 指令与 $ssl_alpn_protocol 变量；新增 proxy_half_close；支持 OpenSSL 3.0 的 SSL_sendfile；sendfile_max_chunk 默认值改为 2MB。
+
+### 2022 年（1.22 stable / 1.23 mainline）
+- 1.22.0（2022-05）：stable 分支，汇总 1.21.x。
+- 1.23.x（2022-06 起）：兼容 OpenSSL 3.0；1.23.4（2023-03-28）起 TLSv1.3 默认启用。
+
+### 2023 年（1.24 stable / 1.25 mainline）
+- 1.24.0（2023-04-11）：stable；TLSv1.3 默认开启，共享内存 ssl_session_cache 下 TLS 会话票据密钥自动轮换。
+- 1.25.0（2023-05-23）：实验性 HTTP/3（QUIC）支持。
+- 1.25.1（2023-06-13）：新增 http2 指令按 server 启用 HTTP/2；移除 HTTP/2 server push；1.25.2（2023-08）：HTTP/3 路径 MTU 发现。
+
+### 2024 年（1.26 stable / 1.27 mainline）
+- 1.26.0（2024-04-23）：stable；汇入 1.25.x：实验性 HTTP/3、按 server 的 HTTP/2、stream 虚拟主机、stream 连接直通 listen 套接字（ngx_stream_pass）。
+- 1.27.2（2024-10-02）：SSL 证书/私钥/CRL 在启动与重配置时缓存；stream 支持客户端证书 OCSP 校验与 OCSP stapling。
+- 1.27.3（2024-11-26）：upstream 的 server 支持 resolve 参数及内置 resolver、resolver_timeout；默认禁用 TLSv1/TLSv1.1。
+
+### 2025-2026 年（1.28 stable / 1.29 mainline）
+- 1.28.0（2025-04-23）：stable；汇入 1.27.x：复杂 SSL 配置的内存/CPU 优化、upstream 主机名自动重解析、QUIC 性能改进、proxy_pass_trailers。
+- 1.29.0（2025-06-24）：支持代理后端返回 103 响应（early_hints 指令）；经 OpenSSL provider 从硬件令牌加载私钥。
+- 1.29.1（2025-08-13）：新增 ssl_certificate_compression；OpenSSL 3.5.1+ 下支持 QUIC 0-RTT。
+- 1.29.8（2026-04-07）：新增 max_headers 指令；兼容 OpenSSL 4.0。
+
+## 版本 知识点 论文
+
+论文情况：nginx 是工程产物，没有一篇"原创论文"作为学术基石。高并发动机来自 Kegel《The C10K Problem》问题文稿（Dan Kegel，1999，非同行评审）；事件驱动架构的学术论证见 Welsh 等人《SEDA: An Architecture for Well-Conditioned, Scalable Internet Service》（SOSP 2001）；事件接口细节由内核手册 epoll(7)（man-pages 项目）描述。核心技术点如下。
+
+- epoll 事件模型 -> 每个 worker 单线程基于 epoll 事件循环处理数万连接，红黑树注册 fd、就绪回调挂链表，避免 select/poll 的 O(n) 全量扫描 -> 《The C10K Problem》（Kegel，1999 文稿）；epoll(7) 手册页。
+- master-worker 进程模型 -> master 管理配置与生命周期，worker 进程独立处理请求，进程级隔离避免线程互斥开销且故障不传染 -> 《SEDA》（Welsh、Culler、Brewer，SOSP 2001）。
+- 阶段化状态机与异步回调 -> HTTP 请求处理划分为 phase 状态机，异步 I/O 依赖回调而非线程或协程，控制内存开销 -> 《The C10K Problem》（Kegel，1999 文稿）。
+- 零拷贝发送 -> 通过 sendfile(2)/SSL_sendfile 在内核态将文件数据直达套接字，减少用户态拷贝 -> 借助层面可参考 RFC 9438 及内核手册 sendfile(2)；工程实证为 1.21.4 引入的 SSL_sendfile 支持。
+- TLS 与 HTTP/3 -> TLSv1.3 默认启用并在用户态实现 QUIC/HTTP3（1.25 起），0.75 秒级建连与队头消除依赖 UDP -> RFC 8446（TLS 1.3，IETF 2018）；RFC 9000（QUIC，IETF 2021）。
+
+总结：nginx 以事件驱动单线程 + 进程池 + 状态机式异步回调在通用服务器内核之上实现了高并发，其"无原创论文、以 RFC 与内核接口为地基"的路径，与其我们把 epoll/C10K/SEDA 视为理解它的三把钥匙。
+
 

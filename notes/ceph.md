@@ -76,3 +76,46 @@ sudo apt install python3-routes -y
 ./do_cmake.sh
 cd build
 ninja
+
+## 按照年份的更新历史
+
+近年 Ceph 保持每年一个大版本（以海洋动物命名）的节奏，演进主线：部署运维全面走向 cephadm 容器化管理，RADOS/BlueStore 在 RocksDB 调优与 I/O 调度上持续打磨，下一代后端 Crimson/SeaStore 逐步技术预览，RGW 持续向 AWS S3 兼容对齐，纠删码与多站点复制体验不断增强。
+
+### 2020 年
+
+- 15.2.0 Octopus（2020-03，第 15 个稳定版）：引入 cephadm 容器化部署管理工具（后续版本全面转正）；RBD 镜像引入基于快照的 mirroring（逐步取代 journal 方式）。
+
+### 2021 年
+
+- 16.2.0 Pacific（2021-03，第 16 个稳定版）：RADOS 引入 RocksDB sharding 降低磁盘占用；引入 mClock 调度器，为客户端 I/O 与后台操作提供 QoS；balancer 默认开启 upmap 模式；RBD image live-migration 支持从本地文件/HTTP/S3 外部数据源瞬时导入，并首次支持 RBD 客户端加密（LUKS）；CephFS 多文件系统转稳定，新增 cephfs-mirror 远程镜像守护进程与 snapshot schedule 模块；官方 REST API（OpenAPI v3）开始版本化并承诺稳定。
+
+### 2022 年
+
+- 17.2.0 Quincy（2022-04，第 17 个稳定版）：FileStore 弃用，BlueStore 成为唯一默认对象存储；mclock 调度器成为 OSD 默认队列；PG autoscaler 支持 bulk 池与全局开关；OSD 间 msgr2 链路支持在线压缩；cephadm 支持守护进程混部与 OSD 内存自动调优。
+
+### 2023 年
+
+- 18.2.0 Reef（2023-08，第 18 个稳定版）：RocksDB 升级到 7.9.2 并支持按 column family 细粒度调优；cache tiering 正式弃用；新增 read balancer（按池均衡主读）；RGW 多站点支持 bucket reshard，复制一致性与稳定性大幅改进；RBD 支持分层客户端加密。
+
+### 2024 年
+
+- 19.2.0 Squid（2024-09，第 19 个稳定版）：RGW 引入 User Accounts，开放 AWS IAM 兼容的用户/密钥/组/角色/策略自助管理 API；BlueStore 针对快照密集负载优化，RocksDB 默认启用 LZ4 压缩；下一代 Crimson OSD 首个技术预览发布（复制池 RBD 场景）；RBD diff-iterate 支持本地执行，QEMU 同步/备份场景性能大幅提升；CephFS 支持快照/克隆管理与快照调度，Dashboard 导航重构。
+
+### 2025–2026 年
+
+- 20.2.0 Tentacle（2025-11，第 20 个稳定版）：纠删码 FastEC 优化（部分读/部分写，降低带宽与空间放大）；SeaStore 对象存储随 Crimson 技术预览；新增集成 SMB Manager 模块（Samba/CTDB 集群式文件共享）；cephadm 新增 mgmt-gateway（nginx 统一 TLS 管理入口）、OAuth 2.0/OIDC SSO 与 certmgr 证书生命周期管理；支持 NVMe/TCP 网关。
+- 持续维护：当前最新修复版为 Squid 19.2.7（2026-10-12，含多个安全修复）与 Tentacle 20.2.4（2026-08-19）。
+
+## 版本 知识点 论文
+
+论文情况：Ceph 源于 Sage Weil 在 UC Santa Cruz 的博士工作，论文链条清晰。核心论文三篇：《Ceph: A Scalable, High-Performance Distributed File System》（S. A. Weil, S. A. Brandt, E. L. Miller, D. D. E. Long, C. Maltzahn，OSDI 2006）；CRUSH 论文《CRUSH: Controlled, Scalable, Decentralized Placement of Replicated Data》（Weil, Brandt, Miller, Maltzahn，SC 2006，ACM/IEEE Supercomputing 会议，注意它发表在 SC 2006 而不是 SOSP 2007）；还有一篇研讨会论文《RADOS: a scalable, reliable storage service for petabyte-scale storage clusters》（Weil, Leung, Brandt, Maltzahn，PDSW 2007，随 SC 2007 举办）。
+
+核心技术知识点：
+
+- CRUSH 伪随机放置 -> 只需集群拓扑图（cluster map）与放置规则，任何节点都能独立计算 PG 到 OSD 的映射，拓扑小变仅引起少量数据迁移 -> 《Ceph》OSDI 2006、《CRUSH》SC 2006。
+- RADOS 多副本一致性 -> 对象按 PG 组织，primary OSD 负责排序复制，失败检测与恢复下放给半自主 OSD 集群自治 -> 《RADOS》PDSW 2007。
+- BlueStore + RocksDB -> 数据直接落裸盘、元数据存 RocksDB，依托 LSM 的 WAL/列族调优（Reef 按列族、Squid 默认 LZ4）持续优化写放大 -> 《The Log-Structured Merge-Tree》，O'Neil 等，SIGMOD 1996。
+- mClock QoS 调度 -> 以保留/配额/权重预算在客户端 I/O 与恢复、重平衡之间分配 OSD 能力（Quincy 默认化，Reef 大改） -> 《mClock: Handling Throughput Variability for Hypervisor IO Scheduling》，Gulati 等，OSDI 2010。
+- 纠删码与 FastEC -> 以纠删码替代多副本降低空间放大，Tentacle 引入部分读/部分写优化 -> 思想可追溯 Rabin《Efficient Dispersal of Information for Security, Load Balancing, and Fault Tolerance》，J. ACM 1989。
+
+总结：Ceph 用一篇博士论文打下的分层架构（CRUSH 放置 + RADOS 自治复制 + 统一对象底座）持续演化近二十年，近六年主要是工程化打磨：容器化运维、调度 QoS、存储引擎性能与新后端渐进式落地。

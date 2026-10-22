@@ -111,3 +111,30 @@ etcd 作为一个成熟的分布式 KV 存储，在性能和一致性方面表�
 1.  架构级挑战：磁盘 I/O 和网络延迟是永恒的性能瓶颈，成员变更操作需要格外小心。
 2.  安全短板：内置的认证授权机制曾曝出严重漏洞，生产环境强烈建议通过 mTLS 和网络隔离来保障安全，或依赖上层（如 Kubernetes）的认证层。
 3.  运维复杂性：节点的优雅加入、故障恢复和配置正确性维护，对运维人员要求较高。
+
+## 按照年份的更新历史 年份 版本 功能点
+
+近六年 etcd 的演进主线：以 3.4、3.5 两个 LTS 打牢稳定性与 Go modules 基础，3.6 移除 v2 存储、引入降级支持并大幅优化内存与吞吐，2026 年进入 3.7 时代；3.4 的支持期特别延长至 2026-05。
+
+### 2019 年（LTS v3.4）
+- 3.4.0（2019-08-30，LTS）：存储后端改进；引入 non-voting 成员与 pre-vote，避免个别异常成员扰动 Leader 选举。
+
+### 2020–2021 年（v3.5）
+- 3.5.0（2021-06-15）：Go modules 化，拆分为 api/client/pkg/raft/server 等子模块；默认开启 pre-vote；MemberList 改为线性一致读；zap 结构化日志成为默认；同期 etcd 成为 CNCF 毕业项目。此后以长补丁系列维护，3.5 支持至 2027-07。
+
+### 2025 年（v3.6）
+- 3.6.0（2025-05-15）：v3.5 之后四年的首个 minor：移除 v2 API 与 v2 存储，v3 store 成为成员信息唯一来源；首个完整支持降级（downgrade）的版本；引入 Kubernetes 风格 feature gates；新增 /livez、/readyz 检查端点；内存平均降低约 50%、读写吞吐约提升 10%；项目转入 Kubernetes SIG-etcd。
+
+### 2026 年（v3.7）
+- 3.7.0（2026-07-08）：新一代 minor 版本，最新补丁为 3.7.2（2026-09-22）；3.5、3.6 继续并行维护。
+
+## 版本 知识点 论文
+
+论文情况：etcd 的核心算法对应经典论文 In Search of an Understandable Consensus Algorithm（Raft，Diego Ongaro、John Ousterhout，USENIX ATC 2014），etcd 内置的 raft 库即对该论文中 Leader 选举、日志复制与快照机制的工程实现，并经过 Jepsen 与社区鲁棒性测试验证；线性一致性读进一步源自 Ongaro 博士论文《Consensus: Bridging Theory and Practice》（斯坦福大学，2014）中的 ReadIndex 方案。
+
+- Raft 共识与 WAL -> 以 Leader 选举、日志复制、快照保证多数派一致，WAL 先持久化再应用到状态机 -> Raft：In Search of an Understandable Consensus Algorithm，Ongaro 与 Ousterhout，USENIX ATC 2014。
+- MVCC 多版本与 watch -> 每次事务全局递增 revision，历史版本存于 backend btree，watch 按 revision 事件推送 -> 多版本思想：Naming and Synchronization in a Decentralized Computer System，David P. Reed，MIT 博士论文，1978。
+- 线性一致性读 -> 请求可指定 serializable 或 linearizable，后者经 ReadIndex/lease read 不必走 Raft 日志 -> Ongaro：Consensus: Bridging Theory and Practice，Stanford 博士论文，2014。
+- 与 ZooKeeper 的定位对比 -> ZK 以 wait-free 协调为核心、Java 栈，etcd 以强一致 KV + watch 服务 Kubernetes 元数据 -> ZooKeeper：Wait-free coordination for Internet-scale systems，Hunt 等，USENIX ATC 2010。
+
+总结：etcd 的技术谱系清晰——一致性走 Raft、多版本走 MVCC、读路径走线性一致读，均为学术经典在开源工程中的落地。

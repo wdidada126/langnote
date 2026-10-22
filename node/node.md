@@ -65,3 +65,40 @@ tsc xxx.ts
 http://nodejs.cn/api/async_hooks.html
 
 node 环境变量
+
+## 按照年份的更新历史 年份 版本 功能点
+
+Node.js 属于 OpenJS 基金会（Linux 基金会旗下），长期保持每年 4 月/10 月的双轨节奏：偶数大版本当年 10 月转入 LTS，支持约 30 个月，奇数版本仅存续 6 个月。2020-2026 的主线是从 Node 14 推进到 Node 26，重点由浏览器式 Web API（fetch、WebSocket、URLPattern）扩展到权限模型、内置测试运行器与 TypeScript 类型剥离；2026 年 10 月官方宣布自 Node 27 起改为年度发布、所有大版本进入 LTS（LTS 期仍约 30 个月）。
+
+### 2020
+- Node 14（Fermium，2020-04 发布，LTS，EOL 2023-04-30）：V8 8.1（可选链、空值合并等语法）；npm 6；AsyncLocalStorage 异步上下文（实验性引入）。
+- Node 15（2020-10）：npm 7（支持 workspaces）；未处理的 Promise rejection 默认视为致命错误；AbortController 进入全局。
+### 2021
+- Node 16（Gallium，2021-04 发布，LTS，EOL 2023-09-11）：V8 9.0；提供 Apple Silicon（darwin-arm64）预编译二进制；Timers Promises API 稳定。
+- Node 17（2021-10）：升级 OpenSSL 3.0；DNS 解析默认返回 verbatim 混合序结果。
+### 2022
+- Node 18（Hydrogen，2022-04 发布，LTS，EOL 2025-04-30）：内置全局 fetch（基于 undici）；node:test 测试运行器（实验性）；V8 10.1；18.11 起 node --watch 监听模式（实验性）。
+- Node 19（2022-10）：HTTP/1.1 KeepAlive 默认开启；Intl.NumberFormat v3。
+### 2023
+- Node 20（Iron，2023-04 发布，LTS，EOL 2026-04-30）：node:test 稳定化；Permission Model（实验性）；单可执行文件应用 SEA（实验性）；V8 11.3。
+- Node 21（2023-10）：undici 持续增强，新增实验性浏览器兼容 WebSocket 客户端。
+### 2024
+- Node 22（Jod，2024-04 发布，LTS，维护期至 2027-04-30）：V8 12.4；require() 同步加载 ESM（实验性）；WebSocket 客户端稳定；22.6 起 --experimental-strip-types 可直接剥离类型运行 TypeScript。
+### 2025
+- Node 24（Krypton，2025-05-06 发布，LTS 至 2028-04-30）：V8 13.6；npm 11；URLPattern 全局 API；Permission Model、test runner 与 AsyncLocalStorage 改进；undici 7。
+- Node 25（2025-10，Current，2026-06-01 EOL）：奇数 Current 版。
+### 2026
+- Node 26（2026-05-05 发布，Current，计划 2026-10-28 转入 LTS，支持至 2029-04-30）：V8 14.6；Temporal 默认启用；undici 8。
+- 2026-04-30 Node 20 EOL；2026-10 官方公告宣布发布节奏改革：Node 27 起每年一个大版本且全部进入 LTS。
+
+## 版本 知识点 论文
+
+论文情况：Node.js 各大版本本身几乎不存在逐版本的专门学术论文；核心学术文献集中在三块：事件驱动 I/O 的渊源（C10K/epoll）、Node 事件循环的动态分析与调试、以及事件驱动负载的微架构特性。libuv 在 Linux 上正是基于 epoll 实现，可视为 C10K 时代事件驱动路线在产品级的延续。
+
+- libuv 事件循环 -> 以 epoll/kqueue/IOCP 等 OS 多路复用机制抽象出挂在单线程上的多阶段循环（timers/poll/check），实现非阻塞 I/O -> Dan Kegel《The C10K problem》（1999，网络著作）；T. Brecht 等《Comparing and Evaluating epoll, select, and poll Event Mechanisms》（Ottawa Linux Symposium, 2004）。
+- 单线程事件循环 + 工作线程池分工 -> 事件循环执行 JS 回调与网络 I/O，libuv 工作池承接文件系统、密码学等阻塞任务 ->《Microarchitectural implications of event-driven server-side web applications》（IEEE/ACM MICRO 2015，Stanford/HP 系团队），实证事件驱动负载高度单线程化、对单核前端取指性能敏感。
+- 事件循环语义与异步调试 -> 用 Async Graph 图模型描述全部回调调度，自动发现误用事件循环导致的 bug -> H. Sun, D. Bonetta, F. Schiavio, W. Binder《Reasoning about the Node.js Event Loop using Async Graphs》（CGO 2019）。
+- Node 动态分析基础设施 -> async_hooks/AsyncLocalStorage 等 API 与动态分析框架（如 NodeProf）结合做异步相关 bug 检测 -> H. Sun, D. Bonetta, C. Humer, W. Binder《Efficient dynamic analysis for Node.js》（CC 2018）。
+- V8 引擎宿主角色 -> Node = ES + Node API，V8 负责 TurboFan 优化执行，宿主 API 由 C/C++ 提供（libuv/OpenSSL/c-ares 等） -> 属工程实现而非学术成果，公开检索未见针对 V8-Node 绑定结构的专门经典论文。
+
+总结：Node 的学术脉络与其工程形态互相印证——单线程事件循环源于 epoll 时代的事件驱动服务器，分析类研究（CGO 2019 等）恰好围绕这一独特调度语义展开，而版本演进（Web API、权限模型、TS 支持）则属于工程路线而非论文主题。

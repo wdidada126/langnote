@@ -269,3 +269,38 @@ LLVM
 1.2 2004-03-19
 1.1 2003-12-17
 1.0 2003-10-24
+
+## 按照年份的更新历史
+
+近几年 LLVM 生态的主线非常清晰：一是发布节奏稳定为约半年一个大版本（.0 版本加若干 .x 修补版），自 2020 年的 10.0 到 2025 年的 21.1 基本按期兑现；二是项目治理上由 LLVM Foundation 主导、以单仓库 llvm-project（GitHub llvm/llvm-project）统一管理 LLVM/Clang/MLIR/Flang/lld/libc++ 等子项目，苹果、谷歌、AMD、Arm、Intel、索尼等企业仍是主要贡献者；三是技术重心从传统 CPU 优化扩展到异构计算（OpenMP target offload、AMDGPU/NVPTX/SPIR-V/DirectX 后端）与 MLIR 多层 IR，同时 IR 本身完成 opaque 指迁移与新 Pass Manager 替换。
+
+### 2020
+- 10.0.0（2020-03）：C++20 协程/概念等支持继续打磨；AMDGPU、NVPTX 等 GPU 后端增强；视觉上大量 IR 基础设施优化启动。
+- 11.0.0（2020-10）：OpenMP target offload 显著增强（可生成到 NVPTX、AMDGPU 目标）；Clang 继续提高 C++20 一致性，调试信息（DWARF5/调试设施）继续完善。
+### 2021
+- 12.0.0（2021-04）：新一代 libomptarget/offload 架构改进，AMDGPU 的 OpenMP offload 进入可用状态。
+- 13.0.0（2021-10）：New Pass Manager 成为 opt 优化管线默认；Flang 作为 LLVM 子项目首次纳入正式发布；Clang 的 C++20 模块实现继续完善。
+### 2022
+- 14.0.0（2022-03）：Flang 首次能编译部分真实 Fortran 程序；OpenMP 主机与设备 offload 能力持续增强。
+- 15.0.0（2022-09）：New Pass Manager 成为 clang 优化管线默认；opaque 指针（typed pointer 弃用迁移）全面推进。
+### 2023
+- 16.0.0（2023-03）：Clang 默认语言标准改为 C++17（gnu++17）；OpenMP target 代码生成与 GPU 后端继续增强。
+- 17.0.0（2023-09）：新增实验性 SPIR-V 与 DirectX (DXIL) 后端；typed pointer 彻底移除，IR 全面 opaque 化。
+### 2024
+- 18.1.0（2024-03）：优化器质量与编译速度提升（如新增 dedicated if-conversion 流水线）；KCFI 类安全特性扩展到 x86。
+- 19.1.0（2024-09）：AMDGPU/NVPTX 后端与 SPIR-V、DirectX 后端继续演进，OpenMP offload 与向量化改进。
+### 2025
+- 20.1.0（2025-03）：SPIR-V 后端转为正式 target（面向 OpenCL/SYCL 一致性）；Clang 补齐 C23（如 N3029 改进的普通枚举）并启动 C2y 工作。
+- 21.1.0（2025-08）：IR 变更（nocapture 让位 captures(none)、移除常数表达式 mul、澄清 callbr 语义）；AMDGPU COV6/GFX1250、AArch64 execute-only；Clang 21 开始支持 C++2c 与 C2y 早期特性（如 P2719R5 类型感知分配函数），Intel AVX10 仅保留 512 位。
+- 22.x：按半年节奏推进的 2026 年版本（llvm.md 上方版本表记 2026.02）。
+
+## 版本 知识点 论文
+
+论文情况：LLVM 最核心的历史论文是 Chris Lattner 与 Vikram Adve 的 "LLVM: A Compilation Framework for Lifelong Program Analysis & Transformation"（CGO 2004），这是 LLVM 架构与 SSA IR 的奠基文献；2026 年 7 月 Adve 与 Lattner 又在 Communications of the ACM 发表回顾性文章 "The LLVM Compiler Infrastructure"。MLIR 的代表性论文为 "MLIR: Scaling Compiler Infrastructure for Domain Specific Computation"（Lattner、Amini、Bondhugula、Cohen 等，CGO 2021，DOI 10.1109/CGO51591.2021.9370308），其主张是"面向领域特定计算的多层可扩展编译基础设施"，主要用于 ML/AI、张量与异构硬件（谷歌 TensorFlow 生态），不宜概括为 SDL/IoT 取向；关于"某作者在 OOPSLA 2012 的 LLVM 论文"，未能检索到可确认的对应文献（OOPSLA 2012 无 LLVM 架构经典论文），故不采信。
+
+- LLVM IR（SSA 形式）-> 全程以单赋值 SSA 表示，phi 节点承载 use-def 关系，类型系统支撑布局与验证 -> Cytron 等，"Efficiently Computing Static Single Assignment Form and the Control Dependence Graph"，TOPLAS 1991（对应 POPL 1989 会议版）。
+- Passes/PassManager -> 以 Analysis/Pass 缓存与依赖管理组织优化管线，新版（NPM）显式声明依赖并缓存分析结果 -> Lattner & Adve，CGO 2004（基础设施设计思想的直接延续）。
+- MLIR dialect -> 用可自定义 operation/type 的多层 IR（dialect） 在不同抽象层渐进 lowering -> Lattner 等，"MLIR: Scaling Compiler Infrastructure for Domain Specific Computation"，CGO 2021（Halide 相关的经典其实是 Ragan-Kelley 等 SIGGRAPH 2012 论文，CGO 2021 的 Halide 组合论文标题另有出处，引用 MLIR CGO 2021 更稳妥）。
+- Codegen（指令选择与寄存器分配）-> SelectionDAG/GlobalISel 两条指令选择路径，寄存器分配基于 liveness/PBQP -> 代表论文 Poletto & Sarkar，"Linear Scan Register Allocation"，PLDI 1999（LLVM 早期线性扫描分配的算法基础）。
+- clang AST 与诊断 -> 前端先行生成精细 AST 与 SourceLocation，再驱动诊断/重写与 libclang 工具 -> 无单一经典论文，以官方 Clang Internal Manual（架构文档）与 CGO 2004 论文的协同叙述为准，如实注明。
+ 综上所述，LLVM 的知识体系以 CGO 2004 论文为起点、以 Cytron SSA 与 MLIR CGO 2021 为两翼，版本演进文档（releases.llvm.org）是其"活论文"。

@@ -42,6 +42,53 @@ HSF RPC：这是阿里集团内部大量使用的 RPC 协议(未开源)
 Dubbo RPC: 这是社区广泛使用的 RPC 协议(已开源) 
 其他私有协议：在过去几个月间，我们收到需求，期望在 SOFAMesh 上运行其他 TCP 协议，大部分是私有协议
 
+## 按照年份的更新历史 年份 版本 功能点
+
+近五年（2020-2026）演进主线：先以 istiod 完成控制面收敛（移除 Mixer 离线式策略/遥测架构），再推进多集群与虚机工作负载、Gateway API，2022-09 宣布无 sidecar 的 ambient mesh（ztunnel L4 + waypoint L7 分层），2023-06 起 Alpha、2024-05（1.22）Beta、2024-11（1.24）正式 GA；2022-09-30 进入 CNCF 孵化，2023-07-12 毕业。
+
+### 2020
+- Istio 1.6（2020-05-21）：完全合并控制面组件进 istiod（移除独立部署的 Citadel、Galley、Sidecar Injector 等）；遥测/策略改由代理内生成，终结 Mixer 外挂架构；SDS 默认启用；新增 WorkloadEntry CRD 支持非 Kubernetes 工作负载；实验性支持 Kubernetes Service APIs（Gateway API 前身）。
+- Istio 1.7（2020-08）：延续非 Kubernetes 工作负载与多集群主线，持续收敛安装与升级体验。
+- Istio 1.8（2020-11）：恢复 Helm v3 支持，优化 istiod 部署形态。
+
+### 2021
+- Istio 1.9（2021-02）：虚拟机工作负载融入网格成为一等公民（WorkloadGroup 等新 API/流程落地）。
+- Istio 1.10（2021-03）：引入基于 revision 的金丝雀升级与 sidecar 注入改进。
+- Istio 1.11（2021-08）：多集群发现与 east-west 网关体系完善。
+- Istio 1.12（2021-11）：引入并增强 Kubernetes Gateway API（beta）支持，为从 VirtualService 向新路由 API 迁移铺路。
+
+### 2022
+- 全年发布 1.13（2022-02）、1.14（2022-05）、1.15（2022-08）、1.16（2022-11）：按季度节奏持续强化多网络多集群、虚机、遥测与 istioctl 运维体验；2022-09 对外宣布 ambient mesh 架构。
+
+### 2023
+- Istio 1.17（2023-02）：常规迭代（Kubernetes 版本适配等）。
+- Istio 1.18（2023-06）：ambient mesh 数据面首次以 Alpha 提供。
+- Istio 1.19/1.20（2023-08/2023-11）：ambient 能力持续完善（ztunnel/waypoint 迭代）；2023-07-12 Istio 毕业 CNCF。
+
+### 2024
+- Istio 1.22（2024-05-13）：ambient 模式达 Beta（内存/CPU 开销相对 sidecar 场景降 90% 以上）；支持 Gateway API v1.1 的 mesh 场景并转 Stable；delta xDS（增量配置推送）默认启用。
+- Istio 1.24（2024-11-07）：ambient 模式（ztunnel、waypoint 及 API）达 Stable/GA。
+
+### 2025
+- Istio 1.25-1.27（2025-02 至 2025-08）：季度版本持续迭代 ambient、Gateway API 与遥测。
+- Istio 1.28（2025-11-05）：ambient 数据面对 ServiceEntry resolution NONE 行为调整；BackendTLSPolicy 仅支持 v1。
+
+### 2026
+- Istio 1.29（2026-02）：ambient 多网络多集群支持达 Beta，遥测/连通性/可靠性改进。
+- Istio 1.31（2026-08-31）：季度节奏下的持续演进（1.30 于 2026 年中发布）。
+
+## 版本 知识点 论文
+
+论文情况：Istio 及其 ambient 架构均无顶会论文（官方主要以博客与设计文档发布）；以下知识点引用的为相关领域经典文献。
+
+1. 控制面/数据面分离与 istiod 收敛 -> 控制面集中推送 xDS 配置，数据面由每 Pod sidecar（Envoy）承载 -> SEDA: An Architecture for Well-Conditioned, Scalable Internet Services，Matt Welsh、David Culler、Eric Brewer，ACM SOSP，2001（事件驱动分层服务架构的经典，Envoy 线程模型与其一脉相承）。
+2. mTLS 与零信任 -> 网格内工作负载使用加密身份做双向认证与授权 -> TLS 1.3，RFC 8446，IETF，2018。
+3. delta xDS 配置推送 -> 由"全量状态"改为增量推送，语义与 SotW 等价，1.22 起默认 -> 自研工程协议，无顶会论文（规范见 Envoy/Istio 官方文档）。
+4. ambient L4/L7 分层 -> L4 mTLS 由每节点共享的 ztunnel 承担，L7 路由/重试/拆分才按需启用 waypoint 代理 -> 无顶会论文，属工程实践（2022-09 官方博客与架构文档为准）。
+5. Gateway API 表达路由 -> 以 CRD 将入口/网格路由标准化 -> 无顶会论文，Kubernetes 社区规范。
+
+总结：Istio 近五年由"重 sidecar、重策略外挂"走向"轻操作面、L4 基座 + L7 按需"的 ambient 路线，其可引用的学术注脚仍是 SEDA 式事件驱动数据面与 TLS/SPIFFE 身份体系，多数新机制以工程文档而非论文形态存在。
+
 sidecar 概念 envoy是具体实现，sidercar模式
 
 
