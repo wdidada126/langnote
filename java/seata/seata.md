@@ -511,3 +511,46 @@ io.seata.tm
 io.seata.tm.api
 
 io.seata.tm.api.transaction
+
+## 按照年份的更新历史 年份 版本 功能点
+
+演进主线：Seata 源自阿里 TXC/GTS，2019 年 1 月以 Fescar 开源并同年更名，2019 年 12 月发布 1.0.0 GA；AT、TCC、Saga 模式在开源初期即具备，1.2.0 新增 XA 模式；2023 年 10 月捐赠 Apache 进入孵化器，2.0.0 起引入 Raft 存储模式，至今仍在孵化器。
+
+### 2020
+- 1.2.0（2020-04）：新增 XA 模式，强一致分支交由数据库 XA 协议实现。
+- 1.4.0（2020-11）：数据源代理可选 AT/XA；Redis 存储重构为 hash 结构；@GlobalLock 读写隔离；undo_log 支持压缩。
+
+### 2021
+- 1.4.2（2021-04）：MySQL SQL 解析器引入 ANTLR；TC 支持 Redis Sentinel 存储；新增分布式锁接口。
+
+### 2022
+- 1.5.0（2022-05）：seata-server 配置统一为 application.yaml，TC 内核稳定性重构。
+- 1.6.0/1.6.1（2022-12）：稳定性修复。
+
+### 2023
+- 1.7.0（2023-07）：适配 JDK 17 与 Spring Boot 3。
+- 1.8.0（2023-10）：TC 高可用与稳定性优化。
+- 2023-10：捐赠 Apache，进入孵化器。
+- 2.0.0（2023-11）：引入 Raft 存储模式，TC 集群以选举与日志复制保证强一致。
+
+### 2024
+- 2.1.0/2.2.0（2024-09/10）：Raft 模式完善与异常治理。
+
+### 2025
+- 2.3.0/2.4.0/2.5.0（2025-03/06/08）：发布物以 apache-seata-*-incubating 名义，持续性能与安全优化。
+
+### 2026
+- 2.6.0（2026-02）：当前最新版本（Apache 孵化器 ASF 发布物）。
+
+## 版本 知识点 论文
+
+论文情况：经检索 Apache Seata 官网、ICDE 2022 论文集及公开学术索引，未发现名为 "Funiculus" 的 ICDE 2022 分受访论文记录，该说法无法核实，此处如实标注；Seata 官方亦未发布系统性学术论文。核心技术点：
+
+- 两阶段提交（全局提交/回滚） -> TM 发起决议、TC 协调各分支两阶段执行 -> The Transaction Concept: Virtues and Limitations（Jim Gray，VLDB，1981）
+- AT 模式 undo log -> 一阶段提交前保存前后镜像，二阶段有冲突时按镜像反向补偿、无冲突则异步删除 -> Sagas（Garcia-Molina 与 Salem，SIGMOD，1987）
+- TCC 模式 -> Try 预留资源，Confirm/Cancel 落实或释放，业务侧自实现幂等、空回滚与防悬挂 -> Life Beyond Distributed Transactions: an Apostate's Opinion（Pat Helland，CIDR，2007）
+- SAGA 状态机编排 -> 长流程拆为本地事务与补偿任务列表，由状态机引擎驱动 -> Sagas（SIGMOD，1987）
+- XA 模式 -> 资源层两阶段协议，锁与提交由数据库持有 -> Distributed Transaction Processing: The XA Specification（X/Open，1991）
+- Raft 存储模式（2.x） -> TC 状态经选举与日志复制实现强一致 -> Raft（Ongaro 与 Ousterhout，ATC，2014）
+
+总结：Seata 的核心思想是把 XA 的协调负担从数据库搬到应用层，用"一阶段本地提交加二阶段补偿"换取高并发下的可用性，并用四种模式覆盖强一致到柔性一致的取舍。

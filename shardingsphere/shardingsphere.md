@@ -638,3 +638,37 @@ POC 必测：单路由与全路由、绑定表 Join、广播表写、范围查�
 - **为何不直接 XA？** XA 处理原子性，不解决热点、慢 SQL、幂等、外部服务和恢复运维成本。
 
 学习顺序：先读本目录的 [README](README.md)、[分片专项](ss.md)、[Shadow](shardingsphere_shadow.md) 与 [编排旧笔记](shardingsphere_orchestration.md)，再以 5.5.3 官方 Quick Start 建立两个数据源的最小单路由示例；随后加入绑定表、广播表、读写分离和迁移演练。真正掌握的标准是能说明一条业务 SQL 路由到哪里、为什么不会跨片、失败后如何恢复，以及扩容时数据如何安全迁移。
+
+## 按照年份的更新历史 年份 版本 功能点
+
+演进主线：2019-12 的 4.0.0 是进入 Apache 后首个 GA；2020-04-16 毕业为 Apache 顶级项目；5.0.0（2021-11）完成从"分库分表中间件"到"Database Plus 生态"的转型，确立可插拔三层架构、DistSQL 与 JDBC/Proxy 双形态；5.3 起模块大幅拆分，5.4 规范加密 API 并强化 CDC 与弹性伸缩，5.5.x 为现行稳定版。
+
+### 2019-2020
+- 4.0.0（2019-12）：Apache 时代首个 GA。
+- 4.1.0/4.1.1（2020-04/06）：稳定性增强；2020-04-16 正式成为 Apache 顶级项目。
+
+### 2021-2022
+- 5.0.0 GA（2021-11）：可插拔微内核（内核/功能/生态三层）、DistSQL 分布式 SQL、Database Plus 定位。
+- 5.1.0（2022-02）：弹性伸缩迁入 data-pipeline 模块、内核流式计算优化。
+- 5.2.0/5.2.1（2022-09/10）：元数据加载与性能重构。
+- 5.3.0（2022-12）：模块结构大调整与内核进一步解耦。
+
+### 2023
+- 5.4.0（2023-07）：加密 API 规范化（加密列/模糊查询列/辅助查询列区分）、CDC 增量迁移模式、DistSQL 增强。
+- 5.4.1（2023-10）：问题修复。
+
+### 2024-2026
+- 5.5.x（2024 起）：5.5.1（2024-10）、5.5.2（2025-01）持续修复；5.5.3（2026-03）为当前最新版本。
+
+## 版本 知识点 论文
+
+论文情况：ShardingSphere 官方未发表系统性学术论文，设计思想以官方文档与技术博客输出为主。核心技术点：
+
+- 数据分片路由 -> 分片键加分片算法（行表达式/自动分片/内联）决定逻辑库表到物理节点的映射 -> Consistent Hashing and Random Trees（Karger 等，STOC，1997）
+- SQL 解析 -> ANTLR 4 词法与语法分析生成 AST，作为路由、改写、归并的输入 -> ANTLR v4（Terence Parr，《The Definitive ANTLR 4 Reference》，2013）
+- Result 归并 -> 流式归并以迭代器逐条消费，内存归并兜底全局排序与深分页 -> System R 优化器与迭代器执行模型（Selinger 等，ACM TODS，1979）
+- 分布式事务（XA 与 BASE/Seata 集成） -> 原子提交协调与柔性事务补偿两种取舍 -> The Transaction Concept: Virtues and Limitations（Jim Gray，VLDB，1981）
+- 雪花算法主键生成 -> 时间戳加机器位的分布式 ID，趋势递增且利于范围分片 -> Twitter Snowflake（Twitter 工程实践，2010）
+- 读写分离 -> 主写从读，按 SQL 类型与 hint 选择数据源，配合主从延迟探测 -> Amazon Aurora: Design Considerations for High Throughput Cloud-Native Relational Databases（Verbitski 等，SIGMOD，2017）
+
+总结：ShardingSphere 把分库分表拆解为"解析、路由、改写、执行、归并"五个内核阶段，再用可插拔 SPI 把加密、读写分离、迁移等能力挂在同一个内核上，这既是 5.x 架构的精髓，也是其与普通分片中间件的分界线。

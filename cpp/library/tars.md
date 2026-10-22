@@ -285,4 +285,33 @@ tars架构图
 
 [腾讯微服务框架Tars及源码研究](https://zhuanlan.zhihu.com/p/377589339)
 
+## 按照年份的更新历史 年份 版本 功能点
+
+Tars 原名 TAF（Total Application Framework），2008 年起在腾讯内部使用，2018 年开源；2020 年 6 月 TARS 基金会在 Linux 基金会下成立，项目随之从单体仓库演变为组件化多仓库（TarsFramework、TarsCpp、TarsGo、TarsWeb 等）。
+
+### 2018
+- TARS 首次开源发布，1.x 线为单体仓库；同年 9 月创建 TarsGo，支持腾讯地图、应用宝等业务；之后与科大讯飞合作支持 Google Protobuf。
+
+### 2020
+- TARS 基金会成立（2020-06），成为 Linux 基金会旗下中立开放微服务平台。
+- K8STARS（2020-07 创建）：原生 Kubernetes 运行方案，tarsregistry 新增自动注册、心跳上报与节点离线接口，提供 tarscli 做端口分配、配置生成与心跳，支持存量 TARS 服务平滑迁移到 K8s。
+
+### 2021-2022
+- v3.0.0（约 2021 年底，tarscloud/tars 一体化 Docker 镜像发布）：框架与语言组件继续编译并以统一镜像分发。
+- 自 2.1.0 起框架版本号移到 TarsFramework 仓库独立演进，2.4.x 为 2.x 线收尾；2022-08 进入 3.0.x 稳定发版（v3.0.10、v3.0.11、v3.0.12，2022-08 至 2022-09）。
+
+### 2023-2024
+- v3.0.13（2023-03）、v3.0.14（2023-04）、v3.0.15（2023-10）、v3.0.16（2023-11）、v3.0.17（2024-02）：tarsnode 功能增强（如 nodename 模板、reportNode 修复），构建系统改用 CMake 并可选 AddressSanitizer；v3.0.17 为目前可见的最后一个公开框架 tag，此后官方以组件仓库和文档维护为主。
+
+## 版本 知识点 论文
+
+**论文情况：** TARS（TARS 基金会，Linux 基金会旗下）没有顶层学术发表；其技术来源是腾讯内部自 2008 年起运行的企业工程实践，学术对应可参考下列经典系统。
+
+- 长连接 Servant 与多线程/协程服务模型 -> servant 以线程/协程包装请求处理队列，支持高并发长连接调用 -> 《SEDA: An Architecture for Well-Conditioned, Scalable Internet Service》（M. Welsh、D. Culler、E. Brewer，SOSP 2001）
+- tars 协议与 IDL 代码生成 -> 通过接口定义语言编译出二进制可扩展协议与跨语言客户端/服务端代码 -> 《Thrift: Scalable Cross-Language Services Implementation》（M. Slee、A. Agarwal、M. Kwiatkowski，Facebook 白皮书，2007）
+- 名字服务与注册中心/负载均衡 -> 服务经 tarsregistry 名字服务暴露，客户端按 endpoint 轮询与故障排除 -> 《ZooKeeper: Wait-free Coordination for Internet-Scale Systems》（P. Hunt 等，USENIX ATC 2010）
+- 服务治理（配置、监控、统计、调用链、IDC 分组） -> 统一运营平面管理微服务生命周期 -> 《Microservices》（J. Lewis、M. Fowler，2014，工程文章）
+
+总结：与 Dapr/Beam 不同，TARS 属于实践驱动型项目，没有对应顶会论文，学习时建议从 SOSP 2001 的服务架构与 ATC 2010 的协调服务思想入手，理解其长连接 servant 与名字服务设计的历史根源。
+
 

@@ -2279,3 +2279,40 @@ org.apache.dubbo.xml.rpc.protocol.xmlrpc
 - **3.3.4**（2025-03）：Bug 修复，与 3.2.17 同日发布。
 - **3.3.5**（2025-05）：Bug 修复，与 3.2.18 同日发布。
 - **3.3.6**（2025-10）：当前最新版本。
+
+## 按照年份的更新历史 年份 版本 功能点
+
+演进主线：Dubbo 2018 年进入 Apache 孵化器，2019 年毕业成为 Apache 顶级项目；2.7.x 完成注解驱动与包名规范化后转入维护态；3.x 以应用级服务发现与 Triple 协议为核心，3.2 引入原生 REST 与 GraalVM，3.3 推出 Triple X（HTTP/1/2/3）与 AOT。上文"各版本新增/完善功能列表"已有逐版本明细，此处按年份归纳。
+
+### 2020
+- 2.7.6~2.7.8（2020-03/05/07）：2.7 GA 后的稳定性维护，仅 Bug 修复。
+
+### 2021
+- 3.0.0（2021-06）：应用级服务发现、Triple 协议、新路由规则、Kubernetes 集成，与 2.7 双注册平滑迁移。
+- 2.7.9~2.7.15（2021）：旧主干 Bug 修复与安全维护。
+
+### 2022
+- 3.1.0（2022-08）：Sidecar 服务网格、xDS Proxyless Mesh、端口统一绑定、Reactive 流支持。
+- 2.7.16~2.7.20（2022）：旧主干维护。
+
+### 2023
+- 3.2.0（2023-04）：原生 REST（beta）、可观测性增强、GraalVM Native Image、JDK17 与 Spring Boot 3、Dubbo 协议性能提升。
+- 2.7.23（2023-03）、3.0.15（2023-03）、3.1.11（2023-07）：三条旧分支相继收官。
+
+### 2024
+- 3.3.0（2024-09）：Triple X 南北向/东西向流量统一、HTTP/3（QUIC）、Native Image AOT、虚拟线程与零拷贝。
+
+### 2025-2026
+- 3.3.x 与 3.2.x 双线滚动维护，最新为 3.3.6（2025-10）与 3.2.20（2026-05）。
+
+## 版本 知识点 论文
+
+Dubbo 官方未发布系统性学术论文，设计思想以 Apache 社区文档与博客为主。核心技术点：
+
+- Dubbo SPI 自适应扩展 -> 按扩展 key 动态代理生成 Adaptive 实例，微内核加扩展点贯穿全链路 -> Service Locator 模式（Fowler，《Patterns of Enterprise Application Architecture》，2002）
+- Triple 协议 -> 兼容 gRPC、基于 HTTP/2 多路复用的下一代 RPC 协议，3.3 起打通 REST 与 HTTP/3 -> HTTP/2（RFC 7540，IETF，2015）
+- 应用级服务发现 -> 注册中心保存应用与服务映射而非全量接口 URL，大幅降低地址簿规模与内存压力 -> The Chubby Lock Service for Loosely-Coupled Distributed Systems（Burrows，OSDI，2006）
+- 一致性哈希负载均衡 -> 借助虚拟节点减少节点增减时的请求迁移 -> Consistent Hashing and Random Trees（Karger 等，STOC，1997）
+- Boss/Worker Reactor 线程模型 -> 同一连接的编解码与 IO 事件绑定同一线程，避免锁竞争 -> Reactor 模式（Schmidt，《Pattern-Oriented Software Architecture Vol.2》，2000）
+
+总结：Dubbo 的技术内核是"微内核 SPI、轻量 RPC 与可替换注册中心"，3.x 把发现模型标准化为应用级、协议标准化为 Triple，本质是一次面向云原生规模化的架构减负。
