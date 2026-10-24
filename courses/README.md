@@ -11,6 +11,10 @@
 
 状态说明：**全量** = 逐章完整笔记；**骨架** = 总览+章节TOC+论文/开源/项目规划，笔记待分批填充。
 
+## 公开 Lab 源码下载
+
+[csdiy 公开 Lab 源码与下载索引](csdiy-lab-repositories.md)：按本地课程分类整理实验框架、官方下载入口与社区参考实现，附克隆示例和学期匹配说明。
+
 ## 学习地图（跨课程知识联系主线）
 
 1. **工具线**：MIT Missing Semester → Git/Linux/Vim/Make/CMake → 贯穿所有课程 projects/。
