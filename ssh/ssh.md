@@ -84,13 +84,29 @@ ssh-keygen -m PEM -t rsa -b 4096 -C "wc@eteng.cn" -f id_rsa_coding_eteng
 ssh-keygen -t ed25519 -C "wc@eteng.cn" -f id_rsa_aliyun_eteng
 
 ssh-keygen -m PEM -t rsa -b 4096 -C "1664884095@qq.com" -f id_rsa_coding_166
+ssh-keygen -t ed25519 -b 256 -C "notknow_r630_dev@forget.com" -f id_ed25519_r630_dev_wdidada
+ssh-keygen -t ed25519 -b 256 -C "notknow_r630_dev@forget.com" -f id_rsa_aliyun2026_root
+ssh-keygen -t ed25519 -b 256 -C "notknow_r630_dev@forget.com" -f id_ed25519_wiseism126_github
 
 C:\Users\edida/.ssh/id_rsa_coding_166
 C:\Users\edida/.ssh/id_rsa_coding_eteng
 
 ```
-git config user.name "edidada"
-git config user.email "1664884095@qq.com"
+git config user.name "notknow_r630_dev"
+git config user.email "notknow_r630_dev@forget.com"
+```
+
+--global
+
+```
+git config --global user.name "notknow_r630_dev"
+git config --global user.email "notknow_r630_dev@forget.com"
+```
+
+
+```
+git config --global user.name "notknow_aliyun_wdidada"
+git config --global user.email "notknow_aliyun_wdidada@forget.com"
 ```
 
 ### 生成的文件名和文件位置
