@@ -36,7 +36,6 @@ spark不火了
 具备数据分析能力，对多维数据建模、存储、查询有一定的经验
 加分项：1) 了解机器学习，有数据挖掘经验; 2) 阅读过大数据框架源码；3).熟悉分布式系统原理和算法
 
-
 岗位职责
 1.基于Apache  Flink + Hadoop / Kubernetes 建设甜橙实时计算平台
 2.参与Flink内核的定制和改进，与开源社区保持合作
@@ -47,7 +46,7 @@ spark不火了
 1. 计算机、通信等相关专业，具备良好的计算机技术基础   
 2. 熟悉Java编程，具备扎实的数据结构和算法基础     
 3、深入了解Flink，向社区贡献过patch者优先。
-4、熟悉HadoopEcoSystem常用开源框架，有实时流计算开发经验者优先。
+4、熟悉Hadoop EcoSystem常用开源框架，有实时流计算开发经验者优先。
 
 ## 源码编译
 git clone -b release-1.18.1 https://github.com/apache/flink.git
@@ -55,8 +54,10 @@ cd flink
 ./mvnw clean package -DskipTests
 
 ## 版本
-v1.18.1
-
+Flink 1.18.1
+Flink 2.0.0 的正式发布日期是2025年3月24日
+Flink 2.0.1：2025年11月10日
+Flink 2.0.2：2026年5月11日
 
 ## 讨论
 https://issues.apache.org/jira/projects/FLINK/issues/FLINK-34522?filter=allopenissues
