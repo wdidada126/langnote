@@ -98,7 +98,10 @@ def import_course(task):
         run(['git', 'init', '-b', 'main'], destination)
         run(['git', 'add', '.'], destination)
         for path in executable:
-            run(['git', 'update-index', '--chmod=+x', path.relative_to(destination).as_posix()], destination)
+            relative = path.relative_to(destination).as_posix()
+            tracked = subprocess.run(['git', 'ls-files', '--error-unmatch', relative], cwd=destination, capture_output=True)
+            if tracked.returncode == 0:
+                run(['git', 'update-index', '--chmod=+x', relative], destination)
         run(['git', 'commit', '-m', 'Import official student starter archives with source hashes'], destination)
         run(['gh', 'repo', 'create', 'edidada/' + task['name'], '--public', '--description', task['version'], '--source', str(destination), '--remote', 'origin', '--push'])
         branch = 'edidada/' + task['name'] + '-labs'

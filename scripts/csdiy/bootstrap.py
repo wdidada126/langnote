@@ -44,7 +44,7 @@ def bootstrap(item):
         if not fork.get('fork') or fork.get('parent', {}).get('full_name', '').lower() != meta['full_name'].lower():
             raise RuntimeError('Existing destination has a different parent; left unchanged')
         language = item['language']
-        if language not in {'c', 'cpp', 'java', 'py', 'rust', 'js', 'go', 'verilog', 'asm', 'ruby', 'ocaml', 'scala', 'haskell'}:
+        if language not in {'c', 'cpp', 'java', 'py', 'rust', 'js', 'go', 'verilog', 'asm', 'ruby', 'ocaml', 'scala', 'haskell', 'csharp'}:
             raise ValueError('Unknown language directory')
         dest = WORKSPACE / language / fork_name
         result.update(fork=fork['html_url'], local_path=str(dest), labs_status='未实现；仅建立源码工作区')
