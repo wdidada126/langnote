@@ -6,6 +6,9 @@ import subprocess
 from catalog import ROOT
 
 TASKS = [
+    dict(course='NJUOS', name='nju-os2026', language='c',
+         url='https://git.nju.edu.cn/jyy/os2026.git', version='2026 官方 Git 镜像，非 GitHub fork',
+         branch='edidada/M1', evidence='https://jyywiki.cn/OS/2026/labs/Labs.md'),
     dict(course='MIT6.S081', name='mit-xv6-labs-2026', language='c',
          url='git://g.csail.mit.edu/xv6-labs-2026', version='Fall 2026 官方 Git 镜像，非 GitHub fork',
          evidence='https://pdos.csail.mit.edu/6.828/2026/labs/util.html'),
@@ -51,7 +54,7 @@ def mirror(task):
             if branch == 'HEAD' or branch == source_branch:
                 continue
             run(['git', 'push', 'origin', 'refs/remotes/upstream/' + branch + ':refs/heads/' + branch], dest)
-        task_branch = 'edidada/' + ('util' if task['course'] == 'MIT6.S081' else 'mapreduce')
+        task_branch = task.get('branch') or 'edidada/' + ('util' if task['course'] == 'MIT6.S081' else 'mapreduce')
         run(['git', 'checkout', '-b', task_branch], dest)
         result.update(repository='edidada/' + task['name'], publication_kind='official-git-mirror',
                       fork='https://github.com/edidada/' + task['name'], local_path=str(dest), source_branch=source_branch,

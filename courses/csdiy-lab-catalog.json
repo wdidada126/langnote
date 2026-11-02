@@ -285,7 +285,13 @@
           "commit": "ee62670ca4d1fa4b6bf32e8b545ae6df0e0909f9",
           "status": "Maven/Gradle 通过",
           "report": "https://github.com/edidada/cs61b-fa26/blob/edidada/proj1/reports/proj1.md",
-          "run_url": "https://github.com/edidada/cs61b-fa26/actions/runs/41443114382"
+          "run_url": "https://github.com/edidada/cs61b-fa26/actions/runs/41443114382",
+          "junit": {
+            "tests": 4,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          }
         }
       ]
     },
@@ -941,7 +947,7 @@
         }
       ],
       "status": "官方源码已获取；非 GitHub 分发明确标为镜像",
-      "labs_status": "Data Lab 已验证；其余实验未验收",
+      "labs_status": "Data Lab、Cache Lab 已验证；其余实验未验收",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/计算机系统基础/CSAPP.md",
       "csdiy_source_blob": "ba7451e319ceca74ea1d9ffd8e8ee51a2af0d196",
@@ -980,10 +986,17 @@
       "lab_results": [
         {
           "lab": "datalab",
-          "commit": "e09a0de",
+          "commit": "e09a0ded1bbca56d40ef3414d40b72ede0a5fcfc",
           "status": "O0/O2 均 62/62（正确性36/36，操作数26/26）",
           "report": "https://github.com/edidada/csapp-student-handouts/blob/edidada/datalab/reports/datalab.md",
           "run_url": "https://github.com/edidada/csapp-student-handouts/actions/runs/41442593839"
+        },
+        {
+          "lab": "cachelab",
+          "commit": "d673fa50ad75b3b282b5326e788a526d307ef09f",
+          "status": "原评分器 53/53；miss 288/1228/1993",
+          "report": "https://github.com/edidada/csapp-student-handouts/blob/edidada/cachelab/reports/cachelab.md",
+          "run_url": "https://github.com/edidada/csapp-student-handouts/actions/runs/41450654812"
         }
       ]
     },
@@ -1405,7 +1418,7 @@
         }
       ],
       "status": "官方源码已获取；非 GitHub 分发明确标为镜像",
-      "labs_status": "官方 2026 镜像已建立；旧 2025 成绩不代替当期验收",
+      "labs_status": "2026 util 官方评分156/156；其余实验未实现",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/操作系统/MIT6.S081.md",
       "csdiy_source_blob": "eb25f244f120d955354bb5f53349c8df742459d5",
@@ -1523,7 +1536,16 @@
         "https://pdos.csail.mit.edu/6.828/2026/labs/cow.html",
         "https://pdos.csail.mit.edu/6.828/2026/labs/fs.html"
       ],
-      "version_note": "旧目录 xv6-2026 实为 2025 实验，不计入 2026 验收；已另建官方 2026 镜像"
+      "version_note": "旧目录 xv6-2026 实为 2025 实验，不计入 2026 验收；已另建官方 2026 镜像",
+      "lab_results": [
+        {
+          "lab": "util",
+          "commit": "2b3c62b",
+          "status": "2026 原版 make grade 156/156，Actions 成功",
+          "report": "https://github.com/edidada/mit-xv6-labs-2026/blob/edidada/util/reports/util.md",
+          "run_url": "https://github.com/edidada/mit-xv6-labs-2026/actions/runs/41451025891"
+        }
+      ]
     },
     {
       "id": "CS162",
@@ -1667,9 +1689,30 @@
         "https://jyywiki.cn/OS/2022/index.html"
       ],
       "candidate_repositories": [],
-      "verified_repositories": [],
+      "verified_repositories": [
+        {
+          "course": "NJUOS",
+          "name": "nju-os2026",
+          "language": "c",
+          "url": "https://git.nju.edu.cn/jyy/os2026.git",
+          "version": "2026 官方 Git 镜像，非 GitHub fork",
+          "branch": "edidada/M1",
+          "evidence": "https://jyywiki.cn/OS/2026/labs/Labs.md",
+          "repository": "edidada/nju-os2026",
+          "publication_kind": "official-git-mirror",
+          "fork": "https://github.com/edidada/nju-os2026",
+          "local_path": "D:\\develops\\git\\github\\c\\nju-os2026",
+          "source_branch": "main",
+          "source_commit": "debc17aaff8046ca32f02ccc046ecabedb74cbb5",
+          "local_commit": "f122b35cd8ee03e71cf19f980505c83a31cdde07",
+          "work_branch": "edidada/M1",
+          "verified_at": "2026-11-02",
+          "labs_status": "未实现；官方 Git 镜像已建立",
+          "checkout_status": "已镜像 main 和 M1-M9；实验分支从官方 M1 建立"
+        }
+      ],
       "status": "待核实最新期次",
-      "labs_status": "未开始",
+      "labs_status": "官方 2026 M1-M9 已镜像并克隆；未实现",
       "verified_at": null,
       "csdiy_source_path": "docs/操作系统/NJUOS.md",
       "csdiy_source_blob": "5ca9196b7212619e72ae21e0be506b77230f961c",
