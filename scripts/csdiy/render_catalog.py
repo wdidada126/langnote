@@ -23,7 +23,7 @@ def render():
         if repos:
             version = '<br>'.join(dict.fromkeys(r['version'] for r in repos)) + '<br>' + source
             repositories = '<br>'.join('[' + r['repository'] + '](https://github.com/' + r['repository'] + ')' +
-                                      (' → [' + ('镜像' if r.get('publication_kind') in ('official-archive-import', 'official-git-mirror') else 'fork') + '](' + r['fork'] + ')' if r.get('fork') else '') +
+                                      (' → [' + ('镜像' if r.get('publication_kind') in ('official-archive-import', 'official-git-mirror', 'official-notebook-import') else 'fork') + '](' + r['fork'] + ')' if r.get('fork') else '') +
                                       ('<br>基线 `' + r['source_commit'][:12] + '`' if r.get('source_commit') else '') for r in repos)
             local = '<br>'.join('`' + r.get('local_path', '尚未克隆') + '`' +
                                ('<br>`' + r['work_branch'] + '`' if r.get('work_branch') else '') for r in repos)

@@ -8,3 +8,7 @@
 | Project02 | 940c403 | 6/6（含ALU完整状态和nostat） | [成功](https://github.com/edidada/nand2tetris-projects/actions/runs/41456204908) | [报告](https://github.com/edidada/nand2tetris-projects/blob/edidada/project02/reports/project02.md) |
 
 所有原.tst/.cmp保留，未将待实现HDL替换成BUILTIN。其余Project未完成，本地未编译或运行实验。
+
+Project03：d566068，[完整Actions成功](https://github.com/edidada/nand2tetris-projects/actions/runs/41457825485)，8/8原测试比较成功，涵盖Bit/Register/RAM8/RAM64/RAM512/RAM4K/RAM16K/PC。详见[报告](https://github.com/edidada/nand2tetris-projects/blob/edidada/project03/reports/project03.md)。
+
+Project04：`9bffa43`，[Actions成功](https://github.com/edidada/nand2tetris-projects/actions/runs/41467128585)，原Mult与FillAutomatic两项通过，分别验证非负整数乘法和键盘按下/松开后的屏幕填充。人工交互Fill.tst未作为无界面自动验收。
