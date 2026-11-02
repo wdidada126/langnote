@@ -12,3 +12,11 @@
 Project03：d566068，[完整Actions成功](https://github.com/edidada/nand2tetris-projects/actions/runs/41457825485)，8/8原测试比较成功，涵盖Bit/Register/RAM8/RAM64/RAM512/RAM4K/RAM16K/PC。详见[报告](https://github.com/edidada/nand2tetris-projects/blob/edidada/project03/reports/project03.md)。
 
 Project04：`9bffa43`，[Actions成功](https://github.com/edidada/nand2tetris-projects/actions/runs/41467128585)，原Mult与FillAutomatic两项通过，分别验证非负整数乘法和键盘按下/松开后的屏幕填充。人工交互Fill.tst未作为无界面自动验收。
+
+Project05：`dad0e4f`，[Actions成功](https://github.com/edidada/nand2tetris-projects/actions/runs/41468021193)，CPU、Computer Add/Max/Rect内部及external共8项原测试通过；Memory-headless保留全部RAM/Screen检查，仅将两次人工K/Y按键刺激调整为无按键0。原Memory.tst/cmp未修改，人工按键尚未验收，首次挂起已取消，后续每个模拟器120秒超时。
+
+Project06：`d47d44d`，[Actions成功](https://github.com/edidada/nand2tetris-projects/actions/runs/41468265720)，Python双遍Hack汇编器6组测试通过，原Add/Max/Rect与原机器码逐行一致，Pong等符号与数值版一致，覆盖dest/jump组合、前向标签、变量及非法输入。原示例未改。
+
+Project07：`e11dd73`，[Actions成功](https://github.com/edidada/nand2tetris-projects/actions/runs/41470995774)，5项原CPU测试及18组有符号溢出边界比较通过。真实翻译VM并运行汇编，非仅运行原VM。
+
+Project08：`1e079e0`，[Actions成功](https://github.com/edidada/nand2tetris-projects/actions/runs/41471060868)，6项原CPU测试全部比较通过，覆盖程序流、递归、嵌套调用、帧恢复及跨文件静态变量隔离。早期runner标签错误造成的排队运行已取消，以上为修正后最终分支HEAD的完成结果。

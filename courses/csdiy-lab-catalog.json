@@ -1550,7 +1550,7 @@
         }
       ],
       "status": "待核实最新期次",
-      "labs_status": "Project01-04已实现并通过原测试；Project05正在验收，其余未完成",
+      "labs_status": "Project01-08实现并通过记录的公开/补充测试；Project05人工按键未验收，Project09-12未完成",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/体系结构/N2T.md",
       "csdiy_source_blob": "6aba15f9d5970c075adb4884236946f1830f7aa1",
@@ -1608,6 +1608,34 @@
           "status": "Mult与FillAutomatic原测试2/2通过",
           "report": "https://github.com/edidada/nand2tetris-projects/blob/edidada/project04/reports/project04.md",
           "run_url": "https://github.com/edidada/nand2tetris-projects/actions/runs/41467128585"
+        },
+        {
+          "lab": "project05",
+          "commit": "dad0e4ffc793622d415fd8772614137323b1720e",
+          "status": "CPU与整机8项原测试+Memory无按键适配1项通过；人工K/Y未验收",
+          "report": "https://github.com/edidada/nand2tetris-projects/blob/edidada/project05/reports/project05.md",
+          "run_url": "https://github.com/edidada/nand2tetris-projects/actions/runs/41468021193"
+        },
+        {
+          "lab": "project06",
+          "commit": "d47d44d7d5e0a5897a3e352aa60ba50e53a88fcd",
+          "status": "6组测试通过；原Add/Max/Rect机器码逐行对比及Pong符号对照",
+          "report": "https://github.com/edidada/nand2tetris-projects/blob/edidada/project06/reports/project06.md",
+          "run_url": "https://github.com/edidada/nand2tetris-projects/actions/runs/41468265720"
+        },
+        {
+          "lab": "project07",
+          "commit": "e11dd736f635877bd2160d4f71420c9ecd3da317",
+          "status": "5项原CPU测试+18组溢出边界CPU比较通过",
+          "report": "https://github.com/edidada/nand2tetris-projects/blob/edidada/project07/reports/project07.md",
+          "run_url": "https://github.com/edidada/nand2tetris-projects/actions/runs/41470995774"
+        },
+        {
+          "lab": "project08",
+          "commit": "1e079e00f9f3fa60d71d75f1da2f883e3d73ad80",
+          "status": "6项原CPU测试通过；递归、嵌套帧及静态变量隔离",
+          "report": "https://github.com/edidada/nand2tetris-projects/blob/edidada/project08/reports/project08.md",
+          "run_url": "https://github.com/edidada/nand2tetris-projects/actions/runs/41471060868"
         }
       ]
     },
@@ -4409,10 +4437,78 @@
         "http://games-cn.org/forums/topic/allhw/"
       ],
       "candidate_repositories": [],
-      "verified_repositories": [],
-      "status": "待核实最新期次",
-      "labs_status": "未开始",
-      "verified_at": null,
+      "verified_repositories": [
+        {
+          "course": "GAMES101",
+          "name": "games101-official-starters",
+          "language": "cpp",
+          "version": "2020官方发行包；HW0/1/2/4/5/6/7/8已核实下载，HW3历史Smartchair直链HTTP500",
+          "evidence": "https://games-cn.org/forums/topic/allhw/",
+          "archives": [
+            {
+              "directory": "hw0",
+              "url": "https://games-cn.org/wp-content/uploads/2020/02/pa0.zip",
+              "sha256": "fbaf74803f1ca352fb4934c126119119f5842445e1c09466282cdeedc7d8fd24",
+              "bytes": 875525
+            },
+            {
+              "directory": "hw1",
+              "url": "https://games-cn.org/wp-content/uploads/2020/02/Assignment1.zip",
+              "sha256": "1c37bf69b724e77c433cbd8b872c425dec2af79a30b21ee17d9ccb175386de1f",
+              "bytes": 319694
+            },
+            {
+              "directory": "hw2",
+              "url": "https://games-cn.org/wp-content/uploads/2020/03/Assignment2.zip",
+              "sha256": "f26e1218ab5c953d6432dd84b41110350f55f80b2ea8da4d6e1bd62ccfcde909",
+              "bytes": 300897
+            },
+            {
+              "directory": "hw4",
+              "url": "https://games-cn.org/wp-content/uploads/2020/03/Assignment4.zip",
+              "sha256": "07075285fce9db11d1331274bd23dd49f33bc01dd4d8dab64e4cf6d2b54330c6",
+              "bytes": 173269
+            },
+            {
+              "directory": "hw5",
+              "url": "https://games-cn.org/wp-content/uploads/2020/03/Assignment5.zip",
+              "sha256": "33ecbe6a4c4165c61090d5c9ebb14cf168b5b6400f658579235fc0a86e16a02c",
+              "bytes": 333519
+            },
+            {
+              "directory": "hw6",
+              "url": "https://games-cn.org/wp-content/uploads/2020/03/PA6.zip",
+              "sha256": "fcbe1ee4fc23ecd37240c5a850963267ec366536acfe2eea8b2f65079ba4b384",
+              "bytes": 334204
+            },
+            {
+              "directory": "hw7",
+              "url": "https://games-cn.org/wp-content/uploads/2020/04/PA7-1.zip",
+              "sha256": "ec83b507ecf79c026816d607a878a0efa24e524f78d33721bb2071f809c2cede",
+              "bytes": 1699016
+            },
+            {
+              "directory": "hw8",
+              "url": "https://games-cn.org/wp-content/uploads/2020/04/assignment8.zip",
+              "sha256": "01ea87002acefd4c8c4992fc39aa792f42cab4e6eec8930c8a506b1d886d10eb",
+              "bytes": 2098534
+            }
+          ],
+          "repository": "edidada/games101-official-starters",
+          "publication_kind": "official-archive-import",
+          "fork": "https://github.com/edidada/games101-official-starters",
+          "local_path": "D:\\develops\\git\\github\\cpp\\games101-official-starters",
+          "work_branch": "edidada/games101-official-starters-labs",
+          "local_commit": "9d8f389aaab7217ac7cc78aec3409576b984f279",
+          "verified_at": "2026-11-02",
+          "checkout_status": "已导入官方发行包并建立实验分支",
+          "labs_status": "未实现；仅导入官方 starter",
+          "source_kind": "official-archive-starters-partial"
+        }
+      ],
+      "status": "官方历史starter已取得；未确证更近期次",
+      "labs_status": "HW0已实现并通过Actions；HW1/2/4/5/6/7/8仅导入；HW3历史Smartchair直链HTTP500未导入",
+      "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/计算机图形学/GAMES101.md",
       "csdiy_source_blob": "105424b273443e95443e02c04e5c11a1c3c07afd",
       "current_document_github_links": [
@@ -4441,7 +4537,7 @@
         }
       ],
       "reviewed_course_urls": [
-        "https://games-cn.org/intro-graphics/"
+        "https://games-cn.org/forums/topic/allhw/"
       ],
       "additional_source_audit": [
         {
@@ -4454,6 +4550,15 @@
           ],
           "downloadable_code": [],
           "lab_pages": []
+        }
+      ],
+      "lab_results": [
+        {
+          "lab": "hw0",
+          "commit": "1b49a664f9066ebc1c3db2e0673396d1af2086d8",
+          "status": "CMake Release构建，题目精确结果+1000组几何不变量，CTest通过",
+          "report": "https://github.com/edidada/games101-official-starters/blob/edidada/hw0/reports/hw0.md",
+          "run_url": "https://github.com/edidada/games101-official-starters/actions/runs/41468846700"
         }
       ]
     },
@@ -4804,10 +4909,65 @@
         "https://web.stanford.edu/class/cs142/projects.html"
       ],
       "candidate_repositories": [],
-      "verified_repositories": [],
-      "status": "待核实最新期次",
-      "labs_status": "未开始",
-      "verified_at": null,
+      "verified_repositories": [
+        {
+          "course": "CS142",
+          "name": "cs142-s23-starters",
+          "language": "js",
+          "version": "Spring2023官网公开项目starter，2026-11-02复核；不声称2026新版",
+          "evidence": "https://web.stanford.edu/class/cs142/projects.html",
+          "archives": [
+            {
+              "directory": "project2",
+              "url": "https://web.stanford.edu/class/cs142/downloads/project2.zip",
+              "sha256": "1d55fe748dcf91f82d2975d90cda888871e259f89c639f4d2b8052c880b284f4",
+              "bytes": 34983
+            },
+            {
+              "directory": "project3",
+              "url": "https://web.stanford.edu/class/cs142/downloads/project3.zip",
+              "sha256": "c89871af597c22d7713f148debdebc0cd60b49e8b3ceb7d4ffcd0cebd8c0e5d1",
+              "bytes": 23869
+            },
+            {
+              "directory": "project4",
+              "url": "https://web.stanford.edu/class/cs142/downloads/project4.zip",
+              "sha256": "91f419b68d8428618e9866642da3cce44e26364b0702cb3e8780de8dbc92d1e3",
+              "bytes": 136968
+            },
+            {
+              "directory": "project6",
+              "url": "https://web.stanford.edu/class/cs142/downloads/project6.zip",
+              "sha256": "ce0b7efdc735a34bd9d1f6177922acb5d0e80d86304c05b803dc457f18ceaf15",
+              "bytes": 113521
+            },
+            {
+              "directory": "project5",
+              "url": "https://web.stanford.edu/class/cs142/downloads/project5.zip",
+              "sha256": "6df687e1ca55673513fefa7a4d3440806b4a1bf6f00eb309f1122f728134fd74",
+              "bytes": 1184862
+            },
+            {
+              "directory": "project7",
+              "url": "https://web.stanford.edu/class/cs142/downloads/project7.zip",
+              "sha256": "edabd2d156f8b6f5e72b84cb9fad33bcbda7b2e74ad04128e80a6d2ae367f9d5",
+              "bytes": 669988
+            }
+          ],
+          "repository": "edidada/cs142-s23-starters",
+          "publication_kind": "official-archive-import",
+          "fork": "https://github.com/edidada/cs142-s23-starters",
+          "local_path": "D:\\develops\\git\\github\\js\\cs142-s23-starters",
+          "work_branch": "edidada/cs142-s23-starters-labs",
+          "local_commit": "5599afe68cf308ac2238fcdbe06deec21f9bc7e7",
+          "verified_at": "2026-11-02",
+          "checkout_status": "已导入官方发行包并建立实验分支",
+          "labs_status": "未实现；仅导入官方 starter"
+        }
+      ],
+      "status": "官网Spring2023公开starter已取得；未确证更新期次",
+      "labs_status": "Project2已实现并通过原npm test、原ESLint及独立补充验证；其余未实现",
+      "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/Web开发/CS142.md",
       "csdiy_source_blob": "1b3ba91bfb89abccbe2c0213c8c1f125dbb28072",
       "current_document_github_links": [],
@@ -4842,7 +5002,6 @@
         }
       ],
       "reviewed_course_urls": [
-        "https://web.stanford.edu/class/cs142/index.html",
         "https://web.stanford.edu/class/cs142/projects.html"
       ],
       "additional_source_audit": [
@@ -4856,6 +5015,15 @@
           "lab_pages": [
             "https://web.stanford.edu/class/cs142/projects.html"
           ]
+        }
+      ],
+      "lab_results": [
+        {
+          "lab": "project2",
+          "commit": "526c9425fb7f25104950cfb974d4c6f7b07e90ea",
+          "status": "原npm test三题SUCCESS，原ESLint零warning，独立补充验证通过",
+          "report": "https://github.com/edidada/cs142-s23-starters/blob/edidada/project2/reports/project2.md",
+          "run_url": "https://github.com/edidada/cs142-s23-starters/actions/runs/41469550117"
         }
       ]
     },
