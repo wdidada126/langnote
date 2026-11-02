@@ -8,7 +8,7 @@ from catalog import ROOT
 TASKS = [
     dict(course='NJUOS', name='nju-os2026', language='c',
          url='https://git.nju.edu.cn/jyy/os2026.git', version='2026 官方 Git 镜像，非 GitHub fork',
-         branch='edidada/M1', evidence='https://jyywiki.cn/OS/2026/labs/Labs.md'),
+         branch='edidada/M1', start_branch='M1', evidence='https://jyywiki.cn/OS/2026/labs/Labs.md'),
     dict(course='MIT6.S081', name='mit-xv6-labs-2026', language='c',
          url='git://g.csail.mit.edu/xv6-labs-2026', version='Fall 2026 官方 Git 镜像，非 GitHub fork',
          evidence='https://pdos.csail.mit.edu/6.828/2026/labs/util.html'),
@@ -32,6 +32,8 @@ def mirror(task):
         if dest.exists():
             if run(['git', 'remote', 'get-url', 'upstream'], dest) != task['url']:
                 raise RuntimeError('Existing checkout has a different upstream; preserved')
+            if run(['git', 'branch', '--show-current'], dest).startswith('edidada/'):
+                raise RuntimeError('Existing lab checkout preserved; do not republish lab HEAD as upstream baseline')
             if run(['git', 'status', '--porcelain'], dest):
                 raise RuntimeError('Existing checkout has uncommitted work; preserved')
             if run(['git', 'rev-parse', '--is-shallow-repository'], dest) == 'true':
@@ -55,7 +57,7 @@ def mirror(task):
                 continue
             run(['git', 'push', 'origin', 'refs/remotes/upstream/' + branch + ':refs/heads/' + branch], dest)
         task_branch = task.get('branch') or 'edidada/' + ('util' if task['course'] == 'MIT6.S081' else 'mapreduce')
-        run(['git', 'checkout', '-b', task_branch], dest)
+        run(['git', 'checkout', '-b', task_branch, 'upstream/' + task.get('start_branch', source_branch)], dest)
         result.update(repository='edidada/' + task['name'], publication_kind='official-git-mirror',
                       fork='https://github.com/edidada/' + task['name'], local_path=str(dest), source_branch=source_branch,
                       source_commit=source_commit, local_commit=source_commit, work_branch=task_branch,
