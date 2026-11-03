@@ -4,4 +4,7 @@
 
 Percolation：`6fada68`，[Actions成功](https://github.com/edidada/princeton-algorithms-starters/actions/runs/41642716535)，[报告](https://github.com/edidada/princeton-algorithms-starters/blob/edidada/percolation/reports/percolation.md)。JDK17同时Maven多模块与Gradle验证，使用原starter bundled algs4.jar。4组JUnit含200随机小网格每步独立BFS检查所有站点、backwash、重复open、1x1、非法输入、统计区间，再运行Monte Carlo入口。不声称Coursera私有评分和GUI交互验收；其他作业未完成，本地未编译。
 
-Queues：`b1b495f`，[Actions成功](https://github.com/edidada/princeton-algorithms-starters/actions/runs/41643696898)，[报告](https://github.com/edidada/princeton-algorithms-starters/blob/edidada/queues/reports/queues.md)。Deque、RandomizedQueue、Permutation全部实现，JDK17 Maven/Gradle均通过，25000次JDK双端队列oracle、扩缩容、随机独立快照和实际CLI输入输出检查通过。其余9个作业未完成。
+Queues：`b1b495f`，[Actions成功](https://github.com/edidada/princeton-algorithms-starters/actions/runs/41643696898)，[报告](https://github.com/edidada/princeton-algorithms-starters/blob/edidada/queues/reports/queues.md)。Deque、RandomizedQueue、Permutation全部实现，JDK17 Maven/Gradle均通过，25000次JDK双端队列oracle、扩缩容、随机独立快照和实际CLI输入输出检查通过。其余作业进展见下。
+
+
+Collinear：`dc2c3ee`，[最终HEAD Actions成功](https://github.com/edidada/princeton-algorithms-starters/actions/runs/41645301963)，[报告](https://github.com/edidada/princeton-algorithms-starters/blob/edidada/collinear/reports/collinear.md)。独立 collinear.yml；Point、BruteCollinearPoints、FastCollinearPoints 已实现，JDK17 Maven/Gradle 各5组测试通过。300组随机集合与独立整数叉积 oracle 对照，原始 input8、正零与无穷斜率、非法输入、防御复制及七点共线最大性通过。官方 Brute 明确不测试五点以上共线，额外四元组检查不扩张官方验收范围；未运行 Coursera 私有评分。其余8个作业未完成。
