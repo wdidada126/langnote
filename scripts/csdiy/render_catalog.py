@@ -11,7 +11,7 @@ def render():
     data = json.loads(CATALOG.read_text(encoding='utf-8'))
     missing = [c for c in data['courses'] if not c['verified_repositories']]
     results = sum(len(c.get('lab_results', [])) for c in data['courses'])
-    lines = [START, '', '## 课程 Lab 源码与实验进度（2026-11-02 核实）', '',
+    lines = [START, '', f'## 课程 Lab 源码与实验进度（{data["as_of"]} 更新）', '',
              '本表逐门对应上面的 **83 门具体课程**，保留原清单。`学习路线图` 和 `大语言模型` 是主题入口，未擅自替换成某一门课程。', '',
              '选择顺序：最新已公开的同名课程期次 → 当期官方模板 → 官方滚动仓库；GitHub 最近一次 push 不能单独证明课程期次最新。历史模板、讲义、演示实现与实验起点分别注明。没有公开 GitHub starter 的课程保留官方入口，未把社区答案冒充模板。', '',
              '**状态边界：fork/clone/建立分支只代表工作区准备完成；只有实验实现、对应测试通过并有报告，才登记为已验收。当前表仍有待核实和未实现项，不能理解成全部课程已完成。**', '',
@@ -43,6 +43,11 @@ def render():
                                          (' [Actions](' + r['run_url'] + ')' if r.get('run_url') else '') for r in course['lab_results'])
         fields = [str(i), course['title'], version, repositories, local, status]
         lines.append('| ' + ' | '.join(f.replace('|', '\\|').replace('\n', ' ') for f in fields) + ' |')
+    if data.get('additional_projects'):
+        lines += ['', '### 另行复核的既有项目', '',
+                  '这些是此前单独指定的项目，不计入上面 83 门课程的新增实现统计。', '']
+        for project in data['additional_projects']:
+            lines.append('- [' + project['repository'] + '](https://github.com/' + project['repository'] + ')：' + project['status'] + '；[复核报告](../' + project['report'] + ')。')
     lines += ['', '### 复核与执行规则', '',
               '- 源码按主要实验语言放入 `D:\\develops\\git\\github\\rust`、`py`、`java`、`cpp`、`c`、`go`、`js`、`asm`、`verilog` 等目录；多语言实验在各 Lab 报告中说明。',
               '- 实验分支使用 `edidada/<lab>`，每个 lab 独立 GitHub Actions yml；Java 使用 JDK17，提供 Maven 与 Gradle。',

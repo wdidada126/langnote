@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-02",
+  "as_of": "2026-11-03",
   "scope": "原 csdiy.md 中 83 门明确课程；学习路线图和大语言模型为主题入口，另列待展开",
   "courses": [
     {
@@ -1550,7 +1550,7 @@
         }
       ],
       "status": "待核实最新期次",
-      "labs_status": "Project01-08实现并通过记录的公开/补充测试；Project05人工按键未验收，Project09-12未完成",
+      "labs_status": "Project01-08、10、11实现并通过记录的测试；05人工按键与11交互游戏未验收；09、12未完成",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/体系结构/N2T.md",
       "csdiy_source_blob": "6aba15f9d5970c075adb4884236946f1830f7aa1",
@@ -1636,6 +1636,20 @@
           "status": "6项原CPU测试通过；递归、嵌套帧及静态变量隔离",
           "report": "https://github.com/edidada/nand2tetris-projects/blob/edidada/project08/reports/project08.md",
           "run_url": "https://github.com/edidada/nand2tetris-projects/actions/runs/41471060868"
+        },
+        {
+          "lab": "project10",
+          "commit": "cb2020c911eb7c5304b24a8f33f0aa9a1bc496fc",
+          "status": "14份原XML对比及边界测试通过；1份旧token参考明确版本适配",
+          "report": "https://github.com/edidada/nand2tetris-projects/blob/edidada/project10/reports/project10.md",
+          "run_url": "https://github.com/edidada/nand2tetris-projects/actions/runs/41472064887"
+        },
+        {
+          "lab": "project11",
+          "commit": "8c7bdcac1ddcb96ade280375e6f4221ace25eb3e",
+          "status": "原Jack示例编译；3份原VM运行测试+13项集成RAM结果通过；交互游戏仅编译",
+          "report": "https://github.com/edidada/nand2tetris-projects/blob/edidada/project11/reports/project11.md",
+          "run_url": "https://github.com/edidada/nand2tetris-projects/actions/runs/41472329094"
         }
       ]
     },
@@ -7576,5 +7590,79 @@
       ]
     }
   ],
-  "csdiy_source_commit": "2c591834a1e4101e2e7579dc7f49bdeb4a6153a2"
+  "csdiy_source_commit": "2c591834a1e4101e2e7579dc7f49bdeb4a6153a2",
+  "additional_projects": [
+    {
+      "id": "rCore-Tutorial-v3",
+      "repository": "edidada/rCore-Tutorial-v3",
+      "status": "复核既有ch2-ch7章节实现；非本轮新增；不与现行新版章节编号混淆",
+      "report": "courses/lab-reports/rCore-Tutorial-v3.md",
+      "results": [
+        {
+          "lab": "ch2-lab",
+          "branch": "edidada/ch2-lab",
+          "commit": "cec7a88cce7beaaf435a72cd5b769502b6860989",
+          "run_url": "https://github.com/edidada/rCore-Tutorial-v3/actions/runs/41290571202",
+          "report": "https://github.com/edidada/rCore-Tutorial-v3/blob/edidada/ch2-lab/reports/lab2.md"
+        },
+        {
+          "lab": "ch3-lab",
+          "branch": "edidada/ch3-lab",
+          "commit": "ac610e3df58f0d340c051eecde1d10d9eaf3a347",
+          "run_url": "https://github.com/edidada/rCore-Tutorial-v3/actions/runs/41291049929",
+          "report": "https://github.com/edidada/rCore-Tutorial-v3/blob/edidada/ch3-lab/reports/lab3.md"
+        },
+        {
+          "lab": "ch4-lab",
+          "branch": "edidada/ch4-lab",
+          "commit": "1b95433d17ffb807726c7941c64412f4a9fab740",
+          "run_url": "https://github.com/edidada/rCore-Tutorial-v3/actions/runs/41292526918",
+          "report": "https://github.com/edidada/rCore-Tutorial-v3/blob/edidada/ch4-lab/reports/lab4.md"
+        },
+        {
+          "lab": "ch5-lab",
+          "branch": "edidada/ch5-lab",
+          "commit": "337cf7c50e14f3a988b051ee7805bfd948305b38",
+          "run_url": "https://github.com/edidada/rCore-Tutorial-v3/actions/runs/41292755466",
+          "report": "https://github.com/edidada/rCore-Tutorial-v3/blob/edidada/ch5-lab/reports/lab5.md"
+        },
+        {
+          "lab": "ch6-lab",
+          "branch": "edidada/ch6-lab",
+          "commit": "919496a65d82f7c2516668bf3c6abd26e92699f9",
+          "run_url": "https://github.com/edidada/rCore-Tutorial-v3/actions/runs/41292969844",
+          "report": "https://github.com/edidada/rCore-Tutorial-v3/blob/edidada/ch6-lab/reports/lab6.md"
+        },
+        {
+          "lab": "ch7-lab",
+          "branch": "edidada/ch7-lab",
+          "commit": "82bc685fc53fb95e22983725aa2b3e34db9cd508",
+          "run_url": "https://github.com/edidada/rCore-Tutorial-v3/actions/runs/41313427358",
+          "report": "https://github.com/edidada/rCore-Tutorial-v3/blob/edidada/ch7-lab/reports/lab7.md"
+        }
+      ]
+    },
+    {
+      "id": "cs224n_gpt",
+      "repository": "edidada/cs224n_gpt",
+      "status": "既有Part1/2实现与小样本CI成功；全量训练、消融与人工诗歌评价未完成",
+      "report": "courses/lab-reports/cs224n-gpt.md",
+      "results": [
+        {
+          "lab": "part-1",
+          "commit": "bcf31386dc37d823dc6145812de7528569f8b55c",
+          "run_url": "https://github.com/edidada/cs224n_gpt/actions/runs/41317823207",
+          "report": "https://github.com/edidada/cs224n_gpt/blob/edidada/part-1/docs/labs.md",
+          "status": "代码/数值/小样本链路验证通过；全量训练未完成"
+        },
+        {
+          "lab": "part-2",
+          "commit": "625aa2261b5f364d25c1dd7afc84c0f9d136cfed",
+          "run_url": "https://github.com/edidada/cs224n_gpt/actions/runs/41317818289",
+          "report": "https://github.com/edidada/cs224n_gpt/blob/edidada/part-2/docs/labs.md",
+          "status": "代码/数值/小样本链路验证通过；全量训练未完成"
+        }
+      ]
+    }
+  ]
 }

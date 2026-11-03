@@ -20,3 +20,7 @@ Project06：`d47d44d`，[Actions成功](https://github.com/edidada/nand2tetris-p
 Project07：`e11dd73`，[Actions成功](https://github.com/edidada/nand2tetris-projects/actions/runs/41470995774)，5项原CPU测试及18组有符号溢出边界比较通过。真实翻译VM并运行汇编，非仅运行原VM。
 
 Project08：`1e079e0`，[Actions成功](https://github.com/edidada/nand2tetris-projects/actions/runs/41471060868)，6项原CPU测试全部比较通过，覆盖程序流、递归、嵌套调用、帧恢复及跨文件静态变量隔离。早期runner标签错误造成的排队运行已取消，以上为修正后最终分支HEAD的完成结果。
+
+Project10：`cb2020c`，[Actions成功](https://github.com/edidada/nand2tetris-projects/actions/runs/41472064887)，14份XML参考对比及边界测试通过。SquareGame的语法XML已同步当前Jack，token参考仍旧；仅token比较在内存中移除新增的3行来适配，当前完整语法树与原参考直接比较。原Jack/XML未改。
+
+Project11：`8c7bdca`，[Actions成功](https://github.com/edidada/nand2tetris-projects/actions/runs/41472329094)，编译原Project11 Jack示例，并将原Project12 MathTest/MemoryTest/ArrayTest的Main.jack编译后运行原VM测试/cmp，另通过13项自编集成RAM结果（构造器、对象方法、递归、数组、静态状态、局部遮蔽、字符串空格/转义）。OS由官方内置实现提供，未将其算作Project12本人实现；Square/Pong/Average交互流程仍仅编译，未完成人工验收。

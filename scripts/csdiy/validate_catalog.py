@@ -16,6 +16,10 @@ for course in data['courses']:
         assert result.get('commit') and result.get('report') and result.get('run_url'), result
 for source in Path(__file__).parent.glob('*.py'):
     ast.parse(source.read_text(encoding='utf-8'), filename=str(source))
+for project in data.get('additional_projects', []):
+    assert project.get('repository') and project.get('status') and (ROOT / project['report']).is_file()
+    for result in project.get('results', []):
+        assert len(result['commit']) == 40 and result.get('report') and result.get('run_url')
 from render_catalog import render
 before = (ROOT / '其他在线课程/csdiy.md').read_bytes()
 render()
