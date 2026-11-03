@@ -391,7 +391,7 @@
         }
       ],
       "status": "官方公开starter已导入；期次以来源说明为准",
-      "labs_status": "Percolation已实现并通过JDK17 Maven/Gradle；其他10项未完成",
+      "labs_status": "Percolation和Queues已实现并通过JDK17 Maven/Gradle；其余9个作业未完成",
       "verified_at": "2026-11-03",
       "csdiy_source_path": "docs/数据结构与算法/Algo.md",
       "csdiy_source_blob": "1fc8cbb242fd44785b9c51629507e6dd76e4bd5f",
@@ -439,6 +439,13 @@
           "status": "JDK17 Maven/Gradle各4组测试通过；200随机网格逐步BFS对照、backwash、Monte Carlo",
           "report": "https://github.com/edidada/princeton-algorithms-starters/blob/edidada/percolation/reports/percolation.md",
           "run_url": "https://github.com/edidada/princeton-algorithms-starters/actions/runs/41642716535"
+        },
+        {
+          "lab": "queues",
+          "commit": "b1b495f6f6e0905dfc220697f86266d60a685a14",
+          "status": "JDK17 Maven/Gradle各4组测试通过；25000次JDK对照、随机快照、实际Permutation CLI",
+          "report": "https://github.com/edidada/princeton-algorithms-starters/blob/edidada/queues/reports/queues.md",
+          "run_url": "https://github.com/edidada/princeton-algorithms-starters/actions/runs/41643696898"
         }
       ]
     },
@@ -6285,13 +6292,23 @@
           "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1028)>"
         }
       ],
-      "reviewed_course_urls": [],
+      "reviewed_course_urls": [
+        "https://novel.ict.ac.cn/aics/kcjj/kcsy/",
+        "https://novel.ict.ac.cn/aics/jxdy/ckjd/"
+      ],
       "additional_source_audit": [
         {
           "url": "https://novel.ict.ac.cn/aics/",
           "error": "<urlopen error [WinError 10053] 你的主机中的软件中止了一个已建立的连接。>"
         }
-      ]
+      ],
+      "source_resolution": {
+        "status": "identified-authenticated-cloud-lab",
+        "evidence": "https://novel.ict.ac.cn/aics/jxdy/ckjd/",
+        "verified_at": "2026-11-03"
+      },
+      "repository_note": "官方第2版实验经申请账号的DLP云平台及希冀评测环境发放，使用MLU370；官网说明由授课老师收集账号信息申请，尚无匿名公开starter。不把TensorFlow/PyTorch通用SDK当作课程实验。",
+      "version_note": "第2版课程体系（2024版教材，2026-11-03官网复核）"
     },
     {
       "id": "CMU10-414",
@@ -7806,8 +7823,7 @@
         }
       ],
       "reviewed_course_urls": [
-        "https://www.cs.toronto.edu/~cmaddis/courses/sta4273_w21/",
-        "https://www.cs.toronto.edu/~cmaddis/courses/sta4273_w21/project.pdf"
+        "https://www.cs.toronto.edu/~cmaddis/courses/sta4273_w21/"
       ],
       "additional_source_audit": [
         {
@@ -7821,7 +7837,14 @@
             "https://www.cs.toronto.edu/~cmaddis/courses/sta4273_w21/project.pdf"
           ]
         }
-      ]
+      ],
+      "source_resolution": {
+        "status": "identified-seminar-presentation-and-project",
+        "evidence": "https://www.cs.toronto.edu/~cmaddis/courses/sta4273_w21/",
+        "verified_at": "2026-11-03"
+      },
+      "repository_note": "Winter2021官网明确为论文报告+代码notebook、项目proposal和final report。公开Colab为示范/学生报告材料，不是固定待填空starter；不能按常规逐Lab空框架处理。尚未完成论文复现和最终项目。",
+      "version_note": "Winter2021公开研讨课，未确证更新同名期次"
     },
     {
       "id": "CS229M",

@@ -20,14 +20,14 @@
 | Stanford CS148 | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](https://web.stanford.edu/class/cs148/summer26/assignments.html) |
 | Coursera: Machine Learning | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](https://www.coursera.org/specializations/machine-learning-introduction) |
 | Stanford CS229: Machine Learning | 官网明确全部课程材料链接要求Stanford邮箱登录，PS0在Ed发放；未把旧期公开代码冒充Summer2026。 [证据/待复核入口](https://cs229.stanford.edu/) |
-| 智能计算系统 | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](https://novel.ict.ac.cn/aics/) |
+| 智能计算系统 | 官方第2版实验经申请账号的DLP云平台及希冀评测环境发放，使用MLU370；官网说明由授课老师收集账号信息申请，尚无匿名公开starter。不把TensorFlow/PyTorch通用SDK当作课程实验。 [证据/待复核入口](https://novel.ict.ac.cn/aics/jxdy/ckjd/) |
 | Coursera: Deep Learning | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](https://www.coursera.org/specializations/deep-learning) |
 | CMU 11-785: Introduction to Deep Learning | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](https://deeplearning.cs.cmu.edu/S26/index.html) |
 | MIT 6.7960: Deep Learning | Fall2026官网已核实：5份含编程的pset经Canvas/Gradescope发放；公开Agentic Coding GitHub为教程，不冒充正式作业starter。 [证据/待复核入口](https://deeplearning6-7960.github.io/) |
 | UMich EECS 498-007 / 598-005: Deep Learning for Computer Vision | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](https://web.eecs.umich.edu/~justincj/teaching/eecs498/WI2022/) |
 | CMU 10-708: Probabilistic Graphical Models | Spring2026官网说明作业通过Piazza发布，包含书面及Python编程部分；未确认匿名可用starter。保留论坛发放渠道，不把讲义当实验仓库。 [证据/待复核入口](https://andrejristeski.github.io/10708S26/) |
 | Columbia STAT 8201: Deep Generative Models | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](http://stat.columbia.edu/~cunningham/teaching/GR8201/) |
-| U Toronto STA 4273 Winter 2021: Minimizing Expectations | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](https://www.cs.toronto.edu/~cmaddis/courses/sta4273_w21/) |
+| U Toronto STA 4273 Winter 2021: Minimizing Expectations | Winter2021官网明确为论文报告+代码notebook、项目proposal和final report。公开Colab为示范/学生报告材料，不是固定待填空starter；不能按常规逐Lab空框架处理。尚未完成论文复现和最终项目。 [证据/待复核入口](https://www.cs.toronto.edu/~cmaddis/courses/sta4273_w21/) |
 | Stanford STATS214 / CS229M: Machine Learning Theory | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](https://web.stanford.edu/class/stats214/) |
 
 USTC 编译 warm_up 仅为准备说明占位；CS224w 归档为书面题 LaTeX 模板；Cambridge 语义学公开代码为示范模型实现。未把这些算作本人完成实验。完整哈希、来源、错误和执行状态见 [机器台账](../csdiy-lab-catalog.json)。
