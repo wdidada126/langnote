@@ -391,7 +391,7 @@
         }
       ],
       "status": "官方公开starter已导入；期次以来源说明为准",
-      "labs_status": "Percolation、Queues、Collinear、8 Puzzle、Kd-Trees、WordNet已实现并通过JDK17 Maven/Gradle；其余5个作业未完成",
+      "labs_status": "Percolation、Queues、Collinear、8 Puzzle、Kd-Trees、WordNet、Baseball已实现并通过JDK17 Maven/Gradle；其余4个作业未完成",
       "verified_at": "2026-11-03",
       "csdiy_source_path": "docs/数据结构与算法/Algo.md",
       "csdiy_source_blob": "1fc8cbb242fd44785b9c51629507e6dd76e4bd5f",
@@ -474,6 +474,13 @@
           "status": "JDK17 Maven/Gradle各6组测试通过；100随机有向图Floyd oracle、20000节点深链、完整词典Outcast与CLI",
           "report": "https://github.com/edidada/princeton-algorithms-starters/blob/edidada/wordnet/reports/wordnet.md",
           "run_url": "https://github.com/edidada/princeton-algorithms-starters/actions/runs/41647395338"
+        },
+        {
+          "lab": "baseball",
+          "commit": "abb0a000d464e951a8a5aeb93d332afe67f3a062",
+          "status": "JDK17 Maven/Gradle各5组测试通过；250随机赛程穷举oracle、逐个验证淘汰证明、官方4/5/12队CLI",
+          "report": "https://github.com/edidada/princeton-algorithms-starters/blob/edidada/baseball/reports/baseball.md",
+          "run_url": "https://github.com/edidada/princeton-algorithms-starters/actions/runs/41648098764"
         }
       ]
     },
@@ -6117,7 +6124,13 @@
           "downloadable_code": [],
           "lab_pages": []
         }
-      ]
+      ],
+      "repository_note": "Machine Learning Specialization 官方 MLS Resources 说明使用 Coursera Labs，支持在已打开的课程工作区通过 Lab Files → Download all files 导出 Files.zip，或刷新取得最新版。尚未取得当前课程工作区源码，不把社区解答仓库当空白starter。",
+      "source_resolution": {
+        "status": "identified-course-platform-lab-download",
+        "evidence": "https://community.deeplearning.ai/t/downloading-your-notebook-and-refreshing-your-workspace/163942",
+        "verified_at": "2026-11-03"
+      }
     },
     {
       "id": "CS229",
@@ -6919,7 +6932,13 @@
           "downloadable_code": [],
           "lab_pages": []
         }
-      ]
+      ],
+      "repository_note": "本条原链接是 Deep Learning Specialization（5门Coursera课程），不与Stanford CS230独立项目框架混淆。已核对 DeepLearning.AI 官方课程页和资源FAQ：编程实验在课程平台，FAQ提供工作区notebook下载/刷新入口；尚未取得当期完整starter，不以已完成答案代替。",
+      "source_resolution": {
+        "status": "identified-course-platform-lab-download",
+        "evidence": "https://www.deeplearning.ai/specializations/deep-learning",
+        "verified_at": "2026-11-03"
+      }
     },
     {
       "id": "LHY",

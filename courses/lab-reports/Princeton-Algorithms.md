@@ -16,4 +16,9 @@ Collinear：`dc2c3ee`，[最终HEAD Actions成功](https://github.com/edidada/pr
 Kd-Trees：`60be106`，[最终HEAD Actions成功](https://github.com/edidada/princeton-algorithms-starters/actions/runs/41646577605)，[报告](https://github.com/edidada/princeton-algorithms-starters/blob/edidada/kdtree/reports/kdtree.md)。独立 kdtree.yml；PointSET 使用 TreeSet，KdTree 交替划分并做矩形剪枝、近侧优先最近邻。Maven/Gradle各5组测试通过：1800次随机独立几何对照、边界/同坐标/零面积矩形、8000点退化树、官方十万点数据。Xvfb真实调用 draw，PNG 已下载目视确认红竖线、蓝横线和黑色点；无需本地编译。未运行私有评分，可选百万点性能基准未做。其余作业进展见下。
 
 
-WordNet：`c993401`，[最终HEAD Actions成功](https://github.com/edidada/princeton-algorithms-starters/actions/runs/41647395338)，[报告](https://github.com/edidada/princeton-algorithms-starters/blob/edidada/wordnet/reports/wordnet.md)。独立 wordnet.yml；SAP 多源 BFS、WordNet 多义词索引/唯一根 DAG 校验、Outcast 成对距离累加已实现。JDK17 Maven/Gradle各6组测试，100张随机一般有向图与独立 Floyd–Warshall 对照，空集合/非法参数/输入图防御复制，多义词和20000节点深链检查通过；完整官方词典 Outcast 与 CLI 输出 table/bed/potato。未运行 Coursera 私有评分，本地未编译。其余5个作业未完成。
+WordNet：`c993401`，[最终HEAD Actions成功](https://github.com/edidada/princeton-algorithms-starters/actions/runs/41647395338)，[报告](https://github.com/edidada/princeton-algorithms-starters/blob/edidada/wordnet/reports/wordnet.md)。独立 wordnet.yml；SAP 多源 BFS、WordNet 多义词索引/唯一根 DAG 校验、Outcast 成对距离累加已实现。JDK17 Maven/Gradle各6组测试，100张随机一般有向图与独立 Floyd–Warshall 对照，空集合/非法参数/输入图防御复制，多义词和20000节点深链检查通过；完整官方词典 Outcast 与 CLI 输出 table/bed/potato。未运行 Coursera 私有评分，本地未编译。其余作业进展见下。
+
+
+Baseball：`abb0a00`，[最终HEAD Actions成功](https://github.com/edidada/princeton-algorithms-starters/actions/runs/41648098764)，[报告](https://github.com/edidada/princeton-algorithms-starters/blob/edidada/baseball/reports/baseball.md)。独立 baseball.yml；官方 FlowNetwork/FordFulkerson 最大流建模，最小割返回只读淘汰证明。JDK17 Maven/Gradle各5组测试通过：250个随机小联赛穷举胜负结果，与最大流判断对照并逐个检查证明不等式；边界含并列第一、赛区外比赛、单队与int溢出。原始 teams4/5/12 CLI通过。本地未编译，未运行私有评分。其余4个作业未完成。
+
+可选分析题 teams12 的远程输出：Japan 的证明集合为 Poland/Russia/Brazil/Iran。已有胜场 6+5+5+5=21，集合内尚有4场必然产生胜场，总计至少25；Japan最多2+4=6胜，而25>4×6=24，所以该集合至少一队取得7胜，Japan已淘汰。此结论使用原始数据和远程实际最小割输出。
