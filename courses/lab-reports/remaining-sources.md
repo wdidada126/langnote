@@ -1,6 +1,6 @@
 # 尚未取得独立公开实验源码的课程
 
-核实日期：2026-11-03。83 门具体课程中，62 门有来源记录，21 门尚无独立公开 starter。来源记录含明确注明的历史版、发行包镜像、空仓库与占位说明；不代表已取得全部当期实验，更不代表课程已完成。
+核实日期：2026-11-03。83 门具体课程中，63 门有来源记录，20 门尚无独立公开 starter。来源记录含明确注明的历史版、发行包镜像、空仓库与占位说明；不代表已取得全部当期实验，更不代表课程已完成。
 
 “未确认”表示目前证据不足，不等于课程没有实验。受身份限制的发放渠道单独说明，不使用社区答案替代官方 starter。
 
@@ -10,7 +10,6 @@
 | MIT 6.031: Software Construction | 官方PS0在github.mit.edu/6102-sp26发放，需要MIT权限；当前后继课使用TypeScript。原6.031 Java资料需单独标历史版本，不冒充2026。 [证据/待复核入口](https://web.mit.edu/6.102/www/sp26/psets/ps0/) |
 | CMU 17-803: Empirical Methods | Spring2026官网明确Assignments/private announcements在CMU Canvas发放，阅读材料Google Drive需CMU身份；公开GitHub为课程网站与讲义，不冒充实验starter。 [证据/待复核入口](https://bvasiles.github.io/empirical-methods/) |
 | USTC Computer Networking:A Top-Down Approach | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](http://staff.ustc.edu.cn/~qzheng/teaching.html) |
-| Caltech CS122: Database System Implementation | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](http://courses.cms.caltech.edu/cs122/) |
 | Stanford CS143: Compilers | 2026 PA2/PA3/PA4说明要求登录Stanford myth并运行/afs/ir/class/cs143/bin/pa_fetch。已确认官方发放路径，不将旧社区Cool答案冒充2026 starter。 [证据/待复核入口](https://web.stanford.edu/class/cs143/handouts/PA2.pdf) |
 | NJU 编译原理 | 原docs.compilers.cpl.icu证书异常；已找到教师组织courses-at-nju-by-hfwei。compiler-tutorial是2022秋SysY Lab1/2规范，2024-compilers-coding是课堂示例/讲义代码，不冒充完整空白实验框架；尚待确认新版独立starter。与计算机学院C--编译实验区分。 [证据/待复核入口](https://github.com/courses-at-nju-by-hfwei/compiler-tutorial) |
 | SJTU 编译原理 | 官方指南要求注册课程GitLab https://ipads.sjtu.edu.cn:2025 后获取course/materials；提交仓库要求Private。已找到官方发放渠道，尚未以课程身份登录，不能公开fork未知材料。 [证据/待复核入口](https://ipads.sjtu.edu.cn/courses/compilers/labs/tutorial.html) |

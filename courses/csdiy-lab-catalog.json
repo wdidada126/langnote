@@ -2118,7 +2118,7 @@
         }
       ],
       "status": "官方公开starter已导入；期次以来源说明为准",
-      "labs_status": "Lab6软件功能验证通过；其余未实现，Vivado/FPGA及现场TA展示未验收",
+      "labs_status": "Lab6功能模拟、Lab7汇编及报告附加题验证通过；其余未实现，Vivado/FPGA和现场TA/Moodle未验收",
       "verified_at": "2026-11-03",
       "csdiy_source_path": "docs/体系结构/DDCA.md",
       "csdiy_source_blob": "ce23d0360eefbd9ae7d6f1c6e015ee61adfd74e8",
@@ -2163,6 +2163,13 @@
           "status": "软件功能：1187向量零错误、原故障版661错误、Yosys无锁存器；Vivado/TA未验收",
           "report": "https://github.com/edidada/eth-ddca-s26/blob/edidada/lab6-alu/reports/lab6-alu.md",
           "run_url": "https://github.com/edidada/eth-ddca-s26/actions/runs/41643390488"
+        },
+        {
+          "lab": "lab7-mips",
+          "commit": "a71004ae2d5bddc56be7b8b2d85d924376c8eb55",
+          "status": "课程原MARS执行968个逻辑案例通过；受限ISA求和、SAD完整内存、递归与O32六参数RGB；双延迟分支模式，TA/Moodle未验收",
+          "report": "https://github.com/edidada/eth-ddca-s26/blob/edidada/lab7-mips/reports/lab7.md",
+          "run_url": "https://github.com/edidada/eth-ddca-s26/actions/runs/41659226653"
         }
       ]
     },
@@ -4039,10 +4046,35 @@
         "https://gitlab.caltech.edu/cs122-19wi"
       ],
       "candidate_repositories": [],
-      "verified_repositories": [],
-      "status": "待核实最新期次",
-      "labs_status": "未开始",
-      "verified_at": null,
+      "verified_repositories": [
+        {
+          "course": "CS122",
+          "repository": "edidada/caltech-cs122-nanodb-base",
+          "upstream_repository": "https://gitlab.caltech.edu/cs122-19wi/nanodb-base",
+          "upstream_service": "gitlab",
+          "gitlab_project_id": 421,
+          "publication_kind": "official-gitlab-history-mirror",
+          "fork_name": "caltech-cs122-nanodb-base",
+          "version": "Winter2019官方NanoDB基线；非CS121 Winter2026，不冒充2026新版CS122",
+          "evidence": "https://courses.cms.caltech.edu/cs122/assignments/intro.html",
+          "language": "java",
+          "source_commit": "366f2bbf4bb7a5e8658260c54c7981ac947d907e",
+          "source_branch": "master",
+          "source_committed_at": "2019-03-15T08:43:57-07:00",
+          "verified_at": "2026-11-03",
+          "fork": "https://github.com/edidada/caltech-cs122-nanodb-base",
+          "local_path": "D:\\develops\\git\\github\\java\\caltech-cs122-nanodb-base",
+          "work_branch": "edidada/cs122-labs",
+          "local_commit": "a584e359c73b77f1a09e85ca5262cf2bb2e9dc16",
+          "checkout_status": "官方GitLab完整历史已镜像到GitHub并本地检出实验分支",
+          "labs_status": "作业未实现；JDK17 Maven/Gradle原framework/parser各138测试通过",
+          "mirror_commit": "366f2bbf4bb7a5e8658260c54c7981ac947d907e",
+          "preparation_run_url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/41660223937"
+        }
+      ],
+      "status": "官方公开历史实验框架已核实并同步",
+      "labs_status": "官方Winter2019框架JDK17 Maven/Gradle基础及解析器各138测试通过；7个作业/2挑战未实现",
+      "verified_at": "2026-11-03",
       "csdiy_source_path": "docs/数据库系统/CS122.md",
       "csdiy_source_blob": "a14165d422f140f2ef713289cde51b7f67b4784f",
       "current_document_github_links": [],
@@ -4057,13 +4089,23 @@
           "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)>"
         }
       ],
-      "reviewed_course_urls": [],
+      "reviewed_course_urls": [
+        "https://courses.cms.caltech.edu/cs122/assignments/intro.html",
+        "https://gitlab.caltech.edu/api/v4/projects/421",
+        "https://gitlab.caltech.edu/cs122-19wi/nanodb-base"
+      ],
       "additional_source_audit": [
         {
           "url": "https://courses.cms.caltech.edu/cs122/",
           "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)>"
         }
-      ]
+      ],
+      "repository_note": "Caltech匿名GitLab API明确公开cs122-19wi/nanodb-base（project421），官方intro也列为上游；已保留完整Git历史镜像到GitHub。团队仓库登录限制不等于基线也私有。站内cs121-26wi/nanodb为不同课程，未替换本课版本。",
+      "source_resolution": {
+        "status": "verified-public-official-gitlab-starter-mirrored",
+        "evidence": "https://gitlab.caltech.edu/cs122-19wi/nanodb-base",
+        "verified_at": "2026-11-03"
+      }
     },
     {
       "id": "CS346",
