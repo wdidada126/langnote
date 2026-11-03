@@ -7,4 +7,7 @@ Percolation：`6fada68`，[Actions成功](https://github.com/edidada/princeton-a
 Queues：`b1b495f`，[Actions成功](https://github.com/edidada/princeton-algorithms-starters/actions/runs/41643696898)，[报告](https://github.com/edidada/princeton-algorithms-starters/blob/edidada/queues/reports/queues.md)。Deque、RandomizedQueue、Permutation全部实现，JDK17 Maven/Gradle均通过，25000次JDK双端队列oracle、扩缩容、随机独立快照和实际CLI输入输出检查通过。其余作业进展见下。
 
 
-Collinear：`dc2c3ee`，[最终HEAD Actions成功](https://github.com/edidada/princeton-algorithms-starters/actions/runs/41645301963)，[报告](https://github.com/edidada/princeton-algorithms-starters/blob/edidada/collinear/reports/collinear.md)。独立 collinear.yml；Point、BruteCollinearPoints、FastCollinearPoints 已实现，JDK17 Maven/Gradle 各5组测试通过。300组随机集合与独立整数叉积 oracle 对照，原始 input8、正零与无穷斜率、非法输入、防御复制及七点共线最大性通过。官方 Brute 明确不测试五点以上共线，额外四元组检查不扩张官方验收范围；未运行 Coursera 私有评分。其余8个作业未完成。
+Collinear：`dc2c3ee`，[最终HEAD Actions成功](https://github.com/edidada/princeton-algorithms-starters/actions/runs/41645301963)，[报告](https://github.com/edidada/princeton-algorithms-starters/blob/edidada/collinear/reports/collinear.md)。独立 collinear.yml；Point、BruteCollinearPoints、FastCollinearPoints 已实现，JDK17 Maven/Gradle 各5组测试通过。300组随机集合与独立整数叉积 oracle 对照，原始 input8、正零与无穷斜率、非法输入、防御复制及七点共线最大性通过。官方 Brute 明确不测试五点以上共线，额外四元组检查不扩张官方验收范围；未运行 Coursera 私有评分。其余作业进展见下。
+
+
+8 Puzzle：`af60bba`，[最终HEAD Actions成功](https://github.com/edidada/princeton-algorithms-starters/actions/runs/41645832775)，[报告](https://github.com/edidada/princeton-algorithms-starters/blob/edidada/8puzzle/reports/8puzzle.md)。独立 8puzzle.yml；不可变 Board 和基于官方 MinPQ 的初始/twin 双路 A*，缓存 Manhattan 和状态最小代价。JDK17 Maven/Gradle各5组测试：全部24种2×2排列、100个独立 BFS 对照、官方3×3最优0～31步样例、无解、广义棋盘和合法路径检查；原始 PuzzleChecker 与 Solver CLI 通过。本地未编译，不声称私有评分。其余7个作业未完成。

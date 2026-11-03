@@ -20,9 +20,9 @@
 | Stanford CS229: Machine Learning | 官网明确全部课程材料链接要求Stanford邮箱登录，PS0在Ed发放；未把旧期公开代码冒充Summer2026。 [证据/待复核入口](https://cs229.stanford.edu/) |
 | 智能计算系统 | 官方第2版实验经申请账号的DLP云平台及希冀评测环境发放，使用MLU370；官网说明由授课老师收集账号信息申请，尚无匿名公开starter。不把TensorFlow/PyTorch通用SDK当作课程实验。 [证据/待复核入口](https://novel.ict.ac.cn/aics/jxdy/ckjd/) |
 | Coursera: Deep Learning | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](https://www.coursera.org/specializations/deep-learning) |
-| CMU 11-785: Introduction to Deep Learning | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](https://deeplearning.cs.cmu.edu/S26/index.html) |
+| CMU 11-785: Introduction to Deep Learning | Fall2026 官方 syllabus 明确作业和测验在 Canvas，P1/bonus/autograd 在需课程邀请的 Hohum。当前 general_logistics 的 HW3P2 starter 链接为 Canvas file 14983536；未取得当期公开 starter，不把旧学期残留链接或社区答案当作新版。 [证据/待复核入口](https://deeplearning.cs.cmu.edu/F26/pages/syllabus.html) |
 | MIT 6.7960: Deep Learning | Fall2026官网已核实：5份含编程的pset经Canvas/Gradescope发放；公开Agentic Coding GitHub为教程，不冒充正式作业starter。 [证据/待复核入口](https://deeplearning6-7960.github.io/) |
-| UMich EECS 498-007 / 598-005: Deep Learning for Computer Vision | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](https://web.eecs.umich.edu/~justincj/teaching/eecs498/WI2022/) |
+| UMich EECS 498-007 / 598-005: Deep Learning for Computer Vision | WI2022官方schedule/assignment1当前均404。旧官方幻灯片指向deepvision-class组织：starter-code仅coutils/setup.py辅助库，tools仅提交结构校验，无A1至A6 notebook完整starter；尚未据此冒充取得实验源码。 [证据/待复核入口](https://github.com/deepvision-class/starter-code) |
 | CMU 10-708: Probabilistic Graphical Models | Spring2026官网说明作业通过Piazza发布，包含书面及Python编程部分；未确认匿名可用starter。保留论坛发放渠道，不把讲义当实验仓库。 [证据/待复核入口](https://andrejristeski.github.io/10708S26/) |
 | Columbia STAT 8201: Deep Generative Models | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](http://stat.columbia.edu/~cunningham/teaching/GR8201/) |
 | U Toronto STA 4273 Winter 2021: Minimizing Expectations | Winter2021官网明确为论文报告+代码notebook、项目proposal和final report。公开Colab为示范/学生报告材料，不是固定待填空starter；不能按常规逐Lab空框架处理。尚未完成论文复现和最终项目。 [证据/待复核入口](https://www.cs.toronto.edu/~cmaddis/courses/sta4273_w21/) |

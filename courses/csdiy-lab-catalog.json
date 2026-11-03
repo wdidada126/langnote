@@ -391,7 +391,7 @@
         }
       ],
       "status": "官方公开starter已导入；期次以来源说明为准",
-      "labs_status": "Percolation、Queues、Collinear已实现并通过JDK17 Maven/Gradle；其余8个作业未完成",
+      "labs_status": "Percolation、Queues、Collinear、8 Puzzle已实现并通过JDK17 Maven/Gradle；其余7个作业未完成",
       "verified_at": "2026-11-03",
       "csdiy_source_path": "docs/数据结构与算法/Algo.md",
       "csdiy_source_blob": "1fc8cbb242fd44785b9c51629507e6dd76e4bd5f",
@@ -453,6 +453,13 @@
           "status": "JDK17 Maven/Gradle各5组测试通过；原始input8、300组整数叉积oracle、异常与防御复制、最大线段去重",
           "report": "https://github.com/edidada/princeton-algorithms-starters/blob/edidada/collinear/reports/collinear.md",
           "run_url": "https://github.com/edidada/princeton-algorithms-starters/actions/runs/41645301963"
+        },
+        {
+          "lab": "8puzzle",
+          "commit": "af60bba4a48765ec1561627549d96a2b04c3afe4",
+          "status": "JDK17 Maven/Gradle各5组测试通过；24种2x2、100个BFS对照、官方0至31步、原始客户端/CLI",
+          "report": "https://github.com/edidada/princeton-algorithms-starters/blob/edidada/8puzzle/reports/8puzzle.md",
+          "run_url": "https://github.com/edidada/princeton-algorithms-starters/actions/runs/41645832775"
         }
       ]
     },
@@ -7078,7 +7085,13 @@
           "downloadable_code": [],
           "lab_pages": []
         }
-      ]
+      ],
+      "source_resolution": {
+        "status": "identified-authenticated-course-distribution",
+        "evidence": "https://deeplearning.cs.cmu.edu/F26/pages/syllabus.html",
+        "verified_at": "2026-11-03"
+      },
+      "repository_note": "Fall2026 官方 syllabus 明确作业和测验在 Canvas，P1/bonus/autograd 在需课程邀请的 Hohum。当前 general_logistics 的 HW3P2 starter 链接为 Canvas file 14983536；未取得当期公开 starter，不把旧学期残留链接或社区答案当作新版。"
     },
     {
       "id": "MIT6-7960",
@@ -7246,7 +7259,13 @@
           "url": "https://web.eecs.umich.edu/~justincj/teaching/eecs498/WI2022/",
           "error": "HTTP Error 404: Not Found"
         }
-      ]
+      ],
+      "repository_note": "WI2022官方schedule/assignment1当前均404。旧官方幻灯片指向deepvision-class组织：starter-code仅coutils/setup.py辅助库，tools仅提交结构校验，无A1至A6 notebook完整starter；尚未据此冒充取得实验源码。",
+      "source_resolution": {
+        "status": "identified-public-helper-repository-not-assignment-starters",
+        "evidence": "https://github.com/deepvision-class/starter-code",
+        "verified_at": "2026-11-03"
+      }
     },
     {
       "id": "CS231",
