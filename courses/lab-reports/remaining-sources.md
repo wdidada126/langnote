@@ -15,7 +15,7 @@
 | NJU 编译原理 | 原docs.compilers.cpl.icu证书异常；已找到教师组织courses-at-nju-by-hfwei。compiler-tutorial是2022秋SysY Lab1/2规范，2024-compilers-coding是课堂示例/讲义代码，不冒充完整空白实验框架；尚待确认新版独立starter。与计算机学院C--编译实验区分。 [证据/待复核入口](https://github.com/courses-at-nju-by-hfwei/compiler-tutorial) |
 | SJTU 编译原理 | 官方指南要求注册课程GitLab https://ipads.sjtu.edu.cn:2025 后获取course/materials；提交仓库要求Private。已找到官方发放渠道，尚未以课程身份登录，不能公开fork未知材料。 [证据/待复核入口](https://ipads.sjtu.edu.cn/courses/compilers/labs/tutorial.html) |
 | Cambridge: Semantics of Programming Languages | 已确认当期课程材料；公开L1 OCaml/Java/SML与L2 SML为model implementations，不是待填空Lab模板，未计为本人实现。 [证据/待复核入口](https://www.cl.cam.ac.uk/teaching/2526/Semantics/materials.html) |
-| Stanford CS148 | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](https://web.stanford.edu/class/cs148/summer26/assignments.html) |
+| Stanford CS148 | 已核对 Fall2026 当前课程（非旧 Summer26）：HW1～HW8 + Final Project；HW1 PDF 的示例工程 DemoStart/DemoFinished 通过要求 Stanford 邮箱登录的 Google Drive 发放，另有现场演示/问答评分。公开测试脚本不等同完整实验框架；未取得独立公开 starter。11月10日/17日的HW7/8尚未到发布日。 [证据/待复核入口](https://web.stanford.edu/class/cs148/hws/cs148-hw1.pdf) |
 | Coursera: Machine Learning | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](https://www.coursera.org/specializations/machine-learning-introduction) |
 | Stanford CS229: Machine Learning | 官网明确全部课程材料链接要求Stanford邮箱登录，PS0在Ed发放；未把旧期公开代码冒充Summer2026。 [证据/待复核入口](https://cs229.stanford.edu/) |
 | 智能计算系统 | 官方第2版实验经申请账号的DLP云平台及希冀评测环境发放，使用MLU370；官网说明由授课老师收集账号信息申请，尚无匿名公开starter。不把TensorFlow/PyTorch通用SDK当作课程实验。 [证据/待复核入口](https://novel.ict.ac.cn/aics/jxdy/ckjd/) |

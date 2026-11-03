@@ -391,7 +391,7 @@
         }
       ],
       "status": "官方公开starter已导入；期次以来源说明为准",
-      "labs_status": "Percolation、Queues、Collinear、8 Puzzle、Kd-Trees已实现并通过JDK17 Maven/Gradle；其余6个作业未完成",
+      "labs_status": "Percolation、Queues、Collinear、8 Puzzle、Kd-Trees、WordNet已实现并通过JDK17 Maven/Gradle；其余5个作业未完成",
       "verified_at": "2026-11-03",
       "csdiy_source_path": "docs/数据结构与算法/Algo.md",
       "csdiy_source_blob": "1fc8cbb242fd44785b9c51629507e6dd76e4bd5f",
@@ -467,6 +467,13 @@
           "status": "JDK17 Maven/Gradle各5组测试通过；1800随机查询独立几何oracle、8000点退化树、官方十万点、Xvfb绘图",
           "report": "https://github.com/edidada/princeton-algorithms-starters/blob/edidada/kdtree/reports/kdtree.md",
           "run_url": "https://github.com/edidada/princeton-algorithms-starters/actions/runs/41646577605"
+        },
+        {
+          "lab": "wordnet",
+          "commit": "c993401d40470dbf4283faf313334746c63b1ee1",
+          "status": "JDK17 Maven/Gradle各6组测试通过；100随机有向图Floyd oracle、20000节点深链、完整词典Outcast与CLI",
+          "report": "https://github.com/edidada/princeton-algorithms-starters/blob/edidada/wordnet/reports/wordnet.md",
+          "run_url": "https://github.com/edidada/princeton-algorithms-starters/actions/runs/41647395338"
         }
       ]
     },
@@ -5099,7 +5106,10 @@
       ],
       "reviewed_course_urls": [
         "https://web.stanford.edu/class/cs148/summer26/assignments.html",
-        "https://web.stanford.edu/class/cs148/summer26/materials/Project-Specs.pdf"
+        "https://web.stanford.edu/class/cs148/summer26/materials/Project-Specs.pdf",
+        "https://web.stanford.edu/class/cs148/index.html",
+        "https://web.stanford.edu/class/cs148/assignments.html",
+        "https://web.stanford.edu/class/cs148/hws/cs148-hw1.pdf"
       ],
       "additional_source_audit": [
         {
@@ -5113,7 +5123,13 @@
             "https://web.stanford.edu/class/cs148/summer26/materials/Project-Specs.pdf"
           ]
         }
-      ]
+      ],
+      "repository_note": "已核对 Fall2026 当前课程（非旧 Summer26）：HW1～HW8 + Final Project；HW1 PDF 的示例工程 DemoStart/DemoFinished 通过要求 Stanford 邮箱登录的 Google Drive 发放，另有现场演示/问答评分。公开测试脚本不等同完整实验框架；未取得独立公开 starter。11月10日/17日的HW7/8尚未到发布日。",
+      "source_resolution": {
+        "status": "identified-authenticated-assets-and-live-demo-course",
+        "evidence": "https://web.stanford.edu/class/cs148/hws/cs148-hw1.pdf",
+        "verified_at": "2026-11-03"
+      }
     },
     {
       "id": "15462",
