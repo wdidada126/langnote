@@ -12,7 +12,7 @@
 | USTC Computer Networking:A Top-Down Approach | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](http://staff.ustc.edu.cn/~qzheng/teaching.html) |
 | Caltech CS122: Database System Implementation | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](http://courses.cms.caltech.edu/cs122/) |
 | Stanford CS143: Compilers | 2026 PA2/PA3/PA4说明要求登录Stanford myth并运行/afs/ir/class/cs143/bin/pa_fetch。已确认官方发放路径，不将旧社区Cool答案冒充2026 starter。 [证据/待复核入口](https://web.stanford.edu/class/cs143/handouts/PA2.pdf) |
-| NJU 编译原理 | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](https://2024-compilers-at-software-nju.zulipchat.com/join/wxwq3fib56ltlff2mk6qyrz5/) |
+| NJU 编译原理 | 原docs.compilers.cpl.icu证书异常；已找到教师组织courses-at-nju-by-hfwei。compiler-tutorial是2022秋SysY Lab1/2规范，2024-compilers-coding是课堂示例/讲义代码，不冒充完整空白实验框架；尚待确认新版独立starter。与计算机学院C--编译实验区分。 [证据/待复核入口](https://github.com/courses-at-nju-by-hfwei/compiler-tutorial) |
 | SJTU 编译原理 | 官方指南要求注册课程GitLab https://ipads.sjtu.edu.cn:2025 后获取course/materials；提交仓库要求Private。已找到官方发放渠道，尚未以课程身份登录，不能公开fork未知材料。 [证据/待复核入口](https://ipads.sjtu.edu.cn/courses/compilers/labs/tutorial.html) |
 | Cambridge: Semantics of Programming Languages | 已确认当期课程材料；公开L1 OCaml/Java/SML与L2 SML为model implementations，不是待填空Lab模板，未计为本人实现。 [证据/待复核入口](https://www.cl.cam.ac.uk/teaching/2526/Semantics/materials.html) |
 | Stanford CS148 | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](https://web.stanford.edu/class/cs148/summer26/assignments.html) |

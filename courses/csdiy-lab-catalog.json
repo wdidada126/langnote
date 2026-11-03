@@ -391,7 +391,7 @@
         }
       ],
       "status": "官方公开starter已导入；期次以来源说明为准",
-      "labs_status": "Percolation、Queues、Collinear、8 Puzzle已实现并通过JDK17 Maven/Gradle；其余7个作业未完成",
+      "labs_status": "Percolation、Queues、Collinear、8 Puzzle、Kd-Trees已实现并通过JDK17 Maven/Gradle；其余6个作业未完成",
       "verified_at": "2026-11-03",
       "csdiy_source_path": "docs/数据结构与算法/Algo.md",
       "csdiy_source_blob": "1fc8cbb242fd44785b9c51629507e6dd76e4bd5f",
@@ -460,6 +460,13 @@
           "status": "JDK17 Maven/Gradle各5组测试通过；24种2x2、100个BFS对照、官方0至31步、原始客户端/CLI",
           "report": "https://github.com/edidada/princeton-algorithms-starters/blob/edidada/8puzzle/reports/8puzzle.md",
           "run_url": "https://github.com/edidada/princeton-algorithms-starters/actions/runs/41645832775"
+        },
+        {
+          "lab": "kdtree",
+          "commit": "60be106ed24d20a0e75e69bd64c981b7486d1e7a",
+          "status": "JDK17 Maven/Gradle各5组测试通过；1800随机查询独立几何oracle、8000点退化树、官方十万点、Xvfb绘图",
+          "report": "https://github.com/edidada/princeton-algorithms-starters/blob/edidada/kdtree/reports/kdtree.md",
+          "run_url": "https://github.com/edidada/princeton-algorithms-starters/actions/runs/41646577605"
         }
       ]
     },
@@ -4277,7 +4284,10 @@
         }
       ],
       "reviewed_course_urls": [
-        "https://2024-compilers-at-software-nju.zulipchat.com/join/wxwq3fib56ltlff2mk6qyrz5/"
+        "https://2024-compilers-at-software-nju.zulipchat.com/join/wxwq3fib56ltlff2mk6qyrz5/",
+        "https://github.com/courses-at-nju-by-hfwei/compiler-tutorial",
+        "https://github.com/courses-at-nju-by-hfwei/2024-compilers-coding",
+        "https://github.com/courses-at-nju-by-hfwei/compilers-labs-antlr"
       ],
       "additional_source_audit": [
         {
@@ -4291,7 +4301,13 @@
           "downloadable_code": [],
           "lab_pages": []
         }
-      ]
+      ],
+      "repository_note": "原docs.compilers.cpl.icu证书异常；已找到教师组织courses-at-nju-by-hfwei。compiler-tutorial是2022秋SysY Lab1/2规范，2024-compilers-coding是课堂示例/讲义代码，不冒充完整空白实验框架；尚待确认新版独立starter。与计算机学院C--编译实验区分。",
+      "source_resolution": {
+        "status": "identified-official-lab-specifications-and-lecture-code-not-full-starter",
+        "evidence": "https://github.com/courses-at-nju-by-hfwei/compiler-tutorial",
+        "verified_at": "2026-11-03"
+      }
     },
     {
       "id": "CS420",
