@@ -304,10 +304,95 @@
         "https://www.coursera.org/learn/algorithms-part2"
       ],
       "candidate_repositories": [],
-      "verified_repositories": [],
-      "status": "待核实最新期次",
-      "labs_status": "未开始",
-      "verified_at": null,
+      "verified_repositories": [
+        {
+          "course": "Algo",
+          "name": "princeton-algorithms-starters",
+          "language": "java",
+          "version": "Princeton Algorithms I/II官方滚动作业ZIP，2026-11-03核实；无明确年度期次",
+          "evidence": "https://coursera.cs.princeton.edu/algs4/assignments/percolation/specification.php",
+          "archives": [
+            {
+              "directory": "hello",
+              "url": "https://coursera.cs.princeton.edu/algs4/assignments/hello/hello.zip",
+              "sha256": "257a17cace8461a834318feb5ca1cf1c3f658b4c5f52975db5597625b55aae83",
+              "bytes": 1523295
+            },
+            {
+              "directory": "percolation",
+              "url": "https://coursera.cs.princeton.edu/algs4/assignments/percolation/percolation.zip",
+              "sha256": "b40ebae60155ea9672d9930e9fbfa665ed9cba5dfc5a904d4dffd0ffc8c7aaf4",
+              "bytes": 2482486
+            },
+            {
+              "directory": "queues",
+              "url": "https://coursera.cs.princeton.edu/algs4/assignments/queues/queues.zip",
+              "sha256": "a39fcb7ef605a96d30f544fa41ff84f093e56aa06e5a4fce8255c8622268be1c",
+              "bytes": 1745523
+            },
+            {
+              "directory": "collinear",
+              "url": "https://coursera.cs.princeton.edu/algs4/assignments/collinear/collinear.zip",
+              "sha256": "262a163691a75ffac76a3a4c25bd1643ab1858a01c235c1187a6ecf51b28beca",
+              "bytes": 1737702
+            },
+            {
+              "directory": "8puzzle",
+              "url": "https://coursera.cs.princeton.edu/algs4/assignments/8puzzle/8puzzle.zip",
+              "sha256": "153cc3f015d91c3378dbb5b4effa0a114e544a2eb91a37ab177002d88fb9ac4b",
+              "bytes": 1485877
+            },
+            {
+              "directory": "kdtree",
+              "url": "https://coursera.cs.princeton.edu/algs4/assignments/kdtree/kdtree.zip",
+              "sha256": "f041e1611be23b2536f88f9b49a0ed1bd1386a610f86ca356197da82bc338fdc",
+              "bytes": 21675240
+            },
+            {
+              "directory": "wordnet",
+              "url": "https://coursera.cs.princeton.edu/algs4/assignments/wordnet/wordnet.zip",
+              "sha256": "dc7eb3283a2ed734004e05e53c7f0c67949d728a365a2694587c7dfaeca09156",
+              "bytes": 11048452
+            },
+            {
+              "directory": "seam",
+              "url": "https://coursera.cs.princeton.edu/algs4/assignments/seam/seam.zip",
+              "sha256": "ca389626ef575ffde8715b377142409783149e531fa0284dea8f45302b16212d",
+              "bytes": 2464836
+            },
+            {
+              "directory": "baseball",
+              "url": "https://coursera.cs.princeton.edu/algs4/assignments/baseball/baseball.zip",
+              "sha256": "e4927719bb1b83acebb6734a72e5e1c4962136a122bdb4c387e002342c965fbb",
+              "bytes": 1302326
+            },
+            {
+              "directory": "boggle",
+              "url": "https://coursera.cs.princeton.edu/algs4/assignments/boggle/boggle.zip",
+              "sha256": "bac07fc7086e404b842c4605c87415ef3e81a59819e22d660463057baa99ab79",
+              "bytes": 5204816
+            },
+            {
+              "directory": "burrows",
+              "url": "https://coursera.cs.princeton.edu/algs4/assignments/burrows/burrows.zip",
+              "sha256": "fd01fa5934a9f746531d95b58a04aa9128a7d69b26f1119b96a45697f258a533",
+              "bytes": 3481858
+            }
+          ],
+          "repository": "edidada/princeton-algorithms-starters",
+          "publication_kind": "official-archive-import",
+          "fork": "https://github.com/edidada/princeton-algorithms-starters",
+          "local_path": "D:\\develops\\git\\github\\java\\princeton-algorithms-starters",
+          "work_branch": "edidada/princeton-algorithms-starters-labs",
+          "local_commit": "57751bef77db4c2385b466623449824d5753fb5a",
+          "verified_at": "2026-11-03",
+          "checkout_status": "已导入官方发行包并建立实验分支",
+          "labs_status": "未实现；仅导入官方 starter"
+        }
+      ],
+      "status": "官方公开starter已导入；期次以来源说明为准",
+      "labs_status": "Percolation已实现并通过JDK17 Maven/Gradle；其他10项未完成",
+      "verified_at": "2026-11-03",
       "csdiy_source_path": "docs/数据结构与算法/Algo.md",
       "csdiy_source_blob": "1fc8cbb242fd44785b9c51629507e6dd76e4bd5f",
       "current_document_github_links": [
@@ -334,7 +419,7 @@
         }
       ],
       "reviewed_course_urls": [
-        "https://www.coursera.org/learn/algorithms-part1"
+        "https://coursera.cs.princeton.edu/algs4/assignments/percolation/specification.php"
       ],
       "additional_source_audit": [
         {
@@ -345,6 +430,15 @@
           "github_links": [],
           "downloadable_code": [],
           "lab_pages": []
+        }
+      ],
+      "lab_results": [
+        {
+          "lab": "percolation",
+          "commit": "6fada68c650693363f1108ea2584196bea21365f",
+          "status": "JDK17 Maven/Gradle各4组测试通过；200随机网格逐步BFS对照、backwash、Monte Carlo",
+          "report": "https://github.com/edidada/princeton-algorithms-starters/blob/edidada/percolation/reports/percolation.md",
+          "run_url": "https://github.com/edidada/princeton-algorithms-starters/actions/runs/41642716535"
         }
       ]
     },
@@ -1878,10 +1972,53 @@
         "https://safari.ethz.ch/digitaltechnik/spring2023/"
       ],
       "candidate_repositories": [],
-      "verified_repositories": [],
-      "status": "待核实最新期次",
-      "labs_status": "未开始",
-      "verified_at": null,
+      "verified_repositories": [
+        {
+          "course": "DDCA",
+          "name": "eth-ddca-s26",
+          "language": "verilog",
+          "evidence": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=labs",
+          "version": "Spring2026官方Lab6-9代码包，Lab1-5按手册自行实现，含Verilog和MIPS汇编",
+          "archives": [
+            {
+              "directory": "lab6",
+              "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=lab6_files.zip",
+              "sha256": "e396572a3fc515e155a1397742ffa9c19316bb2f544f62d7df06b590f1d90f24",
+              "bytes": 4258
+            },
+            {
+              "directory": "lab7",
+              "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=lab7_files.zip",
+              "sha256": "8af23702ecb54544e44f89b2d50bac4b3eea25ff83eeb54f9599748b1fdcae0d",
+              "bytes": 3029410
+            },
+            {
+              "directory": "lab8",
+              "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=lab8_files.zip",
+              "sha256": "8bcd101f46d2f1a64eda7c05b3476c80a4136d9d7ed0c5bd1435e1b9fc25f7f5",
+              "bytes": 42382
+            },
+            {
+              "directory": "lab9",
+              "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=handout-files.zip",
+              "sha256": "134e21422c750256394087d1d4dd70a8b32f33d2ed8f3f58c5ff1a7f1621c308",
+              "bytes": 29608
+            }
+          ],
+          "repository": "edidada/eth-ddca-s26",
+          "publication_kind": "official-archive-import",
+          "fork": "https://github.com/edidada/eth-ddca-s26",
+          "local_path": "D:\\develops\\git\\github\\verilog\\eth-ddca-s26",
+          "work_branch": "edidada/eth-ddca-s26-labs",
+          "local_commit": "11b93afb5cdd1a09b55f483dd739a2bda2e4a982",
+          "verified_at": "2026-11-03",
+          "checkout_status": "已导入官方发行包并建立实验分支",
+          "labs_status": "未实现；仅导入官方 starter"
+        }
+      ],
+      "status": "官方公开starter已导入；期次以来源说明为准",
+      "labs_status": "Lab6软件功能验证通过；其余未实现，Vivado/FPGA及现场TA展示未验收",
+      "verified_at": "2026-11-03",
       "csdiy_source_path": "docs/体系结构/DDCA.md",
       "csdiy_source_blob": "ce23d0360eefbd9ae7d6f1c6e015ee61adfd74e8",
       "current_document_github_links": [],
@@ -1905,7 +2042,7 @@
         }
       ],
       "reviewed_course_urls": [
-        "https://safari.ethz.ch/digitaltechnik/spring2020/"
+        "https://safari.ethz.ch/ddca/spring2026/doku.php?id=labs"
       ],
       "additional_source_audit": [
         {
@@ -1916,6 +2053,15 @@
           "github_links": [],
           "downloadable_code": [],
           "lab_pages": []
+        }
+      ],
+      "lab_results": [
+        {
+          "lab": "lab6-alu",
+          "commit": "195a7ffa6a2fa7b3e76d3531e3d4160df41c6530",
+          "status": "软件功能：1187向量零错误、原故障版661错误、Yosys无锁存器；Vivado/TA未验收",
+          "report": "https://github.com/edidada/eth-ddca-s26/blob/edidada/lab6-alu/reports/lab6-alu.md",
+          "run_url": "https://github.com/edidada/eth-ddca-s26/actions/runs/41643390488"
         }
       ]
     },
@@ -1928,10 +2074,41 @@
         "https://safari.ethz.ch/architecture/fall2022/doku.php?id=labs"
       ],
       "candidate_repositories": [],
-      "verified_repositories": [],
-      "status": "待核实最新期次",
-      "labs_status": "未开始",
-      "verified_at": null,
+      "verified_repositories": [
+        {
+          "course": "CA",
+          "name": "eth-ca-f26",
+          "language": "c",
+          "evidence": "https://safari.ethz.ch/architecture/fall2026/doku.php?id=labs",
+          "version": "Fall2026官方Lab1 Memory Hierarchy与Lab2 Processing-in-Memory",
+          "archives": [
+            {
+              "directory": "lab1",
+              "url": "https://safari.ethz.ch/architecture/fall2026/lib/exe/fetch.php?media=lab1-problem.zip",
+              "sha256": "7904d0905504e12433f51b3a93e100149c6c724aed0b50097587f3f56e907f4e",
+              "bytes": 114759
+            },
+            {
+              "directory": "lab2",
+              "url": "https://safari.ethz.ch/architecture/fall2026/lib/exe/fetch.php?media=problem-2.zip",
+              "sha256": "b34b52d180a4bbe51b1baef4ca13b3b7379a027a65b907ae82c46c26803fa89a",
+              "bytes": 54001
+            }
+          ],
+          "repository": "edidada/eth-ca-f26",
+          "publication_kind": "official-archive-import",
+          "fork": "https://github.com/edidada/eth-ca-f26",
+          "local_path": "D:\\develops\\git\\github\\c\\eth-ca-f26",
+          "work_branch": "edidada/eth-ca-f26-labs",
+          "local_commit": "5d1ecc2fee2fc723fd2cda53390654cfeb6da9b8",
+          "verified_at": "2026-11-03",
+          "checkout_status": "已导入官方发行包并建立实验分支",
+          "labs_status": "未实现；仅导入官方 starter"
+        }
+      ],
+      "status": "官方公开starter已导入；期次以来源说明为准",
+      "labs_status": "仅导入starter；未验收实验",
+      "verified_at": "2026-11-03",
       "csdiy_source_path": "docs/体系结构/CA.md",
       "csdiy_source_blob": "f82a274149bcc4e28e75e4d4a8dd5ee7f0e34cf6",
       "current_document_github_links": [],
@@ -1954,7 +2131,7 @@
         }
       ],
       "reviewed_course_urls": [
-        "https://safari.ethz.ch/architecture/fall2022/doku.php?id=start"
+        "https://safari.ethz.ch/architecture/fall2026/doku.php?id=labs"
       ],
       "additional_source_audit": [
         {
@@ -3402,10 +3579,36 @@
         "https://gaia.cs.umass.edu/kurose_ross/wireshark.php"
       ],
       "candidate_repositories": [],
-      "verified_repositories": [],
-      "status": "待核实最新期次",
-      "labs_status": "未开始",
-      "verified_at": null,
+      "verified_repositories": [
+        {
+          "course": "topdown",
+          "name": "kurose-ross-official-labs",
+          "language": "py",
+          "version": "教材9e官网指向的2022 RDT Python lab_only starter；只导入RDT，不代表全部套接字/视频实验",
+          "evidence": "https://gaia.cs.umass.edu/kurose_ross/programming.php",
+          "archives": [
+            {
+              "directory": "rdtsim_python_lab_only",
+              "url": "https://gaia.cs.umass.edu/kurose_ross/programming/RDT/rdtsim_python%20lab_only.zip",
+              "sha256": "48347d86d58a2c5fd0bcd8d920bf2af8e90a204681ce89543fa2f710909340e9",
+              "bytes": 6219
+            }
+          ],
+          "repository": "edidada/kurose-ross-official-labs",
+          "publication_kind": "official-archive-import",
+          "fork": "https://github.com/edidada/kurose-ross-official-labs",
+          "local_path": "D:\\develops\\git\\github\\py\\kurose-ross-official-labs",
+          "work_branch": "edidada/kurose-ross-official-labs-labs",
+          "local_commit": "8ba07c6f7204e78580e307672a25c421bd73a1e3",
+          "verified_at": "2026-11-02",
+          "checkout_status": "已导入官方发行包并建立实验分支",
+          "labs_status": "未实现；仅导入官方 starter",
+          "source_kind": "official-partial-lab-starter"
+        }
+      ],
+      "status": "官方RDT starter已取得，其余材料待导入",
+      "labs_status": "RDT交替位实现并通过原模拟器60组参数和边界测试；其余网络实验未完成",
+      "verified_at": "2026-11-03",
       "csdiy_source_path": "docs/计算机网络/topdown.md",
       "csdiy_source_blob": "40a19468c641bb28d98374139fe1301ae8cece9f",
       "current_document_github_links": [
@@ -3430,7 +3633,7 @@
         }
       ],
       "reviewed_course_urls": [
-        "https://gaia.cs.umass.edu/kurose_ross/index.php"
+        "https://gaia.cs.umass.edu/kurose_ross/programming.php"
       ],
       "additional_source_audit": [
         {
@@ -3441,6 +3644,15 @@
           "github_links": [],
           "downloadable_code": [],
           "lab_pages": []
+        }
+      ],
+      "lab_results": [
+        {
+          "lab": "rdt-alternating-bit",
+          "commit": "44cca367424f8c1172e5eb568679e3df2d5e7e87",
+          "status": "60组原丢包/损坏模拟+1500消息绕回及空流测试通过；事件排空逐字节核对",
+          "report": "https://github.com/edidada/kurose-ross-official-labs/blob/edidada/rdt-alternating-bit/reports/rdt-alternating-bit.md",
+          "run_url": "https://github.com/edidada/kurose-ross-official-labs/actions/runs/41641950074"
         }
       ]
     },
@@ -4642,7 +4854,7 @@
         }
       ],
       "status": "官方2021 HW0-HW5归档已取得；未确证更新期次",
-      "labs_status": "HW0-HW5官方starter已导入，尚未实现/执行",
+      "labs_status": "HW0完整模型和shader像素校验通过（SwiftShader软件GPU）；HW1-HW5未实现",
       "verified_at": "2026-11-03",
       "csdiy_source_path": "docs/计算机图形学/GAMES202.md",
       "csdiy_source_blob": "8fd2a5e186c6b77950244603bf69a923359e2703",
@@ -4676,6 +4888,15 @@
           "github_links": [],
           "downloadable_code": [],
           "lab_pages": []
+        }
+      ],
+      "lab_results": [
+        {
+          "lab": "hw0",
+          "commit": "1885d5f646c84630b78c00ebb724ae8016a918e6",
+          "status": "完整Mary两子网格真实WebGL渲染；9945帧缓冲有色像素、3组独立像素oracle通过",
+          "report": "https://github.com/edidada/games202-official-starters/blob/edidada/hw0/reports/hw0.md",
+          "run_url": "https://github.com/edidada/games202-official-starters/actions/runs/41642263255"
         }
       ]
     },
@@ -6794,7 +7015,7 @@
       "verified_repositories": [],
       "status": "待核实最新期次",
       "labs_status": "未开始",
-      "verified_at": null,
+      "verified_at": "2026-11-03",
       "csdiy_source_path": "docs/深度学习/MIT6-7960.md",
       "csdiy_source_blob": "a1d942bd9d7f6290d4615e00eba35b694081be1f",
       "current_document_github_links": [],
@@ -6830,7 +7051,14 @@
           "downloadable_code": [],
           "lab_pages": []
         }
-      ]
+      ],
+      "source_resolution": {
+        "status": "identified-authenticated-course-distribution",
+        "evidence": "https://deeplearning6-7960.github.io/",
+        "verified_at": "2026-11-03"
+      },
+      "repository_note": "Fall2026官网已核实：5份含编程的pset经Canvas/Gradescope发放；公开Agentic Coding GitHub为教程，不冒充正式作业starter。",
+      "version_note": "Fall2026"
     },
     {
       "id": "NYU-DLSP21",

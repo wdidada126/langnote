@@ -1,21 +1,17 @@
 # 尚未取得独立公开实验源码的课程
 
-核实日期：2026-11-03。83 门具体课程中，56 门有来源记录，27 门尚无独立公开 starter。来源记录含明确注明的历史版、发行包镜像、空仓库与占位说明；不代表已取得全部当期实验，更不代表课程已完成。
+核实日期：2026-11-03。83 门具体课程中，60 门有来源记录，23 门尚无独立公开 starter。来源记录含明确注明的历史版、发行包镜像、空仓库与占位说明；不代表已取得全部当期实验，更不代表课程已完成。
 
 “未确认”表示目前证据不足，不等于课程没有实验。受身份限制的发放渠道单独说明，不使用社区答案替代官方 starter。
 
 | 课程 | 发放渠道 / 当前证据 |
 | --- | --- |
-| Coursera: Algorithms I & II | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](https://www.coursera.org/learn/algorithms-part1) |
 | MIT 6.046: Design and Analysis of Algorithms | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/) |
 | MIT 6.031: Software Construction | 官方PS0在github.mit.edu/6102-sp26发放，需要MIT权限；当前后继课使用TypeScript。原6.031 Java资料需单独标历史版本，不冒充2026。 [证据/待复核入口](https://web.mit.edu/6.102/www/sp26/psets/ps0/) |
 | CMU 17-803: Empirical Methods | 当前公开仓库为课程讲义网站；CSDIY 标注作业未公开，不将讲义当作 Lab 模板 [证据/待复核入口](https://bvasiles.github.io/empirical-methods/) |
 | Stanford CS110: Principles of Computer Systems | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](https://web.stanford.edu/class/archive/cs/cs110/cs110.1204/) |
-| ETHz: Digital Design and Computer Architecture | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](https://safari.ethz.ch/digitaltechnik/spring2020/) |
-| ETHz: Computer Architecture | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](https://safari.ethz.ch/architecture/fall2022/doku.php?id=start) |
 | HIT OS: Operating System | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](https://www.icourse163.org/course/HIT-1002531008) |
 | USTC Computer Networking:A Top-Down Approach | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](http://staff.ustc.edu.cn/~qzheng/teaching.html) |
-| Computer Networking: A Top-Down Approach | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](https://gaia.cs.umass.edu/kurose_ross/index.php) |
 | Caltech CS122: Database System Implementation | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](http://courses.cms.caltech.edu/cs122/) |
 | Stanford CS143: Compilers | 2026 PA2/PA3/PA4说明要求登录Stanford myth并运行/afs/ir/class/cs143/bin/pa_fetch。已确认官方发放路径，不将旧社区Cool答案冒充2026 starter。 [证据/待复核入口](https://web.stanford.edu/class/cs143/handouts/PA2.pdf) |
 | NJU 编译原理 | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](https://2024-compilers-at-software-nju.zulipchat.com/join/wxwq3fib56ltlff2mk6qyrz5/) |
@@ -27,7 +23,7 @@
 | 智能计算系统 | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](https://novel.ict.ac.cn/aics/) |
 | Coursera: Deep Learning | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](https://www.coursera.org/specializations/deep-learning) |
 | CMU 11-785: Introduction to Deep Learning | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](https://deeplearning.cs.cmu.edu/S26/index.html) |
-| MIT 6.7960: Deep Learning | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](https://deeplearning6-7960.github.io/) |
+| MIT 6.7960: Deep Learning | Fall2026官网已核实：5份含编程的pset经Canvas/Gradescope发放；公开Agentic Coding GitHub为教程，不冒充正式作业starter。 [证据/待复核入口](https://deeplearning6-7960.github.io/) |
 | UMich EECS 498-007 / 598-005: Deep Learning for Computer Vision | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](https://web.eecs.umich.edu/~justincj/teaching/eecs498/WI2022/) |
 | CMU 10-708: Probabilistic Graphical Models | Spring2026官网说明作业通过Piazza发布，包含书面及Python编程部分；未确认匿名可用starter。保留论坛发放渠道，不把讲义当实验仓库。 [证据/待复核入口](https://andrejristeski.github.io/10708S26/) |
 | Columbia STAT 8201: Deep Generative Models | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](http://stat.columbia.edu/~cunningham/teaching/GR8201/) |
