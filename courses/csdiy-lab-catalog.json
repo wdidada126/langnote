@@ -387,11 +387,11 @@
           "local_commit": "57751bef77db4c2385b466623449824d5753fb5a",
           "verified_at": "2026-11-03",
           "checkout_status": "已导入官方发行包并建立实验分支",
-          "labs_status": "未实现；仅导入官方 starter"
+          "labs_status": "11个作业实现及CI见lab_results；本条local_commit为官方发行包导入基线"
         }
       ],
       "status": "官方公开starter已导入；期次以来源说明为准",
-      "labs_status": "Percolation、Queues、Collinear、8 Puzzle、Kd-Trees、WordNet、Baseball、Boggle、Seam已实现并通过JDK17 Maven/Gradle；hello和burrows未完成",
+      "labs_status": "11个公开作业（含可选hello）均已实现，独立分支/yml，JDK17 Maven和Gradle CI通过；未运行Coursera私有评分与部分可选GUI/挑战",
       "verified_at": "2026-11-03",
       "csdiy_source_path": "docs/数据结构与算法/Algo.md",
       "csdiy_source_blob": "1fc8cbb242fd44785b9c51629507e6dd76e4bd5f",
@@ -495,6 +495,20 @@
           "status": "JDK17 Maven/Gradle各5组测试通过；120随机小图穷举接缝、30图混合删除至1x1、真实图片删除100列30行并导出PNG",
           "report": "https://github.com/edidada/princeton-algorithms-starters/blob/edidada/seam/reports/seam.md",
           "run_url": "https://github.com/edidada/princeton-algorithms-starters/actions/runs/41655969344"
+        },
+        {
+          "lab": "burrows",
+          "commit": "894203383ac60ea1c2565bc8f3391a3313d86408",
+          "status": "JDK17 Maven/Gradle各3组CSA测试；1000旋转oracle、30万周期串、官方二进制fixtures、1MB随机及完整Huffman压缩往返",
+          "report": "https://github.com/edidada/princeton-algorithms-starters/blob/edidada/burrows/reports/burrows.md",
+          "run_url": "https://github.com/edidada/princeton-algorithms-starters/actions/runs/41656769353"
+        },
+        {
+          "lab": "hello",
+          "commit": "e3afe8628bd0cf29c87d900900a64534b31636de",
+          "status": "JDK17 Maven/Gradle构建通过；127次实际CLI检查，含20000词流与120次随机抽样观察",
+          "report": "https://github.com/edidada/princeton-algorithms-starters/blob/edidada/hello/reports/hello.md",
+          "run_url": "https://github.com/edidada/princeton-algorithms-starters/actions/runs/41656932921"
         }
       ]
     },
