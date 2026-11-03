@@ -6,6 +6,7 @@ import concurrent.futures
 import hashlib
 import io
 import json
+from datetime import date
 from pathlib import Path, PurePosixPath
 import subprocess
 import tarfile
@@ -89,7 +90,7 @@ def import_course(task):
             locks.append(dict(directory=label, url=url, sha256=hashlib.sha256(payload).hexdigest(), bytes=len(payload)))
             executable += unpack(payload, destination / label)
             print(json.dumps({'event': 'archive-imported', 'course': task['course'], 'label': label, 'bytes': len(payload)}), flush=True)
-        (destination / 'SOURCE.json').write_text(json.dumps(dict(publication_kind='official-archive-import', imported_at='2026-11-02',
+        (destination / 'SOURCE.json').write_text(json.dumps(dict(publication_kind='official-archive-import', imported_at=date.today().isoformat(),
                                                                evidence=task['evidence'], archives=locks), indent=2) + '\n', encoding='utf-8')
         (destination / '.gitignore').write_text('.DS_Store\n._*\n__MACOSX/\n__pycache__/\n*.pyc\n.venv/\n**/target/\n.csdiy-import-state.json\n', encoding='utf-8')
         (destination / 'README-source.md').write_text('# Official student starter distributions\n\n' + task['version'] + '\n\nSource: ' + task['evidence'] +
@@ -108,7 +109,7 @@ def import_course(task):
         run(['git', 'checkout', '-b', branch], destination)
         result.update(repository='edidada/' + task['name'], publication_kind='official-archive-import',
                       fork='https://github.com/edidada/' + task['name'], local_path=str(destination), work_branch=branch,
-                      local_commit=run(['git', 'rev-parse', 'HEAD'], destination), archives=locks, verified_at='2026-11-02',
+                      local_commit=run(['git', 'rev-parse', 'HEAD'], destination), archives=locks, verified_at=date.today().isoformat(),
                       checkout_status='已导入官方发行包并建立实验分支', labs_status='未实现；仅导入官方 starter')
     except Exception as exc:
         result['error'] = str(exc)

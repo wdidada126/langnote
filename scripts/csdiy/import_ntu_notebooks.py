@@ -2,6 +2,7 @@
 import concurrent.futures
 import hashlib
 import json
+from datetime import date
 from pathlib import Path
 import re
 import subprocess
@@ -46,12 +47,12 @@ if __name__ == '__main__':
     items = json.loads(args.manifest.read_text(encoding='utf-8'))
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
         records = list(pool.map(fetch, items))
-    source = dict(publication_kind='official-notebook-import', evidence=args.evidence, imported_at='2026-11-02', notebooks=records)
+    source = dict(publication_kind='official-notebook-import', evidence=args.evidence, imported_at=date.today().isoformat(), notebooks=records)
     (DEST / 'SOURCE.json').write_text(json.dumps(source, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
     (DEST / '.gitignore').write_text('.DS_Store\n._*\n__pycache__/\n.ipynb_checkpoints/\n.venv/\n', encoding='utf-8')
     (DEST / 'README-source.md').write_text('# Official course notebooks\n\nPublic instructor-linked notebooks imported from Google Drive. SOURCE.json records original links and hashes. This is an imported mirror, not a GitHub fork. No homework execution or score is claimed.\n', encoding='utf-8')
     run(['git','init','-b','main']); run(['git','add','.']); run(['git','commit','-m','Import official course notebooks with source hashes'])
     run(['gh','repo','create','edidada/' + args.repository,'--public','--description',args.version,'--source','.','--remote','origin','--push'])
     run(['git','switch','-c','edidada/' + args.repository + '-labs'])
-    result = dict(course=args.course, repository='edidada/' + args.repository, fork='https://github.com/edidada/' + args.repository, publication_kind='official-notebook-import', language='py', version=args.version, evidence=source['evidence'], notebooks=records, local_path=str(DEST), local_commit=run(['git','rev-parse','HEAD']), work_branch='edidada/' + args.repository + '-labs', verified_at='2026-11-02', checkout_status=str(len(records)) + ' notebooks imported with hashes', labs_status='未实现；仅导入官方笔记本')
+    result = dict(course=args.course, repository='edidada/' + args.repository, fork='https://github.com/edidada/' + args.repository, publication_kind='official-notebook-import', language='py', version=args.version, evidence=source['evidence'], notebooks=records, local_path=str(DEST), local_commit=run(['git','rev-parse','HEAD']), work_branch='edidada/' + args.repository + '-labs', verified_at=date.today().isoformat(), checkout_status=str(len(records)) + ' notebooks imported with hashes', labs_status='未实现；仅导入官方笔记本')
     (ROOT / ('.git/csdiy-cache/' + args.repository + '-result.json')).write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding='utf-8')

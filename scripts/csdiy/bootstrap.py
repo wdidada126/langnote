@@ -1,6 +1,7 @@
 """Fork selected official sources and clone without altering existing worktrees."""
 import concurrent.futures
 import json
+from datetime import date
 import re
 import subprocess
 from pathlib import Path
@@ -33,7 +34,7 @@ def bootstrap(item):
         meta = api('repos/' + item['repository'])
         branch = item.get('branch', meta['default_branch'])
         head = api('repos/' + item['repository'] + '/commits/' + branch)['sha']
-        result.update(source_commit=head, source_branch=branch, source_pushed_at=meta['pushed_at'], verified_at='2026-11-02')
+        result.update(source_commit=head, source_branch=branch, source_pushed_at=meta['pushed_at'], verified_at=date.today().isoformat())
         fork_name = item['fork_name']
         if not re.fullmatch(r'[A-Za-z0-9_.-]+', fork_name):
             raise ValueError('Invalid fork name')
@@ -84,7 +85,7 @@ def main():
             rows = course['verified_repositories']
             rows[:] = [r for r in rows if r['repository'] != result['repository']]
             rows.append(result)
-            course['verified_at'] = '2026-11-02'
+            course['verified_at'] = date.today().isoformat()
             course['status'] = '公开源码已核实；期次以各仓库说明为准'
             save(data)
 

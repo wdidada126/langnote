@@ -1,16 +1,14 @@
 # 尚未取得独立公开实验源码的课程
 
-核实日期：2026-11-03。83 门具体课程中，60 门有来源记录，23 门尚无独立公开 starter。来源记录含明确注明的历史版、发行包镜像、空仓库与占位说明；不代表已取得全部当期实验，更不代表课程已完成。
+核实日期：2026-11-03。83 门具体课程中，62 门有来源记录，21 门尚无独立公开 starter。来源记录含明确注明的历史版、发行包镜像、空仓库与占位说明；不代表已取得全部当期实验，更不代表课程已完成。
 
 “未确认”表示目前证据不足，不等于课程没有实验。受身份限制的发放渠道单独说明，不使用社区答案替代官方 starter。
 
 | 课程 | 发放渠道 / 当前证据 |
 | --- | --- |
-| MIT 6.046: Design and Analysis of Algorithms | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/) |
+| MIT 6.046: Design and Analysis of Algorithms | 已核实Spring2015 OCW公开版为10份书面problem set，要求算法描述/例子/正确性证明/复杂度并交PDF；唯一ZIP是LaTeX排版模板，不是编程Lab。未确证更近期公开同名代码实验，不把论文题答案或LaTeX模板当作代码starter。 [证据/待复核入口](https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/assignments/) |
 | MIT 6.031: Software Construction | 官方PS0在github.mit.edu/6102-sp26发放，需要MIT权限；当前后继课使用TypeScript。原6.031 Java资料需单独标历史版本，不冒充2026。 [证据/待复核入口](https://web.mit.edu/6.102/www/sp26/psets/ps0/) |
-| CMU 17-803: Empirical Methods | 当前公开仓库为课程讲义网站；CSDIY 标注作业未公开，不将讲义当作 Lab 模板 [证据/待复核入口](https://bvasiles.github.io/empirical-methods/) |
-| Stanford CS110: Principles of Computer Systems | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](https://web.stanford.edu/class/archive/cs/cs110/cs110.1204/) |
-| HIT OS: Operating System | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](https://www.icourse163.org/course/HIT-1002531008) |
+| CMU 17-803: Empirical Methods | Spring2026官网明确Assignments/private announcements在CMU Canvas发放，阅读材料Google Drive需CMU身份；公开GitHub为课程网站与讲义，不冒充实验starter。 [证据/待复核入口](https://bvasiles.github.io/empirical-methods/) |
 | USTC Computer Networking:A Top-Down Approach | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](http://staff.ustc.edu.cn/~qzheng/teaching.html) |
 | Caltech CS122: Database System Implementation | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](http://courses.cms.caltech.edu/cs122/) |
 | Stanford CS143: Compilers | 2026 PA2/PA3/PA4说明要求登录Stanford myth并运行/afs/ir/class/cs143/bin/pa_fetch。已确认官方发放路径，不将旧社区Cool答案冒充2026 starter。 [证据/待复核入口](https://web.stanford.edu/class/cs143/handouts/PA2.pdf) |

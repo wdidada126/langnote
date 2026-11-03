@@ -677,7 +677,6 @@
         }
       ],
       "reviewed_course_urls": [
-        "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/",
         "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/assignments/"
       ],
       "additional_source_audit": [
@@ -692,7 +691,13 @@
             "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/assignments/"
           ]
         }
-      ]
+      ],
+      "source_resolution": {
+        "status": "identified-written-problemsets-no-fixed-code",
+        "evidence": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/assignments/",
+        "verified_at": "2026-11-03"
+      },
+      "repository_note": "已核实Spring2015 OCW公开版为10份书面problem set，要求算法描述/例子/正确性证明/复杂度并交PDF；唯一ZIP是LaTeX排版模板，不是编程Lab。未确证更近期公开同名代码实验，不把论文题答案或LaTeX模板当作代码starter。"
     },
     {
       "id": "CS170",
@@ -1415,7 +1420,7 @@
       "reviewed_course_urls": [
         "https://bvasiles.github.io/empirical-methods/"
       ],
-      "repository_note": "当前公开仓库为课程讲义网站；CSDIY 标注作业未公开，不将讲义当作 Lab 模板",
+      "repository_note": "Spring2026官网明确Assignments/private announcements在CMU Canvas发放，阅读材料Google Drive需CMU身份；公开GitHub为课程网站与讲义，不冒充实验starter。",
       "additional_source_audit": [
         {
           "url": "https://bvasiles.github.io/empirical-methods/",
@@ -1429,7 +1434,13 @@
           "downloadable_code": [],
           "lab_pages": []
         }
-      ]
+      ],
+      "source_resolution": {
+        "status": "identified-authenticated-course-distribution",
+        "evidence": "https://bvasiles.github.io/empirical-methods/",
+        "verified_at": "2026-11-03"
+      },
+      "version_note": "Spring2026"
     },
     {
       "id": "CSAPP",
@@ -1564,10 +1575,30 @@
         "https://web.stanford.edu/class/archive/cs/cs110/cs110.1204/"
       ],
       "candidate_repositories": [],
-      "verified_repositories": [],
-      "status": "待核实最新期次",
-      "labs_status": "未开始",
-      "verified_at": null,
+      "verified_repositories": [
+        {
+          "course": "CS110",
+          "repository": "xuzheng465/Stanford_CS110",
+          "fork_name": "cs110-legacy-starters",
+          "language": "cpp",
+          "version": "历史CS110 Stanford框架社区镜像，README说明提取starter；assign1/2仍为空函数，不冒充2026官方发行",
+          "evidence": "https://github.com/xuzheng465/Stanford_CS110",
+          "source_kind": "community-mirror-of-course-starters-not-current-official-release",
+          "source_commit": "cfb8b5e6de0c64023e00e4599382c11c0339779f",
+          "source_branch": "main",
+          "source_pushed_at": "2025-01-23T06:44:15Z",
+          "verified_at": "2026-11-03",
+          "fork": "https://github.com/edidada/cs110-legacy-starters",
+          "local_path": "D:\\develops\\git\\github\\cpp\\cs110-legacy-starters",
+          "labs_status": "未实现；仅建立源码工作区",
+          "work_branch": "edidada/cs110-labs",
+          "checkout_status": "已克隆并建立实验分支",
+          "local_commit": "cfb8b5e6de0c64023e00e4599382c11c0339779f"
+        }
+      ],
+      "status": "历史框架镜像已核实；非当期官方仓库",
+      "labs_status": "仅fork/clone历史starter，未实现实验；Stanford校内数据与参考可执行文件不能算完整自学验收",
+      "verified_at": "2026-11-03",
       "csdiy_source_path": "docs/计算机系统基础/CS110.md",
       "csdiy_source_blob": "014765a2a52e8afc75ce0747c399a4505ae2a103",
       "current_document_github_links": [
@@ -1605,7 +1636,7 @@
       ],
       "reviewed_course_urls": [
         "https://web.stanford.edu/class/archive/cs/cs110/cs110.1204/",
-        "https://web.stanford.edu/class/archive/cs/cs110/cs110.1204/cgi-bin/lab_signup"
+        "https://github.com/xuzheng465/Stanford_CS110"
       ],
       "additional_source_audit": [
         {
@@ -2554,10 +2585,30 @@
         "https://www.lanqiao.cn/courses/115"
       ],
       "candidate_repositories": [],
-      "verified_repositories": [],
-      "status": "待核实最新期次",
-      "labs_status": "未开始",
-      "verified_at": null,
+      "verified_repositories": [
+        {
+          "course": "HITOS",
+          "repository": "DeathKing/hit-oslab",
+          "fork_name": "hit-oslab-starter",
+          "language": "c",
+          "version": "历史HIT Linux0.11实验起点：2014环境脚本，2018归档；非2026新版，维护者署名HIT邮箱",
+          "evidence": "https://github.com/DeathKing/hit-oslab",
+          "source_kind": "archived-course-environment-not-current-official-release",
+          "source_commit": "f604b8ee5fe416b180d37185c13498343465d55a",
+          "source_branch": "master",
+          "source_pushed_at": "2018-06-23T09:01:43Z",
+          "verified_at": "2026-11-03",
+          "fork": "https://github.com/edidada/hit-oslab-starter",
+          "local_path": "D:\\develops\\git\\github\\c\\hit-oslab-starter",
+          "labs_status": "未实现；仅建立源码工作区",
+          "work_branch": "edidada/hitos-labs",
+          "checkout_status": "已克隆并建立实验分支",
+          "local_commit": "f604b8ee5fe416b180d37185c13498343465d55a"
+        }
+      ],
+      "status": "历史实验起点已核实；非当期官方发行",
+      "labs_status": "仅fork/clone历史Linux0.11基线，未实现实验或运行旧安装脚本",
+      "verified_at": "2026-11-03",
       "csdiy_source_path": "docs/操作系统/HITOS.md",
       "csdiy_source_blob": "5458cfd699d24657a277c700c827819033d2b9a7",
       "current_document_github_links": [
@@ -2596,7 +2647,8 @@
           "downloadable_code": [],
           "lab_pages": []
         }
-      ]
+      ],
+      "repository_note": "保留归档版环境与原始内核起点，不将社区完整答案当作starter；当前MOOC/Lanqiao内容仍需另行核实"
     },
     {
       "id": "CS149",
