@@ -24,4 +24,7 @@ Baseball：`abb0a00`，[最终HEAD Actions成功](https://github.com/edidada/pri
 可选分析题 teams12 的远程输出：Japan 的证明集合为 Poland/Russia/Brazil/Iran。已有胜场 6+5+5+5=21，集合内尚有4场必然产生胜场，总计至少25；Japan最多2+4=6胜，而25>4×6=24，所以该集合至少一队取得7胜，Japan已淘汰。此结论使用原始数据和远程实际最小割输出。
 
 
-Boggle：`0869320`，[最终HEAD Actions成功](https://github.com/edidada/princeton-algorithms-starters/actions/runs/41648812211)，[报告](https://github.com/edidada/princeton-algorithms-starters/blob/edidada/boggle/reports/boggle.md)。独立 boggle.yml；26路Trie剪枝、八邻接且不可重复格、Q→QU、结果去重和全部计分档位已实现。Maven/Gradle各5组测试，100张2×3棋盘完整枚举独立oracle，原始示例33/84分及YAWL压力棋盘0～4540分通过。官方字典真实查询五轮吞吐量为18274.8/18306.2/17709.9/17605.1/17478.1棋盘每秒，中位17709.9，超过2000门槛；预生成2000张随机Hasbro棋盘并预热，计时不含字典构建和棋盘生成。该成绩只对应本次Actions runner，不声称私有评分或跨硬件保证；可选交互游戏未运行。本地未编译。其余hello、seam、burrows三个作业未完成。
+Boggle：`0869320`，[最终HEAD Actions成功](https://github.com/edidada/princeton-algorithms-starters/actions/runs/41648812211)，[报告](https://github.com/edidada/princeton-algorithms-starters/blob/edidada/boggle/reports/boggle.md)。独立 boggle.yml；26路Trie剪枝、八邻接且不可重复格、Q→QU、结果去重和全部计分档位已实现。Maven/Gradle各5组测试，100张2×3棋盘完整枚举独立oracle，原始示例33/84分及YAWL压力棋盘0～4540分通过。官方字典真实查询五轮吞吐量为18274.8/18306.2/17709.9/17605.1/17478.1棋盘每秒，中位17709.9，超过2000门槛；预生成2000张随机Hasbro棋盘并预热，计时不含字典构建和棋盘生成。该成绩只对应本次Actions runner，不声称私有评分或跨硬件保证；可选交互游戏未运行。本地未编译。其余作业进展见下。
+
+
+Seam Carving：`c7ae242`，[最终HEAD Actions成功](https://github.com/edidada/princeton-algorithms-starters/actions/runs/41655969344)，[报告](https://github.com/edidada/princeton-algorithms-starters/blob/edidada/seam/reports/seam.md)。独立 seam.yml；RGB 双梯度能量、水平/垂直接缝动态规划和合法接缝删除均实现，满足 energy O(1)、其余方法 O(WH) 上界。Maven/Gradle各5组测试：120张随机小图独立颜色能量与所有接缝穷举、30图交替删除至1×1、非法参数与防御复制。原始 PrintEnergy 通过，HJocean 删除100列30行后导出PNG，已下载目视查看。本地未编译，不声称私有评分；可选GUI展示未执行。剩余hello和burrows两个作业未完成。

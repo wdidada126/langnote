@@ -391,7 +391,7 @@
         }
       ],
       "status": "官方公开starter已导入；期次以来源说明为准",
-      "labs_status": "Percolation、Queues、Collinear、8 Puzzle、Kd-Trees、WordNet、Baseball、Boggle已实现并通过JDK17 Maven/Gradle；其余3个作业未完成",
+      "labs_status": "Percolation、Queues、Collinear、8 Puzzle、Kd-Trees、WordNet、Baseball、Boggle、Seam已实现并通过JDK17 Maven/Gradle；hello和burrows未完成",
       "verified_at": "2026-11-03",
       "csdiy_source_path": "docs/数据结构与算法/Algo.md",
       "csdiy_source_blob": "1fc8cbb242fd44785b9c51629507e6dd76e4bd5f",
@@ -488,6 +488,13 @@
           "status": "JDK17 Maven/Gradle各5组测试通过；100棋盘独立简单路径oracle、原始33/84及YAWL压力分数；吞吐量中位17709.9棋盘/秒",
           "report": "https://github.com/edidada/princeton-algorithms-starters/blob/edidada/boggle/reports/boggle.md",
           "run_url": "https://github.com/edidada/princeton-algorithms-starters/actions/runs/41648812211"
+        },
+        {
+          "lab": "seam",
+          "commit": "c7ae24259f8ace29c126f64507b6178828eeb444",
+          "status": "JDK17 Maven/Gradle各5组测试通过；120随机小图穷举接缝、30图混合删除至1x1、真实图片删除100列30行并导出PNG",
+          "report": "https://github.com/edidada/princeton-algorithms-starters/blob/edidada/seam/reports/seam.md",
+          "run_url": "https://github.com/edidada/princeton-algorithms-starters/actions/runs/41655969344"
         }
       ]
     },
@@ -7909,13 +7916,23 @@
           "error": "HTTP Error 403: Forbidden"
         }
       ],
-      "reviewed_course_urls": [],
+      "reviewed_course_urls": [
+        "https://stat.columbia.edu/~cunningham/teaching/GR8201/",
+        "https://www.columbia.edu/~skk2175/courses.html",
+        "https://raw.githubusercontent.com/nignatiadis/nignatiadis.github.io/release/teaching.md"
+      ],
       "additional_source_audit": [
         {
           "url": "https://stat.columbia.edu/~cunningham/teaching/GR8201/",
           "error": "HTTP Error 403: Forbidden"
         }
-      ]
+      ],
+      "repository_note": "原Cunningham GR8201课程URL当前返回404，尚未取得该Deep Generative Models版本的独立starter。GR8201为可变主题课号：其他教师2023课程包括Empirical Bayes、Nonparametric Theory，不能只按同一编号把这些不同主题替换进来。社区自学实现不冒充官方当期框架。",
+      "source_resolution": {
+        "status": "unresolved-original-course-page-404-and-reused-course-number",
+        "evidence": "https://stat.columbia.edu/~cunningham/teaching/GR8201/",
+        "verified_at": "2026-11-03"
+      }
     },
     {
       "id": "STA4273",
