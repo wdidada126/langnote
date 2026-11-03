@@ -1,6 +1,6 @@
 # 尚未取得独立公开实验源码的课程
 
-核实日期：2026-11-03。83 门具体课程中，55 门有来源记录，28 门尚无独立公开 starter。来源记录含明确注明的历史版、发行包镜像、空仓库与占位说明；不代表已取得全部当期实验，更不代表课程已完成。
+核实日期：2026-11-03。83 门具体课程中，56 门有来源记录，27 门尚无独立公开 starter。来源记录含明确注明的历史版、发行包镜像、空仓库与占位说明；不代表已取得全部当期实验，更不代表课程已完成。
 
 “未确认”表示目前证据不足，不等于课程没有实验。受身份限制的发放渠道单独说明，不使用社区答案替代官方 starter。
 
@@ -21,7 +21,6 @@
 | NJU 编译原理 | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](https://2024-compilers-at-software-nju.zulipchat.com/join/wxwq3fib56ltlff2mk6qyrz5/) |
 | SJTU 编译原理 | 官方指南要求注册课程GitLab https://ipads.sjtu.edu.cn:2025 后获取course/materials；提交仓库要求Private。已找到官方发放渠道，尚未以课程身份登录，不能公开fork未知材料。 [证据/待复核入口](https://ipads.sjtu.edu.cn/courses/compilers/labs/tutorial.html) |
 | Cambridge: Semantics of Programming Languages | 已确认当期课程材料；公开L1 OCaml/Java/SML与L2 SML为model implementations，不是待填空Lab模板，未计为本人实现。 [证据/待复核入口](https://www.cl.cam.ac.uk/teaching/2526/Semantics/materials.html) |
-| GAMES202 | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](https://sites.cs.ucsb.edu/~lingqi/teaching/games202.html) |
 | Stanford CS148 | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](https://web.stanford.edu/class/cs148/summer26/assignments.html) |
 | Coursera: Machine Learning | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](https://www.coursera.org/specializations/machine-learning-introduction) |
 | Stanford CS229: Machine Learning | 官网明确全部课程材料链接要求Stanford邮箱登录，PS0在Ed发放；未把旧期公开代码冒充Summer2026。 [证据/待复核入口](https://cs229.stanford.edu/) |

@@ -140,7 +140,7 @@ Stanford STATS214 / CS229M: Machine Learning Theory
 
 [机器可读台账](../courses/csdiy-lab-catalog.json) · [完整旧索引及下载入口](../courses/csdiy-lab-repositories.md) · [尚缺源码逐门说明](../courses/lab-reports/remaining-sources.md)
 
-当前有 55 门登记来源记录，另 28 门尚无独立公开 starter；已有 39 项带提交、报告和成功 Actions 的实验记录。来源记录包含注明的历史版、发行包镜像、空仓库与占位说明，不等于课程实验已完成。
+当前有 56 门登记来源记录，另 27 门尚无独立公开 starter；已有 39 项带提交、报告和成功 Actions 的实验记录。来源记录包含注明的历史版、发行包镜像、空仓库与占位说明，不等于课程实验已完成。
 
 | # | 课程 | 期次 / 官方入口 | 已核实 GitHub Lab 与 edidada fork | 本地目录 / 分支 | 实验与验证 |
 | ---: | --- | --- | --- | --- | --- |
@@ -190,7 +190,7 @@ Stanford STATS214 / CS229M: Machine Learning Theory
 | 44 | PKU 软件分析 | 官方2020历史课程project2和2019 project1；未证实有2026公开版本<br>[课程入口](https://xiongyingfei.github.io/SA/2020/main.htm) | [edidada/pku-sa-2020](https://github.com/edidada/pku-sa-2020) → [镜像](https://github.com/edidada/pku-sa-2020) | `D:\develops\git\github\java\pku-sa-2020`<br>`edidada/pku-softwareanalysis-labs` | 历史官方材料已导入；含提供的Anderson示例，未计为新实验 |
 | 45 | Cambridge: Semantics of Programming Languages | 2025-26 Lent；材料页标注更新2026-02-12<br>[课程入口](https://www.cl.cam.ac.uk/teaching/2526/Semantics/materials.html) | 已确认当期课程材料；公开L1 OCaml/Java/SML与L2 SML为model implementations，不是待填空Lab模板，未计为本人实现。 | 未建立实验工作区 | 未开始 |
 | 46 | GAMES101 | 2020官方发行包；HW0/1/2/4/5/6/7/8已核实下载，HW3历史Smartchair直链HTTP500<br>[课程入口](https://games-cn.org/forums/topic/allhw/) | [edidada/games101-official-starters](https://github.com/edidada/games101-official-starters) → [镜像](https://github.com/edidada/games101-official-starters) | `D:\develops\git\github\cpp\games101-official-starters`<br>`edidada/games101-official-starters-labs` | HW0已实现并通过Actions；HW1/2/4/5/6/7/8仅导入；HW3历史Smartchair直链HTTP500未导入<br>[hw0](https://github.com/edidada/games101-official-starters/blob/edidada/hw0/reports/hw0.md)：CMake Release构建，题目精确结果+1000组几何不变量，CTest通过 [Actions](https://github.com/edidada/games101-official-starters/actions/runs/41468846700) |
-| 47 | GAMES202 | 最新公开期次待进一步核实<br>[课程入口](https://sites.cs.ucsb.edu/~lingqi/teaching/games202.html) | 当前 CSDIY 源文档已读；独立公开 GitHub starter 尚未确认 | 未建立实验工作区 | 未开始 |
+| 47 | GAMES202 | 2021官方HW0-HW5归档，2026-11-02复核；未确证新版<br>[课程入口](https://games-cn.org/forums/topic/games202zuoyehuizong/) | [edidada/games202-official-starters](https://github.com/edidada/games202-official-starters) → [镜像](https://github.com/edidada/games202-official-starters) | `D:\develops\git\github\js\games202-official-starters`<br>`edidada/games202-official-starters-labs` | HW0-HW5官方starter已导入，尚未实现/执行 |
 | 48 | GAMES103 | 官方2021课程HW1-HW4 Unity教学发行包；未发现更新期次<br>[课程入口](https://games-cn.org/games103/) | [games-webinar/GAMES103](https://github.com/games-webinar/GAMES103) → [fork](https://github.com/edidada/games103-official)<br>基线 `a4e7e8a58656` | `D:\develops\git\github\csharp\games103-official`<br>`edidada/games103-labs` | 官方Unity发行包已fork/clone；未完成实验 |
 | 49 | Stanford CS148 | 最新公开期次待进一步核实<br>[课程入口](https://web.stanford.edu/class/cs148/summer26/assignments.html) | 当前 CSDIY 源文档已读；独立公开 GitHub starter 尚未确认 | 未建立实验工作区 | 未开始 |
 | 50 | CMU 15-462 | 当前官方 starter<br>[课程入口](http://15462.courses.cs.cmu.edu/fall2022/) | [CMU-Graphics/Scotty3D](https://github.com/CMU-Graphics/Scotty3D) → [fork](https://github.com/edidada/csdiy-scotty3d)<br>基线 `2ec857968ce4` | `D:\develops\git\github\cpp\csdiy-scotty3d`<br>`edidada/15462-labs` | 未开始 |
