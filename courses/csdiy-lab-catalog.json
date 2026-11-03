@@ -391,7 +391,7 @@
         }
       ],
       "status": "官方公开starter已导入；期次以来源说明为准",
-      "labs_status": "Percolation、Queues、Collinear、8 Puzzle、Kd-Trees、WordNet、Baseball已实现并通过JDK17 Maven/Gradle；其余4个作业未完成",
+      "labs_status": "Percolation、Queues、Collinear、8 Puzzle、Kd-Trees、WordNet、Baseball、Boggle已实现并通过JDK17 Maven/Gradle；其余3个作业未完成",
       "verified_at": "2026-11-03",
       "csdiy_source_path": "docs/数据结构与算法/Algo.md",
       "csdiy_source_blob": "1fc8cbb242fd44785b9c51629507e6dd76e4bd5f",
@@ -481,6 +481,13 @@
           "status": "JDK17 Maven/Gradle各5组测试通过；250随机赛程穷举oracle、逐个验证淘汰证明、官方4/5/12队CLI",
           "report": "https://github.com/edidada/princeton-algorithms-starters/blob/edidada/baseball/reports/baseball.md",
           "run_url": "https://github.com/edidada/princeton-algorithms-starters/actions/runs/41648098764"
+        },
+        {
+          "lab": "boggle",
+          "commit": "08693200989716f0a1622349afea4dfcf328e58c",
+          "status": "JDK17 Maven/Gradle各5组测试通过；100棋盘独立简单路径oracle、原始33/84及YAWL压力分数；吞吐量中位17709.9棋盘/秒",
+          "report": "https://github.com/edidada/princeton-algorithms-starters/blob/edidada/boggle/reports/boggle.md",
+          "run_url": "https://github.com/edidada/princeton-algorithms-starters/actions/runs/41648812211"
         }
       ]
     },
@@ -8008,7 +8015,10 @@
         }
       ],
       "reviewed_course_urls": [
-        "https://web.stanford.edu/class/stats214/"
+        "https://web.stanford.edu/class/stats214/",
+        "https://tselilschramm.org/mltheory/stats214-fall24.html",
+        "https://www.tselilschramm.org/mltheory/syllabus-stats214-f24.pdf",
+        "https://explorecourses.stanford.edu/search?academicYear=20262027&filter-catalognumber-stats=on&page=2&q=stats&view=catalog"
       ],
       "additional_source_audit": [
         {
@@ -8022,7 +8032,13 @@
           "downloadable_code": [],
           "lab_pages": []
         }
-      ]
+      ],
+      "repository_note": "2026–27 Stanford 官方课程目录将 STATS214/CS229M 标为最近开课 Autumn2024。已核对任课教师 Fall2024 网站及 syllabus：4份homework占50%，研究提案项目占50%，作业/答案/讲义经Canvas发放、Gradescope收取；它是证明型理论课，尚未取得当期公开独立实验starter，不把自学数值模拟仓库冒充官方实验。",
+      "source_resolution": {
+        "status": "identified-theory-homework-and-research-proposal-authenticated-distribution",
+        "evidence": "https://www.tselilschramm.org/mltheory/syllabus-stats214-f24.pdf",
+        "verified_at": "2026-11-03"
+      }
     }
   ],
   "csdiy_source_commit": "2c591834a1e4101e2e7579dc7f49bdeb4a6153a2",

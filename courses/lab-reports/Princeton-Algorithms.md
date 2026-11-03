@@ -19,6 +19,9 @@ Kd-Trees：`60be106`，[最终HEAD Actions成功](https://github.com/edidada/pri
 WordNet：`c993401`，[最终HEAD Actions成功](https://github.com/edidada/princeton-algorithms-starters/actions/runs/41647395338)，[报告](https://github.com/edidada/princeton-algorithms-starters/blob/edidada/wordnet/reports/wordnet.md)。独立 wordnet.yml；SAP 多源 BFS、WordNet 多义词索引/唯一根 DAG 校验、Outcast 成对距离累加已实现。JDK17 Maven/Gradle各6组测试，100张随机一般有向图与独立 Floyd–Warshall 对照，空集合/非法参数/输入图防御复制，多义词和20000节点深链检查通过；完整官方词典 Outcast 与 CLI 输出 table/bed/potato。未运行 Coursera 私有评分，本地未编译。其余作业进展见下。
 
 
-Baseball：`abb0a00`，[最终HEAD Actions成功](https://github.com/edidada/princeton-algorithms-starters/actions/runs/41648098764)，[报告](https://github.com/edidada/princeton-algorithms-starters/blob/edidada/baseball/reports/baseball.md)。独立 baseball.yml；官方 FlowNetwork/FordFulkerson 最大流建模，最小割返回只读淘汰证明。JDK17 Maven/Gradle各5组测试通过：250个随机小联赛穷举胜负结果，与最大流判断对照并逐个检查证明不等式；边界含并列第一、赛区外比赛、单队与int溢出。原始 teams4/5/12 CLI通过。本地未编译，未运行私有评分。其余4个作业未完成。
+Baseball：`abb0a00`，[最终HEAD Actions成功](https://github.com/edidada/princeton-algorithms-starters/actions/runs/41648098764)，[报告](https://github.com/edidada/princeton-algorithms-starters/blob/edidada/baseball/reports/baseball.md)。独立 baseball.yml；官方 FlowNetwork/FordFulkerson 最大流建模，最小割返回只读淘汰证明。JDK17 Maven/Gradle各5组测试通过：250个随机小联赛穷举胜负结果，与最大流判断对照并逐个检查证明不等式；边界含并列第一、赛区外比赛、单队与int溢出。原始 teams4/5/12 CLI通过。本地未编译，未运行私有评分。其余作业进展见下。
 
 可选分析题 teams12 的远程输出：Japan 的证明集合为 Poland/Russia/Brazil/Iran。已有胜场 6+5+5+5=21，集合内尚有4场必然产生胜场，总计至少25；Japan最多2+4=6胜，而25>4×6=24，所以该集合至少一队取得7胜，Japan已淘汰。此结论使用原始数据和远程实际最小割输出。
+
+
+Boggle：`0869320`，[最终HEAD Actions成功](https://github.com/edidada/princeton-algorithms-starters/actions/runs/41648812211)，[报告](https://github.com/edidada/princeton-algorithms-starters/blob/edidada/boggle/reports/boggle.md)。独立 boggle.yml；26路Trie剪枝、八邻接且不可重复格、Q→QU、结果去重和全部计分档位已实现。Maven/Gradle各5组测试，100张2×3棋盘完整枚举独立oracle，原始示例33/84分及YAWL压力棋盘0～4540分通过。官方字典真实查询五轮吞吐量为18274.8/18306.2/17709.9/17605.1/17478.1棋盘每秒，中位17709.9，超过2000门槛；预生成2000张随机Hasbro棋盘并预热，计时不含字典构建和棋盘生成。该成绩只对应本次Actions runner，不声称私有评分或跨硬件保证；可选交互游戏未运行。本地未编译。其余hello、seam、burrows三个作业未完成。

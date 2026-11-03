@@ -26,6 +26,6 @@
 | CMU 10-708: Probabilistic Graphical Models | Spring2026官网说明作业通过Piazza发布，包含书面及Python编程部分；未确认匿名可用starter。保留论坛发放渠道，不把讲义当实验仓库。 [证据/待复核入口](https://andrejristeski.github.io/10708S26/) |
 | Columbia STAT 8201: Deep Generative Models | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](http://stat.columbia.edu/~cunningham/teaching/GR8201/) |
 | U Toronto STA 4273 Winter 2021: Minimizing Expectations | Winter2021官网明确为论文报告+代码notebook、项目proposal和final report。公开Colab为示范/学生报告材料，不是固定待填空starter；不能按常规逐Lab空框架处理。尚未完成论文复现和最终项目。 [证据/待复核入口](https://www.cs.toronto.edu/~cmaddis/courses/sta4273_w21/) |
-| Stanford STATS214 / CS229M: Machine Learning Theory | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](https://web.stanford.edu/class/stats214/) |
+| Stanford STATS214 / CS229M: Machine Learning Theory | 2026–27 Stanford 官方课程目录将 STATS214/CS229M 标为最近开课 Autumn2024。已核对任课教师 Fall2024 网站及 syllabus：4份homework占50%，研究提案项目占50%，作业/答案/讲义经Canvas发放、Gradescope收取；它是证明型理论课，尚未取得当期公开独立实验starter，不把自学数值模拟仓库冒充官方实验。 [证据/待复核入口](https://www.tselilschramm.org/mltheory/syllabus-stats214-f24.pdf) |
 
 USTC 编译 warm_up 仅为准备说明占位；CS224w 归档为书面题 LaTeX 模板；Cambridge 语义学公开代码为示范模型实现。未把这些算作本人完成实验。完整哈希、来源、错误和执行状态见 [机器台账](../csdiy-lab-catalog.json)。
