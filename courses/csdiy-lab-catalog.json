@@ -4064,16 +4064,16 @@
           "verified_at": "2026-11-03",
           "fork": "https://github.com/edidada/caltech-cs122-nanodb-base",
           "local_path": "D:\\develops\\git\\github\\java\\caltech-cs122-nanodb-base",
-          "work_branch": "edidada/hw2",
-          "local_commit": "f3b9bb2af9f42f6bdd1fcebd88c76229c2bc05f3",
+          "work_branch": "edidada/hw3",
+          "local_commit": "10e9f6903b65f41a338dc026dea70abda56335f9",
           "checkout_status": "官方GitLab完整历史已镜像到GitHub并本地检出实验分支",
-          "labs_status": "HW1存储及HW2查询规划/连接/表达式聚合完成；JDK17 Maven/Gradle最终各207项（含前置）通过，LIMIT/OFFSET和NATURAL/USING加分项已测；HW3-7及2挑战未完成，非私有评分",
+          "labs_status": "HW1存储、HW2查询与HW3统计/成本完成；JDK17 Maven/Gradle最终各215项及完整stores-28K十一查询通过；HW4-7及2挑战未完成，非私有评分",
           "mirror_commit": "366f2bbf4bb7a5e8658260c54c7981ac947d907e",
           "preparation_run_url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/41660223937"
         }
       ],
-      "status": "官方历史框架已同步；HW1/HW2公开自测完成",
-      "labs_status": "HW1存储及HW2查询规划/连接/表达式聚合完成；JDK17 Maven/Gradle最终各207项（含前置）通过，LIMIT/OFFSET和NATURAL/USING加分项已测；HW3-7及2挑战未完成，非私有评分",
+      "status": "官方历史框架已同步；HW1-HW3公开自测完成",
+      "labs_status": "HW1存储、HW2查询与HW3统计/成本完成；JDK17 Maven/Gradle最终各215项及完整stores-28K十一查询通过；HW4-7及2挑战未完成，非私有评分",
       "verified_at": "2026-11-04",
       "csdiy_source_path": "docs/数据库系统/CS122.md",
       "csdiy_source_blob": "a14165d422f140f2ef713289cde51b7f67b4784f",
@@ -4094,7 +4094,8 @@
         "https://gitlab.caltech.edu/api/v4/projects/421",
         "https://gitlab.caltech.edu/cs122-19wi/nanodb-base",
         "https://courses.cms.caltech.edu/cs122/assignments/lab1.html",
-        "https://courses.cms.caltech.edu/cs122/assignments/lab2.html"
+        "https://courses.cms.caltech.edu/cs122/assignments/lab2.html",
+        "https://courses.cms.caltech.edu/cs122/assignments/lab3.html"
       ],
       "additional_source_audit": [
         {
@@ -4122,6 +4123,13 @@
           "status": "Maven/Gradle各207项含前置通过；125条连接矩阵SQL、派生表、表达式分组/聚合/HAVING、异常pin、重规划与回退；LIMIT/OFFSET、NATURAL/USING含明确历史夹具适配；未宣称完整SQL或学校评分",
           "report": "https://github.com/edidada/caltech-cs122-nanodb-base/blob/edidada/hw2/reports/hw2.md",
           "run_url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/41814050872"
+        },
+        {
+          "lab": "hw3-statistics-costing",
+          "commit": "10e9f6903b65f41a338dc026dea70abda56335f9",
+          "status": "单遍统计持久化、选择率/统计传播/节点成本；双构建各215项含前置通过；完整stores-28K四表和11查询，原/改写全结果哈希一致，Oregon实际7行；均匀假设误差如实记录",
+          "report": "https://github.com/edidada/caltech-cs122-nanodb-base/blob/edidada/hw3/reports/hw3.md",
+          "run_url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/41817091763"
         }
       ]
     },
