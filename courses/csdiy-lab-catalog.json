@@ -7480,19 +7480,26 @@
           "error": "HTTP Error 404: Not Found"
         }
       ],
-      "reviewed_course_urls": [],
+      "reviewed_course_urls": [
+        "https://web.eecs.umich.edu/~justincj/teaching/eecs498/WI2022/assignment1.html",
+        "https://github.com/deepvision-class/starter-code",
+        "https://github.com/deepvision-class/tools"
+      ],
       "additional_source_audit": [
         {
           "url": "https://web.eecs.umich.edu/~justincj/teaching/eecs498/WI2022/",
           "error": "HTTP Error 404: Not Found"
         }
       ],
-      "repository_note": "WI2022官方schedule/assignment1当前均404。旧官方幻灯片指向deepvision-class组织：starter-code仅coutils/setup.py辅助库，tools仅提交结构校验，无A1至A6 notebook完整starter；尚未据此冒充取得实验源码。",
+      "repository_note": "官方组织仅两个仓库，已固定完整文件树：starter-code为8文件coutils辅助库，tools为3文件结构校验工具。WI2022作业介绍仍在搜索缓存，但4个实时官方A1入口均404，未取得ZIP。详见 https://github.com/edidada/langnote/blob/edidada/csdiy-labs-2026/courses/lab-reports/EECS498-source-audit.md 。不以缓存或社区答案充作starter。",
       "source_resolution": {
         "status": "identified-public-helper-repository-not-assignment-starters",
         "evidence": "https://github.com/deepvision-class/starter-code",
-        "verified_at": "2026-11-03"
-      }
+        "verified_at": "2026-11-04"
+      },
+      "source_audit_reports": [
+        "courses/lab-reports/EECS498-source-audit.md"
+      ]
     },
     {
       "id": "CS231",
