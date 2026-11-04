@@ -1,0 +1,188 @@
+{
+  "verified_at": "2026-11-04",
+  "repository": "edidada/caltech-cs122-nanodb-base",
+  "branch": "edidada/hw2",
+  "commit": "f3b9bb2af9f42f6bdd1fcebd88c76229c2bc05f3",
+  "remote_branch_commit": "f3b9bb2af9f42f6bdd1fcebd88c76229c2bc05f3",
+  "run": {
+    "conclusion": "success",
+    "headSha": "f3b9bb2af9f42f6bdd1fcebd88c76229c2bc05f3",
+    "jobs": [
+      {
+        "completedAt": "2026-11-04T10:27:01Z",
+        "conclusion": "success",
+        "databaseId": 126520195513,
+        "name": "sql",
+        "startedAt": "2026-11-04T10:25:11Z",
+        "status": "completed",
+        "steps": [
+          {
+            "completedAt": "2026-11-04T10:25:13Z",
+            "conclusion": "success",
+            "name": "Set up job",
+            "number": 1,
+            "startedAt": "2026-11-04T10:25:11Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-04T10:25:15Z",
+            "conclusion": "success",
+            "name": "Run actions/checkout@v4",
+            "number": 2,
+            "startedAt": "2026-11-04T10:25:13Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-04T10:25:15Z",
+            "conclusion": "success",
+            "name": "Run actions/setup-java@v5",
+            "number": 3,
+            "startedAt": "2026-11-04T10:25:15Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-04T10:25:15Z",
+            "conclusion": "success",
+            "name": "Run actions/setup-python@v5",
+            "number": 4,
+            "startedAt": "2026-11-04T10:25:15Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-04T10:26:00Z",
+            "conclusion": "success",
+            "name": "Maven framework, parser, HW1 and HW2",
+            "number": 5,
+            "startedAt": "2026-11-04T10:25:15Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-04T10:26:05Z",
+            "conclusion": "success",
+            "name": "Run gradle/actions/setup-gradle@v4",
+            "number": 6,
+            "startedAt": "2026-11-04T10:26:00Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-04T10:26:58Z",
+            "conclusion": "success",
+            "name": "Gradle framework, parser, HW1 and HW2",
+            "number": 7,
+            "startedAt": "2026-11-04T10:26:05Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-04T10:26:59Z",
+            "conclusion": "success",
+            "name": "Run actions/upload-artifact@v4",
+            "number": 8,
+            "startedAt": "2026-11-04T10:26:58Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-04T10:27:00Z",
+            "conclusion": "success",
+            "name": "Post Run gradle/actions/setup-gradle@v4",
+            "number": 13,
+            "startedAt": "2026-11-04T10:26:59Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-04T10:27:00Z",
+            "conclusion": "success",
+            "name": "Post Run actions/setup-python@v5",
+            "number": 14,
+            "startedAt": "2026-11-04T10:27:00Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-04T10:27:00Z",
+            "conclusion": "success",
+            "name": "Post Run actions/setup-java@v5",
+            "number": 15,
+            "startedAt": "2026-11-04T10:27:00Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-04T10:27:00Z",
+            "conclusion": "success",
+            "name": "Post Run actions/checkout@v4",
+            "number": 16,
+            "startedAt": "2026-11-04T10:27:00Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-04T10:27:00Z",
+            "conclusion": "success",
+            "name": "Complete job",
+            "number": 17,
+            "startedAt": "2026-11-04T10:27:00Z",
+            "status": "completed"
+          }
+        ],
+        "url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/41814050872/job/126520195513"
+      }
+    ],
+    "status": "completed",
+    "url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/41814050872"
+  },
+  "maven": {
+    "tests": 207,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "gradle": {
+    "tests": 207,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "maven_class_counts": {
+    "edu.caltech.test.nanodb.expressions.TestArithmeticOperator": 5,
+    "edu.caltech.test.nanodb.expressions.TestBooleanOperator": 5,
+    "edu.caltech.test.nanodb.expressions.TestColumnName": 3,
+    "edu.caltech.test.nanodb.expressions.TestDateTimeUtils": 4,
+    "edu.caltech.test.nanodb.expressions.TestInValuesOperator": 1,
+    "edu.caltech.test.nanodb.expressions.TestTupleComparator": 10,
+    "edu.caltech.test.nanodb.expressions.TestTupleLiteral": 4,
+    "edu.caltech.test.nanodb.expressions.TestTypeConverter": 35,
+    "edu.caltech.test.nanodb.functions.TestSimpleFunctions": 3,
+    "edu.caltech.test.nanodb.plannodes.TestTupleBagNode": 3,
+    "edu.caltech.test.nanodb.relations.TestColumnRefs": 5,
+    "edu.caltech.test.nanodb.relations.TestSchema": 4,
+    "edu.caltech.test.nanodb.sql.TestAggregation": 11,
+    "edu.caltech.test.nanodb.sql.TestGroupBy": 6,
+    "edu.caltech.test.nanodb.sql.TestGroupingAndAggregation": 6,
+    "edu.caltech.test.nanodb.sql.TestHaving": 2,
+    "edu.caltech.test.nanodb.sql.TestHw2Lifecycle": 3,
+    "edu.caltech.test.nanodb.sql.TestHw2NaturalUsingJoins": 4,
+    "edu.caltech.test.nanodb.sql.TestHw2Planner": 8,
+    "edu.caltech.test.nanodb.sql.TestInPredicates": 2,
+    "edu.caltech.test.nanodb.sql.TestSelectProject": 3,
+    "edu.caltech.test.nanodb.sql.TestSimpleJoins": 2,
+    "edu.caltech.test.nanodb.sql.TestSimpleSelects": 2,
+    "edu.caltech.test.nanodb.sql.TestStringMatch": 6,
+    "edu.caltech.test.nanodb.sqlparse.TestParserCreateIndex": 3,
+    "edu.caltech.test.nanodb.sqlparse.TestParserCreateTable": 3,
+    "edu.caltech.test.nanodb.sqlparse.TestParserDelete": 2,
+    "edu.caltech.test.nanodb.sqlparse.TestParserExpressions": 2,
+    "edu.caltech.test.nanodb.sqlparse.TestParserInsert": 2,
+    "edu.caltech.test.nanodb.sqlparse.TestParserSelect": 5,
+    "edu.caltech.test.nanodb.sqlparse.TestParserTableUtils": 4,
+    "edu.caltech.test.nanodb.sqlparse.TestParserTransaction": 3,
+    "edu.caltech.test.nanodb.sqlparse.TestParserUpdate": 2,
+    "edu.caltech.test.nanodb.sqlparse.TestParserUtility": 6,
+    "edu.caltech.test.nanodb.storage.TestBufferManager": 2,
+    "edu.caltech.test.nanodb.storage.TestDBFile": 5,
+    "edu.caltech.test.nanodb.storage.TestDBPage": 10,
+    "edu.caltech.test.nanodb.storage.TestFileManager": 2,
+    "edu.caltech.test.nanodb.storage.TestFilePointer": 4,
+    "edu.caltech.test.nanodb.storage.heapfile.TestHeapTableFormat": 6,
+    "edu.caltech.test.nanodb.storage.heapfile.TestIndexedHeap": 5,
+    "edu.caltech.test.nanodb.util.TestArrayUtil": 4
+  },
+  "scope": "framework,parser,hw1,hw2; does not include later HW3-7",
+  "fixture_adaptations_report": "https://github.com/edidada/caltech-cs122-nanodb-base/blob/f3b9bb2af9f42f6bdd1fcebd88c76229c2bc05f3/reports/hw2.md"
+}
