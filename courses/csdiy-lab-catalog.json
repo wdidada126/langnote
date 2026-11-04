@@ -951,7 +951,7 @@
         "https://web.mit.edu/6.102/www/sp26/psets/ps0/"
       ],
       "version_note": "Spring 2026 6.102（原6.031后继）",
-      "repository_note": "官方PS0在github.mit.edu/6102-sp26发放，需要MIT权限；当前后继课使用TypeScript。原6.031 Java资料需单独标历史版本，不冒充2026。",
+      "repository_note": "当前6.102 Spring2026需MIT权限；另核实原CSDIY已引用的[6.005 Spring2016官方PS0–PS4 ZIP](https://github.com/edidada/langnote/blob/edidada/csdiy-labs-2026/courses/lab-reports/MIT6031-source-audit.md)，仅为前身课程历史补充，不替换当期starter。",
       "source_resolution": {
         "status": "identified-authenticated-git",
         "evidence": "https://web.mit.edu/6.102/www/sp26/psets/ps0/",
@@ -1238,6 +1238,68 @@
             "https://web.mit.edu/6.102/www/sp26/psets/ps0/#@drawpersonalart_only_you"
           ]
         }
+      ],
+      "supplementary_official_archives": {
+        "course": "MIT 6.005 Software Construction",
+        "term": "Spring2016",
+        "relationship": "CSDIY原条目已列出的前身课程OCW资料；非6.031/6.102当期starter",
+        "audit_report": "courses/lab-reports/MIT6005-S16-download-audit.json",
+        "downloads": [
+          {
+            "assignment": "ps0",
+            "url": "https://ocw.mit.edu/ans7870/6/6.005/s16/psets/ps0/ps0.zip",
+            "sha256": "62a60c8bdec655ffa01441580cac04895705f5d517ab68edab41efcd0c68c5b6",
+            "bytes": 19500,
+            "java_files": 11,
+            "todo_markers": 9,
+            "official_assignment_page": "https://ocw.mit.edu/ans7870/6/6.005/s16/psets/ps0/",
+            "download_link_on_page": true
+          },
+          {
+            "assignment": "ps1",
+            "url": "https://ocw.mit.edu/ans7870/6/6.005/s16/psets/ps1/ps1.zip",
+            "sha256": "fe0ad6df0e6c552e67f90e8a86301ef31d5a753b19a5d9b26957a7b831a568d1",
+            "bytes": 90646,
+            "java_files": 10,
+            "todo_markers": 3,
+            "official_assignment_page": "https://ocw.mit.edu/ans7870/6/6.005/s16/psets/ps1/",
+            "download_link_on_page": true
+          },
+          {
+            "assignment": "ps2",
+            "url": "https://ocw.mit.edu/ans7870/6/6.005/s16/psets/ps2/ps2.zip",
+            "sha256": "ed7bfc0b93618d94a8249a1d9e7a3e4537d29b021b1f66542668218b4e19e080",
+            "bytes": 19733,
+            "java_files": 10,
+            "todo_markers": 49,
+            "official_assignment_page": "https://ocw.mit.edu/ans7870/6/6.005/s16/psets/ps2/",
+            "download_link_on_page": true
+          },
+          {
+            "assignment": "ps3",
+            "url": "https://ocw.mit.edu/ans7870/6/6.005/s16/psets/ps3/ps3.zip",
+            "sha256": "34149911909271bb9b0b331c0ccfae241719ed1810ec4c957c0109fd4820dd55",
+            "bytes": 1363201,
+            "java_files": 9,
+            "todo_markers": 6,
+            "official_assignment_page": "https://ocw.mit.edu/ans7870/6/6.005/s16/psets/ps3/",
+            "download_link_on_page": true
+          },
+          {
+            "assignment": "ps4",
+            "url": "https://ocw.mit.edu/ans7870/6/6.005/s16/psets/ps4/ps4.zip",
+            "sha256": "0a6582540c691f9055773ec1382fefe41bdcc3d7e33bdeff53ab98fa49aaf312",
+            "bytes": 12354,
+            "java_files": 4,
+            "todo_markers": 20,
+            "official_assignment_page": "https://ocw.mit.edu/ans7870/6/6.005/s16/psets/ps4/",
+            "download_link_on_page": true
+          }
+        ],
+        "status": "五个官方ZIP已下载静态检查，未fork/clone，未实现或运行实验"
+      },
+      "source_audit_reports": [
+        "courses/lab-reports/MIT6031-source-audit.md"
       ]
     },
     {
@@ -4412,12 +4474,15 @@
           "lab_pages": []
         }
       ],
-      "repository_note": "原docs.compilers.cpl.icu证书异常；已找到教师组织courses-at-nju-by-hfwei。compiler-tutorial是2022秋SysY Lab1/2规范，2024-compilers-coding是课堂示例/讲义代码，不冒充完整空白实验框架；尚待确认新版独立starter。与计算机学院C--编译实验区分。",
+      "repository_note": "教师组织compilers-labs-antlr的2021–2022档案只有C--/ANTLR指导文档和代码片段，非2022 SysY框架；2024 coding仍是课堂示例。[本轮来源核查](https://github.com/edidada/langnote/blob/edidada/csdiy-labs-2026/courses/lab-reports/MIT6031-source-audit.md)，未确认新版独立starter。",
       "source_resolution": {
         "status": "identified-official-lab-specifications-and-lecture-code-not-full-starter",
         "evidence": "https://github.com/courses-at-nju-by-hfwei/compiler-tutorial",
         "verified_at": "2026-11-03"
-      }
+      },
+      "source_audit_reports": [
+        "courses/lab-reports/MIT6031-source-audit.md"
+      ]
     },
     {
       "id": "CS420",

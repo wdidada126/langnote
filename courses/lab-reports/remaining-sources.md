@@ -7,11 +7,11 @@
 | 课程 | 发放渠道 / 当前证据 |
 | --- | --- |
 | MIT 6.046: Design and Analysis of Algorithms | 已核实Spring2015 OCW公开版为10份书面problem set，要求算法描述/例子/正确性证明/复杂度并交PDF；唯一ZIP是LaTeX排版模板，不是编程Lab。未确证更近期公开同名代码实验，不把论文题答案或LaTeX模板当作代码starter。 [证据/待复核入口](https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/assignments/) |
-| MIT 6.031: Software Construction | 官方PS0在github.mit.edu/6102-sp26发放，需要MIT权限；当前后继课使用TypeScript。原6.031 Java资料需单独标历史版本，不冒充2026。 [证据/待复核入口](https://web.mit.edu/6.102/www/sp26/psets/ps0/) |
+| MIT 6.031: Software Construction | 当前6.102 Spring2026需MIT权限；另核实原CSDIY已引用的[6.005 Spring2016官方PS0–PS4 ZIP](https://github.com/edidada/langnote/blob/edidada/csdiy-labs-2026/courses/lab-reports/MIT6031-source-audit.md)，仅为前身课程历史补充，不替换当期starter。 [证据/待复核入口](https://web.mit.edu/6.102/www/sp26/psets/ps0/) |
 | CMU 17-803: Empirical Methods | Spring2026官网明确Assignments/private announcements在CMU Canvas发放，阅读材料Google Drive需CMU身份；公开GitHub为课程网站与讲义，不冒充实验starter。 [证据/待复核入口](https://bvasiles.github.io/empirical-methods/) |
 | USTC Computer Networking:A Top-Down Approach | 已读 CSDIY 原文及官方入口；尚待确认具体实验发布页与独立公开 starter。 [证据/待复核入口](http://staff.ustc.edu.cn/~qzheng/teaching.html) |
 | Stanford CS143: Compilers | 2026 PA2/PA3/PA4说明要求登录Stanford myth并运行/afs/ir/class/cs143/bin/pa_fetch。已确认官方发放路径，不将旧社区Cool答案冒充2026 starter。 [证据/待复核入口](https://web.stanford.edu/class/cs143/handouts/PA2.pdf) |
-| NJU 编译原理 | 原docs.compilers.cpl.icu证书异常；已找到教师组织courses-at-nju-by-hfwei。compiler-tutorial是2022秋SysY Lab1/2规范，2024-compilers-coding是课堂示例/讲义代码，不冒充完整空白实验框架；尚待确认新版独立starter。与计算机学院C--编译实验区分。 [证据/待复核入口](https://github.com/courses-at-nju-by-hfwei/compiler-tutorial) |
+| NJU 编译原理 | 教师组织compilers-labs-antlr的2021–2022档案只有C--/ANTLR指导文档和代码片段，非2022 SysY框架；2024 coding仍是课堂示例。[本轮来源核查](https://github.com/edidada/langnote/blob/edidada/csdiy-labs-2026/courses/lab-reports/MIT6031-source-audit.md)，未确认新版独立starter。 [证据/待复核入口](https://github.com/courses-at-nju-by-hfwei/compiler-tutorial) |
 | SJTU 编译原理 | 官方指南要求注册课程GitLab https://ipads.sjtu.edu.cn:2025 后获取course/materials；提交仓库要求Private。已找到官方发放渠道，尚未以课程身份登录，不能公开fork未知材料。 [证据/待复核入口](https://ipads.sjtu.edu.cn/courses/compilers/labs/tutorial.html) |
 | Cambridge: Semantics of Programming Languages | 已确认当期课程材料；公开L1 OCaml/Java/SML与L2 SML为model implementations，不是待填空Lab模板，未计为本人实现。 [证据/待复核入口](https://www.cl.cam.ac.uk/teaching/2526/Semantics/materials.html) |
 | Stanford CS148 | 已核对 Fall2026 当前课程（非旧 Summer26）：HW1～HW8 + Final Project；HW1 PDF 的示例工程 DemoStart/DemoFinished 通过要求 Stanford 邮箱登录的 Google Drive 发放，另有现场演示/问答评分。公开测试脚本不等同完整实验框架；未取得独立公开 starter。11月10日/17日的HW7/8尚未到发布日。 [证据/待复核入口](https://web.stanford.edu/class/cs148/hws/cs148-hw1.pdf) |
