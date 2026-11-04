@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-03",
+  "as_of": "2026-11-04",
   "scope": "原 csdiy.md 中 83 门明确课程；学习路线图和大语言模型为主题入口，另列待展开",
   "courses": [
     {
@@ -4064,17 +4064,17 @@
           "verified_at": "2026-11-03",
           "fork": "https://github.com/edidada/caltech-cs122-nanodb-base",
           "local_path": "D:\\develops\\git\\github\\java\\caltech-cs122-nanodb-base",
-          "work_branch": "edidada/cs122-labs",
-          "local_commit": "a584e359c73b77f1a09e85ca5262cf2bb2e9dc16",
+          "work_branch": "edidada/hw1",
+          "local_commit": "e0a20e3e78100e96e6a1d27ba4b24928cd3fd4ce",
           "checkout_status": "官方GitLab完整历史已镜像到GitHub并本地检出实验分支",
-          "labs_status": "作业未实现；JDK17 Maven/Gradle原framework/parser各138测试通过",
+          "labs_status": "HW1存储层完成：JDK17 Maven/Gradle各149项、65536页边界与官方20k/50k/50k-delete全量对照通过；HW2-7和2挑战未实现，非私有课程评分",
           "mirror_commit": "366f2bbf4bb7a5e8658260c54c7981ac947d907e",
           "preparation_run_url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/41660223937"
         }
       ],
-      "status": "官方公开历史实验框架已核实并同步",
-      "labs_status": "官方Winter2019框架JDK17 Maven/Gradle基础及解析器各138测试通过；7个作业/2挑战未实现",
-      "verified_at": "2026-11-03",
+      "status": "官方历史框架已同步；HW1公开自测完成",
+      "labs_status": "HW1存储层完成：JDK17 Maven/Gradle各149项、65536页边界与官方20k/50k/50k-delete全量对照通过；HW2-7和2挑战未实现，非私有课程评分",
+      "verified_at": "2026-11-04",
       "csdiy_source_path": "docs/数据库系统/CS122.md",
       "csdiy_source_blob": "a14165d422f140f2ef713289cde51b7f67b4784f",
       "current_document_github_links": [],
@@ -4092,7 +4092,8 @@
       "reviewed_course_urls": [
         "https://courses.cms.caltech.edu/cs122/assignments/intro.html",
         "https://gitlab.caltech.edu/api/v4/projects/421",
-        "https://gitlab.caltech.edu/cs122-19wi/nanodb-base"
+        "https://gitlab.caltech.edu/cs122-19wi/nanodb-base",
+        "https://courses.cms.caltech.edu/cs122/assignments/lab1.html"
       ],
       "additional_source_audit": [
         {
@@ -4105,7 +4106,16 @@
         "status": "verified-public-official-gitlab-starter-mirrored",
         "evidence": "https://gitlab.caltech.edu/cs122-19wi/nanodb-base",
         "verified_at": "2026-11-03"
-      }
+      },
+      "lab_results": [
+        {
+          "lab": "hw1-storage",
+          "commit": "e0a20e3e78100e96e6a1d27ba4b24928cd3fd4ce",
+          "status": "Maven/Gradle各149项通过；全部八种页大小、64KiB缓存、实际65536页边界；三份官方完整SQL与独立全表哈希一致，读页减少97.58-99.03%，文件增0.24-0.61%；写入及估算距离增加如实记录，非课程私有评分",
+          "report": "https://github.com/edidada/caltech-cs122-nanodb-base/blob/edidada/hw1/reports/hw1.md",
+          "run_url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/41743515707"
+        }
+      ]
     },
     {
       "id": "CS346",
