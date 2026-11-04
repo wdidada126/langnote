@@ -4141,16 +4141,16 @@
           "verified_at": "2026-11-03",
           "fork": "https://github.com/edidada/caltech-cs122-nanodb-base",
           "local_path": "D:\\develops\\git\\github\\java\\caltech-cs122-nanodb-base",
-          "work_branch": "edidada/hw3",
-          "local_commit": "10e9f6903b65f41a338dc026dea70abda56335f9",
+          "work_branch": "edidada/hw5",
+          "local_commit": "dee0dded076e50b5f1177c818fbbbdaa9f6fea2d",
           "checkout_status": "官方GitLab完整历史已镜像到GitHub并本地检出实验分支",
-          "labs_status": "HW1存储、HW2查询与HW3统计/成本完成；JDK17 Maven/Gradle最终各215项及完整stores-28K十一查询通过；HW4-7及2挑战未完成，非私有评分",
+          "labs_status": "HW1-5公开自学验收完成；HW4/HW5最终双构建各221/244项及完整stores-28K十三查询通过；HW6-7及2挑战未完成，非学校私有评分",
           "mirror_commit": "366f2bbf4bb7a5e8658260c54c7981ac947d907e",
           "preparation_run_url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/41660223937"
         }
       ],
       "status": "官方历史框架已同步；HW1-HW3公开自测完成",
-      "labs_status": "HW1存储、HW2查询与HW3统计/成本完成；JDK17 Maven/Gradle最终各215项及完整stores-28K十一查询通过；HW4-7及2挑战未完成，非私有评分",
+      "labs_status": "HW1-5公开自学验收完成；HW4/HW5最终双构建各221/244项及完整stores-28K十三查询通过；HW6-7及2挑战未完成，非学校私有评分",
       "verified_at": "2026-11-04",
       "csdiy_source_path": "docs/数据库系统/CS122.md",
       "csdiy_source_blob": "a14165d422f140f2ef713289cde51b7f67b4784f",
@@ -4207,7 +4207,24 @@
           "status": "单遍统计持久化、选择率/统计传播/节点成本；双构建各215项含前置通过；完整stores-28K四表和11查询，原/改写全结果哈希一致，Oregon实际7行；均匀假设误差如实记录",
           "report": "https://github.com/edidada/caltech-cs122-nanodb-base/blob/edidada/hw3/reports/hw3.md",
           "run_url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/41817091763"
+        },
+        {
+          "lab": "hw4-join-optimizer",
+          "commit": "b73cbcab5629a32ce4d8440d53893db6b779a9d1",
+          "status": "左深子集DP、最早谓词下推、外连接边界与列序；双构建各221项含前置通过，完整stores-28K十三查询，24顺序独立成本枚举与全结果哈希通过；非学校私有评分",
+          "report": "https://github.com/edidada/caltech-cs122-nanodb-base/blob/edidada/hw4/reports/hw4.md",
+          "run_url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/41852238619"
+        },
+        {
+          "lab": "hw5-advanced-subqueries",
+          "commit": "dee0dded076e50b5f1177c818fbbbdaa9f6fea2d",
+          "status": "递归子查询规划、相关/祖父环境、SELECT/WHERE/HAVING、三值IN与资源释放、表达式CPU/I/O成本；双构建各244项含前置通过，完整数据十三查询及同模型成本比较通过；标量零行按框架报错，非完整SQL或私有评分",
+          "report": "https://github.com/edidada/caltech-cs122-nanodb-base/blob/edidada/hw5/reports/hw5.md",
+          "run_url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/41852720119"
         }
+      ],
+      "source_audit_reports": [
+        "courses/lab-reports/CS122-HW4-HW5.md"
       ]
     },
     {
