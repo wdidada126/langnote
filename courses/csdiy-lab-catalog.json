@@ -3753,12 +3753,27 @@
           "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1028)>"
         }
       ],
-      "reviewed_course_urls": [],
+      "reviewed_course_urls": [
+        "http://staff.ustc.edu.cn/~qzheng/cn.zip",
+        "https://www.icourse163.org/course/USTC-1463123169?tid=1475610452",
+        "https://if.ustc.edu.cn/course",
+        "https://opennetlab.github.io/OpenNetLab-Edu-Doc/html/index.html"
+      ],
       "additional_source_audit": [
         {
           "url": "https://staff.ustc.edu.cn/~qzheng/teaching.html",
           "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1028)>"
         }
+      ],
+      "repository_note": "原课程 cn.zip 已实际下载核验：7份PDF、零代码；同名社区成品和其他教师的USTC网络实验不能充作本课starter。详见 https://github.com/edidada/langnote/blob/edidada/csdiy-labs-2026/courses/lab-reports/USTC-topdown-source-audit.md 。仍待确认独立公开实验框架。",
+      "source_resolution": {
+        "status": "verified-official-download-slides-not-lab-starter",
+        "evidence": "http://staff.ustc.edu.cn/~qzheng/cn.zip",
+        "verified_at": "2026-11-04",
+        "audit": "courses/lab-reports/USTC-topdown-source-audit.json"
+      },
+      "source_audit_reports": [
+        "courses/lab-reports/USTC-topdown-source-audit.md"
       ]
     },
     {
