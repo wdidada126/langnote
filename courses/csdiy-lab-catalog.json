@@ -4172,7 +4172,9 @@
         "https://gitlab.caltech.edu/cs122-19wi/nanodb-base",
         "https://courses.cms.caltech.edu/cs122/assignments/lab1.html",
         "https://courses.cms.caltech.edu/cs122/assignments/lab2.html",
-        "https://courses.cms.caltech.edu/cs122/assignments/lab3.html"
+        "https://courses.cms.caltech.edu/cs122/assignments/lab3.html",
+        "https://courses.cms.caltech.edu/cs122/assignments/challenge1.html",
+        "https://courses.cms.caltech.edu/cs122/assignments/challenge2.html"
       ],
       "additional_source_audit": [
         {
@@ -4232,16 +4234,17 @@
       ],
       "source_audit_reports": [
         "courses/lab-reports/CS122-HW4-HW5.md",
-        "courses/lab-reports/CS122-HW6.md"
+        "courses/lab-reports/CS122-HW6.md",
+        "courses/lab-reports/CS122-challenges.md"
       ],
       "lab_work_in_progress": [
         {
           "lab": "hw7-wal-recovery",
           "branch": "edidada/hw7",
-          "commit": "862eea868cf19987cdd2564b586152af8ac19154",
-          "status": "当前HEAD双构建各264项零失败零跳过，提交/回滚、Runtime.halt后redo/undo、13查询哈希通过；默认配置、跨日志文件等仍待补，不计验收完成",
+          "commit": "8d7fc3289d7ebc63df08087cee3c2bba75cb0c3f",
+          "status": "已补默认事务配置、真实跨10MiB日志、缓存写回顺序/失败重试及事务ID重启检查；最终HEAD Maven阶段通过，Gradle与完整查询待终态，未验收",
           "report": "https://github.com/edidada/caltech-cs122-nanodb-base/blob/edidada/hw7/reports/hw7.md",
-          "run_url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42016106554",
+          "run_url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42019647320",
           "ci_snapshot": "courses/lab-reports/CS122-HW7-progress-CI.json"
         }
       ]

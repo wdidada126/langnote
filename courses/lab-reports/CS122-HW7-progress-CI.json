@@ -1,146 +1,125 @@
 {
-  "conclusion": "success",
-  "databaseId": 42016106554,
-  "headSha": "862eea868cf19987cdd2564b586152af8ac19154",
+  "conclusion": "",
+  "databaseId": 42019647320,
+  "headSha": "8d7fc3289d7ebc63df08087cee3c2bba75cb0c3f",
   "jobs": [
     {
-      "completedAt": "2026-11-05T11:13:32Z",
-      "conclusion": "success",
-      "databaseId": 127206922832,
+      "completedAt": "0001-01-01T00:00:00Z",
+      "conclusion": "",
+      "databaseId": 127218892745,
       "name": "sql",
-      "startedAt": "2026-11-05T11:05:45Z",
-      "status": "completed",
+      "startedAt": "2026-11-05T11:31:31Z",
+      "status": "in_progress",
       "steps": [
         {
-          "completedAt": "2026-11-05T11:05:50Z",
+          "completedAt": "2026-11-05T11:31:34Z",
           "conclusion": "success",
           "name": "Set up job",
           "number": 1,
-          "startedAt": "2026-11-05T11:05:46Z",
+          "startedAt": "2026-11-05T11:31:32Z",
           "status": "completed"
         },
         {
-          "completedAt": "2026-11-05T11:05:55Z",
+          "completedAt": "2026-11-05T11:31:36Z",
           "conclusion": "success",
           "name": "Run actions/checkout@v4",
           "number": 2,
-          "startedAt": "2026-11-05T11:05:50Z",
+          "startedAt": "2026-11-05T11:31:34Z",
           "status": "completed"
         },
         {
-          "completedAt": "2026-11-05T11:05:55Z",
+          "completedAt": "2026-11-05T11:31:36Z",
           "conclusion": "success",
           "name": "Run actions/setup-java@v5",
           "number": 3,
-          "startedAt": "2026-11-05T11:05:55Z",
+          "startedAt": "2026-11-05T11:31:36Z",
           "status": "completed"
         },
         {
-          "completedAt": "2026-11-05T11:05:55Z",
+          "completedAt": "2026-11-05T11:31:36Z",
           "conclusion": "success",
           "name": "Run actions/setup-python@v5",
           "number": 4,
-          "startedAt": "2026-11-05T11:05:55Z",
+          "startedAt": "2026-11-05T11:31:36Z",
           "status": "completed"
         },
         {
-          "completedAt": "2026-11-05T11:09:02Z",
+          "completedAt": "2026-11-05T11:34:34Z",
           "conclusion": "success",
           "name": "Maven framework, parser, HW1 through HW7",
           "number": 5,
-          "startedAt": "2026-11-05T11:05:55Z",
+          "startedAt": "2026-11-05T11:31:36Z",
           "status": "completed"
         },
         {
-          "completedAt": "2026-11-05T11:09:09Z",
+          "completedAt": "2026-11-05T11:34:41Z",
           "conclusion": "success",
           "name": "Run gradle/actions/setup-gradle@v4",
           "number": 6,
-          "startedAt": "2026-11-05T11:09:02Z",
+          "startedAt": "2026-11-05T11:34:34Z",
           "status": "completed"
         },
         {
-          "completedAt": "2026-11-05T11:12:39Z",
-          "conclusion": "success",
+          "completedAt": "0001-01-01T00:00:00Z",
+          "conclusion": "",
           "name": "Gradle framework, parser, HW1 through HW7",
           "number": 7,
-          "startedAt": "2026-11-05T11:09:09Z",
-          "status": "completed"
+          "startedAt": "2026-11-05T11:34:41Z",
+          "status": "in_progress"
         },
         {
-          "completedAt": "2026-11-05T11:13:25Z",
-          "conclusion": "success",
+          "completedAt": "0001-01-01T00:00:00Z",
+          "conclusion": "",
           "name": "Official stores-28K optimizer and query-order experiments",
           "number": 8,
-          "startedAt": "2026-11-05T11:12:39Z",
-          "status": "completed"
+          "startedAt": "0001-01-01T00:00:00Z",
+          "status": "pending"
         },
         {
-          "completedAt": "2026-11-05T11:13:27Z",
-          "conclusion": "success",
+          "completedAt": "0001-01-01T00:00:00Z",
+          "conclusion": "",
           "name": "Run actions/upload-artifact@v4",
           "number": 9,
-          "startedAt": "2026-11-05T11:13:25Z",
-          "status": "completed"
+          "startedAt": "0001-01-01T00:00:00Z",
+          "status": "pending"
         },
         {
-          "completedAt": "2026-11-05T11:13:27Z",
-          "conclusion": "success",
+          "completedAt": "0001-01-01T00:00:00Z",
+          "conclusion": "",
           "name": "Post Run gradle/actions/setup-gradle@v4",
           "number": 15,
-          "startedAt": "2026-11-05T11:13:27Z",
-          "status": "completed"
+          "startedAt": "0001-01-01T00:00:00Z",
+          "status": "pending"
         },
         {
-          "completedAt": "2026-11-05T11:13:27Z",
-          "conclusion": "success",
+          "completedAt": "0001-01-01T00:00:00Z",
+          "conclusion": "",
           "name": "Post Run actions/setup-python@v5",
           "number": 16,
-          "startedAt": "2026-11-05T11:13:27Z",
-          "status": "completed"
+          "startedAt": "0001-01-01T00:00:00Z",
+          "status": "pending"
         },
         {
-          "completedAt": "2026-11-05T11:13:27Z",
-          "conclusion": "success",
+          "completedAt": "0001-01-01T00:00:00Z",
+          "conclusion": "",
           "name": "Post Run actions/setup-java@v5",
           "number": 17,
-          "startedAt": "2026-11-05T11:13:27Z",
-          "status": "completed"
+          "startedAt": "0001-01-01T00:00:00Z",
+          "status": "pending"
         },
         {
-          "completedAt": "2026-11-05T11:13:27Z",
-          "conclusion": "success",
+          "completedAt": "0001-01-01T00:00:00Z",
+          "conclusion": "",
           "name": "Post Run actions/checkout@v4",
           "number": 18,
-          "startedAt": "2026-11-05T11:13:27Z",
-          "status": "completed"
-        },
-        {
-          "completedAt": "2026-11-05T11:13:27Z",
-          "conclusion": "success",
-          "name": "Complete job",
-          "number": 19,
-          "startedAt": "2026-11-05T11:13:27Z",
-          "status": "completed"
+          "startedAt": "0001-01-01T00:00:00Z",
+          "status": "pending"
         }
       ],
-      "url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42016106554/job/127206922832"
+      "url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42019647320/job/127218892745"
     }
   ],
-  "status": "completed",
-  "url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42016106554",
-  "artifact_verification": {
-    "maven_tests": 264,
-    "gradle_tests": 264,
-    "failures": 0,
-    "errors": 0,
-    "skipped": 0,
-    "queries": 13,
-    "hw7_tests": [
-      "testCommitRollbackAndRestartWithRealLogging",
-      "testCommittedWALReplaysWithoutDataFlush",
-      "testUncommittedFlushedDataIsUndone"
-    ]
-  },
-  "assignment_acceptance": "incomplete: default settings, cross-file and further requirement verification pending"
+  "status": "in_progress",
+  "url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42019647320",
+  "assignment_acceptance": "pending final HEAD workflow and XML verification"
 }
