@@ -1,0 +1,285 @@
+{
+  "conclusion": "success",
+  "databaseId": 42042508477,
+  "headSha": "34da7072833d61e004ee0e7dfe5f4f34a80d8e30",
+  "jobs": [
+    {
+      "completedAt": "2026-11-05T14:30:08Z",
+      "conclusion": "success",
+      "databaseId": 127296701223,
+      "name": "tpch",
+      "startedAt": "2026-11-05T14:10:59Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-11-05T14:11:02Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-11-05T14:11:00Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-05T14:11:03Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@v4",
+          "number": 2,
+          "startedAt": "2026-11-05T14:11:02Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-05T14:11:03Z",
+          "conclusion": "success",
+          "name": "Run actions/setup-java@v5",
+          "number": 3,
+          "startedAt": "2026-11-05T14:11:03Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-05T14:11:04Z",
+          "conclusion": "success",
+          "name": "Run actions/setup-python@v5",
+          "number": 4,
+          "startedAt": "2026-11-05T14:11:03Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-05T14:16:39Z",
+          "conclusion": "success",
+          "name": "Maven all labs and index transaction integration",
+          "number": 5,
+          "startedAt": "2026-11-05T14:11:04Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-05T14:16:44Z",
+          "conclusion": "success",
+          "name": "Run gradle/actions/setup-gradle@v4",
+          "number": 6,
+          "startedAt": "2026-11-05T14:16:39Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-05T14:23:18Z",
+          "conclusion": "success",
+          "name": "Gradle all labs and index transaction integration",
+          "number": 7,
+          "startedAt": "2026-11-05T14:16:44Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-05T14:24:36Z",
+          "conclusion": "success",
+          "name": "Official full stores regression",
+          "number": 8,
+          "startedAt": "2026-11-05T14:23:18Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-05T14:30:03Z",
+          "conclusion": "success",
+          "name": "Official SF0.01 full-feature import, ANALYZE, restart and verification",
+          "number": 9,
+          "startedAt": "2026-11-05T14:24:36Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-05T14:30:05Z",
+          "conclusion": "success",
+          "name": "Run actions/upload-artifact@v4",
+          "number": 10,
+          "startedAt": "2026-11-05T14:30:03Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-05T14:30:05Z",
+          "conclusion": "success",
+          "name": "Post Run gradle/actions/setup-gradle@v4",
+          "number": 17,
+          "startedAt": "2026-11-05T14:30:05Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-05T14:30:06Z",
+          "conclusion": "success",
+          "name": "Post Run actions/setup-python@v5",
+          "number": 18,
+          "startedAt": "2026-11-05T14:30:05Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-05T14:30:06Z",
+          "conclusion": "success",
+          "name": "Post Run actions/setup-java@v5",
+          "number": 19,
+          "startedAt": "2026-11-05T14:30:06Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-05T14:30:06Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@v4",
+          "number": 20,
+          "startedAt": "2026-11-05T14:30:06Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-05T14:30:06Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 21,
+          "startedAt": "2026-11-05T14:30:06Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42042508477/job/127296701223"
+    }
+  ],
+  "status": "completed",
+  "url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42042508477",
+  "artifact_verification": {
+    "commit": "34da7072833d61e004ee0e7dfe5f4f34a80d8e30",
+    "local_sha": "34da7072833d61e004ee0e7dfe5f4f34a80d8e30",
+    "remote_sha": "34da7072833d61e004ee0e7dfe5f4f34a80d8e30",
+    "run_url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42042508477",
+    "tests": {
+      "target/surefire-reports": {
+        "totals": {
+          "tests": 276,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "challenge1_testcases": [
+          {
+            "classname": "edu.caltech.test.nanodb.transactions.TestChallenge1Numeric",
+            "name": "testSignedNumericSurvivesPhysicalReopen",
+            "seconds": "0.002"
+          },
+          {
+            "classname": "edu.caltech.test.nanodb.transactions.TestChallenge1Indexes",
+            "name": "testIndexedCrashRedo",
+            "seconds": "15.256"
+          },
+          {
+            "classname": "edu.caltech.test.nanodb.transactions.TestChallenge1Indexes",
+            "name": "testIndexedCrashUndo",
+            "seconds": "14.183"
+          },
+          {
+            "classname": "edu.caltech.test.nanodb.transactions.TestChallenge1Indexes",
+            "name": "testIndexedPrimaryAndForeignConstraints",
+            "seconds": "0.019"
+          },
+          {
+            "classname": "edu.caltech.test.nanodb.transactions.TestChallenge1Indexes",
+            "name": "testRollbackAndRestartRestoreAllIndexEntries",
+            "seconds": "11.032"
+          },
+          {
+            "classname": "edu.caltech.test.nanodb.transactions.TestChallenge1Indexes",
+            "name": "testStrictPoolIncludesWritebackScratch",
+            "seconds": "0.002"
+          }
+        ],
+        "original_btree_tests": [
+          "testBTreeTableMultiLevelInsertDelete",
+          "testBTreeTableOnePageInsert",
+          "testBTreeTableOnePageInsertDelete",
+          "testBTreeTableThreeLevelInsert",
+          "testBTreeTableThreeLevelInsertDelete",
+          "testBTreeTableTwoLevelInsert",
+          "testBTreeTableTwoLevelInsertDelete",
+          "testBTreeTableTwoPageInsert",
+          "testBTreeTableTwoPageInsertDelete"
+        ],
+        "index_ops_tests": [
+          "testCreateNormalIndex",
+          "testCreateSameColIndex",
+          "testCreateSameIndex",
+          "testDropNormalIndex"
+        ]
+      },
+      "build/test-results/test": {
+        "totals": {
+          "tests": 276,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "challenge1_testcases": [
+          {
+            "classname": "edu.caltech.test.nanodb.transactions.TestChallenge1Indexes",
+            "name": "testIndexedCrashRedo",
+            "seconds": "6.319"
+          },
+          {
+            "classname": "edu.caltech.test.nanodb.transactions.TestChallenge1Indexes",
+            "name": "testIndexedCrashUndo",
+            "seconds": "5.387"
+          },
+          {
+            "classname": "edu.caltech.test.nanodb.transactions.TestChallenge1Indexes",
+            "name": "testIndexedPrimaryAndForeignConstraints",
+            "seconds": "0.036"
+          },
+          {
+            "classname": "edu.caltech.test.nanodb.transactions.TestChallenge1Indexes",
+            "name": "testRollbackAndRestartRestoreAllIndexEntries",
+            "seconds": "14.741"
+          },
+          {
+            "classname": "edu.caltech.test.nanodb.transactions.TestChallenge1Indexes",
+            "name": "testStrictPoolIncludesWritebackScratch",
+            "seconds": "0.004"
+          },
+          {
+            "classname": "edu.caltech.test.nanodb.transactions.TestChallenge1Numeric",
+            "name": "testSignedNumericSurvivesPhysicalReopen",
+            "seconds": "0.002"
+          }
+        ],
+        "original_btree_tests": [
+          "testBTreeTableMultiLevelInsertDelete",
+          "testBTreeTableOnePageInsert",
+          "testBTreeTableOnePageInsertDelete",
+          "testBTreeTableThreeLevelInsert",
+          "testBTreeTableThreeLevelInsertDelete",
+          "testBTreeTableTwoLevelInsert",
+          "testBTreeTableTwoLevelInsertDelete",
+          "testBTreeTableTwoPageInsert",
+          "testBTreeTableTwoPageInsertDelete"
+        ],
+        "index_ops_tests": [
+          "testCreateNormalIndex",
+          "testCreateSameColIndex",
+          "testCreateSameIndex",
+          "testDropNormalIndex"
+        ]
+      }
+    },
+    "official_rows": 86805,
+    "official_tables": 8,
+    "all_hashes_match": true,
+    "all_indexes_match": true,
+    "stores_queries": 13,
+    "features": {
+      "transactions": true,
+      "indexes": true,
+      "keyConstraints": true,
+      "flushAfterCmd": false
+    },
+    "bufferPoolBytes": 10485760,
+    "peakPoolBytes": 10223616,
+    "loadTransactions": 8,
+    "seconds": {
+      "load": 276.144668,
+      "analyze": 0.203868,
+      "shutdown": 0.006352,
+      "restart": 4.961966,
+      "timedTotal": 281.316854
+    },
+    "datafilesBytes": 1181122560
+  },
+  "acceptance_scope": "official SF0.01 full-feature single-writer self-study; not a private grade or TPC certification"
+}
