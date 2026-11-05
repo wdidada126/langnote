@@ -1,46 +1,46 @@
 {
   "conclusion": "",
-  "databaseId": 42039939620,
-  "headSha": "d39174a0d5e84aa7908f41f1aece956b863aba83",
+  "databaseId": 42042508477,
+  "headSha": "34da7072833d61e004ee0e7dfe5f4f34a80d8e30",
   "jobs": [
     {
       "completedAt": "0001-01-01T00:00:00Z",
       "conclusion": "",
-      "databaseId": 127287786781,
+      "databaseId": 127296701223,
       "name": "tpch",
-      "startedAt": "2026-11-05T13:54:30Z",
+      "startedAt": "2026-11-05T14:10:59Z",
       "status": "in_progress",
       "steps": [
         {
-          "completedAt": "2026-11-05T13:54:33Z",
+          "completedAt": "2026-11-05T14:11:02Z",
           "conclusion": "success",
           "name": "Set up job",
           "number": 1,
-          "startedAt": "2026-11-05T13:54:31Z",
+          "startedAt": "2026-11-05T14:11:00Z",
           "status": "completed"
         },
         {
-          "completedAt": "2026-11-05T13:54:36Z",
+          "completedAt": "2026-11-05T14:11:03Z",
           "conclusion": "success",
           "name": "Run actions/checkout@v4",
           "number": 2,
-          "startedAt": "2026-11-05T13:54:33Z",
+          "startedAt": "2026-11-05T14:11:02Z",
           "status": "completed"
         },
         {
-          "completedAt": "2026-11-05T13:54:36Z",
+          "completedAt": "2026-11-05T14:11:03Z",
           "conclusion": "success",
           "name": "Run actions/setup-java@v5",
           "number": 3,
-          "startedAt": "2026-11-05T13:54:36Z",
+          "startedAt": "2026-11-05T14:11:03Z",
           "status": "completed"
         },
         {
-          "completedAt": "2026-11-05T13:54:37Z",
+          "completedAt": "2026-11-05T14:11:04Z",
           "conclusion": "success",
           "name": "Run actions/setup-python@v5",
           "number": 4,
-          "startedAt": "2026-11-05T13:54:36Z",
+          "startedAt": "2026-11-05T14:11:03Z",
           "status": "completed"
         },
         {
@@ -48,7 +48,7 @@
           "conclusion": "",
           "name": "Maven all labs and index transaction integration",
           "number": 5,
-          "startedAt": "2026-11-05T13:54:37Z",
+          "startedAt": "2026-11-05T14:11:04Z",
           "status": "in_progress"
         },
         {
@@ -116,19 +116,10 @@
           "status": "pending"
         }
       ],
-      "url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42039939620/job/127287786781"
+      "url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42042508477/job/127296701223"
     }
   ],
   "status": "in_progress",
-  "url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42039939620",
-  "prior_run": {
-    "id": 42037762226,
-    "commit": "161ff84cd43f7317cc8bd2e8c266c4bcfe4d46b5",
-    "conclusion": "failure",
-    "maven_tests": 274,
-    "gradle_tests": 274,
-    "failures": 0,
-    "skipped": 0,
-    "failed_step": "official input download: unable to get local issuer certificate"
-  }
+  "url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42042508477",
+  "prior_content_failure": "courses/lab-reports/CS122-Challenge1-failed-numeric.json"
 }

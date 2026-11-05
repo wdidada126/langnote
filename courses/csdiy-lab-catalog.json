@@ -4243,16 +4243,17 @@
         "courses/lab-reports/CS122-HW4-HW5.md",
         "courses/lab-reports/CS122-HW6.md",
         "courses/lab-reports/CS122-challenges.md",
-        "courses/lab-reports/CS122-HW7.md"
+        "courses/lab-reports/CS122-HW7.md",
+        "courses/lab-reports/CS122-Challenge1.md"
       ],
       "lab_work_in_progress": [
         {
           "lab": "challenge1-tpch-import",
           "branch": "edidada/challenge1",
-          "commit": "d39174a0d5e84aa7908f41f1aece956b863aba83",
-          "status": "首轮双构建各274项/四项全特性索引集成及stores通过，输入下载证书issuer失败；已补固定SHA回退及包含恢复阶段的严格10MiB总池预留/峰值与第五项测试，最新CI进行中未验收",
+          "commit": "34da7072833d61e004ee0e7dfe5f4f34a80d8e30",
+          "status": "完整八表导入/恢复/COUNT/索引通过但独立哈希发现supplier/customer负NUMERIC编码错误；已修符号扩展，新增物理持久化边界用例；严格10MiB总池与8次表事务保留，最新预计276项及完整数据CI进行中，未验收",
           "report": "https://github.com/edidada/caltech-cs122-nanodb-base/blob/edidada/challenge1/reports/challenge1.md",
-          "run_url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42039939620",
+          "run_url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42042508477",
           "ci_snapshot": "courses/lab-reports/CS122-Challenge1-progress-CI.json"
         }
       ]
