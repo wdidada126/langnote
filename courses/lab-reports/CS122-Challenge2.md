@@ -13,3 +13,9 @@
 独立DuckDB1.4.1版本已核实存在，脚本从官方固定INSERT和类型另建数据库，逐查询独立进程120秒。双方成功才比较完整有序行，保留重复和NULL；数值列按DuckDB元数据采用相对1e-7/绝对1e-5误差，字符串精确比较。排序同值行可能保守地报不匹配，不将其隐藏。矩阵分别记录执行状态和oracle状态，执行器成功不代表实验完成。
 
 Actions入口串联原所有回归、Challenge1全特性内容核验及22查询双引擎矩阵，并上传全部产物。Python只做AST检查，本地没有安装DuckDB或执行SQL/Java。最新推送仍因CLI缺workflow scope被GitHub明确拒绝，当前没有可用分支连接器。远端CI、实际query结果、CASE/EXTRACT/视图等功能仍待完成；累计62项不增加。
+
+## 时间及CASE实现进度
+
+0397012补通用EXTRACT年/月/日/时/分/小数秒，DATE/TIME/TIMESTAMP字面量与外部单位INTERVAL，附闰日、跨年、NULL、非法日期和不兼容字段测试。ac4bb879d61932d208d2cca5238c16a245aab0eb新增CaseOperator，支持searched/simple、多分支/嵌套、ELSE省略NULL、首次匹配短路、表达式遍历/深克隆及类型合并；SQL用例覆盖未选中除零、数值提升和SUM(CASE...)。
+
+本轮仅源码及git diff静态检查，没有本地编译或运行数据库。新增测试尚无CI证据，不将源码实现等同于TPC-H查询正确运行。当前视图未实现，完整22条矩阵和独立oracle尚未执行。发布连接器当前不可用，CLI仍缺workflow scope；不覆盖已有实验分支。完成数仍62项。
