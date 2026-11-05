@@ -1,71 +1,71 @@
 {
   "conclusion": "",
-  "databaseId": 42037762226,
-  "headSha": "161ff84cd43f7317cc8bd2e8c266c4bcfe4d46b5",
+  "databaseId": 42039939620,
+  "headSha": "d39174a0d5e84aa7908f41f1aece956b863aba83",
   "jobs": [
     {
       "completedAt": "0001-01-01T00:00:00Z",
       "conclusion": "",
-      "databaseId": 127280261123,
+      "databaseId": 127287786781,
       "name": "tpch",
-      "startedAt": "2026-11-05T13:39:57Z",
+      "startedAt": "2026-11-05T13:54:30Z",
       "status": "in_progress",
       "steps": [
         {
-          "completedAt": "2026-11-05T13:40:01Z",
+          "completedAt": "2026-11-05T13:54:33Z",
           "conclusion": "success",
           "name": "Set up job",
           "number": 1,
-          "startedAt": "2026-11-05T13:39:58Z",
+          "startedAt": "2026-11-05T13:54:31Z",
           "status": "completed"
         },
         {
-          "completedAt": "2026-11-05T13:40:03Z",
+          "completedAt": "2026-11-05T13:54:36Z",
           "conclusion": "success",
           "name": "Run actions/checkout@v4",
           "number": 2,
-          "startedAt": "2026-11-05T13:40:01Z",
+          "startedAt": "2026-11-05T13:54:33Z",
           "status": "completed"
         },
         {
-          "completedAt": "2026-11-05T13:40:03Z",
+          "completedAt": "2026-11-05T13:54:36Z",
           "conclusion": "success",
           "name": "Run actions/setup-java@v5",
           "number": 3,
-          "startedAt": "2026-11-05T13:40:03Z",
+          "startedAt": "2026-11-05T13:54:36Z",
           "status": "completed"
         },
         {
-          "completedAt": "2026-11-05T13:40:03Z",
+          "completedAt": "2026-11-05T13:54:37Z",
           "conclusion": "success",
           "name": "Run actions/setup-python@v5",
           "number": 4,
-          "startedAt": "2026-11-05T13:40:03Z",
+          "startedAt": "2026-11-05T13:54:36Z",
           "status": "completed"
         },
         {
-          "completedAt": "2026-11-05T13:44:34Z",
-          "conclusion": "success",
+          "completedAt": "0001-01-01T00:00:00Z",
+          "conclusion": "",
           "name": "Maven all labs and index transaction integration",
           "number": 5,
-          "startedAt": "2026-11-05T13:40:03Z",
-          "status": "completed"
+          "startedAt": "2026-11-05T13:54:37Z",
+          "status": "in_progress"
         },
         {
-          "completedAt": "2026-11-05T13:44:39Z",
-          "conclusion": "success",
+          "completedAt": "0001-01-01T00:00:00Z",
+          "conclusion": "",
           "name": "Run gradle/actions/setup-gradle@v4",
           "number": 6,
-          "startedAt": "2026-11-05T13:44:34Z",
-          "status": "completed"
+          "startedAt": "0001-01-01T00:00:00Z",
+          "status": "pending"
         },
         {
           "completedAt": "0001-01-01T00:00:00Z",
           "conclusion": "",
           "name": "Gradle all labs and index transaction integration",
           "number": 7,
-          "startedAt": "2026-11-05T13:44:39Z",
-          "status": "in_progress"
+          "startedAt": "0001-01-01T00:00:00Z",
+          "status": "pending"
         },
         {
           "completedAt": "0001-01-01T00:00:00Z",
@@ -94,14 +94,6 @@
         {
           "completedAt": "0001-01-01T00:00:00Z",
           "conclusion": "",
-          "name": "Post Run gradle/actions/setup-gradle@v4",
-          "number": 17,
-          "startedAt": "0001-01-01T00:00:00Z",
-          "status": "pending"
-        },
-        {
-          "completedAt": "0001-01-01T00:00:00Z",
-          "conclusion": "",
           "name": "Post Run actions/setup-python@v5",
           "number": 18,
           "startedAt": "0001-01-01T00:00:00Z",
@@ -124,9 +116,19 @@
           "status": "pending"
         }
       ],
-      "url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42037762226/job/127280261123"
+      "url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42039939620/job/127287786781"
     }
   ],
   "status": "in_progress",
-  "url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42037762226"
+  "url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42039939620",
+  "prior_run": {
+    "id": 42037762226,
+    "commit": "161ff84cd43f7317cc8bd2e8c266c4bcfe4d46b5",
+    "conclusion": "failure",
+    "maven_tests": 274,
+    "gradle_tests": 274,
+    "failures": 0,
+    "skipped": 0,
+    "failed_step": "official input download: unable to get local issuer certificate"
+  }
 }
