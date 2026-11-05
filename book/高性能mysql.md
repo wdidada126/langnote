@@ -265,3 +265,140 @@ API：http://mysqlserverteam.com/mysql-5-7-and-gis-an-example/
 - **最左前缀与索引下推**：MySQL 5.6+ 的 **ICP（Index Condition Pushdown）**、MRR、BKA 改变了联合索引的行为，不能只按最左前缀机械判断；应结合 `EXPLAIN` 的 `Using index condition` 等字段解读。
 - **"count(*) 一定慢"需分情况**：取决于引擎（MyISAM vs InnoDB）、是否有合适的小索引、以及 8.0 的并行扫描改进；应实测而非照搬结论。
 - **"MySQL 8 移除了查询缓存"**：查询缓存（Query Cache）在 **5.7 弃用、8.0 彻底移除**，调优笔记中若仍建议"开启 query cache"须删除；替代方案是应用层/中间件缓存（Redis）或 Proxy 层缓存。
+
+## 执行计划深度笔记（对应本书：索引与查询优化，第4版第5章索引、第8章查询优化）
+
+### 1. 查询处理流水线（Query Processing Pipeline）
+
+一条 SQL 从文本到结果集，要依次经过四道工序：
+
+| 阶段 | 中文名 | 做什么 |
+|---|---|---|
+| Parser | 词法/语法分析器 | 把 SQL 文本切词、按语法规则构建**解析树（Parse Tree / 抽象语法树，AST）**；8.0 起解析器完全重写为基于 Java 的 ANTLR 语法定义再转 C++ 的方式（仅指语法文件工程方式） |
+| Resolver / Preprocessor | 预处理器（语义分析） | 校验库/表/列存在性与权限；**语义分析（Semantic Analysis）**；**视图展开（View Expansion，View Resolution）**；**常量折叠（Constant Folding，如 `WHERE a=1+1` → `a=2`）**；**外连接转内连接（Outer Join → Inner Join 重写，Outer-to-Inner Conversion）**——当 WHERE 中有左表列非空的否定条件（如 `IS NOT NULL`、与右表列比较）时 LEFT JOIN 可安全降级为内连接 |
+| Logical Rewrites | 逻辑重写（规则优化） | **基于规则（Rule-Based）**的重写：子查询解关联（Unnesting）、**半连接（Semi-Join）转换**、谓词下推（Predicate Pushdown）、派生表合并（Derived Merge，`derived_merge=on`）、等价谓词改写（`BETWEEN`/`IN` 展开）等 |
+| Cost-Based Plan Selection | 基于代价的计划选择 | 对每个查询块枚举访问路径（Access Path）与连接顺序，估算成本，选出总成本最低的**执行计划（Execution Plan）** |
+
+最终计划交给**执行器（Executor）**：8.0 用**基于迭代器的执行模型（Iterator-based Executor / Volcano 迭代器）**替换了旧的"策略 + 快"式执行器，`EXPLAIN ANALYZE` 与 `EXPLAIN FORMAT=TREE` 正是迭代器树的直接呈现。
+
+### 2. 优化器（Optimizer）的构成
+
+MySQL 优化器是**规则 + 代价的混合体**：逻辑重写与简单转化按规则执行，访问路径选择与连接顺序按代价执行。传统优化器的连接顺序搜索是**左深树（Left-Deep Tree）**搜索——先确定驱动表，再逐层向右扩展连接，对表数量采用贪心 + 动态规划的有限搜索，多表时搜索空间受限。
+
+**Hypergraph 连接优化器**：8.0.21 起新增实验性 **超图连接优化器（Hypergraph Join Optimizer）**，通过 `optimizer_switch='hypergraph_optimizer=on'` 显式开启，支持 **丛生树（Bushy Tree）** 与水杉样式更一般的连接形状（连接条件建模为超边）。要点：
+- 社区版/InnoDB 下降级为实验特性，**默认关闭**；9.x 社区版仍默认关闭（worklog WL#17265 配置 `ENABLE_HYPERGRAPH_OPTIMIZER` 默认 OFF）。
+- HeatWave 的 RAPID 列存引擎自 8.0.31 起部分默认启用该优化器。
+- 该优化器设计目标即 Graefe 的 **Volcano/Cascades** 框架。
+
+### 3. 代价模型与统计信息（Cost Model & Statistics）
+
+**成本常数（Cost Constants）**存放在 mysql 系统库两张可配置表中：
+- `mysql.server_cost`：Server 层成本，如 `disk_tempsingle_row_cost`、`memory_temptable_create_cost`、`key_compare_cost`、`cpu_tuple_cost`（读一行 tuple 的 CPU 成本）等；
+- `mysql.engine_cost`：引擎层成本，核心是 `io_block_read_cost`（从磁盘读一个页，默认 1.0）与 `memory_block_read_cost`（从内存缓冲池读一页，默认约 0.25）。
+- 5.7 起引入并可在 GA 中配置（官方博客记录为 5.7.5 DMR 引入；GA 交付的精确小版本**待核实**，常见说法为 5.7.9/5.7.12 起），修改后需执行 `FLUSH OPTIMIZER_COSTS` 生效。
+
+**InnoDB 统计信息（Statistics）**：
+- **索引下潜 / 等值范围统计（Index Dive）**：对 `a > 5 AND a < 100` 这类范围谓词，直接沿 B+ 树快速下潜目测（sample）范围行数，比统计表更准；
+- **持久化统计（Persistent Statistics）**：`innodb_stats_persistent=ON`（5.6+ 默认开），写入 `mysql.innodb_index_stats` / `innodb_table_stats`；
+- 采样页数：瞬时统计 `innodb_stats_transient_sample_pages`（旧名 `innodb_stats_sample_pages`）与持久化统计 `innodb_stats_persistent_sample_pages` **默认均为 20 页**；表数据分布倾斜时调大可减少坏计划；
+- `ANALYZE TABLE` 手动刷新；`innodb_stats_auto_recalc=ON` 时数据变化超约 10% 自动重算。
+
+**直方图（Histogram）**：8.0.3+ 支持 `ANALYZE TABLE t UPDATE HISTOGRAM ON col WITH n BUCKETS`（桶数 1–100），多数值为**等高直方图（Equi-Height Histogram）**，唯一值很少时用**单例直方图（Singleton Histogram）**。信息存 `mysql.column_stats`，Server 层用它改进 `rows`/`filtered` 估算与 `range` 计划选择。
+
+### 4. EXPLAIN 全解
+
+**传统格式（traditional / tabular）输出列：**
+
+| 列 | 含义 |
+|---|---|
+| `id` | SELECT 编号；相同 id 自上而下顺序（即连接顺序）；子查询编号不同 |
+| `select_type` | 查询块类型（见下） |
+| `table` | 对象表；派生表为 `<derivedN>`、物化子查询 `<subqueryN>` |
+| `partitions` | 命中的分区 |
+| `type` | **访问类型 / join type（Access Type）**，性能阶梯（好→坏）：`system` > `const` > `eq_ref` > `ref` > `fulltext` > `ref_or_null` > `index_merge` > `unique_subquery` / `index_subquery` > `range` > `index` > `ALL` |
+| `key` / `possible_keys` | 实际用/可选的索引 |
+| `key_len` | 用到的索引前缀字节数（判断联合索引用了哪几列） |
+| `ref` | 与索引做等值查找的列或常量 |
+| `rows` | 估算扫描行数（估算值，非精确） |
+| `filtered` | 经索引取数后 Server 层还会保留的行比例 |
+
+**select_type 主要取值**：`SIMPLE`（无子查询/联合）、`PRIMARY`（最外层）、`UNION` / `DEPENDENT UNION`、`UNION RESULT`、`SUBQUERY` / `DEPENDENT SUBQUERY`（相关子查询）、`UNCACHEABLE SUBQUERY`（结果不可缓存，如含 `RAND()`）、`DERIVED`（派生表）、`MATERIALIZED`（被物化的子查询）、LATERAL 派生表、常见外部表公司常见别名（如兼容匹配）。相关子查询意味着外层每行内层都要执行，是最差形态之一。
+
+**Extra 高频项（按用途记忆）：**
+
+| Extra | 中英文对照与含义 |
+|---|---|
+| `Using index` | **覆盖索引（Covering Index）**：从二级索引即可取到全部字段，无需回表 |
+| `Using where` | **Server 层过滤（Server-Side Filter）**：索引/引擎之外还有谓词需要过滤 |
+| `Using index condition` | **索引条件下推（ICP, Index Condition Pushdown，5.6+）**：把部分 WHERE 条件推到引擎层先用索引条目过滤再回表 |
+| `Using MRR` | **多范围读（MRR, Multi-Range Read）**：二级索引批量拿到 PK 后排序回表，减少随机 IO |
+| `Using filesort` | 无法利用索引顺序，需额外排序（filesort），不一定真落磁盘 |
+| `Using temporary` | 使用临时表物化中间结果（DISTINCT、GROUP BY 无索引、UNION 等） |
+| `Backward index scan`（8.0） | 反向索引扫描（降序走索引） |
+| `Using join buffer (hash join)` / `(Block Nested Loop)` | 用内存缓冲执行无索引连接 |
+| `LooseScan` / `FirstMatch` / `Materialize` / `MATERIALIZED` 等 | 半连接策略的执行痕迹 |
+
+**三种格式：**
+- `EXPLAIN`（traditional）：上面全部；
+- `EXPLAIN FORMAT=JSON`：树形 `query_block` 嵌套，含 `cost_info`（每个块的 `query_cost`）、ICP/MRR/半连接策略细节，最完整；
+- `EXPLAIN FORMAT=TREE`（8.0.16+）：面向**迭代器（Iterator）**的执行树文本，显式显示 Hash Join、CTE 等；
+- `EXPLAIN ANALYZE`（8.0.18+）：在 TREE 基础上**实际执行**，给出迭代器的 **actual time（真实耗时，含首次/平均/末次）**、`loops`（迭代次数）、实际行数——把"估算 vs 实测"一次呈现；早期仅支持 SELECT 且不支持外连接（外连接支持**待核实**具体版本）；
+- `EXPLAIN` 本身不执行非 SELECT 语句；`optimizer_trace`（`SET optimizer_trace='enabled=on'` 后查 `INFORMATION_SCHEMA.OPTIMIZER_TRACE`）可看到优化器每一步重写、候选计划与成本决策过程。
+
+### 5. 连接算法（Join Algorithms）
+
+| 算法 | 中英文 | 机制与要点 |
+|---|---|---|
+| Naive Nested-Loop | **朴素嵌套循环连接（Nested-Loop Join, NLJ）** | 外表每行驱动内层全扫，成本 O(N*M)，必须有索引才可行 |
+| Index Nested-Loop | **索引嵌套循环（Index Nested-Loop Join, INLJ）** | 内表连接列上有索引，外表每行走索引点查；这是**小表驱动大表**的物理基础——驱动表选小结果集的那张 |
+| Block Nested-Loop | **块嵌套循环连接（Block Nested-Loop Join, BNL）** | 内表无索引时把外表分批装入 **join buffer（`join_buffer_size`）**，每批扫一次内表，把 M 次全扫压为 M 批次；8.0.18 起被哈希连接逐步接管，**8.0.20 起 BNL 不再被任何场景使用，等值无索引连接一律改为 Hash Join**（`optimizer_switch` 的 `block_nested_loop` 标志此后改为控制哈希连接，默认 on，`NO_BNL` hint 可干预） |
+| Hash Join | **哈希连接（Hash Join，8.0.18+）** | 两阶段：**构建阶段（Build Phase）**读小表建哈希表（放内存超限则借用临时表空间**外溢到磁盘（Spill to Disk）**，8.0.20 起），**探测阶段（Probe Phase）**流式扫大表逐行探测；内存上限即 `join_buffer_size`；适合"连接列无索引 + 一次性的大批量数据"场景；等值之外的 Theta 条件 8.0.20 起在哈希连接结果上附加过滤处理 |
+
+**子查询转换与半连接（Semi-Join，5.6+ 起）**：`IN`/`EXISTS` 子查询不再只能按相关子查询逐行执行，优化器把其转为半连接并用 5 种策略之一：
+
+| 策略 | 中英文 | 思路 |
+|---|---|---|
+| FirstMatch | **首次匹配（FirstMatch）** | 外表一旦在内表中遇到第一条匹配就输出它并跳到下一外层行 |
+| LooseScan | **松散扫描（LooseScan）** | 内表按内表索引扫描以"每值一条"的形式快速列出候选 |
+| Materialization | **物化策略（MaterializeLookup / MaterializeScan）** | 把子查询结果物化成带唯一键的临时表，之后按外行探测或连接 |
+| DuplicateWeedout | **去重除重（DuplicateWeedout，临时表打勾）** | 用唯一键（PK）记录已见过的外表 ROWID |
+
+反之，是"半反连接（Anti-Join）"处理 `NOT IN`/`NOT EXISTS` 的思路；**子查询物化（Subquery Materialization + index lookup / index check）**用于标量与行子查询，配合哈希/索引探测避免反复执行。
+
+### 6. 排序与聚合执行（Sorting & Aggregation）
+
+- **filesort** 排序固定会先在 **sort_buffer（`sort_buffer_size`，会话级、用时分配）** 中做；搞不下时多轮**归并排序（Merge Sort）**写磁盘临时文件，再合并结果，成本模型对应 `disk_tempsingle_row_cost`；
+- **LIMIT 分页的优先队列优化**：`ORDER BY ... LIMIT k` 不再需要全部排序，维护一个 k 大小的**优先队列（Priority Queue / 堆）**即可，代价随 k 而非 N 增长——这也是深分页代价主要花在跳过前 N 行的真实原因；
+- **GROUP BY / DISTINCT 的索引利用**：
+  - **松散索引扫描（Loose Index Scan）**：跳跃所从每个 distinct 组选第一条，`Extra` 中可见，见 `Using index for group-by`；
+  - **紧凑索引扫描（Tight Index Scan）**：顺序扫索引前段即可分组；
+  - 都失败才落到 **Using filesort / Using temporary**；
+- **窗口函数（Window Functions，8.0+）**：`OVER ... ORDER BY n ROWS BETWEEN ... PRECEDING` 按行数帧可用**滑窗缓冲（Buffering）**增量计算；无框/大帧则退化为**物化（Materialization）**中间结果；依赖于排序，除非索引顺序可用。放于 CTE/派生表上时常见 `Using temporary`。
+
+### 7. 优化器陷阱（Pitfalls）
+
+- **统计信息过期（Stale Statistics）**导致错索引/错连接顺序：调大采样页数、`ANALYZE TABLE`、`FORCE INDEX ... FOR JOIN` 等 hint 干预；
+- **OR 条件与 index_merge**：不同列的 OR 走 `index_merge`（union/intersection，`Extra` 显示 `Using union(...)`），合并排序后往往昂贵——常改写为 `UNION ALL`；同一列多区间 OR 则是简单 `range`；
+- **JSON 列查询**：`->`/`->>` 不计传统索引；必须用 **函数索引（Functional Index，8.0.13+）** 或 **多值索引（Multi-Valued Index，8.0.17+，可用 CAST 到数组以配合 `JSON_STA_CONTAINS`/`JSON_OVERLAPS`）**——原笔记已记 8.0.17+，与此一致；
+- **深分页（Deep Pagination）与延迟关联（Deferred Join）**：`SELECT ... JOIN (SELECT id FROM t ORDER BY .. LIMIT 90000,10) x USING (id)`，先在覆盖索引上取 PK 回表，避免全部列参与排序/回表；更彻底是**基于书签/键集分页（Keyset / Seek Pagination）**——`WHERE id > ? LIMIT 10`；
+- **optimizer_switch 矩阵**（`@@optimizer_switch`）：关键开关有 `index_condition_pushdown`、`mrr/mrr_cost_based`、`skip_scan`（8.0 的索引跳跃扫描）、`semijoin` 系（`firstmatch/loosescan/materialization/duplicateweedout`）、`block_nested_loop`（现控制哈希连接）、`derived_merge`；线上用 `SET optimizer_switch` 会话级试验。
+
+### 8. 理论根基与经典论文（每条中英双名）
+
+| 文献 | 出处 |
+|---|---|
+| 《关系数据库管理系统中的存取路径选择》"Access Path Selection in a Relational Database Management System"，P. G. Selinger, M. M. Astrahan, D. D. Chamberlin, R. A. Lorie, T. G. Price | SIGMOD 1979，System R；首创**动态规划（Dynamic Programming）**式基于代价的连接枚举，MySQL 传统优化器的直接思想源头 |
+| 《大型数据库查询求值技术》"Query Evaluation Techniques for Large Databases"，Goetz Graefe | ACM Computing Surveys 25(2), 1993，查询执行形态百科全书 |
+| 《Volcano 优化器生成器》"The Volcano Optimizer Generator: Extensible Optimization with Extensible Operators"，Goetz Graefe, Kevin McKenna | ICDE 1993，基于记忆检索式自底向上/纪念物化的可扩展框架 |
+| 《Cascades 优化器框架》"The Cascades Framework for Query Optimization"，Goetz Graefe | IEEE Data Engineering Bulletin 18(3), 1995；主流现代优化器（含常见的基于 Cascades 的 Hypergraph 设计与工程实践思想源头的多个商业系统） |
+| 《两个既有与一个新的动态规划算法：用于生成无笛卡尔积的最优丛生连接树》"Analysis of Two Existing and One New Dynamic Programming Algorithm for the Generation of Optimal Bushy Join Trees without Cross Products"，Guido Moerkotte, Thomas Neumann | VLDB 2006，DPccp 等超图 DP 算法，即 Hypergraph 优化器的理论基础 |
+| 《查询优化器究竟有多好？》"How Good Are Query Optimizers, Really?"，Viktor Leis, Andrey Gubichev, Atanas Mirchev, Peter Boncz, Alfons Kemper, Thomas Neumann | VLDB 2015；用真实数据基准证明**基数估计（Cardinality Estimation）误差才是计划变差主因**，成本模型本身并无大错 |
+| MySQL 手册 §10.8 "Understanding the Query Execution Plan" | 官方权威，10.2.1（SELECT 优化）与 10.9（optimizer_switch/直方图）配合阅读 |
+
+### 9. 总结：如何回答"执行计划如何生成与如何执行"
+
+**生成**：Parser 产出解析树 → Resolver 做语义检查与标准改写（视图展开、常量折叠、外连接转内连接）→ 逻辑重写（半连接转换、派生表合并）→ 用 InnoDB 统计（index dive / 持久化统计 / 直方图）+ 代价模型（`mysql.server_cost`/`engine_cost` 常数）对访问路径与连接顺序（传统左深搜索，8.0.21+ 可选 Hypergraph）做代价选择 → 生成迭代器执行树。
+
+**执行**：8.0 迭代器模型；索引访问走 index dive 下潜/范围扫描 + ICP/MRR/覆盖索引；无索引连接走 Hash Join（8.0.20 起全面取代 BNL），有索引连接走嵌套循环；排序走 sort_buffer + 优先队列 + 归并；GROUP BY 走松散/紧凑索引扫描或临时表。`EXPLAIN FORMAT=TREE` 看结构、`EXPLAIN FORMAT=JSON` 看成本、`EXPLAIN ANALYZE` 看**实际计时**；计划的正确性边界就是统计信息与基数估计的准确性（Leis et al., VLDB 2015）。工程上默认顺序：先让代价模型看到对的统计，再让索引能提供对的顺序（排序/分组走索引），再考虑 sort_buffer/join_buffer 这些执行期参数——与本书"便利索引、优化查询、最后才调参"的次序一致。
+
+（本节版本事实核实情况：EXPLAIN ANALYZE=8.0.18、Hash Join=8.0.18、BNL 移除=8.0.20、EXPLAIN FORMAT=TREE=8.0.16（已知官方 changelog 记录，未在本次检索直接确认的**待核实**）、直方图=8.0.3、Hypergraph=8.0.21 实验性/默认关闭、InnoDB 采样页默认 20；其余以 MySQL 官方手册为准。）
