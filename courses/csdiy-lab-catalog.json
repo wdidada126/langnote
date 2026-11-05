@@ -4257,8 +4257,8 @@
         {
           "lab": "challenge2-tpch-queries",
           "branch": "edidada/challenge2",
-          "commit": "9e7f3eb8355b50da4f32881e224d2ac6c9494bfc",
-          "status": "本地补持久化只读CREATE/DROP VIEW、列名映射、派生表展开/重启与非法定义回归；CASE/EXTRACT及22查询对照框架保留。未编译/执行，CLI缺workflow scope，连接器与浏览器不可用；完整CI和结果仍待验证，不计完成。",
+          "commit": "f91e8ded783b52721200312015e37c9e45b5a38d",
+          "status": "本地静态审查修复CASE存储转换截断/类型遍历、普通表与视图文件枚举、CREATE VIEW失败清理，补循环/损坏定义及CASE值保持测试。22模板哈希/AST通过；无Java/SQL或CI证据，发布限制仍在，未验收。",
           "report": "courses/lab-reports/CS122-Challenge2.md"
         }
       ]
