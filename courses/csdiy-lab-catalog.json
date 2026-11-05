@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-04",
+  "as_of": "2026-11-05",
   "scope": "原 csdiy.md 中 83 门明确课程；学习路线图和大语言模型为主题入口，另列待展开",
   "courses": [
     {
@@ -4141,17 +4141,17 @@
           "verified_at": "2026-11-03",
           "fork": "https://github.com/edidada/caltech-cs122-nanodb-base",
           "local_path": "D:\\develops\\git\\github\\java\\caltech-cs122-nanodb-base",
-          "work_branch": "edidada/hw5",
-          "local_commit": "dee0dded076e50b5f1177c818fbbbdaa9f6fea2d",
+          "work_branch": "edidada/hw6",
+          "local_commit": "70ab1b9607549b7b064c7ece4f6f0bd30b4dd494",
           "checkout_status": "官方GitLab完整历史已镜像到GitHub并本地检出实验分支",
-          "labs_status": "HW1-5公开自学验收完成；HW4/HW5各221/244项与完整数据通过；HW6代码已发布但CI排队未验收，A7/A8未完成；HW7及2挑战未完成，非私有评分",
+          "labs_status": "HW1-6公开自学验收完成；HW6最终HEAD双构建各261项和13查询通过，设计题A1-A8已填写；HW7及2挑战待完成，非私有评分",
           "mirror_commit": "366f2bbf4bb7a5e8658260c54c7981ac947d907e",
           "preparation_run_url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/41660223937"
         }
       ],
-      "status": "官方历史框架已同步；HW1-HW3公开自测完成",
-      "labs_status": "HW1-5公开自学验收完成；HW4/HW5各221/244项与完整数据通过；HW6代码已发布但CI排队未验收，A7/A8未完成；HW7及2挑战未完成，非私有评分",
-      "verified_at": "2026-11-04",
+      "status": "官方历史框架已同步；HW1-HW6公开自测完成",
+      "labs_status": "HW1-6公开自学验收完成；HW6最终HEAD双构建各261项和13查询通过，设计题A1-A8已填写；HW7及2挑战待完成，非私有评分",
+      "verified_at": "2026-11-05",
       "csdiy_source_path": "docs/数据库系统/CS122.md",
       "csdiy_source_blob": "a14165d422f140f2ef713289cde51b7f67b4784f",
       "current_document_github_links": [],
@@ -4221,20 +4221,28 @@
           "status": "递归子查询规划、相关/祖父环境、SELECT/WHERE/HAVING、三值IN与资源释放、表达式CPU/I/O成本；双构建各244项含前置通过，完整数据十三查询及同模型成本比较通过；标量零行按框架报错，非完整SQL或私有评分",
           "report": "https://github.com/edidada/caltech-cs122-nanodb-base/blob/edidada/hw5/reports/hw5.md",
           "run_url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/41852720119"
+        },
+        {
+          "lab": "hw6-btree-indexes",
+          "commit": "70ab1b9607549b7b064c7ece4f6f0bd30b4dd494",
+          "status": "B+树导航/分裂/搬移/删除、索引CRUD/UPDATE约束、空树/重复前缀/重启持久化；最终HEAD Maven/Gradle各261项零失败零跳过，原10万行/25万操作保留，完整13查询哈希通过；A1-A8和实际填充率已记录，非私有评分",
+          "report": "https://github.com/edidada/caltech-cs122-nanodb-base/blob/edidada/hw6/reports/hw6.md",
+          "run_url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42015041004"
         }
       ],
       "source_audit_reports": [
-        "courses/lab-reports/CS122-HW4-HW5.md"
+        "courses/lab-reports/CS122-HW4-HW5.md",
+        "courses/lab-reports/CS122-HW6.md"
       ],
       "lab_work_in_progress": [
         {
-          "lab": "hw6-btree-indexes",
-          "branch": "edidada/hw6",
-          "commit": "ce6fe3539cd647040086ff07d4f044596af118ed",
-          "status": "代码及独立工作流已发布；旧运行253项中1项失败已修复，当前提交仍queued，未验收；设计题A7/A8待填充率结果",
-          "report": "https://github.com/edidada/caltech-cs122-nanodb-base/blob/edidada/hw6/reports/hw6.md",
-          "run_url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/41863122155",
-          "ci_snapshot": "courses/lab-reports/CS122-HW6-pending-CI.json"
+          "lab": "hw7-wal-recovery",
+          "branch": "edidada/hw7",
+          "commit": "862eea868cf19987cdd2564b586152af8ac19154",
+          "status": "修复编译异常及redo干净页旧镜像异常；新提交Maven含前置264项通过，Gradle/完整数据仍运行；默认配置与跨日志等范围待补，未验收",
+          "report": "https://github.com/edidada/caltech-cs122-nanodb-base/blob/edidada/hw7/reports/hw7.md",
+          "run_url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42016106554",
+          "ci_snapshot": "courses/lab-reports/CS122-HW7-pending-CI.json"
         }
       ]
     },
