@@ -1,0 +1,276 @@
+{
+  "conclusion": "success",
+  "databaseId": 42019647320,
+  "headSha": "8d7fc3289d7ebc63df08087cee3c2bba75cb0c3f",
+  "jobs": [
+    {
+      "completedAt": "2026-11-05T11:38:58Z",
+      "conclusion": "success",
+      "databaseId": 127218892745,
+      "name": "sql",
+      "startedAt": "2026-11-05T11:31:31Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-11-05T11:31:34Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-11-05T11:31:32Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-05T11:31:36Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@v4",
+          "number": 2,
+          "startedAt": "2026-11-05T11:31:34Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-05T11:31:36Z",
+          "conclusion": "success",
+          "name": "Run actions/setup-java@v5",
+          "number": 3,
+          "startedAt": "2026-11-05T11:31:36Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-05T11:31:36Z",
+          "conclusion": "success",
+          "name": "Run actions/setup-python@v5",
+          "number": 4,
+          "startedAt": "2026-11-05T11:31:36Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-05T11:34:34Z",
+          "conclusion": "success",
+          "name": "Maven framework, parser, HW1 through HW7",
+          "number": 5,
+          "startedAt": "2026-11-05T11:31:36Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-05T11:34:41Z",
+          "conclusion": "success",
+          "name": "Run gradle/actions/setup-gradle@v4",
+          "number": 6,
+          "startedAt": "2026-11-05T11:34:34Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-05T11:38:15Z",
+          "conclusion": "success",
+          "name": "Gradle framework, parser, HW1 through HW7",
+          "number": 7,
+          "startedAt": "2026-11-05T11:34:41Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-05T11:38:54Z",
+          "conclusion": "success",
+          "name": "Official stores-28K optimizer and query-order experiments",
+          "number": 8,
+          "startedAt": "2026-11-05T11:38:15Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-05T11:38:55Z",
+          "conclusion": "success",
+          "name": "Run actions/upload-artifact@v4",
+          "number": 9,
+          "startedAt": "2026-11-05T11:38:54Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-05T11:38:55Z",
+          "conclusion": "success",
+          "name": "Post Run gradle/actions/setup-gradle@v4",
+          "number": 15,
+          "startedAt": "2026-11-05T11:38:55Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-05T11:38:55Z",
+          "conclusion": "success",
+          "name": "Post Run actions/setup-python@v5",
+          "number": 16,
+          "startedAt": "2026-11-05T11:38:55Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-05T11:38:55Z",
+          "conclusion": "success",
+          "name": "Post Run actions/setup-java@v5",
+          "number": 17,
+          "startedAt": "2026-11-05T11:38:55Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-05T11:38:56Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@v4",
+          "number": 18,
+          "startedAt": "2026-11-05T11:38:55Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-05T11:38:56Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 19,
+          "startedAt": "2026-11-05T11:38:56Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42019647320/job/127218892745"
+    }
+  ],
+  "status": "completed",
+  "url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42019647320",
+  "artifact_verification": {
+    "commit": "8d7fc3289d7ebc63df08087cee3c2bba75cb0c3f",
+    "local_sha": "8d7fc3289d7ebc63df08087cee3c2bba75cb0c3f",
+    "remote_sha": "8d7fc3289d7ebc63df08087cee3c2bba75cb0c3f",
+    "run_url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42019647320",
+    "tests": {
+      "target/surefire-reports": {
+        "totals": {
+          "tests": 269,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "hw7_testcases": [
+          {
+            "classname": "edu.caltech.test.nanodb.transactions.TestHw7Transactions",
+            "name": "testCommitRollbackAndRestartWithRealLogging",
+            "seconds": "0.027"
+          },
+          {
+            "classname": "edu.caltech.test.nanodb.transactions.TestHw7BufferWriteback",
+            "name": "testEvictionKeepsWALVisibleAndAllowsObserverScratch",
+            "seconds": "0.007"
+          },
+          {
+            "classname": "edu.caltech.test.nanodb.transactions.TestHw7BufferWriteback",
+            "name": "testFailedObserverKeepsDirtyPagesForRetry",
+            "seconds": "0.003"
+          },
+          {
+            "classname": "edu.caltech.test.nanodb.transactions.TestHw7BufferWriteback",
+            "name": "testFlushAllKeepsWALVisible",
+            "seconds": "0.002"
+          },
+          {
+            "classname": "edu.caltech.test.nanodb.transactions.TestHw7CrashRecovery",
+            "name": "testCommittedWALReplaysWithoutDataFlush",
+            "seconds": "0.432"
+          },
+          {
+            "classname": "edu.caltech.test.nanodb.transactions.TestHw7CrashRecovery",
+            "name": "testCrossFileRedo",
+            "seconds": "3.806"
+          },
+          {
+            "classname": "edu.caltech.test.nanodb.transactions.TestHw7CrashRecovery",
+            "name": "testCrossFileUndo",
+            "seconds": "5.252"
+          },
+          {
+            "classname": "edu.caltech.test.nanodb.transactions.TestHw7CrashRecovery",
+            "name": "testUncommittedFlushedDataIsUndone",
+            "seconds": "0.461"
+          }
+        ],
+        "original_btree_tests": [
+          "testBTreeTableMultiLevelInsertDelete",
+          "testBTreeTableOnePageInsert",
+          "testBTreeTableOnePageInsertDelete",
+          "testBTreeTableThreeLevelInsert",
+          "testBTreeTableThreeLevelInsertDelete",
+          "testBTreeTableTwoLevelInsert",
+          "testBTreeTableTwoLevelInsertDelete",
+          "testBTreeTableTwoPageInsert",
+          "testBTreeTableTwoPageInsertDelete"
+        ],
+        "index_ops_tests": [
+          "testCreateNormalIndex",
+          "testCreateSameColIndex",
+          "testCreateSameIndex",
+          "testDropNormalIndex"
+        ]
+      },
+      "build/test-results/test": {
+        "totals": {
+          "tests": 269,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "hw7_testcases": [
+          {
+            "classname": "edu.caltech.test.nanodb.transactions.TestHw7BufferWriteback",
+            "name": "testEvictionKeepsWALVisibleAndAllowsObserverScratch",
+            "seconds": "0.005"
+          },
+          {
+            "classname": "edu.caltech.test.nanodb.transactions.TestHw7BufferWriteback",
+            "name": "testFailedObserverKeepsDirtyPagesForRetry",
+            "seconds": "0.002"
+          },
+          {
+            "classname": "edu.caltech.test.nanodb.transactions.TestHw7BufferWriteback",
+            "name": "testFlushAllKeepsWALVisible",
+            "seconds": "0.003"
+          },
+          {
+            "classname": "edu.caltech.test.nanodb.transactions.TestHw7CrashRecovery",
+            "name": "testCommittedWALReplaysWithoutDataFlush",
+            "seconds": "0.326"
+          },
+          {
+            "classname": "edu.caltech.test.nanodb.transactions.TestHw7CrashRecovery",
+            "name": "testCrossFileRedo",
+            "seconds": "2.26"
+          },
+          {
+            "classname": "edu.caltech.test.nanodb.transactions.TestHw7CrashRecovery",
+            "name": "testCrossFileUndo",
+            "seconds": "3.763"
+          },
+          {
+            "classname": "edu.caltech.test.nanodb.transactions.TestHw7CrashRecovery",
+            "name": "testUncommittedFlushedDataIsUndone",
+            "seconds": "0.324"
+          },
+          {
+            "classname": "edu.caltech.test.nanodb.transactions.TestHw7Transactions",
+            "name": "testCommitRollbackAndRestartWithRealLogging",
+            "seconds": "0.05"
+          }
+        ],
+        "original_btree_tests": [
+          "testBTreeTableMultiLevelInsertDelete",
+          "testBTreeTableOnePageInsert",
+          "testBTreeTableOnePageInsertDelete",
+          "testBTreeTableThreeLevelInsert",
+          "testBTreeTableThreeLevelInsertDelete",
+          "testBTreeTableTwoLevelInsert",
+          "testBTreeTableTwoLevelInsertDelete",
+          "testBTreeTableTwoPageInsert",
+          "testBTreeTableTwoPageInsertDelete"
+        ],
+        "index_ops_tests": [
+          "testCreateNormalIndex",
+          "testCreateSameColIndex",
+          "testCreateSameIndex",
+          "testDropNormalIndex"
+        ]
+      }
+    },
+    "queries": 13
+  },
+  "assignment_acceptance": "269-test baseline only; final strengthened 270-test HEAD pending"
+}

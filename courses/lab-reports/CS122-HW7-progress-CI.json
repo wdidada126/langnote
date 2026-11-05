@@ -1,71 +1,71 @@
 {
   "conclusion": "",
-  "databaseId": 42019647320,
-  "headSha": "8d7fc3289d7ebc63df08087cee3c2bba75cb0c3f",
+  "databaseId": 42022343852,
+  "headSha": "de497d62eb477316be36de82bd257244bb0f1d9c",
   "jobs": [
     {
       "completedAt": "0001-01-01T00:00:00Z",
       "conclusion": "",
-      "databaseId": 127218892745,
+      "databaseId": 127227940300,
       "name": "sql",
-      "startedAt": "2026-11-05T11:31:31Z",
+      "startedAt": "2026-11-05T11:51:35Z",
       "status": "in_progress",
       "steps": [
         {
-          "completedAt": "2026-11-05T11:31:34Z",
+          "completedAt": "2026-11-05T11:51:39Z",
           "conclusion": "success",
           "name": "Set up job",
           "number": 1,
-          "startedAt": "2026-11-05T11:31:32Z",
+          "startedAt": "2026-11-05T11:51:36Z",
           "status": "completed"
         },
         {
-          "completedAt": "2026-11-05T11:31:36Z",
+          "completedAt": "2026-11-05T11:51:41Z",
           "conclusion": "success",
           "name": "Run actions/checkout@v4",
           "number": 2,
-          "startedAt": "2026-11-05T11:31:34Z",
+          "startedAt": "2026-11-05T11:51:39Z",
           "status": "completed"
         },
         {
-          "completedAt": "2026-11-05T11:31:36Z",
+          "completedAt": "2026-11-05T11:51:41Z",
           "conclusion": "success",
           "name": "Run actions/setup-java@v5",
           "number": 3,
-          "startedAt": "2026-11-05T11:31:36Z",
+          "startedAt": "2026-11-05T11:51:41Z",
           "status": "completed"
         },
         {
-          "completedAt": "2026-11-05T11:31:36Z",
+          "completedAt": "2026-11-05T11:51:41Z",
           "conclusion": "success",
           "name": "Run actions/setup-python@v5",
           "number": 4,
-          "startedAt": "2026-11-05T11:31:36Z",
+          "startedAt": "2026-11-05T11:51:41Z",
           "status": "completed"
         },
         {
-          "completedAt": "2026-11-05T11:34:34Z",
-          "conclusion": "success",
+          "completedAt": "0001-01-01T00:00:00Z",
+          "conclusion": "",
           "name": "Maven framework, parser, HW1 through HW7",
           "number": 5,
-          "startedAt": "2026-11-05T11:31:36Z",
-          "status": "completed"
+          "startedAt": "2026-11-05T11:51:41Z",
+          "status": "in_progress"
         },
         {
-          "completedAt": "2026-11-05T11:34:41Z",
-          "conclusion": "success",
+          "completedAt": "0001-01-01T00:00:00Z",
+          "conclusion": "",
           "name": "Run gradle/actions/setup-gradle@v4",
           "number": 6,
-          "startedAt": "2026-11-05T11:34:34Z",
-          "status": "completed"
+          "startedAt": "0001-01-01T00:00:00Z",
+          "status": "pending"
         },
         {
           "completedAt": "0001-01-01T00:00:00Z",
           "conclusion": "",
           "name": "Gradle framework, parser, HW1 through HW7",
           "number": 7,
-          "startedAt": "2026-11-05T11:34:41Z",
-          "status": "in_progress"
+          "startedAt": "0001-01-01T00:00:00Z",
+          "status": "pending"
         },
         {
           "completedAt": "0001-01-01T00:00:00Z",
@@ -80,14 +80,6 @@
           "conclusion": "",
           "name": "Run actions/upload-artifact@v4",
           "number": 9,
-          "startedAt": "0001-01-01T00:00:00Z",
-          "status": "pending"
-        },
-        {
-          "completedAt": "0001-01-01T00:00:00Z",
-          "conclusion": "",
-          "name": "Post Run gradle/actions/setup-gradle@v4",
-          "number": 15,
           "startedAt": "0001-01-01T00:00:00Z",
           "status": "pending"
         },
@@ -116,10 +108,10 @@
           "status": "pending"
         }
       ],
-      "url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42019647320/job/127218892745"
+      "url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42022343852/job/127227940300"
     }
   ],
   "status": "in_progress",
-  "url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42019647320",
-  "assignment_acceptance": "pending final HEAD workflow and XML verification"
+  "url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42022343852",
+  "assignment_acceptance": "pending final HEAD 270-test workflow and artifact verification"
 }
