@@ -4141,16 +4141,16 @@
           "verified_at": "2026-11-03",
           "fork": "https://github.com/edidada/caltech-cs122-nanodb-base",
           "local_path": "D:\\develops\\git\\github\\java\\caltech-cs122-nanodb-base",
-          "work_branch": "edidada/hw6",
-          "local_commit": "70ab1b9607549b7b064c7ece4f6f0bd30b4dd494",
+          "work_branch": "edidada/hw7",
+          "local_commit": "de497d62eb477316be36de82bd257244bb0f1d9c",
           "checkout_status": "官方GitLab完整历史已镜像到GitHub并本地检出实验分支",
-          "labs_status": "HW1-6公开自学验收完成；HW7最新270项CI进行中，2项TPC-H挑战待实现，非私有评分",
+          "labs_status": "HW1-7公开自学验收完成；HW7默认heap事务、双构建各270项及13查询通过，跨日志redo/undo、true no-op、自动提交/首次ID重启和写回故障重试通过；2项TPC-H挑战待实现，非私有评分",
           "mirror_commit": "366f2bbf4bb7a5e8658260c54c7981ac947d907e",
           "preparation_run_url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/41660223937"
         }
       ],
-      "status": "官方历史框架已同步；HW1-HW6完成，HW7最终复验中",
-      "labs_status": "HW1-6公开自学验收完成；HW7最新270项CI进行中，2项TPC-H挑战待实现，非私有评分",
+      "status": "官方历史框架已同步；HW1-HW7公开自测完成，2项挑战待实现",
+      "labs_status": "HW1-7公开自学验收完成；HW7默认heap事务、双构建各270项及13查询通过，跨日志redo/undo、true no-op、自动提交/首次ID重启和写回故障重试通过；2项TPC-H挑战待实现，非私有评分",
       "verified_at": "2026-11-05",
       "csdiy_source_path": "docs/数据库系统/CS122.md",
       "csdiy_source_blob": "a14165d422f140f2ef713289cde51b7f67b4784f",
@@ -4230,6 +4230,13 @@
           "status": "B+树导航/分裂/搬移/删除、索引CRUD/UPDATE约束、空树/重复前缀/重启持久化；最终HEAD Maven/Gradle各261项零失败零跳过，原10万行/25万操作保留，完整13查询哈希通过；A1-A8和实际填充率已记录，非私有评分",
           "report": "https://github.com/edidada/caltech-cs122-nanodb-base/blob/edidada/hw6/reports/hw6.md",
           "run_url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42015041004"
+        },
+        {
+          "lab": "hw7-write-ahead-logging",
+          "commit": "de497d62eb477316be36de82bd257244bb0f1d9c",
+          "status": "默认heap事务与WAL强制顺序、补偿回滚/redo/undo；最终HEAD Maven/Gradle各270项零失败零跳过，7000行跨10MiB日志、64KiB写回顺序/失败重试、true no-op/自动提交/首次事务ID重启通过；13查询哈希一致；BTree事务等边界未覆盖，非私有评分",
+          "report": "https://github.com/edidada/caltech-cs122-nanodb-base/blob/edidada/hw7/reports/hw7.md",
+          "run_url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42022343852"
         }
       ],
       "source_audit_reports": [
@@ -4238,17 +4245,7 @@
         "courses/lab-reports/CS122-challenges.md",
         "courses/lab-reports/CS122-HW7.md"
       ],
-      "lab_work_in_progress": [
-        {
-          "lab": "hw7-wal-recovery",
-          "branch": "edidada/hw7",
-          "commit": "de497d62eb477316be36de82bd257244bb0f1d9c",
-          "status": "269项基线完整通过；已补首次事务ID、true no-op页写计数及自动提交重启，最新270项完整CI进行中，未验收",
-          "report": "https://github.com/edidada/caltech-cs122-nanodb-base/blob/edidada/hw7/reports/hw7.md",
-          "run_url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42022343852",
-          "ci_snapshot": "courses/lab-reports/CS122-HW7-progress-CI.json"
-        }
-      ]
+      "lab_work_in_progress": []
     },
     {
       "id": "CS346",

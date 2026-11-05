@@ -155,7 +155,7 @@
       "cpuCost": 254.0,
       "blockIOs": 1,
       "actualRows": 254,
-      "seconds": 0.00129932,
+      "seconds": 0.0015086,
       "resultSha256": "5635aefe834f5ef4ff07cc6af9f84d5bbe2d7d1446494741b4f6a22b39fc46e3",
       "explain": "Explain Plan:\n    FileScan[table:  cities] cost=[tuples=254.0, tupSize=23.8, cpuCost=254.0, blockIOs=1, largeSeeks=1]\n\nEstimated 254.000000 tuples with average size 23.787401\nEstimated number of block IOs:  1\n"
     },
@@ -166,7 +166,7 @@
       "cpuCost": 1016.0,
       "blockIOs": 1,
       "actualRows": 9,
-      "seconds": 0.00139562,
+      "seconds": 0.00164713,
       "resultSha256": "028f03933c23c3b17b75d203e2443c76a8a1b312dffa2ccada2a87d490ce2f0a",
       "explain": "Explain Plan:\n    FileScan[table:  cities, pred:  cities.population > 1000000] cost=[tuples=225.6, tupSize=23.8, cpuCost=1016.0, blockIOs=1, largeSeeks=1]\n\nEstimated 225.582245 tuples with average size 23.787401\nEstimated number of block IOs:  1\n"
     },
@@ -177,7 +177,7 @@
       "cpuCost": 1016.0,
       "blockIOs": 1,
       "actualRows": 1,
-      "seconds": 0.00099949,
+      "seconds": 0.00132589,
       "resultSha256": "8db10723d71d1b3031cb35e7ef7f793e1a37615953c2008f72e4f33d0c8fdf2a",
       "explain": "Explain Plan:\n    FileScan[table:  cities, pred:  cities.population > 5000000] cost=[tuples=99.3, tupSize=23.8, cpuCost=1016.0, blockIOs=1, largeSeeks=1]\n\nEstimated 99.262199 tuples with average size 23.787401\nEstimated number of block IOs:  1\n"
     },
@@ -188,7 +188,7 @@
       "cpuCost": 1016.0,
       "blockIOs": 1,
       "actualRows": 1,
-      "seconds": 0.00050733,
+      "seconds": 0.00094778,
       "resultSha256": "8db10723d71d1b3031cb35e7ef7f793e1a37615953c2008f72e4f33d0c8fdf2a",
       "explain": "Explain Plan:\n    FileScan[table:  cities, pred:  cities.population > 8000000] cost=[tuples=4.5, tupSize=23.8, cpuCost=1016.0, blockIOs=1, largeSeeks=1]\n\nEstimated 4.522162 tuples with average size 23.787401\nEstimated number of block IOs:  1\n"
     },
@@ -199,7 +199,7 @@
       "cpuCost": 2274601.0,
       "blockIOs": 5,
       "actualRows": 74,
-      "seconds": 0.05280106,
+      "seconds": 0.07102115,
       "resultSha256": "118a520ef247007918447fa3dda444fdff4baa6049d140d1529fdaa32c4db40f",
       "explain": "Explain Plan:\n    Project[values:  [stores.store_id]] cost=[tuples=1776.2, tupSize=36.8, cpuCost=2274601.0, blockIOs=5, largeSeeks=2]\n        Project[values:  [Bound[0:4], Bound[0:5], Bound[0:6], Bound[0:0], Bound[0:1], Bound[0:2], Bound[0:3]]] cost=[tuples=1776.2, tupSize=36.8, cpuCost=2271048.5, blockIOs=5, largeSeeks=2]\n            NestedLoop[pred:  stores.city_id == cities.city_id] cost=[tuples=1776.2, tupSize=36.8, cpuCost=2256838.5, blockIOs=5, largeSeeks=2]\n                FileScan[table:  cities, pred:  cities.population > 1000000] cost=[tuples=225.6, tupSize=23.8, cpuCost=1016.0, blockIOs=1, largeSeeks=1]\n                FileScan[table:  stores] cost=[tuples=2000.0, tupSize=13.0, cpuCost=2000.0, blockIOs=4, largeSeeks=1]\n\nEstimated 1776.238159 tuples with average size 36.787399\nEstimated number of block IOs:  5\n"
     },
@@ -210,7 +210,7 @@
       "cpuCost": 2269723.25,
       "blockIOs": 5,
       "actualRows": 74,
-      "seconds": 0.03757804,
+      "seconds": 0.03708678,
       "resultSha256": "118a520ef247007918447fa3dda444fdff4baa6049d140d1529fdaa32c4db40f",
       "explain": "Explain Plan:\n    Project[values:  [stores.store_id]] cost=[tuples=1776.2, tupSize=36.8, cpuCost=2269723.3, blockIOs=5, largeSeeks=2]\n        Project[values:  [Bound[0:1], Bound[0:2], Bound[0:3], Bound[0:0]]] cost=[tuples=1776.2, tupSize=36.8, cpuCost=2266170.8, blockIOs=5, largeSeeks=2]\n            NestedLoop[pred:  stores.city_id == big_cities.city_id] cost=[tuples=1776.2, tupSize=36.8, cpuCost=2257289.5, blockIOs=5, largeSeeks=2]\n                Rename[resultTableName=big_cities] cost=[tuples=225.6, tupSize=23.8, cpuCost=1467.2, blockIOs=1, largeSeeks=1]\n                    Project[values:  [cities.city_id]] cost=[tuples=225.6, tupSize=23.8, cpuCost=1467.2, blockIOs=1, largeSeeks=1]\n                        FileScan[table:  cities, pred:  cities.population > 1000000] cost=[tuples=225.6, tupSize=23.8, cpuCost=1016.0, blockIOs=1, largeSeeks=1]\n                FileScan[table:  stores] cost=[tuples=2000.0, tupSize=13.0, cpuCost=2000.0, blockIOs=4, largeSeeks=1]\n\nEstimated 1776.238159 tuples with average size 36.787399\nEstimated number of block IOs:  5\n"
     },
@@ -221,7 +221,7 @@
       "cpuCost": 61473.41796875,
       "blockIOs": 6,
       "actualRows": 7,
-      "seconds": 0.00806189,
+      "seconds": 0.01128889,
       "resultSha256": "6417fa2aec8b18399a6b018401057751b2535ba8cdceb81ee78b5c74c2d22cd8",
       "explain": "Explain Plan:\n    Project[values:  [stores.store_id, stores.property_costs]] cost=[tuples=19.6, tupSize=52.5, cpuCost=61473.4, blockIOs=6, largeSeeks=3]\n        Project[values:  [Bound[0:6], Bound[0:7], Bound[0:8], Bound[0:2], Bound[0:3], Bound[0:4], Bound[0:5], Bound[0:0], Bound[0:1]]] cost=[tuples=19.6, tupSize=52.5, cpuCost=61414.7, blockIOs=6, largeSeeks=3]\n            NestedLoop[pred:  stores.city_id == cities.city_id] cost=[tuples=19.6, tupSize=52.5, cpuCost=61218.8, blockIOs=6, largeSeeks=3]\n                NestedLoop[pred:  cities.state_id == states.state_id] cost=[tuples=5.0, tupSize=39.5, cpuCost=1474.0, blockIOs=2, largeSeeks=2]\n                    FileScan[table:  states, pred:  states.state_name == 'Oregon'] cost=[tuples=1.0, tupSize=15.7, cpuCost=204.0, blockIOs=1, largeSeeks=1]\n                    FileScan[table:  cities] cost=[tuples=254.0, tupSize=23.8, cpuCost=254.0, blockIOs=1, largeSeeks=1]\n                FileScan[table:  stores, pred:  stores.property_costs > 500000] cost=[tuples=999.0, tupSize=13.0, cpuCost=8000.0, blockIOs=4, largeSeeks=1]\n\nEstimated 19.588217 tuples with average size 52.454067\nEstimated number of block IOs:  6\n"
     },
@@ -232,7 +232,7 @@
       "cpuCost": 81318.9453125,
       "blockIOs": 6,
       "actualRows": 7,
-      "seconds": 0.02204353,
+      "seconds": 0.03478916,
       "resultSha256": "6417fa2aec8b18399a6b018401057751b2535ba8cdceb81ee78b5c74c2d22cd8",
       "explain": "Explain Plan:\n    Project[values:  [s.store_id, s.property_costs]] cost=[tuples=19.6, tupSize=52.5, cpuCost=81318.9, blockIOs=6, largeSeeks=3]\n        Project[values:  [Bound[0:1], Bound[0:2], Bound[0:3], Bound[0:0]]] cost=[tuples=19.6, tupSize=52.5, cpuCost=81260.2, blockIOs=6, largeSeeks=3]\n            NestedLoop[pred:  s.city_id == eligible.city_id] cost=[tuples=19.6, tupSize=52.5, cpuCost=81162.2, blockIOs=6, largeSeeks=3]\n                Rename[resultTableName=eligible] cost=[tuples=5.0, tupSize=39.5, cpuCost=1515.8, blockIOs=2, largeSeeks=2]\n                    Project[values:  [c.city_id]] cost=[tuples=5.0, tupSize=39.5, cpuCost=1515.8, blockIOs=2, largeSeeks=2]\n                        Project[values:  [Bound[0:1], Bound[0:2], Bound[0:3], Bound[0:4], Bound[0:0]]] cost=[tuples=5.0, tupSize=39.5, cpuCost=1505.9, blockIOs=2, largeSeeks=2]\n                            NestedLoop[pred:  c.state_id == o.state_id] cost=[tuples=5.0, tupSize=39.5, cpuCost=1476.0, blockIOs=2, largeSeeks=2]\n                                Rename[resultTableName=o] cost=[tuples=1.0, tupSize=15.7, cpuCost=206.0, blockIOs=1, largeSeeks=1]\n                                    Project[values:  [states.state_id]] cost=[tuples=1.0, tupSize=15.7, cpuCost=206.0, blockIOs=1, largeSeeks=1]\n                                        FileScan[table:  states, pred:  states.state_name == 'Oregon'] cost=[tuples=1.0, tupSize=15.7, cpuCost=204.0, blockIOs=1, largeSeeks=1]\n                                Rename[resultTableName=c] cost=[tuples=254.0, tupSize=23.8, cpuCost=254.0, blockIOs=1, largeSeeks=1]\n                                    FileScan[table:  cities] cost=[tuples=254.0, tupSize=23.8, cpuCost=254.0, blockIOs=1, largeSeeks=1]\n                Rename[resultTableName=s] cost=[tuples=999.0, tupSize=13.0, cpuCost=11996.0, blockIOs=4, largeSeeks=1]\n                    Project[values:  [stores.store_id, stores.city_id, stores.property_costs]] cost=[tuples=999.0, tupSize=13.0, cpuCost=11996.0, blockIOs=4, largeSeeks=1]\n                        FileScan[table:  stores, pred:  stores.property_costs > 500000] cost=[tuples=999.0, tupSize=13.0, cpuCost=8000.0, blockIOs=4, largeSeeks=1]\n\nEstimated 19.588217 tuples with average size 52.454067\nEstimated number of block IOs:  6\n"
     },
@@ -243,7 +243,7 @@
       "cpuCost": 2032.0,
       "blockIOs": 1,
       "actualRows": 179,
-      "seconds": 0.000568,
+      "seconds": 0.00084892,
       "resultSha256": "e585d950371132b49161f0318e699ee14c6f2a756627d010711afc2846882d4e",
       "explain": "Explain Plan:\n    FileScan[table:  cities, pred:  cities.city_id < 200 AND cities.city_id > 20] cost=[tuples=184.8, tupSize=23.8, cpuCost=2032.0, blockIOs=1, largeSeeks=1]\n\nEstimated 184.782822 tuples with average size 23.787401\nEstimated number of block IOs:  1\n"
     },
@@ -254,7 +254,7 @@
       "cpuCost": 1955.69958496,
       "blockIOs": 1,
       "actualRows": 179,
-      "seconds": 0.0005118,
+      "seconds": 0.00070898,
       "resultSha256": "e585d950371132b49161f0318e699ee14c6f2a756627d010711afc2846882d4e",
       "explain": "Explain Plan:\n    SimpleFilter[pred:  t.city_id < 200] cost=[tuples=180.7, tupSize=23.8, cpuCost=1955.7, blockIOs=1, largeSeeks=1]\n        Rename[resultTableName=t] cost=[tuples=234.9, tupSize=23.8, cpuCost=1016.0, blockIOs=1, largeSeeks=1]\n            FileScan[table:  cities, pred:  cities.city_id > 20] cost=[tuples=234.9, tupSize=23.8, cpuCost=1016.0, blockIOs=1, largeSeeks=1]\n\nEstimated 180.711456 tuples with average size 23.787401\nEstimated number of block IOs:  1\n"
     },
@@ -265,7 +265,7 @@
       "cpuCost": 1815.14624023,
       "blockIOs": 1,
       "actualRows": 179,
-      "seconds": 0.00041864,
+      "seconds": 0.0007092,
       "resultSha256": "e585d950371132b49161f0318e699ee14c6f2a756627d010711afc2846882d4e",
       "explain": "Explain Plan:\n    SimpleFilter[pred:  t.city_id > 20] cost=[tuples=180.7, tupSize=23.8, cpuCost=1815.1, blockIOs=1, largeSeeks=1]\n        Rename[resultTableName=t] cost=[tuples=199.8, tupSize=23.8, cpuCost=1016.0, blockIOs=1, largeSeeks=1]\n            FileScan[table:  cities, pred:  cities.city_id < 200] cost=[tuples=199.8, tupSize=23.8, cpuCost=1016.0, blockIOs=1, largeSeeks=1]\n\nEstimated 180.711456 tuples with average size 23.787401\nEstimated number of block IOs:  1\n"
     },
@@ -276,7 +276,7 @@
       "cpuCost": 61277.53515625,
       "blockIOs": 6,
       "actualRows": 7,
-      "seconds": 0.00783655,
+      "seconds": 0.01160924,
       "resultSha256": "6417fa2aec8b18399a6b018401057751b2535ba8cdceb81ee78b5c74c2d22cd8",
       "explain": "Explain Plan:\n    Project[values:  [stores.store_id, stores.property_costs]] cost=[tuples=19.6, tupSize=52.5, cpuCost=61277.5, blockIOs=6, largeSeeks=3]\n        NestedLoop[pred:  stores.city_id == cities.city_id] cost=[tuples=19.6, tupSize=52.5, cpuCost=61218.8, blockIOs=6, largeSeeks=3]\n            NestedLoop[pred:  cities.state_id == states.state_id] cost=[tuples=5.0, tupSize=39.5, cpuCost=1474.0, blockIOs=2, largeSeeks=2]\n                FileScan[table:  states, pred:  states.state_name == 'Oregon'] cost=[tuples=1.0, tupSize=15.7, cpuCost=204.0, blockIOs=1, largeSeeks=1]\n                FileScan[table:  cities] cost=[tuples=254.0, tupSize=23.8, cpuCost=254.0, blockIOs=1, largeSeeks=1]\n            FileScan[table:  stores, pred:  stores.property_costs > 500000] cost=[tuples=999.0, tupSize=13.0, cpuCost=8000.0, blockIOs=4, largeSeeks=1]\n\nEstimated 19.588217 tuples with average size 52.454067\nEstimated number of block IOs:  6\n"
     },
@@ -287,16 +287,16 @@
       "cpuCost": 61473.41796875,
       "blockIOs": 6,
       "actualRows": 7,
-      "seconds": 0.00789044,
+      "seconds": 0.01138479,
       "resultSha256": "6417fa2aec8b18399a6b018401057751b2535ba8cdceb81ee78b5c74c2d22cd8",
       "explain": "Explain Plan:\n    Project[values:  [stores.store_id, stores.property_costs]] cost=[tuples=19.6, tupSize=52.5, cpuCost=61473.4, blockIOs=6, largeSeeks=3]\n        Project[values:  [Bound[0:2], Bound[0:3], Bound[0:4], Bound[0:5], Bound[0:0], Bound[0:1], Bound[0:6], Bound[0:7], Bound[0:8]]] cost=[tuples=19.6, tupSize=52.5, cpuCost=61414.7, blockIOs=6, largeSeeks=3]\n            NestedLoop[pred:  stores.city_id == cities.city_id] cost=[tuples=19.6, tupSize=52.5, cpuCost=61218.8, blockIOs=6, largeSeeks=3]\n                NestedLoop[pred:  cities.state_id == states.state_id] cost=[tuples=5.0, tupSize=39.5, cpuCost=1474.0, blockIOs=2, largeSeeks=2]\n                    FileScan[table:  states, pred:  states.state_name == 'Oregon'] cost=[tuples=1.0, tupSize=15.7, cpuCost=204.0, blockIOs=1, largeSeeks=1]\n                    FileScan[table:  cities] cost=[tuples=254.0, tupSize=23.8, cpuCost=254.0, blockIOs=1, largeSeeks=1]\n                FileScan[table:  stores, pred:  stores.property_costs > 500000] cost=[tuples=999.0, tupSize=13.0, cpuCost=8000.0, blockIOs=4, largeSeeks=1]\n\nEstimated 19.588217 tuples with average size 52.454067\nEstimated number of block IOs:  6\n"
     }
   ],
   "verification": {
-    "commit": "8d7fc3289d7ebc63df08087cee3c2bba75cb0c3f",
-    "run_url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42019647320",
-    "maven_tests": 269,
-    "gradle_tests": 269,
+    "commit": "de497d62eb477316be36de82bd257244bb0f1d9c",
+    "run_url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42022343852",
+    "maven_tests": 270,
+    "gradle_tests": 270,
     "failures": 0,
     "errors": 0,
     "skipped": 0,
