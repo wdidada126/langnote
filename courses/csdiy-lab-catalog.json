@@ -4714,7 +4714,7 @@
         "https://ipads.sjtu.edu.cn/courses/compilers/labs/tutorial.html"
       ],
       "version_note": "2026 SE3355",
-      "repository_note": "官方指南要求注册课程GitLab https://ipads.sjtu.edu.cn:2025 后获取course/materials；提交仓库要求Private。已找到官方发放渠道，尚未以课程身份登录，不能公开fork未知材料。",
+      "repository_note": "SJTU官方GitLab仍需课程身份；原CSDIY另引的Gitee25sp已重定向ECNU26sp，现单独保留七分支历史镜像与本地工作区，Lab1未验收。不同学校补充材料不替换SJTU2026 starter。",
       "source_resolution": {
         "status": "identified-authenticated-gitlab",
         "evidence": "https://ipads.sjtu.edu.cn/courses/compilers/labs/tutorial.html",
@@ -4730,6 +4730,27 @@
           "downloadable_code": [],
           "lab_pages": []
         }
+      ],
+      "supplementary_repositories": [
+        {
+          "repository": "edidada/ecnu-tiger-compiler-26sp",
+          "upstream": "https://gitee.com/east-china-normal-university_ttb_cs/tiger-compiler-26sp",
+          "version": "ECNU 26sp; not SJTU SE3355 2026",
+          "report": "courses/lab-reports/ECNU-Tiger26.md",
+          "local_path": "D:\\develops\\git\\github\\cpp\\ecnu-tiger-compiler-26sp",
+          "branches": {
+            "lab1": "38daecedcbabd9fcde2e66d6f464bfc91aac8ec6",
+            "lab2": "624226351fb3cde7acb677613f11d60c8f9749a7",
+            "lab3": "7681461c2ab9a184805ba17aa6ab9dce87827c84",
+            "lab4": "bf1ae63a3ce3caf48ffebf6c1f1bff0ac369ad92",
+            "lab5-1": "f4cd34c8e0c46921084a2a41c5dda0b828d7074e",
+            "lab5-2": "d2aeaa89a8efddf713d09bac4dcfb187e6bfb3d8",
+            "lab6": "10e1f69e199a17c8514d41f281096c7b96ec6f66"
+          }
+        }
+      ],
+      "source_audit_reports": [
+        "courses/lab-reports/ECNU-Tiger26.md"
       ]
     },
     {
@@ -8360,6 +8381,13 @@
           "status": "代码/数值/小样本链路验证通过；全量训练未完成"
         }
       ]
+    },
+    {
+      "id": "ECNU-Tiger26",
+      "repository": "edidada/ecnu-tiger-compiler-26sp",
+      "status": "原CSDIY补充ECNU26sp框架已镜像/克隆7分支；Lab1本地实现未发布CI，非SJTU当前starter，不计完成",
+      "report": "courses/lab-reports/ECNU-Tiger26.md",
+      "results": []
     }
   ]
 }

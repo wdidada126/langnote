@@ -1,0 +1,17 @@
+# 原CSDIY补充链接：ECNU Tiger 26sp实验框架
+
+2026-11-06核实：原SJTU课程条目引用的[Gitee 25sp链接](https://gitee.com/east-china-normal-university_ttb_cs/tiger-compiler-25sp)当前重定向到[华东师大26sp](https://gitee.com/east-china-normal-university_ttb_cs/tiger-compiler-26sp)。这是不同学校的补充框架，不替代SJTU SE3355 2026要求课程身份访问的材料，也不减少20门待确认课程数。
+
+## 镜像与本地工作区
+
+已公开镜像到[edidada/ecnu-tiger-compiler-26sp](https://github.com/edidada/ecnu-tiger-compiler-26sp)，保留7个上游lab分支及完整历史，属于Gitee到GitHub镜像而非原生fork关系。默认lab1为38daecedcbabd9fcde2e66d6f464bfc91aac8ec6；lab2、lab3、lab4、lab5-1、lab5-2、lab6各SHA逐一与上游ls-remote核对，见[机器证据](ECNU-Tiger26-source.json)。没有替换上游分支为答案。
+
+已clone到D:/develops/git/github/cpp/ecnu-tiger-compiler-26sp，origin为GitHub镜像，upstream为Gitee。工作分支edidada/lab1本地提交34f8c6ec33651fb22f6c097bdc30b2087420d64d。
+
+## Lab1实现，尚未验收
+
+补Exp/ExpList虚接口、Compound/Assign/Print的MaxArgs和解释器；不可变链环境按左到右传递，修复OpExp右侧未使用左侧更新环境的问题。未绑定变量在Release下明确报错。新增独立lab1.yml及脚本，Release构建后逐项核对原七个参考输出，再检查ESEQ副作用、嵌套print宽度与环境不变性。原grade.sh可能在输出不匹配时仍退出0，所以脚本直接验证各输出，不靠退出码冒充100分。
+
+当前仅源码/Python AST/Git静态检查，本地没有编译或运行C++。实验分支push被GitHub明确拒绝：CLI缺workflow scope；连接器当前不可用。Lab1报告和工作流已本地提交，尚无CI地址或成绩，未计入62项完成。Lab2～Lab6尚待实现。
+
+来源页未声明独立许可证；保留原始作者/来源与Git历史，不宣称获得额外许可。未运行页面建议的特权Docker或修改任何账户权限。SJTU、NJU等当前受限或未确认starter的来源边界保持不变。
