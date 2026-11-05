@@ -1,0 +1,132 @@
+{
+  "conclusion": "",
+  "databaseId": 42037762226,
+  "headSha": "161ff84cd43f7317cc8bd2e8c266c4bcfe4d46b5",
+  "jobs": [
+    {
+      "completedAt": "0001-01-01T00:00:00Z",
+      "conclusion": "",
+      "databaseId": 127280261123,
+      "name": "tpch",
+      "startedAt": "2026-11-05T13:39:57Z",
+      "status": "in_progress",
+      "steps": [
+        {
+          "completedAt": "2026-11-05T13:40:01Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-11-05T13:39:58Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-05T13:40:03Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@v4",
+          "number": 2,
+          "startedAt": "2026-11-05T13:40:01Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-05T13:40:03Z",
+          "conclusion": "success",
+          "name": "Run actions/setup-java@v5",
+          "number": 3,
+          "startedAt": "2026-11-05T13:40:03Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-05T13:40:03Z",
+          "conclusion": "success",
+          "name": "Run actions/setup-python@v5",
+          "number": 4,
+          "startedAt": "2026-11-05T13:40:03Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-05T13:44:34Z",
+          "conclusion": "success",
+          "name": "Maven all labs and index transaction integration",
+          "number": 5,
+          "startedAt": "2026-11-05T13:40:03Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-05T13:44:39Z",
+          "conclusion": "success",
+          "name": "Run gradle/actions/setup-gradle@v4",
+          "number": 6,
+          "startedAt": "2026-11-05T13:44:34Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "0001-01-01T00:00:00Z",
+          "conclusion": "",
+          "name": "Gradle all labs and index transaction integration",
+          "number": 7,
+          "startedAt": "2026-11-05T13:44:39Z",
+          "status": "in_progress"
+        },
+        {
+          "completedAt": "0001-01-01T00:00:00Z",
+          "conclusion": "",
+          "name": "Official full stores regression",
+          "number": 8,
+          "startedAt": "0001-01-01T00:00:00Z",
+          "status": "pending"
+        },
+        {
+          "completedAt": "0001-01-01T00:00:00Z",
+          "conclusion": "",
+          "name": "Official SF0.01 full-feature import, ANALYZE, restart and verification",
+          "number": 9,
+          "startedAt": "0001-01-01T00:00:00Z",
+          "status": "pending"
+        },
+        {
+          "completedAt": "0001-01-01T00:00:00Z",
+          "conclusion": "",
+          "name": "Run actions/upload-artifact@v4",
+          "number": 10,
+          "startedAt": "0001-01-01T00:00:00Z",
+          "status": "pending"
+        },
+        {
+          "completedAt": "0001-01-01T00:00:00Z",
+          "conclusion": "",
+          "name": "Post Run gradle/actions/setup-gradle@v4",
+          "number": 17,
+          "startedAt": "0001-01-01T00:00:00Z",
+          "status": "pending"
+        },
+        {
+          "completedAt": "0001-01-01T00:00:00Z",
+          "conclusion": "",
+          "name": "Post Run actions/setup-python@v5",
+          "number": 18,
+          "startedAt": "0001-01-01T00:00:00Z",
+          "status": "pending"
+        },
+        {
+          "completedAt": "0001-01-01T00:00:00Z",
+          "conclusion": "",
+          "name": "Post Run actions/setup-java@v5",
+          "number": 19,
+          "startedAt": "0001-01-01T00:00:00Z",
+          "status": "pending"
+        },
+        {
+          "completedAt": "0001-01-01T00:00:00Z",
+          "conclusion": "",
+          "name": "Post Run actions/checkout@v4",
+          "number": 20,
+          "startedAt": "0001-01-01T00:00:00Z",
+          "status": "pending"
+        }
+      ],
+      "url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42037762226/job/127280261123"
+    }
+  ],
+  "status": "in_progress",
+  "url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42037762226"
+}

@@ -4144,13 +4144,13 @@
           "work_branch": "edidada/hw7",
           "local_commit": "de497d62eb477316be36de82bd257244bb0f1d9c",
           "checkout_status": "官方GitLab完整历史已镜像到GitHub并本地检出实验分支",
-          "labs_status": "HW1-7公开自学验收完成；HW7默认heap事务、双构建各270项及13查询通过，跨日志redo/undo、true no-op、自动提交/首次ID重启和写回故障重试通过；2项TPC-H挑战待实现，非私有评分",
+          "labs_status": "HW1-7公开自学验收完成；Challenge1全特性导入与索引WAL代码已发布，CI进行中未验收；Challenge2待实现，非私有评分",
           "mirror_commit": "366f2bbf4bb7a5e8658260c54c7981ac947d907e",
           "preparation_run_url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/41660223937"
         }
       ],
       "status": "官方历史框架已同步；HW1-HW7公开自测完成，2项挑战待实现",
-      "labs_status": "HW1-7公开自学验收完成；HW7默认heap事务、双构建各270项及13查询通过，跨日志redo/undo、true no-op、自动提交/首次ID重启和写回故障重试通过；2项TPC-H挑战待实现，非私有评分",
+      "labs_status": "HW1-7公开自学验收完成；Challenge1全特性导入与索引WAL代码已发布，CI进行中未验收；Challenge2待实现，非私有评分",
       "verified_at": "2026-11-05",
       "csdiy_source_path": "docs/数据库系统/CS122.md",
       "csdiy_source_blob": "a14165d422f140f2ef713289cde51b7f67b4784f",
@@ -4245,7 +4245,17 @@
         "courses/lab-reports/CS122-challenges.md",
         "courses/lab-reports/CS122-HW7.md"
       ],
-      "lab_work_in_progress": []
+      "lab_work_in_progress": [
+        {
+          "lab": "challenge1-tpch-import",
+          "branch": "edidada/challenge1",
+          "commit": "161ff84cd43f7317cc8bd2e8c266c4bcfe4d46b5",
+          "status": "新增BTree WAL与索引约束查找；四项全特性集成测试、官方86805行SF0.01导入/ANALYZE/恢复和全表哈希核对已发布，首次CI进行中，未验收",
+          "report": "https://github.com/edidada/caltech-cs122-nanodb-base/blob/edidada/challenge1/reports/challenge1.md",
+          "run_url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42037762226",
+          "ci_snapshot": "courses/lab-reports/CS122-Challenge1-progress-CI.json"
+        }
+      ]
     },
     {
       "id": "CS346",
