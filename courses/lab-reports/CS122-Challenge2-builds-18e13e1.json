@@ -4,10 +4,10 @@
   "overall_conclusion": "failure",
   "builds": {
     "maven": {
-      "tests": 573,
+      "tests": 286,
       "failures": 0,
       "errors": 0,
-      "skipped": 1
+      "skipped": 0
     },
     "gradle": {
       "tests": 286,
@@ -16,5 +16,6 @@
       "skipped": 0
     }
   },
-  "matrix": "CS122-Challenge2-matrix-18e13e1.json"
+  "matrix": "CS122-Challenge2-matrix-18e13e1.json",
+  "counting_note": "Maven uses top-level TEST-TestSuite.xml only; nested junitreports duplicate cases and include configuration lifecycle events. Gradle sums per-class test XML."
 }
