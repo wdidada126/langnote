@@ -1,0 +1,50 @@
+{
+  "run": 42163699874,
+  "commit": "f91e8ded783b52721200312015e37c9e45b5a38d",
+  "conclusion": "failure",
+  "summary": {
+    "tests": "4",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0",
+    "time": "0.011"
+  },
+  "failures": [
+    {
+      "class": "edu.caltech.test.nanodb.functions.TestChallenge2Substring",
+      "test": "testStandardAndCommaSyntax",
+      "message": "Function \"SUBSTRING\" is not yet resolved"
+    },
+    {
+      "class": "edu.caltech.test.nanodb.functions.TestChallenge2Substring",
+      "test": "testUnicodeAndInvalidLength",
+      "message": "Function \"SUBSTRING\" is not yet resolved"
+    },
+    {
+      "class": "edu.caltech.test.nanodb.functions.TestChallenge2Case",
+      "test": "testCaseInsideAggregateAndNumericPromotion",
+      "message": "Cannot invoke \"edu.caltech.nanodb.relations.Schema.numColumnsWithName(String)\" because \"resultSchema\" is null"
+    },
+    {
+      "class": "edu.caltech.test.nanodb.functions.TestChallenge2Case",
+      "test": "testFullStringDecimalAndReadOnlyTraversal",
+      "message": "Cannot invoke \"edu.caltech.nanodb.relations.Schema.numColumnsWithName(String)\" because \"resultSchema\" is null"
+    },
+    {
+      "class": "edu.caltech.test.nanodb.functions.TestChallenge2Case",
+      "test": "testSimpleSearchedNullAndShortCircuit",
+      "message": "Cannot invoke \"edu.caltech.nanodb.relations.Schema.numColumnsWithName(String)\" because \"resultSchema\" is null"
+    },
+    {
+      "class": "edu.caltech.test.nanodb.functions.TestChallenge2Temporal",
+      "test": "testExtractCalendarAndTimeFields",
+      "message": "Function \"EXTRACT\" is not yet resolved"
+    },
+    {
+      "class": "edu.caltech.test.nanodb.functions.TestChallenge2Temporal",
+      "test": "testQualifiedIntervalsAndNulls",
+      "message": "Function \"EXTRACT\" is not yet resolved"
+    }
+  ],
+  "scope": "Maven failed before Gradle and 22-query matrix"
+}

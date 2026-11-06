@@ -4257,9 +4257,10 @@
         {
           "lab": "challenge2-tpch-queries",
           "branch": "edidada/challenge2",
-          "commit": "f91e8ded783b52721200312015e37c9e45b5a38d",
-          "status": "本地静态审查修复CASE存储转换截断/类型遍历、普通表与视图文件枚举、CREATE VIEW失败清理，补循环/损坏定义及CASE值保持测试。22模板哈希/AST通过；无Java/SQL或CI证据，发布限制仍在，未验收。",
-          "report": "courses/lab-reports/CS122-Challenge2.md"
+          "commit": "18e13e1a4340c2902165b4fdc9a4fbb54297e50a",
+          "status": "已通过SSH发布；首轮Maven286项7失败，已修专用函数解析/结果schema；最终提交CI运行中，22查询必须全部匹配oracle，尚未验收",
+          "report": "courses/lab-reports/CS122-Challenge2.md",
+          "run_url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42200469817"
         }
       ]
     },

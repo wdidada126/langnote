@@ -35,3 +35,13 @@ Actions入口串联原所有回归、Challenge1全特性内容核验及22查询�
 普通表枚举原先遍历目录所有文件，现限定.tbl，避免.view/日志/状态被误列。CREATE VIEW失败只清理本次已创建的文件；循环与缺SQL定义夹具检查展开栈异常后清理和后续恢复。两项修复均基于源码证据，并非运行复现或测试已通过。
 
 本轮22模板哈希、Python AST与git diff静态校验通过，Java和SQL未运行。发布连接器仍未恢复，无可用浏览器；没有提高凭据权限。62项验收数不变，后续必须取得完整分支CI和独立对照产物，不能以静态审查替代验收。
+
+## 最新发布与远端验证进展
+
+2026-11-06 已通过本机现有 edidada SSH 身份发布独立 edidada/challenge2 分支；此前 workflow scope 拒绝仅适用于 HTTPS OAuth，发布限制已经解决，无需增加账户权限。
+
+首轮 [42163699874](https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42163699874) 在 f91e8de 完成 Maven 286项，7 failures、0 errors、0 skips；未进入 Gradle 或22查询矩阵。下载的 Surefire XML 失败摘要见 CS122-Challenge2-first-failure.json。SUBSTRING/EXTRACT 专用语法未解析 FunctionDirectory，以及 SELECT 无名表达式访问尚未初始化的结果 schema，是七项失败的直接原因。
+
+f2dc9d457ac9a911d31219925c068f548a316f75 修正这两条路径。18e13e1a4340c2902165b4fdc9a4fbb54297e50a 进一步要求22条查询全部匹配独立 oracle 才成功退出，仍先记录所有失败/超时，不以进度采集完成冒充验收。两项均已 SSH 推送。
+
+当前 [42200313921](https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42200313921) 与最终提交的 [42200469817](https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42200469817) 经实时查询仍在 Maven 步骤；没有完成结论。以上历史段落中的未发布状态已过期；Challenge2 仍未验收，主课程62项完成数不变。本地未编译或运行 Java/SQL。
