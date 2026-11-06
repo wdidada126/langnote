@@ -24,8 +24,12 @@
 
 ## Lab2 词法分析实现，尚未验收
 
-新增独立工作区 `D:/develops/git/github/cpp/ecnu-tiger-compiler-26sp-lab2` 和 `edidada/lab2` 分支，本地提交 `7c10da8500920c49a5144431e910a44e846a4ceb`。补全词法规则、嵌套注释、字符串转义和续行，新增独立 `lab2.yml`、Release 验证脚本及中文 `reports/lab2.md`。
+新增独立工作区 `D:/develops/git/github/cpp/ecnu-tiger-compiler-26sp-lab2` 和 `edidada/lab2` 分支，本地提交 `7a1c5b2316b7f6d2ede39c2d5f6ca7ee77723dd7`。补全词法规则、嵌套注释、字符串转义和续行，新增独立 `lab2.yml`、Release 验证脚本及中文 `reports/lab2.md`。
 
 验证脚本覆盖全部 54 个原始输入及 14 个边界用例，字节驱动可检查字符串内 NUL；预期 token、偏移、错误行列及退出码均显式给出。109 个原始测试输入、答案及测试驱动文件已通过 Git blob 一致性静态核对。未本地编译或运行扫描器，尚无测试成绩。
 
 本轮实际 push 被 GitHub 拒绝，原因是 OAuth 缺少 workflow scope，远端没有此实验分支。当前仅记录实现进度，不加入验收 results，62 项验收数量不变。
+
+### Lab2 构建依赖静态复核
+
+发现原 CMake 把词法实验绑定到尚未完成的 Lab3 语法。修正后，从未改动的 tiger.y 提取原始 token/union 声明，在 build/generated 单独生成 token 头，生成的空 parser 不编译、不链接。实际测试仍使用 flexc++ 生成的完整扫描器、原始 54 个用例和 14 个边界用例。新增脚本完成 AST 静态检查，尚未进行任何本地构建或实验执行，远端仍待工作流发布权限。

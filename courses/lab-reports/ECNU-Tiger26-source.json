@@ -26,13 +26,14 @@
   "lab2_work": {
     "branch": "edidada/lab2",
     "local_path": "D:/develops/git/github/cpp/ecnu-tiger-compiler-26sp-lab2",
-    "local_commit": "7c10da8500920c49a5144431e910a44e846a4ceb",
+    "local_commit": "7a1c5b2316b7f6d2ede39c2d5f6ca7ee77723dd7",
     "workflow": ".github/workflows/lab2.yml",
     "official_fixtures": 54,
     "edge_cases": 14,
     "unchanged_upstream_files": 109,
     "verification": "Python AST, diff and Git blob comparison only; no compilation or runtime",
     "published": false,
-    "push_error": "OAuth App cannot create workflow .github/workflows/lab2.yml without workflow scope"
+    "push_error": "OAuth App cannot create workflow .github/workflows/lab2.yml without workflow scope",
+    "build_dependency_fix": "Separate generated token header from unchanged upstream tiger.y; no unfinished Lab3 parser compilation or linking"
   }
 }
