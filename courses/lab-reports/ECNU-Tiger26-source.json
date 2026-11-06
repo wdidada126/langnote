@@ -22,5 +22,17 @@
   "scope": "ECNU 26sp supplementary source originally linked by CSDIY SJTU page; not SJTU SE3355 2026 starter",
   "source_layout_audit": "reports/upstream-lab-map.json in local edidada/lab1",
   "original_lab1_inputs": "prog.cc, test_slp.cc and seven reference outputs byte-identical to upstream/lab1 Git blobs",
-  "publication_next_step": "await user interactive gh auth refresh workflow, or restored authorized GitHub connector"
+  "publication_next_step": "await user interactive gh auth refresh workflow, or restored authorized GitHub connector",
+  "lab2_work": {
+    "branch": "edidada/lab2",
+    "local_path": "D:/develops/git/github/cpp/ecnu-tiger-compiler-26sp-lab2",
+    "local_commit": "7c10da8500920c49a5144431e910a44e846a4ceb",
+    "workflow": ".github/workflows/lab2.yml",
+    "official_fixtures": 54,
+    "edge_cases": 14,
+    "unchanged_upstream_files": 109,
+    "verification": "Python AST, diff and Git blob comparison only; no compilation or runtime",
+    "published": false,
+    "push_error": "OAuth App cannot create workflow .github/workflows/lab2.yml without workflow scope"
+  }
 }

@@ -12,7 +12,7 @@
 
 补Exp/ExpList虚接口、Compound/Assign/Print的MaxArgs和解释器；不可变链环境按左到右传递，修复OpExp右侧未使用左侧更新环境的问题。未绑定变量在Release下明确报错。新增独立lab1.yml及脚本，Release构建后逐项核对原七个参考输出，再检查ESEQ副作用、嵌套print宽度与环境不变性。原grade.sh可能在输出不匹配时仍退出0，所以脚本直接验证各输出，不靠退出码冒充100分。
 
-当前仅源码/Python AST/Git静态检查，本地没有编译或运行C++。实验分支push被GitHub明确拒绝：CLI缺workflow scope；连接器当前不可用。Lab1报告和工作流已本地提交，尚无CI地址或成绩，未计入62项完成。Lab2～Lab6尚待实现。
+当前仅源码/Python AST/Git静态检查，本地没有编译或运行C++。实验分支push被GitHub明确拒绝：CLI缺workflow scope；连接器当前不可用。Lab1报告和工作流已本地提交，尚无CI地址或成绩，未计入62项完成。Lab2已本地实现，Lab3～Lab6尚待实现；均未验收。
 
 来源页未声明独立许可证；保留原始作者/来源与Git历史，不宣称获得额外许可。未运行页面建议的特权Docker或修改任何账户权限。SJTU、NJU等当前受限或未确认starter的来源边界保持不变。
 
@@ -21,3 +21,11 @@
 最新本地提交d9be37feedddcb724cde2f5a2a230e8cf8ad5e3b保存7分支布局清单：源码文件数分别5/19/19/24/37/47/55，测试数据文件数为各分支整个testdata目录395～411，并非Lab1测试数。仅lab1存在VERSION。占位文件位置用于后续规划，不以TODO计数当完成度。
 
 原Lab1 prog.cc/test_slp.cc及7份ref均已通过Git对象逐字节同一性检查，未运行程序。已请求用户自行完成gh auth refresh -h github.com -s workflow交互授权；尚未收到完成回复，发布与远端验证仍待继续。本轮未增加验收数。
+
+## Lab2 词法分析实现，尚未验收
+
+新增独立工作区 `D:/develops/git/github/cpp/ecnu-tiger-compiler-26sp-lab2` 和 `edidada/lab2` 分支，本地提交 `7c10da8500920c49a5144431e910a44e846a4ceb`。补全词法规则、嵌套注释、字符串转义和续行，新增独立 `lab2.yml`、Release 验证脚本及中文 `reports/lab2.md`。
+
+验证脚本覆盖全部 54 个原始输入及 14 个边界用例，字节驱动可检查字符串内 NUL；预期 token、偏移、错误行列及退出码均显式给出。109 个原始测试输入、答案及测试驱动文件已通过 Git blob 一致性静态核对。未本地编译或运行扫描器，尚无测试成绩。
+
+本轮实际 push 被 GitHub 拒绝，原因是 OAuth 缺少 workflow scope，远端没有此实验分支。当前仅记录实现进度，不加入验收 results，62 项验收数量不变。
