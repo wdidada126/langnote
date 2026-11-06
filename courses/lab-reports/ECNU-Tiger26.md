@@ -15,3 +15,9 @@
 当前仅源码/Python AST/Git静态检查，本地没有编译或运行C++。实验分支push被GitHub明确拒绝：CLI缺workflow scope；连接器当前不可用。Lab1报告和工作流已本地提交，尚无CI地址或成绩，未计入62项完成。Lab2～Lab6尚待实现。
 
 来源页未声明独立许可证；保留原始作者/来源与Git历史，不宣称获得额外许可。未运行页面建议的特权Docker或修改任何账户权限。SJTU、NJU等当前受限或未确认starter的来源边界保持不变。
+
+## 分支布局与发布准备复核
+
+最新本地提交d9be37feedddcb724cde2f5a2a230e8cf8ad5e3b保存7分支布局清单：源码文件数分别5/19/19/24/37/47/55，测试数据文件数为各分支整个testdata目录395～411，并非Lab1测试数。仅lab1存在VERSION。占位文件位置用于后续规划，不以TODO计数当完成度。
+
+原Lab1 prog.cc/test_slp.cc及7份ref均已通过Git对象逐字节同一性检查，未运行程序。已请求用户自行完成gh auth refresh -h github.com -s workflow交互授权；尚未收到完成回复，发布与远端验证仍待继续。本轮未增加验收数。
