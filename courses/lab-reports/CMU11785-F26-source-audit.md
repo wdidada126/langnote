@@ -21,3 +21,7 @@
 将旧的“待核实最新期次”和空verified_at修正为已核实Fall2026/2026-11-06，并补当期首页和实际动态作业页面。source_resolution继续为已确认需课程身份的发放渠道，不错误标成公开starter已克隆或实验已完成。
 
 页面大小/完整哈希、原始链接、匿名请求结果及两次读取记录见[机器证据](CMU11785-F26-source-audit.json)。本轮仅来源读取与静态检查，没有模型训练、编译或实验运行。
+
+## 官方 GitHub 组织近期更新复核
+
+已检查 CMU-IDeeL 的公开仓库元数据、提交和完整目录树。HWP2-Submission-Backend-Student-New 是提交 ZIP 打包后端；HW2P2-Student-Utils 只有指标及提交辅助源码，不能视为完整模型实验模板。网站 F26 的 homework/HW 命名路径仅发现两份 Bootcamp 幻灯片，未发现正式作业 starter 笔记本。未替代先前 Canvas 身份入口，不减少待确认课程数。精确提交、UTC 请求时间及路径见 [GitHub 复核证据](CMU11785-F26-github-audit.json)。未运行代码或向课程平台提交。
