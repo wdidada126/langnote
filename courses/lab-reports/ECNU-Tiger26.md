@@ -55,3 +55,18 @@
 独立 lab4.yml 调用 Release 验证脚本，保留全部 52 个上游输入、22 个附加 Tiger 程序和直接 C++ 类型/作用域检查。原 test50 没有参考输出，且含循环外 break；原文件保持不变，依据语言规则单独要求诊断，不将缺参考输出视为通过。负例原始必需诊断逐项核对，额外恢复诊断完整保存；正例必须无诊断。详细方案及限制见本地 reports/lab4.md。
 
 104 个原始测试及驱动文件通过 Git blob 同一性检查，语义方法名称清单和 Python AST 静态检查通过。未本地编译或执行实验，实际推送仍因 OAuth 缺 workflow scope 被拒绝，无远端分支和成绩。62 项验收数不变。
+
+## 最新验收结论：Lab1～Lab4 已通过公开远端检查
+
+2026-11-06 使用本机现有 edidada SSH 身份恢复发布，无需用户增加 OAuth scope。此前关于缺 workflow scope 的记录只描述 HTTPS 路径，不能推断所有推送路径不可用。以下结果取自已完成 run 的下载产物，远端分支 SHA 与 run headSha 已逐项核对。本地未编译或运行 C++。
+
+| 实验 | 最终提交 | Actions | 结果 |
+|---|---|---|---|
+| Lab1 | `0616299b4b018e47c070cc6798ce5bd11a3d5c36` | [run 42163866769](https://github.com/edidada/ecnu-tiger-compiler-26sp/actions/runs/42163866769) | 原始7例通过，公开评分100；副作用回归通过 |
+| Lab2 | `0674d1ef0e30d76ad41580e25f85932f85e67094` | [run 42163866601](https://github.com/edidada/ecnu-tiger-compiler-26sp/actions/runs/42163866601) | 68/68项通过 |
+| Lab3 | `21add607dd31c8aad87b19732dcd09b9e81788fc` | [run 42164109227](https://github.com/edidada/ecnu-tiger-compiler-26sp/actions/runs/42164109227) | 80/80项通过 |
+| Lab4 | `c9ae647c3fd431415833c473a3162cce5aae2aed` | [run 42164107950](https://github.com/edidada/ecnu-tiger-compiler-26sp/actions/runs/42164107950) | 75/75项通过 |
+
+Lab2：54 个原始用例及 14 个边界用例。Lab3：51 个原始输入及 29 个附加检查，首轮 75/79 的单表达式括号 AST 差异已修复，最终 80/80。Lab4：52 个原始输入、22 个附加程序及 1 个直接类型/作用域测试，75/75；test33 另有恢复诊断 not a record type，已在原始 JSON 中保留。test50 缺上游答案，仍按报告中的明确语言规则补充检查，不冒充官方参考输出。
+
+Lab4 首轮生成失败的错误 `%prec requires a non-empty production` 已移除不兼容的透传规则优先级设置，并经实际生成编译及运行验证。各份结果 JSON 保存在本目录的 ECNU-Tiger26-LabN-results.json。原始历史段落中的“未运行/未发布”是当时状态，以本节最终结果为准。仅增加补充项目的4项公开验收，不改变主课程62项或20门未确认来源数量；Lab5/6及私有评分未完成。

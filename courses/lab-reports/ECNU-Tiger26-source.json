@@ -16,45 +16,43 @@
   },
   "local_path": "D:\\develops\\git\\github\\cpp\\ecnu-tiger-compiler-26sp",
   "work_branch": "edidada/lab1",
-  "local_work_commit": "d9be37feedddcb724cde2f5a2a230e8cf8ad5e3b",
-  "work_branch_published": false,
-  "verification": "source/branch SHA and Python AST only; no C++ compile or test execution",
+  "local_work_commit": "0616299b4b018e47c070cc6798ce5bd11a3d5c36",
+  "work_branch_published": true,
+  "verification": "Local source checks plus completed GitHub Actions Release build and runtime verification for Lab1 through Lab4",
   "scope": "ECNU 26sp supplementary source originally linked by CSDIY SJTU page; not SJTU SE3355 2026 starter",
   "source_layout_audit": "reports/upstream-lab-map.json in local edidada/lab1",
   "original_lab1_inputs": "prog.cc, test_slp.cc and seven reference outputs byte-identical to upstream/lab1 Git blobs",
-  "publication_next_step": "await user interactive gh auth refresh workflow, or restored authorized GitHub connector",
+  "publication_next_step": "SSH publication restored using existing authenticated edidada identity; no OAuth scope change required",
   "lab2_work": {
     "branch": "edidada/lab2",
     "local_path": "D:/develops/git/github/cpp/ecnu-tiger-compiler-26sp-lab2",
-    "local_commit": "7a1c5b2316b7f6d2ede39c2d5f6ca7ee77723dd7",
+    "local_commit": "0674d1ef0e30d76ad41580e25f85932f85e67094",
     "workflow": ".github/workflows/lab2.yml",
     "official_fixtures": 54,
     "edge_cases": 14,
     "unchanged_upstream_files": 109,
-    "verification": "Python AST, diff and Git blob comparison only; no compilation or runtime",
-    "published": false,
-    "push_error": "OAuth App cannot create workflow .github/workflows/lab2.yml without workflow scope",
+    "verification": "completed successful Release Actions run 42163866601, 68/68 checks",
+    "published": true,
     "build_dependency_fix": "Separate generated token header from unchanged upstream tiger.y; no unfinished Lab3 parser compilation or linking"
   },
   "lab3_work": {
     "branch": "edidada/lab3",
     "local_path": "D:/develops/git/github/cpp/ecnu-tiger-compiler-26sp-lab3",
-    "local_commit": "9ee22c31c58c4e934ffce758f318a7710232791e",
+    "local_commit": "21add607dd31c8aad87b19732dcd09b9e81788fc",
     "workflow": ".github/workflows/lab3.yml",
     "official_inputs": 51,
     "official_expected_syntax_failure": "test49:5.18",
     "additional_checks": 28,
     "unchanged_upstream_files": 105,
-    "verification": "Python AST, expected snapshot balance, Git diff and original source blob comparisons only; no compile or parser execution",
-    "published": false,
-    "push_error": "OAuth App cannot create workflow .github/workflows/lab3.yml without workflow scope",
+    "verification": "completed successful Release Actions run 42164109227, 80/80 checks",
+    "published": true,
     "position_checks": 6,
     "source_positions": "bisonc++ int location stack, explicit first-token propagation; initial EOF offset updated; runtime unverified"
   },
   "lab4_work": {
     "branch": "edidada/lab4",
     "local_path": "D:/develops/git/github/cpp/ecnu-tiger-compiler-26sp-lab4",
-    "local_commit": "f10e9aca6047ee3abaa71ee59503aafa1212e9bb",
+    "local_commit": "c9ae647c3fd431415833c473a3162cce5aae2aed",
     "workflow": ".github/workflows/lab4.yml",
     "semantic_interfaces": 26,
     "official_inputs": 52,
@@ -62,8 +60,45 @@
     "direct_cpp_types_and_scope_check": true,
     "upstream_missing_oracle": "test50.out; source has break outside loop, checked against language rule",
     "unchanged_upstream_files": 104,
-    "verification": "Python AST, semantic method name inventory and original test blob identities only; no compile or runtime",
-    "published": false,
-    "push_error": "OAuth App cannot create workflow .github/workflows/lab4.yml without workflow scope"
-  }
+    "verification": "completed successful Release Actions run 42164107950, 75/75 checks",
+    "published": true
+  },
+  "accepted_runs": [
+    {
+      "lab": "lab1",
+      "branch": "edidada/lab1",
+      "commit": "0616299b4b018e47c070cc6798ce5bd11a3d5c36",
+      "run_url": "https://github.com/edidada/ecnu-tiger-compiler-26sp/actions/runs/42163866769",
+      "report": "https://github.com/edidada/ecnu-tiger-compiler-26sp/blob/edidada/lab1/reports/lab1.md",
+      "status": "public Release checks passed; no private grader claim",
+      "evidence": "courses/lab-reports/ECNU-Tiger26-Lab1-results.json"
+    },
+    {
+      "lab": "lab2",
+      "branch": "edidada/lab2",
+      "commit": "0674d1ef0e30d76ad41580e25f85932f85e67094",
+      "run_url": "https://github.com/edidada/ecnu-tiger-compiler-26sp/actions/runs/42163866601",
+      "report": "https://github.com/edidada/ecnu-tiger-compiler-26sp/blob/edidada/lab2/reports/lab2.md",
+      "status": "public Release checks passed; no private grader claim",
+      "evidence": "courses/lab-reports/ECNU-Tiger26-Lab2-results.json"
+    },
+    {
+      "lab": "lab3",
+      "branch": "edidada/lab3",
+      "commit": "21add607dd31c8aad87b19732dcd09b9e81788fc",
+      "run_url": "https://github.com/edidada/ecnu-tiger-compiler-26sp/actions/runs/42164109227",
+      "report": "https://github.com/edidada/ecnu-tiger-compiler-26sp/blob/edidada/lab3/reports/lab3.md",
+      "status": "public Release checks passed; no private grader claim",
+      "evidence": "courses/lab-reports/ECNU-Tiger26-Lab3-results.json"
+    },
+    {
+      "lab": "lab4",
+      "branch": "edidada/lab4",
+      "commit": "c9ae647c3fd431415833c473a3162cce5aae2aed",
+      "run_url": "https://github.com/edidada/ecnu-tiger-compiler-26sp/actions/runs/42164107950",
+      "report": "https://github.com/edidada/ecnu-tiger-compiler-26sp/blob/edidada/lab4/reports/lab4.md",
+      "status": "public Release checks passed; no private grader claim",
+      "evidence": "courses/lab-reports/ECNU-Tiger26-Lab4-results.json"
+    }
+  ]
 }

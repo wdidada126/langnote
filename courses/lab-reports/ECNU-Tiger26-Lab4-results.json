@@ -1,0 +1,913 @@
+{
+  "build_type": "Release",
+  "passed": 75,
+  "total": 75,
+  "results": [
+    {
+      "kind": "types-and-scopes",
+      "case": "direct-cpp-checks",
+      "ok": true
+    },
+    {
+      "kind": "official",
+      "case": "merge.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [],
+      "actual": [],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "queens.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [],
+      "actual": [],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test1.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [],
+      "actual": [],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test10.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [
+        "while body must produce no value"
+      ],
+      "actual": [
+        "while body must produce no value"
+      ],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test11.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [
+        "for exp's range type is not integer",
+        "loop variable can't be assigned"
+      ],
+      "actual": [
+        "for exp's range type is not integer",
+        "loop variable can't be assigned"
+      ],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test12.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [],
+      "actual": [],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test13.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [
+        "same type required"
+      ],
+      "actual": [
+        "same type required"
+      ],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test14.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [
+        "same type required"
+      ],
+      "actual": [
+        "same type required"
+      ],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test15.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [
+        "if-then exp's body must produce no value"
+      ],
+      "actual": [
+        "if-then exp's body must produce no value"
+      ],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test16.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [
+        "illegal type cycle"
+      ],
+      "actual": [
+        "illegal type cycle"
+      ],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test17.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [
+        "undefined type treelist"
+      ],
+      "actual": [
+        "undefined type treelist"
+      ],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test18.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [
+        "undefined function do_nothing2"
+      ],
+      "actual": [
+        "undefined function do_nothing2"
+      ],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test19.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [
+        "undefined variable a"
+      ],
+      "actual": [
+        "undefined variable a"
+      ],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test2.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [],
+      "actual": [],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test20.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [
+        "undefined variable i"
+      ],
+      "actual": [
+        "undefined variable i"
+      ],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test21.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [
+        "integer required",
+        "procedure returns value"
+      ],
+      "actual": [
+        "integer required",
+        "procedure returns value"
+      ],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test22.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [
+        "field nam doesn't exist",
+        "unmatched assign exp"
+      ],
+      "actual": [
+        "field nam doesn't exist",
+        "unmatched assign exp"
+      ],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test23.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [
+        "unmatched assign exp",
+        "unmatched assign exp",
+        "loop variable can't be assigned",
+        "unmatched assign exp"
+      ],
+      "actual": [
+        "unmatched assign exp",
+        "unmatched assign exp",
+        "loop variable can't be assigned",
+        "unmatched assign exp"
+      ],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test24.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [
+        "array type required"
+      ],
+      "actual": [
+        "array type required"
+      ],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test25.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [
+        "not a record type"
+      ],
+      "actual": [
+        "not a record type"
+      ],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test26.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [
+        "integer required"
+      ],
+      "actual": [
+        "integer required"
+      ],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test27.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [],
+      "actual": [],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test28.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [
+        "type mismatch"
+      ],
+      "actual": [
+        "type mismatch"
+      ],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test29.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [
+        "type mismatch"
+      ],
+      "actual": [
+        "type mismatch"
+      ],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test3.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [],
+      "actual": [],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test30.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [],
+      "actual": [],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test31.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [
+        "type mismatch"
+      ],
+      "actual": [
+        "type mismatch"
+      ],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test32.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [
+        "type mismatch"
+      ],
+      "actual": [
+        "type mismatch"
+      ],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test33.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [
+        "undefined type rectype"
+      ],
+      "actual": [
+        "undefined type rectype",
+        "not a record type"
+      ],
+      "extra": [
+        "not a record type"
+      ],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test34.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [
+        "para type mismatch"
+      ],
+      "actual": [
+        "para type mismatch"
+      ],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test35.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [
+        "too few params in function g",
+        "para type mismatch"
+      ],
+      "actual": [
+        "para type mismatch",
+        "too few params in function g"
+      ],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test36.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [
+        "too many params in function g"
+      ],
+      "actual": [
+        "too many params in function g"
+      ],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test37.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [],
+      "actual": [],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test38.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [
+        "two types have the same name"
+      ],
+      "actual": [
+        "two types have the same name"
+      ],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test39.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [
+        "two functions have the same name"
+      ],
+      "actual": [
+        "two functions have the same name"
+      ],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test4.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [],
+      "actual": [],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test40.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [
+        "procedure returns value"
+      ],
+      "actual": [
+        "procedure returns value"
+      ],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test41.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [],
+      "actual": [],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test42.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [],
+      "actual": [],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test43.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [
+        "integer required"
+      ],
+      "actual": [
+        "integer required"
+      ],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test44.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [],
+      "actual": [],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test45.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [
+        "init should not be nil without type specified"
+      ],
+      "actual": [
+        "init should not be nil without type specified"
+      ],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test46.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [],
+      "actual": [],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test47.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [],
+      "actual": [],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test48.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [],
+      "actual": [],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test49.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [
+        "syntax error"
+      ],
+      "actual": [
+        "syntax error"
+      ],
+      "extra": [],
+      "exit_code": 1
+    },
+    {
+      "kind": "official",
+      "case": "test5.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [],
+      "actual": [],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test50.tig",
+      "policy": "language-rule-missing-upstream-reference",
+      "ok": true,
+      "required": [
+        "break is not inside a loop"
+      ],
+      "actual": [
+        "break is not inside a loop"
+      ],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test6.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [],
+      "actual": [],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test7.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [],
+      "actual": [],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test8.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [],
+      "actual": [],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "official",
+      "case": "test9.tig",
+      "policy": "official-reference-required-diagnostics",
+      "ok": true,
+      "required": [
+        "then exp and else exp type mismatch"
+      ],
+      "actual": [
+        "then exp and else exp type mismatch"
+      ],
+      "extra": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "extra",
+      "case": "mutual-functions",
+      "ok": true,
+      "required": [],
+      "actual": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "extra",
+      "case": "recursive-record",
+      "ok": true,
+      "required": [],
+      "actual": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "extra",
+      "case": "record-alias",
+      "ok": true,
+      "required": [],
+      "actual": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "extra",
+      "case": "nil-branch-join",
+      "ok": true,
+      "required": [],
+      "actual": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "extra",
+      "case": "shadow-initializer",
+      "ok": true,
+      "required": [],
+      "actual": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "extra",
+      "case": "shadow-loop-index",
+      "ok": true,
+      "required": [],
+      "actual": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "extra",
+      "case": "builtin-not",
+      "ok": true,
+      "required": [],
+      "actual": [],
+      "exit_code": 0
+    },
+    {
+      "kind": "extra",
+      "case": "cycle",
+      "ok": true,
+      "required": [
+        "illegal type cycle"
+      ],
+      "actual": [
+        "illegal type cycle"
+      ],
+      "exit_code": 1
+    },
+    {
+      "kind": "extra",
+      "case": "undefined-alias",
+      "ok": true,
+      "required": [
+        "undefined type missing"
+      ],
+      "actual": [
+        "undefined type missing"
+      ],
+      "exit_code": 1
+    },
+    {
+      "kind": "extra",
+      "case": "nominal-records",
+      "ok": true,
+      "required": [
+        "type mismatch"
+      ],
+      "actual": [
+        "type mismatch"
+      ],
+      "exit_code": 1
+    },
+    {
+      "kind": "extra",
+      "case": "nominal-arrays",
+      "ok": true,
+      "required": [
+        "type mismatch"
+      ],
+      "actual": [
+        "type mismatch"
+      ],
+      "exit_code": 1
+    },
+    {
+      "kind": "extra",
+      "case": "bare-break",
+      "ok": true,
+      "required": [
+        "break is not inside a loop"
+      ],
+      "actual": [
+        "break is not inside a loop"
+      ],
+      "exit_code": 1
+    },
+    {
+      "kind": "extra",
+      "case": "function-break",
+      "ok": true,
+      "required": [
+        "break is not inside a loop"
+      ],
+      "actual": [
+        "break is not inside a loop"
+      ],
+      "exit_code": 1
+    },
+    {
+      "kind": "extra",
+      "case": "readonly-index",
+      "ok": true,
+      "required": [
+        "loop variable can't be assigned"
+      ],
+      "actual": [
+        "loop variable can't be assigned"
+      ],
+      "exit_code": 1
+    },
+    {
+      "kind": "extra",
+      "case": "index-scope",
+      "ok": true,
+      "required": [
+        "undefined variable i"
+      ],
+      "actual": [
+        "undefined variable i"
+      ],
+      "exit_code": 1
+    },
+    {
+      "kind": "extra",
+      "case": "forward-variable",
+      "ok": true,
+      "required": [
+        "undefined variable b"
+      ],
+      "actual": [
+        "undefined variable b"
+      ],
+      "exit_code": 1
+    },
+    {
+      "kind": "extra",
+      "case": "nil-inference",
+      "ok": true,
+      "required": [
+        "init should not be nil without type specified"
+      ],
+      "actual": [
+        "init should not be nil without type specified"
+      ],
+      "exit_code": 1
+    },
+    {
+      "kind": "extra",
+      "case": "duplicate-params",
+      "ok": true,
+      "required": [
+        "two parameters have the same name"
+      ],
+      "actual": [
+        "two parameters have the same name"
+      ],
+      "exit_code": 1
+    },
+    {
+      "kind": "extra",
+      "case": "duplicate-fields",
+      "ok": true,
+      "required": [
+        "two fields have the same name"
+      ],
+      "actual": [
+        "two fields have the same name"
+      ],
+      "exit_code": 1
+    },
+    {
+      "kind": "extra",
+      "case": "missing-args",
+      "ok": true,
+      "required": [
+        "too few params in function substring"
+      ],
+      "actual": [
+        "too few params in function substring"
+      ],
+      "exit_code": 1
+    },
+    {
+      "kind": "extra",
+      "case": "wrong-args",
+      "ok": true,
+      "required": [
+        "para type mismatch"
+      ],
+      "actual": [
+        "para type mismatch"
+      ],
+      "exit_code": 1
+    },
+    {
+      "kind": "extra",
+      "case": "procedure-result",
+      "ok": true,
+      "required": [
+        "procedure returns value"
+      ],
+      "actual": [
+        "procedure returns value"
+      ],
+      "exit_code": 1
+    }
+  ]
+}
