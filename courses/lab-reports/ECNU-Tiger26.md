@@ -36,8 +36,14 @@
 
 ## Lab3 语法分析实现，尚未验收
 
-新增独立 worktree `D:/develops/git/github/cpp/ecnu-tiger-compiler-26sp-lab3`、`edidada/lab3` 分支，本地提交 `29cb513dbb6ea5b40c8c5ac1d3cbea21ee06d759`。补全 Tiger 表达式、复合左值、数组与记录构造、声明分组、控制流及 AST 动作，复用实际 Lab2 扫描器，构建真实 bisonc++ parser。修正 AST 删除共享驻留符号的所有权问题；不宣称解决全部上游容器泄漏。
+新增独立 worktree `D:/develops/git/github/cpp/ecnu-tiger-compiler-26sp-lab3`、`edidada/lab3` 分支，本地提交 `9ee22c31c58c4e934ffce758f318a7710232791e`。补全 Tiger 表达式、复合左值、数组与记录构造、声明分组、控制流及 AST 动作，复用实际 Lab2 扫描器，构建真实 bisonc++ parser。修正 AST 删除共享驻留符号的所有权问题；不宣称解决全部上游容器泄漏。
 
-独立 lab3.yml 和 Release 验证脚本保留全部 51 个上游输入（50 个正向 AST 逐字节比较，test49 必须在 5.18 报语法错误），另有 13 个手写 AST 快照、同进程三次解析及 7 个非法语法/词法检查。105 个原始测试文件、驱动和符号池源码经 Git blob 一致性核对。新增中文 reports/lab3.md 说明实现和位置字段的当前限制。
+独立 lab3.yml 和 Release 验证脚本保留全部 51 个上游输入（50 个正向 AST 逐字节比较，test49 必须在 5.18 报语法错误），另有 13 个手写 AST 快照、6 个节点位置快照、同进程三次解析及 8 个非法语法/词法检查。105 个原始测试文件、驱动和符号池源码经 Git blob 一致性核对。新增中文 reports/lab3.md 说明实现和位置字段的当前限制。
 
 未本地编译或运行 parser。实际推送因缺 workflow scope 被拒绝，没有远端实验分支或 CI 成绩；不加入验收 results，62 项验收数不变。
+
+### Lab3 AST 源位置修正
+
+原动作在 reduction 时读取扫描器当前位置，可能误指后续 token。现通过 bisonc++ 的 int 位置栈传递 token 的 1-based 字节偏移，每个非终结符显式传递起始位置，AST 使用对应栈位置。一元负号、let 主体和声明均指定起始 token；INITIAL EOF 更新为末尾后一个字节。
+
+新增只读 AST Root 接口和节点位置遍历驱动，6 组预期偏移覆盖算术、注释、跨行调用、字符串转义、字符串续行及 let，新增 EOF 的 1.5 语法诊断用例。附加检查合计 28 项。仅 AST/字节范围/Git 静态检查，未编译或执行；当前 auth scopes 复查仍无 workflow，未增加验收数量。
