@@ -12,7 +12,7 @@
 
 补Exp/ExpList虚接口、Compound/Assign/Print的MaxArgs和解释器；不可变链环境按左到右传递，修复OpExp右侧未使用左侧更新环境的问题。未绑定变量在Release下明确报错。新增独立lab1.yml及脚本，Release构建后逐项核对原七个参考输出，再检查ESEQ副作用、嵌套print宽度与环境不变性。原grade.sh可能在输出不匹配时仍退出0，所以脚本直接验证各输出，不靠退出码冒充100分。
 
-当前仅源码/Python AST/Git静态检查，本地没有编译或运行C++。实验分支push被GitHub明确拒绝：CLI缺workflow scope；连接器当前不可用。Lab1报告和工作流已本地提交，尚无CI地址或成绩，未计入62项完成。Lab2/3已本地实现，Lab4～Lab6尚待实现；均未验收。
+当前仅源码/Python AST/Git静态检查，本地没有编译或运行C++。实验分支push被GitHub明确拒绝：CLI缺workflow scope；连接器当前不可用。Lab1报告和工作流已本地提交，尚无CI地址或成绩，未计入62项完成。Lab2/3/4已本地实现，Lab5～Lab6尚待实现；均未验收。
 
 来源页未声明独立许可证；保留原始作者/来源与Git历史，不宣称获得额外许可。未运行页面建议的特权Docker或修改任何账户权限。SJTU、NJU等当前受限或未确认starter的来源边界保持不变。
 
@@ -47,3 +47,11 @@
 原动作在 reduction 时读取扫描器当前位置，可能误指后续 token。现通过 bisonc++ 的 int 位置栈传递 token 的 1-based 字节偏移，每个非终结符显式传递起始位置，AST 使用对应栈位置。一元负号、let 主体和声明均指定起始 token；INITIAL EOF 更新为末尾后一个字节。
 
 新增只读 AST Root 接口和节点位置遍历驱动，6 组预期偏移覆盖算术、注释、跨行调用、字符串转义、字符串续行及 let，新增 EOF 的 1.5 语法诊断用例。附加检查合计 28 项。仅 AST/字节范围/Git 静态检查，未编译或执行；当前 auth scopes 复查仍无 workflow，未增加验收数量。
+
+## Lab4 语义分析实现，尚未验收
+
+新增独立 worktree `D:/develops/git/github/cpp/ecnu-tiger-compiler-26sp-lab4`、`edidada/lab4` 分支，本地提交 `f10e9aca6047ee3abaa71ee59503aafa1212e9bb`。补全 26 个语义接口，覆盖作用域、函数互递归、前向类型和别名环、名义数组/记录类型、nil 兼容、调用参数、过程返回值、只读循环索引，以及函数边界内的 break。新增 not(int):int，复用本地完整词法/语法实现。
+
+独立 lab4.yml 调用 Release 验证脚本，保留全部 52 个上游输入、22 个附加 Tiger 程序和直接 C++ 类型/作用域检查。原 test50 没有参考输出，且含循环外 break；原文件保持不变，依据语言规则单独要求诊断，不将缺参考输出视为通过。负例原始必需诊断逐项核对，额外恢复诊断完整保存；正例必须无诊断。详细方案及限制见本地 reports/lab4.md。
+
+104 个原始测试及驱动文件通过 Git blob 同一性检查，语义方法名称清单和 Python AST 静态检查通过。未本地编译或执行实验，实际推送仍因 OAuth 缺 workflow scope 被拒绝，无远端分支和成绩。62 项验收数不变。
