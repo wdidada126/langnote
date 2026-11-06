@@ -45,3 +45,11 @@ Actions入口串联原所有回归、Challenge1全特性内容核验及22查询�
 f2dc9d457ac9a911d31219925c068f548a316f75 修正这两条路径。18e13e1a4340c2902165b4fdc9a4fbb54297e50a 进一步要求22条查询全部匹配独立 oracle 才成功退出，仍先记录所有失败/超时，不以进度采集完成冒充验收。两项均已 SSH 推送。
 
 当前 [42200313921](https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42200313921) 与最终提交的 [42200469817](https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42200469817) 经实时查询仍在 Maven 步骤；没有完成结论。以上历史段落中的未发布状态已过期；Challenge2 仍未验收，主课程62项完成数不变。本地未编译或运行 Java/SQL。
+
+## 完整矩阵首轮：12/22 独立匹配，尚未验收
+
+[run 42200469817](https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42200469817) 已完成，最终失败于查询验收。Maven、Gradle、stores 及 SF0.01 基线步骤通过，双构建XML摘要见 CS122-Challenge2-builds-18e13e1.json；完整逐查询证据见 CS122-Challenge2-matrix-18e13e1.json。
+
+独立匹配：Q2/3/5/9/10/11/12/14/15/16/17/22。Q1在NanoDB执行成功，但DuckDB拒绝 DAY(3) 语法，尚不可比；Q4/7/18/20/21在120秒上限超时；Q6/8/19因BETWEEN边界吞入AND表达式而发生类型转换异常；Q13派生表c_orders(c_custkey,c_count)列别名未保存，规划失败。不能把双构建通过当作22查询完成。
+
+70d15dc 修BETWEEN分隔与NOT BETWEEN逻辑，只在oracle侧明确记录移除DAY精度的方言适配，NanoDB保留原始SQL。e7b122ed7dbc454763a61147f9042d76752f8010 增加派生表按位置列名映射，保留内层排序/限制作用域，并补覆盖非法别名和订单计数分布的回归。当前 [42212115591](https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42212115591) 运行中，以上修复未验证。超时计划证实关联子查询反复扫描大表，仍待优化；未增加超时上限或减少查询集合。
