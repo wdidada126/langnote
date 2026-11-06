@@ -234,7 +234,7 @@ Stanford STATS214 / CS229M: Machine Learning Theory
 
 - [edidada/rCore-Tutorial-v3](https://github.com/edidada/rCore-Tutorial-v3)：复核既有ch2-ch7章节实现；非本轮新增；不与现行新版章节编号混淆；[复核报告](../courses/lab-reports/rCore-Tutorial-v3.md)。
 - [edidada/cs224n_gpt](https://github.com/edidada/cs224n_gpt)：既有Part1/2实现与小样本CI成功；全量训练、消融与人工诗歌评价未完成；[复核报告](../courses/lab-reports/cs224n-gpt.md)。
-- [edidada/ecnu-tiger-compiler-26sp](https://github.com/edidada/ecnu-tiger-compiler-26sp)：原CSDIY补充ECNU26sp框架已镜像/克隆7分支；Lab1/2本地实现未发布CI，非SJTU当前starter，不计完成；[复核报告](../courses/lab-reports/ECNU-Tiger26.md)。
+- [edidada/ecnu-tiger-compiler-26sp](https://github.com/edidada/ecnu-tiger-compiler-26sp)：原CSDIY补充ECNU26sp框架已镜像/克隆7分支；Lab1/2/3本地实现未发布CI，非SJTU当前starter，不计完成；[复核报告](../courses/lab-reports/ECNU-Tiger26.md)。
 
 ### 复核与执行规则
 

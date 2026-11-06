@@ -12,7 +12,7 @@
 
 补Exp/ExpList虚接口、Compound/Assign/Print的MaxArgs和解释器；不可变链环境按左到右传递，修复OpExp右侧未使用左侧更新环境的问题。未绑定变量在Release下明确报错。新增独立lab1.yml及脚本，Release构建后逐项核对原七个参考输出，再检查ESEQ副作用、嵌套print宽度与环境不变性。原grade.sh可能在输出不匹配时仍退出0，所以脚本直接验证各输出，不靠退出码冒充100分。
 
-当前仅源码/Python AST/Git静态检查，本地没有编译或运行C++。实验分支push被GitHub明确拒绝：CLI缺workflow scope；连接器当前不可用。Lab1报告和工作流已本地提交，尚无CI地址或成绩，未计入62项完成。Lab2已本地实现，Lab3～Lab6尚待实现；均未验收。
+当前仅源码/Python AST/Git静态检查，本地没有编译或运行C++。实验分支push被GitHub明确拒绝：CLI缺workflow scope；连接器当前不可用。Lab1报告和工作流已本地提交，尚无CI地址或成绩，未计入62项完成。Lab2/3已本地实现，Lab4～Lab6尚待实现；均未验收。
 
 来源页未声明独立许可证；保留原始作者/来源与Git历史，不宣称获得额外许可。未运行页面建议的特权Docker或修改任何账户权限。SJTU、NJU等当前受限或未确认starter的来源边界保持不变。
 
@@ -33,3 +33,11 @@
 ### Lab2 构建依赖静态复核
 
 发现原 CMake 把词法实验绑定到尚未完成的 Lab3 语法。修正后，从未改动的 tiger.y 提取原始 token/union 声明，在 build/generated 单独生成 token 头，生成的空 parser 不编译、不链接。实际测试仍使用 flexc++ 生成的完整扫描器、原始 54 个用例和 14 个边界用例。新增脚本完成 AST 静态检查，尚未进行任何本地构建或实验执行，远端仍待工作流发布权限。
+
+## Lab3 语法分析实现，尚未验收
+
+新增独立 worktree `D:/develops/git/github/cpp/ecnu-tiger-compiler-26sp-lab3`、`edidada/lab3` 分支，本地提交 `29cb513dbb6ea5b40c8c5ac1d3cbea21ee06d759`。补全 Tiger 表达式、复合左值、数组与记录构造、声明分组、控制流及 AST 动作，复用实际 Lab2 扫描器，构建真实 bisonc++ parser。修正 AST 删除共享驻留符号的所有权问题；不宣称解决全部上游容器泄漏。
+
+独立 lab3.yml 和 Release 验证脚本保留全部 51 个上游输入（50 个正向 AST 逐字节比较，test49 必须在 5.18 报语法错误），另有 13 个手写 AST 快照、同进程三次解析及 7 个非法语法/词法检查。105 个原始测试文件、驱动和符号池源码经 Git blob 一致性核对。新增中文 reports/lab3.md 说明实现和位置字段的当前限制。
+
+未本地编译或运行 parser。实际推送因缺 workflow scope 被拒绝，没有远端实验分支或 CI 成绩；不加入验收 results，62 项验收数不变。

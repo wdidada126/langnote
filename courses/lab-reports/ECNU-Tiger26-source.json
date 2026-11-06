@@ -35,5 +35,18 @@
     "published": false,
     "push_error": "OAuth App cannot create workflow .github/workflows/lab2.yml without workflow scope",
     "build_dependency_fix": "Separate generated token header from unchanged upstream tiger.y; no unfinished Lab3 parser compilation or linking"
+  },
+  "lab3_work": {
+    "branch": "edidada/lab3",
+    "local_path": "D:/develops/git/github/cpp/ecnu-tiger-compiler-26sp-lab3",
+    "local_commit": "29cb513dbb6ea5b40c8c5ac1d3cbea21ee06d759",
+    "workflow": ".github/workflows/lab3.yml",
+    "official_inputs": 51,
+    "official_expected_syntax_failure": "test49:5.18",
+    "additional_checks": 21,
+    "unchanged_upstream_files": 105,
+    "verification": "Python AST, expected snapshot balance, Git diff and original source blob comparisons only; no compile or parser execution",
+    "published": false,
+    "push_error": "OAuth App cannot create workflow .github/workflows/lab3.yml without workflow scope"
   }
 }
