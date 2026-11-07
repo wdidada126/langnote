@@ -4150,7 +4150,7 @@
         }
       ],
       "status": "官方历史框架已同步；HW1-HW7与Challenge1 SF0.01完成，Challenge2待实现",
-      "labs_status": "HW1-7及Challenge1 SF0.01全特性公开验收完成；Challenge1双构建各276项/官方八表86805行全内容与16索引通过，严格10MiB总池；Challenge2及更大SF未验证，非私有评分",
+      "labs_status": "HW1–7及Challenge1/2的SF0.01公开验收完成；Challenge2最终HEAD双构建各307项、原22查询全部匹配独立oracle；更大SF与私有评分未验证，非TPC认证",
       "verified_at": "2026-11-05",
       "csdiy_source_path": "docs/数据库系统/CS122.md",
       "csdiy_source_blob": "a14165d422f140f2ef713289cde51b7f67b4784f",
@@ -4244,6 +4244,13 @@
           "status": "事务/自动索引/主外键全开；官方SF0.01八表86805行、ANALYZE/关闭/恢复、完整独立哈希/分组/16索引键与FilePointer通过；最终HEAD双构建各276项零失败零跳过，stores13查询通过；总池10MiB含写回预留、峰值10223616字节，8次表事务；更大SF和私有评分未验证",
           "report": "https://github.com/edidada/caltech-cs122-nanodb-base/blob/edidada/challenge1/reports/challenge1.md",
           "run_url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42042508477"
+        },
+        {
+          "lab": "challenge2-tpch-22queries-sf001",
+          "commit": "f23fe69731297bdc6bf197f8ec31570301dd3573",
+          "status": "最终HEAD双构建各307项零失败/错误/跳过、stores13查询、全特性SF0.01八表86805行与索引/重启/严格10MiB总池通过；原22条固定参数SQL全部匹配独立DuckDB，Q7约1.57秒、Q21约6.94秒，保持120秒上限；更大SF/并发隔离/私有评分/TPC认证未验证",
+          "report": "https://github.com/edidada/langnote/blob/edidada/csdiy-labs-2026/courses/lab-reports/CS122-Challenge2.md",
+          "run_url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42366973078"
         }
       ],
       "source_audit_reports": [
@@ -4252,16 +4259,6 @@
         "courses/lab-reports/CS122-challenges.md",
         "courses/lab-reports/CS122-HW7.md",
         "courses/lab-reports/CS122-Challenge1.md"
-      ],
-      "lab_work_in_progress": [
-        {
-          "lab": "challenge2-tpch-queries",
-          "branch": "edidada/challenge2",
-          "commit": "10ead05f22370234a03eb8d8bb333ec24cf1e226",
-          "status": "10ead05双构建各302项/stores/SF0.01基线通过，完整矩阵21/22匹配，Q21约8.94秒匹配，仅Q7超时；b4a76a2双构建各306项通过但stores因旧索引表句柄失败；最新f23fe69修复重开绑定、CI验证中，Challenge2尚未验收",
-          "report": "courses/lab-reports/CS122-Challenge2.md",
-          "run_url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42364318030"
-        }
       ]
     },
     {

@@ -1,0 +1,207 @@
+{
+  "scale": 0.01,
+  "bufferPoolBytes": 10485760,
+  "features": {
+    "transactions": true,
+    "indexes": true,
+    "keyConstraints": true,
+    "flushAfterCmd": false
+  },
+  "seconds": {
+    "load": 236.652264,
+    "analyze": 0.19491,
+    "shutdown": 0.008003,
+    "restart": 4.819239,
+    "timedTotal": 241.674416
+  },
+  "datafilesBytes": 1181122560,
+  "tables": [
+    {
+      "name": "region",
+      "rows": 5,
+      "sqlCount": 5,
+      "statsRows": 5,
+      "rowSha256": "d09c3f59efd1d8d214c0c2208757d1416ad5c072471810633b43d96c810c504e",
+      "indexes": [
+        {
+          "name": "IDX_region_001",
+          "rows": 5,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "name": "nation",
+      "rows": 25,
+      "sqlCount": 25,
+      "statsRows": 25,
+      "rowSha256": "6d6b81f0cbacf664e2381a4c780bed6dd533f46b2df8b30322e5bf8f2b6aaeda",
+      "indexes": [
+        {
+          "name": "IDX_nation_001",
+          "rows": 25,
+          "errors": []
+        },
+        {
+          "name": "nation_fk1",
+          "rows": 25,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "name": "part",
+      "rows": 2000,
+      "sqlCount": 2000,
+      "statsRows": 2000,
+      "rowSha256": "46d83a1a3be0213c2efbbb9e56388983c439ab38ec898cdff8725f65c9c06e22",
+      "indexes": [
+        {
+          "name": "IDX_part_001",
+          "rows": 2000,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "name": "supplier",
+      "rows": 100,
+      "sqlCount": 100,
+      "statsRows": 100,
+      "rowSha256": "77a5383a27e65cda3365adf2b87b701c548ad47d7de9b1502a2b0f2ce4e10c4f",
+      "indexes": [
+        {
+          "name": "supplier_fk1",
+          "rows": 100,
+          "errors": []
+        },
+        {
+          "name": "IDX_supplier_001",
+          "rows": 100,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "name": "partsupp",
+      "rows": 8000,
+      "sqlCount": 8000,
+      "statsRows": 8000,
+      "rowSha256": "172a1c2d3338271a84d0dc72e9ae6c05e8e29101085d098084101db51065bbd0",
+      "indexes": [
+        {
+          "name": "IDX_partsupp_001",
+          "rows": 8000,
+          "errors": []
+        },
+        {
+          "name": "partsupp_fk1",
+          "rows": 8000,
+          "errors": []
+        },
+        {
+          "name": "partsupp_fk2",
+          "rows": 8000,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "name": "customer",
+      "rows": 1500,
+      "sqlCount": 1500,
+      "statsRows": 1500,
+      "rowSha256": "bfb18d0dcbc129e421e4be19bc992441c40fd27192bad30541060936ad4f5c3c",
+      "indexes": [
+        {
+          "name": "customer_fk1",
+          "rows": 1500,
+          "errors": []
+        },
+        {
+          "name": "IDX_customer_001",
+          "rows": 1500,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "name": "orders",
+      "rows": 15000,
+      "sqlCount": 15000,
+      "statsRows": 15000,
+      "rowSha256": "f991e2474a614b2288a9e4662da48b8827015b19d71ce03719c478279a13203d",
+      "indexes": [
+        {
+          "name": "orders_fk1",
+          "rows": 15000,
+          "errors": []
+        },
+        {
+          "name": "IDX_orders_001",
+          "rows": 15000,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "name": "lineitem",
+      "rows": 60175,
+      "sqlCount": 60175,
+      "statsRows": 60175,
+      "rowSha256": "2e643c8640a3202aa6d692c97bc0c2be868da49294655c555ee61df80db8ff9d",
+      "indexes": [
+        {
+          "name": "lineitem_fk2",
+          "rows": 60175,
+          "errors": []
+        },
+        {
+          "name": "IDX_lineitem_001",
+          "rows": 60175,
+          "errors": []
+        },
+        {
+          "name": "lineitem_fk1",
+          "rows": 60175,
+          "errors": []
+        }
+      ]
+    }
+  ],
+  "customerGroups": {
+    "0": 61,
+    "1": 59,
+    "10": 72,
+    "11": 58,
+    "12": 67,
+    "13": 54,
+    "14": 50,
+    "15": 72,
+    "16": 62,
+    "17": 56,
+    "18": 58,
+    "19": 64,
+    "2": 68,
+    "20": 67,
+    "21": 58,
+    "22": 59,
+    "23": 56,
+    "24": 48,
+    "3": 69,
+    "4": 66,
+    "5": 57,
+    "6": 36,
+    "7": 57,
+    "8": 60,
+    "9": 66
+  },
+  "peakPoolBytes": 10223616,
+  "internalWritebackReserveBytes": 262144,
+  "loadTransactions": 8,
+  "verification": {
+    "oracle": "independent CSV/Decimal parsing of pinned official INSERT files",
+    "commit": "f23fe69731297bdc6bf197f8ec31570301dd3573",
+    "conclusion": "success"
+  }
+}

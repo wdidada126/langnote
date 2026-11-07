@@ -1,4 +1,22 @@
-# Challenge2 进行中
+# Challenge2：SF0.01 原22查询公开验收通过
+
+## 最终结果（2026-11-07）
+
+最终提交 `f23fe69731297bdc6bf197f8ec31570301dd3573`，独立分支 `edidada/challenge2`，独立工作流 `.github/workflows/challenge2.yml`。[Actions 42366973078](https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42366973078) 已完成且成功；本地HEAD、远端分支及矩阵/基线记录均为同一提交。本地没有编译或执行Java/SQL，所有构建和实验均在Actions完成。
+
+- Maven、Gradle各307项，0失败、0错误、0跳过；仅统计顶层Maven suite和Gradle各类XML，未重复计算TestNG报告。
+- 官方stores-28K四表、13条查询及完整哈希/计划一致性回归通过；保留原关表重开统计步骤，索引缓存已随当前TableInfo重新绑定。
+- 事务、自动索引及主外键开启，SF0.01八表86,805行，全内容独立哈希、索引结构、关闭/恢复验证通过。总buffer pool上限10MiB含256KiB内部写回预留，实测峰值10,223,616字节。
+- 原22份固定参数SQL全部执行并匹配独立DuckDB；逐行严格排序比较保留重复/NULL，数值容差为绝对1e-5、相对1e-7。Q15保留真实CREATE VIEW/SELECT/DROP，Q1仅独立oracle有明确记录的interval精度方言适配。
+- 矩阵记录的单进程总耗时（含启动等阶段）：Q7从120秒超时降至约1.572秒并匹配4行；Q21约6.935秒并匹配1行。原每条120秒上限、模板及参数未放宽；最慢Q19约84.979秒，也在上限内。
+
+最终原始证据：[矩阵](CS122-Challenge2-matrix-f23fe69.json)、[双构建统计](CS122-Challenge2-builds-f23fe69.json)、[完整基线](CS122-Challenge2-baseline-f23fe69.json)、[stores](CS122-Challenge2-stores-f23fe69.json)、[Q7真实计划](CS122-Challenge2-q7-plan-f23fe69.txt)、[Q21真实计划](CS122-Challenge2-q21-plan-f23fe69.txt)。前一版21/22和stores失败证据继续保留，不能替代最终提交证据。
+
+本次验收范围为公开模板、自学固定参数和SF0.01；不是TPC认证，不声明更大SF、并发快照隔离或学校私有评分已完成。整个课程清单仍有待确认源码与未实现实验；本项通过不等于总目标完成。
+
+## 历史过程
+
+下文的“当前”“进行中”“待验证”均指各次记录当时的状态，以以上最终提交和产物为准。
 
 ## 2026-11-07 当前状态
 
