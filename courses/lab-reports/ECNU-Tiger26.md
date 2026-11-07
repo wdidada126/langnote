@@ -62,11 +62,15 @@
 
 | 实验 | 最终提交 | Actions | 结果 |
 |---|---|---|---|
-| Lab1 | `0616299b4b018e47c070cc6798ce5bd11a3d5c36` | [run 42163866769](https://github.com/edidada/ecnu-tiger-compiler-26sp/actions/runs/42163866769) | 原始7例通过，公开评分100；副作用回归通过 |
-| Lab2 | `0674d1ef0e30d76ad41580e25f85932f85e67094` | [run 42163866601](https://github.com/edidada/ecnu-tiger-compiler-26sp/actions/runs/42163866601) | 68/68项通过 |
-| Lab3 | `21add607dd31c8aad87b19732dcd09b9e81788fc` | [run 42164109227](https://github.com/edidada/ecnu-tiger-compiler-26sp/actions/runs/42164109227) | 80/80项通过 |
-| Lab4 | `c9ae647c3fd431415833c473a3162cce5aae2aed` | [run 42164107950](https://github.com/edidada/ecnu-tiger-compiler-26sp/actions/runs/42164107950) | 75/75项通过 |
+| Lab1 | `321ff89a49ca0eeae23f91dc47bc59406a2c18cf` | [run 42336877685](https://github.com/edidada/ecnu-tiger-compiler-26sp/actions/runs/42336877685) | 原始7例通过，公开评分100；副作用回归通过 |
+| Lab2 | `92d9910d9a77a84e67de379f9059e3e17b0a5e16` | [run 42336877687](https://github.com/edidada/ecnu-tiger-compiler-26sp/actions/runs/42336877687) | 68/68项通过 |
+| Lab3 | `653adeaad4af84f401c5b57558358b27d75edd04` | [run 42336877395](https://github.com/edidada/ecnu-tiger-compiler-26sp/actions/runs/42336877395) | 80/80项通过 |
+| Lab4 | `80fdfe2c03fd199274e6bfddc13390e165053cc9` | [run 42336877991](https://github.com/edidada/ecnu-tiger-compiler-26sp/actions/runs/42336877991) | 75/75项通过 |
 
 Lab2：54 个原始用例及 14 个边界用例。Lab3：51 个原始输入及 29 个附加检查，首轮 75/79 的单表达式括号 AST 差异已修复，最终 80/80。Lab4：52 个原始输入、22 个附加程序及 1 个直接类型/作用域测试，75/75；test33 另有恢复诊断 not a record type，已在原始 JSON 中保留。test50 缺上游答案，仍按报告中的明确语言规则补充检查，不冒充官方参考输出。
 
 Lab4 首轮生成失败的错误 `%prec requires a non-empty production` 已移除不兼容的透传规则优先级设置，并经实际生成编译及运行验证。各份结果 JSON 保存在本目录的 ECNU-Tiger26-LabN-results.json。原始历史段落中的“未运行/未发布”是当时状态，以本节最终结果为准。仅增加补充项目的4项公开验收，不改变主课程62项或20门未确认来源数量；Lab5/6及私有评分未完成。
+
+## 2026-11-07 最终报告提交复验
+
+各分支实验报告已补实测成绩、成功run和公开验收边界。文档提交后的4个最终HEAD重新运行均成功；本地HEAD、远端分支和run headSha三者完全一致，见 ECNU-Tiger26-final-ci.json。已重新下载四份产物并核对评分/检查数。没有改动已通过的实现代码或添加新测试，Lab5/6仍未完成。

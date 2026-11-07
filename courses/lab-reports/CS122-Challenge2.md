@@ -61,3 +61,9 @@ f2dc9d457ac9a911d31219925c068f548a316f75 修正这两条路径。18e13e1a4340c29
 [42213841836](https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42213841836) 的Maven为298项、1失败、0 errors/skips，其余缓存、别名及三值逻辑回归通过；XML摘要见 CS122-Challenge2-failure-73e527e.json。唯一失败为廉价条件探针：预期子查询0次，实际3次。未ANALYZE的小表可能让子计划估出零成本。b527bdf1bf8afafd62b17e87a90d68ce6226e117 加入每次子查询启动100工作单位的保守估计，保留原CPU/IO/seek估算和探针断言。
 
 新 [42336180633](https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42336180633) 已启动。未本地编译/执行，尚未取得最终22矩阵，不能将298项接近通过等同于完成；关联索引探测仍只是已分析的后续候选，未实现或验证。
+
+## b527bdf 完整矩阵：20/22，剩余 Q7/Q21 超时
+
+[42336180633](https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42336180633) 已完成，双构建、stores与全特性SF0.01基线通过，最终因Q7和Q21在120秒执行上限超时而失败。其余20条全部匹配独立oracle，完整矩阵及双构建XML统计见 CS122-Challenge2-matrix-b527bdf.json、CS122-Challenge2-builds-b527bdf.json。之前超时的Q4/18/20现已执行并匹配；不据此声称完整Challenge2完成。
+
+Q7计划仍采用多表嵌套循环，Q21的l2/l3相关EXISTS按l_orderkey反复全扫lineitem。两份原始计划保存为 CS122-Challenge2-q7-plan-b527bdf.txt 和 CS122-Challenge2-q21-plan-b527bdf.txt。后续针对等值连接和关联索引访问优化，保持原22模板、SF0.01、独立对照及120秒上限不变。目前尚未新增哈希连接或参数化索引节点，本地未执行Java/SQL。
