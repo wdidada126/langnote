@@ -213,3 +213,5 @@ CMU 10-708、Columbia STAT 8201、U Toronto STA 4273、Stanford CS229M。
 
 剩余 51 门骨架课的笔记可按主题分批推进：① 数学与电子基础（9 门，支撑 AI 线）；② 系统与 PL 进阶（CS110/N2T/CS61C/CS162/NJUOS/HITOS/6031/CS242 等）；③ 安全六门与编译三门（与核心课已互相链接）；④ AI 全家桶进阶（ML系统 6 门 + 深度生成模型 5 门 + ML进阶 4 门，接 LLM 热点）。
 
+
+[2026-11-07 官方实验入口复核](lab-reports/source-refresh-2026-11-07.md)：CS229、MIT 6.102、CS143 的当期入口及身份发放边界。
