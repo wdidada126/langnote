@@ -1,0 +1,590 @@
+{
+  "commit": "6f6bd440a590ccc8631c5ca51df03b15ee55408f",
+  "scope": "Lab5-1 official escape AST + independent generated IR execution; no native backend acceptance",
+  "tests": [
+    {
+      "kind": "official_escape_ast",
+      "name": "bsearch",
+      "passed": true,
+      "reference_sha256": "3d980568cf170eaf7183c6a4723c2953077562ea7576487ebbeed4d053fa3f54"
+    },
+    {
+      "kind": "official_escape_ast",
+      "name": "dec2bin",
+      "passed": true,
+      "reference_sha256": "8cf6c96d043d25e6d092d08d309da275cde0e317c24dcdaa86e406907a9bd06a"
+    },
+    {
+      "kind": "official_escape_ast",
+      "name": "merge",
+      "passed": true,
+      "reference_sha256": "e32b8ad20f1535df6ceb4b1d035578889ff87814379bd1a4e5ef2bd0592dd63c"
+    },
+    {
+      "kind": "official_escape_ast",
+      "name": "prime",
+      "passed": true,
+      "reference_sha256": "7d1b17053f74954acf44ad6771f93a0bc302f3c5af528f56dcc6de09d8112d4d"
+    },
+    {
+      "kind": "official_escape_ast",
+      "name": "qsort",
+      "passed": true,
+      "reference_sha256": "c08e793a06ce6352257cbe365ac1a1a38dd26cd6575edf71f893046432b61dca"
+    },
+    {
+      "kind": "official_escape_ast",
+      "name": "queens",
+      "passed": true,
+      "reference_sha256": "36688331f1c6d6912061e96bb0afd1bd387020147cfcc13233b7759d7b70f004"
+    },
+    {
+      "kind": "official_escape_ast",
+      "name": "tbi",
+      "passed": true,
+      "reference_sha256": "35316ddc3d3a6cdc81d6af950427880a8d689af9f73b20ce28ab70c1c6618128"
+    },
+    {
+      "kind": "official_escape_ast",
+      "name": "test_array",
+      "passed": true,
+      "reference_sha256": "6aa4d31fdeac4a39e509a0c75f0ff66f08b1ee2d1450ca274523ce33f9be42d7"
+    },
+    {
+      "kind": "official_escape_ast",
+      "name": "test_patch",
+      "passed": true,
+      "reference_sha256": "921142d159589f2c9b19ca81bf1161efa2111086075febe497b0216bbc0622f2"
+    },
+    {
+      "kind": "official_escape_ast",
+      "name": "tfact",
+      "passed": true,
+      "reference_sha256": "e949d81c6a727ee58fe958cab76e117bc0bd696a9ab7c0a426b967ac6229a5ad"
+    },
+    {
+      "kind": "official_escape_ast",
+      "name": "tfo",
+      "passed": true,
+      "reference_sha256": "904b4d09ca66d6e6e8c968a12360b10399f19acb1048caa4f19a3d34298de7e5"
+    },
+    {
+      "kind": "official_escape_ast",
+      "name": "tif",
+      "passed": true,
+      "reference_sha256": "65483fb3b942731b86ede7903ec3880a87e0e6c876d5e0afddd6812e777ba008"
+    },
+    {
+      "kind": "official_escape_ast",
+      "name": "tifn",
+      "passed": true,
+      "reference_sha256": "6f395a35d5d6245aa925867c76461f67e4e49756b46df1b7b1563ae198e2378a"
+    },
+    {
+      "kind": "official_escape_ast",
+      "name": "tlink",
+      "passed": true,
+      "reference_sha256": "0514cc636d8b8d688edf30b9f55c64bd3c50d2df5161e2c730f4416408d09b80"
+    },
+    {
+      "kind": "official_escape_ast",
+      "name": "trec",
+      "passed": true,
+      "reference_sha256": "c9156fd3f7fd6ef6c5abe2ce7ad83241b2d0ce5737bdc2a1de602d66fbc4ae07"
+    },
+    {
+      "kind": "official_escape_ast",
+      "name": "tree",
+      "passed": true,
+      "reference_sha256": "1c7fbb8ad3d685d99916a285711f49e214a7e7fcb342d9651f091dac1300475d"
+    },
+    {
+      "kind": "official_escape_ast",
+      "name": "twhi",
+      "passed": true,
+      "reference_sha256": "732f1804e4fbe5c460c285f0f423f2c6d168ec442e4945bd638b0b52d737993a"
+    },
+    {
+      "kind": "frame_layout",
+      "name": "SysV_formals_locals_outgoing",
+      "passed": true
+    },
+    {
+      "kind": "official_ir_output",
+      "name": "bsearch",
+      "passed": true,
+      "unmapped_reads": 0,
+      "memory_policy": "provided StateTable.load_mem returns 0xbaadbeef for missing addresses; qsort has one unused out-of-bounds base-case read",
+      "reference_sha256": "1121cfccd5913f0a63fec40a6ffd44ea64f9dc135c66634ba001d10bcf4302a2"
+    },
+    {
+      "kind": "official_ir_output",
+      "name": "dec2bin",
+      "passed": true,
+      "unmapped_reads": 0,
+      "memory_policy": "provided StateTable.load_mem returns 0xbaadbeef for missing addresses; qsort has one unused out-of-bounds base-case read",
+      "reference_sha256": "0e0eb4c0ccda794d0a148028765ca3c11be9d2ce43139cc6c8f828a97887aed5"
+    },
+    {
+      "kind": "official_ir_output",
+      "name": "merge/test1",
+      "passed": true,
+      "unmapped_reads": 0,
+      "memory_policy": "provided StateTable.load_mem returns 0xbaadbeef for missing addresses; qsort has one unused out-of-bounds base-case read",
+      "reference_sha256": "aa74e5e9e4dfee417e0847fde4a05b38f934f5b596de54349987661795ac0bf0"
+    },
+    {
+      "kind": "official_ir_output",
+      "name": "merge/test2",
+      "passed": true,
+      "unmapped_reads": 0,
+      "memory_policy": "provided StateTable.load_mem returns 0xbaadbeef for missing addresses; qsort has one unused out-of-bounds base-case read",
+      "reference_sha256": "8c90963d8f3da9bf0465279550af369a2c6eb885f63e793ed53b47c3cfa30a2e"
+    },
+    {
+      "kind": "official_ir_output",
+      "name": "merge/test3",
+      "passed": true,
+      "unmapped_reads": 0,
+      "memory_policy": "provided StateTable.load_mem returns 0xbaadbeef for missing addresses; qsort has one unused out-of-bounds base-case read",
+      "reference_sha256": "6c3d9ebcefc8af7c3d7ec2921b1179208c7769f45a18261ea98b13cb9c08bac0"
+    },
+    {
+      "kind": "official_ir_output",
+      "name": "merge/test4",
+      "passed": true,
+      "unmapped_reads": 0,
+      "memory_policy": "provided StateTable.load_mem returns 0xbaadbeef for missing addresses; qsort has one unused out-of-bounds base-case read",
+      "reference_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "kind": "official_ir_output",
+      "name": "prime",
+      "passed": true,
+      "unmapped_reads": 0,
+      "memory_policy": "provided StateTable.load_mem returns 0xbaadbeef for missing addresses; qsort has one unused out-of-bounds base-case read",
+      "reference_sha256": "04ff5f844d597f68edd8a0240db39bf8c6352dce883269a517a33339dd820195"
+    },
+    {
+      "kind": "official_ir_output",
+      "name": "qsort",
+      "passed": true,
+      "unmapped_reads": 1,
+      "memory_policy": "provided StateTable.load_mem returns 0xbaadbeef for missing addresses; qsort has one unused out-of-bounds base-case read",
+      "reference_sha256": "06f688a172b8846c05e9dc34d63d84ff4ee9fc06c669c48ef7f291db0113e628"
+    },
+    {
+      "kind": "official_ir_output",
+      "name": "queens",
+      "passed": true,
+      "unmapped_reads": 0,
+      "memory_policy": "provided StateTable.load_mem returns 0xbaadbeef for missing addresses; qsort has one unused out-of-bounds base-case read",
+      "reference_sha256": "53d9c2a75f415f5133c802d2f3e07066be4dbfb79c18d61a540258e6233f1aa4"
+    },
+    {
+      "kind": "official_ir_output",
+      "name": "tbi",
+      "passed": true,
+      "unmapped_reads": 0,
+      "memory_policy": "provided StateTable.load_mem returns 0xbaadbeef for missing addresses; qsort has one unused out-of-bounds base-case read",
+      "reference_sha256": "d30256509aeb05f119bc174546b3341a199fbb1bd666872bdc0938889588140d"
+    },
+    {
+      "kind": "official_ir_output",
+      "name": "test_array",
+      "passed": true,
+      "unmapped_reads": 0,
+      "memory_policy": "provided StateTable.load_mem returns 0xbaadbeef for missing addresses; qsort has one unused out-of-bounds base-case read",
+      "reference_sha256": "f37508d21e9ebda7c2ebce28f2e9f3dc08f615271c0286e463e7e645e013583d"
+    },
+    {
+      "kind": "official_ir_output",
+      "name": "test_patch",
+      "passed": true,
+      "unmapped_reads": 0,
+      "memory_policy": "provided StateTable.load_mem returns 0xbaadbeef for missing addresses; qsort has one unused out-of-bounds base-case read",
+      "reference_sha256": "8786198ca54a0170fffd7c7df0c4e33993b36067c6775ab9864c7596ce178649"
+    },
+    {
+      "kind": "official_ir_output",
+      "name": "tfact",
+      "passed": true,
+      "unmapped_reads": 0,
+      "memory_policy": "provided StateTable.load_mem returns 0xbaadbeef for missing addresses; qsort has one unused out-of-bounds base-case read",
+      "reference_sha256": "4b8c4c67c5066c2d71cc7650eeb3f6e774e9cbbcea3252eacba190af6e87b0f9"
+    },
+    {
+      "kind": "official_ir_output",
+      "name": "tfo",
+      "passed": true,
+      "unmapped_reads": 0,
+      "memory_policy": "provided StateTable.load_mem returns 0xbaadbeef for missing addresses; qsort has one unused out-of-bounds base-case read",
+      "reference_sha256": "1be2e452b46d7a0d9656bbb1f768e8248eba1b75baed65f5d99eafa948899a6a"
+    },
+    {
+      "kind": "official_ir_output",
+      "name": "tif",
+      "passed": true,
+      "unmapped_reads": 0,
+      "memory_policy": "provided StateTable.load_mem returns 0xbaadbeef for missing addresses; qsort has one unused out-of-bounds base-case read",
+      "reference_sha256": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7"
+    },
+    {
+      "kind": "official_ir_output",
+      "name": "tifn",
+      "passed": true,
+      "unmapped_reads": 0,
+      "memory_policy": "provided StateTable.load_mem returns 0xbaadbeef for missing addresses; qsort has one unused out-of-bounds base-case read",
+      "reference_sha256": "07d11988ebe3fb0cfdeb69f4be137249ef47ae12c384c1b2c91a4cb99fdc758d"
+    },
+    {
+      "kind": "official_ir_output",
+      "name": "tlink",
+      "passed": true,
+      "unmapped_reads": 0,
+      "memory_policy": "provided StateTable.load_mem returns 0xbaadbeef for missing addresses; qsort has one unused out-of-bounds base-case read",
+      "reference_sha256": "ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d"
+    },
+    {
+      "kind": "official_ir_output",
+      "name": "trec",
+      "passed": true,
+      "unmapped_reads": 0,
+      "memory_policy": "provided StateTable.load_mem returns 0xbaadbeef for missing addresses; qsort has one unused out-of-bounds base-case read",
+      "reference_sha256": "86e50149658661312a9e0b35558d84f6c6d3da797f552a9657fe0558ca40cdef"
+    },
+    {
+      "kind": "official_ir_output",
+      "name": "tree",
+      "passed": true,
+      "unmapped_reads": 0,
+      "memory_policy": "provided StateTable.load_mem returns 0xbaadbeef for missing addresses; qsort has one unused out-of-bounds base-case read",
+      "reference_sha256": "4096d5b882bcd9e219b9ad2eedf4f0971c137ce965133df3d2789e456d8903f8"
+    },
+    {
+      "kind": "official_ir_output",
+      "name": "twhi",
+      "passed": true,
+      "unmapped_reads": 0,
+      "memory_policy": "provided StateTable.load_mem returns 0xbaadbeef for missing addresses; qsort has one unused out-of-bounds base-case read",
+      "reference_sha256": "3356c5a48de1d33855f507e9f679ea9cc666f1956fb39489cb3d0c44de15998e"
+    },
+    {
+      "kind": "fixture_boundary",
+      "name": "qsort_strict_rejects_unmapped_read",
+      "passed": true
+    },
+    {
+      "kind": "ir_execution",
+      "name": "literal",
+      "passed": true,
+      "expected_stdout": "",
+      "actual_stdout": "",
+      "expected_result": 42,
+      "actual_result": 42
+    },
+    {
+      "kind": "ir_execution",
+      "name": "arithmetic",
+      "passed": true,
+      "expected_stdout": "",
+      "actual_stdout": "",
+      "expected_result": 32,
+      "actual_result": 32
+    },
+    {
+      "kind": "ir_execution",
+      "name": "factorial",
+      "passed": true,
+      "expected_stdout": "",
+      "actual_stdout": "",
+      "expected_result": 120,
+      "actual_result": 120
+    },
+    {
+      "kind": "ir_execution",
+      "name": "capture",
+      "passed": true,
+      "expected_stdout": "36",
+      "actual_stdout": "36",
+      "expected_result": 6,
+      "actual_result": 6
+    },
+    {
+      "kind": "ir_execution",
+      "name": "three_levels",
+      "passed": true,
+      "expected_stdout": "",
+      "actual_stdout": "",
+      "expected_result": 28,
+      "actual_result": 28
+    },
+    {
+      "kind": "ir_execution",
+      "name": "mutual",
+      "passed": true,
+      "expected_stdout": "",
+      "actual_stdout": "",
+      "expected_result": 2,
+      "actual_result": 2
+    },
+    {
+      "kind": "ir_execution",
+      "name": "stack_formals",
+      "passed": true,
+      "expected_stdout": "",
+      "actual_stdout": "",
+      "expected_result": 46,
+      "actual_result": 46
+    },
+    {
+      "kind": "ir_execution",
+      "name": "arg_order",
+      "passed": true,
+      "expected_stdout": "",
+      "actual_stdout": "",
+      "expected_result": 123,
+      "actual_result": 123
+    },
+    {
+      "kind": "ir_execution",
+      "name": "record_alias",
+      "passed": true,
+      "expected_stdout": "",
+      "actual_stdout": "",
+      "expected_result": 13,
+      "actual_result": 13
+    },
+    {
+      "kind": "ir_execution",
+      "name": "recursive_record",
+      "passed": true,
+      "expected_stdout": "",
+      "actual_stdout": "",
+      "expected_result": 7,
+      "actual_result": 7
+    },
+    {
+      "kind": "ir_execution",
+      "name": "array_alias",
+      "passed": true,
+      "expected_stdout": "",
+      "actual_stdout": "",
+      "expected_result": 11,
+      "actual_result": 11
+    },
+    {
+      "kind": "ir_execution",
+      "name": "array_init_once",
+      "passed": true,
+      "expected_stdout": "",
+      "actual_stdout": "",
+      "expected_result": 3,
+      "actual_result": 3
+    },
+    {
+      "kind": "ir_execution",
+      "name": "record_init_order",
+      "passed": true,
+      "expected_stdout": "",
+      "actual_stdout": "",
+      "expected_result": 212,
+      "actual_result": 212
+    },
+    {
+      "kind": "ir_execution",
+      "name": "shadow_initializer",
+      "passed": true,
+      "expected_stdout": "",
+      "actual_stdout": "",
+      "expected_result": 9,
+      "actual_result": 9
+    },
+    {
+      "kind": "ir_execution",
+      "name": "param_shadow",
+      "passed": true,
+      "expected_stdout": "",
+      "actual_stdout": "",
+      "expected_result": 106,
+      "actual_result": 106
+    },
+    {
+      "kind": "ir_execution",
+      "name": "loop_bound_once",
+      "passed": true,
+      "expected_stdout": "",
+      "actual_stdout": "",
+      "expected_result": 16,
+      "actual_result": 16
+    },
+    {
+      "kind": "ir_execution",
+      "name": "loop_max",
+      "passed": true,
+      "expected_stdout": "",
+      "actual_stdout": "",
+      "expected_result": 1,
+      "actual_result": 1
+    },
+    {
+      "kind": "ir_execution",
+      "name": "empty_loop",
+      "passed": true,
+      "expected_stdout": "",
+      "actual_stdout": "",
+      "expected_result": 0,
+      "actual_result": 0
+    },
+    {
+      "kind": "ir_execution",
+      "name": "loop_capture",
+      "passed": true,
+      "expected_stdout": "",
+      "actual_stdout": "",
+      "expected_result": 6,
+      "actual_result": 6
+    },
+    {
+      "kind": "ir_execution",
+      "name": "while_break",
+      "passed": true,
+      "expected_stdout": "",
+      "actual_stdout": "",
+      "expected_result": 3,
+      "actual_result": 3
+    },
+    {
+      "kind": "ir_execution",
+      "name": "break_inside_eseq",
+      "passed": true,
+      "expected_stdout": "",
+      "actual_stdout": "",
+      "expected_result": 0,
+      "actual_result": 0
+    },
+    {
+      "kind": "ir_execution",
+      "name": "short_skip",
+      "passed": true,
+      "expected_stdout": "",
+      "actual_stdout": "",
+      "expected_result": 0,
+      "actual_result": 0
+    },
+    {
+      "kind": "ir_execution",
+      "name": "short_run",
+      "passed": true,
+      "expected_stdout": "",
+      "actual_stdout": "",
+      "expected_result": 2,
+      "actual_result": 2
+    },
+    {
+      "kind": "ir_execution",
+      "name": "discard_condition",
+      "passed": true,
+      "expected_stdout": "",
+      "actual_stdout": "",
+      "expected_result": 7,
+      "actual_result": 7
+    },
+    {
+      "kind": "ir_execution",
+      "name": "nested_if",
+      "passed": true,
+      "expected_stdout": "",
+      "actual_stdout": "",
+      "expected_result": 5,
+      "actual_result": 5
+    },
+    {
+      "kind": "ir_execution",
+      "name": "nil_join",
+      "passed": true,
+      "expected_stdout": "",
+      "actual_stdout": "",
+      "expected_result": 1,
+      "actual_result": 1
+    },
+    {
+      "kind": "ir_execution",
+      "name": "string_functions",
+      "passed": true,
+      "expected_stdout": "abcd",
+      "actual_stdout": "abcd",
+      "expected_result": 67,
+      "actual_result": 67
+    },
+    {
+      "kind": "ir_execution",
+      "name": "string_compare",
+      "passed": true,
+      "expected_stdout": "",
+      "actual_stdout": "",
+      "expected_result": 11,
+      "actual_result": 11
+    },
+    {
+      "kind": "ir_execution",
+      "name": "reference_equality",
+      "passed": true,
+      "expected_stdout": "",
+      "actual_stdout": "",
+      "expected_result": 1,
+      "actual_result": 1
+    },
+    {
+      "kind": "ir_execution",
+      "name": "type_alias",
+      "passed": true,
+      "expected_stdout": "",
+      "actual_stdout": "",
+      "expected_result": 8,
+      "actual_result": 8
+    },
+    {
+      "kind": "semantic_rejection",
+      "name": "unbound",
+      "passed": true
+    },
+    {
+      "kind": "semantic_rejection",
+      "name": "outside_break",
+      "passed": true
+    },
+    {
+      "kind": "semantic_rejection",
+      "name": "function_break",
+      "passed": true
+    },
+    {
+      "kind": "semantic_rejection",
+      "name": "readonly_index",
+      "passed": true
+    },
+    {
+      "kind": "semantic_rejection",
+      "name": "bad_type",
+      "passed": true
+    },
+    {
+      "kind": "semantic_rejection",
+      "name": "nil_inference",
+      "passed": true
+    },
+    {
+      "kind": "semantic_rejection",
+      "name": "type_cycle",
+      "passed": true
+    },
+    {
+      "kind": "semantic_rejection",
+      "name": "call_arity",
+      "passed": true
+    }
+  ],
+  "passed": 77,
+  "total": 77
+}

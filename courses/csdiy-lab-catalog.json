@@ -4712,7 +4712,7 @@
         "https://ipads.sjtu.edu.cn/courses/compilers/labs/tutorial.html"
       ],
       "version_note": "2026 SE3355",
-      "repository_note": "SJTU官方GitLab仍需课程身份；原CSDIY另引的Gitee25sp已重定向ECNU26sp，现单独保留七分支历史镜像与本地工作区，补充项目Lab1–4已按各自最终提交通过远端验证，Lab5/6未完成。不同学校补充材料不替换SJTU2026 starter。",
+      "repository_note": "SJTU官方GitLab仍需课程身份；原CSDIY另引的Gitee25sp已重定向ECNU26sp，现单独保留七分支历史镜像与本地工作区，补充项目Lab1–4及Lab5-1已按各自最终提交通过公开远端验证，Lab5-1为逃逸/帧/IR验收，Lab5-2/6未完成。不同学校补充材料不替换SJTU2026 starter。",
       "source_resolution": {
         "status": "identified-authenticated-gitlab",
         "evidence": "https://ipads.sjtu.edu.cn/courses/compilers/labs/tutorial.html",
@@ -8389,7 +8389,7 @@
     {
       "id": "ECNU-Tiger26",
       "repository": "edidada/ecnu-tiger-compiler-26sp",
-      "status": "ECNU26sp补充项目Lab1～4独立分支及YAML已发布并通过Release公开检查；Lab5/6未完成；非SJTU当前starter",
+      "status": "ECNU26sp补充项目Lab1–4及Lab5-1独立分支/YAML已发布并通过公开Release检查；Lab5-1含77项逃逸/帧/IR检查，非原生后端验收；Lab5-2/6未完成，非SJTU当前starter",
       "report": "courses/lab-reports/ECNU-Tiger26.md",
       "results": [
         {
@@ -8427,6 +8427,15 @@
           "report": "https://github.com/edidada/ecnu-tiger-compiler-26sp/blob/edidada/lab4/reports/lab4.md",
           "status": "public Release checks passed; no private grader claim",
           "evidence": "courses/lab-reports/ECNU-Tiger26-Lab4-results.json"
+        },
+        {
+          "lab": "lab5-1",
+          "branch": "edidada/lab5-1",
+          "commit": "6f6bd440a590ccc8631c5ca51df03b15ee55408f",
+          "run_url": "https://github.com/edidada/ecnu-tiger-compiler-26sp/actions/runs/42380946883",
+          "report": "https://github.com/edidada/ecnu-tiger-compiler-26sp/blob/edidada/lab5-1/reports/lab5-1.md",
+          "status": "77/77 public Release checks: 17 official AST, 20 official output cases, 30 strict IR executions, 8 semantic rejections, frame layout and strict qsort boundary; explicit official qsort memory policy; no native/private grading claim",
+          "evidence": "courses/lab-reports/ECNU-Tiger26-Lab5-1-results.json"
         }
       ]
     }

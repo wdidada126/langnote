@@ -1,5 +1,7 @@
 # 原CSDIY补充链接：ECNU Tiger 26sp实验框架
 
+当前状态（2026-11-07）：Lab1–4及Lab5-1已通过各自最终HEAD公开验证；Lab5-1为77/77逃逸/帧/IR检查，[完整报告](ECNU-Tiger26-Lab5-1.md)，[最终run](https://github.com/edidada/ecnu-tiger-compiler-26sp/actions/runs/42380946883)。Lab5-2/6仍待完成。主课程记录现为63项，20门待确认来源不变；下文早期未发布/未运行说明是历史状态。
+
 2026-11-06核实：原SJTU课程条目引用的[Gitee 25sp链接](https://gitee.com/east-china-normal-university_ttb_cs/tiger-compiler-25sp)当前重定向到[华东师大26sp](https://gitee.com/east-china-normal-university_ttb_cs/tiger-compiler-26sp)。这是不同学校的补充框架，不替代SJTU SE3355 2026要求课程身份访问的材料，也不减少20门待确认课程数。
 
 ## 镜像与本地工作区
@@ -74,3 +76,8 @@ Lab4 首轮生成失败的错误 `%prec requires a non-empty production` 已移�
 ## 2026-11-07 最终报告提交复验
 
 各分支实验报告已补实测成绩、成功run和公开验收边界。文档提交后的4个最终HEAD重新运行均成功；本地HEAD、远端分支和run headSha三者完全一致，见 ECNU-Tiger26-final-ci.json。已重新下载四份产物并核对评分/检查数。没有改动已通过的实现代码或添加新测试，Lab5/6仍未完成。
+
+
+## Lab5-1最终HEAD公开验收
+
+`6f6bd440a590ccc8631c5ca51df03b15ee55408f` 的[run 42380946883](https://github.com/edidada/ecnu-tiger-compiler-26sp/actions/runs/42380946883)成功，77/77：17官方AST、20官方输出、30独立严格IR、8语义拒绝、帧布局及qsort严格边界各1。原参考数据/评分驱动未修改，qsort的显式官方未映射读策略和严格检查分别记录。见[详细实验报告](ECNU-Tiger26-Lab5-1.md)与ECNU-Tiger26-Lab5-1-results.json。补充项目已有5项公开结果，不修改主课程63项或未确认来源20门计数；原生后端及私有评分未完成。

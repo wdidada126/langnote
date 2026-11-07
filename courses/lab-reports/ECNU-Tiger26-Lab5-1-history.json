@@ -1,0 +1,41 @@
+{
+  "scope": "Lab5-1 public verification history; original fixtures unchanged",
+  "runs": [
+    {
+      "commit": "164a29fc40bfc1af8af5a224da24643a98aaae97",
+      "run": 42380194828,
+      "conclusion": "failure",
+      "error": "C++ conditional between SeqStm* and MoveStm*; remote compiler log confirmed"
+    },
+    {
+      "commit": "65982f9a5df9d65a6de5e4ec9637a7ab43c64b0d",
+      "run": 42380273388,
+      "conclusion": "success",
+      "passed": 55,
+      "total": 55
+    },
+    {
+      "commit": "f1d716ceb84e7e2189767d29f641748abe5aa84f",
+      "run": 42380518499,
+      "conclusion": "failure",
+      "passed": 75,
+      "total": 76,
+      "error": "Original qsort reads list[16] before base-case condition; strict IR memory rejects it"
+    },
+    {
+      "commit": "54d2fecefc8647fd7fec9aae08c1e72759a4e7ca",
+      "run": 42380801948,
+      "conclusion": "success",
+      "passed": 77,
+      "total": 77
+    },
+    {
+      "commit": "6f6bd440a590ccc8631c5ca51df03b15ee55408f",
+      "run": 42380946883,
+      "conclusion": "success",
+      "passed": 77,
+      "total": 77
+    }
+  ],
+  "memory_policy": "Strict IR execution remains default; official runtime output checks explicitly reproduce provided StateTable.load_mem 0xbaadbeef for missing memory. qsort requires exactly one unmapped read, all other official programs zero; separate strict qsort rejection required."
+}

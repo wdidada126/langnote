@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-11-07T07:41:55.442546+00:00",
+  "checked_at_utc": "2026-11-07T14:20:39.233716+00:00",
   "repository": "edidada/ecnu-tiger-compiler-26sp",
-  "scope": "Lab1-Lab4 public Release checks after report commits; not Lab5/6 or private grading",
+  "scope": "Lab1-Lab4 unchanged public Release heads; Lab5-1 final report HEAD reverified with 77 checks; not native Lab5-2/6 or private grading",
   "branches": [
     {
       "lab": "lab1",
@@ -63,6 +63,31 @@
         "total": 75
       },
       "report": "https://github.com/edidada/ecnu-tiger-compiler-26sp/blob/edidada/lab4/reports/lab4.md"
+    },
+    {
+      "lab": "lab5-1",
+      "branch": "edidada/lab5-1",
+      "commit": "6f6bd440a590ccc8631c5ca51df03b15ee55408f",
+      "local_head": "6f6bd440a590ccc8631c5ca51df03b15ee55408f",
+      "remote_head": "6f6bd440a590ccc8631c5ca51df03b15ee55408f",
+      "run_head": "6f6bd440a590ccc8631c5ca51df03b15ee55408f",
+      "run_url": "https://github.com/edidada/ecnu-tiger-compiler-26sp/actions/runs/42380946883",
+      "conclusion": "success",
+      "result_summary": {
+        "passed": 77,
+        "total": 77,
+        "kinds": {
+          "official_escape_ast": 17,
+          "frame_layout": 1,
+          "official_ir_output": 20,
+          "fixture_boundary": 1,
+          "ir_execution": 30,
+          "semantic_rejection": 8
+        },
+        "qsort_official_unmapped_reads": 1,
+        "qsort_strict_mode": "rejects original unmapped read"
+      },
+      "report": "https://github.com/edidada/ecnu-tiger-compiler-26sp/blob/edidada/lab5-1/reports/lab5-1.md"
     }
   ]
 }
