@@ -1,5 +1,15 @@
 # Challenge2 进行中
 
+## 2026-11-07 当前状态
+
+已验收基线仍为 b527bdf 的20/22查询匹配（Q7、Q21执行超时），完整Challenge2未完成。以下早期记录按时间保留；SSH发布路径已恢复，不能再把旧的workflow scope限制当作当前阻塞。
+
+新增关联等值B+树前缀探测及4组差分/资源回归。e424ae0 的 [42363749306](https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42363749306) 在Maven编译失败，原因是List误声明为Set，43cdef5已修正。43cdef5 的 [42364051367](https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42364051367) 和88af34e的 [42364184176](https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42364184176) 均完成302项Maven、仅1失败：标量子查询计划未被测试的普通树文本捕获，其余301项通过。
+
+当前提交10ead05f22370234a03eb8d8bb333ec24cf1e226已推送，测试改为在规划器回调中记录实际查询块；[42364318030](https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42364318030) 验证中。新索引路径还没有完整双构建与矩阵验收，Q7多表连接尚未改动。所有Java编译、SQL执行均在Actions进行。
+
+## 历史记录
+
 本地分支edidada/challenge2，提交471e148。已固定dbgen镜像22份模板和哈希，实现标准SUBSTRING及两项SQL测试。尚未实例化或执行22查询，累计仍62项。
 
 发布被GitHub拒绝：CLI凭据缺workflow scope，当前分支连接器不可用。代码及独立challenge2.yml已本地提交，尚无远端测试证据。后续继续完整查询矩阵、独立对照和功能补齐，不将模板存在计为实验完成。
