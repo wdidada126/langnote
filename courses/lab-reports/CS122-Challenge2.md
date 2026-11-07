@@ -6,7 +6,7 @@
 
 新增关联等值B+树前缀探测及4组差分/资源回归。e424ae0 的 [42363749306](https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42363749306) 在Maven编译失败，原因是List误声明为Set，43cdef5已修正。43cdef5 的 [42364051367](https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42364051367) 和88af34e的 [42364184176](https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42364184176) 均完成302项Maven、仅1失败：标量子查询计划未被测试的普通树文本捕获，其余301项通过。
 
-提交10ead05f22370234a03eb8d8bb333ec24cf1e226已推送，测试改为在规划器回调中记录实际查询块；[42364318030](https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42364318030) 验证中。该提交已完成验证：Maven/Gradle各302项全过，官方stores和完整SF0.01基线通过；完整矩阵21/22匹配，只有Q7在执行阶段120秒超时。Q21约8.94秒匹配。原始矩阵、XML统计及真实索引计划分别保存为CS122-Challenge2-matrix-10ead05.json、CS122-Challenge2-builds-10ead05.json和CS122-Challenge2-q21-plan-10ead05.txt。最新b4a76a2871af466a63db3943d15a3f0e2a493121新增保守索引inner连接候选，并补4组差分与资源回归；[42365772310](https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42365772310)仍在验证，不能宣称Q7或Q21已经解决。所有Java编译、SQL执行均在Actions进行。
+提交10ead05f22370234a03eb8d8bb333ec24cf1e226已推送，测试改为在规划器回调中记录实际查询块；[42364318030](https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42364318030) 验证中。该提交已完成验证：Maven/Gradle各302项全过，官方stores和完整SF0.01基线通过；完整矩阵21/22匹配，只有Q7在执行阶段120秒超时。Q21约8.94秒匹配。原始矩阵、XML统计及真实索引计划分别保存为CS122-Challenge2-matrix-10ead05.json、CS122-Challenge2-builds-10ead05.json和CS122-Challenge2-q21-plan-10ead05.txt。最新b4a76a2871af466a63db3943d15a3f0e2a493121新增保守索引inner连接候选，并补4组差分与资源回归；[42365772310](https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42365772310)已因stores重开句柄失败（详见下文），最新f23fe69正在验证，不能宣称Q7或Q21已经解决。所有Java编译、SQL执行均在Actions进行。
 
 ## 历史记录
 
@@ -78,6 +78,12 @@ f2dc9d457ac9a911d31219925c068f548a316f75 修正这两条路径。18e13e1a4340c29
 
 Q7计划仍采用多表嵌套循环，Q21的l2/l3相关EXISTS按l_orderkey反复全扫lineitem。两份原始计划保存为 CS122-Challenge2-q7-plan-b527bdf.txt 和 CS122-Challenge2-q21-plan-b527bdf.txt。后续针对等值连接和关联索引访问优化，保持原22模板、SF0.01、独立对照及120秒上限不变。目前尚未新增哈希连接或参数化索引节点，本地未执行Java/SQL。
 
+
+## b4a76a2 stores回归与缓存生命周期修复
+
+[42365772310](https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42365772310) 双构建各306项、0失败/错误/跳过，但stores全量回归在关表重开后命中索引时读取已关闭的stores.tbl；尚未进入SF0.01基线或22矩阵。详情见CS122-Challenge2-failure-b4a76a2.json。BasicIndexManager的索引缓存持有旧TableInfo，openIndex命中后现用调用者的当前TableInfo重新包装，保留有效索引文件；不删除原关表重开步骤。
+
+最新f23fe69731297bdc6bf197f8ec31570301dd3573已推送，新增明确的重开身份断言与完整连接差分；[42366973078](https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42366973078)验证中，当前已验证矩阵仍为10ead05的21/22。
 
 ## 索引访问实现与验收边界
 

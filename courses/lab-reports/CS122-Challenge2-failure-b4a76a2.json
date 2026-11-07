@@ -1,0 +1,24 @@
+{
+  "commit": "b4a76a2871af466a63db3943d15a3f0e2a493121",
+  "run_url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42365772310",
+  "overall_conclusion": "failure",
+  "builds": {
+    "maven": {
+      "tests": 306,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "gradle": {
+      "tests": 306,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "failed_stage": "Official full stores regression",
+  "error": "FileSystemException reading page 0 of closed stores.tbl after index cache retained pre-reopen TableInfo",
+  "later_stages": "SF0.01 baseline and 22-query matrix were not executed",
+  "fix_commit": "f23fe69731297bdc6bf197f8ec31570301dd3573",
+  "fix_run_url": "https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42366973078"
+}
