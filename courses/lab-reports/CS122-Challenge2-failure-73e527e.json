@@ -1,0 +1,19 @@
+{
+  "run": 42213841836,
+  "commit": "73e527e322b412ec584b98d4cef823c88fbe5474",
+  "conclusion": "failure",
+  "maven": {
+    "tests": 298,
+    "failures": 1,
+    "errors": 0,
+    "skipped": 0
+  },
+  "failures": [
+    {
+      "class": "edu.caltech.test.nanodb.functions.TestChallenge2SubqueryReuse",
+      "test": "testCheapPredicateBeforeCorrelatedExists",
+      "message": "expected [0] but found [3]"
+    }
+  ],
+  "scope": "Maven only; later steps not executed"
+}
