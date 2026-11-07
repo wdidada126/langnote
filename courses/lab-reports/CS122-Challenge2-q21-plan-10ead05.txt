@@ -1,0 +1,26 @@
+LimitOffset[limit=100, offset=0] cost=[tuples=37.0, tupSize=540.9, cpuCost=16341281.0, blockIOs=242117, largeSeeks=120354]
+    Sort[[numwait DESC, supplier.s_name ASC]] cost=[tuples=37.0, tupSize=540.9, cpuCost=16341281.0, blockIOs=242117, largeSeeks=120354]
+        Project[values:  [supplier.s_name, #HW2_AGG_0 AS numwait]] cost=[tuples=37.0, tupSize=540.9, cpuCost=16341147.0, blockIOs=242117, largeSeeks=120354]
+            HashedGroupAggregate[groupBy=[supplier.s_name], aggregates={#HW2_AGG_0=COUNT#STAR(*)}] cost=[tuples=37.0, tupSize=540.9, cpuCost=16341036.0, blockIOs=242117, largeSeeks=120354]
+                Project[values:  [Bound[0:16], Bound[0:17], Bound[0:18], Bound[0:19], Bound[0:20], Bound[0:21], Bound[0:22], Bound[0:0], Bound[0:1], Bound[0:2], Bound[0:3], Bound[0:4], Bound[0:5], Bound[0:6], Bound[0:7], Bound[0:8], Bound[0:9], Bound[0:10], Bound[0:11], Bound[0:12], Bound[0:13], Bound[0:14], Bound[0:15], Bound[0:27], Bound[0:28], Bound[0:29], Bound[0:30], Bound[0:31], Bound[0:32], Bound[0:33], Bound[0:34], Bound[0:35], Bound[0:23], Bound[0:24], Bound[0:25], Bound[0:26]]] cost=[tuples=37.6, tupSize=540.9, cpuCost=16340961.0, blockIOs=242117, largeSeeks=120354]
+                    NestedLoop[pred:  orders.o_orderkey == l1.l_orderkey] cost=[tuples=37.6, tupSize=540.9, cpuCost=16339569.0, blockIOs=242117, largeSeeks=120354]
+                        NestedLoop[pred:  supplier.s_nationkey == nation.n_nationkey] cost=[tuples=112.8, tupSize=425.4, cpuCost=7313318.5, blockIOs=241900, largeSeeks=120353]
+                            NestedLoop[pred:  supplier.s_suppkey == l1.l_suppkey] cost=[tuples=2820.7, tupSize=315.1, cpuCost=7019965.5, blockIOs=241899, largeSeeks=120352]
+                                SimpleFilter[pred:  l1.l_receiptdate > l1.l_commitdate AND EXISTS (query=SelectClause[id=1786294176
+	values=[*]
+	from=JoinClause[type=BASE_TABLE, table=lineitem, alias=l2]
+	where=l2.l_orderkey == l1.l_orderkey AND l2.l_suppkey != l1.l_suppkey
+	correlatedWith=[l1.l_orderkey:615438348,l1.l_suppkey:615438348]
+], plan=IndexProbe[table=lineitem, index=IDX_lineitem_001, keys=[l1.l_orderkey], pred=l2.l_orderkey == l1.l_orderkey AND l2.l_suppkey != l1.l_suppkey]
+) AND NOT EXISTS (query=SelectClause[id=793331940
+	values=[*]
+	from=JoinClause[type=BASE_TABLE, table=lineitem, alias=l3]
+	where=l3.l_orderkey == l1.l_orderkey AND l3.l_suppkey != l1.l_suppkey AND l3.l_receiptdate > l3.l_commitdate
+	correlatedWith=[l1.l_orderkey:615438348,l1.l_suppkey:615438348]
+], plan=IndexProbe[table=lineitem, index=IDX_lineitem_001, keys=[l1.l_orderkey], pred=l3.l_orderkey == l1.l_orderkey AND l3.l_receiptdate > l3.l_commitdate AND l3.l_suppkey != l1.l_suppkey]
+)] cost=[tuples=2820.7, tupSize=159.6, cpuCost=5609613.5, blockIOs=241897, largeSeeks=120351]
+                                    Rename[resultTableName=l1] cost=[tuples=60175.0, tupSize=159.6, cpuCost=60175.0, blockIOs=1197, largeSeeks=1]
+                                        FileScan[table:  lineitem] cost=[tuples=60175.0, tupSize=159.6, cpuCost=60175.0, blockIOs=1197, largeSeeks=1]
+                                FileScan[table:  supplier] cost=[tuples=100.0, tupSize=155.5, cpuCost=100.0, blockIOs=2, largeSeeks=1]
+                            FileScan[table:  nation, pred:  nation.n_name == 'SAUDI ARABIA'] cost=[tuples=1.0, tupSize=110.3, cpuCost=100.0, blockIOs=1, largeSeeks=1]
+                        FileScan[table:  orders, pred:  orders.o_orderstatus == 'F'] cost=[tuples=5000.0, tupSize=115.5, cpuCost=60000.0, blockIOs=217, largeSeeks=1]

@@ -1,0 +1,582 @@
+{
+  "commit": "10ead05f22370234a03eb8d8bb333ec24cf1e226",
+  "baseline": {
+    "oracle": "independent CSV/Decimal parsing of pinned official INSERT files",
+    "commit": "10ead05f22370234a03eb8d8bb333ec24cf1e226",
+    "conclusion": "success"
+  },
+  "scope": "all 22 instantiated templates; unmodified SQL features",
+  "oracle_status": "per_query_independent_duckdb_comparison",
+  "queries": [
+    {
+      "query": 1,
+      "file": "q01.sql",
+      "source_sha256": "4895c6191f38412d6277b0954cb91c162295a534c719a8f43b609b88f15a7120",
+      "sql_sha256": "0094c1bf9f84f71f796852f8e558fab6a117e81eb40d36eaa875a7113d7f4d04",
+      "row_limit": -1,
+      "parameters": {
+        "parameters": {
+          "1": "90"
+        },
+        "stream": "0"
+      },
+      "status": "executed",
+      "oracle_status": "match",
+      "exit_code": 0,
+      "seconds": 1.1689570940000067,
+      "phase": "success",
+      "rows": 4,
+      "ordered_output_sha256": "327f97c3c94e87872737396e76d836f3b24c4e01e74f7357f2c9aad4cce27cf9",
+      "oracle_seconds": 0.16435233900006097,
+      "oracle_execution": "executed",
+      "oracle_rows": 4
+    },
+    {
+      "query": 2,
+      "file": "q02.sql",
+      "source_sha256": "6dc62b732151ee41c8fd4293fb866c2549c509c0b78666c5c614573ab61be81c",
+      "sql_sha256": "0e440f6c59cbce2d6d3007e153dd2b9159c086fbf498063708e4da12ace6d6ec",
+      "row_limit": 100,
+      "parameters": {
+        "parameters": {
+          "1": "15",
+          "2": "BRASS",
+          "3": "EUROPE"
+        },
+        "stream": "0"
+      },
+      "status": "executed",
+      "oracle_status": "match",
+      "exit_code": 0,
+      "seconds": 2.9228881669998827,
+      "phase": "success",
+      "rows": 4,
+      "ordered_output_sha256": "1f8fdaa1f125b2e1b503e2b3d7632884706fb7e2a6f8a5b3be23189c4e03b2e9",
+      "oracle_seconds": 0.1643580759998713,
+      "oracle_execution": "executed",
+      "oracle_rows": 4
+    },
+    {
+      "query": 3,
+      "file": "q03.sql",
+      "source_sha256": "e8489696d46d42ef555256d10200251a66a2aab279d6e06b415fbb1864ad187d",
+      "sql_sha256": "0949555605e76fbdd3cdce65636b4bc3ada6f75a3cdbdb2b34d9ee4b22f069d1",
+      "row_limit": 10,
+      "parameters": {
+        "parameters": {
+          "1": "BUILDING",
+          "2": "1995-03-15"
+        },
+        "stream": "0"
+      },
+      "status": "executed",
+      "oracle_status": "match",
+      "exit_code": 0,
+      "seconds": 57.98166714399986,
+      "phase": "success",
+      "rows": 10,
+      "ordered_output_sha256": "fc8f05a67842b0d71e0bb1f41152091fed7f96e2511c487b25f0154149bdaa75",
+      "oracle_seconds": 0.16442601500011733,
+      "oracle_execution": "executed",
+      "oracle_rows": 10
+    },
+    {
+      "query": 4,
+      "file": "q04.sql",
+      "source_sha256": "5b8cf823d09e4a1a566a235a7172b3fcfefaae00b904c9e2e8f348f54a310bad",
+      "sql_sha256": "2a16ad57603ecc59341b6a4ac806975dfc5280d2a785aa33427dc4e90cfaecb9",
+      "row_limit": -1,
+      "parameters": {
+        "parameters": {
+          "1": "1993-07-01"
+        },
+        "stream": "0"
+      },
+      "status": "executed",
+      "oracle_status": "match",
+      "exit_code": 0,
+      "seconds": 1.0185458219998509,
+      "phase": "success",
+      "rows": 5,
+      "ordered_output_sha256": "1288c18c0840c6ba01077fbd4de6e3a9bd8c1642dfcd49b02d6cfcd8721aa237",
+      "oracle_seconds": 0.16439852400003474,
+      "oracle_execution": "executed",
+      "oracle_rows": 5
+    },
+    {
+      "query": 5,
+      "file": "q05.sql",
+      "source_sha256": "dae9bc188bade17eaf17bb51d9c3a4b035303999bf5bf9a1a56115a7646ff7af",
+      "sql_sha256": "17587c74c54465aad27d4c7d2194b61412c9c4bf4ff39353485a9f0a23747520",
+      "row_limit": -1,
+      "parameters": {
+        "parameters": {
+          "1": "ASIA",
+          "2": "1994-01-01"
+        },
+        "stream": "0"
+      },
+      "status": "executed",
+      "oracle_status": "match",
+      "exit_code": 0,
+      "seconds": 69.766292088,
+      "phase": "success",
+      "rows": 5,
+      "ordered_output_sha256": "a7d321c097269dade93ec0c83608a7c8ab372139ee867a7873a772f02ffc4f24",
+      "oracle_seconds": 0.16443252099998062,
+      "oracle_execution": "executed",
+      "oracle_rows": 5
+    },
+    {
+      "query": 6,
+      "file": "q06.sql",
+      "source_sha256": "6906f7f0f39a2b9adcfba00cbe110b3af725ef63cf361f5bdd2021a965ccdaa6",
+      "sql_sha256": "3a9e8df5116da13dac94021ab9ee1f460ee63a9aac4893635b6b49252da59483",
+      "row_limit": -1,
+      "parameters": {
+        "parameters": {
+          "1": "1994-01-01",
+          "2": "0.06",
+          "3": "24"
+        },
+        "stream": "0"
+      },
+      "status": "executed",
+      "oracle_status": "match",
+      "exit_code": 0,
+      "seconds": 1.1711795090000123,
+      "phase": "success",
+      "rows": 1,
+      "ordered_output_sha256": "c45cecb599f9e6c8ad54410dab05be759a49beb7456c810e0ed66e4e0827a5b0",
+      "oracle_seconds": 0.16438711399996464,
+      "oracle_execution": "executed",
+      "oracle_rows": 1
+    },
+    {
+      "query": 7,
+      "file": "q07.sql",
+      "source_sha256": "1116f27777d26da38c32cfde3bd5ef446a8603cef1a4d547e7417d4fcc3cd158",
+      "sql_sha256": "6ac90823e6600d6c755728fc9f652ca8f7508442e70ea6aa7befa67cd07f4f1a",
+      "row_limit": -1,
+      "parameters": {
+        "parameters": {
+          "1": "FRANCE",
+          "2": "GERMANY"
+        },
+        "stream": "0"
+      },
+      "status": "timeout",
+      "oracle_status": "not_comparable",
+      "timeout_seconds": 120,
+      "seconds": 120.02905483900008,
+      "phase": "execute",
+      "oracle_seconds": 0.16441920200009008,
+      "oracle_execution": "executed"
+    },
+    {
+      "query": 8,
+      "file": "q08.sql",
+      "source_sha256": "90ee550767735a1358ce23f372c257fdf5e96907db98c11c480784c7764c863d",
+      "sql_sha256": "802c8ac1b15d20e547aa5536644b39db2eb241244352a8703420dee3932238a9",
+      "row_limit": -1,
+      "parameters": {
+        "parameters": {
+          "1": "BRAZIL",
+          "2": "AMERICA",
+          "3": "ECONOMY ANODIZED STEEL"
+        },
+        "stream": "0"
+      },
+      "status": "executed",
+      "oracle_status": "match",
+      "exit_code": 0,
+      "seconds": 4.728073898000048,
+      "phase": "success",
+      "rows": 2,
+      "ordered_output_sha256": "87b4e452a65c9aa96dfe92da90c9bd828dcb88938ef0af6831eeb0a01a7a560f",
+      "oracle_seconds": 0.16430195900011313,
+      "oracle_execution": "executed",
+      "oracle_rows": 2
+    },
+    {
+      "query": 9,
+      "file": "q09.sql",
+      "source_sha256": "fa774d097eb36667e0579177933597ca8080990434ecccc9bffc1377a00ea109",
+      "sql_sha256": "9ea8442c8a7f32309d9ec938225550b08300c89023280b7160e5514a38598381",
+      "row_limit": -1,
+      "parameters": {
+        "parameters": {
+          "1": "green"
+        },
+        "stream": "0"
+      },
+      "status": "executed",
+      "oracle_status": "match",
+      "exit_code": 0,
+      "seconds": 37.82571154900006,
+      "phase": "success",
+      "rows": 173,
+      "ordered_output_sha256": "8e340dd59676efb9712116337d8a7258cd6fa704f735a9d0bc32e13066bda529",
+      "oracle_seconds": 0.16456005200006985,
+      "oracle_execution": "executed",
+      "oracle_rows": 173
+    },
+    {
+      "query": 10,
+      "file": "q10.sql",
+      "source_sha256": "6f7855d44f82d403e2f54cf7cc8ff05755d6fe3ee9a1213929ee883a711fb54c",
+      "sql_sha256": "8b3a9b92bc8a49a72a435b109306701b137280f9d89769e5dd1ae7a2184593bc",
+      "row_limit": 20,
+      "parameters": {
+        "parameters": {
+          "1": "1993-10-01"
+        },
+        "stream": "0"
+      },
+      "status": "executed",
+      "oracle_status": "match",
+      "exit_code": 0,
+      "seconds": 19.02116333899994,
+      "phase": "success",
+      "rows": 20,
+      "ordered_output_sha256": "0144f7882386102bc120c8a5654dd315eded1c4011b91d7194e1000f4b1ab4a8",
+      "oracle_seconds": 0.1644057779999457,
+      "oracle_execution": "executed",
+      "oracle_rows": 20
+    },
+    {
+      "query": 11,
+      "file": "q11.sql",
+      "source_sha256": "0950051f2d32560664a74ffc141af60ff6441d73100be8124b6e1ed2b82acb99",
+      "sql_sha256": "d912d9de5da515fad9d675f9972cd99b55f4b63a076598e551d023e9f68ce590",
+      "row_limit": -1,
+      "parameters": {
+        "parameters": {
+          "1": "GERMANY",
+          "2": "0.01"
+        },
+        "stream": "0"
+      },
+      "status": "executed",
+      "oracle_status": "match",
+      "exit_code": 0,
+      "seconds": 8.789894240999956,
+      "phase": "success",
+      "rows": 1,
+      "ordered_output_sha256": "f811e30b632dca5cc5101d4a8f4448cd57b141997d616a4ac50da2b397497c92",
+      "oracle_seconds": 0.16451095100001112,
+      "oracle_execution": "executed",
+      "oracle_rows": 1
+    },
+    {
+      "query": 12,
+      "file": "q12.sql",
+      "source_sha256": "d1e0db00676b4083bb2da8308499caca8ddeee213b3300fac32daf077e0e8fc8",
+      "sql_sha256": "ebff696efabaffa1f3ed0a714d55dc1f0bab2148978c76b343d8fc2f5ea7659e",
+      "row_limit": -1,
+      "parameters": {
+        "parameters": {
+          "1": "MAIL",
+          "2": "SHIP",
+          "3": "1994-01-01"
+        },
+        "stream": "0"
+      },
+      "status": "executed",
+      "oracle_status": "match",
+      "exit_code": 0,
+      "seconds": 3.42511452299982,
+      "phase": "success",
+      "rows": 2,
+      "ordered_output_sha256": "d075f888912feb7f0265f217a3301a4f04507e31de636f1be9c8681999f13797",
+      "oracle_seconds": 0.1643989449999026,
+      "oracle_execution": "executed",
+      "oracle_rows": 2
+    },
+    {
+      "query": 13,
+      "file": "q13.sql",
+      "source_sha256": "8c59e2cc930e8ea56935d6dffbbee74704cd849fa8b56db01c4c10b491e9294b",
+      "sql_sha256": "5226b2e391f4cbe9cb583c613e6227ea564ed35a3a7d7e6f12fcab00a25d7e54",
+      "row_limit": -1,
+      "parameters": {
+        "parameters": {
+          "1": "special",
+          "2": "requests"
+        },
+        "stream": "0"
+      },
+      "status": "executed",
+      "oracle_status": "match",
+      "exit_code": 0,
+      "seconds": 46.20337653699994,
+      "phase": "success",
+      "rows": 33,
+      "ordered_output_sha256": "595403357496b8c28ee16c491feec703719ce25bda4c0e3dd3a52f40e2bfc8bf",
+      "oracle_seconds": 0.16448744200010879,
+      "oracle_execution": "executed",
+      "oracle_rows": 33
+    },
+    {
+      "query": 14,
+      "file": "q14.sql",
+      "source_sha256": "aa4cc90172fed57e6271ee3fce4075fa760c781d94ab9b9b2f1a6fa318060527",
+      "sql_sha256": "d98851c824927fe0de7aed2fda810e8662946ebd5e7ffd8af7056cdee3202b90",
+      "row_limit": -1,
+      "parameters": {
+        "parameters": {
+          "1": "1995-09-01"
+        },
+        "stream": "0"
+      },
+      "status": "executed",
+      "oracle_status": "match",
+      "exit_code": 0,
+      "seconds": 2.0232376230001137,
+      "phase": "success",
+      "rows": 1,
+      "ordered_output_sha256": "1bcdca02003b1f7f04a3d5b61d774958da356bc7a231b99e883656a0adc4896a",
+      "oracle_seconds": 0.1644388429999708,
+      "oracle_execution": "executed",
+      "oracle_rows": 1
+    },
+    {
+      "query": 15,
+      "file": "q15.sql",
+      "source_sha256": "875fd17da198d89a2f8f3cf850c8a47433411187450c2108731628541f2f4599",
+      "sql_sha256": "b5fd97fa1eec58bc977b3a398dece69cd90a267509a101f4b79ba29ad1c875fa",
+      "row_limit": -1,
+      "parameters": {
+        "parameters": {
+          "1": "1996-01-01"
+        },
+        "stream": "0"
+      },
+      "status": "executed",
+      "oracle_status": "match",
+      "exit_code": 0,
+      "seconds": 4.7292191250001,
+      "phase": "success",
+      "rows": 1,
+      "ordered_output_sha256": "2a13433601ae4d8c35d4f13651f37e64ef3fa697df7bd7a6583df8ff5f7ff4c8",
+      "oracle_seconds": 0.16432915900008993,
+      "oracle_execution": "executed",
+      "oracle_rows": 1
+    },
+    {
+      "query": 16,
+      "file": "q16.sql",
+      "source_sha256": "6b3914910ad5ec13ba78811bda112ade48c76ee30724b4eacc954c4864e72d88",
+      "sql_sha256": "7f399bb27cde7d127998eae7c5e4e73b160d84d8431e46845d574f7a6ae0a123",
+      "row_limit": -1,
+      "parameters": {
+        "parameters": {
+          "1": "Brand#45",
+          "2": "MEDIUM POLISHED",
+          "3": "49",
+          "4": "14",
+          "5": "23",
+          "6": "45",
+          "7": "19",
+          "8": "3",
+          "9": "36",
+          "10": "9"
+        },
+        "stream": "0"
+      },
+      "status": "executed",
+      "oracle_status": "match",
+      "exit_code": 0,
+      "seconds": 26.496212504999903,
+      "phase": "success",
+      "rows": 296,
+      "ordered_output_sha256": "d9c71c83f7a3a62c08573fa5187c1a6fee2691b7f4230fbffe6500a61f16303e",
+      "oracle_seconds": 0.1645384319999721,
+      "oracle_execution": "executed",
+      "oracle_rows": 296
+    },
+    {
+      "query": 17,
+      "file": "q17.sql",
+      "source_sha256": "d72fbbaeddf82eddc3345c226576cea735d1ca317b3380272ef36681e0afd6c5",
+      "sql_sha256": "cb5b53565bae59563fd96b0dc01f98c7f2d0985f966c47c8ca6025f1ccd12b1a",
+      "row_limit": -1,
+      "parameters": {
+        "parameters": {
+          "1": "Brand#23",
+          "2": "MED BOX"
+        },
+        "stream": "0"
+      },
+      "status": "executed",
+      "oracle_status": "match",
+      "exit_code": 0,
+      "seconds": 0.7185139710002204,
+      "phase": "success",
+      "rows": 1,
+      "ordered_output_sha256": "161a1bfffa621be8ff92c3a770b613a877f77c8a2d865342c10988ae7f72aa6b",
+      "oracle_seconds": 0.16443207199995413,
+      "oracle_execution": "executed",
+      "oracle_rows": 1
+    },
+    {
+      "query": 18,
+      "file": "q18.sql",
+      "source_sha256": "b0f6dda18fba36a44eb0d1515928f382bbbf3578f457ce145231c51b4da08a1f",
+      "sql_sha256": "48108711dca33701a2a5bb8fe1521498e6d803a3fecc8cbcfa8bdce9e59dab2e",
+      "row_limit": 100,
+      "parameters": {
+        "parameters": {
+          "1": "300"
+        },
+        "stream": "0"
+      },
+      "status": "executed",
+      "oracle_status": "match",
+      "exit_code": 0,
+      "seconds": 1.3704385500000171,
+      "phase": "success",
+      "rows": 2,
+      "ordered_output_sha256": "44cc43881f4af69f3e0ced25efe70268f75baf401e215eb574ff1705984e98ca",
+      "oracle_seconds": 0.1644933380000566,
+      "oracle_execution": "executed",
+      "oracle_rows": 2
+    },
+    {
+      "query": 19,
+      "file": "q19.sql",
+      "source_sha256": "8bbbf6721c26be96da5408e975f151ae72250d93c7058e0a41eff601a77e3a88",
+      "sql_sha256": "c57385b34aea843fc7b1820a13409cbe9838d22bdfeb31004440f26f0e6dff9f",
+      "row_limit": -1,
+      "parameters": {
+        "parameters": {
+          "1": "Brand#12",
+          "2": "Brand#23",
+          "3": "Brand#34",
+          "4": "1",
+          "5": "10",
+          "6": "20"
+        },
+        "stream": "0"
+      },
+      "status": "executed",
+      "oracle_status": "match",
+      "exit_code": 0,
+      "seconds": 87.81924414800005,
+      "phase": "success",
+      "rows": 1,
+      "ordered_output_sha256": "1c8ab45e2adacab9fd2ce183501371da6f029e3618e91c3d5533874b4d6b5d75",
+      "oracle_seconds": 0.1643711249998887,
+      "oracle_execution": "executed",
+      "oracle_rows": 1
+    },
+    {
+      "query": 20,
+      "file": "q20.sql",
+      "source_sha256": "57b0aa2a676b09e4370913f7aedf36600b4bacca07a6ad7428be8d0e60f110ff",
+      "sql_sha256": "07eba968027d52223616f5b72407c04b65f14d6678cf16b71e0f8f8613b2d284",
+      "row_limit": -1,
+      "parameters": {
+        "parameters": {
+          "1": "forest",
+          "2": "1994-01-01",
+          "3": "CANADA"
+        },
+        "stream": "0"
+      },
+      "status": "executed",
+      "oracle_status": "match",
+      "exit_code": 0,
+      "seconds": 4.731300230000215,
+      "phase": "success",
+      "rows": 1,
+      "ordered_output_sha256": "261231706c2f7d80e395a15b4cd092a6714ed9e9efa257423747a4c696f1a18c",
+      "oracle_seconds": 0.16462654499991913,
+      "oracle_execution": "executed",
+      "oracle_rows": 1
+    },
+    {
+      "query": 21,
+      "file": "q21.sql",
+      "source_sha256": "87101670098f20e9a9bc10d2253b415438f9a2cc9b2787c7a220ae249c7d401d",
+      "sql_sha256": "2646d7c5e5cab189aeda086904e839ed39b74d0998112580b26104e13712ecfd",
+      "row_limit": 100,
+      "parameters": {
+        "parameters": {
+          "1": "SAUDI ARABIA"
+        },
+        "stream": "0"
+      },
+      "status": "executed",
+      "oracle_status": "match",
+      "exit_code": 0,
+      "seconds": 8.94219418900002,
+      "phase": "success",
+      "rows": 1,
+      "ordered_output_sha256": "2d86a3d3d09cc907c580f8c084e0c4cf249255ae04a352722eef2049692d5daa",
+      "oracle_seconds": 0.16442013699997915,
+      "oracle_execution": "executed",
+      "oracle_rows": 1
+    },
+    {
+      "query": 22,
+      "file": "q22.sql",
+      "source_sha256": "80dcf492741a61b28aed98f342395dce73c5f585f49206bbf91c8ee4cc4d99a1",
+      "sql_sha256": "229795240e3349dc8e1de8501111ede7a80e932415e14a9e8c378b7347545181",
+      "row_limit": -1,
+      "parameters": {
+        "parameters": {
+          "1": "13",
+          "2": "31",
+          "3": "23",
+          "4": "29",
+          "5": "30",
+          "6": "18",
+          "7": "17"
+        },
+        "stream": "0"
+      },
+      "status": "executed",
+      "oracle_status": "match",
+      "exit_code": 0,
+      "seconds": 1.4207021550000718,
+      "phase": "success",
+      "rows": 7,
+      "ordered_output_sha256": "7203f7db5b186a0b8264e94d81b1509ee693a7931c6177c173c0867234d9f7de",
+      "oracle_seconds": 0.1644046910000725,
+      "oracle_execution": "executed",
+      "oracle_rows": 7
+    }
+  ],
+  "matched_queries": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+  ],
+  "unaccepted_queries": [
+    7
+  ],
+  "numeric_tolerance": {
+    "absolute": "0.00001",
+    "relative": "0.0000001",
+    "ordering": "strict ordered rows; ties may be conservatively rejected"
+  }
+}

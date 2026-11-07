@@ -2,11 +2,11 @@
 
 ## 2026-11-07 当前状态
 
-已验收基线仍为 b527bdf 的20/22查询匹配（Q7、Q21执行超时），完整Challenge2未完成。以下早期记录按时间保留；SSH发布路径已恢复，不能再把旧的workflow scope限制当作当前阻塞。
+当前已验证基线为10ead05的21/22查询匹配（仅Q7执行超时，Q21约8.94秒匹配），完整Challenge2未完成。以下早期记录按时间保留；SSH发布路径已恢复，不能再把旧的workflow scope限制当作当前阻塞。
 
 新增关联等值B+树前缀探测及4组差分/资源回归。e424ae0 的 [42363749306](https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42363749306) 在Maven编译失败，原因是List误声明为Set，43cdef5已修正。43cdef5 的 [42364051367](https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42364051367) 和88af34e的 [42364184176](https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42364184176) 均完成302项Maven、仅1失败：标量子查询计划未被测试的普通树文本捕获，其余301项通过。
 
-提交10ead05f22370234a03eb8d8bb333ec24cf1e226已推送，测试改为在规划器回调中记录实际查询块；[42364318030](https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42364318030) 验证中。该提交现已通过Maven、Gradle、官方stores和完整SF0.01基线，矩阵仍在运行。最新b4a76a2871af466a63db3943d15a3f0e2a493121新增保守索引inner连接候选，并补4组差分与资源回归；[42365772310](https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42365772310)仍在验证，不能宣称Q7或Q21已经解决。所有Java编译、SQL执行均在Actions进行。
+提交10ead05f22370234a03eb8d8bb333ec24cf1e226已推送，测试改为在规划器回调中记录实际查询块；[42364318030](https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42364318030) 验证中。该提交已完成验证：Maven/Gradle各302项全过，官方stores和完整SF0.01基线通过；完整矩阵21/22匹配，只有Q7在执行阶段120秒超时。Q21约8.94秒匹配。原始矩阵、XML统计及真实索引计划分别保存为CS122-Challenge2-matrix-10ead05.json、CS122-Challenge2-builds-10ead05.json和CS122-Challenge2-q21-plan-10ead05.txt。最新b4a76a2871af466a63db3943d15a3f0e2a493121新增保守索引inner连接候选，并补4组差分与资源回归；[42365772310](https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42365772310)仍在验证，不能宣称Q7或Q21已经解决。所有Java编译、SQL执行均在Actions进行。
 
 ## 历史记录
 
@@ -77,3 +77,14 @@ f2dc9d457ac9a911d31219925c068f548a316f75 修正这两条路径。18e13e1a4340c29
 [42336180633](https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42336180633) 已完成，双构建、stores与全特性SF0.01基线通过，最终因Q7和Q21在120秒执行上限超时而失败。其余20条全部匹配独立oracle，完整矩阵及双构建XML统计见 CS122-Challenge2-matrix-b527bdf.json、CS122-Challenge2-builds-b527bdf.json。之前超时的Q4/18/20现已执行并匹配；不据此声称完整Challenge2完成。
 
 Q7计划仍采用多表嵌套循环，Q21的l2/l3相关EXISTS按l_orderkey反复全扫lineitem。两份原始计划保存为 CS122-Challenge2-q7-plan-b527bdf.txt 和 CS122-Challenge2-q21-plan-b527bdf.txt。后续针对等值连接和关联索引访问优化，保持原22模板、SF0.01、独立对照及120秒上限不变。目前尚未新增哈希连接或参数化索引节点，本地未执行Java/SQL。
+
+
+## 索引访问实现与验收边界
+
+关联查询的 `ParameterizedIndexScanNode` 每次初始化从外层环境求取连续索引前缀，NULL 等值键为空结果，B+树前缀遍历后仍检查完整谓词。游标持有自己的索引页引用；推进、提前退出、异常和清理均需释放。成功点查路径额外释放导航引用，不能依赖语句结束时全局清理掩盖泄漏。
+
+Q7 的 `IndexNestedLoopJoinNode` 在每个左行可用后才初始化右探测，右表命中行与当前左行复制为输出。扫描到下一个左行前释放旧行，重复外键不去重，输出不宣称有序或支持mark/reset；clone重新连接独立绑定环境。它没有把全表驻留内存，也没有实现哈希连接。
+
+成本规划器保留普通嵌套循环，只为单个base-table右叶、确定性谓词和连续前导等值索引生成候选，CPU估算更低才选择。外连接的保留侧/补NULL规则不改动，缺首键或无法定位等值键的OR走原路径。索引与连接统计仍是启发式估算，性能是否改善必须看真实执行。
+
+新增远端差分覆盖：单列前缀与复合完整键、等号翻转、别名和残余过滤；重复外键、NULL和无匹配；三表/自连接、外连接和OR回退；二次initialize与duplicate；EXISTS提前退出、除零异常、单pin所有权及索引结构verify。引用规划器仍为SimplePlanner，完整矩阵仍使用独立DuckDB和原始8表输入。构建通过不代替22条匹配，旧提交的成功不代替最终HEAD。
