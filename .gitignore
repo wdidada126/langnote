@@ -9,3 +9,7 @@ elasticsearch/elasticsearch-7.17.13-javadoc/
 .workbuddy/
 .wb_tmp/
 /scripts/csdiy/__pycache__/
+# 忽略以 .git 结尾的裸/镜像代码仓库目录
+*.git/
+# 本次操作产生的配置备份
+.gitignore.bak-*
