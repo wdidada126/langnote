@@ -6,7 +6,7 @@
 
 新增关联等值B+树前缀探测及4组差分/资源回归。e424ae0 的 [42363749306](https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42363749306) 在Maven编译失败，原因是List误声明为Set，43cdef5已修正。43cdef5 的 [42364051367](https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42364051367) 和88af34e的 [42364184176](https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42364184176) 均完成302项Maven、仅1失败：标量子查询计划未被测试的普通树文本捕获，其余301项通过。
 
-当前提交10ead05f22370234a03eb8d8bb333ec24cf1e226已推送，测试改为在规划器回调中记录实际查询块；[42364318030](https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42364318030) 验证中。新索引路径还没有完整双构建与矩阵验收，Q7多表连接尚未改动。所有Java编译、SQL执行均在Actions进行。
+提交10ead05f22370234a03eb8d8bb333ec24cf1e226已推送，测试改为在规划器回调中记录实际查询块；[42364318030](https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42364318030) 验证中。该提交现已通过Maven、Gradle、官方stores和完整SF0.01基线，矩阵仍在运行。最新b4a76a2871af466a63db3943d15a3f0e2a493121新增保守索引inner连接候选，并补4组差分与资源回归；[42365772310](https://github.com/edidada/caltech-cs122-nanodb-base/actions/runs/42365772310)仍在验证，不能宣称Q7或Q21已经解决。所有Java编译、SQL执行均在Actions进行。
 
 ## 历史记录
 
