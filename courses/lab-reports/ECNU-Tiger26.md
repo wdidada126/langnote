@@ -1,6 +1,6 @@
 # 原CSDIY补充链接：ECNU Tiger 26sp实验框架
 
-当前状态（2026-11-07）：Lab1–4及Lab5-1已通过各自最终HEAD公开验证；Lab5-1为77/77逃逸/帧/IR检查，[完整报告](ECNU-Tiger26-Lab5-1.md)，[最终run](https://github.com/edidada/ecnu-tiger-compiler-26sp/actions/runs/42380946883)。Lab5-2/6仍待完成。主课程记录现为63项，20门待确认来源不变；下文早期未发布/未运行说明是历史状态。
+当前状态（2026-11-08）：Lab1–6全部通过各自最终HEAD公开验证。Lab5-1为77/77逃逸/帧/IR检查；Lab5-2为113/113指令选择验收（官方20组未修改解释器+扩展35适配器+边界5+52份元数据+77回归，[报告](https://github.com/edidada/ecnu-tiger-compiler-26sp/blob/edidada/lab5-2/reports/lab5-2.md)，[run](https://github.com/edidada/ecnu-tiger-compiler-26sp/actions/runs/42432560328)）；Lab6为113/113图着色寄存器分配验收（官方20+扩展35+边界5+52份RA元数据含零虚拟临时+77回归，[报告](https://github.com/edidada/ecnu-tiger-compiler-26sp/blob/edidada/lab6/reports/lab6.md)，[run](https://github.com/edidada/ecnu-tiger-compiler-26sp/actions/runs/42446427911)）。均为虚拟机执行，不做原生机器或私有评分声明。主课程记录现为63项，20门待确认来源不变；下文早期未发布/未运行说明是历史状态。
 
 2026-11-06核实：原SJTU课程条目引用的[Gitee 25sp链接](https://gitee.com/east-china-normal-university_ttb_cs/tiger-compiler-25sp)当前重定向到[华东师大26sp](https://gitee.com/east-china-normal-university_ttb_cs/tiger-compiler-26sp)。这是不同学校的补充框架，不替代SJTU SE3355 2026要求课程身份访问的材料，也不减少20门待确认课程数。
 
@@ -81,3 +81,12 @@ Lab4 首轮生成失败的错误 `%prec requires a non-empty production` 已移�
 ## Lab5-1最终HEAD公开验收
 
 `6f6bd440a590ccc8631c5ca51df03b15ee55408f` 的[run 42380946883](https://github.com/edidada/ecnu-tiger-compiler-26sp/actions/runs/42380946883)成功，77/77：17官方AST、20官方输出、30独立严格IR、8语义拒绝、帧布局及qsort严格边界各1。原参考数据/评分驱动未修改，qsort的显式官方未映射读策略和严格检查分别记录。见[详细实验报告](ECNU-Tiger26-Lab5-1.md)与ECNU-Tiger26-Lab5-1-results.json。补充项目已有5项公开结果，不修改主课程63项或未确认来源20门计数；原生后端及私有评分未完成。
+
+
+## Lab5-2 与 Lab6 最终HEAD公开验收（2026-11-08）
+
+Lab5-2 验收 HEAD `be13680591d1e2803d5b912b88aeb773733728e2`：[run 42432560328](https://github.com/edidada/ecnu-tiger-compiler-26sp/actions/runs/42432560328) 113/113。官方20组在未经修改的官方解释器上执行；35个扩展程序走 `scripts/run_lab5_2_extended.py` 显式适配器（只服务扩展用例）；5项适配器边界公开（向零截断 idiv、t1234 宽虚拟寄存器、字符串转义、未映射内存拒绝、rodata 转义）；52份生成汇编元数据；复制的 Lab5-1 77项回归 77/77。首轮 36ba397 的 4/77 失败定位为 lab5-2 分支 testdata 落后于 Lab5-1 已验收参考版本，be13680 同步修复。报告与结果JSON随分支提交，evidence 见 ECNU-Tiger26-Lab5-2-results.json。
+
+Lab6 验收 HEAD `5b410c06e922993cd2bad5b4617e700d7fa73e40`：[run 42446427911](https://github.com/edidada/ecnu-tiger-compiler-26sp/actions/runs/42446427911) 113/113。官方20组以 RA 开启的 `tiger-compiler` 编译后仅含机器寄存器，官方解释器执行等价；扩展35+边界5复用同一判分；52份 RA 汇编元数据（含"无 t<num> 虚拟临时"Lab6 特判）；77回归。实现要点：liveness 不动点修复 `tab::Table::Set` 静默 no-op 与 out 表误读；interference 新增空 Def/Use 防护；着色修复简化阶段邻接删改导致的选择期失明；合并仅限互不干扰的虚拟 move 对，避免预着色例外引出的语义破坏（dec2bin 位数全 0、merge 未映射读、tree 输出错乱）；spill 重写每轮自原始快照重演、`Frame::AllocSpillSlot()` 与 `.set`/prologue/epilogue 联动。ReturnSink use/def 为 IR 级、不可从文本核验，如实记录于报告。报告与结果JSON随分支提交，evidence 见 ECNU-Tiger26-Lab6-results.json。
+
+补充项目现为7项公开结果（Lab1–4、Lab5-1、Lab5-2、Lab6）。仍不改变主课程63项或20门未确认来源计数；原生机器执行与私有评分未完成，20门来源受限课程边界不变。

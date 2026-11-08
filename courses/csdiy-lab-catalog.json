@@ -596,7 +596,7 @@
         }
       ],
       "status": "最新已核实完整公开OCW版为Spring2020；非2026期次",
-      "labs_status": "PS0-PS7编程题已完成并通过原测试及独立oracle；PS1-PS7其他书面题和PS8未完成",
+      "labs_status": "PS0-PS7编程题已完成并通过原测试及独立oracle；PS1-PS7其他书面题未完成；PS8为纯书面题（仓库仅LaTeX模板、无python starter，2026-11-08核实），无编程实现范围",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/数据结构与算法/6.006.md",
       "csdiy_source_blob": "b5c75cf139eaf2beb430a609b5c4e2b3896a165c",
@@ -1324,10 +1324,21 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/cs169-hw-ruby-intro",
           "local_path": "D:\\develops\\git\\github\\ruby\\cs169-hw-ruby-intro",
-          "labs_status": "未实现；仅建立源码工作区",
-          "work_branch": "edidada/cs169-labs",
+          "labs_status": "hw-ruby-intro 已实现：官方 34 项 rspec 全部通过；work_branch=edidada/cs169-hw",
+          "work_branch": "edidada/cs169-hw",
           "checkout_status": "已克隆并建立实验分支",
-          "local_commit": "fbccbea61a4324d15f92ccf193e8ee8345ad93fa"
+          "local_commit": "fbccbea61a4324d15f92ccf193e8ee8345ad93fa",
+          "labs_results": [
+            {
+              "lab": "ruby-intro",
+              "branch": "edidada/cs169-hw",
+              "commit": "4c5328ba0c4d46af6b11eb8a9de91f91e3a480b8",
+              "run_url": "https://github.com/edidada/cs169-hw-ruby-intro/actions/runs",
+              "report": "cs169-ruby-intro.md",
+              "status": "34/34 official rspec examples pass (parts 1-3); public CI only, no SAAS edx autograder state",
+              "evidence": "cs169-ruby-intro-34ex.json"
+            }
+          ]
         },
         {
           "course": "CS169",
@@ -2341,7 +2352,7 @@
           "local_commit": "8138d07d83441198b898e37d22840f5900cc0c32",
           "work_branch": "edidada/util",
           "verified_at": "2026-11-02",
-          "labs_status": "未实现；官方 Git 镜像已建立",
+          "labs_status": "Lab1 MapReduce 与 Lab2 KVServer、Lock 子实验已实现：官方7项、4项、6项测试全部通过",
           "checkout_status": "已镜像当期所有公开分支"
         }
       ],
@@ -2974,8 +2985,37 @@
         }
       ],
       "status": "官方源码已获取；非 GitHub 分发明确标为镜像",
-      "labs_status": "未开始",
-      "verified_at": "2026-11-02",
+      "labs_status": "Lab1 MapReduce、Lab2 KVServer、Lock：官方7/4/6项测试全过；Lab3 raft 未开始",
+      "labs_results": [
+        {
+          "lab": "mapreduce",
+          "branch": "edidada/mapreduce",
+          "commit": "db28be0226d965c103dcf5f9ff6a38efb72c26a3",
+          "run_url": "https://github.com/edidada/mit-65840-labs-2026/actions/runs/42451739767",
+          "report": "https://github.com/edidada/mit-65840-labs-2026/blob/edidada/mapreduce/src/reports/mapreduce.md",
+          "status": "official 7 tests pass (wc/indexer/mtiming/rtiming/jobcount/early_exit/crash_worker); public CI only, no Gradescope/private grading claim",
+          "evidence": "courses/lab-reports/MIT65840-Lab1-mapreduce-results.json"
+        },
+        {
+          "lab": "kvserver",
+          "branch": "edidada/lab2-kvserver",
+          "commit": "5ad6b80fd63ceaeff336eb80917b3f9064f85c71",
+          "run_url": "https://github.com/edidada/mit-65840-labs-2026/actions/runs/42472480482",
+          "report": "https://github.com/edidada/mit-65840-labs-2026/blob/edidada/lab2-kvserver/src/reports/kvserver.md",
+          "status": "official 4 tests pass (ReliablePut/PutConcurrentReliable/MemPutManyClientsReliable/UnreliableNet with ErrMaybe); in-process daemon via official tester; no Gradescope/private grading or raft-attached KV claim",
+          "evidence": "courses/lab-reports/MIT65840-Lab2-kvserver-results.json"
+        },
+        {
+          "lab": "lock1",
+          "branch": "edidada/lock1",
+          "commit": "fc4c5d17a794f033752541bc6c40556f22db4635",
+          "run_url": "https://github.com/edidada/mit-65840-labs-2026/actions/runs/42484940418",
+          "report": "https://github.com/edidada/mit-65840-labs-2026/blob/edidada/lock1/src/reports/lock.md",
+          "status": "official 6 lock tests pass (reliable basic/nested, one/many clients reliable+unreliable) with zero two-clients-acquired assertions; ErrMaybe installs verified before observable success; public CI only, no Gradescope claim",
+          "evidence": "courses/lab-reports/MIT65840-Lock1-results.json"
+        }
+      ],
+      "verified_at": "2026-11-08",
       "csdiy_source_path": "docs/并行与分布式系统/MIT6.824.md",
       "csdiy_source_blob": "66b960980e59a97e395ac5c087521c817f63a29c",
       "current_document_github_links": [
@@ -8389,7 +8429,7 @@
     {
       "id": "ECNU-Tiger26",
       "repository": "edidada/ecnu-tiger-compiler-26sp",
-      "status": "ECNU26sp补充项目Lab1–4及Lab5-1独立分支/YAML已发布并通过公开Release检查；Lab5-1含77项逃逸/帧/IR检查，非原生后端验收；Lab5-2/6未完成，非SJTU当前starter",
+      "status": "ECNU26sp补充项目Lab1–5-2独立分支/YAML已发布并通过公开Release检查；Lab5-1为77项逃逸/帧/IR检查；Lab5-2为113/113指令选择验收；Lab6为113/113图着色寄存器分配验收；均非原生机器执行或私有评分；非SJTU当前starter",
       "report": "courses/lab-reports/ECNU-Tiger26.md",
       "results": [
         {
@@ -8436,6 +8476,24 @@
           "report": "https://github.com/edidada/ecnu-tiger-compiler-26sp/blob/edidada/lab5-1/reports/lab5-1.md",
           "status": "77/77 public Release checks: 17 official AST, 20 official output cases, 30 strict IR executions, 8 semantic rejections, frame layout and strict qsort boundary; explicit official qsort memory policy; no native/private grading claim",
           "evidence": "courses/lab-reports/ECNU-Tiger26-Lab5-1-results.json"
+        },
+        {
+          "lab": "lab5-2",
+          "branch": "edidada/lab5-2",
+          "commit": "be13680591d1e2803d5b912b88aeb773733728e2",
+          "run_url": "https://github.com/edidada/ecnu-tiger-compiler-26sp/actions/runs/42432560328",
+          "report": "https://github.com/edidada/ecnu-tiger-compiler-26sp/blob/edidada/lab5-2/reports/lab5-2.md",
+          "status": "113/113 public Release checks: 20 official virtual-assembly cases on the unmodified interpreter, 35 extended adapter programs, 5 adapter boundary fixtures (truncating idiv, wide temp numbers, escapes, unmapped rejection), 52-file text metadata, and the copied Lab5-1 77-item regression; ReturnSink use/def stays IR-level; no native/private grading claim",
+          "evidence": "courses/lab-reports/ECNU-Tiger26-Lab5-2-results.json"
+        },
+        {
+          "lab": "lab6",
+          "branch": "edidada/lab6",
+          "commit": "5b410c06e922993cd2bad5b4617e700d7fa73e40",
+          "run_url": "https://github.com/edidada/ecnu-tiger-compiler-26sp/actions/runs/42446427911",
+          "report": "https://github.com/edidada/ecnu-tiger-compiler-26sp/blob/edidada/lab6/reports/lab6.md",
+          "status": "113/113 public Release checks: 20 official cases compiled with RA enabled and executed on the unmodified interpreter, 35 extended adapter programs, 5 boundary fixtures, 52-file RA metadata including zero t-number temporaries, and the copied Lab5-1 regression; move coalescing restricted to non-interfering virtual pairs; virtual-machine execution only, no native/private grading claim",
+          "evidence": "courses/lab-reports/ECNU-Tiger26-Lab6-results.json"
         }
       ]
     }
