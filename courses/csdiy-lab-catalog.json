@@ -2341,7 +2341,7 @@
           "local_commit": "8138d07d83441198b898e37d22840f5900cc0c32",
           "work_branch": "edidada/util",
           "verified_at": "2026-11-02",
-          "labs_status": "Lab1 MapReduce 已实现：官方7项测试（wc/indexer/map-parallel/reduce-parallel/job-count/early-exit/crash-worker）全部通过",
+          "labs_status": "Lab1 MapReduce 与 Lab2 KVServer 已实现：官方7项与4项测试全部通过",
           "checkout_status": "已镜像当期所有公开分支"
         }
       ],
@@ -2974,7 +2974,7 @@
         }
       ],
       "status": "官方源码已获取；非 GitHub 分发明确标为镜像",
-      "labs_status": "Lab1 MapReduce 官方7项测试通过；其余 lab 未开始",
+      "labs_status": "Lab1 MapReduce 与 Lab2 KVServer 官方测试全部通过；Lab3+ 未开始",
       "labs_results": [
         {
           "lab": "mapreduce",
@@ -2984,6 +2984,15 @@
           "report": "https://github.com/edidada/mit-65840-labs-2026/blob/edidada/mapreduce/src/reports/mapreduce.md",
           "status": "official 7 tests pass (wc/indexer/mtiming/rtiming/jobcount/early_exit/crash_worker); public CI only, no Gradescope/private grading claim",
           "evidence": "courses/lab-reports/MIT65840-Lab1-mapreduce-results.json"
+        },
+        {
+          "lab": "kvserver",
+          "branch": "edidada/lab2-kvserver",
+          "commit": "5ad6b80fd63ceaeff336eb80917b3f9064f85c71",
+          "run_url": "https://github.com/edidada/mit-65840-labs-2026/actions/runs/42472480482",
+          "report": "https://github.com/edidada/mit-65840-labs-2026/blob/edidada/lab2-kvserver/src/reports/kvserver.md",
+          "status": "official 4 tests pass (ReliablePut/PutConcurrentReliable/MemPutManyClientsReliable/UnreliableNet with ErrMaybe); in-process daemon via official tester; no Gradescope/private grading or raft-attached KV claim",
+          "evidence": "courses/lab-reports/MIT65840-Lab2-kvserver-results.json"
         }
       ],
       "verified_at": "2026-11-08",
