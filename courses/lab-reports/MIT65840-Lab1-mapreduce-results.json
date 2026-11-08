@@ -1,0 +1,272 @@
+﻿2026-11-08T05:41:19.2433947Z Current runner version: '2.338.2'
+2026-11-08T05:41:19.2460127Z ##[group]Runner Image Provisioner
+2026-11-08T05:41:19.2461008Z Hosted Compute Agent
+2026-11-08T05:41:19.2461627Z Version: 20261028.624
+2026-11-08T05:41:19.2462378Z Commit: 54898b74c23fde5556c9b3c3a2290865feef0dfe
+2026-11-08T05:41:19.2463550Z Build Date: 2026-10-28T21:51:42Z
+2026-11-08T05:41:19.2464370Z Worker ID: {70044b18-d206-418a-b7b3-7ab7fa04747c}
+2026-11-08T05:41:19.2465153Z Region: eastus
+2026-11-08T05:41:19.2465799Z Cloud: Azure
+2026-11-08T05:41:19.2466442Z ##[endgroup]
+2026-11-08T05:41:19.2468089Z ##[group]Operating System
+2026-11-08T05:41:19.2468715Z Ubuntu
+2026-11-08T05:41:19.2469347Z 24.04.5
+2026-11-08T05:41:19.2470142Z LTS
+2026-11-08T05:41:19.2470961Z ##[endgroup]
+2026-11-08T05:41:19.2471536Z ##[group]Runner Image
+2026-11-08T05:41:19.2472113Z Image: ubuntu-24.04
+2026-11-08T05:41:19.2473697Z Version: 20261101.360.1
+2026-11-08T05:41:19.2475001Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261101.360/images/ubuntu/Ubuntu2404-Readme.md
+2026-11-08T05:41:19.2476749Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261101.360
+2026-11-08T05:41:19.2477715Z ##[endgroup]
+2026-11-08T05:41:19.2478907Z ##[group]GITHUB_TOKEN Permissions
+2026-11-08T05:41:19.2481067Z Contents: read
+2026-11-08T05:41:19.2481815Z Metadata: read
+2026-11-08T05:41:19.2482380Z ##[endgroup]
+2026-11-08T05:41:19.2485039Z Secret source: Actions
+2026-11-08T05:41:19.2486046Z Cache mode: write
+2026-11-08T05:41:19.2487483Z Prepare workflow directory
+2026-11-08T05:41:19.2976595Z Prepare all required actions
+2026-11-08T05:41:19.3048910Z Getting action download info
+2026-11-08T05:41:19.5310775Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-11-08T05:41:19.6466175Z Download action repository 'actions/setup-go@v5' (SHA:40f1582b2485089dde7abd97c1529aa768e1baff)
+2026-11-08T05:41:19.8143036Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-11-08T05:41:20.0357567Z Complete job name: mr
+2026-11-08T05:41:20.1322552Z ##[group]Run actions/checkout@v4
+2026-11-08T05:41:20.1323793Z with:
+2026-11-08T05:41:20.1324316Z   repository: edidada/mit-65840-labs-2026
+2026-11-08T05:41:20.1328567Z   token: ***
+2026-11-08T05:41:20.1329126Z   ssh-strict: true
+2026-11-08T05:41:20.1329606Z   ssh-user: git
+2026-11-08T05:41:20.1330095Z   persist-credentials: true
+2026-11-08T05:41:20.1330631Z   clean: true
+2026-11-08T05:41:20.1331112Z   sparse-checkout-cone-mode: true
+2026-11-08T05:41:20.1331673Z   fetch-depth: 1
+2026-11-08T05:41:20.1332143Z   fetch-tags: false
+2026-11-08T05:41:20.1332622Z   show-progress: true
+2026-11-08T05:41:20.1333662Z   lfs: false
+2026-11-08T05:41:20.1334138Z   submodules: false
+2026-11-08T05:41:20.1334648Z   set-safe-directory: true
+2026-11-08T05:41:20.1335240Z   allow-unsafe-pr-checkout: false
+2026-11-08T05:41:20.1336132Z ##[endgroup]
+2026-11-08T05:41:20.4226062Z Syncing repository: edidada/mit-65840-labs-2026
+2026-11-08T05:41:20.4228892Z ##[group]Getting Git version info
+2026-11-08T05:41:20.4230548Z Working directory is '/home/runner/work/mit-65840-labs-2026/mit-65840-labs-2026'
+2026-11-08T05:41:20.4232715Z [command]/usr/bin/git version
+2026-11-08T05:41:20.4318572Z git version 2.56.0
+2026-11-08T05:41:20.4343294Z ##[endgroup]
+2026-11-08T05:41:20.4359542Z Temporarily overriding HOME='/home/runner/work/_temp/22e2be8c-a3c4-4b99-8e2e-e871d0023032' before making global git config changes
+2026-11-08T05:41:20.4362217Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-08T05:41:20.4365615Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/mit-65840-labs-2026/mit-65840-labs-2026
+2026-11-08T05:41:20.4420045Z Deleting the contents of '/home/runner/work/mit-65840-labs-2026/mit-65840-labs-2026'
+2026-11-08T05:41:20.4428745Z ##[group]Initializing the repository
+2026-11-08T05:41:20.4442734Z [command]/usr/bin/git init /home/runner/work/mit-65840-labs-2026/mit-65840-labs-2026
+2026-11-08T05:41:20.4556840Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-11-08T05:41:20.4558923Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-11-08T05:41:20.4560414Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-11-08T05:41:20.4561254Z hint: call:
+2026-11-08T05:41:20.4562068Z hint:
+2026-11-08T05:41:20.4563006Z hint: 	git config --global init.defaultBranch <name>
+2026-11-08T05:41:20.4563908Z hint:
+2026-11-08T05:41:20.4565179Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-11-08T05:41:20.4567018Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-11-08T05:41:20.4568428Z hint:
+2026-11-08T05:41:20.4569125Z hint: 	git branch -m <name>
+2026-11-08T05:41:20.4569965Z hint:
+2026-11-08T05:41:20.4571242Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-11-08T05:41:20.4573884Z Initialized empty Git repository in /home/runner/work/mit-65840-labs-2026/mit-65840-labs-2026/.git/
+2026-11-08T05:41:20.4581811Z [command]/usr/bin/git remote add origin https://github.com/edidada/mit-65840-labs-2026
+2026-11-08T05:41:20.4634050Z ##[endgroup]
+2026-11-08T05:41:20.4635476Z ##[group]Disabling automatic garbage collection
+2026-11-08T05:41:20.4637947Z [command]/usr/bin/git config --local gc.auto 0
+2026-11-08T05:41:20.4676226Z ##[endgroup]
+2026-11-08T05:41:20.4677837Z ##[group]Setting up auth
+2026-11-08T05:41:20.4684998Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-08T05:41:20.4735311Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-08T05:41:20.5144699Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-08T05:41:20.5195195Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-08T05:41:20.5448776Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-08T05:41:20.5494203Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-08T05:41:20.5738386Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-11-08T05:41:20.5788180Z ##[endgroup]
+2026-11-08T05:41:20.5789092Z ##[group]Fetching the repository
+2026-11-08T05:41:20.5801012Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +db28be0226d965c103dcf5f9ff6a38efb72c26a3:refs/remotes/origin/edidada/mapreduce
+2026-11-08T05:41:20.7933156Z From https://github.com/edidada/mit-65840-labs-2026
+2026-11-08T05:41:20.7935675Z  * [new ref]         db28be0226d965c103dcf5f9ff6a38efb72c26a3 -> origin/edidada/mapreduce
+2026-11-08T05:41:20.7939846Z ##[endgroup]
+2026-11-08T05:41:20.7940999Z ##[group]Determining the checkout info
+2026-11-08T05:41:20.7943826Z ##[endgroup]
+2026-11-08T05:41:20.7951081Z [command]/usr/bin/git sparse-checkout disable
+2026-11-08T05:41:20.8015321Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-11-08T05:41:20.8057526Z ##[group]Checking out the ref
+2026-11-08T05:41:20.8061203Z [command]/usr/bin/git checkout --progress --force -B edidada/mapreduce refs/remotes/origin/edidada/mapreduce
+2026-11-08T05:41:20.8323767Z Switched to a new branch 'edidada/mapreduce'
+2026-11-08T05:41:20.8329895Z branch 'edidada/mapreduce' set up to track 'origin/edidada/mapreduce'.
+2026-11-08T05:41:20.8338547Z ##[endgroup]
+2026-11-08T05:41:20.8389131Z [command]/usr/bin/git log -1 --format=%H
+2026-11-08T05:41:20.8424081Z db28be0226d965c103dcf5f9ff6a38efb72c26a3
+2026-11-08T05:41:20.8801728Z ##[group]Run actions/setup-go@v5
+2026-11-08T05:41:20.8803061Z with:
+2026-11-08T05:41:20.8804107Z   go-version: 1.22
+2026-11-08T05:41:20.8805009Z   check-latest: false
+2026-11-08T05:41:20.8816306Z   token: ***
+2026-11-08T05:41:20.8817155Z   cache: true
+2026-11-08T05:41:20.8817984Z ##[endgroup]
+2026-11-08T05:41:21.0298687Z Setup go version spec 1.22
+2026-11-08T05:41:21.0420266Z Attempting to download 1.22...
+2026-11-08T05:41:21.0580284Z (node:2348) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-08T05:41:21.0583642Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-08T05:41:21.4122079Z matching 1.22...
+2026-11-08T05:41:21.4214380Z Acquiring 1.22.12 from https://github.com/actions/go-versions/releases/download/1.22.12-13149489080/go-1.22.12-linux-x64.tar.gz
+2026-11-08T05:41:21.8570701Z Extracting Go...
+2026-11-08T05:41:21.8710305Z [command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/823fcdcf-00f2-4d8a-a5d6-0ace587a0045 -f /home/runner/work/_temp/def9a97f-a506-4f5d-a48b-4b51d32f6c58
+2026-11-08T05:41:23.4991880Z Successfully extracted go to /home/runner/work/_temp/823fcdcf-00f2-4d8a-a5d6-0ace587a0045
+2026-11-08T05:41:23.4993118Z Adding to the cache ...
+2026-11-08T05:41:27.5510573Z Successfully cached go to /opt/hostedtoolcache/go/1.22.12/x64
+2026-11-08T05:41:27.5512088Z Added go to the path
+2026-11-08T05:41:27.5515829Z Successfully set up Go version 1.22
+2026-11-08T05:41:27.5750376Z [command]/opt/hostedtoolcache/go/1.22.12/x64/bin/go env GOMODCACHE
+2026-11-08T05:41:27.5808398Z [command]/opt/hostedtoolcache/go/1.22.12/x64/bin/go env GOCACHE
+2026-11-08T05:41:27.5864115Z /home/runner/go/pkg/mod
+2026-11-08T05:41:27.5882226Z /home/runner/.cache/go-build
+2026-11-08T05:41:27.5912057Z ##[warning]Restore cache failed: Dependencies file is not found in /home/runner/work/mit-65840-labs-2026/mit-65840-labs-2026. Supported file pattern: go.sum
+2026-11-08T05:41:27.5940491Z go version go1.22.12 linux/amd64
+2026-11-08T05:41:27.5940754Z 
+2026-11-08T05:41:27.5941138Z ##[group]go env
+2026-11-08T05:41:27.7343719Z GO111MODULE=''
+2026-11-08T05:41:27.7344331Z GOARCH='amd64'
+2026-11-08T05:41:27.7344794Z GOBIN=''
+2026-11-08T05:41:27.7345235Z GOCACHE='/home/runner/.cache/go-build'
+2026-11-08T05:41:27.7345814Z GOENV='/home/runner/.config/go/env'
+2026-11-08T05:41:27.7346320Z GOEXE=''
+2026-11-08T05:41:27.7346818Z GOEXPERIMENT=''
+2026-11-08T05:41:27.7347215Z GOFLAGS=''
+2026-11-08T05:41:27.7347634Z GOHOSTARCH='amd64'
+2026-11-08T05:41:27.7348065Z GOHOSTOS='linux'
+2026-11-08T05:41:27.7348468Z GOINSECURE=''
+2026-11-08T05:41:27.7348942Z GOMODCACHE='/home/runner/go/pkg/mod'
+2026-11-08T05:41:27.7349465Z GONOPROXY=''
+2026-11-08T05:41:27.7349908Z GONOSUMDB=''
+2026-11-08T05:41:27.7350422Z GOOS='linux'
+2026-11-08T05:41:27.7350965Z GOPATH='/home/runner/go'
+2026-11-08T05:41:27.7351513Z GOPRIVATE=''
+2026-11-08T05:41:27.7352289Z GOPROXY='https://proxy.golang.org,direct'
+2026-11-08T05:41:27.7353303Z GOROOT='/opt/hostedtoolcache/go/1.22.12/x64'
+2026-11-08T05:41:27.7353902Z GOSUMDB='sum.golang.org'
+2026-11-08T05:41:27.7354394Z GOTMPDIR=''
+2026-11-08T05:41:27.7354807Z GOTOOLCHAIN='auto'
+2026-11-08T05:41:27.7355463Z GOTOOLDIR='/opt/hostedtoolcache/go/1.22.12/x64/pkg/tool/linux_amd64'
+2026-11-08T05:41:27.7356181Z GOVCS=''
+2026-11-08T05:41:27.7356617Z GOVERSION='go1.22.12'
+2026-11-08T05:41:27.7357101Z GCCGO='gccgo'
+2026-11-08T05:41:27.7357508Z GOAMD64='v1'
+2026-11-08T05:41:27.7357906Z AR='ar'
+2026-11-08T05:41:27.7358290Z CC='gcc'
+2026-11-08T05:41:27.7358672Z CXX='g++'
+2026-11-08T05:41:27.7359059Z CGO_ENABLED='1'
+2026-11-08T05:41:27.7359461Z GOMOD='/dev/null'
+2026-11-08T05:41:27.7359846Z GOWORK=''
+2026-11-08T05:41:27.7360224Z CGO_CFLAGS='-O2 -g'
+2026-11-08T05:41:27.7360636Z CGO_CPPFLAGS=''
+2026-11-08T05:41:27.7361045Z CGO_CXXFLAGS='-O2 -g'
+2026-11-08T05:41:27.7361470Z CGO_FFLAGS='-O2 -g'
+2026-11-08T05:41:27.7361891Z CGO_LDFLAGS='-O2 -g'
+2026-11-08T05:41:27.7362360Z PKG_CONFIG='pkg-config'
+2026-11-08T05:41:27.7364293Z GOGCCFLAGS='-fPIC -m64 -pthread -Wl,--no-gc-sections -fmessage-length=0 -ffile-prefix-map=/tmp/go-build511011144=/tmp/go-build -gno-record-gcc-switches'
+2026-11-08T05:41:27.7365646Z 
+2026-11-08T05:41:27.7366306Z ##[endgroup]
+2026-11-08T05:41:27.7618498Z ##[group]Run set -e
+2026-11-08T05:41:27.7618874Z [36;1mset -e[0m
+2026-11-08T05:41:27.7619253Z [36;1mgo build -o main/mrsequential main/mrsequential.go[0m
+2026-11-08T05:41:27.7619720Z [36;1mgo build -o main/mrworker main/mrworker.go[0m
+2026-11-08T05:41:27.7620148Z [36;1mgo build -o main/mrcoordinator main/mrcoordinator.go[0m
+2026-11-08T05:41:27.7620675Z [36;1mfor app in wc indexer mtiming rtiming jobcount early_exit crash nocrash; do[0m
+2026-11-08T05:41:27.7621235Z [36;1m  go build -buildmode=plugin -o mrapps/$app.so mrapps/$app.go[0m
+2026-11-08T05:41:27.7621642Z [36;1mdone[0m
+2026-11-08T05:41:27.7649043Z shell: /usr/bin/bash -e {0}
+2026-11-08T05:41:27.7649404Z ##[endgroup]
+2026-11-08T05:41:59.8168314Z ##[group]Run timeout 1080 go test -v -count=1 .
+2026-11-08T05:41:59.8168733Z [36;1mtimeout 1080 go test -v -count=1 .[0m
+2026-11-08T05:41:59.8188850Z shell: /usr/bin/bash -e {0}
+2026-11-08T05:41:59.8189108Z ##[endgroup]
+2026-11-08T05:42:02.4978699Z === RUN   TestWc
+2026-11-08T05:42:06.9953044Z --- PASS: TestWc (4.50s)
+2026-11-08T05:42:06.9953625Z === RUN   TestIndexer
+2026-11-08T05:42:10.2021295Z --- PASS: TestIndexer (3.21s)
+2026-11-08T05:42:10.2021990Z === RUN   TestMapParallel
+2026-11-08T05:42:17.2180459Z --- PASS: TestMapParallel (7.02s)
+2026-11-08T05:42:17.2181056Z === RUN   TestReduceParallel
+2026-11-08T05:42:25.2345875Z --- PASS: TestReduceParallel (8.02s)
+2026-11-08T05:42:25.2353794Z === RUN   TestJobCount
+2026-11-08T05:42:36.2533828Z --- PASS: TestJobCount (11.02s)
+2026-11-08T05:42:36.2534361Z === RUN   TestEarlyExit
+2026-11-08T05:42:42.2713033Z --- PASS: TestEarlyExit (6.02s)
+2026-11-08T05:42:42.2713616Z === RUN   TestCrashWorker
+2026-11-08T05:43:34.3285020Z 2026/11/08 05:43:34 cannot dial Coordinator.AskTask : dial-http unix /tmp/5840-mr-j3NMlMB2sHD8_DHY2RXN: read unix @->/tmp/5840-mr-j3NMlMB2sHD8_DHY2RXN: read: connection reset by peer
+2026-11-08T05:43:34.3287401Z 2026/11/08 05:43:34 cannot dial Coordinator.AskTask : dial unix /tmp/5840-mr-j3NMlMB2sHD8_DHY2RXN: connect: connection refused
+2026-11-08T05:43:34.3292333Z 2026/11/08 05:43:34 cannot dial Coordinator.AskTask : dial unix /tmp/5840-mr-j3NMlMB2sHD8_DHY2RXN: connect: no such file or directory
+2026-11-08T05:43:34.3409758Z --- PASS: TestCrashWorker (52.07s)
+2026-11-08T05:43:34.3424897Z PASS
+2026-11-08T05:43:35.3287545Z 2026/11/08 05:43:35 cannot dial Coordinator.AskTask : dial unix /tmp/5840-mr-j3NMlMB2sHD8_DHY2RXN: connect: no such file or directory
+2026-11-08T05:43:35.3297070Z 2026/11/08 05:43:35 cannot dial Coordinator.AskTask : dial unix /tmp/5840-mr-j3NMlMB2sHD8_DHY2RXN: connect: no such file or directory
+2026-11-08T05:43:35.3300245Z 2026/11/08 05:43:35 cannot dial Coordinator.AskTask : dial unix /tmp/5840-mr-j3NMlMB2sHD8_DHY2RXN: connect: no such file or directory
+2026-11-08T05:43:36.3290043Z 2026/11/08 05:43:36 cannot dial Coordinator.AskTask : dial unix /tmp/5840-mr-j3NMlMB2sHD8_DHY2RXN: connect: no such file or directory
+2026-11-08T05:43:36.3306646Z 2026/11/08 05:43:36 cannot dial Coordinator.AskTask : dial unix /tmp/5840-mr-j3NMlMB2sHD8_DHY2RXN: connect: no such file or directory
+2026-11-08T05:43:36.3307673Z 2026/11/08 05:43:36 cannot dial Coordinator.AskTask : dial unix /tmp/5840-mr-j3NMlMB2sHD8_DHY2RXN: connect: no such file or directory
+2026-11-08T05:43:37.3292307Z 2026/11/08 05:43:37 cannot dial Coordinator.AskTask : dial unix /tmp/5840-mr-j3NMlMB2sHD8_DHY2RXN: connect: no such file or directory
+2026-11-08T05:43:37.3316464Z 2026/11/08 05:43:37 cannot dial Coordinator.AskTask : dial unix /tmp/5840-mr-j3NMlMB2sHD8_DHY2RXN: connect: no such file or directory
+2026-11-08T05:43:37.3317912Z 2026/11/08 05:43:37 cannot dial Coordinator.AskTask : dial unix /tmp/5840-mr-j3NMlMB2sHD8_DHY2RXN: connect: no such file or directory
+2026-11-08T05:43:38.3295289Z 2026/11/08 05:43:38 cannot dial Coordinator.AskTask : dial unix /tmp/5840-mr-j3NMlMB2sHD8_DHY2RXN: connect: no such file or directory
+2026-11-08T05:43:38.3317555Z 2026/11/08 05:43:38 cannot dial Coordinator.AskTask : dial unix /tmp/5840-mr-j3NMlMB2sHD8_DHY2RXN: connect: no such file or directory
+2026-11-08T05:43:38.3319676Z 2026/11/08 05:43:38 cannot dial Coordinator.AskTask : dial unix /tmp/5840-mr-j3NMlMB2sHD8_DHY2RXN: connect: no such file or directory
+2026-11-08T05:43:39.3334277Z ok  	6.5840/mr	96.838s
+2026-11-08T05:43:39.3706916Z ##[group]Run actions/upload-artifact@v4
+2026-11-08T05:43:39.3707226Z with:
+2026-11-08T05:43:39.3707428Z   name: mapreduce-results
+2026-11-08T05:43:39.3707675Z   path: src/mr/*.go
+src/mr/mr-*.txt
+
+2026-11-08T05:43:39.3707942Z   if-no-files-found: warn
+2026-11-08T05:43:39.3708169Z   compression-level: 6
+2026-11-08T05:43:39.3708380Z   overwrite: false
+2026-11-08T05:43:39.3708593Z   include-hidden-files: false
+2026-11-08T05:43:39.3708833Z ##[endgroup]
+2026-11-08T05:43:39.5531149Z (node:10984) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-08T05:43:39.5532434Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-08T05:43:39.5623159Z With the provided path, there will be 5 files uploaded
+2026-11-08T05:43:39.5628820Z Artifact name is valid!
+2026-11-08T05:43:39.5629412Z Root directory input is valid!
+2026-11-08T05:43:39.7701974Z Beginning upload of artifact content to blob storage
+2026-11-08T05:43:39.8018253Z (node:10984) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-11-08T05:43:39.8468444Z Uploaded bytes 7372
+2026-11-08T05:43:39.8640245Z Finished uploading artifact content to blob storage!
+2026-11-08T05:43:39.8641777Z SHA256 digest of uploaded artifact zip is 80f598f398224039a7103de3bbc2e4d1c3c88b2b215325ebe1eaa7e68894f25a
+2026-11-08T05:43:39.8643533Z Finalizing artifact upload
+2026-11-08T05:43:40.2412037Z Artifact mapreduce-results.zip successfully finalized. Artifact ID 13605504200
+2026-11-08T05:43:40.2413622Z Artifact mapreduce-results has been successfully uploaded! Final size is 7372 bytes. Artifact ID is 13605504200
+2026-11-08T05:43:40.2419884Z Artifact download URL: https://github.com/edidada/mit-65840-labs-2026/actions/runs/42451739767/artifacts/13605504200
+2026-11-08T05:43:40.2626528Z Post job cleanup.
+2026-11-08T05:43:40.3947941Z (node:10997) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-08T05:43:40.3948734Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-08T05:43:40.4045023Z [command]/opt/hostedtoolcache/go/1.22.12/x64/bin/go env GOMODCACHE
+2026-11-08T05:43:40.4108439Z [command]/opt/hostedtoolcache/go/1.22.12/x64/bin/go env GOCACHE
+2026-11-08T05:43:40.4142513Z /home/runner/go/pkg/mod
+2026-11-08T05:43:40.4173689Z /home/runner/.cache/go-build
+2026-11-08T05:43:40.4178853Z [warning]Cache folder path is retrieved but doesn't exist on disk: /home/runner/go/pkg/mod
+2026-11-08T05:43:40.4180113Z Primary key was not generated. Please check the log messages above for more errors or information
+2026-11-08T05:43:40.4395365Z Post job cleanup.
+2026-11-08T05:43:40.5349638Z [command]/usr/bin/git version
+2026-11-08T05:43:40.5396759Z git version 2.56.0
+2026-11-08T05:43:40.5438867Z Temporarily overriding HOME='/home/runner/work/_temp/6b172c76-85f1-4c20-bb51-0b3b6a064e7b' before making global git config changes
+2026-11-08T05:43:40.5440239Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-08T05:43:40.5445895Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/mit-65840-labs-2026/mit-65840-labs-2026
+2026-11-08T05:43:40.5492975Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-08T05:43:40.5542377Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-08T05:43:40.5847593Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-08T05:43:40.5882519Z http.https://github.com/.extraheader
+2026-11-08T05:43:40.5903903Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-11-08T05:43:40.5951018Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-08T05:43:40.6245778Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-08T05:43:40.6301808Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-08T05:43:40.6765705Z Cleaning up orphan processes
+2026-11-08T05:43:40.7107555Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-go@v5, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
