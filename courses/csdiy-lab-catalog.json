@@ -2341,7 +2341,7 @@
           "local_commit": "8138d07d83441198b898e37d22840f5900cc0c32",
           "work_branch": "edidada/util",
           "verified_at": "2026-11-02",
-          "labs_status": "Lab1 MapReduce 与 Lab2 KVServer 已实现：官方7项与4项测试全部通过",
+          "labs_status": "Lab1 MapReduce 与 Lab2 KVServer、Lock 子实验已实现：官方7项、4项、6项测试全部通过",
           "checkout_status": "已镜像当期所有公开分支"
         }
       ],
@@ -2974,7 +2974,7 @@
         }
       ],
       "status": "官方源码已获取；非 GitHub 分发明确标为镜像",
-      "labs_status": "Lab1 MapReduce 与 Lab2 KVServer 官方测试全部通过；Lab3+ 未开始",
+      "labs_status": "Lab1 MapReduce、Lab2 KVServer、Lock：官方7/4/6项测试全过；Lab3 raft 未开始",
       "labs_results": [
         {
           "lab": "mapreduce",
@@ -2993,6 +2993,15 @@
           "report": "https://github.com/edidada/mit-65840-labs-2026/blob/edidada/lab2-kvserver/src/reports/kvserver.md",
           "status": "official 4 tests pass (ReliablePut/PutConcurrentReliable/MemPutManyClientsReliable/UnreliableNet with ErrMaybe); in-process daemon via official tester; no Gradescope/private grading or raft-attached KV claim",
           "evidence": "courses/lab-reports/MIT65840-Lab2-kvserver-results.json"
+        },
+        {
+          "lab": "lock1",
+          "branch": "edidada/lock1",
+          "commit": "fc4c5d17a794f033752541bc6c40556f22db4635",
+          "run_url": "https://github.com/edidada/mit-65840-labs-2026/actions/runs/42484940418",
+          "report": "https://github.com/edidada/mit-65840-labs-2026/blob/edidada/lock1/src/reports/lock.md",
+          "status": "official 6 lock tests pass (reliable basic/nested, one/many clients reliable+unreliable) with zero two-clients-acquired assertions; ErrMaybe installs verified before observable success; public CI only, no Gradescope claim",
+          "evidence": "courses/lab-reports/MIT65840-Lock1-results.json"
         }
       ],
       "verified_at": "2026-11-08",
