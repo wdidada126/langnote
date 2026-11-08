@@ -8389,7 +8389,7 @@
     {
       "id": "ECNU-Tiger26",
       "repository": "edidada/ecnu-tiger-compiler-26sp",
-      "status": "ECNU26sp补充项目Lab1–4及Lab5-1独立分支/YAML已发布并通过公开Release检查；Lab5-1含77项逃逸/帧/IR检查，非原生后端验收；Lab5-2/6未完成，非SJTU当前starter",
+      "status": "ECNU26sp补充项目Lab1–5-2独立分支/YAML已发布并通过公开Release检查；Lab5-1为77项逃逸/帧/IR检查；Lab5-2为113/113指令选择验收；Lab6为113/113图着色寄存器分配验收；均非原生机器执行或私有评分；非SJTU当前starter",
       "report": "courses/lab-reports/ECNU-Tiger26.md",
       "results": [
         {
@@ -8436,6 +8436,24 @@
           "report": "https://github.com/edidada/ecnu-tiger-compiler-26sp/blob/edidada/lab5-1/reports/lab5-1.md",
           "status": "77/77 public Release checks: 17 official AST, 20 official output cases, 30 strict IR executions, 8 semantic rejections, frame layout and strict qsort boundary; explicit official qsort memory policy; no native/private grading claim",
           "evidence": "courses/lab-reports/ECNU-Tiger26-Lab5-1-results.json"
+        },
+        {
+          "lab": "lab5-2",
+          "branch": "edidada/lab5-2",
+          "commit": "be13680591d1e2803d5b912b88aeb773733728e2",
+          "run_url": "https://github.com/edidada/ecnu-tiger-compiler-26sp/actions/runs/42432560328",
+          "report": "https://github.com/edidada/ecnu-tiger-compiler-26sp/blob/edidada/lab5-2/reports/lab5-2.md",
+          "status": "113/113 public Release checks: 20 official virtual-assembly cases on the unmodified interpreter, 35 extended adapter programs, 5 adapter boundary fixtures (truncating idiv, wide temp numbers, escapes, unmapped rejection), 52-file text metadata, and the copied Lab5-1 77-item regression; ReturnSink use/def stays IR-level; no native/private grading claim",
+          "evidence": "courses/lab-reports/ECNU-Tiger26-Lab5-2-results.json"
+        },
+        {
+          "lab": "lab6",
+          "branch": "edidada/lab6",
+          "commit": "5b410c06e922993cd2bad5b4617e700d7fa73e40",
+          "run_url": "https://github.com/edidada/ecnu-tiger-compiler-26sp/actions/runs/42446427911",
+          "report": "https://github.com/edidada/ecnu-tiger-compiler-26sp/blob/edidada/lab6/reports/lab6.md",
+          "status": "113/113 public Release checks: 20 official cases compiled with RA enabled and executed on the unmodified interpreter, 35 extended adapter programs, 5 boundary fixtures, 52-file RA metadata including zero t-number temporaries, and the copied Lab5-1 regression; move coalescing restricted to non-interfering virtual pairs; virtual-machine execution only, no native/private grading claim",
+          "evidence": "courses/lab-reports/ECNU-Tiger26-Lab6-results.json"
         }
       ]
     }
