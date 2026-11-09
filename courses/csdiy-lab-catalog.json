@@ -2712,7 +2712,7 @@
           "local_commit": "f122b35cd8ee03e71cf19f980505c83a31cdde07",
           "work_branch": "edidada/M1",
           "verified_at": "2026-11-02",
-          "labs_status": "未实现；官方 Git 镜像已建立",
+          "labs_status": "mapreduce/kvsrv1/lock/raft3 已实现并通过官方7/4/6/28测试",
           "checkout_status": "已镜像 main 和 M1-M9；实验分支从官方 M1 建立"
         }
       ],
@@ -3051,7 +3051,7 @@
         }
       ],
       "status": "官方源码已获取；非 GitHub 分发明确标为镜像",
-      "labs_status": "Lab1 MapReduce、Lab2 KVServer、Lock：官方7/4/6项测试全过；Lab3 raft 未开始",
+      "labs_status": "Lab1 MapReduce、Lab2 KVServer、Lock、Lab3 Raft：官方7/4/6/28项测试全过；Lab4+ 未开始",
       "labs_results": [
         {
           "lab": "mapreduce",
@@ -3079,6 +3079,15 @@
           "report": "https://github.com/edidada/mit-65840-labs-2026/blob/edidada/lock1/src/reports/lock.md",
           "status": "official 6 lock tests pass (reliable basic/nested, one/many clients reliable+unreliable) with zero two-clients-acquired assertions; ErrMaybe installs verified before observable success; public CI only, no Gradescope claim",
           "evidence": "courses/lab-reports/MIT65840-Lock1-results.json"
+        },
+        {
+          "lab": "raft3",
+          "branch": "edidada/raft",
+          "commit": "85dcadd42b07960d6783572f0d43288619294a08",
+          "run_url": "https://github.com/edidada/mit-65840-labs-2026/actions/runs/42575526679",
+          "report": "https://github.com/edidada/mit-65840-labs-2026/blob/edidada/raft/src/reports/raft.md",
+          "status": "official 28 raft tests pass on go test -race (3A all/3B all/3C all/3D all); two consecutive green runs (42574136054, 42575526679); epoch-reset applier prevents stale apply out-of-order at installs; public CI only, no Gradescope claim",
+          "evidence": "courses/lab-reports/MIT65840-raft3-results.json"
         }
       ],
       "verified_at": "2026-11-08",
