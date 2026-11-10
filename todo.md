@@ -98,4 +98,6 @@ Lab6：官方 origin/lab6 起点合并到 c753956 分支 edidada/lab6。远端 C
 
 2026-11-09 七：hw-bdd-new-feature (cs169) 已进入 utf8 计划：基于 director 列迁移 + movies_controller 补 `similar_movies`/视图 + movie_steps 新增 3 步 +4 feature；starter routes/`others_by_same_director` 均为空壳, 预计 CI rspec 绿后面 edx 侧仍需 manuel deploy——留作下轮完成 (代码量 ~200 行)
 
-下一断点：6.5840 Lab4 kvraft（wrapper/rsm dedup 决策后）；Lab5 shardkv；CS61B proj2/proj3/proj4 系（大工程）；N2T project09/12；csapp bomb/attack；MIT6.1600；CS169 hw-bdd-new-feature（cucumber feature 增量内可做）。
+2026-11-10 八：hw-bdd-new-feature (cs169) 官方 3 scenario + 补充边缘 1 scenario，cucumber 4/4（22/22 steps）全过（branch edidada/cs169-labs，验收 HEAD 1b4e831 run 42822152038，docs HEAD 348f25d run 42822513550 均 success）。CI 修复史：rails 4.2 的 db:* 命令要走 rake；官方 starter movie.rb 继承 ApplicationRecord 但 Rails 4.2 无此类，补 application_record.rb shim 而不改官方模型行。老栈不改 Gemfile/lock（ruby 2.6.6 + bundler 1.17.3 + nokogiri 1.8.4 系统库编译）。报告 src/reports/bdd-new-feature.md；langnote 台账含 bdd-new-feature，证据 courses/lab-reports/bdd-new-feature-4sc.json。
+
+下一断点：6.5840 Lab5 shardkv；CS61B proj2/proj3/proj4 系（大工程）；N2T project09/12；csapp bomb/attack；MIT6.1600。
