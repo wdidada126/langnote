@@ -1,5 +1,16 @@
 # CSDIY 全课程 Lab 长任务：跨电脑恢复 TODO
 
+## 最新恢复断点（2026-11-11；优先于下方历史快照）
+
+- 任务为 active；阿里云检查时仅OpenCode后台服务存在、tmux前台缺失，不能把服务存活视为实验在跑。
+- Python统一归档到 `edidada/ai_agent_scripts/py`：collect_csdiy_remote.py、export_csdiy_handoff.py、verify_cs144_check0.py；遵守该仓库AGENTS.md，路径均用参数，覆盖需显式选项。脚本库提交009e76e31c705c313b16a9c9ac406fe099b4d3de；原D:/temp的两份交接脚本已删除，CS144仓库不保存Python副本。
+- CS144 check0实验最终33fab9ddc3b77b646e60e148f5a6ff53b8fdf939，run43017684165成功，12项CTest（含2个编译fixture）、原HTTP哈希/速度/严格oracle通过。完整额外HTTP复验在脚本库run43017689098被付款/额度限制挡在job开始前，尚未运行，不能声称最终提交全部验证完成。恢复额度后对同SHA运行脚本库verify_cs144_check0.yml；不改权限/可见性。Checkpoint1–7未完成。
+- 台账修复：将误放在labs_results的12项正式结果归一到course.lab_results，CS61B合并HW记录放pending_lab_results（逐Lab分支/YAML待拆）；CS61B原42位SHA改为真实40位；NJUOS不再误列MIT分布式作业。新增最终HEAD和CI证据见courses/lab-reports/CSDIY-20261111-head-audit.json。
+- ActiveRecord实际13个执行用例通过，另有13个原始pending，不是26个执行通过；RSpec练习及BDD模板补全也已按真实断言来源注明。
+- 当前机器台账和原csdiy.md生成块是最新来源；下方11月8日内嵌JSON/补丁只作历史存档，不要重新应用Tiger旧补丁（Lab5-2/Lab6已完成其记录范围）。来源核查日期仍2026-11-07，进度日期不冒充重新核查全部源。
+- 下一步：先补CS144最终版完整HTTP验证（如私有CI仍受限，保留阻塞并推进其他可执行Lab），再做Checkpoint1及剩余课程；20门独立公开starter未确认项仍保留。
+
+
 交接时间：2026-11-08T07:59:31+08:00；2026-11-08 恢复执行：确认 gh（edidada，含 workflow scope）与 SSH 可用，恢复 Lab5-2 断点并验收 Lab5-2 与 Lab6（各 113/113），台账已更新（langnote master a7b791b6）。源码核查台账截至 2026-11-07，GitHub 仓库/最新 Actions 为只读快照。
 
 ## 1. 背景、授权与完成标准
