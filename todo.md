@@ -2,6 +2,8 @@
 
 ## 最新恢复断点（2026-11-11；优先于下方历史快照）
 
+- CS61B HW03独立验收：worktree D:/develops/git/github/java/cs61b-hw03，edidada/hw03，571c340040200793aaa098f4a575db6381caf8f7，run43027314507 success。Maven/Gradle各原3+补充3通过；原测试不改，OptionalTests为空不计。结点身份、可选操作、独立Random重建谜题答案均验证。证据courses/lab-reports/CS61B-hw03-results.json，报告reports/hw03.md。下一步拆HW05，Ruby继续跳过；全课程其他未完成项仍保留。
+
 - CS61B HW02独立验证完成：worktree D:/develops/git/github/java/cs61b-hw02，edidada/hw02，14d5c982a14f693c0d01def09ef593bd88b76f6c，run43026943651 success。Maven/Gradle各4/4补充测试（非官方grader），JDK25保留实例main/IO.println；四个题目函数实现，精确输出及1–25行性质通过。证据courses/lab-reports/CS61B-hw02-results.json，报告reports/hw02.md；下一步HW03、HW05独立拆分，其他课程继续；Ruby跳过。
 
 - CS61B HW01已独立验收：47e5ab694940b2a7d64f87febbbd56efd9a1808b，edidada/hw01，run43026451661 success；Maven/Gradle各原始ArithmeticTest 2/2零失败，原测试与官方main相同。证据courses/lab-reports/CS61B-hw01-results.json；报告reports/hw01.md。下一步拆HW02/HW03/HW05；已核对HW02未分发独立tests，不沿用旧报告所谓3个官方测试，新增测试须标明补充来源。Ruby继续跳过。

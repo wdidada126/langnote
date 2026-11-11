@@ -33,7 +33,7 @@
         }
       ],
       "status": "公开源码已核实；期次以各仓库说明为准",
-      "labs_status": "7个Lab、proj1、独立HW01及HW02已在记录范围验证；HW02使用明确标注补充测试，非官方grader。HW03/HW05合并历史结果仍待独立拆分，其他项目未完成",
+      "labs_status": "7个Lab、proj1及独立HW01/HW02/HW03已在记录范围验证；HW02为补充测试，HW03为原3+补充3；HW05仍待独立拆分，其他项目未完成",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/数据结构与算法/CS61B.md",
       "csdiy_source_blob": "058fa8c643476ae0224a9cd0efc23ca3b6b62eb2",
@@ -312,6 +312,16 @@
           "report": "https://github.com/edidada/cs61b-fa26/blob/14d5c982a14f693c0d01def09ef593bd88b76f6c/reports/hw02.md",
           "status": "独立分支/YAML；Maven/Gradle各4/4补充测试（依据官方Javadoc编写，非官方grader）；保留原实例main及IO.println，JDK25；四个函数实现，字符串及精确三角形对齐/1–25行性质验证通过",
           "evidence": "courses/lab-reports/CS61B-hw02-results.json"
+        },
+        {
+          "lab": "hw03",
+          "repository": "edidada/cs61b-fa26",
+          "branch": "edidada/hw03",
+          "commit": "571c340040200793aaa098f4a575db6381caf8f7",
+          "run_url": "https://github.com/edidada/cs61b-fa26/actions/runs/43027314507",
+          "report": "https://github.com/edidada/cs61b-fa26/blob/571c340040200793aaa098f4a575db6381caf8f7/reports/hw03.md",
+          "status": "独立分支/YAML，Maven/Gradle各原3项+补充3项通过；原测试未改，可选原测试为空不计用例；结点身份/可选操作/独立Random谜题oracle通过，非私有评分",
+          "evidence": "courses/lab-reports/CS61B-hw03-results.json"
         }
       ],
       "pending_lab_results": [
@@ -321,7 +331,7 @@
           "commit": "15bf8ac39c0ba13e8c972d54074c272f18314338",
           "run_url": "https://github.com/edidada/cs61b-fa26/actions/runs/42564571856",
           "report": "https://github.com/edidada/cs61b-fa26/blob/15bf8ac39c0ba13e8c972d54074c272f18314338/src/reports/hw1-5.md",
-          "status": "历史合并实现；HW01及HW02另行独立验证，HW03/HW05仍待拆分；HW02新增测试为补充断言，不沿用旧报告官方测试数量",
+          "status": "历史合并实现；HW01/HW02/HW03另行独立验证，HW05仍待拆分；HW02无独立原测试，HW03原必做仅3项，可选类为空，不沿用旧报告模糊数量",
           "_note": "report lives on the repo branch src/reports/hw1-5.md",
           "implementation_commit": "15bf8ac39c0ba13e8c972d54074c272f18314338",
           "repository": "edidada/cs61b-fa26"
