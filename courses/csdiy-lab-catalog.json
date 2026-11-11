@@ -3197,6 +3197,17 @@
           "implementation_commit": "4c74676323fe64a0061107537b274cf6c1159260",
           "repository": "edidada/mit-65840-labs-2026"
         }
+      ],
+      "pending_lab_results": [
+        {
+          "lab": "shardkv1-restart-regression",
+          "branch": "edidada/shardkv1",
+          "commit": "9787ed5ec4d0b67fe1d41087e44a34f5e76b58c7",
+          "run_url": "https://github.com/edidada/mit-65840-labs-2026/actions/runs/43019242390",
+          "report": "https://github.com/edidada/mit-65840-labs-2026/blob/9787ed5ec4d0b67fe1d41087e44a34f5e76b58c7/src/reports/shardkv-restart-fix.md",
+          "status": "原超时回归 TestJoinBasic5A 在 -race 下连续3次通过；Lab5其余22项尚未验收，不计入完整Lab完成数",
+          "repository": "edidada/mit-65840-labs-2026"
+        }
       ]
     },
     {
@@ -3801,7 +3812,7 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/cs144-imp",
           "local_path": "D:\\develops\\git\\github\\cpp\\cs144-imp",
-          "labs_status": "Checkpoint0 公共原测试/速度/ASan/UBSan及补充oracle通过；最终SHA的完整Python二进制HTTP复验被私有脚本库Actions付款/额度限制拦截，待补；Checkpoint1–7未实现，手工SMTP未执行",
+          "labs_status": "Checkpoint0/1公共代码测试、速度、ASan/UBSan通过；Check1含oracle回归19/19。Checkpoint0完整额外HTTP最终SHA复验仍受私有CI付款限制；手工SMTP和Checkpoint1 hands-on未执行，Checkpoint2–7未实现",
           "work_branch": "edidada/cs144-labs",
           "checkout_status": "已克隆并建立实验分支",
           "local_commit": "837d45af2ce837c4ff9cb29bfd2cfaff2578a6a5"
@@ -3890,6 +3901,16 @@
           "report": "courses/lab-reports/CS144-check0.md",
           "status": "12/12 CTest（含2个compile fixtures），0失败/跳过；原check0 HTTP哈希、6组byte-stream、速度及4容量40000步oracle通过；完整额外HTTP验证仅旧实现提交通过，最终版待私有CI恢复",
           "repository": "edidada/cs144-imp"
+        },
+        {
+          "lab": "check1-public",
+          "branch": "edidada/check1",
+          "commit": "edf238a93efa4a6b11b85bc40d126520adf184af",
+          "repository": "edidada/cs144-imp",
+          "run_url": "https://github.com/edidada/cs144-imp/actions/runs/43019684327",
+          "report": "https://github.com/edidada/cs144-imp/blob/edf238a93efa4a6b11b85bc40d126520adf184af/reports/check1.md",
+          "status": "官方check1 18/18，含check0_extra回归19/19（含2编译fixture），0失败/跳过；7类重组原测试、ASan/UBSan及速度通过；hands-on WireGuard/同学ping/原始协议实验未执行，不代表整个checkpoint完成",
+          "evidence": "courses/lab-reports/CS144-check1-results.json"
         }
       ],
       "pending_validation": {
@@ -4886,7 +4907,7 @@
         "https://ipads.sjtu.edu.cn/courses/compilers/labs/tutorial.html"
       ],
       "version_note": "2026 SE3355",
-      "repository_note": "SJTU官方GitLab仍需课程身份；原CSDIY另引的Gitee25sp已重定向ECNU26sp，现单独保留七分支历史镜像与本地工作区，补充项目Lab1–4及Lab5-1已按各自最终提交通过公开远端验证，Lab5-1为逃逸/帧/IR验收，Lab5-2/6未完成。不同学校补充材料不替换SJTU2026 starter。",
+      "repository_note": "SJTU官方GitLab仍需课程身份；原CSDIY另引的Gitee25sp已重定向ECNU26sp，现单独保留七分支历史镜像与本地工作区，补充项目Lab1–4、Lab5-1、Lab5-2及Lab6已有公开远端验证记录；范围以各实验报告为准，不代表SJTU课程完成。不同学校补充材料不替换SJTU2026 starter。",
       "source_resolution": {
         "status": "identified-authenticated-gitlab",
         "evidence": "https://ipads.sjtu.edu.cn/courses/compilers/labs/tutorial.html",
@@ -5553,7 +5574,7 @@
           ]
         }
       ],
-      "repository_note": "已核对 Fall2026 当前课程（非旧 Summer26）：HW1～HW8 + Final Project；HW1 PDF 的示例工程 DemoStart/DemoFinished 通过要求 Stanford 邮箱登录的 Google Drive 发放，另有现场演示/问答评分。公开测试脚本不等同完整实验框架；未取得独立公开 starter。11月10日/17日的HW7/8尚未到发布日。",
+      "repository_note": "已核对 Fall2026 当前课程（非旧 Summer26）：HW1～HW8 + Final Project；HW1 PDF 的示例工程 DemoStart/DemoFinished 通过要求 Stanford 邮箱登录的 Google Drive 发放，另有现场演示/问答评分。公开测试脚本不等同完整实验框架；未取得独立公开 starter。2026-11-11复核官方作业页：HW7已过11月10日计划发布日期，PDF链接可访问但文本抓取超过大小限制，附件未复核；HW8计划11月17日发布。",
       "source_resolution": {
         "status": "identified-authenticated-assets-and-live-demo-course",
         "evidence": "https://web.stanford.edu/class/cs148/hws/cs148-hw1.pdf",
