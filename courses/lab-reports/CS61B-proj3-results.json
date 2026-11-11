@@ -1,0 +1,152 @@
+{
+  "lab": "proj3-public",
+  "repository": "edidada/cs61b-fa26",
+  "branch": "edidada/proj3",
+  "commit": "80de09f6de3f58a12630969cce8d3d34905998e4",
+  "run_url": "https://github.com/edidada/cs61b-fa26/actions/runs/43029226319",
+  "report": "https://github.com/edidada/cs61b-fa26/blob/80de09f6de3f58a12630969cce8d3d34905998e4/reports/proj3.md",
+  "status": "独立分支/YAML；双并查集防倒灌，Maven/Gradle各7项（原2+按要求填占位1+补充4）通过；独立BFS逐步oracle、重复open/单格/越界/统计边界；GUI/可选统计研究/运行时间分析/私有grader尚未完成",
+  "evidence": "courses/lab-reports/CS61B-proj3-results.json",
+  "suites": [
+    {
+      "file": "proj3-maven\\target\\surefire-reports\\TEST-PercolationOracleTest.xml",
+      "suite": {
+        "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd",
+        "version": "3.0.2",
+        "name": "PercolationOracleTest",
+        "time": "0.129",
+        "tests": "4",
+        "errors": "0",
+        "skipped": "0",
+        "failures": "0"
+      },
+      "cases": [
+        {
+          "name": "suppliedStatisticsSingletonBoundary",
+          "classname": "PercolationOracleTest",
+          "time": "0.021"
+        },
+        {
+          "name": "randomizedEveryOpeningMatchesFloodFill",
+          "classname": "PercolationOracleTest",
+          "time": "0.082"
+        },
+        {
+          "name": "singletonAndBackwash",
+          "classname": "PercolationOracleTest",
+          "time": "0.002"
+        },
+        {
+          "name": "invalidCoordinates",
+          "classname": "PercolationOracleTest",
+          "time": "0.002"
+        }
+      ]
+    },
+    {
+      "file": "proj3-maven\\target\\surefire-reports\\TEST-PercolationTest.xml",
+      "suite": {
+        "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd",
+        "version": "3.0.2",
+        "name": "PercolationTest",
+        "time": "0.023",
+        "tests": "3",
+        "errors": "0",
+        "skipped": "0",
+        "failures": "0"
+      },
+      "cases": [
+        {
+          "name": "basicTest",
+          "classname": "PercolationTest",
+          "time": "0.014"
+        },
+        {
+          "name": "yourFirstTestHere",
+          "classname": "PercolationTest",
+          "time": "0.001"
+        },
+        {
+          "name": "oneByOneTest",
+          "classname": "PercolationTest",
+          "time": "0.001"
+        }
+      ]
+    },
+    {
+      "file": "proj3-gradle\\build\\test-results\\test\\TEST-PercolationOracleTest.xml",
+      "suite": {
+        "name": "PercolationOracleTest",
+        "tests": "4",
+        "skipped": "0",
+        "failures": "0",
+        "errors": "0",
+        "timestamp": "2026-11-11T13:27:37.403Z",
+        "hostname": "runnervm7aw5e",
+        "time": "0.151"
+      },
+      "cases": [
+        {
+          "name": "suppliedStatisticsSingletonBoundary()",
+          "classname": "PercolationOracleTest",
+          "time": "0.016"
+        },
+        {
+          "name": "randomizedEveryOpeningMatchesFloodFill()",
+          "classname": "PercolationOracleTest",
+          "time": "0.126"
+        },
+        {
+          "name": "singletonAndBackwash()",
+          "classname": "PercolationOracleTest",
+          "time": "0.002"
+        },
+        {
+          "name": "invalidCoordinates()",
+          "classname": "PercolationOracleTest",
+          "time": "0.002"
+        }
+      ]
+    },
+    {
+      "file": "proj3-gradle\\build\\test-results\\test\\TEST-PercolationTest.xml",
+      "suite": {
+        "name": "PercolationTest",
+        "tests": "3",
+        "skipped": "0",
+        "failures": "0",
+        "errors": "0",
+        "timestamp": "2026-11-11T13:27:37.561Z",
+        "hostname": "runnervm7aw5e",
+        "time": "0.013"
+      },
+      "cases": [
+        {
+          "name": "basicTest()",
+          "classname": "PercolationTest",
+          "time": "0.01"
+        },
+        {
+          "name": "yourFirstTestHere()",
+          "classname": "PercolationTest",
+          "time": "0.001"
+        },
+        {
+          "name": "oneByOneTest()",
+          "classname": "PercolationTest",
+          "time": "0.001"
+        }
+      ]
+    }
+  ],
+  "starter_commit": "b428f862f54f2a52b8aa48285a0b018e6bc21ac2",
+  "specification": "https://fa26.datastructur.es/projects/proj3/",
+  "test_changes": "Two real original tests unchanged; intentional fail placeholder filled with backwash assertions as requested by starter; four supplementary oracle tests added",
+  "local_execution": "none; static inspection only",
+  "remaining": [
+    "Interactive GUI",
+    "Optional threshold study",
+    "Optional runtime analysis",
+    "Private grader/style scoring"
+  ]
+}

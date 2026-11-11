@@ -2,6 +2,8 @@
 
 ## 最新恢复断点（2026-11-11；优先于下方历史快照）
 
+- CS61B proj3公开功能验收：D:/develops/git/github/java/cs61b-proj3，edidada/proj3，80de09f6de3f58a12630969cce8d3d34905998e4，run43029226319 success；Maven/Gradle各7项（原2+依starter指示填占位1+补充4）。双UF防倒灌，独立BFS每步对照通过；首轮43028909202仅故意fail占位失败，真实原测试未改。证据courses/lab-reports/CS61B-proj3-results.json；GUI/可选阈值统计研究/运行时间分析/私有grader未完成。下一步推进这些分析或其他项目；Ruby继续跳过。
+
 - CS61B proj2公开功能验证完成：D:/develops/git/github/java/cs61b-proj2，edidada/proj2，55acd184e8022f4888ff0f0cf5d0c46e61fa8453，run43028509111 success。Maven/Gradle各5项补充测试，50000步List差分、扩缩容到空后复用、引用释放/迭代/equals/toString通过；原测试类为空不改。证据courses/lab-reports/CS61B-proj2-results.json，报告reports/proj2.md。私有grader/coverage标志/逐方法先红后绿教学过程未验收，不称完整课程。下一步其他项目（如proj2-extra声音合成、proj3等）；Ruby继续跳过。
 
 - HW05计时补齐：b6d35737cbe934a36be30e461eebaf1e1db14754，run43028000495 success；两构建各原12+补充2通过，并运行原InsertRandomSpeedTest，L=8、N=1000/5000/10000四种Map输出且无异常。原始输入/输出/环境见CS61B-hw05-results.json，中文分析courses/lab-reports/CS61B-hw05-timing.md；非固定种子单轮数据，不称稳定排名。私有grader/其他项目仍待，Ruby继续跳过。
