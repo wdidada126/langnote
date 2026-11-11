@@ -3815,14 +3815,14 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/cs144-imp",
           "local_path": "D:\\develops\\git\\github\\cpp\\cs144-imp",
-          "labs_status": "Checkpoint0–3、5、6公开代码检查通过；Check6官方4/4、全回归40/40，模拟路由拓扑/ASan/UBSan/速度通过；既有TCP真实网络回归通过。Checkpoint4完整测量、Checkpoint7、私人同学/WireGuard/SMTP及Check0最终SHA独立额外HTTP仍待完成",
-          "work_branch": "edidada/check6",
+          "labs_status": "Checkpoint0–3、5–6公开代码检查及Check7单机全栈/创意明信片验证通过；Check7普通及sanitized双向1MiB、ARP/TCP抓包通过，回归40/40。Checkpoint4完整测量、Check7真实多人/大拓扑/PDF、此前私人网络hands-on及Check0最终SHA独立HTTP验证未完成",
+          "work_branch": "edidada/check7",
           "checkout_status": "已克隆并建立实验分支",
-          "local_commit": "31183fa770ee552060cc790ec59ce31197a7128f"
+          "local_commit": "12f45d7a52e9d408ed1d724f56b690b21735b720"
         }
       ],
       "status": "公开源码已核实；期次以各仓库说明为准",
-      "labs_status": "Checkpoint0–3、5、6公开代码检查通过；Check6官方4/4、全回归40/40，模拟路由拓扑/ASan/UBSan/速度通过；既有TCP真实网络回归通过。Checkpoint4完整测量、Checkpoint7、私人同学/WireGuard/SMTP及Check0最终SHA独立额外HTTP仍待完成",
+      "labs_status": "Checkpoint0–3、5–6公开代码检查及Check7单机全栈/创意明信片验证通过；Check7普通及sanitized双向1MiB、ARP/TCP抓包通过，回归40/40。Checkpoint4完整测量、Check7真实多人/大拓扑/PDF、此前私人网络hands-on及Check0最终SHA独立HTTP验证未完成",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/计算机网络/CS144.md",
       "csdiy_source_blob": "8a4c5b2c433209485da19e22470ef4741587b86b",
@@ -3954,6 +3954,16 @@
           "report": "https://github.com/edidada/cs144-imp/blob/31183fa770ee552060cc790ec59ce31197a7128f/reports/check6.md",
           "status": "官方check6 4/4（含编译fixture、net_interface、router、no_skip），全回归40/40（含2编译fixture），0失败/跳过；模拟路由拓扑、ASan/UBSan、速度和既有TCP真实网络回归通过；不代表真实多人路由网络验收",
           "evidence": "courses/lab-reports/CS144-check6-results.json"
+        },
+        {
+          "lab": "check7-single-host-public",
+          "repository": "edidada/cs144-imp",
+          "branch": "edidada/check7",
+          "commit": "12f45d7a52e9d408ed1d724f56b690b21735b720",
+          "status": "最终SHA远端40/40回归；普通及ASan/UBSan单机完整TCP/IP/Ethernet/UDP路由拓扑双向不同1MiB文件精确交付、ARP请求回复/TCP SYN抓包、创意明信片逐字验证通过；三位真实参与者/大拓扑/PDF未完成",
+          "report": "https://github.com/edidada/cs144-imp/blob/12f45d7a52e9d408ed1d724f56b690b21735b720/reports/check7.md",
+          "run_url": "https://github.com/edidada/cs144-imp/actions/runs/43025386265",
+          "evidence": "courses/lab-reports/CS144-check7-results.json"
         }
       ],
       "pending_validation": {
@@ -3973,15 +3983,6 @@
           "report": "https://github.com/edidada/cs144-imp/blob/9729ff7d56d64178f04c714cb67aa5c8398c1139/reports/check4.md",
           "status": "采集工作流已建立，但4个讲义远端探测均0/5回复，工作流按预期failure，尚未启动1小时正式采样；不计完成，分析图表及私人同学路径亦缺失",
           "evidence": "courses/lab-reports/CS144-check4-probes.json"
-        },
-        {
-          "lab": "check7-in-progress",
-          "repository": "edidada/cs144-imp",
-          "branch": "edidada/check7",
-          "commit": "12f45d7a52e9d408ed1d724f56b690b21735b720",
-          "status": "前次444c003普通版双向1MiB/明信片通过，sanitized路由器在util/address.cc:37发现零长度memcpy空指针UBSan错误并导致端点超时；12f45d7修复，最终SHA远端重新构建中，尚未验收。真实多人拓扑/PDF报告未完成",
-          "report": "https://github.com/edidada/cs144-imp/blob/12f45d7a52e9d408ed1d724f56b690b21735b720/reports/check7.md",
-          "run_url": "https://github.com/edidada/cs144-imp/actions/runs/43025386265"
         }
       ]
     },

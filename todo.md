@@ -2,6 +2,8 @@
 
 ## 最新恢复断点（2026-11-11；优先于下方历史快照）
 
+- Check7最新验收：12f45d7a52e9d408ed1d724f56b690b21735b720，run43025386265 completed/success。40/40回归（含2编译fixture）、普通与ASan/UBSan单机全栈均成功，双向不同1MiB文件cmp/SHA256、ARP请求/回复与SYN抓包、创意明信片逐字比较均通过。证据courses/lab-reports/CS144-check7-results.json；工件D:/temp/cs144-check7-43025386265。仅登记check7-single-host-public，不表示完整Checkpoint7：真实三人/大拓扑并发/PDF报告仍待完成。Ruby继续暂缓；下一步推进其他非Ruby未完成课程，Check4及真实网络等待可用入口。
+
 - 最新Check7：12f45d7a52e9d408ed1d724f56b690b21735b720，run43025386265/job130538681637仍在运行。旧444c003/run43024227566普通版通过，但sanitized路由器UBSan报util/address.cc:37零长度memcpy传入null，端点120秒超时；现已跳过零长度复制并拒绝非零长度null。工件旧日志位于D:/temp/cs144-check7-43024227566，最终验收须检查新run并下载cs144-check7-results。Ruby仓库继续暂缓。
 - MIT6.031/6.102来源复核：官网明确listener只读URL为git@github.mit.edu:6102-sp26/ps0.git；匿名HTTPS ls-remote仍要求用户名，不能把只读等同匿名公开。台账已补此区别，仍20门待确认，不冒充来源解决。
 
