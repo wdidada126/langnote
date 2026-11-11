@@ -1,0 +1,530 @@
+﻿cucumber	Set up job	﻿2026-11-10T13:10:56.0404543Z Current runner version: '2.338.2'
+cucumber	Set up job	2026-11-10T13:10:56.0425854Z ##[group]Runner Image Provisioner
+cucumber	Set up job	2026-11-10T13:10:56.0426704Z Hosted Compute Agent
+cucumber	Set up job	2026-11-10T13:10:56.0427230Z Version: 20261028.624
+cucumber	Set up job	2026-11-10T13:10:56.0427747Z Commit: 54898b74c23fde5556c9b3c3a2290865feef0dfe
+cucumber	Set up job	2026-11-10T13:10:56.0428327Z Build Date: 2026-10-28T21:51:42Z
+cucumber	Set up job	2026-11-10T13:10:56.0428906Z Worker ID: {1f761111-1c7c-4c84-94f9-0c3240aa8851}
+cucumber	Set up job	2026-11-10T13:10:56.0429505Z Region: centralus
+cucumber	Set up job	2026-11-10T13:10:56.0430268Z Cloud: Azure
+cucumber	Set up job	2026-11-10T13:10:56.0430734Z ##[endgroup]
+cucumber	Set up job	2026-11-10T13:10:56.0431910Z ##[group]Operating System
+cucumber	Set up job	2026-11-10T13:10:56.0432465Z Ubuntu
+cucumber	Set up job	2026-11-10T13:10:56.0433117Z 24.04.5
+cucumber	Set up job	2026-11-10T13:10:56.0433697Z LTS
+cucumber	Set up job	2026-11-10T13:10:56.0434144Z ##[endgroup]
+cucumber	Set up job	2026-11-10T13:10:56.0434596Z ##[group]Runner Image
+cucumber	Set up job	2026-11-10T13:10:56.0435105Z Image: ubuntu-24.04
+cucumber	Set up job	2026-11-10T13:10:56.0435580Z Version: 20261101.360.1
+cucumber	Set up job	2026-11-10T13:10:56.0436425Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261101.360/images/ubuntu/Ubuntu2404-Readme.md
+cucumber	Set up job	2026-11-10T13:10:56.0437885Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261101.360
+cucumber	Set up job	2026-11-10T13:10:56.0438981Z ##[endgroup]
+cucumber	Set up job	2026-11-10T13:10:56.0439968Z ##[group]GITHUB_TOKEN Permissions
+cucumber	Set up job	2026-11-10T13:10:56.0441969Z Contents: read
+cucumber	Set up job	2026-11-10T13:10:56.0442451Z Metadata: read
+cucumber	Set up job	2026-11-10T13:10:56.0443021Z ##[endgroup]
+cucumber	Set up job	2026-11-10T13:10:56.0445204Z Secret source: Actions
+cucumber	Set up job	2026-11-10T13:10:56.0445976Z Cache mode: write
+cucumber	Set up job	2026-11-10T13:10:56.0446613Z Prepare workflow directory
+cucumber	Set up job	2026-11-10T13:10:56.0721696Z Prepare all required actions
+cucumber	Set up job	2026-11-10T13:10:56.0765520Z Getting action download info
+cucumber	Set up job	2026-11-10T13:10:56.3682240Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+cucumber	Set up job	2026-11-10T13:10:56.4597007Z Download action repository 'ruby/setup-ruby@v1' (SHA:b3aaceaef7e0ee231b499e7b5f49c03fc1d32199)
+cucumber	Set up job	2026-11-10T13:10:56.8025044Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+cucumber	Set up job	2026-11-10T13:10:57.0283599Z Complete job name: cucumber
+cucumber	Run actions/checkout@v4	﻿2026-11-10T13:10:57.0958985Z ##[group]Run actions/checkout@v4
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.0959704Z with:
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.0960215Z   repository: edidada/cs169-hw-bdd-new-feature
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.0963802Z   token: ***
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.0964218Z   ssh-strict: true
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.0964689Z   ssh-user: git
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.0965115Z   persist-credentials: true
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.0965580Z   clean: true
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.0966047Z   sparse-checkout-cone-mode: true
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.0966538Z   fetch-depth: 1
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.0966967Z   fetch-tags: false
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.0967388Z   show-progress: true
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.0967850Z   lfs: false
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.0968278Z   submodules: false
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.0968709Z   set-safe-directory: true
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.0969200Z   allow-unsafe-pr-checkout: false
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.0969834Z ##[endgroup]
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.3871407Z Syncing repository: edidada/cs169-hw-bdd-new-feature
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.3874783Z ##[group]Getting Git version info
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.3876527Z Working directory is '/home/runner/work/cs169-hw-bdd-new-feature/cs169-hw-bdd-new-feature'
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.3879938Z [command]/usr/bin/git version
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.3924852Z git version 2.56.0
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.3943392Z ##[endgroup]
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.3961645Z Temporarily overriding HOME='/home/runner/work/_temp/0baa63cc-8ff1-44b6-94b8-ea740781f932' before making global git config changes
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.3965399Z Adding repository directory to the temporary git global config as a safe directory
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.3968996Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/cs169-hw-bdd-new-feature/cs169-hw-bdd-new-feature
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.4013629Z Deleting the contents of '/home/runner/work/cs169-hw-bdd-new-feature/cs169-hw-bdd-new-feature'
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.4018144Z ##[group]Initializing the repository
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.4023968Z [command]/usr/bin/git init /home/runner/work/cs169-hw-bdd-new-feature/cs169-hw-bdd-new-feature
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.4113338Z hint: Using 'master' as the name for the initial branch. This default branch name
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.4116776Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.4119965Z hint: to use in all of your new repositories, which will suppress this warning,
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.4122530Z hint: call:
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.4124028Z hint:
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.4125639Z hint: 	git config --global init.defaultBranch <name>
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.4127503Z hint:
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.4129207Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.4132121Z hint: 'development'. The just-created branch can be renamed via this command:
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.4135684Z hint:
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.4137076Z hint: 	git branch -m <name>
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.4138522Z hint:
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.4140415Z hint: Disable this message with "git config set advice.defaultBranchName false"
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.4144717Z Initialized empty Git repository in /home/runner/work/cs169-hw-bdd-new-feature/cs169-hw-bdd-new-feature/.git/
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.4156327Z [command]/usr/bin/git remote add origin https://github.com/edidada/cs169-hw-bdd-new-feature
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.4198181Z ##[endgroup]
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.4200765Z ##[group]Disabling automatic garbage collection
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.4203484Z [command]/usr/bin/git config --local gc.auto 0
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.4232743Z ##[endgroup]
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.4235448Z ##[group]Setting up auth
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.4238276Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.4268460Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.4573527Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.4599614Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.4777632Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.4806396Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.4968737Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.5003169Z ##[endgroup]
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.5005031Z ##[group]Fetching the repository
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.5016309Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +1b4e8312514586e1f157bced2c62ef9bd67508c4:refs/remotes/origin/edidada/cs169-labs
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.8509701Z From https://github.com/edidada/cs169-hw-bdd-new-feature
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.8511331Z  * [new ref]         1b4e8312514586e1f157bced2c62ef9bd67508c4 -> origin/edidada/cs169-labs
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.8513906Z ##[endgroup]
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.8514631Z ##[group]Determining the checkout info
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.8515693Z ##[endgroup]
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.8520968Z [command]/usr/bin/git sparse-checkout disable
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.8640631Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.8668405Z ##[group]Checking out the ref
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.8672805Z [command]/usr/bin/git checkout --progress --force -B edidada/cs169-labs refs/remotes/origin/edidada/cs169-labs
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.8747023Z Switched to a new branch 'edidada/cs169-labs'
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.8750929Z branch 'edidada/cs169-labs' set up to track 'origin/edidada/cs169-labs'.
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.8754893Z ##[endgroup]
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.8788771Z [command]/usr/bin/git log -1 --format=%H
+cucumber	Run actions/checkout@v4	2026-11-10T13:10:57.8809417Z 1b4e8312514586e1f157bced2c62ef9bd67508c4
+cucumber	Run ruby/setup-ruby@v1	﻿2026-11-10T13:10:57.9097277Z ##[group]Run ruby/setup-ruby@v1
+cucumber	Run ruby/setup-ruby@v1	2026-11-10T13:10:57.9097895Z with:
+cucumber	Run ruby/setup-ruby@v1	2026-11-10T13:10:57.9098347Z   ruby-version: 2.6.6
+cucumber	Run ruby/setup-ruby@v1	2026-11-10T13:10:57.9098846Z   bundler-cache: false
+cucumber	Run ruby/setup-ruby@v1	2026-11-10T13:10:57.9101412Z   token: ***
+cucumber	Run ruby/setup-ruby@v1	2026-11-10T13:10:57.9101821Z ##[endgroup]
+cucumber	Run ruby/setup-ruby@v1	2026-11-10T13:10:58.0194766Z ##[group]Modifying PATH
+cucumber	Run ruby/setup-ruby@v1	2026-11-10T13:10:58.0195843Z Entries added to PATH to use selected Ruby:
+cucumber	Run ruby/setup-ruby@v1	2026-11-10T13:10:58.0196687Z   /opt/hostedtoolcache/Ruby/2.6.6/x64/bin
+cucumber	Run ruby/setup-ruby@v1	2026-11-10T13:10:58.0206455Z ##[endgroup]
+cucumber	Run ruby/setup-ruby@v1	2026-11-10T13:10:58.0214755Z ##[group]Downloading Ruby
+cucumber	Run ruby/setup-ruby@v1	2026-11-10T13:10:58.0232613Z https://github.com/ruby/ruby-builder/releases/download/ruby-2.6.6/ruby-2.6.6-ubuntu-24.04-x64.tar.gz
+cucumber	Run ruby/setup-ruby@v1	2026-11-10T13:10:58.4500688Z Took   0.43 seconds
+cucumber	Run ruby/setup-ruby@v1	2026-11-10T13:10:58.4501808Z ##[endgroup]
+cucumber	Run ruby/setup-ruby@v1	2026-11-10T13:10:58.4502741Z ##[group]Extracting  Ruby
+cucumber	Run ruby/setup-ruby@v1	2026-11-10T13:10:58.4522527Z [command]/usr/bin/tar -xz -C /opt/hostedtoolcache/Ruby/2.6.6 -f /home/runner/work/_temp/844dd1a6-bd5c-454f-914c-fc0982885e55
+cucumber	Run ruby/setup-ruby@v1	2026-11-10T13:10:58.7617680Z Took   0.31 seconds
+cucumber	Run ruby/setup-ruby@v1	2026-11-10T13:10:58.7619505Z ##[endgroup]
+cucumber	Run ruby/setup-ruby@v1	2026-11-10T13:10:58.7620637Z ##[group]Print Ruby version
+cucumber	Run ruby/setup-ruby@v1	2026-11-10T13:10:58.7635303Z [command]/opt/hostedtoolcache/Ruby/2.6.6/x64/bin/ruby --version
+cucumber	Run ruby/setup-ruby@v1	2026-11-10T13:10:58.7772370Z ruby 2.6.6p146 (2020-03-31 revision 67876) [x86_64-linux]
+cucumber	Run ruby/setup-ruby@v1	2026-11-10T13:10:58.7781838Z Took   0.02 seconds
+cucumber	Run ruby/setup-ruby@v1	2026-11-10T13:10:58.7783638Z ##[endgroup]
+cucumber	Run ruby/setup-ruby@v1	2026-11-10T13:10:58.7784823Z ##[group]Installing Bundler
+cucumber	Run ruby/setup-ruby@v1	2026-11-10T13:10:58.7789203Z Using Bundler 1.17.3 from Gemfile.lock BUNDLED WITH 1.17.3
+cucumber	Run ruby/setup-ruby@v1	2026-11-10T13:10:58.7793578Z [command]/opt/hostedtoolcache/Ruby/2.6.6/x64/bin/gem install bundler -v 1.17.3
+cucumber	Run ruby/setup-ruby@v1	2026-11-10T13:11:12.3813950Z Successfully installed bundler-1.17.3
+cucumber	Run ruby/setup-ruby@v1	2026-11-10T13:11:12.3815010Z 1 gem installed
+cucumber	Run ruby/setup-ruby@v1	2026-11-10T13:11:12.3968245Z Took  13.62 seconds
+cucumber	Run ruby/setup-ruby@v1	2026-11-10T13:11:12.3969843Z ##[endgroup]
+cucumber	Install bundler 1.17.3 (version locked in Gemfile.lock)	﻿2026-11-10T13:11:12.4077471Z ##[group]Run gem install bundler:1.17.3
+cucumber	Install bundler 1.17.3 (version locked in Gemfile.lock)	2026-11-10T13:11:12.4078017Z [36;1mgem install bundler:1.17.3[0m
+cucumber	Install bundler 1.17.3 (version locked in Gemfile.lock)	2026-11-10T13:11:12.4095970Z shell: /usr/bin/bash -e {0}
+cucumber	Install bundler 1.17.3 (version locked in Gemfile.lock)	2026-11-10T13:11:12.4096351Z ##[endgroup]
+cucumber	Install bundler 1.17.3 (version locked in Gemfile.lock)	2026-11-10T13:11:25.4519820Z Successfully installed bundler-1.17.3
+cucumber	Install bundler 1.17.3 (version locked in Gemfile.lock)	2026-11-10T13:11:25.4520762Z 1 gem installed
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	﻿2026-11-10T13:11:25.4722772Z ##[group]Run sudo apt-get update && sudo apt-get install -y libsqlite3-dev libxml2-dev libxslt1-dev zlib1g-dev
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:25.4723686Z [36;1msudo apt-get update && sudo apt-get install -y libsqlite3-dev libxml2-dev libxslt1-dev zlib1g-dev[0m
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:25.4737012Z shell: /usr/bin/bash -e {0}
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:25.4737319Z ##[endgroup]
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:25.5307842Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:25.5621998Z Hit:2 http://azure.archive.ubuntu.com/ubuntu noble InRelease
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:25.5636686Z Get:3 http://azure.archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:25.5694371Z Get:4 http://azure.archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:25.5712281Z Get:5 http://azure.archive.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:25.5772131Z Get:6 https://packages.microsoft.com/ubuntu/24.04/prod noble InRelease [3600 B]
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:25.6512013Z Get:7 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1443 kB]
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:25.6649944Z Get:8 http://azure.archive.ubuntu.com/ubuntu noble-updates/main Translation-en [314 kB]
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:25.6655289Z Get:9 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [1711 kB]
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:25.6784300Z Get:10 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe Translation-en [344 kB]
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:25.6815653Z Get:11 http://azure.archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [1879 kB]
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:25.6888269Z Get:12 http://azure.archive.ubuntu.com/ubuntu noble-updates/restricted Translation-en [429 kB]
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:25.6912221Z Get:13 http://azure.archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Packages [50.7 kB]
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:25.6924914Z Get:14 http://azure.archive.ubuntu.com/ubuntu noble-updates/multiverse Translation-en [14.3 kB]
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:25.7474760Z Get:15 http://azure.archive.ubuntu.com/ubuntu noble-security/main amd64 Packages [1161 kB]
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:25.7518450Z Get:16 http://azure.archive.ubuntu.com/ubuntu noble-security/main Translation-en [234 kB]
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:25.7804189Z Get:23 https://packages.microsoft.com/ubuntu/24.04/prod noble/main amd64 Packages [748 kB]
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:25.7873438Z Get:24 https://packages.microsoft.com/ubuntu/24.04/prod noble/main arm64 Packages [679 kB]
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:25.7974290Z Get:17 http://azure.archive.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1228 kB]
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:25.8035221Z Get:18 http://azure.archive.ubuntu.com/ubuntu noble-security/universe Translation-en [248 kB]
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:25.8042651Z Get:19 http://azure.archive.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [1729 kB]
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:25.8118048Z Get:20 http://azure.archive.ubuntu.com/ubuntu noble-security/restricted Translation-en [396 kB]
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:25.8138991Z Get:21 http://azure.archive.ubuntu.com/ubuntu noble-security/multiverse amd64 Packages [45.4 kB]
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:25.8145822Z Get:22 http://azure.archive.ubuntu.com/ubuntu noble-security/multiverse Translation-en [12.4 kB]
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:29.6141437Z Fetched 13.0 MB in 1s (11.0 MB/s)
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:30.6102158Z Reading package lists...
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:30.6455840Z Reading package lists...
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:30.8596620Z Building dependency tree...
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:30.8602716Z Reading state information...
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:31.0169282Z libxml2-dev is already the newest version (2.9.14+dfsg-1.3ubuntu3.10).
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:31.0170175Z libxml2-dev set to manually installed.
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:31.0170622Z zlib1g-dev is already the newest version (1:1.3.dfsg-3.1ubuntu2.3).
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:31.0171098Z Suggested packages:
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:31.0171426Z   sqlite3-doc
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:31.0334755Z The following NEW packages will be installed:
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:31.0337612Z   libxslt1-dev
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:31.0345479Z The following packages will be upgraded:
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:31.0348608Z   libsqlite3-0 libsqlite3-dev sqlite3
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:31.0498479Z 3 upgraded, 1 newly installed, 0 to remove and 36 not upgraded.
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:31.0499652Z Need to get 1849 kB of archives.
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:31.0500322Z After this operation, 838 kB of additional disk space will be used.
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:31.0500953Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:31.1280742Z Get:2 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 libsqlite3-dev amd64 3.45.1-1ubuntu2.9 [911 kB]
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:31.2021258Z Get:3 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 sqlite3 amd64 3.45.1-1ubuntu2.9 [144 kB]
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:31.2419632Z Get:4 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 libsqlite3-0 amd64 3.45.1-1ubuntu2.9 [702 kB]
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:31.2919265Z Get:5 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 libxslt1-dev amd64 1.1.39-0exp1ubuntu0.24.04.3 [91.9 kB]
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:31.5310176Z Fetched 1849 kB in 0s (7364 kB/s)
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:31.5686617Z (Reading database ... 
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:31.5687651Z (Reading database ... 5%
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:31.5688326Z (Reading database ... 10%
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:31.5688934Z (Reading database ... 15%
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:31.5690001Z (Reading database ... 20%
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:31.5690473Z (Reading database ... 25%
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:31.5690934Z (Reading database ... 30%
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:31.5691337Z (Reading database ... 35%
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:31.5691675Z (Reading database ... 40%
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:31.5692066Z (Reading database ... 45%
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:31.5692385Z (Reading database ... 50%
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:31.5730015Z (Reading database ... 55%
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:31.7602085Z (Reading database ... 60%
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:31.9080744Z (Reading database ... 65%
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:32.1557306Z (Reading database ... 70%
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:32.3234689Z (Reading database ... 75%
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:32.4963564Z (Reading database ... 80%
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:32.7020171Z (Reading database ... 85%
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:32.9123502Z (Reading database ... 90%
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:33.0622200Z (Reading database ... 95%
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:33.0623093Z (Reading database ... 100%
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:33.0623544Z (Reading database ... 215960 files and directories currently installed.)
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:33.0666308Z Preparing to unpack .../libsqlite3-dev_3.45.1-1ubuntu2.9_amd64.deb ...
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:33.0708080Z Unpacking libsqlite3-dev:amd64 (3.45.1-1ubuntu2.9) over (3.45.1-1ubuntu2.8) ...
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:33.1363883Z Preparing to unpack .../sqlite3_3.45.1-1ubuntu2.9_amd64.deb ...
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:33.1497639Z Unpacking sqlite3 (3.45.1-1ubuntu2.9) over (3.45.1-1ubuntu2.8) ...
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:33.1855982Z Preparing to unpack .../libsqlite3-0_3.45.1-1ubuntu2.9_amd64.deb ...
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:33.1895966Z Unpacking libsqlite3-0:amd64 (3.45.1-1ubuntu2.9) over (3.45.1-1ubuntu2.8) ...
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:33.2139730Z Selecting previously unselected package libxslt1-dev:amd64.
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:33.2259675Z Preparing to unpack .../libxslt1-dev_1.1.39-0exp1ubuntu0.24.04.3_amd64.deb ...
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:33.2269174Z Unpacking libxslt1-dev:amd64 (1.1.39-0exp1ubuntu0.24.04.3) ...
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:33.2693587Z Setting up libxslt1-dev:amd64 (1.1.39-0exp1ubuntu0.24.04.3) ...
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:33.2720907Z Setting up libsqlite3-0:amd64 (3.45.1-1ubuntu2.9) ...
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:33.2744305Z Setting up libsqlite3-dev:amd64 (3.45.1-1ubuntu2.9) ...
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:33.2765199Z Setting up sqlite3 (3.45.1-1ubuntu2.9) ...
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:33.2792583Z Processing triggers for man-db (2.12.0-4build2) ...
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:33.2813554Z Not building database; man-db/auto-update is not 'true'.
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:33.2828205Z Processing triggers for libc-bin (2.39-0ubuntu8.9) ...
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:33.9749709Z 
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:33.9750699Z Running kernel seems to be up-to-date.
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:33.9751221Z 
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:33.9751352Z Restarting services...
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:33.9883892Z  systemctl restart packagekit.service php8.3-fpm.service
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:34.0681968Z 
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:34.0684016Z No containers need to be restarted.
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:34.0684287Z 
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:34.0684892Z No user sessions are running outdated binaries.
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:34.0685328Z 
+cucumber	Install system libraries for sqlite3 1.3.11 / nokogiri 1.8.4	2026-11-10T13:11:34.0686003Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+cucumber	Install gems (Gemfile.lock pins the exact set)	﻿2026-11-10T13:11:34.9966027Z ##[group]Run bundle _1.17.3_ install
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:34.9966392Z [36;1mbundle _1.17.3_ install[0m
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:34.9978510Z shell: /usr/bin/bash -e {0}
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:34.9978814Z env:
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:34.9979071Z   NOKOGIRI_USE_SYSTEM_LIBRARIES: 1
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:34.9979370Z ##[endgroup]
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:36.9864799Z Fetching gem metadata from https://rubygems.org/..........
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:37.0269806Z Fetching rake 12.3.1
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:37.0819728Z Installing rake 12.3.1
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:37.1077842Z Fetching ZenTest 4.11.2
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:37.1712213Z Installing ZenTest 4.11.2
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:37.1879314Z Fetching concurrent-ruby 1.0.5
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:37.2723675Z Installing concurrent-ruby 1.0.5
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:37.3142243Z Fetching i18n 0.9.5
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:37.3788454Z Installing i18n 0.9.5
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:37.4066970Z Using minitest 5.11.3
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:37.4068522Z Fetching thread_safe 0.3.6
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:37.5191519Z Installing thread_safe 0.3.6
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:37.5628840Z Fetching tzinfo 1.2.5
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:37.6483537Z Installing tzinfo 1.2.5
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:37.6881494Z Fetching activesupport 4.2.10
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:37.8007840Z Installing activesupport 4.2.10
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:37.8993837Z Fetching builder 3.2.3
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:37.9661645Z Installing builder 3.2.3
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:37.9773286Z Fetching erubis 2.7.0
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:38.0656389Z Installing erubis 2.7.0
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:38.1460764Z Fetching mini_portile2 2.3.0
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:38.2060391Z Installing mini_portile2 2.3.0
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:38.2298268Z Fetching nokogiri 1.8.4
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:38.6871934Z Installing nokogiri 1.8.4 with native extensions
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:46.1717461Z Fetching rails-deprecated_sanitizer 1.0.3
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:46.2309534Z Installing rails-deprecated_sanitizer 1.0.3
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:46.2409622Z Fetching rails-dom-testing 1.0.9
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:46.3005270Z Installing rails-dom-testing 1.0.9
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:46.3086180Z Fetching crass 1.0.4
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:46.3729549Z Installing crass 1.0.4
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:46.3947841Z Fetching loofah 2.2.2
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:46.4504022Z Installing loofah 2.2.2
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:46.4664281Z Fetching rails-html-sanitizer 1.0.4
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:46.5205151Z Installing rails-html-sanitizer 1.0.4
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:46.5271048Z Fetching actionview 4.2.10
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:46.6024073Z Installing actionview 4.2.10
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:46.6738582Z Fetching rack 1.6.10
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:46.7686168Z Installing rack 1.6.10
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:46.8243467Z Fetching rack-test 0.6.3
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:46.8676981Z Installing rack-test 0.6.3
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:46.8791727Z Fetching actionpack 4.2.10
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:46.9394847Z Installing actionpack 4.2.10
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:46.9873828Z Fetching globalid 0.4.1
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:47.0416243Z Installing globalid 0.4.1
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:47.0477705Z Fetching activejob 4.2.10
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:47.0875214Z Installing activejob 4.2.10
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:47.0983538Z Fetching mini_mime 1.0.0
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:47.1532183Z Installing mini_mime 1.0.0
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:47.1877344Z Fetching mail 2.7.0
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:47.2998546Z Installing mail 2.7.0
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:47.3584066Z Fetching actionmailer 4.2.10
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:47.3976850Z Installing actionmailer 4.2.10
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:47.4078516Z Fetching activemodel 4.2.10
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:47.4784838Z Installing activemodel 4.2.10
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:47.4917137Z Fetching arel 6.0.4
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:47.5391401Z Installing arel 6.0.4
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:47.5606769Z Fetching activerecord 4.2.10
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:47.6688793Z Installing activerecord 4.2.10
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:47.8794608Z Fetching addressable 2.4.0
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:47.9618220Z Installing addressable 2.4.0
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:47.9768037Z Using bundler 1.17.3
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:47.9771140Z Fetching byebug 9.0.5
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:48.0469988Z Installing byebug 9.0.5 with native extensions
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:48.9657896Z Fetching mime-types-data 3.2016.0521
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:49.0393997Z Installing mime-types-data 3.2016.0521
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:49.0530707Z Fetching mime-types 3.1
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:49.1252434Z Installing mime-types 3.1
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:49.1388282Z Fetching xpath 2.0.0
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:49.1913909Z Installing xpath 2.0.0
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:49.1987690Z Fetching capybara 2.4.4
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:49.2918493Z Installing capybara 2.4.4
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:49.3779361Z Fetching gherkin 4.0.0
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:49.4177261Z Installing gherkin 4.0.0
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:49.4288960Z Fetching cucumber-core 1.5.0
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:49.4871830Z Installing cucumber-core 1.5.0
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:49.5120664Z Fetching cucumber-wire 0.0.1
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:49.5646127Z Installing cucumber-wire 0.0.1
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:49.5774035Z Fetching diff-lcs 1.3
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:49.6537799Z Installing diff-lcs 1.3
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:49.6754028Z Fetching multi_json 1.12.1
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:49.7296483Z Installing multi_json 1.12.1
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:49.7387572Z Fetching multi_test 0.1.2
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:49.7754360Z Installing multi_test 0.1.2
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:49.7904714Z Fetching cucumber 2.4.0
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:49.8911802Z Installing cucumber 2.4.0
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:50.0639366Z Fetching thor 0.20.0
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:50.1163425Z Installing thor 0.20.0
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:50.1316382Z Fetching railties 4.2.10
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:50.2082277Z Installing railties 4.2.10
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:50.2820776Z Fetching cucumber-rails 1.4.3
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:50.4157269Z Installing cucumber-rails 1.4.3
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:50.4540405Z Fetching cucumber-rails-training-wheels 1.0.0
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:50.4932004Z Installing cucumber-rails-training-wheels 1.0.0
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:50.5049229Z Fetching database_cleaner 1.4.1
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:50.5740234Z Installing database_cleaner 1.4.1
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:50.6103721Z Fetching docile 1.3.2
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:50.6673613Z Installing docile 1.3.2
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:50.6750391Z Fetching execjs 2.7.0
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:50.7298632Z Installing execjs 2.7.0
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:50.7382065Z Fetching jquery-rails 4.1.1
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:50.8438850Z Installing jquery-rails 4.1.1
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:50.8784715Z Fetching launchy 2.4.3
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:50.9402826Z Installing launchy 2.4.3
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:50.9540153Z Fetching pg 1.2.3
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:51.0209874Z Installing pg 1.2.3 with native extensions
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:56.8237943Z Fetching sprockets 3.7.2
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:56.9009751Z Installing sprockets 3.7.2
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:56.9259198Z Fetching sprockets-rails 3.2.1
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:56.9627245Z Installing sprockets-rails 3.2.1
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:56.9704404Z Fetching rails 4.2.10
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:57.0969078Z Installing rails 4.2.10
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:57.2598697Z Fetching rspec-support 3.7.1
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:57.3226004Z Installing rspec-support 3.7.1
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:57.3354847Z Fetching rspec-core 3.7.1
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:57.4223836Z Installing rspec-core 3.7.1
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:57.4558944Z Fetching rspec-expectations 3.7.0
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:57.5301516Z Installing rspec-expectations 3.7.0
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:57.5524216Z Fetching rspec-mocks 3.7.0
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:57.6270873Z Installing rspec-mocks 3.7.0
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:57.6461852Z Fetching rspec-rails 3.7.2
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:57.7148240Z Installing rspec-rails 3.7.2
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:57.7411297Z Fetching sass 3.4.22
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:57.8657754Z Installing sass 3.4.22
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:57.9603255Z Fetching tilt 2.0.5
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:58.0333481Z Installing tilt 2.0.5
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:58.0753299Z Fetching sass-rails 5.0.5
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:58.1288008Z Installing sass-rails 5.0.5
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:58.1369728Z Fetching simplecov-html 0.12.3
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:58.2299164Z Installing simplecov-html 0.12.3
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:58.3021616Z Fetching simplecov 0.19.1
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:58.3540938Z Installing simplecov 0.19.1
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:58.3726993Z Fetching sqlite3 1.3.11
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:11:58.4453165Z Installing sqlite3 1.3.11 with native extensions
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:12:01.0029375Z Fetching uglifier 3.0.0
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:12:01.0789433Z Installing uglifier 3.0.0
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:12:01.2458735Z Bundle complete! 15 Gemfile dependencies, 68 gems now installed.
+cucumber	Install gems (Gemfile.lock pins the exact set)	2026-11-10T13:12:01.2459546Z Use `bundle info [gemname]` to see where a bundled gem is installed.
+cucumber	Prepare test database (Rails 4.2 routes db:* through rake)	﻿2026-11-10T13:12:01.3644177Z ##[group]Run bundle _1.17.3_ exec rake db:create db:migrate RAILS_ENV=test
+cucumber	Prepare test database (Rails 4.2 routes db:* through rake)	2026-11-10T13:12:01.3644686Z [36;1mbundle _1.17.3_ exec rake db:create db:migrate RAILS_ENV=test[0m
+cucumber	Prepare test database (Rails 4.2 routes db:* through rake)	2026-11-10T13:12:01.3658429Z shell: /usr/bin/bash -e {0}
+cucumber	Prepare test database (Rails 4.2 routes db:* through rake)	2026-11-10T13:12:01.3658761Z ##[endgroup]
+cucumber	Prepare test database (Rails 4.2 routes db:* through rake)	2026-11-10T13:12:01.7377940Z /opt/hostedtoolcache/Ruby/2.6.6/x64/lib/ruby/gems/2.6.0/gems/activesupport-4.2.10/lib/active_support/core_ext/object/duplicable.rb:111: warning: BigDecimal.new is deprecated; use BigDecimal() method instead.
+cucumber	Prepare test database (Rails 4.2 routes db:* through rake)	2026-11-10T13:12:02.3923429Z DEPRECATION WARNING: Sprockets method `register_engine` is deprecated.
+cucumber	Prepare test database (Rails 4.2 routes db:* through rake)	2026-11-10T13:12:02.3924528Z Please register a mime type using `register_mime_type` then
+cucumber	Prepare test database (Rails 4.2 routes db:* through rake)	2026-11-10T13:12:02.3925141Z use `register_compressor` or `register_transformer`.
+cucumber	Prepare test database (Rails 4.2 routes db:* through rake)	2026-11-10T13:12:02.3926159Z https://github.com/rails/sprockets/blob/master/guides/extending_sprockets.md#supporting-all-versions-of-sprockets-in-processors
+cucumber	Prepare test database (Rails 4.2 routes db:* through rake)	2026-11-10T13:12:02.3927563Z  (called from block (2 levels) in <class:Railtie> at /opt/hostedtoolcache/Ruby/2.6.6/x64/lib/ruby/gems/2.6.0/gems/sass-rails-5.0.5/lib/sass/rails/railtie.rb:57)
+cucumber	Prepare test database (Rails 4.2 routes db:* through rake)	2026-11-10T13:12:02.3928696Z DEPRECATION WARNING: Sprockets method `register_engine` is deprecated.
+cucumber	Prepare test database (Rails 4.2 routes db:* through rake)	2026-11-10T13:12:02.3929374Z Please register a mime type using `register_mime_type` then
+cucumber	Prepare test database (Rails 4.2 routes db:* through rake)	2026-11-10T13:12:02.3929946Z use `register_compressor` or `register_transformer`.
+cucumber	Prepare test database (Rails 4.2 routes db:* through rake)	2026-11-10T13:12:02.3930895Z https://github.com/rails/sprockets/blob/master/guides/extending_sprockets.md#supporting-all-versions-of-sprockets-in-processors
+cucumber	Prepare test database (Rails 4.2 routes db:* through rake)	2026-11-10T13:12:02.3932193Z  (called from block (2 levels) in <class:Railtie> at /opt/hostedtoolcache/Ruby/2.6.6/x64/lib/ruby/gems/2.6.0/gems/sass-rails-5.0.5/lib/sass/rails/railtie.rb:58)
+cucumber	Prepare test database (Rails 4.2 routes db:* through rake)	2026-11-10T13:12:02.4162649Z DEPRECATION WARNING: `#timestamps` was called without specifying an option for `null`. In Rails 5, this behavior will change to `null: false`. You should manually specify `null: true` to prevent the behavior of your existing migrations from changing. (called from block in up at /home/runner/work/cs169-hw-bdd-new-feature/cs169-hw-bdd-new-feature/db/migrate/20111119180638_create_movies.rb:10)
+cucumber	Prepare test database (Rails 4.2 routes db:* through rake)	2026-11-10T13:12:02.4262736Z == 20111119180638 CreateMovies: migrating =====================================
+cucumber	Prepare test database (Rails 4.2 routes db:* through rake)	2026-11-10T13:12:02.4263496Z -- create_table(:movies)
+cucumber	Prepare test database (Rails 4.2 routes db:* through rake)	2026-11-10T13:12:02.4263903Z    -> 0.0005s
+cucumber	Prepare test database (Rails 4.2 routes db:* through rake)	2026-11-10T13:12:02.4264272Z == 20111119180638 CreateMovies: migrated (0.0005s) ============================
+cucumber	Prepare test database (Rails 4.2 routes db:* through rake)	2026-11-10T13:12:02.4264506Z 
+cucumber	Prepare test database (Rails 4.2 routes db:* through rake)	2026-11-10T13:12:02.4264763Z == 20261110000000 AddDirectorToMovies: migrating ==============================
+cucumber	Prepare test database (Rails 4.2 routes db:* through rake)	2026-11-10T13:12:02.4265190Z -- add_column(:movies, :director, :string)
+cucumber	Prepare test database (Rails 4.2 routes db:* through rake)	2026-11-10T13:12:02.4265503Z    -> 0.0003s
+cucumber	Prepare test database (Rails 4.2 routes db:* through rake)	2026-11-10T13:12:02.4265861Z == 20261110000000 AddDirectorToMovies: migrated (0.0003s) =====================
+cucumber	Prepare test database (Rails 4.2 routes db:* through rake)	2026-11-10T13:12:02.4266155Z 
+cucumber	Run all cucumber scenarios and assert counts	﻿2026-11-10T13:12:02.4344001Z ##[group]Run set -o pipefail
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:02.4344356Z [36;1mset -o pipefail[0m
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:02.4344750Z [36;1mbundle _1.17.3_ exec cucumber --backtrace | tee cucumber-run.log[0m
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:02.4345364Z [36;1mgrep -Eq '^[0-9]+ scenarios \([0-9]+ passed\)$' cucumber-run.log || { echo 'passed scenario summary line missing'; exit 1; }[0m
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:02.4346013Z [36;1mgrep -Eq '^[0-9]+ steps \([0-9]+ passed\)$' cucumber-run.log || { echo 'passed steps summary line missing'; exit 1; }[0m
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:02.4346639Z [36;1mif grep -Eq '(failed|skipped)' cucumber-run.log; then echo 'unpassed steps present'; exit 1; fi[0m
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:02.4358682Z shell: /usr/bin/bash -e {0}
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:02.4359151Z env:
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:02.4359410Z   TERM: dumb
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:02.4359678Z ##[endgroup]
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:02.7716354Z /opt/hostedtoolcache/Ruby/2.6.6/x64/lib/ruby/gems/2.6.0/gems/activesupport-4.2.10/lib/active_support/core_ext/object/duplicable.rb:111: warning: BigDecimal.new is deprecated; use BigDecimal() method instead.
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.3486181Z DEPRECATION WARNING: Sprockets method `register_engine` is deprecated.
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.3487252Z Please register a mime type using `register_mime_type` then
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.3487897Z use `register_compressor` or `register_transformer`.
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.3488909Z https://github.com/rails/sprockets/blob/master/guides/extending_sprockets.md#supporting-all-versions-of-sprockets-in-processors
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.3490289Z  (called from block (2 levels) in <class:Railtie> at /opt/hostedtoolcache/Ruby/2.6.6/x64/lib/ruby/gems/2.6.0/gems/sass-rails-5.0.5/lib/sass/rails/railtie.rb:57)
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.3491286Z DEPRECATION WARNING: Sprockets method `register_engine` is deprecated.
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.3491990Z Please register a mime type using `register_mime_type` then
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.3492650Z use `register_compressor` or `register_transformer`.
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.3493683Z https://github.com/rails/sprockets/blob/master/guides/extending_sprockets.md#supporting-all-versions-of-sprockets-in-processors
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.3495057Z  (called from block (2 levels) in <class:Railtie> at /opt/hostedtoolcache/Ruby/2.6.6/x64/lib/ruby/gems/2.6.0/gems/sass-rails-5.0.5/lib/sass/rails/railtie.rb:58)
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.5330985Z Using the default profile...
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.5331554Z Feature: search for movies by director
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.5332233Z   As a movie buff
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.5332690Z   So that I can find movies with my favorite director
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.5333577Z   I want to include and search on director information in movies I enter
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.5333986Z 
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.5416008Z   Background: movies in database      # features/movies_by_director.feature:7
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.5417210Z     Given the following movies exist: # features/step_definitions/movies_steps.rb:1
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.5424268Z       | title        | rating | director     | release_date |
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.5424711Z       | Star Wars    | PG     | George Lucas | 1977-05-25   |
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.5425231Z       | Blade Runner | PG     | Ridley Scott | 1982-06-25   |
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.5425841Z       | Alien        | R      |              | 1979-05-25   |
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.7586953Z       | THX-1138     | R      | George Lucas | 1971-03-11   |
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.7587431Z 
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.7587772Z   Scenario: add director to existing movie                # features/movies_by_director.feature:16
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.7711733Z     When I go to the edit page for "Alien"                # features/step_definitions/web_steps.rb:54
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.7712637Z     And I fill in "Director" with "Ridley Scott"          # features/step_definitions/web_steps.rb:66
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.7713701Z     And I press "Update Movie Info"                       # features/step_definitions/web_steps.rb:58
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.7714471Z     Then the director of "Alien" should be "Ridley Scott" # features/step_definitions/movies_steps.rb:28
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.7714797Z 
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.7799010Z   Scenario: find movie with same director                       # features/movies_by_director.feature:22
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.7853444Z     Given I am on the details page for "Star Wars"              # features/step_definitions/web_steps.rb:50
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.7854167Z     When I follow "Find Movies With Same Director"              # features/step_definitions/web_steps.rb:62
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.7854869Z     Then I should be on the Similar Movies page for "Star Wars" # features/step_definitions/web_steps.rb:177
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.7855516Z     And I should see "THX-1138"                                 # features/step_definitions/web_steps.rb:108
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.7856113Z     But I should not see "Blade Runner"                         # features/step_definitions/web_steps.rb:116
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.7856518Z 
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.7929035Z   Scenario: can't find similar movies if we don't know director (sad path) # features/movies_by_director.feature:29
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.7992297Z     Given I am on the details page for "Alien"                             # features/step_definitions/web_steps.rb:50
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.7993391Z     Then I should not see "Ridley Scott"                                   # features/step_definitions/web_steps.rb:116
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.7993977Z     When I follow "Find Movies With Same Director"                         # features/step_definitions/web_steps.rb:62
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.7994529Z     Then I should be on the home page                                      # features/step_definitions/web_steps.rb:177
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.7995086Z     And I should see "'Alien' has no director info"                        # features/step_definitions/web_steps.rb:108
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.7995415Z 
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.7996628Z # Additional edge-case scenario (NOT part of the official hw-starter
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.7997293Z # scenarios). It exercises the Similar Movies page when the current movie
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.7998058Z # has a director but there is nobody else sharing that director, so the
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.7998754Z # rendered list on show_by_director can legitimately be empty.
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.7999236Z Feature: similar movies edge cases
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.7999619Z 
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.8013739Z   Scenario: a director with no other movies renders the Similar Movies page # features/similar_director_edge.feature:7
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.8015491Z     Given the following movies exist:                                       # features/step_definitions/movies_steps.rb:1
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.8016509Z       | title | rating | director      | release_date |
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.8090749Z       | Joker | R      | Todd Phillips | 2019-10-02   |
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.8091406Z     Given I am on the details page for "Joker"                              # features/step_definitions/web_steps.rb:50
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.8092438Z     When I follow "Find Movies With Same Director"                          # features/step_definitions/web_steps.rb:62
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.8093461Z     Then I should be on the Similar Movies page for "Joker"                 # features/step_definitions/web_steps.rb:177
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.8094052Z     And I should see "Other Movies by Todd Phillips"                        # features/step_definitions/web_steps.rb:108
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.8094870Z 
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.8095069Z 4 scenarios (4 passed)
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.8095350Z 22 steps (22 passed)
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.8095597Z 0m0.276s
+cucumber	Run all cucumber scenarios and assert counts	2026-11-10T13:12:03.8371513Z Coverage report generated for Cucumber Features to /home/runner/work/cs169-hw-bdd-new-feature/cs169-hw-bdd-new-feature/coverage. 36 / 43 LOC (83.72%) covered.
+cucumber	Upload logs	﻿2026-11-10T13:12:03.8548726Z ##[group]Run actions/upload-artifact@v4
+cucumber	Upload logs	2026-11-10T13:12:03.8549057Z with:
+cucumber	Upload logs	2026-11-10T13:12:03.8549306Z   name: bdd-results
+cucumber	Upload logs	2026-11-10T13:12:03.8549684Z   path: features/**/*.feature
+cucumber	Upload logs	features/**/*.rb
+cucumber	Upload logs	cucumber-run.log
+cucumber	Upload logs	
+cucumber	Upload logs	2026-11-10T13:12:03.8550050Z   if-no-files-found: warn
+cucumber	Upload logs	2026-11-10T13:12:03.8550347Z   compression-level: 6
+cucumber	Upload logs	2026-11-10T13:12:03.8550620Z   overwrite: false
+cucumber	Upload logs	2026-11-10T13:12:03.8550873Z   include-hidden-files: false
+cucumber	Upload logs	2026-11-10T13:12:03.8551163Z ##[endgroup]
+cucumber	Upload logs	2026-11-10T13:12:03.9979025Z (node:3350) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+cucumber	Upload logs	2026-11-10T13:12:03.9980092Z (Use `node --trace-deprecation ...` to show where the warning was created)
+cucumber	Upload logs	2026-11-10T13:12:04.0078118Z Multiple search paths detected. Calculating the least common ancestor of all paths
+cucumber	Upload logs	2026-11-10T13:12:04.0079810Z The least common ancestor is /home/runner/work/cs169-hw-bdd-new-feature/cs169-hw-bdd-new-feature. This will be the root directory of the artifact
+cucumber	Upload logs	2026-11-10T13:12:04.0080963Z With the provided path, there will be 10 files uploaded
+cucumber	Upload logs	2026-11-10T13:12:04.0082001Z Artifact name is valid!
+cucumber	Upload logs	2026-11-10T13:12:04.0082546Z Root directory input is valid!
+cucumber	Upload logs	2026-11-10T13:12:04.2985190Z Beginning upload of artifact content to blob storage
+cucumber	Upload logs	2026-11-10T13:12:04.3282280Z (node:3350) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+cucumber	Upload logs	2026-11-10T13:12:04.4973707Z Uploaded bytes 9650
+cucumber	Upload logs	2026-11-10T13:12:04.5405394Z Finished uploading artifact content to blob storage!
+cucumber	Upload logs	2026-11-10T13:12:04.5406292Z SHA256 digest of uploaded artifact zip is 38ddc4fefd6d589cf8c1c6b83e04795b4a2be1982a60250ae2883e698105fadd
+cucumber	Upload logs	2026-11-10T13:12:04.5407771Z Finalizing artifact upload
+cucumber	Upload logs	2026-11-10T13:12:04.9155555Z Artifact bdd-results.zip successfully finalized. Artifact ID 13768140194
+cucumber	Upload logs	2026-11-10T13:12:04.9156573Z Artifact bdd-results has been successfully uploaded! Final size is 9650 bytes. Artifact ID is 13768140194
+cucumber	Upload logs	2026-11-10T13:12:04.9162119Z Artifact download URL: https://github.com/edidada/cs169-hw-bdd-new-feature/actions/runs/42822152038/artifacts/13768140194
+cucumber	Post Run actions/checkout@v4	﻿2026-11-10T13:12:04.9339700Z Post job cleanup.
+cucumber	Post Run actions/checkout@v4	2026-11-10T13:12:05.0074049Z [command]/usr/bin/git version
+cucumber	Post Run actions/checkout@v4	2026-11-10T13:12:05.0114218Z git version 2.56.0
+cucumber	Post Run actions/checkout@v4	2026-11-10T13:12:05.0144382Z Temporarily overriding HOME='/home/runner/work/_temp/b8f3775d-45ec-44de-b035-7b95f91f7a48' before making global git config changes
+cucumber	Post Run actions/checkout@v4	2026-11-10T13:12:05.0145793Z Adding repository directory to the temporary git global config as a safe directory
+cucumber	Post Run actions/checkout@v4	2026-11-10T13:12:05.0146987Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/cs169-hw-bdd-new-feature/cs169-hw-bdd-new-feature
+cucumber	Post Run actions/checkout@v4	2026-11-10T13:12:05.0182435Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+cucumber	Post Run actions/checkout@v4	2026-11-10T13:12:05.0212701Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+cucumber	Post Run actions/checkout@v4	2026-11-10T13:12:05.0399843Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+cucumber	Post Run actions/checkout@v4	2026-11-10T13:12:05.0421991Z http.https://github.com/.extraheader
+cucumber	Post Run actions/checkout@v4	2026-11-10T13:12:05.0431720Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+cucumber	Post Run actions/checkout@v4	2026-11-10T13:12:05.0462224Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+cucumber	Post Run actions/checkout@v4	2026-11-10T13:12:05.0651792Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+cucumber	Post Run actions/checkout@v4	2026-11-10T13:12:05.0684325Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+cucumber	Complete job	﻿2026-11-10T13:12:05.1042409Z Cleaning up orphan processes
+cucumber	Complete job	2026-11-10T13:12:05.1339062Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

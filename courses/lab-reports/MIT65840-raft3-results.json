@@ -1,0 +1,348 @@
+﻿2026-11-09T06:50:28.8709492Z Current runner version: '2.338.2'
+2026-11-09T06:50:28.8745488Z ##[group]Runner Image Provisioner
+2026-11-09T06:50:28.8746998Z Hosted Compute Agent
+2026-11-09T06:50:28.8748064Z Version: 20261028.624
+2026-11-09T06:50:28.8749182Z Commit: 54898b74c23fde5556c9b3c3a2290865feef0dfe
+2026-11-09T06:50:28.8750619Z Build Date: 2026-10-28T21:51:42Z
+2026-11-09T06:50:28.8752243Z Worker ID: {67ef71b7-1eb9-4a19-ab0f-041755db4668}
+2026-11-09T06:50:28.8753690Z Region: centralus
+2026-11-09T06:50:28.8754787Z Cloud: Azure
+2026-11-09T06:50:28.8755775Z ##[endgroup]
+2026-11-09T06:50:28.8758520Z ##[group]Operating System
+2026-11-09T06:50:28.8759228Z Ubuntu
+2026-11-09T06:50:28.8759825Z 24.04.5
+2026-11-09T06:50:28.8760367Z LTS
+2026-11-09T06:50:28.8760894Z ##[endgroup]
+2026-11-09T06:50:28.8761514Z ##[group]Runner Image
+2026-11-09T06:50:28.8762591Z Image: ubuntu-24.04
+2026-11-09T06:50:28.8763165Z Version: 20261101.360.1
+2026-11-09T06:50:28.8764533Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261101.360/images/ubuntu/Ubuntu2404-Readme.md
+2026-11-09T06:50:28.8766165Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261101.360
+2026-11-09T06:50:28.8767183Z ##[endgroup]
+2026-11-09T06:50:28.8768883Z ##[group]GITHUB_TOKEN Permissions
+2026-11-09T06:50:28.8771031Z Contents: read
+2026-11-09T06:50:28.8771633Z Metadata: read
+2026-11-09T06:50:28.8772852Z ##[endgroup]
+2026-11-09T06:50:28.8774919Z Secret source: Actions
+2026-11-09T06:50:28.8775937Z Cache mode: write
+2026-11-09T06:50:28.8777006Z Prepare workflow directory
+2026-11-09T06:50:28.9116141Z Prepare all required actions
+2026-11-09T06:50:28.9167926Z Getting action download info
+2026-11-09T06:50:29.1889800Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-11-09T06:50:29.2924583Z Download action repository 'actions/setup-go@v5' (SHA:40f1582b2485089dde7abd97c1529aa768e1baff)
+2026-11-09T06:50:29.7534822Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-11-09T06:50:29.9669343Z Complete job name: raft
+2026-11-09T06:50:30.0568966Z ##[group]Run actions/checkout@v4
+2026-11-09T06:50:30.0569951Z with:
+2026-11-09T06:50:30.0570478Z   repository: edidada/mit-65840-labs-2026
+2026-11-09T06:50:30.0575003Z   token: ***
+2026-11-09T06:50:30.0575529Z   ssh-strict: true
+2026-11-09T06:50:30.0576025Z   ssh-user: git
+2026-11-09T06:50:30.0576531Z   persist-credentials: true
+2026-11-09T06:50:30.0577080Z   clean: true
+2026-11-09T06:50:30.0577578Z   sparse-checkout-cone-mode: true
+2026-11-09T06:50:30.0578169Z   fetch-depth: 1
+2026-11-09T06:50:30.0578651Z   fetch-tags: false
+2026-11-09T06:50:30.0579171Z   show-progress: true
+2026-11-09T06:50:30.0579677Z   lfs: false
+2026-11-09T06:50:30.0580143Z   submodules: false
+2026-11-09T06:50:30.0580657Z   set-safe-directory: true
+2026-11-09T06:50:30.0581227Z   allow-unsafe-pr-checkout: false
+2026-11-09T06:50:30.0582331Z ##[endgroup]
+2026-11-09T06:50:30.3703720Z Syncing repository: edidada/mit-65840-labs-2026
+2026-11-09T06:50:30.3706160Z ##[group]Getting Git version info
+2026-11-09T06:50:30.3707453Z Working directory is '/home/runner/work/mit-65840-labs-2026/mit-65840-labs-2026'
+2026-11-09T06:50:30.3709243Z [command]/usr/bin/git version
+2026-11-09T06:50:30.3818204Z git version 2.56.0
+2026-11-09T06:50:30.3843333Z ##[endgroup]
+2026-11-09T06:50:30.3858936Z Temporarily overriding HOME='/home/runner/work/_temp/1e3970c7-f267-4101-9cee-0272ef0f1a72' before making global git config changes
+2026-11-09T06:50:30.3863953Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-09T06:50:30.3868567Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/mit-65840-labs-2026/mit-65840-labs-2026
+2026-11-09T06:50:30.3926599Z Deleting the contents of '/home/runner/work/mit-65840-labs-2026/mit-65840-labs-2026'
+2026-11-09T06:50:30.3946419Z ##[group]Initializing the repository
+2026-11-09T06:50:30.3953288Z [command]/usr/bin/git init /home/runner/work/mit-65840-labs-2026/mit-65840-labs-2026
+2026-11-09T06:50:30.4094514Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-11-09T06:50:30.4097546Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-11-09T06:50:30.4099940Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-11-09T06:50:30.4102370Z hint: call:
+2026-11-09T06:50:30.4103484Z hint:
+2026-11-09T06:50:30.4104852Z hint: 	git config --global init.defaultBranch <name>
+2026-11-09T06:50:30.4106569Z hint:
+2026-11-09T06:50:30.4108136Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-11-09T06:50:30.4111426Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-11-09T06:50:30.4114752Z hint:
+2026-11-09T06:50:30.4116568Z hint: 	git branch -m <name>
+2026-11-09T06:50:30.4118628Z hint:
+2026-11-09T06:50:30.4121315Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-11-09T06:50:30.4126375Z Initialized empty Git repository in /home/runner/work/mit-65840-labs-2026/mit-65840-labs-2026/.git/
+2026-11-09T06:50:30.4138391Z [command]/usr/bin/git remote add origin https://github.com/edidada/mit-65840-labs-2026
+2026-11-09T06:50:30.4185054Z ##[endgroup]
+2026-11-09T06:50:30.4187862Z ##[group]Disabling automatic garbage collection
+2026-11-09T06:50:30.4190416Z [command]/usr/bin/git config --local gc.auto 0
+2026-11-09T06:50:30.4229348Z ##[endgroup]
+2026-11-09T06:50:30.4232115Z ##[group]Setting up auth
+2026-11-09T06:50:30.4235288Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-09T06:50:30.4274581Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-09T06:50:30.4696485Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-09T06:50:30.4742185Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-09T06:50:30.4979496Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-09T06:50:30.5025023Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-09T06:50:30.5263734Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-11-09T06:50:30.5311311Z ##[endgroup]
+2026-11-09T06:50:30.5313847Z ##[group]Fetching the repository
+2026-11-09T06:50:30.5327303Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +85dcadd42b07960d6783572f0d43288619294a08:refs/remotes/origin/edidada/raft
+2026-11-09T06:50:30.9723464Z From https://github.com/edidada/mit-65840-labs-2026
+2026-11-09T06:50:30.9727089Z  * [new ref]         85dcadd42b07960d6783572f0d43288619294a08 -> origin/edidada/raft
+2026-11-09T06:50:30.9733922Z ##[endgroup]
+2026-11-09T06:50:30.9736723Z ##[group]Determining the checkout info
+2026-11-09T06:50:30.9739207Z ##[endgroup]
+2026-11-09T06:50:30.9740355Z [command]/usr/bin/git sparse-checkout disable
+2026-11-09T06:50:30.9798606Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-11-09T06:50:30.9837855Z ##[group]Checking out the ref
+2026-11-09T06:50:30.9849326Z [command]/usr/bin/git checkout --progress --force -B edidada/raft refs/remotes/origin/edidada/raft
+2026-11-09T06:50:31.0112819Z Switched to a new branch 'edidada/raft'
+2026-11-09T06:50:31.0118908Z branch 'edidada/raft' set up to track 'origin/edidada/raft'.
+2026-11-09T06:50:31.0126455Z ##[endgroup]
+2026-11-09T06:50:31.0176500Z [command]/usr/bin/git log -1 --format=%H
+2026-11-09T06:50:31.0209938Z 85dcadd42b07960d6783572f0d43288619294a08
+2026-11-09T06:50:31.0581395Z ##[group]Run actions/setup-go@v5
+2026-11-09T06:50:31.0582743Z with:
+2026-11-09T06:50:31.0583844Z   go-version: 1.22
+2026-11-09T06:50:31.0584797Z   check-latest: false
+2026-11-09T06:50:31.0594477Z   token: ***
+2026-11-09T06:50:31.0595368Z   cache: true
+2026-11-09T06:50:31.0596250Z ##[endgroup]
+2026-11-09T06:50:31.2016704Z Setup go version spec 1.22
+2026-11-09T06:50:31.2114523Z Attempting to download 1.22...
+2026-11-09T06:50:31.2242978Z (node:2347) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-09T06:50:31.2247104Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-09T06:50:31.9484906Z matching 1.22...
+2026-11-09T06:50:31.9560707Z Acquiring 1.22.12 from https://github.com/actions/go-versions/releases/download/1.22.12-13149489080/go-1.22.12-linux-x64.tar.gz
+2026-11-09T06:50:32.5761620Z Extracting Go...
+2026-11-09T06:50:32.5935437Z [command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/437feb41-5de1-43cd-aa31-d7a997d39b6e -f /home/runner/work/_temp/a67b7af9-67fc-4d39-b712-04e264d59600
+2026-11-09T06:50:34.1775053Z Successfully extracted go to /home/runner/work/_temp/437feb41-5de1-43cd-aa31-d7a997d39b6e
+2026-11-09T06:50:34.1776296Z Adding to the cache ...
+2026-11-09T06:50:38.2047571Z Successfully cached go to /opt/hostedtoolcache/go/1.22.12/x64
+2026-11-09T06:50:38.2051239Z Added go to the path
+2026-11-09T06:50:38.2054636Z Successfully set up Go version 1.22
+2026-11-09T06:50:38.2319190Z [command]/opt/hostedtoolcache/go/1.22.12/x64/bin/go env GOMODCACHE
+2026-11-09T06:50:38.2374951Z [command]/opt/hostedtoolcache/go/1.22.12/x64/bin/go env GOCACHE
+2026-11-09T06:50:38.2432314Z /home/runner/go/pkg/mod
+2026-11-09T06:50:38.2455721Z /home/runner/.cache/go-build
+2026-11-09T06:50:38.2495389Z ##[warning]Restore cache failed: Dependencies file is not found in /home/runner/work/mit-65840-labs-2026/mit-65840-labs-2026. Supported file pattern: go.sum
+2026-11-09T06:50:38.2527014Z go version go1.22.12 linux/amd64
+2026-11-09T06:50:38.2527288Z 
+2026-11-09T06:50:38.2527609Z ##[group]go env
+2026-11-09T06:50:38.4038468Z GO111MODULE=''
+2026-11-09T06:50:38.4038911Z GOARCH='amd64'
+2026-11-09T06:50:38.4039265Z GOBIN=''
+2026-11-09T06:50:38.4039646Z GOCACHE='/home/runner/.cache/go-build'
+2026-11-09T06:50:38.4040135Z GOENV='/home/runner/.config/go/env'
+2026-11-09T06:50:38.4040429Z GOEXE=''
+2026-11-09T06:50:38.4040639Z GOEXPERIMENT=''
+2026-11-09T06:50:38.4040854Z GOFLAGS=''
+2026-11-09T06:50:38.4041055Z GOHOSTARCH='amd64'
+2026-11-09T06:50:38.4041273Z GOHOSTOS='linux'
+2026-11-09T06:50:38.4041521Z GOINSECURE=''
+2026-11-09T06:50:38.4042024Z GOMODCACHE='/home/runner/go/pkg/mod'
+2026-11-09T06:50:38.4042337Z GONOPROXY=''
+2026-11-09T06:50:38.4042575Z GONOSUMDB=''
+2026-11-09T06:50:38.4042799Z GOOS='linux'
+2026-11-09T06:50:38.4043018Z GOPATH='/home/runner/go'
+2026-11-09T06:50:38.4043255Z GOPRIVATE=''
+2026-11-09T06:50:38.4043535Z GOPROXY='https://proxy.golang.org,direct'
+2026-11-09T06:50:38.4043946Z GOROOT='/opt/hostedtoolcache/go/1.22.12/x64'
+2026-11-09T06:50:38.4044260Z GOSUMDB='sum.golang.org'
+2026-11-09T06:50:38.4044503Z GOTMPDIR=''
+2026-11-09T06:50:38.4044706Z GOTOOLCHAIN='auto'
+2026-11-09T06:50:38.4045073Z GOTOOLDIR='/opt/hostedtoolcache/go/1.22.12/x64/pkg/tool/linux_amd64'
+2026-11-09T06:50:38.4045456Z GOVCS=''
+2026-11-09T06:50:38.4045680Z GOVERSION='go1.22.12'
+2026-11-09T06:50:38.4045919Z GCCGO='gccgo'
+2026-11-09T06:50:38.4046123Z GOAMD64='v1'
+2026-11-09T06:50:38.4046325Z AR='ar'
+2026-11-09T06:50:38.4046510Z CC='gcc'
+2026-11-09T06:50:38.4046698Z CXX='g++'
+2026-11-09T06:50:38.4046888Z CGO_ENABLED='1'
+2026-11-09T06:50:38.4047097Z GOMOD='/dev/null'
+2026-11-09T06:50:38.4047301Z GOWORK=''
+2026-11-09T06:50:38.4047690Z CGO_CFLAGS='-O2 -g'
+2026-11-09T06:50:38.4047993Z CGO_CPPFLAGS=''
+2026-11-09T06:50:38.4048207Z CGO_CXXFLAGS='-O2 -g'
+2026-11-09T06:50:38.4048430Z CGO_FFLAGS='-O2 -g'
+2026-11-09T06:50:38.4048648Z CGO_LDFLAGS='-O2 -g'
+2026-11-09T06:50:38.4048883Z PKG_CONFIG='pkg-config'
+2026-11-09T06:50:38.4049844Z GOGCCFLAGS='-fPIC -m64 -pthread -Wl,--no-gc-sections -fmessage-length=0 -ffile-prefix-map=/tmp/go-build203037551=/tmp/go-build -gno-record-gcc-switches'
+2026-11-09T06:50:38.4050589Z 
+2026-11-09T06:50:38.4050938Z ##[endgroup]
+2026-11-09T06:50:38.4294607Z ##[group]Run go build -race -o main/raft1d main/raft1d.go
+2026-11-09T06:50:38.4295128Z [36;1mgo build -race -o main/raft1d main/raft1d.go[0m
+2026-11-09T06:50:38.4321636Z shell: /usr/bin/bash -e {0}
+2026-11-09T06:50:38.4322287Z ##[endgroup]
+2026-11-09T06:50:38.4640034Z go: downloading github.com/anishathalye/porcupine v1.0.3
+2026-11-09T06:50:47.3022867Z ##[group]Run timeout 3600 go test -race -count=1 . -v
+2026-11-09T06:50:47.3023310Z [36;1mtimeout 3600 go test -race -count=1 . -v[0m
+2026-11-09T06:50:47.3043851Z shell: /usr/bin/bash -e {0}
+2026-11-09T06:50:47.3044126Z ##[endgroup]
+2026-11-09T06:50:49.6771321Z === RUN   TestInitialElection3A
+2026-11-09T06:50:49.9946387Z Test (3A): initial election (reliable network)...
+2026-11-09T06:50:53.0426484Z   ... Passed --  time  3.0s #peers 3 #RPCs   158 #Ops    0
+2026-11-09T06:50:53.0582964Z --- PASS: TestInitialElection3A (3.38s)
+2026-11-09T06:50:53.0583640Z === RUN   TestReElection3A
+2026-11-09T06:50:53.3737031Z Test (3A): election after network failure (reliable network)...
+2026-11-09T06:50:57.9385463Z   ... Passed --  time  4.6s #peers 3 #RPCs   292 #Ops    0
+2026-11-09T06:50:57.9539633Z --- PASS: TestReElection3A (4.90s)
+2026-11-09T06:50:57.9540315Z === RUN   TestManyElections3A
+2026-11-09T06:50:58.6875785Z Test (3A): multiple elections (reliable network)...
+2026-11-09T06:51:04.1265009Z   ... Passed --  time  5.4s #peers 7 #RPCs  1692 #Ops    0
+2026-11-09T06:51:04.1724732Z --- PASS: TestManyElections3A (6.22s)
+2026-11-09T06:51:04.1725312Z === RUN   TestBasicAgree3B
+2026-11-09T06:51:04.4859722Z Test (3B): basic agreement (reliable network)...
+2026-11-09T06:51:04.8672865Z   ... Passed --  time  0.4s #peers 3 #RPCs    16 #Ops    3
+2026-11-09T06:51:04.8791859Z --- PASS: TestBasicAgree3B (0.71s)
+2026-11-09T06:51:04.8792473Z === RUN   TestRPCBytes3B
+2026-11-09T06:51:05.1937924Z Test (3B): RPC byte count (reliable network)...
+2026-11-09T06:51:05.7510208Z   ... Passed --  time  0.6s #peers 3 #RPCs    52 #Ops   11
+2026-11-09T06:51:05.7682656Z --- PASS: TestRPCBytes3B (0.89s)
+2026-11-09T06:51:06.0821434Z === RUN   TestFollowerFailure3B
+2026-11-09T06:51:06.0822270Z Test (3B): test progressive failure of followers (reliable network)...
+2026-11-09T06:51:10.4247533Z   ... Passed --  time  4.3s #peers 3 #RPCs   262 #Ops    3
+2026-11-09T06:51:10.4396420Z --- PASS: TestFollowerFailure3B (4.67s)
+2026-11-09T06:51:10.4397011Z === RUN   TestLeaderFailure3B
+2026-11-09T06:51:10.7536142Z Test (3B): test failure of leaders (reliable network)...
+2026-11-09T06:51:15.5427833Z   ... Passed --  time  4.8s #peers 3 #RPCs   460 #Ops    3
+2026-11-09T06:51:15.5603262Z --- PASS: TestLeaderFailure3B (5.12s)
+2026-11-09T06:51:15.5604318Z === RUN   TestFailAgree3B
+2026-11-09T06:51:15.8763957Z Test (3B): agreement after follower reconnects (reliable network)...
+2026-11-09T06:51:20.7977475Z   ... Passed --  time  4.9s #peers 3 #RPCs   284 #Ops    7
+2026-11-09T06:51:20.8137037Z --- PASS: TestFailAgree3B (5.25s)
+2026-11-09T06:51:20.8137402Z === RUN   TestFailNoAgree3B
+2026-11-09T06:51:21.3362591Z Test (3B): no agreement if too many followers disconnect (reliable network)...
+2026-11-09T06:51:24.6083857Z   ... Passed --  time  3.3s #peers 5 #RPCs   424 #Ops    2
+2026-11-09T06:51:24.6359466Z --- PASS: TestFailNoAgree3B (3.82s)
+2026-11-09T06:51:24.6360370Z === RUN   TestConcurrentStarts3B
+2026-11-09T06:51:24.9502839Z Test (3B): concurrent Start()s (reliable network)...
+2026-11-09T06:51:25.5037866Z   ... Passed --  time  0.6s #peers 3 #RPCs    30 #Ops    0
+2026-11-09T06:51:25.5165450Z --- PASS: TestConcurrentStarts3B (0.88s)
+2026-11-09T06:51:25.5166164Z === RUN   TestRejoin3B
+2026-11-09T06:51:25.8306939Z Test (3B): rejoin of partitioned leader (reliable network)...
+2026-11-09T06:51:31.4894103Z   ... Passed --  time  5.7s #peers 3 #RPCs   442 #Ops    4
+2026-11-09T06:51:31.5078447Z --- PASS: TestRejoin3B (5.99s)
+2026-11-09T06:51:31.5079341Z === RUN   TestBackup3B
+2026-11-09T06:51:32.0343932Z Test (3B): leader backs up quickly over incorrect follower logs (reliable network)...
+2026-11-09T06:51:42.7982179Z   ... Passed --  time 10.8s #peers 5 #RPCs  2808 #Ops  102
+2026-11-09T06:51:42.8453516Z --- PASS: TestBackup3B (11.34s)
+2026-11-09T06:51:42.8454084Z === RUN   TestCount3B
+2026-11-09T06:51:43.2617277Z Test (3B): RPC counts aren't too high (reliable network)...
+2026-11-09T06:51:45.3378821Z   ... Passed --  time  2.1s #peers 3 #RPCs   134 #Ops    0
+2026-11-09T06:51:45.3514663Z --- PASS: TestCount3B (2.51s)
+2026-11-09T06:51:45.3515325Z === RUN   TestPersist13C
+2026-11-09T06:51:45.6647548Z Test (3C): basic persistence (reliable network)...
+2026-11-09T06:51:49.2226048Z   ... Passed --  time  3.6s #peers 3 #RPCs   138 #Ops    6
+2026-11-09T06:51:49.2363411Z --- PASS: TestPersist13C (3.88s)
+2026-11-09T06:51:49.2364254Z === RUN   TestPersist23C
+2026-11-09T06:51:49.7618304Z Test (3C): more persistence (reliable network)...
+2026-11-09T06:52:03.2789111Z   ... Passed --  time 13.5s #peers 5 #RPCs   672 #Ops   16
+2026-11-09T06:52:03.3005941Z --- PASS: TestPersist23C (14.06s)
+2026-11-09T06:52:03.3006493Z === RUN   TestPersist33C
+2026-11-09T06:52:03.6152307Z Test (3C): partitioned leader and one follower crash, leader restarts (reliable network)...
+2026-11-09T06:52:05.0667651Z   ... Passed --  time  1.5s #peers 3 #RPCs    56 #Ops    4
+2026-11-09T06:52:05.0791198Z --- PASS: TestPersist33C (1.78s)
+2026-11-09T06:52:05.0791589Z === RUN   TestFigure83C
+2026-11-09T06:52:05.7033480Z Test (3C): Figure 8 (reliable network)...
+2026-11-09T06:52:27.3570169Z 2026/11/09 06:52:27 heGIXvsWMrR44eO0Pg5E: dmxsrv.reader: clnt nVuHMVFovCelZAxcMzn8 ReadCall err read unix /tmp/6.5840-heGIXvsWMrR44eO0Pg5E->@: read: connection reset by peer
+2026-11-09T06:52:50.2293787Z   ... Passed --  time 44.5s #peers 5 #RPCs  2376 #Ops    2
+2026-11-09T06:52:50.2535046Z --- PASS: TestFigure83C (45.17s)
+2026-11-09T06:52:50.2536145Z === RUN   TestUnreliableAgree3C
+2026-11-09T06:52:50.7788492Z Test (3C): unreliable agreement (unreliable network)...
+2026-11-09T06:52:53.7148540Z   ... Passed --  time  2.9s #peers 5 #RPCs  1288 #Ops  246
+2026-11-09T06:52:53.7394750Z --- PASS: TestUnreliableAgree3C (3.49s)
+2026-11-09T06:52:53.7395341Z === RUN   TestFigure8Unreliable3C
+2026-11-09T06:52:54.2659833Z Test (3C): Figure 8 (unreliable) (unreliable network)...
+2026-11-09T06:53:38.0836648Z   ... Passed --  time 43.8s #peers 5 #RPCs 14942 #Ops    2
+2026-11-09T06:53:38.2085648Z --- PASS: TestFigure8Unreliable3C (44.47s)
+2026-11-09T06:53:38.2086164Z === RUN   TestReliableChurn3C
+2026-11-09T06:53:38.7317915Z Test (3C): churn (reliable network)...
+2026-11-09T06:53:55.5143095Z   ... Passed --  time 16.8s #peers 5 #RPCs  5144 #Ops    1
+2026-11-09T06:53:55.5555373Z --- PASS: TestReliableChurn3C (17.35s)
+2026-11-09T06:53:55.5555936Z === RUN   TestUnreliableChurn3C
+2026-11-09T06:53:56.0795953Z Test (3C): unreliable churn (unreliable network)...
+2026-11-09T06:54:13.4876022Z   ... Passed --  time 17.4s #peers 5 #RPCs  4892 #Ops    1
+2026-11-09T06:54:13.5238826Z --- PASS: TestUnreliableChurn3C (17.97s)
+2026-11-09T06:54:13.5239943Z === RUN   TestSnapshotBasic3D
+2026-11-09T06:54:13.9385806Z Test (3D): snapshots basic (reliable network)...
+2026-11-09T06:54:16.5273069Z   ... Passed --  time  2.6s #peers 3 #RPCs   608 #Ops   31
+2026-11-09T06:54:16.5432917Z --- PASS: TestSnapshotBasic3D (3.02s)
+2026-11-09T06:54:16.5434056Z === RUN   TestSnapshotInstall3D
+2026-11-09T06:54:16.8581508Z Test (3D): install snapshots (disconnect) (reliable network)...
+2026-11-09T06:54:50.7245693Z   ... Passed --  time 33.9s #peers 3 #RPCs  2572 #Ops   91
+2026-11-09T06:54:50.7455182Z --- PASS: TestSnapshotInstall3D (34.20s)
+2026-11-09T06:54:50.7455958Z === RUN   TestSnapshotInstallUnreliable3D
+2026-11-09T06:54:51.0607557Z Test (3D): install snapshots (disconnect) (unreliable network)...
+2026-11-09T06:55:33.7976642Z   ... Passed --  time 42.7s #peers 3 #RPCs  3174 #Ops   91
+2026-11-09T06:55:33.8188945Z --- PASS: TestSnapshotInstallUnreliable3D (43.07s)
+2026-11-09T06:55:33.8189834Z === RUN   TestSnapshotInstallCrash3D
+2026-11-09T06:55:34.1328297Z Test (3D): install snapshots (crash) (reliable network)...
+2026-11-09T06:56:01.1448196Z   ... Passed --  time 27.0s #peers 3 #RPCs  1894 #Ops   91
+2026-11-09T06:56:01.1586896Z --- PASS: TestSnapshotInstallCrash3D (27.34s)
+2026-11-09T06:56:01.1589455Z === RUN   TestSnapshotInstallUnCrash3D
+2026-11-09T06:56:01.4731364Z Test (3D): install snapshots (crash) (unreliable network)...
+2026-11-09T06:56:33.1273993Z   ... Passed --  time 31.7s #peers 3 #RPCs  2054 #Ops   91
+2026-11-09T06:56:33.1432595Z --- PASS: TestSnapshotInstallUnCrash3D (31.98s)
+2026-11-09T06:56:33.1433445Z === RUN   TestSnapshotAllCrash3D
+2026-11-09T06:56:33.4571653Z Test (3D): crash and restart all servers (unreliable network)...
+2026-11-09T06:56:41.0604552Z   ... Passed --  time  7.6s #peers 3 #RPCs   402 #Ops   60
+2026-11-09T06:56:41.0723195Z --- PASS: TestSnapshotAllCrash3D (7.93s)
+2026-11-09T06:56:41.0724110Z === RUN   TestSnapshotInit3D
+2026-11-09T06:56:41.4868349Z Test (3D): snapshot initialization after crash (unreliable network)...
+2026-11-09T06:56:43.8531860Z   ... Passed --  time  2.4s #peers 3 #RPCs   104 #Ops   14
+2026-11-09T06:56:43.8656832Z --- PASS: TestSnapshotInit3D (2.79s)
+2026-11-09T06:56:43.8657343Z PASS
+2026-11-09T06:56:44.9007028Z ok  	6.5840/raft1	355.234s
+2026-11-09T06:56:44.9295705Z ##[group]Run actions/upload-artifact@v4
+2026-11-09T06:56:44.9296011Z with:
+2026-11-09T06:56:44.9296205Z   name: raft-results
+2026-11-09T06:56:44.9296434Z   path: src/raft1/*.go
+2026-11-09T06:56:44.9296665Z   if-no-files-found: warn
+2026-11-09T06:56:44.9296899Z   compression-level: 6
+2026-11-09T06:56:44.9297110Z   overwrite: false
+2026-11-09T06:56:44.9297321Z   include-hidden-files: false
+2026-11-09T06:56:44.9297562Z ##[endgroup]
+2026-11-09T06:56:45.1067184Z (node:6994) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-09T06:56:45.1068548Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-09T06:56:45.1193184Z With the provided path, there will be 6 files uploaded
+2026-11-09T06:56:45.1194295Z Artifact name is valid!
+2026-11-09T06:56:45.1199123Z Root directory input is valid!
+2026-11-09T06:56:45.3871516Z Beginning upload of artifact content to blob storage
+2026-11-09T06:56:45.4180306Z (node:6994) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-11-09T06:56:45.5793070Z Uploaded bytes 20760
+2026-11-09T06:56:45.6189577Z Finished uploading artifact content to blob storage!
+2026-11-09T06:56:45.6190906Z SHA256 digest of uploaded artifact zip is c6023f6e5ce580a3224d92b9860c4b854e91590359e686900d98eecbcfc85f4f
+2026-11-09T06:56:45.6192977Z Finalizing artifact upload
+2026-11-09T06:56:46.0645505Z Artifact raft-results.zip successfully finalized. Artifact ID 13655730590
+2026-11-09T06:56:46.0646853Z Artifact raft-results has been successfully uploaded! Final size is 20760 bytes. Artifact ID is 13655730590
+2026-11-09T06:56:46.0653589Z Artifact download URL: https://github.com/edidada/mit-65840-labs-2026/actions/runs/42575526679/artifacts/13655730590
+2026-11-09T06:56:46.0852268Z Post job cleanup.
+2026-11-09T06:56:46.2111666Z (node:7006) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-09T06:56:46.2112931Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-09T06:56:46.2187975Z [command]/opt/hostedtoolcache/go/1.22.12/x64/bin/go env GOMODCACHE
+2026-11-09T06:56:46.2238885Z [command]/opt/hostedtoolcache/go/1.22.12/x64/bin/go env GOCACHE
+2026-11-09T06:56:46.2300037Z /home/runner/go/pkg/mod
+2026-11-09T06:56:46.2330268Z /home/runner/.cache/go-build
+2026-11-09T06:56:46.2339966Z Primary key was not generated. Please check the log messages above for more errors or information
+2026-11-09T06:56:46.2555080Z Post job cleanup.
+2026-11-09T06:56:46.3494646Z [command]/usr/bin/git version
+2026-11-09T06:56:46.3562602Z git version 2.56.0
+2026-11-09T06:56:46.3612347Z Temporarily overriding HOME='/home/runner/work/_temp/606d068d-eb63-4816-aa17-629d6ed046a6' before making global git config changes
+2026-11-09T06:56:46.3614036Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-09T06:56:46.3618304Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/mit-65840-labs-2026/mit-65840-labs-2026
+2026-11-09T06:56:46.3701598Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-09T06:56:46.3785241Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-09T06:56:46.4024389Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-09T06:56:46.4065019Z http.https://github.com/.extraheader
+2026-11-09T06:56:46.4079311Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-11-09T06:56:46.4125551Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-09T06:56:46.4443194Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-09T06:56:46.4495529Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-09T06:56:46.4897788Z Cleaning up orphan processes
+2026-11-09T06:56:46.5234000Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-go@v5, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
