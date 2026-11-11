@@ -2,6 +2,20 @@
 
 ## 最新恢复断点（2026-11-11；优先于下方历史快照）
 
+### CS61B Project 4A（2026-11-11；公开测试、HTTP和原始前端通过）
+
+- Ruby仓库仍跳过。worktree `D:\develops\git\github\java\cs61b-proj4a`，fork `edidada/cs61b-fa26`，独立分支 `edidada/proj4a`，最终提交 `f6a8d31c629018ca91e0f8195047b872efa0a21e` 已推送。
+- `.github/workflows/proj4a.yml` Actions https://github.com/edidada/cs61b-fa26/actions/runs/43032435525 最终success；Maven/Gradle各9项（原始TimeSeries2、NGramMap3均未改，补充4）。原HistoryTextHandlerTest全注释，另执行其示例并标为补充，不冒充原测试运行。
+- 实现TimeSeries全部接口、NGramMap全部接口/防御性复制、HistoryTextHandler、HistoryHandler、Main真实服务接线；真实14377词数据加载约3秒，精确文本JSON、新行、800x600图像均通过。远程Chromium141.0.7390.37实际点击原HTML按钮，文本及图显隐、图像解码、缺失词、无脚本错误通过，图表截图已查看。本地未编译运行实验。
+- 官方最近proj4a更新96c0c628a3907699e1bac1602c841f9bb2bb0ae8（2026-10-07），21个starter文件blob与基线b428f86全部一致，2026-11-11复核。运行依赖38个jar按library-fa26 7d9a380f逐blob固定。
+- 新脚本均在实验仓库：scripts/fetch_proj4a.sh（依赖/数据），scripts/verify_proj4a_http.sh（服务器及HTTP），scripts/verify_proj4a_browser.cjs（远程原始前端验收）。没有新增Python文件。
+- 官方Fall26页面目前链接名为cs61b_sp26_ngrams_data.zip的Drive包149_H-aFsKjVa0IwX4-mnMnJc82G465SG；实际SHA256为6a387e1288de83a9c1a80f416f6a604fe093308e8cd08d8206041af84c438f58，两构建一致，未提交大数据。数据/各CSV哈希永久保存结果JSON。
+- 首轮0e9128a/run43031902080的HTTP探针误用小文件期望，已修正为原始大CSV独立oracle；中间c5c3f31/run43032154259两构建通过，最终f6a8d31另加浏览器验收全部通过。不要把首次失败当成最新结论。
+- 永久证据：courses/lab-reports/CS61B-proj4a-results.json及CS61B-proj4a-browser-{chart,text}.png；报告实验仓库reports/proj4a.md；本机artifact D:\temp\cs61b-proj4a-43032435525。
+- 跨机：clone git@github.com:edidada/cs61b-fa26.git，git switch --track origin/edidada/proj4a；gh run download 43032435525 -R edidada/cs61b-fa26。CI workflow_dispatch可复现。私有Gradescope/style仍未验收；公开自学实现不作为独立课堂提交。
+- 后续继续Project4B设计/4C/4D实现及其余课程（官方主页也出现HW07/Lab11，后续应先拉取最新starter）。本次同仓库推进不改变20门待确认来源计数，整项长任务保持active。
+
+
 ### CS61B Project 2 Extra（2026-11-11，数值/音频文件已验证）
 
 - Ruby 仓库继续跳过。
