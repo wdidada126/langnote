@@ -2,10 +2,10 @@
   "lab": "hw05-public",
   "repository": "edidada/cs61b-fa26",
   "branch": "edidada/hw05-independent",
-  "commit": "8cf1611d1b6dead8702f5d420a9f057b8b972ed0",
-  "run_url": "https://github.com/edidada/cs61b-fa26/actions/runs/43027681260",
-  "report": "https://github.com/edidada/cs61b-fa26/blob/8cf1611d1b6dead8702f5d420a9f057b8b972ed0/reports/hw05.md",
-  "status": "独立分支/YAML；Maven/Gradle各原JUnit4 12项+补充2项通过，Vintage真实发现原测试；修复null值删除/有序keySet，10000步TreeMap差分通过；交互计时实验/私有grader未验收",
+  "commit": "b6d35737cbe934a36be30e461eebaf1e1db14754",
+  "run_url": "https://github.com/edidada/cs61b-fa26/actions/runs/43028000495",
+  "report": "https://github.com/edidada/cs61b-fa26/blob/b6d35737cbe934a36be30e461eebaf1e1db14754/reports/hw05.md",
+  "status": "独立分支/YAML，Maven/Gradle各原JUnit4 12+补充2通过；原交互计时程序L=8、N=1000/5000/10000两构建均完成，4种Map无异常；计时为非固定种子单轮观察非稳定排名，私有grader未运行",
   "evidence": "courses/lab-reports/CS61B-hw05-results.json",
   "suites": [
     {
@@ -14,7 +14,7 @@
         "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd",
         "version": "3.0.2",
         "name": "BSTMapOracleTest",
-        "time": "0.225",
+        "time": "0.294",
         "tests": "2",
         "errors": "0",
         "skipped": "0",
@@ -24,12 +24,12 @@
         {
           "name": "nullValueMappingCanBeRemoved",
           "classname": "BSTMapOracleTest",
-          "time": "0.012"
+          "time": "0.013"
         },
         {
           "name": "mixedOperationsMatchTreeMap",
           "classname": "BSTMapOracleTest",
-          "time": "0.2"
+          "time": "0.268"
         }
       ]
     },
@@ -39,7 +39,7 @@
         "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd",
         "version": "3.0.2",
         "name": "TestBSTMap",
-        "time": "0.015",
+        "time": "0.017",
         "tests": "8",
         "errors": "0",
         "skipped": "0",
@@ -54,7 +54,7 @@
         {
           "name": "sanityGenericsTest",
           "classname": "TestBSTMap",
-          "time": "0.0"
+          "time": "0.001"
         },
         {
           "name": "sanityPutTest",
@@ -69,7 +69,7 @@
         {
           "name": "containsKeyNullTest",
           "classname": "TestBSTMap",
-          "time": "0.0"
+          "time": "0.001"
         },
         {
           "name": "sanityContainsKeyTest",
@@ -84,7 +84,7 @@
         {
           "name": "treeTest",
           "classname": "TestBSTMap",
-          "time": "0.0"
+          "time": "0.001"
         }
       ]
     },
@@ -94,7 +94,7 @@
         "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd",
         "version": "3.0.2",
         "name": "TestBSTMapExtra",
-        "time": "0.034",
+        "time": "0.035",
         "tests": "4",
         "errors": "0",
         "skipped": "0",
@@ -109,12 +109,12 @@
         {
           "name": "testRemoveRoot",
           "classname": "TestBSTMapExtra",
-          "time": "0.001"
+          "time": "0.0"
         },
         {
           "name": "sanityKeySetTest",
           "classname": "TestBSTMapExtra",
-          "time": "0.011"
+          "time": "0.012"
         },
         {
           "name": "testRemoveRootEdge",
@@ -131,20 +131,20 @@
         "skipped": "0",
         "failures": "0",
         "errors": "0",
-        "timestamp": "2026-11-11T13:17:29.404Z",
+        "timestamp": "2026-11-11T13:19:24.311Z",
         "hostname": "runnervm7aw5e",
-        "time": "0.195"
+        "time": "0.193"
       },
       "cases": [
         {
           "name": "nullValueMappingCanBeRemoved()",
           "classname": "BSTMapOracleTest",
-          "time": "0.008"
+          "time": "0.009"
         },
         {
           "name": "mixedOperationsMatchTreeMap()",
           "classname": "BSTMapOracleTest",
-          "time": "0.186"
+          "time": "0.184"
         }
       ]
     },
@@ -156,9 +156,9 @@
         "skipped": "0",
         "failures": "0",
         "errors": "0",
-        "timestamp": "2026-11-11T13:17:29.344Z",
+        "timestamp": "2026-11-11T13:19:24.250Z",
         "hostname": "runnervm7aw5e",
-        "time": "0.022"
+        "time": "0.021"
       },
       "cases": [
         {
@@ -179,7 +179,7 @@
         {
           "name": "sanityGetTest",
           "classname": "TestBSTMap",
-          "time": "0.001"
+          "time": "0.0"
         },
         {
           "name": "containsKeyNullTest",
@@ -189,7 +189,7 @@
         {
           "name": "sanityContainsKeyTest",
           "classname": "TestBSTMap",
-          "time": "0.001"
+          "time": "0.0"
         },
         {
           "name": "sanitySizeTest",
@@ -211,9 +211,9 @@
         "skipped": "0",
         "failures": "0",
         "errors": "0",
-        "timestamp": "2026-11-11T13:17:29.367Z",
+        "timestamp": "2026-11-11T13:19:24.272Z",
         "hostname": "runnervm7aw5e",
-        "time": "0.007"
+        "time": "0.008"
       },
       "cases": [
         {
@@ -224,12 +224,12 @@
         {
           "name": "testRemoveRoot",
           "classname": "TestBSTMapExtra",
-          "time": "0.0"
+          "time": "0.001"
         },
         {
           "name": "sanityKeySetTest",
           "classname": "TestBSTMapExtra",
-          "time": "0.005"
+          "time": "0.006"
         },
         {
           "name": "testRemoveRootEdge",
@@ -239,10 +239,26 @@
       ]
     }
   ],
-  "starter_commit": "b428f862f54f2a52b8aa48285a0b018e6bc21ac2",
   "local_execution": "none; static inspection only",
+  "timing": {
+    "hw05-gradle\\timing\\environment.txt": "openjdk version \"17.0.21\" 2026-10-20\nOpenJDK Runtime Environment Temurin-17.0.21+9 (build 17.0.21+9)\nOpenJDK 64-Bit Server VM Temurin-17.0.21+9 (build 17.0.21+9, mixed mode, sharing)\nLinux runnervm7aw5e 7.0.0-1017-azure #17~24.04.1-Ubuntu SMP PREEMPT Thu Sep 24 18:46:57 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux\n",
+    "hw05-gradle\\timing\\input-1000.txt": "8\n1000\nn\n",
+    "hw05-gradle\\timing\\input-10000.txt": "8\n10000\nn\n",
+    "hw05-gradle\\timing\\input-5000.txt": "8\n5000\nn\n",
+    "hw05-gradle\\timing\\result.txt": "PASS: original interactive timing driver completed N=1000,5000,10000 L=8 for four maps\n",
+    "hw05-gradle\\timing\\timing-1000.txt": "This program inserts random Strings of length L into different types of maps as <String, Integer> pairs.\nPlease enter desired length of each string: \nEnter # strings to insert into the maps: class ULLMap: 0.01 sec\nclass BSTMap: 0.00 sec\nJava's Built-in TreeMap: 0.00 sec\nJava's Built-in HashMap: 0.00 sec\nWould you like to try more timed-tests? (y/n)",
+    "hw05-gradle\\timing\\timing-10000.txt": "This program inserts random Strings of length L into different types of maps as <String, Integer> pairs.\nPlease enter desired length of each string: \nEnter # strings to insert into the maps: class ULLMap: 0.16 sec\nclass BSTMap: 0.01 sec\nJava's Built-in TreeMap: 0.01 sec\nJava's Built-in HashMap: 0.00 sec\nWould you like to try more timed-tests? (y/n)",
+    "hw05-gradle\\timing\\timing-5000.txt": "This program inserts random Strings of length L into different types of maps as <String, Integer> pairs.\nPlease enter desired length of each string: \nEnter # strings to insert into the maps: class ULLMap: 0.04 sec\nclass BSTMap: 0.00 sec\nJava's Built-in TreeMap: 0.00 sec\nJava's Built-in HashMap: 0.00 sec\nWould you like to try more timed-tests? (y/n)",
+    "hw05-maven\\timing\\environment.txt": "openjdk version \"17.0.21\" 2026-10-20\nOpenJDK Runtime Environment Temurin-17.0.21+9 (build 17.0.21+9)\nOpenJDK 64-Bit Server VM Temurin-17.0.21+9 (build 17.0.21+9, mixed mode, sharing)\nLinux runnervm7aw5e 7.0.0-1017-azure #17~24.04.1-Ubuntu SMP PREEMPT Thu Sep 24 18:46:57 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux\n",
+    "hw05-maven\\timing\\input-1000.txt": "8\n1000\nn\n",
+    "hw05-maven\\timing\\input-10000.txt": "8\n10000\nn\n",
+    "hw05-maven\\timing\\input-5000.txt": "8\n5000\nn\n",
+    "hw05-maven\\timing\\result.txt": "PASS: original interactive timing driver completed N=1000,5000,10000 L=8 for four maps\n",
+    "hw05-maven\\timing\\timing-1000.txt": "This program inserts random Strings of length L into different types of maps as <String, Integer> pairs.\nPlease enter desired length of each string: \nEnter # strings to insert into the maps: class ULLMap: 0.01 sec\nclass BSTMap: 0.00 sec\nJava's Built-in TreeMap: 0.00 sec\nJava's Built-in HashMap: 0.00 sec\nWould you like to try more timed-tests? (y/n)",
+    "hw05-maven\\timing\\timing-10000.txt": "This program inserts random Strings of length L into different types of maps as <String, Integer> pairs.\nPlease enter desired length of each string: \nEnter # strings to insert into the maps: class ULLMap: 0.22 sec\nclass BSTMap: 0.01 sec\nJava's Built-in TreeMap: 0.01 sec\nJava's Built-in HashMap: 0.01 sec\nWould you like to try more timed-tests? (y/n)",
+    "hw05-maven\\timing\\timing-5000.txt": "This program inserts random Strings of length L into different types of maps as <String, Integer> pairs.\nPlease enter desired length of each string: \nEnter # strings to insert into the maps: class ULLMap: 0.06 sec\nclass BSTMap: 0.01 sec\nJava's Built-in TreeMap: 0.01 sec\nJava's Built-in HashMap: 0.00 sec\nWould you like to try more timed-tests? (y/n)"
+  },
   "remaining": [
-    "Interactive InsertRandomSpeedTest measurements",
     "Private grader",
     "Other course projects"
   ]
