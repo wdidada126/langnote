@@ -7718,9 +7718,11 @@
       "source_resolution": {
         "status": "identified-authenticated-course-distribution",
         "evidence": "https://deeplearning.cs.cmu.edu/F26/pages/general_logistics.html",
-        "verified_at": "2026-11-06"
+        "verified_at": "2026-11-11",
+        "audit": "courses/lab-reports/CMU11785-20261111-source-audit.json",
+        "note": "F26动态作业页混有S26/S25 Autolab标识；HW3P2 starter Canvas匿名请求重定向CMU SAML登录，未取得公开starter。"
       },
-      "repository_note": "2026-11-06重新核实Fall2026官网动态加载的general_logistics与syllabus，内容哈希未变。HW3P2 PyTorch starter和JAX handout分别指向Canvas文件14983536/14994614，匿名访问均跳转CMU SSO；Hohum为课程身份/邀请渠道。尚无可匿名取得的当期完整starter，不把旧期材料、辅助仓库或学生答案替代。",
+      "repository_note": "2026-11-11复核F26动态general_logistics作业区；期次混用，不能把旧Autolab材料算当期starter。HW3P2 PyTorch Starter Notebook匿名请求跳转CMU登录；实验仍未实现。",
       "source_audit_reports": [
         "courses/lab-reports/CMU11785-F26-source-audit.md"
       ]
