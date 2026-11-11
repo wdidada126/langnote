@@ -2,6 +2,8 @@
 
 ## 最新恢复断点（2026-11-11；优先于下方历史快照）
 
+- 用户最新范围约束：Ruby语言仓库先跳过，不新增实现、CI运行或修改；保留既有结果与未完成记录。继续其他语言课程，此项不表示Ruby实验完成。
+
 - Checkpoint7最新提交444c00352e3401f8c6f75d5afceed23587b08ccd，run43024227566在远端构建中（job130534725803）；创意明信片服务已实现，原单机1MiB双向传输/抓包加明信片精确回复比较，普通及sanitized各跑一遍。前一版64f87ad/run43024020870也尚在构建，验收以444c003最终提交为准。下一步gh run view 43024227566，失败取日志修复，成功下载cs144-check7-results核对JUnit/两份result.txt/PCAP再登记；目前仍pending，不把创意代码存在视为运行通过。
 
 - Checkpoint7进行中：edidada/check7，64f87addc2d8d6faffa019755fcaae6865e44961，官方starter003e3dd6ab925772370e0e7f026b64de51450f22；独立check7.yml及scripts/check7_internet.sh已推送，双向1MiB文件/ARP及SYN抓包/普通与sanitized应用的远端验证待结论。通过gh run list --repo edidada/cs144-imp --branch edidada/check7定位最终SHA运行，不能把旧SHA结果当新SHA验收。单元回归排除需要TUN的t_webget；本分支使用UDP封装以太网，不依赖TUN。创意项目/真实三人和更大网络未实现。
