@@ -2,6 +2,20 @@
 
 ## 最新恢复断点（2026-11-11；优先于下方历史快照）
 
+### CS61B WordNet 4B/4C/4D（2026-11-11；分别记录设计与功能范围）
+
+- Ruby继续跳过；本地未编译或运行实验；无新增Python文件。以下三个独立分支/YAML都在fork `edidada/cs61b-fa26`，均已推送并核对远端HEAD。
+- 4B worktree `D:\develops\git\github\java\cs61b-proj4b`，`edidada/proj4b`，`6d9d507678ab8e13d349492f69ec30e1f19598a8`，reports/proj4b-design.md，独立proj4b.yml。run https://github.com/edidada/cs61b-fa26/actions/runs/43034017630 success只表示归档；下载artifact Git blob=9a3d86ecd2d3864d266b733cbaf6c9a354de3949与提交一致。覆盖Overview/Data/Components/请求Mermaid时序/复杂度/实际size16与EECS小文件追踪。私有Checkpoint概念题、人工设计评阅未完成；Markdown不冒充约4页PDF课堂提交，放pending_lab_results。
+- 4C worktree `D:\develops\git\github\java\cs61b-proj4c`，`edidada/proj4c`，`fc71ff22c87428640fbc1d258bd547c898a06fd7`，run https://github.com/edidada/cs61b-fa26/actions/runs/43035379125 success。原2项不改+补充4项每构建6/6；自写图/节点遍历/词投影/多词词集合交集，40随机图Floyd-Warshall oracle、20000深链和环、跨义陷阱、真实82191图、4组HTTP和原HTML Chromium通过。仅k=0。报告reports/proj4c.md。
+- 4C原run43033717303的Maven失败为apt字体安装azure.archive.ubuntu.com DNS故障（Gradle成功）；最终仅下载固定Chromium，复用runner系统库，实际浏览器启动断言通过，不跳过浏览器。最新官方proj4cd路径更新ace398e80af1a004639110b76ba14011610e6a1e（2026-10-21）15个文件与基线b428f86逐blob一致，11月11日复核。
+- 4D worktree `D:\develops\git\github\java\cs61b-proj4d`，`edidada/proj4d`，`a32044375a975ebbc2373aa149d410e1f785a3ad`，run https://github.com/edidada/cs61b-fa26/actions/runs/43035525213 success，两构建各9/9（原2+补充7）。先交集后累计原次数排名，过滤零和缺失、超k只取已有项、最后字母序，long矩阵200组独立oracle/EECS超int次数/food-cake官方案例通过。核心前一b374eab/run43035391768亦成功，最终新增可选Hypohist与4A History图文整合。
+- 4D五路由hyponyms/history/historytext/hypohist/hypohisttext，实际Chromium五按钮图文/显隐/缺失词/无页面错误通过；已查看Hypohist五条词频曲线截图。工厂词频同步懒加载一次，Main一次建索引共享。报告reports/proj4d.md。
+- 远程复现脚本：scripts/fetch_proj4c.sh、scripts/verify_proj4c_http.sh、scripts/verify_proj4c_browser.cjs，4D另有verify_proj4d_http.sh与verify_proj4d_browser.cjs。38固定官方运行jar blob校验；官方Fall26链接实际sp26 WordNet包1h4GKpQKd51v41vq3dhwR4gWHdiyHWBGF，SHA256=924ddd500ac4c93360801ac2e1ab5ce5e07bb42f8ef0fe606ff243f53915b327；完整大数据不提交Git，小输入随artifact保存。
+- 永久证据courses/lab-reports/CS61B-proj4b-design-results.json、CS61B-proj4c-results.json、CS61B-proj4d-results.json及截图。本机artifact D:\temp\cs61b-proj4c-43035379125、cs61b-proj4d-43035525213、cs61b-proj4b-43034017630。
+- 跨机clone git@github.com:edidada/cs61b-fa26.git；分别git switch --track origin/edidada/proj4b、proj4c、proj4d（使用完整origin/edidada/分支名）；gh run download <上述run> -R edidada/cs61b-fa26，独立workflow_dispatch可复现。
+- 私有Gradescope、style检查、4B概念题/评阅仍待，初始Hello教学占位没有单独运行；公开自学Codex辅助代码不向独立作业系统提交。整体长任务仍active，20门来源待确认计数不因同仓库实验改变。下一步拉取最新CS61B starter核实HW07/Lab11/Project0/后续项目，或推进其他非Ruby课程。
+
+
 ### CS61B Project 4A（2026-11-11；公开测试、HTTP和原始前端通过）
 
 - Ruby仓库仍跳过。worktree `D:\develops\git\github\java\cs61b-proj4a`，fork `edidada/cs61b-fa26`，独立分支 `edidada/proj4a`，最终提交 `f6a8d31c629018ca91e0f8195047b872efa0a21e` 已推送。

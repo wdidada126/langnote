@@ -1,0 +1,323 @@
+{
+  "lab": "proj4d-public",
+  "repository": "edidada/cs61b-fa26",
+  "branch": "edidada/proj4d",
+  "commit": "a32044375a975ebbc2373aa149d410e1f785a3ad",
+  "run_url": "https://github.com/edidada/cs61b-fa26/actions/runs/43035525213",
+  "report": "https://github.com/edidada/cs61b-fa26/blob/a32044375a975ebbc2373aa149d410e1f785a3ad/reports/proj4d.md",
+  "status": "Maven/Gradle各原2+补充7项通过；long计数oracle/EECS超int计数/完整数据food-cake排名通过；真实HTTP与Chromium五按钮含可选Hypohist图文通过；私有grader/style未验收",
+  "evidence": "courses/lab-reports/CS61B-proj4d-results.json",
+  "suites": [
+    {
+      "file": "proj4d-maven\\target\\surefire-reports\\TEST-RankedHyponymsTest.xml",
+      "suite": {
+        "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd",
+        "version": "3.0.2",
+        "name": "RankedHyponymsTest",
+        "time": "4.786",
+        "tests": "3",
+        "errors": "0",
+        "skipped": "0",
+        "failures": "0"
+      },
+      "cases": [
+        {
+          "name": "rawCountsNotWeightsAndIntersectionBeforeTopK",
+          "classname": "RankedHyponymsTest",
+          "time": "0.2"
+        },
+        {
+          "name": "randomizedRankingAgainstPrimitiveMatrixOracle",
+          "classname": "RankedHyponymsTest",
+          "time": "0.058"
+        },
+        {
+          "name": "officialEecsWideCountsAndFullDatasetExample",
+          "classname": "RankedHyponymsTest",
+          "time": "4.504"
+        }
+      ]
+    },
+    {
+      "file": "proj4d-maven\\target\\surefire-reports\\TEST-TestMultiWordK0Hyponyms.xml",
+      "suite": {
+        "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd",
+        "version": "3.0.2",
+        "name": "TestMultiWordK0Hyponyms",
+        "time": "0.006",
+        "tests": "1",
+        "errors": "0",
+        "skipped": "0",
+        "failures": "0"
+      },
+      "cases": [
+        {
+          "name": "testOccurrenceAndChangeK0",
+          "classname": "TestMultiWordK0Hyponyms",
+          "time": "0.003"
+        }
+      ]
+    },
+    {
+      "file": "proj4d-maven\\target\\surefire-reports\\TEST-TestOneWordK0Hyponyms.xml",
+      "suite": {
+        "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd",
+        "version": "3.0.2",
+        "name": "TestOneWordK0Hyponyms",
+        "time": "0.022",
+        "tests": "1",
+        "errors": "0",
+        "skipped": "0",
+        "failures": "0"
+      },
+      "cases": [
+        {
+          "name": "testActK0",
+          "classname": "TestOneWordK0Hyponyms",
+          "time": "0.017"
+        }
+      ]
+    },
+    {
+      "file": "proj4d-maven\\target\\surefire-reports\\TEST-WordNetOracleTest.xml",
+      "suite": {
+        "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd",
+        "version": "3.0.2",
+        "name": "WordNetOracleTest",
+        "time": "0.254",
+        "tests": "4",
+        "errors": "0",
+        "skipped": "0",
+        "failures": "0"
+      },
+      "cases": [
+        {
+          "name": "wordsNotNodeIntersectionAndNoCrossSenseJump",
+          "classname": "WordNetOracleTest",
+          "time": "0.003"
+        },
+        {
+          "name": "officialFullDatasetExamplesAndParsedOnce",
+          "classname": "WordNetOracleTest",
+          "time": "0.18"
+        },
+        {
+          "name": "iterativeGraphHandlesCyclesDeepChainsAndFreshResults",
+          "classname": "WordNetOracleTest",
+          "time": "0.012"
+        },
+        {
+          "name": "randomGraphsAgainstFloydWarshallOracle",
+          "classname": "WordNetOracleTest",
+          "time": "0.054"
+        }
+      ]
+    },
+    {
+      "file": "proj4d-gradle\\build\\test-results\\test\\TEST-RankedHyponymsTest.xml",
+      "suite": {
+        "name": "RankedHyponymsTest",
+        "tests": "3",
+        "skipped": "0",
+        "failures": "0",
+        "errors": "0",
+        "timestamp": "2026-11-11T14:08:45.623Z",
+        "hostname": "runnervm7aw5e",
+        "time": "7.441"
+      },
+      "cases": [
+        {
+          "name": "rawCountsNotWeightsAndIntersectionBeforeTopK()",
+          "classname": "RankedHyponymsTest",
+          "time": "0.115"
+        },
+        {
+          "name": "randomizedRankingAgainstPrimitiveMatrixOracle()",
+          "classname": "RankedHyponymsTest",
+          "time": "0.062"
+        },
+        {
+          "name": "officialEecsWideCountsAndFullDatasetExample()",
+          "classname": "RankedHyponymsTest",
+          "time": "7.262"
+        }
+      ]
+    },
+    {
+      "file": "proj4d-gradle\\build\\test-results\\test\\TEST-TestMultiWordK0Hyponyms.xml",
+      "suite": {
+        "name": "TestMultiWordK0Hyponyms",
+        "tests": "1",
+        "skipped": "0",
+        "failures": "0",
+        "errors": "0",
+        "timestamp": "2026-11-11T14:08:53.069Z",
+        "hostname": "runnervm7aw5e",
+        "time": "0.012"
+      },
+      "cases": [
+        {
+          "name": "testOccurrenceAndChangeK0()",
+          "classname": "TestMultiWordK0Hyponyms",
+          "time": "0.012"
+        }
+      ]
+    },
+    {
+      "file": "proj4d-gradle\\build\\test-results\\test\\TEST-TestOneWordK0Hyponyms.xml",
+      "suite": {
+        "name": "TestOneWordK0Hyponyms",
+        "tests": "1",
+        "skipped": "0",
+        "failures": "0",
+        "errors": "0",
+        "timestamp": "2026-11-11T14:08:53.084Z",
+        "hostname": "runnervm7aw5e",
+        "time": "0.002"
+      },
+      "cases": [
+        {
+          "name": "testActK0()",
+          "classname": "TestOneWordK0Hyponyms",
+          "time": "0.002"
+        }
+      ]
+    },
+    {
+      "file": "proj4d-gradle\\build\\test-results\\test\\TEST-WordNetOracleTest.xml",
+      "suite": {
+        "name": "WordNetOracleTest",
+        "tests": "4",
+        "skipped": "0",
+        "failures": "0",
+        "errors": "0",
+        "timestamp": "2026-11-11T14:08:53.088Z",
+        "hostname": "runnervm7aw5e",
+        "time": "0.404"
+      },
+      "cases": [
+        {
+          "name": "wordsNotNodeIntersectionAndNoCrossSenseJump()",
+          "classname": "WordNetOracleTest",
+          "time": "0.004"
+        },
+        {
+          "name": "officialFullDatasetExamplesAndParsedOnce()",
+          "classname": "WordNetOracleTest",
+          "time": "0.325"
+        },
+        {
+          "name": "iterativeGraphHandlesCyclesDeepChainsAndFreshResults()",
+          "classname": "WordNetOracleTest",
+          "time": "0.014"
+        },
+        {
+          "name": "randomGraphsAgainstFloydWarshallOracle()",
+          "classname": "WordNetOracleTest",
+          "time": "0.059"
+        }
+      ]
+    }
+  ],
+  "builds": {
+    "maven": {
+      "tests": 9,
+      "graph_load_seconds": 0.177287724,
+      "archive_sha256": "924ddd500ac4c93360801ac2e1ab5ce5e07bb42f8ef0fe606ff243f53915b327",
+      "data_sha256": [
+        "62ed8556e14805541959ddba7a30a7b2eb7ab2a38259784d94605bcb1c7ef022  proj4cd/data/word_history_eecs.csv",
+        "f7ba30042163066a8fa2b5d401a054e131d54b6eb53b4f8e0bf4527c13e1ce66  proj4cd/data/word_history_size10.csv",
+        "95213c6479b3aff668982230fa8b086c264f12341d10c6ba7edf76b7140b420a  proj4cd/data/word_history_size1291.csv",
+        "be661efadcef39812600e345413297d5ff4976d8deb0f3aac9efccdb36a44c71  proj4cd/data/word_history_size14377.csv",
+        "def051c2263e43bffc6334a62c798295d5b6f70cff4104e24af9a2daa5fb46d9  proj4cd/data/word_history_size25.csv",
+        "251bee1b105f6a55febcc0737a1385f0407265b39b0c71c016fe14b74bf4d68a  proj4cd/data/word_history_size3.csv",
+        "168e21208bc8ecddb3451397010b67fa0da264ac59ecd38adfc2bfb213ca585b  proj4cd/data/word_history_size4.csv",
+        "3cbdd0bf11e65dc8cd915bbd1b03dcc69bcc0e96727ae6768e8ab910cbd4ef9f  proj4cd/data/year_history.csv",
+        "80c8142499b244212ba583b3a31734baf68c65f9cd7570e2a8260d0e29cec478  proj4cd/data/README.txt",
+        "9851678997eb28b02247bf9afee159cf4196c627979802f4163445f4a9c5bbfd  proj4cd/data/hyponyms_eecs.txt",
+        "bc991720e7d7e9cf66f405fc101721d153bea8d2219facb7d02b01df042e6cb1  proj4cd/data/hyponyms_size10.txt",
+        "0500e820565e74ae2f9077a809a59f4a86e4adea967cf12ed3ef9cf84705d024  proj4cd/data/hyponyms_size1000.txt",
+        "f5d87f1cbdcdddce0a196ca10879cf2b2cf4dec7426883721386761cfb86d3c7  proj4cd/data/hyponyms_size11.txt",
+        "9467a501d2c866f0ccb0c7f8a8b159aea575186326a9a45543272519cad04a9c  proj4cd/data/hyponyms_size14.txt",
+        "572f30188bc300f7ddb112bcfba8e906bce94d4cf0ede267ff7f3987c414236e  proj4cd/data/hyponyms_size16.txt",
+        "e5a4fecb0ef476ad2b1ba57d288bd93d9774f60213ddd71fbd17b5fcd687b342  proj4cd/data/hyponyms_size25.txt",
+        "9b8c33cceb9c63935a52d5011736751a9dce9920802effb3c706e1a15989e83e  proj4cd/data/hyponyms_size82191.txt",
+        "8a0dd9ff6cc9d5a1455914187d99c6b8300285f474b6fd27d892c4ec9367ffdd  proj4cd/data/synsets_eecs.txt",
+        "020d78a3d2d2047de508fd52bf40658e5c40aaba62da9c6c1253c5cb23723718  proj4cd/data/synsets_size10.txt",
+        "fde4bbd0d8e6cf1c637d20905177491b4db01d3a1ecba60d5b764484ba0279c0  proj4cd/data/synsets_size1000.txt",
+        "c92b42fdcfed3af11dbf070f21a5c740c422cd44a4ba05bb188d5a13f78ed4b2  proj4cd/data/synsets_size11.txt",
+        "fa0ec99231a93113931557fb5fc9d66af75188ad1fb5620d5ca6174e4065b643  proj4cd/data/synsets_size14.txt",
+        "71906af1e008304efa0f1c10b34d81976522b5ed51e2888eab9b3d67d5df589f  proj4cd/data/synsets_size16.txt",
+        "57be0a169ace798f6cf3014c234fdb3e9a320639996267f383a9dc22e6e4db83  proj4cd/data/synsets_size25.txt",
+        "3ea2229ddbb7b9af143b60cfddb1503a4ad339fcacf8b93a34d46747ec6f7b9a  proj4cd/data/synsets_size82191.txt"
+      ],
+      "http": "food,cake&startYear=1950&endYear=1990&k=5: [cake, cookie, kiss, snap, wafer] PASS\nvideo,recording: [video, video_recording, videocassette, videotape] PASS\npastry,tart: [apple_tart, lobster_tart, quiche, quiche_Lorraine, tart, tartlet] PASS\nmissing-no-such-word: [] PASS\nvideo,recording,missing-no-such-word: [] PASS\n"
+    },
+    "gradle": {
+      "tests": 9,
+      "graph_load_seconds": 0.321501795,
+      "archive_sha256": "924ddd500ac4c93360801ac2e1ab5ce5e07bb42f8ef0fe606ff243f53915b327",
+      "data_sha256": [
+        "62ed8556e14805541959ddba7a30a7b2eb7ab2a38259784d94605bcb1c7ef022  proj4cd/data/word_history_eecs.csv",
+        "f7ba30042163066a8fa2b5d401a054e131d54b6eb53b4f8e0bf4527c13e1ce66  proj4cd/data/word_history_size10.csv",
+        "95213c6479b3aff668982230fa8b086c264f12341d10c6ba7edf76b7140b420a  proj4cd/data/word_history_size1291.csv",
+        "be661efadcef39812600e345413297d5ff4976d8deb0f3aac9efccdb36a44c71  proj4cd/data/word_history_size14377.csv",
+        "def051c2263e43bffc6334a62c798295d5b6f70cff4104e24af9a2daa5fb46d9  proj4cd/data/word_history_size25.csv",
+        "251bee1b105f6a55febcc0737a1385f0407265b39b0c71c016fe14b74bf4d68a  proj4cd/data/word_history_size3.csv",
+        "168e21208bc8ecddb3451397010b67fa0da264ac59ecd38adfc2bfb213ca585b  proj4cd/data/word_history_size4.csv",
+        "3cbdd0bf11e65dc8cd915bbd1b03dcc69bcc0e96727ae6768e8ab910cbd4ef9f  proj4cd/data/year_history.csv",
+        "80c8142499b244212ba583b3a31734baf68c65f9cd7570e2a8260d0e29cec478  proj4cd/data/README.txt",
+        "9851678997eb28b02247bf9afee159cf4196c627979802f4163445f4a9c5bbfd  proj4cd/data/hyponyms_eecs.txt",
+        "bc991720e7d7e9cf66f405fc101721d153bea8d2219facb7d02b01df042e6cb1  proj4cd/data/hyponyms_size10.txt",
+        "0500e820565e74ae2f9077a809a59f4a86e4adea967cf12ed3ef9cf84705d024  proj4cd/data/hyponyms_size1000.txt",
+        "f5d87f1cbdcdddce0a196ca10879cf2b2cf4dec7426883721386761cfb86d3c7  proj4cd/data/hyponyms_size11.txt",
+        "9467a501d2c866f0ccb0c7f8a8b159aea575186326a9a45543272519cad04a9c  proj4cd/data/hyponyms_size14.txt",
+        "572f30188bc300f7ddb112bcfba8e906bce94d4cf0ede267ff7f3987c414236e  proj4cd/data/hyponyms_size16.txt",
+        "e5a4fecb0ef476ad2b1ba57d288bd93d9774f60213ddd71fbd17b5fcd687b342  proj4cd/data/hyponyms_size25.txt",
+        "9b8c33cceb9c63935a52d5011736751a9dce9920802effb3c706e1a15989e83e  proj4cd/data/hyponyms_size82191.txt",
+        "8a0dd9ff6cc9d5a1455914187d99c6b8300285f474b6fd27d892c4ec9367ffdd  proj4cd/data/synsets_eecs.txt",
+        "020d78a3d2d2047de508fd52bf40658e5c40aaba62da9c6c1253c5cb23723718  proj4cd/data/synsets_size10.txt",
+        "fde4bbd0d8e6cf1c637d20905177491b4db01d3a1ecba60d5b764484ba0279c0  proj4cd/data/synsets_size1000.txt",
+        "c92b42fdcfed3af11dbf070f21a5c740c422cd44a4ba05bb188d5a13f78ed4b2  proj4cd/data/synsets_size11.txt",
+        "fa0ec99231a93113931557fb5fc9d66af75188ad1fb5620d5ca6174e4065b643  proj4cd/data/synsets_size14.txt",
+        "71906af1e008304efa0f1c10b34d81976522b5ed51e2888eab9b3d67d5df589f  proj4cd/data/synsets_size16.txt",
+        "57be0a169ace798f6cf3014c234fdb3e9a320639996267f383a9dc22e6e4db83  proj4cd/data/synsets_size25.txt",
+        "3ea2229ddbb7b9af143b60cfddb1503a4ad339fcacf8b93a34d46747ec6f7b9a  proj4cd/data/synsets_size82191.txt"
+      ],
+      "http": "food,cake&startYear=1950&endYear=1990&k=5: [cake, cookie, kiss, snap, wafer] PASS\nvideo,recording: [video, video_recording, videocassette, videotape] PASS\npastry,tart: [apple_tart, lobster_tart, quiche, quiche_Lorraine, tart, tartlet] PASS\nmissing-no-such-word: [] PASS\nvideo,recording,missing-no-such-word: [] PASS\n"
+    }
+  },
+  "scope_limits": [
+    "私有Gradescope/style未执行",
+    "4B私有Checkpoint与人工设计评阅未完成",
+    "初始Hello教学占位未单独执行",
+    "Chromium无头按钮流程不是所有浏览器/并发场景覆盖",
+    "公开自学Codex辅助实现不作为独立课堂提交；本地未编译运行实验"
+  ],
+  "ranking": "Intersect word sets first; sum raw counts in closed interval; remove zero; select descending count with lexical tie break; output lexical order",
+  "prior_core_run": {
+    "commit": "b374eabedd3af1650e1bd77b735f60dbabfe14a6",
+    "run_url": "https://github.com/edidada/cs61b-fa26/actions/runs/43035391768",
+    "conclusion": "success"
+  },
+  "browser": {
+    "browser": "141.0.7390.37",
+    "hypohistTextAndImage": true,
+    "historyTextAndImage": true,
+    "positiveK": true,
+    "multiWord": true,
+    "ignoresYearsAtK0": true,
+    "missingWord": true,
+    "pageErrors": [],
+    "screenshots": [
+      {
+        "path": "courses\\lab-reports\\CS61B-proj4d-browser-hypohist.png",
+        "visually_inspected": true
+      },
+      {
+        "path": "courses\\lab-reports\\CS61B-proj4d-browser-ranked-hyponyms.png",
+        "visually_inspected": true
+      }
+    ]
+  }
+}
