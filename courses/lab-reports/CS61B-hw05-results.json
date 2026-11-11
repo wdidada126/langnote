@@ -1,0 +1,265 @@
+{
+  "lab": "hw05-public",
+  "repository": "edidada/cs61b-fa26",
+  "branch": "edidada/hw05-independent",
+  "commit": "b6d35737cbe934a36be30e461eebaf1e1db14754",
+  "run_url": "https://github.com/edidada/cs61b-fa26/actions/runs/43028000495",
+  "report": "https://github.com/edidada/cs61b-fa26/blob/b6d35737cbe934a36be30e461eebaf1e1db14754/reports/hw05.md",
+  "status": "独立分支/YAML，Maven/Gradle各原JUnit4 12+补充2通过；原交互计时程序L=8、N=1000/5000/10000两构建均完成，4种Map无异常；计时为非固定种子单轮观察非稳定排名，私有grader未运行",
+  "evidence": "courses/lab-reports/CS61B-hw05-results.json",
+  "suites": [
+    {
+      "file": "hw05-maven\\target\\surefire-reports\\TEST-BSTMapOracleTest.xml",
+      "suite": {
+        "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd",
+        "version": "3.0.2",
+        "name": "BSTMapOracleTest",
+        "time": "0.294",
+        "tests": "2",
+        "errors": "0",
+        "skipped": "0",
+        "failures": "0"
+      },
+      "cases": [
+        {
+          "name": "nullValueMappingCanBeRemoved",
+          "classname": "BSTMapOracleTest",
+          "time": "0.013"
+        },
+        {
+          "name": "mixedOperationsMatchTreeMap",
+          "classname": "BSTMapOracleTest",
+          "time": "0.268"
+        }
+      ]
+    },
+    {
+      "file": "hw05-maven\\target\\surefire-reports\\TEST-TestBSTMap.xml",
+      "suite": {
+        "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd",
+        "version": "3.0.2",
+        "name": "TestBSTMap",
+        "time": "0.017",
+        "tests": "8",
+        "errors": "0",
+        "skipped": "0",
+        "failures": "0"
+      },
+      "cases": [
+        {
+          "name": "sanityClearTest",
+          "classname": "TestBSTMap",
+          "time": "0.008"
+        },
+        {
+          "name": "sanityGenericsTest",
+          "classname": "TestBSTMap",
+          "time": "0.001"
+        },
+        {
+          "name": "sanityPutTest",
+          "classname": "TestBSTMap",
+          "time": "0.001"
+        },
+        {
+          "name": "sanityGetTest",
+          "classname": "TestBSTMap",
+          "time": "0.001"
+        },
+        {
+          "name": "containsKeyNullTest",
+          "classname": "TestBSTMap",
+          "time": "0.001"
+        },
+        {
+          "name": "sanityContainsKeyTest",
+          "classname": "TestBSTMap",
+          "time": "0.0"
+        },
+        {
+          "name": "sanitySizeTest",
+          "classname": "TestBSTMap",
+          "time": "0.001"
+        },
+        {
+          "name": "treeTest",
+          "classname": "TestBSTMap",
+          "time": "0.001"
+        }
+      ]
+    },
+    {
+      "file": "hw05-maven\\target\\surefire-reports\\TEST-TestBSTMapExtra.xml",
+      "suite": {
+        "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd",
+        "version": "3.0.2",
+        "name": "TestBSTMapExtra",
+        "time": "0.035",
+        "tests": "4",
+        "errors": "0",
+        "skipped": "0",
+        "failures": "0"
+      },
+      "cases": [
+        {
+          "name": "testRemoveThreeCases",
+          "classname": "TestBSTMapExtra",
+          "time": "0.012"
+        },
+        {
+          "name": "testRemoveRoot",
+          "classname": "TestBSTMapExtra",
+          "time": "0.0"
+        },
+        {
+          "name": "sanityKeySetTest",
+          "classname": "TestBSTMapExtra",
+          "time": "0.012"
+        },
+        {
+          "name": "testRemoveRootEdge",
+          "classname": "TestBSTMapExtra",
+          "time": "0.001"
+        }
+      ]
+    },
+    {
+      "file": "hw05-gradle\\build\\test-results\\test\\TEST-BSTMapOracleTest.xml",
+      "suite": {
+        "name": "BSTMapOracleTest",
+        "tests": "2",
+        "skipped": "0",
+        "failures": "0",
+        "errors": "0",
+        "timestamp": "2026-11-11T13:19:24.311Z",
+        "hostname": "runnervm7aw5e",
+        "time": "0.193"
+      },
+      "cases": [
+        {
+          "name": "nullValueMappingCanBeRemoved()",
+          "classname": "BSTMapOracleTest",
+          "time": "0.009"
+        },
+        {
+          "name": "mixedOperationsMatchTreeMap()",
+          "classname": "BSTMapOracleTest",
+          "time": "0.184"
+        }
+      ]
+    },
+    {
+      "file": "hw05-gradle\\build\\test-results\\test\\TEST-TestBSTMap.xml",
+      "suite": {
+        "name": "TestBSTMap",
+        "tests": "8",
+        "skipped": "0",
+        "failures": "0",
+        "errors": "0",
+        "timestamp": "2026-11-11T13:19:24.250Z",
+        "hostname": "runnervm7aw5e",
+        "time": "0.021"
+      },
+      "cases": [
+        {
+          "name": "sanityClearTest",
+          "classname": "TestBSTMap",
+          "time": "0.017"
+        },
+        {
+          "name": "sanityGenericsTest",
+          "classname": "TestBSTMap",
+          "time": "0.0"
+        },
+        {
+          "name": "sanityPutTest",
+          "classname": "TestBSTMap",
+          "time": "0.0"
+        },
+        {
+          "name": "sanityGetTest",
+          "classname": "TestBSTMap",
+          "time": "0.0"
+        },
+        {
+          "name": "containsKeyNullTest",
+          "classname": "TestBSTMap",
+          "time": "0.0"
+        },
+        {
+          "name": "sanityContainsKeyTest",
+          "classname": "TestBSTMap",
+          "time": "0.0"
+        },
+        {
+          "name": "sanitySizeTest",
+          "classname": "TestBSTMap",
+          "time": "0.001"
+        },
+        {
+          "name": "treeTest",
+          "classname": "TestBSTMap",
+          "time": "0.001"
+        }
+      ]
+    },
+    {
+      "file": "hw05-gradle\\build\\test-results\\test\\TEST-TestBSTMapExtra.xml",
+      "suite": {
+        "name": "TestBSTMapExtra",
+        "tests": "4",
+        "skipped": "0",
+        "failures": "0",
+        "errors": "0",
+        "timestamp": "2026-11-11T13:19:24.272Z",
+        "hostname": "runnervm7aw5e",
+        "time": "0.008"
+      },
+      "cases": [
+        {
+          "name": "testRemoveThreeCases",
+          "classname": "TestBSTMapExtra",
+          "time": "0.0"
+        },
+        {
+          "name": "testRemoveRoot",
+          "classname": "TestBSTMapExtra",
+          "time": "0.001"
+        },
+        {
+          "name": "sanityKeySetTest",
+          "classname": "TestBSTMapExtra",
+          "time": "0.006"
+        },
+        {
+          "name": "testRemoveRootEdge",
+          "classname": "TestBSTMapExtra",
+          "time": "0.001"
+        }
+      ]
+    }
+  ],
+  "local_execution": "none; static inspection only",
+  "timing": {
+    "hw05-gradle\\timing\\environment.txt": "openjdk version \"17.0.21\" 2026-10-20\nOpenJDK Runtime Environment Temurin-17.0.21+9 (build 17.0.21+9)\nOpenJDK 64-Bit Server VM Temurin-17.0.21+9 (build 17.0.21+9, mixed mode, sharing)\nLinux runnervm7aw5e 7.0.0-1017-azure #17~24.04.1-Ubuntu SMP PREEMPT Thu Sep 24 18:46:57 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux\n",
+    "hw05-gradle\\timing\\input-1000.txt": "8\n1000\nn\n",
+    "hw05-gradle\\timing\\input-10000.txt": "8\n10000\nn\n",
+    "hw05-gradle\\timing\\input-5000.txt": "8\n5000\nn\n",
+    "hw05-gradle\\timing\\result.txt": "PASS: original interactive timing driver completed N=1000,5000,10000 L=8 for four maps\n",
+    "hw05-gradle\\timing\\timing-1000.txt": "This program inserts random Strings of length L into different types of maps as <String, Integer> pairs.\nPlease enter desired length of each string: \nEnter # strings to insert into the maps: class ULLMap: 0.01 sec\nclass BSTMap: 0.00 sec\nJava's Built-in TreeMap: 0.00 sec\nJava's Built-in HashMap: 0.00 sec\nWould you like to try more timed-tests? (y/n)",
+    "hw05-gradle\\timing\\timing-10000.txt": "This program inserts random Strings of length L into different types of maps as <String, Integer> pairs.\nPlease enter desired length of each string: \nEnter # strings to insert into the maps: class ULLMap: 0.16 sec\nclass BSTMap: 0.01 sec\nJava's Built-in TreeMap: 0.01 sec\nJava's Built-in HashMap: 0.00 sec\nWould you like to try more timed-tests? (y/n)",
+    "hw05-gradle\\timing\\timing-5000.txt": "This program inserts random Strings of length L into different types of maps as <String, Integer> pairs.\nPlease enter desired length of each string: \nEnter # strings to insert into the maps: class ULLMap: 0.04 sec\nclass BSTMap: 0.00 sec\nJava's Built-in TreeMap: 0.00 sec\nJava's Built-in HashMap: 0.00 sec\nWould you like to try more timed-tests? (y/n)",
+    "hw05-maven\\timing\\environment.txt": "openjdk version \"17.0.21\" 2026-10-20\nOpenJDK Runtime Environment Temurin-17.0.21+9 (build 17.0.21+9)\nOpenJDK 64-Bit Server VM Temurin-17.0.21+9 (build 17.0.21+9, mixed mode, sharing)\nLinux runnervm7aw5e 7.0.0-1017-azure #17~24.04.1-Ubuntu SMP PREEMPT Thu Sep 24 18:46:57 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux\n",
+    "hw05-maven\\timing\\input-1000.txt": "8\n1000\nn\n",
+    "hw05-maven\\timing\\input-10000.txt": "8\n10000\nn\n",
+    "hw05-maven\\timing\\input-5000.txt": "8\n5000\nn\n",
+    "hw05-maven\\timing\\result.txt": "PASS: original interactive timing driver completed N=1000,5000,10000 L=8 for four maps\n",
+    "hw05-maven\\timing\\timing-1000.txt": "This program inserts random Strings of length L into different types of maps as <String, Integer> pairs.\nPlease enter desired length of each string: \nEnter # strings to insert into the maps: class ULLMap: 0.01 sec\nclass BSTMap: 0.00 sec\nJava's Built-in TreeMap: 0.00 sec\nJava's Built-in HashMap: 0.00 sec\nWould you like to try more timed-tests? (y/n)",
+    "hw05-maven\\timing\\timing-10000.txt": "This program inserts random Strings of length L into different types of maps as <String, Integer> pairs.\nPlease enter desired length of each string: \nEnter # strings to insert into the maps: class ULLMap: 0.22 sec\nclass BSTMap: 0.01 sec\nJava's Built-in TreeMap: 0.01 sec\nJava's Built-in HashMap: 0.01 sec\nWould you like to try more timed-tests? (y/n)",
+    "hw05-maven\\timing\\timing-5000.txt": "This program inserts random Strings of length L into different types of maps as <String, Integer> pairs.\nPlease enter desired length of each string: \nEnter # strings to insert into the maps: class ULLMap: 0.06 sec\nclass BSTMap: 0.01 sec\nJava's Built-in TreeMap: 0.01 sec\nJava's Built-in HashMap: 0.00 sec\nWould you like to try more timed-tests? (y/n)"
+  },
+  "remaining": [
+    "Private grader",
+    "Other course projects"
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "lab": "proj4a-public",
+  "repository": "edidada/cs61b-fa26",
+  "branch": "edidada/proj4a",
+  "commit": "f6a8d31c629018ca91e0f8195047b872efa0a21e",
+  "run_url": "https://github.com/edidada/cs61b-fa26/actions/runs/43032435525",
+  "report": "https://github.com/edidada/cs61b-fa26/blob/f6a8d31c629018ca91e0f8195047b872efa0a21e/reports/proj4a.md",
+  "status": "Maven/Gradle各原5+补充4项通过；14377词官方数据加载<60秒；真实Javalin精确文本/PNG及原HTML Chromium按钮交互通过，私有Gradescope/style未验收",
+  "evidence": "courses/lab-reports/CS61B-proj4a-results.json",
+  "suites": [
+    {
+      "file": "proj4a-maven\\target\\surefire-reports\\TEST-NGramMapTest.xml",
+      "suite": {
+        "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd",
+        "version": "3.0.2",
+        "name": "NGramMapTest",
+        "time": "3.319",
+        "tests": "3",
+        "errors": "0",
+        "skipped": "0",
+        "failures": "0"
+      },
+      "cases": [
+        {
+          "name": "testCountHistory",
+          "classname": "NGramMapTest",
+          "time": "0.004"
+        },
+        {
+          "name": "testOnLargeFile",
+          "classname": "NGramMapTest",
+          "time": "3.308"
+        },
+        {
+          "name": "testOnShortFile",
+          "classname": "NGramMapTest",
+          "time": "0.002"
+        }
+      ]
+    },
+    {
+      "file": "proj4a-maven\\target\\surefire-reports\\TEST-NGramOracleTest.xml",
+      "suite": {
+        "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd",
+        "version": "3.0.2",
+        "name": "NGramOracleTest",
+        "time": "7.378",
+        "tests": "4",
+        "errors": "0",
+        "skipped": "0",
+        "failures": "0"
+      },
+      "cases": [
+        {
+          "name": "realDatasetChartAndMissingWords",
+          "classname": "NGramOracleTest",
+          "time": "7.296"
+        },
+        {
+          "name": "sparseArithmeticAndCopies",
+          "classname": "NGramOracleTest",
+          "time": "0.031"
+        },
+        {
+          "name": "independentSparseFileOracleAndDefensiveQueries",
+          "classname": "NGramOracleTest",
+          "time": "0.011"
+        },
+        {
+          "name": "originalCommentedHistoryExampleAndEmptyText",
+          "classname": "NGramOracleTest",
+          "time": "0.006"
+        }
+      ]
+    },
+    {
+      "file": "proj4a-maven\\target\\surefire-reports\\TEST-TimeSeriesTest.xml",
+      "suite": {
+        "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd",
+        "version": "3.0.2",
+        "name": "TimeSeriesTest",
+        "time": "0.024",
+        "tests": "2",
+        "errors": "0",
+        "skipped": "0",
+        "failures": "0"
+      },
+      "cases": [
+        {
+          "name": "testEmptyBasic",
+          "classname": "TimeSeriesTest",
+          "time": "0.016"
+        },
+        {
+          "name": "testFromSpec",
+          "classname": "TimeSeriesTest",
+          "time": "0.003"
+        }
+      ]
+    },
+    {
+      "file": "proj4a-gradle\\build\\test-results\\test\\TEST-NGramMapTest.xml",
+      "suite": {
+        "name": "NGramMapTest",
+        "tests": "3",
+        "skipped": "0",
+        "failures": "0",
+        "errors": "0",
+        "timestamp": "2026-11-11T13:48:55.308Z",
+        "hostname": "runnervm7aw5e",
+        "time": "2.239"
+      },
+      "cases": [
+        {
+          "name": "testCountHistory()",
+          "classname": "NGramMapTest",
+          "time": "0.034"
+        },
+        {
+          "name": "testOnLargeFile()",
+          "classname": "NGramMapTest",
+          "time": "2.201"
+        },
+        {
+          "name": "testOnShortFile()",
+          "classname": "NGramMapTest",
+          "time": "0.002"
+        }
+      ]
+    },
+    {
+      "file": "proj4a-gradle\\build\\test-results\\test\\TEST-NGramOracleTest.xml",
+      "suite": {
+        "name": "NGramOracleTest",
+        "tests": "4",
+        "skipped": "0",
+        "failures": "0",
+        "errors": "0",
+        "timestamp": "2026-11-11T13:48:57.552Z",
+        "hostname": "runnervm7aw5e",
+        "time": "3.857"
+      },
+      "cases": [
+        {
+          "name": "realDatasetChartAndMissingWords()",
+          "classname": "NGramOracleTest",
+          "time": "3.823"
+        },
+        {
+          "name": "sparseArithmeticAndCopies()",
+          "classname": "NGramOracleTest",
+          "time": "0.023"
+        },
+        {
+          "name": "independentSparseFileOracleAndDefensiveQueries()",
+          "classname": "NGramOracleTest",
+          "time": "0.007"
+        },
+        {
+          "name": "originalCommentedHistoryExampleAndEmptyText()",
+          "classname": "NGramOracleTest",
+          "time": "0.003"
+        }
+      ]
+    },
+    {
+      "file": "proj4a-gradle\\build\\test-results\\test\\TEST-TimeSeriesTest.xml",
+      "suite": {
+        "name": "TimeSeriesTest",
+        "tests": "2",
+        "skipped": "0",
+        "failures": "0",
+        "errors": "0",
+        "timestamp": "2026-11-11T13:49:01.411Z",
+        "hostname": "runnervm7aw5e",
+        "time": "0.002"
+      },
+      "cases": [
+        {
+          "name": "testEmptyBasic()",
+          "classname": "TimeSeriesTest",
+          "time": "0.001"
+        },
+        {
+          "name": "testFromSpec()",
+          "classname": "TimeSeriesTest",
+          "time": "0.001"
+        }
+      ]
+    }
+  ],
+  "builds": {
+    "maven": {
+      "tests": 9,
+      "load_seconds": 3.855429367,
+      "archive_sha256": "6a387e1288de83a9c1a80f416f6a604fe093308e8cd08d8206041af84c438f58",
+      "data_sha256": [
+        "62ed8556e14805541959ddba7a30a7b2eb7ab2a38259784d94605bcb1c7ef022  proj4a/data/word_history_eecs.csv",
+        "95213c6479b3aff668982230fa8b086c264f12341d10c6ba7edf76b7140b420a  proj4a/data/word_history_size1291.csv",
+        "be661efadcef39812600e345413297d5ff4976d8deb0f3aac9efccdb36a44c71  proj4a/data/word_history_size14377.csv",
+        "251bee1b105f6a55febcc0737a1385f0407265b39b0c71c016fe14b74bf4d68a  proj4a/data/word_history_size3.csv",
+        "168e21208bc8ecddb3451397010b67fa0da264ac59ecd38adfc2bfb213ca585b  proj4a/data/word_history_size4.csv",
+        "3cbdd0bf11e65dc8cd915bbd1b03dcc69bcc0e96727ae6768e8ab910cbd4ef9f  proj4a/data/year_history.csv"
+      ],
+      "http": "Real Javalin historytext exact JSON/newline values: PASS\nReal Javalin history PNG 800x600: PASS\n",
+      "raw_csv_expected": "request: {2006=7.42341395046138E-5, 2007=6.951115066593374E-5}\nairport: {2006=1.379589151613091E-5, 2007=1.4777957271013364E-5}\n"
+    },
+    "gradle": {
+      "tests": 9,
+      "load_seconds": 2.201646125,
+      "archive_sha256": "6a387e1288de83a9c1a80f416f6a604fe093308e8cd08d8206041af84c438f58",
+      "data_sha256": [
+        "62ed8556e14805541959ddba7a30a7b2eb7ab2a38259784d94605bcb1c7ef022  proj4a/data/word_history_eecs.csv",
+        "95213c6479b3aff668982230fa8b086c264f12341d10c6ba7edf76b7140b420a  proj4a/data/word_history_size1291.csv",
+        "be661efadcef39812600e345413297d5ff4976d8deb0f3aac9efccdb36a44c71  proj4a/data/word_history_size14377.csv",
+        "251bee1b105f6a55febcc0737a1385f0407265b39b0c71c016fe14b74bf4d68a  proj4a/data/word_history_size3.csv",
+        "168e21208bc8ecddb3451397010b67fa0da264ac59ecd38adfc2bfb213ca585b  proj4a/data/word_history_size4.csv",
+        "3cbdd0bf11e65dc8cd915bbd1b03dcc69bcc0e96727ae6768e8ab910cbd4ef9f  proj4a/data/year_history.csv"
+      ],
+      "http": "Real Javalin historytext exact JSON/newline values: PASS\nReal Javalin history PNG 800x600: PASS\n",
+      "raw_csv_expected": "request: {2006=7.42341395046138E-5, 2007=6.951115066593374E-5}\nairport: {2006=1.379589151613091E-5, 2007=1.4777957271013364E-5}\n"
+    }
+  },
+  "starter": {
+    "base": "b428f862f54f2a52b8aa48285a0b018e6bc21ac2",
+    "latest_official_proj4a_commit": "96c0c628a3907699e1bac1602c841f9bb2bb0ae8",
+    "latest_path_update": "2026-10-07T05:11:09Z",
+    "verified_as_of": "2026-11-11",
+    "blob_comparison": "all 21 proj4a files match"
+  },
+  "first_failure": {
+    "commit": "0e9128a2c01f6b5893d890e6ead204a40bf8efd7",
+    "run_url": "https://github.com/edidada/cs61b-fa26/actions/runs/43031902080",
+    "reason": "HTTP probe incorrectly reused tiny 3-word fixture expectations for full 14377-word data; fixed by independent raw CSV oracle"
+  },
+  "scope_limits": [
+    "私有Gradescope与官方style checker未运行",
+    "Chromium无头浏览器覆盖按钮及数据链路，不等于全部浏览器和并发场景",
+    "保持Ruby排除；没有本地编译或运行实验"
+  ],
+  "data_source": {
+    "spec": "https://fa26.datastructur.es/proj4/proj4-data/",
+    "drive_id": "149_H-aFsKjVa0IwX4-mnMnJc82G465SG",
+    "actual_archive_name": "cs61b_sp26_ngrams_data.zip",
+    "note": "Fall2026官方页面复用此链接，记录实际哈希；数据未提交Git"
+  },
+  "browser": {
+    "browser": "141.0.7390.37",
+    "textExact": true,
+    "graphDecoded": true,
+    "missingWord": true,
+    "pageErrors": [],
+    "screenshots": [
+      {
+        "path": "courses\\lab-reports\\CS61B-proj4a-browser-chart.png",
+        "sha256": "f0ae14672d36a789dbe46068df7420e0563c7dbdf61fab4dae8dbaa78a702dd4",
+        "visually_inspected": true
+      },
+      {
+        "path": "courses\\lab-reports\\CS61B-proj4a-browser-text.png",
+        "sha256": "f0c42552a400d8046f04bed16b0ab7cb6c66a7e86569cbe9b88830557afcded9",
+        "visually_inspected": true
+      }
+    ]
+  }
+}

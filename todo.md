@@ -2,6 +2,120 @@
 
 ## 最新恢复断点（2026-11-11；优先于下方历史快照）
 
+### CS61C Lab03 公开程序与调试答案已验证；Lab02安装排障（2026-11-11）
+
+- cs61b-fa26整库、Ruby仍跳过；本地未编译或运行实验；无新增Python文件。
+- CS61C Lab03独立worktree `D:\develops\git\github\c\cs61c-lab03`，分支edidada/lab03，最终0b5978a7e9e005cbd3d9274ba72909c01797d2d4已推送；独立lab03.yml，最终 https://github.com/edidada/cs61c-fa26-labs/actions/runs/43040736419 success。官方最新main仍ae05a0313aad04ed688bb4fbd1aa7df3b8b38132。
+- hello2026、fib144、原tester7例寻址函数（无分支仅返回）、factorial0/1/3/7/8/12、最终memcheck零泄漏通过。原始越界、仅修边界的泄漏及最终释放均有真实对照断言。原始tester/fib未修改。
+- Chromium实际操作官方Venus网页，编辑/组装/Step/Prev/内存字节/0x28断点七停靠/Decimal切换/输出144，并逐项比较ex2全部11题。sp实测7fffffdc；t0七次为1/1/2/3/5/8/13；ex3八题来自固定CLI实际错误日志。断点/结束截图已查看。网页文件系统挂载、个人反馈、Gradescope仍待，不冒充全部课堂验收。
+- 工具按官方download_tools.sh的sp26 URL下载，SHA256固定69e48a8ffecb155d1227d171ae6888be0d3e103975d04b19762a08fc9463e1cc。脚本scripts/verify_lab03.sh、verify_lab03_browser.cjs，报告reports/lab03.md及lab03-results.json。跨机gh run download 43040736419 -R edidada/cs61c-fa26-labs；永久台账证据courses/lab-reports/CS61C-lab03-results.json和两张CS61C-lab03截图。
+- 首次a6ac0ca/run43039021877因浅克隆无基线失败（补fetch-depth0）；db6d48c/run43040045346因探针把十六进制0C当十进制失败（改parseInt16）；最终已修复并成功。不要把历史失败或中间绿灯当作当前HEAD。
+- Lab02首次f81d667/run43038273993安装Azure镜像DNS失败；162cefe/run43040415230改隔离官方archive源仍DNS失败，未运行实验。当前0ba874d5b0f7dc05094d5fe2eed7b9f6effd2190保留sudo的http_proxy/https_proxy，run https://github.com/edidada/cs61c-fa26-labs/actions/runs/43040897302 已确认in_progress。先跟踪此run，不重复启动；检查安装日志是否有代理，以及后续GDB/Valgrind真实结果。Lab02仍pending，不计完成。
+- MIT Lab5 run43037644145仍in_progress，按原断点继续跟踪全23项及子包；20门待确认来源计数不变，其他实验仍多项待做，长任务active。
+
+
+### CS61C Fall2026 Lab02 新实现（2026-11-11；远程待验收）
+
+- 官方规范 https://cs61c.org/fa26/labs/lab02/ ；重新拉取最新main ae05a0313aad04ed688bb4fbd1aa7df3b8b38132（2026-10-21），lab02与原基线一致。原仓库 `D:\develops\git\github\c\cs61c-fa26-labs` 不切换，独立worktree `D:\develops\git\github\c\cs61c-lab02`，分支edidada/lab02，fork edidada/cs61c-fa26-labs。
+- 实现提交f81d667e86bde89c4956d3566aafadc81e517148已推送：ex1指针/返回值，密码长度/闭区间/字符数字，Bork终止符/释放/空串，vector构造/销毁/扩容溢出检查，双指针内存泄漏；ex2/ex3 GDB命令、ex5答案ben/16。保留教学坏例和崩溃样例，原密码/vector驱动和头文件未改。
+- 独立.github/workflows/lab02.yml调用scripts/verify_lab02.sh；远程构建GDB/Valgrind，原vector驱动打印结果另做10组等式断言；密码边界及30000步vector差分；9次Valgrind包括空串Bork；在官方原始/仅修长度的中间版本上执行ex2/ex3命令，ex5实际SIGSEGV回溯。
+- run https://github.com/edidada/cs61c-fa26-labs/actions/runs/43038273993 ，job130582863516最新确认queued，尚无成功证据。不要重复启动。终态后 gh run download 43038273993 -R edidada/cs61c-fa26-labs -D <evidence-dir>，检查verification.log、*.gdb.log和*.valgrind.log，必要时按失败修复并验证最终HEAD。结果尚在pending_lab_results，不计完成。
+- 报告reports/lab02.md。全部实验仅在Actions，本地未编译/运行，无新增Python文件。Hive、Google Form内存错误测验、反馈、Gradescope和人工CGDB未完成；不冒充校内通过。
+- 同时MIT Lab5 run43037644145仍in_progress，必须跟踪同一运行，不能因观察超时重启；cs61b-fa26整库与Ruby仍跳过。
+
+
+### MIT 6.5840 Lab5 全套远程验证（2026-11-11；运行中）
+
+- cs61b-fa26 整库和 Ruby 仓库继续排除；未在本地编译或运行实验。
+- 工作区 `D:\develops\git\github\go\mit-65840-shardkv-fix`，fork `edidada/mit-65840-labs-2026`，分支 `edidada/shardkv1`。提交 `286740018cbc352899d420663dbbeb16339577ee` 已推送。
+- 修正验证范围：旧 `9787ed5` / run `43019242390` success 只证明 TestJoinBasic5A 的 race count=3，不能证明 Lab5 全部完成。现 `.github/workflows/shardkv1.yml` 运行 `timeout 4800 go test -race -count=1 -v -timeout 75m ./...`，覆盖 shardkv 的23项原测试及其子包；不修改原测试。
+- 新 run https://github.com/edidada/mit-65840-labs-2026/actions/runs/43037644145 已确认 in_progress，job 130580654177 已完成 Go 设置及3个 daemon 的远程 race 构建，正在 Run official shardkv tests。此记录不是成功结论。
+- 恢复时先执行 `gh run view 43037644145 -R edidada/mit-65840-labs-2026`；运行中继续观察同一run，不重复启动。终态后 `gh run download 43037644145 -R edidada/mit-65840-labs-2026 -D <evidence-dir>` 查看 shardkv-results/shardkv.log，逐项统计 PASS/FAIL、race及超时，按真实失败修实现；全部通过后才更新课程 lab_results 和中文报告。
+
+
+### 用户最新排除指令（优先执行）
+
+- 用户要求：`cs61b-fa26 这个先过滤掉`。后续跳过整个 `edidada/cs61b-fa26` 仓库的所有分支、HW、Lab、Project，不再推进Lab11等新实验，也不将其列为下一步。保留既有代码、报告和验证结果，不删除。
+- Ruby语言仓库继续跳过。
+- 长任务当前状态为active（已核对goal）；继续其他课程时必须保留上述两条排除规则，直到用户明确取消。
+- 排除前HW07最终提交933e04d/run43036683723已远程成功；本次一并保存其已有台账、结果JSON和断点，后续不重复运行该仓库实验。
+
+
+### CS61B HW07 最新starter推进（2026-11-11）
+
+- Ruby仍跳过；本地未编译/运行实验，无新增Python文件。最新官方main已拉取c373ed274ae54939aeee37ac68e6844d8fe3ef20（2026-11-05），新增hw07和lab11；未切换或污染原工作区。旧main保持用于早期实验的固定基线。
+- 新worktree `D:\develops\git\github\java\cs61b-hw07`，fork edidada/cs61b-fa26，独立edidada/hw07，最终933e04d52600059905ea915a815d0694240e7b34已推送；独立.github/workflows/hw07.yml。
+- 最终Actions https://github.com/edidada/cs61b-fa26/actions/runs/43036683723 success，两构建各59/59：原JUnit4 TestMyHashMap9+Extra3、原JUnit5五桶参数化45均未改，另补2。五桶各12000步强碰撞/负哈希/MIN_VALUE/null/JDK差分，容量和keySet backed-view删除/保留/迭代删除，条件remove(K,V)边界均通过。
+- 所有必需构造/接口和可选remove、remove(K,V)、keySet、iterator已实现；生产代码只用Collection桶工厂，不用JDK Map。keySet为可写回视图，map迭代器为key快照。重复key不增size，double阈值几何扩容，clear不缩容。
+- 三种未改原始交互计时程序在两构建均完成：随机/有序各3Map x3规模9条、五桶x3规模15条。N=1000/5000/10000、随机L=8。脚本scripts/measure_hw07.sh分别匹配各程序输入协议，检查吞掉的异常和完整行数。实际计时原文永久保存CS61B-hw07-results.json；src/results.txt已记录前一1c208a2/run43036362336成功观察，分析ULLMap与HashMap/BST选择、HashSet桶查找及噪声边界，最终933e04d新增条件删除后也全部通过。不要用两位小数零值做稳定排名/十倍比率证明。
+- 中文报告实验仓库reports/hw07.md；源结果hw07/src/results.txt。永久证据courses/lab-reports/CS61B-hw07-results.json；本机artifact D:\temp\cs61b-hw07-43036683723。跨机clone fork后git switch --track origin/edidada/hw07，gh run download 43036683723 -R edidada/cs61b-fa26。JDK17.0.21 Maven/Gradle，algs4按固定官方提交7d9a380f及blob校验。
+- 私有grader/style和规范要求的同学讨论未执行，明确为AI辅助公开自学分析，不冒充课堂提交。公开测试通过不是整门课程完成。
+- Lab11仅静态定位，尚未修改；因用户排除整个cs61b-fa26仓库，Lab11和该仓库其他未完成实验均暂不推进。后续转向其他非Ruby课程；20门待确认来源计数不变，长任务保持active。
+
+
+### CS61B WordNet 4B/4C/4D（2026-11-11；分别记录设计与功能范围）
+
+- Ruby继续跳过；本地未编译或运行实验；无新增Python文件。以下三个独立分支/YAML都在fork `edidada/cs61b-fa26`，均已推送并核对远端HEAD。
+- 4B worktree `D:\develops\git\github\java\cs61b-proj4b`，`edidada/proj4b`，`6d9d507678ab8e13d349492f69ec30e1f19598a8`，reports/proj4b-design.md，独立proj4b.yml。run https://github.com/edidada/cs61b-fa26/actions/runs/43034017630 success只表示归档；下载artifact Git blob=9a3d86ecd2d3864d266b733cbaf6c9a354de3949与提交一致。覆盖Overview/Data/Components/请求Mermaid时序/复杂度/实际size16与EECS小文件追踪。私有Checkpoint概念题、人工设计评阅未完成；Markdown不冒充约4页PDF课堂提交，放pending_lab_results。
+- 4C worktree `D:\develops\git\github\java\cs61b-proj4c`，`edidada/proj4c`，`fc71ff22c87428640fbc1d258bd547c898a06fd7`，run https://github.com/edidada/cs61b-fa26/actions/runs/43035379125 success。原2项不改+补充4项每构建6/6；自写图/节点遍历/词投影/多词词集合交集，40随机图Floyd-Warshall oracle、20000深链和环、跨义陷阱、真实82191图、4组HTTP和原HTML Chromium通过。仅k=0。报告reports/proj4c.md。
+- 4C原run43033717303的Maven失败为apt字体安装azure.archive.ubuntu.com DNS故障（Gradle成功）；最终仅下载固定Chromium，复用runner系统库，实际浏览器启动断言通过，不跳过浏览器。最新官方proj4cd路径更新ace398e80af1a004639110b76ba14011610e6a1e（2026-10-21）15个文件与基线b428f86逐blob一致，11月11日复核。
+- 4D worktree `D:\develops\git\github\java\cs61b-proj4d`，`edidada/proj4d`，`a32044375a975ebbc2373aa149d410e1f785a3ad`，run https://github.com/edidada/cs61b-fa26/actions/runs/43035525213 success，两构建各9/9（原2+补充7）。先交集后累计原次数排名，过滤零和缺失、超k只取已有项、最后字母序，long矩阵200组独立oracle/EECS超int次数/food-cake官方案例通过。核心前一b374eab/run43035391768亦成功，最终新增可选Hypohist与4A History图文整合。
+- 4D五路由hyponyms/history/historytext/hypohist/hypohisttext，实际Chromium五按钮图文/显隐/缺失词/无页面错误通过；已查看Hypohist五条词频曲线截图。工厂词频同步懒加载一次，Main一次建索引共享。报告reports/proj4d.md。
+- 远程复现脚本：scripts/fetch_proj4c.sh、scripts/verify_proj4c_http.sh、scripts/verify_proj4c_browser.cjs，4D另有verify_proj4d_http.sh与verify_proj4d_browser.cjs。38固定官方运行jar blob校验；官方Fall26链接实际sp26 WordNet包1h4GKpQKd51v41vq3dhwR4gWHdiyHWBGF，SHA256=924ddd500ac4c93360801ac2e1ab5ce5e07bb42f8ef0fe606ff243f53915b327；完整大数据不提交Git，小输入随artifact保存。
+- 永久证据courses/lab-reports/CS61B-proj4b-design-results.json、CS61B-proj4c-results.json、CS61B-proj4d-results.json及截图。本机artifact D:\temp\cs61b-proj4c-43035379125、cs61b-proj4d-43035525213、cs61b-proj4b-43034017630。
+- 跨机clone git@github.com:edidada/cs61b-fa26.git；分别git switch --track origin/edidada/proj4b、proj4c、proj4d（使用完整origin/edidada/分支名）；gh run download <上述run> -R edidada/cs61b-fa26，独立workflow_dispatch可复现。
+- 私有Gradescope、style检查、4B概念题/评阅仍待，初始Hello教学占位没有单独运行；公开自学Codex辅助代码不向独立作业系统提交。整体长任务仍active，20门来源待确认计数不因同仓库实验改变。下一步拉取最新CS61B starter核实HW07/Lab11/Project0/后续项目，或推进其他非Ruby课程。
+
+
+### CS61B Project 4A（2026-11-11；公开测试、HTTP和原始前端通过）
+
+- Ruby仓库仍跳过。worktree `D:\develops\git\github\java\cs61b-proj4a`，fork `edidada/cs61b-fa26`，独立分支 `edidada/proj4a`，最终提交 `f6a8d31c629018ca91e0f8195047b872efa0a21e` 已推送。
+- `.github/workflows/proj4a.yml` Actions https://github.com/edidada/cs61b-fa26/actions/runs/43032435525 最终success；Maven/Gradle各9项（原始TimeSeries2、NGramMap3均未改，补充4）。原HistoryTextHandlerTest全注释，另执行其示例并标为补充，不冒充原测试运行。
+- 实现TimeSeries全部接口、NGramMap全部接口/防御性复制、HistoryTextHandler、HistoryHandler、Main真实服务接线；真实14377词数据加载约3秒，精确文本JSON、新行、800x600图像均通过。远程Chromium141.0.7390.37实际点击原HTML按钮，文本及图显隐、图像解码、缺失词、无脚本错误通过，图表截图已查看。本地未编译运行实验。
+- 官方最近proj4a更新96c0c628a3907699e1bac1602c841f9bb2bb0ae8（2026-10-07），21个starter文件blob与基线b428f86全部一致，2026-11-11复核。运行依赖38个jar按library-fa26 7d9a380f逐blob固定。
+- 新脚本均在实验仓库：scripts/fetch_proj4a.sh（依赖/数据），scripts/verify_proj4a_http.sh（服务器及HTTP），scripts/verify_proj4a_browser.cjs（远程原始前端验收）。没有新增Python文件。
+- 官方Fall26页面目前链接名为cs61b_sp26_ngrams_data.zip的Drive包149_H-aFsKjVa0IwX4-mnMnJc82G465SG；实际SHA256为6a387e1288de83a9c1a80f416f6a604fe093308e8cd08d8206041af84c438f58，两构建一致，未提交大数据。数据/各CSV哈希永久保存结果JSON。
+- 首轮0e9128a/run43031902080的HTTP探针误用小文件期望，已修正为原始大CSV独立oracle；中间c5c3f31/run43032154259两构建通过，最终f6a8d31另加浏览器验收全部通过。不要把首次失败当成最新结论。
+- 永久证据：courses/lab-reports/CS61B-proj4a-results.json及CS61B-proj4a-browser-{chart,text}.png；报告实验仓库reports/proj4a.md；本机artifact D:\temp\cs61b-proj4a-43032435525。
+- 跨机：clone git@github.com:edidada/cs61b-fa26.git，git switch --track origin/edidada/proj4a；gh run download 43032435525 -R edidada/cs61b-fa26。CI workflow_dispatch可复现。私有Gradescope/style仍未验收；公开自学实现不作为独立课堂提交。
+- 后续继续Project4B设计/4C/4D实现及其余课程（官方主页也出现HW07/Lab11，后续应先拉取最新starter）。本次同仓库推进不改变20门待确认来源计数，整项长任务保持active。
+
+
+### CS61B Project 2 Extra（2026-11-11，数值/音频文件已验证）
+
+- Ruby 仓库继续跳过。
+- 新 worktree：`D:\develops\git\github\java\cs61b-proj2-extra`；fork `edidada/cs61b-fa26`，分支 `edidada/proj2-extra`，提交 `43d2f47ad6481bb2585e72cd53f4ebfaa2f89cd4` 已推送。
+- 独立 `.github/workflows/proj2-extra.yml`，JDK25，固定并校验官方 algs4；Actions https://github.com/edidada/cs61b-fa26/actions/runs/43031116694 最终 success，Maven/Gradle各8项（原始4项未改+补充4项）。本地没有编译或运行实验。
+- 已实现 GuitarString、五键叠音、16x16 ToneMatrix，复用 Project2 自写 ArrayDeque61B。补充数组递推对照20000步、多频率/叠音/6000采样时钟/鼠标边沿/音阶测试；两构建均产出50000帧、44100Hz、16bit单声道WAV。没有新增Python文件。
+- 跨机：`git clone git@github.com:edidada/cs61b-fa26.git` 后 `git switch --track origin/edidada/proj2-extra`；报告 `reports/proj2-extra.md`。下载：`gh run download 43031116694 -R edidada/cs61b-fa26`。本机下载目录 `D:\temp\cs61b-extra-43031116694`。
+- 永久测试明细/WAV元信息：`courses/lab-reports/CS61B-proj2-extra-results.json`，台账范围 `proj2-extra-numeric-public`。真实声卡听感与窗口键盘鼠标体验尚未验收，不能把WAV替代人工听感；已保留pending记录。官方没有grader。其他乐器、多音序器属于未实现可选扩展。
+- 整体长任务仍未完成；独立公开starter待确认20门的计数不因本次同仓库实验变化。下一步继续其他项目实现或进行有新线索的课程源核实，保持Ruby排除。
+
+
+- CMU11-785来源复核：F26主页动态加载pages/general_logistics.html，作业链接混有S26/S25标识；HW3P2 starter Canvas文件14983536匿名请求实际重定向login.cmu.edu SAML登录。证据courses/lab-reports/CMU11785-20261111-source-audit.json含公开链接/页面哈希，不含凭据。未取得starter，不拿旧期次冒充当期，20门待确认数量不变。其他已取得源码实验仍可继续；Ruby跳过。
+
+- MIT6.7960来源补充：官网Fall2026链接anakhag07/deep-learning-agentic-coding-tutorial，已fork到edidada并clone D:/develops/git/github/py/deep-learning-agentic-coding-tutorial；edidada/tutorial，33f4aa9af2bc627bec6c566a5d60794f79147bca，run43030065049 success。原代码/测试不改，新增独立tutorial.yml、中文报告；原1项测试及CPU实验通过，linear0.539/MLP1.000，图像已查看并永久保存。结果courses/lab-reports/MIT67960-tutorial-results.json。它是补充教程不是正式pset starter，63课程有来源/20待确认数量不变；Ruby继续跳过。
+
+- proj3可选研究完成：2e72920bba3fe37f714f87eb876a1f80377d085d，run43029557173 success，两构建各7/7；原Stats.main固定种子阈值均值0.59，区间[0.585,0.596]。QuickFind/Weighted比较N20/40/80、T30/60各3轮，36行CSV/构建且同轨迹均值一致。中文分析courses/lab-reports/CS61B-proj3-study.md，原始CSV/环境永久存结果JSON。GUI/私有grader/style仍待，其他项目继续，Ruby跳过。
+
+- CS61B proj3公开功能验收：D:/develops/git/github/java/cs61b-proj3，edidada/proj3，80de09f6de3f58a12630969cce8d3d34905998e4，run43029226319 success；Maven/Gradle各7项（原2+依starter指示填占位1+补充4）。双UF防倒灌，独立BFS每步对照通过；首轮43028909202仅故意fail占位失败，真实原测试未改。证据courses/lab-reports/CS61B-proj3-results.json；GUI/可选阈值统计研究/运行时间分析/私有grader未完成。下一步推进这些分析或其他项目；Ruby继续跳过。
+
+- CS61B proj2公开功能验证完成：D:/develops/git/github/java/cs61b-proj2，edidada/proj2，55acd184e8022f4888ff0f0cf5d0c46e61fa8453，run43028509111 success。Maven/Gradle各5项补充测试，50000步List差分、扩缩容到空后复用、引用释放/迭代/equals/toString通过；原测试类为空不改。证据courses/lab-reports/CS61B-proj2-results.json，报告reports/proj2.md。私有grader/coverage标志/逐方法先红后绿教学过程未验收，不称完整课程。下一步其他项目（如proj2-extra声音合成、proj3等）；Ruby继续跳过。
+
+- HW05计时补齐：b6d35737cbe934a36be30e461eebaf1e1db14754，run43028000495 success；两构建各原12+补充2通过，并运行原InsertRandomSpeedTest，L=8、N=1000/5000/10000四种Map输出且无异常。原始输入/输出/环境见CS61B-hw05-results.json，中文分析courses/lab-reports/CS61B-hw05-timing.md；非固定种子单轮数据，不称稳定排名。私有grader/其他项目仍待，Ruby继续跳过。
+
+- CS61B HW05公开检查独立验收：worktree D:/develops/git/github/java/cs61b-hw05，edidada/hw05-independent，8cf1611d1b6dead8702f5d420a9f057b8b972ed0，run43027681260 success。Maven/Gradle各原JUnit4 12项+补充2项（10000步TreeMap差分/null值删除）通过；启用Vintage确保原测试执行。修复null值删除与keySet有序；证据courses/lab-reports/CS61B-hw05-results.json。原交互InsertRandomSpeedTest计时仍待执行与分析，不把测试通过称全作业私有验收。HW01/02/03/05逐项分支/YAML已拆完；后续继续计时报告及其他非Ruby项目。
+
+- CS61B HW03独立验收：worktree D:/develops/git/github/java/cs61b-hw03，edidada/hw03，571c340040200793aaa098f4a575db6381caf8f7，run43027314507 success。Maven/Gradle各原3+补充3通过；原测试不改，OptionalTests为空不计。结点身份、可选操作、独立Random重建谜题答案均验证。证据courses/lab-reports/CS61B-hw03-results.json，报告reports/hw03.md。下一步拆HW05，Ruby继续跳过；全课程其他未完成项仍保留。
+
+- CS61B HW02独立验证完成：worktree D:/develops/git/github/java/cs61b-hw02，edidada/hw02，14d5c982a14f693c0d01def09ef593bd88b76f6c，run43026943651 success。Maven/Gradle各4/4补充测试（非官方grader），JDK25保留实例main/IO.println；四个题目函数实现，精确输出及1–25行性质通过。证据courses/lab-reports/CS61B-hw02-results.json，报告reports/hw02.md；下一步HW03、HW05独立拆分，其他课程继续；Ruby跳过。
+
+- CS61B HW01已独立验收：47e5ab694940b2a7d64f87febbbd56efd9a1808b，edidada/hw01，run43026451661 success；Maven/Gradle各原始ArithmeticTest 2/2零失败，原测试与官方main相同。证据courses/lab-reports/CS61B-hw01-results.json；报告reports/hw01.md。下一步拆HW02/HW03/HW05；已核对HW02未分发独立tests，不沿用旧报告所谓3个官方测试，新增测试须标明补充来源。Ruby继续跳过。
+
+- CS61B拆分进行中：新worktree D:/develops/git/github/java/cs61b-hw01，独立edidada/hw01基于官方b428f86，仅Arithmetic.sum修正与原测试、独立hw01.yml和Maven/Gradle配置、reports/hw01.md。首轮run43026207112因algs4 Maven依赖不存在而失败，未运行测试；47e5ab6已改用官方library-fa26固定提交jar并校验blob e1703efb7a09c244fdfb0ee3d08aa7c28e1b408c，已推送待CI。恢复用gh run list --repo edidada/cs61b-fa26 --branch edidada/hw01检查最终SHA，下载hw01-maven/hw01-gradle XML，原2测试均通过后方可登记。HW02/HW03/HW05仍待逐项拆分。Ruby继续跳过。
+
+- Check7最新验收：12f45d7a52e9d408ed1d724f56b690b21735b720，run43025386265 completed/success。40/40回归（含2编译fixture）、普通与ASan/UBSan单机全栈均成功，双向不同1MiB文件cmp/SHA256、ARP请求/回复与SYN抓包、创意明信片逐字比较均通过。证据courses/lab-reports/CS144-check7-results.json；工件D:/temp/cs144-check7-43025386265。仅登记check7-single-host-public，不表示完整Checkpoint7：真实三人/大拓扑并发/PDF报告仍待完成。Ruby继续暂缓；下一步推进其他非Ruby未完成课程，Check4及真实网络等待可用入口。
+
 - 最新Check7：12f45d7a52e9d408ed1d724f56b690b21735b720，run43025386265/job130538681637仍在运行。旧444c003/run43024227566普通版通过，但sanitized路由器UBSan报util/address.cc:37零长度memcpy传入null，端点120秒超时；现已跳过零长度复制并拒绝非零长度null。工件旧日志位于D:/temp/cs144-check7-43024227566，最终验收须检查新run并下载cs144-check7-results。Ruby仓库继续暂缓。
 - MIT6.031/6.102来源复核：官网明确listener只读URL为git@github.mit.edu:6102-sp26/ps0.git；匿名HTTPS ls-remote仍要求用户名，不能把只读等同匿名公开。台账已补此区别，仍20门待确认，不冒充来源解决。
 

@@ -1,0 +1,134 @@
+{
+  "lab": "hw03",
+  "repository": "edidada/cs61b-fa26",
+  "branch": "edidada/hw03",
+  "commit": "571c340040200793aaa098f4a575db6381caf8f7",
+  "run_url": "https://github.com/edidada/cs61b-fa26/actions/runs/43027314507",
+  "report": "https://github.com/edidada/cs61b-fa26/blob/571c340040200793aaa098f4a575db6381caf8f7/reports/hw03.md",
+  "status": "独立分支/YAML，Maven/Gradle各原3项+补充3项通过；原测试未改，可选原测试为空不计用例；结点身份/可选操作/独立Random谜题oracle通过，非私有评分",
+  "evidence": "courses/lab-reports/CS61B-hw03-results.json",
+  "suites": [
+    {
+      "file": "hw03-maven\\target\\surefire-reports\\TEST-IntListRequiredTests.xml",
+      "suite": {
+        "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd",
+        "version": "3.0.2",
+        "name": "IntListRequiredTests",
+        "time": "0.01",
+        "tests": "3",
+        "errors": "0",
+        "skipped": "0",
+        "failures": "0"
+      },
+      "cases": [
+        {
+          "name": "testIncrRecursiveDestructive",
+          "classname": "IntListRequiredTests",
+          "time": "0.003"
+        },
+        {
+          "name": "testFirstFiveNumbers",
+          "classname": "IntListRequiredTests",
+          "time": "0.001"
+        },
+        {
+          "name": "testMiddleNumber",
+          "classname": "IntListRequiredTests",
+          "time": "0.001"
+        }
+      ]
+    },
+    {
+      "file": "hw03-maven\\target\\surefire-reports\\TEST-IntListSupplementaryTest.xml",
+      "suite": {
+        "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd",
+        "version": "3.0.2",
+        "name": "IntListSupplementaryTest",
+        "time": "0.059",
+        "tests": "3",
+        "errors": "0",
+        "skipped": "0",
+        "failures": "0"
+      },
+      "cases": [
+        {
+          "name": "mysteryAnswersMatchSeededGeneratorInInsertionOrder",
+          "classname": "IntListSupplementaryTest",
+          "time": "0.03"
+        },
+        {
+          "name": "incrementPreservesEveryNodeAndHandlesNull",
+          "classname": "IntListSupplementaryTest",
+          "time": "0.002"
+        },
+        {
+          "name": "optionalMethodsPreserveHeadAndTailStructure",
+          "classname": "IntListSupplementaryTest",
+          "time": "0.004"
+        }
+      ]
+    },
+    {
+      "file": "hw03-gradle\\build\\test-results\\test\\TEST-IntListRequiredTests.xml",
+      "suite": {
+        "name": "IntListRequiredTests",
+        "tests": "3",
+        "skipped": "0",
+        "failures": "0",
+        "errors": "0",
+        "timestamp": "2026-11-11T13:15:11.750Z",
+        "hostname": "runnervm7aw5e",
+        "time": "0.02"
+      },
+      "cases": [
+        {
+          "name": "Test incrRecursiveDestructive correctness",
+          "classname": "IntListRequiredTests",
+          "time": "0.016"
+        },
+        {
+          "name": "Test first five numbers",
+          "classname": "IntListRequiredTests",
+          "time": "0.001"
+        },
+        {
+          "name": "Test middle number",
+          "classname": "IntListRequiredTests",
+          "time": "0.002"
+        }
+      ]
+    },
+    {
+      "file": "hw03-gradle\\build\\test-results\\test\\TEST-IntListSupplementaryTest.xml",
+      "suite": {
+        "name": "IntListSupplementaryTest",
+        "tests": "3",
+        "skipped": "0",
+        "failures": "0",
+        "errors": "0",
+        "timestamp": "2026-11-11T13:15:11.775Z",
+        "hostname": "runnervm7aw5e",
+        "time": "0.009"
+      },
+      "cases": [
+        {
+          "name": "mysteryAnswersMatchSeededGeneratorInInsertionOrder()",
+          "classname": "IntListSupplementaryTest",
+          "time": "0.007"
+        },
+        {
+          "name": "incrementPreservesEveryNodeAndHandlesNull()",
+          "classname": "IntListSupplementaryTest",
+          "time": "0.0"
+        },
+        {
+          "name": "optionalMethodsPreserveHeadAndTailStructure()",
+          "classname": "IntListSupplementaryTest",
+          "time": "0.0"
+        }
+      ]
+    }
+  ],
+  "starter_commit": "b428f862f54f2a52b8aa48285a0b018e6bc21ac2",
+  "local_execution": "none; static inspection only"
+}

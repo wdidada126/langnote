@@ -1,0 +1,838 @@
+{
+  "lab": "hw07-public",
+  "repository": "edidada/cs61b-fa26",
+  "branch": "edidada/hw07",
+  "commit": "933e04d52600059905ea915a815d0694240e7b34",
+  "run_url": "https://github.com/edidada/cs61b-fa26/actions/runs/43036683723",
+  "report": "https://github.com/edidada/cs61b-fa26/blob/933e04d52600059905ea915a815d0694240e7b34/reports/hw07.md",
+  "status": "Maven/Gradle各原57+补充2=59项通过；五桶工厂/可选删除与keySet/强碰撞null差分通过；三原始计时程序L8及N1000/5000/10000完成，结果分析已写src/results.txt；私有grader/style/同学讨论未验收",
+  "evidence": "courses/lab-reports/CS61B-hw07-results.json",
+  "suites": [
+    {
+      "file": "hw07-maven\\target\\surefire-reports\\TEST-hashmap.HashMapOracleTest.xml",
+      "suite": {
+        "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd",
+        "version": "3.0.2",
+        "name": "hashmap.HashMapOracleTest",
+        "time": "0.598",
+        "tests": "2",
+        "errors": "0",
+        "skipped": "0",
+        "failures": "0"
+      },
+      "cases": [
+        {
+          "name": "loadThresholdAndBackedKeySet",
+          "classname": "hashmap.HashMapOracleTest",
+          "time": "0.008"
+        },
+        {
+          "name": "collisionNullAndMixedOperationsAgainstJdk",
+          "classname": "hashmap.HashMapOracleTest",
+          "time": "0.59"
+        }
+      ]
+    },
+    {
+      "file": "hw07-maven\\target\\surefire-reports\\TEST-hashmap.TestMyHashMap.xml",
+      "suite": {
+        "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd",
+        "version": "3.0.2",
+        "name": "hashmap.TestMyHashMap",
+        "time": "0.162",
+        "tests": "9",
+        "errors": "0",
+        "skipped": "0",
+        "failures": "0"
+      },
+      "cases": [
+        {
+          "name": "testGenerics",
+          "classname": "hashmap.TestMyHashMap",
+          "time": "0.001"
+        },
+        {
+          "name": "testGet",
+          "classname": "hashmap.TestMyHashMap",
+          "time": "0.001"
+        },
+        {
+          "name": "testPut",
+          "classname": "hashmap.TestMyHashMap",
+          "time": "0.0"
+        },
+        {
+          "name": "testClear",
+          "classname": "hashmap.TestMyHashMap",
+          "time": "0.009"
+        },
+        {
+          "name": "testSize",
+          "classname": "hashmap.TestMyHashMap",
+          "time": "0.001"
+        },
+        {
+          "name": "testContainsKey",
+          "classname": "hashmap.TestMyHashMap",
+          "time": "0.001"
+        },
+        {
+          "name": "testFunctionality",
+          "classname": "hashmap.TestMyHashMap",
+          "time": "0.001"
+        },
+        {
+          "name": "testEdgeCases",
+          "classname": "hashmap.TestMyHashMap",
+          "time": "0.006"
+        },
+        {
+          "name": "testResize",
+          "classname": "hashmap.TestMyHashMap",
+          "time": "0.136"
+        }
+      ]
+    },
+    {
+      "file": "hw07-maven\\target\\surefire-reports\\TEST-hashmap.TestMyHashMapBuckets.xml",
+      "suite": {
+        "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd",
+        "version": "3.0.2",
+        "name": "hashmap.TestMyHashMapBuckets",
+        "time": "1.004",
+        "tests": "45",
+        "errors": "0",
+        "skipped": "0",
+        "failures": "0"
+      },
+      "cases": [
+        {
+          "name": "sanityClearTest(Class)[1]",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.024"
+        },
+        {
+          "name": "sanityClearTest(Class)[2]",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.005"
+        },
+        {
+          "name": "sanityClearTest(Class)[3]",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.058"
+        },
+        {
+          "name": "sanityClearTest(Class)[4]",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.011"
+        },
+        {
+          "name": "sanityClearTest(Class)[5]",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.008"
+        },
+        {
+          "name": "sanityGenericsTest(Class)[1]",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.001"
+        },
+        {
+          "name": "sanityGenericsTest(Class)[2]",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.001"
+        },
+        {
+          "name": "sanityGenericsTest(Class)[3]",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.0"
+        },
+        {
+          "name": "sanityGenericsTest(Class)[4]",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.001"
+        },
+        {
+          "name": "sanityGenericsTest(Class)[5]",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.001"
+        },
+        {
+          "name": "containsKeyTest(Class)[1]",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.002"
+        },
+        {
+          "name": "containsKeyTest(Class)[2]",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.002"
+        },
+        {
+          "name": "containsKeyTest(Class)[3]",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.002"
+        },
+        {
+          "name": "containsKeyTest(Class)[4]",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.001"
+        },
+        {
+          "name": "containsKeyTest(Class)[5]",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.003"
+        },
+        {
+          "name": "sanityPutTest(Class)[1]",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.001"
+        },
+        {
+          "name": "sanityPutTest(Class)[2]",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.003"
+        },
+        {
+          "name": "sanityPutTest(Class)[3]",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.001"
+        },
+        {
+          "name": "sanityPutTest(Class)[4]",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.0"
+        },
+        {
+          "name": "sanityPutTest(Class)[5]",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.001"
+        },
+        {
+          "name": "sanityGetTest(Class)[1]",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.001"
+        },
+        {
+          "name": "sanityGetTest(Class)[2]",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.001"
+        },
+        {
+          "name": "sanityGetTest(Class)[3]",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.001"
+        },
+        {
+          "name": "sanityGetTest(Class)[4]",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.001"
+        },
+        {
+          "name": "sanityGetTest(Class)[5]",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.0"
+        },
+        {
+          "name": "edgeCasesTest(Class)[1]",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.005"
+        },
+        {
+          "name": "edgeCasesTest(Class)[2]",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.005"
+        },
+        {
+          "name": "edgeCasesTest(Class)[3]",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.005"
+        },
+        {
+          "name": "edgeCasesTest(Class)[4]",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.002"
+        },
+        {
+          "name": "edgeCasesTest(Class)[5]",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.003"
+        },
+        {
+          "name": "sanitySizeTest(Class)[1]",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.002"
+        },
+        {
+          "name": "sanitySizeTest(Class)[2]",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.003"
+        },
+        {
+          "name": "sanitySizeTest(Class)[3]",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.003"
+        },
+        {
+          "name": "sanitySizeTest(Class)[4]",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.003"
+        },
+        {
+          "name": "sanitySizeTest(Class)[5]",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.003"
+        },
+        {
+          "name": "functionalityTest(Class)[1]",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.0"
+        },
+        {
+          "name": "functionalityTest(Class)[2]",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.001"
+        },
+        {
+          "name": "functionalityTest(Class)[3]",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.001"
+        },
+        {
+          "name": "functionalityTest(Class)[4]",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.0"
+        },
+        {
+          "name": "functionalityTest(Class)[5]",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.001"
+        },
+        {
+          "name": "resizeTest(Class)[1]",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.249"
+        },
+        {
+          "name": "resizeTest(Class)[2]",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.076"
+        },
+        {
+          "name": "resizeTest(Class)[3]",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.15"
+        },
+        {
+          "name": "resizeTest(Class)[4]",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.146"
+        },
+        {
+          "name": "resizeTest(Class)[5]",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.11"
+        }
+      ]
+    },
+    {
+      "file": "hw07-maven\\target\\surefire-reports\\TEST-hashmap.TestMyHashMapExtra.xml",
+      "suite": {
+        "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd",
+        "version": "3.0.2",
+        "name": "hashmap.TestMyHashMapExtra",
+        "time": "0.045",
+        "tests": "3",
+        "errors": "0",
+        "skipped": "0",
+        "failures": "0"
+      },
+      "cases": [
+        {
+          "name": "testRemoveThreeCases",
+          "classname": "hashmap.TestMyHashMapExtra",
+          "time": "0.019"
+        },
+        {
+          "name": "",
+          "classname": "hashmap.TestMyHashMapExtra",
+          "time": "0.014"
+        },
+        {
+          "name": "testRemove",
+          "classname": "hashmap.TestMyHashMapExtra",
+          "time": "0.001"
+        }
+      ]
+    },
+    {
+      "file": "hw07-gradle\\build\\test-results\\test\\TEST-hashmap.HashMapOracleTest.xml",
+      "suite": {
+        "name": "hashmap.HashMapOracleTest",
+        "tests": "2",
+        "skipped": "0",
+        "failures": "0",
+        "errors": "0",
+        "timestamp": "2026-11-11T14:15:59.941Z",
+        "hostname": "runnervm7aw5e",
+        "time": "0.505"
+      },
+      "cases": [
+        {
+          "name": "loadThresholdAndBackedKeySet()",
+          "classname": "hashmap.HashMapOracleTest",
+          "time": "0.011"
+        },
+        {
+          "name": "collisionNullAndMixedOperationsAgainstJdk()",
+          "classname": "hashmap.HashMapOracleTest",
+          "time": "0.493"
+        }
+      ]
+    },
+    {
+      "file": "hw07-gradle\\build\\test-results\\test\\TEST-hashmap.TestMyHashMap.xml",
+      "suite": {
+        "name": "hashmap.TestMyHashMap",
+        "tests": "9",
+        "skipped": "0",
+        "failures": "0",
+        "errors": "0",
+        "timestamp": "2026-11-11T14:15:59.677Z",
+        "hostname": "runnervm7aw5e",
+        "time": "0.207"
+      },
+      "cases": [
+        {
+          "name": "testGenerics",
+          "classname": "hashmap.TestMyHashMap",
+          "time": "0.005"
+        },
+        {
+          "name": "testGet",
+          "classname": "hashmap.TestMyHashMap",
+          "time": "0.008"
+        },
+        {
+          "name": "testPut",
+          "classname": "hashmap.TestMyHashMap",
+          "time": "0.0"
+        },
+        {
+          "name": "testClear",
+          "classname": "hashmap.TestMyHashMap",
+          "time": "0.012"
+        },
+        {
+          "name": "testSize",
+          "classname": "hashmap.TestMyHashMap",
+          "time": "0.001"
+        },
+        {
+          "name": "testContainsKey",
+          "classname": "hashmap.TestMyHashMap",
+          "time": "0.001"
+        },
+        {
+          "name": "testFunctionality",
+          "classname": "hashmap.TestMyHashMap",
+          "time": "0.001"
+        },
+        {
+          "name": "testEdgeCases",
+          "classname": "hashmap.TestMyHashMap",
+          "time": "0.003"
+        },
+        {
+          "name": "testResize",
+          "classname": "hashmap.TestMyHashMap",
+          "time": "0.171"
+        }
+      ]
+    },
+    {
+      "file": "hw07-gradle\\build\\test-results\\test\\TEST-hashmap.TestMyHashMapBuckets.xml",
+      "suite": {
+        "name": "hashmap.TestMyHashMapBuckets",
+        "tests": "45",
+        "skipped": "0",
+        "failures": "0",
+        "errors": "0",
+        "timestamp": "2026-11-11T14:16:00.471Z",
+        "hostname": "runnervm7aw5e",
+        "time": "0.587"
+      },
+      "cases": [
+        {
+          "name": "[1] LinkedList",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.007"
+        },
+        {
+          "name": "[2] ArrayList",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.003"
+        },
+        {
+          "name": "[3] HashSet",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.002"
+        },
+        {
+          "name": "[4] Stack",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.003"
+        },
+        {
+          "name": "[5] ArrayDeque",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.003"
+        },
+        {
+          "name": "[1] LinkedList",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.001"
+        },
+        {
+          "name": "[2] ArrayList",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.001"
+        },
+        {
+          "name": "[3] HashSet",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.0"
+        },
+        {
+          "name": "[4] Stack",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.0"
+        },
+        {
+          "name": "[5] ArrayDeque",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.001"
+        },
+        {
+          "name": "[1] LinkedList",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.0"
+        },
+        {
+          "name": "[2] ArrayList",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.001"
+        },
+        {
+          "name": "[3] HashSet",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.001"
+        },
+        {
+          "name": "[4] Stack",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.001"
+        },
+        {
+          "name": "[5] ArrayDeque",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.0"
+        },
+        {
+          "name": "[1] LinkedList",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.0"
+        },
+        {
+          "name": "[2] ArrayList",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.001"
+        },
+        {
+          "name": "[3] HashSet",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.001"
+        },
+        {
+          "name": "[4] Stack",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.001"
+        },
+        {
+          "name": "[5] ArrayDeque",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.001"
+        },
+        {
+          "name": "[1] LinkedList",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.001"
+        },
+        {
+          "name": "[2] ArrayList",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.0"
+        },
+        {
+          "name": "[3] HashSet",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.0"
+        },
+        {
+          "name": "[4] Stack",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.0"
+        },
+        {
+          "name": "[5] ArrayDeque",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.001"
+        },
+        {
+          "name": "[1] LinkedList",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.001"
+        },
+        {
+          "name": "[2] ArrayList",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.001"
+        },
+        {
+          "name": "[3] HashSet",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.002"
+        },
+        {
+          "name": "[4] Stack",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.002"
+        },
+        {
+          "name": "[5] ArrayDeque",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.001"
+        },
+        {
+          "name": "[1] LinkedList",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.001"
+        },
+        {
+          "name": "[2] ArrayList",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.003"
+        },
+        {
+          "name": "[3] HashSet",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.002"
+        },
+        {
+          "name": "[4] Stack",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.003"
+        },
+        {
+          "name": "[5] ArrayDeque",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.002"
+        },
+        {
+          "name": "[1] LinkedList",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.0"
+        },
+        {
+          "name": "[2] ArrayList",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.0"
+        },
+        {
+          "name": "[3] HashSet",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.001"
+        },
+        {
+          "name": "[4] Stack",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.0"
+        },
+        {
+          "name": "[5] ArrayDeque",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.0"
+        },
+        {
+          "name": "[1] LinkedList",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.084"
+        },
+        {
+          "name": "[2] ArrayList",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.112"
+        },
+        {
+          "name": "[3] HashSet",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.141"
+        },
+        {
+          "name": "[4] Stack",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.101"
+        },
+        {
+          "name": "[5] ArrayDeque",
+          "classname": "hashmap.TestMyHashMapBuckets",
+          "time": "0.054"
+        }
+      ]
+    },
+    {
+      "file": "hw07-gradle\\build\\test-results\\test\\TEST-hashmap.TestMyHashMapExtra.xml",
+      "suite": {
+        "name": "hashmap.TestMyHashMapExtra",
+        "tests": "3",
+        "skipped": "0",
+        "failures": "0",
+        "errors": "0",
+        "timestamp": "2026-11-11T14:15:59.890Z",
+        "hostname": "runnervm7aw5e",
+        "time": "0.009"
+      },
+      "cases": [
+        {
+          "name": "testRemoveThreeCases",
+          "classname": "hashmap.TestMyHashMapExtra",
+          "time": "0.0"
+        },
+        {
+          "name": "sanityKeySetTest",
+          "classname": "hashmap.TestMyHashMapExtra",
+          "time": "0.008"
+        },
+        {
+          "name": "testRemove",
+          "classname": "hashmap.TestMyHashMapExtra",
+          "time": "0.0"
+        }
+      ]
+    }
+  ],
+  "timings": {
+    "maven": {
+      "InsertRandomSpeedTest": {
+        "raw": "\n This program inserts random Strings of length L\n into different types of maps as <String, Integer> pairs.\n\nWhat would you like L to be?: \nEnter # strings to insert into ULLMap: ULLMap: 0.01 sec\n\nEnter # strings to insert into your MyHashMap: MyHashMap: 0.00 sec\n\nEnter # strings to insert into Java's HashMap: Java's Built-in HashMap: 0.00 sec\n\nWould you like to try more timed-tests? (y/n)\nEnter # strings to insert into ULLMap: ULLMap: 0.09 sec\n\nEnter # strings to insert into your MyHashMap: MyHashMap: 0.00 sec\n\nEnter # strings to insert into Java's HashMap: Java's Built-in HashMap: 0.00 sec\n\nWould you like to try more timed-tests? (y/n)\nEnter # strings to insert into ULLMap: ULLMap: 0.39 sec\n\nEnter # strings to insert into your MyHashMap: MyHashMap: 0.01 sec\n\nEnter # strings to insert into Java's HashMap: Java's Built-in HashMap: 0.00 sec\n\nWould you like to try more timed-tests? (y/n)",
+        "rows": [
+          "ULLMap: 0.01 sec",
+          "MyHashMap: 0.00 sec",
+          "Java's Built-in HashMap: 0.00 sec",
+          "ULLMap: 0.09 sec",
+          "MyHashMap: 0.00 sec",
+          "Java's Built-in HashMap: 0.00 sec",
+          "ULLMap: 0.39 sec",
+          "MyHashMap: 0.01 sec",
+          "Java's Built-in HashMap: 0.00 sec"
+        ]
+      },
+      "InsertInOrderSpeedTest": {
+        "raw": "\n This program inserts lexicographically increasing Stringsinto Maps as <String, Integer> pairs.\n\nEnter # strings to insert into ULLMap: ULLMap: 0.02 sec\n\nEnter # strings to insert into MyHashMap: MyHashMap: 0.00 sec\n\nEnter # strings to insert into Java's HashMap: Java's Built-in HashMap: 0.00 sec\n\nWould you like to try more timed-tests? (y/n): \nEnter # strings to insert into ULLMap: ULLMap: 0.11 sec\n\nEnter # strings to insert into MyHashMap: MyHashMap: 0.01 sec\n\nEnter # strings to insert into Java's HashMap: Java's Built-in HashMap: 0.00 sec\n\nWould you like to try more timed-tests? (y/n): \nEnter # strings to insert into ULLMap: ULLMap: 0.65 sec\n\nEnter # strings to insert into MyHashMap: MyHashMap: 0.01 sec\n\nEnter # strings to insert into Java's HashMap: Java's Built-in HashMap: 0.00 sec\n\nWould you like to try more timed-tests? (y/n): ",
+        "rows": [
+          "ULLMap: 0.02 sec",
+          "MyHashMap: 0.00 sec",
+          "Java's Built-in HashMap: 0.00 sec",
+          "ULLMap: 0.11 sec",
+          "MyHashMap: 0.01 sec",
+          "Java's Built-in HashMap: 0.00 sec",
+          "ULLMap: 0.65 sec",
+          "MyHashMap: 0.01 sec",
+          "Java's Built-in HashMap: 0.00 sec"
+        ]
+      },
+      "BucketsSpeedTest": {
+        "raw": "\n This program inserts random Strings of length L\n into different types of maps as <String, Integer> pairs.\n\nWhat would you like L to be?: \nEnter # strings to insert into each map: MyHashMap with ArrayList buckets: 0.01 sec\nMyHashMap with LinkedList buckets: 0.00 sec\nMyHashMap with HashSet buckets: 0.01 sec\nMyHashMap with Stack buckets: 0.01 sec\nMyHashMap with ArrayDeque buckets: 0.01 sec\n\nWould you like to try more timed-tests? (y/n)\nEnter # strings to insert into each map: MyHashMap with ArrayList buckets: 0.02 sec\nMyHashMap with LinkedList buckets: 0.01 sec\nMyHashMap with HashSet buckets: 0.02 sec\nMyHashMap with Stack buckets: 0.01 sec\nMyHashMap with ArrayDeque buckets: 0.01 sec\n\nWould you like to try more timed-tests? (y/n)\nEnter # strings to insert into each map: MyHashMap with ArrayList buckets: 0.01 sec\nMyHashMap with LinkedList buckets: 0.01 sec\nMyHashMap with HashSet buckets: 0.02 sec\nMyHashMap with Stack buckets: 0.01 sec\nMyHashMap with ArrayDeque buckets: 0.01 sec\n\nWould you like to try more timed-tests? (y/n)",
+        "rows": [
+          "MyHashMap with ArrayList buckets: 0.01 sec",
+          "MyHashMap with LinkedList buckets: 0.00 sec",
+          "MyHashMap with HashSet buckets: 0.01 sec",
+          "MyHashMap with Stack buckets: 0.01 sec",
+          "MyHashMap with ArrayDeque buckets: 0.01 sec",
+          "MyHashMap with ArrayList buckets: 0.02 sec",
+          "MyHashMap with LinkedList buckets: 0.01 sec",
+          "MyHashMap with HashSet buckets: 0.02 sec",
+          "MyHashMap with Stack buckets: 0.01 sec",
+          "MyHashMap with ArrayDeque buckets: 0.01 sec",
+          "MyHashMap with ArrayList buckets: 0.01 sec",
+          "MyHashMap with LinkedList buckets: 0.01 sec",
+          "MyHashMap with HashSet buckets: 0.02 sec",
+          "MyHashMap with Stack buckets: 0.01 sec",
+          "MyHashMap with ArrayDeque buckets: 0.01 sec"
+        ]
+      },
+      "environment": "openjdk version \"17.0.21\" 2026-10-20\nOpenJDK Runtime Environment Temurin-17.0.21+9 (build 17.0.21+9)\nOpenJDK 64-Bit Server VM Temurin-17.0.21+9 (build 17.0.21+9, mixed mode, sharing)\n"
+    },
+    "gradle": {
+      "InsertRandomSpeedTest": {
+        "raw": "\n This program inserts random Strings of length L\n into different types of maps as <String, Integer> pairs.\n\nWhat would you like L to be?: \nEnter # strings to insert into ULLMap: ULLMap: 0.01 sec\n\nEnter # strings to insert into your MyHashMap: MyHashMap: 0.00 sec\n\nEnter # strings to insert into Java's HashMap: Java's Built-in HashMap: 0.00 sec\n\nWould you like to try more timed-tests? (y/n)\nEnter # strings to insert into ULLMap: ULLMap: 0.05 sec\n\nEnter # strings to insert into your MyHashMap: MyHashMap: 0.01 sec\n\nEnter # strings to insert into Java's HashMap: Java's Built-in HashMap: 0.00 sec\n\nWould you like to try more timed-tests? (y/n)\nEnter # strings to insert into ULLMap: ULLMap: 0.17 sec\n\nEnter # strings to insert into your MyHashMap: MyHashMap: 0.01 sec\n\nEnter # strings to insert into Java's HashMap: Java's Built-in HashMap: 0.00 sec\n\nWould you like to try more timed-tests? (y/n)",
+        "rows": [
+          "ULLMap: 0.01 sec",
+          "MyHashMap: 0.00 sec",
+          "Java's Built-in HashMap: 0.00 sec",
+          "ULLMap: 0.05 sec",
+          "MyHashMap: 0.01 sec",
+          "Java's Built-in HashMap: 0.00 sec",
+          "ULLMap: 0.17 sec",
+          "MyHashMap: 0.01 sec",
+          "Java's Built-in HashMap: 0.00 sec"
+        ]
+      },
+      "InsertInOrderSpeedTest": {
+        "raw": "\n This program inserts lexicographically increasing Stringsinto Maps as <String, Integer> pairs.\n\nEnter # strings to insert into ULLMap: ULLMap: 0.01 sec\n\nEnter # strings to insert into MyHashMap: MyHashMap: 0.01 sec\n\nEnter # strings to insert into Java's HashMap: Java's Built-in HashMap: 0.00 sec\n\nWould you like to try more timed-tests? (y/n): \nEnter # strings to insert into ULLMap: ULLMap: 0.08 sec\n\nEnter # strings to insert into MyHashMap: MyHashMap: 0.01 sec\n\nEnter # strings to insert into Java's HashMap: Java's Built-in HashMap: 0.00 sec\n\nWould you like to try more timed-tests? (y/n): \nEnter # strings to insert into ULLMap: ULLMap: 0.29 sec\n\nEnter # strings to insert into MyHashMap: MyHashMap: 0.01 sec\n\nEnter # strings to insert into Java's HashMap: Java's Built-in HashMap: 0.00 sec\n\nWould you like to try more timed-tests? (y/n): ",
+        "rows": [
+          "ULLMap: 0.01 sec",
+          "MyHashMap: 0.01 sec",
+          "Java's Built-in HashMap: 0.00 sec",
+          "ULLMap: 0.08 sec",
+          "MyHashMap: 0.01 sec",
+          "Java's Built-in HashMap: 0.00 sec",
+          "ULLMap: 0.29 sec",
+          "MyHashMap: 0.01 sec",
+          "Java's Built-in HashMap: 0.00 sec"
+        ]
+      },
+      "BucketsSpeedTest": {
+        "raw": "\n This program inserts random Strings of length L\n into different types of maps as <String, Integer> pairs.\n\nWhat would you like L to be?: \nEnter # strings to insert into each map: MyHashMap with ArrayList buckets: 0.02 sec\nMyHashMap with LinkedList buckets: 0.01 sec\nMyHashMap with HashSet buckets: 0.01 sec\nMyHashMap with Stack buckets: 0.01 sec\nMyHashMap with ArrayDeque buckets: 0.01 sec\n\nWould you like to try more timed-tests? (y/n)\nEnter # strings to insert into each map: MyHashMap with ArrayList buckets: 0.01 sec\nMyHashMap with LinkedList buckets: 0.01 sec\nMyHashMap with HashSet buckets: 0.01 sec\nMyHashMap with Stack buckets: 0.01 sec\nMyHashMap with ArrayDeque buckets: 0.01 sec\n\nWould you like to try more timed-tests? (y/n)\nEnter # strings to insert into each map: MyHashMap with ArrayList buckets: 0.01 sec\nMyHashMap with LinkedList buckets: 0.01 sec\nMyHashMap with HashSet buckets: 0.01 sec\nMyHashMap with Stack buckets: 0.01 sec\nMyHashMap with ArrayDeque buckets: 0.01 sec\n\nWould you like to try more timed-tests? (y/n)",
+        "rows": [
+          "MyHashMap with ArrayList buckets: 0.02 sec",
+          "MyHashMap with LinkedList buckets: 0.01 sec",
+          "MyHashMap with HashSet buckets: 0.01 sec",
+          "MyHashMap with Stack buckets: 0.01 sec",
+          "MyHashMap with ArrayDeque buckets: 0.01 sec",
+          "MyHashMap with ArrayList buckets: 0.01 sec",
+          "MyHashMap with LinkedList buckets: 0.01 sec",
+          "MyHashMap with HashSet buckets: 0.01 sec",
+          "MyHashMap with Stack buckets: 0.01 sec",
+          "MyHashMap with ArrayDeque buckets: 0.01 sec",
+          "MyHashMap with ArrayList buckets: 0.01 sec",
+          "MyHashMap with LinkedList buckets: 0.01 sec",
+          "MyHashMap with HashSet buckets: 0.01 sec",
+          "MyHashMap with Stack buckets: 0.01 sec",
+          "MyHashMap with ArrayDeque buckets: 0.01 sec"
+        ]
+      },
+      "environment": "openjdk version \"17.0.21\" 2026-10-20\nOpenJDK Runtime Environment Temurin-17.0.21+9 (build 17.0.21+9)\nOpenJDK 64-Bit Server VM Temurin-17.0.21+9 (build 17.0.21+9, mixed mode, sharing)\n"
+    }
+  },
+  "starter": {
+    "repository": "Berkeley-CS61B/skeleton-fa26",
+    "commit": "c373ed274ae54939aeee37ac68e6844d8fe3ef20",
+    "date": "2026-11-05T20:00:39Z",
+    "verified_as_of": "2026-11-11"
+  },
+  "scope_limits": [
+    "私有Gradescope/style未运行",
+    "计时非固定随机串单轮共享runner，不证明稳定排名/十倍比率/渐近界限",
+    "没有同学讨论；results.txt明确标自学分析",
+    "本地没有编译或实验，Ruby仍排除"
+  ]
+}

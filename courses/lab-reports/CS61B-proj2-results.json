@@ -1,0 +1,101 @@
+{
+  "lab": "proj2-public",
+  "repository": "edidada/cs61b-fa26",
+  "branch": "edidada/proj2",
+  "commit": "55acd184e8022f4888ff0f0cf5d0c46e61fa8453",
+  "run_url": "https://github.com/edidada/cs61b-fa26/actions/runs/43028509111",
+  "report": "https://github.com/edidada/cs61b-fa26/blob/55acd184e8022f4888ff0f0cf5d0c46e61fa8453/reports/proj2.md",
+  "status": "独立分支/YAML，循环数组deque完整接口/扩缩容/迭代/equals/toString；Maven/Gradle各5项补充测试通过，50000步List差分及容量/引用检查；原测试空类，非官方grader，先红后绿教学过程未执行",
+  "evidence": "courses/lab-reports/CS61B-proj2-results.json",
+  "suites": [
+    {
+      "file": "proj2-maven\\target\\surefire-reports\\TEST-ArrayDequeOracleTest.xml",
+      "suite": {
+        "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd",
+        "version": "3.0.2",
+        "name": "ArrayDequeOracleTest",
+        "time": "0.196",
+        "tests": "5",
+        "errors": "0",
+        "skipped": "0",
+        "failures": "0"
+      },
+      "cases": [
+        {
+          "name": "emptyAndInvalidIndices",
+          "classname": "ArrayDequeOracleTest",
+          "time": "0.029"
+        },
+        {
+          "name": "wraparoundGrowthShrinkAndReuseBothEnds",
+          "classname": "ArrayDequeOracleTest",
+          "time": "0.012"
+        },
+        {
+          "name": "removedSlotsReleaseReferencesAndCapacityTracksSize",
+          "classname": "ArrayDequeOracleTest",
+          "time": "0.004"
+        },
+        {
+          "name": "copyIteratorEqualityAndString",
+          "classname": "ArrayDequeOracleTest",
+          "time": "0.003"
+        },
+        {
+          "name": "randomMixedOperationsAgainstList",
+          "classname": "ArrayDequeOracleTest",
+          "time": "0.121"
+        }
+      ]
+    },
+    {
+      "file": "proj2-gradle\\build\\test-results\\test\\TEST-ArrayDequeOracleTest.xml",
+      "suite": {
+        "name": "ArrayDequeOracleTest",
+        "tests": "5",
+        "skipped": "0",
+        "failures": "0",
+        "errors": "0",
+        "timestamp": "2026-11-11T13:22:52.908Z",
+        "hostname": "runnervm7aw5e",
+        "time": "0.089"
+      },
+      "cases": [
+        {
+          "name": "emptyAndInvalidIndices()",
+          "classname": "ArrayDequeOracleTest",
+          "time": "0.016"
+        },
+        {
+          "name": "wraparoundGrowthShrinkAndReuseBothEnds()",
+          "classname": "ArrayDequeOracleTest",
+          "time": "0.007"
+        },
+        {
+          "name": "removedSlotsReleaseReferencesAndCapacityTracksSize()",
+          "classname": "ArrayDequeOracleTest",
+          "time": "0.003"
+        },
+        {
+          "name": "copyIteratorEqualityAndString()",
+          "classname": "ArrayDequeOracleTest",
+          "time": "0.002"
+        },
+        {
+          "name": "randomMixedOperationsAgainstList()",
+          "classname": "ArrayDequeOracleTest",
+          "time": "0.06"
+        }
+      ]
+    }
+  ],
+  "starter_commit": "b428f862f54f2a52b8aa48285a0b018e6bc21ac2",
+  "specification": "https://fa26.datastructur.es/projects/proj2/",
+  "test_provenance": "Codex supplementary tests derived from current specification; original test class empty and unchanged",
+  "local_execution": "none; static inspection only",
+  "remaining": [
+    "Private grader and coverage flags",
+    "Method-by-method red/green teaching process",
+    "Other projects and optional sound synthesis"
+  ]
+}

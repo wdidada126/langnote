@@ -1,0 +1,257 @@
+{
+  "lab": "proj4c-public",
+  "repository": "edidada/cs61b-fa26",
+  "branch": "edidada/proj4c",
+  "commit": "fc71ff22c87428640fbc1d258bd547c898a06fd7",
+  "run_url": "https://github.com/edidada/cs61b-fa26/actions/runs/43035379125",
+  "report": "https://github.com/edidada/cs61b-fa26/blob/fc71ff22c87428640fbc1d258bd547c898a06fd7/reports/proj4c.md",
+  "status": "Maven/Gradle各原2+补充4项通过；82191节点真实数据、4组HTTP及Chromium多词/未知词/忽略年份交互通过；仅k=0，私有grader/style未运行",
+  "evidence": "courses/lab-reports/CS61B-proj4c-results.json",
+  "suites": [
+    {
+      "file": "proj4cd-maven\\target\\surefire-reports\\TEST-TestMultiWordK0Hyponyms.xml",
+      "suite": {
+        "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd",
+        "version": "3.0.2",
+        "name": "TestMultiWordK0Hyponyms",
+        "time": "0.004",
+        "tests": "1",
+        "errors": "0",
+        "skipped": "0",
+        "failures": "0"
+      },
+      "cases": [
+        {
+          "name": "testOccurrenceAndChangeK0",
+          "classname": "TestMultiWordK0Hyponyms",
+          "time": "0.001"
+        }
+      ]
+    },
+    {
+      "file": "proj4cd-maven\\target\\surefire-reports\\TEST-TestOneWordK0Hyponyms.xml",
+      "suite": {
+        "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd",
+        "version": "3.0.2",
+        "name": "TestOneWordK0Hyponyms",
+        "time": "0.015",
+        "tests": "1",
+        "errors": "0",
+        "skipped": "0",
+        "failures": "0"
+      },
+      "cases": [
+        {
+          "name": "testActK0",
+          "classname": "TestOneWordK0Hyponyms",
+          "time": "0.013"
+        }
+      ]
+    },
+    {
+      "file": "proj4cd-maven\\target\\surefire-reports\\TEST-WordNetOracleTest.xml",
+      "suite": {
+        "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd",
+        "version": "3.0.2",
+        "name": "WordNetOracleTest",
+        "time": "0.74",
+        "tests": "4",
+        "errors": "0",
+        "skipped": "0",
+        "failures": "0"
+      },
+      "cases": [
+        {
+          "name": "wordsNotNodeIntersectionAndNoCrossSenseJump",
+          "classname": "WordNetOracleTest",
+          "time": "0.118"
+        },
+        {
+          "name": "officialFullDatasetExamplesAndParsedOnce",
+          "classname": "WordNetOracleTest",
+          "time": "0.464"
+        },
+        {
+          "name": "iterativeGraphHandlesCyclesDeepChainsAndFreshResults",
+          "classname": "WordNetOracleTest",
+          "time": "0.03"
+        },
+        {
+          "name": "randomGraphsAgainstFloydWarshallOracle",
+          "classname": "WordNetOracleTest",
+          "time": "0.086"
+        }
+      ]
+    },
+    {
+      "file": "proj4cd-gradle\\build\\test-results\\test\\TEST-TestMultiWordK0Hyponyms.xml",
+      "suite": {
+        "name": "TestMultiWordK0Hyponyms",
+        "tests": "1",
+        "skipped": "0",
+        "failures": "0",
+        "errors": "0",
+        "timestamp": "2026-11-11T14:07:45.921Z",
+        "hostname": "runnervm7aw5e",
+        "time": "0.059"
+      },
+      "cases": [
+        {
+          "name": "testOccurrenceAndChangeK0()",
+          "classname": "TestMultiWordK0Hyponyms",
+          "time": "0.059"
+        }
+      ]
+    },
+    {
+      "file": "proj4cd-gradle\\build\\test-results\\test\\TEST-TestOneWordK0Hyponyms.xml",
+      "suite": {
+        "name": "TestOneWordK0Hyponyms",
+        "tests": "1",
+        "skipped": "0",
+        "failures": "0",
+        "errors": "0",
+        "timestamp": "2026-11-11T14:07:45.988Z",
+        "hostname": "runnervm7aw5e",
+        "time": "0.002"
+      },
+      "cases": [
+        {
+          "name": "testActK0()",
+          "classname": "TestOneWordK0Hyponyms",
+          "time": "0.002"
+        }
+      ]
+    },
+    {
+      "file": "proj4cd-gradle\\build\\test-results\\test\\TEST-WordNetOracleTest.xml",
+      "suite": {
+        "name": "WordNetOracleTest",
+        "tests": "4",
+        "skipped": "0",
+        "failures": "0",
+        "errors": "0",
+        "timestamp": "2026-11-11T14:07:45.996Z",
+        "hostname": "runnervm7aw5e",
+        "time": "0.564"
+      },
+      "cases": [
+        {
+          "name": "wordsNotNodeIntersectionAndNoCrossSenseJump()",
+          "classname": "WordNetOracleTest",
+          "time": "0.016"
+        },
+        {
+          "name": "officialFullDatasetExamplesAndParsedOnce()",
+          "classname": "WordNetOracleTest",
+          "time": "0.443"
+        },
+        {
+          "name": "iterativeGraphHandlesCyclesDeepChainsAndFreshResults()",
+          "classname": "WordNetOracleTest",
+          "time": "0.029"
+        },
+        {
+          "name": "randomGraphsAgainstFloydWarshallOracle()",
+          "classname": "WordNetOracleTest",
+          "time": "0.074"
+        }
+      ]
+    }
+  ],
+  "builds": {
+    "maven": {
+      "tests": 6,
+      "load_seconds": 0.458411639,
+      "archive_sha256": "924ddd500ac4c93360801ac2e1ab5ce5e07bb42f8ef0fe606ff243f53915b327",
+      "data_sha256": [
+        "62ed8556e14805541959ddba7a30a7b2eb7ab2a38259784d94605bcb1c7ef022  proj4cd/data/word_history_eecs.csv",
+        "f7ba30042163066a8fa2b5d401a054e131d54b6eb53b4f8e0bf4527c13e1ce66  proj4cd/data/word_history_size10.csv",
+        "95213c6479b3aff668982230fa8b086c264f12341d10c6ba7edf76b7140b420a  proj4cd/data/word_history_size1291.csv",
+        "be661efadcef39812600e345413297d5ff4976d8deb0f3aac9efccdb36a44c71  proj4cd/data/word_history_size14377.csv",
+        "def051c2263e43bffc6334a62c798295d5b6f70cff4104e24af9a2daa5fb46d9  proj4cd/data/word_history_size25.csv",
+        "251bee1b105f6a55febcc0737a1385f0407265b39b0c71c016fe14b74bf4d68a  proj4cd/data/word_history_size3.csv",
+        "168e21208bc8ecddb3451397010b67fa0da264ac59ecd38adfc2bfb213ca585b  proj4cd/data/word_history_size4.csv",
+        "3cbdd0bf11e65dc8cd915bbd1b03dcc69bcc0e96727ae6768e8ab910cbd4ef9f  proj4cd/data/year_history.csv",
+        "80c8142499b244212ba583b3a31734baf68c65f9cd7570e2a8260d0e29cec478  proj4cd/data/README.txt",
+        "9851678997eb28b02247bf9afee159cf4196c627979802f4163445f4a9c5bbfd  proj4cd/data/hyponyms_eecs.txt",
+        "bc991720e7d7e9cf66f405fc101721d153bea8d2219facb7d02b01df042e6cb1  proj4cd/data/hyponyms_size10.txt",
+        "0500e820565e74ae2f9077a809a59f4a86e4adea967cf12ed3ef9cf84705d024  proj4cd/data/hyponyms_size1000.txt",
+        "f5d87f1cbdcdddce0a196ca10879cf2b2cf4dec7426883721386761cfb86d3c7  proj4cd/data/hyponyms_size11.txt",
+        "9467a501d2c866f0ccb0c7f8a8b159aea575186326a9a45543272519cad04a9c  proj4cd/data/hyponyms_size14.txt",
+        "572f30188bc300f7ddb112bcfba8e906bce94d4cf0ede267ff7f3987c414236e  proj4cd/data/hyponyms_size16.txt",
+        "e5a4fecb0ef476ad2b1ba57d288bd93d9774f60213ddd71fbd17b5fcd687b342  proj4cd/data/hyponyms_size25.txt",
+        "9b8c33cceb9c63935a52d5011736751a9dce9920802effb3c706e1a15989e83e  proj4cd/data/hyponyms_size82191.txt",
+        "8a0dd9ff6cc9d5a1455914187d99c6b8300285f474b6fd27d892c4ec9367ffdd  proj4cd/data/synsets_eecs.txt",
+        "020d78a3d2d2047de508fd52bf40658e5c40aaba62da9c6c1253c5cb23723718  proj4cd/data/synsets_size10.txt",
+        "fde4bbd0d8e6cf1c637d20905177491b4db01d3a1ecba60d5b764484ba0279c0  proj4cd/data/synsets_size1000.txt",
+        "c92b42fdcfed3af11dbf070f21a5c740c422cd44a4ba05bb188d5a13f78ed4b2  proj4cd/data/synsets_size11.txt",
+        "fa0ec99231a93113931557fb5fc9d66af75188ad1fb5620d5ca6174e4065b643  proj4cd/data/synsets_size14.txt",
+        "71906af1e008304efa0f1c10b34d81976522b5ed51e2888eab9b3d67d5df589f  proj4cd/data/synsets_size16.txt",
+        "57be0a169ace798f6cf3014c234fdb3e9a320639996267f383a9dc22e6e4db83  proj4cd/data/synsets_size25.txt",
+        "3ea2229ddbb7b9af143b60cfddb1503a4ad339fcacf8b93a34d46747ec6f7b9a  proj4cd/data/synsets_size82191.txt"
+      ],
+      "http": "video,recording: [video, video_recording, videocassette, videotape] PASS\npastry,tart: [apple_tart, lobster_tart, quiche, quiche_Lorraine, tart, tartlet] PASS\nmissing-no-such-word: [] PASS\nvideo,recording,missing-no-such-word: [] PASS\n"
+    },
+    "gradle": {
+      "tests": 6,
+      "load_seconds": 0.438033691,
+      "archive_sha256": "924ddd500ac4c93360801ac2e1ab5ce5e07bb42f8ef0fe606ff243f53915b327",
+      "data_sha256": [
+        "62ed8556e14805541959ddba7a30a7b2eb7ab2a38259784d94605bcb1c7ef022  proj4cd/data/word_history_eecs.csv",
+        "f7ba30042163066a8fa2b5d401a054e131d54b6eb53b4f8e0bf4527c13e1ce66  proj4cd/data/word_history_size10.csv",
+        "95213c6479b3aff668982230fa8b086c264f12341d10c6ba7edf76b7140b420a  proj4cd/data/word_history_size1291.csv",
+        "be661efadcef39812600e345413297d5ff4976d8deb0f3aac9efccdb36a44c71  proj4cd/data/word_history_size14377.csv",
+        "def051c2263e43bffc6334a62c798295d5b6f70cff4104e24af9a2daa5fb46d9  proj4cd/data/word_history_size25.csv",
+        "251bee1b105f6a55febcc0737a1385f0407265b39b0c71c016fe14b74bf4d68a  proj4cd/data/word_history_size3.csv",
+        "168e21208bc8ecddb3451397010b67fa0da264ac59ecd38adfc2bfb213ca585b  proj4cd/data/word_history_size4.csv",
+        "3cbdd0bf11e65dc8cd915bbd1b03dcc69bcc0e96727ae6768e8ab910cbd4ef9f  proj4cd/data/year_history.csv",
+        "80c8142499b244212ba583b3a31734baf68c65f9cd7570e2a8260d0e29cec478  proj4cd/data/README.txt",
+        "9851678997eb28b02247bf9afee159cf4196c627979802f4163445f4a9c5bbfd  proj4cd/data/hyponyms_eecs.txt",
+        "bc991720e7d7e9cf66f405fc101721d153bea8d2219facb7d02b01df042e6cb1  proj4cd/data/hyponyms_size10.txt",
+        "0500e820565e74ae2f9077a809a59f4a86e4adea967cf12ed3ef9cf84705d024  proj4cd/data/hyponyms_size1000.txt",
+        "f5d87f1cbdcdddce0a196ca10879cf2b2cf4dec7426883721386761cfb86d3c7  proj4cd/data/hyponyms_size11.txt",
+        "9467a501d2c866f0ccb0c7f8a8b159aea575186326a9a45543272519cad04a9c  proj4cd/data/hyponyms_size14.txt",
+        "572f30188bc300f7ddb112bcfba8e906bce94d4cf0ede267ff7f3987c414236e  proj4cd/data/hyponyms_size16.txt",
+        "e5a4fecb0ef476ad2b1ba57d288bd93d9774f60213ddd71fbd17b5fcd687b342  proj4cd/data/hyponyms_size25.txt",
+        "9b8c33cceb9c63935a52d5011736751a9dce9920802effb3c706e1a15989e83e  proj4cd/data/hyponyms_size82191.txt",
+        "8a0dd9ff6cc9d5a1455914187d99c6b8300285f474b6fd27d892c4ec9367ffdd  proj4cd/data/synsets_eecs.txt",
+        "020d78a3d2d2047de508fd52bf40658e5c40aaba62da9c6c1253c5cb23723718  proj4cd/data/synsets_size10.txt",
+        "fde4bbd0d8e6cf1c637d20905177491b4db01d3a1ecba60d5b764484ba0279c0  proj4cd/data/synsets_size1000.txt",
+        "c92b42fdcfed3af11dbf070f21a5c740c422cd44a4ba05bb188d5a13f78ed4b2  proj4cd/data/synsets_size11.txt",
+        "fa0ec99231a93113931557fb5fc9d66af75188ad1fb5620d5ca6174e4065b643  proj4cd/data/synsets_size14.txt",
+        "71906af1e008304efa0f1c10b34d81976522b5ed51e2888eab9b3d67d5df589f  proj4cd/data/synsets_size16.txt",
+        "57be0a169ace798f6cf3014c234fdb3e9a320639996267f383a9dc22e6e4db83  proj4cd/data/synsets_size25.txt",
+        "3ea2229ddbb7b9af143b60cfddb1503a4ad339fcacf8b93a34d46747ec6f7b9a  proj4cd/data/synsets_size82191.txt"
+      ],
+      "http": "video,recording: [video, video_recording, videocassette, videotape] PASS\npastry,tart: [apple_tart, lobster_tart, quiche, quiche_Lorraine, tart, tartlet] PASS\nmissing-no-such-word: [] PASS\nvideo,recording,missing-no-such-word: [] PASS\n"
+    }
+  },
+  "starter": {
+    "base": "b428f862f54f2a52b8aa48285a0b018e6bc21ac2",
+    "latest_official_path_commit": "ace398e80af1a004639110b76ba14011610e6a1e",
+    "verified_as_of": "2026-11-11",
+    "blob_comparison": "all 15 files match"
+  },
+  "infrastructure_fix": "run43033717303 failed installing redundant fonts via apt because azure.archive.ubuntu.com DNS failed; final workflow installs pinned Chromium without --with-deps; browser launch and assertions passed",
+  "scope_limits": [
+    "4C只验收k=0",
+    "初始Hello占位交互教学步骤没有单独运行",
+    "私有Gradescope/style及4B概念题/人工设计评阅未完成",
+    "公开自学辅助实现，不向课堂系统提交；本地无编译或实验"
+  ],
+  "browser": {
+    "browser": "141.0.7390.37",
+    "multiWord": true,
+    "ignoresYearsAtK0": true,
+    "missingWord": true,
+    "pageErrors": [],
+    "screenshot": "courses\\lab-reports\\CS61B-proj4c-browser.png",
+    "visually_inspected": true
+  },
+  "data_source": {
+    "spec": "https://fa26.datastructur.es/proj4/proj4-data/",
+    "drive_id": "1h4GKpQKd51v41vq3dhwR4gWHdiyHWBGF",
+    "actual_archive_name": "cs61b_sp26_wordnet_data.zip"
+  }
+}

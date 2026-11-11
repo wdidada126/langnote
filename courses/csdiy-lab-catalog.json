@@ -26,14 +26,14 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/cs61b-fa26",
           "local_path": "D:\\develops\\git\\github\\java\\cs61b-fa26",
-          "labs_status": "HW01/HW02/HW03/HW05 合并实现通过双构建；尚未满足逐作业独立分支/YAML，保留为待分拆记录，不计入已验收 Lab 数",
-          "work_branch": "edidada/cs61b-labs",
+          "labs_status": "7个Lab、proj1、HW01/02/03/05及proj2/proj3公开功能在记录范围验证；proj3可选阈值与UF对比计时已完成并记录限制；GUI/私有grader/其他项目未完成",
+          "work_branch": "edidada/proj3",
           "checkout_status": "已克隆并建立实验分支",
-          "local_commit": "b428f862f54f2a52b8aa48285a0b018e6bc21ac2"
+          "local_commit": "2e72920bba3fe37f714f87eb876a1f80377d085d"
         }
       ],
       "status": "公开源码已核实；期次以各仓库说明为准",
-      "labs_status": "7 个 Lab 与 proj1 已验证；HW01/HW02/HW03/HW05 合并CI已通过但逐作业独立分支/YAML待分拆；其他项目仍未完成",
+      "labs_status": "7个Lab、proj1、HW01/02/03/05及proj2/proj3公开功能在记录范围验证；proj3可选阈值与UF对比计时已完成并记录限制；GUI/私有grader/其他项目未完成",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/数据结构与算法/CS61B.md",
       "csdiy_source_blob": "058fa8c643476ae0224a9cd0efc23ca3b6b62eb2",
@@ -292,6 +292,116 @@
             "errors": 0,
             "skipped": 0
           }
+        },
+        {
+          "lab": "hw01",
+          "repository": "edidada/cs61b-fa26",
+          "branch": "edidada/hw01",
+          "commit": "47e5ab694940b2a7d64f87febbbd56efd9a1808b",
+          "run_url": "https://github.com/edidada/cs61b-fa26/actions/runs/43026451661",
+          "report": "https://github.com/edidada/cs61b-fa26/blob/47e5ab694940b2a7d64f87febbbd56efd9a1808b/reports/hw01.md",
+          "status": "独立分支/YAML；Maven与Gradle各原始ArithmeticTest 2/2，零失败；原测试未修改，官方algs4固定提交且blob校验；非私有评分",
+          "evidence": "courses/lab-reports/CS61B-hw01-results.json"
+        },
+        {
+          "lab": "hw02",
+          "repository": "edidada/cs61b-fa26",
+          "branch": "edidada/hw02",
+          "commit": "14d5c982a14f693c0d01def09ef593bd88b76f6c",
+          "run_url": "https://github.com/edidada/cs61b-fa26/actions/runs/43026943651",
+          "report": "https://github.com/edidada/cs61b-fa26/blob/14d5c982a14f693c0d01def09ef593bd88b76f6c/reports/hw02.md",
+          "status": "独立分支/YAML；Maven/Gradle各4/4补充测试（依据官方Javadoc编写，非官方grader）；保留原实例main及IO.println，JDK25；四个函数实现，字符串及精确三角形对齐/1–25行性质验证通过",
+          "evidence": "courses/lab-reports/CS61B-hw02-results.json"
+        },
+        {
+          "lab": "hw03",
+          "repository": "edidada/cs61b-fa26",
+          "branch": "edidada/hw03",
+          "commit": "571c340040200793aaa098f4a575db6381caf8f7",
+          "run_url": "https://github.com/edidada/cs61b-fa26/actions/runs/43027314507",
+          "report": "https://github.com/edidada/cs61b-fa26/blob/571c340040200793aaa098f4a575db6381caf8f7/reports/hw03.md",
+          "status": "独立分支/YAML，Maven/Gradle各原3项+补充3项通过；原测试未改，可选原测试为空不计用例；结点身份/可选操作/独立Random谜题oracle通过，非私有评分",
+          "evidence": "courses/lab-reports/CS61B-hw03-results.json"
+        },
+        {
+          "lab": "hw05-public",
+          "repository": "edidada/cs61b-fa26",
+          "branch": "edidada/hw05-independent",
+          "commit": "b6d35737cbe934a36be30e461eebaf1e1db14754",
+          "run_url": "https://github.com/edidada/cs61b-fa26/actions/runs/43028000495",
+          "report": "https://github.com/edidada/cs61b-fa26/blob/b6d35737cbe934a36be30e461eebaf1e1db14754/reports/hw05.md",
+          "status": "独立分支/YAML，Maven/Gradle各原JUnit4 12+补充2通过；原交互计时程序L=8、N=1000/5000/10000两构建均完成，4种Map无异常；计时为非固定种子单轮观察非稳定排名，私有grader未运行",
+          "evidence": "courses/lab-reports/CS61B-hw05-results.json"
+        },
+        {
+          "lab": "proj2-public",
+          "repository": "edidada/cs61b-fa26",
+          "branch": "edidada/proj2",
+          "commit": "55acd184e8022f4888ff0f0cf5d0c46e61fa8453",
+          "run_url": "https://github.com/edidada/cs61b-fa26/actions/runs/43028509111",
+          "report": "https://github.com/edidada/cs61b-fa26/blob/55acd184e8022f4888ff0f0cf5d0c46e61fa8453/reports/proj2.md",
+          "status": "独立分支/YAML，循环数组deque完整接口/扩缩容/迭代/equals/toString；Maven/Gradle各5项补充测试通过，50000步List差分及容量/引用检查；原测试空类，非官方grader，先红后绿教学过程未执行",
+          "evidence": "courses/lab-reports/CS61B-proj2-results.json"
+        },
+        {
+          "lab": "proj3-public",
+          "repository": "edidada/cs61b-fa26",
+          "branch": "edidada/proj3",
+          "commit": "2e72920bba3fe37f714f87eb876a1f80377d085d",
+          "run_url": "https://github.com/edidada/cs61b-fa26/actions/runs/43029557173",
+          "report": "https://github.com/edidada/cs61b-fa26/blob/2e72920bba3fe37f714f87eb876a1f80377d085d/reports/proj3.md",
+          "status": "Maven/Gradle各7项通过；固定种子官方阈值统计及QuickFind/Weighted三规模两T各3轮比较完成，同开格轨迹平均阈值一致；GUI/私有grader/style尚未验收",
+          "evidence": "courses/lab-reports/CS61B-proj3-results.json"
+        },
+        {
+          "lab": "proj2-extra-numeric-public",
+          "repository": "edidada/cs61b-fa26",
+          "branch": "edidada/proj2-extra",
+          "commit": "43d2f47ad6481bb2585e72cd53f4ebfaa2f89cd4",
+          "run_url": "https://github.com/edidada/cs61b-fa26/actions/runs/43031116694",
+          "report": "https://github.com/edidada/cs61b-fa26/blob/43d2f47ad6481bb2585e72cd53f4ebfaa2f89cd4/reports/proj2-extra.md",
+          "status": "Maven/Gradle各原4+补充4项通过；弦振动/五键叠音/16x16音序器已实现，50000采样PCM WAV两构建均生成；真实声卡听感与窗口交互待验收",
+          "evidence": "courses/lab-reports/CS61B-proj2-extra-results.json"
+        },
+        {
+          "lab": "proj4a-public",
+          "repository": "edidada/cs61b-fa26",
+          "branch": "edidada/proj4a",
+          "commit": "f6a8d31c629018ca91e0f8195047b872efa0a21e",
+          "run_url": "https://github.com/edidada/cs61b-fa26/actions/runs/43032435525",
+          "report": "https://github.com/edidada/cs61b-fa26/blob/f6a8d31c629018ca91e0f8195047b872efa0a21e/reports/proj4a.md",
+          "status": "Maven/Gradle各原5+补充4项通过；14377词官方数据加载<60秒；真实Javalin精确文本/PNG及原HTML Chromium按钮交互通过，私有Gradescope/style未验收",
+          "evidence": "courses/lab-reports/CS61B-proj4a-results.json"
+        },
+        {
+          "lab": "proj4c-public",
+          "repository": "edidada/cs61b-fa26",
+          "branch": "edidada/proj4c",
+          "commit": "fc71ff22c87428640fbc1d258bd547c898a06fd7",
+          "run_url": "https://github.com/edidada/cs61b-fa26/actions/runs/43035379125",
+          "report": "https://github.com/edidada/cs61b-fa26/blob/fc71ff22c87428640fbc1d258bd547c898a06fd7/reports/proj4c.md",
+          "status": "Maven/Gradle各原2+补充4项通过；82191节点真实数据、4组HTTP及Chromium多词/未知词/忽略年份交互通过；仅k=0，私有grader/style未运行",
+          "evidence": "courses/lab-reports/CS61B-proj4c-results.json"
+        },
+        {
+          "lab": "proj4d-public",
+          "repository": "edidada/cs61b-fa26",
+          "branch": "edidada/proj4d",
+          "commit": "a32044375a975ebbc2373aa149d410e1f785a3ad",
+          "run_url": "https://github.com/edidada/cs61b-fa26/actions/runs/43035525213",
+          "report": "https://github.com/edidada/cs61b-fa26/blob/a32044375a975ebbc2373aa149d410e1f785a3ad/reports/proj4d.md",
+          "status": "Maven/Gradle各原2+补充7项通过；long计数oracle/EECS超int计数/完整数据food-cake排名通过；真实HTTP与Chromium五按钮含可选Hypohist图文通过；私有grader/style未验收",
+          "evidence": "courses/lab-reports/CS61B-proj4d-results.json"
+        },
+        {
+          "lab": "hw07-public",
+          "repository": "edidada/cs61b-fa26",
+          "branch": "edidada/hw07",
+          "commit": "933e04d52600059905ea915a815d0694240e7b34",
+          "run_url": "https://github.com/edidada/cs61b-fa26/actions/runs/43036683723",
+          "report": "https://github.com/edidada/cs61b-fa26/blob/933e04d52600059905ea915a815d0694240e7b34/reports/hw07.md",
+          "status": "Maven/Gradle各原57+补充2=59项通过；五桶工厂/可选删除与keySet/强碰撞null差分通过；三原始计时程序L8及N1000/5000/10000完成，结果分析已写src/results.txt；私有grader/style/同学讨论未验收",
+          "evidence": "courses/lab-reports/CS61B-hw07-results.json"
         }
       ],
       "pending_lab_results": [
@@ -301,10 +411,28 @@
           "commit": "15bf8ac39c0ba13e8c972d54074c272f18314338",
           "run_url": "https://github.com/edidada/cs61b-fa26/actions/runs/42564571856",
           "report": "https://github.com/edidada/cs61b-fa26/blob/15bf8ac39c0ba13e8c972d54074c272f18314338/src/reports/hw1-5.md",
-          "status": "HW01/HW02/HW03/HW05 合并实现通过双构建；尚未满足逐作业独立分支/YAML，保留为待分拆记录，不计入已验收 Lab 数",
+          "status": "历史合并记录，不计验收；四项已另行独立分支/YAML，HW05计时也有最终SHA证据；私有grader及其他项目未完成",
           "_note": "report lives on the repo branch src/reports/hw1-5.md",
           "implementation_commit": "15bf8ac39c0ba13e8c972d54074c272f18314338",
           "repository": "edidada/cs61b-fa26"
+        },
+        {
+          "lab": "proj2-extra-gui-audible",
+          "repository": "edidada/cs61b-fa26",
+          "branch": "edidada/proj2-extra",
+          "commit": "43d2f47ad6481bb2585e72cd53f4ebfaa2f89cd4",
+          "run_url": "https://github.com/edidada/cs61b-fa26/actions/runs/43031116694",
+          "status": "数值与WAV通过，但FirstNote真实声卡听感、五键窗口焦点/输入叠音、音序器鼠标点击与显示性能尚待人工验收；可选其他乐器/多矩阵未实现"
+        },
+        {
+          "lab": "proj4b-design-only",
+          "repository": "edidada/cs61b-fa26",
+          "branch": "edidada/proj4b",
+          "commit": "6d9d507678ab8e13d349492f69ec30e1f19598a8",
+          "run_url": "https://github.com/edidada/cs61b-fa26/actions/runs/43034017630",
+          "report": "https://github.com/edidada/cs61b-fa26/blob/6d9d507678ab8e13d349492f69ec30e1f19598a8/reports/proj4b-design.md",
+          "status": "公开自学设计已完成/归档，artifact Git blob与提交一致；Actions只证明上传成功；私有Checkpoint概念题、人工设计评阅及课堂格式/提交未完成，不计4B整体验收",
+          "evidence": "courses/lab-reports/CS61B-proj4b-design-results.json"
         }
       ]
     },
@@ -2226,6 +2354,37 @@
         "https://cs61c.org/fa26/",
         "https://cs61c.org/fa26/labs/lab00/",
         "https://cs61c.org/fa26/labs/lab01/"
+      ],
+      "pending_lab_results": [
+        {
+          "lab": "lab02-public-verification-pending",
+          "repository": "edidada/cs61c-fa26-labs",
+          "branch": "edidada/lab02",
+          "commit": "0ba874d5b0f7dc05094d5fe2eed7b9f6effd2190",
+          "run_url": "https://github.com/edidada/cs61c-fa26-labs/actions/runs/43040897302",
+          "report": "https://github.com/edidada/cs61c-fa26-labs/blob/0ba874d5b0f7dc05094d5fe2eed7b9f6effd2190/reports/lab02.md",
+          "status": "首次安装Azure镜像DNS失败，隔离官方archive源也DNS失败；现保留sudo代理变量验证运行中，尚未取得实验通过证据"
+        },
+        {
+          "lab": "lab03-classroom-steps-pending",
+          "repository": "edidada/cs61c-fa26-labs",
+          "branch": "edidada/lab03",
+          "commit": "0b5978a7e9e005cbd3d9274ba72909c01797d2d4",
+          "run_url": "https://github.com/edidada/cs61c-fa26-labs/actions/runs/43040736419",
+          "status": "公开程序和调试答案已验证；文件系统挂载、个人反馈问卷和Gradescope尚未完成"
+        }
+      ],
+      "lab_results": [
+        {
+          "lab": "lab03-public",
+          "repository": "edidada/cs61c-fa26-labs",
+          "branch": "edidada/lab03",
+          "commit": "0b5978a7e9e005cbd3d9274ba72909c01797d2d4",
+          "run_url": "https://github.com/edidada/cs61c-fa26-labs/actions/runs/43040736419",
+          "report": "https://github.com/edidada/cs61c-fa26-labs/blob/0b5978a7e9e005cbd3d9274ba72909c01797d2d4/reports/lab03.md",
+          "status": "公开程序及CLI memcheck、11项真实网页调试答案通过；文件系统挂载、个人反馈及Gradescope仍待，不代表全部校内环节完成",
+          "evidence": "courses/lab-reports/CS61C-lab03-results.json"
+        }
       ]
     },
     {
@@ -3815,14 +3974,14 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/cs144-imp",
           "local_path": "D:\\develops\\git\\github\\cpp\\cs144-imp",
-          "labs_status": "Checkpoint0–3、5、6公开代码检查通过；Check6官方4/4、全回归40/40，模拟路由拓扑/ASan/UBSan/速度通过；既有TCP真实网络回归通过。Checkpoint4完整测量、Checkpoint7、私人同学/WireGuard/SMTP及Check0最终SHA独立额外HTTP仍待完成",
-          "work_branch": "edidada/check6",
+          "labs_status": "Checkpoint0–3、5–6公开代码检查及Check7单机全栈/创意明信片验证通过；Check7普通及sanitized双向1MiB、ARP/TCP抓包通过，回归40/40。Checkpoint4完整测量、Check7真实多人/大拓扑/PDF、此前私人网络hands-on及Check0最终SHA独立HTTP验证未完成",
+          "work_branch": "edidada/check7",
           "checkout_status": "已克隆并建立实验分支",
-          "local_commit": "31183fa770ee552060cc790ec59ce31197a7128f"
+          "local_commit": "12f45d7a52e9d408ed1d724f56b690b21735b720"
         }
       ],
       "status": "公开源码已核实；期次以各仓库说明为准",
-      "labs_status": "Checkpoint0–3、5、6公开代码检查通过；Check6官方4/4、全回归40/40，模拟路由拓扑/ASan/UBSan/速度通过；既有TCP真实网络回归通过。Checkpoint4完整测量、Checkpoint7、私人同学/WireGuard/SMTP及Check0最终SHA独立额外HTTP仍待完成",
+      "labs_status": "Checkpoint0–3、5–6公开代码检查及Check7单机全栈/创意明信片验证通过；Check7普通及sanitized双向1MiB、ARP/TCP抓包通过，回归40/40。Checkpoint4完整测量、Check7真实多人/大拓扑/PDF、此前私人网络hands-on及Check0最终SHA独立HTTP验证未完成",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/计算机网络/CS144.md",
       "csdiy_source_blob": "8a4c5b2c433209485da19e22470ef4741587b86b",
@@ -3954,6 +4113,16 @@
           "report": "https://github.com/edidada/cs144-imp/blob/31183fa770ee552060cc790ec59ce31197a7128f/reports/check6.md",
           "status": "官方check6 4/4（含编译fixture、net_interface、router、no_skip），全回归40/40（含2编译fixture），0失败/跳过；模拟路由拓扑、ASan/UBSan、速度和既有TCP真实网络回归通过；不代表真实多人路由网络验收",
           "evidence": "courses/lab-reports/CS144-check6-results.json"
+        },
+        {
+          "lab": "check7-single-host-public",
+          "repository": "edidada/cs144-imp",
+          "branch": "edidada/check7",
+          "commit": "12f45d7a52e9d408ed1d724f56b690b21735b720",
+          "status": "最终SHA远端40/40回归；普通及ASan/UBSan单机完整TCP/IP/Ethernet/UDP路由拓扑双向不同1MiB文件精确交付、ARP请求回复/TCP SYN抓包、创意明信片逐字验证通过；三位真实参与者/大拓扑/PDF未完成",
+          "report": "https://github.com/edidada/cs144-imp/blob/12f45d7a52e9d408ed1d724f56b690b21735b720/reports/check7.md",
+          "run_url": "https://github.com/edidada/cs144-imp/actions/runs/43025386265",
+          "evidence": "courses/lab-reports/CS144-check7-results.json"
         }
       ],
       "pending_validation": {
@@ -3973,15 +4142,6 @@
           "report": "https://github.com/edidada/cs144-imp/blob/9729ff7d56d64178f04c714cb67aa5c8398c1139/reports/check4.md",
           "status": "采集工作流已建立，但4个讲义远端探测均0/5回复，工作流按预期failure，尚未启动1小时正式采样；不计完成，分析图表及私人同学路径亦缺失",
           "evidence": "courses/lab-reports/CS144-check4-probes.json"
-        },
-        {
-          "lab": "check7-in-progress",
-          "repository": "edidada/cs144-imp",
-          "branch": "edidada/check7",
-          "commit": "12f45d7a52e9d408ed1d724f56b690b21735b720",
-          "status": "前次444c003普通版双向1MiB/明信片通过，sanitized路由器在util/address.cc:37发现零长度memcpy空指针UBSan错误并导致端点超时；12f45d7修复，最终SHA远端重新构建中，尚未验收。真实多人拓扑/PDF报告未完成",
-          "report": "https://github.com/edidada/cs144-imp/blob/12f45d7a52e9d408ed1d724f56b690b21735b720/reports/check7.md",
-          "run_url": "https://github.com/edidada/cs144-imp/actions/runs/43025386265"
         }
       ]
     },
@@ -7657,9 +7817,11 @@
       "source_resolution": {
         "status": "identified-authenticated-course-distribution",
         "evidence": "https://deeplearning.cs.cmu.edu/F26/pages/general_logistics.html",
-        "verified_at": "2026-11-06"
+        "verified_at": "2026-11-11",
+        "audit": "courses/lab-reports/CMU11785-20261111-source-audit.json",
+        "note": "F26动态作业页混有S26/S25 Autolab标识；HW3P2 starter Canvas匿名请求重定向CMU SAML登录，未取得公开starter。"
       },
-      "repository_note": "2026-11-06重新核实Fall2026官网动态加载的general_logistics与syllabus，内容哈希未变。HW3P2 PyTorch starter和JAX handout分别指向Canvas文件14983536/14994614，匿名访问均跳转CMU SSO；Hohum为课程身份/邀请渠道。尚无可匿名取得的当期完整starter，不把旧期材料、辅助仓库或学生答案替代。",
+      "repository_note": "2026-11-11复核F26动态general_logistics作业区；期次混用，不能把旧Autolab材料算当期starter。HW3P2 PyTorch Starter Notebook匿名请求跳转CMU登录；实验仍未实现。",
       "source_audit_reports": [
         "courses/lab-reports/CMU11785-F26-source-audit.md"
       ]
@@ -7715,10 +7877,25 @@
       "source_resolution": {
         "status": "identified-authenticated-course-distribution",
         "evidence": "https://deeplearning6-7960.github.io/",
-        "verified_at": "2026-11-03"
+        "verified_at": "2026-11-11"
       },
-      "repository_note": "Fall2026官网已核实：5份含编程的pset经Canvas/Gradescope发放；公开Agentic Coding GitHub为教程，不冒充正式作业starter。",
-      "version_note": "Fall2026"
+      "repository_note": "2026-11-11官网链接公开Agentic Coding Tutorial，已fork/clone并验证原实现；它是补充教程，正式pset仍从Canvas/Gradescope发布，未取得独立公开starter。",
+      "version_note": "Fall2026",
+      "supplementary_tutorials": [
+        {
+          "kind": "official-linked-supplementary-tutorial-not-pset-starter",
+          "repository": "anakhag07/deep-learning-agentic-coding-tutorial",
+          "source_commit": "cf265ff49c5df9506a48e0795745d6a5dcead580",
+          "evidence": "https://deeplearning6-7960.github.io/",
+          "fork": "https://github.com/edidada/deep-learning-agentic-coding-tutorial",
+          "local_path": "D:/develops/git/github/py/deep-learning-agentic-coding-tutorial",
+          "branch": "edidada/tutorial",
+          "commit": "33f4aa9af2bc627bec6c566a5d60794f79147bca",
+          "run_url": "https://github.com/edidada/deep-learning-agentic-coding-tutorial/actions/runs/43030065049",
+          "status": "upstream实现/测试原样保留，仅新增CI及报告；原1项unittest及CPU实验通过，linear0.539/MLP1.000；图像已人工查看；非正式pset验收",
+          "report": "https://github.com/edidada/deep-learning-agentic-coding-tutorial/blob/33f4aa9af2bc627bec6c566a5d60794f79147bca/reports/tutorial.md"
+        }
+      ]
     },
     {
       "id": "NYU-DLSP21",
