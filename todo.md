@@ -2,6 +2,8 @@
 
 ## 最新恢复断点（2026-11-11；优先于下方历史快照）
 
+- Checkpoint7进行中：edidada/check7，64f87addc2d8d6faffa019755fcaae6865e44961，官方starter003e3dd6ab925772370e0e7f026b64de51450f22；独立check7.yml及scripts/check7_internet.sh已推送，双向1MiB文件/ARP及SYN抓包/普通与sanitized应用的远端验证待结论。通过gh run list --repo edidada/cs144-imp --branch edidada/check7定位最终SHA运行，不能把旧SHA结果当新SHA验收。单元回归排除需要TUN的t_webget；本分支使用UDP封装以太网，不依赖TUN。创意项目/真实三人和更大网络未实现。
+
 - 最新：CS144 Checkpoint6公开代码验收完成，edidada/check6，31183fa770ee552060cc790ec59ce31197a7128f；run43023210801 completed/success，官方4/4、全回归40/40（2编译fixture），ASan/UBSan/速度及既有TCP网络回归通过。starter87b5778a009a63f86f35c7b79ae9fee735e4fb98；独立check6.yml，报告reports/check6.md，永久证据courses/lab-reports/CS144-check6-results.json。路由器为官方模拟以太网验收，非多人真实网络。已fetch upstream/check7-startercode（仅静态阅读，未实现）；下一步独立edidada/check7分支，验证官方单机tiny Internet，并完成creative项目；多人三角色/大拓扑/同学入口仍须真实环境。Check4及此前hands-on保持未完成，来源仍20门待确认。
 
 - CS144 Checkpoint5已完成公开代码验收：edidada/check5，d44cea02b94b54217fbb9d359b21160b8af3ba65，run43022542840 completed/success；官方check5 3/3（compile fixture/net_interface/no_skip），全回归39/39（含2编译fixture），ASan/UBSan/速度通过，既有TCP真实网络回归通过。starter3411cca9fe3ae099be46544d6379158a733b0582；独立check5.yml，报告reports/check5.md，永久证据courses/lab-reports/CS144-check5-results.json。新ARP接口仅官方测试，不把复用TUN的TCP回归说成物理NIC验收。下一步从本SHA建立edidada/check6并合并官方check6-startercode实现路由器，同时继续寻找Checkpoint4可达测量路径及真实同学入口。
