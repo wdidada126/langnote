@@ -1,10 +1,10 @@
 # GitHub 仓库列表 (edidada)
 
-> **备份状态**: 2026-11-02 GitLab 缺失的 702 个非 fork 仓库待完整镜像同步到 GitLab（fork 548 个暂跳过）。
+> 备份状态: 2026-11-02 GitLab 缺失的 702 个非 fork 仓库待完整镜像同步到 GitLab（fork 548 个暂跳过）。
 >
-> **2026-11-03 更新**: 已全部完成 —— 794 个非 fork 仓库经 6 路并发完整镜像至 GitLab（804 个 GitLab 项目，refs 校验 100% 一致）。仅剩 5 个 GitHub 空仓库（testeasyexcelwrite / retrofitdemo / TestClient / spring-hypermedia-api / spring-boot-1.5.8.RELEASE）因 GitLab API 限流待建。
+> 2026-11-03 更新: 已全部完成 —— 794 个非 fork 仓库经 6 路并发完整镜像至 GitLab（804 个 GitLab 项目，refs 校验 100% 一致）。仅剩 5 个 GitHub 空仓库（testeasyexcelwrite / retrofitdemo / TestClient / spring-hypermedia-api / spring-boot-1.5.8.RELEASE）因 GitLab API 限流待建。
 >
-> **2026-11-04 更新（Gitee 同步）**: Gitee 559 个仓库已全部镜像至 GitHub（304/305 个有效仓库 1:1 还原；common_lib 在 Gitee 侧已被删除故跳过）。testeasyexcelwrite 已补入 EasyExcel Maven 多模块工程内容。本列表总数 1335 → ~1681（含新增 Gitee 镜像与 testeasyexcelwrite 内容仓）。
+> 2026-11-04 更新（Gitee 同步）: Gitee 559 个仓库已全部镜像至 GitHub（304/305 个有效仓库 1:1 还原；common_lib 在 Gitee 侧已被删除故跳过）。testeasyexcelwrite 已补入 EasyExcel Maven 多模块工程内容。本列表总数 1335 → ~1681（含新增 Gitee 镜像与 testeasyexcelwrite 内容仓）。
 
 > 生成时间：2026-11-02 · 总数 1335（含 fork 563） · 私有 663 / 公有 672
 
