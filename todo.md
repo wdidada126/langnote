@@ -2,6 +2,18 @@
 
 ## 最新恢复断点（2026-11-11；优先于下方历史快照）
 
+### CS61C Lab03 公开程序与调试答案已验证；Lab02安装排障（2026-11-11）
+
+- cs61b-fa26整库、Ruby仍跳过；本地未编译或运行实验；无新增Python文件。
+- CS61C Lab03独立worktree `D:\develops\git\github\c\cs61c-lab03`，分支edidada/lab03，最终0b5978a7e9e005cbd3d9274ba72909c01797d2d4已推送；独立lab03.yml，最终 https://github.com/edidada/cs61c-fa26-labs/actions/runs/43040736419 success。官方最新main仍ae05a0313aad04ed688bb4fbd1aa7df3b8b38132。
+- hello2026、fib144、原tester7例寻址函数（无分支仅返回）、factorial0/1/3/7/8/12、最终memcheck零泄漏通过。原始越界、仅修边界的泄漏及最终释放均有真实对照断言。原始tester/fib未修改。
+- Chromium实际操作官方Venus网页，编辑/组装/Step/Prev/内存字节/0x28断点七停靠/Decimal切换/输出144，并逐项比较ex2全部11题。sp实测7fffffdc；t0七次为1/1/2/3/5/8/13；ex3八题来自固定CLI实际错误日志。断点/结束截图已查看。网页文件系统挂载、个人反馈、Gradescope仍待，不冒充全部课堂验收。
+- 工具按官方download_tools.sh的sp26 URL下载，SHA256固定69e48a8ffecb155d1227d171ae6888be0d3e103975d04b19762a08fc9463e1cc。脚本scripts/verify_lab03.sh、verify_lab03_browser.cjs，报告reports/lab03.md及lab03-results.json。跨机gh run download 43040736419 -R edidada/cs61c-fa26-labs；永久台账证据courses/lab-reports/CS61C-lab03-results.json和两张CS61C-lab03截图。
+- 首次a6ac0ca/run43039021877因浅克隆无基线失败（补fetch-depth0）；db6d48c/run43040045346因探针把十六进制0C当十进制失败（改parseInt16）；最终已修复并成功。不要把历史失败或中间绿灯当作当前HEAD。
+- Lab02首次f81d667/run43038273993安装Azure镜像DNS失败；162cefe/run43040415230改隔离官方archive源仍DNS失败，未运行实验。当前0ba874d5b0f7dc05094d5fe2eed7b9f6effd2190保留sudo的http_proxy/https_proxy，run https://github.com/edidada/cs61c-fa26-labs/actions/runs/43040897302 已确认in_progress。先跟踪此run，不重复启动；检查安装日志是否有代理，以及后续GDB/Valgrind真实结果。Lab02仍pending，不计完成。
+- MIT Lab5 run43037644145仍in_progress，按原断点继续跟踪全23项及子包；20门待确认来源计数不变，其他实验仍多项待做，长任务active。
+
+
 ### CS61C Fall2026 Lab02 新实现（2026-11-11；远程待验收）
 
 - 官方规范 https://cs61c.org/fa26/labs/lab02/ ；重新拉取最新main ae05a0313aad04ed688bb4fbd1aa7df3b8b38132（2026-10-21），lab02与原基线一致。原仓库 `D:\develops\git\github\c\cs61c-fa26-labs` 不切换，独立worktree `D:\develops\git\github\c\cs61c-lab02`，分支edidada/lab02，fork edidada/cs61c-fa26-labs。

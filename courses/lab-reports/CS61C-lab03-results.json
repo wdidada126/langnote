@@ -1,0 +1,1315 @@
+{
+  "course": "CS61C",
+  "lab": "lab03-public",
+  "repository": "edidada/cs61c-fa26-labs",
+  "branch": "edidada/lab03",
+  "commit": "0b5978a7e9e005cbd3d9274ba72909c01797d2d4",
+  "run_url": "https://github.com/edidada/cs61c-fa26-labs/actions/runs/43040736419",
+  "conclusion": "success",
+  "source_commit": "ae05a0313aad04ed688bb4fbd1aa7df3b8b38132",
+  "venus_sha256": "69e48a8ffecb155d1227d171ae6888be0d3e103975d04b19762a08fc9463e1cc",
+  "browser": {
+    "url": "https://venus.cs61c.org/",
+    "states": [
+      {
+        "name": "initial",
+        "sp": "0x7FFFFFDC",
+        "t0": "0x00000000",
+        "t1": "0x00000000",
+        "t3": "0x00000000",
+        "rows": [
+          {
+            "text": "\t0x0\t0x000002B3\tadd x5 x0 x0\tadd t0, x0, x0 # curr_fib = 0"
+          },
+          {
+            "text": "\t0x4\t0x00100313\taddi x6 x0 1\taddi t1, x0, 1 # next_fib = 1"
+          },
+          {
+            "text": "\t0x8\t0x10000E17\tauipc x28 65536\tla t3, n # load the address of the label n"
+          },
+          {
+            "text": "\t0xc\t0xFF8E0E13\taddi x28 x28 -8\tla t3, n # load the address of the label n"
+          },
+          {
+            "text": "\t0x10\t0x000E2E03\tlw x28 0(x28)\tlw t3, 0(t3) # get the value that is stored at the address denoted by the label n"
+          },
+          {
+            "text": "\t0x14\t0x000E0C63\tbeq x28 x0 24\tbeq t3, x0, finish # exit loop once we have completed n iterations"
+          },
+          {
+            "text": "\t0x18\t0x005303B3\tadd x7 x6 x5\tadd t2, t1, t0 # new_fib = curr_fib + next_fib;"
+          },
+          {
+            "text": "\t0x1c\t0x00030293\taddi x5 x6 0\tmv t0, t1 # curr_fib = next_fib;"
+          },
+          {
+            "text": "\t0x20\t0x00038313\taddi x6 x7 0\tmv t1, t2 # next_fib = new_fib;"
+          },
+          {
+            "text": "\t0x24\t0xFFFE0E13\taddi x28 x28 -1\taddi t3, t3, -1 # decrement counter"
+          },
+          {
+            "text": "\t0x28\t0xFEDFF06F\tjal x0 -20\tj fib # loop"
+          },
+          {
+            "text": "\t0x2c\t0x00100513\taddi x10 x0 1\taddi a0, x0, 1 # argument to ecall to execute print integer"
+          },
+          {
+            "text": "\t0x30\t0x00028593\taddi x11 x5 0\taddi a1, t0, 0 # argument to ecall, the value to be printed"
+          },
+          {
+            "text": "\t0x34\t0x00000073\tecall\tecall # print integer ecall"
+          },
+          {
+            "text": "\t0x38\t0x00A00513\taddi x10 x0 10\taddi a0, x0, 10 # argument to ecall to terminate"
+          },
+          {
+            "text": "\t0x3c\t0x00000073\tecall\tecall # terminate ecall"
+          }
+        ]
+      },
+      {
+        "name": "step-once",
+        "sp": "0x7FFFFFDC",
+        "t0": "0x00000000",
+        "t1": "0x00000000",
+        "t3": "0x00000000",
+        "rows": [
+          {
+            "text": "\t0x0\t0x000002B3\tadd x5 x0 x0\tadd t0, x0, x0 # curr_fib = 0"
+          },
+          {
+            "text": "\t0x4\t0x00100313\taddi x6 x0 1\taddi t1, x0, 1 # next_fib = 1"
+          },
+          {
+            "text": "\t0x8\t0x10000E17\tauipc x28 65536\tla t3, n # load the address of the label n"
+          },
+          {
+            "text": "\t0xc\t0xFF8E0E13\taddi x28 x28 -8\tla t3, n # load the address of the label n"
+          },
+          {
+            "text": "\t0x10\t0x000E2E03\tlw x28 0(x28)\tlw t3, 0(t3) # get the value that is stored at the address denoted by the label n"
+          },
+          {
+            "text": "\t0x14\t0x000E0C63\tbeq x28 x0 24\tbeq t3, x0, finish # exit loop once we have completed n iterations"
+          },
+          {
+            "text": "\t0x18\t0x005303B3\tadd x7 x6 x5\tadd t2, t1, t0 # new_fib = curr_fib + next_fib;"
+          },
+          {
+            "text": "\t0x1c\t0x00030293\taddi x5 x6 0\tmv t0, t1 # curr_fib = next_fib;"
+          },
+          {
+            "text": "\t0x20\t0x00038313\taddi x6 x7 0\tmv t1, t2 # next_fib = new_fib;"
+          },
+          {
+            "text": "\t0x24\t0xFFFE0E13\taddi x28 x28 -1\taddi t3, t3, -1 # decrement counter"
+          },
+          {
+            "text": "\t0x28\t0xFEDFF06F\tjal x0 -20\tj fib # loop"
+          },
+          {
+            "text": "\t0x2c\t0x00100513\taddi x10 x0 1\taddi a0, x0, 1 # argument to ecall to execute print integer"
+          },
+          {
+            "text": "\t0x30\t0x00028593\taddi x11 x5 0\taddi a1, t0, 0 # argument to ecall, the value to be printed"
+          },
+          {
+            "text": "\t0x34\t0x00000073\tecall\tecall # print integer ecall"
+          },
+          {
+            "text": "\t0x38\t0x00A00513\taddi x10 x0 10\taddi a0, x0, 10 # argument to ecall to terminate"
+          },
+          {
+            "text": "\t0x3c\t0x00000073\tecall\tecall # terminate ecall"
+          }
+        ]
+      },
+      {
+        "name": "prev",
+        "sp": "0x7FFFFFDC",
+        "t0": "0x00000000",
+        "t1": "0x00000000",
+        "t3": "0x00000000",
+        "rows": [
+          {
+            "text": "\t0x0\t0x000002B3\tadd x5 x0 x0\tadd t0, x0, x0 # curr_fib = 0"
+          },
+          {
+            "text": "\t0x4\t0x00100313\taddi x6 x0 1\taddi t1, x0, 1 # next_fib = 1"
+          },
+          {
+            "text": "\t0x8\t0x10000E17\tauipc x28 65536\tla t3, n # load the address of the label n"
+          },
+          {
+            "text": "\t0xc\t0xFF8E0E13\taddi x28 x28 -8\tla t3, n # load the address of the label n"
+          },
+          {
+            "text": "\t0x10\t0x000E2E03\tlw x28 0(x28)\tlw t3, 0(t3) # get the value that is stored at the address denoted by the label n"
+          },
+          {
+            "text": "\t0x14\t0x000E0C63\tbeq x28 x0 24\tbeq t3, x0, finish # exit loop once we have completed n iterations"
+          },
+          {
+            "text": "\t0x18\t0x005303B3\tadd x7 x6 x5\tadd t2, t1, t0 # new_fib = curr_fib + next_fib;"
+          },
+          {
+            "text": "\t0x1c\t0x00030293\taddi x5 x6 0\tmv t0, t1 # curr_fib = next_fib;"
+          },
+          {
+            "text": "\t0x20\t0x00038313\taddi x6 x7 0\tmv t1, t2 # next_fib = new_fib;"
+          },
+          {
+            "text": "\t0x24\t0xFFFE0E13\taddi x28 x28 -1\taddi t3, t3, -1 # decrement counter"
+          },
+          {
+            "text": "\t0x28\t0xFEDFF06F\tjal x0 -20\tj fib # loop"
+          },
+          {
+            "text": "\t0x2c\t0x00100513\taddi x10 x0 1\taddi a0, x0, 1 # argument to ecall to execute print integer"
+          },
+          {
+            "text": "\t0x30\t0x00028593\taddi x11 x5 0\taddi a1, t0, 0 # argument to ecall, the value to be printed"
+          },
+          {
+            "text": "\t0x34\t0x00000073\tecall\tecall # print integer ecall"
+          },
+          {
+            "text": "\t0x38\t0x00A00513\taddi x10 x0 10\taddi a0, x0, 10 # argument to ecall to terminate"
+          },
+          {
+            "text": "\t0x3c\t0x00000073\tecall\tecall # terminate ecall"
+          }
+        ]
+      },
+      {
+        "name": "t1-changed",
+        "sp": "0x7FFFFFDC",
+        "t0": "0x00000000",
+        "t1": "0x00000001",
+        "t3": "0x00000000",
+        "rows": [
+          {
+            "text": "\t0x0\t0x000002B3\tadd x5 x0 x0\tadd t0, x0, x0 # curr_fib = 0"
+          },
+          {
+            "text": "\t0x4\t0x00100313\taddi x6 x0 1\taddi t1, x0, 1 # next_fib = 1"
+          },
+          {
+            "text": "\t0x8\t0x10000E17\tauipc x28 65536\tla t3, n # load the address of the label n"
+          },
+          {
+            "text": "\t0xc\t0xFF8E0E13\taddi x28 x28 -8\tla t3, n # load the address of the label n"
+          },
+          {
+            "text": "\t0x10\t0x000E2E03\tlw x28 0(x28)\tlw t3, 0(t3) # get the value that is stored at the address denoted by the label n"
+          },
+          {
+            "text": "\t0x14\t0x000E0C63\tbeq x28 x0 24\tbeq t3, x0, finish # exit loop once we have completed n iterations"
+          },
+          {
+            "text": "\t0x18\t0x005303B3\tadd x7 x6 x5\tadd t2, t1, t0 # new_fib = curr_fib + next_fib;"
+          },
+          {
+            "text": "\t0x1c\t0x00030293\taddi x5 x6 0\tmv t0, t1 # curr_fib = next_fib;"
+          },
+          {
+            "text": "\t0x20\t0x00038313\taddi x6 x7 0\tmv t1, t2 # next_fib = new_fib;"
+          },
+          {
+            "text": "\t0x24\t0xFFFE0E13\taddi x28 x28 -1\taddi t3, t3, -1 # decrement counter"
+          },
+          {
+            "text": "\t0x28\t0xFEDFF06F\tjal x0 -20\tj fib # loop"
+          },
+          {
+            "text": "\t0x2c\t0x00100513\taddi x10 x0 1\taddi a0, x0, 1 # argument to ecall to execute print integer"
+          },
+          {
+            "text": "\t0x30\t0x00028593\taddi x11 x5 0\taddi a1, t0, 0 # argument to ecall, the value to be printed"
+          },
+          {
+            "text": "\t0x34\t0x00000073\tecall\tecall # print integer ecall"
+          },
+          {
+            "text": "\t0x38\t0x00A00513\taddi x10 x0 10\taddi a0, x0, 10 # argument to ecall to terminate"
+          },
+          {
+            "text": "\t0x3c\t0x00000073\tecall\tecall # terminate ecall"
+          }
+        ]
+      },
+      {
+        "name": "la-completed",
+        "sp": "0x7FFFFFDC",
+        "t0": "0x00000000",
+        "t1": "0x00000001",
+        "t3": "0x10000000",
+        "rows": [
+          {
+            "text": "\t0x0\t0x000002B3\tadd x5 x0 x0\tadd t0, x0, x0 # curr_fib = 0"
+          },
+          {
+            "text": "\t0x4\t0x00100313\taddi x6 x0 1\taddi t1, x0, 1 # next_fib = 1"
+          },
+          {
+            "text": "\t0x8\t0x10000E17\tauipc x28 65536\tla t3, n # load the address of the label n"
+          },
+          {
+            "text": "\t0xc\t0xFF8E0E13\taddi x28 x28 -8\tla t3, n # load the address of the label n"
+          },
+          {
+            "text": "\t0x10\t0x000E2E03\tlw x28 0(x28)\tlw t3, 0(t3) # get the value that is stored at the address denoted by the label n"
+          },
+          {
+            "text": "\t0x14\t0x000E0C63\tbeq x28 x0 24\tbeq t3, x0, finish # exit loop once we have completed n iterations"
+          },
+          {
+            "text": "\t0x18\t0x005303B3\tadd x7 x6 x5\tadd t2, t1, t0 # new_fib = curr_fib + next_fib;"
+          },
+          {
+            "text": "\t0x1c\t0x00030293\taddi x5 x6 0\tmv t0, t1 # curr_fib = next_fib;"
+          },
+          {
+            "text": "\t0x20\t0x00038313\taddi x6 x7 0\tmv t1, t2 # next_fib = new_fib;"
+          },
+          {
+            "text": "\t0x24\t0xFFFE0E13\taddi x28 x28 -1\taddi t3, t3, -1 # decrement counter"
+          },
+          {
+            "text": "\t0x28\t0xFEDFF06F\tjal x0 -20\tj fib # loop"
+          },
+          {
+            "text": "\t0x2c\t0x00100513\taddi x10 x0 1\taddi a0, x0, 1 # argument to ecall to execute print integer"
+          },
+          {
+            "text": "\t0x30\t0x00028593\taddi x11 x5 0\taddi a1, t0, 0 # argument to ecall, the value to be printed"
+          },
+          {
+            "text": "\t0x34\t0x00000073\tecall\tecall # print integer ecall"
+          },
+          {
+            "text": "\t0x38\t0x00A00513\taddi x10 x0 10\taddi a0, x0, 10 # argument to ecall to terminate"
+          },
+          {
+            "text": "\t0x3c\t0x00000073\tecall\tecall # terminate ecall"
+          }
+        ]
+      },
+      {
+        "name": "breakpoint-1",
+        "sp": "0x7FFFFFDC",
+        "t0": "0x00000001",
+        "t1": "0x00000001",
+        "t3": "0x0000000B",
+        "rows": [
+          {
+            "text": "\t0x0\t0x000002B3\tadd x5 x0 x0\tadd t0, x0, x0 # curr_fib = 0"
+          },
+          {
+            "text": "\t0x4\t0x00100313\taddi x6 x0 1\taddi t1, x0, 1 # next_fib = 1"
+          },
+          {
+            "text": "\t0x8\t0x10000E17\tauipc x28 65536\tla t3, n # load the address of the label n"
+          },
+          {
+            "text": "\t0xc\t0xFF8E0E13\taddi x28 x28 -8\tla t3, n # load the address of the label n"
+          },
+          {
+            "text": "\t0x10\t0x000E2E03\tlw x28 0(x28)\tlw t3, 0(t3) # get the value that is stored at the address denoted by the label n"
+          },
+          {
+            "text": "\t0x14\t0x000E0C63\tbeq x28 x0 24\tbeq t3, x0, finish # exit loop once we have completed n iterations"
+          },
+          {
+            "text": "\t0x18\t0x005303B3\tadd x7 x6 x5\tadd t2, t1, t0 # new_fib = curr_fib + next_fib;"
+          },
+          {
+            "text": "\t0x1c\t0x00030293\taddi x5 x6 0\tmv t0, t1 # curr_fib = next_fib;"
+          },
+          {
+            "text": "\t0x20\t0x00038313\taddi x6 x7 0\tmv t1, t2 # next_fib = new_fib;"
+          },
+          {
+            "text": "\t0x24\t0xFFFE0E13\taddi x28 x28 -1\taddi t3, t3, -1 # decrement counter"
+          },
+          {
+            "text": "\t0x28\t0xFEDFF06F\tjal x0 -20\tj fib # loop"
+          },
+          {
+            "text": "\t0x2c\t0x00100513\taddi x10 x0 1\taddi a0, x0, 1 # argument to ecall to execute print integer"
+          },
+          {
+            "text": "\t0x30\t0x00028593\taddi x11 x5 0\taddi a1, t0, 0 # argument to ecall, the value to be printed"
+          },
+          {
+            "text": "\t0x34\t0x00000073\tecall\tecall # print integer ecall"
+          },
+          {
+            "text": "\t0x38\t0x00A00513\taddi x10 x0 10\taddi a0, x0, 10 # argument to ecall to terminate"
+          },
+          {
+            "text": "\t0x3c\t0x00000073\tecall\tecall # terminate ecall"
+          }
+        ]
+      },
+      {
+        "name": "breakpoint-2",
+        "sp": "0x7FFFFFDC",
+        "t0": "0x00000001",
+        "t1": "0x00000002",
+        "t3": "0x0000000A",
+        "rows": [
+          {
+            "text": "\t0x0\t0x000002B3\tadd x5 x0 x0\tadd t0, x0, x0 # curr_fib = 0"
+          },
+          {
+            "text": "\t0x4\t0x00100313\taddi x6 x0 1\taddi t1, x0, 1 # next_fib = 1"
+          },
+          {
+            "text": "\t0x8\t0x10000E17\tauipc x28 65536\tla t3, n # load the address of the label n"
+          },
+          {
+            "text": "\t0xc\t0xFF8E0E13\taddi x28 x28 -8\tla t3, n # load the address of the label n"
+          },
+          {
+            "text": "\t0x10\t0x000E2E03\tlw x28 0(x28)\tlw t3, 0(t3) # get the value that is stored at the address denoted by the label n"
+          },
+          {
+            "text": "\t0x14\t0x000E0C63\tbeq x28 x0 24\tbeq t3, x0, finish # exit loop once we have completed n iterations"
+          },
+          {
+            "text": "\t0x18\t0x005303B3\tadd x7 x6 x5\tadd t2, t1, t0 # new_fib = curr_fib + next_fib;"
+          },
+          {
+            "text": "\t0x1c\t0x00030293\taddi x5 x6 0\tmv t0, t1 # curr_fib = next_fib;"
+          },
+          {
+            "text": "\t0x20\t0x00038313\taddi x6 x7 0\tmv t1, t2 # next_fib = new_fib;"
+          },
+          {
+            "text": "\t0x24\t0xFFFE0E13\taddi x28 x28 -1\taddi t3, t3, -1 # decrement counter"
+          },
+          {
+            "text": "\t0x28\t0xFEDFF06F\tjal x0 -20\tj fib # loop"
+          },
+          {
+            "text": "\t0x2c\t0x00100513\taddi x10 x0 1\taddi a0, x0, 1 # argument to ecall to execute print integer"
+          },
+          {
+            "text": "\t0x30\t0x00028593\taddi x11 x5 0\taddi a1, t0, 0 # argument to ecall, the value to be printed"
+          },
+          {
+            "text": "\t0x34\t0x00000073\tecall\tecall # print integer ecall"
+          },
+          {
+            "text": "\t0x38\t0x00A00513\taddi x10 x0 10\taddi a0, x0, 10 # argument to ecall to terminate"
+          },
+          {
+            "text": "\t0x3c\t0x00000073\tecall\tecall # terminate ecall"
+          }
+        ]
+      },
+      {
+        "name": "breakpoint-3",
+        "sp": "0x7FFFFFDC",
+        "t0": "0x00000002",
+        "t1": "0x00000003",
+        "t3": "0x00000009",
+        "rows": [
+          {
+            "text": "\t0x0\t0x000002B3\tadd x5 x0 x0\tadd t0, x0, x0 # curr_fib = 0"
+          },
+          {
+            "text": "\t0x4\t0x00100313\taddi x6 x0 1\taddi t1, x0, 1 # next_fib = 1"
+          },
+          {
+            "text": "\t0x8\t0x10000E17\tauipc x28 65536\tla t3, n # load the address of the label n"
+          },
+          {
+            "text": "\t0xc\t0xFF8E0E13\taddi x28 x28 -8\tla t3, n # load the address of the label n"
+          },
+          {
+            "text": "\t0x10\t0x000E2E03\tlw x28 0(x28)\tlw t3, 0(t3) # get the value that is stored at the address denoted by the label n"
+          },
+          {
+            "text": "\t0x14\t0x000E0C63\tbeq x28 x0 24\tbeq t3, x0, finish # exit loop once we have completed n iterations"
+          },
+          {
+            "text": "\t0x18\t0x005303B3\tadd x7 x6 x5\tadd t2, t1, t0 # new_fib = curr_fib + next_fib;"
+          },
+          {
+            "text": "\t0x1c\t0x00030293\taddi x5 x6 0\tmv t0, t1 # curr_fib = next_fib;"
+          },
+          {
+            "text": "\t0x20\t0x00038313\taddi x6 x7 0\tmv t1, t2 # next_fib = new_fib;"
+          },
+          {
+            "text": "\t0x24\t0xFFFE0E13\taddi x28 x28 -1\taddi t3, t3, -1 # decrement counter"
+          },
+          {
+            "text": "\t0x28\t0xFEDFF06F\tjal x0 -20\tj fib # loop"
+          },
+          {
+            "text": "\t0x2c\t0x00100513\taddi x10 x0 1\taddi a0, x0, 1 # argument to ecall to execute print integer"
+          },
+          {
+            "text": "\t0x30\t0x00028593\taddi x11 x5 0\taddi a1, t0, 0 # argument to ecall, the value to be printed"
+          },
+          {
+            "text": "\t0x34\t0x00000073\tecall\tecall # print integer ecall"
+          },
+          {
+            "text": "\t0x38\t0x00A00513\taddi x10 x0 10\taddi a0, x0, 10 # argument to ecall to terminate"
+          },
+          {
+            "text": "\t0x3c\t0x00000073\tecall\tecall # terminate ecall"
+          }
+        ]
+      },
+      {
+        "name": "breakpoint-4",
+        "sp": "0x7FFFFFDC",
+        "t0": "0x00000003",
+        "t1": "0x00000005",
+        "t3": "0x00000008",
+        "rows": [
+          {
+            "text": "\t0x0\t0x000002B3\tadd x5 x0 x0\tadd t0, x0, x0 # curr_fib = 0"
+          },
+          {
+            "text": "\t0x4\t0x00100313\taddi x6 x0 1\taddi t1, x0, 1 # next_fib = 1"
+          },
+          {
+            "text": "\t0x8\t0x10000E17\tauipc x28 65536\tla t3, n # load the address of the label n"
+          },
+          {
+            "text": "\t0xc\t0xFF8E0E13\taddi x28 x28 -8\tla t3, n # load the address of the label n"
+          },
+          {
+            "text": "\t0x10\t0x000E2E03\tlw x28 0(x28)\tlw t3, 0(t3) # get the value that is stored at the address denoted by the label n"
+          },
+          {
+            "text": "\t0x14\t0x000E0C63\tbeq x28 x0 24\tbeq t3, x0, finish # exit loop once we have completed n iterations"
+          },
+          {
+            "text": "\t0x18\t0x005303B3\tadd x7 x6 x5\tadd t2, t1, t0 # new_fib = curr_fib + next_fib;"
+          },
+          {
+            "text": "\t0x1c\t0x00030293\taddi x5 x6 0\tmv t0, t1 # curr_fib = next_fib;"
+          },
+          {
+            "text": "\t0x20\t0x00038313\taddi x6 x7 0\tmv t1, t2 # next_fib = new_fib;"
+          },
+          {
+            "text": "\t0x24\t0xFFFE0E13\taddi x28 x28 -1\taddi t3, t3, -1 # decrement counter"
+          },
+          {
+            "text": "\t0x28\t0xFEDFF06F\tjal x0 -20\tj fib # loop"
+          },
+          {
+            "text": "\t0x2c\t0x00100513\taddi x10 x0 1\taddi a0, x0, 1 # argument to ecall to execute print integer"
+          },
+          {
+            "text": "\t0x30\t0x00028593\taddi x11 x5 0\taddi a1, t0, 0 # argument to ecall, the value to be printed"
+          },
+          {
+            "text": "\t0x34\t0x00000073\tecall\tecall # print integer ecall"
+          },
+          {
+            "text": "\t0x38\t0x00A00513\taddi x10 x0 10\taddi a0, x0, 10 # argument to ecall to terminate"
+          },
+          {
+            "text": "\t0x3c\t0x00000073\tecall\tecall # terminate ecall"
+          }
+        ]
+      },
+      {
+        "name": "breakpoint-5",
+        "sp": "0x7FFFFFDC",
+        "t0": "0x00000005",
+        "t1": "0x00000008",
+        "t3": "0x00000007",
+        "rows": [
+          {
+            "text": "\t0x0\t0x000002B3\tadd x5 x0 x0\tadd t0, x0, x0 # curr_fib = 0"
+          },
+          {
+            "text": "\t0x4\t0x00100313\taddi x6 x0 1\taddi t1, x0, 1 # next_fib = 1"
+          },
+          {
+            "text": "\t0x8\t0x10000E17\tauipc x28 65536\tla t3, n # load the address of the label n"
+          },
+          {
+            "text": "\t0xc\t0xFF8E0E13\taddi x28 x28 -8\tla t3, n # load the address of the label n"
+          },
+          {
+            "text": "\t0x10\t0x000E2E03\tlw x28 0(x28)\tlw t3, 0(t3) # get the value that is stored at the address denoted by the label n"
+          },
+          {
+            "text": "\t0x14\t0x000E0C63\tbeq x28 x0 24\tbeq t3, x0, finish # exit loop once we have completed n iterations"
+          },
+          {
+            "text": "\t0x18\t0x005303B3\tadd x7 x6 x5\tadd t2, t1, t0 # new_fib = curr_fib + next_fib;"
+          },
+          {
+            "text": "\t0x1c\t0x00030293\taddi x5 x6 0\tmv t0, t1 # curr_fib = next_fib;"
+          },
+          {
+            "text": "\t0x20\t0x00038313\taddi x6 x7 0\tmv t1, t2 # next_fib = new_fib;"
+          },
+          {
+            "text": "\t0x24\t0xFFFE0E13\taddi x28 x28 -1\taddi t3, t3, -1 # decrement counter"
+          },
+          {
+            "text": "\t0x28\t0xFEDFF06F\tjal x0 -20\tj fib # loop"
+          },
+          {
+            "text": "\t0x2c\t0x00100513\taddi x10 x0 1\taddi a0, x0, 1 # argument to ecall to execute print integer"
+          },
+          {
+            "text": "\t0x30\t0x00028593\taddi x11 x5 0\taddi a1, t0, 0 # argument to ecall, the value to be printed"
+          },
+          {
+            "text": "\t0x34\t0x00000073\tecall\tecall # print integer ecall"
+          },
+          {
+            "text": "\t0x38\t0x00A00513\taddi x10 x0 10\taddi a0, x0, 10 # argument to ecall to terminate"
+          },
+          {
+            "text": "\t0x3c\t0x00000073\tecall\tecall # terminate ecall"
+          }
+        ]
+      },
+      {
+        "name": "breakpoint-6",
+        "sp": "0x7FFFFFDC",
+        "t0": "0x00000008",
+        "t1": "0x0000000D",
+        "t3": "0x00000006",
+        "rows": [
+          {
+            "text": "\t0x0\t0x000002B3\tadd x5 x0 x0\tadd t0, x0, x0 # curr_fib = 0"
+          },
+          {
+            "text": "\t0x4\t0x00100313\taddi x6 x0 1\taddi t1, x0, 1 # next_fib = 1"
+          },
+          {
+            "text": "\t0x8\t0x10000E17\tauipc x28 65536\tla t3, n # load the address of the label n"
+          },
+          {
+            "text": "\t0xc\t0xFF8E0E13\taddi x28 x28 -8\tla t3, n # load the address of the label n"
+          },
+          {
+            "text": "\t0x10\t0x000E2E03\tlw x28 0(x28)\tlw t3, 0(t3) # get the value that is stored at the address denoted by the label n"
+          },
+          {
+            "text": "\t0x14\t0x000E0C63\tbeq x28 x0 24\tbeq t3, x0, finish # exit loop once we have completed n iterations"
+          },
+          {
+            "text": "\t0x18\t0x005303B3\tadd x7 x6 x5\tadd t2, t1, t0 # new_fib = curr_fib + next_fib;"
+          },
+          {
+            "text": "\t0x1c\t0x00030293\taddi x5 x6 0\tmv t0, t1 # curr_fib = next_fib;"
+          },
+          {
+            "text": "\t0x20\t0x00038313\taddi x6 x7 0\tmv t1, t2 # next_fib = new_fib;"
+          },
+          {
+            "text": "\t0x24\t0xFFFE0E13\taddi x28 x28 -1\taddi t3, t3, -1 # decrement counter"
+          },
+          {
+            "text": "\t0x28\t0xFEDFF06F\tjal x0 -20\tj fib # loop"
+          },
+          {
+            "text": "\t0x2c\t0x00100513\taddi x10 x0 1\taddi a0, x0, 1 # argument to ecall to execute print integer"
+          },
+          {
+            "text": "\t0x30\t0x00028593\taddi x11 x5 0\taddi a1, t0, 0 # argument to ecall, the value to be printed"
+          },
+          {
+            "text": "\t0x34\t0x00000073\tecall\tecall # print integer ecall"
+          },
+          {
+            "text": "\t0x38\t0x00A00513\taddi x10 x0 10\taddi a0, x0, 10 # argument to ecall to terminate"
+          },
+          {
+            "text": "\t0x3c\t0x00000073\tecall\tecall # terminate ecall"
+          }
+        ]
+      },
+      {
+        "name": "breakpoint-7",
+        "sp": "0x7FFFFFDC",
+        "t0": "0x0000000D",
+        "t1": "0x00000015",
+        "t3": "0x00000005",
+        "rows": [
+          {
+            "text": "\t0x0\t0x000002B3\tadd x5 x0 x0\tadd t0, x0, x0 # curr_fib = 0"
+          },
+          {
+            "text": "\t0x4\t0x00100313\taddi x6 x0 1\taddi t1, x0, 1 # next_fib = 1"
+          },
+          {
+            "text": "\t0x8\t0x10000E17\tauipc x28 65536\tla t3, n # load the address of the label n"
+          },
+          {
+            "text": "\t0xc\t0xFF8E0E13\taddi x28 x28 -8\tla t3, n # load the address of the label n"
+          },
+          {
+            "text": "\t0x10\t0x000E2E03\tlw x28 0(x28)\tlw t3, 0(t3) # get the value that is stored at the address denoted by the label n"
+          },
+          {
+            "text": "\t0x14\t0x000E0C63\tbeq x28 x0 24\tbeq t3, x0, finish # exit loop once we have completed n iterations"
+          },
+          {
+            "text": "\t0x18\t0x005303B3\tadd x7 x6 x5\tadd t2, t1, t0 # new_fib = curr_fib + next_fib;"
+          },
+          {
+            "text": "\t0x1c\t0x00030293\taddi x5 x6 0\tmv t0, t1 # curr_fib = next_fib;"
+          },
+          {
+            "text": "\t0x20\t0x00038313\taddi x6 x7 0\tmv t1, t2 # next_fib = new_fib;"
+          },
+          {
+            "text": "\t0x24\t0xFFFE0E13\taddi x28 x28 -1\taddi t3, t3, -1 # decrement counter"
+          },
+          {
+            "text": "\t0x28\t0xFEDFF06F\tjal x0 -20\tj fib # loop"
+          },
+          {
+            "text": "\t0x2c\t0x00100513\taddi x10 x0 1\taddi a0, x0, 1 # argument to ecall to execute print integer"
+          },
+          {
+            "text": "\t0x30\t0x00028593\taddi x11 x5 0\taddi a1, t0, 0 # argument to ecall, the value to be printed"
+          },
+          {
+            "text": "\t0x34\t0x00000073\tecall\tecall # print integer ecall"
+          },
+          {
+            "text": "\t0x38\t0x00A00513\taddi x10 x0 10\taddi a0, x0, 10 # argument to ecall to terminate"
+          },
+          {
+            "text": "\t0x3c\t0x00000073\tecall\tecall # terminate ecall"
+          }
+        ]
+      },
+      {
+        "name": "finished",
+        "sp": "0x7FFFFFDC",
+        "t0": "0x00000090",
+        "t1": "0x000000E9",
+        "t3": "0x00000000",
+        "rows": [
+          {
+            "text": "\t0x0\t0x000002B3\tadd x5 x0 x0\tadd t0, x0, x0 # curr_fib = 0"
+          },
+          {
+            "text": "\t0x4\t0x00100313\taddi x6 x0 1\taddi t1, x0, 1 # next_fib = 1"
+          },
+          {
+            "text": "\t0x8\t0x10000E17\tauipc x28 65536\tla t3, n # load the address of the label n"
+          },
+          {
+            "text": "\t0xc\t0xFF8E0E13\taddi x28 x28 -8\tla t3, n # load the address of the label n"
+          },
+          {
+            "text": "\t0x10\t0x000E2E03\tlw x28 0(x28)\tlw t3, 0(t3) # get the value that is stored at the address denoted by the label n"
+          },
+          {
+            "text": "\t0x14\t0x000E0C63\tbeq x28 x0 24\tbeq t3, x0, finish # exit loop once we have completed n iterations"
+          },
+          {
+            "text": "\t0x18\t0x005303B3\tadd x7 x6 x5\tadd t2, t1, t0 # new_fib = curr_fib + next_fib;"
+          },
+          {
+            "text": "\t0x1c\t0x00030293\taddi x5 x6 0\tmv t0, t1 # curr_fib = next_fib;"
+          },
+          {
+            "text": "\t0x20\t0x00038313\taddi x6 x7 0\tmv t1, t2 # next_fib = new_fib;"
+          },
+          {
+            "text": "\t0x24\t0xFFFE0E13\taddi x28 x28 -1\taddi t3, t3, -1 # decrement counter"
+          },
+          {
+            "text": "\t0x28\t0xFEDFF06F\tjal x0 -20\tj fib # loop"
+          },
+          {
+            "text": "\t0x2c\t0x00100513\taddi x10 x0 1\taddi a0, x0, 1 # argument to ecall to execute print integer"
+          },
+          {
+            "text": "\t0x30\t0x00028593\taddi x11 x5 0\taddi a1, t0, 0 # argument to ecall, the value to be printed"
+          },
+          {
+            "text": "\t0x34\t0x00000073\tecall\tecall # print integer ecall"
+          },
+          {
+            "text": "\t0x38\t0x00A00513\taddi x10 x0 10\taddi a0, x0, 10 # argument to ecall to terminate"
+          },
+          {
+            "text": "\t0x3c\t0x00000073\tecall\tecall # terminate ecall"
+          }
+        ]
+      }
+    ],
+    "memory": [
+      {
+        "address": "0x10000018",
+        "bytes": [
+          "00",
+          "00",
+          "00",
+          "00"
+        ]
+      },
+      {
+        "address": "0x10000014",
+        "bytes": [
+          "00",
+          "00",
+          "00",
+          "00"
+        ]
+      },
+      {
+        "address": "0x10000010",
+        "bytes": [
+          "00",
+          "00",
+          "00",
+          "00"
+        ]
+      },
+      {
+        "address": "0x1000000C",
+        "bytes": [
+          "00",
+          "00",
+          "00",
+          "00"
+        ]
+      },
+      {
+        "address": "0x10000008",
+        "bytes": [
+          "00",
+          "00",
+          "00",
+          "00"
+        ]
+      },
+      {
+        "address": "0x10000004",
+        "bytes": [
+          "00",
+          "00",
+          "00",
+          "00"
+        ]
+      },
+      {
+        "address": "0x10000000",
+        "bytes": [
+          "00",
+          "00",
+          "00",
+          "0C"
+        ]
+      },
+      {
+        "address": "0x0FFFFFFC",
+        "bytes": [
+          "00",
+          "00",
+          "00",
+          "00"
+        ]
+      },
+      {
+        "address": "0x0FFFFFF8",
+        "bytes": [
+          "00",
+          "00",
+          "00",
+          "00"
+        ]
+      },
+      {
+        "address": "0x0FFFFFF4",
+        "bytes": [
+          "00",
+          "00",
+          "00",
+          "00"
+        ]
+      },
+      {
+        "address": "0x0FFFFFF0",
+        "bytes": [
+          "00",
+          "00",
+          "00",
+          "00"
+        ]
+      },
+      {
+        "address": "0x0FFFFFEC",
+        "bytes": [
+          "00",
+          "00",
+          "00",
+          "00"
+        ]
+      },
+      {
+        "address": "0x0FFFFFE8",
+        "bytes": [
+          "00",
+          "00",
+          "00",
+          "00"
+        ]
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "breakpoint-1",
+        "sp": "0x7FFFFFDC",
+        "t0": "0x00000001",
+        "t1": "0x00000001",
+        "t3": "0x0000000B",
+        "rows": [
+          {
+            "text": "\t0x0\t0x000002B3\tadd x5 x0 x0\tadd t0, x0, x0 # curr_fib = 0"
+          },
+          {
+            "text": "\t0x4\t0x00100313\taddi x6 x0 1\taddi t1, x0, 1 # next_fib = 1"
+          },
+          {
+            "text": "\t0x8\t0x10000E17\tauipc x28 65536\tla t3, n # load the address of the label n"
+          },
+          {
+            "text": "\t0xc\t0xFF8E0E13\taddi x28 x28 -8\tla t3, n # load the address of the label n"
+          },
+          {
+            "text": "\t0x10\t0x000E2E03\tlw x28 0(x28)\tlw t3, 0(t3) # get the value that is stored at the address denoted by the label n"
+          },
+          {
+            "text": "\t0x14\t0x000E0C63\tbeq x28 x0 24\tbeq t3, x0, finish # exit loop once we have completed n iterations"
+          },
+          {
+            "text": "\t0x18\t0x005303B3\tadd x7 x6 x5\tadd t2, t1, t0 # new_fib = curr_fib + next_fib;"
+          },
+          {
+            "text": "\t0x1c\t0x00030293\taddi x5 x6 0\tmv t0, t1 # curr_fib = next_fib;"
+          },
+          {
+            "text": "\t0x20\t0x00038313\taddi x6 x7 0\tmv t1, t2 # next_fib = new_fib;"
+          },
+          {
+            "text": "\t0x24\t0xFFFE0E13\taddi x28 x28 -1\taddi t3, t3, -1 # decrement counter"
+          },
+          {
+            "text": "\t0x28\t0xFEDFF06F\tjal x0 -20\tj fib # loop"
+          },
+          {
+            "text": "\t0x2c\t0x00100513\taddi x10 x0 1\taddi a0, x0, 1 # argument to ecall to execute print integer"
+          },
+          {
+            "text": "\t0x30\t0x00028593\taddi x11 x5 0\taddi a1, t0, 0 # argument to ecall, the value to be printed"
+          },
+          {
+            "text": "\t0x34\t0x00000073\tecall\tecall # print integer ecall"
+          },
+          {
+            "text": "\t0x38\t0x00A00513\taddi x10 x0 10\taddi a0, x0, 10 # argument to ecall to terminate"
+          },
+          {
+            "text": "\t0x3c\t0x00000073\tecall\tecall # terminate ecall"
+          }
+        ]
+      },
+      {
+        "name": "breakpoint-2",
+        "sp": "0x7FFFFFDC",
+        "t0": "0x00000001",
+        "t1": "0x00000002",
+        "t3": "0x0000000A",
+        "rows": [
+          {
+            "text": "\t0x0\t0x000002B3\tadd x5 x0 x0\tadd t0, x0, x0 # curr_fib = 0"
+          },
+          {
+            "text": "\t0x4\t0x00100313\taddi x6 x0 1\taddi t1, x0, 1 # next_fib = 1"
+          },
+          {
+            "text": "\t0x8\t0x10000E17\tauipc x28 65536\tla t3, n # load the address of the label n"
+          },
+          {
+            "text": "\t0xc\t0xFF8E0E13\taddi x28 x28 -8\tla t3, n # load the address of the label n"
+          },
+          {
+            "text": "\t0x10\t0x000E2E03\tlw x28 0(x28)\tlw t3, 0(t3) # get the value that is stored at the address denoted by the label n"
+          },
+          {
+            "text": "\t0x14\t0x000E0C63\tbeq x28 x0 24\tbeq t3, x0, finish # exit loop once we have completed n iterations"
+          },
+          {
+            "text": "\t0x18\t0x005303B3\tadd x7 x6 x5\tadd t2, t1, t0 # new_fib = curr_fib + next_fib;"
+          },
+          {
+            "text": "\t0x1c\t0x00030293\taddi x5 x6 0\tmv t0, t1 # curr_fib = next_fib;"
+          },
+          {
+            "text": "\t0x20\t0x00038313\taddi x6 x7 0\tmv t1, t2 # next_fib = new_fib;"
+          },
+          {
+            "text": "\t0x24\t0xFFFE0E13\taddi x28 x28 -1\taddi t3, t3, -1 # decrement counter"
+          },
+          {
+            "text": "\t0x28\t0xFEDFF06F\tjal x0 -20\tj fib # loop"
+          },
+          {
+            "text": "\t0x2c\t0x00100513\taddi x10 x0 1\taddi a0, x0, 1 # argument to ecall to execute print integer"
+          },
+          {
+            "text": "\t0x30\t0x00028593\taddi x11 x5 0\taddi a1, t0, 0 # argument to ecall, the value to be printed"
+          },
+          {
+            "text": "\t0x34\t0x00000073\tecall\tecall # print integer ecall"
+          },
+          {
+            "text": "\t0x38\t0x00A00513\taddi x10 x0 10\taddi a0, x0, 10 # argument to ecall to terminate"
+          },
+          {
+            "text": "\t0x3c\t0x00000073\tecall\tecall # terminate ecall"
+          }
+        ]
+      },
+      {
+        "name": "breakpoint-3",
+        "sp": "0x7FFFFFDC",
+        "t0": "0x00000002",
+        "t1": "0x00000003",
+        "t3": "0x00000009",
+        "rows": [
+          {
+            "text": "\t0x0\t0x000002B3\tadd x5 x0 x0\tadd t0, x0, x0 # curr_fib = 0"
+          },
+          {
+            "text": "\t0x4\t0x00100313\taddi x6 x0 1\taddi t1, x0, 1 # next_fib = 1"
+          },
+          {
+            "text": "\t0x8\t0x10000E17\tauipc x28 65536\tla t3, n # load the address of the label n"
+          },
+          {
+            "text": "\t0xc\t0xFF8E0E13\taddi x28 x28 -8\tla t3, n # load the address of the label n"
+          },
+          {
+            "text": "\t0x10\t0x000E2E03\tlw x28 0(x28)\tlw t3, 0(t3) # get the value that is stored at the address denoted by the label n"
+          },
+          {
+            "text": "\t0x14\t0x000E0C63\tbeq x28 x0 24\tbeq t3, x0, finish # exit loop once we have completed n iterations"
+          },
+          {
+            "text": "\t0x18\t0x005303B3\tadd x7 x6 x5\tadd t2, t1, t0 # new_fib = curr_fib + next_fib;"
+          },
+          {
+            "text": "\t0x1c\t0x00030293\taddi x5 x6 0\tmv t0, t1 # curr_fib = next_fib;"
+          },
+          {
+            "text": "\t0x20\t0x00038313\taddi x6 x7 0\tmv t1, t2 # next_fib = new_fib;"
+          },
+          {
+            "text": "\t0x24\t0xFFFE0E13\taddi x28 x28 -1\taddi t3, t3, -1 # decrement counter"
+          },
+          {
+            "text": "\t0x28\t0xFEDFF06F\tjal x0 -20\tj fib # loop"
+          },
+          {
+            "text": "\t0x2c\t0x00100513\taddi x10 x0 1\taddi a0, x0, 1 # argument to ecall to execute print integer"
+          },
+          {
+            "text": "\t0x30\t0x00028593\taddi x11 x5 0\taddi a1, t0, 0 # argument to ecall, the value to be printed"
+          },
+          {
+            "text": "\t0x34\t0x00000073\tecall\tecall # print integer ecall"
+          },
+          {
+            "text": "\t0x38\t0x00A00513\taddi x10 x0 10\taddi a0, x0, 10 # argument to ecall to terminate"
+          },
+          {
+            "text": "\t0x3c\t0x00000073\tecall\tecall # terminate ecall"
+          }
+        ]
+      },
+      {
+        "name": "breakpoint-4",
+        "sp": "0x7FFFFFDC",
+        "t0": "0x00000003",
+        "t1": "0x00000005",
+        "t3": "0x00000008",
+        "rows": [
+          {
+            "text": "\t0x0\t0x000002B3\tadd x5 x0 x0\tadd t0, x0, x0 # curr_fib = 0"
+          },
+          {
+            "text": "\t0x4\t0x00100313\taddi x6 x0 1\taddi t1, x0, 1 # next_fib = 1"
+          },
+          {
+            "text": "\t0x8\t0x10000E17\tauipc x28 65536\tla t3, n # load the address of the label n"
+          },
+          {
+            "text": "\t0xc\t0xFF8E0E13\taddi x28 x28 -8\tla t3, n # load the address of the label n"
+          },
+          {
+            "text": "\t0x10\t0x000E2E03\tlw x28 0(x28)\tlw t3, 0(t3) # get the value that is stored at the address denoted by the label n"
+          },
+          {
+            "text": "\t0x14\t0x000E0C63\tbeq x28 x0 24\tbeq t3, x0, finish # exit loop once we have completed n iterations"
+          },
+          {
+            "text": "\t0x18\t0x005303B3\tadd x7 x6 x5\tadd t2, t1, t0 # new_fib = curr_fib + next_fib;"
+          },
+          {
+            "text": "\t0x1c\t0x00030293\taddi x5 x6 0\tmv t0, t1 # curr_fib = next_fib;"
+          },
+          {
+            "text": "\t0x20\t0x00038313\taddi x6 x7 0\tmv t1, t2 # next_fib = new_fib;"
+          },
+          {
+            "text": "\t0x24\t0xFFFE0E13\taddi x28 x28 -1\taddi t3, t3, -1 # decrement counter"
+          },
+          {
+            "text": "\t0x28\t0xFEDFF06F\tjal x0 -20\tj fib # loop"
+          },
+          {
+            "text": "\t0x2c\t0x00100513\taddi x10 x0 1\taddi a0, x0, 1 # argument to ecall to execute print integer"
+          },
+          {
+            "text": "\t0x30\t0x00028593\taddi x11 x5 0\taddi a1, t0, 0 # argument to ecall, the value to be printed"
+          },
+          {
+            "text": "\t0x34\t0x00000073\tecall\tecall # print integer ecall"
+          },
+          {
+            "text": "\t0x38\t0x00A00513\taddi x10 x0 10\taddi a0, x0, 10 # argument to ecall to terminate"
+          },
+          {
+            "text": "\t0x3c\t0x00000073\tecall\tecall # terminate ecall"
+          }
+        ]
+      },
+      {
+        "name": "breakpoint-5",
+        "sp": "0x7FFFFFDC",
+        "t0": "0x00000005",
+        "t1": "0x00000008",
+        "t3": "0x00000007",
+        "rows": [
+          {
+            "text": "\t0x0\t0x000002B3\tadd x5 x0 x0\tadd t0, x0, x0 # curr_fib = 0"
+          },
+          {
+            "text": "\t0x4\t0x00100313\taddi x6 x0 1\taddi t1, x0, 1 # next_fib = 1"
+          },
+          {
+            "text": "\t0x8\t0x10000E17\tauipc x28 65536\tla t3, n # load the address of the label n"
+          },
+          {
+            "text": "\t0xc\t0xFF8E0E13\taddi x28 x28 -8\tla t3, n # load the address of the label n"
+          },
+          {
+            "text": "\t0x10\t0x000E2E03\tlw x28 0(x28)\tlw t3, 0(t3) # get the value that is stored at the address denoted by the label n"
+          },
+          {
+            "text": "\t0x14\t0x000E0C63\tbeq x28 x0 24\tbeq t3, x0, finish # exit loop once we have completed n iterations"
+          },
+          {
+            "text": "\t0x18\t0x005303B3\tadd x7 x6 x5\tadd t2, t1, t0 # new_fib = curr_fib + next_fib;"
+          },
+          {
+            "text": "\t0x1c\t0x00030293\taddi x5 x6 0\tmv t0, t1 # curr_fib = next_fib;"
+          },
+          {
+            "text": "\t0x20\t0x00038313\taddi x6 x7 0\tmv t1, t2 # next_fib = new_fib;"
+          },
+          {
+            "text": "\t0x24\t0xFFFE0E13\taddi x28 x28 -1\taddi t3, t3, -1 # decrement counter"
+          },
+          {
+            "text": "\t0x28\t0xFEDFF06F\tjal x0 -20\tj fib # loop"
+          },
+          {
+            "text": "\t0x2c\t0x00100513\taddi x10 x0 1\taddi a0, x0, 1 # argument to ecall to execute print integer"
+          },
+          {
+            "text": "\t0x30\t0x00028593\taddi x11 x5 0\taddi a1, t0, 0 # argument to ecall, the value to be printed"
+          },
+          {
+            "text": "\t0x34\t0x00000073\tecall\tecall # print integer ecall"
+          },
+          {
+            "text": "\t0x38\t0x00A00513\taddi x10 x0 10\taddi a0, x0, 10 # argument to ecall to terminate"
+          },
+          {
+            "text": "\t0x3c\t0x00000073\tecall\tecall # terminate ecall"
+          }
+        ]
+      },
+      {
+        "name": "breakpoint-6",
+        "sp": "0x7FFFFFDC",
+        "t0": "0x00000008",
+        "t1": "0x0000000D",
+        "t3": "0x00000006",
+        "rows": [
+          {
+            "text": "\t0x0\t0x000002B3\tadd x5 x0 x0\tadd t0, x0, x0 # curr_fib = 0"
+          },
+          {
+            "text": "\t0x4\t0x00100313\taddi x6 x0 1\taddi t1, x0, 1 # next_fib = 1"
+          },
+          {
+            "text": "\t0x8\t0x10000E17\tauipc x28 65536\tla t3, n # load the address of the label n"
+          },
+          {
+            "text": "\t0xc\t0xFF8E0E13\taddi x28 x28 -8\tla t3, n # load the address of the label n"
+          },
+          {
+            "text": "\t0x10\t0x000E2E03\tlw x28 0(x28)\tlw t3, 0(t3) # get the value that is stored at the address denoted by the label n"
+          },
+          {
+            "text": "\t0x14\t0x000E0C63\tbeq x28 x0 24\tbeq t3, x0, finish # exit loop once we have completed n iterations"
+          },
+          {
+            "text": "\t0x18\t0x005303B3\tadd x7 x6 x5\tadd t2, t1, t0 # new_fib = curr_fib + next_fib;"
+          },
+          {
+            "text": "\t0x1c\t0x00030293\taddi x5 x6 0\tmv t0, t1 # curr_fib = next_fib;"
+          },
+          {
+            "text": "\t0x20\t0x00038313\taddi x6 x7 0\tmv t1, t2 # next_fib = new_fib;"
+          },
+          {
+            "text": "\t0x24\t0xFFFE0E13\taddi x28 x28 -1\taddi t3, t3, -1 # decrement counter"
+          },
+          {
+            "text": "\t0x28\t0xFEDFF06F\tjal x0 -20\tj fib # loop"
+          },
+          {
+            "text": "\t0x2c\t0x00100513\taddi x10 x0 1\taddi a0, x0, 1 # argument to ecall to execute print integer"
+          },
+          {
+            "text": "\t0x30\t0x00028593\taddi x11 x5 0\taddi a1, t0, 0 # argument to ecall, the value to be printed"
+          },
+          {
+            "text": "\t0x34\t0x00000073\tecall\tecall # print integer ecall"
+          },
+          {
+            "text": "\t0x38\t0x00A00513\taddi x10 x0 10\taddi a0, x0, 10 # argument to ecall to terminate"
+          },
+          {
+            "text": "\t0x3c\t0x00000073\tecall\tecall # terminate ecall"
+          }
+        ]
+      },
+      {
+        "name": "breakpoint-7",
+        "sp": "0x7FFFFFDC",
+        "t0": "0x0000000D",
+        "t1": "0x00000015",
+        "t3": "0x00000005",
+        "rows": [
+          {
+            "text": "\t0x0\t0x000002B3\tadd x5 x0 x0\tadd t0, x0, x0 # curr_fib = 0"
+          },
+          {
+            "text": "\t0x4\t0x00100313\taddi x6 x0 1\taddi t1, x0, 1 # next_fib = 1"
+          },
+          {
+            "text": "\t0x8\t0x10000E17\tauipc x28 65536\tla t3, n # load the address of the label n"
+          },
+          {
+            "text": "\t0xc\t0xFF8E0E13\taddi x28 x28 -8\tla t3, n # load the address of the label n"
+          },
+          {
+            "text": "\t0x10\t0x000E2E03\tlw x28 0(x28)\tlw t3, 0(t3) # get the value that is stored at the address denoted by the label n"
+          },
+          {
+            "text": "\t0x14\t0x000E0C63\tbeq x28 x0 24\tbeq t3, x0, finish # exit loop once we have completed n iterations"
+          },
+          {
+            "text": "\t0x18\t0x005303B3\tadd x7 x6 x5\tadd t2, t1, t0 # new_fib = curr_fib + next_fib;"
+          },
+          {
+            "text": "\t0x1c\t0x00030293\taddi x5 x6 0\tmv t0, t1 # curr_fib = next_fib;"
+          },
+          {
+            "text": "\t0x20\t0x00038313\taddi x6 x7 0\tmv t1, t2 # next_fib = new_fib;"
+          },
+          {
+            "text": "\t0x24\t0xFFFE0E13\taddi x28 x28 -1\taddi t3, t3, -1 # decrement counter"
+          },
+          {
+            "text": "\t0x28\t0xFEDFF06F\tjal x0 -20\tj fib # loop"
+          },
+          {
+            "text": "\t0x2c\t0x00100513\taddi x10 x0 1\taddi a0, x0, 1 # argument to ecall to execute print integer"
+          },
+          {
+            "text": "\t0x30\t0x00028593\taddi x11 x5 0\taddi a1, t0, 0 # argument to ecall, the value to be printed"
+          },
+          {
+            "text": "\t0x34\t0x00000073\tecall\tecall # print integer ecall"
+          },
+          {
+            "text": "\t0x38\t0x00A00513\taddi x10 x0 10\taddi a0, x0, 10 # argument to ecall to terminate"
+          },
+          {
+            "text": "\t0x3c\t0x00000073\tecall\tecall # terminate ecall"
+          }
+        ]
+      }
+    ],
+    "decimal": "13",
+    "output": "144",
+    "answers": [
+      "0x000002B3",
+      "0x00000073",
+      "0x7FFFFFDC",
+      "0x00000001",
+      "0x10000E17",
+      "0x10000000",
+      "0x0c",
+      "0x00000001",
+      "0x0000000D",
+      "13",
+      "144"
+    ],
+    "status": "passed"
+  },
+  "logs": {
+    "discrete.log": "f(-3) should be 6, and it is: 6\nf(-2) should be 61, and it is: 61\nf(-1) should be 17, and it is: 17\nf(0) should be -38, and it is: -38\nf(1) should be 19, and it is: 19\nf(2) should be 42, and it is: 42\nf(3) should be 5, and it is: 5\n",
+    "factorial-0.log": "1\n",
+    "factorial-1.log": "1\n",
+    "factorial-12.log": "479001600\n",
+    "factorial-3.log": "6\n",
+    "factorial-7.log": "5040\n",
+    "factorial-8.log": "40320\n",
+    "fib-trace.log": "144TRACE pc=0000 0000 0000 0000 0000 0000 0000 0100 inst=0000 0000 0000 0000 0000 0010 1011 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 0000 t1=0000 0000 0000 0000 0000 0000 0000 0000 t3=0000 0000 0000 0000 0000 0000 0000 0000\nTRACE pc=0000 0000 0000 0000 0000 0000 0000 1000 inst=0000 0000 0001 0000 0000 0011 0001 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 0000 t1=0000 0000 0000 0000 0000 0000 0000 0001 t3=0000 0000 0000 0000 0000 0000 0000 0000\nTRACE pc=0000 0000 0000 0000 0000 0000 0000 1100 inst=0001 0000 0000 0000 0000 1110 0001 0111 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 0000 t1=0000 0000 0000 0000 0000 0000 0000 0001 t3=0001 0000 0000 0000 0000 0000 0000 1000\nTRACE pc=0000 0000 0000 0000 0000 0000 0001 0000 inst=1111 1111 1000 1110 0000 1110 0001 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 0000 t1=0000 0000 0000 0000 0000 0000 0000 0001 t3=0001 0000 0000 0000 0000 0000 0000 0000\nTRACE pc=0000 0000 0000 0000 0000 0000 0001 0100 inst=0000 0000 0000 1110 0010 1110 0000 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 0000 t1=0000 0000 0000 0000 0000 0000 0000 0001 t3=0000 0000 0000 0000 0000 0000 0000 1100\nTRACE pc=0000 0000 0000 0000 0000 0000 0001 1000 inst=0000 0000 0000 1110 0000 1100 0110 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 0000 t1=0000 0000 0000 0000 0000 0000 0000 0001 t3=0000 0000 0000 0000 0000 0000 0000 1100\nTRACE pc=0000 0000 0000 0000 0000 0000 0001 1100 inst=0000 0000 0101 0011 0000 0011 1011 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 0000 t1=0000 0000 0000 0000 0000 0000 0000 0001 t3=0000 0000 0000 0000 0000 0000 0000 1100\nTRACE pc=0000 0000 0000 0000 0000 0000 0010 0000 inst=0000 0000 0000 0011 0000 0010 1001 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 0001 t1=0000 0000 0000 0000 0000 0000 0000 0001 t3=0000 0000 0000 0000 0000 0000 0000 1100\nTRACE pc=0000 0000 0000 0000 0000 0000 0010 0100 inst=0000 0000 0000 0011 1000 0011 0001 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 0001 t1=0000 0000 0000 0000 0000 0000 0000 0001 t3=0000 0000 0000 0000 0000 0000 0000 1100\nTRACE pc=0000 0000 0000 0000 0000 0000 0010 1000 inst=1111 1111 1111 1110 0000 1110 0001 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 0001 t1=0000 0000 0000 0000 0000 0000 0000 0001 t3=0000 0000 0000 0000 0000 0000 0000 1011\nTRACE pc=0000 0000 0000 0000 0000 0000 0001 0100 inst=1111 1110 1101 1111 1111 0000 0110 1111 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 0001 t1=0000 0000 0000 0000 0000 0000 0000 0001 t3=0000 0000 0000 0000 0000 0000 0000 1011\nTRACE pc=0000 0000 0000 0000 0000 0000 0001 1000 inst=0000 0000 0000 1110 0000 1100 0110 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 0001 t1=0000 0000 0000 0000 0000 0000 0000 0001 t3=0000 0000 0000 0000 0000 0000 0000 1011\nTRACE pc=0000 0000 0000 0000 0000 0000 0001 1100 inst=0000 0000 0101 0011 0000 0011 1011 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 0001 t1=0000 0000 0000 0000 0000 0000 0000 0001 t3=0000 0000 0000 0000 0000 0000 0000 1011\nTRACE pc=0000 0000 0000 0000 0000 0000 0010 0000 inst=0000 0000 0000 0011 0000 0010 1001 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 0001 t1=0000 0000 0000 0000 0000 0000 0000 0001 t3=0000 0000 0000 0000 0000 0000 0000 1011\nTRACE pc=0000 0000 0000 0000 0000 0000 0010 0100 inst=0000 0000 0000 0011 1000 0011 0001 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 0001 t1=0000 0000 0000 0000 0000 0000 0000 0010 t3=0000 0000 0000 0000 0000 0000 0000 1011\nTRACE pc=0000 0000 0000 0000 0000 0000 0010 1000 inst=1111 1111 1111 1110 0000 1110 0001 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 0001 t1=0000 0000 0000 0000 0000 0000 0000 0010 t3=0000 0000 0000 0000 0000 0000 0000 1010\nTRACE pc=0000 0000 0000 0000 0000 0000 0001 0100 inst=1111 1110 1101 1111 1111 0000 0110 1111 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 0001 t1=0000 0000 0000 0000 0000 0000 0000 0010 t3=0000 0000 0000 0000 0000 0000 0000 1010\nTRACE pc=0000 0000 0000 0000 0000 0000 0001 1000 inst=0000 0000 0000 1110 0000 1100 0110 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 0001 t1=0000 0000 0000 0000 0000 0000 0000 0010 t3=0000 0000 0000 0000 0000 0000 0000 1010\nTRACE pc=0000 0000 0000 0000 0000 0000 0001 1100 inst=0000 0000 0101 0011 0000 0011 1011 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 0001 t1=0000 0000 0000 0000 0000 0000 0000 0010 t3=0000 0000 0000 0000 0000 0000 0000 1010\nTRACE pc=0000 0000 0000 0000 0000 0000 0010 0000 inst=0000 0000 0000 0011 0000 0010 1001 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 0010 t1=0000 0000 0000 0000 0000 0000 0000 0010 t3=0000 0000 0000 0000 0000 0000 0000 1010\nTRACE pc=0000 0000 0000 0000 0000 0000 0010 0100 inst=0000 0000 0000 0011 1000 0011 0001 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 0010 t1=0000 0000 0000 0000 0000 0000 0000 0011 t3=0000 0000 0000 0000 0000 0000 0000 1010\nTRACE pc=0000 0000 0000 0000 0000 0000 0010 1000 inst=1111 1111 1111 1110 0000 1110 0001 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 0010 t1=0000 0000 0000 0000 0000 0000 0000 0011 t3=0000 0000 0000 0000 0000 0000 0000 1001\nTRACE pc=0000 0000 0000 0000 0000 0000 0001 0100 inst=1111 1110 1101 1111 1111 0000 0110 1111 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 0010 t1=0000 0000 0000 0000 0000 0000 0000 0011 t3=0000 0000 0000 0000 0000 0000 0000 1001\nTRACE pc=0000 0000 0000 0000 0000 0000 0001 1000 inst=0000 0000 0000 1110 0000 1100 0110 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 0010 t1=0000 0000 0000 0000 0000 0000 0000 0011 t3=0000 0000 0000 0000 0000 0000 0000 1001\nTRACE pc=0000 0000 0000 0000 0000 0000 0001 1100 inst=0000 0000 0101 0011 0000 0011 1011 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 0010 t1=0000 0000 0000 0000 0000 0000 0000 0011 t3=0000 0000 0000 0000 0000 0000 0000 1001\nTRACE pc=0000 0000 0000 0000 0000 0000 0010 0000 inst=0000 0000 0000 0011 0000 0010 1001 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 0011 t1=0000 0000 0000 0000 0000 0000 0000 0011 t3=0000 0000 0000 0000 0000 0000 0000 1001\nTRACE pc=0000 0000 0000 0000 0000 0000 0010 0100 inst=0000 0000 0000 0011 1000 0011 0001 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 0011 t1=0000 0000 0000 0000 0000 0000 0000 0101 t3=0000 0000 0000 0000 0000 0000 0000 1001\nTRACE pc=0000 0000 0000 0000 0000 0000 0010 1000 inst=1111 1111 1111 1110 0000 1110 0001 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 0011 t1=0000 0000 0000 0000 0000 0000 0000 0101 t3=0000 0000 0000 0000 0000 0000 0000 1000\nTRACE pc=0000 0000 0000 0000 0000 0000 0001 0100 inst=1111 1110 1101 1111 1111 0000 0110 1111 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 0011 t1=0000 0000 0000 0000 0000 0000 0000 0101 t3=0000 0000 0000 0000 0000 0000 0000 1000\nTRACE pc=0000 0000 0000 0000 0000 0000 0001 1000 inst=0000 0000 0000 1110 0000 1100 0110 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 0011 t1=0000 0000 0000 0000 0000 0000 0000 0101 t3=0000 0000 0000 0000 0000 0000 0000 1000\nTRACE pc=0000 0000 0000 0000 0000 0000 0001 1100 inst=0000 0000 0101 0011 0000 0011 1011 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 0011 t1=0000 0000 0000 0000 0000 0000 0000 0101 t3=0000 0000 0000 0000 0000 0000 0000 1000\nTRACE pc=0000 0000 0000 0000 0000 0000 0010 0000 inst=0000 0000 0000 0011 0000 0010 1001 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 0101 t1=0000 0000 0000 0000 0000 0000 0000 0101 t3=0000 0000 0000 0000 0000 0000 0000 1000\nTRACE pc=0000 0000 0000 0000 0000 0000 0010 0100 inst=0000 0000 0000 0011 1000 0011 0001 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 0101 t1=0000 0000 0000 0000 0000 0000 0000 1000 t3=0000 0000 0000 0000 0000 0000 0000 1000\nTRACE pc=0000 0000 0000 0000 0000 0000 0010 1000 inst=1111 1111 1111 1110 0000 1110 0001 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 0101 t1=0000 0000 0000 0000 0000 0000 0000 1000 t3=0000 0000 0000 0000 0000 0000 0000 0111\nTRACE pc=0000 0000 0000 0000 0000 0000 0001 0100 inst=1111 1110 1101 1111 1111 0000 0110 1111 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 0101 t1=0000 0000 0000 0000 0000 0000 0000 1000 t3=0000 0000 0000 0000 0000 0000 0000 0111\nTRACE pc=0000 0000 0000 0000 0000 0000 0001 1000 inst=0000 0000 0000 1110 0000 1100 0110 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 0101 t1=0000 0000 0000 0000 0000 0000 0000 1000 t3=0000 0000 0000 0000 0000 0000 0000 0111\nTRACE pc=0000 0000 0000 0000 0000 0000 0001 1100 inst=0000 0000 0101 0011 0000 0011 1011 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 0101 t1=0000 0000 0000 0000 0000 0000 0000 1000 t3=0000 0000 0000 0000 0000 0000 0000 0111\nTRACE pc=0000 0000 0000 0000 0000 0000 0010 0000 inst=0000 0000 0000 0011 0000 0010 1001 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 1000 t1=0000 0000 0000 0000 0000 0000 0000 1000 t3=0000 0000 0000 0000 0000 0000 0000 0111\nTRACE pc=0000 0000 0000 0000 0000 0000 0010 0100 inst=0000 0000 0000 0011 1000 0011 0001 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 1000 t1=0000 0000 0000 0000 0000 0000 0000 1101 t3=0000 0000 0000 0000 0000 0000 0000 0111\nTRACE pc=0000 0000 0000 0000 0000 0000 0010 1000 inst=1111 1111 1111 1110 0000 1110 0001 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 1000 t1=0000 0000 0000 0000 0000 0000 0000 1101 t3=0000 0000 0000 0000 0000 0000 0000 0110\nTRACE pc=0000 0000 0000 0000 0000 0000 0001 0100 inst=1111 1110 1101 1111 1111 0000 0110 1111 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 1000 t1=0000 0000 0000 0000 0000 0000 0000 1101 t3=0000 0000 0000 0000 0000 0000 0000 0110\nTRACE pc=0000 0000 0000 0000 0000 0000 0001 1000 inst=0000 0000 0000 1110 0000 1100 0110 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 1000 t1=0000 0000 0000 0000 0000 0000 0000 1101 t3=0000 0000 0000 0000 0000 0000 0000 0110\nTRACE pc=0000 0000 0000 0000 0000 0000 0001 1100 inst=0000 0000 0101 0011 0000 0011 1011 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 1000 t1=0000 0000 0000 0000 0000 0000 0000 1101 t3=0000 0000 0000 0000 0000 0000 0000 0110\nTRACE pc=0000 0000 0000 0000 0000 0000 0010 0000 inst=0000 0000 0000 0011 0000 0010 1001 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 1101 t1=0000 0000 0000 0000 0000 0000 0000 1101 t3=0000 0000 0000 0000 0000 0000 0000 0110\nTRACE pc=0000 0000 0000 0000 0000 0000 0010 0100 inst=0000 0000 0000 0011 1000 0011 0001 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 1101 t1=0000 0000 0000 0000 0000 0000 0001 0101 t3=0000 0000 0000 0000 0000 0000 0000 0110\nTRACE pc=0000 0000 0000 0000 0000 0000 0010 1000 inst=1111 1111 1111 1110 0000 1110 0001 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 1101 t1=0000 0000 0000 0000 0000 0000 0001 0101 t3=0000 0000 0000 0000 0000 0000 0000 0101\nTRACE pc=0000 0000 0000 0000 0000 0000 0001 0100 inst=1111 1110 1101 1111 1111 0000 0110 1111 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 1101 t1=0000 0000 0000 0000 0000 0000 0001 0101 t3=0000 0000 0000 0000 0000 0000 0000 0101\nTRACE pc=0000 0000 0000 0000 0000 0000 0001 1000 inst=0000 0000 0000 1110 0000 1100 0110 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 1101 t1=0000 0000 0000 0000 0000 0000 0001 0101 t3=0000 0000 0000 0000 0000 0000 0000 0101\nTRACE pc=0000 0000 0000 0000 0000 0000 0001 1100 inst=0000 0000 0101 0011 0000 0011 1011 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0000 1101 t1=0000 0000 0000 0000 0000 0000 0001 0101 t3=0000 0000 0000 0000 0000 0000 0000 0101\nTRACE pc=0000 0000 0000 0000 0000 0000 0010 0000 inst=0000 0000 0000 0011 0000 0010 1001 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0001 0101 t1=0000 0000 0000 0000 0000 0000 0001 0101 t3=0000 0000 0000 0000 0000 0000 0000 0101\nTRACE pc=0000 0000 0000 0000 0000 0000 0010 0100 inst=0000 0000 0000 0011 1000 0011 0001 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0001 0101 t1=0000 0000 0000 0000 0000 0000 0010 0010 t3=0000 0000 0000 0000 0000 0000 0000 0101\nTRACE pc=0000 0000 0000 0000 0000 0000 0010 1000 inst=1111 1111 1111 1110 0000 1110 0001 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0001 0101 t1=0000 0000 0000 0000 0000 0000 0010 0010 t3=0000 0000 0000 0000 0000 0000 0000 0100\nTRACE pc=0000 0000 0000 0000 0000 0000 0001 0100 inst=1111 1110 1101 1111 1111 0000 0110 1111 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0001 0101 t1=0000 0000 0000 0000 0000 0000 0010 0010 t3=0000 0000 0000 0000 0000 0000 0000 0100\nTRACE pc=0000 0000 0000 0000 0000 0000 0001 1000 inst=0000 0000 0000 1110 0000 1100 0110 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0001 0101 t1=0000 0000 0000 0000 0000 0000 0010 0010 t3=0000 0000 0000 0000 0000 0000 0000 0100\nTRACE pc=0000 0000 0000 0000 0000 0000 0001 1100 inst=0000 0000 0101 0011 0000 0011 1011 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0001 0101 t1=0000 0000 0000 0000 0000 0000 0010 0010 t3=0000 0000 0000 0000 0000 0000 0000 0100\nTRACE pc=0000 0000 0000 0000 0000 0000 0010 0000 inst=0000 0000 0000 0011 0000 0010 1001 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0010 0010 t1=0000 0000 0000 0000 0000 0000 0010 0010 t3=0000 0000 0000 0000 0000 0000 0000 0100\nTRACE pc=0000 0000 0000 0000 0000 0000 0010 0100 inst=0000 0000 0000 0011 1000 0011 0001 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0010 0010 t1=0000 0000 0000 0000 0000 0000 0011 0111 t3=0000 0000 0000 0000 0000 0000 0000 0100\nTRACE pc=0000 0000 0000 0000 0000 0000 0010 1000 inst=1111 1111 1111 1110 0000 1110 0001 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0010 0010 t1=0000 0000 0000 0000 0000 0000 0011 0111 t3=0000 0000 0000 0000 0000 0000 0000 0011\nTRACE pc=0000 0000 0000 0000 0000 0000 0001 0100 inst=1111 1110 1101 1111 1111 0000 0110 1111 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0010 0010 t1=0000 0000 0000 0000 0000 0000 0011 0111 t3=0000 0000 0000 0000 0000 0000 0000 0011\nTRACE pc=0000 0000 0000 0000 0000 0000 0001 1000 inst=0000 0000 0000 1110 0000 1100 0110 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0010 0010 t1=0000 0000 0000 0000 0000 0000 0011 0111 t3=0000 0000 0000 0000 0000 0000 0000 0011\nTRACE pc=0000 0000 0000 0000 0000 0000 0001 1100 inst=0000 0000 0101 0011 0000 0011 1011 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0010 0010 t1=0000 0000 0000 0000 0000 0000 0011 0111 t3=0000 0000 0000 0000 0000 0000 0000 0011\nTRACE pc=0000 0000 0000 0000 0000 0000 0010 0000 inst=0000 0000 0000 0011 0000 0010 1001 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0011 0111 t1=0000 0000 0000 0000 0000 0000 0011 0111 t3=0000 0000 0000 0000 0000 0000 0000 0011\nTRACE pc=0000 0000 0000 0000 0000 0000 0010 0100 inst=0000 0000 0000 0011 1000 0011 0001 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0011 0111 t1=0000 0000 0000 0000 0000 0000 0101 1001 t3=0000 0000 0000 0000 0000 0000 0000 0011\nTRACE pc=0000 0000 0000 0000 0000 0000 0010 1000 inst=1111 1111 1111 1110 0000 1110 0001 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0011 0111 t1=0000 0000 0000 0000 0000 0000 0101 1001 t3=0000 0000 0000 0000 0000 0000 0000 0010\nTRACE pc=0000 0000 0000 0000 0000 0000 0001 0100 inst=1111 1110 1101 1111 1111 0000 0110 1111 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0011 0111 t1=0000 0000 0000 0000 0000 0000 0101 1001 t3=0000 0000 0000 0000 0000 0000 0000 0010\nTRACE pc=0000 0000 0000 0000 0000 0000 0001 1000 inst=0000 0000 0000 1110 0000 1100 0110 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0011 0111 t1=0000 0000 0000 0000 0000 0000 0101 1001 t3=0000 0000 0000 0000 0000 0000 0000 0010\nTRACE pc=0000 0000 0000 0000 0000 0000 0001 1100 inst=0000 0000 0101 0011 0000 0011 1011 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0011 0111 t1=0000 0000 0000 0000 0000 0000 0101 1001 t3=0000 0000 0000 0000 0000 0000 0000 0010\nTRACE pc=0000 0000 0000 0000 0000 0000 0010 0000 inst=0000 0000 0000 0011 0000 0010 1001 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0101 1001 t1=0000 0000 0000 0000 0000 0000 0101 1001 t3=0000 0000 0000 0000 0000 0000 0000 0010\nTRACE pc=0000 0000 0000 0000 0000 0000 0010 0100 inst=0000 0000 0000 0011 1000 0011 0001 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0101 1001 t1=0000 0000 0000 0000 0000 0000 1001 0000 t3=0000 0000 0000 0000 0000 0000 0000 0010\nTRACE pc=0000 0000 0000 0000 0000 0000 0010 1000 inst=1111 1111 1111 1110 0000 1110 0001 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0101 1001 t1=0000 0000 0000 0000 0000 0000 1001 0000 t3=0000 0000 0000 0000 0000 0000 0000 0001\nTRACE pc=0000 0000 0000 0000 0000 0000 0001 0100 inst=1111 1110 1101 1111 1111 0000 0110 1111 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0101 1001 t1=0000 0000 0000 0000 0000 0000 1001 0000 t3=0000 0000 0000 0000 0000 0000 0000 0001\nTRACE pc=0000 0000 0000 0000 0000 0000 0001 1000 inst=0000 0000 0000 1110 0000 1100 0110 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0101 1001 t1=0000 0000 0000 0000 0000 0000 1001 0000 t3=0000 0000 0000 0000 0000 0000 0000 0001\nTRACE pc=0000 0000 0000 0000 0000 0000 0001 1100 inst=0000 0000 0101 0011 0000 0011 1011 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 0101 1001 t1=0000 0000 0000 0000 0000 0000 1001 0000 t3=0000 0000 0000 0000 0000 0000 0000 0001\nTRACE pc=0000 0000 0000 0000 0000 0000 0010 0000 inst=0000 0000 0000 0011 0000 0010 1001 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 1001 0000 t1=0000 0000 0000 0000 0000 0000 1001 0000 t3=0000 0000 0000 0000 0000 0000 0000 0001\nTRACE pc=0000 0000 0000 0000 0000 0000 0010 0100 inst=0000 0000 0000 0011 1000 0011 0001 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 1001 0000 t1=0000 0000 0000 0000 0000 0000 1110 1001 t3=0000 0000 0000 0000 0000 0000 0000 0001\nTRACE pc=0000 0000 0000 0000 0000 0000 0010 1000 inst=1111 1111 1111 1110 0000 1110 0001 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 1001 0000 t1=0000 0000 0000 0000 0000 0000 1110 1001 t3=0000 0000 0000 0000 0000 0000 0000 0000\nTRACE pc=0000 0000 0000 0000 0000 0000 0001 0100 inst=1111 1110 1101 1111 1111 0000 0110 1111 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 1001 0000 t1=0000 0000 0000 0000 0000 0000 1110 1001 t3=0000 0000 0000 0000 0000 0000 0000 0000\nTRACE pc=0000 0000 0000 0000 0000 0000 0010 1100 inst=0000 0000 0000 1110 0000 1100 0110 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 1001 0000 t1=0000 0000 0000 0000 0000 0000 1110 1001 t3=0000 0000 0000 0000 0000 0000 0000 0000\nTRACE pc=0000 0000 0000 0000 0000 0000 0011 0000 inst=0000 0000 0001 0000 0000 0101 0001 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 1001 0000 t1=0000 0000 0000 0000 0000 0000 1110 1001 t3=0000 0000 0000 0000 0000 0000 0000 0000\nTRACE pc=0000 0000 0000 0000 0000 0000 0011 0100 inst=0000 0000 0000 0010 1000 0101 1001 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 1001 0000 t1=0000 0000 0000 0000 0000 0000 1110 1001 t3=0000 0000 0000 0000 0000 0000 0000 0000\nTRACE pc=0000 0000 0000 0000 0000 0000 0011 1000 inst=0000 0000 0000 0000 0000 0000 0111 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 1001 0000 t1=0000 0000 0000 0000 0000 0000 1110 1001 t3=0000 0000 0000 0000 0000 0000 0000 0000\nTRACE pc=0000 0000 0000 0000 0000 0000 0011 1100 inst=0000 0000 1010 0000 0000 0101 0001 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 1001 0000 t1=0000 0000 0000 0000 0000 0000 1110 1001 t3=0000 0000 0000 0000 0000 0000 0000 0000\nTRACE pc=0001 0000 0000 0000 0000 0000 0000 0000 inst=0000 0000 0000 0000 0000 0000 0111 0011 sp=0111 1111 1111 1111 1111 1111 1101 1100 t0=0000 0000 0000 0000 0000 0000 1001 0000 t1=0000 0000 0000 0000 0000 0000 1110 1001 t3=0000 0000 0000 0000 0000 0000 0000 0000\n",
+    "fib.log": "144",
+    "hello.log": "2026\nExited with error code 0\n",
+    "intermediate-memory.log": "[memcheck] data allocs\n[memcheck] end data allocs\n[memcheck] malloc: utils.s:8 ecall\n[memcheck] malloc: ptr=0x10008058 rawptr=0x10008030 size=40\n[memcheck] heap allocs\n[memcheck]     ptr=0x10008058 size=40\n[memcheck] end heap allocs\n[memcheck] heap frees\n[memcheck] end heap frees\n[memcheck] access: addr=0x10008058 size=4 pc=0x00000014 file=test-results/original/ex3_memcheck.s:18 instr=sw x0 0(t0)\n[memcheck] access: addr=0x1000805C size=4 pc=0x00000014 file=test-results/original/ex3_memcheck.s:18 instr=sw x0 0(t0)\n[memcheck] access: addr=0x10008060 size=4 pc=0x00000014 file=test-results/original/ex3_memcheck.s:18 instr=sw x0 0(t0)\n[memcheck] access: addr=0x10008064 size=4 pc=0x00000014 file=test-results/original/ex3_memcheck.s:18 instr=sw x0 0(t0)\n[memcheck] access: addr=0x10008068 size=4 pc=0x00000014 file=test-results/original/ex3_memcheck.s:18 instr=sw x0 0(t0)\n[memcheck] access: addr=0x1000806C size=4 pc=0x00000014 file=test-results/original/ex3_memcheck.s:18 instr=sw x0 0(t0)\n[memcheck] access: addr=0x10008070 size=4 pc=0x00000014 file=test-results/original/ex3_memcheck.s:18 instr=sw x0 0(t0)\n[memcheck] access: addr=0x10008074 size=4 pc=0x00000014 file=test-results/original/ex3_memcheck.s:18 instr=sw x0 0(t0)\n[memcheck] access: addr=0x10008078 size=4 pc=0x00000014 file=test-results/original/ex3_memcheck.s:18 instr=sw x0 0(t0)\n[memcheck] access: addr=0x1000807C size=4 pc=0x00000014 file=test-results/original/ex3_memcheck.s:18 instr=sw x0 0(t0)\n\nExited with error code 0\n[memcheck] In use at exit: 40 bytes in 1 blocks\n\t40 bytes at 0x10008058 is lost\n",
+    "memory.log": "[memcheck] data allocs\n[memcheck] end data allocs\n[memcheck] malloc: utils.s:8 ecall\n[memcheck] malloc: ptr=0x10008058 rawptr=0x10008030 size=40\n[memcheck] heap allocs\n[memcheck]     ptr=0x10008058 size=40\n[memcheck] end heap allocs\n[memcheck] heap frees\n[memcheck] end heap frees\n[memcheck] access: addr=0x10008058 size=4 pc=0x00000018 file=lab03/ex3_memcheck.s:19 instr=sw x0 0(t0)\n[memcheck] access: addr=0x1000805C size=4 pc=0x00000018 file=lab03/ex3_memcheck.s:19 instr=sw x0 0(t0)\n[memcheck] access: addr=0x10008060 size=4 pc=0x00000018 file=lab03/ex3_memcheck.s:19 instr=sw x0 0(t0)\n[memcheck] access: addr=0x10008064 size=4 pc=0x00000018 file=lab03/ex3_memcheck.s:19 instr=sw x0 0(t0)\n[memcheck] access: addr=0x10008068 size=4 pc=0x00000018 file=lab03/ex3_memcheck.s:19 instr=sw x0 0(t0)\n[memcheck] access: addr=0x1000806C size=4 pc=0x00000018 file=lab03/ex3_memcheck.s:19 instr=sw x0 0(t0)\n[memcheck] access: addr=0x10008070 size=4 pc=0x00000018 file=lab03/ex3_memcheck.s:19 instr=sw x0 0(t0)\n[memcheck] access: addr=0x10008074 size=4 pc=0x00000018 file=lab03/ex3_memcheck.s:19 instr=sw x0 0(t0)\n[memcheck] access: addr=0x10008078 size=4 pc=0x00000018 file=lab03/ex3_memcheck.s:19 instr=sw x0 0(t0)\n[memcheck] access: addr=0x1000807C size=4 pc=0x00000018 file=lab03/ex3_memcheck.s:19 instr=sw x0 0(t0)\n[memcheck] free: utils.s:15 ecall\n[memcheck] free: ptr=0x10008058 rawptr=0x10008030 size=120\n[memcheck] heap allocs\n[memcheck] end heap allocs\n[memcheck] heap frees\n[memcheck]     ptr=0x10008058 size=40\n[memcheck] end heap frees\n\nExited with error code 0\n[memcheck] In use at exit: 0 bytes in 0 blocks\n",
+    "original-memcheck.log": "[memcheck] Invalid memory access of size 4. Address 0x10008080 is 0 bytes after a block of size 40 alloc'd.\n\tProgram Counter: 0x00000014\n\tFile: test-results/original/ex3_memcheck.s:18\n\tInstruction: sw x0 0(t0)\n\tRegisters:\n\t                      x1(ra)=0x00000008   x2(sp)=0x7FFFFFF0   x3(gp)=0x10000000\n\t  x4(tp)=0x00000000   x5(t0)=0x10008080   x6(t1)=0x0000000A   x7(t2)=0x0000000A\n\t  x8(s0)=0x00000000   x9(s1)=0x00000000  x10(a0)=0x10008058  x11(a1)=0x00000028\n\t x12(a2)=0x00000000  x13(a3)=0x00000000  x14(a4)=0x00000000  x15(a5)=0x00000000\n\t x16(a6)=0x00000001  x17(a7)=0x00000000  x18(s2)=0x00000000  x19(s3)=0x00000000\n\t x20(s4)=0x00000000  x21(s5)=0x00000000  x22(s6)=0x00000000  x23(s7)=0x00000000\n\t x24(s8)=0x00000000  x25(s9)=0x00000000 x26(s10)=0x00000000 x27(s11)=0x00000000\n\t x28(t3)=0x00000000  x29(t4)=0x00000000  x30(t5)=0x00000000  x31(t6)=0x00000000\n\nExited with error code 0\n[memcheck] In use at exit: 40 bytes in 1 blocks\n[memcheck] For detailed leak analysis, rerun with --memcheckVerbose\n",
+    "original-normal.log": "Venus ran into a simulator error!\nAttempting to access uninitialized memory between the stack and heap. Attempting to access '4' bytes at address '0x10008058'.\n",
+    "original-verbose.log": "[memcheck] data allocs\n[memcheck] end data allocs\n[memcheck] malloc: utils.s:8 ecall\n[memcheck] malloc: ptr=0x10008058 rawptr=0x10008030 size=40\n[memcheck] heap allocs\n[memcheck]     ptr=0x10008058 size=40\n[memcheck] end heap allocs\n[memcheck] heap frees\n[memcheck] end heap frees\n[memcheck] access: addr=0x10008058 size=4 pc=0x00000014 file=test-results/original/ex3_memcheck.s:18 instr=sw x0 0(t0)\n[memcheck] access: addr=0x1000805C size=4 pc=0x00000014 file=test-results/original/ex3_memcheck.s:18 instr=sw x0 0(t0)\n[memcheck] access: addr=0x10008060 size=4 pc=0x00000014 file=test-results/original/ex3_memcheck.s:18 instr=sw x0 0(t0)\n[memcheck] access: addr=0x10008064 size=4 pc=0x00000014 file=test-results/original/ex3_memcheck.s:18 instr=sw x0 0(t0)\n[memcheck] access: addr=0x10008068 size=4 pc=0x00000014 file=test-results/original/ex3_memcheck.s:18 instr=sw x0 0(t0)\n[memcheck] access: addr=0x1000806C size=4 pc=0x00000014 file=test-results/original/ex3_memcheck.s:18 instr=sw x0 0(t0)\n[memcheck] access: addr=0x10008070 size=4 pc=0x00000014 file=test-results/original/ex3_memcheck.s:18 instr=sw x0 0(t0)\n[memcheck] access: addr=0x10008074 size=4 pc=0x00000014 file=test-results/original/ex3_memcheck.s:18 instr=sw x0 0(t0)\n[memcheck] access: addr=0x10008078 size=4 pc=0x00000014 file=test-results/original/ex3_memcheck.s:18 instr=sw x0 0(t0)\n[memcheck] access: addr=0x1000807C size=4 pc=0x00000014 file=test-results/original/ex3_memcheck.s:18 instr=sw x0 0(t0)\n[memcheck] access: addr=0x10008080 size=4 pc=0x00000014 file=test-results/original/ex3_memcheck.s:18 instr=sw x0 0(t0)\n[memcheck] Invalid memory access of size 4. Address 0x10008080 is 0 bytes after a block of size 40 alloc'd.\n\tProgram Counter: 0x00000014\n\tFile: test-results/original/ex3_memcheck.s:18\n\tInstruction: sw x0 0(t0)\n\tRegisters:\n\t                      x1(ra)=0x00000008   x2(sp)=0x7FFFFFF0   x3(gp)=0x10000000\n\t  x4(tp)=0x00000000   x5(t0)=0x10008080   x6(t1)=0x0000000A   x7(t2)=0x0000000A\n\t  x8(s0)=0x00000000   x9(s1)=0x00000000  x10(a0)=0x10008058  x11(a1)=0x00000028\n\t x12(a2)=0x00000000  x13(a3)=0x00000000  x14(a4)=0x00000000  x15(a5)=0x00000000\n\t x16(a6)=0x00000001  x17(a7)=0x00000000  x18(s2)=0x00000000  x19(s3)=0x00000000\n\t x20(s4)=0x00000000  x21(s5)=0x00000000  x22(s6)=0x00000000  x23(s7)=0x00000000\n\t x24(s8)=0x00000000  x25(s9)=0x00000000 x26(s10)=0x00000000 x27(s11)=0x00000000\n\t x28(t3)=0x00000000  x29(t4)=0x00000000  x30(t5)=0x00000000  x31(t6)=0x00000000\n\nExited with error code 0\n[memcheck] In use at exit: 40 bytes in 1 blocks\n\t40 bytes at 0x10008058 is lost\n"
+  },
+  "limits": [
+    "网页文件系统挂载尚未验证",
+    "个人反馈问卷/Gradescope未执行",
+    "公开自学结果不是校内全部环节通过"
+  ]
+}
