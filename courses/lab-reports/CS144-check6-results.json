@@ -1,0 +1,232 @@
+{
+  "lab": "check6-public",
+  "repository": "edidada/cs144-imp",
+  "branch": "edidada/check6",
+  "commit": "31183fa770ee552060cc790ec59ce31197a7128f",
+  "run_url": "https://github.com/edidada/cs144-imp/actions/runs/43023210801",
+  "report": "https://github.com/edidada/cs144-imp/blob/31183fa770ee552060cc790ec59ce31197a7128f/reports/check6.md",
+  "status": "官方check6 4/4（含编译fixture、net_interface、router、no_skip），全回归40/40（含2编译fixture），0失败/跳过；模拟路由拓扑、ASan/UBSan、速度和既有TCP真实网络回归通过；不代表真实多人路由网络验收",
+  "evidence": "courses/lab-reports/CS144-check6-results.json",
+  "upstream_starter_commit": "87b5778a009a63f86f35c7b79ae9fee735e4fb98",
+  "tests": {
+    "name": "Linux-c++",
+    "tests": "40",
+    "failures": "0",
+    "disabled": "0",
+    "skipped": "0",
+    "hostname": "2e8035f64b8b",
+    "time": "16",
+    "timestamp": "2026-11-11T12:48:24"
+  },
+  "official_check6_ctest_entries": 4,
+  "test_cases": [
+    {
+      "name": "compile with bug-checkers",
+      "status": "run",
+      "output": "ninja: no work to do.\n"
+    },
+    {
+      "name": "byte_stream_basics",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "byte_stream_capacity",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "byte_stream_one_write",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "byte_stream_two_writes",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "byte_stream_many_writes",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "byte_stream_stress_test",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "reassembler_single",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "reassembler_cap",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "reassembler_seq",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "reassembler_dup",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "reassembler_holes",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "reassembler_overlapping",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "reassembler_win",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "wrapping_integers_cmp",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "wrapping_integers_wrap",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "wrapping_integers_unwrap",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "wrapping_integers_roundtrip",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "wrapping_integers_extra",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "recv_connect",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "recv_transmit",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "recv_window",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "recv_reorder",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "recv_reorder_more",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "recv_close",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "recv_special",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "send_connect",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "send_transmit",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "send_window",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "send_ack",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "send_close",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "send_retx",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "send_extra",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "net_interface",
+      "status": "run",
+      "output": "DEBUG: Network interface has Ethernet address 72:fe:0e:20:ca:2e and IP address 4.3.2.1\nDEBUG: Network interface has Ethernet address de:5f:aa:e5:ef:d3 and IP address 5.5.5.5\nDEBUG: Network interface has Ethernet address 2e:31:8d:8f:31:fb and IP address 5.5.5.5\nDEBUG: Network interface has Ethernet address f2:de:ad:d1:f5:52 and IP address 1.2.3.4\nDEBUG: Network interface has Ethernet address 6a:70:1e:b9:e2:6c and IP address 4.3.2.1\nDEBUG: Network interface has Ethernet address fe:2a:ed:6e:14:7a and IP address 10.0.0.1\nDEBUG: Network interface has Ethernet address 92:81:87:61:54:32 and IP address 4.3.2.1\nDEBUG: Network interface has Ethernet address da:09:97:23:69:f9 and IP address 4.3.2.1\nDEBUG: Network interface has Ethernet address 4e:8c:e1:5b:7f:e9 and IP address 100.5.100.5\nDEBUG: Network interface has Ethernet address fa:71:a2:bb:f3:9b and IP address 4.3.2.1\nDEBUG: Network interface has Ethernet address d2:55:44:92:2e:07 and IP address 4.3.2.1\nDEBUG: Network interface has Ethernet address 82:f3:58:f0:c2:4...\n[This part of the test output was removed since it exceeds the threshold of 1024 bytes.]\n"
+    },
+    {
+      "name": "router",
+      "status": "run",
+      "output": "[NON-XML-CHAR-0x1B][32;1mConstructing network.[NON-XML-CHAR-0x1B][m\nDEBUG: Network interface has Ethernet address 02:00:00:48:e5:63 and IP address 171.67.76.46\nDEBUG: Network interface has Ethernet address 02:00:00:48:c3:3a and IP address 10.0.0.1\nDEBUG: Network interface has Ethernet address 02:00:00:ae:05:19 and IP address 172.16.0.1\nDEBUG: Network interface has Ethernet address 02:00:00:aa:f9:fd and IP address 192.168.0.1\nDEBUG: Network interface has Ethernet address 02:00:00:79:d7:25 and IP address 198.178.229.1\nDEBUG: Network interface has Ethernet address 02:00:00:bd:71:70 and IP address 143.195.0.2\nDEBUG: Network interface has Ethernet address 02:00:00:01:63:8a and IP address 128.30.76.255\nDEBUG: Network interface has Ethernet address 4a:e3:bd:d3:aa:b7 and IP address 10.0.0.2\nDEBUG: Network interface has Ethernet address 0e:f4:9d:e0:23:29 and IP address 171.67.76.1\nDEBUG: Network interface has Ethernet address 7e:fe:b6:f6:94:66 and IP address 192.168.0.2\nDEBUG: Network interface has Ethernet address ae:f2:41:ef:dc:e1 and IP address 143.1...\n[This part of the test output was removed since it exceeds the threshold of 1024 bytes.]\n"
+    },
+    {
+      "name": "no_skip",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "compile with optimization",
+      "status": "run",
+      "output": "ninja: no work to do.\n"
+    },
+    {
+      "name": "byte_stream_speed_test",
+      "status": "run",
+      "output": "ByteStream with capacity=32768, write_size=1500, read_size=4096 reached 20.23 Gbit/s.\nByteStream with capacity=32768, write_size=1500, read_size=128 reached 16.51 Gbit/s.\nByteStream with capacity=32768, write_size=1500, read_size=32 reached 10.01 Gbit/s.\n"
+    },
+    {
+      "name": "reassembler_speed_test",
+      "status": "run",
+      "output": "Reassembler to ByteStream with capacity=32768 reached 13.48 Gbit/s.\nReassembler to ByteStream with capacity=32768 reached 4.16 Gbit/s.\n"
+    },
+    {
+      "name": "check0_extra",
+      "status": "run",
+      "output": "4 capacities x 10000 oracle operations, binary bytes, close and error passed\n"
+    }
+  ],
+  "official_check6_log": "[1/1] cd /__w/cs144-imp/cs144-imp/build && /usr/bin/ctest --output-on-failure --stop-on-failure --timeout 15 -R '^net_interface|^router|^no_skip'\nTest project /__w/cs144-imp/cs144-imp/build\n    Start  1: compile with bug-checkers\n1/4 Test  #1: compile with bug-checkers ........   Passed    0.02 sec\n    Start 35: net_interface\n2/4 Test #35: net_interface ....................   Passed    0.08 sec\n    Start 36: router\n3/4 Test #36: router ...........................   Passed    0.04 sec\n    Start 37: no_skip\n4/4 Test #37: no_skip ..........................   Passed    0.01 sec\n\n100% tests passed, 0 tests failed out of 4\n\nTotal Test time (real) =   0.15 sec\n",
+  "existing_tcp_network_regression": "PASS: student TCP fetched 262144 exact binary bytes from Linux TCP\nPASS: 262144 exact bytes with 5% configured loss in each direction\nPASS: original Internet webget hash test using student TCP\n",
+  "local_execution": "none; static inspection only",
+  "remaining": [
+    "Checkpoint4 full measurement/analysis and private classmate path",
+    "Checkpoint7 single-host, multi-person Internet and creative project",
+    "Earlier private WireGuard/SMTP/classmate activities"
+  ]
+}

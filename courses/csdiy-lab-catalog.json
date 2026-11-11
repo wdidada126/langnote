@@ -26,25 +26,14 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/cs61b-fa26",
           "local_path": "D:\\develops\\git\\github\\java\\cs61b-fa26",
-          "labs_status": "HW01-HW03、HW05 已实现并通过 Maven/Gradle 双构建官方测试；Lab lab02-10 与 proj1 既有 8 项验收",
-          "labs_results": [
-            {
-              "lab": "hw01-hw05",
-              "branch": "edidada/hw05",
-              "commit": "15bf8ac39c0ba13e8c972d54074c272f1831433873",
-              "run_url": "https://github.com/edidada/cs61b-fa26/actions/runs/42564571856",
-              "report": "cs61b-hw1-5",
-              "status": "HW01HW02HW03HW05 official tests pass on Maven and Gradle double-builds; InsertRandomSpeedTest is a perf harness; no autograder claim",
-              "_note": "report lives on the repo branch src/reports/hw1-5.md"
-            }
-          ],
+          "labs_status": "HW01/HW02/HW03/HW05 合并实现通过双构建；尚未满足逐作业独立分支/YAML，保留为待分拆记录，不计入已验收 Lab 数",
           "work_branch": "edidada/cs61b-labs",
           "checkout_status": "已克隆并建立实验分支",
           "local_commit": "b428f862f54f2a52b8aa48285a0b018e6bc21ac2"
         }
       ],
       "status": "公开源码已核实；期次以各仓库说明为准",
-      "labs_status": "7 个 Lab 和 proj1 已验证；其余作业/项目未完成",
+      "labs_status": "7 个 Lab 与 proj1 已验证；HW01/HW02/HW03/HW05 合并CI已通过但逐作业独立分支/YAML待分拆；其他项目仍未完成",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/数据结构与算法/CS61B.md",
       "csdiy_source_blob": "058fa8c643476ae0224a9cd0efc23ca3b6b62eb2",
@@ -303,6 +292,19 @@
             "errors": 0,
             "skipped": 0
           }
+        }
+      ],
+      "pending_lab_results": [
+        {
+          "lab": "hw01-hw05",
+          "branch": "edidada/hw05",
+          "commit": "15bf8ac39c0ba13e8c972d54074c272f18314338",
+          "run_url": "https://github.com/edidada/cs61b-fa26/actions/runs/42564571856",
+          "report": "https://github.com/edidada/cs61b-fa26/blob/15bf8ac39c0ba13e8c972d54074c272f18314338/src/reports/hw1-5.md",
+          "status": "HW01/HW02/HW03/HW05 合并实现通过双构建；尚未满足逐作业独立分支/YAML，保留为待分拆记录，不计入已验收 Lab 数",
+          "_note": "report lives on the repo branch src/reports/hw1-5.md",
+          "implementation_commit": "15bf8ac39c0ba13e8c972d54074c272f18314338",
+          "repository": "edidada/cs61b-fa26"
         }
       ]
     },
@@ -962,11 +964,14 @@
         "https://web.mit.edu/6.102/www/sp26/psets/ps0/"
       ],
       "version_note": "Spring 2026 6.102（原6.031后继）",
-      "repository_note": "当前6.102 Spring2026需MIT权限；另核实原CSDIY已引用的[6.005 Spring2016官方PS0–PS4 ZIP](https://github.com/edidada/langnote/blob/edidada/csdiy-labs-2026/courses/lab-reports/MIT6031-source-audit.md)，仅为前身课程历史补充，不替换当期starter。",
+      "repository_note": "官方Spring2026给出listener只读starter git@github.mit.edu:6102-sp26/ps0.git；匿名HTTPS探测要求用户名，仍未取得可匿名公开源码。实验待完成。",
       "source_resolution": {
         "status": "identified-authenticated-git",
         "evidence": "https://web.mit.edu/6.102/www/sp26/psets/ps0/",
-        "verified_at": "2026-11-02"
+        "verified_at": "2026-11-11",
+        "readonly_remote": "git@github.mit.edu:6102-sp26/ps0.git",
+        "anonymous_https_probe": "git credential.helper disabled and GIT_TERMINAL_PROMPT=0: fatal: could not read Username for https://github.mit.edu; terminal prompts disabled",
+        "note": "官方允许listener通过去掉用户名后缀克隆只读starter；只读不等于匿名公开。2026-11-11匿名HTTPS ls-remote仍要求身份，尚未取得starter，不以社区答案替代。"
       },
       "additional_source_audit": [
         {
@@ -1335,21 +1340,10 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/cs169-hw-ruby-intro",
           "local_path": "D:\\develops\\git\\github\\ruby\\cs169-hw-ruby-intro",
-          "labs_status": "hw-ruby-intro 已实现：官方 34 项 rspec 全部通过；work_branch=edidada/cs169-hw",
+          "labs_status": "34/34 原始 RSpec examples 通过；仅公开检查，非 edX 私有验收",
           "work_branch": "edidada/cs169-hw",
           "checkout_status": "已克隆并建立实验分支",
-          "local_commit": "fbccbea61a4324d15f92ccf193e8ee8345ad93fa",
-          "labs_results": [
-            {
-              "lab": "ruby-intro",
-              "branch": "edidada/cs169-hw",
-              "commit": "4c5328ba0c4d46af6b11eb8a9de91f91e3a480b8",
-              "run_url": "https://github.com/edidada/cs169-hw-ruby-intro/actions/runs",
-              "report": "cs169-ruby-intro.md",
-              "status": "34/34 official rspec examples pass (parts 1-3); public CI only, no SAAS edx autograder state",
-              "evidence": "cs169-ruby-intro-34ex.json"
-            }
-          ]
+          "local_commit": "fbccbea61a4324d15f92ccf193e8ee8345ad93fa"
         },
         {
           "course": "CS169",
@@ -1382,21 +1376,10 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/cs169-hw-sinatra-saas-wordguesser",
           "local_path": "D:\\develops\\git\\github\\ruby\\cs169-hw-sinatra-saas-wordguesser",
-          "labs_status": "hw-sinatra-saas-wordguesser 已实现：移除 pending 后 18/18 官方断言通过",
+          "labs_status": "原始 spec 为 0 个活跃用例；解除 pending 的临时副本 18/18 通过；仅模型验证，非 Sinatra 全链路或外部随机词服务验收",
           "work_branch": "edidada/cs169-hw",
           "checkout_status": "已克隆并建立实验分支",
-          "local_commit": "d79acdb98f30af63e2592b3f1eaa29b502853302",
-          "labs_results": [
-            {
-              "lab": "sinatra-wordguesser",
-              "branch": "edidada/cs169-hw",
-              "commit": "9e601cd033f259e545f3b2295719a01ad1def941",
-              "run_url": "https://github.com/edidada/cs169-hw-sinatra-saas-wordguesser/actions/runs/42497255126",
-              "report": "sinatra-wordguesser.md",
-              "status": "official spec file untouched: shipped spec 0 examples, 0 failures (pending filtered as baseline); pending-lightened copy 18/18 pass; public CI only, no SAAS edx autograder state",
-              "evidence": "sinatra-wordguesser-18ex.json"
-            }
-          ]
+          "local_commit": "d79acdb98f30af63e2592b3f1eaa29b502853302"
         },
         {
           "course": "CS169",
@@ -1411,21 +1394,10 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/cs169-hw-rails-intro",
           "local_path": "D:\\develops\\git\\github\\ruby\\cs169-hw-rails-intro",
-          "labs_status": "hw-rails-intro 已实现：官方 14 例 request spec 全过",
+          "labs_status": "原始 request specs 14/14 通过：CRUD、评级过滤、排序及会话记忆；云端部署和私有 grader 未验收",
           "work_branch": "edidada/cs169-hw",
           "checkout_status": "已克隆并建立实验分支",
-          "local_commit": "ea2b3917ae610de5f0d92ee0601e78f1b1141646",
-          "labs_results": [
-            {
-              "lab": "rails-intro",
-              "branch": "edidada/cs169-hw",
-              "commit": "4a936a9abf9dd8b0ccc32f816ca0193cf0853765",
-              "run_url": "https://github.com/edidada/cs169-hw-rails-intro/actions",
-              "report": "rails-intro.md",
-              "status": "14/14 official request specs pass (CRUD baseline, rating filters, column sort with hilite, session remembering); cloud-deploy E2E and Gradescope autograder state outside scope",
-              "evidence": "rails-intro-14ex.json"
-            }
-          ]
+          "local_commit": "ea2b3917ae610de5f0d92ee0601e78f1b1141646"
         },
         {
           "course": "CS169",
@@ -1440,21 +1412,10 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/cs169-hw-activerecord-practice",
           "local_path": "D:\\develops\\git\\github\\ruby\\cs169-hw-activerecord-practice",
-          "labs_status": "hw-activerecord-practice 已实现：26/26 rspec 全过（13 spec + 13 xspecify-lifted）",
+          "labs_status": "原始 13 examples 全部 pending；解除 xspecify 的副本实际执行 13/13，通过查询/批量更新/删除检查；不计为26个已执行测试",
           "work_branch": "edidada/cs169-hw",
           "checkout_status": "已克隆并建立实验分支",
-          "local_commit": "d0c11bc6ff46198b5aa7727d91cea0d614dd7c92",
-          "labs_results": [
-            {
-              "lab": "activerecord-practice",
-              "branch": "edidada/cs169-hw",
-              "commit": "26f90c2fb770a2fb8c85152b9ec872419b8bd29c",
-              "run_url": "https://github.com/edidada/cs169-hw-activerecord-practice/actions",
-              "report": "activerecord-practice.md",
-              "status": "official spec untouched (13 pending as shipped) and xspecify-lifted copy passes 13/13 assertions; update_all for Gussie birthdate and secure deletes; public CI only, no SAAS edx autograder state; docs HEAD 26f90c2",
-              "evidence": "activerecord-26ex.json"
-            }
-          ]
+          "local_commit": "d0c11bc6ff46198b5aa7727d91cea0d614dd7c92"
         },
         {
           "course": "CS169",
@@ -1469,21 +1430,10 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/cs169-hw-rspec-rails-intro",
           "local_path": "D:\\develops\\git\\github\\ruby\\cs169-hw-rspec-rails-intro",
-          "labs_status": "hw-rspec-rails-intro 已实现：8/8 rspec 断言（含 WebMock TMDb stub）",
+          "labs_status": "自建/教程引导 RSpec 8/8 通过，TMDb 使用 WebMock；不是原样提供的官方8项测试，未验证真实 TMDb 或部署",
           "work_branch": "edidada/cs169-hw",
           "checkout_status": "已克隆并建立实验分支",
-          "local_commit": "b7a7e309af476f558a5f1e25edeaf013e02721df",
-          "labs_results": [
-            {
-              "lab": "rspec-rails-intro",
-              "branch": "edidada/cs169-hw",
-              "commit": "0da7d69bc2d534f9ff1e132fc499e5e472010479",
-              "run_url": "https://github.com/edidada/cs169-hw-rspec-rails-intro/actions",
-              "report": "rspec-rails-intro.md",
-              "status": "8/8 rspec examples pass (walkthrough controller/model specs plus self-TDD search/add_movie behavior); no real TMDb call (WebMock), no cloud-deploy E2E, no SAAS edx autograder state; docs HEAD 5b96c36",
-              "evidence": "rspec-intro-8ex.json"
-            }
-          ]
+          "local_commit": "b7a7e309af476f558a5f1e25edeaf013e02721df"
         },
         {
           "course": "CS169",
@@ -1498,21 +1448,10 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/cs169-hw-bdd-new-feature",
           "local_path": "D:\\develops\\git\\github\\ruby\\cs169-hw-bdd-new-feature",
-          "labs_status": "hw-bdd-new-feature 已实现：官方 3 scenario + 补充边缘 1 scenario，cucumber 4/4（22 steps）全过",
+          "labs_status": "官方 feature 3 场景及补充边界1场景通过，合计4场景/22 steps；私有评分未验收",
           "work_branch": "edidada/cs169-labs",
           "checkout_status": "已克隆并建立实验分支",
-          "local_commit": "276700938a777c6e3f8f99c5ef5a0f148b0a9819",
-          "labs_results": [
-            {
-              "lab": "bdd-new-feature",
-              "branch": "edidada/cs169-labs",
-              "commit": "1b4e8312514586e1f157bced2c62ef9bd67508c4",
-              "run_url": "https://github.com/edidada/cs169-hw-bdd-new-feature/actions/runs/42822152038",
-              "report": "https://github.com/edidada/cs169-hw-bdd-new-feature/blob/edidada/cs169-labs/src/reports/bdd-new-feature.md",
-              "status": "official movies_by_director.feature 3 scenarios plus 1 supplementary edge scenario all pass (4 scenarios / 22 steps) on ruby 2.6.6 rails 4.2.10; official feature/step files untouched; public CI only, no SAAS edx autograder claim; docs HEAD 348f25d",
-              "evidence": "bdd-new-feature-4sc.json"
-            }
-          ]
+          "local_commit": "276700938a777c6e3f8f99c5ef5a0f148b0a9819"
         },
         {
           "course": "CS169",
@@ -1527,21 +1466,10 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/cs169-hw-bdd-cucumber",
           "local_path": "D:\\develops\\git\\github\\ruby\\cs169-hw-bdd-cucumber",
-          "labs_status": "hw-bdd-cucumber 已实现：官方 canonical 4/4 scenario 全过",
+          "labs_status": "补全官方 feature 模板中的4场景并通过：评级过滤、全选和两种排序；feature 含本人填写步骤，非未改原始完整断言集",
           "work_branch": "edidada/cs169-hw",
           "checkout_status": "已克隆并建立实验分支",
-          "local_commit": "3ce09623d15f6e034469ef6c7321c518b7615bbf",
-          "labs_results": [
-            {
-              "lab": "bdd-cucumber",
-              "branch": "edidada/cs169-hw",
-              "commit": "a2a25f4d45933be5962a164fadc8c1f159fe9958",
-              "run_url": "https://github.com/edidada/cs169-hw-bdd-cucumber/actions",
-              "report": "bdd-cucumber.md",
-              "status": "official canonical integration passes all 4 scenarios (filtering PG/R, all ratings, sort by title/date); public CI only, no SAAS edx autograder state; docs HEAD 3bdb997",
-              "evidence": "bdd-cucumber-4sc.json"
-            }
-          ]
+          "local_commit": "3ce09623d15f6e034469ef6c7321c518b7615bbf"
         },
         {
           "course": "CS169",
@@ -1563,7 +1491,7 @@
         }
       ],
       "status": "公开源码已核实；期次以各仓库说明为准",
-      "labs_status": "未开始",
+      "labs_status": "7 项作业在所记公开测试范围内验证；HTTP intro 与 agile iterations 未实现；模型/模拟API/解除pending副本的边界见逐项记录，非整门课验收",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/软件工程/CS169.md",
       "csdiy_source_blob": "015cdae3b02442218b0697e24dd450ed10c7fda1",
@@ -1584,7 +1512,93 @@
           "error": "HTTP Error 404: Not Found"
         }
       ],
-      "reviewed_course_urls": []
+      "reviewed_course_urls": [],
+      "lab_results": [
+        {
+          "lab": "ruby-intro",
+          "branch": "edidada/cs169-hw",
+          "commit": "4c5328ba0c4d46af6b11eb8a9de91f91e3a480b8",
+          "run_url": "https://github.com/edidada/cs169-hw-ruby-intro/actions/runs/42486561297",
+          "report": "https://github.com/edidada/cs169-hw-ruby-intro/blob/4c5328ba0c4d46af6b11eb8a9de91f91e3a480b8/src/reports/cs169-ruby-intro.md",
+          "status": "34/34 原始 RSpec examples 通过；仅公开检查，非 edX 私有验收",
+          "evidence": "cs169-ruby-intro-34ex.json",
+          "implementation_commit": "4c5328ba0c4d46af6b11eb8a9de91f91e3a480b8",
+          "repository": "edidada/cs169-hw-ruby-intro",
+          "legacy_status": "34/34 official rspec examples pass (parts 1-3); public CI only, no SAAS edx autograder state"
+        },
+        {
+          "lab": "sinatra-wordguesser",
+          "branch": "edidada/cs169-hw",
+          "commit": "0587f3948d44422412c23b15fa6774f2e5a4812c",
+          "run_url": "https://github.com/edidada/cs169-hw-sinatra-saas-wordguesser/actions/runs/42497596232",
+          "report": "https://github.com/edidada/cs169-hw-sinatra-saas-wordguesser/blob/0587f3948d44422412c23b15fa6774f2e5a4812c/src/reports/sinatra-wordguesser.md",
+          "status": "原始 spec 为 0 个活跃用例；解除 pending 的临时副本 18/18 通过；仅模型验证，非 Sinatra 全链路或外部随机词服务验收",
+          "evidence": "sinatra-wordguesser-18ex.json",
+          "implementation_commit": "9e601cd033f259e545f3b2295719a01ad1def941",
+          "repository": "edidada/cs169-hw-sinatra-saas-wordguesser",
+          "legacy_status": "official spec file untouched: shipped spec 0 examples, 0 failures (pending filtered as baseline); pending-lightened copy 18/18 pass; public CI only, no SAAS edx autograder state"
+        },
+        {
+          "lab": "rails-intro",
+          "branch": "edidada/cs169-hw",
+          "commit": "ecca1ce9600fa7131af8cc345d043c0377cca96b",
+          "run_url": "https://github.com/edidada/cs169-hw-rails-intro/actions/runs/42499330128",
+          "report": "https://github.com/edidada/cs169-hw-rails-intro/blob/ecca1ce9600fa7131af8cc345d043c0377cca96b/src/reports/rails-intro.md",
+          "status": "原始 request specs 14/14 通过：CRUD、评级过滤、排序及会话记忆；云端部署和私有 grader 未验收",
+          "evidence": "rails-intro-14ex.json",
+          "implementation_commit": "4a936a9abf9dd8b0ccc32f816ca0193cf0853765",
+          "repository": "edidada/cs169-hw-rails-intro",
+          "legacy_status": "14/14 official request specs pass (CRUD baseline, rating filters, column sort with hilite, session remembering); cloud-deploy E2E and Gradescope autograder state outside scope"
+        },
+        {
+          "lab": "activerecord-practice",
+          "branch": "edidada/cs169-hw",
+          "commit": "26f90c2fb770a2fb8c85152b9ec872419b8bd29c",
+          "run_url": "https://github.com/edidada/cs169-hw-activerecord-practice/actions/runs/42567979514",
+          "report": "courses/lab-reports/CS169-activerecord-practice.md",
+          "status": "原始 13 examples 全部 pending；解除 xspecify 的副本实际执行 13/13，通过查询/批量更新/删除检查；不计为26个已执行测试",
+          "evidence": "activerecord-26ex.json",
+          "implementation_commit": "26f90c2fb770a2fb8c85152b9ec872419b8bd29c",
+          "repository": "edidada/cs169-hw-activerecord-practice",
+          "legacy_status": "official spec untouched (13 pending as shipped) and xspecify-lifted copy passes 13/13 assertions; update_all for Gussie birthdate and secure deletes; public CI only, no SAAS edx autograder state; docs HEAD 26f90c2"
+        },
+        {
+          "lab": "rspec-rails-intro",
+          "branch": "edidada/cs169-hw",
+          "commit": "5b96c36e15066642c4596bf37b0dafd2e1ccd47e",
+          "run_url": "https://github.com/edidada/cs169-hw-rspec-rails-intro/actions/runs/42501266806",
+          "report": "https://github.com/edidada/cs169-hw-rspec-rails-intro/blob/5b96c36e15066642c4596bf37b0dafd2e1ccd47e/src/reports/rspec-rails-intro.md",
+          "status": "自建/教程引导 RSpec 8/8 通过，TMDb 使用 WebMock；不是原样提供的官方8项测试，未验证真实 TMDb 或部署",
+          "evidence": "rspec-intro-8ex.json",
+          "implementation_commit": "0da7d69bc2d534f9ff1e132fc499e5e472010479",
+          "repository": "edidada/cs169-hw-rspec-rails-intro",
+          "legacy_status": "8/8 rspec examples pass (walkthrough controller/model specs plus self-TDD search/add_movie behavior); no real TMDb call (WebMock), no cloud-deploy E2E, no SAAS edx autograder state; docs HEAD 5b96c36"
+        },
+        {
+          "lab": "bdd-new-feature",
+          "branch": "edidada/cs169-labs",
+          "commit": "348f25d426df26c9e36029ad59d12e3ad3954e9c",
+          "run_url": "https://github.com/edidada/cs169-hw-bdd-new-feature/actions/runs/42822513550",
+          "report": "https://github.com/edidada/cs169-hw-bdd-new-feature/blob/348f25d426df26c9e36029ad59d12e3ad3954e9c/src/reports/bdd-new-feature.md",
+          "status": "官方 feature 3 场景及补充边界1场景通过，合计4场景/22 steps；私有评分未验收",
+          "evidence": "bdd-new-feature-4sc.json",
+          "implementation_commit": "1b4e8312514586e1f157bced2c62ef9bd67508c4",
+          "repository": "edidada/cs169-hw-bdd-new-feature",
+          "legacy_status": "official movies_by_director.feature 3 scenarios plus 1 supplementary edge scenario all pass (4 scenarios / 22 steps) on ruby 2.6.6 rails 4.2.10; official feature/step files untouched; public CI only, no SAAS edx autograder claim; docs HEAD 348f25d"
+        },
+        {
+          "lab": "bdd-cucumber",
+          "branch": "edidada/cs169-hw",
+          "commit": "3bdb997b24d495daf2c25721becd2d9c4a87bbac",
+          "run_url": "https://github.com/edidada/cs169-hw-bdd-cucumber/actions/runs/42503264567",
+          "report": "https://github.com/edidada/cs169-hw-bdd-cucumber/blob/3bdb997b24d495daf2c25721becd2d9c4a87bbac/src/reports/bdd-cucumber.md",
+          "status": "补全官方 feature 模板中的4场景并通过：评级过滤、全选和两种排序；feature 含本人填写步骤，非未改原始完整断言集",
+          "evidence": "bdd-cucumber-4sc.json",
+          "implementation_commit": "a2a25f4d45933be5962a164fadc8c1f159fe9958",
+          "repository": "edidada/cs169-hw-bdd-cucumber",
+          "legacy_status": "official canonical integration passes all 4 scenarios (filtering PG/R, all ratings, sort by title/date); public CI only, no SAAS edx autograder state; docs HEAD 3bdb997"
+        }
+      ]
     },
     {
       "id": "17803",
@@ -2723,7 +2737,7 @@
           "local_commit": "f122b35cd8ee03e71cf19f980505c83a31cdde07",
           "work_branch": "edidada/M1",
           "verified_at": "2026-11-02",
-          "labs_status": "mapreduce/kvsrv1/lock/raft3/kvraft4 已实现并通过官方7/4/6/28/22测试",
+          "labs_status": "仅 M1 已验证：公开测试22/22与500次移动；M2–M9未实现。原误写的 MapReduce/Raft/KV 状态属于 MIT6.824，已移回该课程。",
           "checkout_status": "已镜像 main 和 M1-M9；实验分支从官方 M1 建立"
         }
       ],
@@ -3057,59 +3071,12 @@
           "local_commit": "513cac0aef010750fc74688da8a395974a83cf7a",
           "work_branch": "edidada/mapreduce",
           "verified_at": "2026-11-02",
-          "labs_status": "未实现；官方 Git 镜像已建立",
+          "labs_status": "Lab1 MapReduce、Lab2 KVServer、Lock、Lab3 Raft、Lab4 KV Raft 公开检查已通过；Lab5 分片KV未完成；非私有评分",
           "checkout_status": "已镜像当期所有公开分支"
         }
       ],
       "status": "官方源码已获取；非 GitHub 分发明确标为镜像",
-      "labs_status": "Lab1 MapReduce、Lab2 KVServer、Lock、Lab3 Raft：官方7/4/6/28项测试全过；Lab4+ 未开始",
-      "labs_results": [
-        {
-          "lab": "mapreduce",
-          "branch": "edidada/mapreduce",
-          "commit": "db28be0226d965c103dcf5f9ff6a38efb72c26a3",
-          "run_url": "https://github.com/edidada/mit-65840-labs-2026/actions/runs/42451739767",
-          "report": "https://github.com/edidada/mit-65840-labs-2026/blob/edidada/mapreduce/src/reports/mapreduce.md",
-          "status": "official 7 tests pass (wc/indexer/mtiming/rtiming/jobcount/early_exit/crash_worker); public CI only, no Gradescope/private grading claim",
-          "evidence": "courses/lab-reports/MIT65840-Lab1-mapreduce-results.json"
-        },
-        {
-          "lab": "kvserver",
-          "branch": "edidada/lab2-kvserver",
-          "commit": "5ad6b80fd63ceaeff336eb80917b3f9064f85c71",
-          "run_url": "https://github.com/edidada/mit-65840-labs-2026/actions/runs/42472480482",
-          "report": "https://github.com/edidada/mit-65840-labs-2026/blob/edidada/lab2-kvserver/src/reports/kvserver.md",
-          "status": "official 4 tests pass (ReliablePut/PutConcurrentReliable/MemPutManyClientsReliable/UnreliableNet with ErrMaybe); in-process daemon via official tester; no Gradescope/private grading or raft-attached KV claim",
-          "evidence": "courses/lab-reports/MIT65840-Lab2-kvserver-results.json"
-        },
-        {
-          "lab": "lock1",
-          "branch": "edidada/lock1",
-          "commit": "fc4c5d17a794f033752541bc6c40556f22db4635",
-          "run_url": "https://github.com/edidada/mit-65840-labs-2026/actions/runs/42484940418",
-          "report": "https://github.com/edidada/mit-65840-labs-2026/blob/edidada/lock1/src/reports/lock.md",
-          "status": "official 6 lock tests pass (reliable basic/nested, one/many clients reliable+unreliable) with zero two-clients-acquired assertions; ErrMaybe installs verified before observable success; public CI only, no Gradescope claim",
-          "evidence": "courses/lab-reports/MIT65840-Lock1-results.json"
-        },
-        {
-          "lab": "raft3",
-          "branch": "edidada/raft",
-          "commit": "85dcadd42b07960d6783572f0d43288619294a08",
-          "run_url": "https://github.com/edidada/mit-65840-labs-2026/actions/runs/42575526679",
-          "report": "https://github.com/edidada/mit-65840-labs-2026/blob/edidada/raft/src/reports/raft.md",
-          "status": "official 28 raft tests pass on go test -race (3A all/3B all/3C all/3D all); two consecutive green runs (42574136054, 42575526679); epoch-reset applier prevents stale apply out-of-order at installs; public CI only, no Gradescope claim",
-          "evidence": "courses/lab-reports/MIT65840-raft3-results.json"
-        },
-        {
-          "lab": "kvraft4",
-          "branch": "edidada/kvraft1",
-          "commit": "4c74676323fe64a0061107537b274cf6c1159260",
-          "run_url": "https://github.com/edidada/mit-65840-labs-2026/actions/runs/42592844356",
-          "report": "https://github.com/edidada/mit-65840-labs-2026/blob/edidada/kvraft1/src/reports/kvraft.md",
-          "status": "official 22 kvraft tests pass on go test -race (4B all 13 incl. Linearizable + 4C all 9 incl. SnapshotRecover family); rsm Submit(req) with per-clerk (Id,Seq) dedup persisted in snapshot blob + SnapshotValid delivered on restart; public CI only, no Gradescope claim",
-          "evidence": "courses/lab-reports/MIT65840-kvraft4-results.json"
-        }
-      ],
+      "labs_status": "Lab1 MapReduce、Lab2 KVServer、Lock、Lab3 Raft、Lab4 KV Raft 公开检查已通过；Lab5 分片KV未完成；非私有评分",
       "verified_at": "2026-11-08",
       "csdiy_source_path": "docs/并行与分布式系统/MIT6.824.md",
       "csdiy_source_blob": "66b960980e59a97e395ac5c087521c817f63a29c",
@@ -3176,6 +3143,74 @@
         "https://pdos.csail.mit.edu/6.5840/",
         "https://pdos.csail.mit.edu/6.5840/labs/lab-kvraft1.html",
         "https://pdos.csail.mit.edu/6.5840/labs/lab-kvsrv1.html"
+      ],
+      "lab_results": [
+        {
+          "lab": "mapreduce",
+          "branch": "edidada/mapreduce",
+          "commit": "db28be0226d965c103dcf5f9ff6a38efb72c26a3",
+          "run_url": "https://github.com/edidada/mit-65840-labs-2026/actions/runs/42451739767",
+          "report": "https://github.com/edidada/mit-65840-labs-2026/blob/edidada/mapreduce/src/reports/mapreduce.md",
+          "status": "official 7 tests pass (wc/indexer/mtiming/rtiming/jobcount/early_exit/crash_worker); public CI only, no Gradescope/private grading claim",
+          "evidence": "courses/lab-reports/MIT65840-Lab1-mapreduce-results.json",
+          "implementation_commit": "db28be0226d965c103dcf5f9ff6a38efb72c26a3",
+          "repository": "edidada/mit-65840-labs-2026"
+        },
+        {
+          "lab": "kvserver",
+          "branch": "edidada/lab2-kvserver",
+          "commit": "5ad6b80fd63ceaeff336eb80917b3f9064f85c71",
+          "run_url": "https://github.com/edidada/mit-65840-labs-2026/actions/runs/42472480482",
+          "report": "https://github.com/edidada/mit-65840-labs-2026/blob/edidada/lab2-kvserver/src/reports/kvserver.md",
+          "status": "official 4 tests pass (ReliablePut/PutConcurrentReliable/MemPutManyClientsReliable/UnreliableNet with ErrMaybe); in-process daemon via official tester; no Gradescope/private grading or raft-attached KV claim",
+          "evidence": "courses/lab-reports/MIT65840-Lab2-kvserver-results.json",
+          "implementation_commit": "5ad6b80fd63ceaeff336eb80917b3f9064f85c71",
+          "repository": "edidada/mit-65840-labs-2026"
+        },
+        {
+          "lab": "lock1",
+          "branch": "edidada/lock1",
+          "commit": "17d833e637ef847c23dbb6c51e167948b46aa486",
+          "run_url": "https://github.com/edidada/mit-65840-labs-2026/actions/runs/42485532809",
+          "report": "https://github.com/edidada/mit-65840-labs-2026/blob/edidada/lock1/src/reports/lock.md",
+          "status": "official 6 lock tests pass (reliable basic/nested, one/many clients reliable+unreliable) with zero two-clients-acquired assertions; ErrMaybe installs verified before observable success; public CI only, no Gradescope claim",
+          "evidence": "courses/lab-reports/MIT65840-Lock1-results.json",
+          "implementation_commit": "fc4c5d17a794f033752541bc6c40556f22db4635",
+          "repository": "edidada/mit-65840-labs-2026"
+        },
+        {
+          "lab": "raft3",
+          "branch": "edidada/raft",
+          "commit": "41341c79e96ac25b16f585b0cbc2600cb071d20d",
+          "run_url": "https://github.com/edidada/mit-65840-labs-2026/actions/runs/42577571686",
+          "report": "https://github.com/edidada/mit-65840-labs-2026/blob/edidada/raft/src/reports/raft.md",
+          "status": "official 28 raft tests pass on go test -race (3A all/3B all/3C all/3D all); two consecutive green runs (42574136054, 42575526679); epoch-reset applier prevents stale apply out-of-order at installs; public CI only, no Gradescope claim",
+          "evidence": "courses/lab-reports/MIT65840-raft3-results.json",
+          "implementation_commit": "85dcadd42b07960d6783572f0d43288619294a08",
+          "repository": "edidada/mit-65840-labs-2026"
+        },
+        {
+          "lab": "kvraft4",
+          "branch": "edidada/kvraft1",
+          "commit": "25a0285756ab2d1aa8e73ce4023b406e03189009",
+          "run_url": "https://github.com/edidada/mit-65840-labs-2026/actions/runs/42594093465",
+          "report": "https://github.com/edidada/mit-65840-labs-2026/blob/edidada/kvraft1/src/reports/kvraft.md",
+          "status": "official 22 kvraft tests pass on go test -race (4B all 13 incl. Linearizable + 4C all 9 incl. SnapshotRecover family); rsm Submit(req) with per-clerk (Id,Seq) dedup persisted in snapshot blob + SnapshotValid delivered on restart; public CI only, no Gradescope claim",
+          "evidence": "courses/lab-reports/MIT65840-kvraft4-results.json",
+          "implementation_commit": "4c74676323fe64a0061107537b274cf6c1159260",
+          "repository": "edidada/mit-65840-labs-2026"
+        }
+      ],
+      "pending_lab_results": [
+        {
+          "lab": "shardkv1-restart-regression",
+          "branch": "edidada/shardkv1",
+          "commit": "9787ed5ec4d0b67fe1d41087e44a34f5e76b58c7",
+          "run_url": "https://github.com/edidada/mit-65840-labs-2026/actions/runs/43019242390",
+          "report": "https://github.com/edidada/mit-65840-labs-2026/blob/9787ed5ec4d0b67fe1d41087e44a34f5e76b58c7/src/reports/shardkv-restart-fix.md",
+          "status": "原超时回归 TestJoinBasic5A 在 -race 下连续3次通过；Lab5其余22项尚未验收，不计入完整Lab完成数",
+          "repository": "edidada/mit-65840-labs-2026"
+        }
       ]
     },
     {
@@ -3780,14 +3815,14 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/cs144-imp",
           "local_path": "D:\\develops\\git\\github\\cpp\\cs144-imp",
-          "labs_status": "未实现；仅建立源码工作区",
-          "work_branch": "edidada/cs144-labs",
+          "labs_status": "Checkpoint0–3、5、6公开代码检查通过；Check6官方4/4、全回归40/40，模拟路由拓扑/ASan/UBSan/速度通过；既有TCP真实网络回归通过。Checkpoint4完整测量、Checkpoint7、私人同学/WireGuard/SMTP及Check0最终SHA独立额外HTTP仍待完成",
+          "work_branch": "edidada/check6",
           "checkout_status": "已克隆并建立实验分支",
-          "local_commit": "837d45af2ce837c4ff9cb29bfd2cfaff2578a6a5"
+          "local_commit": "31183fa770ee552060cc790ec59ce31197a7128f"
         }
       ],
       "status": "公开源码已核实；期次以各仓库说明为准",
-      "labs_status": "未开始",
+      "labs_status": "Checkpoint0–3、5、6公开代码检查通过；Check6官方4/4、全回归40/40，模拟路由拓扑/ASan/UBSan/速度通过；既有TCP真实网络回归通过。Checkpoint4完整测量、Checkpoint7、私人同学/WireGuard/SMTP及Check0最终SHA独立额外HTTP仍待完成",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/计算机网络/CS144.md",
       "csdiy_source_blob": "8a4c5b2c433209485da19e22470ef4741587b86b",
@@ -3859,6 +3894,95 @@
         "https://cs144.github.io/",
         "https://cs144.github.io/assignments/check0.pdf",
         "https://cs144.github.io/assignments/check1.pdf"
+      ],
+      "lab_results": [
+        {
+          "lab": "check0-public",
+          "branch": "edidada/check0",
+          "commit": "33fab9ddc3b77b646e60e148f5a6ff53b8fdf939",
+          "run_url": "https://github.com/edidada/cs144-imp/actions/runs/43017684165",
+          "report": "courses/lab-reports/CS144-check0.md",
+          "status": "12/12 CTest（含2个compile fixtures），0失败/跳过；原check0 HTTP哈希、6组byte-stream、速度及4容量40000步oracle通过；完整额外HTTP验证仅旧实现提交通过，最终版待私有CI恢复",
+          "repository": "edidada/cs144-imp"
+        },
+        {
+          "lab": "check1-public",
+          "branch": "edidada/check1",
+          "commit": "edf238a93efa4a6b11b85bc40d126520adf184af",
+          "repository": "edidada/cs144-imp",
+          "run_url": "https://github.com/edidada/cs144-imp/actions/runs/43019684327",
+          "report": "https://github.com/edidada/cs144-imp/blob/edf238a93efa4a6b11b85bc40d126520adf184af/reports/check1.md",
+          "status": "官方check1 18/18，含check0_extra回归19/19（含2编译fixture），0失败/跳过；7类重组原测试、ASan/UBSan及速度通过；hands-on WireGuard/同学ping/原始协议实验未执行，不代表整个checkpoint完成",
+          "evidence": "courses/lab-reports/CS144-check1-results.json"
+        },
+        {
+          "lab": "check2-public",
+          "branch": "edidada/check2",
+          "commit": "db8a34f6a488cc98f9e7561e7f84034bf3b10fab",
+          "repository": "edidada/cs144-imp",
+          "run_url": "https://github.com/edidada/cs144-imp/actions/runs/43020313652",
+          "report": "https://github.com/edidada/cs144-imp/blob/db8a34f6a488cc98f9e7561e7f84034bf3b10fab/reports/check2.md",
+          "status": "官方check2 30/30，含check0_extra回归31/31（含2编译fixture），0失败/跳过；5类Wrap32、7类TCP接收端、Checkpoint0/1回归、ASan/UBSan及速度通过；不代表完整TCP或后续checkpoint已完成",
+          "evidence": "courses/lab-reports/CS144-check2-results.json"
+        },
+        {
+          "lab": "check3-public",
+          "branch": "edidada/check3",
+          "commit": "46d7d2a2ee429a87dc7a040c13bc3d6bb1822d00",
+          "repository": "edidada/cs144-imp",
+          "run_url": "https://github.com/edidada/cs144-imp/actions/runs/43021450365",
+          "report": "https://github.com/edidada/cs144-imp/blob/46d7d2a2ee429a87dc7a040c13bc3d6bb1822d00/reports/check3.md",
+          "status": "官方check3 37/37，含既有oracle回归38/38（含2编译fixture），0失败/跳过；ASan/UBSan、速度、TUN对Linux TCP的256KiB精确二进制下载、双向各5%配置丢包传输、原公网HTTP哈希及干净关闭通过；同学互动尚未执行",
+          "evidence": "courses/lab-reports/CS144-check3-results.json"
+        },
+        {
+          "lab": "check5-public",
+          "repository": "edidada/cs144-imp",
+          "branch": "edidada/check5",
+          "commit": "d44cea02b94b54217fbb9d359b21160b8af3ba65",
+          "run_url": "https://github.com/edidada/cs144-imp/actions/runs/43022542840",
+          "report": "https://github.com/edidada/cs144-imp/blob/d44cea02b94b54217fbb9d359b21160b8af3ba65/reports/check5.md",
+          "status": "官方check5 3/3（含compile fixture、net_interface、no_skip），全代码回归39/39（含2编译fixture），0失败/跳过；ARP/IPv4原测试、ASan/UBSan与速度通过，既有TCP Linux/双向5%配置丢包/公网HTTP回归通过；非物理NIC或新ARP接口真实网络验收",
+          "evidence": "courses/lab-reports/CS144-check5-results.json"
+        },
+        {
+          "lab": "check6-public",
+          "repository": "edidada/cs144-imp",
+          "branch": "edidada/check6",
+          "commit": "31183fa770ee552060cc790ec59ce31197a7128f",
+          "run_url": "https://github.com/edidada/cs144-imp/actions/runs/43023210801",
+          "report": "https://github.com/edidada/cs144-imp/blob/31183fa770ee552060cc790ec59ce31197a7128f/reports/check6.md",
+          "status": "官方check6 4/4（含编译fixture、net_interface、router、no_skip），全回归40/40（含2编译fixture），0失败/跳过；模拟路由拓扑、ASan/UBSan、速度和既有TCP真实网络回归通过；不代表真实多人路由网络验收",
+          "evidence": "courses/lab-reports/CS144-check6-results.json"
+        }
+      ],
+      "pending_validation": {
+        "workflow_repository": "edidada/ai_agent_scripts",
+        "workflow_commit": "009e76e31c705c313b16a9c9ac406fe099b4d3de",
+        "source_commit": "33fab9ddc3b77b646e60e148f5a6ff53b8fdf939",
+        "run_url": "https://github.com/edidada/ai_agent_scripts/actions/runs/43017689098",
+        "conclusion": "failure before job start: account payments/spending limit; verifier not executed"
+      },
+      "pending_lab_results": [
+        {
+          "lab": "check4-measurement-pending",
+          "repository": "edidada/cs144-imp",
+          "branch": "edidada/check4",
+          "commit": "9729ff7d56d64178f04c714cb67aa5c8398c1139",
+          "run_url": "https://github.com/edidada/cs144-imp/actions/runs/43022449646",
+          "report": "https://github.com/edidada/cs144-imp/blob/9729ff7d56d64178f04c714cb67aa5c8398c1139/reports/check4.md",
+          "status": "采集工作流已建立，但4个讲义远端探测均0/5回复，工作流按预期failure，尚未启动1小时正式采样；不计完成，分析图表及私人同学路径亦缺失",
+          "evidence": "courses/lab-reports/CS144-check4-probes.json"
+        },
+        {
+          "lab": "check7-in-progress",
+          "repository": "edidada/cs144-imp",
+          "branch": "edidada/check7",
+          "commit": "12f45d7a52e9d408ed1d724f56b690b21735b720",
+          "status": "前次444c003普通版双向1MiB/明信片通过，sanitized路由器在util/address.cc:37发现零长度memcpy空指针UBSan错误并导致端点超时；12f45d7修复，最终SHA远端重新构建中，尚未验收。真实多人拓扑/PDF报告未完成",
+          "report": "https://github.com/edidada/cs144-imp/blob/12f45d7a52e9d408ed1d724f56b690b21735b720/reports/check7.md",
+          "run_url": "https://github.com/edidada/cs144-imp/actions/runs/43025386265"
+        }
       ]
     },
     {
@@ -4847,7 +4971,7 @@
         "https://ipads.sjtu.edu.cn/courses/compilers/labs/tutorial.html"
       ],
       "version_note": "2026 SE3355",
-      "repository_note": "SJTU官方GitLab仍需课程身份；原CSDIY另引的Gitee25sp已重定向ECNU26sp，现单独保留七分支历史镜像与本地工作区，补充项目Lab1–4及Lab5-1已按各自最终提交通过公开远端验证，Lab5-1为逃逸/帧/IR验收，Lab5-2/6未完成。不同学校补充材料不替换SJTU2026 starter。",
+      "repository_note": "SJTU官方GitLab仍需课程身份；原CSDIY另引的Gitee25sp已重定向ECNU26sp，现单独保留七分支历史镜像与本地工作区，补充项目Lab1–4、Lab5-1、Lab5-2及Lab6已有公开远端验证记录；范围以各实验报告为准，不代表SJTU课程完成。不同学校补充材料不替换SJTU2026 starter。",
       "source_resolution": {
         "status": "identified-authenticated-gitlab",
         "evidence": "https://ipads.sjtu.edu.cn/courses/compilers/labs/tutorial.html",
@@ -5514,7 +5638,7 @@
           ]
         }
       ],
-      "repository_note": "已核对 Fall2026 当前课程（非旧 Summer26）：HW1～HW8 + Final Project；HW1 PDF 的示例工程 DemoStart/DemoFinished 通过要求 Stanford 邮箱登录的 Google Drive 发放，另有现场演示/问答评分。公开测试脚本不等同完整实验框架；未取得独立公开 starter。11月10日/17日的HW7/8尚未到发布日。",
+      "repository_note": "已核对 Fall2026 当前课程（非旧 Summer26）：HW1～HW8 + Final Project；HW1 PDF 的示例工程 DemoStart/DemoFinished 通过要求 Stanford 邮箱登录的 Google Drive 发放，另有现场演示/问答评分。公开测试脚本不等同完整实验框架；未取得独立公开 starter。2026-11-11复核官方作业页：HW7已过11月10日计划发布日期，PDF链接可访问但文本抓取超过大小限制，附件未复核；HW8计划11月17日发布。",
       "source_resolution": {
         "status": "identified-authenticated-assets-and-live-demo-course",
         "evidence": "https://web.stanford.edu/class/cs148/hws/cs148-hw1.pdf",
@@ -6524,7 +6648,7 @@
       ],
       "candidate_repositories": [],
       "verified_repositories": [],
-      "status": "待核实最新期次",
+      "status": "已复核官网当前Summer2026及身份访问边界；独立公开starter未取得",
       "labs_status": "已确认身份访问边界；当前材料未获取，实验未完成",
       "verified_at": null,
       "csdiy_source_path": "docs/机器学习/CS229.md",
@@ -6553,11 +6677,11 @@
         "https://cs229.stanford.edu/"
       ],
       "version_note": "Summer 2026（官网当前显示）",
-      "repository_note": "官网明确全部课程材料链接要求Stanford邮箱登录，PS0在Ed发放；未把旧期公开代码冒充Summer2026。",
+      "repository_note": "2026-11-11复核官网仍显示Summer2026，材料链接要求Stanford邮箱登录，PS0在Ed发放；未取得当期独立公开starter，不用社区旧期答案替代。",
       "source_resolution": {
         "status": "identified-authenticated-course-documents",
         "evidence": "https://cs229.stanford.edu/",
-        "verified_at": "2026-11-02"
+        "verified_at": "2026-11-11"
       },
       "additional_source_audit": [
         {
@@ -8592,5 +8716,6 @@
         }
       ]
     }
-  ]
+  ],
+  "progress_as_of": "2026-11-11"
 }

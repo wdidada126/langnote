@@ -1,0 +1,185 @@
+{
+  "lab": "check2-public",
+  "branch": "edidada/check2",
+  "commit": "db8a34f6a488cc98f9e7561e7f84034bf3b10fab",
+  "repository": "edidada/cs144-imp",
+  "run_url": "https://github.com/edidada/cs144-imp/actions/runs/43020313652",
+  "report": "https://github.com/edidada/cs144-imp/blob/db8a34f6a488cc98f9e7561e7f84034bf3b10fab/reports/check2.md",
+  "status": "官方check2 30/30，含check0_extra回归31/31（含2编译fixture），0失败/跳过；5类Wrap32、7类TCP接收端、Checkpoint0/1回归、ASan/UBSan及速度通过；不代表完整TCP或后续checkpoint已完成",
+  "evidence": "courses/lab-reports/CS144-check2-results.json",
+  "upstream_starter_commit": "d4aea19a311753ac47bd074cb1c5bf778191962b",
+  "tests": {
+    "name": "Linux-c++",
+    "tests": "31",
+    "failures": "0",
+    "disabled": "0",
+    "skipped": "0",
+    "hostname": "f45d687131b2",
+    "time": "21",
+    "timestamp": "2026-11-11T12:28:32"
+  },
+  "test_cases": [
+    {
+      "name": "compile with bug-checkers",
+      "status": "run",
+      "output": "ninja: no work to do.\n"
+    },
+    {
+      "name": "byte_stream_basics",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "byte_stream_capacity",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "byte_stream_one_write",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "byte_stream_two_writes",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "byte_stream_many_writes",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "byte_stream_stress_test",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "reassembler_single",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "reassembler_cap",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "reassembler_seq",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "reassembler_dup",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "reassembler_holes",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "reassembler_overlapping",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "reassembler_win",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "wrapping_integers_cmp",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "wrapping_integers_wrap",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "wrapping_integers_unwrap",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "wrapping_integers_roundtrip",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "wrapping_integers_extra",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "recv_connect",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "recv_transmit",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "recv_window",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "recv_reorder",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "recv_reorder_more",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "recv_close",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "recv_special",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "no_skip",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "compile with optimization",
+      "status": "run",
+      "output": "ninja: no work to do.\n"
+    },
+    {
+      "name": "byte_stream_speed_test",
+      "status": "run",
+      "output": "ByteStream with capacity=32768, write_size=1500, read_size=4096 reached 16.29 Gbit/s.\nByteStream with capacity=32768, write_size=1500, read_size=128 reached 12.53 Gbit/s.\nByteStream with capacity=32768, write_size=1500, read_size=32 reached 7.40 Gbit/s.\n"
+    },
+    {
+      "name": "reassembler_speed_test",
+      "status": "run",
+      "output": "Reassembler to ByteStream with capacity=32768 reached 11.60 Gbit/s.\nReassembler to ByteStream with capacity=32768 reached 3.79 Gbit/s.\n"
+    },
+    {
+      "name": "check0_extra",
+      "status": "run",
+      "output": "4 capacities x 10000 oracle operations, binary bytes, close and error passed\n"
+    }
+  ],
+  "official_check2_tests": 30,
+  "local_execution": "none; static inspection only",
+  "remaining": [
+    "Checkpoint3–7",
+    "Checkpoint1 hands-on private WireGuard / classmate ping / raw protocol",
+    "Checkpoint0 final full additional HTTP verification"
+  ]
+}

@@ -11,7 +11,9 @@ def render():
     data = json.loads(CATALOG.read_text(encoding='utf-8'))
     missing = [c for c in data['courses'] if not c['verified_repositories']]
     results = sum(len(c.get('lab_results', [])) for c in data['courses'])
-    lines = [START, '', f'## 课程 Lab 源码与实验进度（{data["as_of"]} 更新）', '',
+    progress_date = data.get('progress_as_of', data['as_of'])
+    lines = [START, '', f'## 课程 Lab 源码与实验进度（{progress_date} 进度更新）', '',
+             f'来源核查批次：{data["as_of"]}；进度更新日不代表全部课程来源已于当天重新核查。', '',
              '本表逐门对应上面的 **83 门具体课程**，保留原清单。`学习路线图` 和 `大语言模型` 是主题入口，未擅自替换成某一门课程。', '',
              '选择顺序：最新已公开的同名课程期次 → 当期官方模板 → 官方滚动仓库；GitHub 最近一次 push 不能单独证明课程期次最新。历史模板、讲义、演示实现与实验起点分别注明。没有公开 GitHub starter 的课程保留官方入口，未把社区答案冒充模板。', '',
              '**状态边界：fork/clone/建立分支只代表工作区准备完成；只有实验实现、对应测试通过并有报告，才登记为已验收。当前表仍有待核实和未实现项，不能理解成全部课程已完成。**', '',

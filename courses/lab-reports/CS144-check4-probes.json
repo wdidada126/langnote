@@ -1,0 +1,20 @@
+{
+  "lab": "check4-measurement-pending",
+  "repository": "edidada/cs144-imp",
+  "branch": "edidada/check4",
+  "commit": "9729ff7d56d64178f04c714cb67aa5c8398c1139",
+  "run_url": "https://github.com/edidada/cs144-imp/actions/runs/43022449646",
+  "report": "https://github.com/edidada/cs144-imp/blob/9729ff7d56d64178f04c714cb67aa5c8398c1139/reports/check4.md",
+  "status": "采集工作流已建立，但4个讲义远端探测均0/5回复，工作流按预期failure，尚未启动1小时正式采样；不计完成，分析图表及私人同学路径亦缺失",
+  "evidence": "courses/lab-reports/CS144-check4-probes.json",
+  "files": {
+    "environment.txt": "Linux runnervm7aw5e 7.0.0-1017-azure #17~24.04.1-Ubuntu SMP PREEMPT Thu Sep 24 18:46:57 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux\n",
+    "probe-162.105.253.58.txt": "PING 162.105.253.58 (162.105.253.58) 56(84) bytes of data.\n\n--- 162.105.253.58 ping statistics ---\n5 packets transmitted, 0 received, 100% packet loss, time 825ms\n\n",
+    "probe-41.186.255.86.txt": "PING 41.186.255.86 (41.186.255.86) 56(84) bytes of data.\n\n--- 41.186.255.86 ping statistics ---\n5 packets transmitted, 0 received, 100% packet loss, time 826ms\n\n",
+    "probe-www.canterbury.ac.nz.txt": "PING adobe-aem.map.fastly.net (140.248.151.10) 56(84) bytes of data.\n\n--- adobe-aem.map.fastly.net ping statistics ---\n5 packets transmitted, 0 received, 100% packet loss, time 831ms\n\n",
+    "probe-www.cs.ox.ac.uk.txt": "PING www.cs.ox.ac.uk (129.67.151.1) 56(84) bytes of data.\n\n--- www.cs.ox.ac.uk ping statistics ---\n5 packets transmitted, 0 received, 100% packet loss, time 830ms\n\n",
+    "started.txt": "2026-11-11T12:41:15+00:00\n",
+    "status.txt": "BLOCKED: no reachable handout host with measured RTT >100ms from this runner\n"
+  },
+  "scope": "Only four five-packet probes; no formal hour-long measurement; this does not prove all runner ICMP is blocked."
+}

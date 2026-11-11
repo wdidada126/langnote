@@ -1,0 +1,124 @@
+{
+  "lab": "check1-public",
+  "branch": "edidada/check1",
+  "commit": "edf238a93efa4a6b11b85bc40d126520adf184af",
+  "repository": "edidada/cs144-imp",
+  "run_url": "https://github.com/edidada/cs144-imp/actions/runs/43019684327",
+  "report": "https://github.com/edidada/cs144-imp/blob/edf238a93efa4a6b11b85bc40d126520adf184af/reports/check1.md",
+  "status": "官方check1 18/18，含check0_extra回归19/19（含2编译fixture），0失败/跳过；7类重组原测试、ASan/UBSan及速度通过；hands-on WireGuard/同学ping/原始协议实验未执行，不代表整个checkpoint完成",
+  "evidence": "courses/lab-reports/CS144-check1-results.json",
+  "tests": {
+    "name": "Linux-c++",
+    "tests": "19",
+    "failures": "0",
+    "disabled": "0",
+    "skipped": "0",
+    "hostname": "652789426d91",
+    "time": "5",
+    "timestamp": "2026-11-11T12:23:07"
+  },
+  "test_cases": [
+    {
+      "name": "compile with bug-checkers",
+      "status": "run",
+      "output": "ninja: no work to do.\n"
+    },
+    {
+      "name": "byte_stream_basics",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "byte_stream_capacity",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "byte_stream_one_write",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "byte_stream_two_writes",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "byte_stream_many_writes",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "byte_stream_stress_test",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "reassembler_single",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "reassembler_cap",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "reassembler_seq",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "reassembler_dup",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "reassembler_holes",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "reassembler_overlapping",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "reassembler_win",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "no_skip",
+      "status": "run",
+      "output": ""
+    },
+    {
+      "name": "compile with optimization",
+      "status": "run",
+      "output": "ninja: no work to do.\n"
+    },
+    {
+      "name": "byte_stream_speed_test",
+      "status": "run",
+      "output": "ByteStream with capacity=32768, write_size=1500, read_size=4096 reached 19.89 Gbit/s.\nByteStream with capacity=32768, write_size=1500, read_size=128 reached 15.76 Gbit/s.\nByteStream with capacity=32768, write_size=1500, read_size=32 reached 10.01 Gbit/s.\n"
+    },
+    {
+      "name": "reassembler_speed_test",
+      "status": "run",
+      "output": "Reassembler to ByteStream with capacity=32768 reached 13.21 Gbit/s.\nReassembler to ByteStream with capacity=32768 reached 4.14 Gbit/s.\n"
+    },
+    {
+      "name": "check0_extra",
+      "status": "run",
+      "output": "4 capacities x 10000 oracle operations, binary bytes, close and error passed\n"
+    }
+  ],
+  "official_check1_tests": 18,
+  "local_execution": "none; static inspection only",
+  "remaining": [
+    "Checkpoint1 hands-on private WireGuard / classmate ping / raw protocol",
+    "Checkpoint2–7",
+    "Checkpoint0 final full additional HTTP verification"
+  ]
+}
