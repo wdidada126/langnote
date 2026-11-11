@@ -2,6 +2,15 @@
 
 ## 最新恢复断点（2026-11-11；优先于下方历史快照）
 
+### MIT 6.5840 Lab5 全套远程验证（2026-11-11；运行中）
+
+- cs61b-fa26 整库和 Ruby 仓库继续排除；未在本地编译或运行实验。
+- 工作区 `D:\develops\git\github\go\mit-65840-shardkv-fix`，fork `edidada/mit-65840-labs-2026`，分支 `edidada/shardkv1`。提交 `286740018cbc352899d420663dbbeb16339577ee` 已推送。
+- 修正验证范围：旧 `9787ed5` / run `43019242390` success 只证明 TestJoinBasic5A 的 race count=3，不能证明 Lab5 全部完成。现 `.github/workflows/shardkv1.yml` 运行 `timeout 4800 go test -race -count=1 -v -timeout 75m ./...`，覆盖 shardkv 的23项原测试及其子包；不修改原测试。
+- 新 run https://github.com/edidada/mit-65840-labs-2026/actions/runs/43037644145 已确认 in_progress，job 130580654177 已完成 Go 设置及3个 daemon 的远程 race 构建，正在 Run official shardkv tests。此记录不是成功结论。
+- 恢复时先执行 `gh run view 43037644145 -R edidada/mit-65840-labs-2026`；运行中继续观察同一run，不重复启动。终态后 `gh run download 43037644145 -R edidada/mit-65840-labs-2026 -D <evidence-dir>` 查看 shardkv-results/shardkv.log，逐项统计 PASS/FAIL、race及超时，按真实失败修实现；全部通过后才更新课程 lab_results 和中文报告。
+
+
 ### 用户最新排除指令（优先执行）
 
 - 用户要求：`cs61b-fa26 这个先过滤掉`。后续跳过整个 `edidada/cs61b-fa26` 仓库的所有分支、HW、Lab、Project，不再推进Lab11等新实验，也不将其列为下一步。保留既有代码、报告和验证结果，不删除。
