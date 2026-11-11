@@ -964,11 +964,14 @@
         "https://web.mit.edu/6.102/www/sp26/psets/ps0/"
       ],
       "version_note": "Spring 2026 6.102（原6.031后继）",
-      "repository_note": "当前6.102 Spring2026需MIT权限；另核实原CSDIY已引用的[6.005 Spring2016官方PS0–PS4 ZIP](https://github.com/edidada/langnote/blob/edidada/csdiy-labs-2026/courses/lab-reports/MIT6031-source-audit.md)，仅为前身课程历史补充，不替换当期starter。",
+      "repository_note": "官方Spring2026给出listener只读starter git@github.mit.edu:6102-sp26/ps0.git；匿名HTTPS探测要求用户名，仍未取得可匿名公开源码。实验待完成。",
       "source_resolution": {
         "status": "identified-authenticated-git",
         "evidence": "https://web.mit.edu/6.102/www/sp26/psets/ps0/",
-        "verified_at": "2026-11-02"
+        "verified_at": "2026-11-11",
+        "readonly_remote": "git@github.mit.edu:6102-sp26/ps0.git",
+        "anonymous_https_probe": "git credential.helper disabled and GIT_TERMINAL_PROMPT=0: fatal: could not read Username for https://github.mit.edu; terminal prompts disabled",
+        "note": "官方允许listener通过去掉用户名后缀克隆只读starter；只读不等于匿名公开。2026-11-11匿名HTTPS ls-remote仍要求身份，尚未取得starter，不以社区答案替代。"
       },
       "additional_source_audit": [
         {
@@ -3975,10 +3978,10 @@
           "lab": "check7-in-progress",
           "repository": "edidada/cs144-imp",
           "branch": "edidada/check7",
-          "commit": "444c00352e3401f8c6f75d5afceed23587b08ccd",
-          "status": "单机拓扑、双向1MiB精确传输及ARP/TCP抓包验证已推送；创意明信片服务已实现（64KiB上限、EOF请求响应、完整自写栈），普通及sanitized远端构建中，尚未验收；真实三人/大拓扑/PDF报告未完成",
-          "report": "https://github.com/edidada/cs144-imp/blob/444c00352e3401f8c6f75d5afceed23587b08ccd/reports/check7.md",
-          "run_url": "https://github.com/edidada/cs144-imp/actions/runs/43024227566"
+          "commit": "12f45d7a52e9d408ed1d724f56b690b21735b720",
+          "status": "前次444c003普通版双向1MiB/明信片通过，sanitized路由器在util/address.cc:37发现零长度memcpy空指针UBSan错误并导致端点超时；12f45d7修复，最终SHA远端重新构建中，尚未验收。真实多人拓扑/PDF报告未完成",
+          "report": "https://github.com/edidada/cs144-imp/blob/12f45d7a52e9d408ed1d724f56b690b21735b720/reports/check7.md",
+          "run_url": "https://github.com/edidada/cs144-imp/actions/runs/43025386265"
         }
       ]
     },

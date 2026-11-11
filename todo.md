@@ -2,6 +2,9 @@
 
 ## 最新恢复断点（2026-11-11；优先于下方历史快照）
 
+- 最新Check7：12f45d7a52e9d408ed1d724f56b690b21735b720，run43025386265/job130538681637仍在运行。旧444c003/run43024227566普通版通过，但sanitized路由器UBSan报util/address.cc:37零长度memcpy传入null，端点120秒超时；现已跳过零长度复制并拒绝非零长度null。工件旧日志位于D:/temp/cs144-check7-43024227566，最终验收须检查新run并下载cs144-check7-results。Ruby仓库继续暂缓。
+- MIT6.031/6.102来源复核：官网明确listener只读URL为git@github.mit.edu:6102-sp26/ps0.git；匿名HTTPS ls-remote仍要求用户名，不能把只读等同匿名公开。台账已补此区别，仍20门待确认，不冒充来源解决。
+
 - 用户最新范围约束：Ruby语言仓库先跳过，不新增实现、CI运行或修改；保留既有结果与未完成记录。继续其他语言课程，此项不表示Ruby实验完成。
 
 - Checkpoint7最新提交444c00352e3401f8c6f75d5afceed23587b08ccd，run43024227566在远端构建中（job130534725803）；创意明信片服务已实现，原单机1MiB双向传输/抓包加明信片精确回复比较，普通及sanitized各跑一遍。前一版64f87ad/run43024020870也尚在构建，验收以444c003最终提交为准。下一步gh run view 43024227566，失败取日志修复，成功下载cs144-check7-results核对JUnit/两份result.txt/PCAP再登记；目前仍pending，不把创意代码存在视为运行通过。
