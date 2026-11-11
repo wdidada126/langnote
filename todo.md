@@ -2,6 +2,26 @@
 
 ## 最新恢复断点（2026-11-11；优先于下方历史快照）
 
+### 用户最新排除指令（优先执行）
+
+- 用户要求：`cs61b-fa26 这个先过滤掉`。后续跳过整个 `edidada/cs61b-fa26` 仓库的所有分支、HW、Lab、Project，不再推进Lab11等新实验，也不将其列为下一步。保留既有代码、报告和验证结果，不删除。
+- Ruby语言仓库继续跳过。
+- 长任务当前状态为active（已核对goal）；继续其他课程时必须保留上述两条排除规则，直到用户明确取消。
+- 排除前HW07最终提交933e04d/run43036683723已远程成功；本次一并保存其已有台账、结果JSON和断点，后续不重复运行该仓库实验。
+
+
+### CS61B HW07 最新starter推进（2026-11-11）
+
+- Ruby仍跳过；本地未编译/运行实验，无新增Python文件。最新官方main已拉取c373ed274ae54939aeee37ac68e6844d8fe3ef20（2026-11-05），新增hw07和lab11；未切换或污染原工作区。旧main保持用于早期实验的固定基线。
+- 新worktree `D:\develops\git\github\java\cs61b-hw07`，fork edidada/cs61b-fa26，独立edidada/hw07，最终933e04d52600059905ea915a815d0694240e7b34已推送；独立.github/workflows/hw07.yml。
+- 最终Actions https://github.com/edidada/cs61b-fa26/actions/runs/43036683723 success，两构建各59/59：原JUnit4 TestMyHashMap9+Extra3、原JUnit5五桶参数化45均未改，另补2。五桶各12000步强碰撞/负哈希/MIN_VALUE/null/JDK差分，容量和keySet backed-view删除/保留/迭代删除，条件remove(K,V)边界均通过。
+- 所有必需构造/接口和可选remove、remove(K,V)、keySet、iterator已实现；生产代码只用Collection桶工厂，不用JDK Map。keySet为可写回视图，map迭代器为key快照。重复key不增size，double阈值几何扩容，clear不缩容。
+- 三种未改原始交互计时程序在两构建均完成：随机/有序各3Map x3规模9条、五桶x3规模15条。N=1000/5000/10000、随机L=8。脚本scripts/measure_hw07.sh分别匹配各程序输入协议，检查吞掉的异常和完整行数。实际计时原文永久保存CS61B-hw07-results.json；src/results.txt已记录前一1c208a2/run43036362336成功观察，分析ULLMap与HashMap/BST选择、HashSet桶查找及噪声边界，最终933e04d新增条件删除后也全部通过。不要用两位小数零值做稳定排名/十倍比率证明。
+- 中文报告实验仓库reports/hw07.md；源结果hw07/src/results.txt。永久证据courses/lab-reports/CS61B-hw07-results.json；本机artifact D:\temp\cs61b-hw07-43036683723。跨机clone fork后git switch --track origin/edidada/hw07，gh run download 43036683723 -R edidada/cs61b-fa26。JDK17.0.21 Maven/Gradle，algs4按固定官方提交7d9a380f及blob校验。
+- 私有grader/style和规范要求的同学讨论未执行，明确为AI辅助公开自学分析，不冒充课堂提交。公开测试通过不是整门课程完成。
+- Lab11仅静态定位，尚未修改；因用户排除整个cs61b-fa26仓库，Lab11和该仓库其他未完成实验均暂不推进。后续转向其他非Ruby课程；20门待确认来源计数不变，长任务保持active。
+
+
 ### CS61B WordNet 4B/4C/4D（2026-11-11；分别记录设计与功能范围）
 
 - Ruby继续跳过；本地未编译或运行实验；无新增Python文件。以下三个独立分支/YAML都在fork `edidada/cs61b-fa26`，均已推送并核对远端HEAD。
