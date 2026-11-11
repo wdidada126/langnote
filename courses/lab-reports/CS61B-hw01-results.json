@@ -1,0 +1,66 @@
+{
+  "lab": "hw01",
+  "repository": "edidada/cs61b-fa26",
+  "branch": "edidada/hw01",
+  "commit": "47e5ab694940b2a7d64f87febbbd56efd9a1808b",
+  "run_url": "https://github.com/edidada/cs61b-fa26/actions/runs/43026451661",
+  "report": "https://github.com/edidada/cs61b-fa26/blob/47e5ab694940b2a7d64f87febbbd56efd9a1808b/reports/hw01.md",
+  "status": "独立分支/YAML；Maven与Gradle各原始ArithmeticTest 2/2，零失败；原测试未修改，官方algs4固定提交且blob校验；非私有评分",
+  "evidence": "courses/lab-reports/CS61B-hw01-results.json",
+  "suites": [
+    {
+      "file": "hw01-maven\\target\\surefire-reports\\TEST-ArithmeticTest.xml",
+      "suite": {
+        "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd",
+        "version": "3.0.2",
+        "name": "ArithmeticTest",
+        "time": "0.036",
+        "tests": "2",
+        "errors": "0",
+        "skipped": "0",
+        "failures": "0"
+      },
+      "cases": [
+        {
+          "name": "testProduct",
+          "classname": "ArithmeticTest",
+          "time": "0.019"
+        },
+        {
+          "name": "testSum",
+          "classname": "ArithmeticTest",
+          "time": "0.001"
+        }
+      ]
+    },
+    {
+      "file": "hw01-gradle\\build\\test-results\\test\\TEST-ArithmeticTest.xml",
+      "suite": {
+        "name": "ArithmeticTest",
+        "tests": "2",
+        "skipped": "0",
+        "failures": "0",
+        "errors": "0",
+        "timestamp": "2026-11-11T13:09:12.717Z",
+        "hostname": "runnervm7aw5e",
+        "time": "0.03"
+      },
+      "cases": [
+        {
+          "name": "Test product correctness",
+          "classname": "ArithmeticTest",
+          "time": "0.027"
+        },
+        {
+          "name": "Test sum correctness",
+          "classname": "ArithmeticTest",
+          "time": "0.002"
+        }
+      ]
+    }
+  ],
+  "starter_commit": "b428f862f54f2a52b8aa48285a0b018e6bc21ac2",
+  "library_commit": "7d9a380f3d881630a8cbf6382945a2d27618e728",
+  "library_blob": "e1703efb7a09c244fdfb0ee3d08aa7c28e1b408c",
+  "local_execution": "none; static inspection only"
+}

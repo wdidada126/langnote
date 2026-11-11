@@ -33,7 +33,7 @@
         }
       ],
       "status": "公开源码已核实；期次以各仓库说明为准",
-      "labs_status": "7 个 Lab 与 proj1 已验证；HW01/HW02/HW03/HW05 合并CI已通过但逐作业独立分支/YAML待分拆；其他项目仍未完成",
+      "labs_status": "7个Lab、proj1及独立HW01已验证；HW02/HW03/HW05合并CI历史结果保留，逐作业独立分支/YAML待拆；其他项目未完成",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/数据结构与算法/CS61B.md",
       "csdiy_source_blob": "058fa8c643476ae0224a9cd0efc23ca3b6b62eb2",
@@ -292,6 +292,16 @@
             "errors": 0,
             "skipped": 0
           }
+        },
+        {
+          "lab": "hw01",
+          "repository": "edidada/cs61b-fa26",
+          "branch": "edidada/hw01",
+          "commit": "47e5ab694940b2a7d64f87febbbd56efd9a1808b",
+          "run_url": "https://github.com/edidada/cs61b-fa26/actions/runs/43026451661",
+          "report": "https://github.com/edidada/cs61b-fa26/blob/47e5ab694940b2a7d64f87febbbd56efd9a1808b/reports/hw01.md",
+          "status": "独立分支/YAML；Maven与Gradle各原始ArithmeticTest 2/2，零失败；原测试未修改，官方algs4固定提交且blob校验；非私有评分",
+          "evidence": "courses/lab-reports/CS61B-hw01-results.json"
         }
       ],
       "pending_lab_results": [
@@ -301,7 +311,7 @@
           "commit": "15bf8ac39c0ba13e8c972d54074c272f18314338",
           "run_url": "https://github.com/edidada/cs61b-fa26/actions/runs/42564571856",
           "report": "https://github.com/edidada/cs61b-fa26/blob/15bf8ac39c0ba13e8c972d54074c272f18314338/src/reports/hw1-5.md",
-          "status": "HW01/HW02/HW03/HW05 合并实现通过双构建；尚未满足逐作业独立分支/YAML，保留为待分拆记录，不计入已验收 Lab 数",
+          "status": "历史合并实现记录；HW01已另行独立验收，HW02/HW03/HW05仍待拆分。HW02目录未附独立原测试，旧报告测试数量不能作为该作业官方验收证据",
           "_note": "report lives on the repo branch src/reports/hw1-5.md",
           "implementation_commit": "15bf8ac39c0ba13e8c972d54074c272f18314338",
           "repository": "edidada/cs61b-fa26"
