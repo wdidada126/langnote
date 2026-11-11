@@ -2,6 +2,8 @@
 
 ## 最新恢复断点（2026-11-11；优先于下方历史快照）
 
+- CS61B拆分进行中：新worktree D:/develops/git/github/java/cs61b-hw01，独立edidada/hw01基于官方b428f86，仅Arithmetic.sum修正与原测试、独立hw01.yml和Maven/Gradle配置、reports/hw01.md。首轮run43026207112因algs4 Maven依赖不存在而失败，未运行测试；47e5ab6已改用官方library-fa26固定提交jar并校验blob e1703efb7a09c244fdfb0ee3d08aa7c28e1b408c，已推送待CI。恢复用gh run list --repo edidada/cs61b-fa26 --branch edidada/hw01检查最终SHA，下载hw01-maven/hw01-gradle XML，原2测试均通过后方可登记。HW02/HW03/HW05仍待逐项拆分。Ruby继续跳过。
+
 - Check7最新验收：12f45d7a52e9d408ed1d724f56b690b21735b720，run43025386265 completed/success。40/40回归（含2编译fixture）、普通与ASan/UBSan单机全栈均成功，双向不同1MiB文件cmp/SHA256、ARP请求/回复与SYN抓包、创意明信片逐字比较均通过。证据courses/lab-reports/CS144-check7-results.json；工件D:/temp/cs144-check7-43025386265。仅登记check7-single-host-public，不表示完整Checkpoint7：真实三人/大拓扑并发/PDF报告仍待完成。Ruby继续暂缓；下一步推进其他非Ruby未完成课程，Check4及真实网络等待可用入口。
 
 - 最新Check7：12f45d7a52e9d408ed1d724f56b690b21735b720，run43025386265/job130538681637仍在运行。旧444c003/run43024227566普通版通过，但sanitized路由器UBSan报util/address.cc:37零长度memcpy传入null，端点120秒超时；现已跳过零长度复制并拒绝非零长度null。工件旧日志位于D:/temp/cs144-check7-43024227566，最终验收须检查新run并下载cs144-check7-results。Ruby仓库继续暂缓。
