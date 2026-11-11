@@ -2,7 +2,10 @@
 
 ## 最新恢复断点（2026-11-11；优先于下方历史快照）
 
-- CS144 Checkpoint2已实现并通过公开检查：edidada/check2，db8a34f6a488cc98f9e7561e7f84034bf3b10fab，run43020313652 success；官方check2 30/30，含既有oracle回归31/31（2项编译fixture），0失败/跳过，5类Wrap32与7类TCPReceiver原测试、ASan/UBSan和速度通过。starter为d4aea19a311753ac47bd074cb1c5bf778191962b；独立check2.yml，报告reports/check2.md，证据courses/lab-reports/CS144-check2-results.json。下一步从该SHA另建edidada/check3合并官方check3-startercode，实现发送端；Checkpoint3–7、此前hands-on与额外HTTP验证仍待完成。CS229官网于11月11日复核仍要求Stanford身份，独立公开starter未取得，剩余来源数量保持20。
+- CS144 Checkpoint3最终46d7d2a2ee429a87dc7a040c13bc3d6bb1822d00，edidada/check3，run43021450365 success。官方check3 37/37，含oracle回归38/38（2个编译fixture），ASan/UBSan及速度通过；webget已用自写TCP，通过TUN从Linux TCP下载256KiB随机二进制、双向各5%配置丢包完整传输、原公网HTTP哈希，均正常关闭。starter0794b5dd521963bd479d3136080aab3f62fdf7db；独立check3.yml和scripts/check3_network.sh，报告reports/check3.md，完整元数据/日志见courses/lab-reports/CS144-check3-results.json。同学互动及此前私人WireGuard/SMTP未执行。
+- 下一步：官方Fall2026 Checkpoint4（https://cs144.github.io/assignments/check4.pdf）是measuring the real world，无需假定有check4-startercode：至少两条真实路径，其中远端RTT>100ms、另一条为CS144私人网同学，ping至少一小时并做交付率/最长成功与丢包串/路由/条件概率自相关/RTT时序CDF散点/短于10秒的负载实验等分析。每秒5次持续1小时应约18000个请求（讲义算式笔误写3600），不能缩短采样冒充完成；同学端仍需真实入口。可同时推进官方Checkpoint5网络接口，逐实验独立分支/YAML。
+
+- CS144 Checkpoint2已实现并通过公开检查：edidada/check2，db8a34f6a488cc98f9e7561e7f84034bf3b10fab，run43020313652 success；官方check2 30/30，含既有oracle回归31/31（2项编译fixture），0失败/跳过，5类Wrap32与7类TCPReceiver原测试、ASan/UBSan和速度通过。starter为d4aea19a311753ac47bd074cb1c5bf778191962b；独立check2.yml，报告reports/check2.md，证据courses/lab-reports/CS144-check2-results.json。Checkpoint3新进度见上；Checkpoint4–7、同学互动、此前hands-on与独立额外HTTP验证仍待完成。CS229官网于11月11日复核仍要求Stanford身份，独立公开starter未取得，剩余来源数量保持20。
 
 - CS144 Checkpoint1公共代码已实现并通过：分支edidada/check1，edf238a93efa4a6b11b85bc40d126520adf184af，run43019684327 success；官方check1 18/18，含oracle回归19/19（2项编译fixture），ASan/UBSan及速度通过（13.21/4.14 Gbit/s）。报告reports/check1.md，独立workflow check1.yml，证据courses/lab-reports/CS144-check1-results.json；私人WireGuard/同学ping/原始协议hands-on仍未执行；Checkpoint2新进度见上，后续仍未完成。
 
@@ -10,11 +13,11 @@
 
 - 任务为 active；阿里云检查时仅OpenCode后台服务存在、tmux前台缺失，不能把服务存活视为实验在跑。
 - Python统一归档到 `edidada/ai_agent_scripts/py`：collect_csdiy_remote.py、export_csdiy_handoff.py、verify_cs144_check0.py；遵守该仓库AGENTS.md，路径均用参数，覆盖需显式选项。脚本库提交009e76e31c705c313b16a9c9ac406fe099b4d3de；原D:/temp的两份交接脚本已删除，CS144仓库不保存Python副本。
-- CS144 check0实验最终33fab9ddc3b77b646e60e148f5a6ff53b8fdf939，run43017684165成功，12项CTest（含2个编译fixture）、原HTTP哈希/速度/严格oracle通过。完整额外HTTP复验在脚本库run43017689098被付款/额度限制挡在job开始前，尚未运行，不能声称最终提交全部验证完成。恢复额度后对同SHA运行脚本库verify_cs144_check0.yml；不改权限/可见性。Checkpoint1公共代码进度见上，hands-on及Checkpoint3–7仍未完成。
+- CS144 check0实验最终33fab9ddc3b77b646e60e148f5a6ff53b8fdf939，run43017684165成功，12项CTest（含2个编译fixture）、原HTTP哈希/速度/严格oracle通过。完整额外HTTP复验在脚本库run43017689098被付款/额度限制挡在job开始前，尚未运行，不能声称最终提交全部验证完成。恢复额度后对同SHA运行脚本库verify_cs144_check0.yml；不改权限/可见性。Checkpoint1公共代码进度见上，hands-on及Checkpoint4–7仍未完成。
 - 台账修复：将误放在labs_results的12项正式结果归一到course.lab_results，CS61B合并HW记录放pending_lab_results（逐Lab分支/YAML待拆）；CS61B原42位SHA改为真实40位；NJUOS不再误列MIT分布式作业。新增最终HEAD和CI证据见courses/lab-reports/CSDIY-20261111-head-audit.json。
 - ActiveRecord实际13个执行用例通过，另有13个原始pending，不是26个执行通过；RSpec练习及BDD模板补全也已按真实断言来源注明。
 - 当前机器台账和原csdiy.md生成块是最新来源；下方11月8日内嵌JSON/补丁只作历史存档，不要重新应用Tiger旧补丁（Lab5-2/Lab6已完成其记录范围）。来源核查日期仍2026-11-07，进度日期不冒充重新核查全部源。
-- 下一步：先补CS144最终版完整HTTP验证（如私有CI仍受限，保留阻塞并推进其他可执行Lab），继续Checkpoint3及剩余课程；20门独立公开starter未确认项仍保留。
+- 下一步：先补CS144最终版完整HTTP验证（如私有CI仍受限，保留阻塞并推进其他可执行Lab），继续Checkpoint4/5及剩余课程；20门独立公开starter未确认项仍保留。
 
 
 交接时间：2026-11-08T07:59:31+08:00；2026-11-08 恢复执行：确认 gh（edidada，含 workflow scope）与 SSH 可用，恢复 Lab5-2 断点并验收 Lab5-2 与 Lab6（各 113/113），台账已更新（langnote master a7b791b6）。源码核查台账截至 2026-11-07，GitHub 仓库/最新 Actions 为只读快照。
