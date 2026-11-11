@@ -2,6 +2,16 @@
 
 ## 最新恢复断点（2026-11-11；优先于下方历史快照）
 
+### CS61C Fall2026 Lab02 新实现（2026-11-11；远程待验收）
+
+- 官方规范 https://cs61c.org/fa26/labs/lab02/ ；重新拉取最新main ae05a0313aad04ed688bb4fbd1aa7df3b8b38132（2026-10-21），lab02与原基线一致。原仓库 `D:\develops\git\github\c\cs61c-fa26-labs` 不切换，独立worktree `D:\develops\git\github\c\cs61c-lab02`，分支edidada/lab02，fork edidada/cs61c-fa26-labs。
+- 实现提交f81d667e86bde89c4956d3566aafadc81e517148已推送：ex1指针/返回值，密码长度/闭区间/字符数字，Bork终止符/释放/空串，vector构造/销毁/扩容溢出检查，双指针内存泄漏；ex2/ex3 GDB命令、ex5答案ben/16。保留教学坏例和崩溃样例，原密码/vector驱动和头文件未改。
+- 独立.github/workflows/lab02.yml调用scripts/verify_lab02.sh；远程构建GDB/Valgrind，原vector驱动打印结果另做10组等式断言；密码边界及30000步vector差分；9次Valgrind包括空串Bork；在官方原始/仅修长度的中间版本上执行ex2/ex3命令，ex5实际SIGSEGV回溯。
+- run https://github.com/edidada/cs61c-fa26-labs/actions/runs/43038273993 ，job130582863516最新确认queued，尚无成功证据。不要重复启动。终态后 gh run download 43038273993 -R edidada/cs61c-fa26-labs -D <evidence-dir>，检查verification.log、*.gdb.log和*.valgrind.log，必要时按失败修复并验证最终HEAD。结果尚在pending_lab_results，不计完成。
+- 报告reports/lab02.md。全部实验仅在Actions，本地未编译/运行，无新增Python文件。Hive、Google Form内存错误测验、反馈、Gradescope和人工CGDB未完成；不冒充校内通过。
+- 同时MIT Lab5 run43037644145仍in_progress，必须跟踪同一运行，不能因观察超时重启；cs61b-fa26整库与Ruby仍跳过。
+
+
 ### MIT 6.5840 Lab5 全套远程验证（2026-11-11；运行中）
 
 - cs61b-fa26 整库和 Ruby 仓库继续排除；未在本地编译或运行实验。
