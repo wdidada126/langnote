@@ -1,0 +1,249 @@
+{
+  "lab": "hw05-public",
+  "repository": "edidada/cs61b-fa26",
+  "branch": "edidada/hw05-independent",
+  "commit": "8cf1611d1b6dead8702f5d420a9f057b8b972ed0",
+  "run_url": "https://github.com/edidada/cs61b-fa26/actions/runs/43027681260",
+  "report": "https://github.com/edidada/cs61b-fa26/blob/8cf1611d1b6dead8702f5d420a9f057b8b972ed0/reports/hw05.md",
+  "status": "独立分支/YAML；Maven/Gradle各原JUnit4 12项+补充2项通过，Vintage真实发现原测试；修复null值删除/有序keySet，10000步TreeMap差分通过；交互计时实验/私有grader未验收",
+  "evidence": "courses/lab-reports/CS61B-hw05-results.json",
+  "suites": [
+    {
+      "file": "hw05-maven\\target\\surefire-reports\\TEST-BSTMapOracleTest.xml",
+      "suite": {
+        "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd",
+        "version": "3.0.2",
+        "name": "BSTMapOracleTest",
+        "time": "0.225",
+        "tests": "2",
+        "errors": "0",
+        "skipped": "0",
+        "failures": "0"
+      },
+      "cases": [
+        {
+          "name": "nullValueMappingCanBeRemoved",
+          "classname": "BSTMapOracleTest",
+          "time": "0.012"
+        },
+        {
+          "name": "mixedOperationsMatchTreeMap",
+          "classname": "BSTMapOracleTest",
+          "time": "0.2"
+        }
+      ]
+    },
+    {
+      "file": "hw05-maven\\target\\surefire-reports\\TEST-TestBSTMap.xml",
+      "suite": {
+        "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd",
+        "version": "3.0.2",
+        "name": "TestBSTMap",
+        "time": "0.015",
+        "tests": "8",
+        "errors": "0",
+        "skipped": "0",
+        "failures": "0"
+      },
+      "cases": [
+        {
+          "name": "sanityClearTest",
+          "classname": "TestBSTMap",
+          "time": "0.008"
+        },
+        {
+          "name": "sanityGenericsTest",
+          "classname": "TestBSTMap",
+          "time": "0.0"
+        },
+        {
+          "name": "sanityPutTest",
+          "classname": "TestBSTMap",
+          "time": "0.001"
+        },
+        {
+          "name": "sanityGetTest",
+          "classname": "TestBSTMap",
+          "time": "0.001"
+        },
+        {
+          "name": "containsKeyNullTest",
+          "classname": "TestBSTMap",
+          "time": "0.0"
+        },
+        {
+          "name": "sanityContainsKeyTest",
+          "classname": "TestBSTMap",
+          "time": "0.0"
+        },
+        {
+          "name": "sanitySizeTest",
+          "classname": "TestBSTMap",
+          "time": "0.001"
+        },
+        {
+          "name": "treeTest",
+          "classname": "TestBSTMap",
+          "time": "0.0"
+        }
+      ]
+    },
+    {
+      "file": "hw05-maven\\target\\surefire-reports\\TEST-TestBSTMapExtra.xml",
+      "suite": {
+        "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd",
+        "version": "3.0.2",
+        "name": "TestBSTMapExtra",
+        "time": "0.034",
+        "tests": "4",
+        "errors": "0",
+        "skipped": "0",
+        "failures": "0"
+      },
+      "cases": [
+        {
+          "name": "testRemoveThreeCases",
+          "classname": "TestBSTMapExtra",
+          "time": "0.012"
+        },
+        {
+          "name": "testRemoveRoot",
+          "classname": "TestBSTMapExtra",
+          "time": "0.001"
+        },
+        {
+          "name": "sanityKeySetTest",
+          "classname": "TestBSTMapExtra",
+          "time": "0.011"
+        },
+        {
+          "name": "testRemoveRootEdge",
+          "classname": "TestBSTMapExtra",
+          "time": "0.001"
+        }
+      ]
+    },
+    {
+      "file": "hw05-gradle\\build\\test-results\\test\\TEST-BSTMapOracleTest.xml",
+      "suite": {
+        "name": "BSTMapOracleTest",
+        "tests": "2",
+        "skipped": "0",
+        "failures": "0",
+        "errors": "0",
+        "timestamp": "2026-11-11T13:17:29.404Z",
+        "hostname": "runnervm7aw5e",
+        "time": "0.195"
+      },
+      "cases": [
+        {
+          "name": "nullValueMappingCanBeRemoved()",
+          "classname": "BSTMapOracleTest",
+          "time": "0.008"
+        },
+        {
+          "name": "mixedOperationsMatchTreeMap()",
+          "classname": "BSTMapOracleTest",
+          "time": "0.186"
+        }
+      ]
+    },
+    {
+      "file": "hw05-gradle\\build\\test-results\\test\\TEST-TestBSTMap.xml",
+      "suite": {
+        "name": "TestBSTMap",
+        "tests": "8",
+        "skipped": "0",
+        "failures": "0",
+        "errors": "0",
+        "timestamp": "2026-11-11T13:17:29.344Z",
+        "hostname": "runnervm7aw5e",
+        "time": "0.022"
+      },
+      "cases": [
+        {
+          "name": "sanityClearTest",
+          "classname": "TestBSTMap",
+          "time": "0.017"
+        },
+        {
+          "name": "sanityGenericsTest",
+          "classname": "TestBSTMap",
+          "time": "0.0"
+        },
+        {
+          "name": "sanityPutTest",
+          "classname": "TestBSTMap",
+          "time": "0.0"
+        },
+        {
+          "name": "sanityGetTest",
+          "classname": "TestBSTMap",
+          "time": "0.001"
+        },
+        {
+          "name": "containsKeyNullTest",
+          "classname": "TestBSTMap",
+          "time": "0.0"
+        },
+        {
+          "name": "sanityContainsKeyTest",
+          "classname": "TestBSTMap",
+          "time": "0.001"
+        },
+        {
+          "name": "sanitySizeTest",
+          "classname": "TestBSTMap",
+          "time": "0.001"
+        },
+        {
+          "name": "treeTest",
+          "classname": "TestBSTMap",
+          "time": "0.001"
+        }
+      ]
+    },
+    {
+      "file": "hw05-gradle\\build\\test-results\\test\\TEST-TestBSTMapExtra.xml",
+      "suite": {
+        "name": "TestBSTMapExtra",
+        "tests": "4",
+        "skipped": "0",
+        "failures": "0",
+        "errors": "0",
+        "timestamp": "2026-11-11T13:17:29.367Z",
+        "hostname": "runnervm7aw5e",
+        "time": "0.007"
+      },
+      "cases": [
+        {
+          "name": "testRemoveThreeCases",
+          "classname": "TestBSTMapExtra",
+          "time": "0.0"
+        },
+        {
+          "name": "testRemoveRoot",
+          "classname": "TestBSTMapExtra",
+          "time": "0.0"
+        },
+        {
+          "name": "sanityKeySetTest",
+          "classname": "TestBSTMapExtra",
+          "time": "0.005"
+        },
+        {
+          "name": "testRemoveRootEdge",
+          "classname": "TestBSTMapExtra",
+          "time": "0.001"
+        }
+      ]
+    }
+  ],
+  "starter_commit": "b428f862f54f2a52b8aa48285a0b018e6bc21ac2",
+  "local_execution": "none; static inspection only",
+  "remaining": [
+    "Interactive InsertRandomSpeedTest measurements",
+    "Private grader",
+    "Other course projects"
+  ]
+}

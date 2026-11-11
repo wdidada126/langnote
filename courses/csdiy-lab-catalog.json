@@ -26,14 +26,14 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/cs61b-fa26",
           "local_path": "D:\\develops\\git\\github\\java\\cs61b-fa26",
-          "labs_status": "HW01/HW02/HW03/HW05 合并实现通过双构建；尚未满足逐作业独立分支/YAML，保留为待分拆记录，不计入已验收 Lab 数",
-          "work_branch": "edidada/cs61b-labs",
+          "labs_status": "7个Lab、proj1、独立HW01/HW02/HW03/HW05公开检查已验证；测试来源与边界见逐项报告，HW05交互计时/私有grader及其他项目未验收",
+          "work_branch": "edidada/hw05-independent",
           "checkout_status": "已克隆并建立实验分支",
-          "local_commit": "b428f862f54f2a52b8aa48285a0b018e6bc21ac2"
+          "local_commit": "8cf1611d1b6dead8702f5d420a9f057b8b972ed0"
         }
       ],
       "status": "公开源码已核实；期次以各仓库说明为准",
-      "labs_status": "7个Lab、proj1及独立HW01/HW02/HW03已在记录范围验证；HW02为补充测试，HW03为原3+补充3；HW05仍待独立拆分，其他项目未完成",
+      "labs_status": "7个Lab、proj1、独立HW01/HW02/HW03/HW05公开检查已验证；测试来源与边界见逐项报告，HW05交互计时/私有grader及其他项目未验收",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/数据结构与算法/CS61B.md",
       "csdiy_source_blob": "058fa8c643476ae0224a9cd0efc23ca3b6b62eb2",
@@ -322,6 +322,16 @@
           "report": "https://github.com/edidada/cs61b-fa26/blob/571c340040200793aaa098f4a575db6381caf8f7/reports/hw03.md",
           "status": "独立分支/YAML，Maven/Gradle各原3项+补充3项通过；原测试未改，可选原测试为空不计用例；结点身份/可选操作/独立Random谜题oracle通过，非私有评分",
           "evidence": "courses/lab-reports/CS61B-hw03-results.json"
+        },
+        {
+          "lab": "hw05-public",
+          "repository": "edidada/cs61b-fa26",
+          "branch": "edidada/hw05-independent",
+          "commit": "8cf1611d1b6dead8702f5d420a9f057b8b972ed0",
+          "run_url": "https://github.com/edidada/cs61b-fa26/actions/runs/43027681260",
+          "report": "https://github.com/edidada/cs61b-fa26/blob/8cf1611d1b6dead8702f5d420a9f057b8b972ed0/reports/hw05.md",
+          "status": "独立分支/YAML；Maven/Gradle各原JUnit4 12项+补充2项通过，Vintage真实发现原测试；修复null值删除/有序keySet，10000步TreeMap差分通过；交互计时实验/私有grader未验收",
+          "evidence": "courses/lab-reports/CS61B-hw05-results.json"
         }
       ],
       "pending_lab_results": [
@@ -331,7 +341,7 @@
           "commit": "15bf8ac39c0ba13e8c972d54074c272f18314338",
           "run_url": "https://github.com/edidada/cs61b-fa26/actions/runs/42564571856",
           "report": "https://github.com/edidada/cs61b-fa26/blob/15bf8ac39c0ba13e8c972d54074c272f18314338/src/reports/hw1-5.md",
-          "status": "历史合并实现；HW01/HW02/HW03另行独立验证，HW05仍待拆分；HW02无独立原测试，HW03原必做仅3项，可选类为空，不沿用旧报告模糊数量",
+          "status": "历史合并记录，不计验收；HW01/HW02/HW03/HW05已另有独立分支/YAML和最终SHA证据。HW05交互计时实验仍未验收，私有grader未运行",
           "_note": "report lives on the repo branch src/reports/hw1-5.md",
           "implementation_commit": "15bf8ac39c0ba13e8c972d54074c272f18314338",
           "repository": "edidada/cs61b-fa26"

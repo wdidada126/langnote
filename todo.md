@@ -2,6 +2,8 @@
 
 ## 最新恢复断点（2026-11-11；优先于下方历史快照）
 
+- CS61B HW05公开检查独立验收：worktree D:/develops/git/github/java/cs61b-hw05，edidada/hw05-independent，8cf1611d1b6dead8702f5d420a9f057b8b972ed0，run43027681260 success。Maven/Gradle各原JUnit4 12项+补充2项（10000步TreeMap差分/null值删除）通过；启用Vintage确保原测试执行。修复null值删除与keySet有序；证据courses/lab-reports/CS61B-hw05-results.json。原交互InsertRandomSpeedTest计时仍待执行与分析，不把测试通过称全作业私有验收。HW01/02/03/05逐项分支/YAML已拆完；后续继续计时报告及其他非Ruby项目。
+
 - CS61B HW03独立验收：worktree D:/develops/git/github/java/cs61b-hw03，edidada/hw03，571c340040200793aaa098f4a575db6381caf8f7，run43027314507 success。Maven/Gradle各原3+补充3通过；原测试不改，OptionalTests为空不计。结点身份、可选操作、独立Random重建谜题答案均验证。证据courses/lab-reports/CS61B-hw03-results.json，报告reports/hw03.md。下一步拆HW05，Ruby继续跳过；全课程其他未完成项仍保留。
 
 - CS61B HW02独立验证完成：worktree D:/develops/git/github/java/cs61b-hw02，edidada/hw02，14d5c982a14f693c0d01def09ef593bd88b76f6c，run43026943651 success。Maven/Gradle各4/4补充测试（非官方grader），JDK25保留实例main/IO.println；四个题目函数实现，精确输出及1–25行性质通过。证据courses/lab-reports/CS61B-hw02-results.json，报告reports/hw02.md；下一步HW03、HW05独立拆分，其他课程继续；Ruby跳过。
