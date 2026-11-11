@@ -3812,10 +3812,10 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/cs144-imp",
           "local_path": "D:\\develops\\git\\github\\cpp\\cs144-imp",
-          "labs_status": "Checkpoint0–3公共代码、ASan/UBSan及速度检查通过；Check3含oracle回归38/38，自写TCP通过Linux/丢包/公网HTTP真实网络检查。此前手工SMTP、私人WireGuard/同学互动未执行；Checkpoint4一小时真实网络测量及Checkpoint5–7仍未完成，Checkpoint0独立最终SHA的完整额外HTTP验证仍待补",
-          "work_branch": "edidada/check3",
+          "labs_status": "Checkpoint0–3及5公共代码检查通过；Check5官方3/3、完整回归39/39，ARP测试/ASan/UBSan及速度通过。既有TCP真实网络回归也通过，但不是新ARP接口的物理NIC验证。Checkpoint4探测失败未采样、同学/私人WireGuard/SMTP及Checkpoint6–7未完成，独立Check0最终SHA额外HTTP仍待补",
+          "work_branch": "edidada/check5",
           "checkout_status": "已克隆并建立实验分支",
-          "local_commit": "46d7d2a2ee429a87dc7a040c13bc3d6bb1822d00"
+          "local_commit": "d44cea02b94b54217fbb9d359b21160b8af3ba65"
         }
       ],
       "status": "公开源码已核实；期次以各仓库说明为准",
@@ -3931,6 +3931,16 @@
           "report": "https://github.com/edidada/cs144-imp/blob/46d7d2a2ee429a87dc7a040c13bc3d6bb1822d00/reports/check3.md",
           "status": "官方check3 37/37，含既有oracle回归38/38（含2编译fixture），0失败/跳过；ASan/UBSan、速度、TUN对Linux TCP的256KiB精确二进制下载、双向各5%配置丢包传输、原公网HTTP哈希及干净关闭通过；同学互动尚未执行",
           "evidence": "courses/lab-reports/CS144-check3-results.json"
+        },
+        {
+          "lab": "check5-public",
+          "repository": "edidada/cs144-imp",
+          "branch": "edidada/check5",
+          "commit": "d44cea02b94b54217fbb9d359b21160b8af3ba65",
+          "run_url": "https://github.com/edidada/cs144-imp/actions/runs/43022542840",
+          "report": "https://github.com/edidada/cs144-imp/blob/d44cea02b94b54217fbb9d359b21160b8af3ba65/reports/check5.md",
+          "status": "官方check5 3/3（含compile fixture、net_interface、no_skip），全代码回归39/39（含2编译fixture），0失败/跳过；ARP/IPv4原测试、ASan/UBSan与速度通过，既有TCP Linux/双向5%配置丢包/公网HTTP回归通过；非物理NIC或新ARP接口真实网络验收",
+          "evidence": "courses/lab-reports/CS144-check5-results.json"
         }
       ],
       "pending_validation": {
@@ -3939,7 +3949,19 @@
         "source_commit": "33fab9ddc3b77b646e60e148f5a6ff53b8fdf939",
         "run_url": "https://github.com/edidada/ai_agent_scripts/actions/runs/43017689098",
         "conclusion": "failure before job start: account payments/spending limit; verifier not executed"
-      }
+      },
+      "pending_lab_results": [
+        {
+          "lab": "check4-measurement-pending",
+          "repository": "edidada/cs144-imp",
+          "branch": "edidada/check4",
+          "commit": "9729ff7d56d64178f04c714cb67aa5c8398c1139",
+          "run_url": "https://github.com/edidada/cs144-imp/actions/runs/43022449646",
+          "report": "https://github.com/edidada/cs144-imp/blob/9729ff7d56d64178f04c714cb67aa5c8398c1139/reports/check4.md",
+          "status": "采集工作流已建立，但4个讲义远端探测均0/5回复，工作流按预期failure，尚未启动1小时正式采样；不计完成，分析图表及私人同学路径亦缺失",
+          "evidence": "courses/lab-reports/CS144-check4-probes.json"
+        }
+      ]
     },
     {
       "id": "topdown_ustc",
