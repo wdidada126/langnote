@@ -1,5 +1,17 @@
 # CSDIY 全课程 Lab 长任务：跨电脑恢复 TODO
 
+## 最新用户范围调整（2026-11-12）
+
+- 暂时忽略所有 Ruby、Java 项目，继续其他语言项目；此前仅排除 cs61b-fa26 的规则扩展到全部 Java 项目。保留已有代码、报告与结果，直到用户明确取消排除。
+- 本地仍不编译、不运行实验，使用 GitHub Actions 构建与验收。
+
+### CS61C Lab02 工作流已修复并验收（2026-11-12）
+
+- 最终分支 edidada/lab02，提交 c1bb91605165062cdd64dc64285659b263e9b4c9；https://github.com/edidada/cs61c-fa26-labs/actions/runs/43123229447 completed/success，远端HEAD与run.headSha一致。
+- 官方Ubuntu归档DNS失败使用已解析的官方A记录与curl --resolve，保留TLS验证，安装与runner libc6匹配的调试符号。修正ex2局部变量作用域、ex3数字范围断点条件，以及ex5实际空指针写入位置ben第15行（旧记录16错误）。
+- 工件已下载并检查：原始驱动、10组vector等式、密码边界及30000步差分、9次Valgrind零错误、GDB ex2/ex3/ex5全部通过；永久证据courses/lab-reports/CS61C-lab02-results.json。Hive、个人问卷、Gradescope和人工CGDB仍未完成，不冒充校内完整验收。
+- MIT Lab5旧run43037644145实际终态failure，已下载D:/temp/shardkv-43037644145；23项中13项失败（不可靠迁移、progress、恢复及分区等），仍待修复，不再按运行中处理。
+
 ## 最新恢复断点（2026-11-11；优先于下方历史快照）
 
 ### CS61C Lab03 公开程序与调试答案已验证；Lab02安装排障（2026-11-11）
