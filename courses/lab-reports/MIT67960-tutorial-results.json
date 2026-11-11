@@ -1,0 +1,21 @@
+{
+  "kind": "official-linked-supplementary-tutorial-not-pset-starter",
+  "repository": "anakhag07/deep-learning-agentic-coding-tutorial",
+  "source_commit": "cf265ff49c5df9506a48e0795745d6a5dcead580",
+  "evidence": "https://deeplearning6-7960.github.io/",
+  "fork": "https://github.com/edidada/deep-learning-agentic-coding-tutorial",
+  "local_path": "D:/develops/git/github/py/deep-learning-agentic-coding-tutorial",
+  "branch": "edidada/tutorial",
+  "commit": "33f4aa9af2bc627bec6c566a5d60794f79147bca",
+  "run_url": "https://github.com/edidada/deep-learning-agentic-coding-tutorial/actions/runs/43030065049",
+  "status": "upstream实现/测试原样保留，仅新增CI及报告；原1项unittest及CPU实验通过，linear0.539/MLP1.000；图像已人工查看；非正式pset验收",
+  "report": "https://github.com/edidada/deep-learning-agentic-coding-tutorial/blob/33f4aa9af2bc627bec6c566a5d60794f79147bca/reports/tutorial.md",
+  "logs": {
+    "unittest.log": "test_nonlinearity_solves_circles (test_experiment.ExperimentTest.test_nonlinearity_solves_circles) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.945s\n\nOK\n",
+    "experiment.log": "{\n  \"linear\": {\n    \"initial_loss\": 0.749,\n    \"final_loss\": 0.692,\n    \"test_accuracy\": 0.539\n  },\n  \"mlp\": {\n    \"initial_loss\": 0.699,\n    \"final_loss\": 0.005,\n    \"test_accuracy\": 1.0\n  }\n}\nPlot: outputs/decision_boundaries.png\n",
+    "environment.txt": "contourpy==1.4.0\ncycler==0.12.1\nfilelock==4.2.4\nfonttools==4.68.0\nfsspec==2026.9.0\nJinja2==3.1.6\nkiwisolver==1.5.1\nMarkupSafe==3.0.3\nmatplotlib==3.10.7\nmpmath==1.3.0\nnetworkx==3.7\nnumpy==2.3.4\npackaging==26.3\npillow==13.0.0\npyparsing==3.3.3\npython-dateutil==4.0.0\nsetuptools==78.1.0\nsympy==1.14.0\ntorch==2.9.0+cpu\ntyping_extensions==4.16.0\ntzdata==2026.6\n"
+  },
+  "plot": "courses/lab-reports/MIT67960-tutorial-boundaries.png",
+  "visual_inspection": "axes, held-out points, linear and circular nonlinear boundaries, title metrics present",
+  "local_execution": "none; experiment executed only on GitHub Actions"
+}

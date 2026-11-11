@@ -2,6 +2,8 @@
 
 ## 最新恢复断点（2026-11-11；优先于下方历史快照）
 
+- MIT6.7960来源补充：官网Fall2026链接anakhag07/deep-learning-agentic-coding-tutorial，已fork到edidada并clone D:/develops/git/github/py/deep-learning-agentic-coding-tutorial；edidada/tutorial，33f4aa9af2bc627bec6c566a5d60794f79147bca，run43030065049 success。原代码/测试不改，新增独立tutorial.yml、中文报告；原1项测试及CPU实验通过，linear0.539/MLP1.000，图像已查看并永久保存。结果courses/lab-reports/MIT67960-tutorial-results.json。它是补充教程不是正式pset starter，63课程有来源/20待确认数量不变；Ruby继续跳过。
+
 - proj3可选研究完成：2e72920bba3fe37f714f87eb876a1f80377d085d，run43029557173 success，两构建各7/7；原Stats.main固定种子阈值均值0.59，区间[0.585,0.596]。QuickFind/Weighted比较N20/40/80、T30/60各3轮，36行CSV/构建且同轨迹均值一致。中文分析courses/lab-reports/CS61B-proj3-study.md，原始CSV/环境永久存结果JSON。GUI/私有grader/style仍待，其他项目继续，Ruby跳过。
 
 - CS61B proj3公开功能验收：D:/develops/git/github/java/cs61b-proj3，edidada/proj3，80de09f6de3f58a12630969cce8d3d34905998e4，run43029226319 success；Maven/Gradle各7项（原2+依starter指示填占位1+补充4）。双UF防倒灌，独立BFS每步对照通过；首轮43028909202仅故意fail占位失败，真实原测试未改。证据courses/lab-reports/CS61B-proj3-results.json；GUI/可选阈值统计研究/运行时间分析/私有grader未完成。下一步推进这些分析或其他项目；Ruby继续跳过。

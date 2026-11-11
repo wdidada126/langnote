@@ -7776,10 +7776,25 @@
       "source_resolution": {
         "status": "identified-authenticated-course-distribution",
         "evidence": "https://deeplearning6-7960.github.io/",
-        "verified_at": "2026-11-03"
+        "verified_at": "2026-11-11"
       },
-      "repository_note": "Fall2026官网已核实：5份含编程的pset经Canvas/Gradescope发放；公开Agentic Coding GitHub为教程，不冒充正式作业starter。",
-      "version_note": "Fall2026"
+      "repository_note": "2026-11-11官网链接公开Agentic Coding Tutorial，已fork/clone并验证原实现；它是补充教程，正式pset仍从Canvas/Gradescope发布，未取得独立公开starter。",
+      "version_note": "Fall2026",
+      "supplementary_tutorials": [
+        {
+          "kind": "official-linked-supplementary-tutorial-not-pset-starter",
+          "repository": "anakhag07/deep-learning-agentic-coding-tutorial",
+          "source_commit": "cf265ff49c5df9506a48e0795745d6a5dcead580",
+          "evidence": "https://deeplearning6-7960.github.io/",
+          "fork": "https://github.com/edidada/deep-learning-agentic-coding-tutorial",
+          "local_path": "D:/develops/git/github/py/deep-learning-agentic-coding-tutorial",
+          "branch": "edidada/tutorial",
+          "commit": "33f4aa9af2bc627bec6c566a5d60794f79147bca",
+          "run_url": "https://github.com/edidada/deep-learning-agentic-coding-tutorial/actions/runs/43030065049",
+          "status": "upstream实现/测试原样保留，仅新增CI及报告；原1项unittest及CPU实验通过，linear0.539/MLP1.000；图像已人工查看；非正式pset验收",
+          "report": "https://github.com/edidada/deep-learning-agentic-coding-tutorial/blob/33f4aa9af2bc627bec6c566a5d60794f79147bca/reports/tutorial.md"
+        }
+      ]
     },
     {
       "id": "NYU-DLSP21",
