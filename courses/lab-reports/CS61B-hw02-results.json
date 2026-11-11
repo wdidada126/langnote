@@ -1,0 +1,85 @@
+{
+  "lab": "hw02",
+  "repository": "edidada/cs61b-fa26",
+  "branch": "edidada/hw02",
+  "commit": "14d5c982a14f693c0d01def09ef593bd88b76f6c",
+  "run_url": "https://github.com/edidada/cs61b-fa26/actions/runs/43026943651",
+  "report": "https://github.com/edidada/cs61b-fa26/blob/14d5c982a14f693c0d01def09ef593bd88b76f6c/reports/hw02.md",
+  "status": "独立分支/YAML；Maven/Gradle各4/4补充测试（依据官方Javadoc编写，非官方grader）；保留原实例main及IO.println，JDK25；四个函数实现，字符串及精确三角形对齐/1–25行性质验证通过",
+  "evidence": "courses/lab-reports/CS61B-hw02-results.json",
+  "suites": [
+    {
+      "file": "hw02-maven\\target\\surefire-reports\\TEST-Homework02Test.xml",
+      "suite": {
+        "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd",
+        "version": "3.0.2",
+        "name": "Homework02Test",
+        "time": "0.061",
+        "tests": "4",
+        "errors": "0",
+        "skipped": "0",
+        "failures": "0"
+      },
+      "cases": [
+        {
+          "name": "triangleExactAlignmentAndBoundary",
+          "classname": "Homework02Test",
+          "time": "0.022"
+        },
+        {
+          "name": "everyTriangleRowHasSpecifiedWidthAndStarCount",
+          "classname": "Homework02Test",
+          "time": "0.012"
+        },
+        {
+          "name": "doubleUpExamplesAndEmpty",
+          "classname": "Homework02Test",
+          "time": "0.002"
+        },
+        {
+          "name": "indexedExamplesAndMultidigitIndex",
+          "classname": "Homework02Test",
+          "time": "0.002"
+        }
+      ]
+    },
+    {
+      "file": "hw02-gradle\\build\\test-results\\test\\TEST-Homework02Test.xml",
+      "suite": {
+        "name": "Homework02Test",
+        "tests": "4",
+        "skipped": "0",
+        "failures": "0",
+        "errors": "0",
+        "timestamp": "2026-11-11T13:12:29.967Z",
+        "hostname": "runnervm7aw5e",
+        "time": "0.034"
+      },
+      "cases": [
+        {
+          "name": "triangleExactAlignmentAndBoundary()",
+          "classname": "Homework02Test",
+          "time": "0.021"
+        },
+        {
+          "name": "everyTriangleRowHasSpecifiedWidthAndStarCount()",
+          "classname": "Homework02Test",
+          "time": "0.009"
+        },
+        {
+          "name": "doubleUpExamplesAndEmpty()",
+          "classname": "Homework02Test",
+          "time": "0.001"
+        },
+        {
+          "name": "indexedExamplesAndMultidigitIndex()",
+          "classname": "Homework02Test",
+          "time": "0.001"
+        }
+      ]
+    }
+  ],
+  "starter_commit": "b428f862f54f2a52b8aa48285a0b018e6bc21ac2",
+  "test_provenance": "Codex supplementary assertions derived from starter Javadoc; no independent official HW02 tests distributed",
+  "local_execution": "none; static inspection only"
+}
