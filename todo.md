@@ -2,6 +2,17 @@
 
 ## 最新恢复断点（2026-11-11；优先于下方历史快照）
 
+### CS61B Project 2 Extra（2026-11-11，数值/音频文件已验证）
+
+- Ruby 仓库继续跳过。
+- 新 worktree：`D:\develops\git\github\java\cs61b-proj2-extra`；fork `edidada/cs61b-fa26`，分支 `edidada/proj2-extra`，提交 `43d2f47ad6481bb2585e72cd53f4ebfaa2f89cd4` 已推送。
+- 独立 `.github/workflows/proj2-extra.yml`，JDK25，固定并校验官方 algs4；Actions https://github.com/edidada/cs61b-fa26/actions/runs/43031116694 最终 success，Maven/Gradle各8项（原始4项未改+补充4项）。本地没有编译或运行实验。
+- 已实现 GuitarString、五键叠音、16x16 ToneMatrix，复用 Project2 自写 ArrayDeque61B。补充数组递推对照20000步、多频率/叠音/6000采样时钟/鼠标边沿/音阶测试；两构建均产出50000帧、44100Hz、16bit单声道WAV。没有新增Python文件。
+- 跨机：`git clone git@github.com:edidada/cs61b-fa26.git` 后 `git switch --track origin/edidada/proj2-extra`；报告 `reports/proj2-extra.md`。下载：`gh run download 43031116694 -R edidada/cs61b-fa26`。本机下载目录 `D:\temp\cs61b-extra-43031116694`。
+- 永久测试明细/WAV元信息：`courses/lab-reports/CS61B-proj2-extra-results.json`，台账范围 `proj2-extra-numeric-public`。真实声卡听感与窗口键盘鼠标体验尚未验收，不能把WAV替代人工听感；已保留pending记录。官方没有grader。其他乐器、多音序器属于未实现可选扩展。
+- 整体长任务仍未完成；独立公开starter待确认20门的计数不因本次同仓库实验变化。下一步继续其他项目实现或进行有新线索的课程源核实，保持Ruby排除。
+
+
 - CMU11-785来源复核：F26主页动态加载pages/general_logistics.html，作业链接混有S26/S25标识；HW3P2 starter Canvas文件14983536匿名请求实际重定向login.cmu.edu SAML登录。证据courses/lab-reports/CMU11785-20261111-source-audit.json含公开链接/页面哈希，不含凭据。未取得starter，不拿旧期次冒充当期，20门待确认数量不变。其他已取得源码实验仍可继续；Ruby跳过。
 
 - MIT6.7960来源补充：官网Fall2026链接anakhag07/deep-learning-agentic-coding-tutorial，已fork到edidada并clone D:/develops/git/github/py/deep-learning-agentic-coding-tutorial；edidada/tutorial，33f4aa9af2bc627bec6c566a5d60794f79147bca，run43030065049 success。原代码/测试不改，新增独立tutorial.yml、中文报告；原1项测试及CPU实验通过，linear0.539/MLP1.000，图像已查看并永久保存。结果courses/lab-reports/MIT67960-tutorial-results.json。它是补充教程不是正式pset starter，63课程有来源/20待确认数量不变；Ruby继续跳过。

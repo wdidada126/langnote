@@ -1,0 +1,175 @@
+{
+  "lab": "proj2-extra-numeric-public",
+  "repository": "edidada/cs61b-fa26",
+  "branch": "edidada/proj2-extra",
+  "commit": "43d2f47ad6481bb2585e72cd53f4ebfaa2f89cd4",
+  "run_url": "https://github.com/edidada/cs61b-fa26/actions/runs/43031116694",
+  "report": "https://github.com/edidada/cs61b-fa26/blob/43d2f47ad6481bb2585e72cd53f4ebfaa2f89cd4/reports/proj2-extra.md",
+  "status": "Maven/Gradle各原4+补充4项通过；弦振动/五键叠音/16x16音序器已实现，50000采样PCM WAV两构建均生成；真实声卡听感与窗口交互待验收",
+  "evidence": "courses/lab-reports/CS61B-proj2-extra-results.json",
+  "suites": [
+    {
+      "file": "proj2-extra-maven\\target\\surefire-reports\\TEST-GuitarStringTest.xml",
+      "suite": {
+        "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd",
+        "version": "3.0.2",
+        "name": "GuitarStringTest",
+        "time": "0.076",
+        "tests": "4",
+        "errors": "0",
+        "skipped": "0",
+        "failures": "0"
+      },
+      "cases": [
+        {
+          "name": "testTic",
+          "classname": "GuitarStringTest",
+          "time": "0.041"
+        },
+        {
+          "name": "testBufferLength",
+          "classname": "GuitarStringTest",
+          "time": "0.002"
+        },
+        {
+          "name": "testTicCalculations",
+          "classname": "GuitarStringTest",
+          "time": "0.003"
+        },
+        {
+          "name": "testSample",
+          "classname": "GuitarStringTest",
+          "time": "0.001"
+        }
+      ]
+    },
+    {
+      "file": "proj2-extra-maven\\target\\surefire-reports\\TEST-SoundSynthesisTest.xml",
+      "suite": {
+        "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd",
+        "version": "3.0.2",
+        "name": "SoundSynthesisTest",
+        "time": "0.234",
+        "tests": "4",
+        "errors": "0",
+        "skipped": "0",
+        "failures": "0"
+      },
+      "cases": [
+        {
+          "name": "recurrenceAgainstIndependentArrayOracle",
+          "classname": "SoundSynthesisTest",
+          "time": "0.037"
+        },
+        {
+          "name": "renderFirstNoteToPcmWave",
+          "classname": "SoundSynthesisTest",
+          "time": "0.142"
+        },
+        {
+          "name": "keyboardKeysAndOverlappingVoices",
+          "classname": "SoundSynthesisTest",
+          "time": "0.004"
+        },
+        {
+          "name": "matrixMouseClockScaleAndWrap",
+          "classname": "SoundSynthesisTest",
+          "time": "0.043"
+        }
+      ]
+    },
+    {
+      "file": "proj2-extra-gradle\\build\\test-results\\test\\TEST-GuitarStringTest.xml",
+      "suite": {
+        "name": "GuitarStringTest",
+        "tests": "4",
+        "skipped": "0",
+        "failures": "0",
+        "errors": "0",
+        "timestamp": "2026-11-11T13:40:16.359Z",
+        "hostname": "runnervm7aw5e",
+        "time": "0.034"
+      },
+      "cases": [
+        {
+          "name": "tic() advances the simulation to a new sample",
+          "classname": "GuitarStringTest",
+          "time": "0.026"
+        },
+        {
+          "name": "buffer length follows Math.round(SR / frequency)",
+          "classname": "GuitarStringTest",
+          "time": "0.001"
+        },
+        {
+          "name": "tic() computes the Karplus-Strong average with decay",
+          "classname": "GuitarStringTest",
+          "time": "0.002"
+        },
+        {
+          "name": "sample() is 0 before plucking, nonzero after, and doesn't mutate",
+          "classname": "GuitarStringTest",
+          "time": "0.002"
+        }
+      ]
+    },
+    {
+      "file": "proj2-extra-gradle\\build\\test-results\\test\\TEST-SoundSynthesisTest.xml",
+      "suite": {
+        "name": "SoundSynthesisTest",
+        "tests": "4",
+        "skipped": "0",
+        "failures": "0",
+        "errors": "0",
+        "timestamp": "2026-11-11T13:40:16.398Z",
+        "hostname": "runnervm7aw5e",
+        "time": "0.239"
+      },
+      "cases": [
+        {
+          "name": "recurrenceAgainstIndependentArrayOracle()",
+          "classname": "SoundSynthesisTest",
+          "time": "0.021"
+        },
+        {
+          "name": "renderFirstNoteToPcmWave()",
+          "classname": "SoundSynthesisTest",
+          "time": "0.165"
+        },
+        {
+          "name": "keyboardKeysAndOverlappingVoices()",
+          "classname": "SoundSynthesisTest",
+          "time": "0.002"
+        },
+        {
+          "name": "matrixMouseClockScaleAndWrap()",
+          "classname": "SoundSynthesisTest",
+          "time": "0.049"
+        }
+      ]
+    }
+  ],
+  "audio": [
+    {
+      "file": "proj2-extra-maven\\audio\\first-note.wav",
+      "frames": 50000,
+      "sample_rate": 44100,
+      "channels": 1,
+      "bits": 16,
+      "sha256": "e7ff919c1aaf22df8fff04ac4c0ea084df10aa5aedcbb7e16f320b33fcb0e812"
+    },
+    {
+      "file": "proj2-extra-gradle\\audio\\first-note.wav",
+      "frames": 50000,
+      "sample_rate": 44100,
+      "channels": 1,
+      "bits": 16,
+      "sha256": "69c8466f5ba9fd654c8dc31efb92d10c922363622890b0c52f95819b95273a01"
+    }
+  ],
+  "scope_limits": [
+    "真实声卡听感与GUI键盘鼠标交互未验收",
+    "官方无autograder；可选其他乐器及多音序器未实现",
+    "仅GitHub Actions运行实验，本地未编译或测试"
+  ]
+}
