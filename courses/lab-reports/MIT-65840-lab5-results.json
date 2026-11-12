@@ -1,0 +1,374 @@
+{
+  "course": "MIT6.824",
+  "lab": "shardkv1-full-suite",
+  "commit": "f630bd0f773190bd460ed9f1975c4072b7e2b486",
+  "run_url": "https://github.com/edidada/mit-65840-labs-2026/actions/runs/43223042906",
+  "conclusion": "success",
+  "logs": {
+    "raft-regression-results\\raft.log": {
+      "tests": [
+        {
+          "result": "PASS",
+          "name": "TestInitialElection3A",
+          "seconds": 3.45
+        },
+        {
+          "result": "PASS",
+          "name": "TestReElection3A",
+          "seconds": 4.88
+        },
+        {
+          "result": "PASS",
+          "name": "TestManyElections3A",
+          "seconds": 6.4
+        },
+        {
+          "result": "PASS",
+          "name": "TestBasicAgree3B",
+          "seconds": 0.93
+        },
+        {
+          "result": "PASS",
+          "name": "TestRPCBytes3B",
+          "seconds": 1.85
+        },
+        {
+          "result": "PASS",
+          "name": "TestFollowerFailure3B",
+          "seconds": 4.83
+        },
+        {
+          "result": "PASS",
+          "name": "TestLeaderFailure3B",
+          "seconds": 5.14
+        },
+        {
+          "result": "PASS",
+          "name": "TestFailAgree3B",
+          "seconds": 3.9
+        },
+        {
+          "result": "PASS",
+          "name": "TestFailNoAgree3B",
+          "seconds": 3.78
+        },
+        {
+          "result": "PASS",
+          "name": "TestConcurrentStarts3B",
+          "seconds": 0.96
+        },
+        {
+          "result": "PASS",
+          "name": "TestRejoin3B",
+          "seconds": 6.34
+        },
+        {
+          "result": "PASS",
+          "name": "TestBackup3B",
+          "seconds": 18.94
+        },
+        {
+          "result": "PASS",
+          "name": "TestCount3B",
+          "seconds": 2.38
+        },
+        {
+          "result": "PASS",
+          "name": "TestPersist13C",
+          "seconds": 4.27
+        },
+        {
+          "result": "PASS",
+          "name": "TestPersist23C",
+          "seconds": 15.62
+        },
+        {
+          "result": "PASS",
+          "name": "TestPersist33C",
+          "seconds": 2.15
+        },
+        {
+          "result": "PASS",
+          "name": "TestFigure83C",
+          "seconds": 45.09
+        },
+        {
+          "result": "PASS",
+          "name": "TestUnreliableAgree3C",
+          "seconds": 3.11
+        },
+        {
+          "result": "PASS",
+          "name": "TestFigure8Unreliable3C",
+          "seconds": 45.45
+        },
+        {
+          "result": "PASS",
+          "name": "TestReliableChurn3C",
+          "seconds": 17.11
+        },
+        {
+          "result": "PASS",
+          "name": "TestUnreliableChurn3C",
+          "seconds": 17.2
+        },
+        {
+          "result": "PASS",
+          "name": "TestSnapshotBasic3D",
+          "seconds": 4.65
+        },
+        {
+          "result": "PASS",
+          "name": "TestSnapshotInstall3D",
+          "seconds": 39.23
+        },
+        {
+          "result": "PASS",
+          "name": "TestSnapshotInstallUnreliable3D",
+          "seconds": 48.39
+        },
+        {
+          "result": "PASS",
+          "name": "TestSnapshotInstallCrash3D",
+          "seconds": 32.38
+        },
+        {
+          "result": "PASS",
+          "name": "TestSnapshotInstallUnCrash3D",
+          "seconds": 38.13
+        },
+        {
+          "result": "PASS",
+          "name": "TestSnapshotAllCrash3D",
+          "seconds": 11.11
+        },
+        {
+          "result": "PASS",
+          "name": "TestSnapshotInit3D",
+          "seconds": 3.77
+        }
+      ],
+      "data_race": false,
+      "tail": "2026/11/12 13:06:40 [raft gm0 leader t3] N=[15 15 15] M=[14 14 14] LL=14 CI=14 LA=14 snap=9\n  ... Passed --  time  3.4s #peers 3 #RPCs    76 #Ops   14\n--- PASS: TestSnapshotInit3D (3.77s)\nPASS\nok  \t6.5840/raft1\t392.512s"
+    },
+    "rsm-regression-results\\rsm.log": {
+      "tests": [
+        {
+          "result": "PASS",
+          "name": "TestBasic4A",
+          "seconds": 1.71
+        },
+        {
+          "result": "PASS",
+          "name": "TestConcurrent4A",
+          "seconds": 0.68
+        },
+        {
+          "result": "PASS",
+          "name": "TestLeaderFailure4A",
+          "seconds": 1.41
+        },
+        {
+          "result": "PASS",
+          "name": "TestLeaderPartition4A",
+          "seconds": 2.11
+        },
+        {
+          "result": "PASS",
+          "name": "TestRestartReplay4A",
+          "seconds": 14.25
+        },
+        {
+          "result": "PASS",
+          "name": "TestShutdown4A",
+          "seconds": 10.36
+        },
+        {
+          "result": "PASS",
+          "name": "TestRestartSubmit4A",
+          "seconds": 25.44
+        },
+        {
+          "result": "PASS",
+          "name": "TestSnapshot4C",
+          "seconds": 1.78
+        }
+      ],
+      "data_race": false,
+      "tail": "2026/11/12 13:01:03 [rsm 2] apply feed gap 341.809349ms before idx=100\n  ... Passed --  time  1.5s #peers 3 #RPCs   220 #Ops  101\n--- PASS: TestSnapshot4C (1.78s)\nPASS\nok  \t6.5840/kvraft1/rsm\t58.748s"
+    },
+    "shardkv-results\\migration-regressions.log": {
+      "tests": [
+        {
+          "result": "PASS",
+          "name": "TestRetiredGroupCacheRefresh",
+          "seconds": 2.76
+        },
+        {
+          "result": "PASS",
+          "name": "TestMigrationReplayFences",
+          "seconds": 0.0
+        }
+      ],
+      "data_race": false,
+      "tail": "ok  \t6.5840/shardkv1\t3.775s\n=== RUN   TestMigrationReplayFences\n--- PASS: TestMigrationReplayFences (0.00s)\nPASS\nok  \t6.5840/shardkv1/shardgrp\t1.013s"
+    },
+    "shardkv-results\\progress-regression.log": {
+      "tests": [
+        {
+          "result": "PASS",
+          "name": "TestProgressJoin5A",
+          "seconds": 9.16
+        },
+        {
+          "result": "PASS",
+          "name": "TestProgressJoin5A",
+          "seconds": 8.66
+        },
+        {
+          "result": "PASS",
+          "name": "TestProgressJoin5A",
+          "seconds": 8.83
+        }
+      ],
+      "data_race": false,
+      "tail": "2026/11/12 13:00:37 [raft gg4 leader t1] N=[12 12 12] M=[11 11 11] LL=11 CI=11 LA=11 snap=0\n  ... Passed --  time  8.7s #peers 1 #RPCs  3096 #Ops 1016\n--- PASS: TestProgressJoin5A (8.83s)\nPASS\nok  \t6.5840/shardkv1\t27.664s"
+    },
+    "shardkv-results\\shardkv.log": {
+      "tests": [
+        {
+          "result": "PASS",
+          "name": "TestRetiredGroupCacheRefresh",
+          "seconds": 2.68
+        },
+        {
+          "result": "PASS",
+          "name": "TestInitQuery5A",
+          "seconds": 0.11
+        },
+        {
+          "result": "PASS",
+          "name": "TestStaticOneShardGroup5A",
+          "seconds": 2.54
+        },
+        {
+          "result": "PASS",
+          "name": "TestJoinBasic5A",
+          "seconds": 8.8
+        },
+        {
+          "result": "PASS",
+          "name": "TestDeleteBasic5A",
+          "seconds": 3.72
+        },
+        {
+          "result": "PASS",
+          "name": "TestJoinLeaveBasic5A",
+          "seconds": 10.17
+        },
+        {
+          "result": "PASS",
+          "name": "TestManyJoinLeaveReliable5A",
+          "seconds": 21.18
+        },
+        {
+          "result": "PASS",
+          "name": "TestManyJoinLeaveUnreliable5A",
+          "seconds": 50.44
+        },
+        {
+          "result": "PASS",
+          "name": "TestShutdown5A",
+          "seconds": 12.31
+        },
+        {
+          "result": "PASS",
+          "name": "TestProgressShutdown5A",
+          "seconds": 7.4
+        },
+        {
+          "result": "PASS",
+          "name": "TestProgressJoin5A",
+          "seconds": 11.79
+        },
+        {
+          "result": "PASS",
+          "name": "TestOneConcurrentClerkReliable5A",
+          "seconds": 20.54
+        },
+        {
+          "result": "PASS",
+          "name": "TestManyConcurrentClerkReliable5A",
+          "seconds": 27.84
+        },
+        {
+          "result": "PASS",
+          "name": "TestOneConcurrentClerkUnreliable5A",
+          "seconds": 32.22
+        },
+        {
+          "result": "PASS",
+          "name": "TestManyConcurrentClerkUnreliable5A",
+          "seconds": 46.63
+        },
+        {
+          "result": "PASS",
+          "name": "TestJoinLeave5B",
+          "seconds": 8.55
+        },
+        {
+          "result": "PASS",
+          "name": "TestRecoverCtrler5B",
+          "seconds": 35.65
+        },
+        {
+          "result": "PASS",
+          "name": "TestConcurrentReliable5C",
+          "seconds": 9.1
+        },
+        {
+          "result": "PASS",
+          "name": "TestAcquireLockConcurrentUnreliable5C",
+          "seconds": 21.2
+        },
+        {
+          "result": "PASS",
+          "name": "TestPartitionControllerJoin5C",
+          "seconds": 8.44
+        },
+        {
+          "result": "PASS",
+          "name": "TestPartitionRecoveryReliableNoClerk5C",
+          "seconds": 50.67
+        },
+        {
+          "result": "PASS",
+          "name": "TestPartitionRecoveryUnreliableNoClerk5C",
+          "seconds": 58.42
+        },
+        {
+          "result": "PASS",
+          "name": "TestPartitionRecoveryReliableClerks5C",
+          "seconds": 62.27
+        },
+        {
+          "result": "PASS",
+          "name": "TestPartitionRecoveryUnreliableClerks5C",
+          "seconds": 62.57
+        },
+        {
+          "result": "PASS",
+          "name": "TestBasic",
+          "seconds": 0.0
+        },
+        {
+          "result": "PASS",
+          "name": "TestMigrationReplayFences",
+          "seconds": 0.0
+        }
+      ],
+      "data_race": false,
+      "tail": "ok  \t6.5840/shardkv1/shardcfg\t1.013s\n=== RUN   TestMigrationReplayFences\n--- PASS: TestMigrationReplayFences (0.00s)\nPASS\nok  \t6.5840/shardkv1/shardgrp\t1.014s"
+    }
+  }
+}

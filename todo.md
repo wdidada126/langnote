@@ -1,5 +1,11 @@
 # CSDIY 全课程 Lab 长任务：跨电脑恢复 TODO
 
+## 最新恢复断点（2026-11-13）
+
+- MIT Lab5最终f630bd0f773190bd460ed9f1975c4072b7e2b486/run43223042906已completed/success，远端HEAD一致。下载日志已核对：原始Lab5 23/23（加缓存补充1及两个子包共26）、原始Raft28/28、原始RSM8/8、定向2项和原始进度race重复3次均通过，无DATA RACE。永久证据courses/lab-reports/MIT-65840-lab5-results.json。此前所有“f630bd0运行中”均是历史状态。
+- 下一项N2T Project12独立worktree D:/develops/git/github/verilog/nand2tetris-project12，edidada/project12，7c8679e8f9c88795daff17940da7141c5b3f3bf7已推送；远端run43330472023验收中。八个Jack OS类已实现，原Math/Memory/Array测试及其余模块/Pong编译工作流已建立。其余运行断言、回收压力、屏幕/键盘/Pong交互与等待计时尚待，不计完成；报告reports/project12.md。本地未编译/运行，无新增Python源码。官方main仍5bd2184edfd4945ff8a28eb0b237c12cdbe9e498。
+- Ruby和Java项目仍跳过；Jack不是Java，官方Java模拟器仅作验证工具。
+
 ## 最新用户范围调整（2026-11-12）
 
 ### 最新断点：Lab06最终提交已验收；MIT Lab5心跳竞争修复待验

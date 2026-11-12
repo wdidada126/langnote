@@ -3389,30 +3389,17 @@
           "evidence": "courses/lab-reports/MIT65840-kvraft4-results.json",
           "implementation_commit": "4c74676323fe64a0061107537b274cf6c1159260",
           "repository": "edidada/mit-65840-labs-2026"
-        }
-      ],
-      "pending_lab_results": [
-        {
-          "lab": "shardkv1-restart-regression",
-          "branch": "edidada/shardkv1",
-          "commit": "9787ed5ec4d0b67fe1d41087e44a34f5e76b58c7",
-          "run_url": "https://github.com/edidada/mit-65840-labs-2026/actions/runs/43019242390",
-          "report": "https://github.com/edidada/mit-65840-labs-2026/blob/9787ed5ec4d0b67fe1d41087e44a34f5e76b58c7/src/reports/shardkv-restart-fix.md",
-          "status": "原超时回归 TestJoinBasic5A 在 -race 下连续3次通过；Lab5其余22项尚未验收，不计入完整Lab完成数",
-          "repository": "edidada/mit-65840-labs-2026"
         },
         {
-          "lab": "shardkv1-full-suite-pending",
-          "repository": "edidada/mit-65840-labs-2026",
-          "branch": "edidada/shardkv1",
+          "lab": "shardkv1-full-suite",
           "commit": "f630bd0f773190bd460ed9f1975c4072b7e2b486",
           "run_url": "https://github.com/edidada/mit-65840-labs-2026/actions/runs/43223042906",
           "report": "https://github.com/edidada/mit-65840-labs-2026/blob/f630bd0f773190bd460ed9f1975c4072b7e2b486/src/reports/shardkv-full-suite-repair.md",
-          "status": "6272d41完整23项22通过，进度仅44次失败；f630bd0减少空闲心跳RPC竞争，原始Raft全套/RSM/三轮进度/完整Lab5远端验收中，不计完成",
-          "previous_failure_evidence": "courses/lab-reports/MIT-65840-lab5-43217604222-results.json",
-          "evidence": "courses/lab-reports/MIT-65840-lab5-43220118652-results.json"
+          "status": "最终SHA完整原始Lab5 23/23、Raft 28/28、RSM 8/8，迁移定向2及进度race重复3全通过，无DATA RACE；未修改原测试或阈值",
+          "evidence": "courses/lab-reports/MIT-65840-lab5-results.json"
         }
-      ]
+      ],
+      "pending_lab_results": []
     },
     {
       "id": "CS161",
