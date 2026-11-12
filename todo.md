@@ -2,6 +2,9 @@
 
 ## 最新恢复断点（2026-11-13）
 
+- Project12最新dd71a18f3f2b5092c811c7911fa6fbcc5b1fcad8/run https://github.com/edidada/nand2tetris-projects/actions/runs/43331496926 completed/success，远端HEAD一致。原始3项与26项跨模块断言通过，新增字符串32767/0/非数字截断、双向45度线、半径2实心圆、跨word白色清除。官方脚本参数上限导致首轮未运行，现拆为两张13列结果表，全部期望不变。永久partial证据已更新；完整官方图形/键盘输入/等待计时/Pong操作仍未验收，不计Project12完成。下方0328a0e为历史13项记录。
+
+
 - MIT Lab5最终f630bd0f773190bd460ed9f1975c4072b7e2b486/run43223042906已completed/success，远端HEAD一致。下载日志已核对：原始Lab5 23/23（加缓存补充1及两个子包共26）、原始Raft28/28、原始RSM8/8、定向2项和原始进度race重复3次均通过，无DATA RACE。永久证据courses/lab-reports/MIT-65840-lab5-results.json。此前所有“f630bd0运行中”均是历史状态。
 - N2T Project12独立worktree D:/develops/git/github/verilog/nand2tetris-project12，edidada/project12最终0328a0ef8dc80bc802c2cee37e3239a46d871f7e已推送，远端HEAD一致；run https://github.com/edidada/nand2tetris-projects/actions/runs/43331154700 completed/success。原始Math/Memory/Array测试3/3、完整八类加载的13项跨模块断言通过，全部模块示例/Pong编译通过。实现地址有序合并分配器、负数域除法/整数转换、屏幕掩码绘制、光标及键盘/Sys API，补齐starter留空A字形。本地未编译/运行，无新增Python文件；运行时从固定Project11 SHA取编译器。
 - 永久证据courses/lab-reports/N2T-project12-partial-results.json；报告实验分支reports/project12.md。仍需完成完整图形/字符串/输出显示、键盘按下释放/行编辑、Sys.wait实际计时、完整Pong操作，故只登记pending，不计Project12完成。早期运行缺Sys入口/依赖、脚本复制目录、比较表头、测试结果区与屏幕冲突、非法高位RAM均已按日志修复；最终四次比较全部success。
