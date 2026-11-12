@@ -2405,6 +2405,16 @@
           "report": "https://github.com/edidada/cs61c-fa26-labs/blob/b43a430dd09ef93161d4d5643b5dc389bfd1d704/reports/lab05.md",
           "status": "原始3/3轨迹、84门/MUX穷举、384旋转向量通过；保留引脚和原测试，符合组件限制。GUI手工操作/个人问卷/Gradescope仍待",
           "evidence": "courses/lab-reports/CS61C-lab05-results.json"
+        },
+        {
+          "lab": "lab06-public",
+          "repository": "edidada/cs61c-fa26-labs",
+          "branch": "edidada/lab06",
+          "commit": "0c9640e780b3fec5be9c8f88ac29cc156615e1c8",
+          "run_url": "https://github.com/edidada/cs61c-fa26-labs/actions/runs/43223058141",
+          "report": "https://github.com/edidada/cs61c-fa26-labs/blob/0c9640e780b3fec5be9c8f88ac29cc156615e1c8/reports/lab06.md",
+          "status": "原始4/4轨迹、8192 S立即数、1024 BrUn、270数字边界通过；保留原引脚和测试。GUI波形/人工探测、个人问卷、Gradescope仍待",
+          "evidence": "courses/lab-reports/CS61C-lab06-results.json"
         }
       ]
     },
@@ -3395,11 +3405,12 @@
           "lab": "shardkv1-full-suite-pending",
           "repository": "edidada/mit-65840-labs-2026",
           "branch": "edidada/shardkv1",
-          "commit": "6272d4198ee37f733330a7a5d90ad3830e11e581",
-          "run_url": "https://github.com/edidada/mit-65840-labs-2026/actions/runs/43220118652",
-          "report": "https://github.com/edidada/mit-65840-labs-2026/blob/6272d4198ee37f733330a7a5d90ad3830e11e581/src/reports/shardkv-full-suite-repair.md",
-          "status": "最新6272d41：原始RSM 8项、迁移两项定向、原TestProgressJoin5A带race连续3次均通过；完整23项仍运行中。旧候选22/23，不计完整Lab完成",
-          "previous_failure_evidence": "courses/lab-reports/MIT-65840-lab5-43217604222-results.json"
+          "commit": "f630bd0f773190bd460ed9f1975c4072b7e2b486",
+          "run_url": "https://github.com/edidada/mit-65840-labs-2026/actions/runs/43223042906",
+          "report": "https://github.com/edidada/mit-65840-labs-2026/blob/f630bd0f773190bd460ed9f1975c4072b7e2b486/src/reports/shardkv-full-suite-repair.md",
+          "status": "6272d41完整23项22通过，进度仅44次失败；f630bd0减少空闲心跳RPC竞争，原始Raft全套/RSM/三轮进度/完整Lab5远端验收中，不计完成",
+          "previous_failure_evidence": "courses/lab-reports/MIT-65840-lab5-43217604222-results.json",
+          "evidence": "courses/lab-reports/MIT-65840-lab5-43220118652-results.json"
         }
       ]
     },

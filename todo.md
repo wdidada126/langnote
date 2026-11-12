@@ -2,6 +2,14 @@
 
 ## 最新用户范围调整（2026-11-12）
 
+### 最新断点：Lab06最终提交已验收；MIT Lab5心跳竞争修复待验
+
+- CS61C Lab06独立edidada/lab06，首轮c2d31d6/run43222678219 success：全部原始4/4轨迹、8192 S立即数、1024 BrUn、270数字边界；全部原引脚和原驱动/参考未修改。本地未运行实验。报告补证据后的最终0c9640e780b3fec5be9c8f88ac29cc156615e1c8已推送，run https://github.com/edidada/cs61c-fa26-labs/actions/runs/43223058141 已completed/success，最终SHA与远端HEAD一致，全部上述测试再次通过；永久证据courses/lab-reports/CS61C-lab06-results.json。GUI波形手工操作/问卷/Gradescope未执行。
+- MIT Lab5旧6272d41/run43220118652现已completed/failure，原始23项22通过、仅TestProgressJoin5A读取44次未达100；三轮单项、RSM及补充项通过不能代替完整结果。永久逐项证据courses/lab-reports/MIT-65840-lab5-43220118652-results.json。
+- 最新f630bd0f773190bd460ed9f1975c4072b7e2b486/run https://github.com/edidada/mit-65840-labs-2026/actions/runs/43223042906 已确认in_progress：多组空闲心跳由25..49ms改为100..124ms，Start仍立即复制；原始测试和阈值未改。日志显示共享labgob锁57个goroutine等待，按竞争方向修复；新增原始Raft全套race回归，保留RSM/三轮进度/完整Lab5。必须等待真实终态，不能冒充通过。
+- langnote的edidada/csdiy-continue-20261111已是master祖先；merge已确认Already up to date，master与origin/master同步，未删除分支。
+
+
 ### MIT Lab5 已缩减至1项进度失败；新候选验收中（优先恢复点）
 
 - bcf2633/run43217604222完整日志现已下载并核对：23项原始Lab5测试22项通过，仅TestProgressJoin5A在原时间窗口内完成88次读取，未达到原测试阈值；无DATA RACE。新增缓存与迁移重放、shardcfg子包、原始RSM 8项均通过。永久逐项结果courses/lab-reports/MIT-65840-lab5-43217604222-results.json；仍不能计Lab5完成。
