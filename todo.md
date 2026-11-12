@@ -2,6 +2,10 @@
 
 ## 最新恢复断点（2026-11-13）
 
+- Project12最新5b04bad207a0726e28719a812703c25e94a45e22/run https://github.com/edidada/nand2tetris-projects/actions/runs/43332494335 completed/success且远端HEAD一致，原始3项/26断言及四项官方视觉/键盘场景仍通过。原始Pong源码未改，完整八类OS运行：初始球拍x246..296，左移214..264，再右移242..292；Esc显示Game Over。独立长跑场景接球后Score:1，随后漏球自然Game Over；已查看初始/退出/得分图。所有五张Pong PNG和日志已永久归档partial JSON。
+- 剩余Project12验收为真实键盘GUI操作与Sys.wait(2000)实际计时。脚本RAM按键不能冒充物理GUI输入；VM无墙钟接口，当前忙等待耗时依赖工具速度，不因Pong使用wait(50)就算2秒校准通过。下一步调查官方工具的真实时间/速度设置并执行SysTest，不改测试阈值、不把步数当毫秒。下方“Pong待运行”为历史断点。
+
+
 - Project12最新e618e70a9a12a91977f6410219d221f804abc686/run https://github.com/edidada/nand2tetris-projects/actions/runs/43331964615 completed/success且远端HEAD一致。原始3项和26项回归仍通过；原Screen/Output/String Main未修改，完整运行并导出8192个screen word及PNG，已查看房屋太阳/字符集/字符串显示；String原12行有像素字体解码断言。
 - 原KeyboardTest通过RAM[24576]脚本输入PageDown、3、含退格纠错的JACK及-32123，按下释放均模拟；四阶段ok，最终Test completed successfully，像素解码断言和图片查看均确认。首次断言发现提示尚未结束就发下一键，已增加步数间隔，不能把旧非空屏success当键盘验收。最终四张PNG永久保存在courses/lab-reports/N2T-project12-*.png，partial JSON已更新。
 - Project12仍未完成：真实键盘GUI操作、Sys.wait实际计时、完整Pong运行/操作待验；下一步优先补这三项。项目分支报告对视觉新增脚本有说明，最新键盘脚本细节和验收以本断点及JSON为准。本地未编译/运行实验。
