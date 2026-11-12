@@ -2,6 +2,11 @@
 
 ## 最新用户范围调整（2026-11-12）
 
+### MIT Lab5 已缩减至1项进度失败；新候选验收中（优先恢复点）
+
+- bcf2633/run43217604222完整日志现已下载并核对：23项原始Lab5测试22项通过，仅TestProgressJoin5A在原时间窗口内完成88次读取，未达到原测试阈值；无DATA RACE。新增缓存与迁移重放、shardcfg子包、原始RSM 8项均通过。永久逐项结果courses/lab-reports/MIT-65840-lab5-43217604222-results.json；仍不能计Lab5完成。
+- 最新候选6272d4198ee37f733330a7a5d90ad3830e11e581已推送，https://github.com/edidada/mit-65840-labs-2026/actions/runs/43220118652 正在运行。将RSM与分片服务热路径逐请求日志改为MIT65840_TRACE_REQUESTS=1显式启用，保留慢操作/异常日志；不改原测试、时间阈值或共识/状态机语义。工作流先带race重复原TestProgressJoin5A三次，再完整跑23项。先跟踪同一run，不重复启动。
+
 ### CS61C Lab05 公开CLI验收成功；MIT Lab5已失败待诊断（2026-11-12）
 
 - 独立worktree D:/develops/git/github/c/cs61c-lab05，edidada/lab05最终b43a430dd09ef93161d4d5643b5dc389bfd1d704已推送；https://github.com/edidada/cs61c-fa26-labs/actions/runs/43219378090 completed/success且远端HEAD一致。官方main基线ae05a0313aad04ed688bb4fbd1aa7df3b8b38132。

@@ -1,0 +1,144 @@
+{
+  "repository": "edidada/mit-65840-labs-2026",
+  "branch": "edidada/shardkv1",
+  "commit": "bcf2633a87ecdd39726dbd3b62d69b2f05a76356",
+  "run_url": "https://github.com/edidada/mit-65840-labs-2026/actions/runs/43217604222",
+  "conclusion": "failure",
+  "official_tests": [
+    {
+      "test": "TestInitQuery5A",
+      "conclusion": "PASS",
+      "seconds": 0.11
+    },
+    {
+      "test": "TestStaticOneShardGroup5A",
+      "conclusion": "PASS",
+      "seconds": 2.11
+    },
+    {
+      "test": "TestJoinBasic5A",
+      "conclusion": "PASS",
+      "seconds": 7.99
+    },
+    {
+      "test": "TestDeleteBasic5A",
+      "conclusion": "PASS",
+      "seconds": 2.99
+    },
+    {
+      "test": "TestJoinLeaveBasic5A",
+      "conclusion": "PASS",
+      "seconds": 9.17
+    },
+    {
+      "test": "TestManyJoinLeaveReliable5A",
+      "conclusion": "PASS",
+      "seconds": 29.17
+    },
+    {
+      "test": "TestManyJoinLeaveUnreliable5A",
+      "conclusion": "PASS",
+      "seconds": 76.66
+    },
+    {
+      "test": "TestShutdown5A",
+      "conclusion": "PASS",
+      "seconds": 15.79
+    },
+    {
+      "test": "TestProgressShutdown5A",
+      "conclusion": "PASS",
+      "seconds": 9.38
+    },
+    {
+      "test": "TestProgressJoin5A",
+      "conclusion": "FAIL",
+      "seconds": 13.68
+    },
+    {
+      "test": "TestOneConcurrentClerkReliable5A",
+      "conclusion": "PASS",
+      "seconds": 22.59
+    },
+    {
+      "test": "TestManyConcurrentClerkReliable5A",
+      "conclusion": "PASS",
+      "seconds": 46.19
+    },
+    {
+      "test": "TestOneConcurrentClerkUnreliable5A",
+      "conclusion": "PASS",
+      "seconds": 41.64
+    },
+    {
+      "test": "TestManyConcurrentClerkUnreliable5A",
+      "conclusion": "PASS",
+      "seconds": 73.6
+    },
+    {
+      "test": "TestJoinLeave5B",
+      "conclusion": "PASS",
+      "seconds": 10.42
+    },
+    {
+      "test": "TestRecoverCtrler5B",
+      "conclusion": "PASS",
+      "seconds": 50.28
+    },
+    {
+      "test": "TestConcurrentReliable5C",
+      "conclusion": "PASS",
+      "seconds": 12.1
+    },
+    {
+      "test": "TestAcquireLockConcurrentUnreliable5C",
+      "conclusion": "PASS",
+      "seconds": 29.45
+    },
+    {
+      "test": "TestPartitionControllerJoin5C",
+      "conclusion": "PASS",
+      "seconds": 11.87
+    },
+    {
+      "test": "TestPartitionRecoveryReliableNoClerk5C",
+      "conclusion": "PASS",
+      "seconds": 63.33
+    },
+    {
+      "test": "TestPartitionRecoveryUnreliableNoClerk5C",
+      "conclusion": "PASS",
+      "seconds": 68.29
+    },
+    {
+      "test": "TestPartitionRecoveryReliableClerks5C",
+      "conclusion": "PASS",
+      "seconds": 70.32
+    },
+    {
+      "test": "TestPartitionRecoveryUnreliableClerks5C",
+      "conclusion": "PASS",
+      "seconds": 65.52
+    }
+  ],
+  "supplemental_and_subpackages": [
+    {
+      "test": "TestRetiredGroupCacheRefresh",
+      "conclusion": "PASS",
+      "seconds": 2.39
+    },
+    {
+      "test": "TestBasic",
+      "conclusion": "PASS",
+      "seconds": 0.0
+    },
+    {
+      "test": "TestMigrationReplayFences",
+      "conclusion": "PASS",
+      "seconds": 0.0
+    }
+  ],
+  "failure": "TestProgressJoin5A: 88 gets in the original bounded window; expected more than 100",
+  "rsm_original_passed": 8,
+  "race_reported": false
+}
