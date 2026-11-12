@@ -2,6 +2,13 @@
 
 ## 最新用户范围调整（2026-11-12）
 
+### MIT Lab5 全套修复已推送，远程验收中（2026-11-12）
+
+- 当前分支edidada/shardkv1，最终候选d28cfc40a0f20c97afc473dec553e397592b8f03；完整Lab5加RSM回归运行 https://github.com/edidada/mit-65840-labs-2026/actions/runs/43214985370 ，原始Lab4回归 https://github.com/edidada/mit-65840-labs-2026/actions/runs/43214988870 。已确认运行中，不是成功结论，恢复时跟踪同一run，不因观察超时重复启动。
+- 修复非leader等待、配置每请求查询、重复Install覆盖写入、Delete墓碑、NEXT槽并发CAS/清理、已删除源的空安装、Put跨迁移不确定性。保留原始测试，补充TestMigrationReplayFences；Submit保留4A等待契约，800ms仅用于分片RPC的SubmitWithTimeout。
+- 本地只执行gofmt和diff检查，未编译/运行实验。报告src/reports/shardkv-full-suite-repair.md。旧失败run43037644145的23项精确统计为11通过、12失败（另shardcfg子包1通过），永久证据courses/lab-reports/MIT-65840-lab5-failed-43037644145.json。
+- aeef6d1的run43214711215已确认RSM job成功，不能替代最终HEAD完整验收。中间候选运行有主动取消记录；b5cd88e的RSM job首次缺rsm1d构建已修正，取消/中间通过都不计Lab5验收。
+
 - 暂时忽略所有 Ruby、Java 项目，继续其他语言项目；此前仅排除 cs61b-fa26 的规则扩展到全部 Java 项目。保留已有代码、报告与结果，直到用户明确取消排除。
 - 本地仍不编译、不运行实验，使用 GitHub Actions 构建与验收。
 
@@ -10,7 +17,7 @@
 - 最终分支 edidada/lab02，提交 c1bb91605165062cdd64dc64285659b263e9b4c9；https://github.com/edidada/cs61c-fa26-labs/actions/runs/43123229447 completed/success，远端HEAD与run.headSha一致。
 - 官方Ubuntu归档DNS失败使用已解析的官方A记录与curl --resolve，保留TLS验证，安装与runner libc6匹配的调试符号。修正ex2局部变量作用域、ex3数字范围断点条件，以及ex5实际空指针写入位置ben第15行（旧记录16错误）。
 - 工件已下载并检查：原始驱动、10组vector等式、密码边界及30000步差分、9次Valgrind零错误、GDB ex2/ex3/ex5全部通过；永久证据courses/lab-reports/CS61C-lab02-results.json。Hive、个人问卷、Gradescope和人工CGDB仍未完成，不冒充校内完整验收。
-- MIT Lab5旧run43037644145实际终态failure，已下载D:/temp/shardkv-43037644145；23项中13项失败（不可靠迁移、progress、恢复及分区等），仍待修复，不再按运行中处理。
+- MIT Lab5旧run43037644145实际终态failure，已下载D:/temp/shardkv-43037644145；23项中12项失败（不可靠迁移、progress、恢复及分区等），仍待修复，不再按运行中处理。
 
 ## 最新恢复断点（2026-11-11；优先于下方历史快照）
 

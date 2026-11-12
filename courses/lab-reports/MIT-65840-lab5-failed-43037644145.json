@@ -1,0 +1,131 @@
+{
+  "repository": "edidada/mit-65840-labs-2026",
+  "branch": "edidada/shardkv1",
+  "commit": "286740018cbc352899d420663dbbeb16339577ee",
+  "run_url": "https://github.com/edidada/mit-65840-labs-2026/actions/runs/43037644145",
+  "conclusion": "failure",
+  "official_lab5_tests": [
+    {
+      "test": "TestInitQuery5A",
+      "conclusion": "PASS",
+      "seconds": 0.11
+    },
+    {
+      "test": "TestStaticOneShardGroup5A",
+      "conclusion": "PASS",
+      "seconds": 2.74
+    },
+    {
+      "test": "TestJoinBasic5A",
+      "conclusion": "PASS",
+      "seconds": 8.83
+    },
+    {
+      "test": "TestDeleteBasic5A",
+      "conclusion": "PASS",
+      "seconds": 3.95
+    },
+    {
+      "test": "TestJoinLeaveBasic5A",
+      "conclusion": "PASS",
+      "seconds": 9.85
+    },
+    {
+      "test": "TestManyJoinLeaveReliable5A",
+      "conclusion": "PASS",
+      "seconds": 52.27
+    },
+    {
+      "test": "TestManyJoinLeaveUnreliable5A",
+      "conclusion": "FAIL",
+      "seconds": 200.24
+    },
+    {
+      "test": "TestShutdown5A",
+      "conclusion": "PASS",
+      "seconds": 34.57
+    },
+    {
+      "test": "TestProgressShutdown5A",
+      "conclusion": "FAIL",
+      "seconds": 32.41
+    },
+    {
+      "test": "TestProgressJoin5A",
+      "conclusion": "FAIL",
+      "seconds": 23.06
+    },
+    {
+      "test": "TestOneConcurrentClerkReliable5A",
+      "conclusion": "PASS",
+      "seconds": 30.6
+    },
+    {
+      "test": "TestManyConcurrentClerkReliable5A",
+      "conclusion": "PASS",
+      "seconds": 85.46
+    },
+    {
+      "test": "TestOneConcurrentClerkUnreliable5A",
+      "conclusion": "PASS",
+      "seconds": 91.15
+    },
+    {
+      "test": "TestManyConcurrentClerkUnreliable5A",
+      "conclusion": "FAIL",
+      "seconds": 123.54
+    },
+    {
+      "test": "TestJoinLeave5B",
+      "conclusion": "FAIL",
+      "seconds": 11.13
+    },
+    {
+      "test": "TestRecoverCtrler5B",
+      "conclusion": "FAIL",
+      "seconds": 124.14
+    },
+    {
+      "test": "TestConcurrentReliable5C",
+      "conclusion": "PASS",
+      "seconds": 89.08
+    },
+    {
+      "test": "TestAcquireLockConcurrentUnreliable5C",
+      "conclusion": "FAIL",
+      "seconds": 146.68
+    },
+    {
+      "test": "TestPartitionControllerJoin5C",
+      "conclusion": "FAIL",
+      "seconds": 44.65
+    },
+    {
+      "test": "TestPartitionRecoveryReliableNoClerk5C",
+      "conclusion": "FAIL",
+      "seconds": 255.69
+    },
+    {
+      "test": "TestPartitionRecoveryUnreliableNoClerk5C",
+      "conclusion": "FAIL",
+      "seconds": 310.2
+    },
+    {
+      "test": "TestPartitionRecoveryReliableClerks5C",
+      "conclusion": "FAIL",
+      "seconds": 153.0
+    },
+    {
+      "test": "TestPartitionRecoveryUnreliableClerks5C",
+      "conclusion": "FAIL",
+      "seconds": 194.87
+    }
+  ],
+  "subpackages": [
+    {
+      "test": "TestBasic",
+      "conclusion": "PASS",
+      "seconds": 0.0
+    }
+  ]
+}
