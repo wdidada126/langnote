@@ -2,6 +2,11 @@
 
 ## 最新恢复断点（2026-11-13）
 
+- Project12最新7219efcc3d1b5335236e19b7db03b3008aba28f3/run https://github.com/edidada/nand2tetris-projects/actions/runs/43332836696 completed/success，远端HEAD一致。保留所有原测试/26断言/视觉/键盘/Pong回归；新增scripts/measure_project12_wait.sh，复用官方CPU直接执行当前Jack Sys.vm，计时前后marker，不调用内置Sys.wait、不人为降速。本地仍未编译运行。
+- 实测wait(0/100/1000/2000)墙钟0.111/16.061/97.677/94.838ms，VM步数1000/182000/1817000/3633000；JIT影响单次墙钟，等待步数递增，但绝不能据此验收2秒。工具内置Sys.java使用Thread.sleep，加载本项目Sys.vm后则是纯Jack忙等待。结果永久存partial JSON.wait_measurement，CI成功只表示探针与回归完成，不表示计时达标。
+- 剩余工作：通过官方GUI事件路径输入（可自动化，不必硬造“只能真人物理键盘”门槛），核对官方正常速度设置下SysTest两秒等待并处理校准问题；不要用headless随runner改忙循环常数冒充跨平台毫秒保证。当前Project12保持pending。下方旧SHA/计时待调查为历史断点。
+
+
 - Project12最新5b04bad207a0726e28719a812703c25e94a45e22/run https://github.com/edidada/nand2tetris-projects/actions/runs/43332494335 completed/success且远端HEAD一致，原始3项/26断言及四项官方视觉/键盘场景仍通过。原始Pong源码未改，完整八类OS运行：初始球拍x246..296，左移214..264，再右移242..292；Esc显示Game Over。独立长跑场景接球后Score:1，随后漏球自然Game Over；已查看初始/退出/得分图。所有五张Pong PNG和日志已永久归档partial JSON。
 - 剩余Project12验收为真实键盘GUI操作与Sys.wait(2000)实际计时。脚本RAM按键不能冒充物理GUI输入；VM无墙钟接口，当前忙等待耗时依赖工具速度，不因Pong使用wait(50)就算2秒校准通过。下一步调查官方工具的真实时间/速度设置并执行SysTest，不改测试阈值、不把步数当毫秒。下方“Pong待运行”为历史断点。
 

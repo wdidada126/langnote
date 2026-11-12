@@ -1,8 +1,8 @@
 {
   "course": "N2T",
   "lab": "project12-partial",
-  "commit": "5b04bad207a0726e28719a812703c25e94a45e22",
-  "run_url": "https://github.com/edidada/nand2tetris-projects/actions/runs/43332494335",
+  "commit": "7219efcc3d1b5335236e19b7db03b3008aba28f3",
+  "run_url": "https://github.com/edidada/nand2tetris-projects/actions/runs/43332836696",
   "conclusion": "success",
   "scope": "original Math/Memory/Array tests; 26 cross-module assertions; original Screen/Output/String visual examples executed; original KeyboardTest all four stages with scripted press/release/backspace/enter events; original Pong startup/left/right/Esc and successful paddle collision (Score: 1) executed",
   "integration_values": [
@@ -34,8 +34,8 @@
     0
   ],
   "limits": [
-    "Real keyboard GUI input not performed",
-    "Sys.wait real timing pending"
+    "GUI key event path pending; direct memory-mapped scripted input passed",
+    "Sys.wait real-time acceptance not passed: headless wait(2000) measured 94.838ms, JIT/platform-dependent"
   ],
   "logs": {
     "ArrayTest.log": "End of script - Comparison ended successfully\n",
@@ -65,7 +65,8 @@
     "PongLeft-screen.txt": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n                                    ?\n\n\n\n\n                          ????????\n????????????????????????????????????????????????????????????????\nScore: 0\u0000\n",
     "PongRight-screen.bat.txt": "[242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292]",
     "PongRight-screen.log": "End of script\n",
-    "PongRight-screen.txt": "\n\n\n\n\n\n\n\n\n\n\n                                       ?\n                                       ?\n\n\n\n\n\n\n\n                              ???????\n????????????????????????????????????????????????????????????????\nScore: 0\u0000\n"
+    "PongRight-screen.txt": "\n\n\n\n\n\n\n\n\n\n\n                                       ?\n                                       ?\n\n\n\n\n\n\n\n                              ???????\n????????????????????????????????????????????????????????????????\nScore: 0\u0000\n",
+    "wait-measurement.log": "Nov 12, 2026 11:55:44 PM java.util.prefs.FileSystemPreferences$1 run\nINFO: Created user preferences directory.\nWAIT requested=0 elapsed_ms=0.111 steps=1000\nWAIT requested=100 elapsed_ms=16.061 steps=182000\nWAIT requested=1000 elapsed_ms=97.677 steps=1817000\nWAIT requested=2000 elapsed_ms=94.838 steps=3633000\n"
   },
   "screenshots": [
     "courses/lab-reports/N2T-project12-Screen.png",
@@ -77,5 +78,35 @@
     "courses/lab-reports/N2T-project12-PongRight.png",
     "courses/lab-reports/N2T-project12-PongExit.png",
     "courses/lab-reports/N2T-project12-PongBounce.png"
-  ]
+  ],
+  "wait_measurement": {
+    "mode": "headless direct official CPU, current Jack Sys.vm; no built-in sleep or artificial throttling",
+    "measurements": [
+      {
+        "requested_ms": 0,
+        "elapsed_ms": 0.111,
+        "steps": 1000,
+        "within_25_percent_wall_time": null
+      },
+      {
+        "requested_ms": 100,
+        "elapsed_ms": 16.061,
+        "steps": 182000,
+        "within_25_percent_wall_time": false
+      },
+      {
+        "requested_ms": 1000,
+        "elapsed_ms": 97.677,
+        "steps": 1817000,
+        "within_25_percent_wall_time": false
+      },
+      {
+        "requested_ms": 2000,
+        "elapsed_ms": 94.838,
+        "steps": 3633000,
+        "within_25_percent_wall_time": false
+      }
+    ],
+    "note": "Measured observations; this does not certify GUI normal-speed timing."
+  }
 }
