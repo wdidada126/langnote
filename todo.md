@@ -2,6 +2,12 @@
 
 ## 最新用户范围调整（2026-11-12）
 
+### MIT Lab5 当前唯一验收候选与运行（优先于下方旧候选）
+
+- 最新候选bcf2633a87ecdd39726dbd3b62d69b2f05a76356已推送；完整运行 https://github.com/edidada/mit-65840-labs-2026/actions/runs/43217604222 最新确认in_progress，原始RSM回归8/8 success，定向TestRetiredGroupCacheRefresh与TestMigrationReplayFences步骤success，正在运行完整23项及补充项/子包。不要重复启动，不计完成。
+- 新修复：分片组退出后客户端缓存无ErrWrongGroup可接收，因此每轮最多试完全部服务器，顶层重新查配置且保留Put不确定性；Freeze/Install/Delete同样按轮返回，控制器重试前核对NEXT是否仍匹配，避免旧迁移无限追踪已退出组。原始测试未修改。
+- d28cfc4/run43214985370与18bdf66/run43217555789已因新代码取代而主动取消；不是终态通过或失败，不能用其旧“运行中”断点恢复。Lab4回归run43214988870只对应d28cfc4，其RSM实现与最新一致，但不冒充新SHA运行。最新候选的RSM日志及运行快照保存courses/lab-reports/MIT-65840-lab5-repair-pending.json，完整Lab5未验收。
+
 ### CS61C Lab04 公开CLI验证已完成；MIT Lab5仍在运行（2026-11-12）
 
 - 继续暂时跳过全部Ruby、Java项目；Lab04是RISC-V实验，Java仅作官方Venus模拟器运行时。本地未编译/运行实验。
