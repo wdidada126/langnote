@@ -2,6 +2,15 @@
 
 ## 最新用户范围调整（2026-11-12）
 
+### CS61C Lab04 公开CLI验证已完成；MIT Lab5仍在运行（2026-11-12）
+
+- 继续暂时跳过全部Ruby、Java项目；Lab04是RISC-V实验，Java仅作官方Venus模拟器运行时。本地未编译/运行实验。
+- 官方最新main仍ae05a0313aad04ed688bb4fbd1aa7df3b8b38132。独立worktree D:/develops/git/github/c/cs61c-lab04，edidada/lab04最终c3cfa90fbd72fa63492db1839cfabe9c4a91e941已推送；https://github.com/edidada/cs61c-fa26-labs/actions/runs/43216820951 completed/success且远端SHA一致。
+- ex1修复pow/helper_fn的s0保存恢复、inc_arr的ra/s0/s1和跨调用t0；ex2/ex3仅新增行完成递归保存恢复，保留原始驱动与测试。独立lab04.yml与scripts/verify_lab04.sh；原始ex1退出255，原始ex2/ex3限时退出124；修复后三驱动、16组递归边界、4组寄存器/sp/空数组/溢出哨兵全部通过，CC零警告。首轮4c3374f/run43216644812因哨兵结果与CC提示同行的检查失败，已补换行并增加递归.globl检查；不混用旧失败或中间SHA。
+- 永久证据courses/lab-reports/CS61C-lab04-results.json，报告实验分支reports/lab04.md。CLI不代替网页挂载/手工交互、个人反馈问卷或Gradescope，仍不算全部校内环节完成。
+- MIT Lab5候选d28cfc4/run43214985370最新确认in_progress，继续同一run；最终SHA的原始RSM 8/8和Lab4回归run43214988870已success。Lab4日志下载有EOF/超时，不能用下载故障推翻已确认的CI状态，也不据此宣称Lab5通过。
+- CS144旧运行43017689098已重跑一次，仍因账户付款/额度限制在job启动前失败，未执行实验；不得修改账户/付款设置，不重复重试。
+
 ### MIT Lab5 全套修复已推送，远程验收中（2026-11-12）
 
 - 当前分支edidada/shardkv1，最终候选d28cfc40a0f20c97afc473dec553e397592b8f03；完整Lab5加RSM回归运行 https://github.com/edidada/mit-65840-labs-2026/actions/runs/43214985370 ，原始Lab4回归 https://github.com/edidada/mit-65840-labs-2026/actions/runs/43214988870 。已确认运行中，不是成功结论，恢复时跟踪同一run，不因观察超时重复启动。
