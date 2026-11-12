@@ -1,10 +1,10 @@
 {
   "course": "N2T",
   "lab": "project12-partial",
-  "commit": "dd71a18f3f2b5092c811c7911fa6fbcc5b1fcad8",
-  "run_url": "https://github.com/edidada/nand2tetris-projects/actions/runs/43331496926",
+  "commit": "e618e70a9a12a91977f6410219d221f804abc686",
+  "run_url": "https://github.com/edidada/nand2tetris-projects/actions/runs/43331964615",
   "conclusion": "success",
-  "scope": "original Math/Memory/Array tests; eight OS classes and supplied programs/Pong compile; 26 cross-module runtime assertions",
+  "scope": "original Math/Memory/Array tests; 26 cross-module assertions; original Screen/Output/String visual examples executed; original KeyboardTest all four stages with scripted press/release/backspace/enter events",
   "integration_values": [
     -16384,
     -32767,
@@ -34,17 +34,28 @@
     0
   ],
   "limits": [
-    "Full Screen/String/Output visual scenarios pending",
-    "Keyboard press/release/readLine interaction pending",
-    "Sys.wait timing pending",
+    "Real keyboard GUI input not performed",
+    "Sys.wait real timing pending",
     "Full Pong gameplay pending"
   ],
   "logs": {
     "ArrayTest.log": "End of script - Comparison ended successfully\n",
     "Integration.log": "End of script - Comparison ended successfully\n",
-    "Integration0.out": "|RAM[8000|RAM[8001|RAM[8002|RAM[8003|RAM[8004|RAM[8005|RAM[8006|RAM[8007|RAM[8008|RAM[8009|RAM[8010|RAM[8011|RAM[8012|\n| -16384 | -32767 |    181 |      6 | -32768 |  12345 | -32768 |      0 | -32768 |      1 |  16140 |      0 |    777 |\n",
-    "Integration13.out": "|RAM[8013|RAM[8014|RAM[8015|RAM[8016|RAM[8017|RAM[8018|RAM[8019|RAM[8020|RAM[8021|RAM[8022|RAM[8023|RAM[8024|RAM[8025|\n|  32767 |      1 |     48 |    -12 |      1 | -32768 | -32767 | -32767 |      1 | -16384 |      7 |      0 |      0 |\n",
+    "Keyboard-screen.log": "End of script\n",
+    "Keyboard-screen.txt": "keyPressed test:\nPlease press the 'Page Down' key\nok\nreadChar test:\n(Verify that the pressed character is echoed to the screen)\nPlease press the number '3': 3\nok\nreadLine test:\n(Verify echo and usage of 'backspace')\nPlease type 'JACK' and press enter: JACK\nok\nreadInt test:\n(Verify echo and usage of 'backspace')\nPlease type '-32123' and press enter: -32123\nok\n\nTest completed successfully\u0000\n\n\n\n\n\n\n",
     "MathTest.log": "End of script - Comparison ended successfully\n",
-    "MemoryTest.log": "End of script - Comparison ended successfully\n"
-  }
+    "MemoryTest.log": "End of script - Comparison ended successfully\n",
+    "Output-screen.log": "End of script\n",
+    "Output-screen.txt": "A                                                              B\n\n0123456789\nABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijklmnopqrstuvwxyz\n!#$%&'()*+,-./:;<=>?@[\\]^_`{|}~\"\n-12346789\u0000\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nC                                                              D\n",
+    "Screen-screen.log": "End of script\n",
+    "Screen-screen.txt": "\u0000                ?\n            ?    ?    ?\n             ?? ??? ???\n              ???????                    ????\n             ?????????                  ??  ???\n          ???????????????             ???     ??\n             ?????????               ??        ???\n              ???????              ??            ??\n             ?? ??? ???            ?????????????????\n            ?    ?    ?            ?????????????????\n                 ?                 ?????????????????\n                                   ??    ???    ????\n                                   ??    ???    ????\n                                   ?????????    ????\n                                   ?????????    ????\n                                   ???????????  ????\n                                   ?????????    ????\n                                   ?????????    ????\n                                   ?????????    ????\n                                   ?????????    ????\n????????????????????????????????????????????????????????????????\n\n\n",
+    "String-screen.log": "End of script\n",
+    "String-screen.txt": "new,appendChar: abcde\nsetInt: 12345\nsetInt: -32767\nlength: 5\ncharAt[2]: 99\nsetCharAt(2,'-'): ab-de\neraseLastChar: ab-d\nintValue: 456\nintValue: -32123\nbackSpace: 129\ndoubleQuote: 34\nnewLine: 128\n\u0000\n\n\n\n\n\n\n\n\n\n\n"
+  },
+  "screenshots": [
+    "courses/lab-reports/N2T-project12-Screen.png",
+    "courses/lab-reports/N2T-project12-Output.png",
+    "courses/lab-reports/N2T-project12-String.png",
+    "courses/lab-reports/N2T-project12-Keyboard.png"
+  ]
 }
