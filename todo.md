@@ -2,6 +2,13 @@
 
 ## 最新用户范围调整（2026-11-12）
 
+### CS61C Lab05 公开CLI验收成功；MIT Lab5已失败待诊断（2026-11-12）
+
+- 独立worktree D:/develops/git/github/c/cs61c-lab05，edidada/lab05最终b43a430dd09ef93161d4d5643b5dc389bfd1d704已推送；https://github.com/edidada/cs61c-fa26-labs/actions/runs/43219378090 completed/success且远端HEAD一致。官方main基线ae05a0313aad04ed688bb4fbd1aa7df3b8b38132。
+- ex2仅AND/OR/NOT实现NAND/NOR/XOR/MUX2/MUX4；ex3为8位上升沿加法计数；ex4为splitter位重排rot1/2/4/8加4级MUX，无Shifter或时序元件。静态逐一比较所有原始引脚属性/位置和子电路名称均保留。原始驱动/hash/测试/reference未修改；三原始轨迹3/3、门/MUX穷举84、旋转向量384全部通过。独立lab05.yml调用scripts/verify_lab05.sh；Logisim官方sp26工具SHA256=8a963b4031c681f9945fb90f5a4c5506d6973dadb46844c44deca204258238df。
+- 首轮c93818b/run43219113256三原始轨迹已通过，但脚本把Failed: 0与无障碍总线警告误认失败；改为核对精确向量通过数量，最终全过。永久证据courses/lab-reports/CS61C-lab05-results.json，报告实验分支reports/lab05.md；GUI手工连线/Poke/Tick、个人问卷和Gradescope未执行，不冒充全部课堂验收。本地未编译/运行实验，Java只作官方电路模拟器运行时。
+- MIT Lab5 run43217604222现在已completed/failure（shardkv job131180710306），RSM job131180710084 success；此前“仍在运行”全部失效。正在下载完整工件到D:/temp/shardkv-43217604222，先按真实失败诊断，不重复启动或冒充成功。
+
 ### MIT Lab5 当前唯一验收候选与运行（优先于下方旧候选）
 
 - 最新候选bcf2633a87ecdd39726dbd3b62d69b2f05a76356已推送；完整运行 https://github.com/edidada/mit-65840-labs-2026/actions/runs/43217604222 最新确认in_progress，原始RSM回归8/8 success，定向TestRetiredGroupCacheRefresh与TestMigrationReplayFences步骤success，正在运行完整23项及补充项/子包。不要重复启动，不计完成。
