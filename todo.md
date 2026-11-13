@@ -2,6 +2,11 @@
 
 ## 最新恢复断点（2026-11-14）
 
+- CSAPP Proxy Lab公开验收完成：最终19e69b9bb229ee4da8495ea4cf796f6d5a37a261，edidada/proxylab，run https://github.com/edidada/csapp-student-handouts/actions/runs/43467962135 completed/success且远端HEAD一致。原driver Basic40/Concurrency15/Cache15=70/70；普通及ASan/UBSan各18组独立检查通过：二进制/头/默认80/异常恢复、32并发阻塞隔离、96缓存并发读、102400边界/1049000容量/LRU、header与origin-port key隔离、私密/截断绕过、40RST及500请求FD/线程恢复、origin离线命中。永久JSON/日志/哈希在courses/lab-reports/CSAPP-proxylab-results.json及CSAPP-proxylab-evidence，中文报告在实验分支。
+- 实现detached线程、非致命RIO、rwlock多读者复制后释放再写socket、原子时间近似LRU与并发miss去重；原driver/Tiny/csapp/Makefile不改，已有nop-server.py只换Python3解释器。清NO_PROXY防curl绕过；默认80测试仅GitHub临时runner上单次sudo origin helper，proxy普通用户，不改权限设置。旧库额外警告分开编译，新proxy严格-Wextra -Werror，两者均sanitizer。SIGTERM不冒充LSan全量泄漏证明，阻塞DNS/connect与每连接线程不作为生产代理验收。
+- CSAPP已导入的七个公开包均有实现及范围化证据；Malloc缺11官方评分trace、Arch性能非满分等边界保留，不宣称整课校内评分。下一步先核对CS61C/MIT6.824目录的“未开始/Lab5未完成”是否为陈旧状态，再继续未完成的非Ruby/Java课程实验。全课程目标仍未完成，本地未编译运行，无新增Python源文件，两份并行笔记保留。
+
+
 - CSAPP Malloc Lab公开自学验收完成（非完整官方评分）：最终2b570724ba117501f04b9574c1bf5b00bb023c26，edidada/malloclab，run https://github.com/edidada/csapp-student-handouts/actions/runs/43465585746 completed/success且远端HEAD一致。显式空闲链表、边界标签、双向合并/切分、realloc原地/搬移/失败保留及mm_check实现；两条原short通过，32/64位ASan/UBSan各60000随机操作/60027堆检查、19个1MiB耗尽后内容保持及16MiB不扩堆复用通过。六条256 ID合成trace共38446请求独立逐步重放与兼容驱动通过，利用率显示74%–100%（整数舍入，非零开销）。
 - 旧driver将signed char与index&255比较，ID131出现假失败；独立逐步重放确认数据正确。-funsigned-char又破坏char getopt的EOF，最终仅运行时副本在该比较加unsigned char转换，原driver/Makefile/config/memlib/两原trace不改，同一分配器对象、ID和期望未缩减。完整日志/trace/哈希见courses/lab-reports/CSAPP-malloclab-evidence及CSAPP-malloclab-results.json。缺失11条官方完整trace，不能声称完整评分。
 - 下一项CSAPP Proxy Lab：原包含driver.sh的Basic/Concurrency/Cache验收，需完整HTTP转发、并发和缓存及独立边界检查。整体全课程目标未完成；Ruby/Java项目跳过；本地未编译运行，无新增Python源文件，两份并行笔记保留。

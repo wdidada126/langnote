@@ -1865,11 +1865,11 @@
           "local_commit": "806b895a35bed94853a69ae290f7dd024b5d4fd3",
           "verified_at": "2026-11-02",
           "checkout_status": "已导入官方发行包并建立实验分支",
-          "labs_status": "Data、Cache、Architecture、Shell、Performance公开验收通过；Malloc两原short及32/64位各60000操作、六合成负载通过（兼容驱动字节比较；缺11官方评分trace，非完整评分）；Arch CPE8.30<9非满分；Proxy等未验收"
+          "labs_status": "Data、Cache、Architecture、Shell、Performance、Proxy公开验收通过；Proxy原70/70及普通/sanitized各18组通过；Malloc两short、双架构压力及六合成负载通过但缺11官方评分trace；Arch CPE8.30<9、43.9/60非满分；不等同校内整课评分"
         }
       ],
       "status": "官方源码已获取；非 GitHub 分发明确标为镜像",
-      "labs_status": "Data、Cache、Architecture、Shell、Performance公开验收通过；Malloc两原short及32/64位各60000操作、六合成负载通过（兼容驱动字节比较；缺11官方评分trace，非完整评分）；Arch CPE8.30<9非满分；Proxy等未验收",
+      "labs_status": "Data、Cache、Architecture、Shell、Performance、Proxy公开验收通过；Proxy原70/70及普通/sanitized各18组通过；Malloc两short、双架构压力及六合成负载通过但缺11官方评分trace；Arch CPE8.30<9、43.9/60非满分；不等同校内整课评分",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/计算机系统基础/CSAPP.md",
       "csdiy_source_blob": "ba7451e319ceca74ea1d9ffd8e8ee51a2af0d196",
@@ -1959,6 +1959,16 @@
           "status": "两原short、32/64位各60000随机操作及堆检查、19MiB耗尽/16MiB复用、六合成trace逐步重放与兼容驱动通过；缺11官方trace，不计完整评分",
           "report": "https://github.com/edidada/csapp-student-handouts/blob/2b570724ba117501f04b9574c1bf5b00bb023c26/reports/malloclab.md",
           "evidence": "courses/lab-reports/CSAPP-malloclab-results.json"
+        },
+        {
+          "lab": "proxylab",
+          "repository": "edidada/csapp-student-handouts",
+          "branch": "edidada/proxylab",
+          "commit": "19e69b9bb229ee4da8495ea4cf796f6d5a37a261",
+          "run_url": "https://github.com/edidada/csapp-student-handouts/actions/runs/43467962135",
+          "status": "原Basic40/Concurrency15/Cache15=70/70；普通及ASan/UBSan各18组检查，含32并发、96缓存读、LRU/容量、截断/私密、40RST、500请求FD/线程恢复及离线缓存",
+          "report": "https://github.com/edidada/csapp-student-handouts/blob/19e69b9bb229ee4da8495ea4cf796f6d5a37a261/reports/proxylab.md",
+          "evidence": "courses/lab-reports/CSAPP-proxylab-results.json"
         }
       ]
     },

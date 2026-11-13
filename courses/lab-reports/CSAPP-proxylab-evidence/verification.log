@@ -1,0 +1,191 @@
+make: Entering directory '/home/runner/work/csapp-student-handouts/csapp-student-handouts/proxylab'
+rm -f *~ *.o proxy core *.tar *.zip *.gzip *.bzip *.gz
+make: Leaving directory '/home/runner/work/csapp-student-handouts/csapp-student-handouts/proxylab'
+make: Entering directory '/home/runner/work/csapp-student-handouts/csapp-student-handouts/proxylab'
+gcc -g -Wall -c proxy.c
+gcc -g -Wall -c csapp.c
+gcc -g -Wall proxy.o csapp.o -o proxy -lpthread
+make: Leaving directory '/home/runner/work/csapp-student-handouts/csapp-student-handouts/proxylab'
+make: Entering directory '/home/runner/work/csapp-student-handouts/csapp-student-handouts/proxylab/tiny'
+rm -f *.o tiny *~
+(cd cgi-bin; make clean)
+make[1]: Entering directory '/home/runner/work/csapp-student-handouts/csapp-student-handouts/proxylab/tiny/cgi-bin'
+rm -f adder *~
+make[1]: Leaving directory '/home/runner/work/csapp-student-handouts/csapp-student-handouts/proxylab/tiny/cgi-bin'
+make: Leaving directory '/home/runner/work/csapp-student-handouts/csapp-student-handouts/proxylab/tiny'
+make: Entering directory '/home/runner/work/csapp-student-handouts/csapp-student-handouts/proxylab/tiny'
+gcc -O2 -Wall -I . -c csapp.c
+gcc -O2 -Wall -I . -o tiny tiny.c csapp.o -lpthread
+tiny.c: In function ‘serve_static’:
+tiny.c:165:33: warning: ‘%s’ directive writing up to 8191 bytes into a region of size 8178 [-Wformat-overflow=]
+  165 |     sprintf(buf, "Content-type: %s\r\n\r\n", filetype);
+      |                                 ^~           ~~~~~~~~
+In file included from /usr/include/stdio.h:980,
+                 from csapp.h:8,
+                 from tiny.c:9:
+In function ‘sprintf’,
+    inlined from ‘serve_static’ at tiny.c:165:5:
+/usr/include/x86_64-linux-gnu/bits/stdio2.h:30:10: note: ‘__builtin___sprintf_chk’ output between 19 and 8210 bytes into a destination of size 8192
+   30 |   return __builtin___sprintf_chk (__s, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   31 |                                   __glibc_objsize (__s), __fmt,
+      |                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   32 |                                   __va_arg_pack ());
+      |                                   ~~~~~~~~~~~~~~~~~
+(cd cgi-bin; make)
+make[1]: Entering directory '/home/runner/work/csapp-student-handouts/csapp-student-handouts/proxylab/tiny/cgi-bin'
+gcc -O2 -Wall -I .. -o adder adder.c
+adder.c: In function ‘main’:
+adder.c:24:25: warning: ‘THE Internet addition portal...’ directive writing 34 bytes into a region of size between 1 and 8192 [-Wformat-overflow=]
+   24 |     sprintf(content, "%sTHE Internet addition portal.\r\n<p>", content);
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /usr/include/stdio.h:980,
+                 from ../csapp.h:8,
+                 from adder.c:5:
+In function ‘sprintf’,
+    inlined from ‘main’ at adder.c:24:5:
+/usr/include/x86_64-linux-gnu/bits/stdio2.h:30:10: note: ‘__builtin___sprintf_chk’ output between 35 and 8226 bytes into a destination of size 8192
+   30 |   return __builtin___sprintf_chk (__s, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   31 |                                   __glibc_objsize (__s), __fmt,
+      |                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   32 |                                   __va_arg_pack ());
+      |                                   ~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/bits/stdio2.h:30:10: warning: ‘__builtin___sprintf_chk’ argument 5 overlaps destination object ‘content’ [-Wrestrict]
+adder.c: In function ‘main’:
+adder.c:9:40: note: destination object referenced by ‘restrict’-qualified argument 1 was declared here
+    9 |     char arg1[MAXLINE], arg2[MAXLINE], content[MAXLINE];
+      |                                        ^~~~~~~
+adder.c:25:25: warning: ‘The answer is: ’ directive writing 15 bytes into a region of size between 1 and 8192 [-Wformat-overflow=]
+   25 |     sprintf(content, "%sThe answer is: %d + %d = %d\r\n<p>",
+      |                         ^~~~~~~~~~~~~~~
+In function ‘sprintf’,
+    inlined from ‘main’ at adder.c:25:5:
+/usr/include/x86_64-linux-gnu/bits/stdio2.h:30:10: note: ‘__builtin___sprintf_chk’ output between 30 and 8251 bytes into a destination of size 8192
+   30 |   return __builtin___sprintf_chk (__s, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   31 |                                   __glibc_objsize (__s), __fmt,
+      |                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   32 |                                   __va_arg_pack ());
+      |                                   ~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/bits/stdio2.h:30:10: warning: ‘__builtin___sprintf_chk’ argument 5 overlaps destination object ‘content’ [-Wrestrict]
+adder.c: In function ‘main’:
+adder.c:9:40: note: destination object referenced by ‘restrict’-qualified argument 1 was declared here
+    9 |     char arg1[MAXLINE], arg2[MAXLINE], content[MAXLINE];
+      |                                        ^~~~~~~
+adder.c:27:25: warning: ‘Thanks for visiting!
+   ’ directive writing 22 bytes into a region of size between 1 and 8192 [-Wformat-overflow=]
+   27 |     sprintf(content, "%sThanks for visiting!\r\n", content);
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~
+In function ‘sprintf’,
+    inlined from ‘main’ at adder.c:27:5:
+/usr/include/x86_64-linux-gnu/bits/stdio2.h:30:10: note: ‘__builtin___sprintf_chk’ output between 23 and 8214 bytes into a destination of size 8192
+   30 |   return __builtin___sprintf_chk (__s, __USE_FORTIFY_LEVEL - 1,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   31 |                                   __glibc_objsize (__s), __fmt,
+      |                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   32 |                                   __va_arg_pack ());
+      |                                   ~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/bits/stdio2.h:30:10: warning: ‘__builtin___sprintf_chk’ argument 5 overlaps destination object ‘content’ [-Wrestrict]
+adder.c: In function ‘main’:
+adder.c:9:40: note: destination object referenced by ‘restrict’-qualified argument 1 was declared here
+    9 |     char arg1[MAXLINE], arg2[MAXLINE], content[MAXLINE];
+      |                                        ^~~~~~~
+make[1]: Leaving directory '/home/runner/work/csapp-student-handouts/csapp-student-handouts/proxylab/tiny/cgi-bin'
+make: Leaving directory '/home/runner/work/csapp-student-handouts/csapp-student-handouts/proxylab/tiny'
+*** Basic ***
+Starting tiny on 33612
+Starting proxy on 2091
+1: home.html
+   Fetching ./tiny/home.html into ./.proxy using the proxy
+   Fetching ./tiny/home.html into ./.noproxy directly from Tiny
+   Comparing the two files
+   Success: Files are identical.
+2: csapp.c
+   Fetching ./tiny/csapp.c into ./.proxy using the proxy
+   Fetching ./tiny/csapp.c into ./.noproxy directly from Tiny
+   Comparing the two files
+   Success: Files are identical.
+3: tiny.c
+   Fetching ./tiny/tiny.c into ./.proxy using the proxy
+   Fetching ./tiny/tiny.c into ./.noproxy directly from Tiny
+   Comparing the two files
+   Success: Files are identical.
+4: godzilla.jpg
+   Fetching ./tiny/godzilla.jpg into ./.proxy using the proxy
+   Fetching ./tiny/godzilla.jpg into ./.noproxy directly from Tiny
+   Comparing the two files
+   Success: Files are identical.
+5: tiny
+   Fetching ./tiny/tiny into ./.proxy using the proxy
+   Fetching ./tiny/tiny into ./.noproxy directly from Tiny
+   Comparing the two files
+   Success: Files are identical.
+Killing tiny and proxy
+basicScore: 40/40
+
+*** Concurrency ***
+Starting tiny on port 16856
+Starting proxy on port 2328
+Starting the blocking NOP server on port 16718
+Trying to fetch a file from the blocking nop-server
+Fetching ./tiny/home.html into ./.noproxy directly from Tiny
+Fetching ./tiny/home.html into ./.proxy using the proxy
+Checking whether the proxy fetch succeeded
+Success: Was able to fetch tiny/home.html from the proxy.
+Killing tiny, proxy, and nop-server
+concurrencyScore: 15/15
+
+*** Cache ***
+Starting tiny on port 16464
+Starting proxy on port 2527
+Fetching ./tiny/tiny.c into ./.proxy using the proxy
+Fetching ./tiny/home.html into ./.proxy using the proxy
+Fetching ./tiny/csapp.c into ./.proxy using the proxy
+Killing tiny
+Fetching a cached copy of ./tiny/home.html into ./.noproxy
+Success: Was able to fetch tiny/home.html from the cache.
+Killing proxy
+cacheScore: 15/15
+
+totalScore: 70/70
+CHECK_OK binary-nul-byte-exact
+CHECK_OK host-override-user-agent-http10-hop-fields-extra-header
+CHECK_OK missing-path-query-default
+CHECK_OK origin-form-explicit-port
+CHECK_OK default-port-80
+CHECK_OK malformed-method-port-framing-overlong-survival
+CHECK_OK connect-failure-502
+CHECK_OK 32-concurrent-requests-while-origin-stalled
+CHECK_OK 96-concurrent-cache-hits
+CHECK_OK request-header-cache-key-isolation
+CHECK_OK origin-port-cache-key-isolation
+CHECK_OK exact-object-limit-102400-and-oversize-bypass
+CHECK_OK private-and-truncated-not-cached
+CHECK_OK authenticated-cookie-cache-bypass
+CHECK_OK bounded-cache-and-lru-hit-refresh
+CHECK_OK 40-reset-clients-sigpipe-survival
+RESOURCE_RECOVERY seconds=0.000 fds=4 threads=1
+CHECK_OK 500-cache-requests-no-fd-thread-accumulation
+CHECK_OK offline-cache-with-origin-down
+PROXY_EXTRA_OK mode=normal checks=18
+CHECK_OK binary-nul-byte-exact
+CHECK_OK host-override-user-agent-http10-hop-fields-extra-header
+CHECK_OK missing-path-query-default
+CHECK_OK origin-form-explicit-port
+CHECK_OK default-port-80
+CHECK_OK malformed-method-port-framing-overlong-survival
+CHECK_OK connect-failure-502
+CHECK_OK 32-concurrent-requests-while-origin-stalled
+CHECK_OK 96-concurrent-cache-hits
+CHECK_OK request-header-cache-key-isolation
+CHECK_OK origin-port-cache-key-isolation
+CHECK_OK exact-object-limit-102400-and-oversize-bypass
+CHECK_OK private-and-truncated-not-cached
+CHECK_OK authenticated-cookie-cache-bypass
+CHECK_OK bounded-cache-and-lru-hit-refresh
+CHECK_OK 40-reset-clients-sigpipe-survival
+RESOURCE_RECOVERY seconds=0.000 fds=4 threads=1
+CHECK_OK 500-cache-requests-no-fd-thread-accumulation
+CHECK_OK offline-cache-with-origin-down
+PROXY_EXTRA_OK mode=sanitized checks=18

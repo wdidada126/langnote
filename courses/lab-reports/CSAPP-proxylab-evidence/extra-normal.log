@@ -1,0 +1,20 @@
+CHECK_OK binary-nul-byte-exact
+CHECK_OK host-override-user-agent-http10-hop-fields-extra-header
+CHECK_OK missing-path-query-default
+CHECK_OK origin-form-explicit-port
+CHECK_OK default-port-80
+CHECK_OK malformed-method-port-framing-overlong-survival
+CHECK_OK connect-failure-502
+CHECK_OK 32-concurrent-requests-while-origin-stalled
+CHECK_OK 96-concurrent-cache-hits
+CHECK_OK request-header-cache-key-isolation
+CHECK_OK origin-port-cache-key-isolation
+CHECK_OK exact-object-limit-102400-and-oversize-bypass
+CHECK_OK private-and-truncated-not-cached
+CHECK_OK authenticated-cookie-cache-bypass
+CHECK_OK bounded-cache-and-lru-hit-refresh
+CHECK_OK 40-reset-clients-sigpipe-survival
+RESOURCE_RECOVERY seconds=0.000 fds=4 threads=1
+CHECK_OK 500-cache-requests-no-fd-thread-accumulation
+CHECK_OK offline-cache-with-origin-down
+PROXY_EXTRA_OK mode=normal checks=18
