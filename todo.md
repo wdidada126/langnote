@@ -2,6 +2,10 @@
 
 ## 最新恢复断点（2026-11-13）
 
+- Project09 已开始：独立 worktree D:/develops/git/github/verilog/nand2tetris-project09，分支 edidada/project09，源码提交 fae4b30 已推送。官方基线 5bd2184edfd4945ff8a28eb0b237c12cdbe9e498。新增 Jack Sokoban：Board/Main、墙与箱子碰撞、推箱判胜、计数、按键释放、R重置/Q退出；中文设计报告 reports/project09.md。尚未编译或运行，不计验收完成。下一步必须添加 project09.yml、远端状态测试及官方模拟器交互/截图；本地不运行实验。
+- 本轮再次 fetch 核实 langnote master 与 origin/master 同步，edidada/csdiy-continue-20261111 为 master 祖先，已合入；保留并行笔记改动。
+
+
 - N2T Project12公开自学自动验收完成：最终a967e8977f4479414aa077f1bbbf340157051018，edidada/project12，run https://github.com/edidada/nand2tetris-projects/actions/runs/43360847137 completed/success，远端HEAD一致。官方projects/main再次核对仍5bd2184edfd4945ff8a28eb0b237c12cdbe9e498。
 - 最终证据courses/lab-reports/N2T-project12-results.json，分支中文报告reports/project12.md。原始Math/Memory/Array/MemoryDiag四项、26跨模块断言、原始视觉示例和String12行、OS Robot -> 官方Swing键盘组件 -> Keyboard监听器的18键/四阶段、原始Pong左右/Esc/接球Score:1均通过；所有原测试/参考及Pong源码未改。
 - 官方原SysTest/Main.jack已通过实际GUI控制器和按键释放运行：Sys.wait(2000)本轮2164.302ms，结束提示像素解码与GUI截图均确认。固定官方默认第3速度档、无动画FastForwardTask，未替换为内置Thread.sleep、未修改忙循环常数。1500..2500ms是报告公开注明的自学观察容差，不是官方grader阈值；headless仍更快，不能承诺任意平台/速度精确计时。下方“GUI/计时待验”全部是历史断点。
