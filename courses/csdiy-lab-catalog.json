@@ -1869,7 +1869,7 @@
         }
       ],
       "status": "官方源码已获取；非 GitHub 分发明确标为镜像",
-      "labs_status": "Data、Cache、Architecture、Shell Lab公开验收通过；Arch CPE8.30<9（43.9/60非满分）；Shell原16 trace及10组真实进程/信号检查通过；其余实验未验收",
+      "labs_status": "Data、Cache、Architecture、Shell、Performance Lab公开验收通过；Arch CPE8.30<9（43.9/60非满分）；Performance原driver及500组sanitizer检查通过，同机约1.8/3.1倍；其余实验未验收",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/计算机系统基础/CSAPP.md",
       "csdiy_source_blob": "ba7451e319ceca74ea1d9ffd8e8ee51a2af0d196",
@@ -1939,6 +1939,16 @@
           "status": "原16条trace与实时tshref全部一致；10组独立进程状态检查（150前台/100后台快速退出、PID/JID、组后代停止恢复终止、后台隔离、僵尸回收）通过",
           "report": "https://github.com/edidada/csapp-student-handouts/blob/1dca595666cbcb0c2f40a01bad989e86394a71d5/reports/shlab.md",
           "evidence": "courses/lab-reports/CSAPP-shlab-results.json"
+        },
+        {
+          "lab": "perflab",
+          "repository": "edidada/csapp-student-handouts",
+          "branch": "edidada/perflab",
+          "commit": "87b7727efa17261374e869e2830d54c18c9499f6",
+          "run_url": "https://github.com/edidada/csapp-student-handouts/actions/runs/43462850364",
+          "status": "原driver三种子及-g通过；500组/8238790像素ASan/UBSan、源不变及哨兵通过；同机rotate约1.8倍、smooth约3.1倍（非历史config倍数）",
+          "report": "https://github.com/edidada/csapp-student-handouts/blob/87b7727efa17261374e869e2830d54c18c9499f6/reports/perflab.md",
+          "evidence": "courses/lab-reports/CSAPP-perflab-results.json"
         }
       ]
     },

@@ -1,0 +1,162 @@
+{
+  "course": "CSAPP",
+  "lab": "perflab",
+  "repository": "edidada/csapp-student-handouts",
+  "branch": "edidada/perflab",
+  "commit": "87b7727efa17261374e869e2830d54c18c9499f6",
+  "run_url": "https://github.com/edidada/csapp-student-handouts/actions/runs/43462850364",
+  "conclusion": "success",
+  "source_commit": "806b895a35bed94853a69ae290f7dd024b5d4fd3",
+  "scope": "Public rotate/smooth correctness and measured same-runner performance; no classroom private grader claim.",
+  "original_driver_seeds": [
+    17,
+    42,
+    99
+  ],
+  "original_autograder_seed": 1234,
+  "independent_checks": {
+    "dimensions": 50,
+    "patterns": 5,
+    "kernels": 2,
+    "cases": 500,
+    "pixels": 8238790,
+    "source_unchanged": true,
+    "guards": true,
+    "sanitizers": [
+      "address",
+      "undefined"
+    ]
+  },
+  "performance": {
+    "runs": [
+      {
+        "seed": 17,
+        "cpe": {
+          "naive_rotate": [
+            1.2,
+            1.4,
+            1.7,
+            4.6,
+            7.3
+          ],
+          "rotate": [
+            1.2,
+            1.2,
+            1.3,
+            1.4,
+            1.5
+          ],
+          "smooth": [
+            11.1,
+            9.7,
+            9.1,
+            8.8,
+            8.7
+          ],
+          "naive_smooth": [
+            29.3,
+            29.5,
+            29.6,
+            29.6,
+            29.8
+          ]
+        },
+        "same_runner_geometric_speedup": {
+          "rotate": 1.8943610306242398,
+          "smooth": 3.13090765522433
+        }
+      },
+      {
+        "seed": 42,
+        "cpe": {
+          "naive_rotate": [
+            1.2,
+            1.4,
+            1.7,
+            3.8,
+            7.3
+          ],
+          "rotate": [
+            1.2,
+            1.2,
+            1.3,
+            1.4,
+            1.5
+          ],
+          "smooth": [
+            10.9,
+            9.7,
+            9.1,
+            8.8,
+            8.6
+          ],
+          "naive_smooth": [
+            29.2,
+            29.5,
+            28.6,
+            29.6,
+            29.8
+          ]
+        },
+        "same_runner_geometric_speedup": {
+          "rotate": 1.8233410269958579,
+          "smooth": 3.1258751327233587
+        }
+      },
+      {
+        "seed": 99,
+        "cpe": {
+          "naive_rotate": [
+            1.2,
+            1.3,
+            1.7,
+            4.1,
+            7.0
+          ],
+          "rotate": [
+            1.2,
+            1.2,
+            1.3,
+            1.4,
+            1.6
+          ],
+          "smooth": [
+            10.9,
+            9.7,
+            9.1,
+            8.8,
+            8.7
+          ],
+          "naive_smooth": [
+            29.2,
+            29.5,
+            29.6,
+            29.9,
+            29.9
+          ]
+        },
+        "same_runner_geometric_speedup": {
+          "rotate": 1.78558410292488,
+          "smooth": 3.1486144277617094
+        }
+      }
+    ],
+    "median_same_runner_speedup": {
+      "rotate": 1.8233410269958579,
+      "smooth": 3.13090765522433
+    },
+    "historical_config_unchanged": true
+  },
+  "measurement_limit": "Official CPE text rounds to one decimal; speedups approximate and hardware-dependent. Historical config scores are not same-machine speedups.",
+  "evidence_directory": "courses/lab-reports/CSAPP-perflab-evidence",
+  "artifacts_sha256": {
+    "autograder.log": "e62d3e3c25eb17837c9fb69d5c9f3cf1e63433fddee79895a4612a8e6631a553",
+    "cpu.txt": "e2df535c811efa12c233d27957938e328c559882432955ed0a31588554b3338b",
+    "driver-17.log": "3dbfd29cdd8528d00444aa0278b1f7ef8a255b64a47b3b0a51c346de4cbf5ec5",
+    "driver-42.log": "ed173670cfc3371407a451cfa3e2d47d1972d700c90f77d05d2a1751975b0337",
+    "driver-99.log": "5e92eb24bea4f3493a2c26bbc7172b064b2feb03e0c2a7b9e268bbf26d78f094",
+    "edges.log": "41946572f99d0dac6675b606483532db0366c519c88bc30a505a3bcec0f8b2ad",
+    "performance.json": "9fe7838c42079384ff4a713707998e0faae0284d7810bcd62df78deb235b0013",
+    "verification.log": "4fac1e11a991ac2d8ea1fa2dddd1be967f86098afe93e010bed6553507449f53"
+  }
+}

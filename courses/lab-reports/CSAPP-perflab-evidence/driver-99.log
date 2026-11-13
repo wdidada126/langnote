@@ -1,0 +1,31 @@
+Teamname: edidada
+Member 1: edidada
+Email 1: 
+
+Rotate: Version = naive_rotate: Naive baseline implementation:
+Dim		64	128	256	512	1024	Mean
+Your CPEs	1.2	1.3	1.7	4.1	7.0
+Baseline CPEs	14.7	40.1	46.4	65.9	94.5
+Speedup		12.5	29.8	27.7	16.0	13.6	18.6
+
+Rotate: Version = rotate: 16x16 tiles with contiguous destination writes:
+Dim		64	128	256	512	1024	Mean
+Your CPEs	1.2	1.2	1.3	1.4	1.6
+Baseline CPEs	14.7	40.1	46.4	65.9	94.5
+Speedup		12.2	33.5	36.2	48.0	59.3	33.5
+
+Smooth: Version = smooth: rolling three-row column sums and separate borders:
+Dim		32	64	128	256	512	Mean
+Your CPEs	10.9	9.7	9.1	8.8	8.7
+Baseline CPEs	695.0	698.0	702.0	717.0	722.0
+Speedup		63.8	72.2	77.5	81.8	82.8	75.3
+
+Smooth: Version = naive_smooth: Naive baseline implementation:
+Dim		32	64	128	256	512	Mean
+Your CPEs	29.2	29.5	29.6	29.9	29.9
+Baseline CPEs	695.0	698.0	702.0	717.0	722.0
+Speedup		23.8	23.6	23.7	24.0	24.2	23.9
+
+Summary of Your Best Scores:
+  Rotate: 33.5 (rotate: 16x16 tiles with contiguous destination writes)
+  Smooth: 75.3 (smooth: rolling three-row column sums and separate borders)

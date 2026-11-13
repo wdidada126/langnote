@@ -1,0 +1,121 @@
+commit=87b7727efa17261374e869e2830d54c18c9499f6
+make: Entering directory '/home/runner/work/csapp-student-handouts/csapp-student-handouts/perflab'
+gcc -Wall -O2 -m32   -c -o driver.o driver.c
+gcc -Wall -O2 -m32   -c -o kernels.o kernels.c
+gcc -Wall -O2 -m32   -c -o fcyc.o fcyc.c
+gcc -Wall -O2 -m32   -c -o clock.o clock.c
+gcc -Wall -O2 -m32 driver.o kernels.o fcyc.o clock.o -lm -o driver
+make: Leaving directory '/home/runner/work/csapp-student-handouts/csapp-student-handouts/perflab'
+PERFLAB_EDGES_OK dimensions=50 patterns=5 kernels=2 cases=500 pixels=8238790 source_unchanged=true guards=true
+Teamname: edidada
+Member 1: edidada
+Email 1: 
+
+Rotate: Version = naive_rotate: Naive baseline implementation:
+Dim		64	128	256	512	1024	Mean
+Your CPEs	1.2	1.4	1.7	4.6	7.3
+Baseline CPEs	14.7	40.1	46.4	65.9	94.5
+Speedup		12.3	29.6	27.6	14.4	12.9	17.9
+
+Rotate: Version = rotate: 16x16 tiles with contiguous destination writes:
+Dim		64	128	256	512	1024	Mean
+Your CPEs	1.2	1.2	1.3	1.4	1.5
+Baseline CPEs	14.7	40.1	46.4	65.9	94.5
+Speedup		12.1	32.9	35.8	48.5	62.9	33.7
+
+Smooth: Version = smooth: rolling three-row column sums and separate borders:
+Dim		32	64	128	256	512	Mean
+Your CPEs	11.1	9.7	9.1	8.8	8.7
+Baseline CPEs	695.0	698.0	702.0	717.0	722.0
+Speedup		62.8	72.2	77.5	81.9	83.4	75.2
+
+Smooth: Version = naive_smooth: Naive baseline implementation:
+Dim		32	64	128	256	512	Mean
+Your CPEs	29.3	29.5	29.6	29.6	29.8
+Baseline CPEs	695.0	698.0	702.0	717.0	722.0
+Speedup		23.7	23.6	23.8	24.2	24.2	23.9
+
+Summary of Your Best Scores:
+  Rotate: 33.7 (rotate: 16x16 tiles with contiguous destination writes)
+  Smooth: 75.2 (smooth: rolling three-row column sums and separate borders)
+Teamname: edidada
+Member 1: edidada
+Email 1: 
+
+Rotate: Version = naive_rotate: Naive baseline implementation:
+Dim		64	128	256	512	1024	Mean
+Your CPEs	1.2	1.4	1.7	3.8	7.3
+Baseline CPEs	14.7	40.1	46.4	65.9	94.5
+Speedup		12.5	29.7	27.6	17.2	12.9	18.7
+
+Rotate: Version = rotate: 16x16 tiles with contiguous destination writes:
+Dim		64	128	256	512	1024	Mean
+Your CPEs	1.2	1.2	1.3	1.4	1.5
+Baseline CPEs	14.7	40.1	46.4	65.9	94.5
+Speedup		12.2	33.3	35.8	48.5	61.8	33.7
+
+Smooth: Version = smooth: rolling three-row column sums and separate borders:
+Dim		32	64	128	256	512	Mean
+Your CPEs	10.9	9.7	9.1	8.8	8.6
+Baseline CPEs	695.0	698.0	702.0	717.0	722.0
+Speedup		63.8	71.9	77.5	81.8	83.5	75.4
+
+Smooth: Version = naive_smooth: Naive baseline implementation:
+Dim		32	64	128	256	512	Mean
+Your CPEs	29.2	29.5	28.6	29.6	29.8
+Baseline CPEs	695.0	698.0	702.0	717.0	722.0
+Speedup		23.8	23.6	24.6	24.2	24.2	24.1
+
+Summary of Your Best Scores:
+  Rotate: 33.7 (rotate: 16x16 tiles with contiguous destination writes)
+  Smooth: 75.4 (smooth: rolling three-row column sums and separate borders)
+Teamname: edidada
+Member 1: edidada
+Email 1: 
+
+Rotate: Version = naive_rotate: Naive baseline implementation:
+Dim		64	128	256	512	1024	Mean
+Your CPEs	1.2	1.3	1.7	4.1	7.0
+Baseline CPEs	14.7	40.1	46.4	65.9	94.5
+Speedup		12.5	29.8	27.7	16.0	13.6	18.6
+
+Rotate: Version = rotate: 16x16 tiles with contiguous destination writes:
+Dim		64	128	256	512	1024	Mean
+Your CPEs	1.2	1.2	1.3	1.4	1.6
+Baseline CPEs	14.7	40.1	46.4	65.9	94.5
+Speedup		12.2	33.5	36.2	48.0	59.3	33.5
+
+Smooth: Version = smooth: rolling three-row column sums and separate borders:
+Dim		32	64	128	256	512	Mean
+Your CPEs	10.9	9.7	9.1	8.8	8.7
+Baseline CPEs	695.0	698.0	702.0	717.0	722.0
+Speedup		63.8	72.2	77.5	81.8	82.8	75.3
+
+Smooth: Version = naive_smooth: Naive baseline implementation:
+Dim		32	64	128	256	512	Mean
+Your CPEs	29.2	29.5	29.6	29.9	29.9
+Baseline CPEs	695.0	698.0	702.0	717.0	722.0
+Speedup		23.8	23.6	23.7	24.0	24.2	23.9
+
+Summary of Your Best Scores:
+  Rotate: 33.5 (rotate: 16x16 tiles with contiguous destination writes)
+  Smooth: 75.3 (smooth: rolling three-row column sums and separate borders)
+Teamname: edidada
+Member 1: edidada
+Email 1: 
+
+Rotate: Version = rotate() function:
+Dim		64	128	256	512	1024	Mean
+Your CPEs	1.2	1.2	1.3	1.4	1.5
+Baseline CPEs	14.7	40.1	46.4	65.9	94.5
+Speedup		12.2	32.7	35.9	48.6	63.9	33.9
+
+Smooth: Version = smooth() function:
+Dim		32	64	128	256	512	Mean
+Your CPEs	10.9	9.7	9.1	8.8	8.7
+Baseline CPEs	695.0	698.0	702.0	717.0	722.0
+Speedup		63.8	72.0	77.6	81.9	83.4	75.4
+
+
+bestscores:33.9:75.4:
+PERFLAB_VERIFIED median_same_runner_speedup= {'rotate': 1.8233410269958579, 'smooth': 3.13090765522433}

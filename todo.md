@@ -2,6 +2,10 @@
 
 ## 最新恢复断点（2026-11-14）
 
+- CSAPP Performance Lab公开验收完成：最终87b7727efa17261374e869e2830d54c18c9499f6，edidada/perflab，run https://github.com/edidada/csapp-student-handouts/actions/runs/43462850364 completed/success且远端HEAD一致。原32位driver三种子及官方-g通过；独立50尺寸×5模式×2内核=500组、8238790像素ASan/UBSan、源不变和目的哨兵通过。仅修改原kernels.c，rotate16×16分块，smooth复用列和；原driver/config/Makefile不改。最终同机三次中位提升rotate约1.8倍、smooth约3.1倍，历史config分数不当同机提升。永久证据courses/lab-reports/CSAPP-perflab-results.json及CSAPP-perflab-evidence，中文报告在实验分支。
+- 下一项优先CSAPP Malloc Lab：原包只有两条短trace，必须补独立分配/释放/realloc/对齐/内容保持与压力检查，不能声称完整校内评分。本地未编译运行，无新增Python源文件；Ruby/Java项目跳过，两份并行笔记保留。整体全课程目标仍未完成。
+
+
 - CSAPP Shell Lab公开验收完成：最终1dca595666cbcb0c2f40a01bad989e86394a71d5，edidada/shlab，run https://github.com/edidada/csapp-student-handouts/actions/runs/43461727126 completed/success且远端HEAD一致。原16 trace与实时tshref输出全部一致（仅动态PID归一化，原trace/driver/ref未改）；10组独立进程检查通过，含150前台+100后台快速退出、无前台信号、PID/JID切换、mysplit父子整组停止/恢复/中断、后台隔离、直接子进程无僵尸及quit。永久完整原始输出/diff/JSON/log在courses/lab-reports/CSAPP-shlab-evidence，主证据CSAPP-shlab-results.json，中文报告实验分支reports/shlab.md。
 - 实现阻塞信号后fork/addjob、双边setpgid、子进程还原默认处置/mask、sigsuspend无丢失唤醒、waitpid循环回收、整组kill、write安全信号输出。首轮14/16只因Command not found多句点，已按真实二进制参考修正，未放宽比较。本地未编译运行，没有新增Python源文件。
 - 下一项优先CSAPP Performance Lab（原rotate/smooth及官方driver正确性/性能），Malloc Lab原包仅两条短trace，不能冒充全套评分。整体全课程任务仍未完成；Ruby/Java项目继续跳过，保留langnote两份并行笔记。
