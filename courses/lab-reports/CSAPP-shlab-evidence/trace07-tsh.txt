@@ -1,0 +1,9 @@
+#
+# trace07.txt - Forward SIGINT only to foreground job.
+#
+tsh> ./myspin 4 &
+[1] (3572) ./myspin 4 &
+tsh> ./myspin 5
+Job [2] (3574) terminated by signal 2
+tsh> jobs
+[1] (3572) Running ./myspin 4 &

@@ -1,0 +1,11 @@
+#
+# trace12.txt - Forward SIGTSTP to every process in foreground process group
+#
+tsh> ./mysplit 4
+Job [1] (3657) stopped by signal 20
+tsh> jobs
+[1] (3657) Stopped ./mysplit 4 
+tsh> /bin/ps a
+    PID TTY      STAT   TIME COMMAND
+    942 ttyS0    Ss+    0:00 /sbin/agetty -o -p -- \u --keep-baud 115200,57600,38400,9600 - vt220
+    968 tty1     Ss+    0:00 /sbin/agetty -o -p -- \u --noclear - linux

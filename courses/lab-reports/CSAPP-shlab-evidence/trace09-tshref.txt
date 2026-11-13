@@ -1,0 +1,15 @@
+#
+# trace09.txt - Process bg builtin command
+#
+tsh> ./myspin 4 &
+[1] (3596) ./myspin 4 &
+tsh> ./myspin 5
+Job [2] (3598) stopped by signal 20
+tsh> jobs
+[1] (3596) Running ./myspin 4 &
+[2] (3598) Stopped ./myspin 5 
+tsh> bg %2
+[2] (3598) ./myspin 5 
+tsh> jobs
+[1] (3596) Running ./myspin 4 &
+[2] (3598) Running ./myspin 5 

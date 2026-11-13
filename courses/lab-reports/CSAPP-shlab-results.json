@@ -1,0 +1,160 @@
+{
+  "course": "CSAPP",
+  "lab": "shlab",
+  "repository": "edidada/csapp-student-handouts",
+  "branch": "edidada/shlab",
+  "commit": "1dca595666cbcb0c2f40a01bad989e86394a71d5",
+  "run_url": "https://github.com/edidada/csapp-student-handouts/actions/runs/43461727126",
+  "conclusion": "success",
+  "source_commit": "806b895a35bed94853a69ae290f7dd024b5d4fd3",
+  "scope": "Public original Shell Lab job-control requirements: seven functions, original 16 traces compared to tshref, independent real process/group/signal/reaping probes. No classroom handin/private grader claim.",
+  "original_traces": [
+    {
+      "trace": 1,
+      "passed": true
+    },
+    {
+      "trace": 2,
+      "passed": true
+    },
+    {
+      "trace": 3,
+      "passed": true
+    },
+    {
+      "trace": 4,
+      "passed": true
+    },
+    {
+      "trace": 5,
+      "passed": true
+    },
+    {
+      "trace": 6,
+      "passed": true
+    },
+    {
+      "trace": 7,
+      "passed": true
+    },
+    {
+      "trace": 8,
+      "passed": true
+    },
+    {
+      "trace": 9,
+      "passed": true
+    },
+    {
+      "trace": 10,
+      "passed": true
+    },
+    {
+      "trace": 11,
+      "passed": true
+    },
+    {
+      "trace": 12,
+      "passed": true
+    },
+    {
+      "trace": 13,
+      "passed": true
+    },
+    {
+      "trace": 14,
+      "passed": true
+    },
+    {
+      "trace": 15,
+      "passed": true
+    },
+    {
+      "trace": 16,
+      "passed": true
+    }
+  ],
+  "comparison": "Original traces/sdriver/tshref unchanged; compare full output with dynamic parenthesized PIDs normalized, preserve JID, state, signals and command text",
+  "independent_process_checks": {
+    "checks": [
+      "no-foreground-signals",
+      "150-fast-foreground-exits",
+      "100-fast-background-exits-no-zombies",
+      "bg-by-pid-and-stopped-list",
+      "stop-entire-foreground-group",
+      "bg-by-jid-resumes-descendant",
+      "fg-by-pid-interrupts-group-isolates-background",
+      "fg-by-jid-and-child-reaping",
+      "invalid-job-arguments-preserve-shell",
+      "quit"
+    ],
+    "passed": 10,
+    "fast_foreground": 150,
+    "fast_background": 100
+  },
+  "implementation": [
+    "child process groups established by parent and child",
+    "block signals around job table and fork/addjob",
+    "restore child defaults/mask before execve",
+    "sigsuspend foreground wait without polling",
+    "waitpid loop handles all ready stopped/exited/signaled/continued children",
+    "forward signals to entire foreground group",
+    "signal-safe write diagnostics and errno preservation"
+  ],
+  "evidence_directory": "courses/lab-reports/CSAPP-shlab-evidence",
+  "early_failure": "First run 14/16; command-not-found trailing period differed from actual binary reference. Corrected implementation text; traces and comparator retained.",
+  "artifacts_sha256": {
+    "job-control-extra.json": "a200ad9750bd6dde1bd869cc48af90bf4ca5fcfc0b76120c5e23480b61895f65",
+    "job-control-extra.log": "1d1dc5bd2ac615d120333d68180b0248d51801d7ee23f65313a9cb8ce7c41b2d",
+    "trace01-tsh.txt": "152d9e1b39442ef17d77296fe22a6069af940d37f8f0d0625f8ea09c1d6d9720",
+    "trace01-tshref.txt": "152d9e1b39442ef17d77296fe22a6069af940d37f8f0d0625f8ea09c1d6d9720",
+    "trace01.diff": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "trace02-tsh.txt": "340702196805a97582aa9e0e4112fb5599dacd5176d4962cbe9b9c0193b28959",
+    "trace02-tshref.txt": "340702196805a97582aa9e0e4112fb5599dacd5176d4962cbe9b9c0193b28959",
+    "trace02.diff": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "trace03-tsh.txt": "201f8a63d21f4b39a96d86dbcf445582e2fee96c57b311be697c65133796136e",
+    "trace03-tshref.txt": "201f8a63d21f4b39a96d86dbcf445582e2fee96c57b311be697c65133796136e",
+    "trace03.diff": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "trace04-tsh.txt": "14559735710df189bd560dbee664b3c3bc1910cd7becf209f2e34ab9ed6a4a88",
+    "trace04-tshref.txt": "c27ddd10974fa7d32520a20a0cb82a568ffd6ea673c9c89e84bd146a5398d902",
+    "trace04.diff": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "trace05-tsh.txt": "fa24c9dee408840601767bd2424fb52b084b1f986f27beb9242fa333143a9e4f",
+    "trace05-tshref.txt": "2f048bd706e03f78973ce4488e41c25f381e08a989a5de9b72d8226692d4c480",
+    "trace05.diff": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "trace06-tsh.txt": "08cf82bd38a01914264fc27451791edcaf2dfb456e531d59ff206f8f95f33749",
+    "trace06-tshref.txt": "9872401f90f2be1d47f200982474eadacd001cec46b24a8b58be9df46105fe2a",
+    "trace06.diff": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "trace07-tsh.txt": "254289b9fbdb0c5077b87afb923c697a2f3bf5b29072e2fb5d978d6dcd078121",
+    "trace07-tshref.txt": "0a745029f18b0bded7e6666106aebe4cc24e0fefef269f5180f6d46e9c0c0d08",
+    "trace07.diff": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "trace08-tsh.txt": "d959b933bbd82de1265884d7704c4f0a5e7fd3851a18e0036e207fc35f3f83ec",
+    "trace08-tshref.txt": "cbfba257eb79e127b26eadc75ac286f1c305ee1a03dcb232fb0ecfc49c6d0538",
+    "trace08.diff": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "trace09-tsh.txt": "234aa2d27531660a571f392d06ac282d9be22b67446e77a014f742419cec3f0d",
+    "trace09-tshref.txt": "3c1193f59a51f40c64cb6efad8777ef4e1fb0103f6e5ef0a5c2459c8483f19dc",
+    "trace09.diff": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "trace10-tsh.txt": "58190df0579b25adc2b0927f384bac77975989143ab649e41a9c7c851861a31e",
+    "trace10-tshref.txt": "00c083420966fd6e4f2f4fa2a6d5d61e47f5f17d9baac849e854e31aa48c5fe0",
+    "trace10.diff": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "trace11-tsh.txt": "81c08996cb566360f8695c1eab41d29c401fd1dc993875c44dfb2071522ad308",
+    "trace11-tshref.txt": "35cdbddc9e7804ea97c646f1382a829ed4683286f0a071840b3df5cf1a81f13b",
+    "trace11.diff": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "trace12-tsh.txt": "e3011951a7f5c9e3e7b9f44e977e6bd10499cd2bb655a068a33f4638e339eaa8",
+    "trace12-tshref.txt": "2d738dee2a7a2a77b66333bfa6016dc74f2b01bd073f784749d251314f3c1f23",
+    "trace12.diff": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "trace13-tsh.txt": "d94341f39eade6ba236385fb3c562621f7e449b3c33fd75ca233a47dfd170889",
+    "trace13-tshref.txt": "a665296b717e5e88f159a381850d7a56aa814e98bb9c924945d9bc83eacbc34d",
+    "trace13.diff": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "trace14-tsh.txt": "fae89170851bae6f2be4627aa80d2204693bb8538341a1d4e145228d08e3cecc",
+    "trace14-tshref.txt": "242de3594df2d094270775b301c1f3f62dabcced6ed3c6266345f2c33b42a0e8",
+    "trace14.diff": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "trace15-tsh.txt": "86b3b614ec73d0d4b5353292c56a98872871dcd18e45c2d5733de3d150b7f1c4",
+    "trace15-tshref.txt": "5b37d105c582eb1e59b113619cb5d9c781eda9659a2fc4b2ec66a7d42aad3d04",
+    "trace15.diff": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "trace16-tsh.txt": "59926bda318669c89885c1f173e13a62e8bb126dc836babf13dafa269789c2ba",
+    "trace16-tshref.txt": "b05c11890a0daf18712df39ef4c9d3a18b28d9159788cecbdd8075466dcb9f88",
+    "trace16.diff": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "traces.json": "6d3d925419fb4145db9817a4fdc5a2dfd049a40a612c03ae5c5df12f054f945d",
+    "verification.log": "1bd95056486206757da0bd64d0a16157032ab5ccb11172f8dde48a71fbfb5913"
+  }
+}

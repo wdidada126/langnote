@@ -1,0 +1,17 @@
+{
+  "checks": [
+    "no-foreground-signals",
+    "150-fast-foreground-exits",
+    "100-fast-background-exits-no-zombies",
+    "bg-by-pid-and-stopped-list",
+    "stop-entire-foreground-group",
+    "bg-by-jid-resumes-descendant",
+    "fg-by-pid-interrupts-group-isolates-background",
+    "fg-by-jid-and-child-reaping",
+    "invalid-job-arguments-preserve-shell",
+    "quit"
+  ],
+  "passed": 10,
+  "fast_foreground": 150,
+  "fast_background": 100
+}

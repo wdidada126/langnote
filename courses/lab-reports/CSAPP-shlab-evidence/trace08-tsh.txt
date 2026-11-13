@@ -1,0 +1,10 @@
+#
+# trace08.txt - Forward SIGTSTP only to foreground job.
+#
+tsh> ./myspin 4 &
+[1] (3588) ./myspin 4 &
+tsh> ./myspin 5
+Job [2] (3590) stopped by signal 20
+tsh> jobs
+[1] (3588) Running ./myspin 4 &
+[2] (3590) Stopped ./myspin 5 

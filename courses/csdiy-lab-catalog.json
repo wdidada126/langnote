@@ -1865,11 +1865,11 @@
           "local_commit": "806b895a35bed94853a69ae290f7dd024b5d4fd3",
           "verified_at": "2026-11-02",
           "checkout_status": "已导入官方发行包并建立实验分支",
-          "labs_status": "Data Lab、Cache Lab及Architecture Lab三部分公开验收通过；Arch Lab CPE8.30<9，性能43.9/60非满分；其余实验未验收"
+          "labs_status": "Data、Cache、Architecture、Shell Lab公开验收通过；Arch CPE8.30<9（43.9/60非满分）；Shell原16 trace及10组真实进程/信号检查通过；其余实验未验收"
         }
       ],
       "status": "官方源码已获取；非 GitHub 分发明确标为镜像",
-      "labs_status": "Data Lab、Cache Lab及Architecture Lab三部分公开验收通过；Arch Lab CPE8.30<9，性能43.9/60非满分；其余实验未验收",
+      "labs_status": "Data、Cache、Architecture、Shell Lab公开验收通过；Arch CPE8.30<9（43.9/60非满分）；Shell原16 trace及10组真实进程/信号检查通过；其余实验未验收",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/计算机系统基础/CSAPP.md",
       "csdiy_source_blob": "ba7451e319ceca74ea1d9ffd8e8ee51a2af0d196",
@@ -1929,6 +1929,16 @@
           "status": "PartA原3例+33边界；SEQ/PIPE标准及iaddq原回归通过；ncopy YIS/PIPE各68/68、324字节、CPE8.30<9；性能43.9/60非满分",
           "report": "https://github.com/edidada/csapp-student-handouts/blob/0afc6df3db45e1fa2293fb882b40b2a4816bc5ea/reports/archlab.md",
           "evidence": "courses/lab-reports/CSAPP-archlab-results.json"
+        },
+        {
+          "lab": "shlab",
+          "repository": "edidada/csapp-student-handouts",
+          "branch": "edidada/shlab",
+          "commit": "1dca595666cbcb0c2f40a01bad989e86394a71d5",
+          "run_url": "https://github.com/edidada/csapp-student-handouts/actions/runs/43461727126",
+          "status": "原16条trace与实时tshref全部一致；10组独立进程状态检查（150前台/100后台快速退出、PID/JID、组后代停止恢复终止、后台隔离、僵尸回收）通过",
+          "report": "https://github.com/edidada/csapp-student-handouts/blob/1dca595666cbcb0c2f40a01bad989e86394a71d5/reports/shlab.md",
+          "evidence": "courses/lab-reports/CSAPP-shlab-results.json"
         }
       ]
     },

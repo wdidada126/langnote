@@ -1,0 +1,30 @@
+commit=1dca595666cbcb0c2f40a01bad989e86394a71d5
+make: Entering directory '/home/runner/work/csapp-student-handouts/csapp-student-handouts/shlab'
+gcc -Wall -Wextra -O2 -g    tsh.c   -o tsh
+tsh.c: In function ‘sigquit_handler’:
+tsh.c:656:11: warning: ignoring return value of ‘write’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  656 |     (void)write(STDOUT_FILENO, message, sizeof(message) - 1);
+      |           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+gcc -Wall -Wextra -O2 -g    myspin.c   -o myspin
+gcc -Wall -Wextra -O2 -g    mysplit.c   -o mysplit
+gcc -Wall -Wextra -O2 -g    mystop.c   -o mystop
+gcc -Wall -Wextra -O2 -g    myint.c   -o myint
+make: Leaving directory '/home/runner/work/csapp-student-handouts/csapp-student-handouts/shlab'
+TRACE 01 PASS
+TRACE 02 PASS
+TRACE 03 PASS
+TRACE 04 PASS
+TRACE 05 PASS
+TRACE 06 PASS
+TRACE 07 PASS
+TRACE 08 PASS
+TRACE 09 PASS
+TRACE 10 PASS
+TRACE 11 PASS
+TRACE 12 PASS
+TRACE 13 PASS
+TRACE 14 PASS
+TRACE 15 PASS
+TRACE 16 PASS
+ORIGINAL_TRACES_OK count=16
+JOB_CONTROL_EXTRA_OK checks= 10

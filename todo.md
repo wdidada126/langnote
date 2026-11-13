@@ -2,6 +2,11 @@
 
 ## 最新恢复断点（2026-11-14）
 
+- CSAPP Shell Lab公开验收完成：最终1dca595666cbcb0c2f40a01bad989e86394a71d5，edidada/shlab，run https://github.com/edidada/csapp-student-handouts/actions/runs/43461727126 completed/success且远端HEAD一致。原16 trace与实时tshref输出全部一致（仅动态PID归一化，原trace/driver/ref未改）；10组独立进程检查通过，含150前台+100后台快速退出、无前台信号、PID/JID切换、mysplit父子整组停止/恢复/中断、后台隔离、直接子进程无僵尸及quit。永久完整原始输出/diff/JSON/log在courses/lab-reports/CSAPP-shlab-evidence，主证据CSAPP-shlab-results.json，中文报告实验分支reports/shlab.md。
+- 实现阻塞信号后fork/addjob、双边setpgid、子进程还原默认处置/mask、sigsuspend无丢失唤醒、waitpid循环回收、整组kill、write安全信号输出。首轮14/16只因Command not found多句点，已按真实二进制参考修正，未放宽比较。本地未编译运行，没有新增Python源文件。
+- 下一项优先CSAPP Performance Lab（原rotate/smooth及官方driver正确性/性能），Malloc Lab原包仅两条短trace，不能冒充全套评分。整体全课程任务仍未完成；Ruby/Java项目继续跳过，保留langnote两份并行笔记。
+
+
 - CSAPP Architecture Lab三部分公开验收完成：最终0afc6df3db45e1fa2293fb882b40b2a4816bc5ea，edidada/archlab，run https://github.com/edidada/csapp-student-handouts/actions/runs/43460517767 completed/success且远端HEAD一致。PartA sum/rsum/copy原3例及33组边界/目的哨兵/栈和rbx恢复通过；SEQ/PIPE均实现iaddq，原y86-code及标准/-i各四组ptest通过；ncopy四路展开，YIS和PIPE各68/68长度，324字节，平均CPE8.30达到讲义<9目标，性能得分43.9/60，非满分。永久证据courses/lab-reports/CSAPP-archlab-results.json及官方完整CPE表，报告reports/archlab.md。
 - 原sim.tar、回归脚本/参考保持不变；现代GCC以-fcommon兼容旧全局定义，官方TTY模式禁用过时Tcl/Tk。边界探针运行时内嵌Python，无新增Python文件；本地未编译或运行实验。下方ArchLab“仅清单/未实现”为历史状态。CSAPP仍有其他实验，下一项优先Shell Lab的完整job-control与原trace验收；Ruby/Java项目仍跳过。
 
