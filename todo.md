@@ -2,6 +2,10 @@
 
 ## 最新恢复断点（2026-11-13）
 
+- N2T Project05历史Memory键盘缺口已补齐：最终9dfceff5f26103c2da2e01431ee94b515d9b7807，edidada/project05，run https://github.com/edidada/nand2tetris-projects/actions/runs/43457465557 completed/success，远端HEAD一致。原Memory.tst/cmp未改，OS Robot经官方内置Keyboard GUI输入K/Y并释放，官方原比较通过；Memory.out的Y=89及释放=0检查通过。8192屏幕字逐一检查，仅4047/4175为-1，正好两条16像素线；原8项CPU/Computer与历史无按键适配均回归。结果/原输出/截图永久归档courses/lab-reports/N2T-project05-*，报告在实验分支。
+- 下方Project05“人工K/Y未验收”是历史状态，本轮公开系统按键自动验收已补齐，不冒充真人课堂评分。下一步补Project11原交互示例及Seven输出，优先复用已验证官方键盘路径；其余全课程目标仍未完成。
+
+
 - Project09公开交互应用验收完成：最终2b85754feff3cbddf389304eb08aad0906ef2396，edidada/project09，run https://github.com/edidada/nand2tetris-projects/actions/runs/43456568225 completed/success，远端HEAD一致。19项状态断言、8次系统按键事件经官方Swing组件、推箱像素/长按不重复/胜利锁定/精确重置/退出通过。已查看初始、解题、退出图，状态栏下移后不再贴墙。五张PNG及含SHA256的证据courses/lab-reports/N2T-project09-results.json永久归档；报告在实验分支reports/project09.md。
 - 下方所有Project09运行中/待验是历史断点。N2T 01-12均已实现并有公开验证，但历史Project05人工按键、Project11游戏仅编译等范围边界继续保留，不能笼统宣称全课程全部课堂验收。下一步审计这些可自动化补充项，再继续其余课程；Ruby/Java项目跳过，本地不编译运行。
 
