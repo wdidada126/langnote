@@ -2,6 +2,10 @@
 
 ## 最新恢复断点（2026-11-13）
 
+- Project09公开交互应用验收完成：最终2b85754feff3cbddf389304eb08aad0906ef2396，edidada/project09，run https://github.com/edidada/nand2tetris-projects/actions/runs/43456568225 completed/success，远端HEAD一致。19项状态断言、8次系统按键事件经官方Swing组件、推箱像素/长按不重复/胜利锁定/精确重置/退出通过。已查看初始、解题、退出图，状态栏下移后不再贴墙。五张PNG及含SHA256的证据courses/lab-reports/N2T-project09-results.json永久归档；报告在实验分支reports/project09.md。
+- 下方所有Project09运行中/待验是历史断点。N2T 01-12均已实现并有公开验证，但历史Project05人工按键、Project11游戏仅编译等范围边界继续保留，不能笼统宣称全课程全部课堂验收。下一步审计这些可自动化补充项，再继续其余课程；Ruby/Java项目跳过，本地不编译运行。
+
+
 - Project09最新91592f6e026790ee8394649672f4465048d5c06d已推送，run https://github.com/edidada/nand2tetris-projects/actions/runs/43456100572 刚确认in_progress，必须跟踪本run真实终态。新增project09.yml、19项状态断言与官方Swing KeyboardComponent/OS Robot按键交互脚本，保存initial/push/solved/restart/quit截图；完整OS从Project12固定a967e897提取，编译器从Project11固定8c7bdcac提取，没有新增Python文件，本地未编译运行。
 - 前轮失败依次为源码模拟器缺Sys.init/Memory.init入口、完整OS初始化步数不足、测试解法路线错误；现已加载完整OS、扩大步数，改为右下左下右（原右下下左右会把下方箱子向下推走）。保留原判胜期望，不放宽断言。尚未验收完成，下一步先取43456100572日志/工件并修复剩余问题。报告验证状态仍待最终更新。
 

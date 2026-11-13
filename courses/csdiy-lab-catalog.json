@@ -2030,14 +2030,14 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/nand2tetris-projects",
           "local_path": "D:\\develops\\git\\github\\verilog\\nand2tetris-projects",
-          "labs_status": "Project01-08、10、11、12已实现并通过各自记录的公开验证；Project12含GUI键盘、原SysTest约2秒、Pong得分集成。Project09未实现；Project05人工按键和历史Project11游戏证据边界仍保留。",
+          "labs_status": "Project01-12均有独立分支实现与记录的公开验证；Project09含19项状态断言及8次GUI键盘交互、推箱判胜/重置/退出；Project12含完整OS和GUI/Pong验证。历史Project05人工按键及Project11游戏仅编译等边界仍保留，不等同全部课堂或私有验收。",
           "work_branch": "edidada/n2t-labs",
           "checkout_status": "已克隆并建立实验分支",
           "local_commit": "5bd2184edfd4945ff8a28eb0b237c12cdbe9e498"
         }
       ],
       "status": "官方滚动源码已核实，实验部分完成",
-      "labs_status": "Project01-08、10、11、12已实现并通过各自记录的公开验证；Project12含GUI键盘、原SysTest约2秒、Pong得分集成。Project09未实现；Project05人工按键和历史Project11游戏证据边界仍保留。",
+      "labs_status": "Project01-12均有独立分支实现与记录的公开验证；Project09含19项状态断言及8次GUI键盘交互、推箱判胜/重置/退出；Project12含完整OS和GUI/Pong验证。历史Project05人工按键及Project11游戏仅编译等边界仍保留，不等同全部课堂或私有验收。",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/体系结构/N2T.md",
       "csdiy_source_blob": "6aba15f9d5970c075adb4884236946f1830f7aa1",
@@ -2147,6 +2147,16 @@
           "report": "https://github.com/edidada/nand2tetris-projects/blob/a967e8977f4479414aa077f1bbbf340157051018/reports/project12.md",
           "status": "公开自学自动验收通过：原始4项、26断言、官方视觉/GUI键盘4阶段、原SysTest GUI等待2164ms、原Pong左右/Esc/Score:1；计时仅限默认第3档无动画模式，不冒充精确跨平台实时保证或校内提交",
           "evidence": "courses/lab-reports/N2T-project12-results.json"
+        },
+        {
+          "lab": "project09",
+          "repository": "edidada/nand2tetris-projects",
+          "branch": "edidada/project09",
+          "commit": "2b85754feff3cbddf389304eb08aad0906ef2396",
+          "run_url": "https://github.com/edidada/nand2tetris-projects/actions/runs/43456568225",
+          "report": "https://github.com/edidada/nand2tetris-projects/blob/2b85754feff3cbddf389304eb08aad0906ef2396/reports/project09.md",
+          "status": "公开交互应用验收通过：19项状态断言、8次官方GUI键盘事件、推箱像素/长按/胜利锁定/精确重置/退出；五张屏幕图归档",
+          "evidence": "courses/lab-reports/N2T-project09-results.json"
         }
       ],
       "pending_lab_results": []
