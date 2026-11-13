@@ -1,0 +1,422 @@
+{
+  "course": "CSAPP",
+  "lab": "archlab",
+  "repository": "edidada/csapp-student-handouts",
+  "branch": "edidada/archlab",
+  "commit": "0afc6df3db45e1fa2293fb882b40b2a4816bc5ea",
+  "run_url": "https://github.com/edidada/csapp-student-handouts/actions/runs/43460517767",
+  "conclusion": "success",
+  "source_commit": "806b895a35bed94853a69ae290f7dd024b5d4fd3",
+  "scope": "Public CSAPP3e Architecture Lab Parts A/B/C; original Y86-64 tools, SEQ/PIPE iaddq, ncopy correctness and documented below-9 CPE goal; no classroom handin/private grade",
+  "part_a": {
+    "original_examples": 3,
+    "expected_rax": "0xcba",
+    "edge_cases": [
+      {
+        "program": "sum",
+        "values": [],
+        "length": 0,
+        "passed": true
+      },
+      {
+        "program": "sum",
+        "values": [
+          0
+        ],
+        "length": 1,
+        "passed": true
+      },
+      {
+        "program": "sum",
+        "values": [
+          7
+        ],
+        "length": 1,
+        "passed": true
+      },
+      {
+        "program": "sum",
+        "values": [
+          -1
+        ],
+        "length": 1,
+        "passed": true
+      },
+      {
+        "program": "sum",
+        "values": [
+          10,
+          176,
+          3072
+        ],
+        "length": 3,
+        "passed": true
+      },
+      {
+        "program": "sum",
+        "values": [
+          -5,
+          0,
+          7,
+          -9
+        ],
+        "length": 4,
+        "passed": true
+      },
+      {
+        "program": "sum",
+        "values": [
+          9223372036854775807,
+          1,
+          -1
+        ],
+        "length": 3,
+        "passed": true
+      },
+      {
+        "program": "rsum",
+        "values": [],
+        "length": 0,
+        "passed": true
+      },
+      {
+        "program": "rsum",
+        "values": [
+          0
+        ],
+        "length": 1,
+        "passed": true
+      },
+      {
+        "program": "rsum",
+        "values": [
+          7
+        ],
+        "length": 1,
+        "passed": true
+      },
+      {
+        "program": "rsum",
+        "values": [
+          -1
+        ],
+        "length": 1,
+        "passed": true
+      },
+      {
+        "program": "rsum",
+        "values": [
+          10,
+          176,
+          3072
+        ],
+        "length": 3,
+        "passed": true
+      },
+      {
+        "program": "rsum",
+        "values": [
+          -5,
+          0,
+          7,
+          -9
+        ],
+        "length": 4,
+        "passed": true
+      },
+      {
+        "program": "rsum",
+        "values": [
+          9223372036854775807,
+          1,
+          -1
+        ],
+        "length": 3,
+        "passed": true
+      },
+      {
+        "program": "copy",
+        "values": [],
+        "length": 0,
+        "passed": true
+      },
+      {
+        "program": "copy",
+        "values": [
+          0
+        ],
+        "length": 1,
+        "passed": true
+      },
+      {
+        "program": "copy",
+        "values": [
+          0
+        ],
+        "length": 0,
+        "passed": true
+      },
+      {
+        "program": "copy",
+        "values": [
+          0
+        ],
+        "length": -1,
+        "passed": true
+      },
+      {
+        "program": "copy",
+        "values": [
+          7
+        ],
+        "length": 1,
+        "passed": true
+      },
+      {
+        "program": "copy",
+        "values": [
+          7
+        ],
+        "length": 0,
+        "passed": true
+      },
+      {
+        "program": "copy",
+        "values": [
+          7
+        ],
+        "length": -1,
+        "passed": true
+      },
+      {
+        "program": "copy",
+        "values": [
+          -1
+        ],
+        "length": 1,
+        "passed": true
+      },
+      {
+        "program": "copy",
+        "values": [
+          -1
+        ],
+        "length": 0,
+        "passed": true
+      },
+      {
+        "program": "copy",
+        "values": [
+          -1
+        ],
+        "length": -1,
+        "passed": true
+      },
+      {
+        "program": "copy",
+        "values": [
+          10,
+          176,
+          3072
+        ],
+        "length": 3,
+        "passed": true
+      },
+      {
+        "program": "copy",
+        "values": [
+          10,
+          176,
+          3072
+        ],
+        "length": 0,
+        "passed": true
+      },
+      {
+        "program": "copy",
+        "values": [
+          10,
+          176,
+          3072
+        ],
+        "length": -1,
+        "passed": true
+      },
+      {
+        "program": "copy",
+        "values": [
+          -5,
+          0,
+          7,
+          -9
+        ],
+        "length": 4,
+        "passed": true
+      },
+      {
+        "program": "copy",
+        "values": [
+          -5,
+          0,
+          7,
+          -9
+        ],
+        "length": 0,
+        "passed": true
+      },
+      {
+        "program": "copy",
+        "values": [
+          -5,
+          0,
+          7,
+          -9
+        ],
+        "length": -1,
+        "passed": true
+      },
+      {
+        "program": "copy",
+        "values": [
+          9223372036854775807,
+          1,
+          -1
+        ],
+        "length": 3,
+        "passed": true
+      },
+      {
+        "program": "copy",
+        "values": [
+          9223372036854775807,
+          1,
+          -1
+        ],
+        "length": 0,
+        "passed": true
+      },
+      {
+        "program": "copy",
+        "values": [
+          9223372036854775807,
+          1,
+          -1
+        ],
+        "length": -1,
+        "passed": true
+      }
+    ]
+  },
+  "ptest": {
+    "seq-base": {
+      "groups": [
+        49,
+        64,
+        22,
+        600
+      ],
+      "total": 735
+    },
+    "seq-immediate": {
+      "groups": [
+        58,
+        96,
+        22,
+        756
+      ],
+      "total": 932
+    },
+    "pipe-base": {
+      "groups": [
+        49,
+        64,
+        22,
+        600
+      ],
+      "total": 735
+    },
+    "pipe-immediate": {
+      "groups": [
+        58,
+        96,
+        22,
+        756
+      ],
+      "total": 932
+    }
+  },
+  "original_y86_benchmarks": {
+    "seq": 16,
+    "pipe": 16
+  },
+  "ncopy_correctness": {
+    "isa": {
+      "passed": 68,
+      "total": 68
+    },
+    "pipe": {
+      "passed": 68,
+      "total": 68
+    }
+  },
+  "ncopy_performance": {
+    "ncopy_bytes": 324,
+    "average_cpe": 8.3,
+    "performance_goal_below_9": true,
+    "performance_score": 43.9,
+    "performance_score_max": 60,
+    "full_performance_score_achieved": false
+  },
+  "compatibility": "Original simulator source/tests retained; -fcommon for tentative globals on modern GCC; official TTY build without Tcl/Tk",
+  "artifacts_sha256": {
+    "edge-copy-0-0.log": "3943c74640aff13c1bb055c588cba639357b4a191d05e389086dda07f4988467",
+    "edge-copy-1--1.log": "35b7767f0e63f8e4123d0863ce4584b4de9d724523187df00d7335830177f3bf",
+    "edge-copy-1-0.log": "39f6b3288d0a629bdfe77ee53c493afa7a614419d89048371ac116f7c23ef6c1",
+    "edge-copy-1-1.log": "c900a286ed4d8ea9fe218ffaaa8d5424fb61a13f06c8d6ea47028cf19f9fb52e",
+    "edge-copy-2--1.log": "35b7767f0e63f8e4123d0863ce4584b4de9d724523187df00d7335830177f3bf",
+    "edge-copy-2-0.log": "39f6b3288d0a629bdfe77ee53c493afa7a614419d89048371ac116f7c23ef6c1",
+    "edge-copy-2-1.log": "8acac9d3c6e614cc8f5c7884030e6e9b6f698a9b6e47913e248fd6cb33ea0f50",
+    "edge-copy-3--1.log": "35b7767f0e63f8e4123d0863ce4584b4de9d724523187df00d7335830177f3bf",
+    "edge-copy-3-0.log": "39f6b3288d0a629bdfe77ee53c493afa7a614419d89048371ac116f7c23ef6c1",
+    "edge-copy-3-1.log": "f43ec858730c654fddbf60289bb32b4f7a93964e5daf284837f89f4c7a6ef628",
+    "edge-copy-4--1.log": "15a4c0f4fc5089da5a46edd6f5ed09adf97180d11e2b1752ac148f725ace0311",
+    "edge-copy-4-0.log": "e3979468ebad7d614aeb27ce7acb97fd89afe8fcaebf9a3734ca35851f84c61b",
+    "edge-copy-4-3.log": "f75050b5c4f0ee8a6267935be2d82af6a47546c2b199adc83681ff1ebf979f3a",
+    "edge-copy-5--1.log": "f8002cecd842d5aeff27099b044cc57f3cfd4d2a4909d154325ec191d35825ff",
+    "edge-copy-5-0.log": "582146d2d1dfba6bf19b7c0c471ead83b14a9cbdd4e3ac99d745e3b4afeff69b",
+    "edge-copy-5-4.log": "e5cb2b71e17a1311e9ee5a13321e133ca6d5be1c4358da7554d48e59ab3e2b7f",
+    "edge-copy-6--1.log": "15a4c0f4fc5089da5a46edd6f5ed09adf97180d11e2b1752ac148f725ace0311",
+    "edge-copy-6-0.log": "e3979468ebad7d614aeb27ce7acb97fd89afe8fcaebf9a3734ca35851f84c61b",
+    "edge-copy-6-3.log": "31cc691fccd685508c02aa0b391b660d838e3a9c50c7a44a274813b34ae1f964",
+    "edge-rsum-0-0.log": "85a6e9bd4b8a1347ab4dfc41bd2f140d01ffaf44179bcff45c45efbd6d17483a",
+    "edge-rsum-1-1.log": "49637da52f2a2ba9e24fec2d4e781a0b9f69233dae80e6d9d9894580af7a7665",
+    "edge-rsum-2-1.log": "2495a2a41036367c903288f7bc277b8dd8b8e0c3a2ae95edd77a039af6149145",
+    "edge-rsum-3-1.log": "55cc78ce1fcd730203be0fec601249a2ade6c2913bc79433f6b3766a73fe88c7",
+    "edge-rsum-4-3.log": "20bb1ce59547504913e6b65f71ec5d6b4847b885c9a3dc7b6cfe77b6c0c89d20",
+    "edge-rsum-5-4.log": "e1c06aec438481ef7bddaec8471b8105971ecce3dc04112987c8002ac8519f71",
+    "edge-rsum-6-3.log": "36a52f0db2a55932ae229bdc3b8770ecac179a271e694fc918ce4bfb59bcad9d",
+    "edge-sum-0-0.log": "85a6e9bd4b8a1347ab4dfc41bd2f140d01ffaf44179bcff45c45efbd6d17483a",
+    "edge-sum-1-1.log": "e70b999cfe02f1c1e517e3b2b945acaaa998a6e6934cde31e47afe40e9624eb6",
+    "edge-sum-2-1.log": "e08a80546cd3aae05db94fb9ddd2498d8d71338e10601e509cf6df4ba2b23b02",
+    "edge-sum-3-1.log": "b6266f41b68dd8c049c1d57c7787a2b5fa4d972ce75d432fd38e3248674cb9c9",
+    "edge-sum-4-3.log": "b18ef7fc831dc6a3aa2f8b64d54da9d3e70ed38ae7403f9fcf571d18410155b8",
+    "edge-sum-5-4.log": "3b4b92cb0dbcfe7fa74beabb134223d56e98a9b5e2b860b507162f3bf868a767",
+    "edge-sum-6-3.log": "5c02049a4b800f363679b6df8f4ba2679b86a32b4088250d5f84717e028aa783",
+    "ncopy-isa.log": "71d811100161122ccff66d6f866aa1ae1a8a71a10f6be478458f35210f939ab2",
+    "ncopy-length.log": "e75a8ccf3c0af129f066428f740226385aac30d909052d5c4a0b09b2cd1c5665",
+    "ncopy-performance.log": "9387ed302c93b603a39b8dadff2de1f2cf9230567e58e1b7ce2fa4f860ac89be",
+    "ncopy-pipe.log": "d353459322a5c8167460a98662076264b890d7df954f8d0755e79550b554a823",
+    "part-a-copy.log": "016ee56ffe8eef84154e9870d4a5bea98d559aaf551dbd5da76ad90dbe715cb7",
+    "part-a-edges.json": "a6b81a98f1665a8190bfbd6d85daca3a9cfdb5b968ef6a5737562e807e12ddf3",
+    "part-a-rsum.log": "8605a24ff26ae1195363ba4a4b591482ac7797a7812d3ed8b29a0e8cc5718c7b",
+    "part-a-sum.log": "0e62c7614ad2b11d7facd4145cbd8956f5567efad0caba038d601d8645cfbdc6",
+    "pipe-benchmarks.log": "341de440ba324837183de934a59450090f15ec4660c4de2c83252372db49b9da",
+    "pipe-ptest-base.log": "a3d86a247364daf12f0b33608a4f176b00a570200e81964b68dd78a21a14d0e8",
+    "pipe-ptest-immediate.log": "90f751471e0ae90a132696589bde3c7721ac43fd94e5e85835b23c687597cffe",
+    "seq-benchmarks.log": "182e45ed2a2fa2078fd7b9144fb614e27db3dc6b19259e3e00a215f44d56e0c3",
+    "seq-ptest-base.log": "6f7c759f6a07dac07451cfae2b85bed71fa027e41dbc2e95ccb667da6da39395",
+    "seq-ptest-immediate.log": "ca025f8060a3f2c879dc511d5ffdb6d6c7a0fc25229dd835fd0522f9ec81edb4",
+    "summary.json": "1b75b1f4ccdf36da43b3024fb1724d19704f77531408f538d181231190a4c307",
+    "verification.log": "b18fd16aeb3ad686963a396fdada3cf7dd4688bce0a1dd9a58a84f7dc4202241"
+  }
+}

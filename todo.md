@@ -2,6 +2,10 @@
 
 ## 最新恢复断点（2026-11-14）
 
+- CSAPP Architecture Lab三部分公开验收完成：最终0afc6df3db45e1fa2293fb882b40b2a4816bc5ea，edidada/archlab，run https://github.com/edidada/csapp-student-handouts/actions/runs/43460517767 completed/success且远端HEAD一致。PartA sum/rsum/copy原3例及33组边界/目的哨兵/栈和rbx恢复通过；SEQ/PIPE均实现iaddq，原y86-code及标准/-i各四组ptest通过；ncopy四路展开，YIS和PIPE各68/68长度，324字节，平均CPE8.30达到讲义<9目标，性能得分43.9/60，非满分。永久证据courses/lab-reports/CSAPP-archlab-results.json及官方完整CPE表，报告reports/archlab.md。
+- 原sim.tar、回归脚本/参考保持不变；现代GCC以-fcommon兼容旧全局定义，官方TTY模式禁用过时Tcl/Tk。边界探针运行时内嵌Python，无新增Python文件；本地未编译或运行实验。下方ArchLab“仅清单/未实现”为历史状态。CSAPP仍有其他实验，下一项优先Shell Lab的完整job-control与原trace验收；Ruby/Java项目仍跳过。
+
+
 - Project11六原始应用运行与旧回归缺口已补齐：最终d0e25d27eb801e26fb910e256464234074e7d603，edidada/project11，run https://github.com/edidada/nand2tetris-projects/actions/runs/43459301626 completed/success，远端HEAD一致。原3模块比较+13项集成共4比较成功；六应用原源码不变，Seven=7、Convert十输入160位、ComplexArrays5项、Average20、Square四向/32增大/30缩小/退出、Pong左右246->206->246/Esc/Score:1自然GameOver、22次系统GUI按键均通过。永久证据courses/lab-reports/N2T-project11-results.json及全部PNG/解码文本/Integration.out。
 - 重要验收纠正：发现旧tee管道掩盖子脚本失败，历史绿色不能证明原四回归；已增加pipefail，加载固定完整OS，修正Integration表头8列截断格式，13期望值未改。最终确实同时通过四回归及六应用。下方“Project11游戏仅编译”均是历史状态。N2T当前01-12各自公开验证已登记，未宣称任何校内/私有评分。
 - 下一项CSAPP Architecture Lab：独立worktree D:/develops/git/github/c/csapp-archlab，edidada/archlab，f671621已推送，仅reports/archlab.md官方要求清单，尚未实现/验收。已读官方archlab.pdf；需PartA sum/rsum/copy、PartB SEQ iaddq、PartC PIPE+ncopy任意长度/1000字节限制/完整回归及平均CPE。讲义目标CPE<9、满性能分<7.5，不能仅正确性算性能完成。原公开PDF有旧期次及站点占位，不冒充当前校内课程。下一步从archlab/sim.tar静态读取并实现全部三部分；本地不编译运行，Ruby/Java项目继续跳过。
