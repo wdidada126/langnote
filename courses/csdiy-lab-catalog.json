@@ -2030,14 +2030,14 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/nand2tetris-projects",
           "local_path": "D:\\develops\\git\\github\\verilog\\nand2tetris-projects",
-          "labs_status": "未实现；仅建立源码工作区",
+          "labs_status": "Project01-08、10、11、12已实现并通过各自记录的公开验证；Project12含GUI键盘、原SysTest约2秒、Pong得分集成。Project09未实现；Project05人工按键和历史Project11游戏证据边界仍保留。",
           "work_branch": "edidada/n2t-labs",
           "checkout_status": "已克隆并建立实验分支",
           "local_commit": "5bd2184edfd4945ff8a28eb0b237c12cdbe9e498"
         }
       ],
-      "status": "待核实最新期次",
-      "labs_status": "Project01-08、10、11实现并通过记录的测试；05人工按键与11交互游戏未验收；09、12未完成",
+      "status": "官方滚动源码已核实，实验部分完成",
+      "labs_status": "Project01-08、10、11、12已实现并通过各自记录的公开验证；Project12含GUI键盘、原SysTest约2秒、Pong得分集成。Project09未实现；Project05人工按键和历史Project11游戏证据边界仍保留。",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/体系结构/N2T.md",
       "csdiy_source_blob": "6aba15f9d5970c075adb4884236946f1830f7aa1",
@@ -2137,18 +2137,19 @@
           "status": "原Jack示例编译；3份原VM运行测试+13项集成RAM结果通过；交互游戏仅编译",
           "report": "https://github.com/edidada/nand2tetris-projects/blob/edidada/project11/reports/project11.md",
           "run_url": "https://github.com/edidada/nand2tetris-projects/actions/runs/41472329094"
+        },
+        {
+          "lab": "project12",
+          "repository": "edidada/nand2tetris-projects",
+          "branch": "edidada/project12",
+          "commit": "a967e8977f4479414aa077f1bbbf340157051018",
+          "run_url": "https://github.com/edidada/nand2tetris-projects/actions/runs/43360847137",
+          "report": "https://github.com/edidada/nand2tetris-projects/blob/a967e8977f4479414aa077f1bbbf340157051018/reports/project12.md",
+          "status": "公开自学自动验收通过：原始4项、26断言、官方视觉/GUI键盘4阶段、原SysTest GUI等待2164ms、原Pong左右/Esc/Score:1；计时仅限默认第3档无动画模式，不冒充精确跨平台实时保证或校内提交",
+          "evidence": "courses/lab-reports/N2T-project12-results.json"
         }
       ],
-      "pending_lab_results": [
-        {
-          "lab": "project12-runtime-partial",
-          "commit": "7219efcc3d1b5335236e19b7db03b3008aba28f3",
-          "run_url": "https://github.com/edidada/nand2tetris-projects/actions/runs/43332836696",
-          "report": "https://github.com/edidada/nand2tetris-projects/blob/7219efcc3d1b5335236e19b7db03b3008aba28f3/reports/project12.md",
-          "status": "原始3项/26断言、官方视觉/脚本键盘、Pong移动/退出/Score:1通过；新实测headless wait(2000)=94.838ms、3633000步，未满足实际两秒。GUI事件路径和正常速度计时待验，不计完成",
-          "evidence": "courses/lab-reports/N2T-project12-partial-results.json"
-        }
-      ]
+      "pending_lab_results": []
     },
     {
       "id": "CS61C",

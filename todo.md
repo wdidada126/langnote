@@ -2,6 +2,13 @@
 
 ## 最新恢复断点（2026-11-13）
 
+- N2T Project12公开自学自动验收完成：最终a967e8977f4479414aa077f1bbbf340157051018，edidada/project12，run https://github.com/edidada/nand2tetris-projects/actions/runs/43360847137 completed/success，远端HEAD一致。官方projects/main再次核对仍5bd2184edfd4945ff8a28eb0b237c12cdbe9e498。
+- 最终证据courses/lab-reports/N2T-project12-results.json，分支中文报告reports/project12.md。原始Math/Memory/Array/MemoryDiag四项、26跨模块断言、原始视觉示例和String12行、OS Robot -> 官方Swing键盘组件 -> Keyboard监听器的18键/四阶段、原始Pong左右/Esc/接球Score:1均通过；所有原测试/参考及Pong源码未改。
+- 官方原SysTest/Main.jack已通过实际GUI控制器和按键释放运行：Sys.wait(2000)本轮2164.302ms，结束提示像素解码与GUI截图均确认。固定官方默认第3速度档、无动画FastForwardTask，未替换为内置Thread.sleep、未修改忙循环常数。1500..2500ms是报告公开注明的自学观察容差，不是官方grader阈值；headless仍更快，不能承诺任意平台/速度精确计时。下方“GUI/计时待验”全部是历史断点。
+- 新GUI截图/全部运行屏幕已永久保存，旧partial JSON标注superseded_by。Project12已移入lab_results；N2T整门课仍未完成，下一项优先Project09。Ruby/Java项目仍排除；本地没有编译、模拟或训练，没有新增Python文件。
+- 注意langnote现有2026/202611/20261112.md及notes/cassandra.md为并行改动，本次未暂存或修改。
+
+
 - Project12最新7219efcc3d1b5335236e19b7db03b3008aba28f3/run https://github.com/edidada/nand2tetris-projects/actions/runs/43332836696 completed/success，远端HEAD一致。保留所有原测试/26断言/视觉/键盘/Pong回归；新增scripts/measure_project12_wait.sh，复用官方CPU直接执行当前Jack Sys.vm，计时前后marker，不调用内置Sys.wait、不人为降速。本地仍未编译运行。
 - 实测wait(0/100/1000/2000)墙钟0.111/16.061/97.677/94.838ms，VM步数1000/182000/1817000/3633000；JIT影响单次墙钟，等待步数递增，但绝不能据此验收2秒。工具内置Sys.java使用Thread.sleep，加载本项目Sys.vm后则是纯Jack忙等待。结果永久存partial JSON.wait_measurement，CI成功只表示探针与回归完成，不表示计时达标。
 - 剩余工作：通过官方GUI事件路径输入（可自动化，不必硬造“只能真人物理键盘”门槛），核对官方正常速度设置下SysTest两秒等待并处理校准问题；不要用headless随runner改忙循环常数冒充跨平台毫秒保证。当前Project12保持pending。下方旧SHA/计时待调查为历史断点。
