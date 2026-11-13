@@ -2,6 +2,10 @@
 
 ## 最新恢复断点（2026-11-14）
 
+- 目录陈旧状态已核正：2026-11-14实时API确认CS61C Lab02–06五个最终run均completed/success且head_sha与永久证据一致；MIT Lab5 run43223042906/f630bd0f同样成功。课程摘要“CS61C未开始/MIT Lab5未完成”与逐项lab_results矛盾，已同步课程/仓库摘要；不新增实验验收或把旧CI当本轮重跑。审计证据courses/lab-reports/catalog-reconciliation-20261114.json。官方fa26 lab starter当前仍只lab00–06。
+- 下一项确定CS61C Project1 snek：D:/develops/git/github/c/cs61c-fa26-proj1，基线83024ffe，现仍是game.c/snake.c/custom_tests.c空实现且无Actions；已读取官方fa26/projects/proj1及原Makefile/21组集成测试目录。需实现七任务、原单元/21集成、Valgrind和独立边界及交互验证，独立edidada/proj1分支/YAML。官方Hive/Provenance/校内提交属于身份与过程要求，公开自学实现不伪造记录，也不声称这些要求完成。Proj1–3仍未实现，Ruby/Java继续跳过，本地不编译运行。
+
+
 - CSAPP Proxy Lab公开验收完成：最终19e69b9bb229ee4da8495ea4cf796f6d5a37a261，edidada/proxylab，run https://github.com/edidada/csapp-student-handouts/actions/runs/43467962135 completed/success且远端HEAD一致。原driver Basic40/Concurrency15/Cache15=70/70；普通及ASan/UBSan各18组独立检查通过：二进制/头/默认80/异常恢复、32并发阻塞隔离、96缓存并发读、102400边界/1049000容量/LRU、header与origin-port key隔离、私密/截断绕过、40RST及500请求FD/线程恢复、origin离线命中。永久JSON/日志/哈希在courses/lab-reports/CSAPP-proxylab-results.json及CSAPP-proxylab-evidence，中文报告在实验分支。
 - 实现detached线程、非致命RIO、rwlock多读者复制后释放再写socket、原子时间近似LRU与并发miss去重；原driver/Tiny/csapp/Makefile不改，已有nop-server.py只换Python3解释器。清NO_PROXY防curl绕过；默认80测试仅GitHub临时runner上单次sudo origin helper，proxy普通用户，不改权限设置。旧库额外警告分开编译，新proxy严格-Wextra -Werror，两者均sanitizer。SIGTERM不冒充LSan全量泄漏证明，阻塞DNS/connect与每连接线程不作为生产代理验收。
 - CSAPP已导入的七个公开包均有实现及范围化证据；Malloc缺11官方评分trace、Arch性能非满分等边界保留，不宣称整课校内评分。下一步先核对CS61C/MIT6.824目录的“未开始/Lab5未完成”是否为陈旧状态，再继续未完成的非Ruby/Java课程实验。全课程目标仍未完成，本地未编译运行，无新增Python源文件，两份并行笔记保留。
