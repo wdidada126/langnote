@@ -2,6 +2,9 @@
 
 ## 最新恢复断点（2026-11-13）
 
+- Project09最新91592f6e026790ee8394649672f4465048d5c06d已推送，run https://github.com/edidada/nand2tetris-projects/actions/runs/43456100572 刚确认in_progress，必须跟踪本run真实终态。新增project09.yml、19项状态断言与官方Swing KeyboardComponent/OS Robot按键交互脚本，保存initial/push/solved/restart/quit截图；完整OS从Project12固定a967e897提取，编译器从Project11固定8c7bdcac提取，没有新增Python文件，本地未编译运行。
+- 前轮失败依次为源码模拟器缺Sys.init/Memory.init入口、完整OS初始化步数不足、测试解法路线错误；现已加载完整OS、扩大步数，改为右下左下右（原右下下左右会把下方箱子向下推走）。保留原判胜期望，不放宽断言。尚未验收完成，下一步先取43456100572日志/工件并修复剩余问题。报告验证状态仍待最终更新。
+
 - Project09 已开始：独立 worktree D:/develops/git/github/verilog/nand2tetris-project09，分支 edidada/project09，源码提交 fae4b30 已推送。官方基线 5bd2184edfd4945ff8a28eb0b237c12cdbe9e498。新增 Jack Sokoban：Board/Main、墙与箱子碰撞、推箱判胜、计数、按键释放、R重置/Q退出；中文设计报告 reports/project09.md。尚未编译或运行，不计验收完成。下一步必须添加 project09.yml、远端状态测试及官方模拟器交互/截图；本地不运行实验。
 - 本轮再次 fetch 核实 langnote master 与 origin/master 同步，edidada/csdiy-continue-20261111 为 master 祖先，已合入；保留并行笔记改动。
 
