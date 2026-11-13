@@ -2260,10 +2260,10 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/cs61c-fa26-proj1",
           "local_path": "D:\\develops\\git\\github\\c\\cs61c-fa26-proj1",
-          "labs_status": "未实现；仅建立源码工作区",
-          "work_branch": "edidada/cs61c-labs",
-          "checkout_status": "已克隆并建立实验分支",
-          "local_commit": "83024ffe49b8ecf1f76ed2ec2c5db7d6fea5b88c"
+          "labs_status": "七代码任务公开验收通过：10单元/21集成、24次Valgrind、512步oracle及原交互PTY；Hive/Provenance/反馈/Gradescope未完成",
+          "work_branch": "edidada/proj1",
+          "checkout_status": "公开自学实现及远端验收已归档，非校内提交",
+          "local_commit": "d3aedd0a5d8ff50c235c82e108c6a931e828dc2b"
         },
         {
           "course": "CS61C",
@@ -2303,7 +2303,7 @@
         }
       ],
       "status": "公开源码已核实；期次以各仓库说明为准",
-      "labs_status": "Lab02–06公开代码/CLI验收已通过并有最终SHA成功CI；Lab00/01未在本轮重新验收；Proj1–3未实现。人工GUI/调试交互、Hive/挂载、个人反馈及Gradescope边界见各报告，不宣称整课完成",
+      "labs_status": "Lab02–06及Project1公开代码验收通过；Project1原10单元/21集成、21stdin、24次Valgrind零错误零遗留、512步oracle及原交互PTY通过；Project2–3未实现，Lab00/01未本轮重验；校内过程/提交边界见报告",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/体系结构/CS61C.md",
       "csdiy_source_blob": "cb7e9fb1300662426011e3658e19de5982107294",
@@ -2440,6 +2440,13 @@
           "commit": "0b5978a7e9e005cbd3d9274ba72909c01797d2d4",
           "run_url": "https://github.com/edidada/cs61c-fa26-labs/actions/runs/43040736419",
           "status": "公开程序和调试答案已验证；文件系统挂载、个人反馈问卷和Gradescope尚未完成"
+        },
+        {
+          "lab": "proj1-classroom-process",
+          "repository": "edidada/cs61c-fa26-proj1",
+          "branch": "edidada/proj1",
+          "commit": "d3aedd0a5d8ff50c235c82e108c6a931e828dc2b",
+          "status": "Hive编辑、个人Provenance过程记录、反馈表及Gradescope未执行；公开自学代码验收不伪造或替代这些要求"
         }
       ],
       "lab_results": [
@@ -2492,6 +2499,16 @@
           "report": "https://github.com/edidada/cs61c-fa26-labs/blob/0c9640e780b3fec5be9c8f88ac29cc156615e1c8/reports/lab06.md",
           "status": "原始4/4轨迹、8192 S立即数、1024 BrUn、270数字边界通过；保留原引脚和测试。GUI波形/人工探测、个人问卷、Gradescope仍待",
           "evidence": "courses/lab-reports/CS61C-lab06-results.json"
+        },
+        {
+          "lab": "proj1-public",
+          "repository": "edidada/cs61c-fa26-proj1",
+          "branch": "edidada/proj1",
+          "commit": "d3aedd0a5d8ff50c235c82e108c6a931e828dc2b",
+          "run_url": "https://github.com/edidada/cs61c-fa26-proj1/actions/runs/43469294482",
+          "status": "七任务；原10单元/21集成、21stdin、24次Valgrind零错误零遗留、512步ragged多蛇oracle及原交互PTY方向/定时移动通过；非校内提交",
+          "report": "https://github.com/edidada/cs61c-fa26-proj1/blob/d3aedd0a5d8ff50c235c82e108c6a931e828dc2b/reports/proj1.md",
+          "evidence": "courses/lab-reports/CS61C-proj1-results.json"
         }
       ]
     },

@@ -2,6 +2,11 @@
 
 ## 最新恢复断点（2026-11-14）
 
+- CS61C Project1 snek七代码任务公开验收完成：最终d3aedd0a5d8ff50c235c82e108c6a931e828dc2b，edidada/proj1，run https://github.com/edidada/cs61c-fa26-proj1/actions/runs/43469294482 completed/success且远端HEAD一致。原10单元组、21集成+缺失输入、21stdin对照、24次Valgrind零错误/零遗留、512步ragged多蛇独立oracle及原interactive PTY四方向/定时前进吃食通过。原单元main失败返回0，脚本检查十成功组并拒绝失败文本；原输入/参考/测试/Makefile/工具/接口/交互源/Provenance manifest不改，代码只改三允许文件。
+- fgets动态读行/最终收缩、EOF末行、空板和多蛇编号、完整回收、顺序碰撞/吃食及文件/stdin错误处理实现；helper3336场景。永久日志/JSON/原输出/终端文本与哈希在courses/lab-reports/CS61C-proj1-evidence及CS61C-proj1-results.json，证据目录-text保留原始终端字节。原交互无有效quit/正常释放流程，fixture外部结束，不冒充其生命周期Valgrind证明。校内Hive/个人Provenance/反馈/Gradescope保持pending，不伪造记录；本地未编译运行，无新增Python文件。
+- 下一项CS61C Project2：D:/develops/git/github/asm/cs61c-fa26-proj2，当前登记基线0e085da662f7d9296bd900749aa54e2a16723fb6，需重新核实官方任务/仓库状态再实现RISC-V代码和独立分支/YAML/远端验证。Project2–3未实现；全课程目标仍未完成，Ruby/Java跳过，两份langnote并行笔记保留。
+
+
 - 目录陈旧状态已核正：2026-11-14实时API确认CS61C Lab02–06五个最终run均completed/success且head_sha与永久证据一致；MIT Lab5 run43223042906/f630bd0f同样成功。课程摘要“CS61C未开始/MIT Lab5未完成”与逐项lab_results矛盾，已同步课程/仓库摘要；不新增实验验收或把旧CI当本轮重跑。审计证据courses/lab-reports/catalog-reconciliation-20261114.json。官方fa26 lab starter当前仍只lab00–06。
 - 下一项确定CS61C Project1 snek：D:/develops/git/github/c/cs61c-fa26-proj1，基线83024ffe，现仍是game.c/snake.c/custom_tests.c空实现且无Actions；已读取官方fa26/projects/proj1及原Makefile/21组集成测试目录。需实现七任务、原单元/21集成、Valgrind和独立边界及交互验证，独立edidada/proj1分支/YAML。官方Hive/Provenance/校内提交属于身份与过程要求，公开自学实现不伪造记录，也不声称这些要求完成。Proj1–3仍未实现，Ruby/Java继续跳过，本地不编译运行。
 
