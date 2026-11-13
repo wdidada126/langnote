@@ -1,0 +1,252 @@
+make: Entering directory '/home/runner/work/csapp-student-handouts/csapp-student-handouts/malloclab'
+rm -f *~ *.o mdriver
+make: Leaving directory '/home/runner/work/csapp-student-handouts/csapp-student-handouts/malloclab'
+make: Entering directory '/home/runner/work/csapp-student-handouts/csapp-student-handouts/malloclab'
+gcc -Wall -O2 -m32   -c -o mdriver.o mdriver.c
+mdriver.c: In function ‘remove_range’:
+mdriver.c:438:9: warning: variable ‘size’ set but not used [-Wunused-but-set-variable]
+  438 |     int size;
+      |         ^~~~
+mdriver.c: In function ‘read_trace’:
+mdriver.c:498:5: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  498 |     fscanf(tracefile, "%d", &(trace->sugg_heapsize)); /* not used */
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+mdriver.c:499:5: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  499 |     fscanf(tracefile, "%d", &(trace->num_ids));
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+mdriver.c:500:5: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  500 |     fscanf(tracefile, "%d", &(trace->num_ops));
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+mdriver.c:501:5: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  501 |     fscanf(tracefile, "%d", &(trace->weight));        /* not used */
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+mdriver.c:524:13: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  524 |             fscanf(tracefile, "%u %u", &index, &size);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+mdriver.c:531:13: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  531 |             fscanf(tracefile, "%u %u", &index, &size);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+mdriver.c:538:13: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  538 |             fscanf(tracefile, "%ud", &index);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+gcc -Wall -O2 -m32   -c -o mm.o mm.c
+gcc -Wall -O2 -m32   -c -o memlib.o memlib.c
+gcc -Wall -O2 -m32   -c -o fsecs.o fsecs.c
+gcc -Wall -O2 -m32   -c -o fcyc.o fcyc.c
+gcc -Wall -O2 -m32   -c -o clock.o clock.c
+gcc -Wall -O2 -m32   -c -o ftimer.o ftimer.c
+gcc -Wall -O2 -m32 -o mdriver mdriver.o mm.o memlib.o fsecs.o fcyc.o clock.o ftimer.o
+make: Leaving directory '/home/runner/work/csapp-student-handouts/csapp-student-handouts/malloclab'
+Team Name:edidada
+Member 1 :edidada:edidada
+Measuring performance with gettimeofday().
+
+Testing mm malloc
+Reading tracefile: short1-bal.rep
+Checking mm_malloc for correctness, efficiency, and performance.
+
+Results for mm malloc:
+trace  valid  util     ops      secs  Kops
+ 0       yes   66%      12  0.000000 60000
+Total          66%      12  0.000000 60000
+
+Perf index = 40 (util) + 40 (thru) = 80/100
+Team Name:edidada
+Member 1 :edidada:edidada
+Measuring performance with gettimeofday().
+
+Testing mm malloc
+Reading tracefile: short2-bal.rep
+Checking mm_malloc for correctness, efficiency, and performance.
+
+Results for mm malloc:
+trace  valid  util     ops      secs  Kops
+ 0       yes   89%      12  0.000000 60000
+Total          89%      12  0.000000 60000
+
+Perf index = 54 (util) + 40 (thru) = 94/100
+RANDOM_OK seed=1 operations=12000 heap=184336
+RANDOM_OK seed=17 operations=12000 heap=180240
+RANDOM_OK seed=42 operations=12000 heap=180240
+RANDOM_OK seed=99 operations=12000 heap=172072
+RANDOM_OK seed=1234567 operations=12000 heap=176144
+EXHAUSTION_OK allocations=19 heap=19927208
+MALLOCLAB_STRESS_OK operations=60000 checker_calls=60027
+RANDOM_OK seed=1 operations=12000 heap=188448
+RANDOM_OK seed=17 operations=12000 heap=208928
+RANDOM_OK seed=42 operations=12000 heap=184360
+RANDOM_OK seed=99 operations=12000 heap=188480
+RANDOM_OK seed=1234567 operations=12000 heap=180272
+EXHAUSTION_OK allocations=19 heap=19927376
+MALLOCLAB_STRESS_OK operations=60000 checker_calls=60027
+.tools/mdriver-byte.c: In function ‘remove_range’:
+.tools/mdriver-byte.c:438:9: warning: variable ‘size’ set but not used [-Wunused-but-set-variable]
+  438 |     int size;
+      |         ^~~~
+.tools/mdriver-byte.c: In function ‘read_trace’:
+.tools/mdriver-byte.c:498:5: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  498 |     fscanf(tracefile, "%d", &(trace->sugg_heapsize)); /* not used */
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+.tools/mdriver-byte.c:499:5: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  499 |     fscanf(tracefile, "%d", &(trace->num_ids));
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+.tools/mdriver-byte.c:500:5: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  500 |     fscanf(tracefile, "%d", &(trace->num_ops));
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+.tools/mdriver-byte.c:501:5: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  501 |     fscanf(tracefile, "%d", &(trace->weight));        /* not used */
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+.tools/mdriver-byte.c:524:13: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  524 |             fscanf(tracefile, "%u %u", &index, &size);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+.tools/mdriver-byte.c:531:13: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  531 |             fscanf(tracefile, "%u %u", &index, &size);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+.tools/mdriver-byte.c:538:13: warning: ignoring return value of ‘fscanf’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  538 |             fscanf(tracefile, "%ud", &index);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+REPLAY_OK path=test-results/traces/mixed-17.rep operations=6374
+Team Name:edidada
+Member 1 :edidada:edidada
+Measuring performance with gettimeofday().
+
+Testing libc malloc
+Reading tracefile: ../test-results/traces/mixed-17.rep
+Checking libc malloc for correctness, and performance.
+
+Results for libc malloc:
+trace  valid  util     ops      secs  Kops
+ 0       yes    0%    6374  0.000202 31601
+Total           0%    6374  0.000202 31601
+
+Testing mm malloc
+Reading tracefile: ../test-results/traces/mixed-17.rep
+Checking mm_malloc for correctness, efficiency, and performance.
+
+Results for mm malloc:
+trace  valid  util     ops      secs  Kops
+ 0       yes  100%    6374  0.000063101821
+Total         100%    6374  0.000063101821
+
+Perf index = 60 (util) + 40 (thru) = 100/100
+REPLAY_OK path=test-results/traces/mixed-99.rep operations=6384
+Team Name:edidada
+Member 1 :edidada:edidada
+Measuring performance with gettimeofday().
+
+Testing libc malloc
+Reading tracefile: ../test-results/traces/mixed-99.rep
+Checking libc malloc for correctness, and performance.
+
+Results for libc malloc:
+trace  valid  util     ops      secs  Kops
+ 0       yes    0%    6384  0.000239 26756
+Total           0%    6384  0.000239 26756
+
+Testing mm malloc
+Reading tracefile: ../test-results/traces/mixed-99.rep
+Checking mm_malloc for correctness, efficiency, and performance.
+
+Results for mm malloc:
+trace  valid  util     ops      secs  Kops
+ 0       yes  100%    6384  0.000062102637
+Total         100%    6384  0.000062102637
+
+Perf index = 60 (util) + 40 (thru) = 100/100
+REPLAY_OK path=test-results/traces/realloc-17.rep operations=6461
+Team Name:edidada
+Member 1 :edidada:edidada
+Measuring performance with gettimeofday().
+
+Testing libc malloc
+Reading tracefile: ../test-results/traces/realloc-17.rep
+Checking libc malloc for correctness, and performance.
+
+Results for libc malloc:
+trace  valid  util     ops      secs  Kops
+ 0       yes    0%    6461  0.000630 10259
+Total           0%    6461  0.000630 10259
+
+Testing mm malloc
+Reading tracefile: ../test-results/traces/realloc-17.rep
+Checking mm_malloc for correctness, efficiency, and performance.
+
+Results for mm malloc:
+trace  valid  util     ops      secs  Kops
+ 0       yes   76%    6461  0.000217 29774
+Total          76%    6461  0.000217 29774
+
+Perf index = 46 (util) + 40 (thru) = 86/100
+REPLAY_OK path=test-results/traces/realloc-99.rep operations=6469
+Team Name:edidada
+Member 1 :edidada:edidada
+Measuring performance with gettimeofday().
+
+Testing libc malloc
+Reading tracefile: ../test-results/traces/realloc-99.rep
+Checking libc malloc for correctness, and performance.
+
+Results for libc malloc:
+trace  valid  util     ops      secs  Kops
+ 0       yes    0%    6469  0.000620 10431
+Total           0%    6469  0.000620 10431
+
+Testing mm malloc
+Reading tracefile: ../test-results/traces/realloc-99.rep
+Checking mm_malloc for correctness, efficiency, and performance.
+
+Results for mm malloc:
+trace  valid  util     ops      secs  Kops
+ 0       yes   74%    6469  0.000224 28931
+Total          74%    6469  0.000224 28931
+
+Perf index = 44 (util) + 40 (thru) = 84/100
+REPLAY_OK path=test-results/traces/small-17.rep operations=6374
+Team Name:edidada
+Member 1 :edidada:edidada
+Measuring performance with gettimeofday().
+
+Testing libc malloc
+Reading tracefile: ../test-results/traces/small-17.rep
+Checking libc malloc for correctness, and performance.
+
+Results for libc malloc:
+trace  valid  util     ops      secs  Kops
+ 0       yes    0%    6374  0.000066 96430
+Total           0%    6374  0.000066 96430
+
+Testing mm malloc
+Reading tracefile: ../test-results/traces/small-17.rep
+Checking mm_malloc for correctness, efficiency, and performance.
+
+Results for mm malloc:
+trace  valid  util     ops      secs  Kops
+ 0       yes   81%    6374  0.000053119363
+Total          81%    6374  0.000053119363
+
+Perf index = 49 (util) + 40 (thru) = 89/100
+REPLAY_OK path=test-results/traces/small-99.rep operations=6384
+Team Name:edidada
+Member 1 :edidada:edidada
+Measuring performance with gettimeofday().
+
+Testing libc malloc
+Reading tracefile: ../test-results/traces/small-99.rep
+Checking libc malloc for correctness, and performance.
+
+Results for libc malloc:
+trace  valid  util     ops      secs  Kops
+ 0       yes    0%    6384  0.000062103805
+Total           0%    6384  0.000062103805
+
+Testing mm malloc
+Reading tracefile: ../test-results/traces/small-99.rep
+Checking mm_malloc for correctness, efficiency, and performance.
+
+Results for mm malloc:
+trace  valid  util     ops      secs  Kops
+ 0       yes   81%    6384  0.000050126918
+Total          81%    6384  0.000050126918
+
+Perf index = 49 (util) + 40 (thru) = 89/100
+MALLOCLAB_WORKLOADS_OK count=6

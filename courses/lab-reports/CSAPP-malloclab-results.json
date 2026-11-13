@@ -1,0 +1,118 @@
+{
+  "course": "CSAPP",
+  "lab": "malloclab",
+  "repository": "edidada/csapp-student-handouts",
+  "branch": "edidada/malloclab",
+  "commit": "2b570724ba117501f04b9574c1bf5b00bb023c26",
+  "run_url": "https://github.com/edidada/csapp-student-handouts/actions/runs/43465585746",
+  "conclusion": "success",
+  "source_commit": "806b895a35bed94853a69ae290f7dd024b5d4fd3",
+  "scope": "Public allocator semantics, two original debugging traces, independent heap/content checks and six explicit synthetic workloads. Eleven official grading traces are absent; no full grading claim.",
+  "original_short_traces": [
+    "short1-bal.rep",
+    "short2-bal.rep"
+  ],
+  "independent_checks": {
+    "architectures": [
+      32,
+      64
+    ],
+    "sanitizers": [
+      "address",
+      "undefined"
+    ],
+    "random_operations_per_architecture": 60000,
+    "checker_calls_per_architecture": 60027,
+    "seeds": [
+      1,
+      17,
+      42,
+      99,
+      1234567
+    ],
+    "exhaustion_1MiB_blocks": 19,
+    "reuse_16MiB_without_growth": true,
+    "payload_preservation": true,
+    "alignment": 8,
+    "nonoverlap": true,
+    "synthetic_replays": 6,
+    "replay_operations": 38446
+  },
+  "compatibility": "Original driver/Makefile/config/memlib/short traces unchanged. For synthetic 256-ID traces only, generate a driver copy changing exactly newp[j] comparison to unsigned char. Old signed-char comparison misinterprets bytes >=128; -funsigned-char instead breaks char getopt EOF. Same allocator objects, full IDs and expected data retained.",
+  "workloads": {
+    "scope": "Six synthetic workloads, NOT the missing eleven official grading traces",
+    "results": [
+      {
+        "workload": "mixed-17",
+        "utilization_percent": 100,
+        "operations": 6374,
+        "seconds": 6.3e-05,
+        "kops": 101821.0
+      },
+      {
+        "workload": "mixed-99",
+        "utilization_percent": 100,
+        "operations": 6384,
+        "seconds": 6.2e-05,
+        "kops": 102637.0
+      },
+      {
+        "workload": "realloc-17",
+        "utilization_percent": 76,
+        "operations": 6461,
+        "seconds": 0.000217,
+        "kops": 29774.0
+      },
+      {
+        "workload": "realloc-99",
+        "utilization_percent": 74,
+        "operations": 6469,
+        "seconds": 0.000224,
+        "kops": 28931.0
+      },
+      {
+        "workload": "small-17",
+        "utilization_percent": 81,
+        "operations": 6374,
+        "seconds": 5.3e-05,
+        "kops": 119363.0
+      },
+      {
+        "workload": "small-99",
+        "utilization_percent": 81,
+        "operations": 6384,
+        "seconds": 5e-05,
+        "kops": 126918.0
+      }
+    ]
+  },
+  "measurement_limit": "Utilization rounded to whole percent, timings rounded to six decimals; 100% display does not imply zero metadata. Synthetic throughput is hardware-dependent and not official full score.",
+  "evidence_directory": "courses/lab-reports/CSAPP-malloclab-evidence",
+  "artifacts_sha256": {
+    "cpu.txt": "e2df535c811efa12c233d27957938e328c559882432955ed0a31588554b3338b",
+    "short1.log": "db78abf7babdfce54f0f137659bb3bc33060da07bc394b117cc14b30e06043da",
+    "short2.log": "036405ebea9aeb6500b5acd4ce2e2aebb304477506a9b573443d9046b87cadf8",
+    "stress-32.log": "780c35f6ebe4f1d3f56c497f1f18b7c72a1807b562b420ce379fbbae0c912106",
+    "stress-64.log": "447a828cbf13cb8306169d37eac0a5a368b9b3dea5aced68fb030ce0d108ed19",
+    "traces/mixed-17-replay.log": "0a95a1d72eef1cbe0b32e5c18deb4b7c161d07ab8664a64d6536785290848d8c",
+    "traces/mixed-17.log": "7276a0034dc07e6be38f5b938a80680121f5dd091f32f4a402fc99ba4d2c8051",
+    "traces/mixed-17.rep": "66f607dce4489af29f7b9f5b1e3691745366a5af3d42ce5fbb0130f51f5dede2",
+    "traces/mixed-99-replay.log": "7034a67732c2e1f95188c8085fe638aac7b7235787691acfc19462aca174e126",
+    "traces/mixed-99.log": "173890e5548ae0c519d65170873052a98696f3a09d93611c4aa6bc2e5bbc08bd",
+    "traces/mixed-99.rep": "5d76b2604f2ca83a6a41d15c953b03d4e881cb5c574b40154ae048beb26e1ce6",
+    "traces/realloc-17-replay.log": "20b1eeccebb32787999e064374407c434a7e94181714852a220423d9b1a77ac9",
+    "traces/realloc-17.log": "2ee497f49667bf5831dd69a289a31c1f31815e7cfe013b48b3d7b820fe1c755a",
+    "traces/realloc-17.rep": "6dd0850a86739eb42f84164a30ec023e01ea51b102da6ed58fdc61750381c65c",
+    "traces/realloc-99-replay.log": "80b3f856ce63dfba065ab01eafb39ee94b4dabbddf00a18466b1b8774e52d3e0",
+    "traces/realloc-99.log": "188ab895f81532d526b3c29e73689d689cc848c3ee9adcdc17dc0ba748c518a0",
+    "traces/realloc-99.rep": "c814a80e3b5aa493e3331fd98cec51275c102e3694fb250b58b472a3efe9e53d",
+    "traces/small-17-replay.log": "f6b3bafab4a1a1f9a8a3bb7cbf950d72e8749b7719c5a2920cb90219494afe3a",
+    "traces/small-17.log": "1db48617b3d18b97722e71b50bb910f53fd36464e324e3e8499fe7fb439eed1a",
+    "traces/small-17.rep": "af1a34acf3988666cb048fed6a63cdf4869806a18d0d7a32a442ceb157f33568",
+    "traces/small-99-replay.log": "2e32d0b910d8436b02c3da0cfb7aac0e93d6721c731941c702dd921aa27b218d",
+    "traces/small-99.log": "55ba283db30ce4b74535168b60007415ca2d29a776564412817f2c090ba24e89",
+    "traces/small-99.rep": "d51fba307155ab891b0e821f626499aeaf988462a4f83a4bfc813e8e803aff90",
+    "verification.log": "2ad7a81b0b44470d32a2b26e7e989242a5fe22879b40d728bd49cc924995dcc6",
+    "workloads.json": "631f23ff85c1d0439760d0afc011da02255c6ee6f87c811afb930c3cb70760c6"
+  }
+}

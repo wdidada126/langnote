@@ -2,6 +2,11 @@
 
 ## 最新恢复断点（2026-11-14）
 
+- CSAPP Malloc Lab公开自学验收完成（非完整官方评分）：最终2b570724ba117501f04b9574c1bf5b00bb023c26，edidada/malloclab，run https://github.com/edidada/csapp-student-handouts/actions/runs/43465585746 completed/success且远端HEAD一致。显式空闲链表、边界标签、双向合并/切分、realloc原地/搬移/失败保留及mm_check实现；两条原short通过，32/64位ASan/UBSan各60000随机操作/60027堆检查、19个1MiB耗尽后内容保持及16MiB不扩堆复用通过。六条256 ID合成trace共38446请求独立逐步重放与兼容驱动通过，利用率显示74%–100%（整数舍入，非零开销）。
+- 旧driver将signed char与index&255比较，ID131出现假失败；独立逐步重放确认数据正确。-funsigned-char又破坏char getopt的EOF，最终仅运行时副本在该比较加unsigned char转换，原driver/Makefile/config/memlib/两原trace不改，同一分配器对象、ID和期望未缩减。完整日志/trace/哈希见courses/lab-reports/CSAPP-malloclab-evidence及CSAPP-malloclab-results.json。缺失11条官方完整trace，不能声称完整评分。
+- 下一项CSAPP Proxy Lab：原包含driver.sh的Basic/Concurrency/Cache验收，需完整HTTP转发、并发和缓存及独立边界检查。整体全课程目标未完成；Ruby/Java项目跳过；本地未编译运行，无新增Python源文件，两份并行笔记保留。
+
+
 - CSAPP Performance Lab公开验收完成：最终87b7727efa17261374e869e2830d54c18c9499f6，edidada/perflab，run https://github.com/edidada/csapp-student-handouts/actions/runs/43462850364 completed/success且远端HEAD一致。原32位driver三种子及官方-g通过；独立50尺寸×5模式×2内核=500组、8238790像素ASan/UBSan、源不变和目的哨兵通过。仅修改原kernels.c，rotate16×16分块，smooth复用列和；原driver/config/Makefile不改。最终同机三次中位提升rotate约1.8倍、smooth约3.1倍，历史config分数不当同机提升。永久证据courses/lab-reports/CSAPP-perflab-results.json及CSAPP-perflab-evidence，中文报告在实验分支。
 - 下一项优先CSAPP Malloc Lab：原包只有两条短trace，必须补独立分配/释放/realloc/对齐/内容保持与压力检查，不能声称完整校内评分。本地未编译运行，无新增Python源文件；Ruby/Java项目跳过，两份并行笔记保留。整体全课程目标仍未完成。
 

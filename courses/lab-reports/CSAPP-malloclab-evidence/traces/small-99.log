@@ -1,0 +1,23 @@
+Team Name:edidada
+Member 1 :edidada:edidada
+Measuring performance with gettimeofday().
+
+Testing libc malloc
+Reading tracefile: ../test-results/traces/small-99.rep
+Checking libc malloc for correctness, and performance.
+
+Results for libc malloc:
+trace  valid  util     ops      secs  Kops
+ 0       yes    0%    6384  0.000062103805
+Total           0%    6384  0.000062103805
+
+Testing mm malloc
+Reading tracefile: ../test-results/traces/small-99.rep
+Checking mm_malloc for correctness, efficiency, and performance.
+
+Results for mm malloc:
+trace  valid  util     ops      secs  Kops
+ 0       yes   81%    6384  0.000050126918
+Total          81%    6384  0.000050126918
+
+Perf index = 49 (util) + 40 (thru) = 89/100
