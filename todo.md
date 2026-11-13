@@ -1,6 +1,11 @@
 # CSDIY 全课程 Lab 长任务：跨电脑恢复 TODO
 
-## 最新恢复断点（2026-11-13）
+## 最新恢复断点（2026-11-14）
+
+- Project11六原始应用运行与旧回归缺口已补齐：最终d0e25d27eb801e26fb910e256464234074e7d603，edidada/project11，run https://github.com/edidada/nand2tetris-projects/actions/runs/43459301626 completed/success，远端HEAD一致。原3模块比较+13项集成共4比较成功；六应用原源码不变，Seven=7、Convert十输入160位、ComplexArrays5项、Average20、Square四向/32增大/30缩小/退出、Pong左右246->206->246/Esc/Score:1自然GameOver、22次系统GUI按键均通过。永久证据courses/lab-reports/N2T-project11-results.json及全部PNG/解码文本/Integration.out。
+- 重要验收纠正：发现旧tee管道掩盖子脚本失败，历史绿色不能证明原四回归；已增加pipefail，加载固定完整OS，修正Integration表头8列截断格式，13期望值未改。最终确实同时通过四回归及六应用。下方“Project11游戏仅编译”均是历史状态。N2T当前01-12各自公开验证已登记，未宣称任何校内/私有评分。
+- 下一项CSAPP Architecture Lab：独立worktree D:/develops/git/github/c/csapp-archlab，edidada/archlab，f671621已推送，仅reports/archlab.md官方要求清单，尚未实现/验收。已读官方archlab.pdf；需PartA sum/rsum/copy、PartB SEQ iaddq、PartC PIPE+ncopy任意长度/1000字节限制/完整回归及平均CPE。讲义目标CPE<9、满性能分<7.5，不能仅正确性算性能完成。原公开PDF有旧期次及站点占位，不冒充当前校内课程。下一步从archlab/sim.tar静态读取并实现全部三部分；本地不编译运行，Ruby/Java项目继续跳过。
+
 
 - N2T Project05历史Memory键盘缺口已补齐：最终9dfceff5f26103c2da2e01431ee94b515d9b7807，edidada/project05，run https://github.com/edidada/nand2tetris-projects/actions/runs/43457465557 completed/success，远端HEAD一致。原Memory.tst/cmp未改，OS Robot经官方内置Keyboard GUI输入K/Y并释放，官方原比较通过；Memory.out的Y=89及释放=0检查通过。8192屏幕字逐一检查，仅4047/4175为-1，正好两条16像素线；原8项CPU/Computer与历史无按键适配均回归。结果/原输出/截图永久归档courses/lab-reports/N2T-project05-*，报告在实验分支。
 - 下方Project05“人工K/Y未验收”是历史状态，本轮公开系统按键自动验收已补齐，不冒充真人课堂评分。下一步补Project11原交互示例及Seven输出，优先复用已验证官方键盘路径；其余全课程目标仍未完成。

@@ -2030,14 +2030,14 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/nand2tetris-projects",
           "local_path": "D:\\develops\\git\\github\\verilog\\nand2tetris-projects",
-          "labs_status": "Project01-12均有独立分支实现与记录的公开验证；Project09含19项状态断言及8次GUI键盘交互、推箱判胜/重置/退出；Project12含完整OS和GUI/Pong验证。Project05原Memory K/Y系统按键和屏幕缺口已补齐；历史Project11游戏仅编译等边界仍保留，不等同全部课堂或私有验收。",
+          "labs_status": "Project01-12均有独立分支实现及记录的公开验收；Project05原Memory K/Y与屏幕缺口、Project11全部六原始应用运行缺口均已补齐，Project09交互应用和Project12完整OS验证已归档。仅声称各报告覆盖的公开自学验证，不冒充校内/私有评分。",
           "work_branch": "edidada/n2t-labs",
           "checkout_status": "已克隆并建立实验分支",
           "local_commit": "5bd2184edfd4945ff8a28eb0b237c12cdbe9e498"
         }
       ],
       "status": "官方滚动源码已核实，实验部分完成",
-      "labs_status": "Project01-12均有独立分支实现与记录的公开验证；Project09含19项状态断言及8次GUI键盘交互、推箱判胜/重置/退出；Project12含完整OS和GUI/Pong验证。Project05原Memory K/Y系统按键和屏幕缺口已补齐；历史Project11游戏仅编译等边界仍保留，不等同全部课堂或私有验收。",
+      "labs_status": "Project01-12均有独立分支实现及记录的公开验收；Project05原Memory K/Y与屏幕缺口、Project11全部六原始应用运行缺口均已补齐，Project09交互应用和Project12完整OS验证已归档。仅声称各报告覆盖的公开自学验证，不冒充校内/私有评分。",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/体系结构/N2T.md",
       "csdiy_source_blob": "6aba15f9d5970c075adb4884236946f1830f7aa1",
@@ -2136,10 +2136,13 @@
         },
         {
           "lab": "project11",
-          "commit": "8c7bdcac1ddcb96ade280375e6f4221ace25eb3e",
-          "status": "原Jack示例编译；3份原VM运行测试+13项集成RAM结果通过；交互游戏仅编译",
-          "report": "https://github.com/edidada/nand2tetris-projects/blob/edidada/project11/reports/project11.md",
-          "run_url": "https://github.com/edidada/nand2tetris-projects/actions/runs/41472329094"
+          "commit": "d0e25d27eb801e26fb910e256464234074e7d603",
+          "status": "六个原始应用实际验收：Seven=7、Convert160位、ComplexArrays5项、Average=20、Square四向/缩放/退出、Pong左右/Esc/Score:1；22次GUI键盘事件；原4项比较及13集成结果通过，修复旧tee漏报与表头格式",
+          "report": "https://github.com/edidada/nand2tetris-projects/blob/d0e25d27eb801e26fb910e256464234074e7d603/reports/project11.md",
+          "run_url": "https://github.com/edidada/nand2tetris-projects/actions/runs/43459301626",
+          "branch": "edidada/project11",
+          "repository": "edidada/nand2tetris-projects",
+          "evidence": "courses/lab-reports/N2T-project11-results.json"
         },
         {
           "lab": "project12",

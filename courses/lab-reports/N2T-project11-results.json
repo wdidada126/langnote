@@ -1,0 +1,115 @@
+{
+  "course": "N2T",
+  "lab": "project11",
+  "repository": "edidada/nand2tetris-projects",
+  "branch": "edidada/project11",
+  "commit": "d0e25d27eb801e26fb910e256464234074e7d603",
+  "run_url": "https://github.com/edidada/nand2tetris-projects/actions/runs/43459301626",
+  "conclusion": "success",
+  "source_commit": "5bd2184edfd4945ff8a28eb0b237c12cdbe9e498",
+  "simulator_commit": "327b7e4337b31efb815e1c1e3913c0efd299bcf2",
+  "os_commit": "a967e8977f4479414aa077f1bbbf340157051018",
+  "regressions": {
+    "original_module_tests": [
+      "MathTest",
+      "MemoryTest",
+      "ArrayTest"
+    ],
+    "integration_assertions": 13,
+    "comparisons_passed": 4
+  },
+  "applications": {
+    "applications": 6,
+    "conversion_inputs": 10,
+    "conversion_bits": 160,
+    "complex_array_results": [
+      5,
+      40,
+      0,
+      77,
+      110
+    ],
+    "average": 20,
+    "seven": 7,
+    "gui_events": 22,
+    "square": {
+      "directions": 4,
+      "grown_size": 32,
+      "shrunk_size": 30,
+      "quit": true
+    },
+    "pong": {
+      "paddle_positions": {
+        "initial": [
+          246,
+          296
+        ],
+        "left": [
+          206,
+          256
+        ],
+        "right": [
+          246,
+          296
+        ]
+      },
+      "score": 1,
+      "escape_game_over": true,
+      "miss_game_over": true
+    }
+  },
+  "original_six_Jack_sources_unchanged": true,
+  "keyboard_path": "OS Robot -> official Swing KeyboardComponent -> Keyboard listener -> RAM; no direct keyboard writes",
+  "screenshots": [
+    "courses/lab-reports/N2T-project11-average.png",
+    "courses/lab-reports/N2T-project11-complex-arrays.png",
+    "courses/lab-reports/N2T-project11-pong-escape.png",
+    "courses/lab-reports/N2T-project11-pong-initial.png",
+    "courses/lab-reports/N2T-project11-pong-left.png",
+    "courses/lab-reports/N2T-project11-pong-right.png",
+    "courses/lab-reports/N2T-project11-pong-score.png",
+    "courses/lab-reports/N2T-project11-seven.png",
+    "courses/lab-reports/N2T-project11-square-grown.png",
+    "courses/lab-reports/N2T-project11-square-initial.png"
+  ],
+  "verification_correction": "Old tee pipeline masked regression failure; final workflow has pipefail, failure logs, full OS and four explicitly verified comparisons. Integration header truncated to official column width without changing expected numeric values.",
+  "scope": "Public original six-application compiler acceptance plus regressions; no classroom submission or private grader claim",
+  "artifacts_sha256": {
+    "project11-results.txt": "9482653b3ba117cfc462f18ff0a370a0e05c993a0d72c8a16fa896c3e2e80a90",
+    "test-results/application-results.json": "cb7de9ace575d2055215927e626174b1950c841ef467d07fbbf32e0177d7c0cb",
+    "test-results/apps.log": "13fe189817a7dfed926e9b1db5fbf5c0c4f296a9cdee29bb655741cb2a3d4a80",
+    "test-results/average-screen.txt": "a0b7ac2e333cc3cbcb22893b3eaa6903627459c274a9efb2fb1234161feba899",
+    "test-results/average-words.txt": "08958e818ebffa6ad821f9b8c44ebb31bde5dc3de91936f4aeba0d1fe04fa770",
+    "test-results/average.png": "cbe1bf0be6e76f397c493e51cff370e10bf047357a4ec254cc44e953ab7648b7",
+    "test-results/complex-arrays-screen.txt": "bc88820773e58641d717eb658d2ef7bb2bef74e9f849a13aa90b97062f777aa2",
+    "test-results/complex-arrays-words.txt": "b5697b3d149797c5637b4457afe7cd7f45215231b08f7f6cb3d2ecadc2bada61",
+    "test-results/complex-arrays.png": "c2935cff53914eb344deb993b9eda61bb6d99dac65a781f21d079d39d858ee05",
+    "test-results/pong-escape-screen.txt": "25ba529c5f2baf40da0cab9237da85952e6e6e5cb5720f6bce3b794bd51ad453",
+    "test-results/pong-escape-words.txt": "837346d0aa3cbced8de2670530434209969196fc80e98f013330b54b90aba0f6",
+    "test-results/pong-escape.png": "28a61e5e71d80eb781b3e865cafc92e152eb99d6482dca7b39934c1c51961d12",
+    "test-results/pong-initial-words.txt": "682c877a91cd86eb81f38a07325a1dbd2bd9bfd88a7dd570b15a6d920bec83cd",
+    "test-results/pong-initial.png": "ad6eb5d13b19fc5de5a4a6c92f0d4ee45dccc1af68eb36d840f32daf06a56223",
+    "test-results/pong-left-words.txt": "0f3066fb2d052ecf078fa25119f2c73427a68077bb5656248fcdeb53cda19992",
+    "test-results/pong-left.png": "eedf28e31eb6fa09e2c74600170838935f10a55c6b7f97fecfd1448433c4c751",
+    "test-results/pong-right-words.txt": "a1afed77eee61398a6a7d45d2d476b8f631e62add18840c17a21795ba381d9e1",
+    "test-results/pong-right.png": "36c344859a03f517f7290d060711276b2602d9e6a8d366bdd191d68d35d37eeb",
+    "test-results/pong-score-screen.txt": "3109dfa3607e9191ff224386536c58c782782d4b7f489173bfcc4da29036a981",
+    "test-results/pong-score-words.txt": "f528f119e8ab526b4900b6abdf989ff787d6ff4dacce745a2a8e67a7e1878713",
+    "test-results/pong-score.png": "4355ac91c36bccf367bdbc58e027977287d57a9cc6cbbc2a6e6536ba792704ae",
+    "test-results/regression/ArrayTest.log": "0f3839ddae85bb6d73e181255444aca6ec77e02df256ce414b0efd07177e9b7b",
+    "test-results/regression/ArrayTest.out": "452a7e68ab2d7e6ef5119c4db7a56b7cd3989be25ae09104ea93bb35660f90ea",
+    "test-results/regression/Integration.log": "0f3839ddae85bb6d73e181255444aca6ec77e02df256ce414b0efd07177e9b7b",
+    "test-results/regression/Integration.out": "6cfefc76292e05f017c64810d783429004407e9e56d6431f233e3d6495508a1e",
+    "test-results/regression/MathTest.log": "0f3839ddae85bb6d73e181255444aca6ec77e02df256ce414b0efd07177e9b7b",
+    "test-results/regression/MathTest.out": "e83438dd3d2587e546f37b4ffd632eb1bb3e1903053d57fa296f8f7226d23af6",
+    "test-results/regression/MemoryTest.log": "0f3839ddae85bb6d73e181255444aca6ec77e02df256ce414b0efd07177e9b7b",
+    "test-results/regression/MemoryTest.out": "888f9a3cebd8f0867fb08e76f8653a077050b01e267c48ce2e759913011c05cc",
+    "test-results/seven-screen.txt": "2e4cfe6fc9b6e28e7c8cfa6138aaa58c74be88b1c45df553ba4a3c26372241cd",
+    "test-results/seven-words.txt": "ac08dda46427d64bc21bc043950655fbed2a18d596843338c8a703b3b7f39427",
+    "test-results/seven.png": "80056148c0368f1dd39df0b77846a6b4f07c4725e298bbdec284bf3d56617660",
+    "test-results/square-grown-words.txt": "9236adbf253087bc8044f3fbc4d7566fbcdd5d428afb404be4e6d7e9fb2a2522",
+    "test-results/square-grown.png": "b8ab85a8b0b4b68e7e3a9bf1b68c833e2c0ba9e8c5212c8f225bdbcba1cbf352",
+    "test-results/square-initial-words.txt": "54248d92eec4f4d54ef366ea59899ec248efe208562aeb17af1c28ddb8c7a56d",
+    "test-results/square-initial.png": "c9bb44339f9d93c6d3fc9f106bf7168703dcb953e19d6df31fc9ed82eb842bf5"
+  }
+}
