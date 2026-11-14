@@ -2,6 +2,10 @@
 
 ## 最新恢复断点（2026-11-14）
 
+- CS61C Project3公开代码Tasks1–10验收完成：最终6f1a55e0e44ec691b0b18846943cf68ebac48001，edidada/proj3，run https://github.com/edidada/cs61c-fa26-proj3/actions/runs/43556413251 completed/success且远端HEAD一致。完整规定36类指令（另lbu/lhu）与两阶段IF/EX、EX对应PC/链接值、taken分支/jump刷新；原26模块+15整机及1自定义轨迹通过，直接控制向量1项。自定义覆盖符号/乘法/负立即数、31/63移位、x0、部分内存、六类分支、依赖和jalr奇地址；61参考周期原始CSV逐字段精确匹配，另外恰好一停止尾行须寄存器保持/PC+4/指令0/step+1，补原diff忽略多尾行缺口。原参考/框架/harness不改。
+- 单周期890977f/run43555974703先通过Tasks1–9后才流水线化；永久单周期与最终证据分别CS61C-proj3-single-cycle-*和CS61C-proj3-evidence/results.json（含工具/逐文件哈希和原/实际轨迹），旧partial标superseded。中文报告实验分支reports/proj3.md。Task11个人反馈、组队身份和Gradescope保持pending，不宣称校内评分或完整RV32/物理时序。本地未编译模拟，无新增Python文件。
+- 下一步审计CS61C Lab00/01公开练习缺口（本轮仍未重验），源码D:/develops/git/github/c/cs61c-fa26-labs，当前干净基线ae05a0313aad04ed688bb4fbd1aa7df3b8b38132，Lab00含code.py（用户禁止新增Python源文件，已有文件可改）、Lab01六个C练习，尚无edidada/lab00或lab01。先读官方要求区分公开可验与个人账号/反馈操作，再继续其他未完成课程。全课程目标未完成，Ruby/Java跳过；langnote现有三份并行笔记20261112.md、20261114.md、notes/cassandra.md均不触碰。
+
 - CS61C Project3六模块当前提交08354ed2201b80e639f993abd41a378e0c1b165b，run https://github.com/edidada/cs61c-fa26-proj3/actions/runs/43555211714 completed/success且远端HEAD已核对。新增RegFile32寄存器（恒零x0/双读/使能写/八调试口）、部分load/store（偏移/符号扩展/字节写掩码，MemRW0输出零）。原ALU6、ImmGen6、BrComp3、RegFile4、PartialLoad3、PartialStore4共26项全通过并逐日志检查，严格通过数。原测试/参考/框架不改；永久partial证据已更新且目录状态由未实现改为进行中，未列为完整lab_results。下一步控制逻辑和完整单周期CPU、自定义全部指令与边界，再两阶段IF/EX及控制刷新。报告reports/proj3.md；本地未编译模拟，无新增Python文件；全课程目标未完成，Ruby/Java跳过。
 
 - CS61C Project3模块进展：当前edidada/proj3提交da09ee3f8a5099392521684d95b0be81de08a23b，run https://github.com/edidada/cs61c-fa26-proj3/actions/runs/43554850318 completed/success；原ALU6/6、ImmGen6/6、BrComp3/3日志已下载逐项检查，脚本强制准确通过数以抵御原runner失败exit0。五类立即数编码保持I0/S1/B2/U3/J4；ALU含算术、逻辑、低5位移位、signed slt、mul/mulh/mulhu及B直通。工具哈希固定。永久部分证据courses/lab-reports/CS61C-proj3-partial-*，不能作完整Project3验收。下一步RegFile32寄存器、控制/部分load-store、完整单周期和自定义指令回归，再实现两阶段IF/EX与taken分支/jump刷新。
