@@ -1,3 +1,8 @@
+## 2026-11-14 CS149 Program3 ISPC 首版
+
+- 独立D:/develops/git/github/cpp/cs149-asst1-prog3、edidada/prog3，官方基线05e602d3445123eab76ae1d0f81c370c34441e13；a855f8c已推送。仅改要求的mandelbrot_ispc_withtasks：rowsPerTask=1/launch[height]，原task/foreach/串行/main/runtime不改，覆盖奇数高度。固定ISPC1.28.1官方release SHA256 00697aadb6e41e01568c9ef75446a0d3074ca05292c35c359f98a8fd27758791，保留disable-fma。
+- 独立prog3.yml包含两原视图/单核SIMD与tasks全像素和PPM字节核对、25组奇宽高/输出哨兵。待确认本次Actions终态与工件，尚未验收；还需原两任务与多种任务粒度性能测量、单核SIMD分歧/多核任务分析，不能声称每行策略最优或myth32x达标。Program4–6及整Assignment1未完成；本地未编译运行、无新增Python源文件、Ruby/Java跳过，三份并行笔记保持，全课程目标未完成。
+
 ## 2026-11-14 CS149 Program1分析 / Program2 最终验收
 
 - Program1性能图CS149-prog1-speedup.png和中文分析已补，原44工件Git字节hash复核通过。runner实为4逻辑CPU/2核Xeon8370C；非Stanford myth，保持7–8x指定机器要求未验证边界。
