@@ -1,0 +1,62 @@
+0: ^Cecho prompt-survived
+prompt-survived
+1: sleep 30
+^C2: sleep 30 | cat
+^C3: sleep 30
+^Z4: bg
+5: fg
+^C6: cat
+input-0
+input-0
+7: cat
+input-1
+input-1
+8: cat
+input-2
+input-2
+9: cat
+input-3
+input-3
+10: cat
+input-4
+input-4
+11: cat
+input-5
+input-5
+12: cat
+input-6
+input-6
+13: cat
+input-7
+input-7
+14: cat &
+15: fg
+resumed-reader
+resumed-reader
+16: /bin/sh -c 'stty -echo; kill -STOP $$; stty -a; stty echo'
+17: fg
+speed 38400 baud; rows 0; columns 0; line = 0;
+intr = ^C; quit = ^\; erase = ^?; kill = ^U; eof = ^D; eol = <undef>;
+eol2 = <undef>; swtch = <undef>; start = ^Q; stop = ^S; susp = ^Z; rprnt = ^R;
+werase = ^W; lnext = ^V; discard = ^O; min = 1; time = 0;
+-parenb -parodd -cmspar cs8 -hupcl -cstopb cread -clocal -crtscts
+-ignbrk -brkint -ignpar -parmrk -inpck -istrip -inlcr -igncr icrnl ixon -ixoff
+-iuclc -ixany -imaxbel -iutf8
+opost -olcuc -ocrnl onlcr -onocr -onlret -ofill -ofdel nl0 cr0 tab0 bs0 vt0 ff0
+isig icanon iexten -echo echoe echok -echonl -noflsh -xcase -tostop -echoprt
+echoctl echoke -flusho -extproc
+18: /bin/sh -c 'echo BG_PID=$$; kill -STOP $$; exec sleep 30' &
+19: BG_PID=2778
+bg 2778
+20: fg 2778
+^C21: /home/runner/work/cs162-homework/cs162-homework/hw-shell/terminal-check
+terminal-check-ok
+22: ^\echo signals-survived
+signals-survived
+23: /home/runner/work/cs162-homework/cs162-homework/hw-shell/shell
+0: ^Cecho nested-alive
+nested-alive
+1: exit
+24: echo parent-alive
+parent-alive
+25: 

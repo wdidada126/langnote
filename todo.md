@@ -1,3 +1,9 @@
+## 2026-11-14 CS162 HW2 Shell 公开终端验证
+
+- 独立 edidada/hw-shell 最终28a454b025f839c5cb2b345316519ffbc6a9b00c，run43592352698 completed/success且远端HEAD一致。目录内建、手动PATH/execv、双向重定向、多级管道、前台进程组/信号与终端交接，以及后台 &/wait/fg/bg；原tokenizer/Makefile/test.sh不改。
+- 原basic tests、35 CLI和19真实PTY检查通过，35非交互ASan/UBSan通过；覆盖大管道/提前退出、Ctrl-C/Z、默认及显式pid fg/bg、后台终端读取、termios、嵌套shell。永久CS162-hw-shell-{analysis.md,results.json,evidence/}；保留tokenizer/POSIX范围及空闲提示符延迟回收限制，私有grader未验。
+- 下一步HW3 memory：先审计官方分配器接口/要求再独立分支实现与远端检验。全课程目标未完成，CS149设备/性能缺口及Pintos等继续追账；本地不编译运行、无新增Python源文件、Ruby/Java跳过，三份并行笔记保持。
+
 ## 2026-11-14 CS162 HW1 Lists / Pwords 公开验证
 
 - edidada/hw-list最终754b703ee7fd72dafa12845ffba63ece98bd1674，run43591663850 completed/success且远端HEAD一致。Pintos list单线程/通用比较器及每文件pthread共享列表实现，锁仅覆盖列表访问；原接口/list/helpers/对象/Makefile保持。38 CLI比较含双FIFO真实并行读取、两版ASan/UBSan API、8线程4000共享更新和Helgrind 0报告错误通过。
