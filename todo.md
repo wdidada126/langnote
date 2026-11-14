@@ -1,3 +1,9 @@
+## 2026-11-14 Program4 初始测量通过、统一输入候选搜索
+
+- 3af8c3a / run43587045414 completed/success且远端HEAD核对（随后推进新提交）。三种20M输入数值严格校验和10尺寸×三实现/哨兵通过；永久CS149-prog4-initial-*。random单核4.87x/tasks17.15x，uniform2.999单核4.64x/tasks20.36x，divergent单核0.64x/tasks2.81x。全慢lane并未提高单核相对收益，不能凭理论假设写成最大化结论。
+- 最新dadc9e741cc6e6a9919e42951f368f963999188f支持hard值参数并比较11统一值0.001/0.01/0.1/0.5/1/1.5/2/2.5/2.9/2.99/2.999；run https://github.com/edidada/cs149-asst1/actions/runs/43587120425 已确认in_progress。跟踪同run真实终态，再选实测高收益样例并完成分析/目录归档，仍不声称数学全域极值或myth成绩。
+- Program5原saxpy已读：原20M数组、比较单核与tasks及带宽瓶颈；其验证仅打印错误、serial打印被注释，后续需可失败校验/完整计时和独立边界，原task同样有小N/余数问题。Program5–6及全课程未完成；本地无编译运行，无新增Python源文件，Ruby/Java跳过，三份并行笔记保持。
+
 ## 2026-11-14 CS149 Program4 sqrt 实现断点
 
 - 独立D:/develops/git/github/cpp/cs149-asst1-prog4、edidada/prog4，基线05e602d3。3af8c3a已推送：保留原20M规模和三遍取最小，random原分布、uniform-hard全2.999、divergent每8lane一慢值其余1，候选最大/最小SIMD收益待实测，不能提前声称极值。verifyResult增加非有限值/误差失败退出，原串行缺cmath已补。
