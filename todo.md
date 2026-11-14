@@ -1,3 +1,8 @@
+## 2026-11-14 CS149 Program3 最终公开验证
+
+- 最终b1f274b2a76b3a78d773eddaa4c8f146f2246c47，run43586847927 completed/success且远端HEAD一致。两原视图、25奇宽高/输出哨兵、十粒度加原两任务×两视图共22测量/PPM比较通过。首次扫粒度因浅clone缺基线失败，fetch-depth0后完整成功，未缩减基线。永久CS149-prog3-{results.json,evidence/,analysis.md}包含原始构建/性能日志及逐文件hash。ISPC gang分歧、任务调度和10000线程/任务区别已分析；非myth32x证明。
+- 下一项Program4 sqrt：原README要求随机/最大化SIMD收益/最小化收益三种输入，分别比较串行、ISPC和tasks，解释8lane分歧；原20M规模、原sqrt和独立正确性需保持。Program4–6及全课程未完成；本地不编译运行，无新增Python源文件，Ruby/Java跳过，三份并行笔记保持。
+
 ## 2026-11-14 CS149 Program3 首版通过、任务粒度测量进行中
 
 - a855f8c3a4ad8e998dc6f20fc4899f50f7ada356 / run43586681071 completed/success：两原视图串行/SIMD/tasks与PPM精确比较、25组奇宽高及哨兵通过。初始证据CS149-prog3-initial-{results.json,evidence/}；视图1 SIMD3.33x、tasks10.94x，仅GitHub环境，非myth32x验收。

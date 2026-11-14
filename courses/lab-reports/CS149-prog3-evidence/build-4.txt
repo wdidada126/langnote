@@ -1,0 +1,9 @@
+make: Entering directory '/tmp/tmp.HYATorye2v/prog3_mandelbrot_ispc'
+/bin/mkdir -p objs/
+ispc -O3 --target=avx2-i32x8 --arch=x86-64 --opt=disable-fma --pic mandelbrot.ispc -o objs/mandelbrot_ispc.o -h objs/mandelbrot_ispc.h
+g++ -m64 main.cpp -I../common -Iobjs/ -O3 -Wall -fPIC -ffp-contract=off -c -o objs/main.o
+g++ -m64 mandelbrotSerial.cpp -I../common -Iobjs/ -O3 -Wall -fPIC -ffp-contract=off -c -o objs/mandelbrotSerial.o
+g++ -m64 ../common/ppm.cpp -I../common -Iobjs/ -O3 -Wall -fPIC -ffp-contract=off -c -o objs/ppm.o
+g++ -m64 ../common/tasksys.cpp -I../common -Iobjs/ -O3 -Wall -fPIC -ffp-contract=off -c -o objs/tasksys.o
+g++ -m64 -I../common -Iobjs/ -O3 -Wall -fPIC -ffp-contract=off -o mandelbrot_ispc objs/main.o objs/mandelbrotSerial.o objs/mandelbrot_ispc.o objs/ppm.o objs/tasksys.o -lm -lpthread
+make: Leaving directory '/tmp/tmp.HYATorye2v/prog3_mandelbrot_ispc'
