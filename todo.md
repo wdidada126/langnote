@@ -1,3 +1,9 @@
+## 2026-11-14 CS149 Assignment2 PartA 首版
+
+- D:/develops/git/github/cpp/cs149-asst2，官方起点e2dfbb7b88144fd9e09dc4fdd9e16cd3afa367cf，未发现适用AGENTS。edidada/part-a提交3a28467已推送：spawn原子领取/join、持久spinning池yield轮询、sleeping池predicate条件变量，回调锁外/完成计数屏障、析构停止join。PartA async按题目不实现，PartB未实现。
+- 独立part-a.yml远端原12同步测试与576组exactly-once/完成屏障/连续run/不同线程数/析构ASan/UBSan检查待运行终态。原Makefile/itasksys/测试main不改，新增独立C++测试，无新增Python源文件；本地未编译运行。需核实最终HEAD CI和日志，不把代码提交当验收；AWS c7g ARM性能要求未完成。目录仓库摘要误留asst1未实现已修正。
+- 下一步跟踪此HEAD CI、修复并增加真实并发/结果可见性及线程竞争验证，再PartB DAG依赖。全课程目标未完成，Ruby/Java跳过，三份并行笔记保持。
+
 ## 2026-11-14 CS149 Program6 合成验证归档
 
 - 初始热点assignment约87%；仅并行computeAssignments、按数据点分块，原距离/tie顺序/成本/质心/收敛语义保持。最终5180e50864079f2c0fad150a70c60461f268dec9，run43587495994 completed/success且远端HEAD一致。100000×100/10簇原基线203.680331ms、优化65.321620ms=3.1181x，所有assignment/centroid double精确相等；45小尺寸+ties/empty共46 sanitizer对照通过。永久CS149-prog6-{results.json,evidence/,analysis.md}含原热点日志及hash。
