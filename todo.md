@@ -1,3 +1,9 @@
+## 2026-11-14 MIT xv6 2026 COW 实现与验证断点
+
+- edidada/mit-xv6-labs-2026，edidada/cow，当前7733d5c67c385fcea9f632b679a70c056536756d；共享页/RSW COW、并发引用计数、vmfault与copyout拆分已实现，原测试及grader未改。本地未编译运行，无新增Python源文件。
+- run43583651702（0b46e423）原grade130/130、完整usertests和独立32组fork跨页copyout、lazy隔离、真实OOM故障通过；GDB步骤超时，整run为failure，不能验收。OOM fixture已同步父栈私有化，保留目标共享页真实耗尽检查。
+- GDB启动原先没有shell输入，init/sh未触发预期写故障；7733d5c补cowextra输入、禁用已完成fork断点和保留超时stdout/stderr。当前 https://github.com/edidada/mit-xv6-labs-2026/actions/runs/43584090928 已实时确认in_progress；继续跟踪同run真实终态，不因观察超时重启。尚需核对物理共享/精确引用、真实拆分整页数据证据，再永久归档、目录登记；COW及全课程目标仍未完成。Ruby/Java继续跳过，三份并行笔记保留。
+
 ## 2026-11-14 MIT xv6 2026 traps 验收
 
 - edidada/mit-xv6-labs-2026，edidada/traps，最终 f2eb99359c0a3c7b001b66a7eeeecf418eeefd01；https://github.com/edidada/mit-xv6-labs-2026/actions/runs/43582436903 completed/success且远端HEAD一致。原95/95与完整usertests；独立alarm参数/禁用/非活动sigreturn、fork默认和exec清理、HE110 World端序输出通过。backtrace真实addr2line为sys_pause/syscall/usertrap；call.asm实际relaxed jal于0x30调用printf0x70e，ra0x34。GDB核对sigreturn之后31用户寄存器+中断PC逐项一致，覆盖a0写回。原alarmtest/bttest/call/grader/gradelib不改。永久证据 MIT6.S081-traps-2026-{results.json,evidence/}；问答格式分非人工成绩，Gradescope未提交。
