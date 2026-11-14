@@ -1,3 +1,8 @@
+## 2026-11-14 CS149 Program6 合成验证归档
+
+- 初始热点assignment约87%；仅并行computeAssignments、按数据点分块，原距离/tie顺序/成本/质心/收敛语义保持。最终5180e50864079f2c0fad150a70c60461f268dec9，run43587495994 completed/success且远端HEAD一致。100000×100/10簇原基线203.680331ms、优化65.321620ms=3.1181x，所有assignment/centroid double精确相等；45小尺寸+ties/empty共46 sanitizer对照通过。永久CS149-prog6-{results.json,evidence/,analysis.md}含原热点日志及hash。
+- 官方800MB data.dat/原main/PCA图与myth2.1x尚未完成，不把合成结果当官方验收。Assignment1 Program1–5公开异机证据齐、Program6公开合成范围齐，但整作业校内要求仍pending。下一步审计本课程其余作业（asst2任务系统/其他公开仓库）的规则、起点与要求，继续可公开推进的非Ruby/Java任务；全课程目标未完成。本地未编译运行，无新增Python源文件，三份并行笔记保持。
+
 ## 2026-11-14 Program5 公开验证 / Program6 基线剖析
 
 - Program5最终d35e0020b88e68e68846d0e6f78b324c3cd3067d，run43587218575 completed/success且远端HEAD一致。原20M规模、40尺寸/scale×三实现及oracle/哨兵通过。串行7.874ms、SIMD6.834ms、tasks6.077ms，多核相对SIMD1.12x；报告区分12byte最低流量/16byte写分配模型和GiB/s标签，不把模型当硬件计数。永久CS149-prog5-{results.json,evidence/,analysis.md}，可选性能优化未实现。

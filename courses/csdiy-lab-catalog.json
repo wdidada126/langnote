@@ -3359,7 +3359,7 @@
         }
       ],
       "status": "公开源码已核实；期次以各仓库说明为准",
-      "labs_status": "Assignment1 Program1–5公开实现/边界/异机性能分析已归档；Program6未完成；非Stanford myth或整作业验收",
+      "labs_status": "Assignment1 Program1–5公开代码/边界/异机分析已归档；Program6合成基线热点优化3.1181x与46 sanitizer对照通过，官方data.dat/PCA/myth待完成；非整作业验收",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/并行与分布式系统/CS149.md",
       "csdiy_source_blob": "71aa629d16f9fe10ada1834d30d325a17f3f6119",
@@ -3466,6 +3466,16 @@
           "status": "原20M规模与40尺寸/scale边界通过，带宽模型及限制已分析",
           "report": "courses/lab-reports/CS149-prog5-analysis.md",
           "evidence": "courses/lab-reports/CS149-prog5-results.json"
+        },
+        {
+          "lab": "asst1-prog6-public-synthetic",
+          "repository": "edidada/cs149-asst1",
+          "branch": "edidada/prog6",
+          "commit": "5180e50864079f2c0fad150a70c60461f268dec9",
+          "run_url": "https://github.com/edidada/cs149-asst1/actions/runs/43587495994",
+          "status": "仅合成数据：原基线精确输出相等，3.1181x及46 ASan/UBSan对照通过；官方数据/PCA未验",
+          "report": "courses/lab-reports/CS149-prog6-analysis.md",
+          "evidence": "courses/lab-reports/CS149-prog6-results.json"
         }
       ]
     },
