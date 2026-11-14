@@ -1,3 +1,8 @@
+## 2026-11-14 CS149 Program3 首版通过、任务粒度测量进行中
+
+- a855f8c3a4ad8e998dc6f20fc4899f50f7ada356 / run43586681071 completed/success：两原视图串行/SIMD/tasks与PPM精确比较、25组奇宽高及哨兵通过。初始证据CS149-prog3-initial-{results.json,evidence/}；视图1 SIMD3.33x、tasks10.94x，仅GitHub环境，非myth32x验收。
+- 最新11a834f补远端原两任务基线和每任务1/2/4/8/16/20/32/40/80/160行的双视图测量，临时副本构建，原输出逐一比较；已按原800行修正粒度整除性。继续跟踪最新HEAD实际CI，不把首版成功当最终结果；尚需任务粒度结果、报告分析/目录归档，再Program4–6。全课程目标未完成，本地未编译执行，无新增Python源文件，Ruby/Java跳过，三份并行笔记保持。
+
 ## 2026-11-14 CS149 Program3 ISPC 首版
 
 - 独立D:/develops/git/github/cpp/cs149-asst1-prog3、edidada/prog3，官方基线05e602d3445123eab76ae1d0f81c370c34441e13；a855f8c已推送。仅改要求的mandelbrot_ispc_withtasks：rowsPerTask=1/launch[height]，原task/foreach/串行/main/runtime不改，覆盖奇数高度。固定ISPC1.28.1官方release SHA256 00697aadb6e41e01568c9ef75446a0d3074ca05292c35c359f98a8fd27758791，保留disable-fma。
