@@ -1,0 +1,20 @@
+
+xv6 kernel is booting
+
+hart 2 starting
+hart 1 starting
+init: starting sh
+$ cowtest
+simple: ok
+simple: ok
+three: ok
+three: ok
+three: ok
+file: ok
+forkfork: ok
+ALL COW TESTS PASSED
+$ cowextra
+usertrap(): unexpected scause 0xf pid=1250
+            sepc=0x26e stval=0x3000
+cowextra: PASS 32 fork-copyout cases, lazy isolation and OOM fault
+$ qemu-system-riscv64: terminating on signal 15 from pid 5941 (make)

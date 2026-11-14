@@ -1,0 +1,17 @@
+0x0000000000001000 in ?? ()
+Breakpoint 1 at 0x8000132a: file kernel/proc.c, line 260.
+
+Breakpoint 1, kfork () at kernel/proc.c:260
+260	{
+0x0000000080002014 in sys_fork () at kernel/sysproc.c:29
+29	}
+Value returned is $1 = 2
+Breakpoint 2 at 0x80000a78: file kernel/vm.c, line 463.
+
+Breakpoint 2, vmfault (pagetable=0x87f54000, psz=20480, va=20360, read=0) at kernel/vm.c:463
+463	{
+0x0000000080001d64 in usertrap () at kernel/trap.c:71
+71	  } else if ((r_scause() == 15 || r_scause() == 13) &&
+Value returned is $2 = 2280894464
+PASS: fork physical sharing and exact refs; real write-fault split and unchanged copied bytes
+[Inferior 1 (process 1) detached]

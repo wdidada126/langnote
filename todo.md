@@ -1,3 +1,8 @@
+## 2026-11-14 MIT xv6 2026 COW 最终验收
+
+- edidada/cow最终4ef6c0705ca5951e7fe9255aee01cb628c9efea3，https://github.com/edidada/mit-xv6-labs-2026/actions/runs/43584520935 completed/success且远端HEAD一致。原130/130与完整usertests；32组fork跨页copyout、lazy隔离、真实OOM写异常且父数据保持通过。GDB首fork四页PA相同、refs精确2、文本RO无COW；真实写故障拆分新PA，旧refs2→1/新1，4096字节全等。原cowtest/usertests/grader/gradelib不改，单引用仍复制，不声称可选优化。永久证据MIT6.S081-cow-2026-{results.json,evidence/}，8工件逐文件SHA256。
+- 下一项net：D:/develops/git/github/c/mit-xv6-labs-2026-net、edidada/net，起点cfc4a80d5460a22ada2ea2097d779de8dc666d48，干净未实现。官方Tulip网卡而非E1000；NIC描述符环/中断33、UDP bind/unbind/recv、16包每端口FIFO/隔离、原171分；先读21143手册。官方2026手册链接实际404，已找到原厂手册存档 https://rsync.osuosl.org/pub/netwinder/pub/netwinder/docs/nw/tulip/21143hrm.pdf ，尚未下载读取。全课程目标未完成；Ruby/Java跳过，本地未编译运行，无新增Python源文件，三份并行笔记保留。
+
 ## 2026-11-14 COW GDB 启动同步修复
 
 - run43584090928最终failure：原130/130、完整usertests、独立32组跨页copyout/lazy/OOM通过；sharing-gdb.txt确认首个fork物理共享与精确refs断言通过，随后等待写故障超时。提前送入UART的命令被初始化丢弃，4ef6c0705ca5951e7fe9255aee01cb628c9efea3改为检测shell提示符后输入cowextra；保持全部内核及验证断言。当前run https://github.com/edidada/mit-xv6-labs-2026/actions/runs/43584520935 已确认in_progress，继续跟踪同run，尚未最终验收。

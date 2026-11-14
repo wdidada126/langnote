@@ -2774,12 +2774,12 @@
           "local_commit": "8138d07d83441198b898e37d22840f5900cc0c32",
           "work_branch": "edidada/util",
           "verified_at": "2026-11-02",
-          "labs_status": "2026 util 原156/156；syscall 原60/60及96边界/GDB；pgtbl 原46/46及完整usertests/内核映射；traps 原95/95及完整usertests/独立生命周期/31寄存器与PC恢复通过；cow已实现，7733d5c原130/130及独立边界通过，GDB启动同步修复4ef6c07待最终CI；net独立工作区已建未实现，其余实验未实现；非校内/私有评分",
+          "labs_status": "2026 util原156/156；syscall原60/60及96边界/GDB；pgtbl原46/46及完整usertests/内核映射；traps原95/95及完整usertests/31寄存器与PC恢复；cow原130/130及完整usertests/32边界/lazy/OOM/GDB共享拆分通过；net工作区已建未实现，其余实验未实现；非校内/私有评分",
           "checkout_status": "已镜像当期所有公开分支"
         }
       ],
       "status": "官方源码已获取；非 GitHub 分发明确标为镜像",
-      "labs_status": "2026 util 原156/156；syscall 原60/60及96边界/GDB；pgtbl 原46/46及完整usertests/内核映射；traps 原95/95及完整usertests/独立生命周期/31寄存器与PC恢复通过；cow已实现，7733d5c原130/130及独立边界通过，GDB启动同步修复4ef6c07待最终CI；net独立工作区已建未实现，其余实验未实现；非校内/私有评分",
+      "labs_status": "2026 util原156/156；syscall原60/60及96边界/GDB；pgtbl原46/46及完整usertests/内核映射；traps原95/95及完整usertests/31寄存器与PC恢复；cow原130/130及完整usertests/32边界/lazy/OOM/GDB共享拆分通过；net工作区已建未实现，其余实验未实现；非校内/私有评分",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/操作系统/MIT6.S081.md",
       "csdiy_source_blob": "eb25f244f120d955354bb5f53349c8df742459d5",
@@ -2935,6 +2935,16 @@
           "status": "2026原95/95及完整usertests；独立alarm生命周期/端序/三层addr2line及GDB 31寄存器+PC恢复一致通过",
           "report": "https://github.com/edidada/mit-xv6-labs-2026/blob/f2eb99359c0a3c7b001b66a7eeeecf418eeefd01/reports/traps.md",
           "evidence": "courses/lab-reports/MIT6.S081-traps-2026-results.json"
+        },
+        {
+          "lab": "cow-2026-public",
+          "repository": "edidada/mit-xv6-labs-2026",
+          "branch": "edidada/cow",
+          "commit": "4ef6c0705ca5951e7fe9255aee01cb628c9efea3",
+          "run_url": "https://github.com/edidada/mit-xv6-labs-2026/actions/runs/43584520935",
+          "status": "2026原130/130及完整usertests；32跨页copyout/lazy/OOM和GDB物理共享/引用/整页拆分通过",
+          "report": "https://github.com/edidada/mit-xv6-labs-2026/blob/4ef6c0705ca5951e7fe9255aee01cb628c9efea3/reports/cow.md",
+          "evidence": "courses/lab-reports/MIT6.S081-cow-2026-results.json"
         }
       ]
     },

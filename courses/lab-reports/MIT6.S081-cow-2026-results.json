@@ -1,0 +1,75 @@
+{
+  "course": "MIT6.S081",
+  "lab": "cow-2026-public",
+  "repository": "edidada/mit-xv6-labs-2026",
+  "branch": "edidada/cow",
+  "commit": "4ef6c0705ca5951e7fe9255aee01cb628c9efea3",
+  "source_commit": "04d468d0726182082437dd957626f292d51dbaf4",
+  "run_url": "https://github.com/edidada/mit-xv6-labs-2026/actions/runs/43584520935",
+  "conclusion": "success",
+  "official_score": "130/130",
+  "full_usertests": "ALL TESTS PASSED",
+  "extra_checks": [
+    "32 fork/cross-page copyout cases",
+    "lazy holes isolation",
+    "real physical OOM write fault and parent isolation"
+  ],
+  "gdb": {
+    "fork_pages": [
+      {
+        "va": 0,
+        "pa": 2280976384,
+        "parent_flags": 91,
+        "child_flags": 91,
+        "refs": 2
+      },
+      {
+        "va": 4096,
+        "pa": 2280964096,
+        "parent_flags": 275,
+        "child_flags": 275,
+        "refs": 2
+      },
+      {
+        "va": 8192,
+        "pa": 2280960000,
+        "parent_flags": 259,
+        "child_flags": 259,
+        "refs": 2
+      },
+      {
+        "va": 12288,
+        "pa": 2280955904,
+        "parent_flags": 467,
+        "child_flags": 467,
+        "refs": 2
+      }
+    ],
+    "fork_refcounts_exact": true,
+    "readonly_text_stays_readonly": true,
+    "split_va": 16384,
+    "old_pa": 2280898560,
+    "new_pa": 2280894464,
+    "old_ref_before": 2,
+    "old_ref_after": 1,
+    "new_ref": 1,
+    "copied_4096_bytes_equal": true,
+    "split_flags": 215
+  },
+  "limits": [
+    "Always copies even with one reference; optional optimization not implemented",
+    "No local compilation or execution",
+    "No new Python sources",
+    "Gradescope not performed"
+  ],
+  "sha256": {
+    "cow-grade.txt": "f952d89e3192ca5c3de51a73081421712384d057815d86fa765159adb324e5e1",
+    "evidence/commit.txt": "b306f96b7f6a38313d783e0db7b1c86bca8f8233c727b51c2e5332852f2edd8d",
+    "evidence/cow-runtime.txt": "bb259abf292a008335657e29f3f076cf5310dbb640ef1456e6474fa15ca29202",
+    "evidence/sharing-gdb.txt": "a4a452cac4f476ae9fadea1b238e5fe48466e08b2db36df54879186eb101fd6a",
+    "evidence/sharing-qemu.txt": "b929dbbd79ee03913842462dd29c998fd1c0437c1851f4f474b6bfbc7d88d413",
+    "evidence/sharing.gdb": "ab243c9557d96040be3651844762a77808aa4281235dbd641d895091fa54b589",
+    "evidence/sharing.json": "f54b7a06767990309860dccf613ad64719124ecfe32078e28c979f4e91043afe",
+    "xv6.out": "753004d3c5276119792c6d5421aa20fe203e0a37bbed16cc7fc0dbfe9af409f4"
+  }
+}
