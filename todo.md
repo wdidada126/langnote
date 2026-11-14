@@ -1,3 +1,8 @@
+## 2026-11-14 Assignment3 SAXPY 编译验证（GPU未验）
+
+- edidada/saxpy 最终aeb5f8d6291fca5e793deac67a474637373fcb48，run43589113027 completed/success且远端HEAD一致：原Makefile应用与独立检查程序通过CUDA12.8.1编译。H2D/kernel同步计时/D2H/释放与错误处理已实现，原main/Makefile不改。48组独立边界测试仅已准备，实际执行0组，device job skipped，不能当成GPU正确性或性能通过。
+- runner API total_count=0；保留手动self-hosted/linux/gpu真实运行与compute-sanitizer job，未创建付费资源。永久CS149-asst3-saxpy-{analysis.md,results.json,evidence/}。三次编译前容器配置失败及修复记录已保留。下一步scan/find_repeats独立分支实现与远端编译，再renderer；GPU运行条件未满足须继续追账，不能以编译代替实验验收。全课程目标未完成，本地不编译运行、无新增Python源文件、Ruby/Java跳过、三份并行笔记保持。
+
 ## 2026-11-14 Assignment2 PartB 公开正确性验收
 
 - edidada/part-b 最终 d02a0fa2cb83861052cd69d8b1e72a976421220c，run43588244851 completed/success，远端HEAD一致。仅实现要求的sleeping引擎：唯一组ID、全父组完成解锁、sync屏障、条件变量休眠、零任务传播与析构排空。29原测试、1600组自定义DAG和3次异步返回/独立组重叠通过，ASan/UBSan；原接口/Makefile/测试源码保持。永久 CS149-asst2-part-b-{analysis.md,results.json,evidence/}。
