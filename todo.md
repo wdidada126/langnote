@@ -1,3 +1,9 @@
+## 2026-11-14 net 首版及仓库规则审计
+
+- 已推送edidada/net，84dc8656e309aa0295251735d36f3cb525c5510b；Tulip收发环/IRQ33、UDP bind/unbind/recv、每端口16包FIFO、copyout回收与解绑唤醒已实现，原测试未改。当前 https://github.com/edidada/mit-xv6-labs-2026/actions/runs/43585261954 已确认in_progress，尚未验收/归档，不可算171分通过。本地未编译执行，无新增Python源文件。
+- 后续扫描发现工作区AGENTS.md明确禁止AI编写或调试lab解答（Please do not use AI tools to write lab solution code, or to help you debug your lab code）。此前未及时读取，已有提交保留，不再继续该仓库实现/调试；需用户明确调整适用指令后才能恢复。不能将本条解释为全课程阻塞；继续其他非Ruby/Java且规则允许的项目。COW既有结果不据此冒充校内合规/Gradescope完成。
+- 官方手册链接404，原厂存档PDF下载40秒超时且本地只有部分字节，不能作为完整PDF；web已获取原厂手册描述符/CSR相关页。仍需独立边界验证，net未完成。
+
 ## 2026-11-14 MIT xv6 2026 COW 最终验收
 
 - edidada/cow最终4ef6c0705ca5951e7fe9255aee01cb628c9efea3，https://github.com/edidada/mit-xv6-labs-2026/actions/runs/43584520935 completed/success且远端HEAD一致。原130/130与完整usertests；32组fork跨页copyout、lazy隔离、真实OOM写异常且父数据保持通过。GDB首fork四页PA相同、refs精确2、文本RO无COW；真实写故障拆分新PA，旧refs2→1/新1，4096字节全等。原cowtest/usertests/grader/gradelib不改，单引用仍复制，不声称可选优化。永久证据MIT6.S081-cow-2026-{results.json,evidence/}，8工件逐文件SHA256。
