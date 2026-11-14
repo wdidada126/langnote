@@ -1,3 +1,9 @@
+## 2026-11-14 CS162 HW1 Lists / Pwords 公开验证
+
+- edidada/hw-list最终754b703ee7fd72dafa12845ffba63ece98bd1674，run43591663850 completed/success且远端HEAD一致。Pintos list单线程/通用比较器及每文件pthread共享列表实现，锁仅覆盖列表访问；原接口/list/helpers/对象/Makefile保持。38 CLI比较含双FIFO真实并行读取、两版ASan/UBSan API、8线程4000共享更新和Helgrind 0报告错误通过。
+- 永久CS162-hw-list-{analysis.md,results.json,evidence/}。Gutenberg单采样lwords2.953584s/pwords3.644454s并分析开销限制；原pthread三次4线程+16线程观察与书面说明已记，未做超大线程/私有grader，原示例common++竞争须区分于实现。提供object未插桩，Helgrind仅自定义stress范围。
+- 下一步HW2 shell：审计官方要求/tokenizer/进程/重定向/管道与job控制，在独立分支实现并远端验证。HW0原课程容器/TUI、CS149加速器待验继续追账。全课程目标未完成，本地不编译运行、无新增Python源文件、Ruby/Java跳过，三份并行笔记保持。
+
 ## 2026-11-14 CS162 HW0 Limits / 32位GDB证据
 
 - edidada/hw-intro-limits最终1346dcfc12dad38ef65b29c3f13c6d498b6a9d09，run43591010994 completed/success且远端HEAD一致。getrlimit三项软限制默认16777216/55514/65536与子进程下调4194304/256/128均独立比对通过；Makefile宏定义令map打印CS162，原map/printer/recurse/启动脚本保持。

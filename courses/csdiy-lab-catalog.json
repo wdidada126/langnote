@@ -2968,7 +2968,7 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/cs162-homework",
           "local_path": "D:\\develops\\git\\github\\c\\cs162-homework",
-          "labs_status": "HW0 words 304 CLI/API sanitizer通过；limits软限制及32位适配GDB/ELF说明通过；原课程容器/交互TUI/私有grader未验，HW1及Pintos待",
+          "labs_status": "HW0 words/limits及适配GDB公开范围通过；HW1 lists/pwords 38比较/FIFO/API sanitizer/Helgrind通过；私有grader/超大线程实验/后续HW/Pintos待",
           "work_branch": "edidada/cs162-labs",
           "checkout_status": "已克隆并建立实验分支",
           "local_commit": "29e02c39bd3ee6a11db4e5c1bf57e20b2d096194"
@@ -2993,7 +2993,7 @@
         }
       ],
       "status": "公开源码已核实；期次以各仓库说明为准",
-      "labs_status": "HW0 words 304 CLI/API sanitizer通过；limits软限制及32位适配GDB/ELF说明通过；原课程容器/交互TUI/私有grader未验，HW1及Pintos待",
+      "labs_status": "HW0 words/limits及适配GDB公开范围通过；HW1 lists/pwords 38比较/FIFO/API sanitizer/Helgrind通过；私有grader/超大线程实验/后续HW/Pintos待",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/操作系统/CS162.md",
       "csdiy_source_blob": "955997c0819cfca5ff8c4fa2d2fa7dda46610689",
@@ -3101,6 +3101,16 @@
           "status": "三项软限制两组运行及32位适配QEMU/GDB/ELF证据通过；非课程容器完全复现",
           "report": "courses/lab-reports/CS162-intro-limits-analysis.md",
           "evidence": "courses/lab-reports/CS162-intro-limits-results.json"
+        },
+        {
+          "lab": "hw-list-public",
+          "repository": "edidada/cs162-homework",
+          "branch": "edidada/hw-list",
+          "commit": "754b703ee7fd72dafa12845ffba63ece98bd1674",
+          "run_url": "https://github.com/edidada/cs162-homework/actions/runs/43591663850",
+          "status": "38 CLI/FIFO及API sanitizer/8线程4000更新/Helgrind通过；性能与pthread观察已记录限制",
+          "report": "courses/lab-reports/CS162-hw-list-analysis.md",
+          "evidence": "courses/lab-reports/CS162-hw-list-results.json"
         }
       ]
     },
