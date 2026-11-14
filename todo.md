@@ -1,3 +1,8 @@
+## 2026-11-14 CS149 Program1 编译修复与边界检查
+
+- 首轮run43586131425 completed/failure，Actions已启用，失败为原main.cpp缺cstring导致memset无声明；已仅补标准头，保留原验证逻辑。edidada/prog1新提交357995c加入独立C++测试：两策略×16小尺寸×6线程数=192组，含线程多于行数、不可整除余行、全像素比较与首尾哨兵，远端ASan/UBSan执行。两视图×两策略×10线程数原main/PPM比较保持。
+- 继续跟踪新HEAD的Actions实际run；未取得终态前不验收。后续性能数据图、分块负载分析与Program2–6仍待完成。GitHub结果不替代myth要求，本地未编译运行，无新增Python源文件，Ruby/Java继续跳过，全课程目标未完成。
+
 ## 2026-11-14 CS149 Program1 首版
 
 - net run43585261954已实时确认completed/failure；因仓库AGENTS禁止AI解答，不继续调试，不计验收。转CS149 Assignment1，D:/develops/git/github/cpp/cs149-asst1当前未发现适用AGENTS，基线05e602d3445123eab76ae1d0f81c370c34441e13。
