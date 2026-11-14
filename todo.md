@@ -1,3 +1,9 @@
+## 2026-11-14 Assignment4 转置实现 / 仅AST验证
+
+- edidada/transpose最终f211c3d691ecdbf483bde9d2cd548134755029ed，run43590259162 completed/success且远端HEAD一致；仅5份Python AST解析，无NKI import/编译/仿真/运行。128×128 tile HBM→SBUF→nc_transpose PSUM→tensor_copy SBUF→HBM，保持原benchmark/向量示例/测试，无新增Python源文件。
+- 永久CS149-asst4-transpose-{analysis.md,results.json,evidence/}。六组矩形/方形原设备检查及1024 profile工作流已备，runner API=0，执行0组；Part1向量调优/测量、转置时延/profile/可选700us、Part2 fused conv/maxpool均待。Assignment5需H100或Trainium+校内SUNet/Ed队列，尚无环境，不创建付费资源。
+- 下一步审计并实现Part2融合卷积，补真实Neuron编译/设备工作流；同时审计其他非Ruby/Java课程可执行任务，避免硬件缺口拖停全课程。所有CPU/GPU/Trainium运行范围须区分，全课程目标未完成；本地不编译运行，三份并行笔记保持。
+
 ## 2026-11-14 Assignment3 Renderer 编译验证（GPU待验）
 
 - edidada/renderer最终cb85cc53d10adc4a2b8bf8144b4a6cd9e14f4496，run43589891366 completed/success且远端HEAD一致，原应用与独立非方形/动画入口通过CUDA12.8编译。16×16像素tile独占写，圆批内scan稳定压缩且批间递增ID，保持混色顺序；原shadePixel/动画/scan-box辅助/接口/Makefile/main/checker保持。

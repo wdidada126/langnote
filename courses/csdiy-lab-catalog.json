@@ -3334,7 +3334,7 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/cs149-asst4-trainium2",
           "local_path": "D:\\develops\\git\\github\\py\\cs149-asst4-trainium2",
-          "labs_status": "未实现；仅建立源码工作区",
+          "labs_status": "Part1转置实现，仅5文件AST语法通过；Neuron编译/设备执行0组，向量调优与Part2未完成",
           "work_branch": "edidada/cs149-labs",
           "checkout_status": "已克隆并建立实验分支",
           "local_commit": "67a1f8bf24db0f12e8b95aaf13758b512d5e4b7d"
@@ -3352,14 +3352,14 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/cs149-asst5-kernels",
           "local_path": "D:\\develops\\git\\github\\py\\cs149-asst5-kernels",
-          "labs_status": "未实现；仅建立源码工作区",
+          "labs_status": "未实现；原要求需H100/Trainium及校内SUNet+Ed队列配置，尚无可执行设备环境",
           "work_branch": "edidada/cs149-labs",
           "checkout_status": "已克隆并建立实验分支",
           "local_commit": "4ad471ed37259c2ece30633fbb1af65d9279bc1a"
         }
       ],
       "status": "公开源码已核实；期次以各仓库说明为准",
-      "labs_status": "Assignment1 Program1–5公开代码/边界/异机分析已归档；Program6合成基线热点优化3.1181x与46 sanitizer对照通过，官方data.dat/PCA/myth待完成；非整作业验收；Assignment2 PartA/PartB公开正确性通过；指定ARM参考性能待验；Assignment3 SAXPY/scan/find_repeats/renderer实现及CUDA编译通过，GPU运行待验",
+      "labs_status": "Assignment1 Program1–5公开代码/边界/异机分析已归档；Program6合成基线热点优化3.1181x与46 sanitizer对照通过，官方data.dat/PCA/myth待完成；非整作业验收；Assignment2 PartA/PartB公开正确性通过；指定ARM参考性能待验；Assignment3 SAXPY/scan/find_repeats/renderer实现及CUDA编译通过，GPU运行待验；Assignment4转置已实现，仅AST验证，Trainium运行待验",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/并行与分布式系统/CS149.md",
       "csdiy_source_blob": "71aa629d16f9fe10ada1834d30d325a17f3f6119",
@@ -3526,6 +3526,16 @@
           "status": "仅CUDA原应用和自定义入口编译通过；42边界/72帧/8原场景实际执行0次",
           "report": "courses/lab-reports/CS149-asst3-renderer-analysis.md",
           "evidence": "courses/lab-reports/CS149-asst3-renderer-results.json"
+        },
+        {
+          "lab": "asst4-transpose-syntax-only",
+          "repository": "edidada/cs149-asst4-trainium2",
+          "branch": "edidada/transpose",
+          "commit": "f211c3d691ecdbf483bde9d2cd548134755029ed",
+          "run_url": "https://github.com/edidada/cs149-asst4-trainium2/actions/runs/43590259162",
+          "status": "仅5文件AST通过，非Neuron编译；六组设备测试执行0组，非实验验收",
+          "report": "courses/lab-reports/CS149-asst4-transpose-analysis.md",
+          "evidence": "courses/lab-reports/CS149-asst4-transpose-results.json"
         }
       ]
     },
