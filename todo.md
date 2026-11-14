@@ -1,3 +1,9 @@
+## 2026-11-14 CS149 Program4 sqrt 实现断点
+
+- 独立D:/develops/git/github/cpp/cs149-asst1-prog4、edidada/prog4，基线05e602d3。3af8c3a已推送：保留原20M规模和三遍取最小，random原分布、uniform-hard全2.999、divergent每8lane一慢值其余1，候选最大/最小SIMD收益待实测，不能提前声称极值。verifyResult增加非有限值/误差失败退出，原串行缺cmath已补。
+- 原任务N/64对小N除零、非整除漏尾；改ceil span与ceil任务数、N0返回，原Newton迭代不改。新增10尺寸0/1/7/8/9/63/64/65/127/257×串行/SIMD/tasks及首尾哨兵。固定ISPC1.28.1官方SHA256；独立prog4.yml待最新HEAD终态，先前6c8ebc2 run43587020623已确认in_progress，不能当最新提交验收。
+- 后续核对最终CI、实际三种输入性能与分歧/多核收益分析，必要时增加候选搜索；可选手写AVX2未实现不冒充必做项。Program5–6及全课程未完成，本地未编译运行、无新增Python源文件、Ruby/Java跳过、三份并行笔记保持。
+
 ## 2026-11-14 CS149 Program3 最终公开验证
 
 - 最终b1f274b2a76b3a78d773eddaa4c8f146f2246c47，run43586847927 completed/success且远端HEAD一致。两原视图、25奇宽高/输出哨兵、十粒度加原两任务×两视图共22测量/PPM比较通过。首次扫粒度因浅clone缺基线失败，fetch-depth0后完整成功，未缩减基线。永久CS149-prog3-{results.json,evidence/,analysis.md}包含原始构建/性能日志及逐文件hash。ISPC gang分歧、任务调度和10000线程/任务区别已分析；非myth32x证明。
