@@ -1,3 +1,8 @@
+## 2026-11-14 Program4 最终证据 / Program5 启动
+
+- Program4 dadc9e741cc6e6a9919e42951f368f963999188f，run43587120425 completed/success，14组20M输入与10尺寸×三实现/哨兵通过。11统一候选最高uniform2.999为单核7.23x/tasks24.92x，但早期同值4.64x，报告保留噪声和有限候选边界、不冒充全域最优或统计显著。CS149-prog4-{results.json,evidence/,analysis.md}归档原日志和hash，区分tasks/串行与tasks/SIMD收益。
+- Program5独立D:/develops/git/github/cpp/cs149-asst1-prog5、edidada/prog5，d35e0020b88e68e68846d0e6f78b324c3cd3067d已推送，run https://github.com/edidada/cs149-asst1/actions/runs/43587218575 已确认in_progress。原20M SAXPY，恢复串行时间和加速、校验失败退出，ceil任务修复小N/尾部；40尺寸/scale×三实现及oracle哨兵。后续跟踪同run真实终态、带宽/算术强度分析归档；Program6仍未完成。Ruby/Java跳过，本地未编译执行，无新增Python源文件，三份并行笔记保持，全课程目标未完成。
+
 ## 2026-11-14 Program4 初始测量通过、统一输入候选搜索
 
 - 3af8c3a / run43587045414 completed/success且远端HEAD核对（随后推进新提交）。三种20M输入数值严格校验和10尺寸×三实现/哨兵通过；永久CS149-prog4-initial-*。random单核4.87x/tasks17.15x，uniform2.999单核4.64x/tasks20.36x，divergent单核0.64x/tasks2.81x。全慢lane并未提高单核相对收益，不能凭理论假设写成最大化结论。

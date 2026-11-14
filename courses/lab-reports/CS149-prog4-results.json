@@ -1,0 +1,112 @@
+{
+  "course": "CS149",
+  "lab": "asst1-prog4-public",
+  "repository": "edidada/cs149-asst1",
+  "branch": "edidada/prog4",
+  "commit": "dadc9e741cc6e6a9919e42951f368f963999188f",
+  "run_url": "https://github.com/edidada/cs149-asst1/actions/runs/43587120425",
+  "conclusion": "success",
+  "measurements": [
+    {
+      "input": "divergent",
+      "simd_speedup": 0.86,
+      "task_speedup": 2.81
+    },
+    {
+      "input": "random",
+      "simd_speedup": 4.89,
+      "task_speedup": 18.37
+    },
+    {
+      "input": "uniform-0.001",
+      "simd_speedup": 5.71,
+      "task_speedup": 17.79
+    },
+    {
+      "input": "uniform-0.01",
+      "simd_speedup": 5.64,
+      "task_speedup": 16.08
+    },
+    {
+      "input": "uniform-0.1",
+      "simd_speedup": 5.88,
+      "task_speedup": 15.23
+    },
+    {
+      "input": "uniform-0.5",
+      "simd_speedup": 5.46,
+      "task_speedup": 13.12
+    },
+    {
+      "input": "uniform-1.5",
+      "simd_speedup": 5.46,
+      "task_speedup": 13.07
+    },
+    {
+      "input": "uniform-1",
+      "simd_speedup": 2.75,
+      "task_speedup": 3.07
+    },
+    {
+      "input": "uniform-2.5",
+      "simd_speedup": 5.88,
+      "task_speedup": 15.21
+    },
+    {
+      "input": "uniform-2.9",
+      "simd_speedup": 5.63,
+      "task_speedup": 17.04
+    },
+    {
+      "input": "uniform-2.99",
+      "simd_speedup": 6.08,
+      "task_speedup": 20.15
+    },
+    {
+      "input": "uniform-2.999",
+      "simd_speedup": 7.23,
+      "task_speedup": 24.92
+    },
+    {
+      "input": "uniform-2",
+      "simd_speedup": 5.61,
+      "task_speedup": 13.73
+    },
+    {
+      "input": "uniform-hard",
+      "simd_speedup": 7.24,
+      "task_speedup": 24.94
+    }
+  ],
+  "best_measured_uniform": {
+    "input": "uniform-2.999",
+    "simd_speedup": 7.23,
+    "task_speedup": 24.92
+  },
+  "boundary_sizes": 10,
+  "limits": [
+    "Finite candidate search; no global optimum proof",
+    "Not Stanford myth",
+    "Optional manual AVX2 not implemented"
+  ],
+  "sha256": {
+    "boundaries.txt": "25b603926c9ef94923baab6886a289d0a948a14cb659c31bb4ad5e67781602a7",
+    "commit.txt": "d6a6f46c59b5565a593ac8b990af68379cebaf92e529b2669c5eb628b7787dac",
+    "compiler.txt": "99bef80dd4017497c7537bf575d8db53e508375cdb8183cbbac58ec5fede6a3a",
+    "cpu.txt": "f714a1ad57457d4b047ce52351754eb0eca05dc8afa599139612cda2bf4ee4b5",
+    "divergent.txt": "e11826fc78f91a9cc42e450f2b26103bad73fe7fcda69257e81209dd4bd512d9",
+    "random.txt": "4696891e4c403883efd6fec0230c36cbec1f81b7d1f126cb35de83e918da7d1e",
+    "uniform-0.001.txt": "8c2f511cd55ff54cd0c3587de1b46561469792d601d2798b5cd8acda4f19fb17",
+    "uniform-0.01.txt": "d0fe9c3296b3126330c60ffa5ab02ce2b4d24c674b96b0579fb97fc92c534217",
+    "uniform-0.1.txt": "4c7c31b4fdfc06109ae1f82c24579ae379186aaca1160b9eef2ecdabfceb7b13",
+    "uniform-0.5.txt": "916d00431aa524c25497214f1e9ce4d1cf7c9680a87a7c8750473dc00604cf7d",
+    "uniform-1.5.txt": "d0494bc6a240b774880174fefbe0b9fa9dc7eea9f97f42cda9d4577f09da7b59",
+    "uniform-1.txt": "420e5f6ead5f3f1b7674e21b76c9f5de063a70d65fe17679a82324c48b80a1a0",
+    "uniform-2.5.txt": "61f5d1f66ed65f98a9517d1fb9b6811ec53d3226d3c3075d7f6d35e4ba7bb7a9",
+    "uniform-2.9.txt": "58acd726f68a8c62ff00ff6692c9fa1d1097d3d5bc26b0f97afc6b6560d67e92",
+    "uniform-2.99.txt": "03142afe396d06fa2d6e3167d91380789b30f6a876171d9f8239a07593984cb9",
+    "uniform-2.999.txt": "49f9528129f4296120e862cf8b6592343837805cd9f15b65c16e02f91eea0ce1",
+    "uniform-2.txt": "7a529c0d01b5151c2c5aa530d1a7b5e18517334f624e7579156d49a98394a7a6",
+    "uniform-hard.txt": "fd227fd7d50f8019e370b5172f11938661c222c8967de9173859b06013a66878"
+  }
+}
