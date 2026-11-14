@@ -1,3 +1,8 @@
+## 2026-11-14 Assignment2 PartA 最终公开正确性验收
+
+- 817155db81cf7545c54f3b2760f91f3570aadf52，run43587790740 completed/success且远端HEAD一致。12原同步测试、576独立launch与9组真实重叠/普通结果可见性检查通过，ASan/UBSan。永久CS149-asst2-part-a-{results.json,evidence/,analysis.md}，首版证据也保留。AWS c7g ARM参考性能、TSan未验证，不宣称整作业完成。
+- 下一步PartB DAG：按原要求仅需sleeping类，runAsync立即返回唯一ID、依赖所有任务完成才解锁后继、sync等待此前全部提交；必须新增自定义测试。保持原接口/Makefile/框架，独立edidada/part-b分支和YAML。全课程目标未完成；本地未编译运行，无新增Python源文件，Ruby/Java跳过，三份并行笔记保持。
+
 ## 2026-11-14 CS149 Assignment2 PartA 首版
 
 - D:/develops/git/github/cpp/cs149-asst2，官方起点e2dfbb7b88144fd9e09dc4fdd9e16cd3afa367cf，未发现适用AGENTS。edidada/part-a提交3a28467已推送：spawn原子领取/join、持久spinning池yield轮询、sleeping池predicate条件变量，回调锁外/完成计数屏障、析构停止join。PartA async按题目不实现，PartB未实现。
