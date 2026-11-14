@@ -2,6 +2,8 @@
 
 ## 最新恢复断点（2026-11-14）
 
+- CS61C Project3六模块当前提交08354ed2201b80e639f993abd41a378e0c1b165b，run https://github.com/edidada/cs61c-fa26-proj3/actions/runs/43555211714 completed/success且远端HEAD已核对。新增RegFile32寄存器（恒零x0/双读/使能写/八调试口）、部分load/store（偏移/符号扩展/字节写掩码，MemRW0输出零）。原ALU6、ImmGen6、BrComp3、RegFile4、PartialLoad3、PartialStore4共26项全通过并逐日志检查，严格通过数。原测试/参考/框架不改；永久partial证据已更新且目录状态由未实现改为进行中，未列为完整lab_results。下一步控制逻辑和完整单周期CPU、自定义全部指令与边界，再两阶段IF/EX及控制刷新。报告reports/proj3.md；本地未编译模拟，无新增Python文件；全课程目标未完成，Ruby/Java跳过。
+
 - CS61C Project3模块进展：当前edidada/proj3提交da09ee3f8a5099392521684d95b0be81de08a23b，run https://github.com/edidada/cs61c-fa26-proj3/actions/runs/43554850318 completed/success；原ALU6/6、ImmGen6/6、BrComp3/3日志已下载逐项检查，脚本强制准确通过数以抵御原runner失败exit0。五类立即数编码保持I0/S1/B2/U3/J4；ALU含算术、逻辑、低5位移位、signed slt、mul/mulh/mulhu及B直通。工具哈希固定。永久部分证据courses/lab-reports/CS61C-proj3-partial-*，不能作完整Project3验收。下一步RegFile32寄存器、控制/部分load-store、完整单周期和自定义指令回归，再实现两阶段IF/EX与taken分支/jump刷新。
 - 本轮GitHub/raw连接超时定位为命令代理问题，命令内临时清空http_proxy/https_proxy后API和工件成功，未改全局设置；下次按需同样处理。本地未运行编译/模拟，无新增Python源文件；全课程目标未完成，Ruby/Java继续跳过。
 
