@@ -1,3 +1,9 @@
+## 2026-11-14 CS162 HW0 Words 公开验收
+
+- edidada/hw-intro-words最终398dc1aad95b90bc6574cebe5d362499ef7c4608，run43590799869 completed/success且远端HEAD一致。按官方定义实现流式统计、频率/字母排序、stdin/多文件、EOF与错误处理/释放；原wc_sort.o/头文件/Makefile保持。普通及ASan/UBSan构建304项逐字节CLI oracle、API空值/两处分配失败/所有权/重复词/INT_MAX检查通过。
+- 永久CS162-intro-words-{analysis.md,results.json,evidence/}。仅words公开范围，提供的sort object不重新插桩，私有grader未验；HW0 limits.c仍0占位，地址空间/GDB/书面题未完成，不能称整个HW0通过。
+- 下一步按官方要求实现limits，取得远端真实rlimit及地址空间/递归栈GDB证据，再HW1列表/多线程；CS149加速器设备/性能缺口继续追账。全课程目标未完成，本地不编译运行、无新增Python源文件、Ruby/Java跳过，三份并行笔记保持。
+
 ## 2026-11-14 Assignment4 融合卷积池化实现 / 仅AST验证
 
 - 独立edidada/conv2d最终2d2137311e1484ee4dea6172b6aaf773a0328391，run43590511853 completed/success且远端HEAD一致，仅5文件AST解析，非Neuron编译/运行。权重128通道块转置SBUF缓存，输入通道/滤波器在FP32 PSUM累加，bias与pool=1/2片上融合，按X dtype输出；原harness/CPU oracle保持，无新增Python源文件。
