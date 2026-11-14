@@ -1,0 +1,9 @@
+sed "s/:1234/:26000/" < .gdbinit.tmpl-riscv > .gdbinit
+*** Now run 'gdb' in another window.
+qemu-system-riscv64 -machine virt -bios none -kernel kernel/kernel -m 128M -smp 1 -nographic -global virtio-mmio.force-legacy=false -drive file=fs.img,if=none,format=raw,id=x0 -device virtio-blk-device,drive=x0,bus=virtio-mmio-bus.0 -S -gdb tcp::26000
+
+xv6 kernel is booting
+
+scause=0xd sepc=0x80001d76 stval=0x0
+panic: kerneltrap
+qemu-system-riscv64: terminating on signal 15 from pid 6856 (python3)

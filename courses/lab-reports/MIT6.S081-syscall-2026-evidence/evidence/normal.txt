@@ -1,0 +1,13 @@
+The target architecture is set to "riscv:rv64".
+0x0000000000001000 in ?? ()
+Breakpoint 1 at 0x80001d66: file kernel/syscall.c, line 140.
+
+Breakpoint 1, syscall () at kernel/syscall.c:140
+140	{
+#0  syscall () at kernel/syscall.c:140
+#1  0x0000000080001b20 in usertrap () at kernel/trap.c:68
+#2  0x0000003ffffff09c in ?? ()
+PID=1 NAME=init A7=15 SPP=0
+$1 = {lock = {locked = 0x0, name = 0x80007130, cpu = 0x0}, state = 0x4, chan = 0x0, killed = 0x0, xstate = 0x0, pid = 0x1, parent = 0x0, kstack = 0x3fffffd000, sz = 0x4000, pagetable = 0x87f52000, trapframe = 0x87f56000, context = {ra = 0x80001358, sp = 0x3fffffdc60, s0 = 0x3fffffdc90, s1 = 0x8000a730, s2 = 0x8000a300, s3 = 0x0, s4 = 0x80017e98, s5 = 0x3, s6 = 0x8001d5d0, s7 = 0x0, s8 = 0x8001d5e8, s9 = 0x180, s10 = 0xb0, s11 = 0x2}, ofile = {0x0 <repeats 16 times>}, cwd = 0x8001aa40, sandbox_mask = 0x0, sandbox_path = {0x0 <repeats 128 times>}, name = {0x69, 0x6e, 0x69, 0x74, 0x0 <repeats 12 times>}}
+$2 = 0x200000022
+[Inferior 1 (process 1) detached]

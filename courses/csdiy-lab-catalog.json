@@ -2774,12 +2774,12 @@
           "local_commit": "8138d07d83441198b898e37d22840f5900cc0c32",
           "work_branch": "edidada/util",
           "verified_at": "2026-11-02",
-          "labs_status": "Lab1 MapReduce 与 Lab2 KVServer、Lock 子实验已实现并通过官方7/4/6项测试；Lab3 Raft WIP 27/28 官方测试通过（3A/B/C 全过+SnapshotBasic/Init/InstallCrash/AllCrash，剩余 TestSnapshotInstallUnreliable3D 偶发失败），分支 edidada/raft HEAD fbd72aa;其余未开始",
+          "labs_status": "2026 util 原评分156/156；syscall 原评分60/60、96沙箱边界、正常及空指针GDB诊断通过；pgtbl独立worktree已建但未实现，其余实验未实现；非校内/私有评分",
           "checkout_status": "已镜像当期所有公开分支"
         }
       ],
       "status": "官方源码已获取；非 GitHub 分发明确标为镜像",
-      "labs_status": "2026 util 官方评分156/156；其余实验未实现",
+      "labs_status": "2026 util 原评分156/156；syscall 原评分60/60、96沙箱边界、正常及空指针GDB诊断通过；pgtbl独立worktree已建但未实现，其余实验未实现；非校内/私有评分",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/操作系统/MIT6.S081.md",
       "csdiy_source_blob": "eb25f244f120d955354bb5f53349c8df742459d5",
@@ -2905,6 +2905,16 @@
           "status": "2026 原版 make grade 156/156，Actions 成功",
           "report": "https://github.com/edidada/mit-xv6-labs-2026/blob/edidada/util/reports/util.md",
           "run_url": "https://github.com/edidada/mit-xv6-labs-2026/actions/runs/41451025891"
+        },
+        {
+          "lab": "syscall-2026-public",
+          "repository": "edidada/mit-xv6-labs-2026",
+          "branch": "edidada/syscall",
+          "commit": "e2c35794b91693ae0457926ea3902a21f49f83e7",
+          "run_url": "https://github.com/edidada/mit-xv6-labs-2026/actions/runs/43580144449",
+          "status": "2026原评分60/60、96组沙箱边界及正常/空指针GDB与反汇编一致性通过；非校内成绩",
+          "report": "https://github.com/edidada/mit-xv6-labs-2026/blob/e2c35794b91693ae0457926ea3902a21f49f83e7/reports/syscall.md",
+          "evidence": "courses/lab-reports/MIT6.S081-syscall-2026-results.json"
         }
       ]
     },

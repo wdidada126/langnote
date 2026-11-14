@@ -1,0 +1,45 @@
+{
+  "course": "MIT6.S081",
+  "lab": "syscall-2026-public",
+  "repository": "edidada/mit-xv6-labs-2026",
+  "branch": "edidada/syscall",
+  "commit": "e2c35794b91693ae0457926ea3902a21f49f83e7",
+  "source_commit": "99161db76e00d70945f5248c7439b64323e6077c",
+  "run_url": "https://github.com/edidada/mit-xv6-labs-2026/actions/runs/43580144449",
+  "conclusion": "success",
+  "official_score": "60/60",
+  "independent_sandbox_scenarios": 96,
+  "gdb": {
+    "normal_first_syscall": 15,
+    "previous_mode": "U",
+    "fault_scause": 13,
+    "fault_stval": 0,
+    "fault_process": "init",
+    "fault_pid": 1,
+    "fault_pc": "80001d76",
+    "fault_instruction": "lw\ta5,0(zero) # 0x0",
+    "asm_agrees": true
+  },
+  "sha256": {
+    "evidence/commit.txt": "683f369f6fc558550e45a5cef08a952271b3ee2b69a0b2d6c4a7bc02c1b89d03",
+    "evidence/gdb-results.json": "92edc724ed16c64a4ad37dc61d03f7205435c47bbd07cd6cc1cd199e8c0bd042",
+    "evidence/init.asm": "94aa7fdbc01a65a31d4acd2c523a62472e21d29648f7920d8ebdfc2cf498d6c3",
+    "evidence/normal-qemu.txt": "b9ac3f2e234a62b431e1a1e30fd08d6849a5a52ce390170301e3a679095e8d48",
+    "evidence/normal.gdb": "b19b744f804dbfb1ab51d324689f97075e6338156ff96749fd952a54756818c8",
+    "evidence/normal.txt": "a5dfb7d2950f180655ef372126202099a52022a1e20d81ba3af30f2d17944d98",
+    "evidence/null-kernel.asm": "42701a0ca5593f96822454b55218f3f96bc9b6abaff863e054d705581a7793bf",
+    "evidence/null-load-qemu.txt": "8bad311da8aac5bb8437d938270de82f109fa6d9beee962247b5cd62c1a12d5f",
+    "evidence/null-load.gdb": "174dca811b5c364f7574158a6e90362d6bb5ae27b2ea5cdbc646a7580b99b48b",
+    "evidence/null-load.txt": "798e0861288f903669ef01239660cb08c1a525183994aacf38434bc273335181",
+    "evidence-sandbox-extra.txt": "76e32ecd3a8fe78eb4d56642409a252f8ff6a9e10ef736d5a8bb06d83814a6d6",
+    "syscall-grade.txt": "ffd2b345acd22cc4cca142ddf6b9a15d4de0a31afd5c23b9493ae3c3d65d4786",
+    "xv6.out": "6c075e69a719a273abd1b16264c0313469dd1aa641d94b9dea82a4cd7f24cf3a"
+  },
+  "limits": [
+    "Answers/time tests only format checks, not manual grading",
+    "Time 0 records less than one active automated hour, not student time",
+    "Gradescope and MIT identity not performed",
+    "No local build or QEMU; no new Python sources",
+    "Deliberate fault only in discarded runner source copy"
+  ]
+}

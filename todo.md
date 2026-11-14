@@ -1,3 +1,8 @@
+## 2026-11-14 MIT xv6 2026 syscall 验收
+
+- 仓库edidada/mit-xv6-labs-2026，分支edidada/syscall，最终 e2c35794b91693ae0457926ea3902a21f49f83e7，https://github.com/edidada/mit-xv6-labs-2026/actions/runs/43580144449 completed/success且远端HEAD一致。官方2026 syscall要求interpose沙箱与回收页信息泄漏演示，不是旧版trace/sysinfo。原make grade 60/60、96组沙箱边界、正常GDB首次open15/init1/SPP0，以及空指针副本scause13/stval0/lw a5,0(zero)与kernel.asm精确一致通过。原grader/gradelib/sbtest/secret及清零条件不改，空指针仅临时副本。永久证据 MIT6.S081-syscall-2026-{results.json,evidence/}。答案/时间格式检查不冒充人工评分，Gradescope未提交。
+- 下一项2026 pgtbl：https://pdos.csail.mit.edu/6.828/2026/labs/pgtbl.html ，D:/develops/git/github/c/mit-xv6-labs-2026-pgtbl、edidada/pgtbl，官方起点d1eb62f6339ae811083a0c2f24fc496f8390fd9d，干净未实现。完整范围：页表解释/vmprint权限、pgaccess错误处理与A位清除、只读USYSCALL/ugetpid生命周期、内核2MiB superpages及节省页表数，原grade还跑usertests。不可只做旧版pgaccess或用户superpage题。修正目录中此xv6仓库误混入Raft状态。全课程目标未完成，跳过Ruby/Java；本地不编译执行，无新增Python源文件，三份并行笔记保留。
+
 ## 2026-11-14 Lab00 公开练习验收
 
 - edidada/lab00 最终 199dd9768d761b6bcdc2a7bf5dcb2a4ae1a3023f；https://github.com/edidada/cs61c-fa26-labs/actions/runs/43557331383 completed/success，远端HEAD一致。201整数含负数/0与完整1..19输出通过；临时bare远端/双clone真实推送拒绝、冲突、双亲合并、远端SHA和合并程序输出通过。合成伙伴明确标注，原init.sh未在真实仓库执行。永久证据 CS61C-lab00-results.json及lab00-evidence/。
