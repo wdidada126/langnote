@@ -2968,7 +2968,7 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/cs162-homework",
           "local_path": "D:\\develops\\git\\github\\c\\cs162-homework",
-          "labs_status": "HW0 words公开范围304 CLI oracle及API故障注入/ASan/UBSan通过；limits/GDB/书面题、HW1及Pintos未完成",
+          "labs_status": "HW0 words 304 CLI/API sanitizer通过；limits软限制及32位适配GDB/ELF说明通过；原课程容器/交互TUI/私有grader未验，HW1及Pintos待",
           "work_branch": "edidada/cs162-labs",
           "checkout_status": "已克隆并建立实验分支",
           "local_commit": "29e02c39bd3ee6a11db4e5c1bf57e20b2d096194"
@@ -2993,7 +2993,7 @@
         }
       ],
       "status": "公开源码已核实；期次以各仓库说明为准",
-      "labs_status": "HW0 words公开范围304 CLI oracle及API故障注入/ASan/UBSan通过；limits/GDB/书面题、HW1及Pintos未完成",
+      "labs_status": "HW0 words 304 CLI/API sanitizer通过；limits软限制及32位适配GDB/ELF说明通过；原课程容器/交互TUI/私有grader未验，HW1及Pintos待",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/操作系统/CS162.md",
       "csdiy_source_blob": "955997c0819cfca5ff8c4fa2d2fa7dda46610689",
@@ -3091,6 +3091,16 @@
           "status": "HW0 words 304 CLI oracle与API故障注入/ASan/UBSan通过；非整个HW0验收",
           "report": "courses/lab-reports/CS162-intro-words-analysis.md",
           "evidence": "courses/lab-reports/CS162-intro-words-results.json"
+        },
+        {
+          "lab": "hw-intro-limits-debug-public",
+          "repository": "edidada/cs162-homework",
+          "branch": "edidada/hw-intro-limits",
+          "commit": "1346dcfc12dad38ef65b29c3f13c6d498b6a9d09",
+          "run_url": "https://github.com/edidada/cs162-homework/actions/runs/43591010994",
+          "status": "三项软限制两组运行及32位适配QEMU/GDB/ELF证据通过；非课程容器完全复现",
+          "report": "courses/lab-reports/CS162-intro-limits-analysis.md",
+          "evidence": "courses/lab-reports/CS162-intro-limits-results.json"
         }
       ]
     },

@@ -1,0 +1,142 @@
+gdb-multiarch: warning: Couldn't determine a path for the index cache directory.
+The target architecture is set to "i386".
+warning: BFD: warning: system-supplied DSO at 0x41036000 has a corrupt string table index
+0x4101b9b0 in ?? ()
+Breakpoint 1 at 0x4011ca: file map.c, line 16.
+
+Breakpoint 1, main (argc=1, argv=0x41000de4) at map.c:16
+16	    volatile int i = 0;
+MAIN_ARGV=$1 = 0x41000de4
+0x41000ed5:	"map"
+RECUR_ADDRESS=$2 = 0x40121f
+Breakpoint 2 at 0x401230: file recurse.c, line 4.
+
+Breakpoint 2, recur (i=3) at recurse.c:4
+4	    printf("i is %i. Address of i is %p\n", i, &i);
+i = 3
+eax            0x403fd0            4210640
+ecx            0x0                 0
+edx            0x0                 0
+ebx            0x403fd0            4210640
+esp            0x41000ce0          0x41000ce0
+ebp            0x41000ce8          0x41000ce8
+esi            0x41000dec          1090522604
+edi            0x41034b60          1090734944
+eip            0x401230            0x401230 <recur+17>
+eflags         0x212               [ IOPL=0 IF AF ]
+cs             0x23                35
+ss             0x2b                43
+ds             0x2b                43
+es             0x2b                43
+fs             0x0                 0
+gs             0x33                51
+fs_base        0x0                 0
+gs_base        0x4103a4c0          1090757824
+k_gs_base      0x0                 0
+cr0            0x80010001          [ PG WP PE ]
+cr2            0x0                 0
+cr3            0x0                 [ PDBR=0 PCID=0 ]
+cr4            0x50220             [ PAE OSFXSR FSGSBASE OSXSAVE ]
+cr8            0x0                 0
+efer           0x500               [ LMA LME ]
+xmm0           {v4_float = {0x0, 0x0, 0x0, 0x0}, v2_double = {0x0, 0x0}, v16_int8 = {0x0 <repeats 16 times>}, v8_int16 = {0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0}, v4_int32 = {0x0, 0x0, 0x0, 0x0}, v2_int64 = {0x0, 0x0}, uint128 = 0x0}
+xmm1           {v4_float = {0x0, 0x0, 0x0, 0x0}, v2_double = {0x0, 0x0}, v16_int8 = {0x0 <repeats 16 times>}, v8_int16 = {0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0}, v4_int32 = {0x0, 0x0, 0x0, 0x0}, v2_int64 = {0x0, 0x0}, uint128 = 0x0}
+xmm2           {v4_float = {0x0, 0x0, 0x0, 0x0}, v2_double = {0x0, 0x0}, v16_int8 = {0x0 <repeats 16 times>}, v8_int16 = {0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0}, v4_int32 = {0x0, 0x0, 0x0, 0x0}, v2_int64 = {0x0, 0x0}, uint128 = 0x0}
+xmm3           {v4_float = {0x0, 0x0, 0x0, 0x0}, v2_double = {0x0, 0x0}, v16_int8 = {0x0 <repeats 16 times>}, v8_int16 = {0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0}, v4_int32 = {0x0, 0x0, 0x0, 0x0}, v2_int64 = {0x0, 0x0}, uint128 = 0x0}
+xmm4           {v4_float = {0x0, 0x0, 0x0, 0x0}, v2_double = {0x0, 0x0}, v16_int8 = {0x0 <repeats 16 times>}, v8_int16 = {0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0}, v4_int32 = {0x0, 0x0, 0x0, 0x0}, v2_int64 = {0x0, 0x0}, uint128 = 0x0}
+xmm5           {v4_float = {0x0, 0x0, 0x0, 0x0}, v2_double = {0x0, 0x0}, v16_int8 = {0x0 <repeats 16 times>}, v8_int16 = {0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0}, v4_int32 = {0x0, 0x0, 0x0, 0x0}, v2_int64 = {0x0, 0x0}, uint128 = 0x0}
+xmm6           {v4_float = {0x0, 0x0, 0x0, 0x0}, v2_double = {0x0, 0x0}, v16_int8 = {0x0 <repeats 16 times>}, v8_int16 = {0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0}, v4_int32 = {0x0, 0x0, 0x0, 0x0}, v2_int64 = {0x0, 0x0}, uint128 = 0x0}
+xmm7           {v4_float = {0x0, 0x0, 0x0, 0x0}, v2_double = {0x0, 0x0}, v16_int8 = {0x0 <repeats 16 times>}, v8_int16 = {0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0}, v4_int32 = {0x0, 0x0, 0x0, 0x0}, v2_int64 = {0x0, 0x0}, uint128 = 0x0}
+mxcsr          0x1f80              [ IM DM ZM OM UM PM ]
+Dump of assembler code for function recur:
+3	int recur(int i) {
+   0x0040121f <+0>:	push   %ebp
+   0x00401220 <+1>:	mov    %esp,%ebp
+   0x00401222 <+3>:	push   %ebx
+   0x00401223 <+4>:	sub    $0x4,%esp
+   0x00401226 <+7>:	call   0x401271 <__x86.get_pc_thunk.ax>
+   0x0040122b <+12>:	add    $0x2da5,%eax
+
+4	    printf("i is %i. Address of i is %p\n", i, &i);
+=> 0x00401230 <+17>:	mov    0x8(%ebp),%edx
+   0x00401233 <+20>:	sub    $0x4,%esp
+   0x00401236 <+23>:	lea    0x8(%ebp),%ecx
+   0x00401239 <+26>:	push   %ecx
+   0x0040123a <+27>:	push   %edx
+   0x0040123b <+28>:	lea    -0x1fb4(%eax),%edx
+   0x00401241 <+34>:	push   %edx
+   0x00401242 <+35>:	mov    %eax,%ebx
+   0x00401244 <+37>:	call   0x401040
+   0x00401249 <+42>:	add    $0x10,%esp
+
+5	
+6	    if (i > 0) {
+   0x0040124c <+45>:	mov    0x8(%ebp),%eax
+   0x0040124f <+48>:	test   %eax,%eax
+   0x00401251 <+50>:	jle    0x401267 <recur+72>
+
+7	        return recur(i - 1);
+   0x00401253 <+52>:	mov    0x8(%ebp),%eax
+   0x00401256 <+55>:	sub    $0x1,%eax
+   0x00401259 <+58>:	sub    $0xc,%esp
+   0x0040125c <+61>:	push   %eax
+   0x0040125d <+62>:	call   0x40121f <recur>
+   0x00401262 <+67>:	add    $0x10,%esp
+   0x00401265 <+70>:	jmp    0x40126c <recur+77>
+
+8	    }
+9	
+10	    return 0;
+   0x00401267 <+72>:	mov    $0x0,%eax
+
+11	}
+   0x0040126c <+77>:	mov    -0x4(%ebp),%ebx
+   0x0040126f <+80>:	leave
+   0x00401270 <+81>:	ret
+
+End of assembler dump.
+Breakpoint 3 at 0x401230: file recurse.c, line 4.
+
+Breakpoint 3, recur (i=0) at recurse.c:4
+4	    printf("i is %i. Address of i is %p\n", i, &i);
+ZERO_RECURSION_BACKTRACE
+#0  recur (i=0) at recurse.c:4
+#1  0x00401262 in recur (i=1) at recurse.c:7
+#2  0x00401262 in recur (i=2) at recurse.c:7
+#3  0x00401262 in recur (i=3) at recurse.c:7
+#4  0x0040120d in main (argc=1, argv=0x41000de4) at map.c:25
+Stack level 0, frame at 0x41000c90:
+ eip = 0x401230 in recur (recurse.c:4); saved eip = 0x401262
+ called by frame at 0x41000cb0
+ source language c.
+ Arglist at 0x41000c88, args: i=0
+ Locals at 0x41000c88, Previous frame's sp is 0x41000c90
+ Saved registers:
+  ebx at 0x41000c84, ebp at 0x41000c88, eip at 0x41000c8c
+#4  0x0040120d in main (argc=1, argv=0x41000de4) at map.c:25
+25	    recur(3);
+MAIN_RETURN_FRAME
+Stack level 4, frame at 0x41000d30:
+ eip = 0x40120d in main (map.c:25); saved eip = 0x4106ac75
+ caller of frame at 0x41000cf0
+ source language c.
+ Arglist at 0x41000d18, args: argc=1, argv=0x41000de4
+ Locals at 0x41000d18, Previous frame's sp is 0x41000d30
+ Saved registers:
+  ebx at 0x41000d14, ebp at 0x41000d18, eip at 0x41000d2c
+#0  recur (i=0) at recurse.c:4
+4	    printf("i is %i. Address of i is %p\n", i, &i);
+0x00401262 in recur (i=1) at recurse.c:7
+7	        return recur(i - 1);
+Value returned is $3 = 0
+0x00401262 in recur (i=2) at recurse.c:7
+7	        return recur(i - 1);
+Value returned is $4 = 0
+0x00401262 in recur (i=3) at recurse.c:7
+7	        return recur(i - 1);
+Value returned is $5 = 0
+0x0040120d in main (argc=1, argv=0x41000de4) at map.c:25
+25	    recur(3);
+Value returned is $6 = 0
+RETURNED_TO_MAIN
+[Inferior 1 (process 3991) exited normally]

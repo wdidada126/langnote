@@ -1,3 +1,9 @@
+## 2026-11-14 CS162 HW0 Limits / 32位GDB证据
+
+- edidada/hw-intro-limits最终1346dcfc12dad38ef65b29c3f13c6d498b6a9d09，run43591010994 completed/success且远端HEAD一致。getrlimit三项软限制默认16777216/55514/65536与子进程下调4194304/256/128均独立比对通过；Makefile宏定义令map打印CS162，原map/printer/recurse/启动脚本保持。
+- 原启动脚本规定路径与清理环境，经QEMU/GDB适配器取得argv/recur地址、寄存器、条件断点、recur(0..3)+main、逐层finish与正常退出；栈每层下降32字节，ELF/汇编/符号/预处理证据及10项中文说明归档CS162-intro-limits-{analysis.md,results.json,evidence/}。
+- 仍非课程原i386工具包，未交互TUI/校内提交；words另独立分支验收，不能称单一最终HW0提交。下一步HW1 Pintos list与多线程wordcount，先审计规则/接口和原二进制。全课程目标未完成；本地不编译运行、无新增Python源文件、Ruby/Java跳过、三份并行笔记保持。
+
 ## 2026-11-14 CS162 HW0 Words 公开验收
 
 - edidada/hw-intro-words最终398dc1aad95b90bc6574cebe5d362499ef7c4608，run43590799869 completed/success且远端HEAD一致。按官方定义实现流式统计、频率/字母排序、stdin/多文件、EOF与错误处理/释放；原wc_sort.o/头文件/Makefile保持。普通及ASan/UBSan构建304项逐字节CLI oracle、API空值/两处分配失败/所有权/重复词/INT_MAX检查通过。
