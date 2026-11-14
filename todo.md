@@ -1,3 +1,9 @@
+## 2026-11-14 CS149 Program1 首版
+
+- net run43585261954已实时确认completed/failure；因仓库AGENTS禁止AI解答，不继续调试，不计验收。转CS149 Assignment1，D:/develops/git/github/cpp/cs149-asst1当前未发现适用AGENTS，基线05e602d3445123eab76ae1d0f81c370c34441e13。
+- edidada/prog1已推送82090120fef061ee804b7bf5fb5e8c0f56b11dd6，实现连续分块与循环分行、join后每线程耗时；原串行/main/Makefile不改。独立prog1.yml要求2策略×2视图×10线程数原比较与PPM逐字节核对。刚推送后Actions列表为空，尚无可跟踪run；后续核实workflow是否被禁用并启用授权范围内Actions，不能声称CI已启动/通过。
+- 后续补小尺寸/不可整除/线程多于行数独立检查、实际加速数据和图，再Program2–6。GitHub runner不冒充Stanford myth指定机器或7–8x目标证明。全课程未完成，Ruby/Java跳过，本地不编译执行，无新增Python源文件，三份并行笔记保持。
+
 ## 2026-11-14 net 首版及仓库规则审计
 
 - 已推送edidada/net，84dc8656e309aa0295251735d36f3cb525c5510b；Tulip收发环/IRQ33、UDP bind/unbind/recv、每端口16包FIFO、copyout回收与解绑唤醒已实现，原测试未改。当前 https://github.com/edidada/mit-xv6-labs-2026/actions/runs/43585261954 已确认in_progress，尚未验收/归档，不可算171分通过。本地未编译执行，无新增Python源文件。
