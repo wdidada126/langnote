@@ -2,6 +2,9 @@
 
 ## 最新恢复断点（2026-11-14）
 
+- CS61C Project3模块进展：当前edidada/proj3提交da09ee3f8a5099392521684d95b0be81de08a23b，run https://github.com/edidada/cs61c-fa26-proj3/actions/runs/43554850318 completed/success；原ALU6/6、ImmGen6/6、BrComp3/3日志已下载逐项检查，脚本强制准确通过数以抵御原runner失败exit0。五类立即数编码保持I0/S1/B2/U3/J4；ALU含算术、逻辑、低5位移位、signed slt、mul/mulh/mulhu及B直通。工具哈希固定。永久部分证据courses/lab-reports/CS61C-proj3-partial-*，不能作完整Project3验收。下一步RegFile32寄存器、控制/部分load-store、完整单周期和自定义指令回归，再实现两阶段IF/EX与taken分支/jump刷新。
+- 本轮GitHub/raw连接超时定位为命令代理问题，命令内临时清空http_proxy/https_proxy后API和工件成功，未改全局设置；下次按需同样处理。本地未运行编译/模拟，无新增Python源文件；全课程目标未完成，Ruby/Java继续跳过。
+
 - CS61C Project3已开始：D:/develops/git/github/verilog/cs61c-fa26-proj3，独立edidada/proj3，当前7b741d4812a2a1126e373ad8c138b20e7a129d9a，run https://github.com/edidada/cs61c-fa26-proj3/actions/runs/43554322273 刚确认in_progress。已读官方PartA/B，完整范围含Task10两阶段IF/EX流水线、taken branch/jump刷新，不以单周期通过替代。当前只实现branch_comp，首轮原runner 0/3仍exit0假绿，现脚本必须断言Passed 3/3；已修正wide mux select端x-20（原错x-10导致BrLt=U），待同run终态。Logisim官方fa24工具首轮SHA256为8a963b4031c681f9945fb90f5a4c5506d6973dadb46844c44deca204258238df。其他模块/整机/流水线未实现，下一步先验证比较器后完成ALU/RegFile/ImmGen/控制与部分读写和整机自定义指令测试。中文范围报告reports/proj3.md。本地未编译模拟，未新增Python文件；Ruby/Java跳过，全课程目标未完成。
 
 - CS61C Project2九任务公开验收完成：最终a55154abcac23faf95368a421b41d33a4b060216，edidada/proj2，run https://github.com/edidada/cs61c-fa26-proj2/actions/runs/43553916455 completed/success且远端HEAD一致。原46测试、学生17测试四函数指令全覆盖、原34项memcheck、36矩形符号/溢出oracle及16批量两层网络完整二进制/标签/首个并列最大值/打印静默通过。read调用者释放包装器和分类成功路径memcheck通过；终止错误路径零泄漏不作承诺，原套件与memcheck区分原因见报告。永久日志/生成汇编/输入输出/工具哈希及逐文件SHA256在courses/lab-reports/CS61C-proj2-evidence和results.json。本地未编译模拟，无新增Python源文件。
