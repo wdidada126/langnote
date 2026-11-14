@@ -1,3 +1,8 @@
+## 2026-11-14 Lab00 公开练习验收
+
+- edidada/lab00 最终 199dd9768d761b6bcdc2a7bf5dcb2a4ae1a3023f；https://github.com/edidada/cs61c-fa26-labs/actions/runs/43557331383 completed/success，远端HEAD一致。201整数含负数/0与完整1..19输出通过；临时bare远端/双clone真实推送拒绝、冲突、双亲合并、远端SHA和合并程序输出通过。合成伙伴明确标注，原init.sh未在真实仓库执行。永久证据 CS61C-lab00-results.json及lab00-evidence/。
+- Ex1–4个人账号/软件/VPN/Hive/SSH、Ex5本人gen-debug及GUI、Ex6调查与Gradescope仍待；不冒充校内完成。Lab00/01公开范围现已补齐。下一步从目录继续非Ruby/Java未完成课程；全课程目标未完成。本地未运行实验，无新增Python源文件，三份并行笔记保留。
+
 ## 2026-11-14 Lab01 最终证据归档
 
 - 最终提交 b8d0220b5a7525d18522bcd7b48ac1a721572b0d，run https://github.com/edidada/cs61c-fa26-labs/actions/runs/43557045779 completed/success，远端HEAD一致。六程序严格C11及ASan/UBSan、地址差2/4/2、Hello World→修改源码但不重编译仍World→重编译61C均通过。永久证据 courses/lab-reports/CS61C-lab01-{results.json,evidence/}。修复浅克隆缺基线历史，未修改原始参考版本。Hive、Ex7/8个人问卷和Gradescope待完成；旧bc3421记录由本条取代。本地未编译运行，无新增Python源文件。
