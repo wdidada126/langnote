@@ -2,6 +2,9 @@
 
 ## 最新恢复断点（2026-11-14）
 
+- CS61C Project2九任务公开验收完成：最终a55154abcac23faf95368a421b41d33a4b060216，edidada/proj2，run https://github.com/edidada/cs61c-fa26-proj2/actions/runs/43553916455 completed/success且远端HEAD一致。原46测试、学生17测试四函数指令全覆盖、原34项memcheck、36矩形符号/溢出oracle及16批量两层网络完整二进制/标签/首个并列最大值/打印静默通过。read调用者释放包装器和分类成功路径memcheck通过；终止错误路径零泄漏不作承诺，原套件与memcheck区分原因见报告。永久日志/生成汇编/输入输出/工具哈希及逐文件SHA256在courses/lab-reports/CS61C-proj2-evidence和results.json。本地未编译模拟，无新增Python源文件。
+- 下一项CS61C Project3：D:/develops/git/github/verilog/cs61c-fa26-proj3，edidada/cs61c-labs基线bfa1b947d2012229c93d3702d691987112730783，当前干净，仅starter未实现。需核实官方CPU任务、逐模块与整机原测试/独立oracle、独立分支及YAML。全课程目标未完成，Ruby/Java继续跳过，两份langnote并行笔记保留。
+
 - CS61C Project2已实现九任务并推送edidada/proj2，当前70fd0585f2693dbf18dcea54788efa8d38c34f1c，run https://github.com/edidada/cs61c-fa26-proj2/actions/runs/43553701235 刚确认in_progress，尚不能验收。原46测试首轮-mc触发6项额外stderr失败（原读取测试未释放调用者所有权缓冲区、错误注入路径遗留；均Found 0 warnings），现原套件无memcheck独立保留，另以成功路径子集、释放包装器和分类及36矩形int32溢出oracle检查memcheck；框架/原测试/原数据不改。学生17项测试要求四给定函数全指令覆盖。官方Venus SHA256固定69e48a8ffecb155d1227d171ae6888be0d3e103975d04b19762a08fc9463e1cc。本地未编译模拟，无新增Python源文件。下一步跟踪同run真实终态、修复、扩充独立分类边界并永久归档，Project2仍未完成；全课程目标继续，Ruby/Java跳过。
 
 - CS61C Project1 snek七代码任务公开验收完成：最终d3aedd0a5d8ff50c235c82e108c6a931e828dc2b，edidada/proj1，run https://github.com/edidada/cs61c-fa26-proj1/actions/runs/43469294482 completed/success且远端HEAD一致。原10单元组、21集成+缺失输入、21stdin对照、24次Valgrind零错误/零遗留、512步ragged多蛇独立oracle及原interactive PTY四方向/定时前进吃食通过。原单元main失败返回0，脚本检查十成功组并拒绝失败文本；原输入/参考/测试/Makefile/工具/接口/交互源/Provenance manifest不改，代码只改三允许文件。
