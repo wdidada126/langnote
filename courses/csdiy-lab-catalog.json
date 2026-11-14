@@ -3298,7 +3298,7 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/cs149-asst3",
           "local_path": "D:\\develops\\git\\github\\cpp\\cs149-asst3",
-          "labs_status": "SAXPY与scan/find_repeats实现及CUDA12.8编译通过，仅编译；48+192组GPU运行/性能待验；renderer未实现",
+          "labs_status": "SAXPY/scan/find_repeats/renderer实现及CUDA12.8编译通过；仅编译，GPU执行0次，正确性/参考性能未验，非整作业完成",
           "work_branch": "edidada/cs149-labs",
           "checkout_status": "已克隆并建立实验分支",
           "local_commit": "43bf47221f471ecd9e947ad26c6c658ecd2a2130"
@@ -3359,7 +3359,7 @@
         }
       ],
       "status": "公开源码已核实；期次以各仓库说明为准",
-      "labs_status": "Assignment1 Program1–5公开代码/边界/异机分析已归档；Program6合成基线热点优化3.1181x与46 sanitizer对照通过，官方data.dat/PCA/myth待完成；非整作业验收；Assignment2 PartA/PartB公开正确性通过；指定ARM参考性能待验；Assignment3 SAXPY/scan/find_repeats实现及CUDA编译通过，GPU运行待验",
+      "labs_status": "Assignment1 Program1–5公开代码/边界/异机分析已归档；Program6合成基线热点优化3.1181x与46 sanitizer对照通过，官方data.dat/PCA/myth待完成；非整作业验收；Assignment2 PartA/PartB公开正确性通过；指定ARM参考性能待验；Assignment3 SAXPY/scan/find_repeats/renderer实现及CUDA编译通过，GPU运行待验",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/并行与分布式系统/CS149.md",
       "csdiy_source_blob": "71aa629d16f9fe10ada1834d30d325a17f3f6119",
@@ -3516,6 +3516,16 @@
           "status": "仅CUDA编译通过，192组GPU检查执行0组，device跳过；非实验验收",
           "report": "courses/lab-reports/CS149-asst3-scan-analysis.md",
           "evidence": "courses/lab-reports/CS149-asst3-scan-results.json"
+        },
+        {
+          "lab": "asst3-renderer-compile-only",
+          "repository": "edidada/cs149-asst3",
+          "branch": "edidada/renderer",
+          "commit": "cb85cc53d10adc4a2b8bf8144b4a6cd9e14f4496",
+          "run_url": "https://github.com/edidada/cs149-asst3/actions/runs/43589891366",
+          "status": "仅CUDA原应用和自定义入口编译通过；42边界/72帧/8原场景实际执行0次",
+          "report": "courses/lab-reports/CS149-asst3-renderer-analysis.md",
+          "evidence": "courses/lab-reports/CS149-asst3-renderer-results.json"
         }
       ]
     },

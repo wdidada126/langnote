@@ -1,0 +1,14 @@
+make: Entering directory '/__w/cs149-asst3/cs149-asst3/render'
+mkdir -p objs/
+g++ -m64 main.cpp -O3 -Wall -g -c -o objs/main.o
+g++ -m64 display.cpp -O3 -Wall -g -c -o objs/display.o
+nvcc benchmark.cu -O3 -m64 -c -o objs/benchmark.o
+nvcc warning : Support for offline compilation for architectures prior to '<compute/sm/lto>_75' will be removed in a future release (Use -Wno-deprecated-gpu-targets to suppress warning).
+g++ -m64 refRenderer.cpp -O3 -Wall -g -c -o objs/refRenderer.o
+nvcc cudaRenderer.cu -O3 -m64 -c -o objs/cudaRenderer.o
+nvcc warning : Support for offline compilation for architectures prior to '<compute/sm/lto>_75' will be removed in a future release (Use -Wno-deprecated-gpu-targets to suppress warning).
+g++ -m64 noise.cpp -O3 -Wall -g -c -o objs/noise.o
+g++ -m64 ppm.cpp -O3 -Wall -g -c -o objs/ppm.o
+g++ -m64 sceneLoader.cpp -O3 -Wall -g -c -o objs/sceneLoader.o
+g++ -m64 -O3 -Wall -g -o render objs/main.o objs/display.o objs/benchmark.o objs/refRenderer.o objs/cudaRenderer.o objs/noise.o objs/ppm.o objs/sceneLoader.o -L/usr/local/cuda/lib64/ -lcudart -lGL -lglut -lcudart 
+make: Leaving directory '/__w/cs149-asst3/cs149-asst3/render'

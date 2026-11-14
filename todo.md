@@ -1,3 +1,9 @@
+## 2026-11-14 Assignment3 Renderer 编译验证（GPU待验）
+
+- edidada/renderer最终cb85cc53d10adc4a2b8bf8144b4a6cd9e14f4496，run43589891366 completed/success且远端HEAD一致，原应用与独立非方形/动画入口通过CUDA12.8编译。16×16像素tile独占写，圆批内scan稳定压缩且批间递增ID，保持混色顺序；原shadePixel/动画/scan-box辅助/接口/Makefile/main/checker保持。
+- 准备42次边缘tile原比较、72帧非方形/动画CPU参考及重复渲染确定性检查、原8场景checker，device job skipped，实际执行0次。永久CS149-asst3-renderer-{analysis.md,results.json,evidence/}。Assignment3三部分均有实现及远端编译，GPU正确性/内存与同步检查/参考性能仍未验，不能宣称完成。
+- 下一步审计CS149其余公开作业/非GPU实验条件并继续可执行课程；保留真实GPU runner缺口与三部分设备工作流，后续补验，不用编译/CPU模拟替代。全课程目标未完成，本地不编译运行、无新增Python源文件、Ruby/Java跳过、三份并行笔记保持。
+
 ## 2026-11-14 Assignment3 Scan / Find Repeats 编译验证
 
 - 独立edidada/scan最终c7ad3c222941fb96c2a21492a294bb3d203e8ed0，run43589529879 completed/success且远端HEAD一致。Blelloch upsweep/downsweep、原位/非原位、补齐清零、标记/前缀/稳定散射实现；原wrapper/Makefile/main/checker保持。原应用及独立192组检查程序通过CUDA12.8.1编译；真实执行0组，device job skipped，不能当GPU正确性或参考性能通过。
