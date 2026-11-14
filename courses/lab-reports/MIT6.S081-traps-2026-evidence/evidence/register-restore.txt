@@ -1,0 +1,14 @@
+0x0000000000001000 in ?? ()
+Breakpoint 1 at 0x80002070: file kernel/sysproc.c, line 135.
+
+Breakpoint 1, sys_sigreturn () at kernel/sysproc.c:135
+135	{
+0x0000000080001dee in syscall () at kernel/syscall.c:150
+150	    p->trapframe->a0 = syscalls[num]();
+Value returned is $1 = 1
+Breakpoint 2 at 0x80001930: file kernel/trap.c, line 110.
+
+Breakpoint 2, prepare_return () at kernel/trap.c:110
+110	{
+PASS: all 31 user registers and interrupted PC restored after syscall return-value write
+[Inferior 1 (process 1) detached]

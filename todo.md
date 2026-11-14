@@ -1,3 +1,8 @@
+## 2026-11-14 MIT xv6 2026 traps 验收
+
+- edidada/mit-xv6-labs-2026，edidada/traps，最终 f2eb99359c0a3c7b001b66a7eeeecf418eeefd01；https://github.com/edidada/mit-xv6-labs-2026/actions/runs/43582436903 completed/success且远端HEAD一致。原95/95与完整usertests；独立alarm参数/禁用/非活动sigreturn、fork默认和exec清理、HE110 World端序输出通过。backtrace真实addr2line为sys_pause/syscall/usertrap；call.asm实际relaxed jal于0x30调用printf0x70e，ra0x34。GDB核对sigreturn之后31用户寄存器+中断PC逐项一致，覆盖a0写回。原alarmtest/bttest/call/grader/gradelib不改。永久证据 MIT6.S081-traps-2026-{results.json,evidence/}；问答格式分非人工成绩，Gradescope未提交。
+- 下一项COW：https://pdos.csail.mit.edu/6.828/2026/labs/cow.html ，D:/develops/git/github/c/mit-xv6-labs-2026-cow、edidada/cow，干净起点04d468d0726182082437dd957626f292d51dbaf4，未实现。范围uvmcopy共享与COW标记、并发页引用计数、vmfault与copyout写时复制、真实只读保护/内存不足路径，以及原cowtest和完整usertests。2026有lazy vmfault/copyin接口，不照搬旧版仅usertrap方案。原grade130分。全课程目标未完成；Ruby/Java跳过，本地未编译执行，无新增Python源文件，三份并行笔记保留。
+
 ## 2026-11-14 MIT xv6 2026 pgtbl 验收
 
 - edidada/mit-xv6-labs-2026，edidada/pgtbl，最终 257e7fe2786d1dd82690df9a7f6f7bb060adf038；https://github.com/edidada/mit-xv6-labs-2026/actions/runs/43581552036 completed/success且远端HEAD一致。原评分46/46、完整usertests ALL TESTS PASSED；vmprint/pgaccess/ugetpid/内核大页及独立错误指针、位图宽度、清A位/失败保留、USYSCALL真实RO/NX和exec PID检查通过。GDB独立完整映射49219个4KiB单位、权限与64栈守护页核对：95大页、579普通叶，底层表从全4KiB基准98页降为3页，节省95页/389120字节。20条页表项/各叶解释已入answers-pgtbl.txt。原grader/测试/统计不改；%p类型、零分测试输出标签与大写hex解析故障已修复，未更改预期。永久证据 MIT6.S081-pgtbl-2026-{results.json,evidence/}。

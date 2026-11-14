@@ -1,0 +1,17 @@
+
+xv6 kernel is booting
+
+hart 1 starting
+hart 2 starting
+init: starting sh
+$ bttest
+backtrace:
+0x0000000080001f12
+0x0000000080001dee
+0x0000000080001b12
+$ call
+12 13
+$ trapextra
+HE110 World
+trapextra: exec reset OK
+$ qemu-system-riscv64: terminating on signal 15 from pid 5798 (make)

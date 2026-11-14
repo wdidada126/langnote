@@ -2774,12 +2774,12 @@
           "local_commit": "8138d07d83441198b898e37d22840f5900cc0c32",
           "work_branch": "edidada/util",
           "verified_at": "2026-11-02",
-          "labs_status": "2026 util 原156/156；syscall 原60/60及96边界/GDB；pgtbl 原46/46及完整usertests、访问位与PID权限边界、完整内核映射及95页表页节省验证通过；traps独立工作区已建但未实现，其余实验未实现；非校内/私有评分",
+          "labs_status": "2026 util 原156/156；syscall 原60/60及96边界/GDB；pgtbl 原46/46及完整usertests/内核映射；traps 原95/95及完整usertests/独立生命周期/31寄存器与PC恢复通过；cow独立工作区已建未实现，其余实验未实现；非校内/私有评分",
           "checkout_status": "已镜像当期所有公开分支"
         }
       ],
       "status": "官方源码已获取；非 GitHub 分发明确标为镜像",
-      "labs_status": "2026 util 原156/156；syscall 原60/60及96边界/GDB；pgtbl 原46/46及完整usertests、访问位与PID权限边界、完整内核映射及95页表页节省验证通过；traps独立工作区已建但未实现，其余实验未实现；非校内/私有评分",
+      "labs_status": "2026 util 原156/156；syscall 原60/60及96边界/GDB；pgtbl 原46/46及完整usertests/内核映射；traps 原95/95及完整usertests/独立生命周期/31寄存器与PC恢复通过；cow独立工作区已建未实现，其余实验未实现；非校内/私有评分",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/操作系统/MIT6.S081.md",
       "csdiy_source_blob": "eb25f244f120d955354bb5f53349c8df742459d5",
@@ -2925,6 +2925,16 @@
           "status": "2026原46/46及完整usertests；pgaccess边界/USYSCALL写与执行拒绝/exec PID和完整内核映射检查通过；95大页节省95底层表页",
           "report": "https://github.com/edidada/mit-xv6-labs-2026/blob/257e7fe2786d1dd82690df9a7f6f7bb060adf038/reports/pgtbl.md",
           "evidence": "courses/lab-reports/MIT6.S081-pgtbl-2026-results.json"
+        },
+        {
+          "lab": "traps-2026-public",
+          "repository": "edidada/mit-xv6-labs-2026",
+          "branch": "edidada/traps",
+          "commit": "f2eb99359c0a3c7b001b66a7eeeecf418eeefd01",
+          "run_url": "https://github.com/edidada/mit-xv6-labs-2026/actions/runs/43582436903",
+          "status": "2026原95/95及完整usertests；独立alarm生命周期/端序/三层addr2line及GDB 31寄存器+PC恢复一致通过",
+          "report": "https://github.com/edidada/mit-xv6-labs-2026/blob/f2eb99359c0a3c7b001b66a7eeeecf418eeefd01/reports/traps.md",
+          "evidence": "courses/lab-reports/MIT6.S081-traps-2026-results.json"
         }
       ]
     },

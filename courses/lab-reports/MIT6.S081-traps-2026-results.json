@@ -1,0 +1,69 @@
+{
+  "course": "MIT6.S081",
+  "lab": "traps-2026-public",
+  "repository": "edidada/mit-xv6-labs-2026",
+  "branch": "edidada/traps",
+  "commit": "f2eb99359c0a3c7b001b66a7eeeecf418eeefd01",
+  "source_commit": "cdb46aaccca2b22dc7422667f186969d3b31b1fc",
+  "run_url": "https://github.com/edidada/mit-xv6-labs-2026/actions/runs/43582436903",
+  "conclusion": "success",
+  "official_score": "95/95",
+  "full_usertests": "ALL TESTS PASSED",
+  "backtrace": [
+    {
+      "address": "0x0000000080001f12",
+      "resolved": "sys_pause\n./kernel/sysproc.c:74\n"
+    },
+    {
+      "address": "0x0000000080001dee",
+      "resolved": "syscall\n./kernel/syscall.c:150 (discriminator 1)\n"
+    },
+    {
+      "address": "0x0000000080001b12",
+      "resolved": "usertrap\n./kernel/trap.c:81\n"
+    }
+  ],
+  "assembly_answers": {
+    "printf_address": "0x70e",
+    "main_printf_call": "0x30",
+    "return_address": "0x34",
+    "instruction": "relaxed jal",
+    "f_g_inlined": true,
+    "argument_13": "a2",
+    "endian_output": "HE110 World"
+  },
+  "gdb_register_restore": {
+    "user_registers": 31,
+    "interrupted_pc": true,
+    "all_fields_equal": true
+  },
+  "extra_checks": [
+    "invalid alarm arguments",
+    "inactive sigreturn rejected",
+    "handler disable",
+    "new child default alarm state",
+    "exec resets old alarm state",
+    "little-endian example"
+  ],
+  "sha256": {
+    "evidence/assembly-results.json": "2e171b1cbc1adac1da4af66682b8d6abca0555880beb1decd6e1ab237d4fb17a",
+    "evidence/backtrace.json": "b2f9920b2c17df290f2cf299fcd522e6e089fc6031bd9073bc8a59b59d86f337",
+    "evidence/commit.txt": "1d30f9cf07da5254cf6d4553c0e59482f257f16db1dcc26fb139424ffd7db952",
+    "evidence/extra.txt": "355111319e7b3f85ebc9a0c59d074e6cae30974f894f3168a9f26e602b2a9635",
+    "evidence/register-restore-qemu.txt": "95204b5a794dd4d9b77b19caecd2ab2f3af27000bc50458edfecf935b0ef6f69",
+    "evidence/register-restore.gdb": "5fe736221b284c043e6595c588c460e0bec5b3e5386a716dc2b2e58455a2b66a",
+    "evidence/register-restore.json": "758f6dae0fb05bdf57c1fa8ec8bdcbeeb8de103873d3d9e22fc7fcff5ecc69c5",
+    "evidence/register-restore.txt": "729794d7b37e691dd6b44ba2f4ba916abfbe39f560a69f07a7efaa52314c07e2",
+    "kernel/kernel.sym": "132df383d1f930b996ab7b787c728b668d22c436ddbb60d7dfb466a55bf4f9c5",
+    "traps-grade.txt": "64b3959a84b9fadb69a5f6360e8393fb4cb45f194de885839078ede57b7fb1fc",
+    "user/call.asm": "117cb6d7227d9f8a783d2e7218fcaf703c59c50d4dd2fa12e1f23a8a462ac310",
+    "user/call.sym": "4c6cc4aae7c488fbeb7c595d3660c38a58a30f77c29556a9dbcbf91c80c27e26",
+    "xv6.out": "0de00e5679118603278e289385b2278e3feda6e8dd367e3a5681c598120d264c"
+  },
+  "limits": [
+    "Answer/time tests check format only",
+    "No POSIX signal semantics claim",
+    "No local execution or new Python sources",
+    "Gradescope not performed"
+  ]
+}
