@@ -2,6 +2,8 @@
 
 ## 最新恢复断点（2026-11-14）
 
+- CS61C Project3已开始：D:/develops/git/github/verilog/cs61c-fa26-proj3，独立edidada/proj3，当前7b741d4812a2a1126e373ad8c138b20e7a129d9a，run https://github.com/edidada/cs61c-fa26-proj3/actions/runs/43554322273 刚确认in_progress。已读官方PartA/B，完整范围含Task10两阶段IF/EX流水线、taken branch/jump刷新，不以单周期通过替代。当前只实现branch_comp，首轮原runner 0/3仍exit0假绿，现脚本必须断言Passed 3/3；已修正wide mux select端x-20（原错x-10导致BrLt=U），待同run终态。Logisim官方fa24工具首轮SHA256为8a963b4031c681f9945fb90f5a4c5506d6973dadb46844c44deca204258238df。其他模块/整机/流水线未实现，下一步先验证比较器后完成ALU/RegFile/ImmGen/控制与部分读写和整机自定义指令测试。中文范围报告reports/proj3.md。本地未编译模拟，未新增Python文件；Ruby/Java跳过，全课程目标未完成。
+
 - CS61C Project2九任务公开验收完成：最终a55154abcac23faf95368a421b41d33a4b060216，edidada/proj2，run https://github.com/edidada/cs61c-fa26-proj2/actions/runs/43553916455 completed/success且远端HEAD一致。原46测试、学生17测试四函数指令全覆盖、原34项memcheck、36矩形符号/溢出oracle及16批量两层网络完整二进制/标签/首个并列最大值/打印静默通过。read调用者释放包装器和分类成功路径memcheck通过；终止错误路径零泄漏不作承诺，原套件与memcheck区分原因见报告。永久日志/生成汇编/输入输出/工具哈希及逐文件SHA256在courses/lab-reports/CS61C-proj2-evidence和results.json。本地未编译模拟，无新增Python源文件。
 - 下一项CS61C Project3：D:/develops/git/github/verilog/cs61c-fa26-proj3，edidada/cs61c-labs基线bfa1b947d2012229c93d3702d691987112730783，当前干净，仅starter未实现。需核实官方CPU任务、逐模块与整机原测试/独立oracle、独立分支及YAML。全课程目标未完成，Ruby/Java继续跳过，两份langnote并行笔记保留。
 
