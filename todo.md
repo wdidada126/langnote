@@ -1,3 +1,8 @@
+## 2026-11-14 Program5 公开验证 / Program6 基线剖析
+
+- Program5最终d35e0020b88e68e68846d0e6f78b324c3cd3067d，run43587218575 completed/success且远端HEAD一致。原20M规模、40尺寸/scale×三实现及oracle/哨兵通过。串行7.874ms、SIMD6.834ms、tasks6.077ms，多核相对SIMD1.12x；报告区分12byte最低流量/16byte写分配模型和GiB/s标签，不把模型当硬件计数。永久CS149-prog5-{results.json,evidence/,analysis.md}，可选性能优化未实现。
+- Program6独立D:/develops/git/github/cpp/cs149-asst1-prog6、edidada/prog6，69a535e已推送：仅允许的kmeansThread.cpp增加assignment/centroid/cost阶段计时，收敛函数/接口/dist语义保持，尚未优化。远端100000×100/10簇合成fixture断言明确簇归属；不是官方800MB data.dat，官方数据/myth/PCA仍未验。先取真实热点再仅并行化一个函数，比较原基线与独立oracle，不能提前宣称2.1x。当前需发现并跟踪最新CI，Program6/整作业/全课程均未完成；本地不编译运行，无新增Python源文件，Ruby/Java跳过，三份并行笔记保持。
+
 ## 2026-11-14 Program4 最终证据 / Program5 启动
 
 - Program4 dadc9e741cc6e6a9919e42951f368f963999188f，run43587120425 completed/success，14组20M输入与10尺寸×三实现/哨兵通过。11统一候选最高uniform2.999为单核7.23x/tasks24.92x，但早期同值4.64x，报告保留噪声和有限候选边界、不冒充全域最优或统计显著。CS149-prog4-{results.json,evidence/,analysis.md}归档原日志和hash，区分tasks/串行与tasks/SIMD收益。
