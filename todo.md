@@ -1,3 +1,8 @@
+## 2026-11-14 CS149 Program1 代码证据归档 / Program2 验证
+
+- Program1最终357995c1af1cbccc725b309a08e1521a7ee7ea5e，run43586206462 completed/success。40组原两视图/两策略/10线程数全像素及PPM字节比较，192组小尺寸/余行/多线程ASan/UBSan与哨兵通过。永久CS149-prog1-{results.json,evidence/}，40性能行CSV和44文件SHA256。视图1循环8线程3.54x，分块3线程中间工作约317ms、外侧约114ms，解释空间负载不均；图与完整分析待补，非Stanford myth/7–8x要求验收，不声称整个Assignment1完成。
+- Program2独立D:/develops/git/github/cpp/cs149-asst1-prog2、edidada/prog2，基线05e602d3；实现尾掩码/零指数/活动lane幂运算与hadd/interleave求和。首版4657fc2 run43586334401 completed/success（4宽度×4大小原测试，失败文本检查）；当前2e6d2b723b31f2ad67e7ba0b88fc5c1f70bac99b新增C++独立边界/ASan，run43586373574刚确认in_progress，跟踪同run真实终态。后续利用率分析、Program3–6仍待。Ruby/Java跳过、本地未编译执行、无新增Python源文件，三份并行笔记保持，全课程目标未完成。
+
 ## 2026-11-14 CS149 Program1 编译修复与边界检查
 
 - 首轮run43586131425 completed/failure，Actions已启用，失败为原main.cpp缺cstring导致memset无声明；已仅补标准头，保留原验证逻辑。edidada/prog1新提交357995c加入独立C++测试：两策略×16小尺寸×6线程数=192组，含线程多于行数、不可整除余行、全像素比较与首尾哨兵，远端ASan/UBSan执行。两视图×两策略×10线程数原main/PPM比较保持。
