@@ -1,3 +1,8 @@
+## 2026-11-14 Lab01 最终证据归档
+
+- 最终提交 b8d0220b5a7525d18522bcd7b48ac1a721572b0d，run https://github.com/edidada/cs61c-fa26-labs/actions/runs/43557045779 completed/success，远端HEAD一致。六程序严格C11及ASan/UBSan、地址差2/4/2、Hello World→修改源码但不重编译仍World→重编译61C均通过。永久证据 courses/lab-reports/CS61C-lab01-{results.json,evidence/}。修复浅克隆缺基线历史，未修改原始参考版本。Hive、Ex7/8个人问卷和Gradescope待完成；旧bc3421记录由本条取代。本地未编译运行，无新增Python源文件。
+- 下一步Lab00 fizzbuzz及隔离Git冲突练习；init.sh包含强制推送和hard reset，不在真实共享仓库执行。全课程目标继续，Ruby/Java项目跳过，三份并行笔记保留。
+
 # CSDIY 全课程 Lab 长任务：跨电脑恢复 TODO
 
 ## 最新恢复断点（2026-11-14）
