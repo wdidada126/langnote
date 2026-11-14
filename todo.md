@@ -1,3 +1,9 @@
+## 2026-11-14 Assignment4 融合卷积池化实现 / 仅AST验证
+
+- 独立edidada/conv2d最终2d2137311e1484ee4dea6172b6aaf773a0328391，run43590511853 completed/success且远端HEAD一致，仅5文件AST解析，非Neuron编译/运行。权重128通道块转置SBUF缓存，输入通道/滤波器在FP32 PSUM累加，bias与pool=1/2片上融合，按X dtype输出；原harness/CPU oracle保持，无新增Python源文件。
+- 永久CS149-asst4-conv2d-{analysis.md,results.json,evidence/}。原四组正确性、FP16/FP32性能、profile/MFU、120%阈值均未执行，device skipped且0组。Part1调优/转置运行与Assignment3真实GPU验收仍未完成，不能称Assignment4或CS149完成。
+- 下一步CS162公开homework：先审计AGENTS/官方要求/源码起点与普通CPU远端条件，继续可执行的非Ruby/Java实验。加速器分支待验及Assignment5 H100/校内队列缺口保留，硬件缺口不结束全课程目标。本地不编译运行、三份并行笔记保持。
+
 ## 2026-11-14 Assignment4 转置实现 / 仅AST验证
 
 - edidada/transpose最终f211c3d691ecdbf483bde9d2cd548134755029ed，run43590259162 completed/success且远端HEAD一致；仅5份Python AST解析，无NKI import/编译/仿真/运行。128×128 tile HBM→SBUF→nc_transpose PSUM→tensor_copy SBUF→HBM，保持原benchmark/向量示例/测试，无新增Python源文件。
