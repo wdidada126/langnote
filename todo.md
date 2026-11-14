@@ -1,3 +1,8 @@
+## 2026-11-14 Assignment2 PartB 公开正确性验收
+
+- edidada/part-b 最终 d02a0fa2cb83861052cd69d8b1e72a976421220c，run43588244851 completed/success，远端HEAD一致。仅实现要求的sleeping引擎：唯一组ID、全父组完成解锁、sync屏障、条件变量休眠、零任务传播与析构排空。29原测试、1600组自定义DAG和3次异步返回/独立组重叠通过，ASan/UBSan；原接口/Makefile/测试源码保持。永久 CS149-asst2-part-b-{analysis.md,results.json,evidence/}。
+- PartA/PartB公开正确性已有证据，指定AWS c7g ARM参考性能、TSan和隐藏测试未验，不宣称整作业完成。PartA归档15文件磁盘及Git对象SHA256复核一致。下一步Assignment3 CUDA：当前仅审读起点43bf472，尚未实现，先核实远端GPU执行条件；不能用CPU模拟代替GPU验收。全课程目标未完成，本地不编译运行，无新增Python源文件，Ruby/Java跳过，三份并行笔记保持。
+
 ## 2026-11-14 Assignment2 PartA 最终公开正确性验收
 
 - 817155db81cf7545c54f3b2760f91f3570aadf52，run43587790740 completed/success且远端HEAD一致。12原同步测试、576独立launch与9组真实重叠/普通结果可见性检查通过，ASan/UBSan。永久CS149-asst2-part-a-{results.json,evidence/,analysis.md}，首版证据也保留。AWS c7g ARM参考性能、TSan未验证，不宣称整作业完成。
