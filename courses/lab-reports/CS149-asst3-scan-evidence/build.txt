@@ -1,0 +1,7 @@
+make: Entering directory '/__w/cs149-asst3/cs149-asst3/scan'
+mkdir -p objs/
+g++ -m64 main.cpp -O3 -Wall -c -o objs/main.o
+nvcc scan.cu -O3 -m64 -c -o objs/scan.o
+nvcc warning : Support for offline compilation for architectures prior to '<compute/sm/lto>_75' will be removed in a future release (Use -Wno-deprecated-gpu-targets to suppress warning).
+g++ -m64 -O3 -Wall -o cudaScan objs/main.o  objs/scan.o -L/usr/local/cuda/lib64/ -lcudart
+make: Leaving directory '/__w/cs149-asst3/cs149-asst3/scan'

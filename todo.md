@@ -1,3 +1,8 @@
+## 2026-11-14 Assignment3 Scan / Find Repeats 编译验证
+
+- 独立edidada/scan最终c7ad3c222941fb96c2a21492a294bb3d203e8ed0，run43589529879 completed/success且远端HEAD一致。Blelloch upsweep/downsweep、原位/非原位、补齐清零、标记/前缀/稳定散射实现；原wrapper/Makefile/main/checker保持。原应用及独立192组检查程序通过CUDA12.8.1编译；真实执行0组，device job skipped，不能当GPU正确性或参考性能通过。
+- 永久CS149-asst3-scan-{analysis.md,results.json,evidence/}。设备job含compute-sanitizer及原两组checker额外正确性断言，并分别保留日志。下一步独立renderer实现（顺序混色与完整场景正确性）及远端编译，继续追真实GPU运行/参考性能；GPU缺失不代表全课程不可继续。全课程未完成，本地不编译运行，无新增Python源文件，Ruby/Java跳过，三份并行笔记保持。
+
 ## 2026-11-14 Assignment3 SAXPY 编译验证（GPU未验）
 
 - edidada/saxpy 最终aeb5f8d6291fca5e793deac67a474637373fcb48，run43589113027 completed/success且远端HEAD一致：原Makefile应用与独立检查程序通过CUDA12.8.1编译。H2D/kernel同步计时/D2H/释放与错误处理已实现，原main/Makefile不改。48组独立边界测试仅已准备，实际执行0组，device job skipped，不能当成GPU正确性或性能通过。
