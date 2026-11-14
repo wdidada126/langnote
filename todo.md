@@ -1,3 +1,9 @@
+## 2026-11-14 CS149 Program1分析 / Program2 最终验收
+
+- Program1性能图CS149-prog1-speedup.png和中文分析已补，原44工件Git字节hash复核通过。runner实为4逻辑CPU/2核Xeon8370C；非Stanford myth，保持7–8x指定机器要求未验证边界。
+- Program2最终401f4db0793be97d522af8868e764d57b6c0ddde，run https://github.com/edidada/cs149-asst1/actions/runs/43586512743 completed/success且远端HEAD一致。4宽度16原场景、1176 ASan/UBSan幂边界与32求和通过。独立ASan曾发现教学vstore屏蔽lane也读写dest，改尾部先store完整临时数组再仅复制有效lane；原框架/测试未改、严格测试未放宽。N10000利用率宽2/4/8/16为86.3/81.4/78.9/77.7%，中文解释及原日志/hash永久CS149-prog2-*。
+- 下一项Program3 ISPC Mandelbrot：先读原README及Makefile/任务运行时，固定ISPC工具版本，独立edidada/prog3分支/YAML，原输出与独立余行比较及性能分析；Program3–6与整个Assignment1未完成。Ruby/Java跳过，本地未编译运行，无新增Python源文件，三份并行笔记保持，全课程目标未完成。
+
 ## 2026-11-14 CS149 Program1 代码证据归档 / Program2 验证
 
 - Program1最终357995c1af1cbccc725b309a08e1521a7ee7ea5e，run43586206462 completed/success。40组原两视图/两策略/10线程数全像素及PPM字节比较，192组小尺寸/余行/多线程ASan/UBSan与哨兵通过。永久CS149-prog1-{results.json,evidence/}，40性能行CSV和44文件SHA256。视图1循环8线程3.54x，分块3线程中间工作约317ms、外侧约114ms，解释空间负载不均；图与完整分析待补，非Stanford myth/7–8x要求验收，不声称整个Assignment1完成。
