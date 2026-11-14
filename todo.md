@@ -1,3 +1,8 @@
+## 2026-11-14 MIT xv6 2026 pgtbl 验收
+
+- edidada/mit-xv6-labs-2026，edidada/pgtbl，最终 257e7fe2786d1dd82690df9a7f6f7bb060adf038；https://github.com/edidada/mit-xv6-labs-2026/actions/runs/43581552036 completed/success且远端HEAD一致。原评分46/46、完整usertests ALL TESTS PASSED；vmprint/pgaccess/ugetpid/内核大页及独立错误指针、位图宽度、清A位/失败保留、USYSCALL真实RO/NX和exec PID检查通过。GDB独立完整映射49219个4KiB单位、权限与64栈守护页核对：95大页、579普通叶，底层表从全4KiB基准98页降为3页，节省95页/389120字节。20条页表项/各叶解释已入answers-pgtbl.txt。原grader/测试/统计不改；%p类型、零分测试输出标签与大写hex解析故障已修复，未更改预期。永久证据 MIT6.S081-pgtbl-2026-{results.json,evidence/}。
+- 下一项traps：官方 https://pdos.csail.mit.edu/6.828/2026/labs/traps.html ，D:/develops/git/github/c/mit-xv6-labs-2026-traps、edidada/traps，起点cdb46aaccca2b22dc7422667f186969d3b31b1fc，干净尚未实现。范围RISC-V call.asm六问、backtrace与addr2line/panic、sigalarm/sigreturn保存全部寄存器/恢复a0/不重入/禁用，以及原alarmtest和完整usertests。原grader总95分。全课程目标未完成；Ruby/Java暂跳过，本地未编译执行，无新增Python源文件，三份并行笔记保留。
+
 ## 2026-11-14 MIT xv6 2026 syscall 验收
 
 - 仓库edidada/mit-xv6-labs-2026，分支edidada/syscall，最终 e2c35794b91693ae0457926ea3902a21f49f83e7，https://github.com/edidada/mit-xv6-labs-2026/actions/runs/43580144449 completed/success且远端HEAD一致。官方2026 syscall要求interpose沙箱与回收页信息泄漏演示，不是旧版trace/sysinfo。原make grade 60/60、96组沙箱边界、正常GDB首次open15/init1/SPP0，以及空指针副本scause13/stval0/lw a5,0(zero)与kernel.asm精确一致通过。原grader/gradelib/sbtest/secret及清零条件不改，空指针仅临时副本。永久证据 MIT6.S081-syscall-2026-{results.json,evidence/}。答案/时间格式检查不冒充人工评分，Gradescope未提交。

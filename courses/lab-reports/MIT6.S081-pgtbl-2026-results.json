@@ -1,0 +1,167 @@
+{
+  "course": "MIT6.S081",
+  "lab": "pgtbl-2026-public",
+  "repository": "edidada/mit-xv6-labs-2026",
+  "branch": "edidada/pgtbl",
+  "commit": "257e7fe2786d1dd82690df9a7f6f7bb060adf038",
+  "source_commit": "d1eb62f6339ae811083a0c2f24fc496f8390fd9d",
+  "run_url": "https://github.com/edidada/mit-xv6-labs-2026/actions/runs/43581552036",
+  "conclusion": "success",
+  "official_score": "46/46",
+  "full_usertests": "ALL TESTS PASSED",
+  "boundary_checks": {
+    "superpages": 95,
+    "regular_leaf_ptes": 579,
+    "saved_bottom_table_pages": 95,
+    "page_table_entries": [
+      [
+        "0x0",
+        "0x21FDF85B",
+        "0x87F7E000",
+        "0x5B"
+      ],
+      [
+        "0x1000",
+        "0x21FDEC1B",
+        "0x87F7B000",
+        "0x1B"
+      ],
+      [
+        "0x2000",
+        "0x21FDE817",
+        "0x87F7A000",
+        "0x17"
+      ],
+      [
+        "0x3000",
+        "0x21FDE407",
+        "0x87F79000",
+        "0x7"
+      ],
+      [
+        "0x4000",
+        "0x21FDE0D7",
+        "0x87F78000",
+        "0xD7"
+      ],
+      [
+        "0x5000",
+        "0x0",
+        "0x0",
+        "0x0"
+      ],
+      [
+        "0x6000",
+        "0x0",
+        "0x0",
+        "0x0"
+      ],
+      [
+        "0x7000",
+        "0x0",
+        "0x0",
+        "0x0"
+      ],
+      [
+        "0x8000",
+        "0x0",
+        "0x0",
+        "0x0"
+      ],
+      [
+        "0x9000",
+        "0x0",
+        "0x0",
+        "0x0"
+      ],
+      [
+        "0x3FFFFF6000",
+        "0x0",
+        "0x0",
+        "0x0"
+      ],
+      [
+        "0x3FFFFF7000",
+        "0x0",
+        "0x0",
+        "0x0"
+      ],
+      [
+        "0x3FFFFF8000",
+        "0x0",
+        "0x0",
+        "0x0"
+      ],
+      [
+        "0x3FFFFF9000",
+        "0x0",
+        "0x0",
+        "0x0"
+      ],
+      [
+        "0x3FFFFFA000",
+        "0x0",
+        "0x0",
+        "0x0"
+      ],
+      [
+        "0x3FFFFFB000",
+        "0x0",
+        "0x0",
+        "0x0"
+      ],
+      [
+        "0x3FFFFFC000",
+        "0x0",
+        "0x0",
+        "0x0"
+      ],
+      [
+        "0x3FFFFFD000",
+        "0x21FE7C13",
+        "0x87F9F000",
+        "0x13"
+      ],
+      [
+        "0x3FFFFFE000",
+        "0x21FEC4C7",
+        "0x87FB1000",
+        "0xC7"
+      ],
+      [
+        "0x3FFFFFF000",
+        "0x20001C4B",
+        "0x80007000",
+        "0x4B"
+      ]
+    ],
+    "boundaries": "passed"
+  },
+  "kernel_mapping_checks": {
+    "mapped_4k_units": 49219,
+    "superpages": 95,
+    "regular_leaf_ptes": 579,
+    "baseline_bottom_tables": 98,
+    "actual_bottom_tables": 3,
+    "saved_bottom_tables": 95,
+    "etext": "0x80008000",
+    "regions_permissions_and_stack_guards": "passed"
+  },
+  "sha256": {
+    "evidence/commit.txt": "a6abcb1088cdb0e94bc91d6f998fccd6d9cff54b5118845e56670a0f56c4bf8f",
+    "evidence/kernel-mappings-gdb.txt": "6f7a2eda4bbbdc1db69997a487140cac9ebb579abce15a76b9e4570cf8d34652",
+    "evidence/kernel-mappings-qemu.txt": "7af0ea29d0fe523975d1a59a5f1971ff3e42e3f60705d13381ec0b5a704556f2",
+    "evidence/kernel-mappings.gdb": "f3af150ca462128dd4c1f9fe0821546fb07c842b862818d7ecf91cb797ab729a",
+    "evidence/kernel-mappings.json": "f6b92309568b49d21c9c84e8210d95812a0fc92f9325efcfc8ff043fdc5722de",
+    "evidence/page-tables.txt": "3288ea05b2e73bb6efc1a10460d68f60cb9f64c6950a1cc438efad12a18c13c0",
+    "evidence/results.json": "d4c4b74a1e6fc89a3456239cfabeab291da96560410b5092586baddc6c7ed264",
+    "pgtbl-grade.txt": "219ac60e8e32768cbb3cda05971145cbdf895733600f7ad48c48c3eb0863812e",
+    "xv6.out": "e467ef9b74f1b8a20eb20d7487feaf6e7202ee072fa4c983f9ba53f646a8d081"
+  },
+  "limits": [
+    "Original answer/time tests check format, not manual assessment",
+    "No MIT account or Gradescope submission",
+    "Only kernel mappings use 2MiB pages; user pages remain 4KiB per assignment",
+    "No local compilation or simulation; no new Python sources"
+  ]
+}
