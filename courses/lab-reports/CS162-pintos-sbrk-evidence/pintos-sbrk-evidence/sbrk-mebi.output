@@ -1,0 +1,38 @@
+Copying tests/memory/sbrk-mebi to scratch partition...
+qemu-system-i386 -device isa-debug-exit -hda /tmp/dtY25NwcNZ.dsk -m 4 -net none -nographic -monitor null
+c[?7l[2J[0mSeaBIOS (version 1.16.3-debian-1.16.3-2)
+Booting from Hard Disk...
+PPiiLLoo  hhddaa1
+1
+LLooaaddiinngg.......................
+Kernel command line: -q -f extract run sbrk-mebi
+Pintos booting with 3,968 kB RAM...
+367 pages available in kernel pool.
+367 pages available in user pool.
+Calibrating timer...  222,822,400 loops/s.
+ide0: unexpected interrupt
+hda: 5,040 sectors (2 MB), model "QM00001", serial "QEMU HARDDISK"
+hda1: 207 sectors (103 kB), Pintos OS kernel (20)
+hda2: 4,096 sectors (2 MB), Pintos file system (21)
+hda3: 128 sectors (64 kB), Pintos scratch (22)
+ide1: unexpected interrupt
+filesys: using hda2
+scratch: using hda3
+Formatting file system...done.
+Boot complete.
+Extracting ustar archive from scratch device into file system...
+Putting 'sbrk-mebi' into the file system...
+Erasing ustar archive...
+Executing 'sbrk-mebi':
+(sbrk-mebi) begin
+(sbrk-mebi) end
+sbrk-mebi: exit(0)
+Execution of 'sbrk-mebi' complete.
+Timer: 64 ticks
+Thread: 2 idle ticks, 61 kernel ticks, 2 user ticks
+hda2 (filesys): 61 reads, 260 writes
+hda3 (scratch): 127 reads, 2 writes
+Console: 940 characters output
+Keyboard: 0 keys pressed
+Exception: 0 page faults
+Powering off...

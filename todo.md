@@ -1,3 +1,9 @@
+## 2026-11-15 CS162 Pintos sbrk 公开QEMU验证
+
+- edidada/hw-memory最终29446e4e34f07bbde428829229d9eaecbcf4fbc4，run43661792045 completed/success且远端HEAD一致。ELF最高段后初始化堆、每进程start/break、用户syscall、增减页与扩堆失败撤销实现；15原sbrk测试全部PASS，含1000轮OOM回收和释放后预期页故障。同HEAD分配器原测试/2万随机及UBSan回归通过。
+- 永久CS162-pintos-sbrk-{analysis.md,results.json,evidence/}。首次3轮工具/重复占位定义/测试目录问题如实记录；未改原检查器。Pintos其余11个malloc/realloc测试尚未跑，使用提供的stdlib.S，须与mm_alloc.c证据区分；私有grader及自定义INTPTR_MIN/低于堆底边界待验。
+- 下一步补充Memory边界及完整公开验收范围，再HTTP等作业。全课程目标保持未完成，本地不编译运行、无新增Python源文件、Ruby/Java跳过，三份并行笔记保持。
+
 ## 2026-11-15 CS162 Memory 用户态分配器验证
 
 - edidada/hw-memory最终1afb15c09d79c463f234a7970c2143b7fe7289cf，run43661255801 completed/success且远端HEAD一致。first-fit双链表、拆分/双向合并、清零、对齐、溢出检查及realloc失败保留；原header/Makefile/mm_test保持。

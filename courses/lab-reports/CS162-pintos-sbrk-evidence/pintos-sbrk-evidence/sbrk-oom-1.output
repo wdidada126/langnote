@@ -1,0 +1,39 @@
+Copying tests/memory/sbrk-oom-1 to scratch partition...
+qemu-system-i386 -device isa-debug-exit -hda /tmp/42uGcO6OaZ.dsk -m 4 -net none -nographic -monitor null
+c[?7l[2J[0mSeaBIOS (version 1.16.3-debian-1.16.3-2)
+Booting from Hard Disk...
+PPiiLLoo  hhddaa1
+1
+LLooaaddiinngg.......................
+Kernel command line: -q -f extract run sbrk-oom-1
+Pintos booting with 3,968 kB RAM...
+367 pages available in kernel pool.
+367 pages available in user pool.
+Calibrating timer...  223,641,600 loops/s.
+ide0: unexpected interrupt
+hda: 5,040 sectors (2 MB), model "QM00001", serial "QEMU HARDDISK"
+hda1: 207 sectors (103 kB), Pintos OS kernel (20)
+hda2: 4,096 sectors (2 MB), Pintos file system (21)
+hda3: 131 sectors (65 kB), Pintos scratch (22)
+ide1: unexpected interrupt
+filesys: using hda2
+scratch: using hda3
+Formatting file system...done.
+Boot complete.
+Extracting ustar archive from scratch device into file system...
+Putting 'sbrk-oom-1' into the file system...
+Erasing ustar archive...
+Executing 'sbrk-oom-1':
+(sbrk-oom-1) begin
+(sbrk-oom-1) Completed all 25 iterations
+(sbrk-oom-1) Now checking that memory is actually unmapped
+sbrk-oom-1: exit(-1)
+Execution of 'sbrk-oom-1' complete.
+Timer: 1574 ticks
+Thread: 1 idle ticks, 61 kernel ticks, 1512 user ticks
+hda2 (filesys): 63 reads, 266 writes
+hda3 (scratch): 130 reads, 2 writes
+Console: 1036 characters output
+Keyboard: 0 keys pressed
+Exception: 1 page faults
+Powering off...

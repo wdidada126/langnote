@@ -1,0 +1,41 @@
+Copying tests/memory/sbrk-dealloc to scratch partition...
+qemu-system-i386 -device isa-debug-exit -hda /tmp/0c0GDAwkck.dsk -m 4 -net none -nographic -monitor null
+c[?7l[2J[0mSeaBIOS (version 1.16.3-debian-1.16.3-2)
+Booting from Hard Disk...
+PPiiLLoo  hhddaa1
+1
+LLooaaddiinngg.......................
+Kernel command line: -q -f extract run sbrk-dealloc
+Pintos booting with 3,968 kB RAM...
+367 pages available in kernel pool.
+367 pages available in user pool.
+Calibrating timer...  223,232,000 loops/s.
+ide0: unexpected interrupt
+hda: 5,040 sectors (2 MB), model "QM00001", serial "QEMU HARDDISK"
+hda1: 207 sectors (103 kB), Pintos OS kernel (20)
+hda2: 4,096 sectors (2 MB), Pintos file system (21)
+hda3: 128 sectors (64 kB), Pintos scratch (22)
+ide1: unexpected interrupt
+filesys: using hda2
+scratch: using hda3
+Formatting file system...done.
+Boot complete.
+Extracting ustar archive from scratch device into file system...
+Putting 'sbrk-dealloc' into the file system...
+Erasing ustar archive...
+Executing 'sbrk-dealloc':
+(sbrk-dealloc) begin
+(sbrk-dealloc) Allocated 13000 bytes
+(sbrk-dealloc) Accessed 13000 bytes
+(sbrk-dealloc) Deallocated 712 bytes
+(sbrk-dealloc) Accessed 12288 bytes
+sbrk-dealloc: exit(-1)
+Execution of 'sbrk-dealloc' complete.
+Timer: 64 ticks
+Thread: 0 idle ticks, 63 kernel ticks, 1 user ticks
+hda2 (filesys): 62 reads, 260 writes
+hda3 (scratch): 127 reads, 2 writes
+Console: 1089 characters output
+Keyboard: 0 keys pressed
+Exception: 1 page faults
+Powering off...
