@@ -1,0 +1,5 @@
+make: Entering directory '/home/runner/work/cs162-homework/cs162-homework/hw-memory/mm_alloc'
+gcc -g3 -Wall -Werror -Wextra -std=c99 -D_POSIX_SOURCE -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=700 -fPIC -c -o mm_alloc.o mm_alloc.c
+gcc -shared -o hw3lib.so mm_alloc.o
+gcc -g3 -Wall -Werror -Wextra -std=c99 -D_POSIX_SOURCE -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=700 -fPIC -Wl,-rpath=. -o mm_test mm_test.c -ldl
+make: Leaving directory '/home/runner/work/cs162-homework/cs162-homework/hw-memory/mm_alloc'

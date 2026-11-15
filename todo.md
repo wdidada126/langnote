@@ -1,3 +1,9 @@
+## 2026-11-15 CS162 Memory 用户态分配器验证
+
+- edidada/hw-memory最终1afb15c09d79c463f234a7970c2143b7fe7289cf，run43661255801 completed/success且远端HEAD一致。first-fit双链表、拆分/双向合并、清零、对齐、溢出检查及realloc失败保留；原header/Makefile/mm_test保持。
+- 原动态加载测试、普通及UBSan各20000随机操作和真实sbrk增长失败注入通过，永久CS162-memory-allocator-{analysis.md,results.json,evidence/}。官方当前编号HW4，模板库名仍hw3lib.so；Pintos内核sbrk未实现，非整个Memory作业完成。
+- 下一步Pintos sbrk：审计ELF装载/每进程heap边界、syscall分发与失败回滚，独立远端QEMU验收。全课程目标未完成，本地不编译执行、无新增Python源文件、Ruby/Java跳过，三份并行笔记保持。
+
 ## 2026-11-14 CS162 HW2 Shell 公开终端验证
 
 - 独立 edidada/hw-shell 最终28a454b025f839c5cb2b345316519ffbc6a9b00c，run43592352698 completed/success且远端HEAD一致。目录内建、手动PATH/execv、双向重定向、多级管道、前台进程组/信号与终端交接，以及后台 &/wait/fg/bg；原tokenizer/Makefile/test.sh不改。
