@@ -1,3 +1,9 @@
+## 2026-11-15 CS162 Pregame 修复后GDB证据
+
+- edidada/proj-pregame最终79a9fc7b70365c3f1939e5cd3cfc144174ee0852，run43674548506 completed/success且远端HEAD一致。四原测试重跑通过，真实QEMU/GDB记录process_execute/start_process线程和回溯、intr_frame、用户入口CS1b/ESPbfffffec，int30前及内核f->esp同为bfffff98且栈字1/a2，断言通过并正常exit162。
+- 永久CS162-pregame-gdb-{analysis.md,results.json,evidence/}。首轮函数源码断点落在序言后，改hbreak *_start精确指令通过；不是修改编码或放宽断言。QEMU批处理非官方Bochs交互。
+- 下一步原始未修复崩溃、all_list完整线程与17题逐项中文答案。当前仍部分GDB/书面证据，不能称整个Project0完成。全课程未完成，本地不编译运行、无新增Python源文件、Ruby/Java跳过，三份并行笔记保持。
+
 ## 2026-11-15 CS162 Pregame 编码验证
 
 - edidada/proj-pregame最终847c9cd8ea5e3355b19fef75aa05c76812dcf888，run43674243887 completed/success且远端HEAD一致。初始栈20字节空间/argc1及practice+1实现；四原do-nothing/do-not-much/stack-align-v/practice-rc全部QEMU PASS，原检查器不改。
