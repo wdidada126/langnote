@@ -1,0 +1,10 @@
+httpserver files/fragmentation/concurrency/ab passed
+forkserver files/fragmentation/concurrency/ab passed
+threadserver files/fragmentation/concurrency/ab passed
+poolserver files/fragmentation/concurrency/ab passed
+httpserver upstream-first repeated binary proxy passed
+forkserver upstream-first repeated binary proxy passed
+threadserver upstream-first repeated binary proxy passed
+poolserver upstream-first repeated binary proxy passed
+All four server models passed file and bidirectional proxy checks
+Performance sweep passed: 54 samples, zero failed requests

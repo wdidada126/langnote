@@ -1,0 +1,542 @@
+[
+  {
+    "model": "httpserver",
+    "pool": 0,
+    "n": 500,
+    "c": 10,
+    "path": "/",
+    "repeat": 0,
+    "rps": 4980.48,
+    "mean_ms": 2.008
+  },
+  {
+    "model": "httpserver",
+    "pool": 0,
+    "n": 500,
+    "c": 10,
+    "path": "/",
+    "repeat": 1,
+    "rps": 6011.28,
+    "mean_ms": 1.664
+  },
+  {
+    "model": "httpserver",
+    "pool": 0,
+    "n": 500,
+    "c": 10,
+    "path": "/",
+    "repeat": 2,
+    "rps": 5909.26,
+    "mean_ms": 1.692
+  },
+  {
+    "model": "httpserver",
+    "pool": 0,
+    "n": 1000,
+    "c": 40,
+    "path": "/",
+    "repeat": 0,
+    "rps": 5078.28,
+    "mean_ms": 7.877
+  },
+  {
+    "model": "httpserver",
+    "pool": 0,
+    "n": 1000,
+    "c": 40,
+    "path": "/",
+    "repeat": 1,
+    "rps": 6029.36,
+    "mean_ms": 6.634
+  },
+  {
+    "model": "httpserver",
+    "pool": 0,
+    "n": 1000,
+    "c": 40,
+    "path": "/",
+    "repeat": 2,
+    "rps": 5100.64,
+    "mean_ms": 7.842
+  },
+  {
+    "model": "httpserver",
+    "pool": 0,
+    "n": 300,
+    "c": 20,
+    "path": "/large",
+    "repeat": 0,
+    "rps": 2817.38,
+    "mean_ms": 7.099
+  },
+  {
+    "model": "httpserver",
+    "pool": 0,
+    "n": 300,
+    "c": 20,
+    "path": "/large",
+    "repeat": 1,
+    "rps": 2804.5,
+    "mean_ms": 7.131
+  },
+  {
+    "model": "httpserver",
+    "pool": 0,
+    "n": 300,
+    "c": 20,
+    "path": "/large",
+    "repeat": 2,
+    "rps": 2716.75,
+    "mean_ms": 7.362
+  },
+  {
+    "model": "forkserver",
+    "pool": 0,
+    "n": 500,
+    "c": 10,
+    "path": "/",
+    "repeat": 0,
+    "rps": 5306.95,
+    "mean_ms": 1.884
+  },
+  {
+    "model": "forkserver",
+    "pool": 0,
+    "n": 500,
+    "c": 10,
+    "path": "/",
+    "repeat": 1,
+    "rps": 5299.19,
+    "mean_ms": 1.887
+  },
+  {
+    "model": "forkserver",
+    "pool": 0,
+    "n": 500,
+    "c": 10,
+    "path": "/",
+    "repeat": 2,
+    "rps": 5583.29,
+    "mean_ms": 1.791
+  },
+  {
+    "model": "forkserver",
+    "pool": 0,
+    "n": 1000,
+    "c": 40,
+    "path": "/",
+    "repeat": 0,
+    "rps": 5524.89,
+    "mean_ms": 7.24
+  },
+  {
+    "model": "forkserver",
+    "pool": 0,
+    "n": 1000,
+    "c": 40,
+    "path": "/",
+    "repeat": 1,
+    "rps": 5710.17,
+    "mean_ms": 7.005
+  },
+  {
+    "model": "forkserver",
+    "pool": 0,
+    "n": 1000,
+    "c": 40,
+    "path": "/",
+    "repeat": 2,
+    "rps": 5698.69,
+    "mean_ms": 7.019
+  },
+  {
+    "model": "forkserver",
+    "pool": 0,
+    "n": 300,
+    "c": 20,
+    "path": "/large",
+    "repeat": 0,
+    "rps": 3867.23,
+    "mean_ms": 5.172
+  },
+  {
+    "model": "forkserver",
+    "pool": 0,
+    "n": 300,
+    "c": 20,
+    "path": "/large",
+    "repeat": 1,
+    "rps": 3878.27,
+    "mean_ms": 5.157
+  },
+  {
+    "model": "forkserver",
+    "pool": 0,
+    "n": 300,
+    "c": 20,
+    "path": "/large",
+    "repeat": 2,
+    "rps": 3867.87,
+    "mean_ms": 5.171
+  },
+  {
+    "model": "threadserver",
+    "pool": 0,
+    "n": 500,
+    "c": 10,
+    "path": "/",
+    "repeat": 0,
+    "rps": 8056.72,
+    "mean_ms": 1.241
+  },
+  {
+    "model": "threadserver",
+    "pool": 0,
+    "n": 500,
+    "c": 10,
+    "path": "/",
+    "repeat": 1,
+    "rps": 8024.52,
+    "mean_ms": 1.246
+  },
+  {
+    "model": "threadserver",
+    "pool": 0,
+    "n": 500,
+    "c": 10,
+    "path": "/",
+    "repeat": 2,
+    "rps": 8091.66,
+    "mean_ms": 1.236
+  },
+  {
+    "model": "threadserver",
+    "pool": 0,
+    "n": 1000,
+    "c": 40,
+    "path": "/",
+    "repeat": 0,
+    "rps": 7421.7,
+    "mean_ms": 5.39
+  },
+  {
+    "model": "threadserver",
+    "pool": 0,
+    "n": 1000,
+    "c": 40,
+    "path": "/",
+    "repeat": 1,
+    "rps": 7674.54,
+    "mean_ms": 5.212
+  },
+  {
+    "model": "threadserver",
+    "pool": 0,
+    "n": 1000,
+    "c": 40,
+    "path": "/",
+    "repeat": 2,
+    "rps": 8111.55,
+    "mean_ms": 4.931
+  },
+  {
+    "model": "threadserver",
+    "pool": 0,
+    "n": 300,
+    "c": 20,
+    "path": "/large",
+    "repeat": 0,
+    "rps": 4653.18,
+    "mean_ms": 4.298
+  },
+  {
+    "model": "threadserver",
+    "pool": 0,
+    "n": 300,
+    "c": 20,
+    "path": "/large",
+    "repeat": 1,
+    "rps": 4585.82,
+    "mean_ms": 4.361
+  },
+  {
+    "model": "threadserver",
+    "pool": 0,
+    "n": 300,
+    "c": 20,
+    "path": "/large",
+    "repeat": 2,
+    "rps": 4694.76,
+    "mean_ms": 4.26
+  },
+  {
+    "model": "poolserver",
+    "pool": 1,
+    "n": 500,
+    "c": 10,
+    "path": "/",
+    "repeat": 0,
+    "rps": 6715.92,
+    "mean_ms": 1.489
+  },
+  {
+    "model": "poolserver",
+    "pool": 1,
+    "n": 500,
+    "c": 10,
+    "path": "/",
+    "repeat": 1,
+    "rps": 6778.19,
+    "mean_ms": 1.475
+  },
+  {
+    "model": "poolserver",
+    "pool": 1,
+    "n": 500,
+    "c": 10,
+    "path": "/",
+    "repeat": 2,
+    "rps": 6829.29,
+    "mean_ms": 1.464
+  },
+  {
+    "model": "poolserver",
+    "pool": 1,
+    "n": 1000,
+    "c": 40,
+    "path": "/",
+    "repeat": 0,
+    "rps": 5807.03,
+    "mean_ms": 6.888
+  },
+  {
+    "model": "poolserver",
+    "pool": 1,
+    "n": 1000,
+    "c": 40,
+    "path": "/",
+    "repeat": 1,
+    "rps": 6443.05,
+    "mean_ms": 6.208
+  },
+  {
+    "model": "poolserver",
+    "pool": 1,
+    "n": 1000,
+    "c": 40,
+    "path": "/",
+    "repeat": 2,
+    "rps": 6190.19,
+    "mean_ms": 6.462
+  },
+  {
+    "model": "poolserver",
+    "pool": 1,
+    "n": 300,
+    "c": 20,
+    "path": "/large",
+    "repeat": 0,
+    "rps": 2149.84,
+    "mean_ms": 9.303
+  },
+  {
+    "model": "poolserver",
+    "pool": 1,
+    "n": 300,
+    "c": 20,
+    "path": "/large",
+    "repeat": 1,
+    "rps": 2876.07,
+    "mean_ms": 6.954
+  },
+  {
+    "model": "poolserver",
+    "pool": 1,
+    "n": 300,
+    "c": 20,
+    "path": "/large",
+    "repeat": 2,
+    "rps": 2872.99,
+    "mean_ms": 6.961
+  },
+  {
+    "model": "poolserver",
+    "pool": 3,
+    "n": 500,
+    "c": 10,
+    "path": "/",
+    "repeat": 0,
+    "rps": 10363.77,
+    "mean_ms": 0.965
+  },
+  {
+    "model": "poolserver",
+    "pool": 3,
+    "n": 500,
+    "c": 10,
+    "path": "/",
+    "repeat": 1,
+    "rps": 10305.45,
+    "mean_ms": 0.97
+  },
+  {
+    "model": "poolserver",
+    "pool": 3,
+    "n": 500,
+    "c": 10,
+    "path": "/",
+    "repeat": 2,
+    "rps": 10478.23,
+    "mean_ms": 0.954
+  },
+  {
+    "model": "poolserver",
+    "pool": 3,
+    "n": 1000,
+    "c": 40,
+    "path": "/",
+    "repeat": 0,
+    "rps": 11249.99,
+    "mean_ms": 3.556
+  },
+  {
+    "model": "poolserver",
+    "pool": 3,
+    "n": 1000,
+    "c": 40,
+    "path": "/",
+    "repeat": 1,
+    "rps": 11093.24,
+    "mean_ms": 3.606
+  },
+  {
+    "model": "poolserver",
+    "pool": 3,
+    "n": 1000,
+    "c": 40,
+    "path": "/",
+    "repeat": 2,
+    "rps": 11197.96,
+    "mean_ms": 3.572
+  },
+  {
+    "model": "poolserver",
+    "pool": 3,
+    "n": 300,
+    "c": 20,
+    "path": "/large",
+    "repeat": 0,
+    "rps": 5108.3,
+    "mean_ms": 3.915
+  },
+  {
+    "model": "poolserver",
+    "pool": 3,
+    "n": 300,
+    "c": 20,
+    "path": "/large",
+    "repeat": 1,
+    "rps": 5154.2,
+    "mean_ms": 3.88
+  },
+  {
+    "model": "poolserver",
+    "pool": 3,
+    "n": 300,
+    "c": 20,
+    "path": "/large",
+    "repeat": 2,
+    "rps": 5187.26,
+    "mean_ms": 3.856
+  },
+  {
+    "model": "poolserver",
+    "pool": 8,
+    "n": 500,
+    "c": 10,
+    "path": "/",
+    "repeat": 0,
+    "rps": 9324.18,
+    "mean_ms": 1.072
+  },
+  {
+    "model": "poolserver",
+    "pool": 8,
+    "n": 500,
+    "c": 10,
+    "path": "/",
+    "repeat": 1,
+    "rps": 8386.45,
+    "mean_ms": 1.192
+  },
+  {
+    "model": "poolserver",
+    "pool": 8,
+    "n": 500,
+    "c": 10,
+    "path": "/",
+    "repeat": 2,
+    "rps": 8901.55,
+    "mean_ms": 1.123
+  },
+  {
+    "model": "poolserver",
+    "pool": 8,
+    "n": 1000,
+    "c": 40,
+    "path": "/",
+    "repeat": 0,
+    "rps": 9548.36,
+    "mean_ms": 4.189
+  },
+  {
+    "model": "poolserver",
+    "pool": 8,
+    "n": 1000,
+    "c": 40,
+    "path": "/",
+    "repeat": 1,
+    "rps": 10061.58,
+    "mean_ms": 3.976
+  },
+  {
+    "model": "poolserver",
+    "pool": 8,
+    "n": 1000,
+    "c": 40,
+    "path": "/",
+    "repeat": 2,
+    "rps": 10226.1,
+    "mean_ms": 3.912
+  },
+  {
+    "model": "poolserver",
+    "pool": 8,
+    "n": 300,
+    "c": 20,
+    "path": "/large",
+    "repeat": 0,
+    "rps": 4559.62,
+    "mean_ms": 4.386
+  },
+  {
+    "model": "poolserver",
+    "pool": 8,
+    "n": 300,
+    "c": 20,
+    "path": "/large",
+    "repeat": 1,
+    "rps": 4625.42,
+    "mean_ms": 4.324
+  },
+  {
+    "model": "poolserver",
+    "pool": 8,
+    "n": 300,
+    "c": 20,
+    "path": "/large",
+    "repeat": 2,
+    "rps": 4615.74,
+    "mean_ms": 4.333
+  }
+]

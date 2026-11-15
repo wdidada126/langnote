@@ -1,3 +1,9 @@
+## 2026-11-15 CS162 HTTP 扩展负载与sanitizer
+
+- edidada/hw-http最终dcab46873f7934bf01c7b97fbe1be9b045fe9406，run43662966027 completed/success且远端HEAD一致。四模型普通/ASan/UBSan网络回归与每模型20次RST恢复通过；退出时泄漏检测关闭，不能称无泄漏。
+- 6配置（basic/fork/thread/pool1/3/8）×3负载（500c10/1000c40小页、300c20大页）×3重复=54次普通ab均0失败。永久CS162-http-extended-{analysis.md,results.json,evidence/}含中位数/范围；并发40小页pool3约11198req/s高于pool8约10062，不能泛化或与前轮10字节单采样直接比较。
+- 下一步公开RPC作业：审计协议/接口再独立分支真实网络验证。HTTP DNS/无界队列/URL及符号链接/超时等生产边界保留，私有grader未验。全课程目标未完成，本地不编译运行、无新增Python源文件、Ruby/Java跳过，三份并行笔记保持。
+
 ## 2026-11-15 CS162 HTTP 首轮运行证据
 
 - edidada/hw-http最终1929ee293a05e14e2f555c9e066427fcc68a4bbd，run43662800842 completed/success且远端HEAD一致。文件/目录index及listing、分段请求解析、pthread双向代理、fork/thread/固定pool均实现；四模型2MiB字节比对/60并发请求/上游先发与三轮代理通过，pool=3占满第四请求等待验证。
