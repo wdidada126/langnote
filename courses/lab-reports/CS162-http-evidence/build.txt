@@ -1,0 +1,6 @@
+make: Entering directory '/home/runner/work/cs162-homework/cs162-homework/hw-http'
+gcc -g -ggdb3 -Wall -Wextra -std=gnu99 -pthread -D BASICSERVER httpserver.c libhttp.c wq.c -o httpserver
+gcc -g -ggdb3 -Wall -Wextra -std=gnu99 -pthread -D FORKSERVER httpserver.c libhttp.c wq.c -o forkserver
+gcc -g -ggdb3 -Wall -Wextra -std=gnu99 -pthread -D THREADSERVER httpserver.c libhttp.c wq.c -o threadserver
+gcc -g -ggdb3 -Wall -Wextra -std=gnu99 -pthread -D POOLSERVER httpserver.c libhttp.c wq.c -o poolserver
+make: Leaving directory '/home/runner/work/cs162-homework/cs162-homework/hw-http'

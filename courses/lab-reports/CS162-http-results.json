@@ -1,0 +1,61 @@
+{
+  "course": "CS162",
+  "lab": "http-public",
+  "repository": "edidada/cs162-homework",
+  "branch": "edidada/hw-http",
+  "commit": "1929ee293a05e14e2f555c9e066427fcc68a4bbd",
+  "run_url": "https://github.com/edidada/cs162-homework/actions/runs/43662800842",
+  "conclusion": "success",
+  "models": [
+    "httpserver",
+    "forkserver",
+    "threadserver",
+    "poolserver"
+  ],
+  "benchmark": {
+    "n": 500,
+    "c": 10,
+    "pool_threads": 3,
+    "metrics": {
+      "httpserver": {
+        "requests_per_second": 13772.59,
+        "mean_time_per_request_ms": 0.726
+      },
+      "forkserver": {
+        "requests_per_second": 7472.61,
+        "mean_time_per_request_ms": 1.338
+      },
+      "threadserver": {
+        "requests_per_second": 12829.72,
+        "mean_time_per_request_ms": 0.779
+      },
+      "poolserver": {
+        "requests_per_second": 20563.44,
+        "mean_time_per_request_ms": 0.486
+      }
+    }
+  },
+  "limits": [
+    "Private grader not executed",
+    "Single small-page loopback benchmark only; larger n/c and pool-size sweep pending",
+    "No sanitizer or fault injection yet",
+    "Inherited DNS setup and work queue unchanged; not hardened for production"
+  ],
+  "sha256": {
+    "build.txt": "8c17337cbaefb072b6b33c7f5d50a9de5b05b058530120bdc96fdb1d77526063",
+    "commit.txt": "8db65f588df5e382f0e7a9bae6587e8fa5056164389669e7a629cc81cfdd5a13",
+    "forkserver-37603.txt": "83d4872e2b724ee160c525a165f15096a0d7452ddf69139a46cd6071d72e9179",
+    "forkserver-55443.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "forkserver-ab.txt": "ad4655a70ba0c6b24fa743e9000f452bd1e2b7b460731098b70c4df2aecf2a5c",
+    "httpserver-36071.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "httpserver-46795.txt": "76510c9f409c2e2c4cb06f3c70aa73fa8b0c1432920456d42866fd0a7dd093a5",
+    "httpserver-ab.txt": "6110c3a8e784509951ab4abf9af752ae77fea3f6777526e3c5edc399d1f61a66",
+    "poolserver-32967.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "poolserver-57389.txt": "405f5579c13496b6e02a1841c2b656de693c5cd70c87687364188c2d1d70060a",
+    "poolserver-ab.txt": "60b07b8344f142b20b6640a7a0cda3e27025481752545bb294905097fcc8d354",
+    "runtime.txt": "111c3d82564a681cfef3c1561f5d7f68f58a24cfa893030b21fcf05a5d2bc254",
+    "threadserver-34009.txt": "e91330ea5f071f742a7ac2c8bf363551f732a1bdd88ff1496a458d20d714771d",
+    "threadserver-43987.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "threadserver-ab.txt": "c8ec4403c544a8004bf2db77f69576dd9ad42820ed7372b6afa09caf26e72d9b"
+  }
+}

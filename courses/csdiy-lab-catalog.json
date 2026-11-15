@@ -2968,7 +2968,7 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/cs162-homework",
           "local_path": "D:\\develops\\git\\github\\c\\cs162-homework",
-          "labs_status": "HW0 words/limits及适配GDB、HW1 lists/pwords公开范围通过；HW2 shell 35 CLI/19 PTY及ASan/UBSan通过，含后台fg/bg/wait；私有grader/后续HW/Pintos待；Memory用户态分配器原测试/2万随机操作及UBSan/增长失败注入通过，Pintos Memory 26原测试+整数/堆底边界共27项通过；私有grader/其余作业待",
+          "labs_status": "HW0 words/limits及适配GDB、HW1 lists/pwords公开范围通过；HW2 shell 35 CLI/19 PTY及ASan/UBSan通过，含后台fg/bg/wait；私有grader/后续HW/Pintos待；Memory用户态分配器原测试/2万随机操作及UBSan/增长失败注入通过，Pintos Memory 26原测试+整数/堆底边界共27项通过；私有grader/其余作业待；HTTP四模型文件/双向代理/固定pool与ab500c10通过，性能扩展/异常边界/私有grader待",
           "work_branch": "edidada/cs162-labs",
           "checkout_status": "已克隆并建立实验分支",
           "local_commit": "29e02c39bd3ee6a11db4e5c1bf57e20b2d096194"
@@ -2993,7 +2993,7 @@
         }
       ],
       "status": "公开源码已核实；期次以各仓库说明为准",
-      "labs_status": "HW0 words/limits及适配GDB、HW1 lists/pwords公开范围通过；HW2 shell 35 CLI/19 PTY及ASan/UBSan通过，含后台fg/bg/wait；私有grader/后续HW/Pintos待；Memory用户态分配器原测试/2万随机操作及UBSan/增长失败注入通过，Pintos Memory 26原测试+整数/堆底边界共27项通过；私有grader/其余作业待",
+      "labs_status": "HW0 words/limits及适配GDB、HW1 lists/pwords公开范围通过；HW2 shell 35 CLI/19 PTY及ASan/UBSan通过，含后台fg/bg/wait；私有grader/后续HW/Pintos待；Memory用户态分配器原测试/2万随机操作及UBSan/增长失败注入通过，Pintos Memory 26原测试+整数/堆底边界共27项通过；私有grader/其余作业待；HTTP四模型文件/双向代理/固定pool与ab500c10通过，性能扩展/异常边界/私有grader待",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/操作系统/CS162.md",
       "csdiy_source_blob": "955997c0819cfca5ff8c4fa2d2fa7dda46610689",
@@ -3151,6 +3151,16 @@
           "status": "26原Memory+1自定义边界QEMU测试全部PASS；同HEAD用户态原测试/2万随机及UBSan通过",
           "report": "courses/lab-reports/CS162-memory-public-suite-analysis.md",
           "evidence": "courses/lab-reports/CS162-memory-public-suite-results.json"
+        },
+        {
+          "lab": "http-public",
+          "repository": "edidada/cs162-homework",
+          "branch": "edidada/hw-http",
+          "commit": "1929ee293a05e14e2f555c9e066427fcc68a4bbd",
+          "run_url": "https://github.com/edidada/cs162-homework/actions/runs/43662800842",
+          "status": "四模型文件/目录/分段请求/双向代理/线程池阻塞及ab500c10通过；扩展与私有验收待",
+          "report": "courses/lab-reports/CS162-http-analysis.md",
+          "evidence": "courses/lab-reports/CS162-http-results.json"
         }
       ]
     },

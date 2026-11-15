@@ -1,3 +1,9 @@
+## 2026-11-15 CS162 HTTP 首轮运行证据
+
+- edidada/hw-http最终1929ee293a05e14e2f555c9e066427fcc68a4bbd，run43662800842 completed/success且远端HEAD一致。文件/目录index及listing、分段请求解析、pthread双向代理、fork/thread/固定pool均实现；四模型2MiB字节比对/60并发请求/上游先发与三轮代理通过，pool=3占满第四请求等待验证。
+- 永久CS162-http-{analysis.md,results.json,evidence/}；ab500c10四模型0失败，单采样pool20563/fork7473req/s，仅小响应loopback。保留DNS原实现、队列无界、HTML/URL/符号链接/超时边界，无sanitizer，不称生产或私有grader验收。
+- 下一步HTTP性能n/c和pool大小扩展/重复测量及异常断开/链接/队列与sanitizer检查。全课程仍未完成，本地不编译运行、无新增Python源文件、Ruby/Java跳过，三份并行笔记保持。
+
 ## 2026-11-15 CS162 Memory 完整公开集补验
 
 - edidada/hw-memory最终ec4f97fcb03c5895501943105b4306b642d3fd3e，run43662354240 completed/success且远端HEAD一致。26个原Memory测试+1个整数极值/堆底/页重映射清零测试共27项QEMU PASS；同HEAD用户态原测试、普通/UBSan各20000随机操作及增长失败注入通过。
