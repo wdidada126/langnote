@@ -1,3 +1,9 @@
+## 2026-11-15 CS162 Project1 fork与完整公开套件
+
+- edidada/proj-userprog最终0ebbb67ff88871c6f5ae43b165186278283c699d，run43726336570 completed/success且远端HEAD一致。eager用户页/权限复制、子eax0父pid、fork描述符共享file位置与引用/可执行保护实现；默认完整make check 95原测试PASS（81userprog+1OOM+13filesys），生命周期回归通过。
+- 永久CS162-userprog-fork-suite-{analysis.md,results.json,evidence/}。7原fork全部通过，multi-oom重复10次；原测试文案forked主要exec，不混淆范围。未选中的浮点源文件不在95内；设计/概念题/报告/格式审查与私有grader/口试未完成，非全部Project1交付。
+- 下一步官方Design/Concept Check/Report逐项审计与中文文档，针对发现的问题补检查，再后续项目。全课程未完成，本地不编译运行、无新增Python源文件、Ruby/Java跳过，所有并行笔记保持。
+
 ## 2026-11-15 CS162 Project1 文件接口
 
 - edidada/proj-userprog最终7798e5fa3923b4a8d735d34eab2ee7566b7876ad，run43704991133 completed/success且远端HEAD一致。动态独立fd表、9文件syscall、逐页可写校验、全局FS锁、退出关闭及存活executable deny_write实现；73原QEMU测试含跨页/坏指针/rox全部PASS，生命周期回归通过。
