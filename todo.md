@@ -1,3 +1,9 @@
+## 2026-11-15 CS162 Memory 完整公开集补验
+
+- edidada/hw-memory最终ec4f97fcb03c5895501943105b4306b642d3fd3e，run43662354240 completed/success且远端HEAD一致。26个原Memory测试+1个整数极值/堆底/页重映射清零测试共27项QEMU PASS；同HEAD用户态原测试、普通/UBSan各20000随机操作及增长失败注入通过。
+- 永久CS162-memory-public-suite-{analysis.md,results.json,evidence/}。Pintos 11个malloc/realloc测试链接提供的stdlib.S，不能替代mm_alloc.c独立证据；私有grader和内核页表失败专项注入未验。首轮新增名超过14字符导入失败已改名，全套最终重跑通过。
+- 下一步HTTP：按官方要求审计文件/目录服务、代理、fork/thread/线程池和阻塞队列；独立分支实现并远端验证。全课程目标仍未完成，本地不编译运行、无新增Python源文件、Ruby/Java跳过，三份并行笔记保持。
+
 ## 2026-11-15 CS162 Pintos sbrk 公开QEMU验证
 
 - edidada/hw-memory最终29446e4e34f07bbde428829229d9eaecbcf4fbc4，run43661792045 completed/success且远端HEAD一致。ELF最高段后初始化堆、每进程start/break、用户syscall、增减页与扩堆失败撤销实现；15原sbrk测试全部PASS，含1000轮OOM回收和释放后预期页故障。同HEAD分配器原测试/2万随机及UBSan回归通过。
