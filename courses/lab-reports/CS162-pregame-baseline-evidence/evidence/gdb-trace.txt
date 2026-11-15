@@ -1,0 +1,96 @@
+The target architecture is set to "i386".
+0x0000fff0 in ?? ()
+Breakpoint 1 at 0xc002d381: file ../../userprog/process.c, line 53.
+
+Breakpoint 1, process_execute (file_name=0xc0007d50 "do-nothing") at ../../userprog/process.c:53
+53	pid_t process_execute(const char* file_name) {
+=== PROCESS_EXECUTE ===
+$1 = (struct thread *) 0xc000e000
+$2 = {tid = 1, status = THREAD_RUNNING, name = "main", '\000' <repeats 11 times>, stack = 0xc000ed9c "=S\002\300\001", priority = 31, allelem = {prev = 0xc003b17c <all_list>, next = 0xc0104020}, elem = {prev = 0xc003b16c <fifo_ready_list>, next = 0xc003b174 <fifo_ready_list+8>}, pcb = 0xc010500c, magic = 3446325067}
+$3 = (struct thread *) 0xc0104000
+$4 = {tid = 2, status = THREAD_BLOCKED, name = "idle", '\000' <repeats 11 times>, stack = 0xc0104f14 "", priority = 0, allelem = {prev = 0xc000e020, next = 0xc003b184 <all_list+8>}, elem = {prev = 0xc003b16c <fifo_ready_list>, next = 0xc003b174 <fifo_ready_list+8>}, pcb = 0x0, magic = 3446325067}
+$5 = 0xc0007d50 "do-nothing"
+$6 = {tid = 1, status = THREAD_RUNNING, name = "main", '\000' <repeats 11 times>, stack = 0xc000ed9c "=S\002\300\001", priority = 31, allelem = {prev = 0xc003b17c <all_list>, next = 0xc0104020}, elem = {prev = 0xc003b16c <fifo_ready_list>, next = 0xc003b174 <fifo_ready_list+8>}, pcb = 0xc010500c, magic = 3446325067}
+#0  process_execute (file_name=0xc0007d50 "do-nothing") at ../../userprog/process.c:53
+#1  0xc0020a62 in run_task (argv=0xc003b06c <argv+12>) at ../../threads/init.c:315
+#2  0xc0020ba4 in run_actions (argv=0xc003b06c <argv+12>) at ../../threads/init.c:388
+#3  0xc0020421 in main () at ../../threads/init.c:136
+Breakpoint 2 at 0xc002d417: file ../../userprog/process.c, line 75.
+
+Breakpoint 2, start_process (file_name_=0xc010a000) at ../../userprog/process.c:75
+75	  char* file_name = (char*)file_name_;
+=== START_PROCESS ===
+$7 = (struct thread *) 0xc000e000
+$8 = {tid = 1, status = THREAD_BLOCKED, name = "main", '\000' <repeats 11 times>, stack = 0xc000ee7c "", priority = 31, allelem = {prev = 0xc003b17c <all_list>, next = 0xc0104020}, elem = {prev = 0xc003cb98 <temporary+4>, next = 0xc003cba0 <temporary+12>}, pcb = 0xc010500c, magic = 3446325067}
+$9 = (struct thread *) 0xc0104000
+$10 = {tid = 2, status = THREAD_BLOCKED, name = "idle", '\000' <repeats 11 times>, stack = 0xc0104f14 "", priority = 0, allelem = {prev = 0xc000e020, next = 0xc010b020}, elem = {prev = 0xc003b16c <fifo_ready_list>, next = 0xc003b174 <fifo_ready_list+8>}, pcb = 0x0, magic = 3446325067}
+$11 = (struct thread *) 0xc010b000
+$12 = {tid = 3, status = THREAD_RUNNING, name = "do-nothing\000\000\000\000\000", stack = 0xc010bfd4 "", priority = 31, allelem = {prev = 0xc0104020, next = 0xc003b184 <all_list+8>}, elem = {prev = 0xc003b16c <fifo_ready_list>, next = 0xc003b174 <fifo_ready_list+8>}, pcb = 0x0, magic = 3446325067}
+$13 = {tid = 3, status = THREAD_RUNNING, name = "do-nothing\000\000\000\000\000", stack = 0xc010bfd4 "", priority = 31, allelem = {prev = 0xc0104020, next = 0xc003b184 <all_list+8>}, elem = {prev = 0xc003b16c <fifo_ready_list>, next = 0xc003b174 <fifo_ready_list+8>}, pcb = 0x0, magic = 3446325067}
+#0  start_process (file_name_=0xc010a000) at ../../userprog/process.c:75
+#1  0xc00214e2 in kernel_thread (function=0xc002d40e <start_process>, aux=0xc010a000) at ../../threads/thread.c:398
+#2  0x00000000 in ?? ()
+Breakpoint 3 at 0xc0022424: file ../../threads/intr-stubs.S, line 53.
+
+Breakpoint 3, intr_exit () at ../../threads/intr-stubs.S:53
+53		popal
+=== INTERRUPT_FRAME ===
+$14 = {edi = 0x0, esi = 0x0, ebp = 0x0, esp_dummy = 0x0, ebx = 0x0, edx = 0x0, ecx = 0x0, eax = 0x0, gs = 0x23, fs = 0x23, es = 0x23, ds = 0x23, vec_no = 0x0, error_code = 0x0, frame_pointer = 0x0, eip = 0x804890f, cs = 0x1b, eflags = 0x202, esp = 0xbfffffec, ss = 0x23}
+add symbol table from file "tests/userprog/do-nothing" at
+	.text_addr = 0x8048094
+Hardware assisted breakpoint 4 at 0x804890f: file ../../lib/user/entry.c, line 6.
+
+Breakpoint 4, _start (argc=<unavailable>, argv=<unavailable>) at ../../lib/user/entry.c:6
+6	void _start(int argc, char* argv[]) { exit(main(argc, argv)); }
+=== USER_ENTRY ===
+eax            0x0                 0
+ecx            0x0                 0
+edx            0x0                 0
+ebx            0x0                 0
+esp            0xbfffffec          0xbfffffec
+ebp            0x0                 0x0
+esi            0x0                 0
+edi            0x0                 0
+eip            0x804890f           0x804890f <_start>
+eflags         0x202               [ IOPL=0 IF ]
+cs             0x1b                27
+ss             0x23                35
+ds             0x23                35
+es             0x23                35
+fs             0x23                35
+gs             0x23                35
+fs_base        0x0                 0
+gs_base        0x0                 0
+k_gs_base      0x0                 0
+cr0            0x80010015          [ PG WP ET EM PE ]
+cr2            0x0                 0
+cr3            0x10c000            [ PDBR=268 PCID=0 ]
+cr4            0x0                 [ ]
+cr8            0x0                 0
+efer           0x0                 [ ]
+xmm0           {v4_float = {0x0, 0x0, 0x0, 0x0}, v2_double = {0x0, 0x0}, v16_int8 = {0x0 <repeats 16 times>}, v8_int16 = {0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0}, v4_int32 = {0x0, 0x0, 0x0, 0x0}, v2_int64 = {0x0, 0x0}, uint128 = 0x0}
+xmm1           {v4_float = {0x0, 0x0, 0x0, 0x0}, v2_double = {0x0, 0x0}, v16_int8 = {0x0 <repeats 16 times>}, v8_int16 = {0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0}, v4_int32 = {0x0, 0x0, 0x0, 0x0}, v2_int64 = {0x0, 0x0}, uint128 = 0x0}
+xmm2           {v4_float = {0x0, 0x0, 0x0, 0x0}, v2_double = {0x0, 0x0}, v16_int8 = {0x0 <repeats 16 times>}, v8_int16 = {0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0}, v4_int32 = {0x0, 0x0, 0x0, 0x0}, v2_int64 = {0x0, 0x0}, uint128 = 0x0}
+xmm3           {v4_float = {0x0, 0x0, 0x0, 0x0}, v2_double = {0x0, 0x0}, v16_int8 = {0x0 <repeats 16 times>}, v8_int16 = {0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0}, v4_int32 = {0x0, 0x0, 0x0, 0x0}, v2_int64 = {0x0, 0x0}, uint128 = 0x0}
+xmm4           {v4_float = {0x0, 0x0, 0x0, 0x0}, v2_double = {0x0, 0x0}, v16_int8 = {0x0 <repeats 16 times>}, v8_int16 = {0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0}, v4_int32 = {0x0, 0x0, 0x0, 0x0}, v2_int64 = {0x0, 0x0}, uint128 = 0x0}
+xmm5           {v4_float = {0x0, 0x0, 0x0, 0x0}, v2_double = {0x0, 0x0}, v16_int8 = {0x0 <repeats 16 times>}, v8_int16 = {0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0}, v4_int32 = {0x0, 0x0, 0x0, 0x0}, v2_int64 = {0x0, 0x0}, uint128 = 0x0}
+xmm6           {v4_float = {0x0, 0x0, 0x0, 0x0}, v2_double = {0x0, 0x0}, v16_int8 = {0x0 <repeats 16 times>}, v8_int16 = {0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0}, v4_int32 = {0x0, 0x0, 0x0, 0x0}, v2_int64 = {0x0, 0x0}, uint128 = 0x0}
+xmm7           {v4_float = {0x0, 0x0, 0x0, 0x0}, v2_double = {0x0, 0x0}, v16_int8 = {0x0 <repeats 16 times>}, v8_int16 = {0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0}, v4_int32 = {0x0, 0x0, 0x0, 0x0}, v2_int64 = {0x0, 0x0}, uint128 = 0x0}
+mxcsr          0x1f80              [ IM DM ZM OM UM PM ]
+0xbfffffec:	0x00000000	0x00000001	0x00000000	0x00000000
+0xbffffffc:	0x00000000
+Hardware assisted breakpoint 5 at 0x804ab67: file ../../lib/user/syscall.c, line 75.
+
+Breakpoint 5, 0x0804ab67 in exit (status=162) at ../../lib/user/syscall.c:75
+75	  syscall1(SYS_EXIT, status);
+=== BEFORE_INT_30 ===
+0xbfffff98:	0x00000001	0x000000a2
+Breakpoint 6 at 0xc002ea93: file ../../userprog/syscall.c, line 13.
+
+Breakpoint 6, syscall_handler (f=0xc010bfb0) at ../../userprog/syscall.c:13
+13	  uint32_t* args = ((uint32_t*)f->esp);
+=== SYSCALL_HANDLER ===
+$15 = {edi = 0x0, esi = 0x0, ebp = 0xbfffffc8, esp_dummy = 0xc010bfd0, ebx = 0x0, edx = 0x0, ecx = 0x0, eax = 0xa2, gs = 0x23, fs = 0x23, es = 0x23, ds = 0x23, vec_no = 0x30, error_code = 0x0, frame_pointer = 0xbfffffc8, eip = 0x804ab69, cs = 0x1b, eflags = 0x286, esp = 0xbfffff98, ss = 0x23}
+0xbfffff98:	0x00000001	0x000000a2
+GDB ASSERTIONS PASSED: user mode, entry stack, SYS_EXIT=1, status=162
+[Inferior 1 (process 1) detached]

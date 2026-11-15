@@ -1,3 +1,9 @@
+## 2026-11-15 CS162 Pregame 原始崩溃与书面对照
+
+- edidada/proj-pregame最终cad3540acce67b3bdbfbb815b582c693a1c7f4fd，run43674863782 completed/success且远端HEAD一致。四原测试/修复GDB重跑通过，all_list完整线程打印；远端独立git archive官方起点，CR2=c0000008、EIP=8048915、_start+6 mov argv、error_code5用户读保护故障真实捕获并断言。
+- 永久CS162-pregame-baseline-{analysis.md,results.json,evidence/}。交付页称17题但当前任务页5+7+6=18条，按页面全部对照答案，区分实测/机制；QEMU批处理替代官方Bochs交互/dumplist/btpagefault，校内评分与口试未验，不称校内全部验收。
+- 下一步审计独立cs162-pintos Project1官方范围/基线/AGENTS并推进。全课程仍未完成，本地不编译运行、无新增Python源文件、Ruby/Java跳过，三份并行笔记保持。
+
 ## 2026-11-15 CS162 Pregame 修复后GDB证据
 
 - edidada/proj-pregame最终79a9fc7b70365c3f1939e5cd3cfc144174ee0852，run43674548506 completed/success且远端HEAD一致。四原测试重跑通过，真实QEMU/GDB记录process_execute/start_process线程和回溯、intr_frame、用户入口CS1b/ESPbfffffec，int30前及内核f->esp同为bfffff98且栈字1/a2，断言通过并正常exit162。

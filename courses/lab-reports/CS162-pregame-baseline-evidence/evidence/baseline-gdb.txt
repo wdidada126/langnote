@@ -1,0 +1,32 @@
+The target architecture is set to "i386".
+0x0000fff0 in ?? ()
+add symbol table from file "tests/userprog/do-nothing" at
+	.text_addr = 0x8048094
+Breakpoint 1 at 0xc002e980: file ../../userprog/exception.c, line 111.
+
+Breakpoint 1, page_fault (f=0xc010bfb0) at ../../userprog/exception.c:111
+111	static void page_fault(struct intr_frame* f) {
+=== BASELINE PAGE FAULT ===
+$1 = 0xc0000008
+$2 = {edi = 0x0, esi = 0x0, ebp = 0xbffffffc, esp_dummy = 0xc010bfd0, ebx = 0x0, edx = 0x0, ecx = 0x0, eax = 0x0, gs = 0x23, fs = 0x23, es = 0x23, ds = 0x23, vec_no = 0xe, error_code = 0x5, frame_pointer = 0xbffffffc, eip = 0x8048915, cs = 0x1b, eflags = 0x286, esp = 0xbfffffe4, ss = 0x23}
+   0x8048915 <_start+6>:	mov    0xc(%ebp),%eax
+Dump of assembler code for function _start:
+   0x0804890f <+0>:	push   %ebp
+   0x08048910 <+1>:	mov    %esp,%ebp
+   0x08048912 <+3>:	sub    $0x18,%esp
+   0x08048915 <+6>:	mov    0xc(%ebp),%eax
+   0x08048918 <+9>:	mov    %eax,0x4(%esp)
+   0x0804891c <+13>:	mov    0x8(%ebp),%eax
+   0x0804891f <+16>:	mov    %eax,(%esp)
+   0x08048922 <+19>:	call   0x8048094 <main>
+   0x08048927 <+24>:	mov    %eax,(%esp)
+   0x0804892a <+27>:	call   0x804ab5c <exit>
+End of assembler dump.
+#0  page_fault (f=0xc010bfb0) at ../../userprog/exception.c:111
+#1  0xc00221c2 in intr_handler (frame=0xc010bfb0) at ../../threads/interrupt.c:339
+#2  0xc0022421 in intr_entry () at ../../threads/intr-stubs.S:37
+#3  0xc010bfb0 in ?? ()
+#4  0x08048915 in _start (argc=-268370093, argv=0xf000e2c3) at ../../lib/user/entry.c:6
+Backtrace stopped: previous frame inner to this frame (corrupt stack?)
+BASELINE FAULT ASSERTIONS PASSED
+[Inferior 1 (process 1) detached]
