@@ -1,0 +1,49 @@
+   Compiling libc v0.2.126
+   Compiling memchr v2.5.0
+   Compiling cfg-if v1.0.0
+   Compiling regex-syntax v0.6.27
+   Compiling log v0.4.17
+   Compiling once_cell v1.13.0
+   Compiling aho-corasick v0.7.18
+   Compiling atty v0.2.14
+   Compiling hashbrown v0.12.3
+   Compiling termcolor v1.1.3
+   Compiling os_str_bytes v6.2.0
+   Compiling indexmap v1.9.1
+   Compiling clap_lex v0.2.4
+   Compiling regex v1.6.0
+   Compiling mio v0.8.4
+   Compiling socket2 v0.4.4
+   Compiling num_cpus v1.13.1
+   Compiling pin-project-lite v0.2.9
+   Compiling bitflags v1.3.2
+   Compiling textwrap v0.15.0
+   Compiling strsim v0.10.0
+   Compiling bytes v1.2.0
+   Compiling humantime v2.1.0
+   Compiling tokio v1.20.1
+   Compiling env_logger v0.9.0
+   Compiling clap v3.2.15
+   Compiling thiserror v1.0.31
+   Compiling anyhow v1.0.58
+   Compiling lazy_static v1.4.0
+   Compiling http_server_rs v1.0.0 (/home/runner/work/cs162-homework/cs162-homework/hw-http-rs)
+    Finished test [unoptimized + debuginfo] target(s) in 10.08s
+     Running unittests src/main.rs (target/debug/deps/http_server_rs-a770669a2fdae1fe)
+
+running 12 tests
+test tests::args::test_args_default ... ok
+test tests::args::test_args_required_fields ... ok
+test tests::http::test_mime_type ... ok
+test tests::http::test_end_headers ... ok
+test tests::http::test_start_response ... ok
+test tests::stats::incr_items ... ok
+test tests::stats::new_method_present ... ok
+test tests::stats::stats_debug ... ok
+test tests::stats::stats_ptr_new ... ok
+test tests::stats::items_sorted ... ok
+test tests::stats::incr_stats_ptr ... ok
+test tests::stats::incr_items_four ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+

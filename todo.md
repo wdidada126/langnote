@@ -1,3 +1,9 @@
+## 2026-11-15 CS162 Rust HTTP 公开运行验证
+
+- edidada/hw-http-rs最终7a40b8910ec7cecac04565281bffc1307dd95eb8，run43673405803 completed/success且远端HEAD一致。异步接入、1024字节文件流、目录index/listing、MIME与Arc/RwLock统计及可选/stats实现；原测试/依赖/lock/Rust1.66.1保持。
+- 原12测试、2MiB字节比对/100并发读取/半请求不阻塞及精确stats（106个200/1个403/1个404且不自计数）通过。永久CS162-http-rs-{analysis.md,results.json,evidence/}。原有界parser保留，分片/异常连接/链接和生产路径边界及私有grader未验。
+- 下一步Rust HTTP异常与分片/目录链接/统计压力补验，再剩余CS162公开项目。全课程未完成，本地不编译运行、无新增Python源文件、Ruby/Java跳过，三份并行笔记保持。
+
 ## 2026-11-15 CS162 Rust gRPC 公开网络验证
 
 - edidada/lab-grpc-rs最终033e3d25f26c120504845f219ed99ce1cdf0af8b，run43663727159 completed/success且远端HEAD一致。proto Echo/Put/Get、Arc/RwLock/HashMap二进制KV及客户端实现；原测试/入口/依赖/lock/toolchain保持。
