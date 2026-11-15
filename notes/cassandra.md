@@ -35,7 +35,6 @@ DataStax致力于与Cassandra社区一起让Cassandra成为更容易为个人使
 - 标准的管理接口APIs及正式的、有官方支持的Kubernetes Operator
 - 将使存储引擎变为可插拔的，并同其它接口APIs一起实现数据库部署和配置的定制化
 
-
 https://github.com/apache/cassandra
 
 基于列，Java写的
