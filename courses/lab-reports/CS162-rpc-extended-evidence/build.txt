@@ -1,0 +1,14 @@
+make: Entering directory '/home/runner/work/cs162-homework/cs162-homework/lab-rpc'
+rpcgen  kv_store.x
+rm kv_store_svc.c
+rpcgen -m -o kv_store_svc.c  kv_store.x
+cc -g -I/usr/include/tirpc -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include   -c -o client.o client.c
+cc -g -I/usr/include/tirpc -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include   -c -o kv_store_client.o kv_store_client.c
+cc -g -I/usr/include/tirpc -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include   -c -o kv_store_clnt.o kv_store_clnt.c
+cc -g -I/usr/include/tirpc -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include   -c -o kv_store_xdr.o kv_store_xdr.c
+mkdir -p bin
+cc -g -I/usr/include/tirpc -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include    -o bin/client client.o kv_store_client.o kv_store_clnt.o kv_store_xdr.o -lnsl -lglib-2.0 -ltirpc 
+cc -g -I/usr/include/tirpc -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include   -c -o server.o server.c
+cc -g -I/usr/include/tirpc -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include   -c -o kv_store_svc.o kv_store_svc.c
+cc -g -I/usr/include/tirpc -I/usr/include/glib-2.0 -I/usr/lib/x86_64-linux-gnu/glib-2.0/include    -o bin/server server.o kv_store_svc.o kv_store_xdr.o -lnsl -lglib-2.0 -ltirpc
+make: Leaving directory '/home/runner/work/cs162-homework/cs162-homework/lab-rpc'

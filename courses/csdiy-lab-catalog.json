@@ -2968,7 +2968,7 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/cs162-homework",
           "local_path": "D:\\develops\\git\\github\\c\\cs162-homework",
-          "labs_status": "HW0 words/limits及适配GDB、HW1 lists/pwords公开范围通过；HW2 shell 35 CLI/19 PTY及ASan/UBSan通过，含后台fg/bg/wait；私有grader/后续HW/Pintos待；Memory用户态分配器原测试/2万随机操作及UBSan/增长失败注入通过，Pintos Memory 26原测试+整数/堆底边界共27项通过；私有grader/其余作业待；HTTP四模型文件/双向代理/固定pool与ab500c10通过，54次性能变化/ASan/UBSan/RST恢复通过；生产边界/私有grader待；RPC echo/二进制KV500轮及TCP/UDP共享状态通过，sanitizer/私有grader待",
+          "labs_status": "HW0 words/limits及适配GDB、HW1 lists/pwords公开范围通过；HW2 shell 35 CLI/19 PTY及ASan/UBSan通过，含后台fg/bg/wait；私有grader/后续HW/Pintos待；Memory用户态分配器原测试/2万随机操作及UBSan/增长失败注入通过，Pintos Memory 26原测试+整数/堆底边界共27项通过；私有grader/其余作业待；HTTP四模型文件/双向代理/固定pool与ab500c10通过，54次性能变化/ASan/UBSan/RST恢复通过；生产边界/私有grader待；RPC echo/二进制KV500轮及TCP/UDP共享状态通过，8客户端至1MiB及ASan/UBSan通过，私有grader待",
           "work_branch": "edidada/cs162-labs",
           "checkout_status": "已克隆并建立实验分支",
           "local_commit": "29e02c39bd3ee6a11db4e5c1bf57e20b2d096194"
@@ -2993,7 +2993,7 @@
         }
       ],
       "status": "公开源码已核实；期次以各仓库说明为准",
-      "labs_status": "HW0 words/limits及适配GDB、HW1 lists/pwords公开范围通过；HW2 shell 35 CLI/19 PTY及ASan/UBSan通过，含后台fg/bg/wait；私有grader/后续HW/Pintos待；Memory用户态分配器原测试/2万随机操作及UBSan/增长失败注入通过，Pintos Memory 26原测试+整数/堆底边界共27项通过；私有grader/其余作业待；HTTP四模型文件/双向代理/固定pool与ab500c10通过，54次性能变化/ASan/UBSan/RST恢复通过；生产边界/私有grader待；RPC echo/二进制KV500轮及TCP/UDP共享状态通过，sanitizer/私有grader待",
+      "labs_status": "HW0 words/limits及适配GDB、HW1 lists/pwords公开范围通过；HW2 shell 35 CLI/19 PTY及ASan/UBSan通过，含后台fg/bg/wait；私有grader/后续HW/Pintos待；Memory用户态分配器原测试/2万随机操作及UBSan/增长失败注入通过，Pintos Memory 26原测试+整数/堆底边界共27项通过；私有grader/其余作业待；HTTP四模型文件/双向代理/固定pool与ab500c10通过，54次性能变化/ASan/UBSan/RST恢复通过；生产边界/私有grader待；RPC echo/二进制KV500轮及TCP/UDP共享状态通过，8客户端至1MiB及ASan/UBSan通过，私有grader待",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/操作系统/CS162.md",
       "csdiy_source_blob": "955997c0819cfca5ff8c4fa2d2fa7dda46610689",
@@ -3181,6 +3181,16 @@
           "status": "原CLI、500二进制覆盖/echo及空/缺失值、TCP写读和UDP共享状态通过",
           "report": "courses/lab-reports/CS162-rpc-analysis.md",
           "evidence": "courses/lab-reports/CS162-rpc-results.json"
+        },
+        {
+          "lab": "rpc-extended-public",
+          "repository": "edidada/cs162-homework",
+          "branch": "edidada/lab-rpc",
+          "commit": "b0863c75505e904195f2f2a9fdcb1f457233a72b",
+          "run_url": "https://github.com/edidada/cs162-homework/actions/runs/43663521940",
+          "status": "8独立TCP客户端×5尺寸至1MiB普通/ASan/UBSan通过；500轮及跨传输回归通过",
+          "report": "courses/lab-reports/CS162-rpc-extended-analysis.md",
+          "evidence": "courses/lab-reports/CS162-rpc-extended-results.json"
         }
       ]
     },

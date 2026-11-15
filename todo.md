@@ -1,3 +1,9 @@
+## 2026-11-15 CS162 RPC 大消息与sanitizer
+
+- edidada/lab-rpc最终b0863c75505e904195f2f2a9fdcb1f457233a72b，run43663521940 completed/success且远端HEAD一致。8独立TCP客户端×5尺寸0/1/4KiB/64KiB/1MiB普通及ASan/UBSan逐字节通过，500轮二进制覆盖/echo与TCP/UDP共享状态回归通过。
+- 永久CS162-rpc-extended-{analysis.md,results.json,evidence/}。服务端单线程，独立键并发客户端非handler并行；大消息TCP，未验UDP极限。泄漏检测关闭，私有grader/故障注入仍未验。
+- 下一步Rust gRPC：审计proto/tonic接口与官方要求，独立分支真实网络/并发客户端。全课程仍未完成，本地不编译运行、无新增Python源文件、Ruby/Java跳过，三份并行笔记保持。
+
 ## 2026-11-15 CS162 RPC 真实网络验证
 
 - edidada/lab-rpc最终e510ff0935649cb0e1a27a63c9f35b4b62210cc3，run43663287052 completed/success且远端HEAD一致。XDR ECHO/PUT/GET、GHashTable/GBytes二进制KV、覆盖释放和客户端XDR结果所有权实现；原client/header/Makefile保持。
