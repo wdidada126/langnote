@@ -1,3 +1,9 @@
+## 2026-11-15 CS162 Project1 文件接口
+
+- edidada/proj-userprog最终7798e5fa3923b4a8d735d34eab2ee7566b7876ad，run43704991133 completed/success且远端HEAD一致。动态独立fd表、9文件syscall、逐页可写校验、全局FS锁、退出关闭及存活executable deny_write实现；73原QEMU测试含跨页/坏指针/rox全部PASS，生命周期回归通过。
+- 永久CS162-userprog-files-{analysis.md,results.json,evidence/}。fork未实现，完整suite/浮点/自定义只读目标缓冲与故障注入未验，设计/概念题/报告和私有grader待，非完整Project1验收。
+- 下一步fork地址空间/frame复制、子0父pid及共享file位置引用，完整原套件后逐项交付审计。全课程未完成，本地不编译运行、无新增Python源文件、Ruby/Java跳过，所有并行笔记保持。
+
 ## 2026-11-15 CS162 Project1 生命周期压力
 
 - edidada/proj-userprog最终db9b6734326fc8bf867108285dd65e77a2204e5a，run43704570327 completed/success且远端HEAD一致。22原测试重跑，独立20轮共160反向等待/重复wait拒绝、20父先退出后leaf完成、孙进程wait拒绝/装载失败恢复/最终正常启动通过。
