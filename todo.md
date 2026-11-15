@@ -1,3 +1,9 @@
+## 2026-11-15 CS162 Project1 文档与两报告测试
+
+- edidada/proj-userprog最终6ab737008ff62ff837376c772eda4bd8c7261798，run43728154289 completed/success且远端HEAD一致。参数padding精确计算/create超大尺寸审查修正，95原测试+ro-target/fork-keep两个独立Perl检查器共97 result PASS，生命周期通过。
+- 永久CS162-userprog-design.md、concept-check.md、delivery-report.md及delivery-{results.json,evidence/}。设计为实现后记录，含所有权/算法/同步/理由；三概念题用原行号；报告含真实output/result与各测试两种潜在缺陷，不造TA/小组经历。首次报告测试Make输出目标问题已修并完整重跑。
+- 下一步课程clang-format符合性/源码边界最终审查，再Project2。Dropbox模板JS访问/15页版式/事前设计/TA与校内grader口试等未验；不能称正式全部交付。全课程未完成，本地不编译运行、无新增Python源文件、Ruby/Java跳过，并行笔记保持。
+
 ## 2026-11-15 CS162 Project1 fork与完整公开套件
 
 - edidada/proj-userprog最终0ebbb67ff88871c6f5ae43b165186278283c699d，run43726336570 completed/success且远端HEAD一致。eager用户页/权限复制、子eax0父pid、fork描述符共享file位置与引用/可执行保护实现；默认完整make check 95原测试PASS（81userprog+1OOM+13filesys），生命周期回归通过。
