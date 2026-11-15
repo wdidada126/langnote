@@ -1,3 +1,9 @@
+## 2026-11-15 CS162 Rust gRPC 公开网络验证
+
+- edidada/lab-grpc-rs最终033e3d25f26c120504845f219ed99ce1cdf0af8b，run43663727159 completed/success且远端HEAD一致。proto Echo/Put/Get、Arc/RwLock/HashMap二进制KV及客户端实现；原测试/入口/依赖/lock/toolchain保持。
+- 原3测试及新增16客户端×20轮覆盖读写、空键五尺寸至1MiB、中文/NUL echo与精确NotFound通过。永久CS162-grpc-rs-{analysis.md,results.json,evidence/}。独立键并发非同键线性化压力；私有grader/重启持久化/限额与故障注入未验。
+- 下一步审计Rust HTTP及剩余公开实验，保留C HTTP生产边界和CS149真设备缺口。全课程目标未完成，本地不编译运行、无新增Python源文件、Ruby/Java跳过，三份并行笔记保持。
+
 ## 2026-11-15 CS162 RPC 大消息与sanitizer
 
 - edidada/lab-rpc最终b0863c75505e904195f2f2a9fdcb1f457233a72b，run43663521940 completed/success且远端HEAD一致。8独立TCP客户端×5尺寸0/1/4KiB/64KiB/1MiB普通及ASan/UBSan逐字节通过，500轮二进制覆盖/echo与TCP/UDP共享状态回归通过。
