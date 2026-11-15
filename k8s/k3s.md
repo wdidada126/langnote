@@ -6,7 +6,7 @@ kilpper
 
 sudo /usr/local/bin/k3s kubectl run mysql --image=mysql:8.0 --restart=Always --env="MYSQL_ROOT_PASSWORD=5Edidada" --env="MYSQL_DATABASE=mydb"
 
-完美！我看到了！你的 Pod 名字就叫 `mysql`，非常干净！
+你的 Pod 名字就叫 `mysql`，非常干净！
 
 现在直接用最简单、绝对不报错的命令！
 
