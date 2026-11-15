@@ -1,3 +1,9 @@
+## 2026-11-15 CS162 Project1 参数阶段
+
+- 独立edidada/cs162-pintos的edidada/proj-userprog最终5d2fb52a8bb802548e31c6e640b8f0b4702a21ac，run43703843664 completed/success且远端HEAD一致。完整字符串/argv/NULL/argc/对齐栈、程序名装载及stdout用户缓冲逐页校验；5 args+5 stack+do-nothing/practice共12原QEMU测试PASS。
+- 永久CS162-userprog-arguments-{analysis.md,results.json,evidence/}。第一阶段，不是整个Project1；模板load失败资源/父子生命周期尚未重构，极限参数与完整指针/文件未验。
+- 下一步exec/wait的每子进程load/exit同步与状态/所有权清理，再文件描述符/全局FS锁/可执行写保护和完整原套件及设计文档。全课程未完成，本地不编译运行、无新增Python源文件、Ruby/Java跳过，三份并行笔记保持。
+
 ## 2026-11-15 CS162 Pregame 原始崩溃与书面对照
 
 - edidada/proj-pregame最终cad3540acce67b3bdbfbb815b582c693a1c7f4fd，run43674863782 completed/success且远端HEAD一致。四原测试/修复GDB重跑通过，all_list完整线程打印；远端独立git archive官方起点，CR2=c0000008、EIP=8048915、_start+6 mov argv、error_code5用户读保护故障真实捕获并断言。

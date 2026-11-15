@@ -2986,14 +2986,14 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/cs162-pintos",
           "local_path": "D:\\develops\\git\\github\\c\\cs162-pintos",
-          "labs_status": "未实现；仅建立源码工作区",
+          "labs_status": "Project1第一阶段参数栈/stdout及映射校验，12原QEMU测试通过；进程/文件/完整项目待",
           "work_branch": "edidada/cs162-labs",
           "checkout_status": "已克隆并建立实验分支",
           "local_commit": "8baa8f6f9f5e3071b51b28c1a81f80150128af56"
         }
       ],
       "status": "公开源码已核实；期次以各仓库说明为准",
-      "labs_status": "HW0 words/limits及适配GDB、HW1 lists/pwords公开范围通过；HW2 shell 35 CLI/19 PTY及ASan/UBSan通过，含后台fg/bg/wait；私有grader/后续HW/Pintos待；Memory用户态分配器原测试/2万随机操作及UBSan/增长失败注入通过，Pintos Memory 26原测试+整数/堆底边界共27项通过；私有grader/其余作业待；HTTP四模型文件/双向代理/固定pool与ab500c10通过，54次性能变化/ASan/UBSan/RST恢复通过；生产边界/私有grader待；RPC echo/二进制KV500轮及TCP/UDP共享状态通过，8客户端至1MiB及ASan/UBSan通过，私有grader待；Rust gRPC原3测试/16并发与1MiB及NotFound通过；其他实验/私有验收待；Rust HTTP原12测试/100并发读取/可选stats精确计数通过，分片/4坏请求/20RST/链接跟随通过；生产边界/私有grader待；Pregame四编码原测试通过，修复后GDB入口/syscall栈实证通过；基线崩溃/完整线程/当前页面18条书面对照已归档；官方交互/评分未验",
+      "labs_status": "HW0 words/limits及适配GDB、HW1 lists/pwords公开范围通过；HW2 shell 35 CLI/19 PTY及ASan/UBSan通过，含后台fg/bg/wait；私有grader/后续HW/Pintos待；Memory用户态分配器原测试/2万随机操作及UBSan/增长失败注入通过，Pintos Memory 26原测试+整数/堆底边界共27项通过；私有grader/其余作业待；HTTP四模型文件/双向代理/固定pool与ab500c10通过，54次性能变化/ASan/UBSan/RST恢复通过；生产边界/私有grader待；RPC echo/二进制KV500轮及TCP/UDP共享状态通过，8客户端至1MiB及ASan/UBSan通过，私有grader待；Rust gRPC原3测试/16并发与1MiB及NotFound通过；其他实验/私有验收待；Rust HTTP原12测试/100并发读取/可选stats精确计数通过，分片/4坏请求/20RST/链接跟随通过；生产边界/私有grader待；Pregame四编码原测试通过，修复后GDB入口/syscall栈实证通过；基线崩溃/完整线程/当前页面18条书面对照已归档；官方交互/评分未验；Project1参数阶段12原测试通过，exec/wait/文件与完整验收待",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/操作系统/CS162.md",
       "csdiy_source_blob": "955997c0819cfca5ff8c4fa2d2fa7dda46610689",
@@ -3251,6 +3251,16 @@
           "status": "基线CR2/故障指令与修复all_list/GDB/四测试通过；18条页面对照答案含工具差异",
           "report": "courses/lab-reports/CS162-pregame-baseline-analysis.md",
           "evidence": "courses/lab-reports/CS162-pregame-baseline-results.json"
+        },
+        {
+          "lab": "userprog-arguments-public",
+          "repository": "edidada/cs162-pintos",
+          "branch": "edidada/proj-userprog",
+          "commit": "5d2fb52a8bb802548e31c6e640b8f0b4702a21ac",
+          "run_url": "https://github.com/edidada/cs162-pintos/actions/runs/43703843664",
+          "status": "仅Project1参数阶段：5 args/5 stack/基础与practice共12原QEMU测试PASS",
+          "report": "courses/lab-reports/CS162-userprog-arguments-analysis.md",
+          "evidence": "courses/lab-reports/CS162-userprog-arguments-results.json"
         }
       ]
     },
