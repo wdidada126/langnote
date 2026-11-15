@@ -1,3 +1,9 @@
+## 2026-11-15 CS162 RPC 真实网络验证
+
+- edidada/lab-rpc最终e510ff0935649cb0e1a27a63c9f35b4b62210cc3，run43663287052 completed/success且远端HEAD一致。XDR ECHO/PUT/GET、GHashTable/GBytes二进制KV、覆盖释放和客户端XDR结果所有权实现；原client/header/Makefile保持。
+- 原CLI、500轮二进制覆盖/GET/ECHO、NUL/ff/空键值/缺失键及TCP写读后UDP读取共享状态通过。永久CS162-rpc-{analysis.md,results.json,evidence/}。无sanitizer/私有grader，客户端static结果非并发接口，单线程内存存储非持久化。
+- 下一步RPC sanitizer/较大消息/多进程客户端，再Rust gRPC。全课程目标未完成，本地不编译运行、无新增Python源文件、Ruby/Java跳过，三份并行笔记保持。
+
 ## 2026-11-15 CS162 HTTP 扩展负载与sanitizer
 
 - edidada/hw-http最终dcab46873f7934bf01c7b97fbe1be9b045fe9406，run43662966027 completed/success且远端HEAD一致。四模型普通/ASan/UBSan网络回归与每模型20次RST恢复通过；退出时泄漏检测关闭，不能称无泄漏。
