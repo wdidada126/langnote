@@ -1,3 +1,9 @@
+## 2026-11-15 CS162 Rust HTTP 请求边界补验
+
+- edidada/hw-http-rs最终3b587398dbaf7f6f847500a71c02a18c5ad9daa6，run43673755313 completed/success且远端HEAD一致。完整有界header解析替代遇CR提前结束，原12测试和全部网络回归通过；五段CRLF、4坏请求、20RST恢复及文件/父目录链接跟随通过。
+- 永久CS162-http-rs-edges-{analysis.md,results.json,evidence/}。header上限1024，无超时/URL解码/HTML转义/符号链接沙箱及私有grader证明，不称生产就绪。
+- 下一步审计proj-pregame及其余CS162公开项目的官方要求/AGENTS/测试入口，独立分支远端验收。全课程仍未完成，本地不编译运行、无新增Python源文件、Ruby/Java跳过，三份并行笔记保持。
+
 ## 2026-11-15 CS162 Rust HTTP 公开运行验证
 
 - edidada/hw-http-rs最终7a40b8910ec7cecac04565281bffc1307dd95eb8，run43673405803 completed/success且远端HEAD一致。异步接入、1024字节文件流、目录index/listing、MIME与Arc/RwLock统计及可选/stats实现；原测试/依赖/lock/Rust1.66.1保持。

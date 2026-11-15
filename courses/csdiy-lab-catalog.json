@@ -2968,7 +2968,7 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/cs162-homework",
           "local_path": "D:\\develops\\git\\github\\c\\cs162-homework",
-          "labs_status": "HW0 words/limits及适配GDB、HW1 lists/pwords公开范围通过；HW2 shell 35 CLI/19 PTY及ASan/UBSan通过，含后台fg/bg/wait；私有grader/后续HW/Pintos待；Memory用户态分配器原测试/2万随机操作及UBSan/增长失败注入通过，Pintos Memory 26原测试+整数/堆底边界共27项通过；私有grader/其余作业待；HTTP四模型文件/双向代理/固定pool与ab500c10通过，54次性能变化/ASan/UBSan/RST恢复通过；生产边界/私有grader待；RPC echo/二进制KV500轮及TCP/UDP共享状态通过，8客户端至1MiB及ASan/UBSan通过，私有grader待；Rust gRPC原3测试/16并发与1MiB及NotFound通过；其他实验/私有验收待；Rust HTTP原12测试/100并发读取/可选stats精确计数通过，异常边界与私有grader待",
+          "labs_status": "HW0 words/limits及适配GDB、HW1 lists/pwords公开范围通过；HW2 shell 35 CLI/19 PTY及ASan/UBSan通过，含后台fg/bg/wait；私有grader/后续HW/Pintos待；Memory用户态分配器原测试/2万随机操作及UBSan/增长失败注入通过，Pintos Memory 26原测试+整数/堆底边界共27项通过；私有grader/其余作业待；HTTP四模型文件/双向代理/固定pool与ab500c10通过，54次性能变化/ASan/UBSan/RST恢复通过；生产边界/私有grader待；RPC echo/二进制KV500轮及TCP/UDP共享状态通过，8客户端至1MiB及ASan/UBSan通过，私有grader待；Rust gRPC原3测试/16并发与1MiB及NotFound通过；其他实验/私有验收待；Rust HTTP原12测试/100并发读取/可选stats精确计数通过，分片/4坏请求/20RST/链接跟随通过；生产边界/私有grader待",
           "work_branch": "edidada/cs162-labs",
           "checkout_status": "已克隆并建立实验分支",
           "local_commit": "29e02c39bd3ee6a11db4e5c1bf57e20b2d096194"
@@ -2993,7 +2993,7 @@
         }
       ],
       "status": "公开源码已核实；期次以各仓库说明为准",
-      "labs_status": "HW0 words/limits及适配GDB、HW1 lists/pwords公开范围通过；HW2 shell 35 CLI/19 PTY及ASan/UBSan通过，含后台fg/bg/wait；私有grader/后续HW/Pintos待；Memory用户态分配器原测试/2万随机操作及UBSan/增长失败注入通过，Pintos Memory 26原测试+整数/堆底边界共27项通过；私有grader/其余作业待；HTTP四模型文件/双向代理/固定pool与ab500c10通过，54次性能变化/ASan/UBSan/RST恢复通过；生产边界/私有grader待；RPC echo/二进制KV500轮及TCP/UDP共享状态通过，8客户端至1MiB及ASan/UBSan通过，私有grader待；Rust gRPC原3测试/16并发与1MiB及NotFound通过；其他实验/私有验收待；Rust HTTP原12测试/100并发读取/可选stats精确计数通过，异常边界与私有grader待",
+      "labs_status": "HW0 words/limits及适配GDB、HW1 lists/pwords公开范围通过；HW2 shell 35 CLI/19 PTY及ASan/UBSan通过，含后台fg/bg/wait；私有grader/后续HW/Pintos待；Memory用户态分配器原测试/2万随机操作及UBSan/增长失败注入通过，Pintos Memory 26原测试+整数/堆底边界共27项通过；私有grader/其余作业待；HTTP四模型文件/双向代理/固定pool与ab500c10通过，54次性能变化/ASan/UBSan/RST恢复通过；生产边界/私有grader待；RPC echo/二进制KV500轮及TCP/UDP共享状态通过，8客户端至1MiB及ASan/UBSan通过，私有grader待；Rust gRPC原3测试/16并发与1MiB及NotFound通过；其他实验/私有验收待；Rust HTTP原12测试/100并发读取/可选stats精确计数通过，分片/4坏请求/20RST/链接跟随通过；生产边界/私有grader待",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/操作系统/CS162.md",
       "csdiy_source_blob": "955997c0819cfca5ff8c4fa2d2fa7dda46610689",
@@ -3211,6 +3211,16 @@
           "status": "原12测试、2MiB流式文件/100并发读取和精确非自计数stats通过",
           "report": "courses/lab-reports/CS162-http-rs-analysis.md",
           "evidence": "courses/lab-reports/CS162-http-rs-results.json"
+        },
+        {
+          "lab": "http-rs-edges-public",
+          "repository": "edidada/cs162-homework",
+          "branch": "edidada/hw-http-rs",
+          "commit": "3b587398dbaf7f6f847500a71c02a18c5ad9daa6",
+          "run_url": "https://github.com/edidada/cs162-homework/actions/runs/43673755313",
+          "status": "原12测试及完整网络回归、CRLF分片/4坏请求/20RST恢复/目录链接跟随通过",
+          "report": "courses/lab-reports/CS162-http-rs-edges-analysis.md",
+          "evidence": "courses/lab-reports/CS162-http-rs-edges-results.json"
         }
       ]
     },
