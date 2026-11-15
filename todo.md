@@ -1,3 +1,9 @@
+## 2026-11-15 CS162 Project1 公开范围终审
+
+- edidada/proj-userprog最终c6e7e8e9af4b4877d32b7a4c028856f7e9ae4335，run43729125324 completed/success且远端HEAD一致。inode扇区取整改uint32_t消除INT_MAX附近溢出；ro-target追加INT_MAX创建失败恢复。最终95原+2报告及生命周期重跑PASS。
+- 13任务C/H按原配置clang-format18.1.8格式化，独立CI dry-run/Werror通过，版本和范围原文归档CS162-userprog-final-audit-{analysis.md,results.json,evidence/}。本地仅格式/静态检查，无编译运行；设计/概念/报告已有，官方事前TA/Dropbox排版/私有grader口试未做，不称正式校内全部验收。
+- 下一步Project2官方范围/测试/线程PCB页表文件共享审计后实现。全课程未完成，Ruby/Java跳过、无新增Python源文件，并行笔记保持。
+
 ## 2026-11-15 CS162 Project1 文档与两报告测试
 
 - edidada/proj-userprog最终6ab737008ff62ff837376c772eda4bd8c7261798，run43728154289 completed/success且远端HEAD一致。参数padding精确计算/create超大尺寸审查修正，95原测试+ro-target/fork-keep两个独立Perl检查器共97 result PASS，生命周期通过。

@@ -85,3 +85,8 @@ PCB增加children/descriptors列表、next_fd、exit_status和executable引用�
 ## 已知限制及审查边界
 
 当前设计不覆盖多用户线程、VM动态unmap、网络/持久化/生产服务，未做逐分配点失败注入。公开默认95项与生命周期压力、报告两测试以最终CI为准。原目录存在但当前Make.vars未选入的浮点源文件不自动纳入验收。事前提交、Dropbox模板排版、TA评审/私有grader/口试未发生，不伪造课程经历。
+
+
+## 终审补充
+
+后续最终源码c6e7e8e将inode扇区数取整改为uint32_t运算以消除INT_MAX附近的有符号加法溢出；ro-target同时检查UINT_MAX和INT_MAX创建失败后恢复。13个任务文件固定clang-format18.1.8检查、95原+2报告测试和生命周期最终重跑通过，见[终审证据](CS162-userprog-final-audit-analysis.md)。事前设计/官方模板和校内评审边界保持不变。
