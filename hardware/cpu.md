@@ -32,7 +32,7 @@ https://www.intel.cn/content/www/cn/zh/products/servers/server-boards.html
 三级缓存	4 MB, 16-Way, 64 byte lines
 特征	MMX, SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2, HTT, EM64T, EIST, Turbo Boost
 
-手机芯片gpu都是集成的
+手机芯片soc gpu都是集成的
 
 《亿级流量核心架构》
 
