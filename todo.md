@@ -1,3 +1,9 @@
+## 2026-11-15 CS162 Pregame 编码验证
+
+- edidada/proj-pregame最终847c9cd8ea5e3355b19fef75aa05c76812dcf888，run43674243887 completed/success且远端HEAD一致。初始栈20字节空间/argc1及practice+1实现；四原do-nothing/do-not-much/stack-align-v/practice-rc全部QEMU PASS，原检查器不改。
+- 永久CS162-pregame-code-{analysis.md,results.json,evidence/}。反汇编确认初始esp模16=12、main读栈前减36得到8；首轮减12实测0失败已修。仅无参数Pregame栈，argvNULL非完整参数支持。
+- 下一步远端GDB实证与17道书面题逐项整理，未完成这些不能称整个Project0完成。全课程仍未完成，本地不编译运行、无新增Python源文件、Ruby/Java跳过，三份并行笔记保持。
+
 ## 2026-11-15 CS162 Rust HTTP 请求边界补验
 
 - edidada/hw-http-rs最终3b587398dbaf7f6f847500a71c02a18c5ad9daa6，run43673755313 completed/success且远端HEAD一致。完整有界header解析替代遇CR提前结束，原12测试和全部网络回归通过；五段CRLF、4坏请求、20RST恢复及文件/父目录链接跟随通过。
