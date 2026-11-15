@@ -2986,14 +2986,14 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/cs162-pintos",
           "local_path": "D:\\develops\\git\\github\\c\\cs162-pintos",
-          "labs_status": "Project1参数及exec/wait状态同步/引用清理实现，22原QEMU测试通过；fork/文件/完整项目待",
+          "labs_status": "Project1参数及exec/wait状态同步/引用清理实现，22原QEMU测试通过；fork/文件/完整项目待；20轮生命周期压力及顺序断言通过",
           "work_branch": "edidada/cs162-labs",
           "checkout_status": "已克隆并建立实验分支",
           "local_commit": "8baa8f6f9f5e3071b51b28c1a81f80150128af56"
         }
       ],
       "status": "公开源码已核实；期次以各仓库说明为准",
-      "labs_status": "HW0 words/limits及适配GDB、HW1 lists/pwords公开范围通过；HW2 shell 35 CLI/19 PTY及ASan/UBSan通过，含后台fg/bg/wait；私有grader/后续HW/Pintos待；Memory用户态分配器原测试/2万随机操作及UBSan/增长失败注入通过，Pintos Memory 26原测试+整数/堆底边界共27项通过；私有grader/其余作业待；HTTP四模型文件/双向代理/固定pool与ab500c10通过，54次性能变化/ASan/UBSan/RST恢复通过；生产边界/私有grader待；RPC echo/二进制KV500轮及TCP/UDP共享状态通过，8客户端至1MiB及ASan/UBSan通过，私有grader待；Rust gRPC原3测试/16并发与1MiB及NotFound通过；其他实验/私有验收待；Rust HTTP原12测试/100并发读取/可选stats精确计数通过，分片/4坏请求/20RST/链接跟随通过；生产边界/私有grader待；Pregame四编码原测试通过，修复后GDB入口/syscall栈实证通过；基线崩溃/完整线程/当前页面18条书面对照已归档；官方交互/评分未验；Project1参数阶段12原测试通过，exec/wait阶段22原测试通过；fork/文件/完整验收待",
+      "labs_status": "HW0 words/limits及适配GDB、HW1 lists/pwords公开范围通过；HW2 shell 35 CLI/19 PTY及ASan/UBSan通过，含后台fg/bg/wait；私有grader/后续HW/Pintos待；Memory用户态分配器原测试/2万随机操作及UBSan/增长失败注入通过，Pintos Memory 26原测试+整数/堆底边界共27项通过；私有grader/其余作业待；HTTP四模型文件/双向代理/固定pool与ab500c10通过，54次性能变化/ASan/UBSan/RST恢复通过；生产边界/私有grader待；RPC echo/二进制KV500轮及TCP/UDP共享状态通过，8客户端至1MiB及ASan/UBSan通过，私有grader待；Rust gRPC原3测试/16并发与1MiB及NotFound通过；其他实验/私有验收待；Rust HTTP原12测试/100并发读取/可选stats精确计数通过，分片/4坏请求/20RST/链接跟随通过；生产边界/私有grader待；Pregame四编码原测试通过，修复后GDB入口/syscall栈实证通过；基线崩溃/完整线程/当前页面18条书面对照已归档；官方交互/评分未验；Project1参数阶段12原测试通过，exec/wait阶段22原测试通过；fork/文件/完整验收待；20轮反向wait/父先退出孤儿完成/失败恢复通过，非无泄漏证明",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/操作系统/CS162.md",
       "csdiy_source_blob": "955997c0819cfca5ff8c4fa2d2fa7dda46610689",
@@ -3271,6 +3271,16 @@
           "status": "参数回归+exec/wait/失败装载/重复wait/异常退出/递归共22原QEMU测试PASS",
           "report": "courses/lab-reports/CS162-userprog-exec-wait-analysis.md",
           "evidence": "courses/lab-reports/CS162-userprog-exec-wait-results.json"
+        },
+        {
+          "lab": "userprog-lifecycle-public",
+          "repository": "edidada/cs162-pintos",
+          "branch": "edidada/proj-userprog",
+          "commit": "db9b6734326fc8bf867108285dd65e77a2204e5a",
+          "run_url": "https://github.com/edidada/cs162-pintos/actions/runs/43704570327",
+          "status": "22原测试+160反向wait/20父先退出孤儿完成及失败恢复通过；非泄漏证明",
+          "report": "courses/lab-reports/CS162-userprog-lifecycle-analysis.md",
+          "evidence": "courses/lab-reports/CS162-userprog-lifecycle-results.json"
         }
       ]
     },

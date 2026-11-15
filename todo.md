@@ -1,3 +1,9 @@
+## 2026-11-15 CS162 Project1 生命周期压力
+
+- edidada/proj-userprog最终db9b6734326fc8bf867108285dd65e77a2204e5a，run43704570327 completed/success且远端HEAD一致。22原测试重跑，独立20轮共160反向等待/重复wait拒绝、20父先退出后leaf完成、孙进程wait拒绝/装载失败恢复/最终正常启动通过。
+- 永久CS162-userprog-lifecycle-{analysis.md,results.json,evidence/}。首版只验次数不足，复核发现部分顺序反转，最终CI显式断言20轮实际父先退出；固定循环仅增加窗口，非所有调度保证，未测空闲页/内核堆，不能称无泄漏。
+- 下一步文件接口/全局FS锁/可执行写保护，再fork及完整原套件与设计文档。全课程未完成，本地不编译运行、无新增Python源文件、Ruby/Java跳过，四份并行笔记保持。
+
 ## 2026-11-15 CS162 Project1 exec/wait 阶段
 
 - edidada/cs162-pintos的edidada/proj-userprog最终03ffdb38a83ff13bd5d74ed9c4bdcfef7dddd40e，run43704142072 completed/success且远端HEAD一致。每子loaded/exited同步、双引用状态、父列表直接子/一次wait、退出码和装载失败清理实现；原参数12项+exec/wait10项共22原QEMU测试PASS。
