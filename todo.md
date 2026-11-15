@@ -1,3 +1,9 @@
+## 2026-11-15 CS162 Project1 exec/wait 阶段
+
+- edidada/cs162-pintos的edidada/proj-userprog最终03ffdb38a83ff13bd5d74ed9c4bdcfef7dddd40e，run43704142072 completed/success且远端HEAD一致。每子loaded/exited同步、双引用状态、父列表直接子/一次wait、退出码和装载失败清理实现；原参数12项+exec/wait10项共22原QEMU测试PASS。
+- 永久CS162-userprog-exec-wait-{analysis.md,results.json,evidence/}。父先退出/孤儿引用清理有实现但专门压力未验；fork/文件/可执行写保护和完整Project1交付仍待，不能称整个进程控制完成。
+- 下一步孤儿/反向退出资源压力，再文件接口与fork，完整原套件/设计/概念题/报告。全课程未完成，本地不编译运行、无新增Python源文件、Ruby/Java跳过，四份并行笔记保持（新增20261113也不动）。
+
 ## 2026-11-15 CS162 Project1 参数阶段
 
 - 独立edidada/cs162-pintos的edidada/proj-userprog最终5d2fb52a8bb802548e31c6e640b8f0b4702a21ac，run43703843664 completed/success且远端HEAD一致。完整字符串/argv/NULL/argc/对齐栈、程序名装载及stdout用户缓冲逐页校验；5 args+5 stack+do-nothing/practice共12原QEMU测试PASS。
