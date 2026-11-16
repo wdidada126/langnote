@@ -19,7 +19,7 @@
 
 ## 测试入口与源码入口
 
-src/filesys/Make.vars默认包含userprog、no-vm、filesys/base和filesys/extended。当前extended raw_tests有24个原测试，并为每个执行后重启、通过tar导出原磁盘，再运行对应-persistence检查器；没有VM测试默认启用。必须保留重启持久化和原检查器，不把只在当前boot能读回当作落盘成功。
+src/filesys/Make.vars默认包含userprog、no-vm、filesys/base和filesys/extended。当前extended raw_tests有23个原测试（逐项解析raw_tests确认），并为每个执行后重启、通过tar导出原磁盘，再运行对应-persistence检查器；没有VM测试默认启用。必须保留重启持久化和原检查器，不把只在当前boot能读回当作落盘成功。
 
 inode.c是原始文件系统设备直接IO及bounce主要入口；directory.c和free-map.c通过inode/file间接访问设备。fsutil.c中还有针对scratch设备的block_read/write，不能不区分设备就将其当作绕过文件系统缓存的证据或错误套用fs_device缓存。
 
