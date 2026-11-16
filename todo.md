@@ -1,3 +1,8 @@
+## 2026-11-16 CS162 Project2 闹钟阶段
+
+- 独立edidada/proj-threads基于Project1，最终bbb6a0d0f3fb98cff585581ccdc654f0cb3de816，run43860434948 completed/success与远端HEAD一致；阻塞有序截止队列、非正数立即返回、截止加法饱和。5原alarm+新增alarm-block共6项远端QEMU PASS，原文与SHA256归档CS162-threads-alarm-*。
+- 官方Project2范围已审计；下一步严格优先级/多源递归捐赠与撤回，再用户线程/用户同步/进程退出协调及完整套件和交付文档。当前非完整Project2；全课程未完成。本地不编译运行、无新增Python源文件、Ruby/Java跳过，并行笔记保持。
+
 ## 2026-11-15 CS162 Project1 公开范围终审
 
 - edidada/proj-userprog最终c6e7e8e9af4b4877d32b7a4c028856f7e9ae4335，run43729125324 completed/success且远端HEAD一致。inode扇区取整改uint32_t消除INT_MAX附近溢出；ro-target追加INT_MAX创建失败恢复。最终95原+2报告及生命周期重跑PASS。
