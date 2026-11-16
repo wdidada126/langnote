@@ -1,3 +1,8 @@
+## 2026-11-16 CS162 Project3 回写缓存阶段
+
+- edidada/proj-filesys最终044642865ae3ff1d6c5b325ef4d863ff49d321c2，run43881527625两个任务completed/success与远端HEAD一致。64扇区clock/pin/旧新身份预约/逐项锁/write-back、关闭flush/reset先落盘、inode数据/元数据接入缓存并删除bounce/整sector副本；原设备计数64位原子快照。cache-warm cold19/warm0，cache-merge预分配64KiB逐字节写实际设备128次，2新增用户测试+95原/2报告共99项PASS，原文/SHA256归档CS162-filesys-cache-*。
+- 当前保留全局FS锁，未实现索引增长/失败回滚/目录cwd；两测试虽注册extended及内容persistence检查器，本阶段独立启动用户程序，未执行tar重启/持久化，也未证明独立sector并发IO。下一步索引inode/增长回滚，目录与细粒度同步后完整原/新增/重启套件。非完整Project3，全课程未完成。本地不编译运行、无新增Python源文件、Ruby/Java跳过，其他工作保持。
+
 ## 2026-11-16 CS162 Project3 范围/起点
 
 - 官方要求基于Project1而非Project2：独立工作树cs162-proj-filesys / edidada/proj-filesys从c6e7e8e9af4b4877d32b7a4c028856f7e9ae4335建立；Project2保留。缓存64/write-back/加载驱逐并发、8MiB索引增长/失败回滚、目录/cwd/5接口、去全局锁/独立sector IO以及至少两缓存用户测试+重启持久化范围已审计，见CS162-filesys-scope-audit.md。当前未实现或运行，不称Project3通过；下一步缓存及索引inode。

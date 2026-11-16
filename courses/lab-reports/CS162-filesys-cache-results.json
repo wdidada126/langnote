@@ -1,0 +1,837 @@
+{
+  "course": "CS162",
+  "lab": "filesys-cache-stage",
+  "repository": "edidada/cs162-pintos",
+  "branch": "edidada/proj-filesys",
+  "commit": "044642865ae3ff1d6c5b325ef4d863ff49d321c2",
+  "run_url": "https://github.com/edidada/cs162-pintos/actions/runs/43881527625",
+  "conclusion": "success",
+  "cache_tests": 2,
+  "original_regression": 95,
+  "report_regression": 2,
+  "total_results": 99,
+  "cache_metrics": {
+    "cold_misses": 19,
+    "warm_additional_misses": 0,
+    "bytewise_64KiB_device_writes": 128,
+    "io_counter_source": "raw fs_device block counters"
+  },
+  "persistence_tests_executed": false,
+  "global_fs_lock_removed": false,
+  "file_growth_implemented": false,
+  "local_compilation": false,
+  "artifacts": [
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-evidence/evidence/build.txt",
+      "sha256": "6f7552bbc89010d21cef44f40d566644a4cb54d58fb6455e90893dc875eac129"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-evidence/evidence/commit.txt",
+      "sha256": "c73215cfa03b003e5de1ee87d40b8b428b5620cbdff33cd706f150e1c61c5638"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-evidence/src/filesys/build/tests/filesys/extended/cache-merge.output",
+      "sha256": "09a208e89914058efcb643662a5ae3cbf183780039af898173567564463c3ea5"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-evidence/src/filesys/build/tests/filesys/extended/cache-merge.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-evidence/src/filesys/build/tests/filesys/extended/cache-warm.output",
+      "sha256": "b2921d319845e6579b53a3c1f746c9fd33d1caf1799ea0b2f91644d595c4b89f"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-evidence/src/filesys/build/tests/filesys/extended/cache-warm.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/evidence/build.txt",
+      "sha256": "34dd97bf20dd9f682fee8032361163b3a459baabd2eb63c6de5e325aaf8601f8"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/evidence/commit.txt",
+      "sha256": "c73215cfa03b003e5de1ee87d40b8b428b5620cbdff33cd706f150e1c61c5638"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/evidence/full-suite.txt",
+      "sha256": "f31ad49b13231f5b6d7f6dd19736f998f2c8d8376f50cf1cc21a356ffe2dd269"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/filesys/base/lg-create.output",
+      "sha256": "a0ef2bc1b86e6b7de1305d42073c1daf09007fd9ee905f31e2172e3a31d793bd"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/filesys/base/lg-create.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/filesys/base/lg-full.output",
+      "sha256": "a28c59ca78651c16041d895a8bff5db156fade310a4ab1edfa8a055f78b0d47f"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/filesys/base/lg-full.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/filesys/base/lg-random.output",
+      "sha256": "9a27a29c2c482c0762082a0b25ed852a7e97c0b7306ae4896ece84c045459d83"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/filesys/base/lg-random.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/filesys/base/lg-seq-block.output",
+      "sha256": "1860207d9938247d587bd925bf36269a10f68a878356c6a072d31890acc29883"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/filesys/base/lg-seq-block.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/filesys/base/lg-seq-random.output",
+      "sha256": "24981d4f41ee4b753f2e470572c9fbc96011c0c3113e8636ffa522c88d064206"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/filesys/base/lg-seq-random.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/filesys/base/sm-create.output",
+      "sha256": "19081907b68b5f129c96310e4ecc9d3e8911e399bbbc29010d1d9a4737fb6edc"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/filesys/base/sm-create.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/filesys/base/sm-full.output",
+      "sha256": "b77a0d9381a86ba38fa1afccf570abea1d7ec7fb075f3945b99e8f25f8391411"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/filesys/base/sm-full.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/filesys/base/sm-random.output",
+      "sha256": "ec79846aa40c85688beb3177b67bbf529aa1e0a3a9a4bd9d997b0932026f0df8"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/filesys/base/sm-random.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/filesys/base/sm-seq-block.output",
+      "sha256": "c13cd0e8356a3d3bf7f4c85e8aaaa4b8fd434bf2f1c6aa9789356eef581a027a"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/filesys/base/sm-seq-block.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/filesys/base/sm-seq-random.output",
+      "sha256": "35778dad4af53bc0faf43ac6b49f511b1e1f8949adf66a467ace157d4e346539"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/filesys/base/sm-seq-random.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/filesys/base/syn-read.output",
+      "sha256": "41565580aba082cafb143deb792d0b9795124cf82119fee84c807f5f96924aa4"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/filesys/base/syn-read.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/filesys/base/syn-remove.output",
+      "sha256": "71884a4e6b5b23d935e184f4e75a5381edf20ee93f508f05f70dc7d394bbe5af"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/filesys/base/syn-remove.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/filesys/base/syn-write.output",
+      "sha256": "18e21d10fa52fa41e27f5198157b1b8194f4d65264deaf9379ee264c8274b3f4"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/filesys/base/syn-write.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/args-dbl-space.output",
+      "sha256": "7012a7c7cd4db3b16fd6ae3c866ecf078f55b073ff239fb4487436b7570b69f5"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/args-dbl-space.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/args-many.output",
+      "sha256": "b71181971524a67e63b46cfdbd93b92047631450c2b4b73db75382c3c0c9e056"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/args-many.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/args-multiple.output",
+      "sha256": "6b0a62b76d36b29ccf682158b2a4ed654855faa8b221bac7857aead5f9cecf5b"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/args-multiple.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/args-none.output",
+      "sha256": "6ffbec13150af95534d87570cfb056927b08fd13adf3f1bd457896784bdd5daf"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/args-none.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/args-single.output",
+      "sha256": "2f36e68e543ffb37b64788b9fb171965662a0ac708f2e1c14afd8598ec6e79fd"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/args-single.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/bad-jump.output",
+      "sha256": "28ed93505c5d7f3118c10c4fc7edd969c2726e252f0119274a420123b960fb6d"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/bad-jump.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/bad-jump2.output",
+      "sha256": "d20f9476e3cfdf082081a67455fe5119f6ec60cd2f7159daff36456383ec6589"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/bad-jump2.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/bad-read.output",
+      "sha256": "74c8a39fdce84ec6f738d3d9c68a1c18926518525e0c048cfb2a26f5ad86569a"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/bad-read.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/bad-read2.output",
+      "sha256": "168378bcd8529b88b13cd4d7033099e98500385bf3bd1c90c03fdb07bdb6fb9a"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/bad-read2.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/bad-write.output",
+      "sha256": "1c2e2a0280d77c110e6e62cc3e91e40e56e2085063e2fec01cf27478360eede7"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/bad-write.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/bad-write2.output",
+      "sha256": "c57b990ee282d135ad84e099d9053b9bc701574bdce7806d69ac7253988b3b1a"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/bad-write2.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/close-bad-fd.output",
+      "sha256": "142251d72af7024c20efff12ee87b54d91b67bb0048edda40f185b90f985304b"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/close-bad-fd.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/close-normal.output",
+      "sha256": "1b84bf444c04b16c42325c2463f67be47d9747b3e80ed7851244511e9157d7b0"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/close-normal.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/close-stdin.output",
+      "sha256": "5b6bc32a98bb62fe3a3d5672ebf63f178e2e599f156fbf930ef380c860be8d77"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/close-stdin.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/close-stdout.output",
+      "sha256": "bc57bd71f4207b1274027b3e22de433c91a8872017b8c7566283a9f6f4ad32dc"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/close-stdout.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/close-twice.output",
+      "sha256": "bfb273fc2285bff2c2b09206e9e4e6bbb380850bb17f77427a5e970248b34792"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/close-twice.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/create-bad-ptr.output",
+      "sha256": "813e018b948fe680dbcb09d6e3334bd566f3cab9c0b7e2f73a7ee5fcaea3f813"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/create-bad-ptr.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/create-bound.output",
+      "sha256": "420ccd7b3b993251dee98bea6289576490c0874ef9d7bcfc084f8ace2458c43d"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/create-bound.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/create-empty.output",
+      "sha256": "cb9322385d47b5a09fd121d8ee45059bdd14ec1d9f98c37c5a14b4dfb3174401"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/create-empty.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/create-exists.output",
+      "sha256": "c46512e53744c57e1f5521e83ad3fd43098388ad0a8a0650f1ceb3098f4974ea"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/create-exists.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/create-long.output",
+      "sha256": "0010bab51f50ff915ba5071f1692c743490d8c8e38eaf63823b0a993d4faaeb8"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/create-long.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/create-normal.output",
+      "sha256": "985a23930b8113f6ba96b70e4474e3f6f9909cdac4121def636aa0af32b5784f"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/create-normal.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/create-null.output",
+      "sha256": "ffcae23eb6fceb32d9d67873a4b1f21454691d9e7b3b301958ccf726184bb114"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/create-null.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/do-nothing.output",
+      "sha256": "2b55390229e37fffda5b9db7b850981a7cf97f2d86f80d6c6a55e2b1e7baaf21"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/do-nothing.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/exec-arg.output",
+      "sha256": "86c9cf68d33d079d7e09b1e9ffbcd3c388286c4e9059e1324854dc6fcfd23f33"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/exec-arg.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/exec-bad-ptr.output",
+      "sha256": "05e492c796a89e32ca33cb2df86e3e2a1b77418e50a9135a194d9edc65aedd0e"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/exec-bad-ptr.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/exec-bound-2.output",
+      "sha256": "e14e317b2bbe139145377e1e0412594d47ad6bc8eb7b9bd3e39570717570be5d"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/exec-bound-2.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/exec-bound-3.output",
+      "sha256": "d77c1b07c895855da2ab40f63b7e1b15323a20cfea27762c9f679d3224719bc7"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/exec-bound-3.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/exec-bound.output",
+      "sha256": "3d417561147c5539311fbffab0897460fc31c5e8c783a42d82fb7b4fc184ec53"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/exec-bound.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/exec-missing.output",
+      "sha256": "600749acd8252d71f40dc6a6b8ac95bd1a8f534e817ba1c6479561bdbf121d9f"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/exec-missing.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/exec-multiple.output",
+      "sha256": "d21b034487504e81fb4b37a0d8fd8fe9e37641adcf99e98f31d028395e89e12a"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/exec-multiple.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/exec-once.output",
+      "sha256": "27b5847cdce45d5dc27f91310ce11633391e206596070635ea1143e3ff1a33fc"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/exec-once.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/exit.output",
+      "sha256": "b478892c7942cd265d7cf770cb6070afe704905ddeb8dff3310d11fe0c3729c7"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/exit.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/fork-bad.output",
+      "sha256": "df9c1bda6b34435ce6e9400d98902565f2c4650b32d595549d4a75308e9c8fdb"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/fork-bad.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/fork-fd.output",
+      "sha256": "9a078813bc574b69fa2974922446b5c7b5c8ba3f5910655e1d417f2e57b29591"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/fork-fd.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/fork-file.output",
+      "sha256": "ef903bce17835cfef2d6623c0ace47e15d568a7526b8af277f4001875f9627b2"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/fork-file.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/fork-keep.output",
+      "sha256": "ff88c8c99dc69fa6c0eb676fc0736fbf150b98395518c3bcd13d16b20f2853d9"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/fork-keep.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/fork-nested.output",
+      "sha256": "134c25fdd905465acb491e18d92af80412e557e0339427861383c464c2c12bd3"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/fork-nested.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/fork-offset.output",
+      "sha256": "afc1625a566fcf4cb75e5eeb73207d80890a32e8a55770c9f5181ae50f99023d"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/fork-offset.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/fork-simple.output",
+      "sha256": "c2e87f3a4fa300f1218abc6b92d1711e1387e66560b7602f370d4068ee302a13"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/fork-simple.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/fork-tree.output",
+      "sha256": "265237d77471a573bdb56a43698e3389824812d3f470ec90eb1004505a155cd3"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/fork-tree.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/halt.output",
+      "sha256": "e733588d5fd767c382cbba7639119c225d65c8fb2d9aaa03ab5b3c5de97e1bd8"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/halt.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/iloveos.output",
+      "sha256": "6ff018de9a452145e4310a00bb47260fe4937f87cb45686ed6ad99506f19591c"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/iloveos.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/multi-child-fd.output",
+      "sha256": "39b40f3640a97cf5244a2ebee6bc91de0aa4ec66001643de537d3d6fa1f3063f"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/multi-child-fd.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/multi-recurse.output",
+      "sha256": "ed831140e1517940fb6a7283d581df56d9ab2f01487b5c5adbd7eb6b03e4f972"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/multi-recurse.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/no-vm/multi-oom.output",
+      "sha256": "0649be51ac56d457d3c6099aec2a8271c032caf45aff9e1e61879177f169eba1"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/no-vm/multi-oom.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/open-bad-ptr.output",
+      "sha256": "d8d676eb3027d8da91feb0851f6f239270d36776b7aa4930ddf8de0cd35ce003"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/open-bad-ptr.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/open-boundary.output",
+      "sha256": "f93d17314b2e1d2dc00dda788f1c6e15df938d5bdb7265eaa98c193702894f10"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/open-boundary.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/open-empty.output",
+      "sha256": "ee3b113bbbea0f33eb24c551bbdc32438e712877994b1fffefb54a357ef2e6ae"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/open-empty.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/open-missing.output",
+      "sha256": "62d7c15ca6e8a3bf89ea855b8462086182c42fcd14c5b8210ea75396f07d3b80"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/open-missing.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/open-normal.output",
+      "sha256": "f7602524f5886973d60151a014e9e312bd81f68d1e537fb1c4e0fd6a789b5dba"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/open-normal.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/open-null.output",
+      "sha256": "f613095b9e5f7342873ca81846f957a5cab684752d176015f0eafdc124b9e4a9"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/open-null.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/open-twice.output",
+      "sha256": "42c9db3da9c79745ee12625ef2e3717d55d5cb90f2dc1d029a0ca82486a8d04b"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/open-twice.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/practice.output",
+      "sha256": "fb7f9334a34f5c5835a26ee54b6a5ad2f4519c436146deaa86417a1e5948215b"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/practice.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/read-bad-fd.output",
+      "sha256": "442417bed45abf3c424a3908ee4c50e95b200a3f1ec84d5e6e57320350106236"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/read-bad-fd.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/read-bad-ptr.output",
+      "sha256": "885fa8fb02e5ee7acd48adc880215490e398969bf769aa5ba67dbf814ed5a6ee"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/read-bad-ptr.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/read-boundary.output",
+      "sha256": "027511ec08aa8f657a4e2f74b30bf24e59acc12d35c81b8b39d770c35619ab00"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/read-boundary.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/read-normal.output",
+      "sha256": "ed0550f94ebfff5bf62cf16041883b735eecfaff8f3dc2df06a61e81592890cd"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/read-normal.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/read-stdout.output",
+      "sha256": "2e684d0388e54b3f68cbc3ca57233f8c3b19daf8432c2acd085e3b719ab95e60"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/read-stdout.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/read-zero.output",
+      "sha256": "b8fde6d457daaf1f339a6a67e8dd8fac4f816ccccbb56ca7f146d391db1868ad"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/read-zero.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/ro-target.output",
+      "sha256": "89ba5c66b72704642bbc95386fc9c7bfc09be4fd64032d169701498e1f94c8f4"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/ro-target.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/rox-child.output",
+      "sha256": "83ded19baec910cdbdc403dbf80a8bbb926f117930f682da54ab3bbe6b675c68"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/rox-child.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/rox-multichild.output",
+      "sha256": "f425f7245b2e045856e3852739a1d9553b8e81557f2838a0494d8c61ba26c912"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/rox-multichild.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/rox-simple.output",
+      "sha256": "cfb451948db5d47b55778cd5ca719f1adb0d7d408373e1f7e89187a3e23763db"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/rox-simple.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/sc-bad-arg.output",
+      "sha256": "12bca2b10417410f0d8b74bad3a3677c8a18c4c278b7ac456d11a6c04111b310"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/sc-bad-arg.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/sc-bad-sp.output",
+      "sha256": "498ae88ef0dfb95fe8d56eecbaefb47f6cd161a11d53af3f1a10a4b7c8d229d0"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/sc-bad-sp.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/sc-boundary-2.output",
+      "sha256": "b3ae82d2c70c9e65cba072f5b0e04638eab0102d67208155416faad3d8487a7e"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/sc-boundary-2.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/sc-boundary-3.output",
+      "sha256": "cdca5c149f885e1f8252cd2889b2d6f297decbdb426e4378e57e8fdd414dd101"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/sc-boundary-3.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/sc-boundary.output",
+      "sha256": "6b745516f8c703b9a0064a7365c32228352f2f623398b91ea4b28454f2e32e18"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/sc-boundary.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/stack-align-0.output",
+      "sha256": "8aee1c08ba636caea76777d0175dd9c905f2c331dcae0bc04c6a331bcba1be5e"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/stack-align-0.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/stack-align-1.output",
+      "sha256": "76dbe0ff6405c8b4c3491b51fd37893299b9b43b47c0e4215c9d65bc1c3e95f8"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/stack-align-1.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/stack-align-2.output",
+      "sha256": "b09833c89bd04cc89308af6ffad80c718afead45d69e9a262f9e7eb7cb36046f"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/stack-align-2.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/stack-align-3.output",
+      "sha256": "7593801109a72f9af95fecf4c4e17529c51348d3de9d39d90c7f0c48b0bda4de"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/stack-align-3.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/stack-align-4.output",
+      "sha256": "f1c1a016cccb340ee0951b0b8b9307ffb5af74c957637827410c1cca3ed109b3"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/stack-align-4.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/wait-bad-pid.output",
+      "sha256": "59d1606ef94d383e0e631b4a4412381e9bb4b3bb834b151e29b6962462dc428d"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/wait-bad-pid.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/wait-killed.output",
+      "sha256": "05461ae1afd8797df5e4eccc6bcb0423b6805cacdea8ea4a700d53e7495b31d4"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/wait-killed.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/wait-simple.output",
+      "sha256": "08ced59dcafeb43b36c72f924e1b00313ea724e1fb239f007bc359aadd056b04"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/wait-simple.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/wait-twice.output",
+      "sha256": "086d4725d040641143398d7656b3750a545ab97901a2c37065017c8b153d4889"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/wait-twice.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/write-bad-fd.output",
+      "sha256": "549e03bef654b4dd8ce7cce4352c04a84b3d1ba129e2031c89b6238985575bac"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/write-bad-fd.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/write-bad-ptr.output",
+      "sha256": "ebf839699a8d54f7c8a776512138137008a465a8bf8e7f9ccd639f475572cac1"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/write-bad-ptr.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/write-boundary.output",
+      "sha256": "dcca76c64ac5c14e1157c0bd33fa7eeee099bd2d6e6f757edaa4793276aeb94a"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/write-boundary.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/write-normal.output",
+      "sha256": "cacefc72937265bb777290ed5ae3d6eb32fdfe3a94964b8dd599137b9e892cab"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/write-normal.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/write-stdin.output",
+      "sha256": "c564498000200e7da6d4b121d369b8a4b2d2994f6bd73a34c08c2b7307e023e9"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/write-stdin.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/write-zero.output",
+      "sha256": "0b855b0fcff5c5e2a67662e14c64ded95c722e0585b2978683267ff66e8a34fc"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-cache-evidence/filesys-cache-userprog-regression/src/userprog/build/tests/userprog/write-zero.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    }
+  ]
+}
