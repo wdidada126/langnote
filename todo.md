@@ -1,3 +1,8 @@
+## 2026-11-16 CS162 Project3 索引增长与回滚
+
+- edidada/proj-filesys最终bb2afbbd44c2b1d6fa8cfa2a205585be748d8e39，run43884125565三任务completed/success与远端HEAD一致。123直接/128一级/二级索引、8MiB上限、跨EOF零填/最后发布长度、逆序分配日志及无分配discard、创建目录插入失败回收、inumber/位图计数锁实现。10原extended+2缓存/2新增增长及97回归共111正常源码PASS；隔离第261次日志分配模拟NULL后回滚/192KiB重试通过，共112项。2MiB耗尽回收3940/3940；精确8MiB用16MiB额外夹具并检查索引边界/全回收；缓存19/0miss和128设备写保持。
+- 证据/SHA256及辅助脚本假阳性修复记录归档CS162-filesys-indexed-*；正常代码没有文件名触发故障行为。当前仍有全局FS锁，目录/cwd/去锁及27个extended重启persistence未做，非完整Project3。下一步目录/路径/cwd及同步审计后去全局锁和完整原/新增/重启套件；全课程未完成。本地不编译运行、无新增Python源文件、Ruby/Java跳过。
+
 ## 2026-11-16 CS162 Project3 回写缓存阶段
 
 - edidada/proj-filesys最终044642865ae3ff1d6c5b325ef4d863ff49d321c2，run43881527625两个任务completed/success与远端HEAD一致。64扇区clock/pin/旧新身份预约/逐项锁/write-back、关闭flush/reset先落盘、inode数据/元数据接入缓存并删除bounce/整sector副本；原设备计数64位原子快照。cache-warm cold19/warm0，cache-merge预分配64KiB逐字节写实际设备128次，2新增用户测试+95原/2报告共99项PASS，原文/SHA256归档CS162-filesys-cache-*。

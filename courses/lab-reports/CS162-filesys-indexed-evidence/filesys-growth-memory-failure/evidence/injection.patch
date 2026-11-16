@@ -1,0 +1,51 @@
+diff --git a/src/filesys/filesys.c b/src/filesys/filesys.c
+index 9e5d945..74df53a 100644
+--- a/src/filesys/filesys.c
++++ b/src/filesys/filesys.c
+@@ -57,7 +57,8 @@ bool filesys_create(const char* name, off_t initial_size) {
+       free_map_release(inode_sector, 1);
+   }
+   dir_close(dir);
+-
++  extern int inode_fault_countdown;
++  if (success && !strcmp(name, "memory")) inode_fault_countdown = 260;
+   return success;
+ }
+ 
+diff --git a/src/filesys/inode.c b/src/filesys/inode.c
+index 58075cb..4d46f6c 100644
+--- a/src/filesys/inode.c
++++ b/src/filesys/inode.c
+@@ -1,6 +1,7 @@
+ #include "filesys/inode.h"
+ #include <list.h>
+ #include <debug.h>
++#include <stdio.h>
+ #include <round.h>
+ #include <stddef.h>
+ #include <string.h>
+@@ -35,6 +36,7 @@ struct allocation {
+   block_sector_t sector, parent;
+   size_t offset;
+ };
++int inode_fault_countdown = -1;
+ static struct list open_inodes;
+ static struct lock open_lock;
+ static struct condition opened;
+@@ -51,7 +53,15 @@ static block_sector_t get_pointer(block_sector_t parent, size_t offset, struct l
+   block_sector_t child = pointer_at(parent, offset);
+   if (child != 0 || transaction == NULL)
+     return child;
+-  struct allocation* record = malloc(sizeof *record);
++  struct allocation* record;
++  if (inode_fault_countdown == 0) {
++    inode_fault_countdown = -1;
++    printf("INJECTED allocation failure after 260 allocations\n");
++    record = NULL;
++  } else {
++    if (inode_fault_countdown > 0) --inode_fault_countdown;
++    record = malloc(sizeof *record);
++  }
+   if (record == NULL)
+     return 0;
+   if (!free_map_allocate(1, &child)) {
