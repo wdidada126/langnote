@@ -1,3 +1,7 @@
+## 2026-11-16 CS162 Project3 范围/起点
+
+- 官方要求基于Project1而非Project2：独立工作树cs162-proj-filesys / edidada/proj-filesys从c6e7e8e9af4b4877d32b7a4c028856f7e9ae4335建立；Project2保留。缓存64/write-back/加载驱逐并发、8MiB索引增长/失败回滚、目录/cwd/5接口、去全局锁/独立sector IO以及至少两缓存用户测试+重启持久化范围已审计，见CS162-filesys-scope-audit.md。当前未实现或运行，不称Project3通过；下一步缓存及索引inode。
+
 ## 2026-11-16 CS162 Project2 公开交付终审
 
 - edidada/proj-threads最终19ffa8ee545c773c2765abd951179d4e9378a83e，run43865557131六任务completed/success与远端HEAD一致；205次正向执行/20轮生命周期重跑通过，23任务C/H按原配置clang-format18.1.8独立dry-run/Werror通过。概念题单点sema_up改按base的隔离变体由原priority-donate-sema检查器判FAIL，实际M先完成/缺失L downed，与正式PASS对照，失败为预期不混入正向计数。
