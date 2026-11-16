@@ -1,0 +1,1228 @@
+{
+  "course": "CS162",
+  "lab": "threads-user-sync",
+  "repository": "edidada/cs162-pintos",
+  "branch": "edidada/proj-threads",
+  "commit": "45de7ced74ddbebae9dfcac83b4a93d51a173d82",
+  "run_url": "https://github.com/edidada/cs162-pintos/actions/runs/43862542179",
+  "conclusion": "success",
+  "kernel_regression": 26,
+  "original_sync_tests": 8,
+  "new_sync_tests": 1,
+  "sync_policies": [
+    "fifo",
+    "prio"
+  ],
+  "sync_executions": 18,
+  "userprog_regression": 95,
+  "total_executions": 139,
+  "stored_result_files": 148,
+  "duplicate_priority_sync_results": 9,
+  "local_compilation": false,
+  "artifacts": [
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/evidence/build.txt",
+      "sha256": "51f5e3a91e39d5a333eacad631d5f606e81ef66d4d1867dff2d9652ecb21390b"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/evidence/commit.txt",
+      "sha256": "3f30750a1dc348fe5650b5acdc3a7b105b97c9ac6c17050d3e2e0016f7f69ea0"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/evidence/user-sync-fifo/lock-acq-fail.output",
+      "sha256": "7c1a50e3bd015c3ec665761c99711e123a933b33da5296152651048c1299bf9d"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/evidence/user-sync-fifo/lock-acq-fail.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/evidence/user-sync-fifo/lock-dbl-acq.output",
+      "sha256": "c42e7a5210a47abde258cb81c1071e12f2315f0cf355f18dfbba1367f2411469"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/evidence/user-sync-fifo/lock-dbl-acq.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/evidence/user-sync-fifo/lock-dbl-rel.output",
+      "sha256": "ad75c13414a6b8e576073ea6b27a38aa603b54090ee4e17ea7574daf2bc8820c"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/evidence/user-sync-fifo/lock-dbl-rel.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/evidence/user-sync-fifo/lock-init-fail.output",
+      "sha256": "ff27a394280b2e3f9aa2aed2ef1ec1a90498f8a4a98945d9b6cd7959019fa492"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/evidence/user-sync-fifo/lock-init-fail.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/evidence/user-sync-fifo/lock-simple.output",
+      "sha256": "88920c10e426fb25fe885892516427332619e3a58ba95c6a49cd34a470d31ffe"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/evidence/user-sync-fifo/lock-simple.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/evidence/user-sync-fifo/sema-init-fail.output",
+      "sha256": "45211be698651c2f46e55e1e73237def82e634df34746a5f22d96433fe252ca3"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/evidence/user-sync-fifo/sema-init-fail.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/evidence/user-sync-fifo/sema-simple.output",
+      "sha256": "1598974ccbd84122c8329461d3476132d60fa0569e09c0a44caafc3c152c5497"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/evidence/user-sync-fifo/sema-simple.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/evidence/user-sync-fifo/sema-up-fail.output",
+      "sha256": "142cbd4cbe6a34ef688836de4ad3003c3ecaec28ff19a43a4793dde4f105fd80"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/evidence/user-sync-fifo/sema-up-fail.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/evidence/user-sync-fifo/sync-bound.output",
+      "sha256": "dca84df19214a021e51729f1e7e50e6832dcfb508a9f12bd2ef7e739a3c7d8ea"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/evidence/user-sync-fifo/sync-bound.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/evidence/user-sync-prio/lock-acq-fail.output",
+      "sha256": "50d45727cc5f749f6d75deb3677dde22bf917222edfd3a584b8d91b5b473bfd7"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/evidence/user-sync-prio/lock-acq-fail.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/evidence/user-sync-prio/lock-dbl-acq.output",
+      "sha256": "c2cc753009c486dfc68ea1b504087f36366b67f9089bdfa52582cf8edb0debda"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/evidence/user-sync-prio/lock-dbl-acq.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/evidence/user-sync-prio/lock-dbl-rel.output",
+      "sha256": "15b59476bc77535665977acf9c4b70f9c8fae98f76223d6c308f3dd473868a80"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/evidence/user-sync-prio/lock-dbl-rel.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/evidence/user-sync-prio/lock-init-fail.output",
+      "sha256": "6e2cfc69cefb4c4773d74fd05a08637d043289dd42fa55eae2dfb4d378c61486"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/evidence/user-sync-prio/lock-init-fail.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/evidence/user-sync-prio/lock-simple.output",
+      "sha256": "fa6f7d0aa9d636766976d70f542bd9d412a29f42a070ed065ad1e224c8d0c834"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/evidence/user-sync-prio/lock-simple.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/evidence/user-sync-prio/sema-init-fail.output",
+      "sha256": "d0b67505b6b034ffcc94bf19cb5350944673229dc2b6f0171b0e73e0481ecfd6"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/evidence/user-sync-prio/sema-init-fail.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/evidence/user-sync-prio/sema-simple.output",
+      "sha256": "5b78898b9b64cdd08764309a85215aa8cf29ee2eb55f4fd6519f9d1e57f16385"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/evidence/user-sync-prio/sema-simple.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/evidence/user-sync-prio/sema-up-fail.output",
+      "sha256": "c63ad1eccaf61fc900eae0cac8710f19b9054830cabf32bf8052260827967ca2"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/evidence/user-sync-prio/sema-up-fail.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/evidence/user-sync-prio/sync-bound.output",
+      "sha256": "997913337d4361a905dd7eb6f81f17045a70b8285139ee94bf7d39dcee1d9d58"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/evidence/user-sync-prio/sync-bound.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/alarm-block.output",
+      "sha256": "35a850125c47ed8dea21e02bd8657b42ceee9d9873516dcd1a2c51ed257d8f4b"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/alarm-block.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/alarm-multiple.output",
+      "sha256": "a2aeed9a787ff9f6a67301131735dfaa2f2ca096467bcd57535750047f1d258b"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/alarm-multiple.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/alarm-negative.output",
+      "sha256": "212848778b682fac197f2c4eba123bbae905a690f8a90c1d9e470e8838c6b34f"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/alarm-negative.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/alarm-priority.output",
+      "sha256": "00d00868f55d4285b96d30219e6fa3fab47845be794cc9e74cd006f1613f9106"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/alarm-priority.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/alarm-simultaneous.output",
+      "sha256": "8d3d146b02a60b729b6eb64c334521cd9a0acf7a52aba64ad9a85f4668c71039"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/alarm-simultaneous.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/alarm-single.output",
+      "sha256": "2ea011bf4824c36fcfb775e8e655e43fd82b03eacc4e5257ef34803c8ac118f5"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/alarm-single.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/alarm-zero.output",
+      "sha256": "069a30c180d97abc427e873e7143c3eb84bc9c91134915e8c770f8253f5ae0d0"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/alarm-zero.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/mt-matmul-16.output",
+      "sha256": "7530013e363076ad9c48c4ea3ca96157c38775fde263d88ec236d9b5f0ff55dc"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/mt-matmul-16.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/mt-matmul-2.output",
+      "sha256": "d68e0568c6618f7c2b57a16bde65a40b0d1d4fa8a76160c990627d30737eaa8f"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/mt-matmul-2.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/mt-matmul-4.output",
+      "sha256": "5f8f5503497527e3c8900eb5ae4ddbfe0506331c030e0fd3bf5f7d892c886752"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/mt-matmul-4.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/prio-transfer.output",
+      "sha256": "e6311bc557997a006a201b6e6c1936fd32e8bd515967f8559c8964fcad61b540"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/prio-transfer.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-change.output",
+      "sha256": "7a0cb718e980821f333ab3c5138b80fcb74c4e154a7138fa01f0e03959db39b3"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-change.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-condvar.output",
+      "sha256": "95a0523518d4bc276676a0cd53006dc8e05bb118e534f99559636bf909b42129"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-condvar.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-donate-chain.output",
+      "sha256": "54f8b5a79a2458fdfe374754496c738686566ea62387a15fb0f39df6c0fcc5f3"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-donate-chain.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-donate-lower.output",
+      "sha256": "4f4232a7beea1f7e4e36b89c47b25a0873bddb2ffd84be8ecf2e93e636f9239c"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-donate-lower.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-donate-multiple.output",
+      "sha256": "75f5d3d2ae4d4466f700126f4de016dc32a33279605a58431e2a7e4837ff7326"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-donate-multiple.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-donate-multiple2.output",
+      "sha256": "d4a49d8a09b30386bcb47ef692fed013691adc6a970d740c0f6869ea24393f54"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-donate-multiple2.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-donate-nest.output",
+      "sha256": "260805de78e4791394bbe3bdacd4822ff3fab79742ed6659c74a29c60398fdeb"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-donate-nest.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-donate-one.output",
+      "sha256": "3c5d124963b026bd5b0e97037dce9f8e57cad69a234aa076375ddcfd0d124fea"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-donate-one.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-donate-sema.output",
+      "sha256": "6ce6caae5cacbe0a9fe3fd3a2e6a8c8662a184d5cb3564ecf7ddaee3f3715a8a"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-donate-sema.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-fifo.output",
+      "sha256": "13396288a9df30b01a9c2a2ee6de005e2697f38a9c33c086542106f613fc299d"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-fifo.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-preempt.output",
+      "sha256": "fa8dfdd551a6b99709015cadf1d9a8807d66b972bfb3770d7b5dc064c71e2b0d"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-preempt.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-sema.output",
+      "sha256": "c64d9a1a85997f632701a50a87aba002c2bc14e8fbc965278049eebe01dcf85e"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-sema.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-starve-sema.output",
+      "sha256": "e66ff3420456d1a806d34699a09d2d6a5c8452b5e789096952c8c65a7c93f5ba"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-starve-sema.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-starve.output",
+      "sha256": "a5c1a9f0a0fe5a89bb8397de0505de91c8eb44b260471627965d8dc434aca5f2"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-starve.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/st-matmul.output",
+      "sha256": "5c49df9ddd24c506115dc942a50dbd0a600d63ba5bb66f6d5a21e21ffcd3c1ff"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/threads/st-matmul.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/userprog/multithreading/lock-acq-fail.output",
+      "sha256": "50d45727cc5f749f6d75deb3677dde22bf917222edfd3a584b8d91b5b473bfd7"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/userprog/multithreading/lock-acq-fail.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/userprog/multithreading/lock-dbl-acq.output",
+      "sha256": "c2cc753009c486dfc68ea1b504087f36366b67f9089bdfa52582cf8edb0debda"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/userprog/multithreading/lock-dbl-acq.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/userprog/multithreading/lock-dbl-rel.output",
+      "sha256": "15b59476bc77535665977acf9c4b70f9c8fae98f76223d6c308f3dd473868a80"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/userprog/multithreading/lock-dbl-rel.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/userprog/multithreading/lock-init-fail.output",
+      "sha256": "6e2cfc69cefb4c4773d74fd05a08637d043289dd42fa55eae2dfb4d378c61486"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/userprog/multithreading/lock-init-fail.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/userprog/multithreading/lock-simple.output",
+      "sha256": "fa6f7d0aa9d636766976d70f542bd9d412a29f42a070ed065ad1e224c8d0c834"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/userprog/multithreading/lock-simple.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/userprog/multithreading/sema-init-fail.output",
+      "sha256": "d0b67505b6b034ffcc94bf19cb5350944673229dc2b6f0171b0e73e0481ecfd6"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/userprog/multithreading/sema-init-fail.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/userprog/multithreading/sema-simple.output",
+      "sha256": "5b78898b9b64cdd08764309a85215aa8cf29ee2eb55f4fd6519f9d1e57f16385"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/userprog/multithreading/sema-simple.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/userprog/multithreading/sema-up-fail.output",
+      "sha256": "c63ad1eccaf61fc900eae0cac8710f19b9054830cabf32bf8052260827967ca2"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/userprog/multithreading/sema-up-fail.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/userprog/multithreading/sync-bound.output",
+      "sha256": "997913337d4361a905dd7eb6f81f17045a70b8285139ee94bf7d39dcee1d9d58"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-priority-evidence/src/threads/build/tests/userprog/multithreading/sync-bound.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/evidence/build.txt",
+      "sha256": "69011511224708df9dc52a13fa503cf528dda79cdaad06a65f3328aa9dde986a"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/evidence/commit.txt",
+      "sha256": "3f30750a1dc348fe5650b5acdc3a7b105b97c9ac6c17050d3e2e0016f7f69ea0"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/evidence/full-suite.txt",
+      "sha256": "f31ad49b13231f5b6d7f6dd19736f998f2c8d8376f50cf1cc21a356ffe2dd269"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/lg-create.output",
+      "sha256": "8ab1d347b9e8323a90f6a4c3dd47974da81ec66e19347b1b2493e4c4502128b5"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/lg-create.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/lg-full.output",
+      "sha256": "3f7cbd73cbdb842eebb50359f2578f2d6e7fb246f28273389bb5ad257a70c31c"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/lg-full.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/lg-random.output",
+      "sha256": "b68bc8f011ef432ae60b4a5f091ce482878479d5c2a54023746c8448cb5a123c"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/lg-random.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/lg-seq-block.output",
+      "sha256": "c65046853391f13b927a8c81ee49402b9d4e61be854cbf6e94ed8c6f81ad5942"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/lg-seq-block.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/lg-seq-random.output",
+      "sha256": "40b411001a3dd5d497d700a473d678076b1a6b3c81f2549af5f6441518a7faea"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/lg-seq-random.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/sm-create.output",
+      "sha256": "ff8e77d930ae2b89b8dc4fbff18d1afecd9a9e25de31511499fb6799a7544643"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/sm-create.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/sm-full.output",
+      "sha256": "82eca777d5a837593a3c7cc4fd6a5e386a46733449fc1f658328d1de418ece77"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/sm-full.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/sm-random.output",
+      "sha256": "a58a825c531df356b76f06bca2b7910f1c121c6f4825e20514eb012a9f373077"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/sm-random.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/sm-seq-block.output",
+      "sha256": "e11fda1594e400a015ce956e06de3988462145d01c7a0682ea1c05cbe11f6d06"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/sm-seq-block.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/sm-seq-random.output",
+      "sha256": "78c87a26f26155c2fb270fefde0b7fe4c0ce58b6aed38d3a6b8fb76070b7f01c"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/sm-seq-random.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/syn-read.output",
+      "sha256": "865ab1d919d7cadd235feededa8d899944a4ca1a9ed8a38a04aea64fd12228f8"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/syn-read.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/syn-remove.output",
+      "sha256": "60c2696fb0a6a0082a3ea660eb4bbfeeb1b330ffbe1744ce94a6ce268f5d64cc"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/syn-remove.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/syn-write.output",
+      "sha256": "6dcc1c408c66077be926b0b6d361b4dc611cda6fb0d22978a0849331f18c8461"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/syn-write.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/args-dbl-space.output",
+      "sha256": "6f2340b2ff2f16e18c27c805c034f74602de67e23b22acc785893ef27a0ab0f0"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/args-dbl-space.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/args-many.output",
+      "sha256": "6153a235625b8080e0c8d439287f8fd5a11229848273e966b1d341b6ae923cff"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/args-many.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/args-multiple.output",
+      "sha256": "b79a8e4c78662d129ab41a74455e22193ecd459f9391847ed97ce8761c11fe7b"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/args-multiple.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/args-none.output",
+      "sha256": "4a7e24b302b82b9035ac458c92d35fc07071d64aa15ce78274426dec3160ef61"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/args-none.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/args-single.output",
+      "sha256": "dca2f10fa75b52760540d87d9a450b69943cdfb15e2f91587f49a515013d8d3f"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/args-single.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/bad-jump.output",
+      "sha256": "6d719ac9525bbc1f59066d11b2f61df4a0abeedf581066face954b6003931816"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/bad-jump.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/bad-jump2.output",
+      "sha256": "159ed36b63abe3416de5b3b52768ef9424160202f7d311021ebfc31cf5bd2cfb"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/bad-jump2.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/bad-read.output",
+      "sha256": "b830891986be66ff73ab2a23cf47b310add6d9a434b0ad618e30a107d3aac39d"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/bad-read.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/bad-read2.output",
+      "sha256": "9b7a70586918c19b5e66e89be86c73a690ced9c99494fbdc426acfd42b3475a8"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/bad-read2.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/bad-write.output",
+      "sha256": "e35a086faf84ae0531273f64671655836b782c93e5d59028490011bbe57018c1"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/bad-write.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/bad-write2.output",
+      "sha256": "ac2d5cde40fe6e1d77e8a78bbcc7bd23f5139359a5249de7ce7bbe251c67a3b8"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/bad-write2.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/close-bad-fd.output",
+      "sha256": "31cab501d311a3912dd18df62544d78c2f060df877af450c89e6ccb3b3121773"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/close-bad-fd.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/close-normal.output",
+      "sha256": "63a118b03e459ff7fd1b96d00d32fc8628359f8d96ee58b715c67d9bfd54399b"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/close-normal.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/close-stdin.output",
+      "sha256": "8b5b7e0820bcfb9e5ad8eb681a13c3bd11614e15bd607184aeece3eaf67da32e"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/close-stdin.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/close-stdout.output",
+      "sha256": "7723144fc50ba37ca36edc558d3531ef87846edb531f3639f3c7b6fff3eb1b45"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/close-stdout.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/close-twice.output",
+      "sha256": "51d45ba11b555321e2d6b9a594f07750d4f267ccd9ce39ba02ad1d04c50450a4"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/close-twice.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/create-bad-ptr.output",
+      "sha256": "12f22a19c596e6669c97a4994bcd8451f225ac6f0ed44a77eb49b0e1c9eedfc5"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/create-bad-ptr.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/create-bound.output",
+      "sha256": "aebbad821e7410970c235f8790054379505d5a1484659333682b336763f99b1d"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/create-bound.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/create-empty.output",
+      "sha256": "2c634b05c04afe3243c51e966a1639fcec90409d7f52b2601f91489bdfffc0cb"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/create-empty.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/create-exists.output",
+      "sha256": "ffdfa5146f292bd95f7daae42cb1e64f2a161773650369d5cca376900bae4dcd"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/create-exists.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/create-long.output",
+      "sha256": "c4ef833853de585c78efaf1ddf079a48d8eb83131eb00de32a6813b08740f389"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/create-long.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/create-normal.output",
+      "sha256": "46f80a3ae87cc02f712c11cc5a9258aa3457abc4d56b469f5c2ec19191873a0a"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/create-normal.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/create-null.output",
+      "sha256": "a2ba0b2b4a4404445f9dbda363f2be460d1d794c1413507cd624ab21dd1c0f18"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/create-null.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/do-nothing.output",
+      "sha256": "68ac7f9009443e94a737359a288fdfd1a974176dfcae2f2c8ebd19ce9b72cd47"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/do-nothing.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/exec-arg.output",
+      "sha256": "eb150dac998ff7d4589a65e1dca919277c5f6a96ce79697dac0a6f3ee47fa888"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/exec-arg.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/exec-bad-ptr.output",
+      "sha256": "f54c10a601ae1fc860d48d26b1eea89cd8f3a97ba303ebf10c52e37ab59f3d89"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/exec-bad-ptr.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/exec-bound-2.output",
+      "sha256": "347be2e3a9864511c30db020b069a77e24cb4385d3f8cd8a38be14fd14d3d45e"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/exec-bound-2.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/exec-bound-3.output",
+      "sha256": "0ca0bd90dd60a86765321b244533769cddfa05f1193d50efdaf53adeb292fccf"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/exec-bound-3.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/exec-bound.output",
+      "sha256": "459a295675d045330c3cfd15282f224ee64bd8eda9da58f0e83cac0b762a7016"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/exec-bound.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/exec-missing.output",
+      "sha256": "23a25d67ad08251b752c3008ebce4b6fd06ebbe6491f6fefe2743d5d96d9dbb0"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/exec-missing.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/exec-multiple.output",
+      "sha256": "ee81f13252964ad70e76f799bc460043024438b54f4b5a7f142e37e87cb6b634"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/exec-multiple.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/exec-once.output",
+      "sha256": "363c19ce97700045fb19f08f155bfa12cb607d558e326c0b51613c76af42390f"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/exec-once.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/exit.output",
+      "sha256": "fa1d3592f0e00fc30449ef9d75e1a01b62ad579bb0a737c9803e926840f63fca"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/exit.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/fork-bad.output",
+      "sha256": "9143dc7a521a68a3c46de01c6a3d6ae8b97bc4471e1cd5f10888f0ad24a9d03c"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/fork-bad.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/fork-fd.output",
+      "sha256": "5da6ad693159f20f937572f7f2ffe8e80fc4b8f6614a70903b5e955b21bb28d5"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/fork-fd.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/fork-file.output",
+      "sha256": "202a1d4c425920f631cbe2151599b4be88fcd8f696f14531d0deaeefcdb040be"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/fork-file.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/fork-nested.output",
+      "sha256": "29b34fa94be2e8653242ca01c2c658adc5accef74f0f8f0d9290385646172b2f"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/fork-nested.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/fork-offset.output",
+      "sha256": "b341ec27a28584cb2a8261e538031065af6fa162ba898bf693fe100808e69355"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/fork-offset.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/fork-simple.output",
+      "sha256": "b630cbd1af603508c1b37ebd8494b070789c35b45db65e241fb2663a0acfdb41"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/fork-simple.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/fork-tree.output",
+      "sha256": "5b25a8f1ceb787c8dbcb0facf0f057639847dba0c3ff696e95b2b0826e1296b7"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/fork-tree.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/halt.output",
+      "sha256": "2759a048005de06414f75592ff6883c8f3506a9fa5a9c3746723bfee902fdc6c"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/halt.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/iloveos.output",
+      "sha256": "adf6c96114dd931b5b408d39d6dcc862e84c26968623a61b50bf9fd3103ddb46"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/iloveos.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/multi-child-fd.output",
+      "sha256": "4678868b969f7e9d446086aaebd03abbb4fcfe66a583eff8098f415beefb48f2"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/multi-child-fd.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/multi-recurse.output",
+      "sha256": "3589ea582aa076744bee66118275f4c55ae09c8aaf30be614288be7cf1c7418f"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/multi-recurse.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/no-vm/multi-oom.output",
+      "sha256": "207dfb6f67336605a142206e9dcad13d0e63d93de466fc800d9568b0af8ed64f"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/no-vm/multi-oom.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/open-bad-ptr.output",
+      "sha256": "b3b3aced3655cb0222ae9870b1ad3074d74a20b8d75020bf693183dff18d92b7"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/open-bad-ptr.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/open-boundary.output",
+      "sha256": "e5d05491d2cfc10ab399df45ab9c1d68de8b284c8ad814b5090ffc237c2d175d"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/open-boundary.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/open-empty.output",
+      "sha256": "bad3acb947cf6da923bdc804e5e5a7ba70d68617c42b1983cb13971ffa69e6fa"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/open-empty.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/open-missing.output",
+      "sha256": "812da580ad086d3bae68831e3a4b7e2f28b1411ee43e15f3ad685e7c3a395fb0"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/open-missing.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/open-normal.output",
+      "sha256": "c42e5d4e0183384d5fbcef90166c24ddcf27e8fa96329636011b0fc9e0c6a91b"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/open-normal.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/open-null.output",
+      "sha256": "cd7e820a19849f57c3beae8ded3355f0d04d130774b4963773321f4d7464e14b"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/open-null.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/open-twice.output",
+      "sha256": "19b43fae699c34e6dd9b9166eb214ce64de4d0b79a91a1f951c22a8044647461"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/open-twice.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/practice.output",
+      "sha256": "8d3cfacd58ea3b241561ce381ac662648abcea296153135234b83e1e748b7a2b"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/practice.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/read-bad-fd.output",
+      "sha256": "f7129e352184a47be03704cda66581921edf1d4d4966a9235e25cb54231354f1"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/read-bad-fd.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/read-bad-ptr.output",
+      "sha256": "517a5116b170ca754cd120425d916f9c28abe200203b76d683f9afb13ed1a58c"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/read-bad-ptr.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/read-boundary.output",
+      "sha256": "989bc1b0c5e4768752cb365e640c3f9c7899b0c4c6f8c6d168199f5ac37f612b"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/read-boundary.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/read-normal.output",
+      "sha256": "810eb1421d8c77b74b5c9a32e9e4733737af9815c3e11097096ed42ea55847db"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/read-normal.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/read-stdout.output",
+      "sha256": "e40bcc18abcafa185a6d31ae63121fc9e5b563f6fdbb589f536f653ea2794747"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/read-stdout.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/read-zero.output",
+      "sha256": "fe06a1d66a5a26c1289f0dcad6d94ff7b2ba6540590e1ef38db03a1f0bb00031"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/read-zero.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/rox-child.output",
+      "sha256": "156b1ca1940746f2a4aa1ab72bbe9c61584422600e94ddffac260a0a5eae02d8"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/rox-child.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/rox-multichild.output",
+      "sha256": "7e66875dfd6912161b46668317971594d770f8806dd847c7fbd377216731815c"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/rox-multichild.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/rox-simple.output",
+      "sha256": "c3ed7f1e82d2ed1b912b3c8f97a13bdf450c9a02dd9e0070e8a2b791fde8e327"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/rox-simple.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/sc-bad-arg.output",
+      "sha256": "c54e485a38d2422ad315a6658877cc742dc267897f0ef3e823161778862c0fee"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/sc-bad-arg.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/sc-bad-sp.output",
+      "sha256": "02ce84ce0486fc175a7c4777c2e1078270ab2c6478df754cb9849b925670c49c"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/sc-bad-sp.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/sc-boundary-2.output",
+      "sha256": "b8e462f09d6d9047e613ee27daa4e8bd5040e4614db48f8ed27036892cce308a"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/sc-boundary-2.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/sc-boundary-3.output",
+      "sha256": "e8330be17cff4b7662ecf30af52e3b4e9183f5ab4e7d51264ef85b317259a0dd"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/sc-boundary-3.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/sc-boundary.output",
+      "sha256": "f1945bb29ea51fdb9ebe9a96e0a609bd7d8fd8cf6f33e4fa8a863086b54fe001"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/sc-boundary.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/stack-align-0.output",
+      "sha256": "c3b977082ecbc440823441ff4248569d3cd3508e5ee3354682da2887c4d92c9e"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/stack-align-0.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/stack-align-1.output",
+      "sha256": "147fad3716be1f4854a094f05a3620f11cd40165e18fd666709a3edde0165f26"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/stack-align-1.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/stack-align-2.output",
+      "sha256": "d34908bf88f142095d6bb7f65ce197df9b638265df71c0bbaee7a43e078184a8"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/stack-align-2.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/stack-align-3.output",
+      "sha256": "f5eda6f2d3497bd50dd9e8f9a017d079d2b4a36cae9488f613708b31199fe622"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/stack-align-3.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/stack-align-4.output",
+      "sha256": "20d7606773e22b131fbca265d212b7a06e3dacc722981c74b5fdc9aaa63347ed"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/stack-align-4.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/wait-bad-pid.output",
+      "sha256": "d76eb821834d621fac87d561f4e4c1f20340e03bd2c62bc97e1d5ee99e6e9a57"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/wait-bad-pid.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/wait-killed.output",
+      "sha256": "4d616bfa18cc022e92deb1615a716630648324a9f0ebf7d884ea5c5180cb203c"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/wait-killed.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/wait-simple.output",
+      "sha256": "dbee9a35c949f356ea07c8d310f2229f75f87da76d58f7dd14b96132952a4009"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/wait-simple.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/wait-twice.output",
+      "sha256": "65653388fa2a52483d685058463bc3814145dc1c58e3076861328736caa5d209"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/wait-twice.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/write-bad-fd.output",
+      "sha256": "e1ea3bd0f75c4751e462d3f8072cbcf6e8a001a095c47bd6509bbd2119e040cf"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/write-bad-fd.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/write-bad-ptr.output",
+      "sha256": "b569145c12f8ba768afb42b3e004cb9b563f842d3f29f3db52b5a9275c6df6d0"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/write-bad-ptr.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/write-boundary.output",
+      "sha256": "04fb456724949a3105a1bbc892cb3584572bc3e63d6d5cb0fc1bb17379f01573"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/write-boundary.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/write-normal.output",
+      "sha256": "78eb704ed3c5067ce598565aea2e56ea22907471997f6e62cce09745b47bd46f"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/write-normal.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/write-stdin.output",
+      "sha256": "44ff878f137df27b927972d9d6c84e9942f70ef475be3ef0699f52d3a3332021"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/write-stdin.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/write-zero.output",
+      "sha256": "89bb8f873d218608c2220ac2e13157ec488376e2a794d5e58be1cadbaeffd42b"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-user-sync-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/write-zero.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    }
+  ]
+}

@@ -1,3 +1,8 @@
+## 2026-11-16 CS162 Project2 用户同步阶段
+
+- edidada/proj-threads最终45de7ced74ddbebae9dfcac83b4a93d51a173d82，run43862542179 completed/success与远端HEAD一致。进程私有地址/类型登记、每类256上限、锁/sema系统调用及get_tid实现；持锁退出先移除TCB链接。8原+sync-bound新增分别FIFO/PRIO共18次通过，26内核+95原回归通过，共139次；148 result含9份副本未重复计数，证据/哈希归档CS162-threads-user-sync-*。
+- 下一步共享PCB线程状态/独立可复用用户栈、pthread create/join/exit及进程协同终止，再31原用户线程套件和完整Project2交付。当前同步竞争/多线程释放未验证，非完整Project2；全课程未完成。本地不编译运行、无新增Python源文件、Ruby/Java跳过，并行笔记保持。
+
 ## 2026-11-16 CS162 Project2 严格优先级阶段
 
 - edidada/proj-threads最终0dc0488362b0d32131c8434e7d5174db9821d51c，run43861122524 completed/success与远端HEAD一致。动态有效优先级选择/立即抢占/同级FIFO轮转，锁多源递归捐赠/撤回/新holder继承、sema/CV优先唤醒实现；24原内核+alarm-block/prio-transfer两新增共26项通过，Project1原95项回归通过。原始证据/SHA256及设计分析归档CS162-threads-priority-*。
