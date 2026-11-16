@@ -1,3 +1,8 @@
+## 2026-11-16 CS162 Project2 严格优先级阶段
+
+- edidada/proj-threads最终0dc0488362b0d32131c8434e7d5174db9821d51c，run43861122524 completed/success与远端HEAD一致。动态有效优先级选择/立即抢占/同级FIFO轮转，锁多源递归捐赠/撤回/新holder继承、sema/CV优先唤醒实现；24原内核+alarm-block/prio-transfer两新增共26项通过，Project1原95项回归通过。原始证据/SHA256及设计分析归档CS162-threads-priority-*。
+- 下一步用户多线程：共享PCB/独立栈、pthread create/join/exit、用户锁/信号量/get_tid及进程协同终止，再完整套件与交付文档。当前非完整Project2，全课程未完成。本地不编译运行、无新增Python源文件、Ruby/Java跳过，并行笔记保持。
+
 ## 2026-11-16 CS162 Project2 闹钟阶段
 
 - 独立edidada/proj-threads基于Project1，最终bbb6a0d0f3fb98cff585581ccdc654f0cb3de816，run43860434948 completed/success与远端HEAD一致；阻塞有序截止队列、非正数立即返回、截止加法饱和。5原alarm+新增alarm-block共6项远端QEMU PASS，原文与SHA256归档CS162-threads-alarm-*。
