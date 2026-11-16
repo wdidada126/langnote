@@ -1,3 +1,8 @@
+## 2026-11-16 CS162 Project2 pthread生命周期
+
+- edidada/proj-threads最终ba962763def78396f51eefc9a673dce6a260f5f6，run43864341433四任务completed/success与远端HEAD一致。共享PCB/可复用独立栈、pthread create/join/exit、主线程join通知后等待、进程exit取消及唯一清理者/稳定父引用实现。31原+sync-bound分别FIFO/PRIO共64次通过，126线程两轮复用/文件退出清理/OOM/PCB并发包含在原套件；26内核+18同步+95原/2报告共205次通过及20轮生命周期顺序通过。
+- 首轮join-exit-2真实超时：主线程和exit_owner竞争计数信号量通知；改state_lock下条件变量广播后原测试通过，未放宽检查器/超时。失败与最终证据/SHA256归档CS162-threads-pthread-*；214最终result含9副本不重复计数。下一步Project2设计/概念题/报告与格式/源码边界终审，再Project3；官方私有/事前评审等无证据，全课程未完成。本地不编译运行、无新增Python源文件、Ruby/Java跳过，并行笔记保持。
+
 ## 2026-11-16 CS162 Project2 用户同步阶段
 
 - edidada/proj-threads最终45de7ced74ddbebae9dfcac83b4a93d51a173d82，run43862542179 completed/success与远端HEAD一致。进程私有地址/类型登记、每类256上限、锁/sema系统调用及get_tid实现；持锁退出先移除TCB链接。8原+sync-bound新增分别FIFO/PRIO共18次通过，26内核+95原回归通过，共139次；148 result含9份副本未重复计数，证据/哈希归档CS162-threads-user-sync-*。

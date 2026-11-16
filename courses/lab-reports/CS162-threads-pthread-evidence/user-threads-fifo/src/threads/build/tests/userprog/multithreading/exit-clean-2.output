@@ -1,0 +1,50 @@
+Copying tests/userprog/multithreading/exit-clean-2 to scratch partition...
+Copying ../../tests/userprog/sample.txt to scratch partition...
+qemu-system-i386 -device isa-debug-exit -hda /tmp/jQZI9hdv6S.dsk -m 4 -net none -nographic -monitor null
+c[?7l[2J[0mSeaBIOS (version 1.16.3-debian-1.16.3-2)
+Booting from Hard Disk...
+PPiiLLoo  hhddaa1
+1
+LLooaaddiinngg.....................................
+Kernel command line: -q -sched=fifo -f extract run 'exit-clean-2 root exception 2'
+Pintos booting with 3,968 kB RAM...
+367 pages available in kernel pool.
+367 pages available in user pool.
+Calibrating timer...  209,305,600 loops/s.
+ide0: unexpected interrupt
+hda: 5,040 sectors (2 MB), model "QM00001", serial "QEMU HARDDISK"
+hda1: 310 sectors (155 kB), Pintos OS kernel (20)
+hda2: 4,096 sectors (2 MB), Pintos file system (21)
+hda3: 142 sectors (71 kB), Pintos scratch (22)
+ide1: unexpected interrupt
+filesys: using hda2
+scratch: using hda3
+Formatting file system...done.
+Boot complete.
+Extracting ustar archive from scratch device into file system...
+Putting 'exit-clean-2' into the file system...
+Putting 'sample.txt' into the file system...
+Erasing ustar archive...
+Executing 'exit-clean-2 root exception 2':
+(exit-clean) Root process starting
+(exit-clean) Spawning child threads
+Page fault at 0: not present error reading page in user context.
+exit-clean-2: dying due to interrupt 0x0e (#PF Page-Fault Exception).
+Interrupt 0x0e (#PF Page-Fault Exception) at eip=0x804829d
+ cr2=00000000 error=00000004
+ eax=00000000 ebx=00000000 ecx=000000ef edx=00000063
+ esi=00000000 edi=00000000 esp=bffffee0 ebp=bfffff98
+ cs=001b ds=0023 es=0023 ss=0023
+exit-clean-2: exit(-1)
+(exit-clean) Root process continuing
+(exit-clean) Success!
+exit-clean-2: exit(0)
+Execution of 'exit-clean-2 root exception 2' complete.
+Timer: 66 ticks
+Thread: 35 idle ticks, 22 kernel ticks, 9 user ticks
+hda2 (filesys): 934 reads, 290 writes
+hda3 (scratch): 141 reads, 2 writes
+Console: 1548 characters output
+Keyboard: 0 keys pressed
+Exception: 1 page faults
+Powering off...

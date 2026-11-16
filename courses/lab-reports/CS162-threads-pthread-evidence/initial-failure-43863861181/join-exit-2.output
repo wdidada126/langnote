@@ -1,0 +1,31 @@
+Copying tests/userprog/multithreading/join-exit-2 to scratch partition...
+qemu-system-i386 -device isa-debug-exit -hda /tmp/FDOTqSZIoJ.dsk -m 4 -net none -nographic -monitor null
+c[?7l[2J[0mSeaBIOS (version 1.16.3-debian-1.16.3-2)
+Booting from Hard Disk...
+PPiiLLoo  hhddaa1
+1
+LLooaaddiinngg.....................................
+Kernel command line: -q -sched=fifo -f extract run join-exit-2
+Pintos booting with 3,968 kB RAM...
+367 pages available in kernel pool.
+367 pages available in user pool.
+Calibrating timer...  206,233,600 loops/s.
+ide0: unexpected interrupt
+hda: 5,040 sectors (2 MB), model "QM00001", serial "QEMU HARDDISK"
+hda1: 310 sectors (155 kB), Pintos OS kernel (20)
+hda2: 4,096 sectors (2 MB), Pintos file system (21)
+hda3: 143 sectors (71 kB), Pintos scratch (22)
+ide1: unexpected interrupt
+filesys: using hda2
+scratch: using hda3
+Formatting file system...done.
+Boot complete.
+Extracting ustar archive from scratch device into file system...
+Putting 'join-exit-2' into the file system...
+Erasing ustar archive...
+Executing 'join-exit-2':
+(join-exit-2) begin
+(join-exit-2) Main starting
+(join-exit-2) Thread starting
+
+TIMEOUT after 61 seconds of wall-clock time - load average: 0.37, 0.28, 0.11

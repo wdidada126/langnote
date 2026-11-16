@@ -1,0 +1,1814 @@
+{
+  "course": "CS162",
+  "lab": "threads-pthread",
+  "repository": "edidada/cs162-pintos",
+  "branch": "edidada/proj-threads",
+  "commit": "ba962763def78396f51eefc9a673dce6a260f5f6",
+  "run_url": "https://github.com/edidada/cs162-pintos/actions/runs/43864341433",
+  "conclusion": "success",
+  "original_user_thread_tests": 31,
+  "additional_sync_test": 1,
+  "user_thread_policies": [
+    "fifo",
+    "prio"
+  ],
+  "user_thread_executions": 64,
+  "kernel_regression": 26,
+  "additional_sync_executions": 18,
+  "original_userprog_regression": 95,
+  "report_regression": 2,
+  "total_executions": 205,
+  "stored_final_results": 214,
+  "duplicate_sync_results": 9,
+  "lifecycle_stress": {
+    "rounds": 20,
+    "parent_before_orphan_leaf_asserted": true
+  },
+  "initial_failure": {
+    "run_url": "https://github.com/edidada/cs162-pintos/actions/runs/43863861181",
+    "commit": "4b09d20471ff324f72128ec1de23c8baaad76195",
+    "test": "join-exit-2",
+    "policy": "fifo",
+    "result": "FAIL timeout 61 seconds",
+    "fixed_by": "condition broadcast under state lock"
+  },
+  "local_compilation": false,
+  "artifacts": [
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/initial-failure-43863861181/build.txt",
+      "sha256": "1c4f14102ded94eba6226d93199ea29ff29f36f2871231e56f0aab18b8aae611"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/initial-failure-43863861181/commit.txt",
+      "sha256": "c029900b556ef8d755ecae22ea1948ebba1fc4eed374f1dfe3e00eb572679c7f"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/initial-failure-43863861181/join-exit-2.output",
+      "sha256": "3c3d5aec8f84f301ab72f673ad9a7bdf2d6ca8ad506f56955932afa63572ee06"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/initial-failure-43863861181/join-exit-2.result",
+      "sha256": "78031ae9ddd4eab43fd4b5ba502ca52360e74c88e22ae22ecf070751c1e89cf8"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/evidence/build.txt",
+      "sha256": "1c4f14102ded94eba6226d93199ea29ff29f36f2871231e56f0aab18b8aae611"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/evidence/commit.txt",
+      "sha256": "655294464766ac1e6e9de85714c382a3a0bfced6acb7c1caf932f9e2732146d5"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/evidence/user-sync-fifo/lock-acq-fail.output",
+      "sha256": "ec8988c56c5c7404f5d3239e7292eb35f1d360da0fbd70174361bac43b94a296"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/evidence/user-sync-fifo/lock-acq-fail.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/evidence/user-sync-fifo/lock-dbl-acq.output",
+      "sha256": "9e73ce2bc90efecab9f188f48767827b1039cb5d12801002f7601924f3468b06"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/evidence/user-sync-fifo/lock-dbl-acq.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/evidence/user-sync-fifo/lock-dbl-rel.output",
+      "sha256": "dabfd05eba30b93749e026c4648f179d848ce77d5c0d45aea9fd72b0b5d75314"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/evidence/user-sync-fifo/lock-dbl-rel.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/evidence/user-sync-fifo/lock-init-fail.output",
+      "sha256": "c9d6014db03f6f727c42e37b101b6e7bbba6dbd892727034563cda7e63083e91"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/evidence/user-sync-fifo/lock-init-fail.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/evidence/user-sync-fifo/lock-simple.output",
+      "sha256": "3df5326323d307ed642e7f13ec44c75e463a45a886c5793320f950dca4005985"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/evidence/user-sync-fifo/lock-simple.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/evidence/user-sync-fifo/sema-init-fail.output",
+      "sha256": "795c9e642443cea4d6524ab8374495ae8bfe21bb428d2301c32d111d62d6c270"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/evidence/user-sync-fifo/sema-init-fail.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/evidence/user-sync-fifo/sema-simple.output",
+      "sha256": "4ce84cb17a2377a3d690da4e57f3960d116e572d57da196c00b024cefd598cef"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/evidence/user-sync-fifo/sema-simple.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/evidence/user-sync-fifo/sema-up-fail.output",
+      "sha256": "39d9b5331ab7bcf20a37051436e781ae7d73b0f4ae3446a13d9155accd7df99d"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/evidence/user-sync-fifo/sema-up-fail.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/evidence/user-sync-fifo/sync-bound.output",
+      "sha256": "dba843659f2c2afb9b263e4c81b8027db4309977090036be439163a75a5c2b58"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/evidence/user-sync-fifo/sync-bound.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/evidence/user-sync-prio/lock-acq-fail.output",
+      "sha256": "901bca1e639b040d334b130eb2e38a02e06db768a587ecf8d7aaa69470d1ea42"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/evidence/user-sync-prio/lock-acq-fail.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/evidence/user-sync-prio/lock-dbl-acq.output",
+      "sha256": "ac477c93c9f27f861ec7c7d7196957924a858b15c341febe94fc704555d2b3cf"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/evidence/user-sync-prio/lock-dbl-acq.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/evidence/user-sync-prio/lock-dbl-rel.output",
+      "sha256": "630eb193c456da1df022689c08f7d17259356e0eb6f550ea4e6c0be28e4cd55b"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/evidence/user-sync-prio/lock-dbl-rel.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/evidence/user-sync-prio/lock-init-fail.output",
+      "sha256": "0981e45dea1ac503b8977457897ab43503eb901fda94b252d25462826ca01c4c"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/evidence/user-sync-prio/lock-init-fail.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/evidence/user-sync-prio/lock-simple.output",
+      "sha256": "6041c11fb51b0251fecbc651bc0c3924de7e38db8daccd5b2b22c8e9cd68a7b9"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/evidence/user-sync-prio/lock-simple.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/evidence/user-sync-prio/sema-init-fail.output",
+      "sha256": "1c2e3c58a61c64b6cae11907fa404af93cc389aa98bd0c1714c208b750dbe4ef"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/evidence/user-sync-prio/sema-init-fail.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/evidence/user-sync-prio/sema-simple.output",
+      "sha256": "29d03d49b9712dd2a4f42d98710d6f1203c32f256f6bbe30d07c83d15f415d22"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/evidence/user-sync-prio/sema-simple.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/evidence/user-sync-prio/sema-up-fail.output",
+      "sha256": "dd722a4edca32650084a400f3a74270c98d90fd07b47654a22933b950c41218c"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/evidence/user-sync-prio/sema-up-fail.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/evidence/user-sync-prio/sync-bound.output",
+      "sha256": "57293f932956f34754527d04d63f4bf1646ea36cf78e197a7b9923a3f5496c34"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/evidence/user-sync-prio/sync-bound.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/alarm-block.output",
+      "sha256": "85efc42056c22c4e8ff11eb6a909950fe7155263f6af2672517d266511af5950"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/alarm-block.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/alarm-multiple.output",
+      "sha256": "47803c21ccd4e11d42e85994f3b0ea7582ac8cd29367dd7e0e08de92e57b5551"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/alarm-multiple.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/alarm-negative.output",
+      "sha256": "0a4bf18ea742a57e586ec6a0bedb3a51ff255ae76b86b247fdac942c9e2014da"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/alarm-negative.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/alarm-priority.output",
+      "sha256": "1c672fb3405834fc84711ee837f93dbdb1585ce706c6256d1d4bb3aaec7bd5b8"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/alarm-priority.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/alarm-simultaneous.output",
+      "sha256": "b5c5f57b1c4f5153c41488c83bceefab1f812521d1a53a2a25e3bbb7c788088d"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/alarm-simultaneous.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/alarm-single.output",
+      "sha256": "a4bfb083f16404dbf9f851b417f9f3b97651ea5626a9d00b9a437191b4753245"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/alarm-single.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/alarm-zero.output",
+      "sha256": "ac257d2b54afa178102c1d47da2172ed0e802e25e9ef784e4557aea3a8e3e70b"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/alarm-zero.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/mt-matmul-16.output",
+      "sha256": "d6426e50785a0e605cd608da30a43b74b3d69cc17b1c06dcd24e7321699d8367"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/mt-matmul-16.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/mt-matmul-2.output",
+      "sha256": "4dc1110fdfd3e8441319909b733ddc35b0969534305533f00ac4390dce5babcb"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/mt-matmul-2.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/mt-matmul-4.output",
+      "sha256": "9a99689a6e2d49a1bf9478b661768c41cb6047fe5a159236bbfbd220eb38d2b4"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/mt-matmul-4.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/prio-transfer.output",
+      "sha256": "130bd004096f12c783f318ab3eed8ac6a863e2f5d62dace59e09e9100a6fa9fb"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/prio-transfer.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-change.output",
+      "sha256": "caffdc94d360937061809f0c3a8c8ac70abb92d7f86213e05cb6bba99ce55763"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-change.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-condvar.output",
+      "sha256": "5346fa0d194ea2d3ee5b66a3151f803634302c80130d77c35bfaee3c64b17302"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-condvar.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-donate-chain.output",
+      "sha256": "1e3b0674c93cb29988651037a252eef1c364aa1717d04fd9fa631a8d738e72c1"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-donate-chain.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-donate-lower.output",
+      "sha256": "3e07528be1662b7ead31ed4ec3bb0e5b9d374a5a4bba9ea2944c4b58ac493736"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-donate-lower.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-donate-multiple.output",
+      "sha256": "8d4e01803051cac9ae65bdddd97e6740cad2ccb6a86eb02aaf1a4658ce6c52f3"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-donate-multiple.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-donate-multiple2.output",
+      "sha256": "69b51bcccadb5a01d9e6557df57d3da57f77d4e0b04262f37bf70ac737246778"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-donate-multiple2.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-donate-nest.output",
+      "sha256": "d1527191947189b90fed438ef71396cea465120cdd87ee90130cf6d286d7c09e"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-donate-nest.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-donate-one.output",
+      "sha256": "ffa22f563a3032bf0e375e254f59e02beedf0311f08bd69a9411c78efd408cd8"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-donate-one.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-donate-sema.output",
+      "sha256": "bd68cf41762b7c18922e52df051761b9856d5148b0a93bd4720a882654c86d59"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-donate-sema.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-fifo.output",
+      "sha256": "08fae343c9e4ac4b913784fa419b7e5c128a6d6da4623ed68e33729054120e09"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-fifo.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-preempt.output",
+      "sha256": "391921e0fb6c4a7a98376f131d6635c18a134e841bc8618802882d024c3bf9eb"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-preempt.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-sema.output",
+      "sha256": "17b90afcb3630764b095d0c2c8af7b7310c84701d1142b10f04511391c7731db"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-sema.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-starve-sema.output",
+      "sha256": "e1a85a658c2b65132329a56eb99bef9ddcce50e6274d5dd5e7b7d29aa07945c5"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-starve-sema.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-starve.output",
+      "sha256": "c0486ecee2479a8d1919287a97cc766aeaa7bbd057aa470153ba46ed7bc1c97b"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/priority-starve.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/st-matmul.output",
+      "sha256": "bc79e0563d8aa18e8943224d2eec6b55f08d232293c388bb8d500dc6cd26023e"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/threads/st-matmul.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/userprog/multithreading/lock-acq-fail.output",
+      "sha256": "901bca1e639b040d334b130eb2e38a02e06db768a587ecf8d7aaa69470d1ea42"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/userprog/multithreading/lock-acq-fail.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/userprog/multithreading/lock-dbl-acq.output",
+      "sha256": "ac477c93c9f27f861ec7c7d7196957924a858b15c341febe94fc704555d2b3cf"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/userprog/multithreading/lock-dbl-acq.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/userprog/multithreading/lock-dbl-rel.output",
+      "sha256": "630eb193c456da1df022689c08f7d17259356e0eb6f550ea4e6c0be28e4cd55b"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/userprog/multithreading/lock-dbl-rel.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/userprog/multithreading/lock-init-fail.output",
+      "sha256": "0981e45dea1ac503b8977457897ab43503eb901fda94b252d25462826ca01c4c"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/userprog/multithreading/lock-init-fail.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/userprog/multithreading/lock-simple.output",
+      "sha256": "6041c11fb51b0251fecbc651bc0c3924de7e38db8daccd5b2b22c8e9cd68a7b9"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/userprog/multithreading/lock-simple.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/userprog/multithreading/sema-init-fail.output",
+      "sha256": "1c2e3c58a61c64b6cae11907fa404af93cc389aa98bd0c1714c208b750dbe4ef"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/userprog/multithreading/sema-init-fail.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/userprog/multithreading/sema-simple.output",
+      "sha256": "29d03d49b9712dd2a4f42d98710d6f1203c32f256f6bbe30d07c83d15f415d22"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/userprog/multithreading/sema-simple.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/userprog/multithreading/sema-up-fail.output",
+      "sha256": "dd722a4edca32650084a400f3a74270c98d90fd07b47654a22933b950c41218c"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/userprog/multithreading/sema-up-fail.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/userprog/multithreading/sync-bound.output",
+      "sha256": "57293f932956f34754527d04d63f4bf1646ea36cf78e197a7b9923a3f5496c34"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-priority-evidence/src/threads/build/tests/userprog/multithreading/sync-bound.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/evidence/build.txt",
+      "sha256": "1277e7213780da4a78f0daea9c5c3acf796f1de6f0eb1eb3ef739fd896cf6cda"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/evidence/commit.txt",
+      "sha256": "655294464766ac1e6e9de85714c382a3a0bfced6acb7c1caf932f9e2732146d5"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/evidence/full-suite.txt",
+      "sha256": "f31ad49b13231f5b6d7f6dd19736f998f2c8d8376f50cf1cc21a356ffe2dd269"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/evidence/lifecycle.txt",
+      "sha256": "c295c6af531f53b42414519c80182c103db30e90f3b458a7e46b09c6e8d922d2"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/lg-create.output",
+      "sha256": "97b17a2978441212be887aa6bfad4f4135afa5d25afa880a718d1fa0008ee873"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/lg-create.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/lg-full.output",
+      "sha256": "9a85d8d7b10f1632cadc021ff60ae9bcad5d329eb2e7d0e434ad3a38e29b88cc"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/lg-full.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/lg-random.output",
+      "sha256": "b62b04a478e9355ecdf7c17ee378203a7713b981617a3f3811c8f634fa587f6f"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/lg-random.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/lg-seq-block.output",
+      "sha256": "47fb19b43d80aeb62bea16e04ed99840d4651e46e0475fc0d443def900a60fa0"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/lg-seq-block.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/lg-seq-random.output",
+      "sha256": "842822afabb90ef05500325772de8ca44cfd192aaab4849c5a46110431e9e62b"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/lg-seq-random.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/sm-create.output",
+      "sha256": "56eb57e77bad3557901100f72e43f9063ef9de36d544b2797e62ce3e367ba11f"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/sm-create.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/sm-full.output",
+      "sha256": "349000e944e22f9520949bbe544b187ffcff4eb043f8278113f9e1e334d3be71"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/sm-full.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/sm-random.output",
+      "sha256": "355c7835ae9870d3fc492f3979d179426cf95b074d1c9117ddaff29a2bbab5f2"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/sm-random.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/sm-seq-block.output",
+      "sha256": "36d24de407052d2760ae6b34988629d9fa13183107f4e28178a0b37f662ef896"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/sm-seq-block.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/sm-seq-random.output",
+      "sha256": "a0391a57458826e1be0a9ea3cb6d5a782fe67e8755da8a0d8a063ca6dacfea56"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/sm-seq-random.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/syn-read.output",
+      "sha256": "59bf4fd3c9317617a7508a08b8b18e14fdffe2db428fe3da015309c5569a3940"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/syn-read.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/syn-remove.output",
+      "sha256": "d3e48f30d72bc136f5cc423649be57293754d9e34c2f0972666fd54c00fd8caa"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/syn-remove.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/syn-write.output",
+      "sha256": "1ccff093e16483a26523217af88be5a49edf0a4b2cf1980ba35431ce6091b414"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/filesys/base/syn-write.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/args-dbl-space.output",
+      "sha256": "6563fe99041cc281696a9980398e88c44e235d6055560b9151370c323af6813e"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/args-dbl-space.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/args-many.output",
+      "sha256": "e45d11a445f2ce78dbb056f484652b84ed20bdb8bf06ed2dd10e2254e002a82f"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/args-many.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/args-multiple.output",
+      "sha256": "8b39c6487962a56a393d5cc60ff128ea93733d7cc20fd8c80059ea56632ea345"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/args-multiple.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/args-none.output",
+      "sha256": "41b416c6389f3db73a4d3cfdb94ac1fb81c8efce2f19c403007934147fa178e1"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/args-none.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/args-single.output",
+      "sha256": "97dca74a27ca9dfa95ecd1325be48b2fcb47fe776916199dcf71a7614fbf154e"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/args-single.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/bad-jump.output",
+      "sha256": "140deddae8a0aaade6eb92ddbf0195f5e990947b838fc7f5f25984f91138ebc8"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/bad-jump.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/bad-jump2.output",
+      "sha256": "8b1724273d89419b6dd6ead43ab94728e556c5887721fdb7a4ee1a22727a20e5"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/bad-jump2.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/bad-read.output",
+      "sha256": "c5f5355014566c71dfb8f6202a7783f584f567e22624d473eed5ac1b1a988a10"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/bad-read.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/bad-read2.output",
+      "sha256": "81a9bd2b3aec0bf167f509f08a26670e0171063e403b66fc3fe7a93393cdd493"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/bad-read2.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/bad-write.output",
+      "sha256": "5409045e14b1f648d93aa30b45bb3cf50ed96ff7a4f87f8ba896d60a202e9a59"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/bad-write.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/bad-write2.output",
+      "sha256": "1e8d355be3534d6aefc1145af5d8fbc913f06dc7f18147e1ee3305c5dbe4ac26"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/bad-write2.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/close-bad-fd.output",
+      "sha256": "c879d81000c7a6f72c4ae6c3b5bd9e9ccb1eb65037a310438863a69211bb8f06"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/close-bad-fd.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/close-normal.output",
+      "sha256": "b6dd6413182fb31f9bb06779e58ade87cbaf990033e5bbba2001ff8c2b939d6c"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/close-normal.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/close-stdin.output",
+      "sha256": "02296798bdbb7786dc4913a66358c45fa127e2c047d3401173fd60ce54a02c5f"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/close-stdin.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/close-stdout.output",
+      "sha256": "51cf771410186bb3579f4a7acd5ce090b4106e1fc4b2c3ee07e4732c61a9f22c"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/close-stdout.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/close-twice.output",
+      "sha256": "63dec4cf0a96cae7c04af962d5b62357ab68fd3bd22745156874defdcbb9f0a7"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/close-twice.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/create-bad-ptr.output",
+      "sha256": "d584e6cda9e3dfeb4a80f8dc95a6b848ea141d6938423de581d28c2c877b3992"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/create-bad-ptr.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/create-bound.output",
+      "sha256": "f288f839492c1f9292ba42f0480267efc7bc73abb8c87234e68dc593fa9a15ef"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/create-bound.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/create-empty.output",
+      "sha256": "b1390923f3036e392932aa2f0fcc88279d17ee826e2d3e4c4c19e3c6fdc8db0e"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/create-empty.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/create-exists.output",
+      "sha256": "d559c9384a94132bcf31f35d597f28711b1b8740e417ab7e2d0ce4f96a8a3d3e"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/create-exists.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/create-long.output",
+      "sha256": "df9eb66c898c3ff5b76b5b3e12209a6672aa6e359ebdc7e766bc1ad71fbbf56a"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/create-long.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/create-normal.output",
+      "sha256": "274e55505bb50955fb39101efac93bea6661ce34f66c121b1577610a38f2c756"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/create-normal.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/create-null.output",
+      "sha256": "a6ff67c994f95c46f84de7109d983e98e0d20616f369b3acd3679d8ed8e12b83"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/create-null.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/do-nothing.output",
+      "sha256": "773d472b38b703e2e315a3df66cdc13ed82eec62ae53372edab05fe50a970dd8"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/do-nothing.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/exec-arg.output",
+      "sha256": "61f6b193d54af545afe676072b49138f3531b3b022b99ef0aa59a8cb111f54d7"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/exec-arg.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/exec-bad-ptr.output",
+      "sha256": "8e20e949f05067a0d570ac9598b405a395549a99d2d18e6caaab8a9cc7093809"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/exec-bad-ptr.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/exec-bound-2.output",
+      "sha256": "4b38d547622e69d71343d94360a09e891e75aba3f84c4eeb801e8250b5c2f290"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/exec-bound-2.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/exec-bound-3.output",
+      "sha256": "94d61cb4b88bcecc5965b70525ce281bb02b6d789e256c723444afb341ba09b5"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/exec-bound-3.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/exec-bound.output",
+      "sha256": "adcb345de8339887d6d168e2eb3490f4a9a8a292eaf601a5aa5a49b37f7c163a"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/exec-bound.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/exec-missing.output",
+      "sha256": "71f747efbf972377c094017c3933d0da588d718c0687cc97fa0480b8187b76ab"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/exec-missing.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/exec-multiple.output",
+      "sha256": "1c62be5653f6553b694c69d24a45a05501f9e8d238e7dcb214c3b9556c57eccd"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/exec-multiple.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/exec-once.output",
+      "sha256": "1a3f344b3a34cae9a52fb2a6e87e22ffacf19a650aa285ae25941d75c2fa760d"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/exec-once.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/exit.output",
+      "sha256": "f860c7b956d70057eacf5d11977f55861f03aba9022957d66076c1b77c698c10"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/exit.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/fork-bad.output",
+      "sha256": "238578c5013908e535b08a29848dcad5bf6c25ffcafbc516d97691bf914ae5fa"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/fork-bad.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/fork-fd.output",
+      "sha256": "6fb50eaab87ee4b970e6b85cc20c154819d5debcc2abc0ff5a3d9648b11e6a08"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/fork-fd.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/fork-file.output",
+      "sha256": "a1d67b39b234f7843a41488660d429507c318e6d1adbd2f0844ea7d489fb7fc6"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/fork-file.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/fork-keep.output",
+      "sha256": "c86dfebe9314b66e960835b30dca379f411954d1aeccc8ed37faed309e520392"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/fork-keep.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/fork-nested.output",
+      "sha256": "78b4dd379d89fc0c079c7eaf62cecff0348f01713c6ed58f738ce6bdd4a85156"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/fork-nested.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/fork-offset.output",
+      "sha256": "db6d8e4c35353663cd8c5084a3db9c97391057338d596bb9bfb3f7df4d87640f"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/fork-offset.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/fork-simple.output",
+      "sha256": "dc4774e3029088894184d9621cc64afee98c8a9190c58e3837a4c098085ec9be"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/fork-simple.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/fork-tree.output",
+      "sha256": "0841e309475aea3eb76c380b493962aa05c553d6e366f8377c98fee8e2bece21"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/fork-tree.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/halt.output",
+      "sha256": "96d9d9b4675fdc898cb96ffea6880bd9ab75285046e03a3448f479b619ff3e7f"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/halt.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/iloveos.output",
+      "sha256": "efdc44cfe345cd8386beaf451721a11dc999c3ae88b211f811676b4078ed616f"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/iloveos.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/multi-child-fd.output",
+      "sha256": "5678c3f2d4dbc786ea011a16620a6e0aefd5c3078c99edd27554cf91f42f9603"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/multi-child-fd.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/multi-recurse.output",
+      "sha256": "9197d1d844bad198b72f3b6f2af44798af8f6ffd52bb4a33341c498b4253aea2"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/multi-recurse.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/no-vm/multi-oom.output",
+      "sha256": "3880f5df947ee4ad7bf1d275a0bbf51f85dfd04c8b58c41a00b369096c9e31f7"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/no-vm/multi-oom.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/open-bad-ptr.output",
+      "sha256": "12de863ed01830b8a6ae28a0de99968e4553214ac1cde16db6088df33d65965c"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/open-bad-ptr.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/open-boundary.output",
+      "sha256": "b541198dd0691e613af701302c10ebfbd7ac1d292d37daa99cab2b40b5454c88"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/open-boundary.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/open-empty.output",
+      "sha256": "2d5562e7f5383deef37700d2a2c04dbb4929c96c63e4f674a8ac6b9365bd06a6"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/open-empty.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/open-missing.output",
+      "sha256": "f5e8e734ae17d66b5bd7a68d74d103781f2591e9b8292ef27bfc2920fab4e044"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/open-missing.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/open-normal.output",
+      "sha256": "809d1f05b39dcfe5ce6d4c753af3324aa6913ab66aeb3aa1563a6b19e6e0c46e"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/open-normal.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/open-null.output",
+      "sha256": "48c1ae478d5cd8ab3d0e276fb2295f6d86952ce717fd97ba714b1d80a5badf2c"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/open-null.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/open-twice.output",
+      "sha256": "c6a5523b381702cf63e4aac161bacac20bd777baf65f41fdd03ee4fe5e84df78"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/open-twice.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/practice.output",
+      "sha256": "7899add22706478075668bd259b9282493c4cc394c8fb8176d267dac8a427e51"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/practice.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/read-bad-fd.output",
+      "sha256": "b05ea7ca2191340a85448c28aab6ef8e4e31254af5c7b7d7b8009b157bb60840"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/read-bad-fd.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/read-bad-ptr.output",
+      "sha256": "e16181cb09d0588cb5756a1050faff06a5ae14f12e087821bb99a88a732d5319"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/read-bad-ptr.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/read-boundary.output",
+      "sha256": "cb5207d821cc165236e6766e7d2defee59062cb157972058757e8657558b7d67"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/read-boundary.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/read-normal.output",
+      "sha256": "56796a9bf014f5fe985440093b5cabd031b15ad2a0ed2c433611044d74f6e47f"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/read-normal.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/read-stdout.output",
+      "sha256": "61fb12837323d065e306bae86146b9502645be82b3d816f173081fed07044c16"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/read-stdout.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/read-zero.output",
+      "sha256": "ed9a40483881f16cf8497bbf1a5f60ccc1d5efd1845caf9b587003c7407b2585"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/read-zero.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/ro-target.output",
+      "sha256": "223f57209dadb88a876f21c80cebe9a41d86c495ee3e48c5c521298c4d0672f4"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/ro-target.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/rox-child.output",
+      "sha256": "7a14ef49db57d5a9e1e24b780d145a8cae0d38f38504cc041b3590dd27c8a8a2"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/rox-child.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/rox-multichild.output",
+      "sha256": "b21ae2d6346e21de61ea4e08651a533e0e69e8b8c6d20ae78401b524971dc2bc"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/rox-multichild.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/rox-simple.output",
+      "sha256": "fc7aa7b99d7e22d4ba8043ecd463ce24ab218045fc5916899a14863f697efdec"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/rox-simple.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/sc-bad-arg.output",
+      "sha256": "2f87db5ec86bc5815d2f6255c2f7b67f36d316bb0fe7802d530b17d589dcea2b"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/sc-bad-arg.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/sc-bad-sp.output",
+      "sha256": "92f599a6aa81d6aa0783dbdd9ba18c69323db2712312adfb81957434483b7f81"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/sc-bad-sp.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/sc-boundary-2.output",
+      "sha256": "7971fe764ac3eb24ac242e8f88e75aeec2e5355e9c892567ab9cd95e77f56444"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/sc-boundary-2.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/sc-boundary-3.output",
+      "sha256": "a5c74507da6bd3bfc1d88dbe4589e129d1adeeac964a6e9d0525eeb1b667bac7"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/sc-boundary-3.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/sc-boundary.output",
+      "sha256": "7ef6843a20b4d79957fe2ed1943eaebc281b5a0553453adee4af849454202f45"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/sc-boundary.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/stack-align-0.output",
+      "sha256": "3889c8b075e58cfe2cd701585da71b5abca79e2e7e74de4ec7b3859e291658b3"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/stack-align-0.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/stack-align-1.output",
+      "sha256": "4849d5ab90d70f3393a2e3e7a8130ee6728a318fb2b50bc5e2b91a3f3615aade"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/stack-align-1.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/stack-align-2.output",
+      "sha256": "34ee3df267187e57238c6bf827cfb8ab49d495696eaab5dab8c344aef7a4676a"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/stack-align-2.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/stack-align-3.output",
+      "sha256": "9cf053fbb5923240ca98064a4bf46068640e8676900ce7aeae252f0f41395568"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/stack-align-3.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/stack-align-4.output",
+      "sha256": "e5ceffef73fd036953dfa3634552fb5f3c266b7577f10354244593f3c9269848"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/stack-align-4.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/wait-bad-pid.output",
+      "sha256": "70e014241d23a0672f6eef3582658f1f0fd8aad6b2babf64aaeb8c2919e4cd79"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/wait-bad-pid.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/wait-killed.output",
+      "sha256": "baff1a761d9fa5781388bdc0e8f9c12b16c055b45b9c70d2a5d91b7ed6c71b6a"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/wait-killed.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/wait-simple.output",
+      "sha256": "85dec124ce1461a6c6a1eec93534c1bfc1c2d4ad7720c86d2f0f7de4c6672401"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/wait-simple.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/wait-twice.output",
+      "sha256": "6b86d0b9719aaffcdb032822a937ba907d59d0a1e834c836006e974a7322990b"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/wait-twice.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/write-bad-fd.output",
+      "sha256": "ee094262b004a9edc10a054d4d851e1c52ad4044881e164e6ac1d48b70bdc732"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/write-bad-fd.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/write-bad-ptr.output",
+      "sha256": "801a626a97e321849caef8d0222743ec815ebf5969bf3fe9d02c45e80c87ccc9"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/write-bad-ptr.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/write-boundary.output",
+      "sha256": "941b23d897586c156fb7fa54e3688927a3c946217080f9a392134d78b2818fc8"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/write-boundary.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/write-normal.output",
+      "sha256": "6bcc9071d562abc98c0fec56089f4176bc78ae17b1895f193d4020023a3d7b03"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/write-normal.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/write-stdin.output",
+      "sha256": "78827cb5bb92d20126acf2ac54d5e8b6c98c4f4294b3ffd4ef8072af370742b2"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/write-stdin.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/write-zero.output",
+      "sha256": "9227f34d4cdce7da76256ed3f8eb1cbfd860648ab8d1f5dc9d41b41ecf4babce"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/threads-userprog-regression/src/userprog/build/tests/userprog/write-zero.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/evidence/build.txt",
+      "sha256": "1c4f14102ded94eba6226d93199ea29ff29f36f2871231e56f0aab18b8aae611"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/evidence/commit.txt",
+      "sha256": "655294464766ac1e6e9de85714c382a3a0bfced6acb7c1caf932f9e2732146d5"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/evidence/selected-tests.txt",
+      "sha256": "717a85903e4ee8134b4f95f44355bddcc6834cd46802c16956aad272e9e185ed"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/arr-search.output",
+      "sha256": "892fdb30fbad5dc6e9e860d57b5d601ff3c10de745279b96012fb8b7b7e28319"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/arr-search.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/create-many.output",
+      "sha256": "140a80eef4376c35bd681d6fead03b17118aee6de2183d6351194153879b3a53"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/create-many.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/create-reuse.output",
+      "sha256": "a68325b6b75292425e1f9a982bb5930c57e55be6539ebe05293b32a556326c3c"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/create-reuse.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/create-simple.output",
+      "sha256": "ad58ad29d7a09029535c42bcc1f09ac156476fbd41dea9a4481b396c72a3adb5"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/create-simple.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/exec-thread-1.output",
+      "sha256": "68d3dec2dcd7f482d478c305f16314b702264fc51391c6981d506dfefc32c559"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/exec-thread-1.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/exec-thread-n.output",
+      "sha256": "96bc207166fc2e27348bea6e904217f73dc69e096ba85176e66b239d80b0d1fb"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/exec-thread-n.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/exit-clean-1.output",
+      "sha256": "d8c783205054643e48acaf7bd8e33996fc2c64bf28e3c746fa7f65e40aa239c4"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/exit-clean-1.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/exit-clean-2.output",
+      "sha256": "034a627ea64a134a35a11a7c7df6146ff8227a4047e9215e92f780a677021182"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/exit-clean-2.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/exit-simple.output",
+      "sha256": "3686e3f59729ebd946f99f5442351f93548cf673fa53cfaee55eca21ceb2cfba"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/exit-simple.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/file-join.output",
+      "sha256": "cfb82194809bf5db70f1a5e89fa3d2a05baab3a38945db50929f971295f3e6c8"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/file-join.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/join-exit-1.output",
+      "sha256": "6fdcbbbadd0c1b15881764c999b523590cdc3c0b3ef1d87ddf99758bdfd73874"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/join-exit-1.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/join-exit-2.output",
+      "sha256": "9f98ea33f24bc008dabb712f72470cd165bd0bd7b37f7f77f78ef0f369590b67"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/join-exit-2.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/join-fail.output",
+      "sha256": "d296311de04c0511cf521315844d4cac4e84dc3814e5431225e36508c0236e1e"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/join-fail.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/join-recur.output",
+      "sha256": "620ae805354094d1ce628fe33c897465ccb5dfe1e06f385ad9e80b4374790dd1"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/join-recur.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/lock-acq-fail.output",
+      "sha256": "b4dd0355c0252b9c524e807697a020e75214b4cae23b76751835389213cbe7f5"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/lock-acq-fail.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/lock-data.output",
+      "sha256": "a07c246c258354b5596452c4c89c563b554284e0a3ebecba3dd395bbac65d86f"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/lock-data.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/lock-dbl-acq.output",
+      "sha256": "134624c89dad069fd0f3df1a1e6fde6b091d1fbc119f71ba9476e0ea091dc753"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/lock-dbl-acq.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/lock-dbl-rel.output",
+      "sha256": "9c3d2b5c7aa886ba5c0977ff9a01adeca00c49b294a2bce505c2c3c1a319a4a2"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/lock-dbl-rel.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/lock-init-fail.output",
+      "sha256": "16594b39913342319ad9ab68f586a9cb176525bc06f7c5d29eca100637f2430d"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/lock-init-fail.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/lock-ll.output",
+      "sha256": "40302dbd7629884a6add5e3633e22a6558af791981d72c1a3732cc56e25763d3"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/lock-ll.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/lock-simple.output",
+      "sha256": "674dd9f07554e469eeb9240d5406c02582a8570012ac80fa8fb1f6b9a7bef519"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/lock-simple.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/multi-oom-mt.output",
+      "sha256": "1c0d9aa345f65b2ab296de257478a729e019e48f2b2ec9712a6247a1ce9b0336"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/multi-oom-mt.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/pcb-syn.output",
+      "sha256": "b64f0bb00cfa15fd6a7df87338018f60e210951a550d6017d933e9905a4232f3"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/pcb-syn.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/reuse-stack.output",
+      "sha256": "ac6d04f1377ec203f6f833010655d402a2c46ba5adecc7182973b08b81d63e48"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/reuse-stack.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/sema-init-fail.output",
+      "sha256": "df5d72c68b9a1a29fbbe8680caa8d8c3df4be16fa9b888ccbcffc2e3fe3b024b"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/sema-init-fail.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/sema-simple.output",
+      "sha256": "2090f5a9cfe2c29e128df626209cfb935fe3fbe62d6ce2166bcb812b549457a4"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/sema-simple.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/sema-up-fail.output",
+      "sha256": "42c40de6f0e32180aeeada44a5b263588b5ef0c6fa1d48b149559ca04069a021"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/sema-up-fail.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/sema-wait-many.output",
+      "sha256": "8a42232d1ba13b466496d1e9f1d964699e34986dc4f57543fa5423e36db00158"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/sema-wait-many.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/sema-wait.output",
+      "sha256": "d75dd89438152a46cfca3c2cb2618459f72e7e62234b71cd0129c0dafb8a2b83"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/sema-wait.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/sync-bound.output",
+      "sha256": "75f228871df817568cf9c13c4eb335030b4f7ab4dce2575d17a5e566d7c3e4c7"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/sync-bound.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/synch-many.output",
+      "sha256": "8a1078727a9521b7f2898fc10b16c707e276ffa91f84c7cbe2921b49cf32db7c"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/synch-many.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/wait-fail.output",
+      "sha256": "c0a67dec1b707369ec50d1525eae1b41ace71877d2f31c1829f5bcc2f1cc5e86"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-fifo/src/threads/build/tests/userprog/multithreading/wait-fail.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/evidence/build.txt",
+      "sha256": "1c4f14102ded94eba6226d93199ea29ff29f36f2871231e56f0aab18b8aae611"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/evidence/commit.txt",
+      "sha256": "655294464766ac1e6e9de85714c382a3a0bfced6acb7c1caf932f9e2732146d5"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/evidence/selected-tests.txt",
+      "sha256": "717a85903e4ee8134b4f95f44355bddcc6834cd46802c16956aad272e9e185ed"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/arr-search.output",
+      "sha256": "41564adf23fc45dcee089787408749f6e5ce49529f49947bbc37996798fe01cc"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/arr-search.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/create-many.output",
+      "sha256": "b17b7de91e5f70c78ba1737ce257aa10646e4235b56233b4bc14315fa89cba30"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/create-many.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/create-reuse.output",
+      "sha256": "60d74446d8f603fe3fa2b6cd09c321b5029bd73c78ba9f4a62b63778b0466e84"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/create-reuse.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/create-simple.output",
+      "sha256": "817ed73a23949bcd6d121cb977b18b08b6e331341776ac85ffc432b8c3fb341b"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/create-simple.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/exec-thread-1.output",
+      "sha256": "147fcf716ce5f157ce2ffa8bf21a18376fb509f5d840e7bea117d4a5a7afde4c"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/exec-thread-1.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/exec-thread-n.output",
+      "sha256": "1a61a161031789dbca7b676950a0a17ad11b5006a84c4071b1bf96a711c5ef92"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/exec-thread-n.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/exit-clean-1.output",
+      "sha256": "3ed94ec926b6bef3394e0794296097a28114260908ccd9006f7ad5ec57509182"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/exit-clean-1.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/exit-clean-2.output",
+      "sha256": "9d6ebf11a11af392800a1be9d9c1fc0e9af98f1cc8afb90c07db93721d2d35f9"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/exit-clean-2.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/exit-simple.output",
+      "sha256": "c89a3719db7e17b59527af4318af640b42c13bdd3833afd78a17a199b8b53c11"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/exit-simple.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/file-join.output",
+      "sha256": "2ac870d1518ec172fae493560cc73cffbdbf05392971eb5a8cebd9f92ebbd8fd"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/file-join.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/join-exit-1.output",
+      "sha256": "681a1bf681706db50da6a524deb6dc2a9a85fe700d3edc9548276845ad636576"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/join-exit-1.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/join-exit-2.output",
+      "sha256": "48abd4fd350ba9ed08c401cbcd18686867368dbce416bbd3512d5640f5071fa4"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/join-exit-2.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/join-fail.output",
+      "sha256": "db3122848e5a1ce7b8bd14976fc09d842dfce79117feef2b84de445d045cbefc"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/join-fail.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/join-recur.output",
+      "sha256": "3c903110110e77aab2661650f4f4f46c870eb532c4ca38e3c7bdb50f474f9221"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/join-recur.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/lock-acq-fail.output",
+      "sha256": "b6ef903330f216e48b88e38c36a616ad6be65a3ab8473b7ea418fd78a7cb8e03"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/lock-acq-fail.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/lock-data.output",
+      "sha256": "d60309701e29a266538607675efb21cfbe63058e48a3eeb4eb9dabc4da612e89"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/lock-data.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/lock-dbl-acq.output",
+      "sha256": "0930814ea8489744c390fbbd36545eb77300dcbe0ad9ce6b318c1a31b91576fe"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/lock-dbl-acq.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/lock-dbl-rel.output",
+      "sha256": "70b77650610e0c2ddfdc0f971e38b4290e4670f57c4549498cb6bd4b5ad424a6"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/lock-dbl-rel.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/lock-init-fail.output",
+      "sha256": "0e9e3a3ee0db8f8b17b538952686e356717ca6dc3a28524b1f00494dd5ba7be8"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/lock-init-fail.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/lock-ll.output",
+      "sha256": "614a5a84b39bd884e5f5ccdc7ec7e4498f268541759aa0e43caeaedd2a2ac6af"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/lock-ll.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/lock-simple.output",
+      "sha256": "66e4c5c7f564b7b463ef4b674ffcf816b58be01153511b44e2ede1f8bed5b400"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/lock-simple.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/multi-oom-mt.output",
+      "sha256": "20fc57e3809f2b71b41283878fecd02c94c7e1262a5852909663f96a82d26dee"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/multi-oom-mt.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/pcb-syn.output",
+      "sha256": "7abf5c2330407da1d22b6fb4c8f9438c622818fdef7242c1049b223566e20a43"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/pcb-syn.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/reuse-stack.output",
+      "sha256": "ed0b7018f121c811c030cbbeaffb0a3b325f71541f0c8fea9ea5c87dba953aed"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/reuse-stack.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/sema-init-fail.output",
+      "sha256": "03fa886d2a03b98d4dbf0d6936ba3d541d3499b83f473bbbf38db15f0b02e40f"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/sema-init-fail.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/sema-simple.output",
+      "sha256": "c024b146e7104f9e3c866661e0e8f423711f7a6ee76506684983fb3b2097b9fa"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/sema-simple.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/sema-up-fail.output",
+      "sha256": "24c179282c240cb6984428d3bbbcf9c5dfd5049be600c8cdb11e14daf08462a8"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/sema-up-fail.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/sema-wait-many.output",
+      "sha256": "5ed0e23a26cf8f178071df082bcfdbe2a55722895ddbd59a07ea55dcb4056d15"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/sema-wait-many.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/sema-wait.output",
+      "sha256": "cee24c4580e113c6fe0925b631a25f2d93f4551d3a2164cb8fcc8b248221c908"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/sema-wait.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/sync-bound.output",
+      "sha256": "045bfb28e91a1b6782d41e7f511803680ccb07718426af2c9cc816a83092f1c2"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/sync-bound.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/synch-many.output",
+      "sha256": "69cd6c557e4662bdd8aea58bf33c69f844f9dbebbaa003e512dcbc68c5c95a09"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/synch-many.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/wait-fail.output",
+      "sha256": "4d562c991245496c320e904a5daeda4948be49438f039326332ac802c2fa23c9"
+    },
+    {
+      "path": "courses/lab-reports/CS162-threads-pthread-evidence/user-threads-prio/src/threads/build/tests/userprog/multithreading/wait-fail.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    }
+  ]
+}

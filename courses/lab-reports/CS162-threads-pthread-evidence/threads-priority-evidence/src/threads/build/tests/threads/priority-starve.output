@@ -1,0 +1,33 @@
+qemu-system-i386 -device isa-debug-exit -hda /tmp/bh9q4DYdkn.dsk -m 4 -net none -nographic -monitor null
+c[?7l[2J[0mSeaBIOS (version 1.16.3-debian-1.16.3-2)
+Booting from Hard Disk...
+PPiiLLoo  hhddaa1
+1
+LLooaaddiinngg.....................................
+Kernel command line: -q -sched=prio -f rtkt priority-starve
+Pintos booting with 3,968 kB RAM...
+367 pages available in kernel pool.
+367 pages available in user pool.
+Calibrating timer...  188,006,400 loops/s.
+ide0: unexpected interrupt
+hda: 5,040 sectors (2 MB), model "QM00001", serial "QEMU HARDDISK"
+hda1: 310 sectors (155 kB), Pintos OS kernel (20)
+hda2: 4,096 sectors (2 MB), Pintos file system (21)
+ide1: unexpected interrupt
+filesys: using hda2
+Formatting file system...done.
+Boot complete.
+Executing 'priority-starve':
+(priority-starve) begin
+(priority-starve) The medium-priority thread has been given a chance to run!
+(priority-starve) The medium-priority thread has been preempted.
+(priority-starve) Thread main done!
+(priority-starve) end
+Execution of 'priority-starve' complete.
+Timer: 4151 ticks
+Thread: 30 idle ticks, 4121 kernel ticks, 0 user ticks
+hda2 (filesys): 3 reads, 6 writes
+Console: 899 characters output
+Keyboard: 0 keys pressed
+Exception: 0 page faults
+Powering off...
