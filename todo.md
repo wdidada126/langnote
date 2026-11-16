@@ -1,3 +1,8 @@
+## 2026-11-16 CS162 Project2 公开交付终审
+
+- edidada/proj-threads最终19ffa8ee545c773c2765abd951179d4e9378a83e，run43865557131六任务completed/success与远端HEAD一致；205次正向执行/20轮生命周期重跑通过，23任务C/H按原配置clang-format18.1.8独立dry-run/Werror通过。概念题单点sema_up改按base的隔离变体由原priority-donate-sema检查器判FAIL，实际M先完成/缺失L downed，与正式PASS对照，失败为预期不混入正向计数。
+- 实现后中文design、concept-check五问、delivery-report及最终原文/哈希CS162-threads-final-audit-*归档；三新增测试各含真实output/result及两种缺陷分析。官方Dropbox模板/15页排版/事前TA评审/Gradescope与校内评分未做，官网称无hidden tests，不把未参加评分虚构为隐藏测试。下一步审计Project3文件系统官方要求/基线/测试再实现。全课程未完成，本地不编译运行、无新增Python源文件、Ruby/Java跳过，已有用户提交保持。
+
 ## 2026-11-16 CS162 Project2 pthread生命周期
 
 - edidada/proj-threads最终ba962763def78396f51eefc9a673dce6a260f5f6，run43864341433四任务completed/success与远端HEAD一致。共享PCB/可复用独立栈、pthread create/join/exit、主线程join通知后等待、进程exit取消及唯一清理者/稳定父引用实现。31原+sync-bound分别FIFO/PRIO共64次通过，126线程两轮复用/文件退出清理/OOM/PCB并发包含在原套件；26内核+18同步+95原/2报告共205次通过及20轮生命周期顺序通过。

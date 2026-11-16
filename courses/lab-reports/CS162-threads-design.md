@@ -159,3 +159,5 @@ join/槽查找O(记录数/127)，取消通知O(记录数)，用户返回检查O(
 持久记录使join不依赖可能已释放的TCB。独立finished/detached状态避免取消时提前释放尚未启动线程的记录。条件广播取代首版共享计数通知，解决主线程pthread_exit与worker退出协调者相互消耗唤醒的问题，真实失败/修复见[pthread报告](CS162-threads-pthread-analysis.md)。
 
 协作取消遵循官方“内核操作有限阻塞”简化，特别主动唤醒joiner。它不能取消无限等待外部输入或应用自身死锁，不承诺一般异步强杀能力；没有实现多线程fork、自动栈增长或SMP同步。当前公开测试和终审结果需与这些边界一起阅读。
+
+最终源码`19ffa8ee545c773c2765abd951179d4e9378a83e`，六任务终审见[结果清单](CS162-threads-final-audit-results.json)与[公开交付报告](CS162-threads-delivery-report.md)。23个任务C/H文件使用原src/.clang-format及clang-format18.1.8的远端dry-run/Werror通过。

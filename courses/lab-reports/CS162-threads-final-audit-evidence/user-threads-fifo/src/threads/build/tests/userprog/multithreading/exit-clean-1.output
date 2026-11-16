@@ -1,0 +1,43 @@
+Copying tests/userprog/multithreading/exit-clean-1 to scratch partition...
+Copying ../../tests/userprog/sample.txt to scratch partition...
+qemu-system-i386 -device isa-debug-exit -hda /tmp/bBRyUateMA.dsk -m 4 -net none -nographic -monitor null
+c[?7l[2J[0mSeaBIOS (version 1.16.3-debian-1.16.3-2)
+Booting from Hard Disk...
+PPiiLLoo  hhddaa1
+1
+LLooaaddiinngg.....................................
+Kernel command line: -q -sched=fifo -f extract run 'exit-clean-1 root exit 1'
+Pintos booting with 3,968 kB RAM...
+367 pages available in kernel pool.
+367 pages available in user pool.
+Calibrating timer...  186,572,800 loops/s.
+ide0: unexpected interrupt
+hda: 5,040 sectors (2 MB), model "QM00001", serial "QEMU HARDDISK"
+hda1: 310 sectors (155 kB), Pintos OS kernel (20)
+hda2: 4,096 sectors (2 MB), Pintos file system (21)
+hda3: 142 sectors (71 kB), Pintos scratch (22)
+ide1: unexpected interrupt
+filesys: using hda2
+scratch: using hda3
+Formatting file system...done.
+Boot complete.
+Extracting ustar archive from scratch device into file system...
+Putting 'exit-clean-1' into the file system...
+Putting 'sample.txt' into the file system...
+Erasing ustar archive...
+Executing 'exit-clean-1 root exit 1':
+(exit-clean) Root process starting
+(exit-clean) Spawning child threads
+exit-clean-1: exit(162)
+(exit-clean) Root process continuing
+(exit-clean) Success!
+exit-clean-1: exit(0)
+Execution of 'exit-clean-1 root exit 1' complete.
+Timer: 70 ticks
+Thread: 38 idle ticks, 25 kernel ticks, 7 user ticks
+hda2 (filesys): 934 reads, 290 writes
+hda3 (scratch): 141 reads, 2 writes
+Console: 1172 characters output
+Keyboard: 0 keys pressed
+Exception: 0 page faults
+Powering off...

@@ -1,0 +1,41 @@
+Copying tests/userprog/multithreading/exit-simple to scratch partition...
+qemu-system-i386 -device isa-debug-exit -hda /tmp/7E6OMNpYje.dsk -m 4 -net none -nographic -monitor null
+c[?7l[2J[0mSeaBIOS (version 1.16.3-debian-1.16.3-2)
+Booting from Hard Disk...
+PPiiLLoo  hhddaa1
+1
+LLooaaddiinngg.....................................
+Kernel command line: -q -sched=prio -f extract run exit-simple
+Pintos booting with 3,968 kB RAM...
+367 pages available in kernel pool.
+367 pages available in user pool.
+Calibrating timer...  129,433,600 loops/s.
+ide0: unexpected interrupt
+hda: 5,040 sectors (2 MB), model "QM00001", serial "QEMU HARDDISK"
+hda1: 310 sectors (155 kB), Pintos OS kernel (20)
+hda2: 4,096 sectors (2 MB), Pintos file system (21)
+hda3: 143 sectors (71 kB), Pintos scratch (22)
+ide1: unexpected interrupt
+filesys: using hda2
+scratch: using hda3
+Formatting file system...done.
+Boot complete.
+Extracting ustar archive from scratch device into file system...
+Putting 'exit-simple' into the file system...
+Erasing ustar archive...
+Executing 'exit-simple':
+(exit-simple) begin
+(exit-simple) Main started.
+(exit-simple) Thread ran.
+(exit-simple) Main finished.
+(exit-simple) end
+exit-simple: exit(0)
+Execution of 'exit-simple' complete.
+Timer: 61 ticks
+Thread: 31 idle ticks, 26 kernel ticks, 4 user ticks
+hda2 (filesys): 63 reads, 290 writes
+hda3 (scratch): 142 reads, 2 writes
+Console: 1050 characters output
+Keyboard: 0 keys pressed
+Exception: 0 page faults
+Powering off...

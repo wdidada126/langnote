@@ -1,0 +1,40 @@
+Copying tests/userprog/multithreading/exec-thread-1 to scratch partition...
+qemu-system-i386 -device isa-debug-exit -hda /tmp/tMXMGrYjDS.dsk -m 4 -net none -nographic -monitor null
+c[?7l[2J[0mSeaBIOS (version 1.16.3-debian-1.16.3-2)
+Booting from Hard Disk...
+PPiiLLoo  hhddaa1
+1
+LLooaaddiinngg.....................................
+Kernel command line: -q -sched=fifo -f extract run 'exec-thread-1 thread'
+Pintos booting with 3,968 kB RAM...
+367 pages available in kernel pool.
+367 pages available in user pool.
+Calibrating timer...  185,958,400 loops/s.
+ide0: unexpected interrupt
+hda: 5,040 sectors (2 MB), model "QM00001", serial "QEMU HARDDISK"
+hda1: 310 sectors (155 kB), Pintos OS kernel (20)
+hda2: 4,096 sectors (2 MB), Pintos file system (21)
+hda3: 138 sectors (69 kB), Pintos scratch (22)
+ide1: unexpected interrupt
+filesys: using hda2
+scratch: using hda3
+Formatting file system...done.
+Boot complete.
+Extracting ustar archive from scratch device into file system...
+Putting 'exec-thread-1' into the file system...
+Erasing ustar archive...
+Executing 'exec-thread-1 thread':
+(exec-thread-1) Creating child thread
+(exec-thread-1) Child thread starting
+exec-thread-1: exit(0)
+(exec-thread-1) Child thread finishing
+exec-thread-1: exit(0)
+Execution of 'exec-thread-1 thread' complete.
+Timer: 61 ticks
+Thread: 32 idle ticks, 27 kernel ticks, 3 user ticks
+hda2 (filesys): 101 reads, 280 writes
+hda3 (scratch): 137 reads, 2 writes
+Console: 1101 characters output
+Keyboard: 0 keys pressed
+Exception: 0 page faults
+Powering off...

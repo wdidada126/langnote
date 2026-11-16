@@ -1,0 +1,25 @@
+diff --git a/src/threads/synch.c b/src/threads/synch.c
+index da8aca4..0c7848b 100644
+--- a/src/threads/synch.c
++++ b/src/threads/synch.c
+@@ -96,6 +96,11 @@ bool sema_try_down(struct semaphore* sema) {
+    and wakes up one thread of those waiting for SEMA, if any.
+ 
+    This function may be called from an interrupt handler. */
++static bool base_priority_less(const struct list_elem* a, const struct list_elem* b,
++                               void* aux UNUSED) {
++  return list_entry(a, struct thread, elem)->base_priority <
++         list_entry(b, struct thread, elem)->base_priority;
++}
+ void sema_up(struct semaphore* sema) {
+   enum intr_level old_level;
+ 
+@@ -104,7 +109,7 @@ void sema_up(struct semaphore* sema) {
+   old_level = intr_disable();
+   if (!list_empty(&sema->waiters)) {
+     struct list_elem* best = active_sched_policy == SCHED_PRIO
+-                                 ? list_max(&sema->waiters, thread_priority_less, NULL)
++                                 ? list_max(&sema->waiters, base_priority_less, NULL)
+                                  : list_front(&sema->waiters);
+     list_remove(best);
+     thread_unblock(list_entry(best, struct thread, elem));
