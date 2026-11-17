@@ -1,3 +1,9 @@
+## 2026-11-18 GAMES101 HW4 Bézier 与反走样
+
+- edidada/hw4最终ead45b1/run44203410141 completed/success，1分14秒。递归de Casteljau/绿色绘制及距离邻像素反走样实现；普通及ASan/UBSan各909点Bernstein/倒序对照，红绿像素重合100%，AA部分强度像素1838；Xvfb四次真实点击生成图与CLI完全一致，源码包/images/README解压独立构建复现通过。
+- 首轮画布检测把Qt工具栏黑字算入，最大连通区域修复；0b1e2cc依赖阶段区域镜像下载缓慢约15分钟cancelled、未运行代码，改Ubuntu主镜像/网络超时及显式xauth后最终成功。原始失败/取消日志与最终工件/SHA256归档GAMES101-HW4-*。
+- 下方HW4“依赖安装中”为历史状态，现已验证；HW3更正版403/500仍未取得，HW6–8与其他课程继续，下一步包围盒/BVH及SAH。未提交SmartChair，Ruby/Java跳过、本地未编译运行，全课程目标保持。
+
 ## 2026-11-18 GAMES101 HW5 主光线与三角形求交
 
 - edidada/hw5最终44e9b78/run44202497356 completed/success；双构建各1000构造求交/81相机光线，双面/重心/退化/平行/顶点/失败输出保持检查通过。官方1280×960两球体与棋盘地面渲染完整字节一致，非背景116142像素；源码包/images/README解压独立构建复现完整PPM。

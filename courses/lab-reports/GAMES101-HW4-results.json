@@ -1,0 +1,225 @@
+{
+  "course": "GAMES101",
+  "lab": "HW4",
+  "repository": "edidada/games101-official-starters",
+  "branch": "edidada/hw4",
+  "commit": "ead45b1d2b04828c3bc5c7bc65d3c0995cd89c1b",
+  "starter_commit": "9d8f389aaab7217ac7cc78aec3409576b984f279",
+  "run_url": "https://github.com/edidada/games101-official-starters/actions/runs/44203410141",
+  "conclusion": "success",
+  "checks_per_build": {
+    "parameter_samples": 909,
+    "control_point_counts": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "independent_bernstein_and_reversal": true,
+    "exact_endpoints_invalid_input_distance_kernel_viewport_edges": true
+  },
+  "builds": [
+    "normal",
+    "ASan/UBSan (OpenCV-linked leak detection disabled)"
+  ],
+  "render": [
+    {
+      "build": "normal",
+      "green_pixels": 854,
+      "partial_aa_pixels": 1838,
+      "yellow_overlap": 1.0
+    },
+    {
+      "build": "sanitized",
+      "green_pixels": 854,
+      "partial_aa_pixels": 1838,
+      "yellow_overlap": 1.0
+    }
+  ],
+  "gui": {
+    "actual_clicks": [
+      [
+        80,
+        550
+      ],
+      [
+        180,
+        80
+      ],
+      [
+        500,
+        120
+      ],
+      [
+        620,
+        550
+      ]
+    ],
+    "saved_image_matches_cli": true,
+    "exit_code": 0
+  },
+  "package_clean_build_reproduces_aa_image": true,
+  "bonus_distance_antialiasing": true,
+  "history": [
+    {
+      "run": 44201035239,
+      "commit": "2ff88c6d6de10cfb6d55daefb8d7795c9f6c2f5a",
+      "conclusion": "failure",
+      "reason": "GUI canvas detector included black toolbar text; fixed using largest connected component"
+    },
+    {
+      "run": 44201098856,
+      "commit": "0b1e2cc95ae10fee443a0675eda3cb2a7dcce235",
+      "conclusion": "cancelled",
+      "reason": "About 15 minutes spent downloading packages from regional EC2 Ubuntu mirror; code verification never started"
+    }
+  ],
+  "limitations": [
+    "No SmartChair submission or course grade",
+    "AA is sampled distance-weighted neighbor splatting; no analytic curve coverage or optimal filter claim",
+    "GUI tested on normal build; numerical and CLI rendering tested on both builds"
+  ],
+  "artifacts": [
+    {
+      "path": "courses/lab-reports/GAMES101-HW4-evidence/.gitattributes",
+      "sha256": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW4-evidence/final/checks-normal.txt",
+      "sha256": "ba7303d5ac2348692d2dacce2a212b4f0ba292155105a6e73ef6e44ac9832c8d"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW4-evidence/final/checks-sanitized.txt",
+      "sha256": "ba7303d5ac2348692d2dacce2a212b4f0ba292155105a6e73ef6e44ac9832c8d"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW4-evidence/final/commit.txt",
+      "sha256": "8bcce847e578596eab5be9051c05e0c40db1a36311b2d17713d6432cffd124a4"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW4-evidence/final/dependencies.txt",
+      "sha256": "c34bdd3dceb437a10de49d97cae4456692280678fd61627f821640ab2241c35e"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW4-evidence/final/edidada_Homework4.zip",
+      "sha256": "27d9137eb26a4f952ae6ad1f2403991255b1f280f2e855c82d265e44526c6b6c"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW4-evidence/final/gui-curve.png",
+      "sha256": "191ba0f62d280f104205287b2dc49fc671d776f2956401cbffc6830ca0e7782d"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW4-evidence/final/gui-empty.png",
+      "sha256": "0e7f192b9874638e383dd9a98cfc058d5fe75d5a0bc9e1312df04272480f96a0"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW4-evidence/final/gui.result",
+      "sha256": "2447f94b2731a4fb857be6a12b726f10723f4f06ae6adc21fb0fe7f958c96fc8"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW4-evidence/final/gui.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW4-evidence/final/gui.stdout",
+      "sha256": "0f8203d60a0ca1c827e3a01daa47841629de0d4a747453ccc77db54aa3e6477a"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW4-evidence/final/normal-aa.png",
+      "sha256": "31a2e431fbbebf259ad2f28af0e48720428c9f920ea1d2c456ea4bee03504584"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW4-evidence/final/normal-compare.png",
+      "sha256": "24a6caa599c008fcceed9b3aed16998a6b71f1352c6560e0e41505a86bc5ca2e"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW4-evidence/final/normal-green.png",
+      "sha256": "7ec6343deb186c567f7a926ddf2b3936acc2a09f751a7d7323f184223da2abfc"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW4-evidence/final/package.result",
+      "sha256": "102045b8f9d14f3966e92e1c6df8762db4eea870dea70454d4af4d964c303c02"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW4-evidence/final/render-results.json",
+      "sha256": "8ee1587e5f29251b15a943563ddc7d64487d4187f3fba6f32b0d1fc264db46b2"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW4-evidence/final/sanitized-aa.png",
+      "sha256": "31a2e431fbbebf259ad2f28af0e48720428c9f920ea1d2c456ea4bee03504584"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW4-evidence/final/sanitized-compare.png",
+      "sha256": "24a6caa599c008fcceed9b3aed16998a6b71f1352c6560e0e41505a86bc5ca2e"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW4-evidence/final/sanitized-green.png",
+      "sha256": "7ec6343deb186c567f7a926ddf2b3936acc2a09f751a7d7323f184223da2abfc"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW4-evidence/first/checks-normal.txt",
+      "sha256": "ba7303d5ac2348692d2dacce2a212b4f0ba292155105a6e73ef6e44ac9832c8d"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW4-evidence/first/checks-sanitized.txt",
+      "sha256": "ba7303d5ac2348692d2dacce2a212b4f0ba292155105a6e73ef6e44ac9832c8d"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW4-evidence/first/commit.txt",
+      "sha256": "323a2567ba63406441ac547cb149504639932cc3e969dd322f9c45609e24ee06"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW4-evidence/first/dependency-cancelled-44201098856.log",
+      "sha256": "f7297c454ecf4877d7b6e2fc7c83416c1bb846bb43ca9f82b6d6923e19e42def"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW4-evidence/first/failure.log",
+      "sha256": "d1490f4916dbda8c4fcfccbb4c321af9d87040c49c8c33b374565ab3aadd63cd"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW4-evidence/first/gui-empty.png",
+      "sha256": "0e7f192b9874638e383dd9a98cfc058d5fe75d5a0bc9e1312df04272480f96a0"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW4-evidence/first/gui.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW4-evidence/first/gui.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW4-evidence/first/normal-aa.png",
+      "sha256": "31a2e431fbbebf259ad2f28af0e48720428c9f920ea1d2c456ea4bee03504584"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW4-evidence/first/normal-compare.png",
+      "sha256": "24a6caa599c008fcceed9b3aed16998a6b71f1352c6560e0e41505a86bc5ca2e"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW4-evidence/first/normal-green.png",
+      "sha256": "7ec6343deb186c567f7a926ddf2b3936acc2a09f751a7d7323f184223da2abfc"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW4-evidence/first/render-results.json",
+      "sha256": "8ee1587e5f29251b15a943563ddc7d64487d4187f3fba6f32b0d1fc264db46b2"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW4-evidence/first/sanitized-aa.png",
+      "sha256": "31a2e431fbbebf259ad2f28af0e48720428c9f920ea1d2c456ea4bee03504584"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW4-evidence/first/sanitized-compare.png",
+      "sha256": "24a6caa599c008fcceed9b3aed16998a6b71f1352c6560e0e41505a86bc5ca2e"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW4-evidence/first/sanitized-green.png",
+      "sha256": "7ec6343deb186c567f7a926ddf2b3936acc2a09f751a7d7323f184223da2abfc"
+    }
+  ]
+}

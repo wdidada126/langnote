@@ -1,0 +1,369 @@
+bezier	Set up job	﻿2026-11-17T23:38:17.5789252Z Current runner version: '2.338.2'
+bezier	Set up job	2026-11-17T23:38:17.5805606Z ##[group]Runner Image Provisioner
+bezier	Set up job	2026-11-17T23:38:17.5806346Z Hosted Compute Agent
+bezier	Set up job	2026-11-17T23:38:17.5806760Z Version: 20261103.629
+bezier	Set up job	2026-11-17T23:38:17.5807222Z Commit: 15dbd9ccb5dbf34fae002b6ed1a2670f52df37bc
+bezier	Set up job	2026-11-17T23:38:17.5807744Z Build Date: 2026-11-03T17:26:59Z
+bezier	Set up job	2026-11-17T23:38:17.5808220Z Worker ID: {04ef0b27-bbb7-4e99-b6e9-6b6b18f0f259}
+bezier	Set up job	2026-11-17T23:38:17.5808753Z Region: us-west-2
+bezier	Set up job	2026-11-17T23:38:17.5809216Z Cloud: AWS
+bezier	Set up job	2026-11-17T23:38:17.5809587Z ##[endgroup]
+bezier	Set up job	2026-11-17T23:38:17.5810470Z ##[group]Operating System
+bezier	Set up job	2026-11-17T23:38:17.5810913Z Ubuntu
+bezier	Set up job	2026-11-17T23:38:17.5811414Z 24.04.5
+bezier	Set up job	2026-11-17T23:38:17.5811790Z LTS
+bezier	Set up job	2026-11-17T23:38:17.5812154Z ##[endgroup]
+bezier	Set up job	2026-11-17T23:38:17.5812564Z ##[group]Runner Image
+bezier	Set up job	2026-11-17T23:38:17.5813035Z Image: ubuntu-24.04
+bezier	Set up job	2026-11-17T23:38:17.5813459Z Version: 20261111.127.1
+bezier	Set up job	2026-11-17T23:38:17.5814250Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261111.127/images/ubuntu/Ubuntu2404-Readme.md
+bezier	Set up job	2026-11-17T23:38:17.5815668Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261111.127
+bezier	Set up job	2026-11-17T23:38:17.5816370Z ##[endgroup]
+bezier	Set up job	2026-11-17T23:38:17.5817166Z ##[group]GITHUB_TOKEN Permissions
+bezier	Set up job	2026-11-17T23:38:17.5818812Z Contents: read
+bezier	Set up job	2026-11-17T23:38:17.5819241Z Metadata: read
+bezier	Set up job	2026-11-17T23:38:17.5819622Z ##[endgroup]
+bezier	Set up job	2026-11-17T23:38:17.5821036Z Secret source: Actions
+bezier	Set up job	2026-11-17T23:38:17.5821861Z Cache mode: write
+bezier	Set up job	2026-11-17T23:38:17.5822351Z Prepare workflow directory
+bezier	Set up job	2026-11-17T23:38:17.6043570Z Prepare all required actions
+bezier	Set up job	2026-11-17T23:38:17.6078653Z Getting action download info
+bezier	Set up job	2026-11-17T23:38:17.9664299Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+bezier	Set up job	2026-11-17T23:38:19.7770086Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+bezier	Set up job	2026-11-17T23:38:20.0367915Z Complete job name: bezier
+bezier	Run actions/checkout@v4	﻿2026-11-17T23:38:20.1063951Z ##[group]Run actions/checkout@v4
+bezier	Run actions/checkout@v4	2026-11-17T23:38:20.1065418Z with:
+bezier	Run actions/checkout@v4	2026-11-17T23:38:20.1066330Z   repository: edidada/games101-official-starters
+bezier	Run actions/checkout@v4	2026-11-17T23:38:20.1073195Z   token: ***
+bezier	Run actions/checkout@v4	2026-11-17T23:38:20.1073962Z   ssh-strict: true
+bezier	Run actions/checkout@v4	2026-11-17T23:38:20.1074872Z   ssh-user: git
+bezier	Run actions/checkout@v4	2026-11-17T23:38:20.1075657Z   persist-credentials: true
+bezier	Run actions/checkout@v4	2026-11-17T23:38:20.1076528Z   clean: true
+bezier	Run actions/checkout@v4	2026-11-17T23:38:20.1077308Z   sparse-checkout-cone-mode: true
+bezier	Run actions/checkout@v4	2026-11-17T23:38:20.1078213Z   fetch-depth: 1
+bezier	Run actions/checkout@v4	2026-11-17T23:38:20.1078964Z   fetch-tags: false
+bezier	Run actions/checkout@v4	2026-11-17T23:38:20.1079740Z   show-progress: true
+bezier	Run actions/checkout@v4	2026-11-17T23:38:20.1080544Z   lfs: false
+bezier	Run actions/checkout@v4	2026-11-17T23:38:20.1081295Z   submodules: false
+bezier	Run actions/checkout@v4	2026-11-17T23:38:20.1082075Z   set-safe-directory: true
+bezier	Run actions/checkout@v4	2026-11-17T23:38:20.1082953Z   allow-unsafe-pr-checkout: false
+bezier	Run actions/checkout@v4	2026-11-17T23:38:20.1084036Z ##[endgroup]
+bezier	Run actions/checkout@v4	2026-11-17T23:38:24.1042461Z Syncing repository: edidada/games101-official-starters
+bezier	Run actions/checkout@v4	2026-11-17T23:38:24.1043875Z ##[group]Getting Git version info
+bezier	Run actions/checkout@v4	2026-11-17T23:38:24.1044368Z Working directory is '/home/runner/work/games101-official-starters/games101-official-starters'
+bezier	Run actions/checkout@v4	2026-11-17T23:38:24.1045463Z [command]/usr/bin/git version
+bezier	Run actions/checkout@v4	2026-11-17T23:38:24.3348176Z git version 2.56.1
+bezier	Run actions/checkout@v4	2026-11-17T23:38:24.3363349Z ##[endgroup]
+bezier	Run actions/checkout@v4	2026-11-17T23:38:24.3375980Z Temporarily overriding HOME='/home/runner/work/_temp/3642c76b-5042-438a-8ebd-a5d7df8cb8ae' before making global git config changes
+bezier	Run actions/checkout@v4	2026-11-17T23:38:24.3377034Z Adding repository directory to the temporary git global config as a safe directory
+bezier	Run actions/checkout@v4	2026-11-17T23:38:24.3380379Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/games101-official-starters/games101-official-starters
+bezier	Run actions/checkout@v4	2026-11-17T23:38:24.3745626Z Deleting the contents of '/home/runner/work/games101-official-starters/games101-official-starters'
+bezier	Run actions/checkout@v4	2026-11-17T23:38:24.3748248Z ##[group]Initializing the repository
+bezier	Run actions/checkout@v4	2026-11-17T23:38:24.3751512Z [command]/usr/bin/git init /home/runner/work/games101-official-starters/games101-official-starters
+bezier	Run actions/checkout@v4	2026-11-17T23:38:24.4222912Z hint: Using 'master' as the name for the initial branch. This default branch name
+bezier	Run actions/checkout@v4	2026-11-17T23:38:24.4224063Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+bezier	Run actions/checkout@v4	2026-11-17T23:38:24.4224549Z hint: to use in all of your new repositories, which will suppress this warning,
+bezier	Run actions/checkout@v4	2026-11-17T23:38:24.4225151Z hint: call:
+bezier	Run actions/checkout@v4	2026-11-17T23:38:24.4225424Z hint:
+bezier	Run actions/checkout@v4	2026-11-17T23:38:24.4225857Z hint: 	git config --global init.defaultBranch <name>
+bezier	Run actions/checkout@v4	2026-11-17T23:38:24.4226280Z hint:
+bezier	Run actions/checkout@v4	2026-11-17T23:38:24.4226585Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+bezier	Run actions/checkout@v4	2026-11-17T23:38:24.4227029Z hint: 'development'. The just-created branch can be renamed via this command:
+bezier	Run actions/checkout@v4	2026-11-17T23:38:24.4227407Z hint:
+bezier	Run actions/checkout@v4	2026-11-17T23:38:24.4227642Z hint: 	git branch -m <name>
+bezier	Run actions/checkout@v4	2026-11-17T23:38:24.4227955Z hint:
+bezier	Run actions/checkout@v4	2026-11-17T23:38:24.4228442Z hint: Disable this message with "git config set advice.defaultBranchName false"
+bezier	Run actions/checkout@v4	2026-11-17T23:38:24.4229842Z Initialized empty Git repository in /home/runner/work/games101-official-starters/games101-official-starters/.git/
+bezier	Run actions/checkout@v4	2026-11-17T23:38:24.4236531Z [command]/usr/bin/git remote add origin https://github.com/edidada/games101-official-starters
+bezier	Run actions/checkout@v4	2026-11-17T23:38:24.4277284Z ##[endgroup]
+bezier	Run actions/checkout@v4	2026-11-17T23:38:24.4277783Z ##[group]Disabling automatic garbage collection
+bezier	Run actions/checkout@v4	2026-11-17T23:38:24.4279703Z [command]/usr/bin/git config --local gc.auto 0
+bezier	Run actions/checkout@v4	2026-11-17T23:38:24.4301123Z ##[endgroup]
+bezier	Run actions/checkout@v4	2026-11-17T23:38:24.4301657Z ##[group]Setting up auth
+bezier	Run actions/checkout@v4	2026-11-17T23:38:24.4305605Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+bezier	Run actions/checkout@v4	2026-11-17T23:38:24.4329933Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+bezier	Run actions/checkout@v4	2026-11-17T23:38:24.7749835Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+bezier	Run actions/checkout@v4	2026-11-17T23:38:24.7774107Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+bezier	Run actions/checkout@v4	2026-11-17T23:38:24.7922754Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+bezier	Run actions/checkout@v4	2026-11-17T23:38:24.7945233Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+bezier	Run actions/checkout@v4	2026-11-17T23:38:24.8089233Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+bezier	Run actions/checkout@v4	2026-11-17T23:38:24.8114056Z ##[endgroup]
+bezier	Run actions/checkout@v4	2026-11-17T23:38:24.8114808Z ##[group]Fetching the repository
+bezier	Run actions/checkout@v4	2026-11-17T23:38:24.8125825Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +0b1e2cc95ae10fee443a0675eda3cb2a7dcce235:refs/remotes/origin/edidada/hw4
+bezier	Run actions/checkout@v4	2026-11-17T23:38:25.4219889Z From https://github.com/edidada/games101-official-starters
+bezier	Run actions/checkout@v4	2026-11-17T23:38:25.4220471Z  * [new ref]         0b1e2cc95ae10fee443a0675eda3cb2a7dcce235 -> origin/edidada/hw4
+bezier	Run actions/checkout@v4	2026-11-17T23:38:25.4223803Z ##[endgroup]
+bezier	Run actions/checkout@v4	2026-11-17T23:38:25.4224259Z ##[group]Determining the checkout info
+bezier	Run actions/checkout@v4	2026-11-17T23:38:25.4226431Z ##[endgroup]
+bezier	Run actions/checkout@v4	2026-11-17T23:38:25.4231070Z [command]/usr/bin/git sparse-checkout disable
+bezier	Run actions/checkout@v4	2026-11-17T23:38:25.4315376Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+bezier	Run actions/checkout@v4	2026-11-17T23:38:25.4339590Z ##[group]Checking out the ref
+bezier	Run actions/checkout@v4	2026-11-17T23:38:25.4343419Z [command]/usr/bin/git checkout --progress --force -B edidada/hw4 refs/remotes/origin/edidada/hw4
+bezier	Run actions/checkout@v4	2026-11-17T23:38:25.4799596Z Switched to a new branch 'edidada/hw4'
+bezier	Run actions/checkout@v4	2026-11-17T23:38:25.4807134Z branch 'edidada/hw4' set up to track 'origin/edidada/hw4'.
+bezier	Run actions/checkout@v4	2026-11-17T23:38:25.4810834Z ##[endgroup]
+bezier	Run actions/checkout@v4	2026-11-17T23:38:25.4845553Z [command]/usr/bin/git log -1 --format=%H
+bezier	Run actions/checkout@v4	2026-11-17T23:38:25.4856943Z 0b1e2cc95ae10fee443a0675eda3cb2a7dcce235
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	﻿2026-11-17T23:38:25.5021566Z ##[group]Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:25.5022491Z ^[[36;1msudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick^[[0m
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:25.8588180Z shell: /usr/bin/bash -e {0}
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:25.8588481Z ##[endgroup]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:26.0821432Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [152 B]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:26.2031368Z Hit:2 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble InRelease
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:26.3972630Z Get:5 https://packages.microsoft.com/ubuntu/24.04/prod noble InRelease [3600 B]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:26.4285429Z Get:6 http://security.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:26.4446102Z Get:7 https://packages.microsoft.com/ubuntu/24.04/prod noble/main arm64 Packages [722 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:26.5315262Z Get:8 https://packages.microsoft.com/ubuntu/24.04/prod noble/main amd64 Packages [792 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:27.2689388Z Get:9 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages [1196 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:28.2242267Z Get:10 http://security.ubuntu.com/ubuntu noble-security/main Translation-en [238 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:28.4227138Z Get:11 http://security.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1229 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:28.7233172Z Get:12 http://security.ubuntu.com/ubuntu noble-security/universe Translation-en [248 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:28.9190207Z Get:13 http://security.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [1788 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:29.2461703Z Get:14 http://security.ubuntu.com/ubuntu noble-security/restricted Translation-en [411 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:29.4461455Z Get:15 http://security.ubuntu.com/ubuntu noble-security/multiverse Translation-en [12.7 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:30.0623626Z Get:3 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:30.2806796Z Get:4 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:30.3927383Z Get:16 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1455 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:31.3007226Z Get:17 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/main Translation-en [317 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:31.4112445Z Get:18 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [1715 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:32.2742806Z Get:19 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/universe Translation-en [345 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:32.3838614Z Get:20 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [1887 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:32.5494753Z Get:21 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/restricted Translation-en [433 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:32.6069559Z Get:22 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/multiverse Translation-en [14.6 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:43.0632973Z Fetched 13.2 MB in 7s (1992 kB/s)
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:43.9339619Z Reading package lists...
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:43.9638478Z Reading package lists...
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.1437736Z Building dependency tree...
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.1442999Z Reading state information...
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2909755Z xvfb is already the newest version (2:21.1.12-1ubuntu1.9).
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2910500Z The following additional packages will be installed:
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2911210Z   fonts-droid-fallback fonts-noto-mono fonts-urw-base35 gdal-data gdal-plugins
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2912089Z   ghostscript gstreamer1.0-plugins-base i965-va-driver imagemagick-6.q16
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2912774Z   intel-media-va-driver libaacs0 libaec0 libamd-comgr2 libamdhip64-5
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2913371Z   libarmadillo12 libarpack2t64 libavcodec-dev libavcodec60 libavformat-dev
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2914086Z   libavformat60 libavutil-dev libavutil58 libbdplus0 libblas3 libblosc1
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2914925Z   libbluray2 libcdparanoia0 libcfitsio10t64 libcharls2 libchromaprint1
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2915516Z   libcjson1 libcodec2-1.2 libdav1d7 libdc1394-25 libdc1394-dev libdeflate-dev
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2916743Z   libdjvulibre-text libdjvulibre21 libdouble-conversion3 libegl-mesa0 libegl1
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2917573Z   libexif-dev libexif-doc libexif12 libfabric1 libfreexl1 libfyba0t64 libgbm1
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2918303Z   libgdal34t64 libgdcm-dev libgdcm3.0t64 libgeos-c1t64 libgeos3.12.1t64
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2918892Z   libgeotiff5 libgif7 libgl1-mesa-dri libgl2ps1.4 libglew2.2 libglx-mesa0
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2919553Z   libgme0 libgphoto2-6t64 libgphoto2-dev libgphoto2-l10n libgphoto2-port12t64
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2920257Z   libgs-common libgs10 libgs10-common libgsm1 libgstreamer-plugins-base1.0-0
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2920874Z   libhdf4-0-alt libhdf5-103-1t64 libhdf5-hl-100t64 libhsa-runtime64-1
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2921561Z   libhsakmt1 libhwloc-plugins libhwloc15 libhwy1t64 libidn12 libigdgmm12
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2922182Z   libijs-0.35 libimath-3-1-29t64 libimath-dev libinput-bin libinput10
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2922849Z   libjbig-dev libjbig2dec0 libjpeg-dev libjpeg-turbo8-dev libjpeg8-dev
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2923496Z   libjsoncpp25 libjxl0.7 libjxr-tools libjxr0t64 libkmlbase1t64 libkmldom1t64
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2924167Z   libkmlengine1t64 liblapack3 liblept5 liblerc-dev liblzma-dev
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2925000Z   libmagickcore-6.q16-7-extra libmbedcrypto7t64 libmd4c0 libminizip1t64
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2925719Z   libmp3lame0 libmpg123-0t64 libmtdev1t64 libmunge2 libnetcdf19t64
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2926443Z   libnetpbm11t64 libodbcinst2 libogdi4.1 libopencv-calib3d-dev
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2926965Z   libopencv-calib3d406t64 libopencv-contrib-dev libopencv-contrib406t64
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2927477Z   libopencv-core-dev libopencv-core406t64 libopencv-dnn-dev
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2927883Z   libopencv-dnn406t64 libopencv-features2d-dev libopencv-features2d406t64
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2928302Z   libopencv-flann-dev libopencv-flann406t64 libopencv-highgui-dev
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2928753Z   libopencv-highgui406t64 libopencv-imgcodecs-dev libopencv-imgcodecs406t64
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2929179Z   libopencv-imgproc-dev libopencv-imgproc406t64 libopencv-java
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2929559Z   libopencv-ml-dev libopencv-ml406t64 libopencv-objdetect-dev
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2929955Z   libopencv-objdetect406t64 libopencv-photo-dev libopencv-photo406t64
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2930488Z   libopencv-shape-dev libopencv-shape406t64 libopencv-stitching-dev
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2930899Z   libopencv-stitching406t64 libopencv-superres-dev libopencv-superres406t64
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2931481Z   libopencv-video-dev libopencv-video406t64 libopencv-videoio-dev
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2932050Z   libopencv-videoio406t64 libopencv-videostab-dev libopencv-videostab406t64
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2932496Z   libopencv-viz-dev libopencv-viz406t64 libopencv406-jni libopenexr-3-1-30
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2932901Z   libopenexr-dev libopengl0 libopenmpi3t64 libopenmpt0t64 libopus0
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2933289Z   liborc-0.4-0t64 libpaper-utils libpaper1 libpmix2t64 libpng-dev libpng-tools
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2933722Z   libpoppler134 libproj25 libprotobuf32t64 libpsm-infinipath1 libpsm2-2
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2934151Z   libqhull-r8.0 libqt5core5t64 libqt5dbus5t64 libqt5gui5t64 libqt5network5t64
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2934546Z   libqt5opengl5t64 libqt5qml5 libqt5qmlmodels5 libqt5quick5 libqt5svg5
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2935138Z   libqt5test5t64 libqt5waylandclient5 libqt5waylandcompositor5
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2935505Z   libqt5widgets5t64 librav1e0 libraw1394-11 libraw1394-dev libraw1394-tools
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2936013Z   librist4 librsvg2-2 librsvg2-common librttopo1 libsharpyuv-dev libshine3
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2936403Z   libsocket++1 libsoxr0 libspatialite8t64 libspeex1 libsrt1.5-gnutls
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2936803Z   libssh-gcrypt-4 libsuperlu6 libsvtav1enc1d1 libswresample-dev libswresample4
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2937220Z   libswscale-dev libswscale7 libsz2 libtbb-dev libtbb12 libtbbbind-2-5
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2937631Z   libtbbmalloc2 libtesseract5 libtheora0 libtiff-dev libtiffxx6 libtwolame0
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2938083Z   libucx0 libudfread0 liburiparser1 libva-drm2 libva-x11-2 libva2 libvdpau1
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2938639Z   libvisual-0.4-0 libvorbisenc2 libvpl2 libvpx9 libvtk9.1t64 libwacom-common
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2939399Z   libwacom9 libwayland-server0 libwebp-dev libwebpdecoder3 libwmflite-0.2-7
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2939798Z   libx264-164 libx265-199 libxcb-icccm4 libxcb-image0 libxcb-keysyms1
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2940163Z   libxcb-render-util0 libxcb-shape0 libxcb-util1 libxcb-xinerama0
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2940573Z   libxcb-xinput0 libxcb-xkb1 libxdo3 libxerces-c3.2t64 libxkbcommon-x11-0
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2940958Z   libxnvctrl0 libxvidcore4 libzvbi-common libzvbi0t64 mesa-libgallium
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2941334Z   mesa-va-drivers mesa-vdpau-drivers netpbm ocl-icd-libopencl1 opencv-data
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2941776Z   poppler-data proj-bin proj-data python3-numpy qt5-gtk-platformtheme
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2942152Z   qttranslations5-l10n qtwayland5 unixodbc-common va-driver-all
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2942508Z   vdpau-driver-all xfonts-encodings xfonts-utils
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2942852Z Suggested packages:
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2943126Z   fonts-noto fonts-freefont-otf | fonts-freefont-ttf fonts-texgyre
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2943536Z   texlive-binaries gvfs i965-va-driver-shaders imagemagick-6-doc autotrace
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2943925Z   cups-bsd | lpr | lprng enscript ffmpeg gimp gnuplot grads graphviz hp2xx
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2944359Z   html2ps libwmf-bin mplayer povray radiance sane-utils texlive-base-bin
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2944893Z   transfig libraw-bin libcuda1 libnvcuvid1 libnvidia-encode1 libbluray-bdj
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2945254Z   geotiff-bin gdal-bin libgeotiff-epsg glew-utils gphoto2
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2945629Z   libvisual-0.4-plugins libhdf4-doc libhdf4-alt-dev hdf4-tools
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2946025Z   libhwloc-contrib-plugins liblzma-doc inkscape ogdi-bin opencv-doc opus-tools
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2946786Z   qgnomeplatform-qt5 qt5-image-formats-plugins qt5-qmltooling-plugins
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2947188Z   libraw1394-doc librsvg2-bin speex libtbb-doc mpi-default-bin vtk9-doc
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2947596Z   vtk9-examples libwacom-bin opencl-icd poppler-utils fonts-japanese-mincho
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2948033Z   | fonts-ipafont-mincho fonts-japanese-gothic | fonts-ipafont-gothic
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2948423Z   fonts-arphic-ukai fonts-arphic-uming fonts-nanum python3-pytest
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.2948729Z   libvdpau-va-gl1
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4859587Z The following NEW packages will be installed:
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4860288Z   fonts-droid-fallback fonts-noto-mono fonts-urw-base35 gdal-data gdal-plugins
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4861006Z   ghostscript gstreamer1.0-plugins-base i965-va-driver imagemagick
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4861592Z   imagemagick-6.q16 intel-media-va-driver libaacs0 libaec0 libamd-comgr2
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4862245Z   libamdhip64-5 libarmadillo12 libarpack2t64 libavcodec-dev libavcodec60
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4862830Z   libavformat-dev libavformat60 libavutil-dev libavutil58 libbdplus0 libblas3
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4863395Z   libblosc1 libbluray2 libcdparanoia0 libcfitsio10t64 libcharls2
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4864060Z   libchromaprint1 libcjson1 libcodec2-1.2 libdav1d7 libdc1394-25 libdc1394-dev
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4864922Z   libdeflate-dev libdjvulibre-text libdjvulibre21 libdouble-conversion3
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4865567Z   libegl-mesa0 libegl1 libexif-dev libexif-doc libexif12 libfabric1 libfreexl1
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4866079Z   libfyba0t64 libgdal34t64 libgdcm-dev libgdcm3.0t64 libgeos-c1t64
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4866572Z   libgeos3.12.1t64 libgeotiff5 libgif7 libgl2ps1.4 libglew2.2 libgme0
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4867155Z   libgphoto2-6t64 libgphoto2-dev libgphoto2-l10n libgphoto2-port12t64
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4867741Z   libgs-common libgs10 libgs10-common libgsm1 libgstreamer-plugins-base1.0-0
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4868922Z   libhdf4-0-alt libhdf5-103-1t64 libhdf5-hl-100t64 libhsa-runtime64-1
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4869626Z   libhsakmt1 libhwloc-plugins libhwloc15 libhwy1t64 libidn12 libigdgmm12
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4870177Z   libijs-0.35 libimath-3-1-29t64 libimath-dev libinput-bin libinput10
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4871052Z   libjbig-dev libjbig2dec0 libjpeg-dev libjpeg-turbo8-dev libjpeg8-dev
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4871739Z   libjsoncpp25 libjxl0.7 libjxr-tools libjxr0t64 libkmlbase1t64 libkmldom1t64
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4872327Z   libkmlengine1t64 liblapack3 liblept5 liblerc-dev liblzma-dev
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4872922Z   libmagickcore-6.q16-7-extra libmbedcrypto7t64 libmd4c0 libminizip1t64
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4873457Z   libmp3lame0 libmpg123-0t64 libmtdev1t64 libmunge2 libnetcdf19t64
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4874006Z   libnetpbm11t64 libodbcinst2 libogdi4.1 libopencv-calib3d-dev
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4874827Z   libopencv-calib3d406t64 libopencv-contrib-dev libopencv-contrib406t64
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4875598Z   libopencv-core-dev libopencv-core406t64 libopencv-dev libopencv-dnn-dev
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4876256Z   libopencv-dnn406t64 libopencv-features2d-dev libopencv-features2d406t64
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4876879Z   libopencv-flann-dev libopencv-flann406t64 libopencv-highgui-dev
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4877537Z   libopencv-highgui406t64 libopencv-imgcodecs-dev libopencv-imgcodecs406t64
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4878109Z   libopencv-imgproc-dev libopencv-imgproc406t64 libopencv-java
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4878676Z   libopencv-ml-dev libopencv-ml406t64 libopencv-objdetect-dev
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4879244Z   libopencv-objdetect406t64 libopencv-photo-dev libopencv-photo406t64
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4879840Z   libopencv-shape-dev libopencv-shape406t64 libopencv-stitching-dev
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4880527Z   libopencv-stitching406t64 libopencv-superres-dev libopencv-superres406t64
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4881140Z   libopencv-video-dev libopencv-video406t64 libopencv-videoio-dev
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4881716Z   libopencv-videoio406t64 libopencv-videostab-dev libopencv-videostab406t64
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4882440Z   libopencv-viz-dev libopencv-viz406t64 libopencv406-jni libopenexr-3-1-30
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4883074Z   libopenexr-dev libopengl0 libopenmpi3t64 libopenmpt0t64 libopus0
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4883813Z   liborc-0.4-0t64 libpaper-utils libpaper1 libpmix2t64 libpng-dev libpng-tools
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4884442Z   libpoppler134 libproj25 libprotobuf32t64 libpsm-infinipath1 libpsm2-2
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4885342Z   libqhull-r8.0 libqt5core5t64 libqt5dbus5t64 libqt5gui5t64 libqt5network5t64
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4886079Z   libqt5opengl5t64 libqt5qml5 libqt5qmlmodels5 libqt5quick5 libqt5svg5
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4886624Z   libqt5test5t64 libqt5waylandclient5 libqt5waylandcompositor5
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4887221Z   libqt5widgets5t64 librav1e0 libraw1394-11 libraw1394-dev libraw1394-tools
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4887821Z   librist4 librsvg2-2 librsvg2-common librttopo1 libsharpyuv-dev libshine3
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4888406Z   libsocket++1 libsoxr0 libspatialite8t64 libspeex1 libsrt1.5-gnutls
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4889124Z   libssh-gcrypt-4 libsuperlu6 libsvtav1enc1d1 libswresample-dev libswresample4
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4889732Z   libswscale-dev libswscale7 libsz2 libtbb-dev libtbb12 libtbbbind-2-5
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4890364Z   libtbbmalloc2 libtesseract5 libtheora0 libtiff-dev libtiffxx6 libtwolame0
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4890963Z   libucx0 libudfread0 liburiparser1 libva-drm2 libva-x11-2 libva2 libvdpau1
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4891641Z   libvisual-0.4-0 libvorbisenc2 libvpl2 libvpx9 libvtk9.1t64 libwacom-common
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4892440Z   libwacom9 libwayland-server0 libwebp-dev libwebpdecoder3 libwmflite-0.2-7
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4893062Z   libx264-164 libx265-199 libxcb-icccm4 libxcb-image0 libxcb-keysyms1
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4893693Z   libxcb-render-util0 libxcb-shape0 libxcb-util1 libxcb-xinerama0
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4894314Z   libxcb-xinput0 libxcb-xkb1 libxdo3 libxerces-c3.2t64 libxkbcommon-x11-0
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4895162Z   libxnvctrl0 libxvidcore4 libzvbi-common libzvbi0t64 mesa-va-drivers
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4895823Z   mesa-vdpau-drivers netpbm ocl-icd-libopencl1 opencv-data poppler-data
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4896424Z   proj-bin proj-data python3-numpy python3-opencv qt5-gtk-platformtheme
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4897131Z   qttranslations5-l10n qtwayland5 unixodbc-common va-driver-all
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4897702Z   vdpau-driver-all xdotool xfonts-encodings xfonts-utils
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4898303Z The following packages will be upgraded:
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.4898769Z   libgbm1 libgl1-mesa-dri libglx-mesa0 mesa-libgallium
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.5051835Z 4 upgraded, 269 newly installed, 0 to remove and 26 not upgraded.
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.5052341Z Need to get 225 MB of archives.
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.5052926Z After this operation, 842 MB of additional disk space will be used.
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:44.5053313Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [152 B]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:38:45.8005745Z Get:2 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/main amd64 fonts-droid-fallback all 1:6.0.1r16-1.1build1 [1805 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:39:14.8523199Z Get:3 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/main amd64 poppler-data all 0.4.12-1 [2060 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:39:51.1971411Z Get:4 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/main amd64 fonts-noto-mono all 20201225-2 [435 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:39:52.7007872Z Get:5 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/main amd64 xfonts-encodings all 1:1.0.5-0ubuntu2 [578 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:40:01.5505726Z Get:6 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/main amd64 xfonts-utils amd64 1:7.7+6build3 [94.4 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:40:08.9594929Z Get:7 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/main amd64 fonts-urw-base35 all 20200910-8 [11.0 MB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:43:20.8212279Z Get:8 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/universe amd64 gdal-data all 3.8.4+dfsg-3ubuntu3 [261 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:43:26.0815019Z Get:9 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/universe amd64 gdal-plugins amd64 3.8.4+dfsg-3ubuntu3 [24.8 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:43:33.0759936Z Get:10 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/main amd64 libgs-common all 10.02.1~dfsg1-0ubuntu7.10 [176 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:43:36.1754903Z Get:11 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/main amd64 libgs10-common all 10.02.1~dfsg1-0ubuntu7.10 [488 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:43:50.9806679Z Get:12 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/main amd64 libidn12 amd64 1.42-1ubuntu0.1 [56.1 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:43:51.9781016Z Get:13 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/main amd64 libijs-0.35 amd64 0.35-15.1build1 [15.3 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:43:56.3824382Z Get:14 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/main amd64 libjbig2dec0 amd64 0.20-1ubuntu0.24.04.1 [65.2 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:43:57.7594033Z Get:15 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/main amd64 libpaper1 amd64 1.1.29build1 [13.4 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:43:58.0352869Z Get:16 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/main amd64 libgs10 amd64 10.02.1~dfsg1-0ubuntu7.10 [3900 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:44:02.6777035Z Get:17 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/main amd64 ghostscript amd64 10.02.1~dfsg1-0ubuntu7.10 [43.4 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:44:03.4395932Z Get:18 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/main amd64 libcdparanoia0 amd64 3.10.2+debian-14build3 [48.5 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:44:03.9914511Z Get:19 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/main amd64 liborc-0.4-0t64 amd64 1:0.4.38-1ubuntu0.1 [207 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:44:07.2809240Z Get:20 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/main amd64 libgstreamer-plugins-base1.0-0 amd64 1.24.2-1ubuntu0.7 [863 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:44:07.5653993Z Get:21 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/main amd64 libopus0 amd64 1.4-1build1 [208 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:44:07.9170622Z Get:22 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/main amd64 libtheora0 amd64 1.1.1+dfsg.1-16.1build3 [211 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:44:11.2733402Z Get:23 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/main amd64 libvisual-0.4-0 amd64 0.4.2-2build1 [115 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:44:11.7823004Z Get:24 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/main amd64 libvorbisenc2 amd64 1.3.7-1build3 [80.8 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:44:13.0929959Z Get:25 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/main amd64 gstreamer1.0-plugins-base amd64 1.24.2-1ubuntu0.7 [721 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:44:13.2765325Z Get:26 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/universe amd64 imagemagick-6.q16 amd64 8:6.9.12.98+dfsg1-5.2build2 [254 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:44:13.6681282Z Get:27 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/universe amd64 imagemagick amd64 8:6.9.12.98+dfsg1-5.2build2 [14.2 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:44:16.0111867Z Get:28 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/universe amd64 libva2 amd64 2.20.0-2ubuntu0.2 [66.4 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:44:17.5932983Z Get:29 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/universe amd64 libigdgmm12 amd64 22.3.17+ds1-1ubuntu1 [145 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:44:20.0081786Z Get:30 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/universe amd64 intel-media-va-driver amd64 24.1.0+dfsg1-1ubuntu0.2 [3163 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:44:20.9705416Z Get:31 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/universe amd64 libaacs0 amd64 0.11.1-2build1 [62.9 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:44:22.0943294Z Get:32 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/universe amd64 libaec0 amd64 1.1.2-1build1 [22.9 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:44:22.6609264Z Get:33 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/universe amd64 libamd-comgr2 amd64 6.0+git20231212.4510c28+dfsg-3build2 [14.4 MB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:48:37.8594041Z Get:34 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/universe amd64 libhsakmt1 amd64 5.7.0-1build1 [62.9 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:48:38.9310887Z Get:35 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/universe amd64 libhsa-runtime64-1 amd64 5.7.1-2build1 [491 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:48:39.2339472Z Get:36 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/universe amd64 libamdhip64-5 amd64 5.7.1-3 [9621 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:48:40.7109694Z Get:37 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/main amd64 libblas3 amd64 3.12.0-3build1.1 [238 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:48:45.1055558Z Get:38 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/main amd64 liblapack3 amd64 3.12.0-3build1.1 [2646 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:49:27.9714374Z Get:39 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/universe amd64 libarpack2t64 amd64 3.9.1-1.1build2 [106 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:49:44.6719298Z Get:40 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/universe amd64 libsuperlu6 amd64 6.0.1+dfsg1-1build1 [180 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:49:47.7803585Z Get:41 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/universe amd64 libarmadillo12 amd64 1:12.6.7+dfsg-1build2 [106 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:49:55.1628126Z Get:42 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/universe amd64 libva-drm2 amd64 2.20.0-2ubuntu0.2 [7124 B]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:49:55.7671330Z Get:43 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/universe amd64 libva-x11-2 amd64 2.20.0-2ubuntu0.2 [12.0 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:50:03.2001749Z Get:44 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/main amd64 libvdpau1 amd64 1.5-2build1 [27.8 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:50:03.6962449Z Get:45 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/universe amd64 libvpl2 amd64 2023.3.0-1build1 [99.8 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:50:33.8570778Z Ign:46 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/universe amd64 ocl-icd-libopencl1 amd64 2.3.2-1build1
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:50:34.0052953Z Get:47 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/universe amd64 libavutil58 amd64 7:6.1.1-3ubuntu5 [401 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:50:34.3558881Z Get:48 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/universe amd64 libcodec2-1.2 amd64 1.2.0-2build1 [8998 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:50:35.6001006Z Get:49 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/universe amd64 libdav1d7 amd64 1.4.1-1build1 [604 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:50:35.6949736Z Get:50 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/universe amd64 libgsm1 amd64 1.0.22-1build1 [27.8 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:50:51.9134922Z Get:51 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/universe amd64 libhwy1t64 amd64 1.0.7-8.1build1 [584 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:51:01.5848492Z Get:52 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/universe amd64 libjxl0.7 amd64 0.7.0-10.2ubuntu6.1 [1001 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:51:17.0969885Z Get:53 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/main amd64 libmp3lame0 amd64 3.100-6build1 [142 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:51:18.5151967Z Get:54 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/universe amd64 librav1e0 amd64 0.7.1-2 [1022 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:51:36.1509436Z Get:55 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/main amd64 librsvg2-2 amd64 2.58.0+dfsg-1ubuntu0.1 [2141 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:51:36.6363003Z Get:56 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/universe amd64 libshine3 amd64 3.1.1-2build1 [23.2 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:51:37.8029828Z Get:57 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/main amd64 libspeex1 amd64 1.2.1-2ubuntu2.24.04.1 [59.6 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:51:40.0937903Z Get:58 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/universe amd64 libsvtav1enc1d1 amd64 1.7.0+dfsg-2build1 [2425 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:52:24.6455386Z Get:59 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/universe amd64 libsoxr0 amd64 0.1.3-4build3 [80.0 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:52:26.0233966Z Get:60 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/universe amd64 libswresample4 amd64 7:6.1.1-3ubuntu5 [63.8 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:52:26.2194483Z Get:61 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/main amd64 libtwolame0 amd64 0.4.0-2build3 [52.3 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:52:28.4045200Z Get:62 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/main amd64 libvpx9 amd64 1.14.0-1ubuntu2.3 [1143 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:53:01.2283607Z Get:63 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/universe amd64 libx264-164 amd64 2:0.164.3108+git31e19f9-1 [604 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:53:11.7227599Z Get:64 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/universe amd64 libx265-199 amd64 3.5-2build1 [1226 kB]
+bezier	Run sudo apt-get update && sudo apt-get install -y libopencv-dev python3-opencv xvfb xdotool imagemagick	2026-11-17T23:53:29.6993623Z ##[error]The operation was canceled.
+bezier	Run actions/upload-artifact@v4	﻿2026-11-17T23:53:29.7054996Z ##[group]Run actions/upload-artifact@v4
+bezier	Run actions/upload-artifact@v4	2026-11-17T23:53:29.7055410Z with:
+bezier	Run actions/upload-artifact@v4	2026-11-17T23:53:29.7055668Z   name: hw4-evidence
+bezier	Run actions/upload-artifact@v4	2026-11-17T23:53:29.7055952Z   path: evidence/
+bezier	Run actions/upload-artifact@v4	2026-11-17T23:53:29.7056226Z   if-no-files-found: warn
+bezier	Run actions/upload-artifact@v4	2026-11-17T23:53:29.7056500Z   compression-level: 6
+bezier	Run actions/upload-artifact@v4	2026-11-17T23:53:29.7056726Z   overwrite: false
+bezier	Run actions/upload-artifact@v4	2026-11-17T23:53:29.7056951Z   include-hidden-files: false
+bezier	Run actions/upload-artifact@v4	2026-11-17T23:53:29.7057211Z ##[endgroup]
+bezier	Run actions/upload-artifact@v4	2026-11-17T23:53:29.8282394Z (node:2710) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+bezier	Run actions/upload-artifact@v4	2026-11-17T23:53:29.8283100Z (Use `node --trace-deprecation ...` to show where the warning was created)
+bezier	Run actions/upload-artifact@v4	2026-11-17T23:53:29.8306330Z ##[warning]No files were found with the provided path: evidence/. No artifacts will be uploaded.
+bezier	Post Run actions/checkout@v4	﻿2026-11-17T23:53:29.8490603Z Post job cleanup.
+bezier	Post Run actions/checkout@v4	2026-11-17T23:53:29.9121616Z [command]/usr/bin/git version
+bezier	Post Run actions/checkout@v4	2026-11-17T23:53:29.9149870Z git version 2.56.1
+bezier	Post Run actions/checkout@v4	2026-11-17T23:53:29.9174958Z Temporarily overriding HOME='/home/runner/work/_temp/35a1be18-f0d0-4d3f-b0a7-1da53edc457b' before making global git config changes
+bezier	Post Run actions/checkout@v4	2026-11-17T23:53:29.9175970Z Adding repository directory to the temporary git global config as a safe directory
+bezier	Post Run actions/checkout@v4	2026-11-17T23:53:29.9179031Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/games101-official-starters/games101-official-starters
+bezier	Post Run actions/checkout@v4	2026-11-17T23:53:29.9205178Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+bezier	Post Run actions/checkout@v4	2026-11-17T23:53:29.9228014Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+bezier	Post Run actions/checkout@v4	2026-11-17T23:53:29.9387644Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+bezier	Post Run actions/checkout@v4	2026-11-17T23:53:29.9407272Z http.https://github.com/.extraheader
+bezier	Post Run actions/checkout@v4	2026-11-17T23:53:29.9414279Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+bezier	Post Run actions/checkout@v4	2026-11-17T23:53:29.9435697Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+bezier	Post Run actions/checkout@v4	2026-11-17T23:53:29.9581304Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+bezier	Post Run actions/checkout@v4	2026-11-17T23:53:29.9637596Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+bezier	Complete job	﻿2026-11-17T23:53:29.9924137Z Cleaning up orphan processes
+bezier	Complete job	2026-11-17T23:53:30.0223596Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
