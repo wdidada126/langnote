@@ -1,0 +1,1255 @@
+{
+  "course": "NJUOS",
+  "lab": "M8",
+  "commit": "55cf7f5ba2fb020c951b4dd53eb0d80183b168e3",
+  "starter_commit": "4ee8eba40f5d75a91636fd7f0fb645077ae64ebe",
+  "run_url": "https://github.com/edidada/nju-os2026/actions/runs/44114059085",
+  "conclusion": "success",
+  "official_reference": {
+    "images": 97,
+    "recovered_names": 97,
+    "exact_images": 73,
+    "name_ratio": 1.0,
+    "exact_ratio": 0.7525773195876289,
+    "normal_seconds": 0.6047387240000148,
+    "sanitized_seconds": 0.9144385259999979,
+    "reference_gate_met": true,
+    "not_recovered": [
+      "1yh0sw8n6.bmp",
+      "2pxHTrpI.bmp",
+      "B8siuWRm7u7gQDr.bmp",
+      "CfWT9haBXoTJ.bmp",
+      "ChUOLUWrtaNmMeIdG.bmp",
+      "Dnf6EC9Wn.bmp",
+      "FaccLox6fC9h.bmp",
+      "GolAJQfSet.bmp",
+      "Hj9Afs61.bmp",
+      "IEyXmSDCCO4Q.bmp",
+      "NkeMerFkx02.bmp",
+      "OqpvBJ3LdOJ7.bmp",
+      "PNTuejwC2.bmp",
+      "S0A5Dyr2uLL.bmp",
+      "UJVORXkzJG.bmp",
+      "eDMwaMHsNO2TVn.bmp",
+      "izV3ngDlqtNQvI359.bmp",
+      "pEmFLlmuB.bmp",
+      "tEzVaAJO1.bmp",
+      "u6wlQF01C451.bmp",
+      "vXyZkWFGf486oGM.bmp",
+      "vdLqNhwlgd5.bmp",
+      "whCeEdLoscu89d5Km.bmp",
+      "zOU0Xf3NSQyiJESqD.bmp"
+    ]
+  },
+  "stages": [
+    {
+      "phase": "continuous",
+      "commit": "a0393ca53eab55b3108f3eeaa633ccc78f3684bf",
+      "run_url": "https://github.com/edidada/nju-os2026/actions/runs/44112499170",
+      "conclusion": "failure",
+      "formatted": {
+        "label": "official-formatted",
+        "binary": "fsrecov",
+        "seconds": 0.20160306600001832,
+        "expected": 97,
+        "name_count": 95,
+        "exact_count": 46,
+        "name_ratio": 0.979381443298969,
+        "exact_ratio": 0.4742268041237113,
+        "missing_names": [
+          "35OZL3hvJnEf.bmp",
+          "8WkOrZWB2ukhnnd5M.bmp"
+        ],
+        "incorrect_or_missing_content": [
+          "1yh0sw8n6.bmp",
+          "2pxHTrpI.bmp",
+          "335qZ0PhcpRTxMb.bmp",
+          "35OZL3hvJnEf.bmp",
+          "6lHVixCC6.bmp",
+          "8WkOrZWB2ukhnnd5M.bmp",
+          "8uGiCZmSVfvwh0SZ.bmp",
+          "ASGbmfyufH4dN0.bmp",
+          "B8siuWRm7u7gQDr.bmp",
+          "BOHQPYEfWAzaSy.bmp",
+          "C0NrniO8Tu5T.bmp",
+          "CfWT9haBXoTJ.bmp",
+          "FaccLox6fC9h.bmp",
+          "GolAJQfSet.bmp",
+          "Hj9Afs61.bmp",
+          "IEyXmSDCCO4Q.bmp",
+          "KRFgoEA52w.bmp",
+          "Lh3gk68UqXC.bmp",
+          "NUiFpilAZL1w.bmp",
+          "NkeMerFkx02.bmp",
+          "PNTuejwC2.bmp",
+          "REPlnIEiLXRund.bmp",
+          "S0A5Dyr2uLL.bmp",
+          "UJVORXkzJG.bmp",
+          "Utq6k0l5A4nuN0q.bmp",
+          "WkoT3Hhve6K4a5.bmp",
+          "aUqJhfhLguLzI56.bmp",
+          "bhxRNph5PX.bmp",
+          "eDMwaMHsNO2TVn.bmp",
+          "emvzYdDWfu9i28IGJ.bmp",
+          "izV3ngDlqtNQvI359.bmp",
+          "j1KVXozUClC.bmp",
+          "jGptw2hnT.bmp",
+          "jJQ0E9ujM6.bmp",
+          "lgmdA1fW9NZu4T.bmp",
+          "lulFqviqr.bmp",
+          "mwaYW7RAfDfDPKY0.bmp",
+          "pEmFLlmuB.bmp",
+          "ptWAWyKPZrvz.bmp",
+          "q43vVNgf6SLsZ9lB0.bmp",
+          "rVVtFPtJ.bmp",
+          "rgwfuyGZAfPrLw6n.bmp",
+          "rnS6rbKwG6R2h4krD.bmp",
+          "tEzVaAJO1.bmp",
+          "u6wlQF01C451.bmp",
+          "u7TOeSELhp.bmp",
+          "vXyZkWFGf486oGM.bmp",
+          "vdLqNhwlgd5.bmp",
+          "wCxJzyUXtXjCWnpU.bmp",
+          "whCeEdLoscu89d5Km.bmp",
+          "zOU0Xf3NSQyiJESqD.bmp"
+        ],
+        "source_unchanged": true
+      },
+      "formatted_sanitized": {
+        "label": "official-formatted",
+        "binary": "fsrecov-sanitized",
+        "seconds": 0.32565296699999635,
+        "expected": 97,
+        "name_count": 95,
+        "exact_count": 46,
+        "name_ratio": 0.979381443298969,
+        "exact_ratio": 0.4742268041237113,
+        "missing_names": [
+          "35OZL3hvJnEf.bmp",
+          "8WkOrZWB2ukhnnd5M.bmp"
+        ],
+        "incorrect_or_missing_content": [
+          "1yh0sw8n6.bmp",
+          "2pxHTrpI.bmp",
+          "335qZ0PhcpRTxMb.bmp",
+          "35OZL3hvJnEf.bmp",
+          "6lHVixCC6.bmp",
+          "8WkOrZWB2ukhnnd5M.bmp",
+          "8uGiCZmSVfvwh0SZ.bmp",
+          "ASGbmfyufH4dN0.bmp",
+          "B8siuWRm7u7gQDr.bmp",
+          "BOHQPYEfWAzaSy.bmp",
+          "C0NrniO8Tu5T.bmp",
+          "CfWT9haBXoTJ.bmp",
+          "FaccLox6fC9h.bmp",
+          "GolAJQfSet.bmp",
+          "Hj9Afs61.bmp",
+          "IEyXmSDCCO4Q.bmp",
+          "KRFgoEA52w.bmp",
+          "Lh3gk68UqXC.bmp",
+          "NUiFpilAZL1w.bmp",
+          "NkeMerFkx02.bmp",
+          "PNTuejwC2.bmp",
+          "REPlnIEiLXRund.bmp",
+          "S0A5Dyr2uLL.bmp",
+          "UJVORXkzJG.bmp",
+          "Utq6k0l5A4nuN0q.bmp",
+          "WkoT3Hhve6K4a5.bmp",
+          "aUqJhfhLguLzI56.bmp",
+          "bhxRNph5PX.bmp",
+          "eDMwaMHsNO2TVn.bmp",
+          "emvzYdDWfu9i28IGJ.bmp",
+          "izV3ngDlqtNQvI359.bmp",
+          "j1KVXozUClC.bmp",
+          "jGptw2hnT.bmp",
+          "jJQ0E9ujM6.bmp",
+          "lgmdA1fW9NZu4T.bmp",
+          "lulFqviqr.bmp",
+          "mwaYW7RAfDfDPKY0.bmp",
+          "pEmFLlmuB.bmp",
+          "ptWAWyKPZrvz.bmp",
+          "q43vVNgf6SLsZ9lB0.bmp",
+          "rVVtFPtJ.bmp",
+          "rgwfuyGZAfPrLw6n.bmp",
+          "rnS6rbKwG6R2h4krD.bmp",
+          "tEzVaAJO1.bmp",
+          "u6wlQF01C451.bmp",
+          "u7TOeSELhp.bmp",
+          "vXyZkWFGf486oGM.bmp",
+          "vdLqNhwlgd5.bmp",
+          "wCxJzyUXtXjCWnpU.bmp",
+          "whCeEdLoscu89d5Km.bmp",
+          "zOU0Xf3NSQyiJESqD.bmp"
+        ],
+        "source_unchanged": true
+      }
+    },
+    {
+      "phase": "ownership",
+      "commit": "830c4f58c38d15f6d34913460cc92f4c2a2b69e2",
+      "run_url": "https://github.com/edidada/nju-os2026/actions/runs/44113056590",
+      "conclusion": "success",
+      "formatted": {
+        "label": "official-formatted",
+        "binary": "fsrecov",
+        "seconds": 0.17968964399997844,
+        "expected": 97,
+        "name_count": 97,
+        "exact_count": 54,
+        "name_ratio": 1.0,
+        "exact_ratio": 0.5567010309278351,
+        "missing_names": [],
+        "incorrect_or_missing_content": [
+          "1yh0sw8n6.bmp",
+          "2pxHTrpI.bmp",
+          "35OZL3hvJnEf.bmp",
+          "6lHVixCC6.bmp",
+          "B8siuWRm7u7gQDr.bmp",
+          "BOHQPYEfWAzaSy.bmp",
+          "CfWT9haBXoTJ.bmp",
+          "FaccLox6fC9h.bmp",
+          "GolAJQfSet.bmp",
+          "Hj9Afs61.bmp",
+          "IEyXmSDCCO4Q.bmp",
+          "KRFgoEA52w.bmp",
+          "Lh3gk68UqXC.bmp",
+          "NUiFpilAZL1w.bmp",
+          "NkeMerFkx02.bmp",
+          "PNTuejwC2.bmp",
+          "REPlnIEiLXRund.bmp",
+          "S0A5Dyr2uLL.bmp",
+          "UJVORXkzJG.bmp",
+          "Utq6k0l5A4nuN0q.bmp",
+          "WkoT3Hhve6K4a5.bmp",
+          "aUqJhfhLguLzI56.bmp",
+          "bhxRNph5PX.bmp",
+          "eDMwaMHsNO2TVn.bmp",
+          "emvzYdDWfu9i28IGJ.bmp",
+          "izV3ngDlqtNQvI359.bmp",
+          "jGptw2hnT.bmp",
+          "jJQ0E9ujM6.bmp",
+          "lgmdA1fW9NZu4T.bmp",
+          "lulFqviqr.bmp",
+          "mwaYW7RAfDfDPKY0.bmp",
+          "ptWAWyKPZrvz.bmp",
+          "q43vVNgf6SLsZ9lB0.bmp",
+          "rVVtFPtJ.bmp",
+          "rgwfuyGZAfPrLw6n.bmp",
+          "rnS6rbKwG6R2h4krD.bmp",
+          "tEzVaAJO1.bmp",
+          "u7TOeSELhp.bmp",
+          "vXyZkWFGf486oGM.bmp",
+          "vdLqNhwlgd5.bmp",
+          "wCxJzyUXtXjCWnpU.bmp",
+          "whCeEdLoscu89d5Km.bmp",
+          "zOU0Xf3NSQyiJESqD.bmp"
+        ],
+        "source_unchanged": true
+      },
+      "formatted_sanitized": {
+        "label": "official-formatted",
+        "binary": "fsrecov-sanitized",
+        "seconds": 0.2787039019999895,
+        "expected": 97,
+        "name_count": 97,
+        "exact_count": 54,
+        "name_ratio": 1.0,
+        "exact_ratio": 0.5567010309278351,
+        "missing_names": [],
+        "incorrect_or_missing_content": [
+          "1yh0sw8n6.bmp",
+          "2pxHTrpI.bmp",
+          "35OZL3hvJnEf.bmp",
+          "6lHVixCC6.bmp",
+          "B8siuWRm7u7gQDr.bmp",
+          "BOHQPYEfWAzaSy.bmp",
+          "CfWT9haBXoTJ.bmp",
+          "FaccLox6fC9h.bmp",
+          "GolAJQfSet.bmp",
+          "Hj9Afs61.bmp",
+          "IEyXmSDCCO4Q.bmp",
+          "KRFgoEA52w.bmp",
+          "Lh3gk68UqXC.bmp",
+          "NUiFpilAZL1w.bmp",
+          "NkeMerFkx02.bmp",
+          "PNTuejwC2.bmp",
+          "REPlnIEiLXRund.bmp",
+          "S0A5Dyr2uLL.bmp",
+          "UJVORXkzJG.bmp",
+          "Utq6k0l5A4nuN0q.bmp",
+          "WkoT3Hhve6K4a5.bmp",
+          "aUqJhfhLguLzI56.bmp",
+          "bhxRNph5PX.bmp",
+          "eDMwaMHsNO2TVn.bmp",
+          "emvzYdDWfu9i28IGJ.bmp",
+          "izV3ngDlqtNQvI359.bmp",
+          "jGptw2hnT.bmp",
+          "jJQ0E9ujM6.bmp",
+          "lgmdA1fW9NZu4T.bmp",
+          "lulFqviqr.bmp",
+          "mwaYW7RAfDfDPKY0.bmp",
+          "ptWAWyKPZrvz.bmp",
+          "q43vVNgf6SLsZ9lB0.bmp",
+          "rVVtFPtJ.bmp",
+          "rgwfuyGZAfPrLw6n.bmp",
+          "rnS6rbKwG6R2h4krD.bmp",
+          "tEzVaAJO1.bmp",
+          "u7TOeSELhp.bmp",
+          "vXyZkWFGf486oGM.bmp",
+          "vdLqNhwlgd5.bmp",
+          "wCxJzyUXtXjCWnpU.bmp",
+          "whCeEdLoscu89d5Km.bmp",
+          "zOU0Xf3NSQyiJESqD.bmp"
+        ],
+        "source_unchanged": true
+      }
+    },
+    {
+      "phase": "pixels",
+      "commit": "3978fa85eb0f5c8495605b09028ef6781fbae2ef",
+      "run_url": "https://github.com/edidada/nju-os2026/actions/runs/44113711913",
+      "conclusion": "success",
+      "formatted": {
+        "label": "official-formatted",
+        "binary": "fsrecov",
+        "seconds": 0.5815202499999828,
+        "expected": 97,
+        "name_count": 97,
+        "exact_count": 73,
+        "name_ratio": 1.0,
+        "exact_ratio": 0.7525773195876289,
+        "missing_names": [],
+        "incorrect_or_missing_content": [
+          "1yh0sw8n6.bmp",
+          "2pxHTrpI.bmp",
+          "B8siuWRm7u7gQDr.bmp",
+          "CfWT9haBXoTJ.bmp",
+          "ChUOLUWrtaNmMeIdG.bmp",
+          "Dnf6EC9Wn.bmp",
+          "FaccLox6fC9h.bmp",
+          "GolAJQfSet.bmp",
+          "Hj9Afs61.bmp",
+          "IEyXmSDCCO4Q.bmp",
+          "NkeMerFkx02.bmp",
+          "OqpvBJ3LdOJ7.bmp",
+          "PNTuejwC2.bmp",
+          "S0A5Dyr2uLL.bmp",
+          "UJVORXkzJG.bmp",
+          "eDMwaMHsNO2TVn.bmp",
+          "izV3ngDlqtNQvI359.bmp",
+          "pEmFLlmuB.bmp",
+          "tEzVaAJO1.bmp",
+          "u6wlQF01C451.bmp",
+          "vXyZkWFGf486oGM.bmp",
+          "vdLqNhwlgd5.bmp",
+          "whCeEdLoscu89d5Km.bmp",
+          "zOU0Xf3NSQyiJESqD.bmp"
+        ],
+        "source_unchanged": true
+      },
+      "formatted_sanitized": {
+        "label": "official-formatted",
+        "binary": "fsrecov-sanitized",
+        "seconds": 0.908564972999983,
+        "expected": 97,
+        "name_count": 97,
+        "exact_count": 73,
+        "name_ratio": 1.0,
+        "exact_ratio": 0.7525773195876289,
+        "missing_names": [],
+        "incorrect_or_missing_content": [
+          "1yh0sw8n6.bmp",
+          "2pxHTrpI.bmp",
+          "B8siuWRm7u7gQDr.bmp",
+          "CfWT9haBXoTJ.bmp",
+          "ChUOLUWrtaNmMeIdG.bmp",
+          "Dnf6EC9Wn.bmp",
+          "FaccLox6fC9h.bmp",
+          "GolAJQfSet.bmp",
+          "Hj9Afs61.bmp",
+          "IEyXmSDCCO4Q.bmp",
+          "NkeMerFkx02.bmp",
+          "OqpvBJ3LdOJ7.bmp",
+          "PNTuejwC2.bmp",
+          "S0A5Dyr2uLL.bmp",
+          "UJVORXkzJG.bmp",
+          "eDMwaMHsNO2TVn.bmp",
+          "izV3ngDlqtNQvI359.bmp",
+          "pEmFLlmuB.bmp",
+          "tEzVaAJO1.bmp",
+          "u6wlQF01C451.bmp",
+          "vXyZkWFGf486oGM.bmp",
+          "vdLqNhwlgd5.bmp",
+          "whCeEdLoscu89d5Km.bmp",
+          "zOU0Xf3NSQyiJESqD.bmp"
+        ],
+        "source_unchanged": true
+      }
+    },
+    {
+      "phase": "final",
+      "commit": "55cf7f5ba2fb020c951b4dd53eb0d80183b168e3",
+      "run_url": "https://github.com/edidada/nju-os2026/actions/runs/44114059085",
+      "conclusion": "success",
+      "formatted": {
+        "label": "official-formatted",
+        "binary": "fsrecov",
+        "seconds": 0.6047387240000148,
+        "expected": 97,
+        "name_count": 97,
+        "exact_count": 73,
+        "name_ratio": 1.0,
+        "exact_ratio": 0.7525773195876289,
+        "missing_names": [],
+        "incorrect_or_missing_content": [
+          "1yh0sw8n6.bmp",
+          "2pxHTrpI.bmp",
+          "B8siuWRm7u7gQDr.bmp",
+          "CfWT9haBXoTJ.bmp",
+          "ChUOLUWrtaNmMeIdG.bmp",
+          "Dnf6EC9Wn.bmp",
+          "FaccLox6fC9h.bmp",
+          "GolAJQfSet.bmp",
+          "Hj9Afs61.bmp",
+          "IEyXmSDCCO4Q.bmp",
+          "NkeMerFkx02.bmp",
+          "OqpvBJ3LdOJ7.bmp",
+          "PNTuejwC2.bmp",
+          "S0A5Dyr2uLL.bmp",
+          "UJVORXkzJG.bmp",
+          "eDMwaMHsNO2TVn.bmp",
+          "izV3ngDlqtNQvI359.bmp",
+          "pEmFLlmuB.bmp",
+          "tEzVaAJO1.bmp",
+          "u6wlQF01C451.bmp",
+          "vXyZkWFGf486oGM.bmp",
+          "vdLqNhwlgd5.bmp",
+          "whCeEdLoscu89d5Km.bmp",
+          "zOU0Xf3NSQyiJESqD.bmp"
+        ],
+        "source_unchanged": true
+      },
+      "formatted_sanitized": {
+        "label": "official-formatted",
+        "binary": "fsrecov-sanitized",
+        "seconds": 0.9144385259999979,
+        "expected": 97,
+        "name_count": 97,
+        "exact_count": 73,
+        "name_ratio": 1.0,
+        "exact_ratio": 0.7525773195876289,
+        "missing_names": [],
+        "incorrect_or_missing_content": [
+          "1yh0sw8n6.bmp",
+          "2pxHTrpI.bmp",
+          "B8siuWRm7u7gQDr.bmp",
+          "CfWT9haBXoTJ.bmp",
+          "ChUOLUWrtaNmMeIdG.bmp",
+          "Dnf6EC9Wn.bmp",
+          "FaccLox6fC9h.bmp",
+          "GolAJQfSet.bmp",
+          "Hj9Afs61.bmp",
+          "IEyXmSDCCO4Q.bmp",
+          "NkeMerFkx02.bmp",
+          "OqpvBJ3LdOJ7.bmp",
+          "PNTuejwC2.bmp",
+          "S0A5Dyr2uLL.bmp",
+          "UJVORXkzJG.bmp",
+          "eDMwaMHsNO2TVn.bmp",
+          "izV3ngDlqtNQvI359.bmp",
+          "pEmFLlmuB.bmp",
+          "tEzVaAJO1.bmp",
+          "u6wlQF01C451.bmp",
+          "vXyZkWFGf486oGM.bmp",
+          "vdLqNhwlgd5.bmp",
+          "whCeEdLoscu89d5Km.bmp",
+          "zOU0Xf3NSQyiJESqD.bmp"
+        ],
+        "source_unchanged": true
+      }
+    }
+  ],
+  "pixel_tradeoff_vs_ownership": {
+    "newly_exact": [
+      "35OZL3hvJnEf.bmp",
+      "6lHVixCC6.bmp",
+      "BOHQPYEfWAzaSy.bmp",
+      "KRFgoEA52w.bmp",
+      "Lh3gk68UqXC.bmp",
+      "NUiFpilAZL1w.bmp",
+      "REPlnIEiLXRund.bmp",
+      "Utq6k0l5A4nuN0q.bmp",
+      "WkoT3Hhve6K4a5.bmp",
+      "aUqJhfhLguLzI56.bmp",
+      "bhxRNph5PX.bmp",
+      "emvzYdDWfu9i28IGJ.bmp",
+      "jGptw2hnT.bmp",
+      "jJQ0E9ujM6.bmp",
+      "lgmdA1fW9NZu4T.bmp",
+      "lulFqviqr.bmp",
+      "mwaYW7RAfDfDPKY0.bmp",
+      "ptWAWyKPZrvz.bmp",
+      "q43vVNgf6SLsZ9lB0.bmp",
+      "rVVtFPtJ.bmp",
+      "rgwfuyGZAfPrLw6n.bmp",
+      "rnS6rbKwG6R2h4krD.bmp",
+      "u7TOeSELhp.bmp",
+      "wCxJzyUXtXjCWnpU.bmp"
+    ],
+    "no_longer_exact": [
+      "ChUOLUWrtaNmMeIdG.bmp",
+      "Dnf6EC9Wn.bmp",
+      "OqpvBJ3LdOJ7.bmp",
+      "pEmFLlmuB.bmp",
+      "u6wlQF01C451.bmp"
+    ],
+    "net_gain": 19
+  },
+  "generated_geometry_cases": 4,
+  "generated_images_per_geometry": 6,
+  "independent_fragment_images": 2,
+  "malformed_cases_per_build": 8,
+  "private_oj_submitted": false,
+  "artifacts": [
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/.gitattributes",
+      "sha256": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/continuous/commit.txt",
+      "sha256": "630813daf1ce2f5aed85afe560eae582513e480a08d8d1152f185fb69bc85a31"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/continuous/compiler.txt",
+      "sha256": "8497f84b2b8334c413d9c6166bd39d009ba55d2ff60a8f23e66dfa5819c2b048"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/continuous/fixture-0-fsrecov-sanitized.json",
+      "sha256": "84a628fa200352d2af72166273d3d64eade147546d509857b66c05cdd0f4952a"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/continuous/fixture-0-fsrecov-sanitized.stderr",
+      "sha256": "2505be2d924ee198617aa2d3115436fdda93144247d70f952402db6906cc5616"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/continuous/fixture-0-fsrecov-sanitized.stdout",
+      "sha256": "85ddd93b724bc7a43d02d0a11ec37129edc3a690d810b408d19756a4dd6e48fb"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/continuous/fixture-0-fsrecov.json",
+      "sha256": "34863c8f7723544f0f3d8dad9ad151bc9a2ac47d875795d5eb2e35a701b4fcf3"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/continuous/fixture-0-fsrecov.stderr",
+      "sha256": "2505be2d924ee198617aa2d3115436fdda93144247d70f952402db6906cc5616"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/continuous/fixture-0-fsrecov.stdout",
+      "sha256": "85ddd93b724bc7a43d02d0a11ec37129edc3a690d810b408d19756a4dd6e48fb"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/continuous/fixture-1-fsrecov-sanitized.json",
+      "sha256": "5fdf0d98b84820aae4ade8c95d77a0c540b53c54e3fd661a24395653732e4f6c"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/continuous/fixture-1-fsrecov-sanitized.stderr",
+      "sha256": "2505be2d924ee198617aa2d3115436fdda93144247d70f952402db6906cc5616"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/continuous/fixture-1-fsrecov-sanitized.stdout",
+      "sha256": "85ddd93b724bc7a43d02d0a11ec37129edc3a690d810b408d19756a4dd6e48fb"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/continuous/fixture-1-fsrecov.json",
+      "sha256": "06c05fc5b3ed090c93d546c1ea2e4a680cfc5ae84e2b2a374ce28fe7065e45bc"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/continuous/fixture-1-fsrecov.stderr",
+      "sha256": "2505be2d924ee198617aa2d3115436fdda93144247d70f952402db6906cc5616"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/continuous/fixture-1-fsrecov.stdout",
+      "sha256": "85ddd93b724bc7a43d02d0a11ec37129edc3a690d810b408d19756a4dd6e48fb"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/continuous/fixture-2-fsrecov-sanitized.json",
+      "sha256": "68db5e242784a8fb2060d36ffd0f4cc0ce371b70144dbce6a4b0e3a6fe1076d1"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/continuous/fixture-2-fsrecov-sanitized.stderr",
+      "sha256": "2505be2d924ee198617aa2d3115436fdda93144247d70f952402db6906cc5616"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/continuous/fixture-2-fsrecov-sanitized.stdout",
+      "sha256": "85ddd93b724bc7a43d02d0a11ec37129edc3a690d810b408d19756a4dd6e48fb"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/continuous/fixture-2-fsrecov.json",
+      "sha256": "96ef0bdc57bb0b3435226dae0ab9aca566785ccb8e651e459f0f79ee8ed06c60"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/continuous/fixture-2-fsrecov.stderr",
+      "sha256": "2505be2d924ee198617aa2d3115436fdda93144247d70f952402db6906cc5616"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/continuous/fixture-2-fsrecov.stdout",
+      "sha256": "85ddd93b724bc7a43d02d0a11ec37129edc3a690d810b408d19756a4dd6e48fb"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/continuous/malformed.result",
+      "sha256": "35b5292cbe7dd3e78f48a214c61dfbba027a8c60f6299d7f604dda7abd54d581"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/continuous/mkfs-version.txt",
+      "sha256": "8869cbc4438fceb6ccf7bae9b6f4b91fbc2839f89e01d29850afc56c9e11db31"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/continuous/official-cluster-chains.txt",
+      "sha256": "103cd17b09181a6e9222bd416f1cf77d7ae3e82c7024de6b03177acdef6143d8"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/continuous/official-directory.txt",
+      "sha256": "6ecbf3b927ba6c8c5ea5d1b9f36c13833ae4f426bca7478726fa4157a8effabd"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/continuous/official-expected.json",
+      "sha256": "388d5efa639b562684a88c894036f6aacd1f4185cce11cccab4ea078e1c045e6"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/continuous/official-format.txt",
+      "sha256": "8bd30a9c4f8050629b138f8696bf1002112b8704f1b22688309b559aa30aa7d8"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/continuous/official-formatted-fsrecov-sanitized.json",
+      "sha256": "fcb58e3f44c358056a658728b936c7359540918505def41d4edbc2535573b3d4"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/continuous/official-formatted-fsrecov-sanitized.stderr",
+      "sha256": "64e833ca73b846a6ce5fc170604f8288aed556376fe156b7ddd2148128718f7b"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/continuous/official-formatted-fsrecov-sanitized.stdout",
+      "sha256": "dd0742acf467eca99019c389385fb924eacf804a075ff1126269e15f165d04fb"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/continuous/official-formatted-fsrecov.json",
+      "sha256": "cf5e4c261b1bd75bab3875ca53d41221085c4a0bcd490de8baacbc7e3d73099f"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/continuous/official-formatted-fsrecov.stderr",
+      "sha256": "64e833ca73b846a6ce5fc170604f8288aed556376fe156b7ddd2148128718f7b"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/continuous/official-formatted-fsrecov.stdout",
+      "sha256": "dd0742acf467eca99019c389385fb924eacf804a075ff1126269e15f165d04fb"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/continuous/official-intact-fsrecov-sanitized.json",
+      "sha256": "0f091d59dfd5d04f9f5b45ee9c527543bf83b04c757440e3d7fef42ea7ebf3cc"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/continuous/official-intact-fsrecov-sanitized.stderr",
+      "sha256": "0a8d896b22468b4e6b706622b170781af3931e440950268ff90da4272b26f21b"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/continuous/official-intact-fsrecov-sanitized.stdout",
+      "sha256": "4d5b1d921946c17964cab5f4b2c9a906e64cde655370b77a813e2428647142fb"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/continuous/official-intact-fsrecov.json",
+      "sha256": "014904ea03c9be41a83b13549c5677c8e425ca0c9e047886728b344ac92e92ef"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/continuous/official-intact-fsrecov.stderr",
+      "sha256": "0a8d896b22468b4e6b706622b170781af3931e440950268ff90da4272b26f21b"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/continuous/official-intact-fsrecov.stdout",
+      "sha256": "4d5b1d921946c17964cab5f4b2c9a906e64cde655370b77a813e2428647142fb"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/continuous/official-source.json",
+      "sha256": "5d9900cd8066a8debf64f785203121e25edc82894896f85cebed4ee5cf245bbf"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/continuous/results.json",
+      "sha256": "a6e4ef85cd0afb8336b75d4609a42081d8c337b1c2fbbd59e4caf3e1bb14ad6b"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/checks.result",
+      "sha256": "fac09cb7bd861976e5edd916db4894990268015feb02a40db6d772314b1557cc"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/commit.txt",
+      "sha256": "a186772d4220f2357830536c9ede7a9d944831ded5deef32c98af6a701bb0e30"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/compiler.txt",
+      "sha256": "8497f84b2b8334c413d9c6166bd39d009ba55d2ff60a8f23e66dfa5819c2b048"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/fixture-0-fsrecov-sanitized.json",
+      "sha256": "458e496be7753e460fdaa4b8164bd7f0f12998269194e41854aa96f861d59599"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/fixture-0-fsrecov-sanitized.stderr",
+      "sha256": "7001821e270f982a8d763b1f9e04fe565e58f3c5329cdc5a1339b799611fc35d"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/fixture-0-fsrecov-sanitized.stdout",
+      "sha256": "85ddd93b724bc7a43d02d0a11ec37129edc3a690d810b408d19756a4dd6e48fb"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/fixture-0-fsrecov.json",
+      "sha256": "2160ae027de85f66b56aa167645344b939987d70bacd930d1946793606a9aecb"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/fixture-0-fsrecov.stderr",
+      "sha256": "7001821e270f982a8d763b1f9e04fe565e58f3c5329cdc5a1339b799611fc35d"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/fixture-0-fsrecov.stdout",
+      "sha256": "85ddd93b724bc7a43d02d0a11ec37129edc3a690d810b408d19756a4dd6e48fb"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/fixture-1-fsrecov-sanitized.json",
+      "sha256": "294b8610374ba842f2aa440a9004e23adfb05823b710b5c39eafd83c48282df8"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/fixture-1-fsrecov-sanitized.stderr",
+      "sha256": "085960c0298a31b9d212003332c48df6c4a97d51dfec171ae75e2d24e2113454"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/fixture-1-fsrecov-sanitized.stdout",
+      "sha256": "85ddd93b724bc7a43d02d0a11ec37129edc3a690d810b408d19756a4dd6e48fb"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/fixture-1-fsrecov.json",
+      "sha256": "1a9f9582bac7c80db9531d095662ff92d0ae4a71303c06257be969feb07921cb"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/fixture-1-fsrecov.stderr",
+      "sha256": "085960c0298a31b9d212003332c48df6c4a97d51dfec171ae75e2d24e2113454"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/fixture-1-fsrecov.stdout",
+      "sha256": "85ddd93b724bc7a43d02d0a11ec37129edc3a690d810b408d19756a4dd6e48fb"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/fixture-2-fsrecov-sanitized.json",
+      "sha256": "694112f80fdb11a7261af54f32dd1534340223ce33669bb585e0b939b2cfdda4"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/fixture-2-fsrecov-sanitized.stderr",
+      "sha256": "0965211418ea1701e1410fb37c413d1823372958fb59b49f1946cbfb2bd1a702"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/fixture-2-fsrecov-sanitized.stdout",
+      "sha256": "85ddd93b724bc7a43d02d0a11ec37129edc3a690d810b408d19756a4dd6e48fb"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/fixture-2-fsrecov.json",
+      "sha256": "009916c785f4d8c36e8ffa707990419e561e8534b8775a7de68754f507d55836"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/fixture-2-fsrecov.stderr",
+      "sha256": "0965211418ea1701e1410fb37c413d1823372958fb59b49f1946cbfb2bd1a702"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/fixture-2-fsrecov.stdout",
+      "sha256": "85ddd93b724bc7a43d02d0a11ec37129edc3a690d810b408d19756a4dd6e48fb"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/fixture-3-fsrecov-sanitized.json",
+      "sha256": "6545d8f841cc977c4d39dbf21cbd2e73d3c715fe7a2ecb906a3de44b24f49913"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/fixture-3-fsrecov-sanitized.stderr",
+      "sha256": "085960c0298a31b9d212003332c48df6c4a97d51dfec171ae75e2d24e2113454"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/fixture-3-fsrecov-sanitized.stdout",
+      "sha256": "85ddd93b724bc7a43d02d0a11ec37129edc3a690d810b408d19756a4dd6e48fb"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/fixture-3-fsrecov.json",
+      "sha256": "d6e68f85ab5e93b8a894a5e0b39ce9edfe15a7c0163ef143c7d3c8642be1f24d"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/fixture-3-fsrecov.stderr",
+      "sha256": "085960c0298a31b9d212003332c48df6c4a97d51dfec171ae75e2d24e2113454"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/fixture-3-fsrecov.stdout",
+      "sha256": "85ddd93b724bc7a43d02d0a11ec37129edc3a690d810b408d19756a4dd6e48fb"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/fragmented-fixture.json",
+      "sha256": "c2d6d4aebd6f2d50f0585ce582166f0885c914341d892cfe6c85a6d824ef8b10"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/fragmented-formatted-fsrecov-sanitized.json",
+      "sha256": "671b6d9a0afc511a4649e184bc23b31dc0ed1c866c789f531cfd729d03f01e2b"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/fragmented-formatted-fsrecov-sanitized.stderr",
+      "sha256": "f12def9e4dec68c2a99a55841770d3f63f0cf0cb343c3301784333817e6c4086"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/fragmented-formatted-fsrecov-sanitized.stdout",
+      "sha256": "f4ff6d485cb70561d6b2f4ec58409d69ce8c28808cb7006f12357b76905246ba"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/fragmented-formatted-fsrecov.json",
+      "sha256": "049b89b21d3fcff5f96df7a33bab155a69439d6d0527dd9a7f7652d4e2d7f3a5"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/fragmented-formatted-fsrecov.stderr",
+      "sha256": "f12def9e4dec68c2a99a55841770d3f63f0cf0cb343c3301784333817e6c4086"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/fragmented-formatted-fsrecov.stdout",
+      "sha256": "f4ff6d485cb70561d6b2f4ec58409d69ce8c28808cb7006f12357b76905246ba"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/fragmented-intact-fsrecov-sanitized.json",
+      "sha256": "ff9f25bfab7ac260186cefe907f555b2f7bdde7bb538caabb8d5c6e851a426b3"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/fragmented-intact-fsrecov-sanitized.stderr",
+      "sha256": "a6b8b8401979369e3569b52037f6900ba85d9442efce8b1a2e218fc7f2f6e94d"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/fragmented-intact-fsrecov-sanitized.stdout",
+      "sha256": "f4ff6d485cb70561d6b2f4ec58409d69ce8c28808cb7006f12357b76905246ba"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/fragmented-intact-fsrecov.json",
+      "sha256": "538a21ad14c96288ec51b0940b2e2d1b2f7a76417dd29c59c9ca9a70e6c6424f"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/fragmented-intact-fsrecov.stderr",
+      "sha256": "a6b8b8401979369e3569b52037f6900ba85d9442efce8b1a2e218fc7f2f6e94d"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/fragmented-intact-fsrecov.stdout",
+      "sha256": "f4ff6d485cb70561d6b2f4ec58409d69ce8c28808cb7006f12357b76905246ba"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/fsrecov",
+      "sha256": "76def9f2527aa3c0ca3f28a76ef5df6a96487e815442a6f57c38bdb61825d4e6"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/fsrecov-sanitized",
+      "sha256": "c7fa3eb250bfac0aa1f5a5b9a03236f8c6a5c5bc95c9a849a13173dd9ef3b5d8"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/malformed.result",
+      "sha256": "35b5292cbe7dd3e78f48a214c61dfbba027a8c60f6299d7f604dda7abd54d581"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/mkfs-version.txt",
+      "sha256": "8869cbc4438fceb6ccf7bae9b6f4b91fbc2839f89e01d29850afc56c9e11db31"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/official-cluster-chains.txt",
+      "sha256": "103cd17b09181a6e9222bd416f1cf77d7ae3e82c7024de6b03177acdef6143d8"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/official-directory.txt",
+      "sha256": "6ecbf3b927ba6c8c5ea5d1b9f36c13833ae4f426bca7478726fa4157a8effabd"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/official-expected.json",
+      "sha256": "f3896e2cb260cbfd64ba9ecebefc144c582317bb20415de414523ac77553f590"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/official-format.txt",
+      "sha256": "8bd30a9c4f8050629b138f8696bf1002112b8704f1b22688309b559aa30aa7d8"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/official-formatted-fsrecov-sanitized.json",
+      "sha256": "ba8f967fc953486e097526e041450359e94dab213e84c79bb5e54bcbd87a49c0"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/official-formatted-fsrecov-sanitized.stderr",
+      "sha256": "1b17c53fc770247f3863d48c3c61fdd6c948301e5d89ac1296e52737b2d629e5"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/official-formatted-fsrecov-sanitized.stdout",
+      "sha256": "949ede4130450dbc68b6a204fe9e26f458751776ef9b815a44bbf7f31551de0b"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/official-formatted-fsrecov.json",
+      "sha256": "6c5f2b3a8754c1e0dedc85ad22311bd064ab369ffae43e94b7d219c62ce797d9"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/official-formatted-fsrecov.stderr",
+      "sha256": "1b17c53fc770247f3863d48c3c61fdd6c948301e5d89ac1296e52737b2d629e5"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/official-formatted-fsrecov.stdout",
+      "sha256": "949ede4130450dbc68b6a204fe9e26f458751776ef9b815a44bbf7f31551de0b"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/official-intact-fsrecov-sanitized.json",
+      "sha256": "c4664b424bc50d056963aba9da720d4711f8be4af2e20ae96ea4889d45e1c1af"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/official-intact-fsrecov-sanitized.stderr",
+      "sha256": "f2f29ec48cd15e64e7ff08485c6278a17fb851063fb478fdd0f2febcf84475e8"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/official-intact-fsrecov-sanitized.stdout",
+      "sha256": "338e5b4125962dcf6b6d55a5472c71b466056d5b77b43a0a2bcdb24eeea54d59"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/official-intact-fsrecov.json",
+      "sha256": "00c1c57dcb71407be703150c7f68bf430ecba9fe2a4da878cb024e8c94e0d22a"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/official-intact-fsrecov.stderr",
+      "sha256": "f2f29ec48cd15e64e7ff08485c6278a17fb851063fb478fdd0f2febcf84475e8"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/official-intact-fsrecov.stdout",
+      "sha256": "338e5b4125962dcf6b6d55a5472c71b466056d5b77b43a0a2bcdb24eeea54d59"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/official-source.json",
+      "sha256": "5d9900cd8066a8debf64f785203121e25edc82894896f85cebed4ee5cf245bbf"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/final/results.json",
+      "sha256": "a773518c8e0f55a3e5c9f686a9a9d7642be7cce8807606c5d21b2a0ffc9480e5"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/ownership/checks.result",
+      "sha256": "ec7fd1b9e51f8e8e944d488b5b758b381f4389c96df5a3bff6694b09fdc77a0c"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/ownership/commit.txt",
+      "sha256": "bd24d6f7c9f311159f94cf1684b9344750c78ed6cfee3db1378aee8bc93ab949"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/ownership/compiler.txt",
+      "sha256": "8497f84b2b8334c413d9c6166bd39d009ba55d2ff60a8f23e66dfa5819c2b048"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/ownership/fixture-0-fsrecov-sanitized.json",
+      "sha256": "0b0c2da6125ee9c2aaefafd53dca63b130520f9291347e0b63f36402da37dad7"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/ownership/fixture-0-fsrecov-sanitized.stderr",
+      "sha256": "94256687baa028a1fc76f52e88dbec36a7e7df395c3759ece67c26221f240d4e"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/ownership/fixture-0-fsrecov-sanitized.stdout",
+      "sha256": "85ddd93b724bc7a43d02d0a11ec37129edc3a690d810b408d19756a4dd6e48fb"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/ownership/fixture-0-fsrecov.json",
+      "sha256": "d9707ed3579f7054a951aa4b866327f729522c5d4f7f3009f43c7d46efe955fa"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/ownership/fixture-0-fsrecov.stderr",
+      "sha256": "94256687baa028a1fc76f52e88dbec36a7e7df395c3759ece67c26221f240d4e"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/ownership/fixture-0-fsrecov.stdout",
+      "sha256": "85ddd93b724bc7a43d02d0a11ec37129edc3a690d810b408d19756a4dd6e48fb"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/ownership/fixture-1-fsrecov-sanitized.json",
+      "sha256": "7cc0a2b9053363c83b1c3663d85fe3a01fcf66caad0a1cf69d6e5fe9321b2496"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/ownership/fixture-1-fsrecov-sanitized.stderr",
+      "sha256": "94256687baa028a1fc76f52e88dbec36a7e7df395c3759ece67c26221f240d4e"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/ownership/fixture-1-fsrecov-sanitized.stdout",
+      "sha256": "85ddd93b724bc7a43d02d0a11ec37129edc3a690d810b408d19756a4dd6e48fb"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/ownership/fixture-1-fsrecov.json",
+      "sha256": "2b9f240972a79a9dc32848dd07bcfb76edee27e8e9f2d79ad42410ffd7bfcd2a"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/ownership/fixture-1-fsrecov.stderr",
+      "sha256": "94256687baa028a1fc76f52e88dbec36a7e7df395c3759ece67c26221f240d4e"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/ownership/fixture-1-fsrecov.stdout",
+      "sha256": "85ddd93b724bc7a43d02d0a11ec37129edc3a690d810b408d19756a4dd6e48fb"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/ownership/fixture-2-fsrecov-sanitized.json",
+      "sha256": "719decd94be1754b1f9b4862b3d81ddfd8551140113a449304ffa53d588687a9"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/ownership/fixture-2-fsrecov-sanitized.stderr",
+      "sha256": "94256687baa028a1fc76f52e88dbec36a7e7df395c3759ece67c26221f240d4e"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/ownership/fixture-2-fsrecov-sanitized.stdout",
+      "sha256": "85ddd93b724bc7a43d02d0a11ec37129edc3a690d810b408d19756a4dd6e48fb"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/ownership/fixture-2-fsrecov.json",
+      "sha256": "cd62c8cafff202e883fdc89f152923ad72a16c67ad5e6736a51dc5fed3793083"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/ownership/fixture-2-fsrecov.stderr",
+      "sha256": "94256687baa028a1fc76f52e88dbec36a7e7df395c3759ece67c26221f240d4e"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/ownership/fixture-2-fsrecov.stdout",
+      "sha256": "85ddd93b724bc7a43d02d0a11ec37129edc3a690d810b408d19756a4dd6e48fb"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/ownership/malformed.result",
+      "sha256": "35b5292cbe7dd3e78f48a214c61dfbba027a8c60f6299d7f604dda7abd54d581"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/ownership/mkfs-version.txt",
+      "sha256": "8869cbc4438fceb6ccf7bae9b6f4b91fbc2839f89e01d29850afc56c9e11db31"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/ownership/official-cluster-chains.txt",
+      "sha256": "103cd17b09181a6e9222bd416f1cf77d7ae3e82c7024de6b03177acdef6143d8"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/ownership/official-directory.txt",
+      "sha256": "6ecbf3b927ba6c8c5ea5d1b9f36c13833ae4f426bca7478726fa4157a8effabd"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/ownership/official-expected.json",
+      "sha256": "f3896e2cb260cbfd64ba9ecebefc144c582317bb20415de414523ac77553f590"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/ownership/official-format.txt",
+      "sha256": "8bd30a9c4f8050629b138f8696bf1002112b8704f1b22688309b559aa30aa7d8"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/ownership/official-formatted-fsrecov-sanitized.json",
+      "sha256": "f630f166e22b4712cfbb671e93408603f3be022ccb440f797f5f5f7deb703bd8"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/ownership/official-formatted-fsrecov-sanitized.stderr",
+      "sha256": "fe28a095115a8be42eb7f14bb3ab3a593990e66aebe7faf251734c6f4a1dc8f7"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/ownership/official-formatted-fsrecov-sanitized.stdout",
+      "sha256": "22ad5289f49658cdb48a163fe3ca17a6ccefe9b09f61254bf6d052d6868a5cd2"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/ownership/official-formatted-fsrecov.json",
+      "sha256": "1fb9203c54374c617c8131150271778df3661b207c5e450dc5627174b67a8a95"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/ownership/official-formatted-fsrecov.stderr",
+      "sha256": "fe28a095115a8be42eb7f14bb3ab3a593990e66aebe7faf251734c6f4a1dc8f7"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/ownership/official-formatted-fsrecov.stdout",
+      "sha256": "22ad5289f49658cdb48a163fe3ca17a6ccefe9b09f61254bf6d052d6868a5cd2"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/ownership/official-intact-fsrecov-sanitized.json",
+      "sha256": "bfbb7d2bc97c3da499e73ad959d689ca2c7e4ceab2f57a57bb2c151763e4ad06"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/ownership/official-intact-fsrecov-sanitized.stderr",
+      "sha256": "17f6577839ff79ab17d92b4f6595aa2d56a03cbe0ac04c868453f51a61abcc4c"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/ownership/official-intact-fsrecov-sanitized.stdout",
+      "sha256": "c04a859f67d1631c55c7322e6220eb4b69f1df1c54f6470b5125d1a168190425"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/ownership/official-intact-fsrecov.json",
+      "sha256": "6cb0abfdb82480cc7984c1876703b6b198409449309ede196b4a47e3f1e9b8dc"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/ownership/official-intact-fsrecov.stderr",
+      "sha256": "17f6577839ff79ab17d92b4f6595aa2d56a03cbe0ac04c868453f51a61abcc4c"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/ownership/official-intact-fsrecov.stdout",
+      "sha256": "c04a859f67d1631c55c7322e6220eb4b69f1df1c54f6470b5125d1a168190425"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/ownership/official-source.json",
+      "sha256": "5d9900cd8066a8debf64f785203121e25edc82894896f85cebed4ee5cf245bbf"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/ownership/results.json",
+      "sha256": "8914b745b1bd06d71262f8af487701ab6830e2950e5705eb3340946d366227a6"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/pixels/checks.result",
+      "sha256": "ec7fd1b9e51f8e8e944d488b5b758b381f4389c96df5a3bff6694b09fdc77a0c"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/pixels/commit.txt",
+      "sha256": "d7ed31f24f7d5be4bc336a6e0936f86c0f8092733dcf154c215d7f42c96c8485"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/pixels/compiler.txt",
+      "sha256": "8497f84b2b8334c413d9c6166bd39d009ba55d2ff60a8f23e66dfa5819c2b048"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/pixels/fixture-0-fsrecov-sanitized.json",
+      "sha256": "c0512d402c8515f342bf23ded2e8c505b6c8a6473ec7fde424972c43fe87f829"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/pixels/fixture-0-fsrecov-sanitized.stderr",
+      "sha256": "7001821e270f982a8d763b1f9e04fe565e58f3c5329cdc5a1339b799611fc35d"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/pixels/fixture-0-fsrecov-sanitized.stdout",
+      "sha256": "85ddd93b724bc7a43d02d0a11ec37129edc3a690d810b408d19756a4dd6e48fb"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/pixels/fixture-0-fsrecov.json",
+      "sha256": "47458a0c33d293d9a24c93822a63e3a0d7595f5c346c77d99154bf27feab0741"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/pixels/fixture-0-fsrecov.stderr",
+      "sha256": "7001821e270f982a8d763b1f9e04fe565e58f3c5329cdc5a1339b799611fc35d"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/pixels/fixture-0-fsrecov.stdout",
+      "sha256": "85ddd93b724bc7a43d02d0a11ec37129edc3a690d810b408d19756a4dd6e48fb"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/pixels/fixture-1-fsrecov-sanitized.json",
+      "sha256": "814f9c28be343c10ca9084e8e180eb9462b3cf337ae12ff236eaf5338cae47dc"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/pixels/fixture-1-fsrecov-sanitized.stderr",
+      "sha256": "085960c0298a31b9d212003332c48df6c4a97d51dfec171ae75e2d24e2113454"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/pixels/fixture-1-fsrecov-sanitized.stdout",
+      "sha256": "85ddd93b724bc7a43d02d0a11ec37129edc3a690d810b408d19756a4dd6e48fb"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/pixels/fixture-1-fsrecov.json",
+      "sha256": "52abecc6458b3d870cd77f8d25dacabb3a564d0c5aa26fdf68501ffab3b0a98b"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/pixels/fixture-1-fsrecov.stderr",
+      "sha256": "085960c0298a31b9d212003332c48df6c4a97d51dfec171ae75e2d24e2113454"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/pixels/fixture-1-fsrecov.stdout",
+      "sha256": "85ddd93b724bc7a43d02d0a11ec37129edc3a690d810b408d19756a4dd6e48fb"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/pixels/fixture-2-fsrecov-sanitized.json",
+      "sha256": "a77540c16d19a2b1fc2fb54fc40147d66924fc5fa14c53fcf283cc101b5e138d"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/pixels/fixture-2-fsrecov-sanitized.stderr",
+      "sha256": "0965211418ea1701e1410fb37c413d1823372958fb59b49f1946cbfb2bd1a702"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/pixels/fixture-2-fsrecov-sanitized.stdout",
+      "sha256": "85ddd93b724bc7a43d02d0a11ec37129edc3a690d810b408d19756a4dd6e48fb"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/pixels/fixture-2-fsrecov.json",
+      "sha256": "8f38ce2c3de8a43f450bb281461b0e6ec2028968578b4a09e2c90e871a1cab9b"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/pixels/fixture-2-fsrecov.stderr",
+      "sha256": "0965211418ea1701e1410fb37c413d1823372958fb59b49f1946cbfb2bd1a702"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/pixels/fixture-2-fsrecov.stdout",
+      "sha256": "85ddd93b724bc7a43d02d0a11ec37129edc3a690d810b408d19756a4dd6e48fb"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/pixels/malformed.result",
+      "sha256": "35b5292cbe7dd3e78f48a214c61dfbba027a8c60f6299d7f604dda7abd54d581"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/pixels/mkfs-version.txt",
+      "sha256": "8869cbc4438fceb6ccf7bae9b6f4b91fbc2839f89e01d29850afc56c9e11db31"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/pixels/official-cluster-chains.txt",
+      "sha256": "103cd17b09181a6e9222bd416f1cf77d7ae3e82c7024de6b03177acdef6143d8"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/pixels/official-directory.txt",
+      "sha256": "6ecbf3b927ba6c8c5ea5d1b9f36c13833ae4f426bca7478726fa4157a8effabd"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/pixels/official-expected.json",
+      "sha256": "f3896e2cb260cbfd64ba9ecebefc144c582317bb20415de414523ac77553f590"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/pixels/official-format.txt",
+      "sha256": "8bd30a9c4f8050629b138f8696bf1002112b8704f1b22688309b559aa30aa7d8"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/pixels/official-formatted-fsrecov-sanitized.json",
+      "sha256": "f26e1fb358037a7788190a0ae7379751f5f7bb35a9cb3e4fa346ac40c193d06b"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/pixels/official-formatted-fsrecov-sanitized.stderr",
+      "sha256": "1b17c53fc770247f3863d48c3c61fdd6c948301e5d89ac1296e52737b2d629e5"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/pixels/official-formatted-fsrecov-sanitized.stdout",
+      "sha256": "949ede4130450dbc68b6a204fe9e26f458751776ef9b815a44bbf7f31551de0b"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/pixels/official-formatted-fsrecov.json",
+      "sha256": "c936761e60237030cd1e0c36efb6e21eb267c55b24335884b5d7f18740b365fc"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/pixels/official-formatted-fsrecov.stderr",
+      "sha256": "1b17c53fc770247f3863d48c3c61fdd6c948301e5d89ac1296e52737b2d629e5"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/pixels/official-formatted-fsrecov.stdout",
+      "sha256": "949ede4130450dbc68b6a204fe9e26f458751776ef9b815a44bbf7f31551de0b"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/pixels/official-intact-fsrecov-sanitized.json",
+      "sha256": "5872da09c4cec18d9e94a806ff0c8c11625adcac82511c89bbb476a3e94fdc19"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/pixels/official-intact-fsrecov-sanitized.stderr",
+      "sha256": "f2f29ec48cd15e64e7ff08485c6278a17fb851063fb478fdd0f2febcf84475e8"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/pixels/official-intact-fsrecov-sanitized.stdout",
+      "sha256": "338e5b4125962dcf6b6d55a5472c71b466056d5b77b43a0a2bcdb24eeea54d59"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/pixels/official-intact-fsrecov.json",
+      "sha256": "8c4ec5f7f26bf0a3a0a29b218265a10dfa956c9c51269c3768c1e113cee80621"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/pixels/official-intact-fsrecov.stderr",
+      "sha256": "f2f29ec48cd15e64e7ff08485c6278a17fb851063fb478fdd0f2febcf84475e8"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/pixels/official-intact-fsrecov.stdout",
+      "sha256": "338e5b4125962dcf6b6d55a5472c71b466056d5b77b43a0a2bcdb24eeea54d59"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/pixels/official-source.json",
+      "sha256": "5d9900cd8066a8debf64f785203121e25edc82894896f85cebed4ee5cf245bbf"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M8-evidence/pixels/results.json",
+      "sha256": "798022c8cf79f5971d8f3ac750ecd956d426777d0388b26f5e1b9a5b90741b8b"
+    }
+  ]
+}
