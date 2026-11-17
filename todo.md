@@ -1,3 +1,8 @@
+## 2026-11-17 NJUOS M2 起点审计与AI约束
+
+- 官方M2页已读取：完整/proc进程树及-p/--show-pids、-n/--numeric-sort、-V/--version；当前starter仅打印当前进程兄弟，公开测试不充分验证树结构。独立工作树D:/develops/git/github/c/nju-os2026-M2、edidada/M2从origin/M2 eb4a0e4建立，未修改或运行代码。
+- .shadow/oslab.mk的AIGC POLICY明确禁止AI生成完整代码/答案/新文件，仅允许解释和局部编辑，因此不继续代写该实验；M2-M9仍未验收。这个限制也需要纳入NJUOS后续实验选择；不把它视作全课程目标阻塞，继续其他允许实现的课程。
+
 ## 2026-11-17 CS162 Project3 细粒度同步与交付说明
 
 - 最终16c6d3e553c42c9af1b0d3425524d0547462ea4e，run43986425298三任务completed/success。移除全局FS锁，目录/文件游标/引用锁审计；完整153+2报告、隔离内存1及独立IO2共158正向通过，2个全局读锁负对照预期超时独立记账。29份重启tar/persistence全部通过；dir-race五轮50同名竞争与空间回收通过，缓存19/0miss/128写保持。
