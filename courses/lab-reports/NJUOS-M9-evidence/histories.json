@@ -1,0 +1,2042 @@
+[
+  {
+    "round": 0,
+    "linearizable": true,
+    "operations": [
+      {
+        "thread": 2,
+        "index": 0,
+        "kind": "put",
+        "value": "0-2-0",
+        "start": 312766859226,
+        "end": 312767546187
+      },
+      {
+        "thread": 1,
+        "index": 0,
+        "kind": "put",
+        "value": "0-1-0",
+        "start": 312766899268,
+        "end": 312768116700
+      },
+      {
+        "thread": 0,
+        "index": 0,
+        "kind": "put",
+        "value": "0-0-0",
+        "start": 312766935823,
+        "end": 312768695701
+      },
+      {
+        "thread": 2,
+        "index": 1,
+        "kind": "get",
+        "value": "0-0-0",
+        "start": 312767550081,
+        "end": 312768714305
+      },
+      {
+        "thread": 0,
+        "index": 1,
+        "kind": "get",
+        "value": "0-0-0",
+        "start": 312768700249,
+        "end": 312768723051
+      },
+      {
+        "thread": 2,
+        "index": 2,
+        "kind": "put",
+        "value": "0-2-2",
+        "start": 312768716527,
+        "end": 312769276615
+      },
+      {
+        "thread": 0,
+        "index": 2,
+        "kind": "put",
+        "value": "0-0-2",
+        "start": 312768724982,
+        "end": 312769827068
+      },
+      {
+        "thread": 0,
+        "index": 3,
+        "kind": "get",
+        "value": "0-0-2",
+        "start": 312769828731,
+        "end": 312769845834
+      },
+      {
+        "thread": 2,
+        "index": 3,
+        "kind": "get",
+        "value": "0-0-2",
+        "start": 312769278412,
+        "end": 312769870972
+      },
+      {
+        "thread": 1,
+        "index": 1,
+        "kind": "get",
+        "value": "0-0-2",
+        "start": 312768121759,
+        "end": 312769924685
+      },
+      {
+        "thread": 1,
+        "index": 2,
+        "kind": "put",
+        "value": "0-1-2",
+        "start": 312769928114,
+        "end": 312770371767
+      },
+      {
+        "thread": 1,
+        "index": 3,
+        "kind": "get",
+        "value": "0-1-2",
+        "start": 312770373877,
+        "end": 312770393173
+      }
+    ]
+  },
+  {
+    "round": 1,
+    "linearizable": true,
+    "operations": [
+      {
+        "thread": 2,
+        "index": 0,
+        "kind": "put",
+        "value": "1-2-0",
+        "start": 312771555568,
+        "end": 312772259237
+      },
+      {
+        "thread": 1,
+        "index": 0,
+        "kind": "put",
+        "value": "1-1-0",
+        "start": 312771580633,
+        "end": 312772874619
+      },
+      {
+        "thread": 1,
+        "index": 1,
+        "kind": "get",
+        "value": "1-1-0",
+        "start": 312772876497,
+        "end": 312772896354
+      },
+      {
+        "thread": 2,
+        "index": 1,
+        "kind": "get",
+        "value": "1-1-0",
+        "start": 312772263025,
+        "end": 312772947169
+      },
+      {
+        "thread": 0,
+        "index": 0,
+        "kind": "put",
+        "value": "1-0-0",
+        "start": 312771597271,
+        "end": 312773509851
+      },
+      {
+        "thread": 1,
+        "index": 2,
+        "kind": "put",
+        "value": "1-1-2",
+        "start": 312772897436,
+        "end": 312774020693
+      },
+      {
+        "thread": 2,
+        "index": 2,
+        "kind": "put",
+        "value": "1-2-2",
+        "start": 312772952248,
+        "end": 312774605209
+      },
+      {
+        "thread": 0,
+        "index": 1,
+        "kind": "get",
+        "value": "1-2-2",
+        "start": 312773512373,
+        "end": 312774628652
+      },
+      {
+        "thread": 0,
+        "index": 2,
+        "kind": "put",
+        "value": "1-0-2",
+        "start": 312774630378,
+        "end": 312775190957
+      },
+      {
+        "thread": 2,
+        "index": 3,
+        "kind": "get",
+        "value": "1-0-2",
+        "start": 312774609226,
+        "end": 312775214457
+      },
+      {
+        "thread": 1,
+        "index": 3,
+        "kind": "get",
+        "value": "1-0-2",
+        "start": 312774023913,
+        "end": 312775250845
+      },
+      {
+        "thread": 0,
+        "index": 3,
+        "kind": "get",
+        "value": "1-0-2",
+        "start": 312775192840,
+        "end": 312775278273
+      }
+    ]
+  },
+  {
+    "round": 2,
+    "linearizable": true,
+    "operations": [
+      {
+        "thread": 2,
+        "index": 0,
+        "kind": "put",
+        "value": "2-2-0",
+        "start": 312776455179,
+        "end": 312777191766
+      },
+      {
+        "thread": 2,
+        "index": 1,
+        "kind": "get",
+        "value": "2-2-0",
+        "start": 312777194601,
+        "end": 312777223642
+      },
+      {
+        "thread": 1,
+        "index": 0,
+        "kind": "put",
+        "value": "2-1-0",
+        "start": 312776483639,
+        "end": 312777899415
+      },
+      {
+        "thread": 0,
+        "index": 0,
+        "kind": "put",
+        "value": "2-0-0",
+        "start": 312776468615,
+        "end": 312778520300
+      },
+      {
+        "thread": 2,
+        "index": 2,
+        "kind": "put",
+        "value": "2-2-2",
+        "start": 312777225213,
+        "end": 312779075499
+      },
+      {
+        "thread": 1,
+        "index": 1,
+        "kind": "get",
+        "value": "2-2-2",
+        "start": 312777916023,
+        "end": 312779103832
+      },
+      {
+        "thread": 1,
+        "index": 2,
+        "kind": "put",
+        "value": "2-1-2",
+        "start": 312779105610,
+        "end": 312779557139
+      },
+      {
+        "thread": 1,
+        "index": 3,
+        "kind": "get",
+        "value": "2-1-2",
+        "start": 312779558565,
+        "end": 312779585164
+      },
+      {
+        "thread": 0,
+        "index": 1,
+        "kind": "get",
+        "value": "2-1-2",
+        "start": 312778524234,
+        "end": 312779636890
+      },
+      {
+        "thread": 2,
+        "index": 3,
+        "kind": "get",
+        "value": "2-1-2",
+        "start": 312779079303,
+        "end": 312779663666
+      },
+      {
+        "thread": 0,
+        "index": 2,
+        "kind": "put",
+        "value": "2-0-2",
+        "start": 312779641971,
+        "end": 312780135682
+      },
+      {
+        "thread": 0,
+        "index": 3,
+        "kind": "get",
+        "value": "2-0-2",
+        "start": 312780137479,
+        "end": 312780166514
+      }
+    ]
+  },
+  {
+    "round": 3,
+    "linearizable": true,
+    "operations": [
+      {
+        "thread": 2,
+        "index": 0,
+        "kind": "put",
+        "value": "3-2-0",
+        "start": 312781175982,
+        "end": 312781729613
+      },
+      {
+        "thread": 1,
+        "index": 0,
+        "kind": "put",
+        "value": "3-1-0",
+        "start": 312781187044,
+        "end": 312782302748
+      },
+      {
+        "thread": 1,
+        "index": 1,
+        "kind": "get",
+        "value": "3-1-0",
+        "start": 312782305415,
+        "end": 312782341299
+      },
+      {
+        "thread": 2,
+        "index": 1,
+        "kind": "get",
+        "value": "3-1-0",
+        "start": 312781736097,
+        "end": 312782371714
+      },
+      {
+        "thread": 2,
+        "index": 2,
+        "kind": "put",
+        "value": "3-2-2",
+        "start": 312782373462,
+        "end": 312782904210
+      },
+      {
+        "thread": 1,
+        "index": 2,
+        "kind": "put",
+        "value": "3-1-2",
+        "start": 312782342804,
+        "end": 312783447432
+      },
+      {
+        "thread": 1,
+        "index": 3,
+        "kind": "get",
+        "value": "3-1-2",
+        "start": 312783449048,
+        "end": 312783487511
+      },
+      {
+        "thread": 2,
+        "index": 3,
+        "kind": "get",
+        "value": "3-1-2",
+        "start": 312782906170,
+        "end": 312783519957
+      },
+      {
+        "thread": 0,
+        "index": 0,
+        "kind": "put",
+        "value": "3-0-0",
+        "start": 312781210540,
+        "end": 312784019007
+      },
+      {
+        "thread": 0,
+        "index": 1,
+        "kind": "get",
+        "value": "3-0-0",
+        "start": 312784020847,
+        "end": 312784059237
+      },
+      {
+        "thread": 0,
+        "index": 2,
+        "kind": "put",
+        "value": "3-0-2",
+        "start": 312784060098,
+        "end": 312784545353
+      },
+      {
+        "thread": 0,
+        "index": 3,
+        "kind": "get",
+        "value": "3-0-2",
+        "start": 312784546995,
+        "end": 312784577877
+      }
+    ]
+  },
+  {
+    "round": 4,
+    "linearizable": true,
+    "operations": [
+      {
+        "thread": 2,
+        "index": 0,
+        "kind": "put",
+        "value": "4-2-0",
+        "start": 312785692914,
+        "end": 312786465296
+      },
+      {
+        "thread": 0,
+        "index": 0,
+        "kind": "put",
+        "value": "4-0-0",
+        "start": 312785707773,
+        "end": 312787123939
+      },
+      {
+        "thread": 1,
+        "index": 0,
+        "kind": "put",
+        "value": "4-1-0",
+        "start": 312785726617,
+        "end": 312787817327
+      },
+      {
+        "thread": 2,
+        "index": 1,
+        "kind": "get",
+        "value": "4-1-0",
+        "start": 312786468567,
+        "end": 312787881021
+      },
+      {
+        "thread": 0,
+        "index": 1,
+        "kind": "get",
+        "value": "4-1-0",
+        "start": 312787127785,
+        "end": 312787912760
+      },
+      {
+        "thread": 0,
+        "index": 2,
+        "kind": "put",
+        "value": "4-0-2",
+        "start": 312787914143,
+        "end": 312788490967
+      },
+      {
+        "thread": 2,
+        "index": 2,
+        "kind": "put",
+        "value": "4-2-2",
+        "start": 312787885198,
+        "end": 312789092881
+      },
+      {
+        "thread": 1,
+        "index": 1,
+        "kind": "get",
+        "value": "4-2-2",
+        "start": 312787822750,
+        "end": 312789162919
+      },
+      {
+        "thread": 1,
+        "index": 2,
+        "kind": "put",
+        "value": "4-1-2",
+        "start": 312789165652,
+        "end": 312789816430
+      },
+      {
+        "thread": 1,
+        "index": 3,
+        "kind": "get",
+        "value": "4-1-2",
+        "start": 312789818339,
+        "end": 312789858977
+      },
+      {
+        "thread": 0,
+        "index": 3,
+        "kind": "get",
+        "value": "4-1-2",
+        "start": 312788497209,
+        "end": 312789924742
+      },
+      {
+        "thread": 2,
+        "index": 3,
+        "kind": "get",
+        "value": "4-1-2",
+        "start": 312789094907,
+        "end": 312789964072
+      }
+    ]
+  },
+  {
+    "round": 5,
+    "linearizable": true,
+    "operations": [
+      {
+        "thread": 2,
+        "index": 0,
+        "kind": "put",
+        "value": "5-2-0",
+        "start": 312791087539,
+        "end": 312791668390
+      },
+      {
+        "thread": 1,
+        "index": 0,
+        "kind": "put",
+        "value": "5-1-0",
+        "start": 312791100655,
+        "end": 312792242687
+      },
+      {
+        "thread": 1,
+        "index": 1,
+        "kind": "get",
+        "value": "5-1-0",
+        "start": 312792245053,
+        "end": 312792291955
+      },
+      {
+        "thread": 2,
+        "index": 1,
+        "kind": "get",
+        "value": "5-1-0",
+        "start": 312791672493,
+        "end": 312792333396
+      },
+      {
+        "thread": 2,
+        "index": 2,
+        "kind": "put",
+        "value": "5-2-2",
+        "start": 312792334976,
+        "end": 312792868495
+      },
+      {
+        "thread": 1,
+        "index": 2,
+        "kind": "put",
+        "value": "5-1-2",
+        "start": 312792293421,
+        "end": 312793435479
+      },
+      {
+        "thread": 1,
+        "index": 3,
+        "kind": "get",
+        "value": "5-1-2",
+        "start": 312793437255,
+        "end": 312793482914
+      },
+      {
+        "thread": 2,
+        "index": 3,
+        "kind": "get",
+        "value": "5-1-2",
+        "start": 312792870514,
+        "end": 312793526301
+      },
+      {
+        "thread": 0,
+        "index": 0,
+        "kind": "put",
+        "value": "5-0-0",
+        "start": 312791125068,
+        "end": 312794054997
+      },
+      {
+        "thread": 0,
+        "index": 1,
+        "kind": "get",
+        "value": "5-0-0",
+        "start": 312794059475,
+        "end": 312794115622
+      },
+      {
+        "thread": 0,
+        "index": 2,
+        "kind": "put",
+        "value": "5-0-2",
+        "start": 312794118919,
+        "end": 312794792707
+      },
+      {
+        "thread": 0,
+        "index": 3,
+        "kind": "get",
+        "value": "5-0-2",
+        "start": 312794794358,
+        "end": 312794838609
+      }
+    ]
+  },
+  {
+    "round": 6,
+    "linearizable": true,
+    "operations": [
+      {
+        "thread": 2,
+        "index": 0,
+        "kind": "put",
+        "value": "6-2-0",
+        "start": 312795845470,
+        "end": 312796373039
+      },
+      {
+        "thread": 2,
+        "index": 1,
+        "kind": "get",
+        "value": "6-2-0",
+        "start": 312796375357,
+        "end": 312796427509
+      },
+      {
+        "thread": 1,
+        "index": 0,
+        "kind": "put",
+        "value": "6-1-0",
+        "start": 312795873559,
+        "end": 312796919946
+      },
+      {
+        "thread": 1,
+        "index": 1,
+        "kind": "get",
+        "value": "6-1-0",
+        "start": 312796921371,
+        "end": 312796971378
+      },
+      {
+        "thread": 1,
+        "index": 2,
+        "kind": "put",
+        "value": "6-1-2",
+        "start": 312796972363,
+        "end": 312797473238
+      },
+      {
+        "thread": 1,
+        "index": 3,
+        "kind": "get",
+        "value": "6-1-2",
+        "start": 312797474943,
+        "end": 312797524090
+      },
+      {
+        "thread": 2,
+        "index": 2,
+        "kind": "put",
+        "value": "6-2-2",
+        "start": 312796428812,
+        "end": 312798181374
+      },
+      {
+        "thread": 0,
+        "index": 0,
+        "kind": "put",
+        "value": "6-0-0",
+        "start": 312795857724,
+        "end": 312798747248
+      },
+      {
+        "thread": 2,
+        "index": 3,
+        "kind": "get",
+        "value": "6-0-0",
+        "start": 312798185951,
+        "end": 312798802591
+      },
+      {
+        "thread": 0,
+        "index": 1,
+        "kind": "get",
+        "value": "6-0-0",
+        "start": 312798749967,
+        "end": 312798849931
+      },
+      {
+        "thread": 0,
+        "index": 2,
+        "kind": "put",
+        "value": "6-0-2",
+        "start": 312798851252,
+        "end": 312799405158
+      },
+      {
+        "thread": 0,
+        "index": 3,
+        "kind": "get",
+        "value": "6-0-2",
+        "start": 312799406715,
+        "end": 312799457589
+      }
+    ]
+  },
+  {
+    "round": 7,
+    "linearizable": true,
+    "operations": [
+      {
+        "thread": 2,
+        "index": 0,
+        "kind": "put",
+        "value": "7-2-0",
+        "start": 312800493371,
+        "end": 312801025057
+      },
+      {
+        "thread": 0,
+        "index": 0,
+        "kind": "put",
+        "value": "7-0-0",
+        "start": 312800518823,
+        "end": 312801607228
+      },
+      {
+        "thread": 1,
+        "index": 0,
+        "kind": "put",
+        "value": "7-1-0",
+        "start": 312800541946,
+        "end": 312802172391
+      },
+      {
+        "thread": 2,
+        "index": 1,
+        "kind": "get",
+        "value": "7-1-0",
+        "start": 312801028339,
+        "end": 312802262630
+      },
+      {
+        "thread": 2,
+        "index": 2,
+        "kind": "put",
+        "value": "7-2-2",
+        "start": 312802266116,
+        "end": 312802750714
+      },
+      {
+        "thread": 2,
+        "index": 3,
+        "kind": "get",
+        "value": "7-2-2",
+        "start": 312802752436,
+        "end": 312802809570
+      },
+      {
+        "thread": 0,
+        "index": 1,
+        "kind": "get",
+        "value": "7-2-2",
+        "start": 312801611226,
+        "end": 312802892152
+      },
+      {
+        "thread": 1,
+        "index": 1,
+        "kind": "get",
+        "value": "7-2-2",
+        "start": 312802176704,
+        "end": 312802942400
+      },
+      {
+        "thread": 0,
+        "index": 2,
+        "kind": "put",
+        "value": "7-0-2",
+        "start": 312802896521,
+        "end": 312803688484
+      },
+      {
+        "thread": 1,
+        "index": 2,
+        "kind": "put",
+        "value": "7-1-2",
+        "start": 312802943899,
+        "end": 312804352063
+      },
+      {
+        "thread": 0,
+        "index": 3,
+        "kind": "get",
+        "value": "7-1-2",
+        "start": 312803690795,
+        "end": 312804414364
+      },
+      {
+        "thread": 1,
+        "index": 3,
+        "kind": "get",
+        "value": "7-1-2",
+        "start": 312804354008,
+        "end": 312804469024
+      }
+    ]
+  },
+  {
+    "round": 8,
+    "linearizable": true,
+    "operations": [
+      {
+        "thread": 2,
+        "index": 0,
+        "kind": "put",
+        "value": "8-2-0",
+        "start": 312805621838,
+        "end": 312806390824
+      },
+      {
+        "thread": 0,
+        "index": 0,
+        "kind": "put",
+        "value": "8-0-0",
+        "start": 312805634407,
+        "end": 312807086400
+      },
+      {
+        "thread": 1,
+        "index": 0,
+        "kind": "put",
+        "value": "8-1-0",
+        "start": 312805648920,
+        "end": 312807822026
+      },
+      {
+        "thread": 2,
+        "index": 1,
+        "kind": "get",
+        "value": "8-1-0",
+        "start": 312806393989,
+        "end": 312807909099
+      },
+      {
+        "thread": 0,
+        "index": 1,
+        "kind": "get",
+        "value": "8-1-0",
+        "start": 312807088738,
+        "end": 312807964944
+      },
+      {
+        "thread": 0,
+        "index": 2,
+        "kind": "put",
+        "value": "8-0-2",
+        "start": 312807969710,
+        "end": 312808594728
+      },
+      {
+        "thread": 2,
+        "index": 2,
+        "kind": "put",
+        "value": "8-2-2",
+        "start": 312807913362,
+        "end": 312809172180
+      },
+      {
+        "thread": 2,
+        "index": 3,
+        "kind": "get",
+        "value": "8-2-2",
+        "start": 312809174223,
+        "end": 312809238652
+      },
+      {
+        "thread": 0,
+        "index": 3,
+        "kind": "get",
+        "value": "8-2-2",
+        "start": 312808596607,
+        "end": 312809300513
+      },
+      {
+        "thread": 1,
+        "index": 1,
+        "kind": "get",
+        "value": "8-2-2",
+        "start": 312807825629,
+        "end": 312809389815
+      },
+      {
+        "thread": 1,
+        "index": 2,
+        "kind": "put",
+        "value": "8-1-2",
+        "start": 312809393258,
+        "end": 312809892395
+      },
+      {
+        "thread": 1,
+        "index": 3,
+        "kind": "get",
+        "value": "8-1-2",
+        "start": 312809894284,
+        "end": 312809959307
+      }
+    ]
+  },
+  {
+    "round": 9,
+    "linearizable": true,
+    "operations": [
+      {
+        "thread": 2,
+        "index": 0,
+        "kind": "put",
+        "value": "9-2-0",
+        "start": 312811018111,
+        "end": 312811553256
+      },
+      {
+        "thread": 1,
+        "index": 0,
+        "kind": "put",
+        "value": "9-1-0",
+        "start": 312811030400,
+        "end": 312812054189
+      },
+      {
+        "thread": 1,
+        "index": 1,
+        "kind": "get",
+        "value": "9-1-0",
+        "start": 312812056297,
+        "end": 312812128273
+      },
+      {
+        "thread": 1,
+        "index": 2,
+        "kind": "put",
+        "value": "9-1-2",
+        "start": 312812129190,
+        "end": 312812614279
+      },
+      {
+        "thread": 1,
+        "index": 3,
+        "kind": "get",
+        "value": "9-1-2",
+        "start": 312812615746,
+        "end": 312812681988
+      },
+      {
+        "thread": 2,
+        "index": 1,
+        "kind": "get",
+        "value": "9-1-2",
+        "start": 312811556625,
+        "end": 312812787023
+      },
+      {
+        "thread": 0,
+        "index": 0,
+        "kind": "put",
+        "value": "9-0-0",
+        "start": 312811070047,
+        "end": 312813345782
+      },
+      {
+        "thread": 2,
+        "index": 2,
+        "kind": "put",
+        "value": "9-2-2",
+        "start": 312812791768,
+        "end": 312814090903
+      },
+      {
+        "thread": 0,
+        "index": 1,
+        "kind": "get",
+        "value": "9-2-2",
+        "start": 312813348234,
+        "end": 312814165220
+      },
+      {
+        "thread": 2,
+        "index": 3,
+        "kind": "get",
+        "value": "9-2-2",
+        "start": 312814093238,
+        "end": 312814227497
+      },
+      {
+        "thread": 0,
+        "index": 2,
+        "kind": "put",
+        "value": "9-0-2",
+        "start": 312814167446,
+        "end": 312814896914
+      },
+      {
+        "thread": 0,
+        "index": 3,
+        "kind": "get",
+        "value": "9-0-2",
+        "start": 312814898576,
+        "end": 312814967684
+      }
+    ]
+  },
+  {
+    "round": 10,
+    "linearizable": true,
+    "operations": [
+      {
+        "thread": 2,
+        "index": 0,
+        "kind": "put",
+        "value": "10-2-0",
+        "start": 312816137054,
+        "end": 312816826633
+      },
+      {
+        "thread": 1,
+        "index": 0,
+        "kind": "put",
+        "value": "10-1-0",
+        "start": 312816178785,
+        "end": 312817446895
+      },
+      {
+        "thread": 0,
+        "index": 0,
+        "kind": "put",
+        "value": "10-0-0",
+        "start": 312816204593,
+        "end": 312818145040
+      },
+      {
+        "thread": 2,
+        "index": 1,
+        "kind": "get",
+        "value": "10-0-0",
+        "start": 312816830832,
+        "end": 312818233847
+      },
+      {
+        "thread": 2,
+        "index": 2,
+        "kind": "put",
+        "value": "10-2-2",
+        "start": 312818236446,
+        "end": 312818806866
+      },
+      {
+        "thread": 0,
+        "index": 1,
+        "kind": "get",
+        "value": "10-2-2",
+        "start": 312818149245,
+        "end": 312818880001
+      },
+      {
+        "thread": 0,
+        "index": 2,
+        "kind": "put",
+        "value": "10-0-2",
+        "start": 312818881363,
+        "end": 312819499763
+      },
+      {
+        "thread": 2,
+        "index": 3,
+        "kind": "get",
+        "value": "10-0-2",
+        "start": 312818809217,
+        "end": 312819574805
+      },
+      {
+        "thread": 1,
+        "index": 1,
+        "kind": "get",
+        "value": "10-0-2",
+        "start": 312817450680,
+        "end": 312819694859
+      },
+      {
+        "thread": 0,
+        "index": 3,
+        "kind": "get",
+        "value": "10-0-2",
+        "start": 312819501727,
+        "end": 312819793858
+      },
+      {
+        "thread": 1,
+        "index": 2,
+        "kind": "put",
+        "value": "10-1-2",
+        "start": 312819701300,
+        "end": 312820498525
+      },
+      {
+        "thread": 1,
+        "index": 3,
+        "kind": "get",
+        "value": "10-1-2",
+        "start": 312820500633,
+        "end": 312820591899
+      }
+    ]
+  },
+  {
+    "round": 11,
+    "linearizable": true,
+    "operations": [
+      {
+        "thread": 2,
+        "index": 0,
+        "kind": "put",
+        "value": "11-2-0",
+        "start": 312821826871,
+        "end": 312822568795
+      },
+      {
+        "thread": 1,
+        "index": 0,
+        "kind": "put",
+        "value": "11-1-0",
+        "start": 312821850757,
+        "end": 312823226793
+      },
+      {
+        "thread": 1,
+        "index": 1,
+        "kind": "get",
+        "value": "11-1-0",
+        "start": 312823229193,
+        "end": 312823312996
+      },
+      {
+        "thread": 1,
+        "index": 2,
+        "kind": "put",
+        "value": "11-1-2",
+        "start": 312823314192,
+        "end": 312823846470
+      },
+      {
+        "thread": 1,
+        "index": 3,
+        "kind": "get",
+        "value": "11-1-2",
+        "start": 312823847855,
+        "end": 312823925654
+      },
+      {
+        "thread": 2,
+        "index": 1,
+        "kind": "get",
+        "value": "11-1-2",
+        "start": 312822572105,
+        "end": 312824060855
+      },
+      {
+        "thread": 0,
+        "index": 0,
+        "kind": "put",
+        "value": "11-0-0",
+        "start": 312821883793,
+        "end": 312824619896
+      },
+      {
+        "thread": 2,
+        "index": 2,
+        "kind": "put",
+        "value": "11-2-2",
+        "start": 312824066098,
+        "end": 312825373133
+      },
+      {
+        "thread": 0,
+        "index": 1,
+        "kind": "get",
+        "value": "11-2-2",
+        "start": 312824622907,
+        "end": 312825457237
+      },
+      {
+        "thread": 2,
+        "index": 3,
+        "kind": "get",
+        "value": "11-2-2",
+        "start": 312825375578,
+        "end": 312825531490
+      },
+      {
+        "thread": 0,
+        "index": 2,
+        "kind": "put",
+        "value": "11-0-2",
+        "start": 312825459566,
+        "end": 312826220423
+      },
+      {
+        "thread": 0,
+        "index": 3,
+        "kind": "get",
+        "value": "11-0-2",
+        "start": 312826222187,
+        "end": 312826303863
+      }
+    ]
+  },
+  {
+    "round": 12,
+    "linearizable": true,
+    "operations": [
+      {
+        "thread": 2,
+        "index": 0,
+        "kind": "put",
+        "value": "12-2-0",
+        "start": 312827399443,
+        "end": 312828110037
+      },
+      {
+        "thread": 1,
+        "index": 0,
+        "kind": "put",
+        "value": "12-1-0",
+        "start": 312827408969,
+        "end": 312828764351
+      },
+      {
+        "thread": 0,
+        "index": 0,
+        "kind": "put",
+        "value": "12-0-0",
+        "start": 312827432005,
+        "end": 312829469434
+      },
+      {
+        "thread": 2,
+        "index": 1,
+        "kind": "get",
+        "value": "12-0-0",
+        "start": 312828114072,
+        "end": 312829579430
+      },
+      {
+        "thread": 1,
+        "index": 1,
+        "kind": "get",
+        "value": "12-0-0",
+        "start": 312828766038,
+        "end": 312829663015
+      },
+      {
+        "thread": 1,
+        "index": 2,
+        "kind": "put",
+        "value": "12-1-2",
+        "start": 312829665108,
+        "end": 312830214548
+      },
+      {
+        "thread": 1,
+        "index": 3,
+        "kind": "get",
+        "value": "12-1-2",
+        "start": 312830216924,
+        "end": 312830308015
+      },
+      {
+        "thread": 0,
+        "index": 1,
+        "kind": "get",
+        "value": "12-1-2",
+        "start": 312829472986,
+        "end": 312830437827
+      },
+      {
+        "thread": 2,
+        "index": 2,
+        "kind": "put",
+        "value": "12-2-2",
+        "start": 312829585265,
+        "end": 312831200278
+      },
+      {
+        "thread": 0,
+        "index": 2,
+        "kind": "put",
+        "value": "12-0-2",
+        "start": 312830441802,
+        "end": 312831860162
+      },
+      {
+        "thread": 2,
+        "index": 3,
+        "kind": "get",
+        "value": "12-0-2",
+        "start": 312831204078,
+        "end": 312831952950
+      },
+      {
+        "thread": 0,
+        "index": 3,
+        "kind": "get",
+        "value": "12-0-2",
+        "start": 312831862426,
+        "end": 312832049851
+      }
+    ]
+  },
+  {
+    "round": 13,
+    "linearizable": true,
+    "operations": [
+      {
+        "thread": 2,
+        "index": 0,
+        "kind": "put",
+        "value": "13-2-0",
+        "start": 312833173153,
+        "end": 312833804731
+      },
+      {
+        "thread": 1,
+        "index": 0,
+        "kind": "put",
+        "value": "13-1-0",
+        "start": 312833196936,
+        "end": 312834512080
+      },
+      {
+        "thread": 0,
+        "index": 0,
+        "kind": "put",
+        "value": "13-0-0",
+        "start": 312833222227,
+        "end": 312835244108
+      },
+      {
+        "thread": 2,
+        "index": 1,
+        "kind": "get",
+        "value": "13-0-0",
+        "start": 312833807911,
+        "end": 312835363961
+      },
+      {
+        "thread": 1,
+        "index": 1,
+        "kind": "get",
+        "value": "13-0-0",
+        "start": 312834515377,
+        "end": 312835450626
+      },
+      {
+        "thread": 1,
+        "index": 2,
+        "kind": "put",
+        "value": "13-1-2",
+        "start": 312835452370,
+        "end": 312836049450
+      },
+      {
+        "thread": 2,
+        "index": 2,
+        "kind": "put",
+        "value": "13-2-2",
+        "start": 312835368022,
+        "end": 312836634219
+      },
+      {
+        "thread": 2,
+        "index": 3,
+        "kind": "get",
+        "value": "13-2-2",
+        "start": 312836639273,
+        "end": 312836734564
+      },
+      {
+        "thread": 1,
+        "index": 3,
+        "kind": "get",
+        "value": "13-2-2",
+        "start": 312836051628,
+        "end": 312836824538
+      },
+      {
+        "thread": 0,
+        "index": 1,
+        "kind": "get",
+        "value": "13-2-2",
+        "start": 312835246566,
+        "end": 312836958873
+      },
+      {
+        "thread": 0,
+        "index": 2,
+        "kind": "put",
+        "value": "13-0-2",
+        "start": 312836962809,
+        "end": 312837591942
+      },
+      {
+        "thread": 0,
+        "index": 3,
+        "kind": "get",
+        "value": "13-0-2",
+        "start": 312837594132,
+        "end": 312837693544
+      }
+    ]
+  },
+  {
+    "round": 14,
+    "linearizable": true,
+    "operations": [
+      {
+        "thread": 2,
+        "index": 0,
+        "kind": "put",
+        "value": "14-2-0",
+        "start": 312838902675,
+        "end": 312839673651
+      },
+      {
+        "thread": 0,
+        "index": 0,
+        "kind": "put",
+        "value": "14-0-0",
+        "start": 312838914427,
+        "end": 312840396438
+      },
+      {
+        "thread": 1,
+        "index": 0,
+        "kind": "put",
+        "value": "14-1-0",
+        "start": 312838930139,
+        "end": 312841087613
+      },
+      {
+        "thread": 2,
+        "index": 1,
+        "kind": "get",
+        "value": "14-1-0",
+        "start": 312839677110,
+        "end": 312841229261
+      },
+      {
+        "thread": 0,
+        "index": 1,
+        "kind": "get",
+        "value": "14-1-0",
+        "start": 312840398883,
+        "end": 312841322564
+      },
+      {
+        "thread": 0,
+        "index": 2,
+        "kind": "put",
+        "value": "14-0-2",
+        "start": 312841324255,
+        "end": 312841938089
+      },
+      {
+        "thread": 2,
+        "index": 2,
+        "kind": "put",
+        "value": "14-2-2",
+        "start": 312841233172,
+        "end": 312842531247
+      },
+      {
+        "thread": 2,
+        "index": 3,
+        "kind": "get",
+        "value": "14-2-2",
+        "start": 312842533357,
+        "end": 312842635743
+      },
+      {
+        "thread": 0,
+        "index": 3,
+        "kind": "get",
+        "value": "14-2-2",
+        "start": 312841940090,
+        "end": 312842733099
+      },
+      {
+        "thread": 1,
+        "index": 1,
+        "kind": "get",
+        "value": "14-2-2",
+        "start": 312841092304,
+        "end": 312842865354
+      },
+      {
+        "thread": 1,
+        "index": 2,
+        "kind": "put",
+        "value": "14-1-2",
+        "start": 312842868645,
+        "end": 312843567035
+      },
+      {
+        "thread": 1,
+        "index": 3,
+        "kind": "get",
+        "value": "14-1-2",
+        "start": 312843569525,
+        "end": 312843671422
+      }
+    ]
+  },
+  {
+    "round": 15,
+    "linearizable": true,
+    "operations": [
+      {
+        "thread": 2,
+        "index": 0,
+        "kind": "put",
+        "value": "15-2-0",
+        "start": 312844764953,
+        "end": 312845340262
+      },
+      {
+        "thread": 2,
+        "index": 1,
+        "kind": "get",
+        "value": "15-2-0",
+        "start": 312845343004,
+        "end": 312845454475
+      },
+      {
+        "thread": 1,
+        "index": 0,
+        "kind": "put",
+        "value": "15-1-0",
+        "start": 312844794150,
+        "end": 312846016911
+      },
+      {
+        "thread": 1,
+        "index": 1,
+        "kind": "get",
+        "value": "15-1-0",
+        "start": 312846018567,
+        "end": 312846132676
+      },
+      {
+        "thread": 1,
+        "index": 2,
+        "kind": "put",
+        "value": "15-1-2",
+        "start": 312846133616,
+        "end": 312846784425
+      },
+      {
+        "thread": 1,
+        "index": 3,
+        "kind": "get",
+        "value": "15-1-2",
+        "start": 312846786129,
+        "end": 312846890327
+      },
+      {
+        "thread": 2,
+        "index": 2,
+        "kind": "put",
+        "value": "15-2-2",
+        "start": 312845455859,
+        "end": 312847703937
+      },
+      {
+        "thread": 0,
+        "index": 0,
+        "kind": "put",
+        "value": "15-0-0",
+        "start": 312844779603,
+        "end": 312848338871
+      },
+      {
+        "thread": 2,
+        "index": 3,
+        "kind": "get",
+        "value": "15-0-0",
+        "start": 312847711911,
+        "end": 312848459264
+      },
+      {
+        "thread": 0,
+        "index": 1,
+        "kind": "get",
+        "value": "15-0-0",
+        "start": 312848341787,
+        "end": 312848561871
+      },
+      {
+        "thread": 0,
+        "index": 2,
+        "kind": "put",
+        "value": "15-0-2",
+        "start": 312848563106,
+        "end": 312849161541
+      },
+      {
+        "thread": 0,
+        "index": 3,
+        "kind": "get",
+        "value": "15-0-2",
+        "start": 312849163223,
+        "end": 312849269368
+      }
+    ]
+  },
+  {
+    "round": 16,
+    "linearizable": true,
+    "operations": [
+      {
+        "thread": 2,
+        "index": 0,
+        "kind": "put",
+        "value": "16-2-0",
+        "start": 312850504029,
+        "end": 312851204869
+      },
+      {
+        "thread": 2,
+        "index": 1,
+        "kind": "get",
+        "value": "16-2-0",
+        "start": 312851207884,
+        "end": 312851326932
+      },
+      {
+        "thread": 1,
+        "index": 0,
+        "kind": "put",
+        "value": "16-1-0",
+        "start": 312850529822,
+        "end": 312851851186
+      },
+      {
+        "thread": 1,
+        "index": 1,
+        "kind": "get",
+        "value": "16-1-0",
+        "start": 312851852529,
+        "end": 312851962831
+      },
+      {
+        "thread": 1,
+        "index": 2,
+        "kind": "put",
+        "value": "16-1-2",
+        "start": 312851963608,
+        "end": 312852510090
+      },
+      {
+        "thread": 1,
+        "index": 3,
+        "kind": "get",
+        "value": "16-1-2",
+        "start": 312852511733,
+        "end": 312852623452
+      },
+      {
+        "thread": 2,
+        "index": 2,
+        "kind": "put",
+        "value": "16-2-2",
+        "start": 312851328234,
+        "end": 312853279695
+      },
+      {
+        "thread": 0,
+        "index": 0,
+        "kind": "put",
+        "value": "16-0-0",
+        "start": 312850515535,
+        "end": 312853915166
+      },
+      {
+        "thread": 2,
+        "index": 3,
+        "kind": "get",
+        "value": "16-0-0",
+        "start": 312853285174,
+        "end": 312854050908
+      },
+      {
+        "thread": 0,
+        "index": 1,
+        "kind": "get",
+        "value": "16-0-0",
+        "start": 312853918109,
+        "end": 312854159953
+      },
+      {
+        "thread": 0,
+        "index": 2,
+        "kind": "put",
+        "value": "16-0-2",
+        "start": 312854165033,
+        "end": 312854877493
+      },
+      {
+        "thread": 0,
+        "index": 3,
+        "kind": "get",
+        "value": "16-0-2",
+        "start": 312854879330,
+        "end": 312854991101
+      }
+    ]
+  },
+  {
+    "round": 17,
+    "linearizable": true,
+    "operations": [
+      {
+        "thread": 2,
+        "index": 0,
+        "kind": "put",
+        "value": "17-2-0",
+        "start": 312856247910,
+        "end": 312857025491
+      },
+      {
+        "thread": 1,
+        "index": 0,
+        "kind": "put",
+        "value": "17-1-0",
+        "start": 312856271777,
+        "end": 312857650442
+      },
+      {
+        "thread": 1,
+        "index": 1,
+        "kind": "get",
+        "value": "17-1-0",
+        "start": 312857652483,
+        "end": 312857779832
+      },
+      {
+        "thread": 1,
+        "index": 2,
+        "kind": "put",
+        "value": "17-1-2",
+        "start": 312857783126,
+        "end": 312858319156
+      },
+      {
+        "thread": 1,
+        "index": 3,
+        "kind": "get",
+        "value": "17-1-2",
+        "start": 312858320946,
+        "end": 312858439054
+      },
+      {
+        "thread": 2,
+        "index": 1,
+        "kind": "get",
+        "value": "17-1-2",
+        "start": 312857028456,
+        "end": 312858620865
+      },
+      {
+        "thread": 0,
+        "index": 0,
+        "kind": "put",
+        "value": "17-0-0",
+        "start": 312856298442,
+        "end": 312859286295
+      },
+      {
+        "thread": 2,
+        "index": 2,
+        "kind": "put",
+        "value": "17-2-2",
+        "start": 312858625771,
+        "end": 312860135165
+      },
+      {
+        "thread": 0,
+        "index": 1,
+        "kind": "get",
+        "value": "17-2-2",
+        "start": 312859288991,
+        "end": 312860258803
+      },
+      {
+        "thread": 2,
+        "index": 3,
+        "kind": "get",
+        "value": "17-2-2",
+        "start": 312860138057,
+        "end": 312860370153
+      },
+      {
+        "thread": 0,
+        "index": 2,
+        "kind": "put",
+        "value": "17-0-2",
+        "start": 312860261353,
+        "end": 312861108775
+      },
+      {
+        "thread": 0,
+        "index": 3,
+        "kind": "get",
+        "value": "17-0-2",
+        "start": 312861111122,
+        "end": 312861232112
+      }
+    ]
+  },
+  {
+    "round": 18,
+    "linearizable": true,
+    "operations": [
+      {
+        "thread": 2,
+        "index": 0,
+        "kind": "put",
+        "value": "18-2-0",
+        "start": 312862406264,
+        "end": 312863132930
+      },
+      {
+        "thread": 1,
+        "index": 0,
+        "kind": "put",
+        "value": "18-1-0",
+        "start": 312862429467,
+        "end": 312863824854
+      },
+      {
+        "thread": 1,
+        "index": 1,
+        "kind": "get",
+        "value": "18-1-0",
+        "start": 312863827306,
+        "end": 312863955860
+      },
+      {
+        "thread": 1,
+        "index": 2,
+        "kind": "put",
+        "value": "18-1-2",
+        "start": 312863956978,
+        "end": 312864583596
+      },
+      {
+        "thread": 1,
+        "index": 3,
+        "kind": "get",
+        "value": "18-1-2",
+        "start": 312864585228,
+        "end": 312864711709
+      },
+      {
+        "thread": 2,
+        "index": 1,
+        "kind": "get",
+        "value": "18-1-2",
+        "start": 312863137128,
+        "end": 312864896856
+      },
+      {
+        "thread": 0,
+        "index": 0,
+        "kind": "put",
+        "value": "18-0-0",
+        "start": 312862455139,
+        "end": 312865464769
+      },
+      {
+        "thread": 2,
+        "index": 2,
+        "kind": "put",
+        "value": "18-2-2",
+        "start": 312864902347,
+        "end": 312866086045
+      },
+      {
+        "thread": 0,
+        "index": 1,
+        "kind": "get",
+        "value": "18-2-2",
+        "start": 312865467994,
+        "end": 312866221456
+      },
+      {
+        "thread": 2,
+        "index": 3,
+        "kind": "get",
+        "value": "18-2-2",
+        "start": 312866089672,
+        "end": 312866338593
+      },
+      {
+        "thread": 0,
+        "index": 2,
+        "kind": "put",
+        "value": "18-0-2",
+        "start": 312866223950,
+        "end": 312867067266
+      },
+      {
+        "thread": 0,
+        "index": 3,
+        "kind": "get",
+        "value": "18-0-2",
+        "start": 312867070152,
+        "end": 312867199363
+      }
+    ]
+  },
+  {
+    "round": 19,
+    "linearizable": true,
+    "operations": [
+      {
+        "thread": 2,
+        "index": 0,
+        "kind": "put",
+        "value": "19-2-0",
+        "start": 312868538424,
+        "end": 312869301075
+      },
+      {
+        "thread": 1,
+        "index": 0,
+        "kind": "put",
+        "value": "19-1-0",
+        "start": 312868552081,
+        "end": 312869942456
+      },
+      {
+        "thread": 0,
+        "index": 0,
+        "kind": "put",
+        "value": "19-0-0",
+        "start": 312868567323,
+        "end": 312870592334
+      },
+      {
+        "thread": 2,
+        "index": 1,
+        "kind": "get",
+        "value": "19-0-0",
+        "start": 312869304452,
+        "end": 312870784163
+      },
+      {
+        "thread": 2,
+        "index": 2,
+        "kind": "put",
+        "value": "19-2-2",
+        "start": 312870787518,
+        "end": 312871530555
+      },
+      {
+        "thread": 2,
+        "index": 3,
+        "kind": "get",
+        "value": "19-2-2",
+        "start": 312871533233,
+        "end": 312871668568
+      },
+      {
+        "thread": 1,
+        "index": 1,
+        "kind": "get",
+        "value": "19-2-2",
+        "start": 312869946989,
+        "end": 312871852095
+      },
+      {
+        "thread": 0,
+        "index": 1,
+        "kind": "get",
+        "value": "19-2-2",
+        "start": 312870595089,
+        "end": 312871977802
+      },
+      {
+        "thread": 1,
+        "index": 2,
+        "kind": "put",
+        "value": "19-1-2",
+        "start": 312871856980,
+        "end": 312872635701
+      },
+      {
+        "thread": 0,
+        "index": 2,
+        "kind": "put",
+        "value": "19-0-2",
+        "start": 312871980184,
+        "end": 312873263104
+      },
+      {
+        "thread": 1,
+        "index": 3,
+        "kind": "get",
+        "value": "19-0-2",
+        "start": 312872638308,
+        "end": 312873398676
+      },
+      {
+        "thread": 0,
+        "index": 3,
+        "kind": "get",
+        "value": "19-0-2",
+        "start": 312873266083,
+        "end": 312873527598
+      }
+    ]
+  }
+]

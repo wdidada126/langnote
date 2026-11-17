@@ -1,0 +1,214 @@
+{
+  "course": "NJUOS",
+  "lab": "M9",
+  "repository": "edidada/nju-os2026",
+  "branch": "edidada/M9",
+  "commit": "4a741a55f9264513034d8328ca35569f75533cc9",
+  "starter_commit": "e16609ce346f47b22bf2b8570fe4e220d11f5b40",
+  "run_url": "https://github.com/edidada/nju-os2026/actions/runs/44116821339",
+  "conclusion": "success",
+  "public_tests": {
+    "passed": 2,
+    "total": 2
+  },
+  "concurrency": {
+    "builds": [
+      "normal",
+      "ASan/UBSan"
+    ],
+    "thread_workers_per_build": 22,
+    "processes": "parent plus four fork children",
+    "handles": [
+      "shared",
+      "separate",
+      "inherited"
+    ],
+    "histories": 20,
+    "operations_per_history": 12,
+    "real_time_constrained_serial_model": true
+  },
+  "persistence": {
+    "event_cuts": 11,
+    "restart_images": 63,
+    "live_sigkill_cycles": 12,
+    "injected_io_errors": 10,
+    "eintr_and_short_writes": true,
+    "physical_power_loss_tested": false
+  },
+  "limitations": [
+    "Linux /proc/self/fd and advisory flock; all writers must use library",
+    "Append-only full-scan log with no compaction or performance claim",
+    "Persistence image sampling is not exhaustive or physical power-loss testing",
+    "No private OJ result"
+  ],
+  "failed_runs": [
+    {
+      "run": 44116128425,
+      "commit": "138907c88d800c042f963402d0b5d685cfc57efb",
+      "reason": "Large-file symbols bypassed pwrite/ftruncate wrappers; only four D and one ACK recorded"
+    },
+    {
+      "run": 44116299079,
+      "commit": "9c7174221f41d2a725bdaad9a301d9abab085f12",
+      "reason": "Same missing large-file interception; ACK buffer fix alone insufficient"
+    }
+  ],
+  "raw_files": [
+    {
+      "path": "courses/lab-reports/NJUOS-M9-evidence/checks.result",
+      "sha256": "611baf2c9ea89a59e4fe258a296a829700c007be753cda52e4725454eec41467"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M9-evidence/commit.txt",
+      "sha256": "296581612605be82f04ea9bf9fe4a03beef0857bd71e6d0e82c42eacc23bba8e"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M9-evidence/compiler.txt",
+      "sha256": "8497f84b2b8334c413d9c6166bd39d009ba55d2ff60a8f23e66dfa5819c2b048"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M9-evidence/crash",
+      "sha256": "9ad1d2ef59191c51ba8d04ed8bad6823e3e0323c41cc9936edc1442fb97a722c"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M9-evidence/crash-checks.result",
+      "sha256": "44f50e3800c3c9d12b3249d4eaa189fb185907a092362e09c4871dca221f21b2"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M9-evidence/crash-events.txt",
+      "sha256": "91fa748770b5b56233de329f2e60017787bc98dafb06ba1ce2383309277522cf"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M9-evidence/crash-results.json",
+      "sha256": "1939ecceaa93a7d74f3745c4ddf82c4852a7ac40bd5c63fff3479336d2c57bfb"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M9-evidence/crash-snapshots/1-current.db",
+      "sha256": "75fefb054abad023a43bf747537764f924ccf53bc90cd7ce856a79a232f79cff"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M9-evidence/crash-snapshots/1-stable.db",
+      "sha256": "75fefb054abad023a43bf747537764f924ccf53bc90cd7ce856a79a232f79cff"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M9-evidence/crash-snapshots/10-current.db",
+      "sha256": "28250aaacad188e4c5ba515b6fa42754d0c7980c52d6dd7b8c5fd0b52f66778c"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M9-evidence/crash-snapshots/10-stable.db",
+      "sha256": "28250aaacad188e4c5ba515b6fa42754d0c7980c52d6dd7b8c5fd0b52f66778c"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M9-evidence/crash-snapshots/11-current.db",
+      "sha256": "28250aaacad188e4c5ba515b6fa42754d0c7980c52d6dd7b8c5fd0b52f66778c"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M9-evidence/crash-snapshots/11-stable.db",
+      "sha256": "28250aaacad188e4c5ba515b6fa42754d0c7980c52d6dd7b8c5fd0b52f66778c"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M9-evidence/crash-snapshots/2-current.db",
+      "sha256": "312f188a681671ef7dda79b839a20993fd0438dc83d2c1ef426441da67e2981a"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M9-evidence/crash-snapshots/2-stable.db",
+      "sha256": "75fefb054abad023a43bf747537764f924ccf53bc90cd7ce856a79a232f79cff"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M9-evidence/crash-snapshots/3-current.db",
+      "sha256": "7ad7ca3110297a4d99f1e981eb980495b0c2ec8989fff5b0cfad3ef29cc9a112"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M9-evidence/crash-snapshots/3-stable.db",
+      "sha256": "75fefb054abad023a43bf747537764f924ccf53bc90cd7ce856a79a232f79cff"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M9-evidence/crash-snapshots/4-current.db",
+      "sha256": "7ad7ca3110297a4d99f1e981eb980495b0c2ec8989fff5b0cfad3ef29cc9a112"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M9-evidence/crash-snapshots/4-stable.db",
+      "sha256": "7ad7ca3110297a4d99f1e981eb980495b0c2ec8989fff5b0cfad3ef29cc9a112"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M9-evidence/crash-snapshots/5-current.db",
+      "sha256": "138826c45fcf039141d6c9ce47c3ba504c2ba7058e9f1badbf4aae18d381b6a9"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M9-evidence/crash-snapshots/5-stable.db",
+      "sha256": "7ad7ca3110297a4d99f1e981eb980495b0c2ec8989fff5b0cfad3ef29cc9a112"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M9-evidence/crash-snapshots/6-current.db",
+      "sha256": "58b886e08956e4e84462427e4c4cecc5ca048b4dfdc1de2d2a6f792e473666b1"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M9-evidence/crash-snapshots/6-stable.db",
+      "sha256": "7ad7ca3110297a4d99f1e981eb980495b0c2ec8989fff5b0cfad3ef29cc9a112"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M9-evidence/crash-snapshots/7-current.db",
+      "sha256": "4cbcff93c4c8c21ee08361683ff35df35ceac0e9e88d1d297ac5af4c83a3f484"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M9-evidence/crash-snapshots/7-stable.db",
+      "sha256": "7ad7ca3110297a4d99f1e981eb980495b0c2ec8989fff5b0cfad3ef29cc9a112"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M9-evidence/crash-snapshots/8-current.db",
+      "sha256": "4cbcff93c4c8c21ee08361683ff35df35ceac0e9e88d1d297ac5af4c83a3f484"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M9-evidence/crash-snapshots/8-stable.db",
+      "sha256": "4cbcff93c4c8c21ee08361683ff35df35ceac0e9e88d1d297ac5af4c83a3f484"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M9-evidence/crash-snapshots/9-current.db",
+      "sha256": "28250aaacad188e4c5ba515b6fa42754d0c7980c52d6dd7b8c5fd0b52f66778c"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M9-evidence/crash-snapshots/9-stable.db",
+      "sha256": "4cbcff93c4c8c21ee08361683ff35df35ceac0e9e88d1d297ac5af4c83a3f484"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M9-evidence/histories.json",
+      "sha256": "f61fe32e3615eb3270c21fd3f6d92621746701401ec64b38048ce67ec580a6c8"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M9-evidence/kvdb.o",
+      "sha256": "da571b977e16fdbdad1d22d994e9c52d31d0bf5c743b0e9ead1fab09334d88e1"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M9-evidence/libkvdb.so",
+      "sha256": "06ab824916dec248ea4acf9a6f1b4ba67a4a39164855d19b0470c0a4fac522ee"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M9-evidence/public-tests",
+      "sha256": "bf8bbbeb3a7c76cc7136229422ed5e577b04ae907adcaa48147044956e72b6b3"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M9-evidence/public-tests.txt",
+      "sha256": "4ab1d538c62ff4ff91d3c7751a6581e3ec0fb88ac5e650da816f7211b06514f1"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M9-evidence/short-io.txt",
+      "sha256": "a4fa889347039e8cb68cee43f1802be94b02c385f3a96ae3094a3c33fe2bf480"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M9-evidence/stress",
+      "sha256": "e71e4c0322b4924f19d535d4fd3738cccb1a432c82dc4e082f9ca9d2df3950b3"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M9-evidence/stress-sanitized",
+      "sha256": "e1e1fc207be7a7721fb6de39ccc3f68f7cca3a8fe5335b00d88929f8c8bf3ad0"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M9-evidence/stress-sanitized.txt",
+      "sha256": "503b29224ad0ba5ae1b609449d35ed80ed126c70d1f384f419a4c77756893465"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M9-evidence/stress.txt",
+      "sha256": "503b29224ad0ba5ae1b609449d35ed80ed126c70d1f384f419a4c77756893465"
+    }
+  ]
+}
