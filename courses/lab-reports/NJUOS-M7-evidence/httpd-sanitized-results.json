@@ -1,0 +1,193 @@
+{
+  "binary": "httpd-sanitized",
+  "cases": [
+    {
+      "path": "/cgi-bin/echo?name=world",
+      "status": 200,
+      "body_bytes": 5955
+    },
+    {
+      "path": "/cgi-bin/env?name=a%20b&x=2",
+      "status": 200,
+      "body_bytes": 18
+    },
+    {
+      "path": "/cgi-bin/env",
+      "status": 200,
+      "body_bytes": 4
+    },
+    {
+      "path": "/cgi-bin/forbidden",
+      "status": 403,
+      "body_bytes": 2
+    },
+    {
+      "path": "/cgi-bin/standard",
+      "status": 418,
+      "body_bytes": 3
+    },
+    {
+      "path": "/cgi-bin/default",
+      "status": 200,
+      "body_bytes": 7
+    },
+    {
+      "path": "/cgi-bin/odd%20name",
+      "status": 200,
+      "body_bytes": 7
+    },
+    {
+      "path": "/cgi-bin/nested/ok",
+      "status": 200,
+      "body_bytes": 6
+    },
+    {
+      "path": "/cgi-bin/fail",
+      "status": 500,
+      "body_bytes": 21
+    },
+    {
+      "path": "/cgi-bin/signal",
+      "status": 500,
+      "body_bytes": 21
+    },
+    {
+      "path": "/cgi-bin/empty",
+      "status": 500,
+      "body_bytes": 21
+    },
+    {
+      "path": "/cgi-bin/garbage",
+      "status": 500,
+      "body_bytes": 21
+    },
+    {
+      "path": "/cgi-bin/nonexec",
+      "status": 500,
+      "body_bytes": 21
+    },
+    {
+      "path": "/cgi-bin/bad-interpreter",
+      "status": 500,
+      "body_bytes": 21
+    },
+    {
+      "path": "/",
+      "status": 404,
+      "body_bytes": 9
+    },
+    {
+      "path": "/index.html",
+      "status": 404,
+      "body_bytes": 9
+    },
+    {
+      "path": "/cgi-bin/missing",
+      "status": 404,
+      "body_bytes": 9
+    },
+    {
+      "path": "/cgi-bin/",
+      "status": 404,
+      "body_bytes": 9
+    },
+    {
+      "path": "/cgi-bin/../outside",
+      "status": 404,
+      "body_bytes": 9
+    },
+    {
+      "path": "/cgi-bin/%2e%2e/outside",
+      "status": 404,
+      "body_bytes": 9
+    },
+    {
+      "path": "/cgi-bin/%2foutside",
+      "status": 404,
+      "body_bytes": 9
+    },
+    {
+      "path": "/cgi-bin/env%00x",
+      "status": 404,
+      "body_bytes": 9
+    },
+    {
+      "path": "/cgi-bin/env%",
+      "status": 404,
+      "body_bytes": 9
+    },
+    {
+      "path": "/cgi-bin/link",
+      "status": 404,
+      "body_bytes": 9
+    },
+    {
+      "path": "/cgi-bin/dirlink/outside",
+      "status": 404,
+      "body_bytes": 9
+    },
+    {
+      "path": "/cgi-bin/fifo",
+      "status": 404,
+      "body_bytes": 9
+    },
+    {
+      "path": "/cgi-bin/nested",
+      "status": 404,
+      "body_bytes": 9
+    },
+    {
+      "path": "/cgi-bin//env",
+      "status": 404,
+      "body_bytes": 9
+    },
+    {
+      "path": "/cgi-bin/env/",
+      "status": 404,
+      "body_bytes": 9
+    },
+    {
+      "path": "/cgi-bin/env",
+      "status": 405,
+      "body_bytes": 18
+    },
+    {
+      "path": null,
+      "status": 400,
+      "body_bytes": 11
+    },
+    {
+      "path": null,
+      "status": 431,
+      "body_bytes": 31
+    },
+    {
+      "path": "/cgi-bin/env?q=fragmented",
+      "status": 200,
+      "body_bytes": 16
+    },
+    {
+      "path": "/cgi-bin/blob",
+      "status": 200,
+      "body_bytes": 2097152
+    },
+    {
+      "path": "/cgi-bin/env?still=alive",
+      "status": 200,
+      "body_bytes": 15
+    }
+  ],
+  "gated_concurrency": {
+    "active": 4,
+    "fifth_accepted_while_four_active": true,
+    "fifth_started_only_after_slot_release": true,
+    "fast_responses_before_slow": true,
+    "logs_in_accept_order": true,
+    "logs_flushed_without_next_request": true
+  },
+  "isolated_environment_requests": 48,
+  "fd_count_restored": 6,
+  "unreaped_children": [],
+  "logged_requests": 89,
+  "official_test_cases": 0
+}

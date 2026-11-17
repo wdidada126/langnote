@@ -3440,12 +3440,12 @@
           "local_commit": "f122b35cd8ee03e71cf19f980505c83a31cdde07",
           "work_branch": "edidada/M1",
           "verified_at": "2026-11-02",
-          "labs_status": "M1–M4公开范围通过；M5并发/有限池通过但稀疏空间比例未满足，未完整验收；M6固定线程推理/三前缀对照/784矩阵检查通过，同机2/4工作者约1.90x/3.07x；M7–M9未实现，非私有OJ",
+          "labs_status": "M1–M4公开范围通过；M5并发/有限池通过但稀疏空间比例未满足；M6固定线程推理/784矩阵检查与同机加速通过；M7四并发CGI/顺序日志/双构建179真实请求及资源回收通过；M8–M9未实现，非私有OJ",
           "checkout_status": "已镜像 main 和 M1-M9；实验分支从官方 M1 建立"
         }
       ],
       "status": "待核实最新期次",
-      "labs_status": "M1–M4公开范围通过；M5并发/有限池通过但稀疏空间比例未满足，未完整验收；M6固定线程推理/三前缀对照/784矩阵检查通过，同机2/4工作者约1.90x/3.07x；M7–M9未实现，非私有OJ",
+      "labs_status": "M1–M4公开范围通过；M5并发/有限池通过但稀疏空间比例未满足；M6固定线程推理/784矩阵检查与同机加速通过；M7四并发CGI/顺序日志/双构建179真实请求及资源回收通过；M8–M9未实现，非私有OJ",
       "verified_at": null,
       "csdiy_source_path": "docs/操作系统/NJUOS.md",
       "csdiy_source_blob": "5ca9196b7212619e72ae21e0be506b77230f961c",
@@ -3550,6 +3550,16 @@
           "status": "固定线程并行；原断言argv兼容1/1，三前缀×三线程配置逐token一致，784矩阵对照含ASan/UBSan；同机2/4工作者约1.90x/3.07x，非私有OJ",
           "report": "courses/lab-reports/NJUOS-M6-analysis.md",
           "evidence": "courses/lab-reports/NJUOS-M6-parallel-results.json"
+        },
+        {
+          "lab": "M7",
+          "repository": "edidada/nju-os2026",
+          "branch": "edidada/M7",
+          "commit": "780dabae95c5cc3ccb3fca5e7c9bf495616cba1a",
+          "run_url": "https://github.com/edidada/nju-os2026/actions/runs/44111552492",
+          "status": "四固定worker/独立顺序logger/CGI环境隔离；普通及ASan/UBSan各89请求加默认8080共179，四活跃第五已接收排队/快响应不越序日志、2MiB内容/失败路径/FD与子进程回收通过；原测试为空，非私有OJ",
+          "report": "courses/lab-reports/NJUOS-M7-analysis.md",
+          "evidence": "courses/lab-reports/NJUOS-M7-results.json"
         }
       ]
     },
