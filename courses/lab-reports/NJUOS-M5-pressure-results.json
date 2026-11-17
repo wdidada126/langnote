@@ -1,0 +1,285 @@
+{
+  "course": "NJUOS",
+  "lab": "M5-memory-pressure",
+  "branch": "edidada/M5",
+  "commit": "3df76dd0571e841b8198bed5bd5cac2d362b530a",
+  "run_url": "https://github.com/edidada/nju-os2026/actions/runs/44117881050",
+  "conclusion": "success",
+  "implementation_status": "partial; sparse live-page fragmentation remains",
+  "new_checks": {
+    "normal_and_sanitized": true,
+    "remote_live_page_slots_reused": 32,
+    "remote_idle_page_reused_across_size_classes": true,
+    "new_mapping_denied_during_consumer_operations": true,
+    "pre_fix_commit": "63d42e8e50cc9fba8b29b149e787f2eff212d1d5",
+    "pre_fix_expected_failure": "SIGABRT at recovered==holes",
+    "final_mapped_bytes": 0
+  },
+  "regression": {
+    "public_tests": 3,
+    "sizes": 8193,
+    "cross_thread_allocations": 81920,
+    "churn_steps": 200000,
+    "freestanding_bytes": 538785,
+    "undefined_symbols": [
+      "vmalloc",
+      "vmfree"
+    ]
+  },
+  "unresolved": {
+    "sparse_requested_bytes": 520,
+    "sparse_mapped_bytes": 266240,
+    "official_hard_tests": "not run",
+    "four_times_space_requirement": "not proven; observed sparse counterexample remains"
+  },
+  "artifacts": [
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/.gitattributes",
+      "sha256": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/allocator.o",
+      "sha256": "e3df77e316bea682c9c6c24456986fb516662ddbe3c83430daace9bf80e4d984"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/baseline.c",
+      "sha256": "2aae457875f5412d06a03d402771d64769d7cb61303b786b193d320d8adc865e"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/benchmark",
+      "sha256": "eb900bc3b2625042ba1cd5c79b58fa79d746f002854efd8761fcf1fce00fe34a"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/benchmark-1-16-1-1.csv",
+      "sha256": "a837e12c96f17c0892b7ed18193d24741077cb472e84fd5c0f2df7f1040cdaa6"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/benchmark-1-16-1-2.csv",
+      "sha256": "43052b01a8e7e7f3202867d7440271f72bd77168c7ccf7ff7f796f8e637de2f3"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/benchmark-1-16-1-3.csv",
+      "sha256": "77515a779ec7e5930a0365ee2e83456eb0a514f15c1bd48ab39d4c6c87169008"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/benchmark-1-2048-1-1.csv",
+      "sha256": "d0669cf98ca72fb8ba85066f7d56c5672adf6f958670a7e69b5918c506aa7ac6"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/benchmark-1-2048-1-2.csv",
+      "sha256": "51e551817f647bebcd3d554d194cdbe4db7e7362825e63a4fe7eff32030f1e17"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/benchmark-1-2048-1-3.csv",
+      "sha256": "cb90d512b75efb3f0a8da87e9c04bfc9f2028f9e96c268d9919149c6980306d1"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/benchmark-1-64-256-1.csv",
+      "sha256": "91e66ead398c0b73c441b97dc629a1f33609cd5410148e270975bf6b814a6396"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/benchmark-1-64-256-2.csv",
+      "sha256": "25d868a5ac2a4838a330a9b1b4d9ba0bb50fc0cbdb26134cd64eac651d967fe5"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/benchmark-1-64-256-3.csv",
+      "sha256": "e827cd4f18243c08b4d1a2ad520396d2b688e52cc47b71798161a041d8b54cb9"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/benchmark-8-16-1-1.csv",
+      "sha256": "54fad93ea32abe66259fa56a5be3ec526dc6517224da10b533c0ae7a9301bbc2"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/benchmark-8-16-1-2.csv",
+      "sha256": "3b9bfc43a7471df1171f4be46978fa16fbe8fb3fa03c4ada35b721477a64436f"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/benchmark-8-16-1-3.csv",
+      "sha256": "9a947544c40894093240c4a2460492c16879ef1da0db93701392e3650a00c314"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/benchmark-8-64-256-1.csv",
+      "sha256": "4eef48bff810cd9e80ba5c394356c8564f25606d05b56ce78f04f78a9fb3d998"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/benchmark-8-64-256-2.csv",
+      "sha256": "a7848ff5416d0840a24e59658e9aeaf084e3f5ba883c17fa7bfad652cfbc131f"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/benchmark-8-64-256-3.csv",
+      "sha256": "b82ba3d27955e00fd1d49dcbddd61eccb53f375fdbda2ac2c24c1234dd6223ba"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/benchmark-8-8192-1-1.csv",
+      "sha256": "03eff8da87b347e2d0b97229c237fdb6c980950e3589eb920ec97d819838250e"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/benchmark-8-8192-1-2.csv",
+      "sha256": "367211574726885b893fbbaf27693997fc7ce63b9694994004a7c818c12f9645"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/benchmark-8-8192-1-3.csv",
+      "sha256": "069fa4cb3ca7686840b0b8060c849bf6200e3a900bfc2f59d10231b504658cbc"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/benchmark-baseline",
+      "sha256": "0e5e649bf1a82bf22e66e6cd010e0d81e7e263c25bfc5bc1668ae423b6429f48"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/commit.txt",
+      "sha256": "3f43846418870f719a4926089351bd5de6792be11ece98efc97a08285332429e"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/freestanding",
+      "sha256": "c138d77869137ec2591c874a52a43094cac5fd221229db01127569298c1e7a97"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/freestanding-runtime",
+      "sha256": "5dcd174c765e017d89077cc32c52000a75a9a6423a49003a34463efb4fed006f"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/freestanding-runtime.result",
+      "sha256": "f108bd9b2bdac33c241d76cee3394e30497c065767d9e02aa943c1b499386948"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/paired-baseline-1-16-1-1.csv",
+      "sha256": "c2502560ba378ca7c41006def45a7d57c7361498d8377286e1ce34e50c972e22"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/paired-baseline-1-16-1-2.csv",
+      "sha256": "84b3bacafe62a7eafded323c7cb8932755318786568916746ee37330ad006582"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/paired-baseline-1-16-1-3.csv",
+      "sha256": "f7fc2544d71d1f10d614a6baa2b12ad60e276b04eb55baa58d187b7910d20110"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/paired-baseline-8-16-1-1.csv",
+      "sha256": "7ae3962e54faf5f43c3e77fc937ca0982f139e3da4155805ff5481a8b97ff8a2"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/paired-baseline-8-16-1-2.csv",
+      "sha256": "9be830addfd1c6c3e4792bd9ffc9f043973add028399e3b02da9b09bcaa685d3"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/paired-baseline-8-16-1-3.csv",
+      "sha256": "445ed9a43edc6f6d9ba923a1479572d9df25565d6378d8576d5362af0faa60ce"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/paired-baseline-8-64-256-1.csv",
+      "sha256": "58de2ec06b62cd5f05b89fa0f1fcbccab8f6ccea537beccd9b73f1608a8803e0"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/paired-baseline-8-64-256-2.csv",
+      "sha256": "3464c30d873ba6c63bd19d6e8471d01cdfec34633eca69d0de1cd3bfc2e400e5"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/paired-baseline-8-64-256-3.csv",
+      "sha256": "7ffa7465e145b6881c9f0c8e1d686193bbee602591dab45e5b870e251fedad29"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/paired-current-1-16-1-1.csv",
+      "sha256": "6793d861b14df614c7381386affbcbb73c8277d4c66c771f276cee520fc7d0c3"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/paired-current-1-16-1-2.csv",
+      "sha256": "605377b20b9249eb9a771d0a13680da9f97e00045921313774604c6a7baff829"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/paired-current-1-16-1-3.csv",
+      "sha256": "a072f101c97b5e9bb64f6989488692bbad79ccd31c2c963ee780a07c84e4d3f8"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/paired-current-8-16-1-1.csv",
+      "sha256": "5fe9bff55e98ddd5a51a0d9729d209cbab7e152b2ab0308cbd2762794f6c8721"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/paired-current-8-16-1-2.csv",
+      "sha256": "6183cd516292988074b21421e3b4560587b4b729e187861e5e716947d4f14748"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/paired-current-8-16-1-3.csv",
+      "sha256": "a06f8ce819138ecd5de889669090f04c5ebb7b2e1f9d4bbe0291fd89c18c3442"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/paired-current-8-64-256-1.csv",
+      "sha256": "c45e3fbe248c62d44abd385295b44e39169781779d4517f8254f0ac1d90411c6"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/paired-current-8-64-256-2.csv",
+      "sha256": "f08349af78d31690ab4c61cd5dddae1f6239787ba87b66ceb6766fd23bc77ea1"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/paired-current-8-64-256-3.csv",
+      "sha256": "48eda111102ee7e9f465a0d426f4cc375e60a03f011ed6561987fa54bae28bf6"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/pressure",
+      "sha256": "e4b47df67ff0a91af2faf9a654207c4586da7c0888dda51b3a73a71432f246cf"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/pressure-baseline",
+      "sha256": "644de6b4faa76ab2117d69fd58d199d8abec52dc48aebd1303ae0bcde1acbea7"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/pressure-baseline.c",
+      "sha256": "c5f45f88cb84cd4023a02f81860cc1e66132e3b91dcc98514bcfe55b2a4b51ae"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/pressure-baseline.result",
+      "sha256": "7e81488e5f1cf5924c7082665fff678dec7b82d425e87b0acfdb96163f24e510"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/pressure-baseline.stderr",
+      "sha256": "b2bc54c9de4a5b654a5af0ee0688a7664b12cc7e37f2c45749245fc6d94c8c82"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/pressure-sanitized",
+      "sha256": "a10b33dc343b5d72eefa5fe42fb1a89dc6f4d33bfb10f7b85bb0a401b7400a41"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/pressure-sanitized.result",
+      "sha256": "9bd81702cd90f7a8e9c8ffdf1b24d94a22da59b761703368dcbaec0e70897e42"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/pressure.result",
+      "sha256": "9bd81702cd90f7a8e9c8ffdf1b24d94a22da59b761703368dcbaec0e70897e42"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/public",
+      "sha256": "d94ec7d56aa4685fd9003ef93f542431895e5d0c91ef0713753af6ed2bb11b2d"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/public.output",
+      "sha256": "c04110e99f0a068d847d34d6881c424bd9754049cab3206059094aba2db7d37a"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/size.txt",
+      "sha256": "c000370c0b22a645bb9b45b2b298e9d78e3b9baaa4e69252eb3cf55253843922"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/stress-normal",
+      "sha256": "a94ffc334a6df523fed0e035189997d282ccc34d034b1afa9c4d0405bd519552"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/stress-normal.output",
+      "sha256": "624cb456e893d995ef6cbb60bd5ec2c770144b94fc0e5e3bd2cc42460e414567"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/stress-sanitized",
+      "sha256": "08db796b3e2a9c3faf83d5a621a39bea26b65d2c63e5331957602c56431d7458"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/stress-sanitized.output",
+      "sha256": "624cb456e893d995ef6cbb60bd5ec2c770144b94fc0e5e3bd2cc42460e414567"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/test-allocator.o",
+      "sha256": "d239febbe73441e60e115586ca684e7d5b0780b2aaf0c6ac70bc84249e07c493"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-pressure-evidence/undefined.txt",
+      "sha256": "1d458547188040f75b5c1138bb193a882fdbddb38fe4664eb9adf9f137cfa475"
+    }
+  ]
+}

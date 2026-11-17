@@ -3440,12 +3440,12 @@
           "local_commit": "f122b35cd8ee03e71cf19f980505c83a31cdde07",
           "work_branch": "edidada/M1",
           "verified_at": "2026-11-02",
-          "labs_status": "M1–M4公开范围通过；M5稀疏空间比例未满足；M6固定线程推理与同机加速、M7四并发CGI/顺序日志通过；M8官方格式化参考97/97名称及73/97完整图、独立碎片/四几何双构建通过，仍24图未恢复；M9单文件日志/线程进程串行化、2原测试/22工作者双构建/20历史/11崩溃切点63镜像/12实杀恢复通过，未实测断电，非私有OJ",
+          "labs_status": "M1–M4公开范围通过；M5已修复内存压力下分片容量滞留，但稀疏空间比例未满足；M6固定线程推理与同机加速、M7四并发CGI/顺序日志通过；M8官方格式化参考97/97名称及73/97完整图、独立碎片/四几何双构建通过，仍24图未恢复；M9单文件日志/线程进程串行化、2原测试/22工作者双构建/20历史/11崩溃切点63镜像/12实杀恢复通过，未实测断电，非私有OJ",
           "checkout_status": "已镜像 main 和 M1-M9；实验分支从官方 M1 建立"
         }
       ],
       "status": "待核实最新期次",
-      "labs_status": "M1–M4公开范围通过；M5稀疏空间比例未满足；M6固定线程推理与同机加速、M7四并发CGI/顺序日志通过；M8官方格式化参考97/97名称及73/97完整图、独立碎片/四几何双构建通过，仍24图未恢复；M9单文件日志/线程进程串行化、2原测试/22工作者双构建/20历史/11崩溃切点63镜像/12实杀恢复通过，未实测断电，非私有OJ",
+      "labs_status": "M1–M4公开范围通过；M5已修复内存压力下分片容量滞留，但稀疏空间比例未满足；M6固定线程推理与同机加速、M7四并发CGI/顺序日志通过；M8官方格式化参考97/97名称及73/97完整图、独立碎片/四几何双构建通过，仍24图未恢复；M9单文件日志/线程进程串行化、2原测试/22工作者双构建/20历史/11崩溃切点63镜像/12实杀恢复通过，未实测断电，非私有OJ",
       "verified_at": null,
       "csdiy_source_path": "docs/操作系统/NJUOS.md",
       "csdiy_source_blob": "5ca9196b7212619e72ae21e0be506b77230f961c",
@@ -3580,6 +3580,16 @@
           "status": "原2/2、普通与ASan/UBSan各22工作者/共享独立继承句柄、20实时序历史；11实杀切点63持久化镜像、12运行中SIGKILL、短写/EINTR与10 I/O错误恢复通过；非真实断电/私有OJ",
           "report": "courses/lab-reports/NJUOS-M9-analysis.md",
           "evidence": "courses/lab-reports/NJUOS-M9-results.json"
+        },
+        {
+          "lab": "M5-memory-pressure",
+          "repository": "edidada/nju-os2026",
+          "branch": "edidada/M5",
+          "commit": "3df76dd0571e841b8198bed5bd5cac2d362b530a",
+          "run_url": "https://github.com/edidada/nju-os2026/actions/runs/44117881050",
+          "status": "部分改进：禁止新映射时跨分片32空槽/跨尺寸空页双构建复用、旧版负对照和全部回归通过；520B存活固定266240B仍违反四倍比例，非完整M5",
+          "report": "courses/lab-reports/NJUOS-M5-analysis.md",
+          "evidence": "courses/lab-reports/NJUOS-M5-pressure-results.json"
         }
       ]
     },
