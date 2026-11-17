@@ -1,0 +1,30 @@
+{
+  "course": "GAMES101",
+  "lab": "HW3",
+  "checked_at": "2026-11-18",
+  "official_correction_page": "https://games-cn.org/forums/topic/%E4%BD%9C%E4%B8%9A3%E6%9B%B4%E6%AD%A3%E5%85%AC%E5%91%8A/",
+  "official_release_page": "https://games-cn.org/forums/topic/graphics-intro-hw3/",
+  "findings": [
+    "Original release explicitly deprecated; use corrected starter",
+    "Correction page provides Tsinghua Cloud and SmartChair mirrors",
+    "No third-party solution repository imported"
+  ],
+  "downloads": [
+    {
+      "url": "https://cloud.tsinghua.edu.cn/f/324634252f4a47578062/?dl=1",
+      "status": 403,
+      "outcome": "HTTP Error 403 Forbidden; not bypassed"
+    },
+    {
+      "url_description": "SmartChair Hw3.zip official correction-page link, HTTP",
+      "status": 500,
+      "outcome": "INTERNAL SERVER ERROR"
+    },
+    {
+      "url_description": "Same SmartChair public link with HTTPS",
+      "status": 500,
+      "outcome": "INTERNAL SERVER ERROR"
+    }
+  ],
+  "status": "official corrected starter unavailable; HW3 not implemented; other labs continue"
+}
