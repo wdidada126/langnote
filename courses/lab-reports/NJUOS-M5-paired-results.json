@@ -1,0 +1,297 @@
+{
+  "course": "NJUOS",
+  "lab": "M5-paired-performance",
+  "commit": "6fca139defd2b5c75afcd336649949d2967e29e3",
+  "run_url": "https://github.com/edidada/nju-os2026/actions/runs/44106368015",
+  "conclusion": "success",
+  "fixed_baseline": "c75b7c9caea04bd0f51782b16f04d48842cd0695",
+  "same_runner": true,
+  "workloads": 3,
+  "repetitions": 3,
+  "summary": [
+    {
+      "workload": [
+        "1",
+        "16",
+        "1"
+      ],
+      "baseline": {
+        "median_seconds": 0.026417711,
+        "maps": [
+          10000,
+          10000,
+          10000
+        ]
+      },
+      "current": {
+        "median_seconds": 0.002115357,
+        "maps": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "workload": [
+        "8",
+        "16",
+        "1"
+      ],
+      "baseline": {
+        "median_seconds": 0.533681869,
+        "maps": [
+          80000,
+          80000,
+          80000
+        ]
+      },
+      "current": {
+        "median_seconds": 0.008343033,
+        "maps": [
+          8,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "workload": [
+        "8",
+        "64",
+        "256"
+      ],
+      "baseline": {
+        "median_seconds": 0.07702641,
+        "maps": [
+          8000,
+          8000,
+          8000
+        ]
+      },
+      "current": {
+        "median_seconds": 0.068036731,
+        "maps": [
+          6408,
+          6408,
+          6408
+        ]
+      }
+    }
+  ],
+  "performance_complete": false,
+  "artifacts": [
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/.gitattributes",
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/allocator.o",
+      "sha256": "5a700fe6040cb9303e81adb0c1ca5b4670c28ddac21931783a19b3b30c58cad7"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/baseline.c",
+      "sha256": "2aae457875f5412d06a03d402771d64769d7cb61303b786b193d320d8adc865e"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/benchmark",
+      "sha256": "4d8e8b3fecd352c4f18fcf496ada5485beef1384f31934133b127b983e4fe4b4"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/benchmark-1-16-1-1.csv",
+      "sha256": "5470ac3d413df10f778d7ef050d9219b13f85e5f914f246fe82178fd2895ef8a"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/benchmark-1-16-1-2.csv",
+      "sha256": "4999b7d79dc6601cf11982e20e1b5351a4811e8297f8d9a4d4b64ddaf336a653"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/benchmark-1-16-1-3.csv",
+      "sha256": "0629bf9b03cf9259fc8aeb462a639ee7ac3a310278ba25a32076b337e4edf5bc"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/benchmark-1-2048-1-1.csv",
+      "sha256": "7616dd2f0e49bb74c7c756ac5a06d362a8053de0f1740b0cab607fbd862be2ba"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/benchmark-1-2048-1-2.csv",
+      "sha256": "974c348e0b1a2a862bca91a5da97e0bc27bdd1826d274f3db4b56e35c4d4d6db"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/benchmark-1-2048-1-3.csv",
+      "sha256": "4d3b5ed5b2b2829158a90841b9827eb30ae5245956f8b0adb8211ff8a95baf76"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/benchmark-1-64-256-1.csv",
+      "sha256": "517785aaed52aa84cdbde770472a782261ad9e2b76e9b19a20f905d3d27f8bb5"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/benchmark-1-64-256-2.csv",
+      "sha256": "b0b57f26d6cabc5bc748f01a76a153b7875a1387bf8b6fbb93fbbd10c667856a"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/benchmark-1-64-256-3.csv",
+      "sha256": "8be450d83426693f106642c633dd1030f59324b0c264d6f4edc24fbc34fec5a0"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/benchmark-8-16-1-1.csv",
+      "sha256": "fab411f4a2efb1a05c72b724226679d9135722cff2fcaf0426a81ba01efebd3a"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/benchmark-8-16-1-2.csv",
+      "sha256": "09acca883331691d92e7316571dd4d107fdbcc64a92d8007df6b1948efc1a895"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/benchmark-8-16-1-3.csv",
+      "sha256": "b02c99b1a9b0ebf02f01d6d443efc19fb6d070576af7696b11d7d0346d300b57"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/benchmark-8-64-256-1.csv",
+      "sha256": "8c3588f0973435fa59bd20eceb4d05508a99033827a92afa0d8e5eefb5db1e19"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/benchmark-8-64-256-2.csv",
+      "sha256": "8dddfa4ebb638b968b916481e93411f3942c3668437c3309a9376098e9e873d5"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/benchmark-8-64-256-3.csv",
+      "sha256": "2444aeb90cb93567e7946b62fdab274dcff3351aef520cd4987d31b9e551c724"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/benchmark-8-8192-1-1.csv",
+      "sha256": "1c91ce09931d1e056ee9d1bba62c80893e94a1694f52d10ab12174ff88da4d9c"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/benchmark-8-8192-1-2.csv",
+      "sha256": "6a0d3c56051e13099106f442228f5591b4155b8216f3c4aa284121960b24eca8"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/benchmark-8-8192-1-3.csv",
+      "sha256": "150502fddf32eaf6e5a0241ba528dbf0965836e0fc2a1db3b47e5ebd230c6196"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/benchmark-baseline",
+      "sha256": "0e5e649bf1a82bf22e66e6cd010e0d81e7e263c25bfc5bc1668ae423b6429f48"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/commit.txt",
+      "sha256": "766755bc497359353b91150919b35747b654bdbac6fd3d7704de20bb2521f1ab"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/freestanding",
+      "sha256": "8d9b5dcbaa03c23d328a1fa5f943a4dff28be37c5e23dfbc32e8a9e17901995a"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/paired-baseline-1-16-1-1.csv",
+      "sha256": "e2ebfa9def2ffff07c00ab509cc5d51406e361aa83023aaa2c2de014dcf2d31d"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/paired-baseline-1-16-1-2.csv",
+      "sha256": "60725c9f82cb09270917172e01ad9d3a23606f9da057fbad2022497f8505325c"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/paired-baseline-1-16-1-3.csv",
+      "sha256": "fbd1e15bd78c3035ed802194816ced043f921df25bd9cf58954ecdb4c499ced5"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/paired-baseline-8-16-1-1.csv",
+      "sha256": "c969df5ff71876d8af82ff40554e06648e0f7b5f83027aa2ed804cb6d57356fc"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/paired-baseline-8-16-1-2.csv",
+      "sha256": "652e0da39f633632440f721e912e06150e930455d870dd725ecf370e5ecc1e24"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/paired-baseline-8-16-1-3.csv",
+      "sha256": "5d7cea71948b49f803519e45456dcec3b59e547415cb1cec87242a1725911d81"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/paired-baseline-8-64-256-1.csv",
+      "sha256": "3bcb7ff555cf1cde6c3824f2f2dacdc97c905438c068df45092805bae39318f0"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/paired-baseline-8-64-256-2.csv",
+      "sha256": "49672e37f78146cdd74defeedf86dfced0b70ddb204c3784a6cd558a0875b18a"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/paired-baseline-8-64-256-3.csv",
+      "sha256": "aa74003d7baa8f8193f56e95cbdab70a53222ebeadb8b4172f476e6d6e2b4127"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/paired-current-1-16-1-1.csv",
+      "sha256": "af5ac532017f9e27e610f1d97d09f1a7b8625e5594668d7bb604b1ec734cbfcd"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/paired-current-1-16-1-2.csv",
+      "sha256": "51b4ebefb686a1f45139719e5377e77a1a604c547d412ba67c2326686db79477"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/paired-current-1-16-1-3.csv",
+      "sha256": "47b4ce9f7d70e6fd15fdf79db06065036cdef207b0ac015db526cb5546022114"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/paired-current-8-16-1-1.csv",
+      "sha256": "ada7f2e71841ab805a49e31b4d48ebe78b185841e0e2900ba7f88c054f40939f"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/paired-current-8-16-1-2.csv",
+      "sha256": "ab539dd17fc1575497d9bc2ffc77507498158089cb43d4187c069756830f7158"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/paired-current-8-16-1-3.csv",
+      "sha256": "615ebc37773cdb498bafae78f1ea4a3ff8ce9e087cd10c4ab4ed876e4ec4cb6a"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/paired-current-8-64-256-1.csv",
+      "sha256": "18c9278641865c57f64e424c520f319454631dab075991f93c01b1d6e32ac2ec"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/paired-current-8-64-256-2.csv",
+      "sha256": "555a3f995acac5e75b63fdaba7e50e4c6ac04a8f18394c586049c3c756276d79"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/paired-current-8-64-256-3.csv",
+      "sha256": "b621dea7df5732ed47643d1a4d1e0cc7651d7e949ea8b71644e9433936975753"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/paired-summary.json",
+      "sha256": "1995be30115fc54cd46e6b9794afcbe60b055a9e7578f949c1f55611bf3f09ec"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/public",
+      "sha256": "7bfd240fec66ed547fb0e026b545fbf2d286cdde17c8ccecd875fa60139e4b5c"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/public.output",
+      "sha256": "c04110e99f0a068d847d34d6881c424bd9754049cab3206059094aba2db7d37a"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/size.txt",
+      "sha256": "3c37cb0ffc007be37ed9f365077458dd03a0e09c8e41c141599e293e4338474f"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/stress-normal",
+      "sha256": "1f5520a19ec159d124c80bb35f6420d6b0d4a5daba0392597a48a3ed44718ee8"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/stress-normal.output",
+      "sha256": "a6a02335b36d55204694eed78fa24593ff74b5062089bcfc05c067e3047fda61"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/stress-sanitized",
+      "sha256": "9c3bb3d75d9d8fa927a268e5d86942e0a470d28388e2f343d5e78b1d520ddad6"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/stress-sanitized.output",
+      "sha256": "a6a02335b36d55204694eed78fa24593ff74b5062089bcfc05c067e3047fda61"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/test-allocator.o",
+      "sha256": "1757c6fd618aeebe5f6221af5af11675474df0711c9887d782f23124f31d3b9a"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M5-paired-evidence/undefined.txt",
+      "sha256": "1d458547188040f75b5c1138bb193a882fdbddb38fe4664eb9adf9f137cfa475"
+    }
+  ]
+}
