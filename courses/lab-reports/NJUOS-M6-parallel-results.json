@@ -1,0 +1,221 @@
+{
+  "course": "NJUOS",
+  "lab": "M6-parallel",
+  "commit": "3cb2bffc4337f687ac362fcf58c528c1a09089e8",
+  "starter_commit": "4b1b46fd129f4e1be80fa1ac7fd044feba7b7353",
+  "run_url": "https://github.com/edidada/nju-os2026/actions/runs/44109599751",
+  "conclusion": "success",
+  "public_test_argv_compatibility": {
+    "original_starter_and_test_passed": 0,
+    "original_total": 1,
+    "compatibility_passed": 1,
+    "compatibility_total": 1
+  },
+  "real_prompts": 3,
+  "worker_configurations": [
+    1,
+    2,
+    4
+  ],
+  "scalar_cases_per_configuration": 196,
+  "scalar_sanitizers": [
+    "address",
+    "undefined"
+  ],
+  "benchmark": {
+    "serial": {
+      "seconds": [
+        4.951414317,
+        4.964449457,
+        5.012564052
+      ],
+      "median_seconds": 4.964449457
+    },
+    "1": {
+      "seconds": [
+        4.870270506,
+        5.053691543,
+        4.921882224
+      ],
+      "median_seconds": 4.921882224,
+      "speedup_vs_official_serial": 1.0086485679792243
+    },
+    "2": {
+      "seconds": [
+        2.605110071,
+        2.612381026,
+        2.646384464
+      ],
+      "median_seconds": 2.612381026,
+      "speedup_vs_official_serial": 1.900354277416192
+    },
+    "4": {
+      "seconds": [
+        1.597064096,
+        1.619379686,
+        1.626467042
+      ],
+      "median_seconds": 1.619379686,
+      "speedup_vs_official_serial": 3.0656488406758977
+    }
+  },
+  "private_oj_run": false,
+  "artifacts": [
+    {
+      "path": "courses/lab-reports/NJUOS-M6-parallel-evidence/.gitattributes",
+      "sha256": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M6-parallel-evidence/benchmark-1.csv",
+      "sha256": "f2f74e31e6e99b9124fc698a1781616e34bcaaa7d3f75149308fea96d7366b8c"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M6-parallel-evidence/benchmark-1.stderr",
+      "sha256": "c25e77fb7021225215d0071f2cc9c28b7463b7d0b094b49d907702be82fef4f4"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M6-parallel-evidence/benchmark-2.csv",
+      "sha256": "eb7a9a4d2ff316e739e692a51fc4e128df4610b098e9bde6f15ea4072699cbc9"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M6-parallel-evidence/benchmark-2.stderr",
+      "sha256": "3d9a7a904de5bfd3ef832a5f088506fcf8abd99ce5714df1c48e3ed812a36079"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M6-parallel-evidence/benchmark-4.csv",
+      "sha256": "c691c00d092b673f8e0343205bc0a8a9a52ddf4b17506fafdfee2c5297679020"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M6-parallel-evidence/benchmark-4.stderr",
+      "sha256": "d4aba0ae40aeb01f7509abee6d8d7cd95601f8a371b8937da3004d0ea299f80a"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M6-parallel-evidence/benchmark-serial.csv",
+      "sha256": "84192cb211ff6e252320c6998197972804ea5452d53e8da2a84c4eb2a998cce9"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M6-parallel-evidence/benchmark-serial.stderr",
+      "sha256": "220fbe1fff1c3721a0e7c59ccce52a818e93eebf4f70dc3fe14e7bbd9267b2f2"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M6-parallel-evidence/checks.result",
+      "sha256": "f8bfb2888c54b8cba8e7ceac733d3897698575c59dbd4ca88219a6baf50419e1"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M6-parallel-evidence/commit.txt",
+      "sha256": "839614f092ae1780fbeef1ca063dcb12a51ed181cdc7307825d597294234a13c"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M6-parallel-evidence/compiler.txt",
+      "sha256": "8497f84b2b8334c413d9c6166bd39d009ba55d2ff60a8f23e66dfa5819c2b048"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M6-parallel-evidence/cpu.txt",
+      "sha256": "3d9601a374bc3faf0c92865c7dfdd07f45e654ae6742304cea818ce3e5a7bdb4"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M6-parallel-evidence/matmul-1.txt",
+      "sha256": "d133a9403b1f21ccbb57b9472adbda71e3a50af8b7a29038064411f7444a4157"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M6-parallel-evidence/matmul-2.txt",
+      "sha256": "d133a9403b1f21ccbb57b9472adbda71e3a50af8b7a29038064411f7444a4157"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M6-parallel-evidence/matmul-4.txt",
+      "sha256": "d133a9403b1f21ccbb57b9472adbda71e3a50af8b7a29038064411f7444a4157"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M6-parallel-evidence/matmul-sanitized.txt",
+      "sha256": "d133a9403b1f21ccbb57b9472adbda71e3a50af8b7a29038064411f7444a4157"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M6-parallel-evidence/model.json",
+      "sha256": "c63b283262f2988e7ce03e3bb07b9cf483f660be8601f72d86e7e074f83bcd73"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M6-parallel-evidence/parallel-1-0.txt",
+      "sha256": "c4f1ab84053d0b23606f89fdfc9faa945f92a034ac99e161c3a7775fb0ffcddc"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M6-parallel-evidence/parallel-1-1.txt",
+      "sha256": "76efc885ad4a16b7a2d983afd373e2874e31f5f162875d0d9fdd23cc720dbea8"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M6-parallel-evidence/parallel-1-2.txt",
+      "sha256": "79a9dc8a2ea14420d6f42c21fb670ea1d07d1ede46d77b81f9514b1961724627"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M6-parallel-evidence/parallel-2-0.txt",
+      "sha256": "c4f1ab84053d0b23606f89fdfc9faa945f92a034ac99e161c3a7775fb0ffcddc"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M6-parallel-evidence/parallel-2-1.txt",
+      "sha256": "76efc885ad4a16b7a2d983afd373e2874e31f5f162875d0d9fdd23cc720dbea8"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M6-parallel-evidence/parallel-2-2.txt",
+      "sha256": "79a9dc8a2ea14420d6f42c21fb670ea1d07d1ede46d77b81f9514b1961724627"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M6-parallel-evidence/parallel-4-0.txt",
+      "sha256": "c4f1ab84053d0b23606f89fdfc9faa945f92a034ac99e161c3a7775fb0ffcddc"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M6-parallel-evidence/parallel-4-1.txt",
+      "sha256": "76efc885ad4a16b7a2d983afd373e2874e31f5f162875d0d9fdd23cc720dbea8"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M6-parallel-evidence/parallel-4-2.txt",
+      "sha256": "79a9dc8a2ea14420d6f42c21fb670ea1d07d1ede46d77b81f9514b1961724627"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M6-parallel-evidence/parallel-checks.result",
+      "sha256": "2a932dc637a7e3001bfa68b3cab941fa82f3a46b05792256da2e235885d4eadd"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M6-parallel-evidence/profile-tokens.txt",
+      "sha256": "c4f1ab84053d0b23606f89fdfc9faa945f92a034ac99e161c3a7775fb0ffcddc"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M6-parallel-evidence/profile.txt",
+      "sha256": "232595c3918070d240af0a4a41ceae97d091c191c72098433cb95503a597cfce"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M6-parallel-evidence/public-original.txt",
+      "sha256": "100919a593668af3a71fa47aa66c964145190048baa1c877de7188fae7f5f539"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M6-parallel-evidence/public-tests-compat.c",
+      "sha256": "6259a59ff7b99fb8167b2d87da3de522b454fb83289020d3491ee418616c2705"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M6-parallel-evidence/public-tests.txt",
+      "sha256": "e39d871295ee97c472f857ef87e5b7f680a2f3206b0ca42ec506c1d72ae9134c"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M6-parallel-evidence/serial-0.txt",
+      "sha256": "c4f1ab84053d0b23606f89fdfc9faa945f92a034ac99e161c3a7775fb0ffcddc"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M6-parallel-evidence/serial-1.txt",
+      "sha256": "76efc885ad4a16b7a2d983afd373e2874e31f5f162875d0d9fdd23cc720dbea8"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M6-parallel-evidence/serial-2.txt",
+      "sha256": "79a9dc8a2ea14420d6f42c21fb670ea1d07d1ede46d77b81f9514b1961724627"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M6-parallel-evidence/serial-results.json",
+      "sha256": "ea7cd980c78e4626b6a99aa2509e7f600a62eeaa0097f6ed8a60f6326803dc69"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M6-parallel-evidence/serial.c",
+      "sha256": "3dae5556221a45325985ee2a678979a55e3ed95704f082a7bf50ee9634f15549"
+    },
+    {
+      "path": "courses/lab-reports/NJUOS-M6-parallel-evidence/starter-commit.txt",
+      "sha256": "d76749e5275708c8b1f839cb81e9af3fc9511690d04e396cf5096b29908f1812"
+    }
+  ]
+}
