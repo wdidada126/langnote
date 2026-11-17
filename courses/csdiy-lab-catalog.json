@@ -3440,12 +3440,12 @@
           "local_commit": "f122b35cd8ee03e71cf19f980505c83a31cdde07",
           "work_branch": "edidada/M1",
           "verified_at": "2026-11-02",
-          "labs_status": "仅 M1 已验证：公开测试22/22与500次移动；M2–M9未实现。原误写的 MapReduce/Raft/KV 状态属于 MIT6.824，已移回该课程。",
+          "labs_status": "M1公开22/22及500次移动、M2原10/10及双构建8树快照/10选项检查通过；M3-M9未实现",
           "checkout_status": "已镜像 main 和 M1-M9；实验分支从官方 M1 建立"
         }
       ],
       "status": "待核实最新期次",
-      "labs_status": "M1 公开测试22/22及500次移动核对通过；M2-M9未实现",
+      "labs_status": "M1公开22/22及500次移动、M2原10/10及双构建8树快照/10选项检查通过；M3-M9未实现",
       "verified_at": null,
       "csdiy_source_path": "docs/操作系统/NJUOS.md",
       "csdiy_source_blob": "5ca9196b7212619e72ae21e0be506b77230f961c",
@@ -3510,6 +3510,16 @@
           "status": "22/22（TestKit argv兼容副本）及500次移动对照通过；未提交私有OJ",
           "report": "https://github.com/edidada/nju-os2026/blob/edidada/M1/reports/M1.md",
           "run_url": "https://github.com/edidada/nju-os2026/actions/runs/41451570757"
+        },
+        {
+          "lab": "M2",
+          "repository": "edidada/nju-os2026",
+          "branch": "edidada/M2",
+          "commit": "bb7f67b4b2d99bac32e9dc4dd6e31f0009509c17",
+          "run_url": "https://github.com/edidada/nju-os2026/actions/runs/44099733700",
+          "status": "原10/10、普通及ASan/UBSan受控树/参数验证通过；用户覆盖AI约束，非私有OJ",
+          "report": "courses/lab-reports/NJUOS-M2-analysis.md",
+          "evidence": "courses/lab-reports/NJUOS-M2-results.json"
         }
       ]
     },
