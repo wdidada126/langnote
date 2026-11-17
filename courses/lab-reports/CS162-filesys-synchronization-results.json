@@ -1,0 +1,1506 @@
+{
+  "course": "CS162",
+  "lab": "filesys-synchronization",
+  "repository": "edidada/cs162-pintos",
+  "branch": "edidada/proj-filesys",
+  "commit": "16c6d3e553c42c9af1b0d3425524d0547462ea4e",
+  "run_url": "https://github.com/edidada/cs162-pintos/actions/runs/43986425298",
+  "conclusion": "success",
+  "full_make_check_results": 153,
+  "normal_source_results_with_reports": 155,
+  "persistence_results": 29,
+  "tar_archives": 29,
+  "isolated_memory_failure_results": 1,
+  "independent_io_positive_results": 2,
+  "expected_timeout_negative_controls": 2,
+  "positive_total": 158,
+  "global_fs_lock_removed": true,
+  "local_format_static_files": 30,
+  "local_compilation": false,
+  "artifacts": [
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/evidence/build.txt",
+      "sha256": "a6680843e442b26066a69e2d6d1d0cb0dc4117428d4a4f1d08468084ddce1105"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/evidence/commit.txt",
+      "sha256": "acd7d69f1668ba3c44273c73f239f85f21313123988b4e7f50d4f7058052110f"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/evidence/full-suite.txt",
+      "sha256": "6adbd132b6024d220a5e8d627643ab0842c919e15f1f688c494374d09a3fac0a"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/base/lg-create.output",
+      "sha256": "3a7fd2181920e368face60b902b7b3a66115ff28e95b9f52754a06153a40fa52"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/base/lg-create.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/base/lg-full.output",
+      "sha256": "72bea3d8ae1c1e01d57ac44175ddb4df56549c4fff66e4cbfc390fb0deeaf1c7"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/base/lg-full.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/base/lg-random.output",
+      "sha256": "84e9bce25835b63c6e8becb025fcd5c12417845ae17acabffd8fd127ce34e96c"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/base/lg-random.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/base/lg-seq-block.output",
+      "sha256": "764a8789d46f392b43b3088db40d4752bcbe252964b2a9e0b2c20790e0c6ae3f"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/base/lg-seq-block.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/base/lg-seq-random.output",
+      "sha256": "e6422853d70c6b109cab7c568312b7597743501fdf21bfb6c0cd264d00ba5607"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/base/lg-seq-random.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/base/sm-create.output",
+      "sha256": "c9e0003acb474605e83a98bab9d88ff3290d29549c73e849ba71059a5dd3d40a"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/base/sm-create.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/base/sm-full.output",
+      "sha256": "0a86bb250d4f8eda0d13f50b5c125aeb122d9f24f774f55314e5acaea5df60fd"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/base/sm-full.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/base/sm-random.output",
+      "sha256": "edce730097b848bdff66e411b3f4b40c8e4046a5cbece143e29ab5195bd2354a"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/base/sm-random.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/base/sm-seq-block.output",
+      "sha256": "c8929be1429adda7f24fa677d26670bdc358d6f38532b820cbf69361855f282f"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/base/sm-seq-block.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/base/sm-seq-random.output",
+      "sha256": "9f5dc5eb8adf3c8a90b0657c8ff04256093430f1ca7775dd26f8d5e0d75ce619"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/base/sm-seq-random.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/base/syn-read.output",
+      "sha256": "01135b5fb9b32341cfcd01bb74ca9d55096db8cba604f907b502ed7f1525262c"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/base/syn-read.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/base/syn-remove.output",
+      "sha256": "ef8e2f2c0e1d0f9ffea59faf3c3426163cbefde6a3c031b3c5567210355f3305"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/base/syn-remove.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/base/syn-write.output",
+      "sha256": "93072f25f064c672f99cdc087f2f5bbceee00b50cbcf534773beb16c67ed193d"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/base/syn-write.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/cache-merge-persistence.output",
+      "sha256": "421eaa2e5ccc22268ed3131541f4c0cf516c9f786627134ab2ad0e1b38bc976f"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/cache-merge-persistence.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/cache-merge.output",
+      "sha256": "5ba24c2b8d7c008dd7915d9f6a2743a975f52915b25361af9d9a3a723aef193b"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/cache-merge.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/cache-merge.tar",
+      "sha256": "0ea614e9ae40ae8ab54056f9f64af77b098d040af6a81308ed1e920e85a0ba53"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/cache-warm-persistence.output",
+      "sha256": "28011121083fee4bf5f07b0419df56de1af007bb64e5fe3ef5bdbabe380392f3"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/cache-warm-persistence.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/cache-warm.output",
+      "sha256": "b6c8685c32bb58bcbe69773631722238d0685642a8ce818ab230b214e56a9b1e"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/cache-warm.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/cache-warm.tar",
+      "sha256": "935d3f1b86169151fa6f413a875a965d08369860b52b963cd0288af58d113b50"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/cwd-inherit-persistence.output",
+      "sha256": "079f8ff3c2b75f204d4f484732c9481501eeffc5613d66926e70d2fc8a05a942"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/cwd-inherit-persistence.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/cwd-inherit.output",
+      "sha256": "46da1c979b426ee91155b7f236cfb6581e7cd6c33cc33668ff7e262e54c0c6df"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/cwd-inherit.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/cwd-inherit.tar",
+      "sha256": "e29390e8c49cdb4f973589e03cf99f2532bce5b166ea890b5cbcc996853931ad"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-empty-name-persistence.output",
+      "sha256": "a5b5763e2a3b58850ce77b4f18c16e7f609b58ab832b315ae5330ef27b16209d"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-empty-name-persistence.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-empty-name.output",
+      "sha256": "32d57f8108b14f5447ab5968f95dddada26888b77259b37d71d35026218b8356"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-empty-name.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-empty-name.tar",
+      "sha256": "25231a5bed3df3f140675cf3ddc2b2695ed107247095ab776ac3a76eecf40d21"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-mk-tree-persistence.output",
+      "sha256": "3902b1fca5a09d2f49659a74901d69ab6fdb21a422e960b306c4ca15a3a8d1d7"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-mk-tree-persistence.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-mk-tree.output",
+      "sha256": "f1d74aa35620487ecf1e635a2f87737369fa613212ac3ced5797377257dd7e8f"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-mk-tree.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-mk-tree.tar",
+      "sha256": "a541058392a6ca178691e704e6035e88df10ef4b1fb14b7abe2aafdf845efcb5"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-mkdir-persistence.output",
+      "sha256": "e07dd21d72bf526ee165ababb3dce8fb00895b6183cf6c5e10dc5a818c3545c8"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-mkdir-persistence.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-mkdir.output",
+      "sha256": "48af78945d0f4f038b6ec98e47c4e9af5862945ed19636bcc87bd358c037e83e"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-mkdir.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-mkdir.tar",
+      "sha256": "f9c51b2468d4958f21c6b6796bcee5eefbbcb841846c56c899b178a49c4424db"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-open-persistence.output",
+      "sha256": "0e57b9612f5c48e743572f75c0bb360d622c95ac7f22aefd7b4c51331e5dd56f"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-open-persistence.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-open.output",
+      "sha256": "5d9cbed40c33ca4046dc5d8a24f5d451a3bd2b17e4a8f79fdfbf25b0038e934c"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-open.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-open.tar",
+      "sha256": "e57fbd328f43b4ad6ddf95d961750532b993b390a0c111b6b585160fc5c7e8e2"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-over-file-persistence.output",
+      "sha256": "1739cb5e7c626ac86baa72b30aa8c0bd313df80722c798c1b696a361d03d846e"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-over-file-persistence.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-over-file.output",
+      "sha256": "866e31d202be404390c3350d6fc01675edf19552ce3cb67ee2bd6ed798960251"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-over-file.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-over-file.tar",
+      "sha256": "604e2b45a374bde9ac5d5474ed51f4fec9416e534d8fbf825a11a5ae9e8166d6"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-race-persistence.output",
+      "sha256": "9f6f6307638250ace89b1fde56cec4eb9355df79cead02e93a6dc1a19a0bdb6c"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-race-persistence.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-race.output",
+      "sha256": "69061bcb1015ada7c39b48e0a3e00857e31f1cd78e9a9b8fa8d40794855ddfc7"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-race.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-race.tar",
+      "sha256": "5daa0872b5419be04900ac1a94d3b1a9d97f48a4280c4afe37d2c686bc9b31cc"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-rm-cwd-persistence.output",
+      "sha256": "4aeb9097fbe22e1657ed5f56e0ca1999fc44bb0def2ba1bc24cacac165e3749a"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-rm-cwd-persistence.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-rm-cwd.output",
+      "sha256": "25707c5ec3676955c2943ae708e5de078311d3839beaee31a6b6ad7e97c545d3"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-rm-cwd.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-rm-cwd.tar",
+      "sha256": "9616a0f6b6137fae573907135fad8ad793a625ebb89f0658484a897c06601a12"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-rm-parent-persistence.output",
+      "sha256": "33dd91510883e79d242dad274850f0adc2b4129689f565aace4376682825cf3a"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-rm-parent-persistence.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-rm-parent.output",
+      "sha256": "f27ec1b59b409332510e39580601d6e5816f66560c637e27e82a39d14f8c3909"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-rm-parent.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-rm-parent.tar",
+      "sha256": "457de07975939c9f1cd3af85c4ebd28615242c8529896d35c67289ff587bd177"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-rm-root-persistence.output",
+      "sha256": "e8914ec7755ac8584b2a5b3e2e643b99d882e95b1b3df1d68178481bca4c1c5f"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-rm-root-persistence.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-rm-root.output",
+      "sha256": "2af20c499c29886a96bddc4f66d1e7a2b881f6a0c6031a1be64b4f810a7cf1f0"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-rm-root.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-rm-root.tar",
+      "sha256": "857516bd7fa4819f2890fdd94472deb6ad148cc4d82bd3afdec8708ccadc853d"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-rm-tree-persistence.output",
+      "sha256": "b70d6c99783565bdb567e10d15f22f94959aa1bb4e399b21d650a3944482f691"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-rm-tree-persistence.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-rm-tree.output",
+      "sha256": "627bd56bf9bdfa434bb3460c2957af7000ece32dfa48df7410cd04bd2831e172"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-rm-tree.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-rm-tree.tar",
+      "sha256": "aef940c2934bc58b6724344797a031016d4519386a32b20f513367f39b86cac9"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-rmdir-persistence.output",
+      "sha256": "7efc887652e62ba0da5fb224bc3ccf942596cde6c06fc7ab19cab38e534821f0"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-rmdir-persistence.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-rmdir.output",
+      "sha256": "358e028f71bb9990e4825e83ff3228a425f486b8255ac668aed655673b55079d"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-rmdir.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-rmdir.tar",
+      "sha256": "d7e2a0be1d25909a8de73c8158fe28bfb36c8e00de96cca60f9c09256ddf5a1d"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-under-file-persistence.output",
+      "sha256": "4b373143f63884d13382bc7db3d1830b5debc930ab9c578b478b1a3aa1b97c17"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-under-file-persistence.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-under-file.output",
+      "sha256": "ec0a1f2b8454fce05c7e440d91deab4d353f712cadf3b1c829f5e07ba6864f71"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-under-file.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-under-file.tar",
+      "sha256": "35cd64104833a4a0e53aba411eca842002b7daa2fb6647f901789791f09f0f41"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-vine-persistence.output",
+      "sha256": "8f06388d6141b265c56abff09c7c0c25bdb98d0086089ac02bdf28e731cfdb38"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-vine-persistence.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-vine.output",
+      "sha256": "0f263916e5571fc76a652cc35059efff0f1f750e8c3d066c9a73d4af5e726e85"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-vine.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/dir-vine.tar",
+      "sha256": "3c91ccb500e83aa9dd9b14a2fbde548764f7835d7c702c9b3ee088f6b8aba8ad"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-create-persistence.output",
+      "sha256": "59b1720ec6ce8f3c8a7c9eb689bdc40db3c60c08270ae2bf563c25a2ee25df8d"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-create-persistence.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-create.output",
+      "sha256": "283c3e741d0b6581eb8e5d2eeef943ecbe3ab892fb0434628037c60858789a9c"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-create.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-create.tar",
+      "sha256": "8a43a4c44b8a8ef74c9809f1c6b658fa177a54620c93c55638c17a2e1cd96b17"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-dir-lg-persistence.output",
+      "sha256": "7ef49da01ea46cffc7bd2bd26ab00c4c8f364d4bad05ce569d7cd27ff0df687a"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-dir-lg-persistence.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-dir-lg.output",
+      "sha256": "18f6171c7ffdc1cb531ceacd848a35dcd3674ea02ac0610be9ec9a906762aa77"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-dir-lg.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-dir-lg.tar",
+      "sha256": "95193b9f43707108c34256896894a4a691d3384344f52e4414529a06dd298b92"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-file-size-persistence.output",
+      "sha256": "acf7c647411c8e281186c23b32049feb35f4819dcca6cc9dd9161b152c78cf69"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-file-size-persistence.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-file-size.output",
+      "sha256": "c6c8701381ede873aba1d043b8ef7247723bde95a8a2fb7689490f54e3314a8f"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-file-size.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-file-size.tar",
+      "sha256": "f5c463dd406490a347f07e6fe17dad6d80d6a4cd02838a2b059252a404aa8a5f"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-rollback-persistence.output",
+      "sha256": "c4e584d0576f361fd86a5326a0446609db9fd17bd7fcfefaafc4677b635ffabb"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-rollback-persistence.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-rollback.output",
+      "sha256": "1b45eb98993d36895a86cd806adb559e654af927c55d32d82b506b849712de15"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-rollback.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-rollback.tar",
+      "sha256": "8ef5bf97d7e2ff6e839b6f365adc1e28f5dc13199a25dd49065de775e19d2352"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-root-lg-persistence.output",
+      "sha256": "b07d680f16da83fa7d7db07ead86bcdad13b5423fde6013d2ff6dc7d74070d9d"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-root-lg-persistence.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-root-lg.output",
+      "sha256": "3ce509a7724023d2d3dd47bb0c75570c985ce1a0afa52b1148b27fb7cda33ab5"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-root-lg.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-root-lg.tar",
+      "sha256": "e858282e1a835ead89942a80c856fe44c97bb3c370c38982a03bd0a6054633b2"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-root-sm-persistence.output",
+      "sha256": "b06398647befffc49dcec963933e2056257e3d6e565965b838007c5e23e8507c"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-root-sm-persistence.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-root-sm.output",
+      "sha256": "376b09bcf68add94059b7eab6dd13ff99cbecd71f8ee9810b3061acdfb70f126"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-root-sm.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-root-sm.tar",
+      "sha256": "e3c68b143d2f25458a3a8e828e980334ebda3eab6404866167db87c6d073601b"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-seq-lg-persistence.output",
+      "sha256": "b7ad18beee654927f28008fabf55590eb7463d29acf477fdf6b1c92ea700f135"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-seq-lg-persistence.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-seq-lg.output",
+      "sha256": "3fed523091fda82fc1d0714cfc19b4a7f7cfe8af3c6744d7b6dab691be111a69"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-seq-lg.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-seq-lg.tar",
+      "sha256": "c9f45a74175aa24ac1f1e3282f3554b378a27e4e5631311ba21bdf45912589a8"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-seq-sm-persistence.output",
+      "sha256": "bff4f32367a40b0e96dbc0d95a0e4188a72c26fb51cfc2f7cff0210abfe56e1d"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-seq-sm-persistence.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-seq-sm.output",
+      "sha256": "504fafc3fb37e3528c5221ba586c85b7fa7ccace698541b8ebe80ce0985669fc"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-seq-sm.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-seq-sm.tar",
+      "sha256": "aabe615072762e6a8e64b701b0cd2957cb52d8affb5f559a08d9e9df73c4d0b2"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-sparse-persistence.output",
+      "sha256": "a322dac0c670332db9d4ceca44a0ab4eeb7413e630bf8c1f488591ebb466a6a1"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-sparse-persistence.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-sparse.output",
+      "sha256": "18099963fa01b26f4695a1e836d9480cbf9a245ba049c619eb42d828e7f21db6"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-sparse.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-sparse.tar",
+      "sha256": "a7f69c9a6a24457838c9d41973ce34262067f0bb24164a1e0b641bb71de0f66c"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-tell-persistence.output",
+      "sha256": "729d7c5232b318c156aed6d43ccccb7e12d7fe0fa78928703a1117722a97f6e3"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-tell-persistence.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-tell.output",
+      "sha256": "a2f1a0ab9d81bafc37d0887a6df66512157fee91422671aa61b4430861299d93"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-tell.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-tell.tar",
+      "sha256": "f4cde1f4ca9b474bd800f61f40aba1c731dcf0b8035f8140a4bb00a6c7e981ca"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-two-files-persistence.output",
+      "sha256": "cd15363c5f59687275e2d803f8840d322b25b19c9cf106661e72ee919fac30a9"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-two-files-persistence.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-two-files.output",
+      "sha256": "c6e37fb7c9de40f0e71f5900f2cd72d2e0d0a92c6433bcbe2f124514f8e8f1d9"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-two-files.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/grow-two-files.tar",
+      "sha256": "5b6f341df4cc7e3b98647d26eb2a7cdacfc4fefce36d43601330ae1044d0efa3"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/index-bound-persistence.output",
+      "sha256": "0e21bf8fff0a06f615aeb7f57ee304aedca5f328006a77412bd6647901aa5a15"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/index-bound-persistence.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/index-bound.output",
+      "sha256": "7f87996043bb0788ef16f3da99887b1374b7f3b8fd6eb2f1da15831dc488782b"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/index-bound.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/index-bound.tar",
+      "sha256": "62385a2ecab1ad7186676d015c9b0edffc4b2dc7049ae8b211ba96225d63e513"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/syn-rw-persistence.output",
+      "sha256": "133459ee6dee825f9796192954106d9256a50506f5d38d2e78fb73fce400e4ca"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/syn-rw-persistence.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/syn-rw.output",
+      "sha256": "b371f2140a99e00834da5d3de8aabe4b66ee6d94ea71363bc5cc4a91ea946664"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/syn-rw.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/filesys/extended/syn-rw.tar",
+      "sha256": "8983b418407924d7a8ee2169a8bc0754d6c9393c749f733b411bd4e1ee1ed57b"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/args-dbl-space.output",
+      "sha256": "371147a7ca8edfaee5cdb8233de0362ec17f90d259de168b0f49f952a669c612"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/args-dbl-space.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/args-many.output",
+      "sha256": "a97f9101e43bb959a549921369ec177095a4f1f011495d19ea9b24423f2625a4"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/args-many.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/args-multiple.output",
+      "sha256": "747bb162517e6872ca92f435a9bcc9b56a7f76e5005dc805bce316940b44e4a9"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/args-multiple.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/args-none.output",
+      "sha256": "bfa2df998782c1821aded1c9ce9867caba8647ef33c6a89502fcf63ed173af91"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/args-none.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/args-single.output",
+      "sha256": "5769932178d68933197e45e0f855debf7f1ca32b3cfaa81d2f535104e8ef8414"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/args-single.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/bad-jump.output",
+      "sha256": "b2118c98d9f41529ecacae539ec6b0ee6b6a1549bd039902da044548104fa620"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/bad-jump.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/bad-jump2.output",
+      "sha256": "bf87d41dd1f391a2960d16137c82200d500f358f73c1ee76267acaa953148a64"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/bad-jump2.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/bad-read.output",
+      "sha256": "0197399c123b5598f17dff230bce6c58966287779f36551b184b8f4bc0fe9447"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/bad-read.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/bad-read2.output",
+      "sha256": "db1e8a242066320ad847839c35591b0429ff2777c640b3e4fae5eaaa8e000a88"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/bad-read2.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/bad-write.output",
+      "sha256": "4dcae0d9d296a342725a14e94271f63a7b0240f6781ff0b5dee20a5206abe591"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/bad-write.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/bad-write2.output",
+      "sha256": "13a9f906209e899d10fb7a23f3cef319c298135787559eb488144318490602d6"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/bad-write2.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/close-bad-fd.output",
+      "sha256": "d3f438d6de16e80b46110dc526649ffaea2f72ece8a17ed20eb047a81900d86d"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/close-bad-fd.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/close-normal.output",
+      "sha256": "11c7281e03fae5a7134deb26f1b74572fcfbbbcea3207a6c2de9c96cd13260ed"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/close-normal.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/close-stdin.output",
+      "sha256": "99a1453e6047b01352fc49c3ce5b080eab4ca8ac8b0d05156c7cbf7a19265900"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/close-stdin.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/close-stdout.output",
+      "sha256": "1f5216a1012bdc07c4d17a77c8fd59c14ab6c8d2c65ca107d4f8beb62b237ad4"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/close-stdout.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/close-twice.output",
+      "sha256": "524a27f81b6994ec99cfe8f9fbbfce6b0e63a426f7bab4d9d66b6e6620b92ddf"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/close-twice.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/create-bad-ptr.output",
+      "sha256": "04803e73c5c444f3e1934d4a15d6fd653e2186c300569f4455283d452908ffd4"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/create-bad-ptr.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/create-bound.output",
+      "sha256": "ebf1e39d8b0daf7854aa4ee4a949343de3ca448d7e173bd9d208867d3d09a463"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/create-bound.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/create-empty.output",
+      "sha256": "11cc9f821cbd7ec319469aa7f2ea0343c5cec242dc9f0cba6e86dc15b3607987"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/create-empty.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/create-exists.output",
+      "sha256": "99cceb263abed06bac6457459e2510fa0bc4b5dcb8d7c2a60d384c3d82f9db87"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/create-exists.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/create-long.output",
+      "sha256": "ca79d5246a3079b9306c05ec7acc6d65705eeee947f4a0298814cc271d5a3994"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/create-long.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/create-normal.output",
+      "sha256": "25ba4b84b1882e9569be701153d89bdea25bdd796943c6c985b6053fd95ef29c"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/create-normal.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/create-null.output",
+      "sha256": "dfbcec935b84d6cf467a21b5957ef64c3613e4a6e632107823384514d3a4bf40"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/create-null.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/do-nothing.output",
+      "sha256": "0b07c87f466b114849ee73323402ddc3f83c88361404f5906cf8de3af0b14509"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/do-nothing.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/exec-arg.output",
+      "sha256": "0f854eeac107f677ab2b354fe05b8a1e1c0dee87388451897036724ec4eb790d"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/exec-arg.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/exec-bad-ptr.output",
+      "sha256": "0d16a108dd12c49af9a9251f6bb3aba79f8cce8a34983103694b5fa5941f50e0"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/exec-bad-ptr.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/exec-bound-2.output",
+      "sha256": "1cc4ce117508fcfc1eed6d3a7c7afd5bf7a65f3ab916759a898814962ac6547e"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/exec-bound-2.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/exec-bound-3.output",
+      "sha256": "656127c835008753602cc440fca49876cb97c8c96a74ec48fc62fb14e94e9c20"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/exec-bound-3.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/exec-bound.output",
+      "sha256": "cd3b26586fb31734f1b1c740c856deb678918be1920a184942e31a915f41fbe8"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/exec-bound.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/exec-missing.output",
+      "sha256": "0268a8fccd867521562e1fc714d17f6e6457876e364e9ae67aff161f9d3928e6"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/exec-missing.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/exec-multiple.output",
+      "sha256": "e8c85e4ffe9d2569a25c695f6f6f76d34f91b926753905a01741f2f1ed5181c4"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/exec-multiple.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/exec-once.output",
+      "sha256": "2ffa35c92ee42b788d67face21e887d0ff3f9d6f7c95df13763f4098ae116f2f"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/exec-once.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/exit.output",
+      "sha256": "2aa30a22107c13290f6564f19b4eb6d169694a97ab0a5b7e6ca5b8e9edc2569f"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/exit.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/fork-bad.output",
+      "sha256": "e623b37af3e9451ce9b9e6f77085332b6c1ec2a4497d8befc5858e067f4ea0c7"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/fork-bad.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/fork-fd.output",
+      "sha256": "f31bec104caa7f46edf2df1060c9e2ef270f7b9b7c7485acf0bb491409a8e6dd"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/fork-fd.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/fork-file.output",
+      "sha256": "604583d3dfa63e7f8e343c4aceda2abc9f3fe20ad36b779763bdfac34f6d3579"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/fork-file.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/fork-keep.output",
+      "sha256": "b3b066aa6be9388a5dcfde8dd69752ae9c3dd361d4ed7571f03a2b5c8a431bd1"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/fork-keep.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/fork-nested.output",
+      "sha256": "731baa82a2d581085432c7f78725cd7cab8dc8f981203a17ef535be4912cb09e"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/fork-nested.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/fork-offset.output",
+      "sha256": "3d3cd76e00b34d40069a3340572e2e8a99354380de3183bc0f04f9e70e8111cf"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/fork-offset.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/fork-simple.output",
+      "sha256": "0229443b747da10d7244e102a171a5c3aec1b10a6ab7a51d022a7aecec6b2327"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/fork-simple.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/fork-tree.output",
+      "sha256": "2163f8f9a31170701ac340afc1dfaa6a74082173eef78945ce1832ec5c8bbff8"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/fork-tree.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/halt.output",
+      "sha256": "146b64b2e063530ad83cfe142cadfa9eae6e3e22d75782c2aef36f4737fe0f31"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/halt.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/iloveos.output",
+      "sha256": "e28fb53524ed9eb0ae71d991febbc4c79059a4f334fb26092144ae8818284df3"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/iloveos.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/multi-child-fd.output",
+      "sha256": "b3d09e08a2e72eef263c365e70c1227c0bba5a7f1e3b6c4a5592d51be710d02b"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/multi-child-fd.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/multi-recurse.output",
+      "sha256": "1d9e2a2919b13a7c0c5f0081a8bbb5942d9c174272ac614e66528e34b464f8ed"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/multi-recurse.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/no-vm/multi-oom.output",
+      "sha256": "12847d9ba54079bba07dec7c61b46e5620f3dd331f7e6b4f023530987326e1c1"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/no-vm/multi-oom.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/open-bad-ptr.output",
+      "sha256": "88c8b8b187aa95716156844c4ac58067ed8566f7d80dbcff49bd96e4697acd96"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/open-bad-ptr.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/open-boundary.output",
+      "sha256": "b32cbad5798cf99b5cf48cd5630870a499951fd2267b70111583fe0283812585"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/open-boundary.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/open-empty.output",
+      "sha256": "502e0e66f5da3a01857ec455190cb21e6f5f1689bd622a4e5e2d684a27ff1d0b"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/open-empty.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/open-missing.output",
+      "sha256": "bf26a101483b3c82ee3d5c0d51adae1f1e9d85862f994b78e1c92bdcdc12cb58"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/open-missing.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/open-normal.output",
+      "sha256": "1984986519d0998f3d5d75827216029786394885f35de616bff86a87dcb7bae7"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/open-normal.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/open-null.output",
+      "sha256": "ba89f96fc24d95307b6408b6d0cc3f85d460eaa1b0305370ad7737061514369a"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/open-null.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/open-twice.output",
+      "sha256": "3cc0dd993b5672576825b4cc259e449c81b0304843dac2ee3ffd7ddda1be6e13"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/open-twice.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/practice.output",
+      "sha256": "a0473081648a2d6e81d932e2ca076d0d1bdb34871418aabb5c59c84f96e14f2a"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/practice.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/read-bad-fd.output",
+      "sha256": "cf8c5d50631c722e78a075a6d64e522127a07dc4dddf2834748303ce58100ef7"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/read-bad-fd.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/read-bad-ptr.output",
+      "sha256": "142d9ff0475c305bc0804241b7b0385eeec4b3155fe3048e4341455c2b3f8f4c"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/read-bad-ptr.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/read-boundary.output",
+      "sha256": "45667e782c3d3f0580913261ab4071f2841167a7417e0cc3565bdadb3d9ae7e0"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/read-boundary.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/read-normal.output",
+      "sha256": "a7683420dfbd588e5204d7c58b0e09dd797883d9dd381e79b1fea40d8a9186e3"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/read-normal.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/read-stdout.output",
+      "sha256": "463ccf87f792643e1798be8340e1251593bbbe2112adb079ef468a1c72c3d4ec"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/read-stdout.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/read-zero.output",
+      "sha256": "48bbf140974f73d7f8eb15a879d25b55af328710084786b1d5bf448ffa63b2ad"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/read-zero.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/ro-target.output",
+      "sha256": "9713c8b6c39b474209d29e1673435138b9f31275baed1fa278466b929341fdf5"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/ro-target.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/rox-child.output",
+      "sha256": "31f2d13fd8c8b22aba00425a13df898a2c1eb98036fae0150f67e482c058a82a"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/rox-child.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/rox-multichild.output",
+      "sha256": "258f55f90efcdee08d9ef2d3cdb58e3f24d12403643d6662599d253c30f8c439"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/rox-multichild.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/rox-simple.output",
+      "sha256": "f83f451474ea5652fc8d8042d3dcec728f1adcf33f914efc700dcd545a62941d"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/rox-simple.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/sc-bad-arg.output",
+      "sha256": "516f785efa11762b7b6fc3d06a5f1b83b76a9e8589fcde8ad23e0c7b2c4339fc"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/sc-bad-arg.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/sc-bad-sp.output",
+      "sha256": "cf06fe1bbc41514fa070fcc45ae5bb0aefe988dd6e3aede52c2727bb6413337d"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/sc-bad-sp.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/sc-boundary-2.output",
+      "sha256": "779451328670930a9b1680da4fcf94e6de8566fd2c598ec0327ee22a2a344705"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/sc-boundary-2.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/sc-boundary-3.output",
+      "sha256": "ca73d3e795b2a6c7cbb9587817f0cd8cc668c5993fd58dae5e6c193768147f99"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/sc-boundary-3.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/sc-boundary.output",
+      "sha256": "c137763a341b6fe6ac4a5ae7e3a159720aedf7f2f2a8dabd6cd8df3e5fb04e77"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/sc-boundary.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/stack-align-0.output",
+      "sha256": "02a13abca88579e56dd32bb67e8fbcef91f9c1d9059dee721cfa57a4b7b41f1b"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/stack-align-0.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/stack-align-1.output",
+      "sha256": "4b962a7f71afa641fe3e6106d209b226e0a2807d73a3b6a59c5efe5f16e1f946"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/stack-align-1.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/stack-align-2.output",
+      "sha256": "ced2a8910b9bc9b783edcbdff29e0f162c762e4f07acf9fa09f1b42142a6b2aa"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/stack-align-2.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/stack-align-3.output",
+      "sha256": "e92bfa36b2d33f552b82d184159d3933adf9140b5c1d79919d498a312b0b59f7"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/stack-align-3.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/stack-align-4.output",
+      "sha256": "7428b7c10494141db151b765e47521e795469b06325bf1db2784dbf45abcf985"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/stack-align-4.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/wait-bad-pid.output",
+      "sha256": "b6af95606aa8d8a5443950499096b788ecca9b4c3695340809b725623becee42"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/wait-bad-pid.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/wait-killed.output",
+      "sha256": "1ab76a9047e26080fe0fcf55744e6b2b20bfb4f2d64a298914c407b78549c013"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/wait-killed.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/wait-simple.output",
+      "sha256": "0fa9ec33b226aaa31bcefbd6da3aeaeee73dce60a8673609d9491b6e44bf1123"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/wait-simple.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/wait-twice.output",
+      "sha256": "17750a3efc7ee372bff8fc39d5a32d7b1e06ca6f4a2316a43837479d3527288e"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/wait-twice.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/write-bad-fd.output",
+      "sha256": "6ce9afbb72e9384b7a5b01c790d554b804d08416eb2f5b45fe060638d1df2877"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/write-bad-fd.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/write-bad-ptr.output",
+      "sha256": "7c8893cf14d4eed24359173aad3595d4f5be51e2d301ad72c9c7e6de996178ee"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/write-bad-ptr.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/write-boundary.output",
+      "sha256": "f598dfefdff2e564dc0e649b0b7cec5b5d6ade460bc2668a42a26180fee03d15"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/write-boundary.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/write-normal.output",
+      "sha256": "401df4ca968fdf95d1b77739dfa40c4dbb5d3ad063cc82f218f695fa51170df7"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/write-normal.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/write-stdin.output",
+      "sha256": "368d13b383754e65124f641629237625c940dbffe5df268c929fda62e3f2eb74"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/write-stdin.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/write-zero.output",
+      "sha256": "b37ce8bbcbbdd6abb7a1aeb07a9e5bbd1a475701dda88e20993884fbed36c4cc"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-directory-suite/src/filesys/build/tests/userprog/write-zero.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-growth-memory-failure/evidence/build.txt",
+      "sha256": "a6680843e442b26066a69e2d6d1d0cb0dc4117428d4a4f1d08468084ddce1105"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-growth-memory-failure/evidence/commit.txt",
+      "sha256": "acd7d69f1668ba3c44273c73f239f85f21313123988b4e7f50d4f7058052110f"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-growth-memory-failure/evidence/injection.patch",
+      "sha256": "fd87134b6885813d28c7ec7c47ef367ae670bc93305748061a0ab4416d8663c2"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-growth-memory-failure/src/filesys/build/tests/filesys/extended/growth-mem.output",
+      "sha256": "e2c660b9f36a77527bfa763348bc19f4a60745da270a820ef058481ef4ab11ee"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-growth-memory-failure/src/filesys/build/tests/filesys/extended/growth-mem.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-independent-io/build-negative.txt",
+      "sha256": "35e94e5eaff79520e41432e3be2625738d450597cdcf307ccdb3b61e04523d0b"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-independent-io/build-positive.txt",
+      "sha256": "495dcf8593d703b2fc1ce794dc1ddd68386c0c55c0d8c189324e44ab62ef0b38"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-independent-io/commit.txt",
+      "sha256": "acd7d69f1668ba3c44273c73f239f85f21313123988b4e7f50d4f7058052110f"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-independent-io/negative-different.output",
+      "sha256": "731886d5213d3b5781ea4b7e0d00c97344a9ed7d058c958f5cd5c31b85ac05b6"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-independent-io/negative-different.txt",
+      "sha256": "f462a694cf555249015d9e1972059eeb987404c8f59e05d5d57e8806e82739c7"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-independent-io/negative-same.output",
+      "sha256": "6759da647ba31e47b54e6f15c567d3ac1dbcc79dd3d06619e160f62c952dbc8f"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-independent-io/negative-same.txt",
+      "sha256": "f462a694cf555249015d9e1972059eeb987404c8f59e05d5d57e8806e82739c7"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-independent-io/positive-different.output",
+      "sha256": "cad54aec76d0f4a8d16c3722ee799941013af24effcff8cd4ff91ef12236b40b"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-independent-io/positive-different.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-independent-io/positive-same.output",
+      "sha256": "0f204d20fbb1f0bd71f128fd102d8e3320b421b8b3b8cd96d5f12a3bd7430223"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-independent-io/positive-same.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-independent-io/probe.patch",
+      "sha256": "7f9984bc202200519dbb5249f02f97f5e9290658765e3047f47af264ebf3ffc7"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/filesys-independent-io/serialization.patch",
+      "sha256": "7fa5ed85adf16dd1cc28342403eb164813af573694088ce4d3bb894aa42c79e5"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/local-format-static.json",
+      "sha256": "719282f99bba21a40b455c6333b71c1c32a1d4d12da46e4e177f9a4f7dc6c82d"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/prior-timeout-check-failure/build-negative.txt",
+      "sha256": "35e94e5eaff79520e41432e3be2625738d450597cdcf307ccdb3b61e04523d0b"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/prior-timeout-check-failure/build-positive.txt",
+      "sha256": "495dcf8593d703b2fc1ce794dc1ddd68386c0c55c0d8c189324e44ab62ef0b38"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/prior-timeout-check-failure/commit.txt",
+      "sha256": "5e06742d612de48d1a4cecd062351818ac751aae8ea0e902b6d4e461d44f2b3e"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/prior-timeout-check-failure/negative-same.output",
+      "sha256": "c4261a0a97c816d7171ba3e0a7f4a4173e3c190032d95048fbd1d0d27da2445a"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/prior-timeout-check-failure/positive-different.output",
+      "sha256": "0a5781ae568c1505ab53dd1f6fa876704905a8f3b7532ac9f0d1b90b91fbec94"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/prior-timeout-check-failure/positive-different.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/prior-timeout-check-failure/positive-same.output",
+      "sha256": "e5a0b1815b928e7527fe6b27f312329ef29c818f897a4e2976ac183393ee20d5"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/prior-timeout-check-failure/positive-same.result",
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/prior-timeout-check-failure/probe.patch",
+      "sha256": "7f9984bc202200519dbb5249f02f97f5e9290658765e3047f47af264ebf3ffc7"
+    },
+    {
+      "path": "courses/lab-reports/CS162-filesys-synchronization-evidence/prior-timeout-check-failure/serialization.patch",
+      "sha256": "7fa5ed85adf16dd1cc28342403eb164813af573694088ce4d3bb894aa42c79e5"
+    }
+  ]
+}

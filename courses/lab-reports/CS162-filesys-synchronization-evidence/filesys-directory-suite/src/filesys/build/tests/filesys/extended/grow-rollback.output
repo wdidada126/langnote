@@ -1,0 +1,43 @@
+Copying tests/filesys/extended/grow-rollback to scratch partition...
+Copying tests/filesys/extended/tar to scratch partition...
+qemu-system-i386 -device isa-debug-exit -hda /tmp/OBTYkM5h7F.dsk -hdb tmp.dsk -m 4 -net none -nographic -monitor null
+c[?7l[2J[0mSeaBIOS (version 1.16.3-debian-1.16.3-2)
+Booting from Hard Disk...
+PPiiLLoo  hhddaa1
+1
+LLooaaddiinngg.............................
+Kernel command line: -q -f extract run grow-rollback
+Pintos booting with 3,968 kB RAM...
+367 pages available in kernel pool.
+367 pages available in user pool.
+Calibrating timer...  188,416,000 loops/s.
+ide0: unexpected interrupt
+hda: 1,008 sectors (504 kB), model "QM00001", serial "QEMU HARDDISK"
+hda1: 245 sectors (122 kB), Pintos OS kernel (20)
+hda2: 314 sectors (157 kB), Pintos scratch (22)
+hdb: 5,040 sectors (2 MB), model "QM00002", serial "QEMU HARDDISK"
+hdb1: 4,096 sectors (2 MB), Pintos file system (21)
+ide1: unexpected interrupt
+filesys: using hdb1
+scratch: using hda2
+Formatting file system...done.
+Boot complete.
+Extracting ustar archive from scratch device into file system...
+Putting 'grow-rollback' into the file system...
+Putting 'tar' into the file system...
+Erasing ustar archive...
+Executing 'grow-rollback':
+(grow-rollback) begin
+(grow-rollback) ROLLBACK free=3778 recovered=3778
+(grow-rollback) PASS
+(grow-rollback) end
+grow-rollback: exit(0)
+Execution of 'grow-rollback' complete.
+Timer: 458 ticks
+Thread: 75 idle ticks, 26 kernel ticks, 357 user ticks
+hdb1 (filesys): 137 reads, 11177 writes
+hda2 (scratch): 313 reads, 2 writes
+Console: 1154 characters output
+Keyboard: 0 keys pressed
+Exception: 0 page faults
+Powering off...

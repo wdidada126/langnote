@@ -1,0 +1,52 @@
+Copying tests/filesys/extended/dir-race to scratch partition...
+Copying tests/filesys/extended/tar to scratch partition...
+qemu-system-i386 -device isa-debug-exit -hda /tmp/TadVJtRjIp.dsk -hdb tmp.dsk -m 4 -net none -nographic -monitor null
+c[?7l[2J[0mSeaBIOS (version 1.16.3-debian-1.16.3-2)
+Booting from Hard Disk...
+PPiiLLoo  hhddaa1
+1
+LLooaaddiinngg.............................
+Kernel command line: -q -f extract run dir-race
+Pintos booting with 3,968 kB RAM...
+367 pages available in kernel pool.
+367 pages available in user pool.
+Calibrating timer...  186,572,800 loops/s.
+ide0: unexpected interrupt
+hda: 1,008 sectors (504 kB), model "QM00001", serial "QEMU HARDDISK"
+hda1: 245 sectors (122 kB), Pintos OS kernel (20)
+hda2: 316 sectors (158 kB), Pintos scratch (22)
+hdb: 5,040 sectors (2 MB), model "QM00002", serial "QEMU HARDDISK"
+hdb1: 4,096 sectors (2 MB), Pintos file system (21)
+ide1: unexpected interrupt
+filesys: using hdb1
+scratch: using hda2
+Formatting file system...done.
+Boot complete.
+Extracting ustar archive from scratch device into file system...
+Putting 'dir-race' into the file system...
+Putting 'tar' into the file system...
+Erasing ustar archive...
+Executing 'dir-race':
+(dir-race) begin
+dir-race: exit(50)
+dir-race: exit(0)
+dir-race: exit(2)
+dir-race: exit(48)
+dir-race: exit(25)
+dir-race: exit(25)
+dir-race: exit(25)
+dir-race: exit(25)
+dir-race: exit(49)
+dir-race: exit(1)
+(dir-race) RACE unique names and space recovery PASS
+(dir-race) end
+dir-race: exit(0)
+Execution of 'dir-race' complete.
+Timer: 244 ticks
+Thread: 11 idle ticks, 25 kernel ticks, 208 user ticks
+hdb1 (filesys): 568 reads, 1429 writes
+hda2 (scratch): 315 reads, 2 writes
+Console: 1287 characters output
+Keyboard: 0 keys pressed
+Exception: 0 page faults
+Powering off...

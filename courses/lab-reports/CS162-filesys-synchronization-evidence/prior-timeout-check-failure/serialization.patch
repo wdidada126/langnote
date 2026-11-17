@@ -1,0 +1,38 @@
+diff --git a/src/filesys/file.c b/src/filesys/file.c
+index 1172e1f..2e88112 100644
+--- a/src/filesys/file.c
++++ b/src/filesys/file.c
+@@ -7,6 +7,8 @@
+ #include "threads/interrupt.h"
+ 
+ /* An open file. */
++static struct lock serialized_read;
++static bool serialized_ready;
+ struct file {
+   struct lock position_lock;
+   struct inode* inode; /* File's inode. */
+@@ -19,6 +21,11 @@ struct file {
+    and returns the new file.  Returns a null pointer if an
+    allocation fails or if INODE is null. */
+ struct file* file_open(struct inode* inode) {
++  if (!serialized_ready) {
++    lock_init(&serialized_read);
++    serialized_ready = true;
++  }
++
+   struct file* file = calloc(1, sizeof *file);
+   if (inode != NULL && file != NULL) {
+     lock_init(&file->position_lock);
+@@ -61,10 +68,12 @@ struct inode* file_get_inode(struct file* file) { return file->inode; }
+    which may be less than SIZE if end of file is reached.
+    Advances FILE's position by the number of bytes read. */
+ off_t file_read(struct file* file, void* buffer, off_t size) {
++  lock_acquire(&serialized_read);
+   lock_acquire(&file->position_lock);
+   off_t bytes_read = inode_read_at(file->inode, buffer, size, file->pos);
+   file->pos += bytes_read;
+   lock_release(&file->position_lock);
++  lock_release(&serialized_read);
+   return bytes_read;
+ }
+ 

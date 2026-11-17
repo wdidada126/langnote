@@ -1,0 +1,91 @@
+diff --git a/src/filesys/cache.c b/src/filesys/cache.c
+index b69ff85..793f06e 100644
+--- a/src/filesys/cache.c
++++ b/src/filesys/cache.c
+@@ -1,9 +1,11 @@
+ #include "filesys/cache.h"
+ #include <debug.h>
++#include <stdio.h>
+ #include <string.h>
+ #include "filesys/filesys.h"
+ #include "threads/synch.h"
+ 
++static void cache_probe_disk_read(block_sector_t, void*);
+ #define CACHE_SIZE 64
+ struct cache_entry {
+   uint8_t data[BLOCK_SECTOR_SIZE];
+@@ -88,7 +90,7 @@ struct cache_entry* cache_get(block_sector_t sector, bool overwrite) {
+     if (wrote)
+       block_write(fs_device, victim->sector, victim->data);
+     if (!overwrite)
+-      block_read(fs_device, sector, victim->data);
++      cache_probe_disk_read(sector, victim->data);
+     else
+       memset(victim->data, 0, BLOCK_SECTOR_SIZE);
+     lock_acquire(&directory_lock);
+@@ -183,3 +185,30 @@ void cache_stats(struct cache_stats* result) {
+   result->writes -= write_base;
+   lock_release(&directory_lock);
+ }
++
++static struct semaphore probe_first, probe_second;
++static block_sector_t probe_a, probe_b;
++static bool probe_armed;
++void cache_probe_arm(block_sector_t a, block_sector_t b) {
++  ASSERT(a && b && a != b);
++  sema_init(&probe_first, 0);
++  sema_init(&probe_second, 0);
++  probe_a = a;
++  probe_b = b;
++  probe_armed = true;
++  printf("IO GATE sectors %u %u\n", a, b);
++}
++static void cache_probe_disk_read(block_sector_t sector, void* data) {
++  if (probe_armed && sector == probe_a) {
++    printf("IO A waiting\n");
++    sema_up(&probe_first);
++    sema_down(&probe_second);
++    printf("IO A resumed\n");
++  } else if (probe_armed && sector == probe_b) {
++    sema_down(&probe_first);
++    printf("IO B progressed\n");
++    probe_armed = false;
++    sema_up(&probe_second);
++  }
++  block_read(fs_device, sector, data);
++}
+diff --git a/src/filesys/inode.c b/src/filesys/inode.c
+index 6686592..22eeab2 100644
+--- a/src/filesys/inode.c
++++ b/src/filesys/inode.c
+@@ -353,3 +353,10 @@ off_t inode_length(const struct inode* inode) {
+ 
+ void inode_dir_lock(struct inode* inode) { lock_acquire(&inode->directory_lock); }
+ void inode_dir_unlock(struct inode* inode) { lock_release(&inode->directory_lock); }
++
++block_sector_t inode_probe_sector(struct inode* inode, off_t offset) {
++  rw_lock_acquire(&inode->growth_lock, RW_READER);
++  block_sector_t sector = data_sector(inode->sector, offset / BLOCK_SECTOR_SIZE, NULL);
++  rw_lock_release(&inode->growth_lock, RW_READER);
++  return sector;
++}
+diff --git a/src/userprog/syscall.c b/src/userprog/syscall.c
+index 7bee081..2eea4f6 100644
+--- a/src/userprog/syscall.c
++++ b/src/userprog/syscall.c
+@@ -139,7 +139,14 @@ static void syscall_handler(struct intr_frame* f) {
+       break;
+     case SYS_PRACTICE:
+       check_buffer(args, 8);
+-      f->eax = args[1] + 1u;
++      extern block_sector_t inode_probe_sector(struct inode*, off_t);
++      extern void cache_probe_arm(block_sector_t, block_sector_t);
++      struct descriptor* probe_first_fd = descriptor(args[1] & 65535);
++      struct descriptor* probe_second_fd = descriptor(args[1] >> 16);
++      ASSERT(probe_first_fd && probe_second_fd);
++      cache_probe_arm(inode_probe_sector(file_get_inode(probe_first_fd->file), 0),
++                      inode_probe_sector(file_get_inode(probe_second_fd->file), 512));
++      f->eax = 0;
+       break;
+     case SYS_CREATE:
+     case SYS_REMOVE:

@@ -1,0 +1,17 @@
+make: Entering directory '/home/runner/work/cs162-pintos/cs162-pintos/src/filesys'
+cd build && make all
+make[1]: Entering directory '/home/runner/work/cs162-pintos/cs162-pintos/src/filesys/build'
+gcc -m32 -c ../../filesys/file.c -o filesys/file.o -ggdb3 -O0 -march=i686 -fno-pic -fno-inline -fno-stack-protector -nostdinc -I../.. -I../../lib -I../../lib/kernel -Wall -W -Wstrict-prototypes -Wmissing-prototypes -Wsystem-headers -DUSERPROG -DFILESYS -MMD -MF filesys/file.d
+../../filesys/file.c:175:43: warning: argument 2 of type ‘char[15]’ with mismatched bound [-Warray-parameter=]
+  175 | bool file_readdir(struct file* file, char name[NAME_MAX + 1]) {
+      |                                      ~~~~~^~~~~~~~~~~~~~~~~~
+In file included from ../../filesys/file.c:1:
+../../filesys/file.h:9:33: note: previously declared as ‘char *’
+    9 | bool file_readdir(struct file*, char*);
+      |                                 ^~~~~
+ld -melf_i386 -T threads/kernel.lds.s -o kernel.o threads/start.o threads/init.o threads/thread.o threads/switch.o threads/interrupt.o threads/intr-stubs.o threads/synch.o threads/palloc.o threads/malloc.o devices/pit.o devices/timer.o devices/kbd.o devices/vga.o devices/serial.o devices/block.o devices/partition.o devices/ide.o devices/input.o devices/intq.o devices/rtc.o devices/shutdown.o devices/speaker.o lib/debug.o lib/random.o lib/stdio.o lib/stdlib.o lib/string.o lib/arithmetic.o lib/float.o lib/ustar.o lib/kernel/debug.o lib/kernel/list.o lib/kernel/bitmap.o lib/kernel/hash.o lib/kernel/console.o lib/kernel/test-lib.o userprog/process.o userprog/pagedir.o userprog/exception.o userprog/syscall.o userprog/gdt.o userprog/tss.o filesys/filesys.o filesys/cache.o filesys/free-map.o filesys/file.o filesys/directory.o filesys/inode.o filesys/fsutil.o tests/userprog/kernel/tests.o tests/userprog/kernel/fp-kasm.o tests/userprog/kernel/fp-kinit.o
+ld: warning: threads/intr-stubs.o: missing .note.GNU-stack section implies executable stack
+ld: NOTE: This behaviour is deprecated and will be removed in a future version of the linker
+objcopy -R .note -R .comment -S kernel.o kernel.bin
+make[1]: Leaving directory '/home/runner/work/cs162-pintos/cs162-pintos/src/filesys/build'
+make: Leaving directory '/home/runner/work/cs162-pintos/cs162-pintos/src/filesys'
