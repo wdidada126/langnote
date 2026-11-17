@@ -1,0 +1,18 @@
+/tmp/crepl-w84XUx/input.c: In function ‘broken’:
+/tmp/crepl-w84XUx/input.c:1:16: warning: ‘return’ with no value, in function returning non-void
+    1 | int broken() { return ; bad syntax
+      |                ^~~~~~
+/tmp/crepl-w84XUx/input.c:1:5: note: declared here
+    1 | int broken() { return ; bad syntax
+      |     ^~~~~~
+/tmp/crepl-w84XUx/input.c:1:25: error: unknown type name ‘bad’
+    1 | int broken() { return ; bad syntax
+      |                         ^~~
+/tmp/crepl-w84XUx/input.c:1:1: error: expected ‘=’, ‘,’, ‘;’, ‘asm’ or ‘__attribute__’ at end of input
+    1 | int broken() { return ; bad syntax
+      | ^~~
+/tmp/crepl-w84XUx/input.c:1:1: error: expected declaration or statement at end of input
+/tmp/crepl-71Z9L7/input.c: In function ‘__crepl_expression_3’:
+/tmp/crepl-71Z9L7/input.c:4:1: error: expected expression before ‘)’ token
+    4 | ); }
+      | ^

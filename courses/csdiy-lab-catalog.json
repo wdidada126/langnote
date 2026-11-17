@@ -3440,12 +3440,12 @@
           "local_commit": "f122b35cd8ee03e71cf19f980505c83a31cdde07",
           "work_branch": "edidada/M1",
           "verified_at": "2026-11-02",
-          "labs_status": "M1公开22/22及500次移动、M2原10/10与双构建树验证、M3解析sanitizer/5真实追踪/3退出与周期帧验证通过；M4-M9未实现",
+          "labs_status": "M1公开22/22及移动验证、M2原10/10与树验证、M3真实追踪与周期帧、M4原9/9及双构建24输入/4刷新/100定义通过；M5-M9未实现",
           "checkout_status": "已镜像 main 和 M1-M9；实验分支从官方 M1 建立"
         }
       ],
       "status": "待核实最新期次",
-      "labs_status": "M1公开22/22及500次移动、M2原10/10与双构建树验证、M3解析sanitizer/5真实追踪/3退出与周期帧验证通过；M4-M9未实现",
+      "labs_status": "M1公开22/22及移动验证、M2原10/10与树验证、M3真实追踪与周期帧、M4原9/9及双构建24输入/4刷新/100定义通过；M5-M9未实现",
       "verified_at": null,
       "csdiy_source_path": "docs/操作系统/NJUOS.md",
       "csdiy_source_blob": "5ca9196b7212619e72ae21e0be506b77230f961c",
@@ -3530,6 +3530,16 @@
           "status": "execve/独立trace管道/周期top5；解析sanitizer、5真实运行及3退出状态通过，原测试为空，非私有OJ",
           "report": "courses/lab-reports/NJUOS-M3-analysis.md",
           "evidence": "courses/lab-reports/NJUOS-M3-results.json"
+        },
+        {
+          "lab": "M4",
+          "repository": "edidada/nju-os2026",
+          "branch": "edidada/M4",
+          "commit": "9c59349fecfa81ee046bb4c6473ebb947e267863",
+          "run_url": "https://github.com/edidada/nju-os2026/actions/runs/44100846164",
+          "status": "gcc共享库/dlopen主进程求值；原9/9、双构建24输入/4刷新恢复及100定义通过，非私有OJ",
+          "report": "courses/lab-reports/NJUOS-M4-analysis.md",
+          "evidence": "courses/lab-reports/NJUOS-M4-results.json"
         }
       ]
     },

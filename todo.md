@@ -1,3 +1,8 @@
+## 2026-11-17 NJUOS M4 编译式REPL
+
+- edidada/M4最终9c59349fecfa81ee046bb4c6473ebb947e267863，run44100846164 completed/success。/tmp私有编译目录、fork/exec gcc共享库、RTLD_GLOBAL旧函数、表达式主进程dlsym调用、失败恢复/flush；无system/popen。原9/9、普通及ASan/UBSan共24输入、4交互刷新恢复、100函数定义及汇总通过；/proc不可写工作目录验证通过，原始证据/哈希NJUOS-M4-*。
+- 同一仓库AI约束按用户明确覆盖；本地不编译运行，无新增Python源文件，非私有OJ。下一步M5独立审计实现，M5-M9未完成；全课程目标继续，Ruby/Java跳过。
+
 ## 2026-11-17 NJUOS M3 系统调用Profiler
 
 - edidada/M3最终9ba7792beec646ade7f0ce4c9c27f24e6c7dce1f，run44100280864 completed/success。execve手工PATH/独立trace管道/每100ms top5占比/80NUL帧，单进程目标；解析与累计ASan/UBSan、5真实strace运行、3退出状态和周期帧/恶意输出隔离通过。原tests.c为空，不虚构官方测试；原始工件/哈希NJUOS-M3-*归档。

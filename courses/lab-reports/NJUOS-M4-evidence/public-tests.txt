@@ -1,0 +1,24 @@
+
+TestKit
+- [PASS] test_compile_valid_function (crepl/tests.c:11)
+- [PASS] test_compile_function_using_previous (crepl/tests.c:16)
+/tmp/crepl-OaJoXU/input.c: In function ‘invalid_func’:
+/tmp/crepl-OaJoXU/input.c:1:31: error: expected ‘;’ at end of input
+    1 | int invalid_func() { return 42
+      |                               ^
+      |                               ;
+/tmp/crepl-OaJoXU/input.c:1:1: error: expected declaration or statement at end of input
+    1 | int invalid_func() { return 42
+      | ^~~
+- [PASS] test_compile_invalid_syntax (crepl/tests.c:23)
+- [PASS] test_evaluate_simple_constant (crepl/tests.c:28)
+- [PASS] test_evaluate_arithmetic (crepl/tests.c:35)
+- [PASS] test_evaluate_function_call (crepl/tests.c:42)
+- [PASS] test_evaluate_complex_expression (crepl/tests.c:51)
+- [PASS] test_evaluate_undefined_function (crepl/tests.c:60)
+/tmp/crepl-foapKh/input.c: In function ‘__crepl_expression_0’:
+/tmp/crepl-foapKh/input.c:3:1: error: expected expression before ‘)’ token
+    3 | ); }
+      | ^
+- [PASS] test_evaluate_syntax_error (crepl/tests.c:66)
+- 9/9 test cases passed.
