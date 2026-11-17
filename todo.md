@@ -1,3 +1,8 @@
+## 2026-11-17 CS162 Project3 目录/cwd与真实重启
+
+- edidada/proj-filesys最终910fd12f7a44b768850b1c83346690294c3fe5d7，run43983839375两任务completed/success与远端HEAD一致。目录类型/dot/parent、逐组件绝对相对路径、目录fd readdir/isdir/读写拒绝、拒绝删除在用目录、exec/fork独立cwd及失败/退出关闭实现；初版inode原型作用域编译错误已补前置声明。
+- 完整make check 151项+2报告153正常源码及隔离malloc恢复1通过；28个extended重启tar/persistence原检查全部PASS，cwd父子目录树与marker实际字节核验，缓存19/0miss/128写保持。原始28 tar/输出/结果及首轮失败build/SHA256归档CS162-filesys-directories-*。当前仍保留全局FS锁，不称完整Project3；下一步目录/文件/引用锁审计、移除全局锁和独立sector IO并发验证，再设计/概念/报告终审。全课程未完成，本地不编译运行、无新增Python源文件、Ruby/Java跳过。
+
 ## 2026-11-16 CS162 Project3 索引增长与回滚
 
 - edidada/proj-filesys最终bb2afbbd44c2b1d6fa8cfa2a205585be748d8e39，run43884125565三任务completed/success与远端HEAD一致。123直接/128一级/二级索引、8MiB上限、跨EOF零填/最后发布长度、逆序分配日志及无分配discard、创建目录插入失败回收、inumber/位图计数锁实现。10原extended+2缓存/2新增增长及97回归共111正常源码PASS；隔离第261次日志分配模拟NULL后回滚/192KiB重试通过，共112项。2MiB耗尽回收3940/3940；精确8MiB用16MiB额外夹具并检查索引边界/全回收；缓存19/0miss和128设备写保持。

@@ -1,0 +1,116 @@
+make: Entering directory '/home/runner/work/cs162-pintos/cs162-pintos/src/filesys'
+mkdir -p build/devices
+mkdir -p build/filesys
+mkdir -p build/lib
+mkdir -p build/lib/kernel
+mkdir -p build/lib/user
+mkdir -p build/tests/filesys/base
+mkdir -p build/tests/filesys/extended
+mkdir -p build/tests/userprog
+mkdir -p build/tests/userprog/kernel
+mkdir -p build/tests/userprog/no-vm
+mkdir -p build/threads
+mkdir -p build/userprog
+cp ../Makefile.build build/Makefile
+cd build && make all
+make[1]: Entering directory '/home/runner/work/cs162-pintos/cs162-pintos/src/filesys/build'
+gcc -m32 -E -nostdinc -I../.. -I../../lib -I../../lib/kernel -P ../../threads/kernel.lds.S > threads/kernel.lds.s
+gcc -m32 -c ../../threads/start.S -o threads/start.o -Wa,--gstabs -nostdinc -I../.. -I../../lib -I../../lib/kernel -DUSERPROG -DFILESYS -MMD -MF threads/start.d
+gcc -m32 -c ../../threads/init.c -o threads/init.o -ggdb3 -O0 -march=i686 -fno-pic -fno-inline -fno-stack-protector -nostdinc -I../.. -I../../lib -I../../lib/kernel -Wall -W -Wstrict-prototypes -Wmissing-prototypes -Wsystem-headers -DUSERPROG -DFILESYS -MMD -MF threads/init.d
+gcc -m32 -c ../../threads/thread.c -o threads/thread.o -ggdb3 -O0 -march=i686 -fno-pic -fno-inline -fno-stack-protector -nostdinc -I../.. -I../../lib -I../../lib/kernel -Wall -W -Wstrict-prototypes -Wmissing-prototypes -Wsystem-headers -DUSERPROG -DFILESYS -MMD -MF threads/thread.d
+gcc -m32 -c ../../threads/switch.S -o threads/switch.o -Wa,--gstabs -nostdinc -I../.. -I../../lib -I../../lib/kernel -DUSERPROG -DFILESYS -MMD -MF threads/switch.d
+gcc -m32 -c ../../threads/interrupt.c -o threads/interrupt.o -ggdb3 -O0 -march=i686 -fno-pic -fno-inline -fno-stack-protector -nostdinc -I../.. -I../../lib -I../../lib/kernel -Wall -W -Wstrict-prototypes -Wmissing-prototypes -Wsystem-headers -DUSERPROG -DFILESYS -MMD -MF threads/interrupt.d
+gcc -m32 -c ../../threads/intr-stubs.S -o threads/intr-stubs.o -Wa,--gstabs -nostdinc -I../.. -I../../lib -I../../lib/kernel -DUSERPROG -DFILESYS -MMD -MF threads/intr-stubs.d
+gcc -m32 -c ../../threads/synch.c -o threads/synch.o -ggdb3 -O0 -march=i686 -fno-pic -fno-inline -fno-stack-protector -nostdinc -I../.. -I../../lib -I../../lib/kernel -Wall -W -Wstrict-prototypes -Wmissing-prototypes -Wsystem-headers -DUSERPROG -DFILESYS -MMD -MF threads/synch.d
+gcc -m32 -c ../../threads/palloc.c -o threads/palloc.o -ggdb3 -O0 -march=i686 -fno-pic -fno-inline -fno-stack-protector -nostdinc -I../.. -I../../lib -I../../lib/kernel -Wall -W -Wstrict-prototypes -Wmissing-prototypes -Wsystem-headers -DUSERPROG -DFILESYS -MMD -MF threads/palloc.d
+gcc -m32 -c ../../threads/malloc.c -o threads/malloc.o -ggdb3 -O0 -march=i686 -fno-pic -fno-inline -fno-stack-protector -nostdinc -I../.. -I../../lib -I../../lib/kernel -Wall -W -Wstrict-prototypes -Wmissing-prototypes -Wsystem-headers -DUSERPROG -DFILESYS -MMD -MF threads/malloc.d
+gcc -m32 -c ../../devices/pit.c -o devices/pit.o -ggdb3 -O0 -march=i686 -fno-pic -fno-inline -fno-stack-protector -nostdinc -I../.. -I../../lib -I../../lib/kernel -Wall -W -Wstrict-prototypes -Wmissing-prototypes -Wsystem-headers -DUSERPROG -DFILESYS -MMD -MF devices/pit.d
+gcc -m32 -c ../../devices/timer.c -o devices/timer.o -ggdb3 -O0 -march=i686 -fno-pic -fno-inline -fno-stack-protector -nostdinc -I../.. -I../../lib -I../../lib/kernel -Wall -W -Wstrict-prototypes -Wmissing-prototypes -Wsystem-headers -DUSERPROG -DFILESYS -MMD -MF devices/timer.d
+gcc -m32 -c ../../devices/kbd.c -o devices/kbd.o -ggdb3 -O0 -march=i686 -fno-pic -fno-inline -fno-stack-protector -nostdinc -I../.. -I../../lib -I../../lib/kernel -Wall -W -Wstrict-prototypes -Wmissing-prototypes -Wsystem-headers -DUSERPROG -DFILESYS -MMD -MF devices/kbd.d
+gcc -m32 -c ../../devices/vga.c -o devices/vga.o -ggdb3 -O0 -march=i686 -fno-pic -fno-inline -fno-stack-protector -nostdinc -I../.. -I../../lib -I../../lib/kernel -Wall -W -Wstrict-prototypes -Wmissing-prototypes -Wsystem-headers -DUSERPROG -DFILESYS -MMD -MF devices/vga.d
+gcc -m32 -c ../../devices/serial.c -o devices/serial.o -ggdb3 -O0 -march=i686 -fno-pic -fno-inline -fno-stack-protector -nostdinc -I../.. -I../../lib -I../../lib/kernel -Wall -W -Wstrict-prototypes -Wmissing-prototypes -Wsystem-headers -DUSERPROG -DFILESYS -MMD -MF devices/serial.d
+gcc -m32 -c ../../devices/block.c -o devices/block.o -ggdb3 -O0 -march=i686 -fno-pic -fno-inline -fno-stack-protector -nostdinc -I../.. -I../../lib -I../../lib/kernel -Wall -W -Wstrict-prototypes -Wmissing-prototypes -Wsystem-headers -DUSERPROG -DFILESYS -MMD -MF devices/block.d
+gcc -m32 -c ../../devices/partition.c -o devices/partition.o -ggdb3 -O0 -march=i686 -fno-pic -fno-inline -fno-stack-protector -nostdinc -I../.. -I../../lib -I../../lib/kernel -Wall -W -Wstrict-prototypes -Wmissing-prototypes -Wsystem-headers -DUSERPROG -DFILESYS -MMD -MF devices/partition.d
+gcc -m32 -c ../../devices/ide.c -o devices/ide.o -ggdb3 -O0 -march=i686 -fno-pic -fno-inline -fno-stack-protector -nostdinc -I../.. -I../../lib -I../../lib/kernel -Wall -W -Wstrict-prototypes -Wmissing-prototypes -Wsystem-headers -DUSERPROG -DFILESYS -MMD -MF devices/ide.d
+gcc -m32 -c ../../devices/input.c -o devices/input.o -ggdb3 -O0 -march=i686 -fno-pic -fno-inline -fno-stack-protector -nostdinc -I../.. -I../../lib -I../../lib/kernel -Wall -W -Wstrict-prototypes -Wmissing-prototypes -Wsystem-headers -DUSERPROG -DFILESYS -MMD -MF devices/input.d
+gcc -m32 -c ../../devices/intq.c -o devices/intq.o -ggdb3 -O0 -march=i686 -fno-pic -fno-inline -fno-stack-protector -nostdinc -I../.. -I../../lib -I../../lib/kernel -Wall -W -Wstrict-prototypes -Wmissing-prototypes -Wsystem-headers -DUSERPROG -DFILESYS -MMD -MF devices/intq.d
+gcc -m32 -c ../../devices/rtc.c -o devices/rtc.o -ggdb3 -O0 -march=i686 -fno-pic -fno-inline -fno-stack-protector -nostdinc -I../.. -I../../lib -I../../lib/kernel -Wall -W -Wstrict-prototypes -Wmissing-prototypes -Wsystem-headers -DUSERPROG -DFILESYS -MMD -MF devices/rtc.d
+gcc -m32 -c ../../devices/shutdown.c -o devices/shutdown.o -ggdb3 -O0 -march=i686 -fno-pic -fno-inline -fno-stack-protector -nostdinc -I../.. -I../../lib -I../../lib/kernel -Wall -W -Wstrict-prototypes -Wmissing-prototypes -Wsystem-headers -DUSERPROG -DFILESYS -MMD -MF devices/shutdown.d
+gcc -m32 -c ../../devices/speaker.c -o devices/speaker.o -ggdb3 -O0 -march=i686 -fno-pic -fno-inline -fno-stack-protector -nostdinc -I../.. -I../../lib -I../../lib/kernel -Wall -W -Wstrict-prototypes -Wmissing-prototypes -Wsystem-headers -DUSERPROG -DFILESYS -MMD -MF devices/speaker.d
+gcc -m32 -c ../../lib/debug.c -o lib/debug.o -ggdb3 -O0 -march=i686 -fno-pic -fno-inline -fno-stack-protector -nostdinc -I../.. -I../../lib -I../../lib/kernel -Wall -W -Wstrict-prototypes -Wmissing-prototypes -Wsystem-headers -DUSERPROG -DFILESYS -MMD -MF lib/debug.d
+gcc -m32 -c ../../lib/random.c -o lib/random.o -ggdb3 -O0 -march=i686 -fno-pic -fno-inline -fno-stack-protector -nostdinc -I../.. -I../../lib -I../../lib/kernel -Wall -W -Wstrict-prototypes -Wmissing-prototypes -Wsystem-headers -DUSERPROG -DFILESYS -MMD -MF lib/random.d
+gcc -m32 -c ../../lib/stdio.c -o lib/stdio.o -ggdb3 -O0 -march=i686 -fno-pic -fno-inline -fno-stack-protector -nostdinc -I../.. -I../../lib -I../../lib/kernel -Wall -W -Wstrict-prototypes -Wmissing-prototypes -Wsystem-headers -DUSERPROG -DFILESYS -MMD -MF lib/stdio.d
+gcc -m32 -c ../../lib/stdlib.c -o lib/stdlib.o -ggdb3 -O0 -march=i686 -fno-pic -fno-inline -fno-stack-protector -nostdinc -I../.. -I../../lib -I../../lib/kernel -Wall -W -Wstrict-prototypes -Wmissing-prototypes -Wsystem-headers -DUSERPROG -DFILESYS -MMD -MF lib/stdlib.d
+gcc -m32 -c ../../lib/string.c -o lib/string.o -ggdb3 -O0 -march=i686 -fno-pic -fno-inline -fno-stack-protector -nostdinc -I../.. -I../../lib -I../../lib/kernel -Wall -W -Wstrict-prototypes -Wmissing-prototypes -Wsystem-headers -DUSERPROG -DFILESYS -MMD -MF lib/string.d
+gcc -m32 -c ../../lib/arithmetic.c -o lib/arithmetic.o -ggdb3 -O0 -march=i686 -fno-pic -fno-inline -fno-stack-protector -nostdinc -I../.. -I../../lib -I../../lib/kernel -Wall -W -Wstrict-prototypes -Wmissing-prototypes -Wsystem-headers -DUSERPROG -DFILESYS -MMD -MF lib/arithmetic.d
+gcc -m32 -c ../../lib/float.c -o lib/float.o -ggdb3 -O0 -march=i686 -fno-pic -fno-inline -fno-stack-protector -nostdinc -I../.. -I../../lib -I../../lib/kernel -Wall -W -Wstrict-prototypes -Wmissing-prototypes -Wsystem-headers -DUSERPROG -DFILESYS -MMD -MF lib/float.d
+gcc -m32 -c ../../lib/ustar.c -o lib/ustar.o -ggdb3 -O0 -march=i686 -fno-pic -fno-inline -fno-stack-protector -nostdinc -I../.. -I../../lib -I../../lib/kernel -Wall -W -Wstrict-prototypes -Wmissing-prototypes -Wsystem-headers -DUSERPROG -DFILESYS -MMD -MF lib/ustar.d
+gcc -m32 -c ../../lib/kernel/debug.c -o lib/kernel/debug.o -ggdb3 -O0 -march=i686 -fno-pic -fno-inline -fno-stack-protector -nostdinc -I../.. -I../../lib -I../../lib/kernel -Wall -W -Wstrict-prototypes -Wmissing-prototypes -Wsystem-headers -DUSERPROG -DFILESYS -MMD -MF lib/kernel/debug.d
+gcc -m32 -c ../../lib/kernel/list.c -o lib/kernel/list.o -ggdb3 -O0 -march=i686 -fno-pic -fno-inline -fno-stack-protector -nostdinc -I../.. -I../../lib -I../../lib/kernel -Wall -W -Wstrict-prototypes -Wmissing-prototypes -Wsystem-headers -DUSERPROG -DFILESYS -MMD -MF lib/kernel/list.d
+gcc -m32 -c ../../lib/kernel/bitmap.c -o lib/kernel/bitmap.o -ggdb3 -O0 -march=i686 -fno-pic -fno-inline -fno-stack-protector -nostdinc -I../.. -I../../lib -I../../lib/kernel -Wall -W -Wstrict-prototypes -Wmissing-prototypes -Wsystem-headers -DUSERPROG -DFILESYS -MMD -MF lib/kernel/bitmap.d
+gcc -m32 -c ../../lib/kernel/hash.c -o lib/kernel/hash.o -ggdb3 -O0 -march=i686 -fno-pic -fno-inline -fno-stack-protector -nostdinc -I../.. -I../../lib -I../../lib/kernel -Wall -W -Wstrict-prototypes -Wmissing-prototypes -Wsystem-headers -DUSERPROG -DFILESYS -MMD -MF lib/kernel/hash.d
+gcc -m32 -c ../../lib/kernel/console.c -o lib/kernel/console.o -ggdb3 -O0 -march=i686 -fno-pic -fno-inline -fno-stack-protector -nostdinc -I../.. -I../../lib -I../../lib/kernel -Wall -W -Wstrict-prototypes -Wmissing-prototypes -Wsystem-headers -DUSERPROG -DFILESYS -MMD -MF lib/kernel/console.d
+gcc -m32 -c ../../lib/kernel/test-lib.c -o lib/kernel/test-lib.o -ggdb3 -O0 -march=i686 -fno-pic -fno-inline -fno-stack-protector -nostdinc -I../.. -I../../lib -I../../lib/kernel -Wall -W -Wstrict-prototypes -Wmissing-prototypes -Wsystem-headers -DUSERPROG -DFILESYS -MMD -MF lib/kernel/test-lib.d
+gcc -m32 -c ../../userprog/process.c -o userprog/process.o -ggdb3 -O0 -march=i686 -fno-pic -fno-inline -fno-stack-protector -nostdinc -I../.. -I../../lib -I../../lib/kernel -Wall -W -Wstrict-prototypes -Wmissing-prototypes -Wsystem-headers -DUSERPROG -DFILESYS -MMD -MF userprog/process.d
+../../userprog/process.c: In function ‘start_pthread’:
+../../userprog/process.c:760:48: warning: ‘noreturn’ function does return
+  760 | static void start_pthread(void* exec_ UNUSED) {}
+      |                                                ^
+../../userprog/process.c: At top level:
+../../userprog/process.c:760:13: warning: ‘start_pthread’ defined but not used [-Wunused-function]
+  760 | static void start_pthread(void* exec_ UNUSED) {}
+      |             ^~~~~~~~~~~~~
+gcc -m32 -c ../../userprog/pagedir.c -o userprog/pagedir.o -ggdb3 -O0 -march=i686 -fno-pic -fno-inline -fno-stack-protector -nostdinc -I../.. -I../../lib -I../../lib/kernel -Wall -W -Wstrict-prototypes -Wmissing-prototypes -Wsystem-headers -DUSERPROG -DFILESYS -MMD -MF userprog/pagedir.d
+gcc -m32 -c ../../userprog/exception.c -o userprog/exception.o -ggdb3 -O0 -march=i686 -fno-pic -fno-inline -fno-stack-protector -nostdinc -I../.. -I../../lib -I../../lib/kernel -Wall -W -Wstrict-prototypes -Wmissing-prototypes -Wsystem-headers -DUSERPROG -DFILESYS -MMD -MF userprog/exception.d
+gcc -m32 -c ../../userprog/syscall.c -o userprog/syscall.o -ggdb3 -O0 -march=i686 -fno-pic -fno-inline -fno-stack-protector -nostdinc -I../.. -I../../lib -I../../lib/kernel -Wall -W -Wstrict-prototypes -Wmissing-prototypes -Wsystem-headers -DUSERPROG -DFILESYS -MMD -MF userprog/syscall.d
+../../userprog/syscall.c: In function ‘syscall_handler’:
+../../userprog/syscall.c:105:65: warning: operand of ‘?:’ changes signedness from ‘int’ to ‘block_sector_t’ {aka ‘unsigned int’} due to unsignedness of other operand [-Wsign-compare]
+  105 |       f->eax = d ? inode_get_inumber(file_get_inode(d->file)) : -1;
+      |                                                                 ^~
+gcc -m32 -c ../../userprog/gdt.c -o userprog/gdt.o -ggdb3 -O0 -march=i686 -fno-pic -fno-inline -fno-stack-protector -nostdinc -I../.. -I../../lib -I../../lib/kernel -Wall -W -Wstrict-prototypes -Wmissing-prototypes -Wsystem-headers -DUSERPROG -DFILESYS -MMD -MF userprog/gdt.d
+gcc -m32 -c ../../userprog/tss.c -o userprog/tss.o -ggdb3 -O0 -march=i686 -fno-pic -fno-inline -fno-stack-protector -nostdinc -I../.. -I../../lib -I../../lib/kernel -Wall -W -Wstrict-prototypes -Wmissing-prototypes -Wsystem-headers -DUSERPROG -DFILESYS -MMD -MF userprog/tss.d
+gcc -m32 -c ../../filesys/filesys.c -o filesys/filesys.o -ggdb3 -O0 -march=i686 -fno-pic -fno-inline -fno-stack-protector -nostdinc -I../.. -I../../lib -I../../lib/kernel -Wall -W -Wstrict-prototypes -Wmissing-prototypes -Wsystem-headers -DUSERPROG -DFILESYS -MMD -MF filesys/filesys.d
+gcc -m32 -c ../../filesys/cache.c -o filesys/cache.o -ggdb3 -O0 -march=i686 -fno-pic -fno-inline -fno-stack-protector -nostdinc -I../.. -I../../lib -I../../lib/kernel -Wall -W -Wstrict-prototypes -Wmissing-prototypes -Wsystem-headers -DUSERPROG -DFILESYS -MMD -MF filesys/cache.d
+gcc -m32 -c ../../filesys/free-map.c -o filesys/free-map.o -ggdb3 -O0 -march=i686 -fno-pic -fno-inline -fno-stack-protector -nostdinc -I../.. -I../../lib -I../../lib/kernel -Wall -W -Wstrict-prototypes -Wmissing-prototypes -Wsystem-headers -DUSERPROG -DFILESYS -MMD -MF filesys/free-map.d
+gcc -m32 -c ../../filesys/file.c -o filesys/file.o -ggdb3 -O0 -march=i686 -fno-pic -fno-inline -fno-stack-protector -nostdinc -I../.. -I../../lib -I../../lib/kernel -Wall -W -Wstrict-prototypes -Wmissing-prototypes -Wsystem-headers -DUSERPROG -DFILESYS -MMD -MF filesys/file.d
+../../filesys/file.c:142:43: warning: argument 2 of type ‘char[15]’ with mismatched bound [-Warray-parameter=]
+  142 | bool file_readdir(struct file* file, char name[NAME_MAX + 1]) {
+      |                                      ~~~~~^~~~~~~~~~~~~~~~~~
+In file included from ../../filesys/file.c:1:
+../../filesys/file.h:9:33: note: previously declared as ‘char *’
+    9 | bool file_readdir(struct file*, char*);
+      |                                 ^~~~~
+gcc -m32 -c ../../filesys/directory.c -o filesys/directory.o -ggdb3 -O0 -march=i686 -fno-pic -fno-inline -fno-stack-protector -nostdinc -I../.. -I../../lib -I../../lib/kernel -Wall -W -Wstrict-prototypes -Wmissing-prototypes -Wsystem-headers -DUSERPROG -DFILESYS -MMD -MF filesys/directory.d
+gcc -m32 -c ../../filesys/inode.c -o filesys/inode.o -ggdb3 -O0 -march=i686 -fno-pic -fno-inline -fno-stack-protector -nostdinc -I../.. -I../../lib -I../../lib/kernel -Wall -W -Wstrict-prototypes -Wmissing-prototypes -Wsystem-headers -DUSERPROG -DFILESYS -MMD -MF filesys/inode.d
+In file included from ../../filesys/inode.c:1:
+../../filesys/inode.h:15:32: warning: ‘struct inode’ declared inside parameter list will not be visible outside of this definition or declaration
+   15 | bool inode_is_dir(const struct inode*);
+      |                                ^~~~~
+../../filesys/inode.h:16:36: warning: ‘struct inode’ declared inside parameter list will not be visible outside of this definition or declaration
+   16 | bool inode_is_removed(const struct inode*);
+      |                                    ^~~~~
+../../filesys/inode.h:17:35: warning: ‘struct inode’ declared inside parameter list will not be visible outside of this definition or declaration
+   17 | int inode_open_count(const struct inode*);
+      |                                   ^~~~~
+../../filesys/inode.c:170:6: error: conflicting types for ‘inode_is_dir’; have ‘_Bool(const struct inode *)’
+  170 | bool inode_is_dir(const struct inode* inode) { return inode->directory; }
+      |      ^~~~~~~~~~~~
+../../filesys/inode.h:15:6: note: previous declaration of ‘inode_is_dir’ with type ‘_Bool(const struct inode *)’
+   15 | bool inode_is_dir(const struct inode*);
+      |      ^~~~~~~~~~~~
+../../filesys/inode.c:171:6: error: conflicting types for ‘inode_is_removed’; have ‘_Bool(const struct inode *)’
+  171 | bool inode_is_removed(const struct inode* inode) {
+      |      ^~~~~~~~~~~~~~~~
+../../filesys/inode.h:16:6: note: previous declaration of ‘inode_is_removed’ with type ‘_Bool(const struct inode *)’
+   16 | bool inode_is_removed(const struct inode*);
+      |      ^~~~~~~~~~~~~~~~
+../../filesys/inode.c:177:5: error: conflicting types for ‘inode_open_count’; have ‘int(const struct inode *)’
+  177 | int inode_open_count(const struct inode* inode) {
+      |     ^~~~~~~~~~~~~~~~
+../../filesys/inode.h:17:5: note: previous declaration of ‘inode_open_count’ with type ‘int(const struct inode *)’
+   17 | int inode_open_count(const struct inode*);
+      |     ^~~~~~~~~~~~~~~~
+make[1]: *** [../../Make.config:53: filesys/inode.o] Error 1
+make[1]: Leaving directory '/home/runner/work/cs162-pintos/cs162-pintos/src/filesys/build'
+make: *** [../Makefile.kernel:10: all] Error 2
+make: Leaving directory '/home/runner/work/cs162-pintos/cs162-pintos/src/filesys'

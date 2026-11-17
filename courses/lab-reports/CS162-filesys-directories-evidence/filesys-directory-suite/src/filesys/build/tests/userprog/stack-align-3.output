@@ -1,0 +1,39 @@
+Copying tests/userprog/stack-align-3 to scratch partition...
+qemu-system-i386 -device isa-debug-exit -hda /tmp/mHOaqslGzz.dsk -m 4 -net none -nographic -monitor null
+c[?7l[2J[0mSeaBIOS (version 1.16.3-debian-1.16.3-2)
+Booting from Hard Disk...
+PPiiLLoo  hhddaa1
+1
+LLooaaddiinngg.............................
+Kernel command line: -q -f extract run 'stack-align-3 ab'
+Pintos booting with 3,968 kB RAM...
+367 pages available in kernel pool.
+367 pages available in user pool.
+Calibrating timer...  97,280,000 loops/s.
+ide0: unexpected interrupt
+hda: 5,040 sectors (2 MB), model "QM00001", serial "QEMU HARDDISK"
+hda1: 244 sectors (122 kB), Pintos OS kernel (20)
+hda2: 4,096 sectors (2 MB), Pintos file system (21)
+hda3: 140 sectors (70 kB), Pintos scratch (22)
+ide1: unexpected interrupt
+filesys: using hda2
+scratch: using hda3
+Formatting file system...done.
+Boot complete.
+Extracting ustar archive from scratch device into file system...
+Putting 'stack-align-3' into the file system...
+Erasing ustar archive...
+Executing 'stack-align-3 ab':
+(stack-align) begin
+(stack-align) last nybble of candidate is 0x0
+(stack-align) end
+stack-align-3: exit(0)
+Execution of 'stack-align-3 ab' complete.
+Timer: 60 ticks
+Thread: 3 idle ticks, 23 kernel ticks, 34 user ticks
+hda2 (filesys): 38 reads, 282 writes
+hda3 (scratch): 139 reads, 2 writes
+Console: 1021 characters output
+Keyboard: 0 keys pressed
+Exception: 0 page faults
+Powering off...
