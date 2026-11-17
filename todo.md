@@ -1,3 +1,8 @@
+## 2026-11-17 NJUOS M5 正确性阶段
+
+- edidada/M5最终c75b7c9caea04bd0f51782b16f04d48842cd0695，run44101604349 completed/success。32分片/9类页内链表、大对象映射、跨线程回收及空页归还；原3/3、双构建8193大小/1万小对象/81920跨线程分配释放和4096活动区间不重叠通过，结束映射0。freestanding静态538193B，未定义符号仅vmalloc/vmfree；证据NJUOS-M5-correctness-*。
+- M5尚未完整验收：下一步测量空页立即归还的映射开销、并发性能与碎片，再决定缓存/回收策略；官方hard tests未运行。不把正确性阶段替代完整M5。M6-M9未做，全课程目标继续，Ruby/Java跳过，本地未编译运行。
+
 ## 2026-11-17 NJUOS M4 编译式REPL
 
 - edidada/M4最终9c59349fecfa81ee046bb4c6473ebb947e267863，run44100846164 completed/success。/tmp私有编译目录、fork/exec gcc共享库、RTLD_GLOBAL旧函数、表达式主进程dlsym调用、失败恢复/flush；无system/popen。原9/9、普通及ASan/UBSan共24输入、4交互刷新恢复、100函数定义及汇总通过；/proc不可写工作目录验证通过，原始证据/哈希NJUOS-M4-*。
