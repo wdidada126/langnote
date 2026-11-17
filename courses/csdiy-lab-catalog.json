@@ -6254,12 +6254,12 @@
           "local_commit": "9d8f389aaab7217ac7cc78aec3409576b984f279",
           "verified_at": "2026-11-02",
           "checkout_status": "已导入官方发行包并建立实验分支",
-          "labs_status": "HW0/HW1公开范围通过；HW2填充/Z-buffer/2x2独立样本深度、48场景/四官方图逐像素及源码包独立构建通过；HW4/5/6/7/8仅导入；HW3更正版清华403/SmartChair500未导入，未取得课程评分",
+          "labs_status": "HW0/HW1公开范围通过；HW2填充/Z-buffer/2x2独立样本深度、48场景/四官方图逐像素及源码包独立构建通过；HW5主光线/三角求交、双构建1000求交/81光线、完整场景及独立源码包通过；HW4最终CI待，HW6/7/8仅导入；HW3更正版清华403/SmartChair500未导入，未取得课程评分",
           "source_kind": "official-archive-starters-partial"
         }
       ],
       "status": "官方历史starter已取得；未确证更近期次",
-      "labs_status": "HW0/HW1公开范围通过；HW2填充/Z-buffer/2x2独立样本深度、48场景/四官方图逐像素及源码包独立构建通过；HW4/5/6/7/8仅导入；HW3更正版清华403/SmartChair500未导入，未取得课程评分",
+      "labs_status": "HW0/HW1公开范围通过；HW2填充/Z-buffer/2x2独立样本深度、48场景/四官方图逐像素及源码包独立构建通过；HW5主光线/三角求交、双构建1000求交/81光线、完整场景及独立源码包通过；HW4最终CI待，HW6/7/8仅导入；HW3更正版清华403/SmartChair500未导入，未取得课程评分",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/计算机图形学/GAMES101.md",
       "csdiy_source_blob": "105424b273443e95443e02c04e5c11a1c3c07afd",
@@ -6331,6 +6331,16 @@
           "status": "普通/ASan/UBSan×单/四采样48场景；四700x700官方图解析对照误差0，共享边无缝/遮挡逆序及独立ZIP构建通过；提高题完成，未提交评分",
           "report": "courses/lab-reports/GAMES101-HW2-analysis.md",
           "evidence": "courses/lab-reports/GAMES101-HW2-results.json"
+        },
+        {
+          "lab": "HW5",
+          "repository": "edidada/games101-official-starters",
+          "branch": "edidada/hw5",
+          "commit": "44e9b785fe113c327d846a26ef59546140bf7231",
+          "run_url": "https://github.com/edidada/games101-official-starters/actions/runs/44202497356",
+          "status": "双构建各1000构造求交/81相机光线、完整1280x960场景字节一致；源码包独立构建复现，未提交平台",
+          "report": "courses/lab-reports/GAMES101-HW5-analysis.md",
+          "evidence": "courses/lab-reports/GAMES101-HW5-results.json"
         }
       ],
       "hw3_source_audit": {

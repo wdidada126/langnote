@@ -1,0 +1,140 @@
+{
+  "course": "GAMES101",
+  "lab": "HW5",
+  "repository": "edidada/games101-official-starters",
+  "branch": "edidada/hw5",
+  "commit": "44e9b785fe113c327d846a26ef59546140bf7231",
+  "starter_commit": "9d8f389aaab7217ac7cc78aec3409576b984f279",
+  "run_url": "https://github.com/edidada/games101-official-starters/actions/runs/44202497356",
+  "conclusion": "success",
+  "checks_per_build": {
+    "constructed_triangles": 1000,
+    "camera_rays": 81,
+    "winding_both_sides_miss_parallel_degenerate_vertex": true,
+    "failed_call_preserves_outputs": true
+  },
+  "builds": [
+    "normal (starter renderer UBSan)",
+    "ASan/UBSan"
+  ],
+  "render": [
+    {
+      "build": "normal",
+      "width": 1280,
+      "height": 960,
+      "foreground_pixels": 116142,
+      "probes": {
+        "left_sphere": [
+          32,
+          38,
+          43
+        ],
+        "right_sphere": [
+          12,
+          21,
+          26
+        ],
+        "floor": [
+          75,
+          21,
+          2
+        ]
+      }
+    },
+    {
+      "build": "sanitized",
+      "width": 1280,
+      "height": 960,
+      "foreground_pixels": 116142,
+      "probes": {
+        "left_sphere": [
+          32,
+          38,
+          43
+        ],
+        "right_sphere": [
+          12,
+          21,
+          26
+        ],
+        "floor": [
+          75,
+          21,
+          2
+        ]
+      }
+    }
+  ],
+  "full_ppm_identical_between_builds": true,
+  "package_clean_build_reproduces_complete_ppm": true,
+  "limitations": [
+    "No SmartChair submission or course grade",
+    "Official shading/refraction/shadow code retained; no acceleration structure or general production renderer claim"
+  ],
+  "failure_history": [
+    {
+      "commit": "968d1d0",
+      "run": 44202213846,
+      "reason": "Triangle header missing direct memory include exposed by independent test translation unit"
+    },
+    {
+      "commit": "1d683f3",
+      "run": 44202390790,
+      "reason": "Added miss regression used loop-local uu/vv outside scope; corrected in 44e9b78"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "courses/lab-reports/GAMES101-HW5-evidence/.gitattributes",
+      "sha256": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW5-evidence/checks-normal.txt",
+      "sha256": "7360a4493315a26e2cef803b99b7fab79736370493363482b7c45b50bca699e2"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW5-evidence/checks-sanitized.txt",
+      "sha256": "7360a4493315a26e2cef803b99b7fab79736370493363482b7c45b50bca699e2"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW5-evidence/commit.txt",
+      "sha256": "da8af0633b94f313665424d5848d5ec09a7c7bb940999af19c5fbdfc63fddcbf"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW5-evidence/edidada_Homework5.zip",
+      "sha256": "8edc8fe558ab7a5602057d7dbb3b4d47c498d7bd5970594fcf9e525b8725d89a"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW5-evidence/normal.png",
+      "sha256": "2fc8cd8de2221f5c67520ca674d826aa7382865b914a318dcb14358c0e2d8522"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW5-evidence/normal.ppm",
+      "sha256": "4442d95f4172ec868b3aae226fc9907bb3e991f93a117d669b108dff81e3b11a"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW5-evidence/package.result",
+      "sha256": "d21c3f6118d093ae6ecc36ba5916dfc248d18f76770ad089fa796366a2c22b79"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW5-evidence/render-normal.log",
+      "sha256": "02f8db1f43b2a398be0507db4f7dffc4013e8d0da26352570be295fba64c1231"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW5-evidence/render-results.json",
+      "sha256": "4e890ee85f13cb18ddf19fbd32ed0dcbca4b43b286d7a395ad04c05ebf060e1e"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW5-evidence/render-sanitized.log",
+      "sha256": "02f8db1f43b2a398be0507db4f7dffc4013e8d0da26352570be295fba64c1231"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW5-evidence/sanitized.png",
+      "sha256": "2fc8cd8de2221f5c67520ca674d826aa7382865b914a318dcb14358c0e2d8522"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW5-evidence/sanitized.ppm",
+      "sha256": "4442d95f4172ec868b3aae226fc9907bb3e991f93a117d669b108dff81e3b11a"
+    }
+  ]
+}
