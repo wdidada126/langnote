@@ -1,3 +1,8 @@
+## 2026-11-17 NJUOS M3 系统调用Profiler
+
+- edidada/M3最终9ba7792beec646ade7f0ce4c9c27f24e6c7dce1f，run44100280864 completed/success。execve手工PATH/独立trace管道/每100ms top5占比/80NUL帧，单进程目标；解析与累计ASan/UBSan、5真实strace运行、3退出状态和周期帧/恶意输出隔离通过。原tests.c为空，不虚构官方测试；原始工件/哈希NJUOS-M3-*归档。
+- 同一AI约束按用户明确覆盖继续；本地不编译运行，无新增Python源文件。下一步M4范围与独立实现，M4-M9未完成，全课程目标保持，Ruby/Java跳过。
+
 ## 2026-11-17 NJUOS M2 完整实现与公开验收
 
 - 用户明确覆盖AI限制后完成M2，独立edidada/M2最终bb7f67b4b2d99bac32e9dc4dd6e31f0009509c17，run44099733700 completed/success。完整/proc森林、父子关系、名称/数值排序及版本/参数处理；原10/10、双构建8树快照与10选项检查通过，含空格/括号名称、三组子孙进程和ASan/UBSan。原始证据与哈希NJUOS-M2-*归档；首轮仅TestKit自身警告导致编译中止，任务源码严格警告保持。
