@@ -1,0 +1,811 @@
+{
+  "course": "GAMES101",
+  "lab": "HW2",
+  "repository": "edidada/games101-official-starters",
+  "branch": "edidada/hw2",
+  "commit": "7e23ab285c7cfbd9093567a3feb6638059300167",
+  "starter_commit": "9d8f389aaab7217ac7cc78aec3409576b984f279",
+  "run_url": "https://github.com/edidada/games101-official-starters/actions/runs/44200180972",
+  "conclusion": "success",
+  "checks": {
+    "official": [
+      {
+        "build": "normal",
+        "samples": 1,
+        "oracle_pixels": 490000,
+        "max_channel_error": 0.0
+      },
+      {
+        "build": "sanitized",
+        "samples": 1,
+        "oracle_pixels": 490000,
+        "max_channel_error": 0.0
+      },
+      {
+        "build": "normal",
+        "samples": 4,
+        "oracle_pixels": 490000,
+        "max_channel_error": 0.0
+      },
+      {
+        "build": "sanitized",
+        "samples": 4,
+        "oracle_pixels": 490000,
+        "max_channel_error": 0.0
+      }
+    ],
+    "scene_checks": [
+      {
+        "build": "normal",
+        "samples": 1,
+        "scene": "single",
+        "oracle_pixels": 4095
+      },
+      {
+        "build": "normal",
+        "samples": 1,
+        "scene": "reverse-winding",
+        "oracle_pixels": 4095
+      },
+      {
+        "build": "normal",
+        "samples": 1,
+        "scene": "overlap",
+        "oracle_pixels": 4093
+      },
+      {
+        "build": "normal",
+        "samples": 1,
+        "scene": "overlap-reverse",
+        "oracle_pixels": 4093
+      },
+      {
+        "build": "normal",
+        "samples": 1,
+        "scene": "slope",
+        "oracle_pixels": 4093
+      },
+      {
+        "build": "normal",
+        "samples": 1,
+        "scene": "square",
+        "oracle_pixels": 4064
+      },
+      {
+        "build": "normal",
+        "samples": 1,
+        "scene": "offscreen",
+        "oracle_pixels": 4076
+      },
+      {
+        "build": "normal",
+        "samples": 1,
+        "scene": "degenerate",
+        "oracle_pixels": 4096
+      },
+      {
+        "build": "normal",
+        "samples": 1,
+        "scene": "outside",
+        "oracle_pixels": 4096
+      },
+      {
+        "build": "normal",
+        "samples": 1,
+        "scene": "thin",
+        "oracle_pixels": 4096
+      },
+      {
+        "build": "normal",
+        "samples": 1,
+        "scene": "slope-reverse",
+        "oracle_pixels": 4093
+      },
+      {
+        "build": "normal",
+        "samples": 1,
+        "scene": "square-reverse",
+        "oracle_pixels": 4064
+      },
+      {
+        "build": "normal",
+        "samples": 4,
+        "scene": "single",
+        "oracle_pixels": 4094
+      },
+      {
+        "build": "normal",
+        "samples": 4,
+        "scene": "reverse-winding",
+        "oracle_pixels": 4094
+      },
+      {
+        "build": "normal",
+        "samples": 4,
+        "scene": "overlap",
+        "oracle_pixels": 4090
+      },
+      {
+        "build": "normal",
+        "samples": 4,
+        "scene": "overlap-reverse",
+        "oracle_pixels": 4090
+      },
+      {
+        "build": "normal",
+        "samples": 4,
+        "scene": "slope",
+        "oracle_pixels": 4090
+      },
+      {
+        "build": "normal",
+        "samples": 4,
+        "scene": "square",
+        "oracle_pixels": 4064
+      },
+      {
+        "build": "normal",
+        "samples": 4,
+        "scene": "offscreen",
+        "oracle_pixels": 4053
+      },
+      {
+        "build": "normal",
+        "samples": 4,
+        "scene": "degenerate",
+        "oracle_pixels": 4096
+      },
+      {
+        "build": "normal",
+        "samples": 4,
+        "scene": "outside",
+        "oracle_pixels": 4096
+      },
+      {
+        "build": "normal",
+        "samples": 4,
+        "scene": "thin",
+        "oracle_pixels": 4096
+      },
+      {
+        "build": "normal",
+        "samples": 4,
+        "scene": "slope-reverse",
+        "oracle_pixels": 4090
+      },
+      {
+        "build": "normal",
+        "samples": 4,
+        "scene": "square-reverse",
+        "oracle_pixels": 4064
+      },
+      {
+        "build": "sanitized",
+        "samples": 1,
+        "scene": "single",
+        "oracle_pixels": 4095
+      },
+      {
+        "build": "sanitized",
+        "samples": 1,
+        "scene": "reverse-winding",
+        "oracle_pixels": 4095
+      },
+      {
+        "build": "sanitized",
+        "samples": 1,
+        "scene": "overlap",
+        "oracle_pixels": 4093
+      },
+      {
+        "build": "sanitized",
+        "samples": 1,
+        "scene": "overlap-reverse",
+        "oracle_pixels": 4093
+      },
+      {
+        "build": "sanitized",
+        "samples": 1,
+        "scene": "slope",
+        "oracle_pixels": 4093
+      },
+      {
+        "build": "sanitized",
+        "samples": 1,
+        "scene": "square",
+        "oracle_pixels": 4064
+      },
+      {
+        "build": "sanitized",
+        "samples": 1,
+        "scene": "offscreen",
+        "oracle_pixels": 4076
+      },
+      {
+        "build": "sanitized",
+        "samples": 1,
+        "scene": "degenerate",
+        "oracle_pixels": 4096
+      },
+      {
+        "build": "sanitized",
+        "samples": 1,
+        "scene": "outside",
+        "oracle_pixels": 4096
+      },
+      {
+        "build": "sanitized",
+        "samples": 1,
+        "scene": "thin",
+        "oracle_pixels": 4096
+      },
+      {
+        "build": "sanitized",
+        "samples": 1,
+        "scene": "slope-reverse",
+        "oracle_pixels": 4093
+      },
+      {
+        "build": "sanitized",
+        "samples": 1,
+        "scene": "square-reverse",
+        "oracle_pixels": 4064
+      },
+      {
+        "build": "sanitized",
+        "samples": 4,
+        "scene": "single",
+        "oracle_pixels": 4094
+      },
+      {
+        "build": "sanitized",
+        "samples": 4,
+        "scene": "reverse-winding",
+        "oracle_pixels": 4094
+      },
+      {
+        "build": "sanitized",
+        "samples": 4,
+        "scene": "overlap",
+        "oracle_pixels": 4090
+      },
+      {
+        "build": "sanitized",
+        "samples": 4,
+        "scene": "overlap-reverse",
+        "oracle_pixels": 4090
+      },
+      {
+        "build": "sanitized",
+        "samples": 4,
+        "scene": "slope",
+        "oracle_pixels": 4090
+      },
+      {
+        "build": "sanitized",
+        "samples": 4,
+        "scene": "square",
+        "oracle_pixels": 4064
+      },
+      {
+        "build": "sanitized",
+        "samples": 4,
+        "scene": "offscreen",
+        "oracle_pixels": 4053
+      },
+      {
+        "build": "sanitized",
+        "samples": 4,
+        "scene": "degenerate",
+        "oracle_pixels": 4096
+      },
+      {
+        "build": "sanitized",
+        "samples": 4,
+        "scene": "outside",
+        "oracle_pixels": 4096
+      },
+      {
+        "build": "sanitized",
+        "samples": 4,
+        "scene": "thin",
+        "oracle_pixels": 4096
+      },
+      {
+        "build": "sanitized",
+        "samples": 4,
+        "scene": "slope-reverse",
+        "oracle_pixels": 4090
+      },
+      {
+        "build": "sanitized",
+        "samples": 4,
+        "scene": "square-reverse",
+        "oracle_pixels": 4064
+      }
+    ],
+    "draw_order_winding_checks": true,
+    "per_sample_depth_and_resolve": true,
+    "official_images": 4,
+    "leak_detection": false
+  },
+  "official": [
+    {
+      "build": "normal",
+      "samples": 1,
+      "oracle_pixels": 490000,
+      "max_channel_error": 0.0
+    },
+    {
+      "build": "sanitized",
+      "samples": 1,
+      "oracle_pixels": 490000,
+      "max_channel_error": 0.0
+    },
+    {
+      "build": "normal",
+      "samples": 4,
+      "oracle_pixels": 490000,
+      "max_channel_error": 0.0
+    },
+    {
+      "build": "sanitized",
+      "samples": 4,
+      "oracle_pixels": 490000,
+      "max_channel_error": 0.0
+    }
+  ],
+  "package_clean_build_reproduces_both_modes": true,
+  "bonus_2x2_supersampling": true,
+  "limitations": [
+    "No SmartChair submission or course grade",
+    "No general homogeneous clipping across near plane; nonpositive clip w skipped",
+    "ASan/UBSan enabled; OpenCV-linked leak detection disabled"
+  ],
+  "artifacts": [
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/.gitattributes",
+      "sha256": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/commit.txt",
+      "sha256": "952a6d098984733f064057f2122004bcb83eaf2be4ba9bb152cf6e79eba48289"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/edidada_Homework2.zip",
+      "sha256": "b393366e12b4553dbcdeb28f668326a9b2aa89eca58626ac15dffbd9ca56e457"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-1-degenerate.bin",
+      "sha256": "2aae7dc846aaf25f1cadf55f1666862046c6db9d65d84bdc07fa039dac405606"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-1-degenerate.png",
+      "sha256": "d42b74f98e3517b563c158ac43d76b2f4994c08f961e5a10ae56dd1eacb5ae80"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-1-offscreen.bin",
+      "sha256": "83d787eda2638ce816bed65a6bd95518554f97ae86df9bc75fd7f11c6c3488ca"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-1-offscreen.png",
+      "sha256": "078e6310942291cb9efd4ed584efea0fa0416c4a479353d98e121ef91a785d1d"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-1-outside.bin",
+      "sha256": "2aae7dc846aaf25f1cadf55f1666862046c6db9d65d84bdc07fa039dac405606"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-1-outside.png",
+      "sha256": "d42b74f98e3517b563c158ac43d76b2f4994c08f961e5a10ae56dd1eacb5ae80"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-1-overlap-reverse.bin",
+      "sha256": "f0189b446e7fca7e9f9e25438085960ba23040843d1ab2ea2f962b00842f6776"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-1-overlap-reverse.png",
+      "sha256": "3a7ff68d0b9d379c6638cfd55dec5c9022dc8ff4fadaf39d86924ab35b9f30a5"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-1-overlap.bin",
+      "sha256": "f0189b446e7fca7e9f9e25438085960ba23040843d1ab2ea2f962b00842f6776"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-1-overlap.png",
+      "sha256": "3a7ff68d0b9d379c6638cfd55dec5c9022dc8ff4fadaf39d86924ab35b9f30a5"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-1-reverse-winding.bin",
+      "sha256": "4452d07867bbcb437dc7fa758788559a3234b7d41aefb36908b13dbc30ddac95"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-1-reverse-winding.png",
+      "sha256": "be17365ee4062363e91eaa0e20e2c1142df87bcd975d0176da0c6413783cadbc"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-1-single.bin",
+      "sha256": "4452d07867bbcb437dc7fa758788559a3234b7d41aefb36908b13dbc30ddac95"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-1-single.png",
+      "sha256": "be17365ee4062363e91eaa0e20e2c1142df87bcd975d0176da0c6413783cadbc"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-1-slope-reverse.bin",
+      "sha256": "2182e045b2d41a2268ce77cec27b5e189b9c64cc35917b9dc4390891234b8698"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-1-slope-reverse.png",
+      "sha256": "3691d5298c973a7544b1dd47ad31469debdfcec8492a997e2b31d411e0fea332"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-1-slope.bin",
+      "sha256": "2182e045b2d41a2268ce77cec27b5e189b9c64cc35917b9dc4390891234b8698"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-1-slope.png",
+      "sha256": "3691d5298c973a7544b1dd47ad31469debdfcec8492a997e2b31d411e0fea332"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-1-square-reverse.bin",
+      "sha256": "48c4690baace56fd30f50e4c6e8db2925d5d91cc18ace7f567cf1c73ce69e879"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-1-square-reverse.png",
+      "sha256": "25fb6f7eec634c094f43a0c0410dac9d9c4ebe1b3f31d565f24b6b2da78ba375"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-1-square.bin",
+      "sha256": "48c4690baace56fd30f50e4c6e8db2925d5d91cc18ace7f567cf1c73ce69e879"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-1-square.png",
+      "sha256": "25fb6f7eec634c094f43a0c0410dac9d9c4ebe1b3f31d565f24b6b2da78ba375"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-1-thin.bin",
+      "sha256": "88a49db3a149893781a16887c41e850a7f67d7d8006256064c8f59e2c028dd4e"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-1-thin.png",
+      "sha256": "9ec4758a818421028bf030fe4864c4a97eff684ac944bff9b378e8031f358cd2"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-4-degenerate.bin",
+      "sha256": "2aae7dc846aaf25f1cadf55f1666862046c6db9d65d84bdc07fa039dac405606"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-4-degenerate.png",
+      "sha256": "d42b74f98e3517b563c158ac43d76b2f4994c08f961e5a10ae56dd1eacb5ae80"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-4-offscreen.bin",
+      "sha256": "66e14b312f9ee6aaebd8addfdf8b00d86d395ff5006d7c888ab33fb283e7a8a5"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-4-offscreen.png",
+      "sha256": "66c17204103edfb9b8c113c480d428eab4ffafac774f98591946db8d4564bf95"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-4-outside.bin",
+      "sha256": "2aae7dc846aaf25f1cadf55f1666862046c6db9d65d84bdc07fa039dac405606"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-4-outside.png",
+      "sha256": "d42b74f98e3517b563c158ac43d76b2f4994c08f961e5a10ae56dd1eacb5ae80"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-4-overlap-reverse.bin",
+      "sha256": "4d003d3d289bd35289941b9b35f9aeb8adc03bf4d5cf5ed412d5066ba36a49eb"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-4-overlap-reverse.png",
+      "sha256": "abd1dc469d46890587e85339897d2510059d048ac1108bf567096b34481323db"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-4-overlap.bin",
+      "sha256": "4d003d3d289bd35289941b9b35f9aeb8adc03bf4d5cf5ed412d5066ba36a49eb"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-4-overlap.png",
+      "sha256": "abd1dc469d46890587e85339897d2510059d048ac1108bf567096b34481323db"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-4-reverse-winding.bin",
+      "sha256": "2b2eb4311fad886e6500771be9eef6f3532a61314ab7e255ae7802471df03efa"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-4-reverse-winding.png",
+      "sha256": "4a189bad6fd01bb574ea1eca00265599f47df7beddfcab298463e753bea7c078"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-4-single.bin",
+      "sha256": "2b2eb4311fad886e6500771be9eef6f3532a61314ab7e255ae7802471df03efa"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-4-single.png",
+      "sha256": "4a189bad6fd01bb574ea1eca00265599f47df7beddfcab298463e753bea7c078"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-4-slope-reverse.bin",
+      "sha256": "6e95bb5b414e3a8176d386336309fc94ec6b21854ff445da5e689424b5335d66"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-4-slope-reverse.png",
+      "sha256": "4736c91b09c6de543137cff537e65869900647160827678849e3717a7f9eb472"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-4-slope.bin",
+      "sha256": "6e95bb5b414e3a8176d386336309fc94ec6b21854ff445da5e689424b5335d66"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-4-slope.png",
+      "sha256": "4736c91b09c6de543137cff537e65869900647160827678849e3717a7f9eb472"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-4-square-reverse.bin",
+      "sha256": "48c4690baace56fd30f50e4c6e8db2925d5d91cc18ace7f567cf1c73ce69e879"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-4-square-reverse.png",
+      "sha256": "25fb6f7eec634c094f43a0c0410dac9d9c4ebe1b3f31d565f24b6b2da78ba375"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-4-square.bin",
+      "sha256": "48c4690baace56fd30f50e4c6e8db2925d5d91cc18ace7f567cf1c73ce69e879"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-4-square.png",
+      "sha256": "25fb6f7eec634c094f43a0c0410dac9d9c4ebe1b3f31d565f24b6b2da78ba375"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-4-thin.bin",
+      "sha256": "4c5fd8b0330ac25005eeb3fa393164b95ae80f5c2e20cd8d0814cd8b5120c2bd"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-4-thin.png",
+      "sha256": "ab0e30fb4c73bee0cf65254523434acf98a2c6f66dbb44a0c5ad2ff584d651e7"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-single-edge-crop.png",
+      "sha256": "a2dfd1ddb59afa5c5678259893217be5c5e6fd87842d6df232744ce83b0a4a4b"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-single.png",
+      "sha256": "576d73badc633dca589e97ff3847c7242707f8b98c9a68eb07a3b97a0e4b3906"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-ssaa-edge-crop.png",
+      "sha256": "7ce91b425920e9125fe91c2be297c16e20a06cc89289847525871e67dc90c4cc"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/normal-ssaa.png",
+      "sha256": "d7b6e63e3b99b3aa2a5f69f9972322be4e6d1359c01cfdbc27e05a0f158db42c"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/official-results.json",
+      "sha256": "7cbbad5b7469e837fd98c83962586dc419af436315c93a7b7519c6600949d3d7"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/package.result",
+      "sha256": "9c765349f6e1768ebcfa4f1e9b3d210563d35c1331fef4d08ee8c388c47574f3"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/results.json",
+      "sha256": "f8212622d97ae86cbf8f7a5dcb81ca7fec719d12d89600bb38c90d0fc91f69ec"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-1-degenerate.bin",
+      "sha256": "2aae7dc846aaf25f1cadf55f1666862046c6db9d65d84bdc07fa039dac405606"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-1-degenerate.png",
+      "sha256": "d42b74f98e3517b563c158ac43d76b2f4994c08f961e5a10ae56dd1eacb5ae80"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-1-offscreen.bin",
+      "sha256": "83d787eda2638ce816bed65a6bd95518554f97ae86df9bc75fd7f11c6c3488ca"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-1-offscreen.png",
+      "sha256": "078e6310942291cb9efd4ed584efea0fa0416c4a479353d98e121ef91a785d1d"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-1-outside.bin",
+      "sha256": "2aae7dc846aaf25f1cadf55f1666862046c6db9d65d84bdc07fa039dac405606"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-1-outside.png",
+      "sha256": "d42b74f98e3517b563c158ac43d76b2f4994c08f961e5a10ae56dd1eacb5ae80"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-1-overlap-reverse.bin",
+      "sha256": "f0189b446e7fca7e9f9e25438085960ba23040843d1ab2ea2f962b00842f6776"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-1-overlap-reverse.png",
+      "sha256": "3a7ff68d0b9d379c6638cfd55dec5c9022dc8ff4fadaf39d86924ab35b9f30a5"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-1-overlap.bin",
+      "sha256": "f0189b446e7fca7e9f9e25438085960ba23040843d1ab2ea2f962b00842f6776"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-1-overlap.png",
+      "sha256": "3a7ff68d0b9d379c6638cfd55dec5c9022dc8ff4fadaf39d86924ab35b9f30a5"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-1-reverse-winding.bin",
+      "sha256": "4452d07867bbcb437dc7fa758788559a3234b7d41aefb36908b13dbc30ddac95"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-1-reverse-winding.png",
+      "sha256": "be17365ee4062363e91eaa0e20e2c1142df87bcd975d0176da0c6413783cadbc"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-1-single.bin",
+      "sha256": "4452d07867bbcb437dc7fa758788559a3234b7d41aefb36908b13dbc30ddac95"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-1-single.png",
+      "sha256": "be17365ee4062363e91eaa0e20e2c1142df87bcd975d0176da0c6413783cadbc"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-1-slope-reverse.bin",
+      "sha256": "2182e045b2d41a2268ce77cec27b5e189b9c64cc35917b9dc4390891234b8698"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-1-slope-reverse.png",
+      "sha256": "3691d5298c973a7544b1dd47ad31469debdfcec8492a997e2b31d411e0fea332"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-1-slope.bin",
+      "sha256": "2182e045b2d41a2268ce77cec27b5e189b9c64cc35917b9dc4390891234b8698"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-1-slope.png",
+      "sha256": "3691d5298c973a7544b1dd47ad31469debdfcec8492a997e2b31d411e0fea332"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-1-square-reverse.bin",
+      "sha256": "48c4690baace56fd30f50e4c6e8db2925d5d91cc18ace7f567cf1c73ce69e879"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-1-square-reverse.png",
+      "sha256": "25fb6f7eec634c094f43a0c0410dac9d9c4ebe1b3f31d565f24b6b2da78ba375"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-1-square.bin",
+      "sha256": "48c4690baace56fd30f50e4c6e8db2925d5d91cc18ace7f567cf1c73ce69e879"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-1-square.png",
+      "sha256": "25fb6f7eec634c094f43a0c0410dac9d9c4ebe1b3f31d565f24b6b2da78ba375"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-1-thin.bin",
+      "sha256": "88a49db3a149893781a16887c41e850a7f67d7d8006256064c8f59e2c028dd4e"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-1-thin.png",
+      "sha256": "9ec4758a818421028bf030fe4864c4a97eff684ac944bff9b378e8031f358cd2"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-4-degenerate.bin",
+      "sha256": "2aae7dc846aaf25f1cadf55f1666862046c6db9d65d84bdc07fa039dac405606"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-4-degenerate.png",
+      "sha256": "d42b74f98e3517b563c158ac43d76b2f4994c08f961e5a10ae56dd1eacb5ae80"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-4-offscreen.bin",
+      "sha256": "66e14b312f9ee6aaebd8addfdf8b00d86d395ff5006d7c888ab33fb283e7a8a5"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-4-offscreen.png",
+      "sha256": "66c17204103edfb9b8c113c480d428eab4ffafac774f98591946db8d4564bf95"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-4-outside.bin",
+      "sha256": "2aae7dc846aaf25f1cadf55f1666862046c6db9d65d84bdc07fa039dac405606"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-4-outside.png",
+      "sha256": "d42b74f98e3517b563c158ac43d76b2f4994c08f961e5a10ae56dd1eacb5ae80"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-4-overlap-reverse.bin",
+      "sha256": "4d003d3d289bd35289941b9b35f9aeb8adc03bf4d5cf5ed412d5066ba36a49eb"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-4-overlap-reverse.png",
+      "sha256": "abd1dc469d46890587e85339897d2510059d048ac1108bf567096b34481323db"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-4-overlap.bin",
+      "sha256": "4d003d3d289bd35289941b9b35f9aeb8adc03bf4d5cf5ed412d5066ba36a49eb"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-4-overlap.png",
+      "sha256": "abd1dc469d46890587e85339897d2510059d048ac1108bf567096b34481323db"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-4-reverse-winding.bin",
+      "sha256": "2b2eb4311fad886e6500771be9eef6f3532a61314ab7e255ae7802471df03efa"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-4-reverse-winding.png",
+      "sha256": "4a189bad6fd01bb574ea1eca00265599f47df7beddfcab298463e753bea7c078"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-4-single.bin",
+      "sha256": "2b2eb4311fad886e6500771be9eef6f3532a61314ab7e255ae7802471df03efa"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-4-single.png",
+      "sha256": "4a189bad6fd01bb574ea1eca00265599f47df7beddfcab298463e753bea7c078"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-4-slope-reverse.bin",
+      "sha256": "6e95bb5b414e3a8176d386336309fc94ec6b21854ff445da5e689424b5335d66"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-4-slope-reverse.png",
+      "sha256": "4736c91b09c6de543137cff537e65869900647160827678849e3717a7f9eb472"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-4-slope.bin",
+      "sha256": "6e95bb5b414e3a8176d386336309fc94ec6b21854ff445da5e689424b5335d66"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-4-slope.png",
+      "sha256": "4736c91b09c6de543137cff537e65869900647160827678849e3717a7f9eb472"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-4-square-reverse.bin",
+      "sha256": "48c4690baace56fd30f50e4c6e8db2925d5d91cc18ace7f567cf1c73ce69e879"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-4-square-reverse.png",
+      "sha256": "25fb6f7eec634c094f43a0c0410dac9d9c4ebe1b3f31d565f24b6b2da78ba375"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-4-square.bin",
+      "sha256": "48c4690baace56fd30f50e4c6e8db2925d5d91cc18ace7f567cf1c73ce69e879"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-4-square.png",
+      "sha256": "25fb6f7eec634c094f43a0c0410dac9d9c4ebe1b3f31d565f24b6b2da78ba375"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-4-thin.bin",
+      "sha256": "4c5fd8b0330ac25005eeb3fa393164b95ae80f5c2e20cd8d0814cd8b5120c2bd"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-4-thin.png",
+      "sha256": "ab0e30fb4c73bee0cf65254523434acf98a2c6f66dbb44a0c5ad2ff584d651e7"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-single-edge-crop.png",
+      "sha256": "a2dfd1ddb59afa5c5678259893217be5c5e6fd87842d6df232744ce83b0a4a4b"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-single.png",
+      "sha256": "576d73badc633dca589e97ff3847c7242707f8b98c9a68eb07a3b97a0e4b3906"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-ssaa-edge-crop.png",
+      "sha256": "7ce91b425920e9125fe91c2be297c16e20a06cc89289847525871e67dc90c4cc"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/sanitized-ssaa.png",
+      "sha256": "d7b6e63e3b99b3aa2a5f69f9972322be4e6d1359c01cfdbc27e05a0f158db42c"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW2-evidence/scenes.json",
+      "sha256": "d52c20d50f2c4b478c56acc37fe9afc99ecbed1fa30573228e446ed1eb39409d"
+    }
+  ]
+}
