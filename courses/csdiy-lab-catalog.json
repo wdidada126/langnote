@@ -6254,12 +6254,12 @@
           "local_commit": "9d8f389aaab7217ac7cc78aec3409576b984f279",
           "verified_at": "2026-11-02",
           "checkout_status": "已导入官方发行包并建立实验分支",
-          "labs_status": "未实现；仅导入官方 starter",
+          "labs_status": "HW0已实现并通过Actions；HW1模型/投影/任意轴旋转、双构建14图与Xvfb A/D/Esc及独立源码包通过；HW2/4/5/6/7/8仅导入；HW3历史Smartchair直链HTTP500未导入，未取得课程评分",
           "source_kind": "official-archive-starters-partial"
         }
       ],
       "status": "官方历史starter已取得；未确证更近期次",
-      "labs_status": "HW0已实现并通过Actions；HW1/2/4/5/6/7/8仅导入；HW3历史Smartchair直链HTTP500未导入",
+      "labs_status": "HW0已实现并通过Actions；HW1模型/投影/任意轴旋转、双构建14图与Xvfb A/D/Esc及独立源码包通过；HW2/4/5/6/7/8仅导入；HW3历史Smartchair直链HTTP500未导入，未取得课程评分",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/计算机图形学/GAMES101.md",
       "csdiy_source_blob": "105424b273443e95443e02c04e5c11a1c3c07afd",
@@ -6311,6 +6311,16 @@
           "status": "CMake Release构建，题目精确结果+1000组几何不变量，CTest通过",
           "report": "https://github.com/edidada/games101-official-starters/blob/edidada/hw0/reports/hw0.md",
           "run_url": "https://github.com/edidada/games101-official-starters/actions/runs/41468846700"
+        },
+        {
+          "lab": "HW1",
+          "repository": "edidada/games101-official-starters",
+          "branch": "edidada/hw1",
+          "commit": "55f179bb75e01f1893046ae7fea8a2b815633520",
+          "status": "普通/ASan/UBSan各200旋转/48视锥，14图解析边检查、A/D/Esc截图及源码包独立构建通过；提高题实现，未提交平台",
+          "report": "courses/lab-reports/GAMES101-HW1-analysis.md",
+          "evidence": "courses/lab-reports/GAMES101-HW1-results.json",
+          "run_url": "https://github.com/edidada/games101-official-starters/actions/runs/44119375267"
         }
       ]
     },

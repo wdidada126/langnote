@@ -1,0 +1,264 @@
+{
+  "course": "GAMES101",
+  "lab": "HW1",
+  "repository": "edidada/games101-official-starters",
+  "branch": "edidada/hw1",
+  "commit": "55f179bb75e01f1893046ae7fea8a2b815633520",
+  "starter_commit": "9d8f389aaab7217ac7cc78aec3409576b984f279",
+  "run_url": "https://github.com/edidada/games101-official-starters/actions/runs/44119375267",
+  "conclusion": "success",
+  "builds": [
+    "Release",
+    "ASan/UBSan"
+  ],
+  "checks_per_build": {
+    "arbitrary_axis_rotations": 200,
+    "perspective_frusta": 48,
+    "invalid_matrix_inputs": 8,
+    "z_rotation_view_and_framebuffer_bounds": true
+  },
+  "render": {
+    "images": [
+      {
+        "build": "build",
+        "angle": 0,
+        "white_pixels": 967,
+        "max_distance_to_analytic_edge": 0.5786437626904899
+      },
+      {
+        "build": "build",
+        "angle": 10,
+        "white_pixels": 1035,
+        "max_distance_to_analytic_edge": 1.2413634535733258
+      },
+      {
+        "build": "build",
+        "angle": 20,
+        "white_pixels": 1070,
+        "max_distance_to_analytic_edge": 1.399693984028793
+      },
+      {
+        "build": "build",
+        "angle": 90,
+        "white_pixels": 968,
+        "max_distance_to_analytic_edge": 0.5786437626904899
+      },
+      {
+        "build": "build",
+        "angle": -30,
+        "white_pixels": 1081,
+        "max_distance_to_analytic_edge": 1.4692563912806194
+      },
+      {
+        "build": "build",
+        "angle": 180,
+        "white_pixels": 967,
+        "max_distance_to_analytic_edge": 0.5786437626904899
+      },
+      {
+        "build": "build",
+        "angle": 360,
+        "white_pixels": 967,
+        "max_distance_to_analytic_edge": 0.5786437626904899
+      },
+      {
+        "build": "build-sanitized",
+        "angle": 0,
+        "white_pixels": 967,
+        "max_distance_to_analytic_edge": 0.5786437626904899
+      },
+      {
+        "build": "build-sanitized",
+        "angle": 10,
+        "white_pixels": 1035,
+        "max_distance_to_analytic_edge": 1.2413634535733258
+      },
+      {
+        "build": "build-sanitized",
+        "angle": 20,
+        "white_pixels": 1070,
+        "max_distance_to_analytic_edge": 1.399693984028793
+      },
+      {
+        "build": "build-sanitized",
+        "angle": 90,
+        "white_pixels": 968,
+        "max_distance_to_analytic_edge": 0.5786437626904899
+      },
+      {
+        "build": "build-sanitized",
+        "angle": -30,
+        "white_pixels": 1081,
+        "max_distance_to_analytic_edge": 1.4692563912806194
+      },
+      {
+        "build": "build-sanitized",
+        "angle": 180,
+        "white_pixels": 967,
+        "max_distance_to_analytic_edge": 0.5786437626904899
+      },
+      {
+        "build": "build-sanitized",
+        "angle": 360,
+        "white_pixels": 967,
+        "max_distance_to_analytic_edge": 0.5786437626904899
+      }
+    ],
+    "default_output": true,
+    "invalid_cli": 7
+  },
+  "gui": {
+    "frames": [
+      {
+        "state": "initial",
+        "angle": 0,
+        "match_error": 0.0,
+        "offset": [
+          401,
+          28
+        ]
+      },
+      {
+        "state": "a",
+        "angle": 10,
+        "match_error": 1.6839800309753628e-07,
+        "offset": [
+          401,
+          28
+        ]
+      },
+      {
+        "state": "d",
+        "angle": 0,
+        "match_error": 0.0,
+        "offset": [
+          401,
+          28
+        ]
+      }
+    ],
+    "esc_exit": 0
+  },
+  "source_package_clean_build_render": true,
+  "bonus_arbitrary_axis_rotation": true,
+  "leak_detection": "disabled for linked OpenCV runtime; address/undefined checks enabled",
+  "limitations": [
+    "No SmartChair submission or course grade",
+    "Starter wireframe pipeline; no general clipping, filled rasterization or depth-test implementation"
+  ],
+  "initial_failure": {
+    "commit": "c17849ae12fc95219770036bb81191b3f13fb3e0",
+    "run": 44118863295,
+    "reason": "Missing OpenCV include directories on separate function-test object target; fixed in 035a53d"
+  },
+  "artifacts": [
+    {
+      "path": "courses/lab-reports/GAMES101-HW1-evidence/.gitattributes",
+      "sha256": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW1-evidence/build--30.png",
+      "sha256": "5ea928f5d6ad61e3e1c1c139d16c5c93b300d3e856a10bd63436141c46cdd517"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW1-evidence/build-0.png",
+      "sha256": "a98344ec9750ffef98e4bee0608f28775a01a8783ec9e17214f22cd99d993c2d"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW1-evidence/build-10.png",
+      "sha256": "c6a540aa681d0fc8a6868148d7518a5a7f52eed3ef17ef3d732bc8207aca498a"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW1-evidence/build-180.png",
+      "sha256": "4ce0279de8cddd02f7f3c60b88902f6c170749e19f19911ff57e207803f02d4c"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW1-evidence/build-20.png",
+      "sha256": "79b5a8259222080ec4bd6aa19f376ec0134db27263dfce7c9daafb7b359ab4fb"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW1-evidence/build-360.png",
+      "sha256": "a98344ec9750ffef98e4bee0608f28775a01a8783ec9e17214f22cd99d993c2d"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW1-evidence/build-90.png",
+      "sha256": "fb2383ae5413412a4a742251b2282c4474ca5c027e27f55c2bceb04995d1faf1"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW1-evidence/build-sanitized--30.png",
+      "sha256": "5ea928f5d6ad61e3e1c1c139d16c5c93b300d3e856a10bd63436141c46cdd517"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW1-evidence/build-sanitized-0.png",
+      "sha256": "a98344ec9750ffef98e4bee0608f28775a01a8783ec9e17214f22cd99d993c2d"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW1-evidence/build-sanitized-10.png",
+      "sha256": "c6a540aa681d0fc8a6868148d7518a5a7f52eed3ef17ef3d732bc8207aca498a"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW1-evidence/build-sanitized-180.png",
+      "sha256": "4ce0279de8cddd02f7f3c60b88902f6c170749e19f19911ff57e207803f02d4c"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW1-evidence/build-sanitized-20.png",
+      "sha256": "79b5a8259222080ec4bd6aa19f376ec0134db27263dfce7c9daafb7b359ab4fb"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW1-evidence/build-sanitized-360.png",
+      "sha256": "a98344ec9750ffef98e4bee0608f28775a01a8783ec9e17214f22cd99d993c2d"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW1-evidence/build-sanitized-90.png",
+      "sha256": "fb2383ae5413412a4a742251b2282c4474ca5c027e27f55c2bceb04995d1faf1"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW1-evidence/commit.txt",
+      "sha256": "7eeb9ea8c391b91c5b41cdbc968561b7f21382b341a1a9d538a18d378c9c9fc6"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW1-evidence/edidada_Homework1.zip",
+      "sha256": "f68138c9638226de381e4409a5bb93c033dd5b961b717862b098f253791cf1ce"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW1-evidence/gui-a.png",
+      "sha256": "fa0e12aeb651498c45ce3a3ac3275304ba74f246e1c20bc7966216c9c4490b9b"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW1-evidence/gui-d.png",
+      "sha256": "94aeeab10c62de0df94ce5d86fd4ffdff1cfcd7d35f44260025da36638c3858c"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW1-evidence/gui-initial.png",
+      "sha256": "94aeeab10c62de0df94ce5d86fd4ffdff1cfcd7d35f44260025da36638c3858c"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW1-evidence/gui-results.json",
+      "sha256": "09702f82b4d53b18a58cccddb42451d9873d2928e60454bfc6ab12c5eeee4856"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW1-evidence/gui.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW1-evidence/gui.stdout",
+      "sha256": "98441fb0faf3a27189d3fcde661c320e067c65ffc4debc6ca4d55a9e02ab4da0"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW1-evidence/invariants-sanitized.txt",
+      "sha256": "4e9e3b168e6a2049644c1fa813cb985f5bcce334a7f5af27b09dc999a1fc4fe3"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW1-evidence/invariants.txt",
+      "sha256": "4e9e3b168e6a2049644c1fa813cb985f5bcce334a7f5af27b09dc999a1fc4fe3"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW1-evidence/package.result",
+      "sha256": "f3ec1b780b011541da71ab35afc7e108ac059835505fedced8d23b61f4d37409"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW1-evidence/render-results.json",
+      "sha256": "2283259d07fc42d25dbed27b2c73e9dec1133d6e91d4d755ef3b3951c346a2b8"
+    }
+  ]
+}

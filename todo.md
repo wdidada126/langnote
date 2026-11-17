@@ -1,3 +1,8 @@
+## 2026-11-18 GAMES101 HW1 旋转与投影
+
+- 独立edidada/hw1最终55f179b/run44119375267 completed/success。模型绕Z、透视矩阵及提高题任意轴旋转实现；普通/ASan/UBSan各200旋转、48视锥、8无效参数与帧缓冲边界检查，14渲染图解析边对照通过。
+- Xvfb实际A/D/Esc与0/10/0度截图匹配，README及完整ZIP解压独立编译/20度图像一致；首轮测试对象OpenCV include遗漏已修复。原始输出/截图/ZIP/哈希归档GAMES101-HW1-*。未提交SmartChair或取得评分；下一步HW2光栅化与抗锯齿，HW3来源及HW4–8仍待。全课程继续，Ruby/Java跳过，本地未编译运行。
+
 ## 2026-11-17 NJUOS M5 分片容量滞留修复
 
 - 最终3df76dd/run44117881050 completed/success；申请新页失败后复用其他分片空页与同类活动页空槽，单锁扫描、活动页归属不变。普通及ASan/UBSan在禁止映射时复用32空槽与跨尺寸空页，旧63d42e8在同一测试触发预期断言；完整公开/压力/freestanding回归通过。NJUOS-M5-pressure-*归档原始证据与哈希。
