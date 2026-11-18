@@ -1,0 +1,17 @@
+# GAMES202 HW1：实时阴影（最终图片待验证）
+
+独立工作树 `D:/develops/git/github/js/games202-hw1`，分支 `edidada/hw1`。官方 2021 assignment1.pdf 要求 SM、PCF、PCSS，以及排除 lib/assets/PDF 的源码包和三种模式截图；多光源/动态物体为可选 bonus，当前未实现。
+
+实现 T*S、lookAt 和正交光源 MVP（xy ±100、near1/far300）；逐帧清理阴影缓冲，多个投射物共享深度。SM 比较解包深度；PCF 使用 32 圆盘样本逐次比较后平均；PCSS 搜索平均 blocker、恢复物理深度后以有限光源半径5计算半影，再除正交范围宽200得到 UV。无 blocker 和视锥外可见。固定 bias0.0008/固定采样存在 acne、漏光和噪声局限，不是精确面积光积分。
+
+## 已取得的真实证据
+
+提交 `351d01bd8b9081c930d79d796d039e230b321d47` 的 [run44326050385](https://github.com/edidada/games202-official-starters/actions/runs/44326050385) completed/success。Chromium141/SwiftShader，100组独立基向量解析光源矩阵对照最大误差3.9956e-8；人工半平面深度纹理15组 shader 检查通过。PCSS接收深度0.4/0.6/0.9的部分可见边宽69/210/313像素，硬阴影无部分像素，无blocker及视锥外全亮。
+
+官方双Mary模型与地面共5子网格，三种阴影相对无遮挡变暗通道69486/77500/73723。源码ZIP排除lib/assets/PDF，解压独立目录补回官方原始依赖，四模式完整RGBA逐字节复现，浏览器错误为空。只在远程编译shader/运行浏览器，本地仅源码、语法、Git和工件检查。
+
+## 尚未关闭的问题
+
+查看截图发现持续绘制下浏览器 screenshot 与同步readPixels存在时序差异：PCF/PCSS截图部分地面黑色，而原RGBA对应地面实际正常（例如500,500三模式均138）。故不能以该轮绿灯直接交付截图。最新 cad3d53 改为同一同步绘制中canvas.toDataURL导出PNG，必须继续跟进最终HEAD CI、查看三图并核对PNG和RGBA后才验收。
+
+首轮run44322395733的源码包第二页面等待超时，后续关闭首个软件渲染页面后包复验通过；诊断版本有括号错误、已修复并node --check通过。最初相机裁掉模型上部，已拉远使两模型完整入镜。保留原始工件及哈希见 [results.json](GAMES202-HW1-results.json)。未提交SmartChair或取得评分，整个课程目标未完成。

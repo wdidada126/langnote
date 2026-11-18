@@ -1,3 +1,9 @@
+## 2026-11-18 GAMES202 HW1 数值与源码包通过，截图修复待验
+
+- 351d01b/run44326050385 completed/success：100光源矩阵最大误差3.9956e-8，15组真实shader，PCSS软边69/210/313随距离递增，官方5子网格四模式和ZIP独立四完整RGBA复现通过。
+- 查看工件发现浏览器异步截图部分地面缺失，但同步RGBA对应地面正常；不能以该绿灯交付图片。最终cad3d5315a9b8eb07cd6815094ab2f6a73aa8fe2改同一绘制任务canvas.toDataURL导出；run44327903967最近in_progress，需跟进终态并查看三图、PNG/RGBA一致后验收。
+- GAMES202-HW1-analysis/results/evidence归档首轮失败与修图前成功30原始文件/SHA256；课程catalog尚不标HW1通过。未做可选多光源/动态bonus或SmartChair评分，其他课程目标继续，Ruby/Java跳过、本地未运行实验。
+
 ## 2026-11-18 GAMES202 HW1 进行中
 
 - 新独立工作树 D:/develops/git/github/js/games202-hw1，分支 edidada/hw1，当前 351d01bd8b9081c930d79d796d039e230b321d47 已推送。SM/PCF/PCSS、光源 T*S/lookAt/正交矩阵、清理阴影缓冲及纹理上传实现；可选多光源/动态 bonus 未实现。
