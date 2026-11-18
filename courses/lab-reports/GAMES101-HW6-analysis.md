@@ -44,3 +44,7 @@ SAH 在三个轴分别排序包围盒中心，用前后缀并集扫描所有非�
 [结果与逐文件 SHA256](GAMES101-HW6-results.json) 保存首轮和最终工件，包括构建/测试/渲染日志、PPM/PNG/ZIP/原始CSV及完整gh日志。目录禁用 Git 文本转换，提交后逐文件核对磁盘与 Git 对象原始字节。模型另外与源 Git blob 核对，避免本地 CRLF 工作树转换影响比较。
 
 HW7官方要求已读取：至少512×512、8spp路径追踪，多线程与Microfacet加分；HW7/8尚未实现。HW3更正版403/500来源缺口及其他课程/M5空间缺口保持，Ruby/Java继续跳过，全目标未完成，并行日期笔记保留。
+
+## langnote 总课程 CI 的独立限制
+
+报告归档提交 b3a94071 触发的 [courses-build 44315883448](https://github.com/edidada/langnote/actions/runs/44315883448) 为 completed/failure，但任务没有分配 runner、steps 为空，日志不存在。Check-run 注解明确为账户付款失败或支出上限需要提高，作业未启动。原始注解和 run JSON 已保存。这不是编译/测试失败，也不能记为目录总构建通过；账户设置未改动。HW6独立仓库最终run44315231244已实际完成全部验证，结论与此分开。
