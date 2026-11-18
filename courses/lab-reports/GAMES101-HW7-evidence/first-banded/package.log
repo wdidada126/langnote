@@ -1,0 +1,274 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Configuring done (0.2s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/hw7-package-pvtywd__/edidada_Homework7/build
+[  9%] Building CXX object CMakeFiles/RayTracing.dir/main.cpp.o
+[ 18%] Building CXX object CMakeFiles/hw7_tests.dir/tests.cpp.o
+In file included from /tmp/hw7-package-pvtywd__/edidada_Homework7/Triangle.hpp:6,
+                 from /tmp/hw7-package-pvtywd__/edidada_Homework7/tests.cpp:1:
+/tmp/hw7-package-pvtywd__/edidada_Homework7/OBJ_Loader.hpp: In member function ‘bool objl::Loader::LoadFile(std::string)’:
+/tmp/hw7-package-pvtywd__/edidada_Homework7/OBJ_Loader.hpp:648:43: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  648 |                         for (int i = 0; i < temp.size() - 1; i++)
+      |                                         ~~^~~~~~~~~~~~~~~~~
+/tmp/hw7-package-pvtywd__/edidada_Homework7/OBJ_Loader.hpp:685:31: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  685 |             for (int i = 0; i < MeshMatNames.size(); i++)
+      |                             ~~^~~~~~~~~~~~~~~~~~~~~
+/tmp/hw7-package-pvtywd__/edidada_Homework7/OBJ_Loader.hpp:691:35: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<objl::Material>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  691 |                 for (int j = 0; j < LoadedMaterials.size(); j++)
+      |                                 ~~^~~~~~~~~~~~~~~~~~~~~~~~
+/tmp/hw7-package-pvtywd__/edidada_Homework7/OBJ_Loader.hpp: In member function ‘void objl::Loader::VertexTriangluation(std::vector<unsigned int>&, const std::vector<objl::Vertex>&)’:
+/tmp/hw7-package-pvtywd__/edidada_Homework7/OBJ_Loader.hpp:876:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<objl::Vertex>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  876 |                     if (i == tVerts.size() - 1)
+      |                         ~~^~~~~~~~~~~~~~~~~~~~
+In file included from /tmp/hw7-package-pvtywd__/edidada_Homework7/Triangle.hpp:6,
+                 from /tmp/hw7-package-pvtywd__/edidada_Homework7/main.cpp:2:
+/tmp/hw7-package-pvtywd__/edidada_Homework7/OBJ_Loader.hpp: In member function ‘bool objl::Loader::LoadFile(std::string)’:
+/tmp/hw7-package-pvtywd__/edidada_Homework7/OBJ_Loader.hpp:648:43: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  648 |                         for (int i = 0; i < temp.size() - 1; i++)
+      |                                         ~~^~~~~~~~~~~~~~~~~
+/tmp/hw7-package-pvtywd__/edidada_Homework7/OBJ_Loader.hpp:685:31: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  685 |             for (int i = 0; i < MeshMatNames.size(); i++)
+      |                             ~~^~~~~~~~~~~~~~~~~~~~~
+/tmp/hw7-package-pvtywd__/edidada_Homework7/OBJ_Loader.hpp:691:35: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<objl::Material>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  691 |                 for (int j = 0; j < LoadedMaterials.size(); j++)
+      |                                 ~~^~~~~~~~~~~~~~~~~~~~~~~~
+/tmp/hw7-package-pvtywd__/edidada_Homework7/OBJ_Loader.hpp: In member function ‘void objl::Loader::VertexTriangluation(std::vector<unsigned int>&, const std::vector<objl::Vertex>&)’:
+/tmp/hw7-package-pvtywd__/edidada_Homework7/OBJ_Loader.hpp:876:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<objl::Vertex>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  876 |                     if (i == tVerts.size() - 1)
+      |                         ~~^~~~~~~~~~~~~~~~~~~~
+/tmp/hw7-package-pvtywd__/edidada_Homework7/Triangle.hpp: In member function ‘virtual void Triangle::getSurfaceProperties(const Vector3f&, const Vector3f&, const uint32_t&, const Vector2f&, Vector3f&, Vector2f&) const’:
+/tmp/hw7-package-pvtywd__/edidada_Homework7/Triangle.hpp:37:47: warning: unused parameter ‘P’ [-Wunused-parameter]
+   37 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+      |                               ~~~~~~~~~~~~~~~~^
+/tmp/hw7-package-pvtywd__/edidada_Homework7/Triangle.hpp:37:66: warning: unused parameter ‘I’ [-Wunused-parameter]
+   37 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+      |                                                  ~~~~~~~~~~~~~~~~^
+/tmp/hw7-package-pvtywd__/edidada_Homework7/Triangle.hpp:38:47: warning: unused parameter ‘index’ [-Wunused-parameter]
+   38 |                               const uint32_t& index, const Vector2f& uv,
+      |                               ~~~~~~~~~~~~~~~~^~~~~
+/tmp/hw7-package-pvtywd__/edidada_Homework7/Triangle.hpp:38:70: warning: unused parameter ‘uv’ [-Wunused-parameter]
+   38 |                               const uint32_t& index, const Vector2f& uv,
+      |                                                      ~~~~~~~~~~~~~~~~^~
+/tmp/hw7-package-pvtywd__/edidada_Homework7/Triangle.hpp:39:54: warning: unused parameter ‘st’ [-Wunused-parameter]
+   39 |                               Vector3f& N, Vector2f& st) const override
+      |                                            ~~~~~~~~~~^~
+/tmp/hw7-package-pvtywd__/edidada_Homework7/Triangle.hpp: In member function ‘virtual void Triangle::getSurfaceProperties(const Vector3f&, const Vector3f&, const uint32_t&, const Vector2f&, Vector3f&, Vector2f&) const’:
+/tmp/hw7-package-pvtywd__/edidada_Homework7/Triangle.hpp:37:47: warning: unused parameter ‘P’ [-Wunused-parameter]
+   37 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+      |                               ~~~~~~~~~~~~~~~~^
+/tmp/hw7-package-pvtywd__/edidada_Homework7/Triangle.hpp:37:66: warning: unused parameter ‘I’ [-Wunused-parameter]
+   37 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+      |                                                  ~~~~~~~~~~~~~~~~^
+/tmp/hw7-package-pvtywd__/edidada_Homework7/Triangle.hpp:38:47: warning: unused parameter ‘index’ [-Wunused-parameter]
+   38 |                               const uint32_t& index, const Vector2f& uv,
+      |                               ~~~~~~~~~~~~~~~~^~~~~
+/tmp/hw7-package-pvtywd__/edidada_Homework7/Triangle.hpp:38:70: warning: unused parameter ‘uv’ [-Wunused-parameter]
+   38 |                               const uint32_t& index, const Vector2f& uv,
+      |                                                      ~~~~~~~~~~~~~~~~^~
+/tmp/hw7-package-pvtywd__/edidada_Homework7/Triangle.hpp:39:54: warning: unused parameter ‘st’ [-Wunused-parameter]
+   39 |                               Vector3f& N, Vector2f& st) const override
+      |                                            ~~~~~~~~~~^~
+/tmp/hw7-package-pvtywd__/edidada_Homework7/Triangle.hpp: In constructor ‘MeshTriangle::MeshTriangle(const std::string&, Material*)’:
+/tmp/hw7-package-pvtywd__/edidada_Homework7/Triangle.hpp:82:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<objl::Vertex>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+   82 |         for (int i = 0; i < mesh.Vertices.size(); i += 3) {
+      |                         ~~^~~~~~~~~~~~~~~~~~~~~~
+/tmp/hw7-package-pvtywd__/edidada_Homework7/Triangle.hpp: In constructor ‘MeshTriangle::MeshTriangle(const std::string&, Material*)’:
+/tmp/hw7-package-pvtywd__/edidada_Homework7/Triangle.hpp:82:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<objl::Vertex>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+   82 |         for (int i = 0; i < mesh.Vertices.size(); i += 3) {
+      |                         ~~^~~~~~~~~~~~~~~~~~~~~~
+/tmp/hw7-package-pvtywd__/edidada_Homework7/Triangle.hpp: In member function ‘virtual void MeshTriangle::getSurfaceProperties(const Vector3f&, const Vector3f&, const uint32_t&, const Vector2f&, Vector3f&, Vector2f&) const’:
+/tmp/hw7-package-pvtywd__/edidada_Homework7/Triangle.hpp:124:47: warning: unused parameter ‘P’ [-Wunused-parameter]
+  124 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+      |                               ~~~~~~~~~~~~~~~~^
+/tmp/hw7-package-pvtywd__/edidada_Homework7/Triangle.hpp:124:66: warning: unused parameter ‘I’ [-Wunused-parameter]
+  124 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+      |                                                  ~~~~~~~~~~~~~~~~^
+/tmp/hw7-package-pvtywd__/edidada_Homework7/Triangle.hpp: In member function ‘virtual void MeshTriangle::getSurfaceProperties(const Vector3f&, const Vector3f&, const uint32_t&, const Vector2f&, Vector3f&, Vector2f&) const’:
+/tmp/hw7-package-pvtywd__/edidada_Homework7/Triangle.hpp:124:47: warning: unused parameter ‘P’ [-Wunused-parameter]
+  124 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+      |                               ~~~~~~~~~~~~~~~~^
+/tmp/hw7-package-pvtywd__/edidada_Homework7/Triangle.hpp:124:66: warning: unused parameter ‘I’ [-Wunused-parameter]
+  124 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+      |                                                  ~~~~~~~~~~~~~~~~^
+In file included from /tmp/hw7-package-pvtywd__/edidada_Homework7/tests.cpp:2:
+/tmp/hw7-package-pvtywd__/edidada_Homework7/Sphere.hpp: In member function ‘virtual bool Sphere::intersect(const Ray&)’:
+/tmp/hw7-package-pvtywd__/edidada_Homework7/Sphere.hpp:27:15: warning: unused variable ‘area’ [-Wunused-variable]
+   27 |         float area = 4 * M_PI * radius2;
+      |               ^~~~
+In file included from /tmp/hw7-package-pvtywd__/edidada_Homework7/main.cpp:3:
+/tmp/hw7-package-pvtywd__/edidada_Homework7/Sphere.hpp: In member function ‘virtual bool Sphere::intersect(const Ray&)’:
+/tmp/hw7-package-pvtywd__/edidada_Homework7/Sphere.hpp:27:15: warning: unused variable ‘area’ [-Wunused-variable]
+   27 |         float area = 4 * M_PI * radius2;
+      |               ^~~~
+/tmp/hw7-package-pvtywd__/edidada_Homework7/Sphere.hpp: In member function ‘virtual bool Sphere::intersect(const Ray&, float&, uint32_t&) const’:
+/tmp/hw7-package-pvtywd__/edidada_Homework7/Sphere.hpp:33:60: warning: unused parameter ‘index’ [-Wunused-parameter]
+   33 |     bool intersect(const Ray& ray, float &tnear, uint32_t &index) const
+      |                                                  ~~~~~~~~~~^~~~~
+/tmp/hw7-package-pvtywd__/edidada_Homework7/Sphere.hpp: In member function ‘virtual bool Sphere::intersect(const Ray&, float&, uint32_t&) const’:
+/tmp/hw7-package-pvtywd__/edidada_Homework7/Sphere.hpp:33:60: warning: unused parameter ‘index’ [-Wunused-parameter]
+   33 |     bool intersect(const Ray& ray, float &tnear, uint32_t &index) const
+      |                                                  ~~~~~~~~~~^~~~~
+/tmp/hw7-package-pvtywd__/edidada_Homework7/Sphere.hpp: In member function ‘virtual void Sphere::getSurfaceProperties(const Vector3f&, const Vector3f&, const uint32_t&, const Vector2f&, Vector3f&, Vector2f&) const’:
+/tmp/hw7-package-pvtywd__/edidada_Homework7/Sphere.hpp:73:66: warning: unused parameter ‘I’ [-Wunused-parameter]
+   73 |     void getSurfaceProperties(const Vector3f &P, const Vector3f &I, const uint32_t &index, const Vector2f &uv, Vector3f &N, Vector2f &st) const
+      |                                                  ~~~~~~~~~~~~~~~~^
+/tmp/hw7-package-pvtywd__/edidada_Homework7/Sphere.hpp:73:85: warning: unused parameter ‘index’ [-Wunused-parameter]
+   73 |     void getSurfaceProperties(const Vector3f &P, const Vector3f &I, const uint32_t &index, const Vector2f &uv, Vector3f &N, Vector2f &st) const
+      |                                                                     ~~~~~~~~~~~~~~~~^~~~~
+/tmp/hw7-package-pvtywd__/edidada_Homework7/Sphere.hpp:73:108: warning: unused parameter ‘uv’ [-Wunused-parameter]
+   73 |     void getSurfaceProperties(const Vector3f &P, const Vector3f &I, const uint32_t &index, const Vector2f &uv, Vector3f &N, Vector2f &st) const
+      |                                                                                            ~~~~~~~~~~~~~~~~^~
+/tmp/hw7-package-pvtywd__/edidada_Homework7/Sphere.hpp: In member function ‘virtual void Sphere::getSurfaceProperties(const Vector3f&, const Vector3f&, const uint32_t&, const Vector2f&, Vector3f&, Vector2f&) const’:
+/tmp/hw7-package-pvtywd__/edidada_Homework7/Sphere.hpp:73:66: warning: unused parameter ‘I’ [-Wunused-parameter]
+   73 |     void getSurfaceProperties(const Vector3f &P, const Vector3f &I, const uint32_t &index, const Vector2f &uv, Vector3f &N, Vector2f &st) const
+      |                                                  ~~~~~~~~~~~~~~~~^
+/tmp/hw7-package-pvtywd__/edidada_Homework7/Sphere.hpp:73:135: warning: unused parameter ‘st’ [-Wunused-parameter]
+   73 |     void getSurfaceProperties(const Vector3f &P, const Vector3f &I, const uint32_t &index, const Vector2f &uv, Vector3f &N, Vector2f &st) const
+      |                                                                                                                             ~~~~~~~~~~^~
+/tmp/hw7-package-pvtywd__/edidada_Homework7/Sphere.hpp:73:85: warning: unused parameter ‘index’ [-Wunused-parameter]
+   73 |     void getSurfaceProperties(const Vector3f &P, const Vector3f &I, const uint32_t &index, const Vector2f &uv, Vector3f &N, Vector2f &st) const
+      |                                                                     ~~~~~~~~~~~~~~~~^~~~~
+/tmp/hw7-package-pvtywd__/edidada_Homework7/Sphere.hpp:73:108: warning: unused parameter ‘uv’ [-Wunused-parameter]
+   73 |     void getSurfaceProperties(const Vector3f &P, const Vector3f &I, const uint32_t &index, const Vector2f &uv, Vector3f &N, Vector2f &st) const
+      |                                                                                            ~~~~~~~~~~~~~~~~^~
+/tmp/hw7-package-pvtywd__/edidada_Homework7/Sphere.hpp:73:135: warning: unused parameter ‘st’ [-Wunused-parameter]
+   73 |     void getSurfaceProperties(const Vector3f &P, const Vector3f &I, const uint32_t &index, const Vector2f &uv, Vector3f &N, Vector2f &st) const
+      |                                                                                                                             ~~~~~~~~~~^~
+/tmp/hw7-package-pvtywd__/edidada_Homework7/Sphere.hpp: In member function ‘virtual Vector3f Sphere::evalDiffuseColor(const Vector2f&) const’:
+/tmp/hw7-package-pvtywd__/edidada_Homework7/Sphere.hpp:76:47: warning: unused parameter ‘st’ [-Wunused-parameter]
+   76 |     Vector3f evalDiffuseColor(const Vector2f &st)const {
+      |                               ~~~~~~~~~~~~~~~~^~
+/tmp/hw7-package-pvtywd__/edidada_Homework7/Sphere.hpp: In member function ‘virtual Vector3f Sphere::evalDiffuseColor(const Vector2f&) const’:
+/tmp/hw7-package-pvtywd__/edidada_Homework7/Sphere.hpp:76:47: warning: unused parameter ‘st’ [-Wunused-parameter]
+   76 |     Vector3f evalDiffuseColor(const Vector2f &st)const {
+      |                               ~~~~~~~~~~~~~~~~^~
+[ 27%] Building CXX object CMakeFiles/hw7_tests.dir/Scene.cpp.o
+/tmp/hw7-package-pvtywd__/edidada_Homework7/OBJ_Loader.hpp: In function ‘void objl::Loader::GenVerticesFromRawOBJ(std::vector<objl::Vertex>&, const std::vector<objl::Vector3>&, const std::vector<objl::Vector2>&, const std::vector<objl::Vector3>&, std::string)’:
+/tmp/hw7-package-pvtywd__/edidada_Homework7/OBJ_Loader.hpp:773:17: warning: ‘vtype’ may be used uninitialized [-Wmaybe-uninitialized]
+  773 |                 switch (vtype)
+      |                 ^~~~~~
+/tmp/hw7-package-pvtywd__/edidada_Homework7/OBJ_Loader.hpp:738:21: note: ‘vtype’ was declared here
+  738 |                 int vtype;
+      |                     ^~~~~
+[ 36%] Building CXX object CMakeFiles/hw7_tests.dir/BVH.cpp.o
+/tmp/hw7-package-pvtywd__/edidada_Homework7/BVH.cpp: In member function ‘BVHBuildNode* BVHAccel::recursiveBuild(std::vector<Object*>)’:
+/tmp/hw7-package-pvtywd__/edidada_Homework7/BVH.cpp:34:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Object*>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+   34 |     for (int i = 0; i < objects.size(); ++i)
+      |                     ~~^~~~~~~~~~~~~~~~
+/tmp/hw7-package-pvtywd__/edidada_Homework7/BVH.cpp:55:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Object*>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+   55 |         for (int i = 0; i < objects.size(); ++i)
+      |                         ~~^~~~~~~~~~~~~~~~
+[ 45%] Building CXX object CMakeFiles/RayTracing.dir/Vector.cpp.o
+[ 54%] Building CXX object CMakeFiles/RayTracing.dir/Scene.cpp.o
+[ 63%] Building CXX object CMakeFiles/hw7_tests.dir/Vector.cpp.o
+[ 72%] Building CXX object CMakeFiles/RayTracing.dir/BVH.cpp.o
+[ 81%] Linking CXX executable hw7_tests
+[ 81%] Built target hw7_tests
+[ 90%] Building CXX object CMakeFiles/RayTracing.dir/Renderer.cpp.o
+/tmp/hw7-package-pvtywd__/edidada_Homework7/BVH.cpp: In member function ‘BVHBuildNode* BVHAccel::recursiveBuild(std::vector<Object*>)’:
+/tmp/hw7-package-pvtywd__/edidada_Homework7/BVH.cpp:34:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Object*>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+   34 |     for (int i = 0; i < objects.size(); ++i)
+      |                     ~~^~~~~~~~~~~~~~~~
+/tmp/hw7-package-pvtywd__/edidada_Homework7/BVH.cpp:55:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Object*>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+   55 |         for (int i = 0; i < objects.size(); ++i)
+      |                         ~~^~~~~~~~~~~~~~~~
+[100%] Linking CXX executable RayTracing
+[100%] Built target RayTracing
+ - Generating BVH...
+
+BVH Generation complete: 
+Time Taken: 0 hrs, 0 mins, 0 secs
+
+SAMPLING area_cdf=100000 hemisphere=50000 sphere=50000 PASS
+ALBEDO roughness=0.34999999404 view_z=0.20000000298 value=0.77866924914
+ALBEDO roughness=0.34999999404 view_z=0.600000023842 value=0.821781946431
+ALBEDO roughness=0.34999999404 view_z=1 value=0.833433791072
+ALBEDO roughness=0.600000023842 view_z=0.20000000298 value=0.684793712582
+ALBEDO roughness=0.600000023842 view_z=0.600000023842 value=0.667147938207
+ALBEDO roughness=0.600000023842 view_z=1 value=0.700840081483
+ALBEDO roughness=1 view_z=0.20000000298 value=0.436083610516
+ALBEDO roughness=1 view_z=0.600000023842 value=0.326250951263
+ALBEDO roughness=1 view_z=1 value=0.260830351849
+MATERIAL reciprocity=2000 normal_peaks=4 energy_quadratures=9 PASS
+ - Generating BVH...
+
+BVH Generation complete: 
+Time Taken: 0 hrs, 0 mins, 0 secs
+
+DIRECT roulette=0 mean=1.4359815979 reference=1.43673987633 standard_error=0.00111969661719
+DIRECT roulette=0.800000011921 mean=1.43806067429 reference=1.43673987633 standard_error=0.00112262607754
+ - Generating BVH...
+
+BVH Generation complete: 
+Time Taken: 0 hrs, 0 mins, 0 secs
+
+ - Generating BVH...
+
+BVH Generation complete: 
+Time Taken: 0 hrs, 0 mins, 0 secs
+
+TRANSPORT quadrature_samples=100000 blocked=1000 camera_emission=pass no_double_count=pass PASS
+BVH Generation complete: 
+Time Taken: 0 hrs, 0 mins, 0 secs
+
+BVH Generation complete: 
+Time Taken: 0 hrs, 0 mins, 0 secs
+
+BVH Generation complete: 
+Time Taken: 0 hrs, 0 mins, 0 secs
+
+BVH Generation complete: 
+Time Taken: 0 hrs, 0 mins, 0 secs
+
+BVH Generation complete: 
+Time Taken: 0 hrs, 0 mins, 0 secs
+
+BVH Generation complete: 
+Time Taken: 0 hrs, 0 mins, 0 secs
+
+ - Generating BVH...
+
+BVH Generation complete: 
+Time Taken: 0 hrs, 0 mins, 0 secs
+
+MATERIAL diffuse roughness=0.35 roulette=0.8
+RENDER width=512 height=512 spp=8 threads=4 peak_workers=4 seed=7 render_ms=1484.716765
+BVH Generation complete: 
+Time Taken: 0 hrs, 0 mins, 0 secs
+
+BVH Generation complete: 
+Time Taken: 0 hrs, 0 mins, 0 secs
+
+BVH Generation complete: 
+Time Taken: 0 hrs, 0 mins, 0 secs
+
+BVH Generation complete: 
+Time Taken: 0 hrs, 0 mins, 0 secs
+
+BVH Generation complete: 
+Time Taken: 0 hrs, 0 mins, 0 secs
+
+BVH Generation complete: 
+Time Taken: 0 hrs, 0 mins, 0 secs
+
+ - Generating BVH...
+
+BVH Generation complete: 
+Time Taken: 0 hrs, 0 mins, 0 secs
+
+MATERIAL metal roughness=0.65 roulette=0.8
+RENDER width=512 height=512 spp=32 threads=4 peak_workers=4 seed=7 render_ms=6001.841264

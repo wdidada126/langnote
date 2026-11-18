@@ -1,0 +1,699 @@
+path-tracing	Set up job	﻿2026-11-18T13:47:10.3760608Z Current runner version: '2.338.2'
+path-tracing	Set up job	2026-11-18T13:47:10.3777359Z ##[group]Runner Image Provisioner
+path-tracing	Set up job	2026-11-18T13:47:10.3778042Z Hosted Compute Agent
+path-tracing	Set up job	2026-11-18T13:47:10.3778486Z Version: 20261103.629
+path-tracing	Set up job	2026-11-18T13:47:10.3778949Z Commit: 15dbd9ccb5dbf34fae002b6ed1a2670f52df37bc
+path-tracing	Set up job	2026-11-18T13:47:10.3779497Z Build Date: 2026-11-03T17:26:59Z
+path-tracing	Set up job	2026-11-18T13:47:10.3779999Z Worker ID: {cb010a4f-7e9d-4c8d-b82c-46cc8406de5d}
+path-tracing	Set up job	2026-11-18T13:47:10.3780538Z Region: us-west-2
+path-tracing	Set up job	2026-11-18T13:47:10.3780934Z Cloud: AWS
+path-tracing	Set up job	2026-11-18T13:47:10.3781319Z ##[endgroup]
+path-tracing	Set up job	2026-11-18T13:47:10.3782220Z ##[group]Operating System
+path-tracing	Set up job	2026-11-18T13:47:10.3782670Z Ubuntu
+path-tracing	Set up job	2026-11-18T13:47:10.3783041Z 24.04.5
+path-tracing	Set up job	2026-11-18T13:47:10.3783389Z LTS
+path-tracing	Set up job	2026-11-18T13:47:10.3783778Z ##[endgroup]
+path-tracing	Set up job	2026-11-18T13:47:10.3784183Z ##[group]Runner Image
+path-tracing	Set up job	2026-11-18T13:47:10.3784597Z Image: ubuntu-24.04
+path-tracing	Set up job	2026-11-18T13:47:10.3785030Z Version: 20261111.127.1
+path-tracing	Set up job	2026-11-18T13:47:10.3785784Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261111.127/images/ubuntu/Ubuntu2404-Readme.md
+path-tracing	Set up job	2026-11-18T13:47:10.3787396Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261111.127
+path-tracing	Set up job	2026-11-18T13:47:10.3788122Z ##[endgroup]
+path-tracing	Set up job	2026-11-18T13:47:10.3788897Z ##[group]GITHUB_TOKEN Permissions
+path-tracing	Set up job	2026-11-18T13:47:10.3790724Z Contents: read
+path-tracing	Set up job	2026-11-18T13:47:10.3791173Z Metadata: read
+path-tracing	Set up job	2026-11-18T13:47:10.3791564Z ##[endgroup]
+path-tracing	Set up job	2026-11-18T13:47:10.3793075Z Secret source: Actions
+path-tracing	Set up job	2026-11-18T13:47:10.3793707Z Cache mode: write
+path-tracing	Set up job	2026-11-18T13:47:10.3794412Z Prepare workflow directory
+path-tracing	Set up job	2026-11-18T13:47:10.4018624Z Prepare all required actions
+path-tracing	Set up job	2026-11-18T13:47:10.4053904Z Getting action download info
+path-tracing	Set up job	2026-11-18T13:47:10.7784069Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+path-tracing	Set up job	2026-11-18T13:47:12.0256714Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+path-tracing	Set up job	2026-11-18T13:47:12.3168080Z Complete job name: path-tracing
+path-tracing	Run actions/checkout@v4	﻿2026-11-18T13:47:12.3782189Z ##[group]Run actions/checkout@v4
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:12.3783003Z with:
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:12.3783466Z   repository: edidada/games101-official-starters
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:12.3787355Z   token: ***
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:12.3787804Z   ssh-strict: true
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:12.3788224Z   ssh-user: git
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:12.3788677Z   persist-credentials: true
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:12.3789282Z   clean: true
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:12.3789790Z   sparse-checkout-cone-mode: true
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:12.3790308Z   fetch-depth: 1
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:12.3790737Z   fetch-tags: false
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:12.3791191Z   show-progress: true
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:12.3791663Z   lfs: false
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:12.3792120Z   submodules: false
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:12.3792566Z   set-safe-directory: true
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:12.3793048Z   allow-unsafe-pr-checkout: false
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:12.3793724Z ##[endgroup]
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:14.8161060Z Syncing repository: edidada/games101-official-starters
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:14.8162942Z ##[group]Getting Git version info
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:14.8163921Z Working directory is '/home/runner/work/games101-official-starters/games101-official-starters'
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:14.8165459Z [command]/usr/bin/git version
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:14.9686378Z git version 2.56.1
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:14.9698997Z ##[endgroup]
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:14.9708921Z Temporarily overriding HOME='/home/runner/work/_temp/bf88ab9f-a6f9-42ee-a23c-79d18d929c1f' before making global git config changes
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:14.9710943Z Adding repository directory to the temporary git global config as a safe directory
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:14.9713048Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/games101-official-starters/games101-official-starters
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:14.9757306Z Deleting the contents of '/home/runner/work/games101-official-starters/games101-official-starters'
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:14.9759397Z ##[group]Initializing the repository
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:14.9762595Z [command]/usr/bin/git init /home/runner/work/games101-official-starters/games101-official-starters
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:15.0660269Z hint: Using 'master' as the name for the initial branch. This default branch name
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:15.0662291Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:15.0663890Z hint: to use in all of your new repositories, which will suppress this warning,
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:15.0665270Z hint: call:
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:15.0665846Z hint:
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:15.0668058Z hint: 	git config --global init.defaultBranch <name>
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:15.0669256Z hint:
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:15.0670139Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:15.0671582Z hint: 'development'. The just-created branch can be renamed via this command:
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:15.0672912Z hint:
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:15.0673426Z hint: 	git branch -m <name>
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:15.0674021Z hint:
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:15.0674873Z hint: Disable this message with "git config set advice.defaultBranchName false"
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:15.0676984Z Initialized empty Git repository in /home/runner/work/games101-official-starters/games101-official-starters/.git/
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:15.0680028Z [command]/usr/bin/git remote add origin https://github.com/edidada/games101-official-starters
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:15.0721576Z ##[endgroup]
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:15.0722447Z ##[group]Disabling automatic garbage collection
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:15.0723594Z [command]/usr/bin/git config --local gc.auto 0
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:15.0745425Z ##[endgroup]
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:15.0746523Z ##[group]Setting up auth
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:15.0750314Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:15.0775382Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:15.3727314Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:15.3742559Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:15.3887466Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:15.3911987Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:15.4056907Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:15.4081328Z ##[endgroup]
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:15.4082010Z ##[group]Fetching the repository
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:15.4090096Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +6661f1d7ab27f1ac424f2d4e0fcdb9fcbf125842:refs/remotes/origin/edidada/hw7
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:15.9847757Z From https://github.com/edidada/games101-official-starters
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:15.9848661Z  * [new ref]         6661f1d7ab27f1ac424f2d4e0fcdb9fcbf125842 -> origin/edidada/hw7
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:15.9850842Z ##[endgroup]
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:15.9851382Z ##[group]Determining the checkout info
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:15.9853026Z ##[endgroup]
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:15.9857186Z [command]/usr/bin/git sparse-checkout disable
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:15.9936935Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:15.9954429Z ##[group]Checking out the ref
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:15.9955039Z [command]/usr/bin/git checkout --progress --force -B edidada/hw7 refs/remotes/origin/edidada/hw7
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:16.0405500Z Switched to a new branch 'edidada/hw7'
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:16.0411336Z branch 'edidada/hw7' set up to track 'origin/edidada/hw7'.
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:16.0417632Z ##[endgroup]
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:16.0446487Z [command]/usr/bin/git log -1 --format=%H
+path-tracing	Run actions/checkout@v4	2026-11-18T13:47:16.0463417Z 6661f1d7ab27f1ac424f2d4e0fcdb9fcbf125842
+path-tracing	Run bash ci/verify-hw7.sh	﻿2026-11-18T13:47:16.0622116Z ##[group]Run bash ci/verify-hw7.sh
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:16.0622642Z ^[[36;1mbash ci/verify-hw7.sh^[[0m
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:16.1454128Z shell: /usr/bin/bash -e {0}
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:16.1454515Z ##[endgroup]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:18.7804921Z -- The C compiler identification is GNU 13.3.0
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:20.5332767Z -- The CXX compiler identification is GNU 13.3.0
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:20.6187152Z -- Detecting C compiler ABI info
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:20.7488780Z -- Detecting C compiler ABI info - done
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:20.7598180Z -- Check for working C compiler: /usr/bin/cc - skipped
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:20.7603229Z -- Detecting C compile features
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:20.7608027Z -- Detecting C compile features - done
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:20.7698850Z -- Detecting CXX compiler ABI info
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:20.8132746Z -- Detecting CXX compiler ABI info - done
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:20.8244512Z -- Check for working CXX compiler: /usr/bin/c++ - skipped
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:20.8247088Z -- Detecting CXX compile features
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:20.8251258Z -- Detecting CXX compile features - done
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:20.8316082Z -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:21.3211845Z -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:21.3228332Z -- Found Threads: TRUE
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:21.3234713Z -- Configuring done (4.6s)
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:21.3274838Z -- Generating done (0.0s)
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:21.3277019Z -- Build files have been written to: /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/build-normal
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:21.3419905Z [  9%] Building CXX object CMakeFiles/RayTracing.dir/main.cpp.o
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:21.3420743Z [ 18%] Building CXX object CMakeFiles/hw7_tests.dir/tests.cpp.o
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4628685Z In file included from /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp:6,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4629958Z                  from /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/tests.cpp:1:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4637195Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/OBJ_Loader.hpp: In member function ‘bool objl::Loader::LoadFile(std::string)’:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4639555Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/OBJ_Loader.hpp:648:43: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4641124Z   648 |                         for (int i = 0; i < temp.size() - 1; i++)
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4641905Z       |                                         ~~^~~~~~~~~~~~~~~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4643543Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/OBJ_Loader.hpp:685:31: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4644972Z   685 |             for (int i = 0; i < MeshMatNames.size(); i++)
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4645428Z       |                             ~~^~~~~~~~~~~~~~~~~~~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4647344Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/OBJ_Loader.hpp:691:35: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<objl::Material>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4648720Z   691 |                 for (int j = 0; j < LoadedMaterials.size(); j++)
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4649182Z       |                                 ~~^~~~~~~~~~~~~~~~~~~~~~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4651373Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/OBJ_Loader.hpp: In member function ‘void objl::Loader::VertexTriangluation(std::vector<unsigned int>&, const std::vector<objl::Vertex>&)’:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4653476Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/OBJ_Loader.hpp:876:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<objl::Vertex>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4655283Z   876 |                     if (i == tVerts.size() - 1)
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4655749Z       |                         ~~^~~~~~~~~~~~~~~~~~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4687765Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp: In member function ‘virtual void Triangle::getSurfaceProperties(const Vector3f&, const Vector3f&, const uint32_t&, const Vector2f&, Vector3f&, Vector2f&) const’:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4690773Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp:37:47: warning: unused parameter ‘P’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4692098Z    37 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4692865Z       |                               ~~~~~~~~~~~~~~~~^
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4694203Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp:37:66: warning: unused parameter ‘I’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4695455Z    37 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4696502Z       |                                                  ~~~~~~~~~~~~~~~~^
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4697788Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp:38:47: warning: unused parameter ‘index’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4699179Z    38 |                               const uint32_t& index, const Vector2f& uv,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4699915Z       |                               ~~~~~~~~~~~~~~~~^~~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4701182Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp:38:70: warning: unused parameter ‘uv’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4702241Z    38 |                               const uint32_t& index, const Vector2f& uv,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4702859Z       |                                                      ~~~~~~~~~~~~~~~~^~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4704083Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp:39:54: warning: unused parameter ‘st’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4705051Z    39 |                               Vector3f& N, Vector2f& st) const override
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4705581Z       |                                            ~~~~~~~~~~^~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4739324Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp: In constructor ‘MeshTriangle::MeshTriangle(const std::string&, Material*)’:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4741837Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp:82:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<objl::Vertex>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4743435Z    82 |         for (int i = 0; i < mesh.Vertices.size(); i += 3) {
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4743956Z       |                         ~~^~~~~~~~~~~~~~~~~~~~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4761011Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp: In member function ‘virtual void MeshTriangle::getSurfaceProperties(const Vector3f&, const Vector3f&, const uint32_t&, const Vector2f&, Vector3f&, Vector2f&) const’:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4763164Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp:124:47: warning: unused parameter ‘P’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4764171Z   124 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4764781Z       |                               ~~~~~~~~~~~~~~~~^
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4765798Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp:124:66: warning: unused parameter ‘I’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4767387Z   124 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4768067Z       |                                                  ~~~~~~~~~~~~~~~~^
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4791387Z In file included from /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/tests.cpp:2:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4793118Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Sphere.hpp: In member function ‘virtual bool Sphere::intersect(const Ray&)’:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4794604Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Sphere.hpp:27:15: warning: unused variable ‘area’ [-Wunused-variable]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4795585Z    27 |         float area = 4 * M_PI * radius2;
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4796261Z       |               ^~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4797453Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Sphere.hpp: In member function ‘virtual bool Sphere::intersect(const Ray&, float&, uint32_t&) const’:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4799053Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Sphere.hpp:33:60: warning: unused parameter ‘index’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4800062Z    33 |     bool intersect(const Ray& ray, float &tnear, uint32_t &index) const
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4800709Z       |                                                  ~~~~~~~~~~^~~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4808381Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Sphere.hpp: In member function ‘virtual void Sphere::getSurfaceProperties(const Vector3f&, const Vector3f&, const uint32_t&, const Vector2f&, Vector3f&, Vector2f&) const’:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4810324Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Sphere.hpp:73:66: warning: unused parameter ‘I’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4811712Z    73 |     void getSurfaceProperties(const Vector3f &P, const Vector3f &I, const uint32_t &index, const Vector2f &uv, Vector3f &N, Vector2f &st) const
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4812546Z       |                                                  ~~~~~~~~~~~~~~~~^
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4813640Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Sphere.hpp:73:85: warning: unused parameter ‘index’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4814911Z    73 |     void getSurfaceProperties(const Vector3f &P, const Vector3f &I, const uint32_t &index, const Vector2f &uv, Vector3f &N, Vector2f &st) const
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4815771Z       |                                                                     ~~~~~~~~~~~~~~~~^~~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4817230Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Sphere.hpp:73:108: warning: unused parameter ‘uv’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4818476Z    73 |     void getSurfaceProperties(const Vector3f &P, const Vector3f &I, const uint32_t &index, const Vector2f &uv, Vector3f &N, Vector2f &st) const
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4819402Z       |                                                                                            ~~~~~~~~~~~~~~~~^~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4820542Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Sphere.hpp:73:135: warning: unused parameter ‘st’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4821739Z    73 |     void getSurfaceProperties(const Vector3f &P, const Vector3f &I, const uint32_t &index, const Vector2f &uv, Vector3f &N, Vector2f &st) const
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4822650Z       |                                                                                                                             ~~~~~~~~~~^~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4824030Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Sphere.hpp: In member function ‘virtual Vector3f Sphere::evalDiffuseColor(const Vector2f&) const’:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4826233Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Sphere.hpp:76:47: warning: unused parameter ‘st’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4827329Z    76 |     Vector3f evalDiffuseColor(const Vector2f &st)const {
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.4827864Z       |                               ~~~~~~~~~~~~~~~~^~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5025519Z In file included from /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp:6,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5026913Z                  from /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/main.cpp:2:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5028410Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/OBJ_Loader.hpp: In member function ‘bool objl::Loader::LoadFile(std::string)’:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5030958Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/OBJ_Loader.hpp:648:43: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5032496Z   648 |                         for (int i = 0; i < temp.size() - 1; i++)
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5033023Z       |                                         ~~^~~~~~~~~~~~~~~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5034752Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/OBJ_Loader.hpp:685:31: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5036405Z   685 |             for (int i = 0; i < MeshMatNames.size(); i++)
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5036919Z       |                             ~~^~~~~~~~~~~~~~~~~~~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5038570Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/OBJ_Loader.hpp:691:35: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<objl::Material>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5039956Z   691 |                 for (int j = 0; j < LoadedMaterials.size(); j++)
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5040643Z       |                                 ~~^~~~~~~~~~~~~~~~~~~~~~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5050475Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/OBJ_Loader.hpp: In member function ‘void objl::Loader::VertexTriangluation(std::vector<unsigned int>&, const std::vector<objl::Vertex>&)’:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5053119Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/OBJ_Loader.hpp:876:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<objl::Vertex>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5054595Z   876 |                     if (i == tVerts.size() - 1)
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5055193Z       |                         ~~^~~~~~~~~~~~~~~~~~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5087199Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp: In member function ‘virtual void Triangle::getSurfaceProperties(const Vector3f&, const Vector3f&, const uint32_t&, const Vector2f&, Vector3f&, Vector2f&) const’:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5089701Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp:37:47: warning: unused parameter ‘P’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5091041Z    37 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5091710Z       |                               ~~~~~~~~~~~~~~~~^
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5093040Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp:37:66: warning: unused parameter ‘I’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5094253Z    37 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5095131Z       |                                                  ~~~~~~~~~~~~~~~~^
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5096751Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp:38:47: warning: unused parameter ‘index’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5097927Z    38 |                               const uint32_t& index, const Vector2f& uv,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5098899Z       |                               ~~~~~~~~~~~~~~~~^~~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5100288Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp:38:70: warning: unused parameter ‘uv’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5101371Z    38 |                               const uint32_t& index, const Vector2f& uv,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5101827Z       |                                                      ~~~~~~~~~~~~~~~~^~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5102767Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp:39:54: warning: unused parameter ‘st’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5103637Z    39 |                               Vector3f& N, Vector2f& st) const override
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5104147Z       |                                            ~~~~~~~~~~^~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5108642Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp: In constructor ‘MeshTriangle::MeshTriangle(const std::string&, Material*)’:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5110939Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp:82:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<objl::Vertex>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5112360Z    82 |         for (int i = 0; i < mesh.Vertices.size(); i += 3) {
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5112855Z       |                         ~~^~~~~~~~~~~~~~~~~~~~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5126294Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp: In member function ‘virtual void MeshTriangle::getSurfaceProperties(const Vector3f&, const Vector3f&, const uint32_t&, const Vector2f&, Vector3f&, Vector2f&) const’:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5128510Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp:124:47: warning: unused parameter ‘P’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5129773Z   124 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5130440Z       |                               ~~~~~~~~~~~~~~~~^
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5131961Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp:124:66: warning: unused parameter ‘I’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5133007Z   124 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5133533Z       |                                                  ~~~~~~~~~~~~~~~~^
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5145298Z In file included from /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/main.cpp:3:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5147115Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Sphere.hpp: In member function ‘virtual bool Sphere::intersect(const Ray&)’:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5148698Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Sphere.hpp:27:15: warning: unused variable ‘area’ [-Wunused-variable]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5149827Z    27 |         float area = 4 * M_PI * radius2;
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5150242Z       |               ^~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5151516Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Sphere.hpp: In member function ‘virtual bool Sphere::intersect(const Ray&, float&, uint32_t&) const’:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5153084Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Sphere.hpp:33:60: warning: unused parameter ‘index’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5154431Z    33 |     bool intersect(const Ray& ray, float &tnear, uint32_t &index) const
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5155086Z       |                                                  ~~~~~~~~~~^~~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5156850Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Sphere.hpp: In member function ‘virtual void Sphere::getSurfaceProperties(const Vector3f&, const Vector3f&, const uint32_t&, const Vector2f&, Vector3f&, Vector2f&) const’:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5158749Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Sphere.hpp:73:66: warning: unused parameter ‘I’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5160031Z    73 |     void getSurfaceProperties(const Vector3f &P, const Vector3f &I, const uint32_t &index, const Vector2f &uv, Vector3f &N, Vector2f &st) const
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5161004Z       |                                                  ~~~~~~~~~~~~~~~~^
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5162098Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Sphere.hpp:73:85: warning: unused parameter ‘index’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5163474Z    73 |     void getSurfaceProperties(const Vector3f &P, const Vector3f &I, const uint32_t &index, const Vector2f &uv, Vector3f &N, Vector2f &st) const
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5164385Z       |                                                                     ~~~~~~~~~~~~~~~~^~~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5165462Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Sphere.hpp:73:108: warning: unused parameter ‘uv’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5167241Z    73 |     void getSurfaceProperties(const Vector3f &P, const Vector3f &I, const uint32_t &index, const Vector2f &uv, Vector3f &N, Vector2f &st) const
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5168148Z       |                                                                                            ~~~~~~~~~~~~~~~~^~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5169220Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Sphere.hpp:73:135: warning: unused parameter ‘st’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5170483Z    73 |     void getSurfaceProperties(const Vector3f &P, const Vector3f &I, const uint32_t &index, const Vector2f &uv, Vector3f &N, Vector2f &st) const
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5171404Z       |                                                                                                                             ~~~~~~~~~~^~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5172789Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Sphere.hpp: In member function ‘virtual Vector3f Sphere::evalDiffuseColor(const Vector2f&) const’:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5174276Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Sphere.hpp:76:47: warning: unused parameter ‘st’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5175165Z    76 |     Vector3f evalDiffuseColor(const Vector2f &st)const {
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:22.5175677Z       |                               ~~~~~~~~~~~~~~~~^~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:23.1814921Z [ 27%] Building CXX object CMakeFiles/hw7_tests.dir/Scene.cpp.o
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:23.2689996Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/OBJ_Loader.hpp: In function ‘void objl::Loader::GenVerticesFromRawOBJ(std::vector<objl::Vertex>&, const std::vector<objl::Vector3>&, const std::vector<objl::Vector2>&, const std::vector<objl::Vector3>&, std::string)’:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:23.2692320Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/OBJ_Loader.hpp:773:17: warning: ‘vtype’ may be used uninitialized [-Wmaybe-uninitialized]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:23.2693374Z   773 |                 switch (vtype)
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:23.2693775Z       |                 ^~~~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:23.2694642Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/OBJ_Loader.hpp:738:21: note: ‘vtype’ was declared here
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:23.2696078Z   738 |                 int vtype;
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:23.2696511Z       |                     ^~~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:23.6159767Z [ 36%] Building CXX object CMakeFiles/hw7_tests.dir/BVH.cpp.o
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:23.8769538Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/BVH.cpp: In member function ‘BVHBuildNode* BVHAccel::recursiveBuild(std::vector<Object*>)’:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:23.8771933Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/BVH.cpp:34:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Object*>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:23.8797239Z    34 |     for (int i = 0; i < objects.size(); ++i)
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:23.8807077Z       |                     ~~^~~~~~~~~~~~~~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:23.8809098Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/BVH.cpp:55:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Object*>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:23.8810625Z    55 |         for (int i = 0; i < objects.size(); ++i)
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:23.8811394Z       |                         ~~^~~~~~~~~~~~~~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:24.1808908Z [ 45%] Building CXX object CMakeFiles/RayTracing.dir/Vector.cpp.o
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:24.3965041Z [ 54%] Building CXX object CMakeFiles/RayTracing.dir/Scene.cpp.o
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:24.7082671Z [ 63%] Building CXX object CMakeFiles/hw7_tests.dir/Vector.cpp.o
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:24.8241536Z [ 72%] Building CXX object CMakeFiles/RayTracing.dir/BVH.cpp.o
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:24.9277134Z [ 81%] Linking CXX executable hw7_tests
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:24.9703146Z [ 81%] Built target hw7_tests
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:24.9720479Z [ 90%] Building CXX object CMakeFiles/RayTracing.dir/Renderer.cpp.o
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:25.0854548Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/BVH.cpp: In member function ‘BVHBuildNode* BVHAccel::recursiveBuild(std::vector<Object*>)’:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:25.0857165Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/BVH.cpp:34:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Object*>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:25.0858560Z    34 |     for (int i = 0; i < objects.size(); ++i)
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:25.0859030Z       |                     ~~^~~~~~~~~~~~~~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:25.0860558Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/BVH.cpp:55:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Object*>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:25.0861830Z    55 |         for (int i = 0; i < objects.size(); ++i)
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:25.0862323Z       |                         ~~^~~~~~~~~~~~~~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:25.9106790Z [100%] Linking CXX executable RayTracing
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:25.9570452Z [100%] Built target RayTracing
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.0141922Z  - Generating BVH...
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.0142365Z 
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.0142770Z 
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.0142957Z BVH Generation complete: 
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.0143384Z Time Taken: 0 hrs, 0 mins, 0 secs
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.0143565Z 
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.0143804Z SAMPLING area_cdf=100000 hemisphere=50000 sphere=50000 PASS
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.0144265Z ALBEDO roughness=0.34999999404 view_z=0.20000000298 value=0.77866924914
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.0144676Z ALBEDO roughness=0.34999999404 view_z=0.600000023842 value=0.821781946431
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.0145039Z ALBEDO roughness=0.34999999404 view_z=1 value=0.833433791072
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.0145386Z ALBEDO roughness=0.600000023842 view_z=0.20000000298 value=0.684793712582
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.0145760Z ALBEDO roughness=0.600000023842 view_z=0.600000023842 value=0.667147938207
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.0146470Z ALBEDO roughness=0.600000023842 view_z=1 value=0.700840081483
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.0147092Z ALBEDO roughness=1 view_z=0.20000000298 value=0.436083610516
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.0147413Z ALBEDO roughness=1 view_z=0.600000023842 value=0.326250951263
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.0147787Z ALBEDO roughness=1 view_z=1 value=0.260830351849
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.0148148Z MATERIAL reciprocity=2000 normal_peaks=4 energy_quadratures=9 PASS
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.0148467Z  - Generating BVH...
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.0148612Z 
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.0148616Z 
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.0148715Z BVH Generation complete: 
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.0148960Z Time Taken: 0 hrs, 0 mins, 0 secs
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.0149121Z 
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.0149470Z DIRECT roulette=0 mean=1.4359815979 reference=1.43673987633 standard_error=0.00111969661719
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.0150002Z DIRECT roulette=0.800000011921 mean=1.43806067429 reference=1.43673987633 standard_error=0.00112262607754
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.0150393Z  - Generating BVH...
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.0150541Z 
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.0150544Z 
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.0150645Z BVH Generation complete: 
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.0150893Z Time Taken: 0 hrs, 0 mins, 0 secs
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.0151056Z 
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.0151131Z  - Generating BVH...
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.0151292Z 
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.0151295Z 
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.0151428Z BVH Generation complete: 
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.0151665Z Time Taken: 0 hrs, 0 mins, 0 secs
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.0151789Z 
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.0152051Z TRANSPORT quadrature_samples=100000 blocked=1000 camera_emission=pass no_double_count=pass PASS
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.4107988Z -- The C compiler identification is GNU 13.3.0
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.4449322Z -- The CXX compiler identification is GNU 13.3.0
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.4501096Z -- Detecting C compiler ABI info
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.4837848Z -- Detecting C compiler ABI info - done
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.4946444Z -- Check for working C compiler: /usr/bin/cc - skipped
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.4948609Z -- Detecting C compile features
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.4951774Z -- Detecting C compile features - done
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.5020036Z -- Detecting CXX compiler ABI info
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.5409180Z -- Detecting CXX compiler ABI info - done
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.5520587Z -- Check for working CXX compiler: /usr/bin/c++ - skipped
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.5522800Z -- Detecting CXX compile features
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.5526940Z -- Detecting CXX compile features - done
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.5566205Z -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.5928629Z -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.5934595Z -- Found Threads: TRUE
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.5937373Z -- Configuring done (0.2s)
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.5965470Z -- Generating done (0.0s)
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.5967316Z -- Build files have been written to: /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/build-sanitized
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.6087651Z [  9%] Building CXX object CMakeFiles/RayTracing.dir/main.cpp.o
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.6089376Z [ 18%] Building CXX object CMakeFiles/hw7_tests.dir/tests.cpp.o
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9121732Z In file included from /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp:6,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9123010Z                  from /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/tests.cpp:1:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9125041Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/OBJ_Loader.hpp: In member function ‘bool objl::Loader::LoadFile(std::string)’:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9127425Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/OBJ_Loader.hpp:648:43: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9129061Z   648 |                         for (int i = 0; i < temp.size() - 1; i++)
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9129952Z       |                                         ~~^~~~~~~~~~~~~~~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9132060Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/OBJ_Loader.hpp:685:31: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9133813Z   685 |             for (int i = 0; i < MeshMatNames.size(); i++)
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9134346Z       |                             ~~^~~~~~~~~~~~~~~~~~~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9136238Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/OBJ_Loader.hpp:691:35: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<objl::Material>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9137589Z   691 |                 for (int j = 0; j < LoadedMaterials.size(); j++)
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9138098Z       |                                 ~~^~~~~~~~~~~~~~~~~~~~~~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9153718Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/OBJ_Loader.hpp: In member function ‘void objl::Loader::VertexTriangluation(std::vector<unsigned int>&, const std::vector<objl::Vertex>&)’:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9156323Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/OBJ_Loader.hpp:876:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<objl::Vertex>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9157594Z   876 |                     if (i == tVerts.size() - 1)
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9158071Z       |                         ~~^~~~~~~~~~~~~~~~~~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9195823Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp: In member function ‘virtual void Triangle::getSurfaceProperties(const Vector3f&, const Vector3f&, const uint32_t&, const Vector2f&, Vector3f&, Vector2f&) const’:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9198066Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp:37:47: warning: unused parameter ‘P’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9199041Z    37 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9199551Z       |                               ~~~~~~~~~~~~~~~~^
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9200553Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp:37:66: warning: unused parameter ‘I’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9201490Z    37 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9202333Z       |                                                  ~~~~~~~~~~~~~~~~^
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9203378Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp:38:47: warning: unused parameter ‘index’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9204306Z    38 |                               const uint32_t& index, const Vector2f& uv,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9204827Z       |                               ~~~~~~~~~~~~~~~~^~~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9205798Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp:38:70: warning: unused parameter ‘uv’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9206980Z    38 |                               const uint32_t& index, const Vector2f& uv,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9207505Z       |                                                      ~~~~~~~~~~~~~~~~^~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9208477Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp:39:54: warning: unused parameter ‘st’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9209457Z    39 |                               Vector3f& N, Vector2f& st) const override
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9209919Z       |                                            ~~~~~~~~~~^~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9249218Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp: In constructor ‘MeshTriangle::MeshTriangle(const std::string&, Material*)’:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9251652Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp:82:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<objl::Vertex>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9253094Z    82 |         for (int i = 0; i < mesh.Vertices.size(); i += 3) {
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9253695Z       |                         ~~^~~~~~~~~~~~~~~~~~~~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9261071Z In file included from /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp:6,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9262089Z                  from /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/main.cpp:2:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9263688Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/OBJ_Loader.hpp: In member function ‘bool objl::Loader::LoadFile(std::string)’:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9265699Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/OBJ_Loader.hpp:648:43: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9267460Z   648 |                         for (int i = 0; i < temp.size() - 1; i++)
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9267936Z       |                                         ~~^~~~~~~~~~~~~~~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9269695Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/OBJ_Loader.hpp:685:31: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9271013Z   685 |             for (int i = 0; i < MeshMatNames.size(); i++)
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9271501Z       |                             ~~^~~~~~~~~~~~~~~~~~~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9273175Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/OBJ_Loader.hpp:691:35: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<objl::Material>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9274522Z   691 |                 for (int j = 0; j < LoadedMaterials.size(); j++)
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9275000Z       |                                 ~~^~~~~~~~~~~~~~~~~~~~~~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9276808Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp: In member function ‘virtual void MeshTriangle::getSurfaceProperties(const Vector3f&, const Vector3f&, const uint32_t&, const Vector2f&, Vector3f&, Vector2f&) const’:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9278712Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp:124:47: warning: unused parameter ‘P’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9279726Z   124 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9280270Z       |                               ~~~~~~~~~~~~~~~~^
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9281228Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp:124:66: warning: unused parameter ‘I’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9282112Z   124 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9282643Z       |                                                  ~~~~~~~~~~~~~~~~^
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9294434Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/OBJ_Loader.hpp: In member function ‘void objl::Loader::VertexTriangluation(std::vector<unsigned int>&, const std::vector<objl::Vertex>&)’:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9296862Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/OBJ_Loader.hpp:876:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<objl::Vertex>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9298578Z   876 |                     if (i == tVerts.size() - 1)
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9298992Z       |                         ~~^~~~~~~~~~~~~~~~~~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9299918Z In file included from /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/tests.cpp:2:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9301400Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Sphere.hpp: In member function ‘virtual bool Sphere::intersect(const Ray&)’:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9302847Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Sphere.hpp:27:15: warning: unused variable ‘area’ [-Wunused-variable]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9303673Z    27 |         float area = 4 * M_PI * radius2;
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9304097Z       |               ^~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9305307Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Sphere.hpp: In member function ‘virtual bool Sphere::intersect(const Ray&, float&, uint32_t&) const’:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9307203Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Sphere.hpp:33:60: warning: unused parameter ‘index’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9308230Z    33 |     bool intersect(const Ray& ray, float &tnear, uint32_t &index) const
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9308829Z       |                                                  ~~~~~~~~~~^~~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9310468Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Sphere.hpp: In member function ‘virtual void Sphere::getSurfaceProperties(const Vector3f&, const Vector3f&, const uint32_t&, const Vector2f&, Vector3f&, Vector2f&) const’:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9312350Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Sphere.hpp:73:66: warning: unused parameter ‘I’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9313612Z    73 |     void getSurfaceProperties(const Vector3f &P, const Vector3f &I, const uint32_t &index, const Vector2f &uv, Vector3f &N, Vector2f &st) const
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9314437Z       |                                                  ~~~~~~~~~~~~~~~~^
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9315478Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Sphere.hpp:73:85: warning: unused parameter ‘index’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9316987Z    73 |     void getSurfaceProperties(const Vector3f &P, const Vector3f &I, const uint32_t &index, const Vector2f &uv, Vector3f &N, Vector2f &st) const
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9317850Z       |                                                                     ~~~~~~~~~~~~~~~~^~~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9318947Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Sphere.hpp:73:108: warning: unused parameter ‘uv’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9320206Z    73 |     void getSurfaceProperties(const Vector3f &P, const Vector3f &I, const uint32_t &index, const Vector2f &uv, Vector3f &N, Vector2f &st) const
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9321131Z       |                                                                                            ~~~~~~~~~~~~~~~~^~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9322193Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Sphere.hpp:73:135: warning: unused parameter ‘st’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9323327Z    73 |     void getSurfaceProperties(const Vector3f &P, const Vector3f &I, const uint32_t &index, const Vector2f &uv, Vector3f &N, Vector2f &st) const
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9324237Z       |                                                                                                                             ~~~~~~~~~~^~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9325585Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Sphere.hpp: In member function ‘virtual Vector3f Sphere::evalDiffuseColor(const Vector2f&) const’:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9327941Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Sphere.hpp:76:47: warning: unused parameter ‘st’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9328994Z    76 |     Vector3f evalDiffuseColor(const Vector2f &st)const {
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9329438Z       |                               ~~~~~~~~~~~~~~~~^~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9338491Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp: In member function ‘virtual void Triangle::getSurfaceProperties(const Vector3f&, const Vector3f&, const uint32_t&, const Vector2f&, Vector3f&, Vector2f&) const’:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9340440Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp:37:47: warning: unused parameter ‘P’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9341645Z    37 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9342274Z       |                               ~~~~~~~~~~~~~~~~^
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9343428Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp:37:66: warning: unused parameter ‘I’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9344488Z    37 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9345102Z       |                                                  ~~~~~~~~~~~~~~~~^
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9346507Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp:38:47: warning: unused parameter ‘index’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9347678Z    38 |                               const uint32_t& index, const Vector2f& uv,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9348284Z       |                               ~~~~~~~~~~~~~~~~^~~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9349472Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp:38:70: warning: unused parameter ‘uv’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9350480Z    38 |                               const uint32_t& index, const Vector2f& uv,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9351095Z       |                                                      ~~~~~~~~~~~~~~~~^~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9352231Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp:39:54: warning: unused parameter ‘st’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9353285Z    39 |                               Vector3f& N, Vector2f& st) const override
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9353863Z       |                                            ~~~~~~~~~~^~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9361824Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp: In constructor ‘MeshTriangle::MeshTriangle(const std::string&, Material*)’:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9364077Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp:82:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<objl::Vertex>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9365523Z    82 |         for (int i = 0; i < mesh.Vertices.size(); i += 3) {
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9366477Z       |                         ~~^~~~~~~~~~~~~~~~~~~~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9382942Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp: In member function ‘virtual void MeshTriangle::getSurfaceProperties(const Vector3f&, const Vector3f&, const uint32_t&, const Vector2f&, Vector3f&, Vector2f&) const’:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9385092Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp:124:47: warning: unused parameter ‘P’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9386945Z   124 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9387536Z       |                               ~~~~~~~~~~~~~~~~^
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9388714Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Triangle.hpp:124:66: warning: unused parameter ‘I’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9390087Z   124 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9390781Z       |                                                  ~~~~~~~~~~~~~~~~^
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9403642Z In file included from /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/main.cpp:3:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9405259Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Sphere.hpp: In member function ‘virtual bool Sphere::intersect(const Ray&)’:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9407140Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Sphere.hpp:27:15: warning: unused variable ‘area’ [-Wunused-variable]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9408090Z    27 |         float area = 4 * M_PI * radius2;
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9408677Z       |               ^~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9410085Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Sphere.hpp: In member function ‘virtual bool Sphere::intersect(const Ray&, float&, uint32_t&) const’:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9411953Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Sphere.hpp:33:60: warning: unused parameter ‘index’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9413036Z    33 |     bool intersect(const Ray& ray, float &tnear, uint32_t &index) const
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9413739Z       |                                                  ~~~~~~~~~~^~~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9415421Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Sphere.hpp: In member function ‘virtual void Sphere::getSurfaceProperties(const Vector3f&, const Vector3f&, const uint32_t&, const Vector2f&, Vector3f&, Vector2f&) const’:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9417673Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Sphere.hpp:73:66: warning: unused parameter ‘I’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9418897Z    73 |     void getSurfaceProperties(const Vector3f &P, const Vector3f &I, const uint32_t &index, const Vector2f &uv, Vector3f &N, Vector2f &st) const
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9419914Z       |                                                  ~~~~~~~~~~~~~~~~^
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9421008Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Sphere.hpp:73:85: warning: unused parameter ‘index’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9422329Z    73 |     void getSurfaceProperties(const Vector3f &P, const Vector3f &I, const uint32_t &index, const Vector2f &uv, Vector3f &N, Vector2f &st) const
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9423284Z       |                                                                     ~~~~~~~~~~~~~~~~^~~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9424748Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Sphere.hpp:73:108: warning: unused parameter ‘uv’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9426416Z    73 |     void getSurfaceProperties(const Vector3f &P, const Vector3f &I, const uint32_t &index, const Vector2f &uv, Vector3f &N, Vector2f &st) const
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9427662Z       |                                                                                            ~~~~~~~~~~~~~~~~^~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9428874Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Sphere.hpp:73:135: warning: unused parameter ‘st’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9430270Z    73 |     void getSurfaceProperties(const Vector3f &P, const Vector3f &I, const uint32_t &index, const Vector2f &uv, Vector3f &N, Vector2f &st) const
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9431268Z       |                                                                                                                             ~~~~~~~~~~^~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9432643Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Sphere.hpp: In member function ‘virtual Vector3f Sphere::evalDiffuseColor(const Vector2f&) const’:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9434397Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/Sphere.hpp:76:47: warning: unused parameter ‘st’ [-Wunused-parameter]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9435580Z    76 |     Vector3f evalDiffuseColor(const Vector2f &st)const {
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:26.9436392Z       |                               ~~~~~~~~~~~~~~~~^~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:29.2790848Z [ 27%] Building CXX object CMakeFiles/hw7_tests.dir/Scene.cpp.o
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:30.3117340Z [ 36%] Building CXX object CMakeFiles/hw7_tests.dir/BVH.cpp.o
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:30.5771337Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/BVH.cpp: In member function ‘BVHBuildNode* BVHAccel::recursiveBuild(std::vector<Object*>)’:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:30.5773576Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/BVH.cpp:34:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Object*>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:30.5775058Z    34 |     for (int i = 0; i < objects.size(); ++i)
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:30.5775502Z       |                     ~~^~~~~~~~~~~~~~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:30.5777372Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/BVH.cpp:55:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Object*>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:30.5778640Z    55 |         for (int i = 0; i < objects.size(); ++i)
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:30.5779077Z       |                         ~~^~~~~~~~~~~~~~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:30.7179209Z In member function ‘void objl::Loader::GenVerticesFromRawOBJ(std::vector<objl::Vertex>&, const std::vector<objl::Vector3>&, const std::vector<objl::Vector2>&, const std::vector<objl::Vector3>&, std::string)’,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:30.7181348Z     inlined from ‘bool objl::Loader::LoadFile(std::string)’ at /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/OBJ_Loader.hpp:577:42:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:30.7183243Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/OBJ_Loader.hpp:773:17: warning: ‘vtype’ may be used uninitialized [-Wmaybe-uninitialized]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:30.7184332Z   773 |                 switch (vtype)
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:30.7185359Z       |                 ^~~~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:30.7186929Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/OBJ_Loader.hpp: In member function ‘bool objl::Loader::LoadFile(std::string)’:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:30.7188397Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/OBJ_Loader.hpp:738:21: note: ‘vtype’ was declared here
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:30.7189373Z   738 |                 int vtype;
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:30.7189752Z       |                     ^~~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:31.9436376Z [ 45%] Building CXX object CMakeFiles/RayTracing.dir/Vector.cpp.o
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:32.1686343Z [ 54%] Building CXX object CMakeFiles/RayTracing.dir/Scene.cpp.o
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:33.0902523Z [ 63%] Building CXX object CMakeFiles/hw7_tests.dir/Vector.cpp.o
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:33.2065534Z [ 72%] Building CXX object CMakeFiles/RayTracing.dir/BVH.cpp.o
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:33.3168373Z [ 81%] Linking CXX executable hw7_tests
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:33.4756927Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/BVH.cpp: In member function ‘BVHBuildNode* BVHAccel::recursiveBuild(std::vector<Object*>)’:
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:33.4758467Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/BVH.cpp:34:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Object*>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:33.4759349Z    34 |     for (int i = 0; i < objects.size(); ++i)
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:33.4759638Z       |                     ~~^~~~~~~~~~~~~~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:33.4760860Z /home/runner/work/games101-official-starters/games101-official-starters/hw7/Assignment7/BVH.cpp:55:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Object*>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:33.4761935Z    55 |         for (int i = 0; i < objects.size(); ++i)
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:33.4762230Z       |                         ~~^~~~~~~~~~~~~~~~
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:33.6485024Z [ 81%] Built target hw7_tests
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:33.6501794Z [ 90%] Building CXX object CMakeFiles/RayTracing.dir/Renderer.cpp.o
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:35.9879009Z [100%] Linking CXX executable RayTracing
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:36.0437417Z [100%] Built target RayTracing
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:36.3646419Z  - Generating BVH...
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:36.3647009Z 
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:36.3647015Z 
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:36.3647166Z BVH Generation complete: 
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:36.3647500Z Time Taken: 0 hrs, 0 mins, 0 secs
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:36.3647686Z 
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:36.3647934Z SAMPLING area_cdf=100000 hemisphere=50000 sphere=50000 PASS
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:36.3648502Z ALBEDO roughness=0.34999999404 view_z=0.20000000298 value=0.77866924914
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:36.3649033Z ALBEDO roughness=0.34999999404 view_z=0.600000023842 value=0.821781946431
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:36.3649586Z ALBEDO roughness=0.34999999404 view_z=1 value=0.833433791072
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:36.3650055Z ALBEDO roughness=0.600000023842 view_z=0.20000000298 value=0.684793712582
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:36.3650644Z ALBEDO roughness=0.600000023842 view_z=0.600000023842 value=0.667147938207
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:36.3651140Z ALBEDO roughness=0.600000023842 view_z=1 value=0.700840081483
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:36.3651559Z ALBEDO roughness=1 view_z=0.20000000298 value=0.436083610516
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:36.3652044Z ALBEDO roughness=1 view_z=0.600000023842 value=0.326250951263
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:36.3652483Z ALBEDO roughness=1 view_z=1 value=0.260830351849
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:36.3652973Z MATERIAL reciprocity=2000 normal_peaks=4 energy_quadratures=9 PASS
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:36.3653439Z  - Generating BVH...
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:36.3653641Z 
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:36.3653646Z 
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:36.3653801Z BVH Generation complete: 
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:36.3654141Z Time Taken: 0 hrs, 0 mins, 0 secs
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:36.3654341Z 
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:36.3654610Z DIRECT roulette=0 mean=1.4359815979 reference=1.43673987633 standard_error=0.00111969661719
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:36.3655178Z DIRECT roulette=0.800000011921 mean=1.43806067429 reference=1.43673987633 standard_error=0.00112262607754
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:36.3655572Z  - Generating BVH...
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:36.3655717Z 
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:36.3655720Z 
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:36.3655824Z BVH Generation complete: 
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:36.3656319Z Time Taken: 0 hrs, 0 mins, 0 secs
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:36.3656499Z 
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:36.3656608Z  - Generating BVH...
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:36.3656721Z 
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:36.3656724Z 
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:36.3656845Z BVH Generation complete: 
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:36.3657145Z Time Taken: 0 hrs, 0 mins, 0 secs
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:36.3657305Z 
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:47:36.3657620Z TRANSPORT quadrature_samples=100000 blocked=1000 camera_emission=pass no_double_count=pass PASS
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6714580Z {
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6715056Z   "render_rounds": [
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6715567Z     {
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6715796Z       "width": 512.0,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6716380Z       "height": 512.0,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6716666Z       "spp": 8.0,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6716920Z       "threads": 1.0,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6717247Z       "peak_workers": 1.0,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6717546Z       "seed": 7.0,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6717897Z       "render_ms": 3745.732776,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6718194Z       "round": 1
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6718448Z     },
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6718701Z     {
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6718928Z       "width": 512.0,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6719160Z       "height": 512.0,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6719387Z       "spp": 8.0,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6719586Z       "threads": 4.0,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6719827Z       "peak_workers": 4.0,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6720055Z       "seed": 7.0,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6720291Z       "render_ms": 1483.668598,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6720763Z       "round": 1
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6720957Z     },
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6721172Z     {
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6721481Z       "width": 512.0,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6721704Z       "height": 512.0,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6721927Z       "spp": 8.0,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6722134Z       "threads": 1.0,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6722368Z       "peak_workers": 1.0,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6722604Z       "seed": 7.0,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6722810Z       "render_ms": 3745.906662,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6723086Z       "round": 2
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6723293Z     },
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6723541Z     {
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6723752Z       "width": 512.0,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6723970Z       "height": 512.0,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6724211Z       "spp": 8.0,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6724421Z       "threads": 4.0,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6724644Z       "peak_workers": 4.0,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6724893Z       "seed": 7.0,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6725108Z       "render_ms": 1492.573015,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6725350Z       "round": 2
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6725582Z     },
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6725777Z     {
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6726203Z       "width": 512.0,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6726431Z       "height": 512.0,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6726669Z       "spp": 8.0,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6726879Z       "threads": 1.0,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6727089Z       "peak_workers": 1.0,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6727351Z       "seed": 7.0,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6727567Z       "render_ms": 3751.218313,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6727792Z       "round": 3
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6728007Z     },
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6728213Z     {
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6728446Z       "width": 512.0,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6728659Z       "height": 512.0,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6728874Z       "spp": 8.0,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6729096Z       "threads": 4.0,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6729313Z       "peak_workers": 4.0,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6729566Z       "seed": 7.0,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6729778Z       "render_ms": 1485.655962,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6729992Z       "round": 3
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6730217Z     }
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6730440Z   ],
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6730673Z   "render_medians_ms": {
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6730897Z     "1": 3745.906662,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6731097Z     "4": 1485.655962,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6731354Z     "time_ratio_1_over_4": 2.5213823104490727
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6731613Z   },
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6731850Z   "small_cross_build_and_threads_exact": true,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6732157Z   "full_ppm_and_linear_cross_threads_exact": true,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6732438Z   "diffuse_size": [
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6732662Z     512,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6732887Z     512
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6733099Z   ],
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6733307Z   "diffuse_spp": 8,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6733636Z   "diffuse_sha256": "45cf494bab03730be4a10066ce34ccf96514610010cbe43d969948d52664a78c",
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6734021Z   "visible_emitter_pixels": 1526,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6734277Z   "roughness_changed_pixels": 104750,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6734542Z   "indirect_comparison": {
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6734791Z     "size": [
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6734998Z       128,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6735212Z       128
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6735442Z     ],
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6735644Z     "spp": 64,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6736061Z     "nonemitter_mean_full": 0.17748981726181645,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6736367Z     "nonemitter_mean_direct": 0.09445579501275418,
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6736662Z     "shadow_gain_pixels": 3809
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6736904Z   }
+path-tracing	Run bash ci/verify-hw7.sh	2026-11-18T13:48:20.6737123Z }
+path-tracing	Run actions/upload-artifact@v4	﻿2026-11-18T13:48:20.6854591Z ##[group]Run actions/upload-artifact@v4
+path-tracing	Run actions/upload-artifact@v4	2026-11-18T13:48:20.6854879Z with:
+path-tracing	Run actions/upload-artifact@v4	2026-11-18T13:48:20.6855094Z   name: hw7-evidence
+path-tracing	Run actions/upload-artifact@v4	2026-11-18T13:48:20.6855337Z   path: evidence/
+path-tracing	Run actions/upload-artifact@v4	2026-11-18T13:48:20.6855564Z   if-no-files-found: warn
+path-tracing	Run actions/upload-artifact@v4	2026-11-18T13:48:20.6855793Z   compression-level: 6
+path-tracing	Run actions/upload-artifact@v4	2026-11-18T13:48:20.6856344Z   overwrite: false
+path-tracing	Run actions/upload-artifact@v4	2026-11-18T13:48:20.6856581Z   include-hidden-files: false
+path-tracing	Run actions/upload-artifact@v4	2026-11-18T13:48:20.6856824Z ##[endgroup]
+path-tracing	Run actions/upload-artifact@v4	2026-11-18T13:48:20.8095693Z (node:2707) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+path-tracing	Run actions/upload-artifact@v4	2026-11-18T13:48:20.8096726Z (Use `node --trace-deprecation ...` to show where the warning was created)
+path-tracing	Run actions/upload-artifact@v4	2026-11-18T13:48:20.8193914Z With the provided path, there will be 66 files uploaded
+path-tracing	Run actions/upload-artifact@v4	2026-11-18T13:48:20.8195134Z Artifact name is valid!
+path-tracing	Run actions/upload-artifact@v4	2026-11-18T13:48:20.8195634Z Root directory input is valid!
+path-tracing	Run actions/upload-artifact@v4	2026-11-18T13:48:21.2318129Z Beginning upload of artifact content to blob storage
+path-tracing	Run actions/upload-artifact@v4	2026-11-18T13:48:21.5868775Z (node:2707) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+path-tracing	Run actions/upload-artifact@v4	2026-11-18T13:48:22.7105466Z Uploaded bytes 8388608
+path-tracing	Run actions/upload-artifact@v4	2026-11-18T13:48:22.9803431Z Uploaded bytes 16777216
+path-tracing	Run actions/upload-artifact@v4	2026-11-18T13:48:23.2478327Z Uploaded bytes 25165824
+path-tracing	Run actions/upload-artifact@v4	2026-11-18T13:48:23.6106947Z Uploaded bytes 30115429
+path-tracing	Run actions/upload-artifact@v4	2026-11-18T13:48:23.7115476Z Finished uploading artifact content to blob storage!
+path-tracing	Run actions/upload-artifact@v4	2026-11-18T13:48:23.7117014Z SHA256 digest of uploaded artifact zip is 258a08930a1ddb6fa9df823bbaafc5278099a7053fd416e02330985c6f0b8a26
+path-tracing	Run actions/upload-artifact@v4	2026-11-18T13:48:23.7117485Z Finalizing artifact upload
+path-tracing	Run actions/upload-artifact@v4	2026-11-18T13:48:24.1231668Z Artifact hw7-evidence.zip successfully finalized. Artifact ID 14433655977
+path-tracing	Run actions/upload-artifact@v4	2026-11-18T13:48:24.1232550Z Artifact hw7-evidence has been successfully uploaded! Final size is 30115429 bytes. Artifact ID is 14433655977
+path-tracing	Run actions/upload-artifact@v4	2026-11-18T13:48:24.1238284Z Artifact download URL: https://github.com/edidada/games101-official-starters/actions/runs/44317237629/artifacts/14433655977
+path-tracing	Post Run actions/checkout@v4	﻿2026-11-18T13:48:24.1434389Z Post job cleanup.
+path-tracing	Post Run actions/checkout@v4	2026-11-18T13:48:24.2091799Z [command]/usr/bin/git version
+path-tracing	Post Run actions/checkout@v4	2026-11-18T13:48:24.2125007Z git version 2.56.1
+path-tracing	Post Run actions/checkout@v4	2026-11-18T13:48:24.2155646Z Temporarily overriding HOME='/home/runner/work/_temp/09386d43-2c7a-4c2a-baa1-038bcc8f29f6' before making global git config changes
+path-tracing	Post Run actions/checkout@v4	2026-11-18T13:48:24.2156459Z Adding repository directory to the temporary git global config as a safe directory
+path-tracing	Post Run actions/checkout@v4	2026-11-18T13:48:24.2160766Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/games101-official-starters/games101-official-starters
+path-tracing	Post Run actions/checkout@v4	2026-11-18T13:48:24.2189608Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+path-tracing	Post Run actions/checkout@v4	2026-11-18T13:48:24.2215182Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+path-tracing	Post Run actions/checkout@v4	2026-11-18T13:48:24.2377659Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+path-tracing	Post Run actions/checkout@v4	2026-11-18T13:48:24.2397164Z http.https://github.com/.extraheader
+path-tracing	Post Run actions/checkout@v4	2026-11-18T13:48:24.2404947Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+path-tracing	Post Run actions/checkout@v4	2026-11-18T13:48:24.2429291Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+path-tracing	Post Run actions/checkout@v4	2026-11-18T13:48:24.2582044Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+path-tracing	Post Run actions/checkout@v4	2026-11-18T13:48:24.2605666Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+path-tracing	Complete job	﻿2026-11-18T13:48:24.2916159Z Cleaning up orphan processes
+path-tracing	Complete job	2026-11-18T13:48:24.3189500Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
