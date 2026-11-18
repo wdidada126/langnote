@@ -1,3 +1,9 @@
+## 2026-11-18 GAMES202 HW1 图片已复核，包加载待最终CI
+
+- cad3d53/run44327903967 failure在包页面等待：scene=true，meshes/shadows仅3/5，无浏览器错误。四张同步PNG已与RGBA逐字节核对一致，双模型/地面完整可见；修图有效，但不能以首场景通过代替包验收。
+- 新1f675a9bcb86dd0127106582ca0be76ac6788794已推送，run44330065848当前in_progress，CI加载时改手动绘制避免持续软件GPU竞争；仍要求5子网格和四完整帧复现。继续跟进同一run，未验收/未改catalog为通过。
+- 该轮原始图片/RGBA/诊断与SHA256追加GAMES202-HW1-evidence，先前351d01b源码ZIP的25文件与当轮Git blob一致；全目标保持，Ruby/Java跳过。
+
 ## 2026-11-18 GAMES202 HW1 数值与源码包通过，截图修复待验
 
 - 351d01b/run44326050385 completed/success：100光源矩阵最大误差3.9956e-8，15组真实shader，PCSS软边69/210/313随距离递增，官方5子网格四模式和ZIP独立四完整RGBA复现通过。

@@ -19,11 +19,11 @@
   "errors": [],
   "course": "GAMES202",
   "lab": "HW1",
-  "status": "pending-final-image-validation",
+  "status": "pending-final-package-validation",
   "tested_commit": "351d01bd8b9081c930d79d796d039e230b321d47",
   "tested_run": "https://github.com/edidada/games202-official-starters/actions/runs/44326050385",
-  "latest_commit": "cad3d53",
-  "note": "351d01b numerical/full RGBA/package checks passed; asynchronous screenshots were inconsistent with raw framebuffer. Final synchronous PNG export needs final-HEAD CI and image review.",
+  "latest_commit": "1f675a9bcb86dd0127106582ca0be76ac6788794",
+  "note": "cad3d53 four synchronous PNGs exactly match raw RGBA; package scene timed out with 3/5 meshes and no browser errors. New final CI uses manual drawing during asset loading; still requires all 5 meshes and all four exact frames.",
   "raw_evidence": [
     {
       "path": ".gitattributes",
@@ -174,6 +174,83 @@
       "path": "first/hw1-evidence/unshadowed.rgba",
       "bytes": 2764800,
       "sha256": "4aecf6dd26b1f5f7e8e428174b978509200fcbe604136481307fa563ff36595d"
+    },
+    {
+      "path": "image-fix-package-timeout/hw1-evidence/browser-errors.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "path": "image-fix-package-timeout/hw1-evidence/commit.txt",
+      "bytes": 41,
+      "sha256": "911053165dfc9ae1b080fd63a0db7edb794b81ee3d299a0a2f4bd06caa8fd51d"
+    },
+    {
+      "path": "image-fix-package-timeout/hw1-evidence/edidada_Homework1.zip",
+      "bytes": 318734,
+      "sha256": "1322b22198c673eaf6dfd9abde5157dca5e4041104bc2291fe61e495cf928b8c"
+    },
+    {
+      "path": "image-fix-package-timeout/hw1-evidence/matrix-checks.json",
+      "bytes": 54,
+      "sha256": "6a2622daf7d259f4dcc2497c6f56322210ce7e96b177b81b0016720a4a047424"
+    },
+    {
+      "path": "image-fix-package-timeout/hw1-evidence/package-state.json",
+      "bytes": 50,
+      "sha256": "d92bb921ac399797905a6ad65221bb7b3d71bbbb8d7c88eaf64a726cc89b59a4"
+    },
+    {
+      "path": "image-fix-package-timeout/hw1-evidence/PCF_scene.png",
+      "bytes": 120877,
+      "sha256": "6848d19d089ea93818a5047598ddce20aaaec4126d6d694923e5fb0adbfcbfac"
+    },
+    {
+      "path": "image-fix-package-timeout/hw1-evidence/PCF_scene.rgba",
+      "bytes": 2764800,
+      "sha256": "6fc82273224933775c92fb418768cdcac6542aef3058bdfffc5b48b7a74a94d5"
+    },
+    {
+      "path": "image-fix-package-timeout/hw1-evidence/PCSS_scene.png",
+      "bytes": 99421,
+      "sha256": "90c82e1d5ede5c10c8afdce868039bb25cd3f3cc14a3dc1dfbe9d5b663cace6a"
+    },
+    {
+      "path": "image-fix-package-timeout/hw1-evidence/PCSS_scene.rgba",
+      "bytes": 2764800,
+      "sha256": "62a19a87887582c15e37b951886123f22d04e3488ce3b6a4121fa56489d06a98"
+    },
+    {
+      "path": "image-fix-package-timeout/hw1-evidence/shader-oracle.json",
+      "bytes": 97680,
+      "sha256": "dc2a8b1d120a025afe35dce046a5fcac8fa46fd48802ff7e9207f69c83fba2c3"
+    },
+    {
+      "path": "image-fix-package-timeout/hw1-evidence/SM_scene.png",
+      "bytes": 93407,
+      "sha256": "0aa82e713e85b7fab61a3c0dafacb78b5f67db215224e741c282c4acccc2d351"
+    },
+    {
+      "path": "image-fix-package-timeout/hw1-evidence/SM_scene.rgba",
+      "bytes": 2764800,
+      "sha256": "e481394b48bc4ee9c403ad577e23d3d5d929851ea6b33e911b3d31b2e6fa050f"
+    },
+    {
+      "path": "image-fix-package-timeout/hw1-evidence/unshadowed.png",
+      "bytes": 101399,
+      "sha256": "5783f4d6716a8335b2d693d7569eae7f164a44260fc9b849038142e55e324e5e"
+    },
+    {
+      "path": "image-fix-package-timeout/hw1-evidence/unshadowed.rgba",
+      "bytes": 2764800,
+      "sha256": "70177ddffe3d9fb402cca4b9863f68c3c41768df8ca02a76efc17a1d2d222ad5"
     }
-  ]
+  ],
+  "latest_run": "https://github.com/edidada/games202-official-starters/actions/runs/44330065848",
+  "synchronous_png_rgba_exact": true,
+  "package_timeout_state": {
+    "scene": true,
+    "meshes": 3,
+    "shadows": 3
+  }
 }
