@@ -1,3 +1,10 @@
+## 2026-11-18 GAMES202 HW1 进行中
+
+- 新独立工作树 D:/develops/git/github/js/games202-hw1，分支 edidada/hw1，当前 351d01bd8b9081c930d79d796d039e230b321d47 已推送。SM/PCF/PCSS、光源 T*S/lookAt/正交矩阵、清理阴影缓冲及纹理上传实现；可选多光源/动态 bonus 未实现。
+- run44322395733 在人工深度 shader 15组/100矩阵独立对照及官方四模式场景对照后，源码ZIP第二页面等待超时，故整体 failure，不能验收。原始工件 D:/develops/git/github/js/games202-hw1-evidence-44322395733；已查看PCSS图，原相机裁切上部，后续拉远视角。
+- 诊断新增括号错误使 run44325780512 在进入测试前失败，已修正并 node --check 静态通过。当前 run44326050385 对应351d01b，最近检查仍 in_progress/安装 Chromium 依赖，未得最终结论。新版先关闭首个软件渲染页面再独立验证ZIP，失败时保存package-state.json。
+- 下一步跟进同一 run 的终态，读取失败日志/工件，修至最终HEAD成功，查看两模型完整截图并复核源码包四完整RGBA复现，再归档报告/哈希与更新课程台账。不要将本条或进行中状态当作完成。Ruby/Java跳过，本地未编译运行实验。
+
 ## 2026-11-18 GAMES101 HW8 绳子模拟
 
 - edidada/hw8 最终 d183724/run44320503953 completed/success；构造、显式/半隐式Euler、阻尼Verlet及长度约束实现。双构建解析一步/收敛/能量/固定点与10000步约束通过，384行轨迹完全一致。
