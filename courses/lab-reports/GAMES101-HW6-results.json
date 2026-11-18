@@ -1,0 +1,413 @@
+{
+  "course": "GAMES101",
+  "lab": "HW6",
+  "repository": "edidada/games101-official-starters",
+  "branch": "edidada/hw6",
+  "commit": "73cdc4aba29e97363f36a56043d8785cf2f539d9",
+  "starter_commit": "9d8f389aaab7217ac7cc78aec3409576b984f279",
+  "run_url": "https://github.com/edidada/games101-official-starters/actions/runs/44315231244",
+  "conclusion": "success",
+  "verified_at": "2026-11-18",
+  "builds": [
+    "Release",
+    "Release with ASan/UBSan/LeakSanitizer"
+  ],
+  "checks_per_build": {
+    "aabb_cases": 12088,
+    "triangle_checks": 5609,
+    "nearest_rays": 3000,
+    "scene_triangles": 256,
+    "independent_face_crossing_box_oracle": true,
+    "independent_plane_gram_triangle_oracle": true,
+    "oriented_triangles": 1000,
+    "oriented_triangle_scales": [
+      1e-06,
+      1,
+      1000000.0
+    ],
+    "independent_sah_root_minimum": true,
+    "tree_topology_empty_single_equal_centroid": true
+  },
+  "benchmark": {
+    "naive": {
+      "build_ms": 24.316163,
+      "trace_ms": 11.136665
+    },
+    "sah": {
+      "build_ms": 99.981296,
+      "trace_ms": 8.765003
+    },
+    "trace_speedup_naive_over_sah": 1.2705831361381166,
+    "triangles": 4968,
+    "rays": 27648,
+    "measured_rounds": 3
+  },
+  "bunny_independent_oracle_rays": 259,
+  "benchmark_matching_hit_count": 3633,
+  "renders": [
+    {
+      "build": "normal",
+      "method": "naive",
+      "width": 1280,
+      "height": 960,
+      "foreground": 161576,
+      "colors": 148,
+      "sha256": "40ac0d6163ec3c3f6f7f412bd52499946a2339f97e19144e7a720e0a69963c5e"
+    },
+    {
+      "build": "normal",
+      "method": "sah",
+      "width": 1280,
+      "height": 960,
+      "foreground": 161576,
+      "colors": 148,
+      "sha256": "40ac0d6163ec3c3f6f7f412bd52499946a2339f97e19144e7a720e0a69963c5e"
+    },
+    {
+      "build": "sanitized",
+      "method": "naive",
+      "width": 1280,
+      "height": 960,
+      "foreground": 161576,
+      "colors": 148,
+      "sha256": "40ac0d6163ec3c3f6f7f412bd52499946a2339f97e19144e7a720e0a69963c5e"
+    },
+    {
+      "build": "sanitized",
+      "method": "sah",
+      "width": 1280,
+      "height": 960,
+      "foreground": 161576,
+      "colors": 148,
+      "sha256": "40ac0d6163ec3c3f6f7f412bd52499946a2339f97e19144e7a720e0a69963c5e"
+    }
+  ],
+  "source_zip_clean_rebuild_and_both_ppms_exact": true,
+  "first_success": {
+    "commit": "2688dd0342a5cc0a2d42f5464151b6b9d547dc71",
+    "run_url": "https://github.com/edidada/games101-official-starters/actions/runs/44314834470",
+    "conclusion": "success",
+    "benchmark": {
+      "naive": {
+        "build_ms": 19.617743,
+        "trace_ms": 9.984727
+      },
+      "sah": {
+        "build_ms": 81.487804,
+        "trace_ms": 7.835262
+      },
+      "trace_speedup_naive_over_sah": 1.2743322431336692,
+      "triangles": 4968,
+      "rays": 27648,
+      "measured_rounds": 3
+    }
+  },
+  "limits": [
+    "No SmartChair submission or course/private grading",
+    "Timings are this model/ray set on this runner, not a universal SAH speed guarantee",
+    "Teaching single-threaded renderer and one primitive per leaf",
+    "No local compilation or lab runtime execution"
+  ],
+  "raw_evidence": [
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/first/benchmark-summary.json",
+      "bytes": 257,
+      "sha256": "3e352d152e35bce83f956d8da12f05977343753bd9b9b95caff8643bfde60de9"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/first/benchmark.csv",
+      "bytes": 419,
+      "sha256": "e5d7943cbc688f8310d9be11624a090b84b880e4dbfc64dfcc9c1a32da17cfc3"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/first/benchmark.log",
+      "bytes": 624,
+      "sha256": "82dabc694360a2dc8893b890b808ad2b1bb9776202123aa18ba19b055849d527"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/first/build-normal.log",
+      "bytes": 25050,
+      "sha256": "99d773566c833ee07e7a34492b49c338f0df67b24e85b800615e66ee91577c05"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/first/build-sanitized.log",
+      "bytes": 25302,
+      "sha256": "81a946f52a18a414186b7070b86357b73daf7dab4264e5e9639f19f19ff12566"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/first/checks-normal.log",
+      "bytes": 351,
+      "sha256": "65471bcba2f56af545f44218b64291204f0387b43696ef0d0ac54a11741b882d"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/first/checks-sanitized.log",
+      "bytes": 351,
+      "sha256": "65471bcba2f56af545f44218b64291204f0387b43696ef0d0ac54a11741b882d"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/first/commit.txt",
+      "bytes": 41,
+      "sha256": "b1086474ff542f7d842db6e80a23ff58cf1883be905f950dcd5cc1a7837a69b4"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/first/configure-normal.log",
+      "bytes": 696,
+      "sha256": "310ec3ee68fe85eb7087e9e592ef65f1a7ecc4476ce700ded1536c931e76823e"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/first/configure-sanitized.log",
+      "bytes": 699,
+      "sha256": "2f34d9debf05375ca87d480488367bb0795e687390dbac2a0fd1382694ed2a67"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/first/edidada_Homework6.zip",
+      "bytes": 175637,
+      "sha256": "fd37a59c7182cd0bd08faa3d09ae3326d4172048d7386598675acc5a3ef7d893"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/first/full-run.log",
+      "bytes": 108505,
+      "sha256": "34e28f54a80236c2d952645312cc8f7eebd5de598e1a0e4a2ede918b2452f96f"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/first/invalid-normal.log",
+      "bytes": 30,
+      "sha256": "487bb6ca4d843e459b9d93450ca9a46996ce9515179437c4a03ebc16fce3e2bc"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/first/invalid-sanitized.log",
+      "bytes": 30,
+      "sha256": "487bb6ca4d843e459b9d93450ca9a46996ce9515179437c4a03ebc16fce3e2bc"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/first/normal-naive.png",
+      "bytes": 44636,
+      "sha256": "ad49065830654f018bb0ad3a6d4077a6ac9d5b9e79d0ae14064e18aae3af3980"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/first/normal-naive.ppm",
+      "bytes": 3686416,
+      "sha256": "40ac0d6163ec3c3f6f7f412bd52499946a2339f97e19144e7a720e0a69963c5e"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/first/normal-sah.png",
+      "bytes": 44636,
+      "sha256": "ad49065830654f018bb0ad3a6d4077a6ac9d5b9e79d0ae14064e18aae3af3980"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/first/normal-sah.ppm",
+      "bytes": 3686416,
+      "sha256": "40ac0d6163ec3c3f6f7f412bd52499946a2339f97e19144e7a720e0a69963c5e"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/first/package.log",
+      "bytes": 171736,
+      "sha256": "5e2fbf84ce1d027ba8811e4dc45821cc655d328b71a0ac39894002143bd5b59e"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/first/package.result",
+      "bytes": 70,
+      "sha256": "d932d3acf46f41c29d374de2222cdc7ef1121f05a0e45ac2fb5d2bee60ea4c21"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/first/render-normal-naive.log",
+      "bytes": 75068,
+      "sha256": "571670f2a7f877b03bf219b17ee2885adfa2016a143ac249906f1b0e692bd3a8"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/first/render-normal-sah.log",
+      "bytes": 75066,
+      "sha256": "b4278243ccde1163b227b291f0329e7f3c60ac25c253683f16d4fce65ee2b65d"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/first/render-results.json",
+      "bytes": 881,
+      "sha256": "176b7b016bf9e1fb462bffd1ec840340323b4a211c0d609280b1dc123ee9d3b8"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/first/render-sanitized-naive.log",
+      "bytes": 75070,
+      "sha256": "a462015a7c80bac151c0fa5765f2652c2775fb356fa098e292c022d86d95a6bf"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/first/render-sanitized-sah.log",
+      "bytes": 75068,
+      "sha256": "b3b92e09e1909acc2dae06b2a3900ed01362abb06954911e57744651b98dfa70"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/first/sanitized-naive.png",
+      "bytes": 44636,
+      "sha256": "ad49065830654f018bb0ad3a6d4077a6ac9d5b9e79d0ae14064e18aae3af3980"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/first/sanitized-naive.ppm",
+      "bytes": 3686416,
+      "sha256": "40ac0d6163ec3c3f6f7f412bd52499946a2339f97e19144e7a720e0a69963c5e"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/first/sanitized-sah.png",
+      "bytes": 44636,
+      "sha256": "ad49065830654f018bb0ad3a6d4077a6ac9d5b9e79d0ae14064e18aae3af3980"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/first/sanitized-sah.ppm",
+      "bytes": 3686416,
+      "sha256": "40ac0d6163ec3c3f6f7f412bd52499946a2339f97e19144e7a720e0a69963c5e"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/first/timing.md",
+      "bytes": 283,
+      "sha256": "5c24754eb06f08971020abc71c206f638e7e4aef62d483310a4d88ec9f5d5919"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/final/benchmark-summary.json",
+      "bytes": 258,
+      "sha256": "fe58efb825ef0a2cf617078a6f7769919e36065d624682d5d3a7be4d9cc87b3e"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/final/benchmark.csv",
+      "bytes": 419,
+      "sha256": "36216bc3a380ddf1b1724f181ecd4ea967709552ab411315072c8729c79ae3ca"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/final/benchmark.log",
+      "bytes": 624,
+      "sha256": "10efa494a3fbb69e355882112ba070557205e926549f7b7c4be89aafe4e1ce16"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/final/build-normal.log",
+      "bytes": 25050,
+      "sha256": "e3830cdc54184f2430eb5320ef342bf32f25373973cfa9756e8a6895906b8fe4"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/final/build-sanitized.log",
+      "bytes": 25302,
+      "sha256": "ec05b315a414c2d01126fe1a31f9bc7a5c80781efa4038f8ba1e9131634ac5af"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/final/checks-normal.log",
+      "bytes": 351,
+      "sha256": "8681ec313cbd1c64722cb176c50c5ebec2acfd8a5d73950a4dd09316094df0da"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/final/checks-sanitized.log",
+      "bytes": 351,
+      "sha256": "8681ec313cbd1c64722cb176c50c5ebec2acfd8a5d73950a4dd09316094df0da"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/final/commit.txt",
+      "bytes": 41,
+      "sha256": "f3b85a384c5508fc4886bffba7626be20ac479cbd6699f71d5f65fe88be1026d"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/final/configure-normal.log",
+      "bytes": 696,
+      "sha256": "310ec3ee68fe85eb7087e9e592ef65f1a7ecc4476ce700ded1536c931e76823e"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/final/configure-sanitized.log",
+      "bytes": 699,
+      "sha256": "f7066e967d82286326686918c76cd5c216660bfc8781d87487fe3c8c81a7c82a"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/final/edidada_Homework6.zip",
+      "bytes": 176581,
+      "sha256": "04f9e7ca4254c93bc2ce2e755fd530698f1c62eb7098f07847f33872f06c5c7f"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/final/full-run.log",
+      "bytes": 108505,
+      "sha256": "182fa45565c4338e36c1876db14c2a5df39bedc71593cfb33aff939ec7618ce9"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/final/invalid-normal.log",
+      "bytes": 30,
+      "sha256": "487bb6ca4d843e459b9d93450ca9a46996ce9515179437c4a03ebc16fce3e2bc"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/final/invalid-sanitized.log",
+      "bytes": 30,
+      "sha256": "487bb6ca4d843e459b9d93450ca9a46996ce9515179437c4a03ebc16fce3e2bc"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/final/normal-naive.png",
+      "bytes": 44636,
+      "sha256": "ad49065830654f018bb0ad3a6d4077a6ac9d5b9e79d0ae14064e18aae3af3980"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/final/normal-naive.ppm",
+      "bytes": 3686416,
+      "sha256": "40ac0d6163ec3c3f6f7f412bd52499946a2339f97e19144e7a720e0a69963c5e"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/final/normal-sah.png",
+      "bytes": 44636,
+      "sha256": "ad49065830654f018bb0ad3a6d4077a6ac9d5b9e79d0ae14064e18aae3af3980"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/final/normal-sah.ppm",
+      "bytes": 3686416,
+      "sha256": "40ac0d6163ec3c3f6f7f412bd52499946a2339f97e19144e7a720e0a69963c5e"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/final/package.log",
+      "bytes": 171736,
+      "sha256": "74df4769330d960c5f968216f86ff62380754902cec748de09ecb7a8d8c5a91f"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/final/package.result",
+      "bytes": 70,
+      "sha256": "d932d3acf46f41c29d374de2222cdc7ef1121f05a0e45ac2fb5d2bee60ea4c21"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/final/render-normal-naive.log",
+      "bytes": 75068,
+      "sha256": "313f032df6533a6df7274fe8779d31f55b4b293ddb433a37e36257ee29266e25"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/final/render-normal-sah.log",
+      "bytes": 75067,
+      "sha256": "02e386b395ab6e7b84ff5ff03a3e4fbb86ed945d46fc0b2f34df20f077068ce4"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/final/render-results.json",
+      "bytes": 881,
+      "sha256": "176b7b016bf9e1fb462bffd1ec840340323b4a211c0d609280b1dc123ee9d3b8"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/final/render-sanitized-naive.log",
+      "bytes": 75070,
+      "sha256": "ac786ec6e284e213420127a3a939c9a78765ea557d7daecc870bd0dc2c0924a7"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/final/render-sanitized-sah.log",
+      "bytes": 75068,
+      "sha256": "f0b49a8155cc9e72ba059536cde1b68e3ab4c95a113a403b7919b848db792013"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/final/sanitized-naive.png",
+      "bytes": 44636,
+      "sha256": "ad49065830654f018bb0ad3a6d4077a6ac9d5b9e79d0ae14064e18aae3af3980"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/final/sanitized-naive.ppm",
+      "bytes": 3686416,
+      "sha256": "40ac0d6163ec3c3f6f7f412bd52499946a2339f97e19144e7a720e0a69963c5e"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/final/sanitized-sah.png",
+      "bytes": 44636,
+      "sha256": "ad49065830654f018bb0ad3a6d4077a6ac9d5b9e79d0ae14064e18aae3af3980"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/final/sanitized-sah.ppm",
+      "bytes": 3686416,
+      "sha256": "40ac0d6163ec3c3f6f7f412bd52499946a2339f97e19144e7a720e0a69963c5e"
+    },
+    {
+      "path": "courses/lab-reports/GAMES101-HW6-evidence/final/timing.md",
+      "bytes": 284,
+      "sha256": "9e0087fe9d76c78347230daefa05f680fcc4862ff85442c33a5283366dcf1434"
+    }
+  ]
+}

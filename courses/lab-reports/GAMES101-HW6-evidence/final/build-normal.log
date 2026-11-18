@@ -1,0 +1,212 @@
+[ 10%] Building CXX object CMakeFiles/RayTracing.dir/main.cpp.o
+[ 20%] Building CXX object CMakeFiles/hw6_tests.dir/tests.cpp.o
+In file included from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Intersection.hpp:8,
+                 from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Object.hpp:12,
+                 from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/BVH.hpp:12,
+                 from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:3,
+                 from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/tests.cpp:1:
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp: In member function ‘Vector3f Material::getColorAt(double, double)’:
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp:41:38: warning: unused parameter ‘u’ [-Wunused-parameter]
+   41 | Vector3f Material::getColorAt(double u, double v) {
+      |                               ~~~~~~~^
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp:41:48: warning: unused parameter ‘v’ [-Wunused-parameter]
+   41 | Vector3f Material::getColorAt(double u, double v) {
+      |                                         ~~~~~~~^
+In file included from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Intersection.hpp:8,
+                 from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Object.hpp:12,
+                 from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Scene.hpp:9,
+                 from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Renderer.hpp:4,
+                 from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/main.cpp:1:
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp: In member function ‘Vector3f Material::getColorAt(double, double)’:
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp:41:38: warning: unused parameter ‘u’ [-Wunused-parameter]
+   41 | Vector3f Material::getColorAt(double u, double v) {
+      |                               ~~~~~~~^
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp:41:48: warning: unused parameter ‘v’ [-Wunused-parameter]
+   41 | Vector3f Material::getColorAt(double u, double v) {
+      |                                         ~~~~~~~^
+In file included from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:6:
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp: In member function ‘bool objl::Loader::LoadFile(std::string)’:
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp:648:43: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  648 |                         for (int i = 0; i < temp.size() - 1; i++)
+      |                                         ~~^~~~~~~~~~~~~~~~~
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp:685:31: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  685 |             for (int i = 0; i < MeshMatNames.size(); i++)
+      |                             ~~^~~~~~~~~~~~~~~~~~~~~
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp:691:35: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<objl::Material>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  691 |                 for (int j = 0; j < LoadedMaterials.size(); j++)
+      |                                 ~~^~~~~~~~~~~~~~~~~~~~~~~~
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp: In member function ‘void objl::Loader::VertexTriangluation(std::vector<unsigned int>&, const std::vector<objl::Vertex>&)’:
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp:877:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<objl::Vertex>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  877 |                     if (i == tVerts.size() - 1)
+      |                         ~~^~~~~~~~~~~~~~~~~~~~
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp: In member function ‘virtual void Triangle::getSurfaceProperties(const Vector3f&, const Vector3f&, const uint32_t&, const Vector2f&, Vector3f&, Vector2f&) const’:
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:65:47: warning: unused parameter ‘P’ [-Wunused-parameter]
+   65 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+      |                               ~~~~~~~~~~~~~~~~^
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:65:66: warning: unused parameter ‘I’ [-Wunused-parameter]
+   65 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+      |                                                  ~~~~~~~~~~~~~~~~^
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:66:47: warning: unused parameter ‘index’ [-Wunused-parameter]
+   66 |                               const uint32_t& index, const Vector2f& uv,
+      |                               ~~~~~~~~~~~~~~~~^~~~~
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:66:70: warning: unused parameter ‘uv’ [-Wunused-parameter]
+   66 |                               const uint32_t& index, const Vector2f& uv,
+      |                                                      ~~~~~~~~~~~~~~~~^~
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:67:54: warning: unused parameter ‘st’ [-Wunused-parameter]
+   67 |                               Vector3f& N, Vector2f& st) const override
+      |                                            ~~~~~~~~~~^~
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp: In constructor ‘MeshTriangle::MeshTriangle(const std::string&, BVHAccel::SplitMethod)’:
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:94:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<objl::Vertex>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+   94 |         for (int i = 0; i < mesh.Vertices.size(); i += 3) {
+      |                         ~~^~~~~~~~~~~~~~~~~~~~~~
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp: In member function ‘virtual void MeshTriangle::getSurfaceProperties(const Vector3f&, const Vector3f&, const uint32_t&, const Vector2f&, Vector3f&, Vector2f&) const’:
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:140:47: warning: unused parameter ‘P’ [-Wunused-parameter]
+  140 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+      |                               ~~~~~~~~~~~~~~~~^
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:140:66: warning: unused parameter ‘I’ [-Wunused-parameter]
+  140 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+      |                                                  ~~~~~~~~~~~~~~~~^
+In file included from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:6,
+                 from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/main.cpp:3:
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp: In member function ‘bool objl::Loader::LoadFile(std::string)’:
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp:648:43: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  648 |                         for (int i = 0; i < temp.size() - 1; i++)
+      |                                         ~~^~~~~~~~~~~~~~~~~
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp:685:31: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  685 |             for (int i = 0; i < MeshMatNames.size(); i++)
+      |                             ~~^~~~~~~~~~~~~~~~~~~~~
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp:691:35: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<objl::Material>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  691 |                 for (int j = 0; j < LoadedMaterials.size(); j++)
+      |                                 ~~^~~~~~~~~~~~~~~~~~~~~~~~
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp: In member function ‘void objl::Loader::VertexTriangluation(std::vector<unsigned int>&, const std::vector<objl::Vertex>&)’:
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp:877:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<objl::Vertex>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  877 |                     if (i == tVerts.size() - 1)
+      |                         ~~^~~~~~~~~~~~~~~~~~~~
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp: In member function ‘virtual void Triangle::getSurfaceProperties(const Vector3f&, const Vector3f&, const uint32_t&, const Vector2f&, Vector3f&, Vector2f&) const’:
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:65:47: warning: unused parameter ‘P’ [-Wunused-parameter]
+   65 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+      |                               ~~~~~~~~~~~~~~~~^
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:65:66: warning: unused parameter ‘I’ [-Wunused-parameter]
+   65 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+      |                                                  ~~~~~~~~~~~~~~~~^
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:66:47: warning: unused parameter ‘index’ [-Wunused-parameter]
+   66 |                               const uint32_t& index, const Vector2f& uv,
+      |                               ~~~~~~~~~~~~~~~~^~~~~
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:66:70: warning: unused parameter ‘uv’ [-Wunused-parameter]
+   66 |                               const uint32_t& index, const Vector2f& uv,
+      |                                                      ~~~~~~~~~~~~~~~~^~
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:67:54: warning: unused parameter ‘st’ [-Wunused-parameter]
+   67 |                               Vector3f& N, Vector2f& st) const override
+      |                                            ~~~~~~~~~~^~
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp: In constructor ‘MeshTriangle::MeshTriangle(const std::string&, BVHAccel::SplitMethod)’:
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:94:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<objl::Vertex>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+   94 |         for (int i = 0; i < mesh.Vertices.size(); i += 3) {
+      |                         ~~^~~~~~~~~~~~~~~~~~~~~~
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp: In member function ‘virtual void MeshTriangle::getSurfaceProperties(const Vector3f&, const Vector3f&, const uint32_t&, const Vector2f&, Vector3f&, Vector2f&) const’:
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:140:47: warning: unused parameter ‘P’ [-Wunused-parameter]
+  140 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+      |                               ~~~~~~~~~~~~~~~~^
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:140:66: warning: unused parameter ‘I’ [-Wunused-parameter]
+  140 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+      |                                                  ~~~~~~~~~~~~~~~~^
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp: In function ‘void objl::Loader::GenVerticesFromRawOBJ(std::vector<objl::Vertex>&, const std::vector<objl::Vector3>&, const std::vector<objl::Vector2>&, const std::vector<objl::Vector3>&, std::string)’:
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp:774:17: warning: ‘vtype’ may be used uninitialized [-Wmaybe-uninitialized]
+  774 |                 switch (vtype)
+      |                 ^~~~~~
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp:739:21: note: ‘vtype’ was declared here
+  739 |                 int vtype;
+      |                     ^~~~~
+In member function ‘void objl::Loader::GenVerticesFromRawOBJ(std::vector<objl::Vertex>&, const std::vector<objl::Vector3>&, const std::vector<objl::Vector2>&, const std::vector<objl::Vector3>&, std::string)’,
+    inlined from ‘bool objl::Loader::LoadFile(std::string)’ at /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp:577:42:
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp:774:17: warning: ‘vtype’ may be used uninitialized [-Wmaybe-uninitialized]
+  774 |                 switch (vtype)
+      |                 ^~~~~~
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp: In member function ‘bool objl::Loader::LoadFile(std::string)’:
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp:739:21: note: ‘vtype’ was declared here
+  739 |                 int vtype;
+      |                     ^~~~~
+[ 30%] Building CXX object CMakeFiles/RayTracing.dir/Vector.cpp.o
+[ 40%] Building CXX object CMakeFiles/hw6_tests.dir/BVH.cpp.o
+[ 50%] Building CXX object CMakeFiles/RayTracing.dir/Scene.cpp.o
+In file included from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Intersection.hpp:8,
+                 from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Object.hpp:12,
+                 from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/BVH.hpp:12,
+                 from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/BVH.cpp:3:
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp: In member function ‘Vector3f Material::getColorAt(double, double)’:
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp:41:38: warning: unused parameter ‘u’ [-Wunused-parameter]
+   41 | Vector3f Material::getColorAt(double u, double v) {
+      |                               ~~~~~~~^
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp:41:48: warning: unused parameter ‘v’ [-Wunused-parameter]
+   41 | Vector3f Material::getColorAt(double u, double v) {
+      |                                         ~~~~~~~^
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/BVH.cpp: In member function ‘BVHBuildNode* BVHAccel::recursiveBuild(std::vector<Object*>)’:
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/BVH.cpp:34:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Object*>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+   34 |     for (int i = 0; i < objects.size(); ++i)
+      |                     ~~^~~~~~~~~~~~~~~~
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/BVH.cpp:53:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Object*>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+   53 |         for (int i = 0; i < objects.size(); ++i)
+      |                         ~~^~~~~~~~~~~~~~~~
+In file included from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Intersection.hpp:8,
+                 from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Object.hpp:12,
+                 from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Scene.hpp:9,
+                 from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Scene.cpp:5:
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp: In member function ‘Vector3f Material::getColorAt(double, double)’:
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp:41:38: warning: unused parameter ‘u’ [-Wunused-parameter]
+   41 | Vector3f Material::getColorAt(double u, double v) {
+      |                               ~~~~~~~^
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp:41:48: warning: unused parameter ‘v’ [-Wunused-parameter]
+   41 | Vector3f Material::getColorAt(double u, double v) {
+      |                                         ~~~~~~~^
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Scene.cpp: In member function ‘Vector3f Scene::castRay(const Ray&, int) const’:
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Scene.cpp:126:31: warning: unused variable ‘lightDistance2’ [-Wunused-variable]
+  126 |                         float lightDistance2 = dotProduct(lightDir, lightDir);
+      |                               ^~~~~~~~~~~~~~
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Scene.cpp:129:33: warning: unused variable ‘shadowHitObject’ [-Wunused-variable]
+  129 |                         Object *shadowHitObject = nullptr;
+      |                                 ^~~~~~~~~~~~~~~
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Scene.cpp:130:31: warning: unused variable ‘tNearShadow’ [-Wunused-variable]
+  130 |                         float tNearShadow = kInfinity;
+      |                               ^~~~~~~~~~~
+[ 60%] Building CXX object CMakeFiles/RayTracing.dir/BVH.cpp.o
+In file included from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Intersection.hpp:8,
+                 from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Object.hpp:12,
+                 from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/BVH.hpp:12,
+                 from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/BVH.cpp:3:
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp: In member function ‘Vector3f Material::getColorAt(double, double)’:
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp:41:38: warning: unused parameter ‘u’ [-Wunused-parameter]
+   41 | Vector3f Material::getColorAt(double u, double v) {
+      |                               ~~~~~~~^
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp:41:48: warning: unused parameter ‘v’ [-Wunused-parameter]
+   41 | Vector3f Material::getColorAt(double u, double v) {
+      |                                         ~~~~~~~^
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/BVH.cpp: In member function ‘BVHBuildNode* BVHAccel::recursiveBuild(std::vector<Object*>)’:
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/BVH.cpp:34:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Object*>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+   34 |     for (int i = 0; i < objects.size(); ++i)
+      |                     ~~^~~~~~~~~~~~~~~~
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/BVH.cpp:53:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Object*>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+   53 |         for (int i = 0; i < objects.size(); ++i)
+      |                         ~~^~~~~~~~~~~~~~~~
+[ 70%] Building CXX object CMakeFiles/hw6_tests.dir/Vector.cpp.o
+[ 80%] Linking CXX executable hw6_tests
+[ 80%] Built target hw6_tests
+[ 90%] Building CXX object CMakeFiles/RayTracing.dir/Renderer.cpp.o
+In file included from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Intersection.hpp:8,
+                 from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Object.hpp:12,
+                 from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Scene.hpp:9,
+                 from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Renderer.cpp:7:
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp: In member function ‘Vector3f Material::getColorAt(double, double)’:
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp:41:38: warning: unused parameter ‘u’ [-Wunused-parameter]
+   41 | Vector3f Material::getColorAt(double u, double v) {
+      |                               ~~~~~~~^
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp:41:48: warning: unused parameter ‘v’ [-Wunused-parameter]
+   41 | Vector3f Material::getColorAt(double u, double v) {
+      |                                         ~~~~~~~^
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Renderer.cpp: In member function ‘void Renderer::Render(const Scene&)’:
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Renderer.cpp:26:28: warning: comparison of integer expressions of different signedness: ‘uint32_t’ {aka ‘unsigned int’} and ‘const int’ [-Wsign-compare]
+   26 |     for (uint32_t j = 0; j < scene.height; ++j) {
+      |                          ~~^~~~~~~~~~~~~~
+/home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Renderer.cpp:27:32: warning: comparison of integer expressions of different signedness: ‘uint32_t’ {aka ‘unsigned int’} and ‘const int’ [-Wsign-compare]
+   27 |         for (uint32_t i = 0; i < scene.width; ++i) {
+      |                              ~~^~~~~~~~~~~~~
+[100%] Linking CXX executable RayTracing
+[100%] Built target RayTracing

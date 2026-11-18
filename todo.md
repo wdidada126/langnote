@@ -1,3 +1,9 @@
+## 2026-11-18 GAMES101 HW6 AABB/BVH 与 SAH
+
+- 独立edidada/hw6最终73cdc4a/run44315231244 completed/success；普通及ASan/UBSan/LeakSanitizer各12088盒、5609三角、3000最近交点，独立六面/平面Gram/暴力oracle及SAH根最小代价检查通过。四张1280×960 bunny完整字节一致（161576前景），源码ZIP含models/images/README实测表，解压独立编译测试及两方法渲染复现通过。
+- 同4968三角/27648射线、预热后三轮交替，最终median构建24.316/遍历11.137ms，SAH99.981/8.765ms；遍历约1.27倍、构建约4.11倍耗时，不泛化性能。首轮与最终日志/PPM/PNG/ZIP/原始CSV及SHA256归档GAMES101-HW6-*。
+- HW7官方要求已读取：至少512×512/8spp路径追踪，多线程/Microfacet加分，下一步独立分支实现；HW8及其他课程继续。HW3更正版403/500仍未导入，未提交SmartChair/取得评分；Ruby/Java跳过，本地未编译运行，全目标保持。
+
 ## 2026-11-18 GAMES101 HW4 Bézier 与反走样
 
 - edidada/hw4最终ead45b1/run44203410141 completed/success，1分14秒。递归de Casteljau/绿色绘制及距离邻像素反走样实现；普通及ASan/UBSan各909点Bernstein/倒序对照，红绿像素重合100%，AA部分强度像素1838；Xvfb四次真实点击生成图与CLI完全一致，源码包/images/README解压独立构建复现通过。

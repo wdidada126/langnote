@@ -1,0 +1,690 @@
+acceleration	Set up job	﻿2026-11-18T13:33:05.9517536Z Current runner version: '2.338.2'
+acceleration	Set up job	2026-11-18T13:33:05.9539539Z ##[group]Runner Image Provisioner
+acceleration	Set up job	2026-11-18T13:33:05.9540315Z Hosted Compute Agent
+acceleration	Set up job	2026-11-18T13:33:05.9540884Z Version: 20261103.629
+acceleration	Set up job	2026-11-18T13:33:05.9541633Z Commit: 15dbd9ccb5dbf34fae002b6ed1a2670f52df37bc
+acceleration	Set up job	2026-11-18T13:33:05.9542235Z Build Date: 2026-11-03T17:26:59Z
+acceleration	Set up job	2026-11-18T13:33:05.9542868Z Worker ID: {b9797b82-4869-4f26-a9c3-8bd25b045f4a}
+acceleration	Set up job	2026-11-18T13:33:05.9543458Z Region: westus2
+acceleration	Set up job	2026-11-18T13:33:05.9543949Z Cloud: Azure
+acceleration	Set up job	2026-11-18T13:33:05.9544450Z ##[endgroup]
+acceleration	Set up job	2026-11-18T13:33:05.9545580Z ##[group]Operating System
+acceleration	Set up job	2026-11-18T13:33:05.9546158Z Ubuntu
+acceleration	Set up job	2026-11-18T13:33:05.9546650Z 24.04.5
+acceleration	Set up job	2026-11-18T13:33:05.9547115Z LTS
+acceleration	Set up job	2026-11-18T13:33:05.9547601Z ##[endgroup]
+acceleration	Set up job	2026-11-18T13:33:05.9548066Z ##[group]Runner Image
+acceleration	Set up job	2026-11-18T13:33:05.9548606Z Image: ubuntu-24.04
+acceleration	Set up job	2026-11-18T13:33:05.9549092Z Version: 20261111.370.1
+acceleration	Set up job	2026-11-18T13:33:05.9549951Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261111.370/images/ubuntu/Ubuntu2404-Readme.md
+acceleration	Set up job	2026-11-18T13:33:05.9551648Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261111.370
+acceleration	Set up job	2026-11-18T13:33:05.9552517Z ##[endgroup]
+acceleration	Set up job	2026-11-18T13:33:05.9553476Z ##[group]GITHUB_TOKEN Permissions
+acceleration	Set up job	2026-11-18T13:33:05.9555271Z Contents: read
+acceleration	Set up job	2026-11-18T13:33:05.9555797Z Metadata: read
+acceleration	Set up job	2026-11-18T13:33:05.9556264Z ##[endgroup]
+acceleration	Set up job	2026-11-18T13:33:05.9558020Z Secret source: Actions
+acceleration	Set up job	2026-11-18T13:33:05.9559204Z Cache mode: write
+acceleration	Set up job	2026-11-18T13:33:05.9559823Z Prepare workflow directory
+acceleration	Set up job	2026-11-18T13:33:05.9817225Z Prepare all required actions
+acceleration	Set up job	2026-11-18T13:33:05.9856195Z Getting action download info
+acceleration	Set up job	2026-11-18T13:33:06.3355644Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+acceleration	Set up job	2026-11-18T13:33:06.4673073Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+acceleration	Set up job	2026-11-18T13:33:06.7126524Z Complete job name: acceleration
+acceleration	Run actions/checkout@v4	﻿2026-11-18T13:33:06.7855444Z ##[group]Run actions/checkout@v4
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:06.7856164Z with:
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:06.7856574Z   repository: edidada/games101-official-starters
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:06.7859697Z   token: ***
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:06.7860058Z   ssh-strict: true
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:06.7860424Z   ssh-user: git
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:06.7860793Z   persist-credentials: true
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:06.7861368Z   clean: true
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:06.7861759Z   sparse-checkout-cone-mode: true
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:06.7862191Z   fetch-depth: 1
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:06.7862552Z   fetch-tags: false
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:06.7862922Z   show-progress: true
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:06.7863286Z   lfs: false
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:06.7863630Z   submodules: false
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:06.7863999Z   set-safe-directory: true
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:06.7864408Z   allow-unsafe-pr-checkout: false
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:06.7864983Z ##[endgroup]
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.0290361Z Syncing repository: edidada/games101-official-starters
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.0292720Z ##[group]Getting Git version info
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.0293816Z Working directory is '/home/runner/work/games101-official-starters/games101-official-starters'
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.0300959Z [command]/usr/bin/git version
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.0439311Z git version 2.56.1
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.0476350Z ##[endgroup]
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.0499418Z Temporarily overriding HOME='/home/runner/work/_temp/bbfce802-a4ec-476c-8eda-83fd7c9cdb5c' before making global git config changes
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.0503561Z Adding repository directory to the temporary git global config as a safe directory
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.0506814Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/games101-official-starters/games101-official-starters
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.0576571Z Deleting the contents of '/home/runner/work/games101-official-starters/games101-official-starters'
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.0597665Z ##[group]Initializing the repository
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.0599405Z [command]/usr/bin/git init /home/runner/work/games101-official-starters/games101-official-starters
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.0728380Z hint: Using 'master' as the name for the initial branch. This default branch name
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.0729745Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.0730477Z hint: to use in all of your new repositories, which will suppress this warning,
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.0731224Z hint: call:
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.0731564Z hint:
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.0731995Z hint: 	git config --global init.defaultBranch <name>
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.0732494Z hint:
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.0732965Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.0733689Z hint: 'development'. The just-created branch can be renamed via this command:
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.0734261Z hint:
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.0734598Z hint: 	git branch -m <name>
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.0734971Z hint:
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.0735471Z hint: Disable this message with "git config set advice.defaultBranchName false"
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.0738532Z Initialized empty Git repository in /home/runner/work/games101-official-starters/games101-official-starters/.git/
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.0751852Z [command]/usr/bin/git remote add origin https://github.com/edidada/games101-official-starters
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.0811497Z ##[endgroup]
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.0812623Z ##[group]Disabling automatic garbage collection
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.0814854Z [command]/usr/bin/git config --local gc.auto 0
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.0850022Z ##[endgroup]
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.0851278Z ##[group]Setting up auth
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.0856882Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.0904468Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.1278034Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.1314658Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.1523207Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.1559828Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.1764489Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.1806415Z ##[endgroup]
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.1816697Z ##[group]Fetching the repository
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.1818615Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +2688dd0342a5cc0a2d42f5464151b6b9d547dc71:refs/remotes/origin/edidada/hw6
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.8664690Z From https://github.com/edidada/games101-official-starters
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.8667362Z  * [new ref]         2688dd0342a5cc0a2d42f5464151b6b9d547dc71 -> origin/edidada/hw6
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.8672632Z ##[endgroup]
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.8674014Z ##[group]Determining the checkout info
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.8675658Z ##[endgroup]
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.8676505Z [command]/usr/bin/git sparse-checkout disable
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.8742396Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.8776156Z ##[group]Checking out the ref
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.8778962Z [command]/usr/bin/git checkout --progress --force -B edidada/hw6 refs/remotes/origin/edidada/hw6
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.9305563Z Switched to a new branch 'edidada/hw6'
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.9309521Z branch 'edidada/hw6' set up to track 'origin/edidada/hw6'.
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.9318431Z ##[endgroup]
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.9365845Z [command]/usr/bin/git log -1 --format=%H
+acceleration	Run actions/checkout@v4	2026-11-18T13:33:07.9395663Z 2688dd0342a5cc0a2d42f5464151b6b9d547dc71
+acceleration	Run bash ci/verify-hw6.sh	﻿2026-11-18T13:33:07.9632454Z ##[group]Run bash ci/verify-hw6.sh
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:07.9633686Z ^[[36;1mbash ci/verify-hw6.sh^[[0m
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:07.9655375Z shell: /usr/bin/bash -e {0}
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:07.9656350Z ##[endgroup]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:08.1386310Z -- The C compiler identification is GNU 13.3.0
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:08.2545578Z -- The CXX compiler identification is GNU 13.3.0
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:08.2680874Z -- Detecting C compiler ABI info
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:08.3900383Z -- Detecting C compiler ABI info - done
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:08.4037345Z -- Check for working C compiler: /usr/bin/cc - skipped
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:08.4043250Z -- Detecting C compile features
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:08.4048568Z -- Detecting C compile features - done
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:08.4250279Z -- Detecting CXX compiler ABI info
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:08.4843429Z -- Detecting CXX compiler ABI info - done
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:08.5054503Z -- Check for working CXX compiler: /usr/bin/c++ - skipped
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:08.5058058Z -- Detecting CXX compile features
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:08.5065720Z -- Detecting CXX compile features - done
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:08.5134954Z -- Configuring done (0.5s)
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:08.5205399Z -- Generating done (0.0s)
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:08.5208468Z -- Build files have been written to: /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/build-normal
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:08.5409650Z [ 10%] Building CXX object CMakeFiles/hw6_tests.dir/tests.cpp.o
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:08.5413320Z [ 20%] Building CXX object CMakeFiles/RayTracing.dir/main.cpp.o
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:08.9963754Z In file included from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Intersection.hpp:8,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:08.9965735Z                  from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Object.hpp:12,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:08.9967104Z                  from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Scene.hpp:9,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:08.9968450Z                  from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Renderer.hpp:4,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:08.9969808Z                  from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/main.cpp:1:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:08.9976249Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp: In member function ‘Vector3f Material::getColorAt(double, double)’:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:08.9978398Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp:41:38: warning: unused parameter ‘u’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:08.9979592Z    41 | Vector3f Material::getColorAt(double u, double v) {
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:08.9980182Z       |                               ~~~~~~~^
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:08.9981496Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp:41:48: warning: unused parameter ‘v’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:08.9982695Z    41 | Vector3f Material::getColorAt(double u, double v) {
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:08.9983367Z       |                                         ~~~~~~~^
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.0609500Z In file included from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Intersection.hpp:8,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.0610729Z                  from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Object.hpp:12,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.0611905Z                  from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/BVH.hpp:12,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.0612866Z                  from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:3,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.0613801Z                  from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/tests.cpp:1:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.0615604Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp: In member function ‘Vector3f Material::getColorAt(double, double)’:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.0617923Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp:41:38: warning: unused parameter ‘u’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.0619142Z    41 | Vector3f Material::getColorAt(double u, double v) {
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.0619575Z       |                               ~~~~~~~^
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.0620789Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp:41:48: warning: unused parameter ‘v’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.0621933Z    41 | Vector3f Material::getColorAt(double u, double v) {
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.0622360Z       |                                         ~~~~~~~^
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.0954365Z In file included from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:6,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.0955571Z                  from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/main.cpp:3:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.0957563Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp: In member function ‘bool objl::Loader::LoadFile(std::string)’:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.0960221Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp:648:43: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.0962098Z   648 |                         for (int i = 0; i < temp.size() - 1; i++)
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.0962559Z       |                                         ~~^~~~~~~~~~~~~~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.0964436Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp:685:31: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.0965952Z   685 |             for (int i = 0; i < MeshMatNames.size(); i++)
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.0966417Z       |                             ~~^~~~~~~~~~~~~~~~~~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.0968182Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp:691:35: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<objl::Material>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.0969607Z   691 |                 for (int j = 0; j < LoadedMaterials.size(); j++)
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.0970058Z       |                                 ~~^~~~~~~~~~~~~~~~~~~~~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.0983283Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp: In member function ‘void objl::Loader::VertexTriangluation(std::vector<unsigned int>&, const std::vector<objl::Vertex>&)’:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.0985978Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp:877:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<objl::Vertex>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.0987444Z   877 |                     if (i == tVerts.size() - 1)
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.0987859Z       |                         ~~^~~~~~~~~~~~~~~~~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1036308Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp: In member function ‘virtual void Triangle::getSurfaceProperties(const Vector3f&, const Vector3f&, const uint32_t&, const Vector2f&, Vector3f&, Vector2f&) const’:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1039139Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:65:47: warning: unused parameter ‘P’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1040622Z    65 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1042052Z       |                               ~~~~~~~~~~~~~~~~^
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1043595Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:65:66: warning: unused parameter ‘I’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1044816Z    65 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1045526Z       |                                                  ~~~~~~~~~~~~~~~~^
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1046909Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:66:47: warning: unused parameter ‘index’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1048096Z    66 |                               const uint32_t& index, const Vector2f& uv,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1048731Z       |                               ~~~~~~~~~~~~~~~~^~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1049937Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:66:70: warning: unused parameter ‘uv’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1051289Z    66 |                               const uint32_t& index, const Vector2f& uv,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1052080Z       |                                                      ~~~~~~~~~~~~~~~~^~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1053424Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:67:54: warning: unused parameter ‘st’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1054585Z    67 |                               Vector3f& N, Vector2f& st) const override
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1055199Z       |                                            ~~~~~~~~~~^~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1091531Z In file included from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:6:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1093405Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp: In member function ‘bool objl::Loader::LoadFile(std::string)’:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1096215Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp:648:43: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1098208Z   648 |                         for (int i = 0; i < temp.size() - 1; i++)
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1098850Z       |                                         ~~^~~~~~~~~~~~~~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1101209Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp:685:31: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1103048Z   685 |             for (int i = 0; i < MeshMatNames.size(); i++)
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1103664Z       |                             ~~^~~~~~~~~~~~~~~~~~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1105679Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp:691:35: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<objl::Material>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1107424Z   691 |                 for (int j = 0; j < LoadedMaterials.size(); j++)
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1108052Z       |                                 ~~^~~~~~~~~~~~~~~~~~~~~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1109672Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp: In constructor ‘MeshTriangle::MeshTriangle(const std::string&, BVHAccel::SplitMethod)’:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1112564Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:94:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<objl::Vertex>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1114638Z    94 |         for (int i = 0; i < mesh.Vertices.size(); i += 3) {
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1115581Z       |                         ~~^~~~~~~~~~~~~~~~~~~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1119190Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp: In member function ‘void objl::Loader::VertexTriangluation(std::vector<unsigned int>&, const std::vector<objl::Vertex>&)’:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1122288Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp:877:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<objl::Vertex>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1123915Z   877 |                     if (i == tVerts.size() - 1)
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1124382Z       |                         ~~^~~~~~~~~~~~~~~~~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1133263Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp: In member function ‘virtual void MeshTriangle::getSurfaceProperties(const Vector3f&, const Vector3f&, const uint32_t&, const Vector2f&, Vector3f&, Vector2f&) const’:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1135738Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:140:47: warning: unused parameter ‘P’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1137169Z   140 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1138089Z       |                               ~~~~~~~~~~~~~~~~^
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1139365Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:140:66: warning: unused parameter ‘I’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1140633Z   140 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1141494Z       |                                                  ~~~~~~~~~~~~~~~~^
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1165072Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp: In member function ‘virtual void Triangle::getSurfaceProperties(const Vector3f&, const Vector3f&, const uint32_t&, const Vector2f&, Vector3f&, Vector2f&) const’:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1167305Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:65:47: warning: unused parameter ‘P’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1168351Z    65 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1168847Z       |                               ~~~~~~~~~~~~~~~~^
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1169929Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:65:66: warning: unused parameter ‘I’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1170943Z    65 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1171598Z       |                                                  ~~~~~~~~~~~~~~~~^
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1172718Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:66:47: warning: unused parameter ‘index’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1173679Z    66 |                               const uint32_t& index, const Vector2f& uv,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1268356Z       |                               ~~~~~~~~~~~~~~~~^~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1269744Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:66:70: warning: unused parameter ‘uv’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1270881Z    66 |                               const uint32_t& index, const Vector2f& uv,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1271565Z       |                                                      ~~~~~~~~~~~~~~~~^~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1272829Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:67:54: warning: unused parameter ‘st’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1291888Z    67 |                               Vector3f& N, Vector2f& st) const override
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1293242Z       |                                            ~~~~~~~~~~^~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1295883Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp: In constructor ‘MeshTriangle::MeshTriangle(const std::string&, BVHAccel::SplitMethod)’:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1298540Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:94:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<objl::Vertex>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1300325Z    94 |         for (int i = 0; i < mesh.Vertices.size(); i += 3) {
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1301134Z       |                         ~~^~~~~~~~~~~~~~~~~~~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1315717Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp: In member function ‘virtual void MeshTriangle::getSurfaceProperties(const Vector3f&, const Vector3f&, const uint32_t&, const Vector2f&, Vector3f&, Vector2f&) const’:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1317981Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:140:47: warning: unused parameter ‘P’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1319044Z   140 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1319557Z       |                               ~~~~~~~~~~~~~~~~^
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1320625Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:140:66: warning: unused parameter ‘I’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1321888Z   140 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.1322396Z       |                                                  ~~~~~~~~~~~~~~~~^
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.9698688Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp: In function ‘void objl::Loader::GenVerticesFromRawOBJ(std::vector<objl::Vertex>&, const std::vector<objl::Vector3>&, const std::vector<objl::Vector2>&, const std::vector<objl::Vector3>&, std::string)’:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.9701374Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp:774:17: warning: ‘vtype’ may be used uninitialized [-Wmaybe-uninitialized]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.9702422Z   774 |                 switch (vtype)
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.9702758Z       |                 ^~~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.9703660Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp:739:21: note: ‘vtype’ was declared here
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.9704482Z   739 |                 int vtype;
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:09.9704781Z       |                     ^~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:10.9406664Z In member function ‘void objl::Loader::GenVerticesFromRawOBJ(std::vector<objl::Vertex>&, const std::vector<objl::Vector3>&, const std::vector<objl::Vector2>&, const std::vector<objl::Vector3>&, std::string)’,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:10.9408943Z     inlined from ‘bool objl::Loader::LoadFile(std::string)’ at /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp:577:42:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:10.9411286Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp:774:17: warning: ‘vtype’ may be used uninitialized [-Wmaybe-uninitialized]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:10.9412558Z   774 |                 switch (vtype)
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:10.9413047Z       |                 ^~~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:10.9414363Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp: In member function ‘bool objl::Loader::LoadFile(std::string)’:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:10.9416117Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp:739:21: note: ‘vtype’ was declared here
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:10.9417110Z   739 |                 int vtype;
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:10.9417904Z       |                     ^~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:10.9879681Z [ 30%] Building CXX object CMakeFiles/RayTracing.dir/Vector.cpp.o
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:11.2612038Z [ 40%] Building CXX object CMakeFiles/RayTracing.dir/Scene.cpp.o
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:11.2885797Z [ 50%] Building CXX object CMakeFiles/hw6_tests.dir/BVH.cpp.o
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:11.5472836Z In file included from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Intersection.hpp:8,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:11.5474020Z                  from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Object.hpp:12,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:11.5474983Z                  from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Scene.hpp:9,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:11.5475907Z                  from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Scene.cpp:5:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:11.5477664Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp: In member function ‘Vector3f Material::getColorAt(double, double)’:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:11.5479302Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp:41:38: warning: unused parameter ‘u’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:11.5480234Z    41 | Vector3f Material::getColorAt(double u, double v) {
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:11.5480632Z       |                               ~~~~~~~^
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:11.5481772Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp:41:48: warning: unused parameter ‘v’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:11.5482686Z    41 | Vector3f Material::getColorAt(double u, double v) {
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:11.5483228Z       |                                         ~~~~~~~^
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:11.6080861Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Scene.cpp: In member function ‘Vector3f Scene::castRay(const Ray&, int) const’:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:11.6083093Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Scene.cpp:126:31: warning: unused variable ‘lightDistance2’ [-Wunused-variable]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:11.6084190Z   126 |                         float lightDistance2 = dotProduct(lightDir, lightDir);
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:11.6085175Z       |                               ^~~~~~~~~~~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:11.6086473Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Scene.cpp:129:33: warning: unused variable ‘shadowHitObject’ [-Wunused-variable]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:11.6087458Z   129 |                         Object *shadowHitObject = nullptr;
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:11.6087903Z       |                                 ^~~~~~~~~~~~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:11.6088977Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Scene.cpp:130:31: warning: unused variable ‘tNearShadow’ [-Wunused-variable]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:11.6089860Z   130 |                         float tNearShadow = kInfinity;
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:11.6090241Z       |                               ^~~~~~~~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:11.6180328Z In file included from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Intersection.hpp:8,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:11.6182084Z                  from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Object.hpp:12,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:11.6183279Z                  from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/BVH.hpp:12,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:11.6184457Z                  from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/BVH.cpp:3:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:11.6186219Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp: In member function ‘Vector3f Material::getColorAt(double, double)’:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:11.6188034Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp:41:38: warning: unused parameter ‘u’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:11.6189715Z    41 | Vector3f Material::getColorAt(double u, double v) {
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:11.6190313Z       |                               ~~~~~~~^
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:11.6191678Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp:41:48: warning: unused parameter ‘v’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:11.6192853Z    41 | Vector3f Material::getColorAt(double u, double v) {
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:11.6193418Z       |                                         ~~~~~~~^
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:11.6217504Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/BVH.cpp: In member function ‘BVHBuildNode* BVHAccel::recursiveBuild(std::vector<Object*>)’:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:11.6220313Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/BVH.cpp:34:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Object*>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:11.6222121Z    34 |     for (int i = 0; i < objects.size(); ++i)
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:11.6222663Z       |                     ~~^~~~~~~~~~~~~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:11.6228460Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/BVH.cpp:53:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Object*>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:11.6230237Z    53 |         for (int i = 0; i < objects.size(); ++i)
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:11.6230797Z       |                         ~~^~~~~~~~~~~~~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:11.7770017Z [ 60%] Building CXX object CMakeFiles/RayTracing.dir/BVH.cpp.o
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:12.0982564Z In file included from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Intersection.hpp:8,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:12.0983862Z                  from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Object.hpp:12,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:12.0985017Z                  from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/BVH.hpp:12,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:12.1012478Z                  from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/BVH.cpp:3:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:12.1021892Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp: In member function ‘Vector3f Material::getColorAt(double, double)’:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:12.1023648Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp:41:38: warning: unused parameter ‘u’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:12.1024696Z    41 | Vector3f Material::getColorAt(double u, double v) {
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:12.1025160Z       |                               ~~~~~~~^
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:12.1026224Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp:41:48: warning: unused parameter ‘v’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:12.1027280Z    41 | Vector3f Material::getColorAt(double u, double v) {
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:12.1027730Z       |                                         ~~~~~~~^
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:12.1029507Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/BVH.cpp: In member function ‘BVHBuildNode* BVHAccel::recursiveBuild(std::vector<Object*>)’:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:12.1031883Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/BVH.cpp:34:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Object*>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:12.1033346Z    34 |     for (int i = 0; i < objects.size(); ++i)
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:12.1033769Z       |                     ~~^~~~~~~~~~~~~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:12.1035371Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/BVH.cpp:53:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Object*>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:12.1037241Z    53 |         for (int i = 0; i < objects.size(); ++i)
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:12.1037659Z       |                         ~~^~~~~~~~~~~~~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:12.5369769Z [ 70%] Building CXX object CMakeFiles/hw6_tests.dir/Vector.cpp.o
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:12.8065551Z [ 80%] Linking CXX executable hw6_tests
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:12.8610608Z [ 80%] Built target hw6_tests
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:12.8631174Z [ 90%] Building CXX object CMakeFiles/RayTracing.dir/Renderer.cpp.o
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:13.1734645Z In file included from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Intersection.hpp:8,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:13.1736213Z                  from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Object.hpp:12,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:13.1737556Z                  from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Scene.hpp:9,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:13.1738887Z                  from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Renderer.cpp:7:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:13.1742853Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp: In member function ‘Vector3f Material::getColorAt(double, double)’:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:13.1744878Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp:41:38: warning: unused parameter ‘u’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:13.1746189Z    41 | Vector3f Material::getColorAt(double u, double v) {
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:13.1746460Z       |                               ~~~~~~~^
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:13.1747590Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp:41:48: warning: unused parameter ‘v’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:13.1748977Z    41 | Vector3f Material::getColorAt(double u, double v) {
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:13.1749708Z       |                                         ~~~~~~~^
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:13.2315529Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Renderer.cpp: In member function ‘void Renderer::Render(const Scene&)’:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:13.2316855Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Renderer.cpp:26:28: warning: comparison of integer expressions of different signedness: ‘uint32_t’ {aka ‘unsigned int’} and ‘const int’ [-Wsign-compare]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:13.2317714Z    26 |     for (uint32_t j = 0; j < scene.height; ++j) {
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:13.2317978Z       |                          ~~^~~~~~~~~~~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:13.2318878Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Renderer.cpp:27:32: warning: comparison of integer expressions of different signedness: ‘uint32_t’ {aka ‘unsigned int’} and ‘const int’ [-Wsign-compare]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:13.2319693Z    27 |         for (uint32_t i = 0; i < scene.width; ++i) {
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:13.2319984Z       |                              ~~^~~~~~~~~~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:13.3535948Z [100%] Linking CXX executable RayTracing
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:13.4073215Z [100%] Built target RayTracing
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:13.4819915Z 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:13.4820453Z BVH Generation complete: 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:13.4820821Z Time Taken: 0 hrs, 0 mins, 0 secs
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:13.4821169Z 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:13.4821175Z 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:13.4821291Z BVH Generation complete: 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:13.4821549Z Time Taken: 0 hrs, 0 mins, 0 secs
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:13.4821681Z 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:13.4821684Z 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:13.4821762Z BVH Generation complete: 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:13.4822057Z Time Taken: 0 hrs, 0 mins, 0 secs
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:13.4822247Z 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:13.4822251Z 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:13.4822356Z BVH Generation complete: 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:13.4822657Z Time Taken: 0 hrs, 0 mins, 0 secs
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:13.4823106Z 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:13.4823523Z CORRECTNESS boxes=12088 triangle_checks=3608 nearest_rays=3000 independent_sah_root=pass topology=pass
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:14.0610311Z 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:14.0613147Z BVH Generation complete: 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:14.0613452Z Time Taken: 0 hrs, 0 mins, 0 secs
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:14.0613608Z 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:14.0613613Z 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:14.0613702Z BVH Generation complete: 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:14.0613906Z Time Taken: 0 hrs, 0 mins, 0 secs
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:14.0614035Z 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:14.0614041Z 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:14.0614128Z BVH Generation complete: 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:14.0614317Z Time Taken: 0 hrs, 0 mins, 0 secs
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:14.0614446Z 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:14.0614450Z 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:14.0614524Z BVH Generation complete: 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:14.0614705Z Time Taken: 0 hrs, 0 mins, 0 secs
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:14.0614842Z 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:14.0614844Z 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:14.0614921Z BVH Generation complete: 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:14.0615169Z Time Taken: 0 hrs, 0 mins, 0 secs
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:14.0615322Z 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:14.0615326Z 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:14.0615415Z BVH Generation complete: 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:14.0615629Z Time Taken: 0 hrs, 0 mins, 0 secs
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:14.0615752Z 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:14.0615754Z 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:14.0615841Z BVH Generation complete: 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:14.0616038Z Time Taken: 0 hrs, 0 mins, 0 secs
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:14.0616169Z 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:14.0616171Z 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:14.0616244Z BVH Generation complete: 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:14.0616429Z Time Taken: 0 hrs, 0 mins, 1 secs
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:14.0616578Z 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:14.0616582Z 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:14.0616660Z BVH Generation complete: 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:14.0616847Z Time Taken: 0 hrs, 0 mins, 0 secs
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:14.0616967Z 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:14.0617112Z BENCHMARK rays=27648 independent_bunny_rays=259 measured_rounds=3
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.3511860Z -- The C compiler identification is GNU 13.3.0
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.3977078Z -- The CXX compiler identification is GNU 13.3.0
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.4045418Z -- Detecting C compiler ABI info
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.4497920Z -- Detecting C compiler ABI info - done
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.4631339Z -- Check for working C compiler: /usr/bin/cc - skipped
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.4634175Z -- Detecting C compile features
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.4637877Z -- Detecting C compile features - done
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.4730392Z -- Detecting CXX compiler ABI info
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.5274572Z -- Detecting CXX compiler ABI info - done
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.5415477Z -- Check for working CXX compiler: /usr/bin/c++ - skipped
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.5418560Z -- Detecting CXX compile features
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.5424225Z -- Detecting CXX compile features - done
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.5474516Z -- Configuring done (0.2s)
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.5517765Z -- Generating done (0.0s)
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.5520695Z -- Build files have been written to: /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/build-sanitized
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.5712008Z [ 10%] Building CXX object CMakeFiles/RayTracing.dir/main.cpp.o
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.5712722Z [ 20%] Building CXX object CMakeFiles/hw6_tests.dir/tests.cpp.o
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.8697174Z In file included from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Intersection.hpp:8,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.8698393Z                  from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Object.hpp:12,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.8699377Z                  from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Scene.hpp:9,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.8700374Z                  from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Renderer.hpp:4,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.8701521Z                  from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/main.cpp:1:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.8703379Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp: In member function ‘Vector3f Material::getColorAt(double, double)’:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.8705419Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp:41:38: warning: unused parameter ‘u’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.8706651Z    41 | Vector3f Material::getColorAt(double u, double v) {
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.8707064Z       |                               ~~~~~~~^
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.8708139Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp:41:48: warning: unused parameter ‘v’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.8709082Z    41 | Vector3f Material::getColorAt(double u, double v) {
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.8709493Z       |                                         ~~~~~~~^
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9065519Z In file included from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Intersection.hpp:8,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9066959Z                  from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Object.hpp:12,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9068421Z                  from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/BVH.hpp:12,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9069690Z                  from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:3,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9070833Z                  from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/tests.cpp:1:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9072926Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp: In member function ‘Vector3f Material::getColorAt(double, double)’:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9074764Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp:41:38: warning: unused parameter ‘u’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9075921Z    41 | Vector3f Material::getColorAt(double u, double v) {
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9076500Z       |                               ~~~~~~~^
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9077669Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp:41:48: warning: unused parameter ‘v’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9079006Z    41 | Vector3f Material::getColorAt(double u, double v) {
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9079633Z       |                                         ~~~~~~~^
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9558844Z In file included from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:6:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9561579Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp: In member function ‘bool objl::Loader::LoadFile(std::string)’:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9564281Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp:648:43: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9566101Z   648 |                         for (int i = 0; i < temp.size() - 1; i++)
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9566782Z       |                                         ~~^~~~~~~~~~~~~~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9568767Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp:685:31: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9570275Z   685 |             for (int i = 0; i < MeshMatNames.size(); i++)
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9570703Z       |                             ~~^~~~~~~~~~~~~~~~~~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9572628Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp:691:35: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<objl::Material>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9574408Z   691 |                 for (int j = 0; j < LoadedMaterials.size(); j++)
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9575037Z       |                                 ~~^~~~~~~~~~~~~~~~~~~~~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9593796Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp: In member function ‘void objl::Loader::VertexTriangluation(std::vector<unsigned int>&, const std::vector<objl::Vertex>&)’:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9596382Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp:877:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<objl::Vertex>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9597747Z   877 |                     if (i == tVerts.size() - 1)
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9598143Z       |                         ~~^~~~~~~~~~~~~~~~~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9645994Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp: In member function ‘virtual void Triangle::getSurfaceProperties(const Vector3f&, const Vector3f&, const uint32_t&, const Vector2f&, Vector3f&, Vector2f&) const’:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9648108Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:65:47: warning: unused parameter ‘P’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9649129Z    65 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9649591Z       |                               ~~~~~~~~~~~~~~~~^
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9650641Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:65:66: warning: unused parameter ‘I’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9651811Z    65 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9652292Z       |                                                  ~~~~~~~~~~~~~~~~^
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9653366Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:66:47: warning: unused parameter ‘index’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9654289Z    66 |                               const uint32_t& index, const Vector2f& uv,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9654725Z       |                               ~~~~~~~~~~~~~~~~^~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9655753Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:66:70: warning: unused parameter ‘uv’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9656653Z    66 |                               const uint32_t& index, const Vector2f& uv,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9657089Z       |                                                      ~~~~~~~~~~~~~~~~^~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9658143Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:67:54: warning: unused parameter ‘st’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9659044Z    67 |                               Vector3f& N, Vector2f& st) const override
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9659472Z       |                                            ~~~~~~~~~~^~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9719223Z In file included from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:6,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9720314Z                  from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/main.cpp:3:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9721985Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp: In member function ‘bool objl::Loader::LoadFile(std::string)’:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9724359Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp:648:43: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9725870Z   648 |                         for (int i = 0; i < temp.size() - 1; i++)
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9726648Z       |                                         ~~^~~~~~~~~~~~~~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9728748Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp:685:31: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::__cxx11::basic_string<char> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9730181Z   685 |             for (int i = 0; i < MeshMatNames.size(); i++)
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9730586Z       |                             ~~^~~~~~~~~~~~~~~~~~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9732504Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp:691:35: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<objl::Material>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9733954Z   691 |                 for (int j = 0; j < LoadedMaterials.size(); j++)
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9734436Z       |                                 ~~^~~~~~~~~~~~~~~~~~~~~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9752176Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp: In member function ‘void objl::Loader::VertexTriangluation(std::vector<unsigned int>&, const std::vector<objl::Vertex>&)’:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9754728Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp:877:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<objl::Vertex>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9756077Z   877 |                     if (i == tVerts.size() - 1)
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9756455Z       |                         ~~^~~~~~~~~~~~~~~~~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9757747Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp: In constructor ‘MeshTriangle::MeshTriangle(const std::string&, BVHAccel::SplitMethod)’:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9760109Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:94:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<objl::Vertex>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9761644Z    94 |         for (int i = 0; i < mesh.Vertices.size(); i += 3) {
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9762030Z       |                         ~~^~~~~~~~~~~~~~~~~~~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9783988Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp: In member function ‘virtual void MeshTriangle::getSurfaceProperties(const Vector3f&, const Vector3f&, const uint32_t&, const Vector2f&, Vector3f&, Vector2f&) const’:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9786089Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:140:47: warning: unused parameter ‘P’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9787152Z   140 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9787669Z       |                               ~~~~~~~~~~~~~~~~^
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9788729Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:140:66: warning: unused parameter ‘I’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9789722Z   140 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9790222Z       |                                                  ~~~~~~~~~~~~~~~~^
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9804855Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp: In member function ‘virtual void Triangle::getSurfaceProperties(const Vector3f&, const Vector3f&, const uint32_t&, const Vector2f&, Vector3f&, Vector2f&) const’:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9807103Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:65:47: warning: unused parameter ‘P’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9808654Z    65 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9809535Z       |                               ~~~~~~~~~~~~~~~~^
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9810741Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:65:66: warning: unused parameter ‘I’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9812112Z    65 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9812745Z       |                                                  ~~~~~~~~~~~~~~~~^
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9813959Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:66:47: warning: unused parameter ‘index’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9815046Z    66 |                               const uint32_t& index, const Vector2f& uv,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9815614Z       |                               ~~~~~~~~~~~~~~~~^~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9816760Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:66:70: warning: unused parameter ‘uv’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9817821Z    66 |                               const uint32_t& index, const Vector2f& uv,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9818388Z       |                                                      ~~~~~~~~~~~~~~~~^~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9819604Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:67:54: warning: unused parameter ‘st’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9820666Z    67 |                               Vector3f& N, Vector2f& st) const override
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9821386Z       |                                            ~~~~~~~~~~^~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9874418Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp: In constructor ‘MeshTriangle::MeshTriangle(const std::string&, BVHAccel::SplitMethod)’:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9876766Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:94:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<objl::Vertex>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9878200Z    94 |         for (int i = 0; i < mesh.Vertices.size(); i += 3) {
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9878638Z       |                         ~~^~~~~~~~~~~~~~~~~~~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9898429Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp: In member function ‘virtual void MeshTriangle::getSurfaceProperties(const Vector3f&, const Vector3f&, const uint32_t&, const Vector2f&, Vector3f&, Vector2f&) const’:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9900542Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:140:47: warning: unused parameter ‘P’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9901765Z   140 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9902273Z       |                               ~~~~~~~~~~~~~~~~^
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9903306Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Triangle.hpp:140:66: warning: unused parameter ‘I’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9904253Z   140 |     void getSurfaceProperties(const Vector3f& P, const Vector3f& I,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:15.9904750Z       |                                                  ~~~~~~~~~~~~~~~~^
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:19.8115847Z In member function ‘void objl::Loader::GenVerticesFromRawOBJ(std::vector<objl::Vertex>&, const std::vector<objl::Vector3>&, const std::vector<objl::Vector2>&, const std::vector<objl::Vector3>&, std::string)’,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:19.8117721Z     inlined from ‘bool objl::Loader::LoadFile(std::string)’ at /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp:577:42:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:19.8119444Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp:774:17: warning: ‘vtype’ may be used uninitialized [-Wmaybe-uninitialized]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:19.8120999Z   774 |                 switch (vtype)
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:19.8121529Z       |                 ^~~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:19.8122704Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp: In member function ‘bool objl::Loader::LoadFile(std::string)’:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:19.8124327Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp:739:21: note: ‘vtype’ was declared here
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:19.8125182Z   739 |                 int vtype;
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:19.8125503Z       |                     ^~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:20.7639377Z In member function ‘void objl::Loader::GenVerticesFromRawOBJ(std::vector<objl::Vertex>&, const std::vector<objl::Vector3>&, const std::vector<objl::Vector2>&, const std::vector<objl::Vector3>&, std::string)’,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:20.7641648Z     inlined from ‘bool objl::Loader::LoadFile(std::string)’ at /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp:577:42:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:20.7643449Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp:774:17: warning: ‘vtype’ may be used uninitialized [-Wmaybe-uninitialized]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:20.7644449Z   774 |                 switch (vtype)
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:20.7644745Z       |                 ^~~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:20.7645807Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp: In member function ‘bool objl::Loader::LoadFile(std::string)’:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:20.7647303Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/OBJ_Loader.hpp:739:21: note: ‘vtype’ was declared here
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:20.7648101Z   739 |                 int vtype;
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:20.7648418Z       |                     ^~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:21.0954230Z [ 30%] Building CXX object CMakeFiles/RayTracing.dir/Vector.cpp.o
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:21.3888433Z [ 40%] Building CXX object CMakeFiles/RayTracing.dir/Scene.cpp.o
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:21.6903088Z In file included from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Intersection.hpp:8,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:21.6904326Z                  from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Object.hpp:12,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:21.6905367Z                  from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Scene.hpp:9,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:21.6906347Z                  from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Scene.cpp:5:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:21.6908145Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp: In member function ‘Vector3f Material::getColorAt(double, double)’:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:21.6909823Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp:41:38: warning: unused parameter ‘u’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:21.6910801Z    41 | Vector3f Material::getColorAt(double u, double v) {
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:21.6911376Z       |                               ~~~~~~~^
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:21.6912442Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp:41:48: warning: unused parameter ‘v’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:21.6913404Z    41 | Vector3f Material::getColorAt(double u, double v) {
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:21.6913814Z       |                                         ~~~~~~~^
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:21.7464167Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Scene.cpp: In member function ‘Vector3f Scene::castRay(const Ray&, int) const’:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:21.7465969Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Scene.cpp:126:31: warning: unused variable ‘lightDistance2’ [-Wunused-variable]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:21.7467344Z   126 |                         float lightDistance2 = dotProduct(lightDir, lightDir);
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:21.7468050Z       |                               ^~~~~~~~~~~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:21.7469201Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Scene.cpp:129:33: warning: unused variable ‘shadowHitObject’ [-Wunused-variable]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:21.7470223Z   129 |                         Object *shadowHitObject = nullptr;
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:21.7470655Z       |                                 ^~~~~~~~~~~~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:21.7471914Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Scene.cpp:130:31: warning: unused variable ‘tNearShadow’ [-Wunused-variable]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:21.7472870Z   130 |                         float tNearShadow = kInfinity;
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:21.7473261Z       |                               ^~~~~~~~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:22.7109503Z [ 50%] Building CXX object CMakeFiles/RayTracing.dir/BVH.cpp.o
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:23.0438917Z In file included from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Intersection.hpp:8,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:23.0440243Z                  from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Object.hpp:12,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:23.0441419Z                  from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/BVH.hpp:12,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:23.0442438Z                  from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/BVH.cpp:3:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:23.0444456Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp: In member function ‘Vector3f Material::getColorAt(double, double)’:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:23.0446096Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp:41:38: warning: unused parameter ‘u’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:23.0451771Z    41 | Vector3f Material::getColorAt(double u, double v) {
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:23.0452259Z       |                               ~~~~~~~^
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:23.0453355Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp:41:48: warning: unused parameter ‘v’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:23.0454494Z    41 | Vector3f Material::getColorAt(double u, double v) {
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:23.0455078Z       |                                         ~~~~~~~^
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:23.0470604Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/BVH.cpp: In member function ‘BVHBuildNode* BVHAccel::recursiveBuild(std::vector<Object*>)’:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:23.0472906Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/BVH.cpp:34:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Object*>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:23.0484108Z    34 |     for (int i = 0; i < objects.size(); ++i)
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:23.0492015Z       |                     ~~^~~~~~~~~~~~~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:23.0493643Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/BVH.cpp:53:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Object*>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:23.0494915Z    53 |         for (int i = 0; i < objects.size(); ++i)
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:23.0495284Z       |                         ~~^~~~~~~~~~~~~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:23.2472306Z [ 60%] Building CXX object CMakeFiles/hw6_tests.dir/BVH.cpp.o
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:23.5801359Z In file included from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Intersection.hpp:8,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:23.5802565Z                  from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Object.hpp:12,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:23.5803944Z                  from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/BVH.hpp:12,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:23.5805105Z                  from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/BVH.cpp:3:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:23.5806937Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp: In member function ‘Vector3f Material::getColorAt(double, double)’:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:23.5808615Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp:41:38: warning: unused parameter ‘u’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:23.5809604Z    41 | Vector3f Material::getColorAt(double u, double v) {
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:23.5810013Z       |                               ~~~~~~~^
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:23.5811468Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp:41:48: warning: unused parameter ‘v’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:23.5812381Z    41 | Vector3f Material::getColorAt(double u, double v) {
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:23.5812874Z       |                                         ~~~~~~~^
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:23.5831270Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/BVH.cpp: In member function ‘BVHBuildNode* BVHAccel::recursiveBuild(std::vector<Object*>)’:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:23.5833723Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/BVH.cpp:34:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Object*>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:23.5835218Z    34 |     for (int i = 0; i < objects.size(); ++i)
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:23.5835668Z       |                     ~~^~~~~~~~~~~~~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:23.5837347Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/BVH.cpp:53:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Object*>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:23.5838766Z    53 |         for (int i = 0; i < objects.size(); ++i)
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:23.5839342Z       |                         ~~^~~~~~~~~~~~~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:25.7032655Z [ 70%] Building CXX object CMakeFiles/RayTracing.dir/Renderer.cpp.o
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:26.0166702Z In file included from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Intersection.hpp:8,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:26.0167850Z                  from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Object.hpp:12,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:26.0168817Z                  from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Scene.hpp:9,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:26.0169769Z                  from /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Renderer.cpp:7:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:26.0171868Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp: In member function ‘Vector3f Material::getColorAt(double, double)’:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:26.0173602Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp:41:38: warning: unused parameter ‘u’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:26.0174582Z    41 | Vector3f Material::getColorAt(double u, double v) {
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:26.0174993Z       |                               ~~~~~~~^
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:26.0176017Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Material.hpp:41:48: warning: unused parameter ‘v’ [-Wunused-parameter]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:26.0176921Z    41 | Vector3f Material::getColorAt(double u, double v) {
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:26.0177329Z       |                                         ~~~~~~~^
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:26.0756860Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Renderer.cpp: In member function ‘void Renderer::Render(const Scene&)’:
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:26.0759172Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Renderer.cpp:26:28: warning: comparison of integer expressions of different signedness: ‘uint32_t’ {aka ‘unsigned int’} and ‘const int’ [-Wsign-compare]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:26.0760750Z    26 |     for (uint32_t j = 0; j < scene.height; ++j) {
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:26.0761313Z       |                          ~~^~~~~~~~~~~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:26.0762832Z /home/runner/work/games101-official-starters/games101-official-starters/hw6/Assignment6/Renderer.cpp:27:32: warning: comparison of integer expressions of different signedness: ‘uint32_t’ {aka ‘unsigned int’} and ‘const int’ [-Wsign-compare]
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:26.0764080Z    27 |         for (uint32_t i = 0; i < scene.width; ++i) {
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:26.0764402Z       |                              ~~^~~~~~~~~~~~~
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:26.2921863Z [ 80%] Building CXX object CMakeFiles/hw6_tests.dir/Vector.cpp.o
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:26.3094953Z [ 90%] Linking CXX executable RayTracing
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:26.5965147Z [100%] Linking CXX executable hw6_tests
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:26.6463294Z [100%] Built target RayTracing
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:26.6760545Z [100%] Built target hw6_tests
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:27.0985782Z 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:27.0986297Z BVH Generation complete: 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:27.0986570Z Time Taken: 0 hrs, 0 mins, 0 secs
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:27.0986715Z 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:27.0986729Z 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:27.0986810Z BVH Generation complete: 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:27.0987011Z Time Taken: 0 hrs, 0 mins, 0 secs
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:27.0987146Z 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:27.0987149Z 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:27.0987225Z BVH Generation complete: 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:27.0987420Z Time Taken: 0 hrs, 0 mins, 0 secs
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:27.0987554Z 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:27.0987557Z 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:27.0987633Z BVH Generation complete: 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:27.0987815Z Time Taken: 0 hrs, 0 mins, 0 secs
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:27.0987932Z 
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:27.0988205Z CORRECTNESS boxes=12088 triangle_checks=3608 nearest_rays=3000 independent_sah_root=pass topology=pass
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:41.9976771Z {
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:41.9977117Z   "naive": {
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:41.9977342Z     "build_ms": 19.617743,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:41.9977563Z     "trace_ms": 9.984727
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:41.9977750Z   },
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:41.9977895Z   "sah": {
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:41.9978050Z     "build_ms": 81.487804,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:41.9978235Z     "trace_ms": 7.835262
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:41.9978402Z   },
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:41.9978591Z   "trace_speedup_naive_over_sah": 1.2743322431336692,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:41.9978836Z   "triangles": 4968,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:41.9979010Z   "rays": 27648,
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:41.9979172Z   "measured_rounds": 3
+acceleration	Run bash ci/verify-hw6.sh	2026-11-18T13:33:41.9979343Z }
+acceleration	Run actions/upload-artifact@v4	﻿2026-11-18T13:33:42.0124253Z ##[group]Run actions/upload-artifact@v4
+acceleration	Run actions/upload-artifact@v4	2026-11-18T13:33:42.0124502Z with:
+acceleration	Run actions/upload-artifact@v4	2026-11-18T13:33:42.0124666Z   name: hw6-evidence
+acceleration	Run actions/upload-artifact@v4	2026-11-18T13:33:42.0124839Z   path: evidence/
+acceleration	Run actions/upload-artifact@v4	2026-11-18T13:33:42.0125019Z   if-no-files-found: warn
+acceleration	Run actions/upload-artifact@v4	2026-11-18T13:33:42.0125206Z   compression-level: 6
+acceleration	Run actions/upload-artifact@v4	2026-11-18T13:33:42.0125385Z   overwrite: false
+acceleration	Run actions/upload-artifact@v4	2026-11-18T13:33:42.0125577Z   include-hidden-files: false
+acceleration	Run actions/upload-artifact@v4	2026-11-18T13:33:42.0125771Z ##[endgroup]
+acceleration	Run actions/upload-artifact@v4	2026-11-18T13:33:42.1508888Z (node:2555) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+acceleration	Run actions/upload-artifact@v4	2026-11-18T13:33:42.1509604Z (Use `node --trace-deprecation ...` to show where the warning was created)
+acceleration	Run actions/upload-artifact@v4	2026-11-18T13:33:42.1591690Z With the provided path, there will be 29 files uploaded
+acceleration	Run actions/upload-artifact@v4	2026-11-18T13:33:42.1593932Z Artifact name is valid!
+acceleration	Run actions/upload-artifact@v4	2026-11-18T13:33:42.1594403Z Root directory input is valid!
+acceleration	Run actions/upload-artifact@v4	2026-11-18T13:33:42.5446309Z Beginning upload of artifact content to blob storage
+acceleration	Run actions/upload-artifact@v4	2026-11-18T13:33:42.6725142Z (node:2555) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+acceleration	Run actions/upload-artifact@v4	2026-11-18T13:33:43.4068979Z Uploaded bytes 516423
+acceleration	Run actions/upload-artifact@v4	2026-11-18T13:33:43.4896636Z Finished uploading artifact content to blob storage!
+acceleration	Run actions/upload-artifact@v4	2026-11-18T13:33:43.4897746Z SHA256 digest of uploaded artifact zip is 855e5f1d6e52d8d82d4d5bf16c52479f65c1eef0e1918fcf00f6514425b9a235
+acceleration	Run actions/upload-artifact@v4	2026-11-18T13:33:43.4898254Z Finalizing artifact upload
+acceleration	Run actions/upload-artifact@v4	2026-11-18T13:33:43.8739867Z Artifact hw6-evidence.zip successfully finalized. Artifact ID 14431942204
+acceleration	Run actions/upload-artifact@v4	2026-11-18T13:33:43.8740883Z Artifact hw6-evidence has been successfully uploaded! Final size is 516423 bytes. Artifact ID is 14431942204
+acceleration	Run actions/upload-artifact@v4	2026-11-18T13:33:43.8746281Z Artifact download URL: https://github.com/edidada/games101-official-starters/actions/runs/44314834470/artifacts/14431942204
+acceleration	Post Run actions/checkout@v4	﻿2026-11-18T13:33:43.8978740Z Post job cleanup.
+acceleration	Post Run actions/checkout@v4	2026-11-18T13:33:43.9703321Z [command]/usr/bin/git version
+acceleration	Post Run actions/checkout@v4	2026-11-18T13:33:43.9741362Z git version 2.56.1
+acceleration	Post Run actions/checkout@v4	2026-11-18T13:33:43.9776392Z Temporarily overriding HOME='/home/runner/work/_temp/928c2fcc-bf4a-4968-8796-7aeb03c83cc4' before making global git config changes
+acceleration	Post Run actions/checkout@v4	2026-11-18T13:33:43.9777384Z Adding repository directory to the temporary git global config as a safe directory
+acceleration	Post Run actions/checkout@v4	2026-11-18T13:33:43.9781685Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/games101-official-starters/games101-official-starters
+acceleration	Post Run actions/checkout@v4	2026-11-18T13:33:43.9821238Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+acceleration	Post Run actions/checkout@v4	2026-11-18T13:33:43.9855185Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+acceleration	Post Run actions/checkout@v4	2026-11-18T13:33:44.0084315Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+acceleration	Post Run actions/checkout@v4	2026-11-18T13:33:44.0110128Z http.https://github.com/.extraheader
+acceleration	Post Run actions/checkout@v4	2026-11-18T13:33:44.0121720Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+acceleration	Post Run actions/checkout@v4	2026-11-18T13:33:44.0182193Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+acceleration	Post Run actions/checkout@v4	2026-11-18T13:33:44.0409739Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+acceleration	Post Run actions/checkout@v4	2026-11-18T13:33:44.0452561Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+acceleration	Complete job	﻿2026-11-18T13:33:44.0804447Z Cleaning up orphan processes
+acceleration	Complete job	2026-11-18T13:33:44.1153340Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

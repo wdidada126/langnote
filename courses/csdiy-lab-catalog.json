@@ -6254,12 +6254,12 @@
           "local_commit": "9d8f389aaab7217ac7cc78aec3409576b984f279",
           "verified_at": "2026-11-02",
           "checkout_status": "已导入官方发行包并建立实验分支",
-          "labs_status": "HW0/HW1公开范围通过；HW2填充/Z-buffer/2x2独立样本深度、48场景/四官方图逐像素及源码包独立构建通过；HW5主光线/三角求交、双构建1000求交/81光线、完整场景及独立源码包通过；HW4递归Bezier/距离反走样、双构建各909点/真实四次鼠标点击/源码包独立构建通过，HW6/7/8仅导入；HW3更正版清华403/SmartChair500未导入，未取得课程评分",
+          "labs_status": "HW0/HW1公开范围通过；HW2填充/Z-buffer/2x2独立样本深度、48场景/四官方图逐像素及源码包独立构建通过；HW5主光线/三角求交、双构建1000求交/81光线、完整场景及独立源码包通过；HW4递归Bezier/距离反走样、双构建各909点/真实四次鼠标点击/源码包独立构建通过，HW6包围盒/BVH/SAH、双构建12088盒/5609三角/3000最近交点、四完整图与独立源码包通过（SAH本runner遍历约1.27x、构建约4.11x耗时）；HW7/8仅导入；HW3更正版清华403/SmartChair500未导入，未取得课程评分",
           "source_kind": "official-archive-starters-partial"
         }
       ],
       "status": "官方历史starter已取得；未确证更近期次",
-      "labs_status": "HW0/HW1公开范围通过；HW2填充/Z-buffer/2x2独立样本深度、48场景/四官方图逐像素及源码包独立构建通过；HW5主光线/三角求交、双构建1000求交/81光线、完整场景及独立源码包通过；HW4递归Bezier/距离反走样、双构建各909点/真实四次鼠标点击/源码包独立构建通过，HW6/7/8仅导入；HW3更正版清华403/SmartChair500未导入，未取得课程评分",
+      "labs_status": "HW0/HW1公开范围通过；HW2填充/Z-buffer/2x2独立样本深度、48场景/四官方图逐像素及源码包独立构建通过；HW5主光线/三角求交、双构建1000求交/81光线、完整场景及独立源码包通过；HW4递归Bezier/距离反走样、双构建各909点/真实四次鼠标点击/源码包独立构建通过，HW6包围盒/BVH/SAH、双构建12088盒/5609三角/3000最近交点、四完整图与独立源码包通过（SAH本runner遍历约1.27x、构建约4.11x耗时）；HW7/8仅导入；HW3更正版清华403/SmartChair500未导入，未取得课程评分",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/计算机图形学/GAMES101.md",
       "csdiy_source_blob": "105424b273443e95443e02c04e5c11a1c3c07afd",
@@ -6351,6 +6351,16 @@
           "status": "双构建各909点/红绿像素完全重合/距离反走样、四次真实鼠标点击与CLI一致、源码包独立构建通过；未提交平台",
           "report": "courses/lab-reports/GAMES101-HW4-analysis.md",
           "evidence": "courses/lab-reports/GAMES101-HW4-results.json"
+        },
+        {
+          "lab": "HW6",
+          "repository": "edidada/games101-official-starters",
+          "branch": "edidada/hw6",
+          "commit": "73cdc4aba29e97363f36a56043d8785cf2f539d9",
+          "run_url": "https://github.com/edidada/games101-official-starters/actions/runs/44315231244",
+          "status": "双构建各12088盒/5609三角/3000最近交点，SAH及四完整图/独立源码ZIP通过；本runner遍历1.27x、构建更慢，未提交评分",
+          "report": "courses/lab-reports/GAMES101-HW6-analysis.md",
+          "evidence": "courses/lab-reports/GAMES101-HW6-results.json"
         }
       ],
       "hw3_source_audit": {
