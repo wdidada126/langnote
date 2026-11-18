@@ -1,0 +1,65 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found OpenGL: /usr/lib/x86_64-linux-gnu/libOpenGL.so
+-- Found Freetype: /usr/lib/x86_64-linux-gnu/libfreetype.so (found version "2.13.2")
+-- Found GLEW: /usr/include (found version "2.2.0")
+-- Configuring done (0.4s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/hw8-package-xulz8m98/build
+[  4%] Building CXX object CMakeFiles/rope_core.dir/src/rope.cpp.o
+[  8%] Building CXX object CMakeFiles/CGL.dir/CGL/src/base64.cpp.o
+[ 13%] Building CXX object CMakeFiles/CGL.dir/CGL/src/color.cpp.o
+[ 17%] Building CXX object CMakeFiles/CGL.dir/CGL/src/complex.cpp.o
+[ 21%] Linking CXX static library librope_core.a
+[ 21%] Built target rope_core
+[ 26%] Building CXX object CMakeFiles/CGL.dir/CGL/src/matrix3x3.cpp.o
+[ 30%] Building CXX object CMakeFiles/CGL.dir/CGL/src/matrix4x4.cpp.o
+[ 34%] Building C object CMakeFiles/CGL.dir/CGL/src/osdfont.c.o
+[ 39%] Building CXX object CMakeFiles/CGL.dir/CGL/src/osdtext.cpp.o
+[ 43%] Building CXX object CMakeFiles/CGL.dir/CGL/src/quaternion.cpp.o
+[ 47%] Building CXX object CMakeFiles/CGL.dir/CGL/src/tinyxml2.cpp.o
+[ 52%] Building CXX object CMakeFiles/CGL.dir/CGL/src/vector2D.cpp.o
+[ 56%] Building CXX object CMakeFiles/CGL.dir/CGL/src/vector3D.cpp.o
+[ 60%] Building CXX object CMakeFiles/CGL.dir/CGL/src/vector4D.cpp.o
+[ 65%] Building CXX object CMakeFiles/CGL.dir/CGL/src/viewer.cpp.o
+[ 69%] Building CXX object CMakeFiles/rope_tests.dir/src/tests.cpp.o
+[ 73%] Linking CXX static library libCGL.a
+[ 73%] Built target CGL
+[ 78%] Building CXX object CMakeFiles/rope_trace.dir/src/trace.cpp.o
+[ 82%] Linking CXX executable rope_tests
+[ 82%] Built target rope_tests
+[ 86%] Building CXX object CMakeFiles/ropesim.dir/src/application.cpp.o
+[ 91%] Linking CXX executable rope_trace
+[ 91%] Built target rope_trace
+[ 95%] Building CXX object CMakeFiles/ropesim.dir/src/main.cpp.o
+[100%] Linking CXX executable ropesim
+[100%] Built target ropesim
+TOPOLOGY sizes=4 invalid=6 borrowed_lifetime=pass
+STEP explicit=pass semi=pass verlet=pass drag=pass momentum=pass pins=pass
+CONVERGENCE method=0 steps=64 position_error=0.00251857304980385
+CONVERGENCE method=0 steps=128 position_error=0.00128044829238971
+CONVERGENCE method=0 steps=256 position_error=0.000645298306050757
+CONVERGENCE method=0 steps=512 position_error=0.000323890845045138
+CONVERGENCE method=1 steps=64 position_error=0.00285659663953375
+CONVERGENCE method=1 steps=128 position_error=0.00142450738516808
+CONVERGENCE method=1 steps=256 position_error=0.000711317371402842
+CONVERGENCE method=1 steps=512 position_error=0.000355426024755023
+CONVERGENCE method=2 steps=64 position_error=1.50323717059697e-05
+CONVERGENCE method=2 steps=128 position_error=3.72893127642548e-06
+CONVERGENCE method=2 steps=256 position_error=9.28603922534244e-07
+CONVERGENCE method=2 steps=512 position_error=2.31698591979246e-07
+ENERGY method=0 final=0.216385112738653 initial=0.08
+ENERGY method=1 final=0.0764503477292473 initial=0.08
+ENERGY method=2 final=0.0764192537697721 initial=0.08
+DAMPING default_verlet_50000_steps energy=0.00651420726356578
+CONSTRAINT chain_steps=10000 max_length_error=5.66981020333479e-06 pins=pass

@@ -1,0 +1,8 @@
+START steps=32 nodes=16
+FREEZE frames=40
+KEY 1 steps=32 euler=explicit green=verlet
+KEY 2 steps=32 euler=semi green=verlet
+KEY C steps=32 euler=semi green=constraint
+KEY = steps=64 euler=semi green=constraint
+KEY - steps=32 euler=semi green=constraint
+KEY N steps=32 euler=semi green=constraint
