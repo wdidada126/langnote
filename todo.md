@@ -1,3 +1,9 @@
+## 2026-11-19 GAMES202 HW2 真实WebGL与传输解析检查
+
+- 84ab2d0/run44429181958新增三环境×有无阴影六组真实Chromium/SwiftShader渲染；正式图/单独模型RGBA/有无阴影差异、三组独立CPU点积与实际PRT shader Gamma输出、30帧无新增LT缓冲检查。三环境离线系数复制到页面资产，CubeTexture事件先注册再发请求，shader缓存fetch。该run当前in_progress，尚无实时验收结论。
+- d20535a/run44429279455新增6000面顶点×9=54000系数的独立解析cosine SH对照；下载旧工件分析max误差0.0186382/rms0.0042711，但不同随机样本使少量shadow DC高于unshadow，不能做严格单调断言。
+- 最新63fbd9a64b4075e587774e81f28d7c525f6c8ee5/run44429350915改两模式/三环境共享确定性等面积球面样本及预缓存SH基函数，保留严格DC非负/单调与解析误差门槛。三run最近均in_progress，继续看终态/失败日志修复，不当作完成；sanitizer、独立遮挡fixture、源码包等仍待。Ruby/Java跳过、本地未编译运行实验。
+
 ## 2026-11-19 GAMES202 HW2 离线阶段首次成功
 
 - ac682d73713ec8f755084e8e2a35d0c349d077e9/run44428542656 completed/success，原Nori远程构建和六组预计算实际完成；常量/线性环境54 RGB系数解析对照最大误差2.7290972e-6，球面积12.5663710325≈4pi。
