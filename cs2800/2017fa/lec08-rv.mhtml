@@ -1,0 +1,2613 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://www.cs.cornell.edu/courses/cs2800/2017fa/lectures/lec08-rv.html
+Subject: Random variables (CS 2800, Fall 2017)
+Date: Thu, 19 Nov 2026 13:32:06 GMT
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--Cqg4BVMXU4wIeazB2Pw9XODetxKXzwNnV9AWiHDR5i----"
+
+
+------MultipartBoundary--Cqg4BVMXU4wIeazB2Pw9XODetxKXzwNnV9AWiHDR5i----
+Content-Type: text/html
+Content-ID: <frame-941D7C9320A32C3C95D11597E4E7F31B@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://www.cs.cornell.edu/courses/cs2800/2017fa/lectures/lec08-rv.html
+
+<html><head><meta http-equiv=3D"Content-Type" content=3D"text/html; charset=
+=3DUTF-8"><link rel=3D"stylesheet" type=3D"text/css" href=3D"cid:css-c50142=
+dc-0891-44b7-9c3d-c035da278432@mhtml.blink" /><link rel=3D"stylesheet" type=
+=3D"text/css" href=3D"cid:css-d7880dba-b5dc-471b-afb8-aa7db97a0692@mhtml.bl=
+ink" /><link rel=3D"stylesheet" type=3D"text/css" href=3D"cid:css-65377e77-=
+56d8-438e-b2ac-d9338705652c@mhtml.blink" /><link rel=3D"stylesheet" type=3D=
+"text/css" href=3D"cid:css-8a51fd7f-9cd5-45c2-b098-e148ef41fa70@mhtml.blink=
+" /><link rel=3D"stylesheet" type=3D"text/css" href=3D"cid:css-66ef28e8-598=
+8-4738-a9d5-776df902a98d@mhtml.blink" /><link rel=3D"stylesheet" type=3D"te=
+xt/css" href=3D"cid:css-0ebc51ae-3087-42af-b055-d5d1a05ef427@mhtml.blink" /=
+><link rel=3D"stylesheet" type=3D"text/css" href=3D"cid:css-39080a5c-30f5-4=
+b0b-83e3-2a33f2201ef4@mhtml.blink" /><link rel=3D"stylesheet" type=3D"text/=
+css" href=3D"cid:css-a7e56ff7-799b-4d8d-92a2-ae3d87df9409@mhtml.blink" /><l=
+ink rel=3D"stylesheet" type=3D"text/css" href=3D"cid:css-eb001ac4-aa87-4bf0=
+-95f8-2e0d9ad44e5b@mhtml.blink" /><link rel=3D"stylesheet" type=3D"text/css=
+" href=3D"cid:css-90a0a0b4-196c-4ea7-9199-edec95a3515c@mhtml.blink" />
+<title>
+Random variables (CS 2800, Fall 2017)
+</title>
+<link rel=3D"stylesheet" type=3D"text/css" href=3D"https://www.cs.cornell.e=
+du/courses/cs2800/2017fa/style.css">
+
+
+
+</head>
+<body><div style=3D"visibility: hidden; overflow: hidden; position: absolut=
+e; top: 0px; height: 1px; width: auto; padding: 0px; border: 0px; margin: 0=
+px; text-align: left; text-indent: 0px; text-transform: none; line-height: =
+normal; letter-spacing: normal; word-spacing: normal;"><div id=3D"MathJax_H=
+idden"></div></div><div id=3D"MathJax_Message" style=3D"display: none;"></d=
+iv>
+<div id=3D"body">
+<h1 id=3D"lecture-8-random-variables">Lecture 8: Random variables</h1>
+<ul>
+<li>Reading: Cameron <a href=3D"https://www.cs.cornell.edu/courses/cs2800/2=
+017fa/handouts/cameron_prob_notes.pdf#page=3D47">3.1=E2=80=933.2, 3.4</a>, =
+MCS <a href=3D"https://www.cs.cornell.edu/courses/cs2800/2017fa/handouts/mc=
+s.pdf#page=3D823">19.1</a></li>
+<li><p><a href=3D"https://www.cs.cornell.edu/courses/cs2800/2016fa/lectures=
+/2800probability.pdf">Last semester's notes</a></p></li>
+<li><p>definitions: random variable, PMF, joint PMF, sum/product/etc of RVs=
+, indicator variable, expectation</p></li>
+</ul>
+<h2 id=3D"random-variables">Random variables</h2>
+<p><strong>Definition:</strong> A (real-valued) <strong>random variable</st=
+rong> <span class=3D"math inline"><span class=3D"MathJax_Preview" style=3D"=
+color: inherit; display: none;"></span><span class=3D"MathJax" id=3D"MathJa=
+x-Element-1-Frame" tabindex=3D"0" data-mathml=3D"&lt;math xmlns=3D&quot;htt=
+p://www.w3.org/1998/Math/MathML&quot;&gt;&lt;mi&gt;X&lt;/mi&gt;&lt;/math&gt=
+;" role=3D"presentation" style=3D"position: relative;"><nobr aria-hidden=3D=
+"true"><span class=3D"math" id=3D"MathJax-Span-1" style=3D"width: 1.094em; =
+display: inline-block;"><span style=3D"display: inline-block; position: rel=
+ative; width: 0.846em; height: 0px; font-size: 126%;"><span style=3D"positi=
+on: absolute; clip: rect(1.044em, 1000.85em, 2.036em, -999.998em); top: -1.=
+882em; left: 0em;"><span class=3D"mrow" id=3D"MathJax-Span-2"><span class=
+=3D"mi" id=3D"MathJax-Span-3" style=3D"font-family: MathJax_Math-italic;">X=
+<span style=3D"display: inline-block; overflow: hidden; height: 1px; width:=
+ 0.002em;"></span></span></span><span style=3D"display: inline-block; width=
+: 0px; height: 1.887em;"></span></span></span><span style=3D"display: inlin=
+e-block; overflow: hidden; vertical-align: -0.059em; border-left: 0px solid=
+; width: 0px; height: 1.003em;"></span></span></nobr><span class=3D"MJX_Ass=
+istive_MathML" role=3D"presentation"><math xmlns=3D"http://www.w3.org/1998/=
+Math/MathML"><mi>X</mi></math></span></span></span> is just a function <spa=
+n class=3D"math inline"><span class=3D"MathJax_Preview" style=3D"color: inh=
+erit; display: none;"></span><span class=3D"MathJax" id=3D"MathJax-Element-=
+2-Frame" tabindex=3D"0" data-mathml=3D"&lt;math xmlns=3D&quot;http://www.w3=
+.org/1998/Math/MathML&quot;&gt;&lt;mi&gt;X&lt;/mi&gt;&lt;mo&gt;:&lt;/mo&gt;=
+&lt;mi&gt;S&lt;/mi&gt;&lt;mo stretchy=3D&quot;false&quot;&gt;&amp;#x2192;&l=
+t;/mo&gt;&lt;mrow class=3D&quot;MJX-TeXAtom-ORD&quot;&gt;&lt;mo&gt;&amp;#x2=
+11D;&lt;/mo&gt;&lt;/mrow&gt;&lt;/math&gt;" role=3D"presentation" style=3D"p=
+osition: relative;"><nobr aria-hidden=3D"true"><span class=3D"math" id=3D"M=
+athJax-Span-4" style=3D"width: 5.955em; display: inline-block;"><span style=
+=3D"display: inline-block; position: relative; width: 4.715em; height: 0px;=
+ font-size: 126%;"><span style=3D"position: absolute; clip: rect(1.739em, 1=
+004.72em, 2.731em, -999.998em); top: -2.577em; left: 0em;"><span class=3D"m=
+row" id=3D"MathJax-Span-5"><span class=3D"mi" id=3D"MathJax-Span-6" style=
+=3D"font-family: MathJax_Math-italic;">X<span style=3D"display: inline-bloc=
+k; overflow: hidden; height: 1px; width: 0.002em;"></span></span><span clas=
+s=3D"mo" id=3D"MathJax-Span-7" style=3D"font-family: MathJax_Main; padding-=
+left: 0.3em;">:</span><span class=3D"mi" id=3D"MathJax-Span-8" style=3D"fon=
+t-family: MathJax_Math-italic; padding-left: 0.3em;">S<span style=3D"displa=
+y: inline-block; overflow: hidden; height: 1px; width: 0.052em;"></span></s=
+pan><span class=3D"mo" id=3D"MathJax-Span-9" style=3D"font-family: MathJax_=
+Main; padding-left: 0.3em;">=E2=86=92</span><span class=3D"texatom" id=3D"M=
+athJax-Span-10" style=3D"padding-left: 0.3em;"><span class=3D"mrow" id=3D"M=
+athJax-Span-11"><span class=3D"mo" id=3D"MathJax-Span-12" style=3D"font-fam=
+ily: MathJax_AMS;">R</span></span></span></span><span style=3D"display: inl=
+ine-block; width: 0px; height: 2.582em;"></span></span></span><span style=
+=3D"display: inline-block; overflow: hidden; vertical-align: -0.059em; bord=
+er-left: 0px solid; width: 0px; height: 1.066em;"></span></span></nobr><spa=
+n class=3D"MJX_Assistive_MathML" role=3D"presentation"><math xmlns=3D"http:=
+//www.w3.org/1998/Math/MathML"><mi>X</mi><mo>:</mo><mi>S</mi><mo stretchy=
+=3D"false">=E2=86=92</mo><mrow class=3D"MJX-TeXAtom-ORD"><mo>=E2=84=9D</mo>=
+</mrow></math></span></span></span>.</p>
+<p><strong>Example:</strong> Suppose I roll a fair 6-sided die. On an even =
+roll, I win $10. On an odd roll, I lose however much money is shown. We can=
+ model the experiment (rolling a die) using the sample space <span class=3D=
+"math inline"><span class=3D"MathJax_Preview" style=3D"color: inherit; disp=
+lay: none;"></span><span class=3D"MathJax" id=3D"MathJax-Element-3-Frame" t=
+abindex=3D"0" data-mathml=3D"&lt;math xmlns=3D&quot;http://www.w3.org/1998/=
+Math/MathML&quot;&gt;&lt;mi&gt;S&lt;/mi&gt;&lt;mo&gt;=3D&lt;/mo&gt;&lt;mo f=
+ence=3D&quot;false&quot; stretchy=3D&quot;false&quot;&gt;{&lt;/mo&gt;&lt;mn=
+&gt;1&lt;/mn&gt;&lt;mo&gt;,&lt;/mo&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;mo&gt;,&lt;=
+/mo&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;mo&gt;,&lt;/mo&gt;&lt;mn&gt;4&lt;/mn&gt;&l=
+t;mo&gt;,&lt;/mo&gt;&lt;mn&gt;5&lt;/mn&gt;&lt;mo&gt;,&lt;/mo&gt;&lt;mn&gt;6=
+&lt;/mn&gt;&lt;mo fence=3D&quot;false&quot; stretchy=3D&quot;false&quot;&gt=
+;}&lt;/mo&gt;&lt;/math&gt;" role=3D"presentation" style=3D"position: relati=
+ve;"><nobr aria-hidden=3D"true"><span class=3D"math" id=3D"MathJax-Span-13"=
+ style=3D"width: 10.32em; display: inline-block;"><span style=3D"display: i=
+nline-block; position: relative; width: 8.187em; height: 0px; font-size: 12=
+6%;"><span style=3D"position: absolute; clip: rect(1.243em, 1008.14em, 2.53=
+2em, -999.998em); top: -2.13em; left: 0em;"><span class=3D"mrow" id=3D"Math=
+Jax-Span-14"><span class=3D"mi" id=3D"MathJax-Span-15" style=3D"font-family=
+: MathJax_Math-italic;">S<span style=3D"display: inline-block; overflow: hi=
+dden; height: 1px; width: 0.052em;"></span></span><span class=3D"mo" id=3D"=
+MathJax-Span-16" style=3D"font-family: MathJax_Main; padding-left: 0.3em;">=
+=3D</span><span class=3D"mo" id=3D"MathJax-Span-17" style=3D"font-family: M=
+athJax_Main; padding-left: 0.3em;">{</span><span class=3D"mn" id=3D"MathJax=
+-Span-18" style=3D"font-family: MathJax_Main;">1</span><span class=3D"mo" i=
+d=3D"MathJax-Span-19" style=3D"font-family: MathJax_Main;">,</span><span cl=
+ass=3D"mn" id=3D"MathJax-Span-20" style=3D"font-family: MathJax_Main; paddi=
+ng-left: 0.151em;">2</span><span class=3D"mo" id=3D"MathJax-Span-21" style=
+=3D"font-family: MathJax_Main;">,</span><span class=3D"mn" id=3D"MathJax-Sp=
+an-22" style=3D"font-family: MathJax_Main; padding-left: 0.151em;">3</span>=
+<span class=3D"mo" id=3D"MathJax-Span-23" style=3D"font-family: MathJax_Mai=
+n;">,</span><span class=3D"mn" id=3D"MathJax-Span-24" style=3D"font-family:=
+ MathJax_Main; padding-left: 0.151em;">4</span><span class=3D"mo" id=3D"Mat=
+hJax-Span-25" style=3D"font-family: MathJax_Main;">,</span><span class=3D"m=
+n" id=3D"MathJax-Span-26" style=3D"font-family: MathJax_Main; padding-left:=
+ 0.151em;">5</span><span class=3D"mo" id=3D"MathJax-Span-27" style=3D"font-=
+family: MathJax_Main;">,</span><span class=3D"mn" id=3D"MathJax-Span-28" st=
+yle=3D"font-family: MathJax_Main; padding-left: 0.151em;">6</span><span cla=
+ss=3D"mo" id=3D"MathJax-Span-29" style=3D"font-family: MathJax_Main;">}</sp=
+an></span><span style=3D"display: inline-block; width: 0px; height: 2.135em=
+;"></span></span></span><span style=3D"display: inline-block; overflow: hid=
+den; vertical-align: -0.372em; border-left: 0px solid; width: 0px; height: =
+1.378em;"></span></span></nobr><span class=3D"MJX_Assistive_MathML" role=3D=
+"presentation"><math xmlns=3D"http://www.w3.org/1998/Math/MathML"><mi>S</mi=
+><mo>=3D</mo><mo fence=3D"false" stretchy=3D"false">{</mo><mn>1</mn><mo>,</=
+mo><mn>2</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>5</mn><m=
+o>,</mo><mn>6</mn><mo fence=3D"false" stretchy=3D"false">}</mo></math></spa=
+n></span></span> and an equiprobable measure. The result of the experiment =
+is given by the random variable <span class=3D"math inline"><span class=3D"=
+MathJax_Preview" style=3D"color: inherit; display: none;"></span><span clas=
+s=3D"MathJax" id=3D"MathJax-Element-4-Frame" tabindex=3D"0" data-mathml=3D"=
+&lt;math xmlns=3D&quot;http://www.w3.org/1998/Math/MathML&quot;&gt;&lt;mi&g=
+t;X&lt;/mi&gt;&lt;mo&gt;:&lt;/mo&gt;&lt;mi&gt;S&lt;/mi&gt;&lt;mo stretchy=
+=3D&quot;false&quot;&gt;&amp;#x2192;&lt;/mo&gt;&lt;mrow class=3D&quot;MJX-T=
+eXAtom-ORD&quot;&gt;&lt;mi mathvariant=3D&quot;double-struck&quot;&gt;R&lt;=
+/mi&gt;&lt;/mrow&gt;&lt;/math&gt;" role=3D"presentation" style=3D"position:=
+ relative;"><nobr aria-hidden=3D"true"><span class=3D"math" id=3D"MathJax-S=
+pan-30" style=3D"width: 5.955em; display: inline-block;"><span style=3D"dis=
+play: inline-block; position: relative; width: 4.715em; height: 0px; font-s=
+ize: 126%;"><span style=3D"position: absolute; clip: rect(1.739em, 1004.72e=
+m, 2.731em, -999.998em); top: -2.577em; left: 0em;"><span class=3D"mrow" id=
+=3D"MathJax-Span-31"><span class=3D"mi" id=3D"MathJax-Span-32" style=3D"fon=
+t-family: MathJax_Math-italic;">X<span style=3D"display: inline-block; over=
+flow: hidden; height: 1px; width: 0.002em;"></span></span><span class=3D"mo=
+" id=3D"MathJax-Span-33" style=3D"font-family: MathJax_Main; padding-left: =
+0.3em;">:</span><span class=3D"mi" id=3D"MathJax-Span-34" style=3D"font-fam=
+ily: MathJax_Math-italic; padding-left: 0.3em;">S<span style=3D"display: in=
+line-block; overflow: hidden; height: 1px; width: 0.052em;"></span></span><=
+span class=3D"mo" id=3D"MathJax-Span-35" style=3D"font-family: MathJax_Main=
+; padding-left: 0.3em;">=E2=86=92</span><span class=3D"texatom" id=3D"MathJ=
+ax-Span-36" style=3D"padding-left: 0.3em;"><span class=3D"mrow" id=3D"MathJ=
+ax-Span-37"><span class=3D"mi" id=3D"MathJax-Span-38" style=3D"font-family:=
+ MathJax_AMS;">R</span></span></span></span><span style=3D"display: inline-=
+block; width: 0px; height: 2.582em;"></span></span></span><span style=3D"di=
+splay: inline-block; overflow: hidden; vertical-align: -0.059em; border-lef=
+t: 0px solid; width: 0px; height: 1.066em;"></span></span></nobr><span clas=
+s=3D"MJX_Assistive_MathML" role=3D"presentation"><math xmlns=3D"http://www.=
+w3.org/1998/Math/MathML"><mi>X</mi><mo>:</mo><mi>S</mi><mo stretchy=3D"fals=
+e">=E2=86=92</mo><mrow class=3D"MJX-TeXAtom-ORD"><mi mathvariant=3D"double-=
+struck">R</mi></mrow></math></span></span></span> given by <span class=3D"m=
+ath inline"><span class=3D"MathJax_Preview" style=3D"color: inherit; displa=
+y: none;"></span><span class=3D"MathJax" id=3D"MathJax-Element-5-Frame" tab=
+index=3D"0" data-mathml=3D"&lt;math xmlns=3D&quot;http://www.w3.org/1998/Ma=
+th/MathML&quot;&gt;&lt;mi&gt;X&lt;/mi&gt;&lt;mo stretchy=3D&quot;false&quot=
+;&gt;(&lt;/mo&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;mo stretchy=3D&quot;false&quot;&=
+gt;)&lt;/mo&gt;&lt;mo&gt;::=3D&lt;/mo&gt;&lt;mo&gt;&amp;#x2212;&lt;/mo&gt;&=
+lt;mn&gt;1&lt;/mn&gt;&lt;/math&gt;" role=3D"presentation" style=3D"position=
+: relative;"><nobr aria-hidden=3D"true"><span class=3D"math" id=3D"MathJax-=
+Span-39" style=3D"width: 6.699em; display: inline-block;"><span style=3D"di=
+splay: inline-block; position: relative; width: 5.31em; height: 0px; font-s=
+ize: 126%;"><span style=3D"position: absolute; clip: rect(1.243em, 1005.26e=
+m, 2.532em, -999.998em); top: -2.13em; left: 0em;"><span class=3D"mrow" id=
+=3D"MathJax-Span-40"><span class=3D"mi" id=3D"MathJax-Span-41" style=3D"fon=
+t-family: MathJax_Math-italic;">X<span style=3D"display: inline-block; over=
+flow: hidden; height: 1px; width: 0.002em;"></span></span><span class=3D"mo=
+" id=3D"MathJax-Span-42" style=3D"font-family: MathJax_Main;">(</span><span=
+ class=3D"mn" id=3D"MathJax-Span-43" style=3D"font-family: MathJax_Main;">1=
+</span><span class=3D"mo" id=3D"MathJax-Span-44" style=3D"font-family: Math=
+Jax_Main;">)</span><span class=3D"mo" id=3D"MathJax-Span-45" style=3D"font-=
+family: MathJax_Main; padding-left: 0.3em;">:<span style=3D"font-family: Ma=
+thJax_Main;">:</span><span style=3D"font-family: MathJax_Main;">=3D</span><=
+/span><span class=3D"mo" id=3D"MathJax-Span-46" style=3D"font-family: MathJ=
+ax_Main; padding-left: 0.3em;">=E2=88=92</span><span class=3D"mn" id=3D"Mat=
+hJax-Span-47" style=3D"font-family: MathJax_Main;">1</span></span><span sty=
+le=3D"display: inline-block; width: 0px; height: 2.135em;"></span></span></=
+span><span style=3D"display: inline-block; overflow: hidden; vertical-align=
+: -0.372em; border-left: 0px solid; width: 0px; height: 1.378em;"></span></=
+span></nobr><span class=3D"MJX_Assistive_MathML" role=3D"presentation"><mat=
+h xmlns=3D"http://www.w3.org/1998/Math/MathML"><mi>X</mi><mo stretchy=3D"fa=
+lse">(</mo><mn>1</mn><mo stretchy=3D"false">)</mo><mo>::=3D</mo><mo>=E2=88=
+=92</mo><mn>1</mn></math></span></span></span>, <span class=3D"math inline"=
+><span class=3D"MathJax_Preview" style=3D"color: inherit; display: none;"><=
+/span><span class=3D"MathJax" id=3D"MathJax-Element-6-Frame" tabindex=3D"0"=
+ data-mathml=3D"&lt;math xmlns=3D&quot;http://www.w3.org/1998/Math/MathML&q=
+uot;&gt;&lt;mi&gt;X&lt;/mi&gt;&lt;mo stretchy=3D&quot;false&quot;&gt;(&lt;/=
+mo&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;mo stretchy=3D&quot;false&quot;&gt;)&lt;/mo=
+&gt;&lt;mo&gt;::=3D&lt;/mo&gt;&lt;mn&gt;10&lt;/mn&gt;&lt;/math&gt;" role=3D=
+"presentation" style=3D"position: relative;"><nobr aria-hidden=3D"true"><sp=
+an class=3D"math" id=3D"MathJax-Span-48" style=3D"width: 6.401em; display: =
+inline-block;"><span style=3D"display: inline-block; position: relative; wi=
+dth: 5.062em; height: 0px; font-size: 126%;"><span style=3D"position: absol=
+ute; clip: rect(1.243em, 1005.01em, 2.532em, -999.998em); top: -2.13em; lef=
+t: 0em;"><span class=3D"mrow" id=3D"MathJax-Span-49"><span class=3D"mi" id=
+=3D"MathJax-Span-50" style=3D"font-family: MathJax_Math-italic;">X<span sty=
+le=3D"display: inline-block; overflow: hidden; height: 1px; width: 0.002em;=
+"></span></span><span class=3D"mo" id=3D"MathJax-Span-51" style=3D"font-fam=
+ily: MathJax_Main;">(</span><span class=3D"mn" id=3D"MathJax-Span-52" style=
+=3D"font-family: MathJax_Main;">2</span><span class=3D"mo" id=3D"MathJax-Sp=
+an-53" style=3D"font-family: MathJax_Main;">)</span><span class=3D"mo" id=
+=3D"MathJax-Span-54" style=3D"font-family: MathJax_Main; padding-left: 0.3e=
+m;">:<span style=3D"font-family: MathJax_Main;">:</span><span style=3D"font=
+-family: MathJax_Main;">=3D</span></span><span class=3D"mn" id=3D"MathJax-S=
+pan-55" style=3D"font-family: MathJax_Main; padding-left: 0.3em;">10</span>=
+</span><span style=3D"display: inline-block; width: 0px; height: 2.135em;">=
+</span></span></span><span style=3D"display: inline-block; overflow: hidden=
+; vertical-align: -0.372em; border-left: 0px solid; width: 0px; height: 1.3=
+78em;"></span></span></nobr><span class=3D"MJX_Assistive_MathML" role=3D"pr=
+esentation"><math xmlns=3D"http://www.w3.org/1998/Math/MathML"><mi>X</mi><m=
+o stretchy=3D"false">(</mo><mn>2</mn><mo stretchy=3D"false">)</mo><mo>::=3D=
+</mo><mn>10</mn></math></span></span></span>, <span class=3D"math inline"><=
+span class=3D"MathJax_Preview" style=3D"color: inherit; display: none;"></s=
+pan><span class=3D"MathJax" id=3D"MathJax-Element-7-Frame" tabindex=3D"0" d=
+ata-mathml=3D"&lt;math xmlns=3D&quot;http://www.w3.org/1998/Math/MathML&quo=
+t;&gt;&lt;mi&gt;X&lt;/mi&gt;&lt;mo stretchy=3D&quot;false&quot;&gt;(&lt;/mo=
+&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;mo stretchy=3D&quot;false&quot;&gt;)&lt;/mo&g=
+t;&lt;mo&gt;::=3D&lt;/mo&gt;&lt;mo&gt;&amp;#x2212;&lt;/mo&gt;&lt;mn&gt;3&lt=
+;/mn&gt;&lt;/math&gt;" role=3D"presentation" style=3D"position: relative;">=
+<nobr aria-hidden=3D"true"><span class=3D"math" id=3D"MathJax-Span-56" styl=
+e=3D"width: 6.699em; display: inline-block;"><span style=3D"display: inline=
+-block; position: relative; width: 5.31em; height: 0px; font-size: 126%;"><=
+span style=3D"position: absolute; clip: rect(1.243em, 1005.26em, 2.532em, -=
+999.998em); top: -2.13em; left: 0em;"><span class=3D"mrow" id=3D"MathJax-Sp=
+an-57"><span class=3D"mi" id=3D"MathJax-Span-58" style=3D"font-family: Math=
+Jax_Math-italic;">X<span style=3D"display: inline-block; overflow: hidden; =
+height: 1px; width: 0.002em;"></span></span><span class=3D"mo" id=3D"MathJa=
+x-Span-59" style=3D"font-family: MathJax_Main;">(</span><span class=3D"mn" =
+id=3D"MathJax-Span-60" style=3D"font-family: MathJax_Main;">3</span><span c=
+lass=3D"mo" id=3D"MathJax-Span-61" style=3D"font-family: MathJax_Main;">)</=
+span><span class=3D"mo" id=3D"MathJax-Span-62" style=3D"font-family: MathJa=
+x_Main; padding-left: 0.3em;">:<span style=3D"font-family: MathJax_Main;">:=
+</span><span style=3D"font-family: MathJax_Main;">=3D</span></span><span cl=
+ass=3D"mo" id=3D"MathJax-Span-63" style=3D"font-family: MathJax_Main; paddi=
+ng-left: 0.3em;">=E2=88=92</span><span class=3D"mn" id=3D"MathJax-Span-64" =
+style=3D"font-family: MathJax_Main;">3</span></span><span style=3D"display:=
+ inline-block; width: 0px; height: 2.135em;"></span></span></span><span sty=
+le=3D"display: inline-block; overflow: hidden; vertical-align: -0.372em; bo=
+rder-left: 0px solid; width: 0px; height: 1.378em;"></span></span></nobr><s=
+pan class=3D"MJX_Assistive_MathML" role=3D"presentation"><math xmlns=3D"htt=
+p://www.w3.org/1998/Math/MathML"><mi>X</mi><mo stretchy=3D"false">(</mo><mn=
+>3</mn><mo stretchy=3D"false">)</mo><mo>::=3D</mo><mo>=E2=88=92</mo><mn>3</=
+mn></math></span></span></span>, <span class=3D"math inline"><span class=3D=
+"MathJax_Preview" style=3D"color: inherit; display: none;"></span><span cla=
+ss=3D"MathJax" id=3D"MathJax-Element-8-Frame" tabindex=3D"0" data-mathml=3D=
+"&lt;math xmlns=3D&quot;http://www.w3.org/1998/Math/MathML&quot;&gt;&lt;mi&=
+gt;X&lt;/mi&gt;&lt;mo stretchy=3D&quot;false&quot;&gt;(&lt;/mo&gt;&lt;mn&gt=
+;4&lt;/mn&gt;&lt;mo stretchy=3D&quot;false&quot;&gt;)&lt;/mo&gt;&lt;mo&gt;:=
+:=3D&lt;/mo&gt;&lt;mn&gt;10&lt;/mn&gt;&lt;/math&gt;" role=3D"presentation" =
+style=3D"position: relative;"><nobr aria-hidden=3D"true"><span class=3D"mat=
+h" id=3D"MathJax-Span-65" style=3D"width: 6.401em; display: inline-block;">=
+<span style=3D"display: inline-block; position: relative; width: 5.062em; h=
+eight: 0px; font-size: 126%;"><span style=3D"position: absolute; clip: rect=
+(1.243em, 1005.01em, 2.532em, -999.998em); top: -2.13em; left: 0em;"><span =
+class=3D"mrow" id=3D"MathJax-Span-66"><span class=3D"mi" id=3D"MathJax-Span=
+-67" style=3D"font-family: MathJax_Math-italic;">X<span style=3D"display: i=
+nline-block; overflow: hidden; height: 1px; width: 0.002em;"></span></span>=
+<span class=3D"mo" id=3D"MathJax-Span-68" style=3D"font-family: MathJax_Mai=
+n;">(</span><span class=3D"mn" id=3D"MathJax-Span-69" style=3D"font-family:=
+ MathJax_Main;">4</span><span class=3D"mo" id=3D"MathJax-Span-70" style=3D"=
+font-family: MathJax_Main;">)</span><span class=3D"mo" id=3D"MathJax-Span-7=
+1" style=3D"font-family: MathJax_Main; padding-left: 0.3em;">:<span style=
+=3D"font-family: MathJax_Main;">:</span><span style=3D"font-family: MathJax=
+_Main;">=3D</span></span><span class=3D"mn" id=3D"MathJax-Span-72" style=3D=
+"font-family: MathJax_Main; padding-left: 0.3em;">10</span></span><span sty=
+le=3D"display: inline-block; width: 0px; height: 2.135em;"></span></span></=
+span><span style=3D"display: inline-block; overflow: hidden; vertical-align=
+: -0.372em; border-left: 0px solid; width: 0px; height: 1.378em;"></span></=
+span></nobr><span class=3D"MJX_Assistive_MathML" role=3D"presentation"><mat=
+h xmlns=3D"http://www.w3.org/1998/Math/MathML"><mi>X</mi><mo stretchy=3D"fa=
+lse">(</mo><mn>4</mn><mo stretchy=3D"false">)</mo><mo>::=3D</mo><mn>10</mn>=
+</math></span></span></span>, <span class=3D"math inline"><span class=3D"Ma=
+thJax_Preview" style=3D"color: inherit; display: none;"></span><span class=
+=3D"MathJax" id=3D"MathJax-Element-9-Frame" tabindex=3D"0" data-mathml=3D"&=
+lt;math xmlns=3D&quot;http://www.w3.org/1998/Math/MathML&quot;&gt;&lt;mi&gt=
+;X&lt;/mi&gt;&lt;mo stretchy=3D&quot;false&quot;&gt;(&lt;/mo&gt;&lt;mn&gt;5=
+&lt;/mn&gt;&lt;mo stretchy=3D&quot;false&quot;&gt;)&lt;/mo&gt;&lt;mo&gt;::=
+=3D&lt;/mo&gt;&lt;mo&gt;&amp;#x2212;&lt;/mo&gt;&lt;mn&gt;5&lt;/mn&gt;&lt;/m=
+ath&gt;" role=3D"presentation" style=3D"position: relative;"><nobr aria-hid=
+den=3D"true"><span class=3D"math" id=3D"MathJax-Span-73" style=3D"width: 6.=
+699em; display: inline-block;"><span style=3D"display: inline-block; positi=
+on: relative; width: 5.31em; height: 0px; font-size: 126%;"><span style=3D"=
+position: absolute; clip: rect(1.243em, 1005.26em, 2.532em, -999.998em); to=
+p: -2.13em; left: 0em;"><span class=3D"mrow" id=3D"MathJax-Span-74"><span c=
+lass=3D"mi" id=3D"MathJax-Span-75" style=3D"font-family: MathJax_Math-itali=
+c;">X<span style=3D"display: inline-block; overflow: hidden; height: 1px; w=
+idth: 0.002em;"></span></span><span class=3D"mo" id=3D"MathJax-Span-76" sty=
+le=3D"font-family: MathJax_Main;">(</span><span class=3D"mn" id=3D"MathJax-=
+Span-77" style=3D"font-family: MathJax_Main;">5</span><span class=3D"mo" id=
+=3D"MathJax-Span-78" style=3D"font-family: MathJax_Main;">)</span><span cla=
+ss=3D"mo" id=3D"MathJax-Span-79" style=3D"font-family: MathJax_Main; paddin=
+g-left: 0.3em;">:<span style=3D"font-family: MathJax_Main;">:</span><span s=
+tyle=3D"font-family: MathJax_Main;">=3D</span></span><span class=3D"mo" id=
+=3D"MathJax-Span-80" style=3D"font-family: MathJax_Main; padding-left: 0.3e=
+m;">=E2=88=92</span><span class=3D"mn" id=3D"MathJax-Span-81" style=3D"font=
+-family: MathJax_Main;">5</span></span><span style=3D"display: inline-block=
+; width: 0px; height: 2.135em;"></span></span></span><span style=3D"display=
+: inline-block; overflow: hidden; vertical-align: -0.372em; border-left: 0p=
+x solid; width: 0px; height: 1.378em;"></span></span></nobr><span class=3D"=
+MJX_Assistive_MathML" role=3D"presentation"><math xmlns=3D"http://www.w3.or=
+g/1998/Math/MathML"><mi>X</mi><mo stretchy=3D"false">(</mo><mn>5</mn><mo st=
+retchy=3D"false">)</mo><mo>::=3D</mo><mo>=E2=88=92</mo><mn>5</mn></math></s=
+pan></span></span>, and <span class=3D"math inline"><span class=3D"MathJax_=
+Preview" style=3D"color: inherit; display: none;"></span><span class=3D"Mat=
+hJax" id=3D"MathJax-Element-10-Frame" tabindex=3D"0" data-mathml=3D"&lt;mat=
+h xmlns=3D&quot;http://www.w3.org/1998/Math/MathML&quot;&gt;&lt;mi&gt;X&lt;=
+/mi&gt;&lt;mo stretchy=3D&quot;false&quot;&gt;(&lt;/mo&gt;&lt;mn&gt;6&lt;/m=
+n&gt;&lt;mo stretchy=3D&quot;false&quot;&gt;)&lt;/mo&gt;&lt;mo&gt;::=3D&lt;=
+/mo&gt;&lt;mn&gt;10&lt;/mn&gt;&lt;/math&gt;" role=3D"presentation" style=3D=
+"position: relative;"><nobr aria-hidden=3D"true"><span class=3D"math" id=3D=
+"MathJax-Span-82" style=3D"width: 6.401em; display: inline-block;"><span st=
+yle=3D"display: inline-block; position: relative; width: 5.062em; height: 0=
+px; font-size: 126%;"><span style=3D"position: absolute; clip: rect(1.243em=
+, 1005.01em, 2.532em, -999.998em); top: -2.13em; left: 0em;"><span class=3D=
+"mrow" id=3D"MathJax-Span-83"><span class=3D"mi" id=3D"MathJax-Span-84" sty=
+le=3D"font-family: MathJax_Math-italic;">X<span style=3D"display: inline-bl=
+ock; overflow: hidden; height: 1px; width: 0.002em;"></span></span><span cl=
+ass=3D"mo" id=3D"MathJax-Span-85" style=3D"font-family: MathJax_Main;">(</s=
+pan><span class=3D"mn" id=3D"MathJax-Span-86" style=3D"font-family: MathJax=
+_Main;">6</span><span class=3D"mo" id=3D"MathJax-Span-87" style=3D"font-fam=
+ily: MathJax_Main;">)</span><span class=3D"mo" id=3D"MathJax-Span-88" style=
+=3D"font-family: MathJax_Main; padding-left: 0.3em;">:<span style=3D"font-f=
+amily: MathJax_Main;">:</span><span style=3D"font-family: MathJax_Main;">=
+=3D</span></span><span class=3D"mn" id=3D"MathJax-Span-89" style=3D"font-fa=
+mily: MathJax_Main; padding-left: 0.3em;">10</span></span><span style=3D"di=
+splay: inline-block; width: 0px; height: 2.135em;"></span></span></span><sp=
+an style=3D"display: inline-block; overflow: hidden; vertical-align: -0.372=
+em; border-left: 0px solid; width: 0px; height: 1.378em;"></span></span></n=
+obr><span class=3D"MJX_Assistive_MathML" role=3D"presentation"><math xmlns=
+=3D"http://www.w3.org/1998/Math/MathML"><mi>X</mi><mo stretchy=3D"false">(<=
+/mo><mn>6</mn><mo stretchy=3D"false">)</mo><mo>::=3D</mo><mn>10</mn></math>=
+</span></span></span>.</p>
+<p><strong>Definition:</strong> Given a random variable <span class=3D"math=
+ inline"><span class=3D"MathJax_Preview" style=3D"color: inherit; display: =
+none;"></span><span class=3D"MathJax" id=3D"MathJax-Element-11-Frame" tabin=
+dex=3D"0" data-mathml=3D"&lt;math xmlns=3D&quot;http://www.w3.org/1998/Math=
+/MathML&quot;&gt;&lt;mi&gt;X&lt;/mi&gt;&lt;/math&gt;" role=3D"presentation"=
+ style=3D"position: relative;"><nobr aria-hidden=3D"true"><span class=3D"ma=
+th" id=3D"MathJax-Span-90" style=3D"width: 1.094em; display: inline-block;"=
+><span style=3D"display: inline-block; position: relative; width: 0.846em; =
+height: 0px; font-size: 126%;"><span style=3D"position: absolute; clip: rec=
+t(1.044em, 1000.85em, 2.036em, -999.998em); top: -1.882em; left: 0em;"><spa=
+n class=3D"mrow" id=3D"MathJax-Span-91"><span class=3D"mi" id=3D"MathJax-Sp=
+an-92" style=3D"font-family: MathJax_Math-italic;">X<span style=3D"display:=
+ inline-block; overflow: hidden; height: 1px; width: 0.002em;"></span></spa=
+n></span><span style=3D"display: inline-block; width: 0px; height: 1.887em;=
+"></span></span></span><span style=3D"display: inline-block; overflow: hidd=
+en; vertical-align: -0.059em; border-left: 0px solid; width: 0px; height: 1=
+.003em;"></span></span></nobr><span class=3D"MJX_Assistive_MathML" role=3D"=
+presentation"><math xmlns=3D"http://www.w3.org/1998/Math/MathML"><mi>X</mi>=
+</math></span></span></span> and a real number <span class=3D"math inline">=
+<span class=3D"MathJax_Preview" style=3D"color: inherit; display: none;"></=
+span><span class=3D"MathJax" id=3D"MathJax-Element-12-Frame" tabindex=3D"0"=
+ data-mathml=3D"&lt;math xmlns=3D&quot;http://www.w3.org/1998/Math/MathML&q=
+uot;&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;/math&gt;" role=3D"presentation" style=3D=
+"position: relative;"><nobr aria-hidden=3D"true"><span class=3D"math" id=3D=
+"MathJax-Span-93" style=3D"width: 0.747em; display: inline-block;"><span st=
+yle=3D"display: inline-block; position: relative; width: 0.598em; height: 0=
+px; font-size: 126%;"><span style=3D"position: absolute; clip: rect(1.292em=
+, 1000.55em, 2.036em, -999.998em); top: -1.882em; left: 0em;"><span class=
+=3D"mrow" id=3D"MathJax-Span-94"><span class=3D"mi" id=3D"MathJax-Span-95" =
+style=3D"font-family: MathJax_Math-italic;">x</span></span><span style=3D"d=
+isplay: inline-block; width: 0px; height: 1.887em;"></span></span></span><s=
+pan style=3D"display: inline-block; overflow: hidden; vertical-align: -0.05=
+9em; border-left: 0px solid; width: 0px; height: 0.691em;"></span></span></=
+nobr><span class=3D"MJX_Assistive_MathML" role=3D"presentation"><math xmlns=
+=3D"http://www.w3.org/1998/Math/MathML"><mi>x</mi></math></span></span></sp=
+an>, the poorly-named event <span class=3D"math inline"><span class=3D"Math=
+Jax_Preview" style=3D"color: inherit; display: none;"></span><span class=3D=
+"MathJax" id=3D"MathJax-Element-13-Frame" tabindex=3D"0" data-mathml=3D"&lt=
+;math xmlns=3D&quot;http://www.w3.org/1998/Math/MathML&quot;&gt;&lt;mo stre=
+tchy=3D&quot;false&quot;&gt;(&lt;/mo&gt;&lt;mi&gt;X&lt;/mi&gt;&lt;mo&gt;=3D=
+&lt;/mo&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mo stretchy=3D&quot;false&quot;&gt;)&l=
+t;/mo&gt;&lt;/math&gt;" role=3D"presentation" style=3D"position: relative;"=
+><nobr aria-hidden=3D"true"><span class=3D"math" id=3D"MathJax-Span-96" sty=
+le=3D"width: 4.516em; display: inline-block;"><span style=3D"display: inlin=
+e-block; position: relative; width: 3.574em; height: 0px; font-size: 126%;"=
+><span style=3D"position: absolute; clip: rect(1.243em, 1003.48em, 2.532em,=
+ -999.998em); top: -2.13em; left: 0em;"><span class=3D"mrow" id=3D"MathJax-=
+Span-97"><span class=3D"mo" id=3D"MathJax-Span-98" style=3D"font-family: Ma=
+thJax_Main;">(</span><span class=3D"mi" id=3D"MathJax-Span-99" style=3D"fon=
+t-family: MathJax_Math-italic;">X<span style=3D"display: inline-block; over=
+flow: hidden; height: 1px; width: 0.002em;"></span></span><span class=3D"mo=
+" id=3D"MathJax-Span-100" style=3D"font-family: MathJax_Main; padding-left:=
+ 0.3em;">=3D</span><span class=3D"mi" id=3D"MathJax-Span-101" style=3D"font=
+-family: MathJax_Math-italic; padding-left: 0.3em;">x</span><span class=3D"=
+mo" id=3D"MathJax-Span-102" style=3D"font-family: MathJax_Main;">)</span></=
+span><span style=3D"display: inline-block; width: 0px; height: 2.135em;"></=
+span></span></span><span style=3D"display: inline-block; overflow: hidden; =
+vertical-align: -0.372em; border-left: 0px solid; width: 0px; height: 1.378=
+em;"></span></span></nobr><span class=3D"MJX_Assistive_MathML" role=3D"pres=
+entation"><math xmlns=3D"http://www.w3.org/1998/Math/MathML"><mo stretchy=
+=3D"false">(</mo><mi>X</mi><mo>=3D</mo><mi>x</mi><mo stretchy=3D"false">)</=
+mo></math></span></span></span> is defined by <span class=3D"math inline"><=
+span class=3D"MathJax_Preview" style=3D"color: inherit; display: none;"></s=
+pan><span class=3D"MathJax" id=3D"MathJax-Element-14-Frame" tabindex=3D"0" =
+data-mathml=3D"&lt;math xmlns=3D&quot;http://www.w3.org/1998/Math/MathML&qu=
+ot;&gt;&lt;mo stretchy=3D&quot;false&quot;&gt;(&lt;/mo&gt;&lt;mi&gt;X&lt;/m=
+i&gt;&lt;mo&gt;=3D&lt;/mo&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mo stretchy=3D&quot;=
+false&quot;&gt;)&lt;/mo&gt;&lt;mo&gt;::=3D&lt;/mo&gt;&lt;mo fence=3D&quot;f=
+alse&quot; stretchy=3D&quot;false&quot;&gt;{&lt;/mo&gt;&lt;mi&gt;k&lt;/mi&g=
+t;&lt;mo&gt;&amp;#x2208;&lt;/mo&gt;&lt;mi&gt;S&lt;/mi&gt;&lt;mo&gt;&amp;#x2=
+223;&lt;/mo&gt;&lt;mi&gt;X&lt;/mi&gt;&lt;mo stretchy=3D&quot;false&quot;&gt=
+;(&lt;/mo&gt;&lt;mi&gt;k&lt;/mi&gt;&lt;mo stretchy=3D&quot;false&quot;&gt;)=
+&lt;/mo&gt;&lt;mo&gt;=3D&lt;/mo&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mo fence=3D&qu=
+ot;false&quot; stretchy=3D&quot;false&quot;&gt;}&lt;/mo&gt;&lt;/math&gt;" r=
+ole=3D"presentation" style=3D"position: relative;"><nobr aria-hidden=3D"tru=
+e"><span class=3D"math" id=3D"MathJax-Span-103" style=3D"width: 17.512em; d=
+isplay: inline-block;"><span style=3D"display: inline-block; position: rela=
+tive; width: 13.891em; height: 0px; font-size: 126%;"><span style=3D"positi=
+on: absolute; clip: rect(1.243em, 1013.84em, 2.532em, -999.998em); top: -2.=
+13em; left: 0em;"><span class=3D"mrow" id=3D"MathJax-Span-104"><span class=
+=3D"mo" id=3D"MathJax-Span-105" style=3D"font-family: MathJax_Main;">(</spa=
+n><span class=3D"mi" id=3D"MathJax-Span-106" style=3D"font-family: MathJax_=
+Math-italic;">X<span style=3D"display: inline-block; overflow: hidden; heig=
+ht: 1px; width: 0.002em;"></span></span><span class=3D"mo" id=3D"MathJax-Sp=
+an-107" style=3D"font-family: MathJax_Main; padding-left: 0.3em;">=3D</span=
+><span class=3D"mi" id=3D"MathJax-Span-108" style=3D"font-family: MathJax_M=
+ath-italic; padding-left: 0.3em;">x</span><span class=3D"mo" id=3D"MathJax-=
+Span-109" style=3D"font-family: MathJax_Main;">)</span><span class=3D"mo" i=
+d=3D"MathJax-Span-110" style=3D"font-family: MathJax_Main; padding-left: 0.=
+3em;">:<span style=3D"font-family: MathJax_Main;">:</span><span style=3D"fo=
+nt-family: MathJax_Main;">=3D</span></span><span class=3D"mo" id=3D"MathJax=
+-Span-111" style=3D"font-family: MathJax_Main; padding-left: 0.3em;">{</spa=
+n><span class=3D"mi" id=3D"MathJax-Span-112" style=3D"font-family: MathJax_=
+Math-italic;">k</span><span class=3D"mo" id=3D"MathJax-Span-113" style=3D"f=
+ont-family: MathJax_Main; padding-left: 0.3em;">=E2=88=88</span><span class=
+=3D"mi" id=3D"MathJax-Span-114" style=3D"font-family: MathJax_Math-italic; =
+padding-left: 0.3em;">S<span style=3D"display: inline-block; overflow: hidd=
+en; height: 1px; width: 0.052em;"></span></span><span class=3D"mo" id=3D"Ma=
+thJax-Span-115" style=3D"font-family: MathJax_Main; padding-left: 0.3em;">=
+=E2=88=A3</span><span class=3D"mi" id=3D"MathJax-Span-116" style=3D"font-fa=
+mily: MathJax_Math-italic; padding-left: 0.3em;">X<span style=3D"display: i=
+nline-block; overflow: hidden; height: 1px; width: 0.002em;"></span></span>=
+<span class=3D"mo" id=3D"MathJax-Span-117" style=3D"font-family: MathJax_Ma=
+in;">(</span><span class=3D"mi" id=3D"MathJax-Span-118" style=3D"font-famil=
+y: MathJax_Math-italic;">k</span><span class=3D"mo" id=3D"MathJax-Span-119"=
+ style=3D"font-family: MathJax_Main;">)</span><span class=3D"mo" id=3D"Math=
+Jax-Span-120" style=3D"font-family: MathJax_Main; padding-left: 0.3em;">=3D=
+</span><span class=3D"mi" id=3D"MathJax-Span-121" style=3D"font-family: Mat=
+hJax_Math-italic; padding-left: 0.3em;">x</span><span class=3D"mo" id=3D"Ma=
+thJax-Span-122" style=3D"font-family: MathJax_Main;">}</span></span><span s=
+tyle=3D"display: inline-block; width: 0px; height: 2.135em;"></span></span>=
+</span><span style=3D"display: inline-block; overflow: hidden; vertical-ali=
+gn: -0.372em; border-left: 0px solid; width: 0px; height: 1.378em;"></span>=
+</span></nobr><span class=3D"MJX_Assistive_MathML" role=3D"presentation"><m=
+ath xmlns=3D"http://www.w3.org/1998/Math/MathML"><mo stretchy=3D"false">(</=
+mo><mi>X</mi><mo>=3D</mo><mi>x</mi><mo stretchy=3D"false">)</mo><mo>::=3D</=
+mo><mo fence=3D"false" stretchy=3D"false">{</mo><mi>k</mi><mo>=E2=88=88</mo=
+><mi>S</mi><mo>=E2=88=A3</mo><mi>X</mi><mo stretchy=3D"false">(</mo><mi>k</=
+mi><mo stretchy=3D"false">)</mo><mo>=3D</mo><mi>x</mi><mo fence=3D"false" s=
+tretchy=3D"false">}</mo></math></span></span></span>.</p>
+<p>This definition is useful because it allows to ask "what is the probabil=
+ity that <span class=3D"math inline"><span class=3D"MathJax_Preview" style=
+=3D"color: inherit; display: none;"></span><span class=3D"MathJax" id=3D"Ma=
+thJax-Element-15-Frame" tabindex=3D"0" data-mathml=3D"&lt;math xmlns=3D&quo=
+t;http://www.w3.org/1998/Math/MathML&quot;&gt;&lt;mi&gt;X&lt;/mi&gt;&lt;mo&=
+gt;=3D&lt;/mo&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;/math&gt;" role=3D"presentation"=
+ style=3D"position: relative;"><nobr aria-hidden=3D"true"><span class=3D"ma=
+th" id=3D"MathJax-Span-123" style=3D"width: 3.524em; display: inline-block;=
+"><span style=3D"display: inline-block; position: relative; width: 2.78em; =
+height: 0px; font-size: 126%;"><span style=3D"position: absolute; clip: rec=
+t(1.292em, 1002.73em, 2.284em, -999.998em); top: -2.13em; left: 0em;"><span=
+ class=3D"mrow" id=3D"MathJax-Span-124"><span class=3D"mi" id=3D"MathJax-Sp=
+an-125" style=3D"font-family: MathJax_Math-italic;">X<span style=3D"display=
+: inline-block; overflow: hidden; height: 1px; width: 0.002em;"></span></sp=
+an><span class=3D"mo" id=3D"MathJax-Span-126" style=3D"font-family: MathJax=
+_Main; padding-left: 0.3em;">=3D</span><span class=3D"mi" id=3D"MathJax-Spa=
+n-127" style=3D"font-family: MathJax_Math-italic; padding-left: 0.3em;">x</=
+span></span><span style=3D"display: inline-block; width: 0px; height: 2.135=
+em;"></span></span></span><span style=3D"display: inline-block; overflow: h=
+idden; vertical-align: -0.059em; border-left: 0px solid; width: 0px; height=
+: 1.003em;"></span></span></nobr><span class=3D"MJX_Assistive_MathML" role=
+=3D"presentation"><math xmlns=3D"http://www.w3.org/1998/Math/MathML"><mi>X<=
+/mi><mo>=3D</mo><mi>x</mi></math></span></span></span>?"</p>
+<p><strong>Definition:</strong> The <strong>probability mass function (PMF)=
+</strong> of <span class=3D"math inline"><span class=3D"MathJax_Preview" st=
+yle=3D"color: inherit; display: none;"></span><span class=3D"MathJax" id=3D=
+"MathJax-Element-16-Frame" tabindex=3D"0" data-mathml=3D"&lt;math xmlns=3D&=
+quot;http://www.w3.org/1998/Math/MathML&quot;&gt;&lt;mi&gt;X&lt;/mi&gt;&lt;=
+/math&gt;" role=3D"presentation" style=3D"position: relative;"><nobr aria-h=
+idden=3D"true"><span class=3D"math" id=3D"MathJax-Span-128" style=3D"width:=
+ 1.094em; display: inline-block;"><span style=3D"display: inline-block; pos=
+ition: relative; width: 0.846em; height: 0px; font-size: 126%;"><span style=
+=3D"position: absolute; clip: rect(1.044em, 1000.85em, 2.036em, -999.998em)=
+; top: -1.882em; left: 0em;"><span class=3D"mrow" id=3D"MathJax-Span-129"><=
+span class=3D"mi" id=3D"MathJax-Span-130" style=3D"font-family: MathJax_Mat=
+h-italic;">X<span style=3D"display: inline-block; overflow: hidden; height:=
+ 1px; width: 0.002em;"></span></span></span><span style=3D"display: inline-=
+block; width: 0px; height: 1.887em;"></span></span></span><span style=3D"di=
+splay: inline-block; overflow: hidden; vertical-align: -0.059em; border-lef=
+t: 0px solid; width: 0px; height: 1.003em;"></span></span></nobr><span clas=
+s=3D"MJX_Assistive_MathML" role=3D"presentation"><math xmlns=3D"http://www.=
+w3.org/1998/Math/MathML"><mi>X</mi></math></span></span></span> is the func=
+tion <span class=3D"math inline"><span class=3D"MathJax_Preview" style=3D"c=
+olor: inherit; display: none;"></span><span class=3D"MathJax" id=3D"MathJax=
+-Element-17-Frame" tabindex=3D"0" data-mathml=3D"&lt;math xmlns=3D&quot;htt=
+p://www.w3.org/1998/Math/MathML&quot;&gt;&lt;mi&gt;P&lt;/mi&gt;&lt;mi&gt;M&=
+lt;/mi&gt;&lt;msub&gt;&lt;mi&gt;F&lt;/mi&gt;&lt;mi&gt;X&lt;/mi&gt;&lt;/msub=
+&gt;&lt;mo&gt;:&lt;/mo&gt;&lt;mrow class=3D&quot;MJX-TeXAtom-ORD&quot;&gt;&=
+lt;mi mathvariant=3D&quot;double-struck&quot;&gt;R&lt;/mi&gt;&lt;/mrow&gt;&=
+lt;mo stretchy=3D&quot;false&quot;&gt;&amp;#x2192;&lt;/mo&gt;&lt;mrow class=
+=3D&quot;MJX-TeXAtom-ORD&quot;&gt;&lt;mi mathvariant=3D&quot;double-struck&=
+quot;&gt;R&lt;/mi&gt;&lt;/mrow&gt;&lt;/math&gt;" role=3D"presentation" styl=
+e=3D"position: relative;"><nobr aria-hidden=3D"true"><span class=3D"math" i=
+d=3D"MathJax-Span-131" style=3D"width: 8.931em; display: inline-block;"><sp=
+an style=3D"display: inline-block; position: relative; width: 7.096em; heig=
+ht: 0px; font-size: 126%;"><span style=3D"position: absolute; clip: rect(1.=
+739em, 1007.1em, 2.879em, -999.998em); top: -2.577em; left: 0em;"><span cla=
+ss=3D"mrow" id=3D"MathJax-Span-132"><span class=3D"mi" id=3D"MathJax-Span-1=
+33" style=3D"font-family: MathJax_Math-italic;">P<span style=3D"display: in=
+line-block; overflow: hidden; height: 1px; width: 0.102em;"></span></span><=
+span class=3D"mi" id=3D"MathJax-Span-134" style=3D"font-family: MathJax_Mat=
+h-italic;">M<span style=3D"display: inline-block; overflow: hidden; height:=
+ 1px; width: 0.102em;"></span></span><span class=3D"msubsup" id=3D"MathJax-=
+Span-135"><span style=3D"display: inline-block; position: relative; width: =
+1.342em; height: 0px;"><span style=3D"position: absolute; clip: rect(3.177e=
+m, 1000.75em, 4.169em, -999.998em); top: -4.015em; left: 0em;"><span class=
+=3D"mi" id=3D"MathJax-Span-136" style=3D"font-family: MathJax_Math-italic;"=
+>F<span style=3D"display: inline-block; overflow: hidden; height: 1px; widt=
+h: 0.102em;"></span></span><span style=3D"display: inline-block; width: 0px=
+; height: 4.02em;"></span></span><span style=3D"position: absolute; top: -3=
+.867em; left: 0.647em;"><span class=3D"mi" id=3D"MathJax-Span-137" style=3D=
+"font-size: 70.7%; font-family: MathJax_Math-italic;">X<span style=3D"displ=
+ay: inline-block; overflow: hidden; height: 1px; width: 0.002em;"></span></=
+span><span style=3D"display: inline-block; width: 0px; height: 4.02em;"></s=
+pan></span></span></span><span class=3D"mo" id=3D"MathJax-Span-138" style=
+=3D"font-family: MathJax_Main; padding-left: 0.3em;">:</span><span class=3D=
+"texatom" id=3D"MathJax-Span-139" style=3D"padding-left: 0.3em;"><span clas=
+s=3D"mrow" id=3D"MathJax-Span-140"><span class=3D"mi" id=3D"MathJax-Span-14=
+1" style=3D"font-family: MathJax_AMS;">R</span></span></span><span class=3D=
+"mo" id=3D"MathJax-Span-142" style=3D"font-family: MathJax_Main; padding-le=
+ft: 0.3em;">=E2=86=92</span><span class=3D"texatom" id=3D"MathJax-Span-143"=
+ style=3D"padding-left: 0.3em;"><span class=3D"mrow" id=3D"MathJax-Span-144=
+"><span class=3D"mi" id=3D"MathJax-Span-145" style=3D"font-family: MathJax_=
+AMS;">R</span></span></span></span><span style=3D"display: inline-block; wi=
+dth: 0px; height: 2.582em;"></span></span></span><span style=3D"display: in=
+line-block; overflow: hidden; vertical-align: -0.247em; border-left: 0px so=
+lid; width: 0px; height: 1.191em;"></span></span></nobr><span class=3D"MJX_=
+Assistive_MathML" role=3D"presentation"><math xmlns=3D"http://www.w3.org/19=
+98/Math/MathML"><mi>P</mi><mi>M</mi><msub><mi>F</mi><mi>X</mi></msub><mo>:<=
+/mo><mrow class=3D"MJX-TeXAtom-ORD"><mi mathvariant=3D"double-struck">R</mi=
+></mrow><mo stretchy=3D"false">=E2=86=92</mo><mrow class=3D"MJX-TeXAtom-ORD=
+"><mi mathvariant=3D"double-struck">R</mi></mrow></math></span></span></spa=
+n> given by <span class=3D"math inline"><span class=3D"MathJax_Preview" sty=
+le=3D"color: inherit; display: none;"></span><span class=3D"MathJax" id=3D"=
+MathJax-Element-18-Frame" tabindex=3D"0" data-mathml=3D"&lt;math xmlns=3D&q=
+uot;http://www.w3.org/1998/Math/MathML&quot;&gt;&lt;mi&gt;P&lt;/mi&gt;&lt;m=
+i&gt;M&lt;/mi&gt;&lt;msub&gt;&lt;mi&gt;F&lt;/mi&gt;&lt;mi&gt;X&lt;/mi&gt;&l=
+t;/msub&gt;&lt;mo stretchy=3D&quot;false&quot;&gt;(&lt;/mo&gt;&lt;mi&gt;x&l=
+t;/mi&gt;&lt;mo stretchy=3D&quot;false&quot;&gt;)&lt;/mo&gt;&lt;mo&gt;=3D&l=
+t;/mo&gt;&lt;mi&gt;P&lt;/mi&gt;&lt;mi&gt;r&lt;/mi&gt;&lt;mo stretchy=3D&quo=
+t;false&quot;&gt;(&lt;/mo&gt;&lt;mi&gt;X&lt;/mi&gt;&lt;mo&gt;=3D&lt;/mo&gt;=
+&lt;mi&gt;x&lt;/mi&gt;&lt;mo stretchy=3D&quot;false&quot;&gt;)&lt;/mo&gt;&l=
+t;/math&gt;" role=3D"presentation" style=3D"position: relative;"><nobr aria=
+-hidden=3D"true"><span class=3D"math" id=3D"MathJax-Span-146" style=3D"widt=
+h: 13.445em; display: inline-block;"><span style=3D"display: inline-block; =
+position: relative; width: 10.667em; height: 0px; font-size: 126%;"><span s=
+tyle=3D"position: absolute; clip: rect(1.243em, 1010.57em, 2.532em, -999.99=
+8em); top: -2.13em; left: 0em;"><span class=3D"mrow" id=3D"MathJax-Span-147=
+"><span class=3D"mi" id=3D"MathJax-Span-148" style=3D"font-family: MathJax_=
+Math-italic;">P<span style=3D"display: inline-block; overflow: hidden; heig=
+ht: 1px; width: 0.102em;"></span></span><span class=3D"mi" id=3D"MathJax-Sp=
+an-149" style=3D"font-family: MathJax_Math-italic;">M<span style=3D"display=
+: inline-block; overflow: hidden; height: 1px; width: 0.102em;"></span></sp=
+an><span class=3D"msubsup" id=3D"MathJax-Span-150"><span style=3D"display: =
+inline-block; position: relative; width: 1.342em; height: 0px;"><span style=
+=3D"position: absolute; clip: rect(3.177em, 1000.75em, 4.169em, -999.998em)=
+; top: -4.015em; left: 0em;"><span class=3D"mi" id=3D"MathJax-Span-151" sty=
+le=3D"font-family: MathJax_Math-italic;">F<span style=3D"display: inline-bl=
+ock; overflow: hidden; height: 1px; width: 0.102em;"></span></span><span st=
+yle=3D"display: inline-block; width: 0px; height: 4.02em;"></span></span><s=
+pan style=3D"position: absolute; top: -3.867em; left: 0.647em;"><span class=
+=3D"mi" id=3D"MathJax-Span-152" style=3D"font-size: 70.7%; font-family: Mat=
+hJax_Math-italic;">X<span style=3D"display: inline-block; overflow: hidden;=
+ height: 1px; width: 0.002em;"></span></span><span style=3D"display: inline=
+-block; width: 0px; height: 4.02em;"></span></span></span></span><span clas=
+s=3D"mo" id=3D"MathJax-Span-153" style=3D"font-family: MathJax_Main;">(</sp=
+an><span class=3D"mi" id=3D"MathJax-Span-154" style=3D"font-family: MathJax=
+_Math-italic;">x</span><span class=3D"mo" id=3D"MathJax-Span-155" style=3D"=
+font-family: MathJax_Main;">)</span><span class=3D"mo" id=3D"MathJax-Span-1=
+56" style=3D"font-family: MathJax_Main; padding-left: 0.3em;">=3D</span><sp=
+an class=3D"mi" id=3D"MathJax-Span-157" style=3D"font-family: MathJax_Math-=
+italic; padding-left: 0.3em;">P<span style=3D"display: inline-block; overfl=
+ow: hidden; height: 1px; width: 0.102em;"></span></span><span class=3D"mi" =
+id=3D"MathJax-Span-158" style=3D"font-family: MathJax_Math-italic;">r</span=
+><span class=3D"mo" id=3D"MathJax-Span-159" style=3D"font-family: MathJax_M=
+ain;">(</span><span class=3D"mi" id=3D"MathJax-Span-160" style=3D"font-fami=
+ly: MathJax_Math-italic;">X<span style=3D"display: inline-block; overflow: =
+hidden; height: 1px; width: 0.002em;"></span></span><span class=3D"mo" id=
+=3D"MathJax-Span-161" style=3D"font-family: MathJax_Main; padding-left: 0.3=
+em;">=3D</span><span class=3D"mi" id=3D"MathJax-Span-162" style=3D"font-fam=
+ily: MathJax_Math-italic; padding-left: 0.3em;">x</span><span class=3D"mo" =
+id=3D"MathJax-Span-163" style=3D"font-family: MathJax_Main;">)</span></span=
+><span style=3D"display: inline-block; width: 0px; height: 2.135em;"></span=
+></span></span><span style=3D"display: inline-block; overflow: hidden; vert=
+ical-align: -0.372em; border-left: 0px solid; width: 0px; height: 1.378em;"=
+></span></span></nobr><span class=3D"MJX_Assistive_MathML" role=3D"presenta=
+tion"><math xmlns=3D"http://www.w3.org/1998/Math/MathML"><mi>P</mi><mi>M</m=
+i><msub><mi>F</mi><mi>X</mi></msub><mo stretchy=3D"false">(</mo><mi>x</mi><=
+mo stretchy=3D"false">)</mo><mo>=3D</mo><mi>P</mi><mi>r</mi><mo stretchy=3D=
+"false">(</mo><mi>X</mi><mo>=3D</mo><mi>x</mi><mo stretchy=3D"false">)</mo>=
+</math></span></span></span>.</p>
+<h2 id=3D"combining-random-variables">Combining random variables</h2>
+<p>Given random variables <span class=3D"math inline"><span class=3D"MathJa=
+x_Preview" style=3D"color: inherit; display: none;"></span><span class=3D"M=
+athJax" id=3D"MathJax-Element-19-Frame" tabindex=3D"0" data-mathml=3D"&lt;m=
+ath xmlns=3D&quot;http://www.w3.org/1998/Math/MathML&quot;&gt;&lt;mi&gt;X&l=
+t;/mi&gt;&lt;/math&gt;" role=3D"presentation" style=3D"position: relative;"=
+><nobr aria-hidden=3D"true"><span class=3D"math" id=3D"MathJax-Span-164" st=
+yle=3D"width: 1.094em; display: inline-block;"><span style=3D"display: inli=
+ne-block; position: relative; width: 0.846em; height: 0px; font-size: 126%;=
+"><span style=3D"position: absolute; clip: rect(1.044em, 1000.85em, 2.036em=
+, -999.998em); top: -1.882em; left: 0em;"><span class=3D"mrow" id=3D"MathJa=
+x-Span-165"><span class=3D"mi" id=3D"MathJax-Span-166" style=3D"font-family=
+: MathJax_Math-italic;">X<span style=3D"display: inline-block; overflow: hi=
+dden; height: 1px; width: 0.002em;"></span></span></span><span style=3D"dis=
+play: inline-block; width: 0px; height: 1.887em;"></span></span></span><spa=
+n style=3D"display: inline-block; overflow: hidden; vertical-align: -0.059e=
+m; border-left: 0px solid; width: 0px; height: 1.003em;"></span></span></no=
+br><span class=3D"MJX_Assistive_MathML" role=3D"presentation"><math xmlns=
+=3D"http://www.w3.org/1998/Math/MathML"><mi>X</mi></math></span></span></sp=
+an> and <span class=3D"math inline"><span class=3D"MathJax_Preview" style=
+=3D"color: inherit; display: none;"></span><span class=3D"MathJax" id=3D"Ma=
+thJax-Element-20-Frame" tabindex=3D"0" data-mathml=3D"&lt;math xmlns=3D&quo=
+t;http://www.w3.org/1998/Math/MathML&quot;&gt;&lt;mi&gt;Y&lt;/mi&gt;&lt;/ma=
+th&gt;" role=3D"presentation" style=3D"position: relative;"><nobr aria-hidd=
+en=3D"true"><span class=3D"math" id=3D"MathJax-Span-167" style=3D"width: 0.=
+995em; display: inline-block;"><span style=3D"display: inline-block; positi=
+on: relative; width: 0.796em; height: 0px; font-size: 126%;"><span style=3D=
+"position: absolute; clip: rect(1.044em, 1000.8em, 2.036em, -999.998em); to=
+p: -1.882em; left: 0em;"><span class=3D"mrow" id=3D"MathJax-Span-168"><span=
+ class=3D"mi" id=3D"MathJax-Span-169" style=3D"font-family: MathJax_Math-it=
+alic;">Y<span style=3D"display: inline-block; overflow: hidden; height: 1px=
+; width: 0.201em;"></span></span></span><span style=3D"display: inline-bloc=
+k; width: 0px; height: 1.887em;"></span></span></span><span style=3D"displa=
+y: inline-block; overflow: hidden; vertical-align: -0.059em; border-left: 0=
+px solid; width: 0px; height: 1.003em;"></span></span></nobr><span class=3D=
+"MJX_Assistive_MathML" role=3D"presentation"><math xmlns=3D"http://www.w3.o=
+rg/1998/Math/MathML"><mi>Y</mi></math></span></span></span> on a sample spa=
+ce <span class=3D"math inline"><span class=3D"MathJax_Preview" style=3D"col=
+or: inherit; display: none;"></span><span class=3D"MathJax" id=3D"MathJax-E=
+lement-21-Frame" tabindex=3D"0" data-mathml=3D"&lt;math xmlns=3D&quot;http:=
+//www.w3.org/1998/Math/MathML&quot;&gt;&lt;mi&gt;S&lt;/mi&gt;&lt;/math&gt;"=
+ role=3D"presentation" style=3D"position: relative;"><nobr aria-hidden=3D"t=
+rue"><span class=3D"math" id=3D"MathJax-Span-170" style=3D"width: 0.846em; =
+display: inline-block;"><span style=3D"display: inline-block; position: rel=
+ative; width: 0.647em; height: 0px; font-size: 126%;"><span style=3D"positi=
+on: absolute; clip: rect(1.044em, 1000.65em, 2.036em, -999.998em); top: -1.=
+882em; left: 0em;"><span class=3D"mrow" id=3D"MathJax-Span-171"><span class=
+=3D"mi" id=3D"MathJax-Span-172" style=3D"font-family: MathJax_Math-italic;"=
+>S<span style=3D"display: inline-block; overflow: hidden; height: 1px; widt=
+h: 0.052em;"></span></span></span><span style=3D"display: inline-block; wid=
+th: 0px; height: 1.887em;"></span></span></span><span style=3D"display: inl=
+ine-block; overflow: hidden; vertical-align: -0.059em; border-left: 0px sol=
+id; width: 0px; height: 1.066em;"></span></span></nobr><span class=3D"MJX_A=
+ssistive_MathML" role=3D"presentation"><math xmlns=3D"http://www.w3.org/199=
+8/Math/MathML"><mi>S</mi></math></span></span></span>, we can combine apply=
+ any of the normal operations of real numbers on <span class=3D"math inline=
+"><span class=3D"MathJax_Preview" style=3D"color: inherit; display: none;">=
+</span><span class=3D"MathJax" id=3D"MathJax-Element-22-Frame" tabindex=3D"=
+0" data-mathml=3D"&lt;math xmlns=3D&quot;http://www.w3.org/1998/Math/MathML=
+&quot;&gt;&lt;mi&gt;X&lt;/mi&gt;&lt;/math&gt;" role=3D"presentation" style=
+=3D"position: relative;"><nobr aria-hidden=3D"true"><span class=3D"math" id=
+=3D"MathJax-Span-173" style=3D"width: 1.094em; display: inline-block;"><spa=
+n style=3D"display: inline-block; position: relative; width: 0.846em; heigh=
+t: 0px; font-size: 126%;"><span style=3D"position: absolute; clip: rect(1.0=
+44em, 1000.85em, 2.036em, -999.998em); top: -1.882em; left: 0em;"><span cla=
+ss=3D"mrow" id=3D"MathJax-Span-174"><span class=3D"mi" id=3D"MathJax-Span-1=
+75" style=3D"font-family: MathJax_Math-italic;">X<span style=3D"display: in=
+line-block; overflow: hidden; height: 1px; width: 0.002em;"></span></span><=
+/span><span style=3D"display: inline-block; width: 0px; height: 1.887em;"><=
+/span></span></span><span style=3D"display: inline-block; overflow: hidden;=
+ vertical-align: -0.059em; border-left: 0px solid; width: 0px; height: 1.00=
+3em;"></span></span></nobr><span class=3D"MJX_Assistive_MathML" role=3D"pre=
+sentation"><math xmlns=3D"http://www.w3.org/1998/Math/MathML"><mi>X</mi></m=
+ath></span></span></span> and <span class=3D"math inline"><span class=3D"Ma=
+thJax_Preview" style=3D"color: inherit; display: none;"></span><span class=
+=3D"MathJax" id=3D"MathJax-Element-23-Frame" tabindex=3D"0" data-mathml=3D"=
+&lt;math xmlns=3D&quot;http://www.w3.org/1998/Math/MathML&quot;&gt;&lt;mi&g=
+t;Y&lt;/mi&gt;&lt;/math&gt;" role=3D"presentation" style=3D"position: relat=
+ive;"><nobr aria-hidden=3D"true"><span class=3D"math" id=3D"MathJax-Span-17=
+6" style=3D"width: 0.995em; display: inline-block;"><span style=3D"display:=
+ inline-block; position: relative; width: 0.796em; height: 0px; font-size: =
+126%;"><span style=3D"position: absolute; clip: rect(1.044em, 1000.8em, 2.0=
+36em, -999.998em); top: -1.882em; left: 0em;"><span class=3D"mrow" id=3D"Ma=
+thJax-Span-177"><span class=3D"mi" id=3D"MathJax-Span-178" style=3D"font-fa=
+mily: MathJax_Math-italic;">Y<span style=3D"display: inline-block; overflow=
+: hidden; height: 1px; width: 0.201em;"></span></span></span><span style=3D=
+"display: inline-block; width: 0px; height: 1.887em;"></span></span></span>=
+<span style=3D"display: inline-block; overflow: hidden; vertical-align: -0.=
+059em; border-left: 0px solid; width: 0px; height: 1.003em;"></span></span>=
+</nobr><span class=3D"MJX_Assistive_MathML" role=3D"presentation"><math xml=
+ns=3D"http://www.w3.org/1998/Math/MathML"><mi>Y</mi></math></span></span></=
+span> by performing them pointwise on the outputs of <span class=3D"math in=
+line"><span class=3D"MathJax_Preview" style=3D"color: inherit; display: non=
+e;"></span><span class=3D"MathJax" id=3D"MathJax-Element-24-Frame" tabindex=
+=3D"0" data-mathml=3D"&lt;math xmlns=3D&quot;http://www.w3.org/1998/Math/Ma=
+thML&quot;&gt;&lt;mi&gt;X&lt;/mi&gt;&lt;/math&gt;" role=3D"presentation" st=
+yle=3D"position: relative;"><nobr aria-hidden=3D"true"><span class=3D"math"=
+ id=3D"MathJax-Span-179" style=3D"width: 1.094em; display: inline-block;"><=
+span style=3D"display: inline-block; position: relative; width: 0.846em; he=
+ight: 0px; font-size: 126%;"><span style=3D"position: absolute; clip: rect(=
+1.044em, 1000.85em, 2.036em, -999.998em); top: -1.882em; left: 0em;"><span =
+class=3D"mrow" id=3D"MathJax-Span-180"><span class=3D"mi" id=3D"MathJax-Spa=
+n-181" style=3D"font-family: MathJax_Math-italic;">X<span style=3D"display:=
+ inline-block; overflow: hidden; height: 1px; width: 0.002em;"></span></spa=
+n></span><span style=3D"display: inline-block; width: 0px; height: 1.887em;=
+"></span></span></span><span style=3D"display: inline-block; overflow: hidd=
+en; vertical-align: -0.059em; border-left: 0px solid; width: 0px; height: 1=
+.003em;"></span></span></nobr><span class=3D"MJX_Assistive_MathML" role=3D"=
+presentation"><math xmlns=3D"http://www.w3.org/1998/Math/MathML"><mi>X</mi>=
+</math></span></span></span> and <span class=3D"math inline"><span class=3D=
+"MathJax_Preview" style=3D"color: inherit; display: none;"></span><span cla=
+ss=3D"MathJax" id=3D"MathJax-Element-25-Frame" tabindex=3D"0" data-mathml=
+=3D"&lt;math xmlns=3D&quot;http://www.w3.org/1998/Math/MathML&quot;&gt;&lt;=
+mi&gt;Y&lt;/mi&gt;&lt;/math&gt;" role=3D"presentation" style=3D"position: r=
+elative;"><nobr aria-hidden=3D"true"><span class=3D"math" id=3D"MathJax-Spa=
+n-182" style=3D"width: 0.995em; display: inline-block;"><span style=3D"disp=
+lay: inline-block; position: relative; width: 0.796em; height: 0px; font-si=
+ze: 126%;"><span style=3D"position: absolute; clip: rect(1.044em, 1000.8em,=
+ 2.036em, -999.998em); top: -1.882em; left: 0em;"><span class=3D"mrow" id=
+=3D"MathJax-Span-183"><span class=3D"mi" id=3D"MathJax-Span-184" style=3D"f=
+ont-family: MathJax_Math-italic;">Y<span style=3D"display: inline-block; ov=
+erflow: hidden; height: 1px; width: 0.201em;"></span></span></span><span st=
+yle=3D"display: inline-block; width: 0px; height: 1.887em;"></span></span><=
+/span><span style=3D"display: inline-block; overflow: hidden; vertical-alig=
+n: -0.059em; border-left: 0px solid; width: 0px; height: 1.003em;"></span><=
+/span></nobr><span class=3D"MJX_Assistive_MathML" role=3D"presentation"><ma=
+th xmlns=3D"http://www.w3.org/1998/Math/MathML"><mi>Y</mi></math></span></s=
+pan></span>. For example, we can define <span class=3D"math inline"><span c=
+lass=3D"MathJax_Preview" style=3D"color: inherit; display: none;"></span><s=
+pan class=3D"MathJax" id=3D"MathJax-Element-26-Frame" tabindex=3D"0" data-m=
+athml=3D"&lt;math xmlns=3D&quot;http://www.w3.org/1998/Math/MathML&quot;&gt=
+;&lt;mi&gt;X&lt;/mi&gt;&lt;mo&gt;+&lt;/mo&gt;&lt;mi&gt;Y&lt;/mi&gt;&lt;mo&g=
+t;:&lt;/mo&gt;&lt;mi&gt;S&lt;/mi&gt;&lt;mo stretchy=3D&quot;false&quot;&gt;=
+&amp;#x2192;&lt;/mo&gt;&lt;mrow class=3D&quot;MJX-TeXAtom-ORD&quot;&gt;&lt;=
+mi mathvariant=3D&quot;double-struck&quot;&gt;R&lt;/mi&gt;&lt;/mrow&gt;&lt;=
+/math&gt;" role=3D"presentation" style=3D"position: relative;"><nobr aria-h=
+idden=3D"true"><span class=3D"math" id=3D"MathJax-Span-185" style=3D"width:=
+ 8.385em; display: inline-block;"><span style=3D"display: inline-block; pos=
+ition: relative; width: 6.649em; height: 0px; font-size: 126%;"><span style=
+=3D"position: absolute; clip: rect(1.739em, 1006.65em, 2.83em, -999.998em);=
+ top: -2.577em; left: 0em;"><span class=3D"mrow" id=3D"MathJax-Span-186"><s=
+pan class=3D"mi" id=3D"MathJax-Span-187" style=3D"font-family: MathJax_Math=
+-italic;">X<span style=3D"display: inline-block; overflow: hidden; height: =
+1px; width: 0.002em;"></span></span><span class=3D"mo" id=3D"MathJax-Span-1=
+88" style=3D"font-family: MathJax_Main; padding-left: 0.201em;">+</span><sp=
+an class=3D"mi" id=3D"MathJax-Span-189" style=3D"font-family: MathJax_Math-=
+italic; padding-left: 0.201em;">Y<span style=3D"display: inline-block; over=
+flow: hidden; height: 1px; width: 0.201em;"></span></span><span class=3D"mo=
+" id=3D"MathJax-Span-190" style=3D"font-family: MathJax_Main; padding-left:=
+ 0.3em;">:</span><span class=3D"mi" id=3D"MathJax-Span-191" style=3D"font-f=
+amily: MathJax_Math-italic; padding-left: 0.3em;">S<span style=3D"display: =
+inline-block; overflow: hidden; height: 1px; width: 0.052em;"></span></span=
+><span class=3D"mo" id=3D"MathJax-Span-192" style=3D"font-family: MathJax_M=
+ain; padding-left: 0.3em;">=E2=86=92</span><span class=3D"texatom" id=3D"Ma=
+thJax-Span-193" style=3D"padding-left: 0.3em;"><span class=3D"mrow" id=3D"M=
+athJax-Span-194"><span class=3D"mi" id=3D"MathJax-Span-195" style=3D"font-f=
+amily: MathJax_AMS;">R</span></span></span></span><span style=3D"display: i=
+nline-block; width: 0px; height: 2.582em;"></span></span></span><span style=
+=3D"display: inline-block; overflow: hidden; vertical-align: -0.184em; bord=
+er-left: 0px solid; width: 0px; height: 1.128em;"></span></span></nobr><spa=
+n class=3D"MJX_Assistive_MathML" role=3D"presentation"><math xmlns=3D"http:=
+//www.w3.org/1998/Math/MathML"><mi>X</mi><mo>+</mo><mi>Y</mi><mo>:</mo><mi>=
+S</mi><mo stretchy=3D"false">=E2=86=92</mo><mrow class=3D"MJX-TeXAtom-ORD">=
+<mi mathvariant=3D"double-struck">R</mi></mrow></math></span></span></span>=
+ by <span class=3D"math inline"><span class=3D"MathJax_Preview" style=3D"co=
+lor: inherit; display: none;"></span><span class=3D"MathJax" id=3D"MathJax-=
+Element-27-Frame" tabindex=3D"0" data-mathml=3D"&lt;math xmlns=3D&quot;http=
+://www.w3.org/1998/Math/MathML&quot;&gt;&lt;mo stretchy=3D&quot;false&quot;=
+&gt;(&lt;/mo&gt;&lt;mi&gt;X&lt;/mi&gt;&lt;mo&gt;+&lt;/mo&gt;&lt;mi&gt;Y&lt;=
+/mi&gt;&lt;mo stretchy=3D&quot;false&quot;&gt;)&lt;/mo&gt;&lt;mo stretchy=
+=3D&quot;false&quot;&gt;(&lt;/mo&gt;&lt;mi&gt;k&lt;/mi&gt;&lt;mo stretchy=
+=3D&quot;false&quot;&gt;)&lt;/mo&gt;&lt;mo&gt;::=3D&lt;/mo&gt;&lt;mi&gt;X&l=
+t;/mi&gt;&lt;mo stretchy=3D&quot;false&quot;&gt;(&lt;/mo&gt;&lt;mi&gt;k&lt;=
+/mi&gt;&lt;mo stretchy=3D&quot;false&quot;&gt;)&lt;/mo&gt;&lt;mo&gt;+&lt;/m=
+o&gt;&lt;mi&gt;Y&lt;/mi&gt;&lt;mo stretchy=3D&quot;false&quot;&gt;(&lt;/mo&=
+gt;&lt;mi&gt;k&lt;/mi&gt;&lt;mo stretchy=3D&quot;false&quot;&gt;)&lt;/mo&gt=
+;&lt;/math&gt;" role=3D"presentation" style=3D"position: relative;"><nobr a=
+ria-hidden=3D"true"><span class=3D"math" id=3D"MathJax-Span-196" style=3D"w=
+idth: 15.379em; display: inline-block;"><span style=3D"display: inline-bloc=
+k; position: relative; width: 12.205em; height: 0px; font-size: 126%;"><spa=
+n style=3D"position: absolute; clip: rect(1.243em, 1012.11em, 2.532em, -999=
+.998em); top: -2.13em; left: 0em;"><span class=3D"mrow" id=3D"MathJax-Span-=
+197"><span class=3D"mo" id=3D"MathJax-Span-198" style=3D"font-family: MathJ=
+ax_Main;">(</span><span class=3D"mi" id=3D"MathJax-Span-199" style=3D"font-=
+family: MathJax_Math-italic;">X<span style=3D"display: inline-block; overfl=
+ow: hidden; height: 1px; width: 0.002em;"></span></span><span class=3D"mo" =
+id=3D"MathJax-Span-200" style=3D"font-family: MathJax_Main; padding-left: 0=
+.201em;">+</span><span class=3D"mi" id=3D"MathJax-Span-201" style=3D"font-f=
+amily: MathJax_Math-italic; padding-left: 0.201em;">Y<span style=3D"display=
+: inline-block; overflow: hidden; height: 1px; width: 0.201em;"></span></sp=
+an><span class=3D"mo" id=3D"MathJax-Span-202" style=3D"font-family: MathJax=
+_Main;">)</span><span class=3D"mo" id=3D"MathJax-Span-203" style=3D"font-fa=
+mily: MathJax_Main;">(</span><span class=3D"mi" id=3D"MathJax-Span-204" sty=
+le=3D"font-family: MathJax_Math-italic;">k</span><span class=3D"mo" id=3D"M=
+athJax-Span-205" style=3D"font-family: MathJax_Main;">)</span><span class=
+=3D"mo" id=3D"MathJax-Span-206" style=3D"font-family: MathJax_Main; padding=
+-left: 0.3em;">:<span style=3D"font-family: MathJax_Main;">:</span><span st=
+yle=3D"font-family: MathJax_Main;">=3D</span></span><span class=3D"mi" id=
+=3D"MathJax-Span-207" style=3D"font-family: MathJax_Math-italic; padding-le=
+ft: 0.3em;">X<span style=3D"display: inline-block; overflow: hidden; height=
+: 1px; width: 0.002em;"></span></span><span class=3D"mo" id=3D"MathJax-Span=
+-208" style=3D"font-family: MathJax_Main;">(</span><span class=3D"mi" id=3D=
+"MathJax-Span-209" style=3D"font-family: MathJax_Math-italic;">k</span><spa=
+n class=3D"mo" id=3D"MathJax-Span-210" style=3D"font-family: MathJax_Main;"=
+>)</span><span class=3D"mo" id=3D"MathJax-Span-211" style=3D"font-family: M=
+athJax_Main; padding-left: 0.201em;">+</span><span class=3D"mi" id=3D"MathJ=
+ax-Span-212" style=3D"font-family: MathJax_Math-italic; padding-left: 0.201=
+em;">Y<span style=3D"display: inline-block; overflow: hidden; height: 1px; =
+width: 0.201em;"></span></span><span class=3D"mo" id=3D"MathJax-Span-213" s=
+tyle=3D"font-family: MathJax_Main;">(</span><span class=3D"mi" id=3D"MathJa=
+x-Span-214" style=3D"font-family: MathJax_Math-italic;">k</span><span class=
+=3D"mo" id=3D"MathJax-Span-215" style=3D"font-family: MathJax_Main;">)</spa=
+n></span><span style=3D"display: inline-block; width: 0px; height: 2.135em;=
+"></span></span></span><span style=3D"display: inline-block; overflow: hidd=
+en; vertical-align: -0.372em; border-left: 0px solid; width: 0px; height: 1=
+.378em;"></span></span></nobr><span class=3D"MJX_Assistive_MathML" role=3D"=
+presentation"><math xmlns=3D"http://www.w3.org/1998/Math/MathML"><mo stretc=
+hy=3D"false">(</mo><mi>X</mi><mo>+</mo><mi>Y</mi><mo stretchy=3D"false">)</=
+mo><mo stretchy=3D"false">(</mo><mi>k</mi><mo stretchy=3D"false">)</mo><mo>=
+::=3D</mo><mi>X</mi><mo stretchy=3D"false">(</mo><mi>k</mi><mo stretchy=3D"=
+false">)</mo><mo>+</mo><mi>Y</mi><mo stretchy=3D"false">(</mo><mi>k</mi><mo=
+ stretchy=3D"false">)</mo></math></span></span></span>. Similarly, we can d=
+efine <span class=3D"math inline"><span class=3D"MathJax_Preview" style=3D"=
+color: inherit; display: none;"></span><span class=3D"MathJax" id=3D"MathJa=
+x-Element-28-Frame" tabindex=3D"0" data-mathml=3D"&lt;math xmlns=3D&quot;ht=
+tp://www.w3.org/1998/Math/MathML&quot;&gt;&lt;msup&gt;&lt;mi&gt;X&lt;/mi&gt=
+;&lt;mn&gt;2&lt;/mn&gt;&lt;/msup&gt;&lt;mo&gt;:&lt;/mo&gt;&lt;mi&gt;S&lt;/m=
+i&gt;&lt;mo stretchy=3D&quot;false&quot;&gt;&amp;#x2192;&lt;/mo&gt;&lt;mrow=
+ class=3D&quot;MJX-TeXAtom-ORD&quot;&gt;&lt;mi mathvariant=3D&quot;double-s=
+truck&quot;&gt;R&lt;/mi&gt;&lt;/mrow&gt;&lt;/math&gt;" role=3D"presentation=
+" style=3D"position: relative;"><nobr aria-hidden=3D"true"><span class=3D"m=
+ath" id=3D"MathJax-Span-216" style=3D"width: 6.6em; display: inline-block;"=
+><span style=3D"display: inline-block; position: relative; width: 5.211em; =
+height: 0px; font-size: 126%;"><span style=3D"position: absolute; clip: rec=
+t(1.59em, 1005.21em, 2.731em, -999.998em); top: -2.577em; left: 0em;"><span=
+ class=3D"mrow" id=3D"MathJax-Span-217"><span class=3D"msubsup" id=3D"MathJ=
+ax-Span-218"><span style=3D"display: inline-block; position: relative; widt=
+h: 1.342em; height: 0px;"><span style=3D"position: absolute; clip: rect(3.1=
+77em, 1000.85em, 4.169em, -999.998em); top: -4.015em; left: 0em;"><span cla=
+ss=3D"mi" id=3D"MathJax-Span-219" style=3D"font-family: MathJax_Math-italic=
+;">X<span style=3D"display: inline-block; overflow: hidden; height: 1px; wi=
+dth: 0.002em;"></span></span><span style=3D"display: inline-block; width: 0=
+px; height: 4.02em;"></span></span><span style=3D"position: absolute; top: =
+-4.363em; left: 0.895em;"><span class=3D"mn" id=3D"MathJax-Span-220" style=
+=3D"font-size: 70.7%; font-family: MathJax_Main;">2</span><span style=3D"di=
+splay: inline-block; width: 0px; height: 4.02em;"></span></span></span></sp=
+an><span class=3D"mo" id=3D"MathJax-Span-221" style=3D"font-family: MathJax=
+_Main; padding-left: 0.3em;">:</span><span class=3D"mi" id=3D"MathJax-Span-=
+222" style=3D"font-family: MathJax_Math-italic; padding-left: 0.3em;">S<spa=
+n style=3D"display: inline-block; overflow: hidden; height: 1px; width: 0.0=
+52em;"></span></span><span class=3D"mo" id=3D"MathJax-Span-223" style=3D"fo=
+nt-family: MathJax_Main; padding-left: 0.3em;">=E2=86=92</span><span class=
+=3D"texatom" id=3D"MathJax-Span-224" style=3D"padding-left: 0.3em;"><span c=
+lass=3D"mrow" id=3D"MathJax-Span-225"><span class=3D"mi" id=3D"MathJax-Span=
+-226" style=3D"font-family: MathJax_AMS;">R</span></span></span></span><spa=
+n style=3D"display: inline-block; width: 0px; height: 2.582em;"></span></sp=
+an></span><span style=3D"display: inline-block; overflow: hidden; vertical-=
+align: -0.059em; border-left: 0px solid; width: 0px; height: 1.191em;"></sp=
+an></span></nobr><span class=3D"MJX_Assistive_MathML" role=3D"presentation"=
+><math xmlns=3D"http://www.w3.org/1998/Math/MathML"><msup><mi>X</mi><mn>2</=
+mn></msup><mo>:</mo><mi>S</mi><mo stretchy=3D"false">=E2=86=92</mo><mrow cl=
+ass=3D"MJX-TeXAtom-ORD"><mi mathvariant=3D"double-struck">R</mi></mrow></ma=
+th></span></span></span> by <span class=3D"math inline"><span class=3D"Math=
+Jax_Preview" style=3D"color: inherit; display: none;"></span><span class=3D=
+"MathJax" id=3D"MathJax-Element-29-Frame" tabindex=3D"0" data-mathml=3D"&lt=
+;math xmlns=3D&quot;http://www.w3.org/1998/Math/MathML&quot;&gt;&lt;mo stre=
+tchy=3D&quot;false&quot;&gt;(&lt;/mo&gt;&lt;msup&gt;&lt;mi&gt;X&lt;/mi&gt;&=
+lt;mn&gt;2&lt;/mn&gt;&lt;/msup&gt;&lt;mo stretchy=3D&quot;false&quot;&gt;)&=
+lt;/mo&gt;&lt;mo stretchy=3D&quot;false&quot;&gt;(&lt;/mo&gt;&lt;mi&gt;k&lt=
+;/mi&gt;&lt;mo stretchy=3D&quot;false&quot;&gt;)&lt;/mo&gt;&lt;mo&gt;::=3D&=
+lt;/mo&gt;&lt;msup&gt;&lt;mrow&gt;&lt;mo&gt;(&lt;/mo&gt;&lt;mrow&gt;&lt;mi&=
+gt;X&lt;/mi&gt;&lt;mo stretchy=3D&quot;false&quot;&gt;(&lt;/mo&gt;&lt;mi&gt=
+;k&lt;/mi&gt;&lt;mo stretchy=3D&quot;false&quot;&gt;)&lt;/mo&gt;&lt;/mrow&g=
+t;&lt;mo&gt;)&lt;/mo&gt;&lt;/mrow&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;/msup&gt;&lt=
+;/math&gt;" role=3D"presentation" style=3D"position: relative;"><nobr aria-=
+hidden=3D"true"><span class=3D"math" id=3D"MathJax-Span-227" style=3D"width=
+: 11.014em; display: inline-block;"><span style=3D"display: inline-block; p=
+osition: relative; width: 8.733em; height: 0px; font-size: 126%;"><span sty=
+le=3D"position: absolute; clip: rect(1.342em, 1008.73em, 2.83em, -999.998em=
+); top: -2.428em; left: 0em;"><span class=3D"mrow" id=3D"MathJax-Span-228">=
+<span class=3D"mo" id=3D"MathJax-Span-229" style=3D"font-family: MathJax_Ma=
+in;">(</span><span class=3D"msubsup" id=3D"MathJax-Span-230"><span style=3D=
+"display: inline-block; position: relative; width: 1.342em; height: 0px;"><=
+span style=3D"position: absolute; clip: rect(3.177em, 1000.85em, 4.169em, -=
+999.998em); top: -4.015em; left: 0em;"><span class=3D"mi" id=3D"MathJax-Spa=
+n-231" style=3D"font-family: MathJax_Math-italic;">X<span style=3D"display:=
+ inline-block; overflow: hidden; height: 1px; width: 0.002em;"></span></spa=
+n><span style=3D"display: inline-block; width: 0px; height: 4.02em;"></span=
+></span><span style=3D"position: absolute; top: -4.363em; left: 0.895em;"><=
+span class=3D"mn" id=3D"MathJax-Span-232" style=3D"font-size: 70.7%; font-f=
+amily: MathJax_Main;">2</span><span style=3D"display: inline-block; width: =
+0px; height: 4.02em;"></span></span></span></span><span class=3D"mo" id=3D"=
+MathJax-Span-233" style=3D"font-family: MathJax_Main;">)</span><span class=
+=3D"mo" id=3D"MathJax-Span-234" style=3D"font-family: MathJax_Main;">(</spa=
+n><span class=3D"mi" id=3D"MathJax-Span-235" style=3D"font-family: MathJax_=
+Math-italic;">k</span><span class=3D"mo" id=3D"MathJax-Span-236" style=3D"f=
+ont-family: MathJax_Main;">)</span><span class=3D"mo" id=3D"MathJax-Span-23=
+7" style=3D"font-family: MathJax_Main; padding-left: 0.3em;">:<span style=
+=3D"font-family: MathJax_Main;">:</span><span style=3D"font-family: MathJax=
+_Main;">=3D</span></span><span class=3D"msubsup" id=3D"MathJax-Span-238" st=
+yle=3D"padding-left: 0.3em;"><span style=3D"display: inline-block; position=
+: relative; width: 3.375em; height: 0px;"><span style=3D"position: absolute=
+; clip: rect(3.127em, 1002.83em, 4.417em, -999.998em); top: -4.015em; left:=
+ 0em;"><span class=3D"mrow" id=3D"MathJax-Span-239"><span class=3D"mo" id=
+=3D"MathJax-Span-240" style=3D"font-family: MathJax_Main;">(</span><span cl=
+ass=3D"mrow" id=3D"MathJax-Span-241"><span class=3D"mi" id=3D"MathJax-Span-=
+242" style=3D"font-family: MathJax_Math-italic;">X<span style=3D"display: i=
+nline-block; overflow: hidden; height: 1px; width: 0.002em;"></span></span>=
+<span class=3D"mo" id=3D"MathJax-Span-243" style=3D"font-family: MathJax_Ma=
+in;">(</span><span class=3D"mi" id=3D"MathJax-Span-244" style=3D"font-famil=
+y: MathJax_Math-italic;">k</span><span class=3D"mo" id=3D"MathJax-Span-245"=
+ style=3D"font-family: MathJax_Main;">)</span></span><span class=3D"mo" id=
+=3D"MathJax-Span-246" style=3D"font-family: MathJax_Main;">)</span></span><=
+span style=3D"display: inline-block; width: 0px; height: 4.02em;"></span></=
+span><span style=3D"position: absolute; top: -4.511em; left: 2.929em;"><spa=
+n class=3D"mn" id=3D"MathJax-Span-247" style=3D"font-size: 70.7%; font-fami=
+ly: MathJax_Main;">2</span><span style=3D"display: inline-block; width: 0px=
+; height: 4.02em;"></span></span></span></span></span><span style=3D"displa=
+y: inline-block; width: 0px; height: 2.433em;"></span></span></span><span s=
+tyle=3D"display: inline-block; overflow: hidden; vertical-align: -0.372em; =
+border-left: 0px solid; width: 0px; height: 1.628em;"></span></span></nobr>=
+<span class=3D"MJX_Assistive_MathML" role=3D"presentation"><math xmlns=3D"h=
+ttp://www.w3.org/1998/Math/MathML"><mo stretchy=3D"false">(</mo><msup><mi>X=
+</mi><mn>2</mn></msup><mo stretchy=3D"false">)</mo><mo stretchy=3D"false">(=
+</mo><mi>k</mi><mo stretchy=3D"false">)</mo><mo>::=3D</mo><msup><mrow><mo>(=
+</mo><mrow><mi>X</mi><mo stretchy=3D"false">(</mo><mi>k</mi><mo stretchy=3D=
+"false">)</mo></mrow><mo>)</mo></mrow><mn>2</mn></msup></math></span></span=
+></span>.</p>
+<p>We can also consider a real number <span class=3D"math inline"><span cla=
+ss=3D"MathJax_Preview" style=3D"color: inherit; display: none;"></span><spa=
+n class=3D"MathJax" id=3D"MathJax-Element-30-Frame" tabindex=3D"0" data-mat=
+hml=3D"&lt;math xmlns=3D&quot;http://www.w3.org/1998/Math/MathML&quot;&gt;&=
+lt;mi&gt;c&lt;/mi&gt;&lt;/math&gt;" role=3D"presentation" style=3D"position=
+: relative;"><nobr aria-hidden=3D"true"><span class=3D"math" id=3D"MathJax-=
+Span-248" style=3D"width: 0.598em; display: inline-block;"><span style=3D"d=
+isplay: inline-block; position: relative; width: 0.449em; height: 0px; font=
+-size: 126%;"><span style=3D"position: absolute; clip: rect(1.292em, 1000.4=
+5em, 2.036em, -999.998em); top: -1.882em; left: 0em;"><span class=3D"mrow" =
+id=3D"MathJax-Span-249"><span class=3D"mi" id=3D"MathJax-Span-250" style=3D=
+"font-family: MathJax_Math-italic;">c</span></span><span style=3D"display: =
+inline-block; width: 0px; height: 1.887em;"></span></span></span><span styl=
+e=3D"display: inline-block; overflow: hidden; vertical-align: -0.059em; bor=
+der-left: 0px solid; width: 0px; height: 0.691em;"></span></span></nobr><sp=
+an class=3D"MJX_Assistive_MathML" role=3D"presentation"><math xmlns=3D"http=
+://www.w3.org/1998/Math/MathML"><mi>c</mi></math></span></span></span> as a=
+ random variable by defining <span class=3D"math inline"><span class=3D"Mat=
+hJax_Preview" style=3D"color: inherit; display: none;"></span><span class=
+=3D"MathJax" id=3D"MathJax-Element-31-Frame" tabindex=3D"0" data-mathml=3D"=
+&lt;math xmlns=3D&quot;http://www.w3.org/1998/Math/MathML&quot;&gt;&lt;mi&g=
+t;C&lt;/mi&gt;&lt;mo&gt;:&lt;/mo&gt;&lt;mi&gt;S&lt;/mi&gt;&lt;mo stretchy=
+=3D&quot;false&quot;&gt;&amp;#x2192;&lt;/mo&gt;&lt;mrow class=3D&quot;MJX-T=
+eXAtom-ORD&quot;&gt;&lt;mi mathvariant=3D&quot;double-struck&quot;&gt;R&lt;=
+/mi&gt;&lt;/mrow&gt;&lt;/math&gt;" role=3D"presentation" style=3D"position:=
+ relative;"><nobr aria-hidden=3D"true"><span class=3D"math" id=3D"MathJax-S=
+pan-251" style=3D"width: 5.806em; display: inline-block;"><span style=3D"di=
+splay: inline-block; position: relative; width: 4.616em; height: 0px; font-=
+size: 126%;"><span style=3D"position: absolute; clip: rect(1.739em, 1004.62=
+em, 2.731em, -999.998em); top: -2.577em; left: 0em;"><span class=3D"mrow" i=
+d=3D"MathJax-Span-252"><span class=3D"mi" id=3D"MathJax-Span-253" style=3D"=
+font-family: MathJax_Math-italic;">C<span style=3D"display: inline-block; o=
+verflow: hidden; height: 1px; width: 0.052em;"></span></span><span class=3D=
+"mo" id=3D"MathJax-Span-254" style=3D"font-family: MathJax_Main; padding-le=
+ft: 0.3em;">:</span><span class=3D"mi" id=3D"MathJax-Span-255" style=3D"fon=
+t-family: MathJax_Math-italic; padding-left: 0.3em;">S<span style=3D"displa=
+y: inline-block; overflow: hidden; height: 1px; width: 0.052em;"></span></s=
+pan><span class=3D"mo" id=3D"MathJax-Span-256" style=3D"font-family: MathJa=
+x_Main; padding-left: 0.3em;">=E2=86=92</span><span class=3D"texatom" id=3D=
+"MathJax-Span-257" style=3D"padding-left: 0.3em;"><span class=3D"mrow" id=
+=3D"MathJax-Span-258"><span class=3D"mi" id=3D"MathJax-Span-259" style=3D"f=
+ont-family: MathJax_AMS;">R</span></span></span></span><span style=3D"displ=
+ay: inline-block; width: 0px; height: 2.582em;"></span></span></span><span =
+style=3D"display: inline-block; overflow: hidden; vertical-align: -0.059em;=
+ border-left: 0px solid; width: 0px; height: 1.066em;"></span></span></nobr=
+><span class=3D"MJX_Assistive_MathML" role=3D"presentation"><math xmlns=3D"=
+http://www.w3.org/1998/Math/MathML"><mi>C</mi><mo>:</mo><mi>S</mi><mo stret=
+chy=3D"false">=E2=86=92</mo><mrow class=3D"MJX-TeXAtom-ORD"><mi mathvariant=
+=3D"double-struck">R</mi></mrow></math></span></span></span> by <span class=
+=3D"math inline"><span class=3D"MathJax_Preview" style=3D"color: inherit; d=
+isplay: none;"></span><span class=3D"MathJax" id=3D"MathJax-Element-32-Fram=
+e" tabindex=3D"0" data-mathml=3D"&lt;math xmlns=3D&quot;http://www.w3.org/1=
+998/Math/MathML&quot;&gt;&lt;mi&gt;C&lt;/mi&gt;&lt;mo stretchy=3D&quot;fals=
+e&quot;&gt;(&lt;/mo&gt;&lt;mi&gt;k&lt;/mi&gt;&lt;mo stretchy=3D&quot;false&=
+quot;&gt;)&lt;/mo&gt;&lt;mo&gt;::=3D&lt;/mo&gt;&lt;mi&gt;c&lt;/mi&gt;&lt;/m=
+ath&gt;" role=3D"presentation" style=3D"position: relative;"><nobr aria-hid=
+den=3D"true"><span class=3D"math" id=3D"MathJax-Span-260" style=3D"width: 5=
+.558em; display: inline-block;"><span style=3D"display: inline-block; posit=
+ion: relative; width: 4.417em; height: 0px; font-size: 126%;"><span style=
+=3D"position: absolute; clip: rect(1.243em, 1004.42em, 2.532em, -999.998em)=
+; top: -2.13em; left: 0em;"><span class=3D"mrow" id=3D"MathJax-Span-261"><s=
+pan class=3D"mi" id=3D"MathJax-Span-262" style=3D"font-family: MathJax_Math=
+-italic;">C<span style=3D"display: inline-block; overflow: hidden; height: =
+1px; width: 0.052em;"></span></span><span class=3D"mo" id=3D"MathJax-Span-2=
+63" style=3D"font-family: MathJax_Main;">(</span><span class=3D"mi" id=3D"M=
+athJax-Span-264" style=3D"font-family: MathJax_Math-italic;">k</span><span =
+class=3D"mo" id=3D"MathJax-Span-265" style=3D"font-family: MathJax_Main;">)=
+</span><span class=3D"mo" id=3D"MathJax-Span-266" style=3D"font-family: Mat=
+hJax_Main; padding-left: 0.3em;">:<span style=3D"font-family: MathJax_Main;=
+">:</span><span style=3D"font-family: MathJax_Main;">=3D</span></span><span=
+ class=3D"mi" id=3D"MathJax-Span-267" style=3D"font-family: MathJax_Math-it=
+alic; padding-left: 0.3em;">c</span></span><span style=3D"display: inline-b=
+lock; width: 0px; height: 2.135em;"></span></span></span><span style=3D"dis=
+play: inline-block; overflow: hidden; vertical-align: -0.372em; border-left=
+: 0px solid; width: 0px; height: 1.378em;"></span></span></nobr><span class=
+=3D"MJX_Assistive_MathML" role=3D"presentation"><math xmlns=3D"http://www.w=
+3.org/1998/Math/MathML"><mi>C</mi><mo stretchy=3D"false">(</mo><mi>k</mi><m=
+o stretchy=3D"false">)</mo><mo>::=3D</mo><mi>c</mi></math></span></span></s=
+pan>. We will use the same variable for both the constant random variable a=
+nd for the number itself; it should be clear from context which we are refe=
+rring to.</p>
+<h2 id=3D"indicator-variables">Indicator variables</h2>
+<p>We often want to count how many times something happens in an experiment=
+.</p>
+<p><strong>Example:</strong> Suppose I flip a coin 100 times. The sample sp=
+ace would consist of sequences of 100 flips, and I might define the variabl=
+e <span class=3D"math inline"><span class=3D"MathJax_Preview" style=3D"colo=
+r: inherit; display: none;"></span><span class=3D"MathJax" id=3D"MathJax-El=
+ement-33-Frame" tabindex=3D"0" data-mathml=3D"&lt;math xmlns=3D&quot;http:/=
+/www.w3.org/1998/Math/MathML&quot;&gt;&lt;mi&gt;N&lt;/mi&gt;&lt;/math&gt;" =
+role=3D"presentation" style=3D"position: relative;"><nobr aria-hidden=3D"tr=
+ue"><span class=3D"math" id=3D"MathJax-Span-268" style=3D"width: 1.143em; d=
+isplay: inline-block;"><span style=3D"display: inline-block; position: rela=
+tive; width: 0.895em; height: 0px; font-size: 126%;"><span style=3D"positio=
+n: absolute; clip: rect(1.044em, 1000.89em, 2.036em, -999.998em); top: -1.8=
+82em; left: 0em;"><span class=3D"mrow" id=3D"MathJax-Span-269"><span class=
+=3D"mi" id=3D"MathJax-Span-270" style=3D"font-family: MathJax_Math-italic;"=
+>N<span style=3D"display: inline-block; overflow: hidden; height: 1px; widt=
+h: 0.102em;"></span></span></span><span style=3D"display: inline-block; wid=
+th: 0px; height: 1.887em;"></span></span></span><span style=3D"display: inl=
+ine-block; overflow: hidden; vertical-align: -0.059em; border-left: 0px sol=
+id; width: 0px; height: 1.003em;"></span></span></nobr><span class=3D"MJX_A=
+ssistive_MathML" role=3D"presentation"><math xmlns=3D"http://www.w3.org/199=
+8/Math/MathML"><mi>N</mi></math></span></span></span> to be the number of h=
+eads. For example, <span class=3D"math inline"><span class=3D"MathJax_Previ=
+ew" style=3D"color: inherit; display: none;"></span><span class=3D"MathJax"=
+ id=3D"MathJax-Element-34-Frame" tabindex=3D"0" data-mathml=3D"&lt;math xml=
+ns=3D&quot;http://www.w3.org/1998/Math/MathML&quot;&gt;&lt;mi&gt;N&lt;/mi&g=
+t;&lt;mo stretchy=3D&quot;false&quot;&gt;(&lt;/mo&gt;&lt;mi&gt;H&lt;/mi&gt;=
+&lt;mo&gt;,&lt;/mo&gt;&lt;mi&gt;H&lt;/mi&gt;&lt;mo&gt;,&lt;/mo&gt;&lt;mi&gt=
+;H&lt;/mi&gt;&lt;mo&gt;,&lt;/mo&gt;&lt;mi&gt;H&lt;/mi&gt;&lt;mo&gt;,&lt;/mo=
+&gt;&lt;mo&gt;&amp;#x2026;&lt;/mo&gt;&lt;mo&gt;,&lt;/mo&gt;&lt;mi&gt;H&lt;/=
+mi&gt;&lt;mo stretchy=3D&quot;false&quot;&gt;)&lt;/mo&gt;&lt;mo&gt;=3D&lt;/=
+mo&gt;&lt;mn&gt;100&lt;/mn&gt;&lt;/math&gt;" role=3D"presentation" style=3D=
+"position: relative;"><nobr aria-hidden=3D"true"><span class=3D"math" id=3D=
+"MathJax-Span-271" style=3D"width: 15.727em; display: inline-block;"><span =
+style=3D"display: inline-block; position: relative; width: 12.453em; height=
+: 0px; font-size: 126%;"><span style=3D"position: absolute; clip: rect(1.24=
+3em, 1012.4em, 2.532em, -999.998em); top: -2.13em; left: 0em;"><span class=
+=3D"mrow" id=3D"MathJax-Span-272"><span class=3D"mi" id=3D"MathJax-Span-273=
+" style=3D"font-family: MathJax_Math-italic;">N<span style=3D"display: inli=
+ne-block; overflow: hidden; height: 1px; width: 0.102em;"></span></span><sp=
+an class=3D"mo" id=3D"MathJax-Span-274" style=3D"font-family: MathJax_Main;=
+">(</span><span class=3D"mi" id=3D"MathJax-Span-275" style=3D"font-family: =
+MathJax_Math-italic;">H<span style=3D"display: inline-block; overflow: hidd=
+en; height: 1px; width: 0.052em;"></span></span><span class=3D"mo" id=3D"Ma=
+thJax-Span-276" style=3D"font-family: MathJax_Main;">,</span><span class=3D=
+"mi" id=3D"MathJax-Span-277" style=3D"font-family: MathJax_Math-italic; pad=
+ding-left: 0.151em;">H<span style=3D"display: inline-block; overflow: hidde=
+n; height: 1px; width: 0.052em;"></span></span><span class=3D"mo" id=3D"Mat=
+hJax-Span-278" style=3D"font-family: MathJax_Main;">,</span><span class=3D"=
+mi" id=3D"MathJax-Span-279" style=3D"font-family: MathJax_Math-italic; padd=
+ing-left: 0.151em;">H<span style=3D"display: inline-block; overflow: hidden=
+; height: 1px; width: 0.052em;"></span></span><span class=3D"mo" id=3D"Math=
+Jax-Span-280" style=3D"font-family: MathJax_Main;">,</span><span class=3D"m=
+i" id=3D"MathJax-Span-281" style=3D"font-family: MathJax_Math-italic; paddi=
+ng-left: 0.151em;">H<span style=3D"display: inline-block; overflow: hidden;=
+ height: 1px; width: 0.052em;"></span></span><span class=3D"mo" id=3D"MathJ=
+ax-Span-282" style=3D"font-family: MathJax_Main;">,</span><span class=3D"mo=
+" id=3D"MathJax-Span-283" style=3D"font-family: MathJax_Main; padding-left:=
+ 0.151em;">=E2=80=A6</span><span class=3D"mo" id=3D"MathJax-Span-284" style=
+=3D"font-family: MathJax_Main; padding-left: 0.151em;">,</span><span class=
+=3D"mi" id=3D"MathJax-Span-285" style=3D"font-family: MathJax_Math-italic; =
+padding-left: 0.151em;">H<span style=3D"display: inline-block; overflow: hi=
+dden; height: 1px; width: 0.052em;"></span></span><span class=3D"mo" id=3D"=
+MathJax-Span-286" style=3D"font-family: MathJax_Main;">)</span><span class=
+=3D"mo" id=3D"MathJax-Span-287" style=3D"font-family: MathJax_Main; padding=
+-left: 0.3em;">=3D</span><span class=3D"mn" id=3D"MathJax-Span-288" style=
+=3D"font-family: MathJax_Main; padding-left: 0.3em;">100</span></span><span=
+ style=3D"display: inline-block; width: 0px; height: 2.135em;"></span></spa=
+n></span><span style=3D"display: inline-block; overflow: hidden; vertical-a=
+lign: -0.372em; border-left: 0px solid; width: 0px; height: 1.378em;"></spa=
+n></span></nobr><span class=3D"MJX_Assistive_MathML" role=3D"presentation">=
+<math xmlns=3D"http://www.w3.org/1998/Math/MathML"><mi>N</mi><mo stretchy=
+=3D"false">(</mo><mi>H</mi><mo>,</mo><mi>H</mi><mo>,</mo><mi>H</mi><mo>,</m=
+o><mi>H</mi><mo>,</mo><mo>=E2=80=A6</mo><mo>,</mo><mi>H</mi><mo stretchy=3D=
+"false">)</mo><mo>=3D</mo><mn>100</mn></math></span></span></span>, while <=
+span class=3D"math inline"><span class=3D"MathJax_Preview" style=3D"color: =
+inherit; display: none;"></span><span class=3D"MathJax" id=3D"MathJax-Eleme=
+nt-35-Frame" tabindex=3D"0" data-mathml=3D"&lt;math xmlns=3D&quot;http://ww=
+w.w3.org/1998/Math/MathML&quot;&gt;&lt;mi&gt;N&lt;/mi&gt;&lt;mo stretchy=3D=
+&quot;false&quot;&gt;(&lt;/mo&gt;&lt;mi&gt;H&lt;/mi&gt;&lt;mo&gt;,&lt;/mo&g=
+t;&lt;mi&gt;T&lt;/mi&gt;&lt;mo&gt;,&lt;/mo&gt;&lt;mi&gt;H&lt;/mi&gt;&lt;mo&=
+gt;,&lt;/mo&gt;&lt;mi&gt;T&lt;/mi&gt;&lt;mo&gt;,&lt;/mo&gt;&lt;mo&gt;&amp;#=
+x2026;&lt;/mo&gt;&lt;mo stretchy=3D&quot;false&quot;&gt;)&lt;/mo&gt;&lt;mo&=
+gt;=3D&lt;/mo&gt;&lt;mn&gt;50&lt;/mn&gt;&lt;/math&gt;" role=3D"presentation=
+" style=3D"position: relative;"><nobr aria-hidden=3D"true"><span class=3D"m=
+ath" id=3D"MathJax-Span-289" style=3D"width: 12.701em; display: inline-bloc=
+k;"><span style=3D"display: inline-block; position: relative; width: 10.072=
+em; height: 0px; font-size: 126%;"><span style=3D"position: absolute; clip:=
+ rect(1.243em, 1010.02em, 2.532em, -999.998em); top: -2.13em; left: 0em;"><=
+span class=3D"mrow" id=3D"MathJax-Span-290"><span class=3D"mi" id=3D"MathJa=
+x-Span-291" style=3D"font-family: MathJax_Math-italic;">N<span style=3D"dis=
+play: inline-block; overflow: hidden; height: 1px; width: 0.102em;"></span>=
+</span><span class=3D"mo" id=3D"MathJax-Span-292" style=3D"font-family: Mat=
+hJax_Main;">(</span><span class=3D"mi" id=3D"MathJax-Span-293" style=3D"fon=
+t-family: MathJax_Math-italic;">H<span style=3D"display: inline-block; over=
+flow: hidden; height: 1px; width: 0.052em;"></span></span><span class=3D"mo=
+" id=3D"MathJax-Span-294" style=3D"font-family: MathJax_Main;">,</span><spa=
+n class=3D"mi" id=3D"MathJax-Span-295" style=3D"font-family: MathJax_Math-i=
+talic; padding-left: 0.151em;">T<span style=3D"display: inline-block; overf=
+low: hidden; height: 1px; width: 0.102em;"></span></span><span class=3D"mo"=
+ id=3D"MathJax-Span-296" style=3D"font-family: MathJax_Main;">,</span><span=
+ class=3D"mi" id=3D"MathJax-Span-297" style=3D"font-family: MathJax_Math-it=
+alic; padding-left: 0.151em;">H<span style=3D"display: inline-block; overfl=
+ow: hidden; height: 1px; width: 0.052em;"></span></span><span class=3D"mo" =
+id=3D"MathJax-Span-298" style=3D"font-family: MathJax_Main;">,</span><span =
+class=3D"mi" id=3D"MathJax-Span-299" style=3D"font-family: MathJax_Math-ita=
+lic; padding-left: 0.151em;">T<span style=3D"display: inline-block; overflo=
+w: hidden; height: 1px; width: 0.102em;"></span></span><span class=3D"mo" i=
+d=3D"MathJax-Span-300" style=3D"font-family: MathJax_Main;">,</span><span c=
+lass=3D"mo" id=3D"MathJax-Span-301" style=3D"font-family: MathJax_Main; pad=
+ding-left: 0.151em;">=E2=80=A6</span><span class=3D"mo" id=3D"MathJax-Span-=
+302" style=3D"font-family: MathJax_Main;">)</span><span class=3D"mo" id=3D"=
+MathJax-Span-303" style=3D"font-family: MathJax_Main; padding-left: 0.3em;"=
+>=3D</span><span class=3D"mn" id=3D"MathJax-Span-304" style=3D"font-family:=
+ MathJax_Main; padding-left: 0.3em;">50</span></span><span style=3D"display=
+: inline-block; width: 0px; height: 2.135em;"></span></span></span><span st=
+yle=3D"display: inline-block; overflow: hidden; vertical-align: -0.372em; b=
+order-left: 0px solid; width: 0px; height: 1.378em;"></span></span></nobr><=
+span class=3D"MJX_Assistive_MathML" role=3D"presentation"><math xmlns=3D"ht=
+tp://www.w3.org/1998/Math/MathML"><mi>N</mi><mo stretchy=3D"false">(</mo><m=
+i>H</mi><mo>,</mo><mi>T</mi><mo>,</mo><mi>H</mi><mo>,</mo><mi>T</mi><mo>,</=
+mo><mo>=E2=80=A6</mo><mo stretchy=3D"false">)</mo><mo>=3D</mo><mn>50</mn></=
+math></span></span></span>.</p>
+<p>A useful tool for counting is an <strong>indicator variable</strong>:</p=
+>
+<p><strong>Definition:</strong> The indicator variable for an event <span c=
+lass=3D"math inline"><span class=3D"MathJax_Preview" style=3D"color: inheri=
+t; display: none;"></span><span class=3D"MathJax" id=3D"MathJax-Element-36-=
+Frame" tabindex=3D"0" data-mathml=3D"&lt;math xmlns=3D&quot;http://www.w3.o=
+rg/1998/Math/MathML&quot;&gt;&lt;mi&gt;A&lt;/mi&gt;&lt;/math&gt;" role=3D"p=
+resentation" style=3D"position: relative;"><nobr aria-hidden=3D"true"><span=
+ class=3D"math" id=3D"MathJax-Span-305" style=3D"width: 0.945em; display: i=
+nline-block;"><span style=3D"display: inline-block; position: relative; wid=
+th: 0.747em; height: 0px; font-size: 126%;"><span style=3D"position: absolu=
+te; clip: rect(1.044em, 1000.75em, 2.036em, -999.998em); top: -1.882em; lef=
+t: 0em;"><span class=3D"mrow" id=3D"MathJax-Span-306"><span class=3D"mi" id=
+=3D"MathJax-Span-307" style=3D"font-family: MathJax_Math-italic;">A</span><=
+/span><span style=3D"display: inline-block; width: 0px; height: 1.887em;"><=
+/span></span></span><span style=3D"display: inline-block; overflow: hidden;=
+ vertical-align: -0.059em; border-left: 0px solid; width: 0px; height: 1.00=
+3em;"></span></span></nobr><span class=3D"MJX_Assistive_MathML" role=3D"pre=
+sentation"><math xmlns=3D"http://www.w3.org/1998/Math/MathML"><mi>A</mi></m=
+ath></span></span></span> is a variable having value 1 if the <span class=
+=3D"math inline"><span class=3D"MathJax_Preview" style=3D"color: inherit; d=
+isplay: none;"></span><span class=3D"MathJax" id=3D"MathJax-Element-37-Fram=
+e" tabindex=3D"0" data-mathml=3D"&lt;math xmlns=3D&quot;http://www.w3.org/1=
+998/Math/MathML&quot;&gt;&lt;mi&gt;A&lt;/mi&gt;&lt;/math&gt;" role=3D"prese=
+ntation" style=3D"position: relative;"><nobr aria-hidden=3D"true"><span cla=
+ss=3D"math" id=3D"MathJax-Span-308" style=3D"width: 0.945em; display: inlin=
+e-block;"><span style=3D"display: inline-block; position: relative; width: =
+0.747em; height: 0px; font-size: 126%;"><span style=3D"position: absolute; =
+clip: rect(1.044em, 1000.75em, 2.036em, -999.998em); top: -1.882em; left: 0=
+em;"><span class=3D"mrow" id=3D"MathJax-Span-309"><span class=3D"mi" id=3D"=
+MathJax-Span-310" style=3D"font-family: MathJax_Math-italic;">A</span></spa=
+n><span style=3D"display: inline-block; width: 0px; height: 1.887em;"></spa=
+n></span></span><span style=3D"display: inline-block; overflow: hidden; ver=
+tical-align: -0.059em; border-left: 0px solid; width: 0px; height: 1.003em;=
+"></span></span></nobr><span class=3D"MJX_Assistive_MathML" role=3D"present=
+ation"><math xmlns=3D"http://www.w3.org/1998/Math/MathML"><mi>A</mi></math>=
+</span></span></span> happens, and 0 otherwise.</p>
+<p>The number of times something happens can be written as a sum of indicat=
+or variables.</p>
+<p>In the coin example, we could define an indicator variable <span class=
+=3D"math inline"><span class=3D"MathJax_Preview" style=3D"color: inherit; d=
+isplay: none;"></span><span class=3D"MathJax" id=3D"MathJax-Element-38-Fram=
+e" tabindex=3D"0" data-mathml=3D"&lt;math xmlns=3D&quot;http://www.w3.org/1=
+998/Math/MathML&quot;&gt;&lt;msub&gt;&lt;mi&gt;I&lt;/mi&gt;&lt;mn&gt;1&lt;/=
+mn&gt;&lt;/msub&gt;&lt;/math&gt;" role=3D"presentation" style=3D"position: =
+relative;"><nobr aria-hidden=3D"true"><span class=3D"math" id=3D"MathJax-Sp=
+an-311" style=3D"width: 1.143em; display: inline-block;"><span style=3D"dis=
+play: inline-block; position: relative; width: 0.895em; height: 0px; font-s=
+ize: 126%;"><span style=3D"position: absolute; clip: rect(0.151em, 1000.89e=
+m, 1.292em, -999.998em); top: -0.99em; left: 0em;"><span class=3D"mrow" id=
+=3D"MathJax-Span-312"><span class=3D"msubsup" id=3D"MathJax-Span-313"><span=
+ style=3D"display: inline-block; position: relative; width: 0.895em; height=
+: 0px;"><span style=3D"position: absolute; clip: rect(3.177em, 1000.5em, 4.=
+169em, -999.998em); top: -4.015em; left: 0em;"><span class=3D"mi" id=3D"Mat=
+hJax-Span-314" style=3D"font-family: MathJax_Math-italic;">I<span style=3D"=
+display: inline-block; overflow: hidden; height: 1px; width: 0.052em;"></sp=
+an></span><span style=3D"display: inline-block; width: 0px; height: 4.02em;=
+"></span></span><span style=3D"position: absolute; top: -3.867em; left: 0.4=
+49em;"><span class=3D"mn" id=3D"MathJax-Span-315" style=3D"font-size: 70.7%=
+; font-family: MathJax_Main;">1</span><span style=3D"display: inline-block;=
+ width: 0px; height: 4.02em;"></span></span></span></span></span><span styl=
+e=3D"display: inline-block; width: 0px; height: 0.995em;"></span></span></s=
+pan><span style=3D"display: inline-block; overflow: hidden; vertical-align:=
+ -0.247em; border-left: 0px solid; width: 0px; height: 1.191em;"></span></s=
+pan></nobr><span class=3D"MJX_Assistive_MathML" role=3D"presentation"><math=
+ xmlns=3D"http://www.w3.org/1998/Math/MathML"><msub><mi>I</mi><mn>1</mn></m=
+sub></math></span></span></span> which is 1 if the first coin is a head, an=
+d 0 otherwise (e.g. <span class=3D"math inline"><span class=3D"MathJax_Prev=
+iew" style=3D"color: inherit; display: none;"></span><span class=3D"MathJax=
+" id=3D"MathJax-Element-39-Frame" tabindex=3D"0" data-mathml=3D"&lt;math xm=
+lns=3D&quot;http://www.w3.org/1998/Math/MathML&quot;&gt;&lt;msub&gt;&lt;mi&=
+gt;I&lt;/mi&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;/msub&gt;&lt;mo stretchy=3D&quot;f=
+alse&quot;&gt;(&lt;/mo&gt;&lt;mi&gt;H&lt;/mi&gt;&lt;mo&gt;,&lt;/mo&gt;&lt;m=
+i&gt;H&lt;/mi&gt;&lt;mo&gt;,&lt;/mo&gt;&lt;mi&gt;H&lt;/mi&gt;&lt;mo&gt;,&lt=
+;/mo&gt;&lt;mo&gt;&amp;#x2026;&lt;/mo&gt;&lt;mo stretchy=3D&quot;false&quot=
+;&gt;)&lt;/mo&gt;&lt;mo&gt;=3D&lt;/mo&gt;&lt;msub&gt;&lt;mi&gt;I&lt;/mi&gt;=
+&lt;mn&gt;1&lt;/mn&gt;&lt;/msub&gt;&lt;mo stretchy=3D&quot;false&quot;&gt;(=
+&lt;/mo&gt;&lt;mi&gt;H&lt;/mi&gt;&lt;mo&gt;,&lt;/mo&gt;&lt;mi&gt;T&lt;/mi&g=
+t;&lt;mo&gt;,&lt;/mo&gt;&lt;mi&gt;H&lt;/mi&gt;&lt;mo&gt;,&lt;/mo&gt;&lt;mi&=
+gt;T&lt;/mi&gt;&lt;mo&gt;,&lt;/mo&gt;&lt;mo&gt;&amp;#x2026;&lt;/mo&gt;&lt;m=
+o stretchy=3D&quot;false&quot;&gt;)&lt;/mo&gt;&lt;mo&gt;=3D&lt;/mo&gt;&lt;m=
+n&gt;1&lt;/mn&gt;&lt;/math&gt;" role=3D"presentation" style=3D"position: re=
+lative;"><nobr aria-hidden=3D"true"><span class=3D"math" id=3D"MathJax-Span=
+-316" style=3D"width: 22.374em; display: inline-block;"><span style=3D"disp=
+lay: inline-block; position: relative; width: 17.76em; height: 0px; font-si=
+ze: 126%;"><span style=3D"position: absolute; clip: rect(1.54em, 1017.71em,=
+ 2.83em, -999.998em); top: -2.428em; left: 0em;"><span class=3D"mrow" id=3D=
+"MathJax-Span-317"><span class=3D"msubsup" id=3D"MathJax-Span-318"><span st=
+yle=3D"display: inline-block; position: relative; width: 0.895em; height: 0=
+px;"><span style=3D"position: absolute; clip: rect(3.177em, 1000.5em, 4.169=
+em, -999.998em); top: -4.015em; left: 0em;"><span class=3D"mi" id=3D"MathJa=
+x-Span-319" style=3D"font-family: MathJax_Math-italic;">I<span style=3D"dis=
+play: inline-block; overflow: hidden; height: 1px; width: 0.052em;"></span>=
+</span><span style=3D"display: inline-block; width: 0px; height: 4.02em;"><=
+/span></span><span style=3D"position: absolute; top: -3.867em; left: 0.449e=
+m;"><span class=3D"mn" id=3D"MathJax-Span-320" style=3D"font-size: 70.7%; f=
+ont-family: MathJax_Main;">1</span><span style=3D"display: inline-block; wi=
+dth: 0px; height: 4.02em;"></span></span></span></span><span class=3D"mo" i=
+d=3D"MathJax-Span-321" style=3D"font-family: MathJax_Main;">(</span><span c=
+lass=3D"mi" id=3D"MathJax-Span-322" style=3D"font-family: MathJax_Math-ital=
+ic;">H<span style=3D"display: inline-block; overflow: hidden; height: 1px; =
+width: 0.052em;"></span></span><span class=3D"mo" id=3D"MathJax-Span-323" s=
+tyle=3D"font-family: MathJax_Main;">,</span><span class=3D"mi" id=3D"MathJa=
+x-Span-324" style=3D"font-family: MathJax_Math-italic; padding-left: 0.151e=
+m;">H<span style=3D"display: inline-block; overflow: hidden; height: 1px; w=
+idth: 0.052em;"></span></span><span class=3D"mo" id=3D"MathJax-Span-325" st=
+yle=3D"font-family: MathJax_Main;">,</span><span class=3D"mi" id=3D"MathJax=
+-Span-326" style=3D"font-family: MathJax_Math-italic; padding-left: 0.151em=
+;">H<span style=3D"display: inline-block; overflow: hidden; height: 1px; wi=
+dth: 0.052em;"></span></span><span class=3D"mo" id=3D"MathJax-Span-327" sty=
+le=3D"font-family: MathJax_Main;">,</span><span class=3D"mo" id=3D"MathJax-=
+Span-328" style=3D"font-family: MathJax_Main; padding-left: 0.151em;">=E2=
+=80=A6</span><span class=3D"mo" id=3D"MathJax-Span-329" style=3D"font-famil=
+y: MathJax_Main;">)</span><span class=3D"mo" id=3D"MathJax-Span-330" style=
+=3D"font-family: MathJax_Main; padding-left: 0.3em;">=3D</span><span class=
+=3D"msubsup" id=3D"MathJax-Span-331" style=3D"padding-left: 0.3em;"><span s=
+tyle=3D"display: inline-block; position: relative; width: 0.895em; height: =
+0px;"><span style=3D"position: absolute; clip: rect(3.177em, 1000.5em, 4.16=
+9em, -999.998em); top: -4.015em; left: 0em;"><span class=3D"mi" id=3D"MathJ=
+ax-Span-332" style=3D"font-family: MathJax_Math-italic;">I<span style=3D"di=
+splay: inline-block; overflow: hidden; height: 1px; width: 0.052em;"></span=
+></span><span style=3D"display: inline-block; width: 0px; height: 4.02em;">=
+</span></span><span style=3D"position: absolute; top: -3.867em; left: 0.449=
+em;"><span class=3D"mn" id=3D"MathJax-Span-333" style=3D"font-size: 70.7%; =
+font-family: MathJax_Main;">1</span><span style=3D"display: inline-block; w=
+idth: 0px; height: 4.02em;"></span></span></span></span><span class=3D"mo" =
+id=3D"MathJax-Span-334" style=3D"font-family: MathJax_Main;">(</span><span =
+class=3D"mi" id=3D"MathJax-Span-335" style=3D"font-family: MathJax_Math-ita=
+lic;">H<span style=3D"display: inline-block; overflow: hidden; height: 1px;=
+ width: 0.052em;"></span></span><span class=3D"mo" id=3D"MathJax-Span-336" =
+style=3D"font-family: MathJax_Main;">,</span><span class=3D"mi" id=3D"MathJ=
+ax-Span-337" style=3D"font-family: MathJax_Math-italic; padding-left: 0.151=
+em;">T<span style=3D"display: inline-block; overflow: hidden; height: 1px; =
+width: 0.102em;"></span></span><span class=3D"mo" id=3D"MathJax-Span-338" s=
+tyle=3D"font-family: MathJax_Main;">,</span><span class=3D"mi" id=3D"MathJa=
+x-Span-339" style=3D"font-family: MathJax_Math-italic; padding-left: 0.151e=
+m;">H<span style=3D"display: inline-block; overflow: hidden; height: 1px; w=
+idth: 0.052em;"></span></span><span class=3D"mo" id=3D"MathJax-Span-340" st=
+yle=3D"font-family: MathJax_Main;">,</span><span class=3D"mi" id=3D"MathJax=
+-Span-341" style=3D"font-family: MathJax_Math-italic; padding-left: 0.151em=
+;">T<span style=3D"display: inline-block; overflow: hidden; height: 1px; wi=
+dth: 0.102em;"></span></span><span class=3D"mo" id=3D"MathJax-Span-342" sty=
+le=3D"font-family: MathJax_Main;">,</span><span class=3D"mo" id=3D"MathJax-=
+Span-343" style=3D"font-family: MathJax_Main; padding-left: 0.151em;">=E2=
+=80=A6</span><span class=3D"mo" id=3D"MathJax-Span-344" style=3D"font-famil=
+y: MathJax_Main;">)</span><span class=3D"mo" id=3D"MathJax-Span-345" style=
+=3D"font-family: MathJax_Main; padding-left: 0.3em;">=3D</span><span class=
+=3D"mn" id=3D"MathJax-Span-346" style=3D"font-family: MathJax_Main; padding=
+-left: 0.3em;">1</span></span><span style=3D"display: inline-block; width: =
+0px; height: 2.433em;"></span></span></span><span style=3D"display: inline-=
+block; overflow: hidden; vertical-align: -0.372em; border-left: 0px solid; =
+width: 0px; height: 1.378em;"></span></span></nobr><span class=3D"MJX_Assis=
+tive_MathML" role=3D"presentation"><math xmlns=3D"http://www.w3.org/1998/Ma=
+th/MathML"><msub><mi>I</mi><mn>1</mn></msub><mo stretchy=3D"false">(</mo><m=
+i>H</mi><mo>,</mo><mi>H</mi><mo>,</mo><mi>H</mi><mo>,</mo><mo>=E2=80=A6</mo=
+><mo stretchy=3D"false">)</mo><mo>=3D</mo><msub><mi>I</mi><mn>1</mn></msub>=
+<mo stretchy=3D"false">(</mo><mi>H</mi><mo>,</mo><mi>T</mi><mo>,</mo><mi>H<=
+/mi><mo>,</mo><mi>T</mi><mo>,</mo><mo>=E2=80=A6</mo><mo stretchy=3D"false">=
+)</mo><mo>=3D</mo><mn>1</mn></math></span></span></span>). We could define =
+a variable <span class=3D"math inline"><span class=3D"MathJax_Preview" styl=
+e=3D"color: inherit; display: none;"></span><span class=3D"MathJax" id=3D"M=
+athJax-Element-40-Frame" tabindex=3D"0" data-mathml=3D"&lt;math xmlns=3D&qu=
+ot;http://www.w3.org/1998/Math/MathML&quot;&gt;&lt;msub&gt;&lt;mi&gt;I&lt;/=
+mi&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;/msub&gt;&lt;/math&gt;" role=3D"presentatio=
+n" style=3D"position: relative;"><nobr aria-hidden=3D"true"><span class=3D"=
+math" id=3D"MathJax-Span-347" style=3D"width: 1.143em; display: inline-bloc=
+k;"><span style=3D"display: inline-block; position: relative; width: 0.895e=
+m; height: 0px; font-size: 126%;"><span style=3D"position: absolute; clip: =
+rect(0.151em, 1000.89em, 1.292em, -999.998em); top: -0.99em; left: 0em;"><s=
+pan class=3D"mrow" id=3D"MathJax-Span-348"><span class=3D"msubsup" id=3D"Ma=
+thJax-Span-349"><span style=3D"display: inline-block; position: relative; w=
+idth: 0.895em; height: 0px;"><span style=3D"position: absolute; clip: rect(=
+3.177em, 1000.5em, 4.169em, -999.998em); top: -4.015em; left: 0em;"><span c=
+lass=3D"mi" id=3D"MathJax-Span-350" style=3D"font-family: MathJax_Math-ital=
+ic;">I<span style=3D"display: inline-block; overflow: hidden; height: 1px; =
+width: 0.052em;"></span></span><span style=3D"display: inline-block; width:=
+ 0px; height: 4.02em;"></span></span><span style=3D"position: absolute; top=
+: -3.867em; left: 0.449em;"><span class=3D"mn" id=3D"MathJax-Span-351" styl=
+e=3D"font-size: 70.7%; font-family: MathJax_Main;">2</span><span style=3D"d=
+isplay: inline-block; width: 0px; height: 4.02em;"></span></span></span></s=
+pan></span><span style=3D"display: inline-block; width: 0px; height: 0.995e=
+m;"></span></span></span><span style=3D"display: inline-block; overflow: hi=
+dden; vertical-align: -0.247em; border-left: 0px solid; width: 0px; height:=
+ 1.191em;"></span></span></nobr><span class=3D"MJX_Assistive_MathML" role=
+=3D"presentation"><math xmlns=3D"http://www.w3.org/1998/Math/MathML"><msub>=
+<mi>I</mi><mn>2</mn></msub></math></span></span></span> that only looks at =
+the second toss, and so on. Then <span class=3D"math inline"><span class=3D=
+"MathJax_Preview" style=3D"color: inherit; display: none;"></span><span cla=
+ss=3D"MathJax" id=3D"MathJax-Element-41-Frame" tabindex=3D"0" data-mathml=
+=3D"&lt;math xmlns=3D&quot;http://www.w3.org/1998/Math/MathML&quot;&gt;&lt;=
+mi&gt;N&lt;/mi&gt;&lt;/math&gt;" role=3D"presentation" style=3D"position: r=
+elative;"><nobr aria-hidden=3D"true"><span class=3D"math" id=3D"MathJax-Spa=
+n-352" style=3D"width: 1.143em; display: inline-block;"><span style=3D"disp=
+lay: inline-block; position: relative; width: 0.895em; height: 0px; font-si=
+ze: 126%;"><span style=3D"position: absolute; clip: rect(1.044em, 1000.89em=
+, 2.036em, -999.998em); top: -1.882em; left: 0em;"><span class=3D"mrow" id=
+=3D"MathJax-Span-353"><span class=3D"mi" id=3D"MathJax-Span-354" style=3D"f=
+ont-family: MathJax_Math-italic;">N<span style=3D"display: inline-block; ov=
+erflow: hidden; height: 1px; width: 0.102em;"></span></span></span><span st=
+yle=3D"display: inline-block; width: 0px; height: 1.887em;"></span></span><=
+/span><span style=3D"display: inline-block; overflow: hidden; vertical-alig=
+n: -0.059em; border-left: 0px solid; width: 0px; height: 1.003em;"></span><=
+/span></nobr><span class=3D"MJX_Assistive_MathML" role=3D"presentation"><ma=
+th xmlns=3D"http://www.w3.org/1998/Math/MathML"><mi>N</mi></math></span></s=
+pan></span> as defined above can be written as <span class=3D"math inline">=
+<span class=3D"MathJax_Preview" style=3D"color: inherit; display: none;"></=
+span><span class=3D"MathJax" id=3D"MathJax-Element-42-Frame" tabindex=3D"0"=
+ data-mathml=3D"&lt;math xmlns=3D&quot;http://www.w3.org/1998/Math/MathML&q=
+uot;&gt;&lt;mi&gt;N&lt;/mi&gt;&lt;mo&gt;=3D&lt;/mo&gt;&lt;mo&gt;&amp;#x2211=
+;&lt;/mo&gt;&lt;msub&gt;&lt;mi&gt;I&lt;/mi&gt;&lt;mi&gt;i&lt;/mi&gt;&lt;/ms=
+ub&gt;&lt;/math&gt;" role=3D"presentation" style=3D"position: relative;"><n=
+obr aria-hidden=3D"true"><span class=3D"math" id=3D"MathJax-Span-355" style=
+=3D"width: 5.31em; display: inline-block;"><span style=3D"display: inline-b=
+lock; position: relative; width: 4.219em; height: 0px; font-size: 126%;"><s=
+pan style=3D"position: absolute; clip: rect(1.59em, 1004.22em, 2.879em, -99=
+9.998em); top: -2.478em; left: 0em;"><span class=3D"mrow" id=3D"MathJax-Spa=
+n-356"><span class=3D"mi" id=3D"MathJax-Span-357" style=3D"font-family: Mat=
+hJax_Math-italic;">N<span style=3D"display: inline-block; overflow: hidden;=
+ height: 1px; width: 0.102em;"></span></span><span class=3D"mo" id=3D"MathJ=
+ax-Span-358" style=3D"font-family: MathJax_Main; padding-left: 0.3em;">=3D<=
+/span><span class=3D"mo" id=3D"MathJax-Span-359" style=3D"font-family: Math=
+Jax_Size1; vertical-align: 0em; padding-left: 0.3em;">=E2=88=91</span><span=
+ class=3D"msubsup" id=3D"MathJax-Span-360" style=3D"padding-left: 0.151em;"=
+><span style=3D"display: inline-block; position: relative; width: 0.747em; =
+height: 0px;"><span style=3D"position: absolute; clip: rect(3.177em, 1000.5=
+em, 4.169em, -999.998em); top: -4.015em; left: 0em;"><span class=3D"mi" id=
+=3D"MathJax-Span-361" style=3D"font-family: MathJax_Math-italic;">I<span st=
+yle=3D"display: inline-block; overflow: hidden; height: 1px; width: 0.052em=
+;"></span></span><span style=3D"display: inline-block; width: 0px; height: =
+4.02em;"></span></span><span style=3D"position: absolute; top: -3.867em; le=
+ft: 0.449em;"><span class=3D"mi" id=3D"MathJax-Span-362" style=3D"font-size=
+: 70.7%; font-family: MathJax_Math-italic;">i</span><span style=3D"display:=
+ inline-block; width: 0px; height: 4.02em;"></span></span></span></span></s=
+pan><span style=3D"display: inline-block; width: 0px; height: 2.483em;"></s=
+pan></span></span><span style=3D"display: inline-block; overflow: hidden; v=
+ertical-align: -0.372em; border-left: 0px solid; width: 0px; height: 1.378e=
+m;"></span></span></nobr><span class=3D"MJX_Assistive_MathML" role=3D"prese=
+ntation"><math xmlns=3D"http://www.w3.org/1998/Math/MathML"><mi>N</mi><mo>=
+=3D</mo><mo>=E2=88=91</mo><msub><mi>I</mi><mi>i</mi></msub></math></span></=
+span></span>. This is useful because (as we'll see when we talk about expec=
+tation) it is often easier to reason about a sum of simple variables (like =
+<span class=3D"math inline"><span class=3D"MathJax_Preview" style=3D"color:=
+ inherit; display: none;"></span><span class=3D"MathJax" id=3D"MathJax-Elem=
+ent-43-Frame" tabindex=3D"0" data-mathml=3D"&lt;math xmlns=3D&quot;http://w=
+ww.w3.org/1998/Math/MathML&quot;&gt;&lt;msub&gt;&lt;mi&gt;I&lt;/mi&gt;&lt;m=
+i&gt;i&lt;/mi&gt;&lt;/msub&gt;&lt;/math&gt;" role=3D"presentation" style=3D=
+"position: relative;"><nobr aria-hidden=3D"true"><span class=3D"math" id=3D=
+"MathJax-Span-363" style=3D"width: 0.945em; display: inline-block;"><span s=
+tyle=3D"display: inline-block; position: relative; width: 0.747em; height: =
+0px; font-size: 126%;"><span style=3D"position: absolute; clip: rect(0.151e=
+m, 1000.75em, 1.292em, -999.998em); top: -0.99em; left: 0em;"><span class=
+=3D"mrow" id=3D"MathJax-Span-364"><span class=3D"msubsup" id=3D"MathJax-Spa=
+n-365"><span style=3D"display: inline-block; position: relative; width: 0.7=
+47em; height: 0px;"><span style=3D"position: absolute; clip: rect(3.177em, =
+1000.5em, 4.169em, -999.998em); top: -4.015em; left: 0em;"><span class=3D"m=
+i" id=3D"MathJax-Span-366" style=3D"font-family: MathJax_Math-italic;">I<sp=
+an style=3D"display: inline-block; overflow: hidden; height: 1px; width: 0.=
+052em;"></span></span><span style=3D"display: inline-block; width: 0px; hei=
+ght: 4.02em;"></span></span><span style=3D"position: absolute; top: -3.867e=
+m; left: 0.449em;"><span class=3D"mi" id=3D"MathJax-Span-367" style=3D"font=
+-size: 70.7%; font-family: MathJax_Math-italic;">i</span><span style=3D"dis=
+play: inline-block; width: 0px; height: 4.02em;"></span></span></span></spa=
+n></span><span style=3D"display: inline-block; width: 0px; height: 0.995em;=
+"></span></span></span><span style=3D"display: inline-block; overflow: hidd=
+en; vertical-align: -0.247em; border-left: 0px solid; width: 0px; height: 1=
+.191em;"></span></span></nobr><span class=3D"MJX_Assistive_MathML" role=3D"=
+presentation"><math xmlns=3D"http://www.w3.org/1998/Math/MathML"><msub><mi>=
+I</mi><mi>i</mi></msub></math></span></span></span>) than it is to reason a=
+bout a complex variable like <span class=3D"math inline"><span class=3D"Mat=
+hJax_Preview" style=3D"color: inherit; display: none;"></span><span class=
+=3D"MathJax" id=3D"MathJax-Element-44-Frame" tabindex=3D"0" data-mathml=3D"=
+&lt;math xmlns=3D&quot;http://www.w3.org/1998/Math/MathML&quot;&gt;&lt;mi&g=
+t;N&lt;/mi&gt;&lt;/math&gt;" role=3D"presentation" style=3D"position: relat=
+ive;"><nobr aria-hidden=3D"true"><span class=3D"math" id=3D"MathJax-Span-36=
+8" style=3D"width: 1.143em; display: inline-block;"><span style=3D"display:=
+ inline-block; position: relative; width: 0.895em; height: 0px; font-size: =
+126%;"><span style=3D"position: absolute; clip: rect(1.044em, 1000.89em, 2.=
+036em, -999.998em); top: -1.882em; left: 0em;"><span class=3D"mrow" id=3D"M=
+athJax-Span-369"><span class=3D"mi" id=3D"MathJax-Span-370" style=3D"font-f=
+amily: MathJax_Math-italic;">N<span style=3D"display: inline-block; overflo=
+w: hidden; height: 1px; width: 0.102em;"></span></span></span><span style=
+=3D"display: inline-block; width: 0px; height: 1.887em;"></span></span></sp=
+an><span style=3D"display: inline-block; overflow: hidden; vertical-align: =
+-0.059em; border-left: 0px solid; width: 0px; height: 1.003em;"></span></sp=
+an></nobr><span class=3D"MJX_Assistive_MathML" role=3D"presentation"><math =
+xmlns=3D"http://www.w3.org/1998/Math/MathML"><mi>N</mi></math></span></span=
+></span>.</p>
+<h2 id=3D"joint-pmf-of-two-random-variables">Joint PMF of two random variab=
+les</h2>
+<p>We can summarize the probability distribution of two random variables <s=
+pan class=3D"math inline"><span class=3D"MathJax_Preview" style=3D"color: i=
+nherit; display: none;"></span><span class=3D"MathJax" id=3D"MathJax-Elemen=
+t-45-Frame" tabindex=3D"0" data-mathml=3D"&lt;math xmlns=3D&quot;http://www=
+.w3.org/1998/Math/MathML&quot;&gt;&lt;mi&gt;X&lt;/mi&gt;&lt;/math&gt;" role=
+=3D"presentation" style=3D"position: relative;"><nobr aria-hidden=3D"true">=
+<span class=3D"math" id=3D"MathJax-Span-371" style=3D"width: 1.094em; displ=
+ay: inline-block;"><span style=3D"display: inline-block; position: relative=
+; width: 0.846em; height: 0px; font-size: 126%;"><span style=3D"position: a=
+bsolute; clip: rect(1.044em, 1000.85em, 2.036em, -999.998em); top: -1.882em=
+; left: 0em;"><span class=3D"mrow" id=3D"MathJax-Span-372"><span class=3D"m=
+i" id=3D"MathJax-Span-373" style=3D"font-family: MathJax_Math-italic;">X<sp=
+an style=3D"display: inline-block; overflow: hidden; height: 1px; width: 0.=
+002em;"></span></span></span><span style=3D"display: inline-block; width: 0=
+px; height: 1.887em;"></span></span></span><span style=3D"display: inline-b=
+lock; overflow: hidden; vertical-align: -0.059em; border-left: 0px solid; w=
+idth: 0px; height: 1.003em;"></span></span></nobr><span class=3D"MJX_Assist=
+ive_MathML" role=3D"presentation"><math xmlns=3D"http://www.w3.org/1998/Mat=
+h/MathML"><mi>X</mi></math></span></span></span> and <span class=3D"math in=
+line"><span class=3D"MathJax_Preview" style=3D"color: inherit; display: non=
+e;"></span><span class=3D"MathJax" id=3D"MathJax-Element-46-Frame" tabindex=
+=3D"0" data-mathml=3D"&lt;math xmlns=3D&quot;http://www.w3.org/1998/Math/Ma=
+thML&quot;&gt;&lt;mi&gt;Y&lt;/mi&gt;&lt;/math&gt;" role=3D"presentation" st=
+yle=3D"position: relative;"><nobr aria-hidden=3D"true"><span class=3D"math"=
+ id=3D"MathJax-Span-374" style=3D"width: 0.995em; display: inline-block;"><=
+span style=3D"display: inline-block; position: relative; width: 0.796em; he=
+ight: 0px; font-size: 126%;"><span style=3D"position: absolute; clip: rect(=
+1.044em, 1000.8em, 2.036em, -999.998em); top: -1.882em; left: 0em;"><span c=
+lass=3D"mrow" id=3D"MathJax-Span-375"><span class=3D"mi" id=3D"MathJax-Span=
+-376" style=3D"font-family: MathJax_Math-italic;">Y<span style=3D"display: =
+inline-block; overflow: hidden; height: 1px; width: 0.201em;"></span></span=
+></span><span style=3D"display: inline-block; width: 0px; height: 1.887em;"=
+></span></span></span><span style=3D"display: inline-block; overflow: hidde=
+n; vertical-align: -0.059em; border-left: 0px solid; width: 0px; height: 1.=
+003em;"></span></span></nobr><span class=3D"MJX_Assistive_MathML" role=3D"p=
+resentation"><math xmlns=3D"http://www.w3.org/1998/Math/MathML"><mi>Y</mi><=
+/math></span></span></span> using a "joint PMF". The <strong>joint PMF</str=
+ong> of <span class=3D"math inline"><span class=3D"MathJax_Preview" style=
+=3D"color: inherit; display: none;"></span><span class=3D"MathJax" id=3D"Ma=
+thJax-Element-47-Frame" tabindex=3D"0" data-mathml=3D"&lt;math xmlns=3D&quo=
+t;http://www.w3.org/1998/Math/MathML&quot;&gt;&lt;mi&gt;X&lt;/mi&gt;&lt;/ma=
+th&gt;" role=3D"presentation" style=3D"position: relative;"><nobr aria-hidd=
+en=3D"true"><span class=3D"math" id=3D"MathJax-Span-377" style=3D"width: 1.=
+094em; display: inline-block;"><span style=3D"display: inline-block; positi=
+on: relative; width: 0.846em; height: 0px; font-size: 126%;"><span style=3D=
+"position: absolute; clip: rect(1.044em, 1000.85em, 2.036em, -999.998em); t=
+op: -1.882em; left: 0em;"><span class=3D"mrow" id=3D"MathJax-Span-378"><spa=
+n class=3D"mi" id=3D"MathJax-Span-379" style=3D"font-family: MathJax_Math-i=
+talic;">X<span style=3D"display: inline-block; overflow: hidden; height: 1p=
+x; width: 0.002em;"></span></span></span><span style=3D"display: inline-blo=
+ck; width: 0px; height: 1.887em;"></span></span></span><span style=3D"displ=
+ay: inline-block; overflow: hidden; vertical-align: -0.059em; border-left: =
+0px solid; width: 0px; height: 1.003em;"></span></span></nobr><span class=
+=3D"MJX_Assistive_MathML" role=3D"presentation"><math xmlns=3D"http://www.w=
+3.org/1998/Math/MathML"><mi>X</mi></math></span></span></span> and <span cl=
+ass=3D"math inline"><span class=3D"MathJax_Preview" style=3D"color: inherit=
+; display: none;"></span><span class=3D"MathJax" id=3D"MathJax-Element-48-F=
+rame" tabindex=3D"0" data-mathml=3D"&lt;math xmlns=3D&quot;http://www.w3.or=
+g/1998/Math/MathML&quot;&gt;&lt;mi&gt;Y&lt;/mi&gt;&lt;/math&gt;" role=3D"pr=
+esentation" style=3D"position: relative;"><nobr aria-hidden=3D"true"><span =
+class=3D"math" id=3D"MathJax-Span-380" style=3D"width: 0.995em; display: in=
+line-block;"><span style=3D"display: inline-block; position: relative; widt=
+h: 0.796em; height: 0px; font-size: 126%;"><span style=3D"position: absolut=
+e; clip: rect(1.044em, 1000.8em, 2.036em, -999.998em); top: -1.882em; left:=
+ 0em;"><span class=3D"mrow" id=3D"MathJax-Span-381"><span class=3D"mi" id=
+=3D"MathJax-Span-382" style=3D"font-family: MathJax_Math-italic;">Y<span st=
+yle=3D"display: inline-block; overflow: hidden; height: 1px; width: 0.201em=
+;"></span></span></span><span style=3D"display: inline-block; width: 0px; h=
+eight: 1.887em;"></span></span></span><span style=3D"display: inline-block;=
+ overflow: hidden; vertical-align: -0.059em; border-left: 0px solid; width:=
+ 0px; height: 1.003em;"></span></span></nobr><span class=3D"MJX_Assistive_M=
+athML" role=3D"presentation"><math xmlns=3D"http://www.w3.org/1998/Math/Mat=
+hML"><mi>Y</mi></math></span></span></span> is a function from <span class=
+=3D"math inline"><span class=3D"MathJax_Preview" style=3D"color: inherit; d=
+isplay: none;"></span><span class=3D"MathJax" id=3D"MathJax-Element-49-Fram=
+e" tabindex=3D"0" data-mathml=3D"&lt;math xmlns=3D&quot;http://www.w3.org/1=
+998/Math/MathML&quot;&gt;&lt;mrow class=3D&quot;MJX-TeXAtom-ORD&quot;&gt;&l=
+t;mi mathvariant=3D&quot;double-struck&quot;&gt;R&lt;/mi&gt;&lt;/mrow&gt;&l=
+t;mo&gt;&amp;#x00D7;&lt;/mo&gt;&lt;mrow class=3D&quot;MJX-TeXAtom-ORD&quot;=
+&gt;&lt;mi mathvariant=3D&quot;double-struck&quot;&gt;R&lt;/mi&gt;&lt;/mrow=
+&gt;&lt;mo stretchy=3D&quot;false&quot;&gt;&amp;#x2192;&lt;/mo&gt;&lt;mrow =
+class=3D&quot;MJX-TeXAtom-ORD&quot;&gt;&lt;mi mathvariant=3D&quot;double-st=
+ruck&quot;&gt;R&lt;/mi&gt;&lt;/mrow&gt;&lt;/math&gt;" role=3D"presentation"=
+ style=3D"position: relative;"><nobr aria-hidden=3D"true"><span class=3D"ma=
+th" id=3D"MathJax-Span-383" style=3D"width: 6.252em; display: inline-block;=
+"><span style=3D"display: inline-block; position: relative; width: 4.963em;=
+ height: 0px; font-size: 126%;"><span style=3D"position: absolute; clip: re=
+ct(1.739em, 1004.96em, 2.731em, -999.998em); top: -2.577em; left: 0em;"><sp=
+an class=3D"mrow" id=3D"MathJax-Span-384"><span class=3D"texatom" id=3D"Mat=
+hJax-Span-385"><span class=3D"mrow" id=3D"MathJax-Span-386"><span class=3D"=
+mi" id=3D"MathJax-Span-387" style=3D"font-family: MathJax_AMS;">R</span></s=
+pan></span><span class=3D"mo" id=3D"MathJax-Span-388" style=3D"font-family:=
+ MathJax_Main; padding-left: 0.201em;">=C3=97</span><span class=3D"texatom"=
+ id=3D"MathJax-Span-389" style=3D"padding-left: 0.201em;"><span class=3D"mr=
+ow" id=3D"MathJax-Span-390"><span class=3D"mi" id=3D"MathJax-Span-391" styl=
+e=3D"font-family: MathJax_AMS;">R</span></span></span><span class=3D"mo" id=
+=3D"MathJax-Span-392" style=3D"font-family: MathJax_Main; padding-left: 0.3=
+em;">=E2=86=92</span><span class=3D"texatom" id=3D"MathJax-Span-393" style=
+=3D"padding-left: 0.3em;"><span class=3D"mrow" id=3D"MathJax-Span-394"><spa=
+n class=3D"mi" id=3D"MathJax-Span-395" style=3D"font-family: MathJax_AMS;">=
+R</span></span></span></span><span style=3D"display: inline-block; width: 0=
+px; height: 2.582em;"></span></span></span><span style=3D"display: inline-b=
+lock; overflow: hidden; vertical-align: -0.059em; border-left: 0px solid; w=
+idth: 0px; height: 1.003em;"></span></span></nobr><span class=3D"MJX_Assist=
+ive_MathML" role=3D"presentation"><math xmlns=3D"http://www.w3.org/1998/Mat=
+h/MathML"><mrow class=3D"MJX-TeXAtom-ORD"><mi mathvariant=3D"double-struck"=
+>R</mi></mrow><mo>=C3=97</mo><mrow class=3D"MJX-TeXAtom-ORD"><mi mathvarian=
+t=3D"double-struck">R</mi></mrow><mo stretchy=3D"false">=E2=86=92</mo><mrow=
+ class=3D"MJX-TeXAtom-ORD"><mi mathvariant=3D"double-struck">R</mi></mrow><=
+/math></span></span></span> and gives for any <span class=3D"math inline"><=
+span class=3D"MathJax_Preview" style=3D"color: inherit; display: none;"></s=
+pan><span class=3D"MathJax" id=3D"MathJax-Element-50-Frame" tabindex=3D"0" =
+data-mathml=3D"&lt;math xmlns=3D&quot;http://www.w3.org/1998/Math/MathML&qu=
+ot;&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;/math&gt;" role=3D"presentation" style=3D"=
+position: relative;"><nobr aria-hidden=3D"true"><span class=3D"math" id=3D"=
+MathJax-Span-396" style=3D"width: 0.747em; display: inline-block;"><span st=
+yle=3D"display: inline-block; position: relative; width: 0.598em; height: 0=
+px; font-size: 126%;"><span style=3D"position: absolute; clip: rect(1.292em=
+, 1000.55em, 2.036em, -999.998em); top: -1.882em; left: 0em;"><span class=
+=3D"mrow" id=3D"MathJax-Span-397"><span class=3D"mi" id=3D"MathJax-Span-398=
+" style=3D"font-family: MathJax_Math-italic;">x</span></span><span style=3D=
+"display: inline-block; width: 0px; height: 1.887em;"></span></span></span>=
+<span style=3D"display: inline-block; overflow: hidden; vertical-align: -0.=
+059em; border-left: 0px solid; width: 0px; height: 0.691em;"></span></span>=
+</nobr><span class=3D"MJX_Assistive_MathML" role=3D"presentation"><math xml=
+ns=3D"http://www.w3.org/1998/Math/MathML"><mi>x</mi></math></span></span></=
+span> and <span class=3D"math inline"><span class=3D"MathJax_Preview" style=
+=3D"color: inherit; display: none;"></span><span class=3D"MathJax" id=3D"Ma=
+thJax-Element-51-Frame" tabindex=3D"0" data-mathml=3D"&lt;math xmlns=3D&quo=
+t;http://www.w3.org/1998/Math/MathML&quot;&gt;&lt;mi&gt;y&lt;/mi&gt;&lt;/ma=
+th&gt;" role=3D"presentation" style=3D"position: relative;"><nobr aria-hidd=
+en=3D"true"><span class=3D"math" id=3D"MathJax-Span-399" style=3D"width: 0.=
+647em; display: inline-block;"><span style=3D"display: inline-block; positi=
+on: relative; width: 0.499em; height: 0px; font-size: 126%;"><span style=3D=
+"position: absolute; clip: rect(1.292em, 1000.5em, 2.235em, -999.998em); to=
+p: -1.882em; left: 0em;"><span class=3D"mrow" id=3D"MathJax-Span-400"><span=
+ class=3D"mi" id=3D"MathJax-Span-401" style=3D"font-family: MathJax_Math-it=
+alic;">y<span style=3D"display: inline-block; overflow: hidden; height: 1px=
+; width: 0.002em;"></span></span></span><span style=3D"display: inline-bloc=
+k; width: 0px; height: 1.887em;"></span></span></span><span style=3D"displa=
+y: inline-block; overflow: hidden; vertical-align: -0.309em; border-left: 0=
+px solid; width: 0px; height: 0.941em;"></span></span></nobr><span class=3D=
+"MJX_Assistive_MathML" role=3D"presentation"><math xmlns=3D"http://www.w3.o=
+rg/1998/Math/MathML"><mi>y</mi></math></span></span></span>, the probabilit=
+y that <span class=3D"math inline"><span class=3D"MathJax_Preview" style=3D=
+"color: inherit; display: none;"></span><span class=3D"MathJax" id=3D"MathJ=
+ax-Element-52-Frame" tabindex=3D"0" data-mathml=3D"&lt;math xmlns=3D&quot;h=
+ttp://www.w3.org/1998/Math/MathML&quot;&gt;&lt;mi&gt;X&lt;/mi&gt;&lt;mo&gt;=
+=3D&lt;/mo&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;/math&gt;" role=3D"presentation" st=
+yle=3D"position: relative;"><nobr aria-hidden=3D"true"><span class=3D"math"=
+ id=3D"MathJax-Span-402" style=3D"width: 3.524em; display: inline-block;"><=
+span style=3D"display: inline-block; position: relative; width: 2.78em; hei=
+ght: 0px; font-size: 126%;"><span style=3D"position: absolute; clip: rect(1=
+.292em, 1002.73em, 2.284em, -999.998em); top: -2.13em; left: 0em;"><span cl=
+ass=3D"mrow" id=3D"MathJax-Span-403"><span class=3D"mi" id=3D"MathJax-Span-=
+404" style=3D"font-family: MathJax_Math-italic;">X<span style=3D"display: i=
+nline-block; overflow: hidden; height: 1px; width: 0.002em;"></span></span>=
+<span class=3D"mo" id=3D"MathJax-Span-405" style=3D"font-family: MathJax_Ma=
+in; padding-left: 0.3em;">=3D</span><span class=3D"mi" id=3D"MathJax-Span-4=
+06" style=3D"font-family: MathJax_Math-italic; padding-left: 0.3em;">x</spa=
+n></span><span style=3D"display: inline-block; width: 0px; height: 2.135em;=
+"></span></span></span><span style=3D"display: inline-block; overflow: hidd=
+en; vertical-align: -0.059em; border-left: 0px solid; width: 0px; height: 1=
+.003em;"></span></span></nobr><span class=3D"MJX_Assistive_MathML" role=3D"=
+presentation"><math xmlns=3D"http://www.w3.org/1998/Math/MathML"><mi>X</mi>=
+<mo>=3D</mo><mi>x</mi></math></span></span></span> and <span class=3D"math =
+inline"><span class=3D"MathJax_Preview" style=3D"color: inherit; display: n=
+one;"></span><span class=3D"MathJax" id=3D"MathJax-Element-53-Frame" tabind=
+ex=3D"0" data-mathml=3D"&lt;math xmlns=3D&quot;http://www.w3.org/1998/Math/=
+MathML&quot;&gt;&lt;mi&gt;Y&lt;/mi&gt;&lt;mo&gt;=3D&lt;/mo&gt;&lt;mi&gt;y&l=
+t;/mi&gt;&lt;/math&gt;" role=3D"presentation" style=3D"position: relative;"=
+><nobr aria-hidden=3D"true"><span class=3D"math" id=3D"MathJax-Span-407" st=
+yle=3D"width: 3.326em; display: inline-block;"><span style=3D"display: inli=
+ne-block; position: relative; width: 2.631em; height: 0px; font-size: 126%;=
+"><span style=3D"position: absolute; clip: rect(1.292em, 1002.63em, 2.483em=
+, -999.998em); top: -2.13em; left: 0em;"><span class=3D"mrow" id=3D"MathJax=
+-Span-408"><span class=3D"mi" id=3D"MathJax-Span-409" style=3D"font-family:=
+ MathJax_Math-italic;">Y<span style=3D"display: inline-block; overflow: hid=
+den; height: 1px; width: 0.201em;"></span></span><span class=3D"mo" id=3D"M=
+athJax-Span-410" style=3D"font-family: MathJax_Main; padding-left: 0.3em;">=
+=3D</span><span class=3D"mi" id=3D"MathJax-Span-411" style=3D"font-family: =
+MathJax_Math-italic; padding-left: 0.3em;">y<span style=3D"display: inline-=
+block; overflow: hidden; height: 1px; width: 0.002em;"></span></span></span=
+><span style=3D"display: inline-block; width: 0px; height: 2.135em;"></span=
+></span></span><span style=3D"display: inline-block; overflow: hidden; vert=
+ical-align: -0.309em; border-left: 0px solid; width: 0px; height: 1.253em;"=
+></span></span></nobr><span class=3D"MJX_Assistive_MathML" role=3D"presenta=
+tion"><math xmlns=3D"http://www.w3.org/1998/Math/MathML"><mi>Y</mi><mo>=3D<=
+/mo><mi>y</mi></math></span></span></span>. It is often useful to draw a ta=
+ble:</p>
+<table>
+<tbody><tr>
+<th rowspan=3D"2" colspan=3D"2">
+<span class=3D"math inline"><span class=3D"MathJax_Preview" style=3D"color:=
+ inherit; display: none;"></span><span class=3D"MathJax" id=3D"MathJax-Elem=
+ent-54-Frame" tabindex=3D"0" data-mathml=3D"&lt;math xmlns=3D&quot;http://w=
+ww.w3.org/1998/Math/MathML&quot;&gt;&lt;mi&gt;P&lt;/mi&gt;&lt;mi&gt;r&lt;/m=
+i&gt;&lt;/math&gt;" role=3D"presentation" style=3D"position: relative;"><no=
+br aria-hidden=3D"true"><span class=3D"math" id=3D"MathJax-Span-412" style=
+=3D"width: 1.54em; display: inline-block;"><span style=3D"display: inline-b=
+lock; position: relative; width: 1.193em; height: 0px; font-size: 126%;"><s=
+pan style=3D"position: absolute; clip: rect(1.044em, 1001.19em, 2.036em, -9=
+99.998em); top: -1.882em; left: 0em;"><span class=3D"mrow" id=3D"MathJax-Sp=
+an-413"><span class=3D"mi" id=3D"MathJax-Span-414" style=3D"font-family: Ma=
+thJax_Math-italic;">P<span style=3D"display: inline-block; overflow: hidden=
+; height: 1px; width: 0.102em;"></span></span><span class=3D"mi" id=3D"Math=
+Jax-Span-415" style=3D"font-family: MathJax_Math-italic;">r</span></span><s=
+pan style=3D"display: inline-block; width: 0px; height: 1.887em;"></span></=
+span></span><span style=3D"display: inline-block; overflow: hidden; vertica=
+l-align: -0.059em; border-left: 0px solid; width: 0px; height: 1.003em;"></=
+span></span></nobr><span class=3D"MJX_Assistive_MathML" role=3D"presentatio=
+n"><math xmlns=3D"http://www.w3.org/1998/Math/MathML"><mi>P</mi><mi>r</mi><=
+/math></span></span></span>
+</th>
+<th colspan=3D"2" align=3D"center">
+y
+</th>
+</tr>
+<tr>
+<th>
+1
+</th>
+<th>
+10
+</th>
+</tr>
+<tr>
+<th rowspan=3D"2" valign=3D"center">
+x
+</th>
+<th>
+1
+</th>
+<td>
+1/3
+</td>
+<td>
+1/6
+</td>
+</tr>
+<tr>
+<th>
+10
+</th>
+<td>
+1/6
+</td>
+<td>
+1/3
+</td>
+</tr>
+</tbody></table>
+<p>Note that the sum of the entries in the table must be one (<strong>Exerc=
+ise:</strong> prove this). You can also check that summing the rows gives t=
+he PMF of <span class=3D"math inline"><span class=3D"MathJax_Preview" style=
+=3D"color: inherit; display: none;"></span><span class=3D"MathJax" id=3D"Ma=
+thJax-Element-55-Frame" tabindex=3D"0" data-mathml=3D"&lt;math xmlns=3D&quo=
+t;http://www.w3.org/1998/Math/MathML&quot;&gt;&lt;mi&gt;Y&lt;/mi&gt;&lt;/ma=
+th&gt;" role=3D"presentation" style=3D"position: relative;"><nobr aria-hidd=
+en=3D"true"><span class=3D"math" id=3D"MathJax-Span-416" style=3D"width: 0.=
+995em; display: inline-block;"><span style=3D"display: inline-block; positi=
+on: relative; width: 0.796em; height: 0px; font-size: 126%;"><span style=3D=
+"position: absolute; clip: rect(1.044em, 1000.8em, 2.036em, -999.998em); to=
+p: -1.882em; left: 0em;"><span class=3D"mrow" id=3D"MathJax-Span-417"><span=
+ class=3D"mi" id=3D"MathJax-Span-418" style=3D"font-family: MathJax_Math-it=
+alic;">Y<span style=3D"display: inline-block; overflow: hidden; height: 1px=
+; width: 0.201em;"></span></span></span><span style=3D"display: inline-bloc=
+k; width: 0px; height: 1.887em;"></span></span></span><span style=3D"displa=
+y: inline-block; overflow: hidden; vertical-align: -0.059em; border-left: 0=
+px solid; width: 0px; height: 1.003em;"></span></span></nobr><span class=3D=
+"MJX_Assistive_MathML" role=3D"presentation"><math xmlns=3D"http://www.w3.o=
+rg/1998/Math/MathML"><mi>Y</mi></math></span></span></span>, while summing =
+the columns gives the PMF of <span class=3D"math inline"><span class=3D"Mat=
+hJax_Preview" style=3D"color: inherit; display: none;"></span><span class=
+=3D"MathJax" id=3D"MathJax-Element-56-Frame" tabindex=3D"0" data-mathml=3D"=
+&lt;math xmlns=3D&quot;http://www.w3.org/1998/Math/MathML&quot;&gt;&lt;mi&g=
+t;X&lt;/mi&gt;&lt;/math&gt;" role=3D"presentation" style=3D"position: relat=
+ive;"><nobr aria-hidden=3D"true"><span class=3D"math" id=3D"MathJax-Span-41=
+9" style=3D"width: 1.094em; display: inline-block;"><span style=3D"display:=
+ inline-block; position: relative; width: 0.846em; height: 0px; font-size: =
+126%;"><span style=3D"position: absolute; clip: rect(1.044em, 1000.85em, 2.=
+036em, -999.998em); top: -1.882em; left: 0em;"><span class=3D"mrow" id=3D"M=
+athJax-Span-420"><span class=3D"mi" id=3D"MathJax-Span-421" style=3D"font-f=
+amily: MathJax_Math-italic;">X<span style=3D"display: inline-block; overflo=
+w: hidden; height: 1px; width: 0.002em;"></span></span></span><span style=
+=3D"display: inline-block; width: 0px; height: 1.887em;"></span></span></sp=
+an><span style=3D"display: inline-block; overflow: hidden; vertical-align: =
+-0.059em; border-left: 0px solid; width: 0px; height: 1.003em;"></span></sp=
+an></nobr><span class=3D"MJX_Assistive_MathML" role=3D"presentation"><math =
+xmlns=3D"http://www.w3.org/1998/Math/MathML"><mi>X</mi></math></span></span=
+></span>.</p>
+<h2 id=3D"expectation">Expectation</h2>
+<p>The "expected value" is an estimate of the "likely outcome" of a random =
+variable. It is the weighted average of all of the possible values of the R=
+V, weighted by the probability of seeing those outcomes. Formally:</p>
+<p><strong>Definition:</strong> The <strong>expected value</strong> of <spa=
+n class=3D"math inline"><span class=3D"MathJax_Preview" style=3D"color: inh=
+erit; display: none;"></span><span class=3D"MathJax" id=3D"MathJax-Element-=
+57-Frame" tabindex=3D"0" data-mathml=3D"&lt;math xmlns=3D&quot;http://www.w=
+3.org/1998/Math/MathML&quot;&gt;&lt;mi&gt;X&lt;/mi&gt;&lt;/math&gt;" role=
+=3D"presentation" style=3D"position: relative;"><nobr aria-hidden=3D"true">=
+<span class=3D"math" id=3D"MathJax-Span-422" style=3D"width: 1.094em; displ=
+ay: inline-block;"><span style=3D"display: inline-block; position: relative=
+; width: 0.846em; height: 0px; font-size: 126%;"><span style=3D"position: a=
+bsolute; clip: rect(1.044em, 1000.85em, 2.036em, -999.998em); top: -1.882em=
+; left: 0em;"><span class=3D"mrow" id=3D"MathJax-Span-423"><span class=3D"m=
+i" id=3D"MathJax-Span-424" style=3D"font-family: MathJax_Math-italic;">X<sp=
+an style=3D"display: inline-block; overflow: hidden; height: 1px; width: 0.=
+002em;"></span></span></span><span style=3D"display: inline-block; width: 0=
+px; height: 1.887em;"></span></span></span><span style=3D"display: inline-b=
+lock; overflow: hidden; vertical-align: -0.059em; border-left: 0px solid; w=
+idth: 0px; height: 1.003em;"></span></span></nobr><span class=3D"MJX_Assist=
+ive_MathML" role=3D"presentation"><math xmlns=3D"http://www.w3.org/1998/Mat=
+h/MathML"><mi>X</mi></math></span></span></span>, written <span class=3D"ma=
+th inline"><span class=3D"MathJax_Preview" style=3D"color: inherit; display=
+: none;"></span><span class=3D"MathJax" id=3D"MathJax-Element-58-Frame" tab=
+index=3D"0" data-mathml=3D"&lt;math xmlns=3D&quot;http://www.w3.org/1998/Ma=
+th/MathML&quot;&gt;&lt;mi&gt;E&lt;/mi&gt;&lt;mo stretchy=3D&quot;false&quot=
+;&gt;(&lt;/mo&gt;&lt;mi&gt;X&lt;/mi&gt;&lt;mo stretchy=3D&quot;false&quot;&=
+gt;)&lt;/mo&gt;&lt;/math&gt;" role=3D"presentation" style=3D"position: rela=
+tive;"><nobr aria-hidden=3D"true"><span class=3D"math" id=3D"MathJax-Span-4=
+25" style=3D"width: 3.028em; display: inline-block;"><span style=3D"display=
+: inline-block; position: relative; width: 2.383em; height: 0px; font-size:=
+ 126%;"><span style=3D"position: absolute; clip: rect(1.243em, 1002.28em, 2=
+.532em, -999.998em); top: -2.13em; left: 0em;"><span class=3D"mrow" id=3D"M=
+athJax-Span-426"><span class=3D"mi" id=3D"MathJax-Span-427" style=3D"font-f=
+amily: MathJax_Math-italic;">E<span style=3D"display: inline-block; overflo=
+w: hidden; height: 1px; width: 0.052em;"></span></span><span class=3D"mo" i=
+d=3D"MathJax-Span-428" style=3D"font-family: MathJax_Main;">(</span><span c=
+lass=3D"mi" id=3D"MathJax-Span-429" style=3D"font-family: MathJax_Math-ital=
+ic;">X<span style=3D"display: inline-block; overflow: hidden; height: 1px; =
+width: 0.002em;"></span></span><span class=3D"mo" id=3D"MathJax-Span-430" s=
+tyle=3D"font-family: MathJax_Main;">)</span></span><span style=3D"display: =
+inline-block; width: 0px; height: 2.135em;"></span></span></span><span styl=
+e=3D"display: inline-block; overflow: hidden; vertical-align: -0.372em; bor=
+der-left: 0px solid; width: 0px; height: 1.378em;"></span></span></nobr><sp=
+an class=3D"MJX_Assistive_MathML" role=3D"presentation"><math xmlns=3D"http=
+://www.w3.org/1998/Math/MathML"><mi>E</mi><mo stretchy=3D"false">(</mo><mi>=
+X</mi><mo stretchy=3D"false">)</mo></math></span></span></span> is given by=
+ <span class=3D"math display"><span class=3D"MathJax_Preview" style=3D"colo=
+r: inherit; display: none;"></span><div class=3D"MathJax_Display" style=3D"=
+text-align: center;"><span class=3D"MathJax" id=3D"MathJax-Element-59-Frame=
+" tabindex=3D"0" data-mathml=3D"&lt;math xmlns=3D&quot;http://www.w3.org/19=
+98/Math/MathML&quot; display=3D&quot;block&quot;&gt;&lt;mi&gt;E&lt;/mi&gt;&=
+lt;mo stretchy=3D&quot;false&quot;&gt;(&lt;/mo&gt;&lt;mi&gt;X&lt;/mi&gt;&lt=
+;mo stretchy=3D&quot;false&quot;&gt;)&lt;/mo&gt;&lt;mo&gt;::=3D&lt;/mo&gt;&=
+lt;munder&gt;&lt;mo&gt;&amp;#x2211;&lt;/mo&gt;&lt;mrow class=3D&quot;MJX-Te=
+XAtom-ORD&quot;&gt;&lt;mi&gt;k&lt;/mi&gt;&lt;mo&gt;&amp;#x2208;&lt;/mo&gt;&=
+lt;mi&gt;S&lt;/mi&gt;&lt;/mrow&gt;&lt;/munder&gt;&lt;mi&gt;X&lt;/mi&gt;&lt;=
+mo stretchy=3D&quot;false&quot;&gt;(&lt;/mo&gt;&lt;mi&gt;k&lt;/mi&gt;&lt;mo=
+ stretchy=3D&quot;false&quot;&gt;)&lt;/mo&gt;&lt;mi&gt;P&lt;/mi&gt;&lt;mi&g=
+t;r&lt;/mi&gt;&lt;mo stretchy=3D&quot;false&quot;&gt;(&lt;/mo&gt;&lt;mo fen=
+ce=3D&quot;false&quot; stretchy=3D&quot;false&quot;&gt;{&lt;/mo&gt;&lt;mi&g=
+t;k&lt;/mi&gt;&lt;mo fence=3D&quot;false&quot; stretchy=3D&quot;false&quot;=
+&gt;}&lt;/mo&gt;&lt;mo stretchy=3D&quot;false&quot;&gt;)&lt;/mo&gt;&lt;/mat=
+h&gt;" role=3D"presentation" style=3D"text-align: center; position: relativ=
+e;"><nobr aria-hidden=3D"true"><span class=3D"math" id=3D"MathJax-Span-431"=
+ style=3D"width: 14.586em; display: inline-block;"><span style=3D"display: =
+inline-block; position: relative; width: 11.56em; height: 0px; font-size: 1=
+26%;"><span style=3D"position: absolute; clip: rect(1.342em, 1011.46em, 3.8=
+22em, -999.998em); top: -2.428em; left: 0em;"><span class=3D"mrow" id=3D"Ma=
+thJax-Span-432"><span class=3D"mi" id=3D"MathJax-Span-433" style=3D"font-fa=
+mily: MathJax_Math-italic;">E<span style=3D"display: inline-block; overflow=
+: hidden; height: 1px; width: 0.052em;"></span></span><span class=3D"mo" id=
+=3D"MathJax-Span-434" style=3D"font-family: MathJax_Main;">(</span><span cl=
+ass=3D"mi" id=3D"MathJax-Span-435" style=3D"font-family: MathJax_Math-itali=
+c;">X<span style=3D"display: inline-block; overflow: hidden; height: 1px; w=
+idth: 0.002em;"></span></span><span class=3D"mo" id=3D"MathJax-Span-436" st=
+yle=3D"font-family: MathJax_Main;">)</span><span class=3D"mo" id=3D"MathJax=
+-Span-437" style=3D"font-family: MathJax_Main; padding-left: 0.3em;">:<span=
+ style=3D"font-family: MathJax_Main;">:</span><span style=3D"font-family: M=
+athJax_Main;">=3D</span></span><span class=3D"munderover" id=3D"MathJax-Spa=
+n-438" style=3D"padding-left: 0.3em;"><span style=3D"display: inline-block;=
+ position: relative; width: 1.441em; height: 0px;"><span style=3D"position:=
+ absolute; clip: rect(2.929em, 1001.39em, 4.616em, -999.998em); top: -4.015=
+em; left: 0em;"><span class=3D"mo" id=3D"MathJax-Span-439" style=3D"font-fa=
+mily: MathJax_Size2; vertical-align: 0em;">=E2=88=91</span><span style=3D"d=
+isplay: inline-block; width: 0px; height: 4.02em;"></span></span><span styl=
+e=3D"position: absolute; clip: rect(3.375em, 1001.29em, 4.318em, -999.998em=
+); top: -2.924em; left: 0.052em;"><span class=3D"texatom" id=3D"MathJax-Spa=
+n-440"><span class=3D"mrow" id=3D"MathJax-Span-441"><span class=3D"mi" id=
+=3D"MathJax-Span-442" style=3D"font-size: 70.7%; font-family: MathJax_Math-=
+italic;">k</span><span class=3D"mo" id=3D"MathJax-Span-443" style=3D"font-s=
+ize: 70.7%; font-family: MathJax_Main;">=E2=88=88</span><span class=3D"mi" =
+id=3D"MathJax-Span-444" style=3D"font-size: 70.7%; font-family: MathJax_Mat=
+h-italic;">S<span style=3D"display: inline-block; overflow: hidden; height:=
+ 1px; width: 0.002em;"></span></span></span></span><span style=3D"display: =
+inline-block; width: 0px; height: 4.02em;"></span></span></span></span><spa=
+n class=3D"mi" id=3D"MathJax-Span-445" style=3D"font-family: MathJax_Math-i=
+talic; padding-left: 0.151em;">X<span style=3D"display: inline-block; overf=
+low: hidden; height: 1px; width: 0.002em;"></span></span><span class=3D"mo"=
+ id=3D"MathJax-Span-446" style=3D"font-family: MathJax_Main;">(</span><span=
+ class=3D"mi" id=3D"MathJax-Span-447" style=3D"font-family: MathJax_Math-it=
+alic;">k</span><span class=3D"mo" id=3D"MathJax-Span-448" style=3D"font-fam=
+ily: MathJax_Main;">)</span><span class=3D"mi" id=3D"MathJax-Span-449" styl=
+e=3D"font-family: MathJax_Math-italic;">P<span style=3D"display: inline-blo=
+ck; overflow: hidden; height: 1px; width: 0.102em;"></span></span><span cla=
+ss=3D"mi" id=3D"MathJax-Span-450" style=3D"font-family: MathJax_Math-italic=
+;">r</span><span class=3D"mo" id=3D"MathJax-Span-451" style=3D"font-family:=
+ MathJax_Main;">(</span><span class=3D"mo" id=3D"MathJax-Span-452" style=3D=
+"font-family: MathJax_Main;">{</span><span class=3D"mi" id=3D"MathJax-Span-=
+453" style=3D"font-family: MathJax_Math-italic;">k</span><span class=3D"mo"=
+ id=3D"MathJax-Span-454" style=3D"font-family: MathJax_Main;">}</span><span=
+ class=3D"mo" id=3D"MathJax-Span-455" style=3D"font-family: MathJax_Main;">=
+)</span></span><span style=3D"display: inline-block; width: 0px; height: 2.=
+433em;"></span></span></span><span style=3D"display: inline-block; overflow=
+: hidden; vertical-align: -1.622em; border-left: 0px solid; width: 0px; hei=
+ght: 2.878em;"></span></span></nobr><span class=3D"MJX_Assistive_MathML MJX=
+_Assistive_MathML_Block" role=3D"presentation"><math xmlns=3D"http://www.w3=
+.org/1998/Math/MathML" display=3D"block"><mi>E</mi><mo stretchy=3D"false">(=
+</mo><mi>X</mi><mo stretchy=3D"false">)</mo><mo>::=3D</mo><munder><mo>=E2=
+=88=91</mo><mrow class=3D"MJX-TeXAtom-ORD"><mi>k</mi><mo>=E2=88=88</mo><mi>=
+S</mi></mrow></munder><mi>X</mi><mo stretchy=3D"false">(</mo><mi>k</mi><mo =
+stretchy=3D"false">)</mo><mi>P</mi><mi>r</mi><mo stretchy=3D"false">(</mo><=
+mo fence=3D"false" stretchy=3D"false">{</mo><mi>k</mi><mo fence=3D"false" s=
+tretchy=3D"false">}</mo><mo stretchy=3D"false">)</mo></math></span></span><=
+/div></span></p>
+<p><strong>Claim:</strong> (alternate definition of <span class=3D"math inl=
+ine"><span class=3D"MathJax_Preview" style=3D"color: inherit; display: none=
+;"></span><span class=3D"MathJax" id=3D"MathJax-Element-60-Frame" tabindex=
+=3D"0" data-mathml=3D"&lt;math xmlns=3D&quot;http://www.w3.org/1998/Math/Ma=
+thML&quot;&gt;&lt;mi&gt;E&lt;/mi&gt;&lt;mo stretchy=3D&quot;false&quot;&gt;=
+(&lt;/mo&gt;&lt;mi&gt;X&lt;/mi&gt;&lt;mo stretchy=3D&quot;false&quot;&gt;)&=
+lt;/mo&gt;&lt;/math&gt;" role=3D"presentation" style=3D"position: relative;=
+"><nobr aria-hidden=3D"true"><span class=3D"math" id=3D"MathJax-Span-456" s=
+tyle=3D"width: 3.028em; display: inline-block;"><span style=3D"display: inl=
+ine-block; position: relative; width: 2.383em; height: 0px; font-size: 126%=
+;"><span style=3D"position: absolute; clip: rect(1.243em, 1002.28em, 2.532e=
+m, -999.998em); top: -2.13em; left: 0em;"><span class=3D"mrow" id=3D"MathJa=
+x-Span-457"><span class=3D"mi" id=3D"MathJax-Span-458" style=3D"font-family=
+: MathJax_Math-italic;">E<span style=3D"display: inline-block; overflow: hi=
+dden; height: 1px; width: 0.052em;"></span></span><span class=3D"mo" id=3D"=
+MathJax-Span-459" style=3D"font-family: MathJax_Main;">(</span><span class=
+=3D"mi" id=3D"MathJax-Span-460" style=3D"font-family: MathJax_Math-italic;"=
+>X<span style=3D"display: inline-block; overflow: hidden; height: 1px; widt=
+h: 0.002em;"></span></span><span class=3D"mo" id=3D"MathJax-Span-461" style=
+=3D"font-family: MathJax_Main;">)</span></span><span style=3D"display: inli=
+ne-block; width: 0px; height: 2.135em;"></span></span></span><span style=3D=
+"display: inline-block; overflow: hidden; vertical-align: -0.372em; border-=
+left: 0px solid; width: 0px; height: 1.378em;"></span></span></nobr><span c=
+lass=3D"MJX_Assistive_MathML" role=3D"presentation"><math xmlns=3D"http://w=
+ww.w3.org/1998/Math/MathML"><mi>E</mi><mo stretchy=3D"false">(</mo><mi>X</m=
+i><mo stretchy=3D"false">)</mo></math></span></span></span>) <span class=3D=
+"math display"><span class=3D"MathJax_Preview" style=3D"color: inherit; dis=
+play: none;"></span><div class=3D"MathJax_Display" style=3D"text-align: cen=
+ter;"><span class=3D"MathJax" id=3D"MathJax-Element-61-Frame" tabindex=3D"0=
+" data-mathml=3D"&lt;math xmlns=3D&quot;http://www.w3.org/1998/Math/MathML&=
+quot; display=3D&quot;block&quot;&gt;&lt;mi&gt;E&lt;/mi&gt;&lt;mo stretchy=
+=3D&quot;false&quot;&gt;(&lt;/mo&gt;&lt;mi&gt;X&lt;/mi&gt;&lt;mo stretchy=
+=3D&quot;false&quot;&gt;)&lt;/mo&gt;&lt;mo&gt;=3D&lt;/mo&gt;&lt;munder&gt;&=
+lt;mo&gt;&amp;#x2211;&lt;/mo&gt;&lt;mrow class=3D&quot;MJX-TeXAtom-ORD&quot=
+;&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mo&gt;&amp;#x2208;&lt;/mo&gt;&lt;mrow class=
+=3D&quot;MJX-TeXAtom-ORD&quot;&gt;&lt;mi mathvariant=3D&quot;double-struck&=
+quot;&gt;R&lt;/mi&gt;&lt;/mrow&gt;&lt;/mrow&gt;&lt;/munder&gt;&lt;mi&gt;x&l=
+t;/mi&gt;&lt;mo&gt;&amp;#x22C5;&lt;/mo&gt;&lt;mi&gt;P&lt;/mi&gt;&lt;mi&gt;r=
+&lt;/mi&gt;&lt;mo stretchy=3D&quot;false&quot;&gt;(&lt;/mo&gt;&lt;mi&gt;X&l=
+t;/mi&gt;&lt;mo&gt;=3D&lt;/mo&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mo stretchy=3D&q=
+uot;false&quot;&gt;)&lt;/mo&gt;&lt;/math&gt;" role=3D"presentation" style=
+=3D"text-align: center; position: relative;"><nobr aria-hidden=3D"true"><sp=
+an class=3D"math" id=3D"MathJax-Span-462" style=3D"width: 14.338em; display=
+: inline-block;"><span style=3D"display: inline-block; position: relative; =
+width: 11.362em; height: 0px; font-size: 126%;"><span style=3D"position: ab=
+solute; clip: rect(1.342em, 1011.26em, 3.822em, -999.998em); top: -2.428em;=
+ left: 0em;"><span class=3D"mrow" id=3D"MathJax-Span-463"><span class=3D"mi=
+" id=3D"MathJax-Span-464" style=3D"font-family: MathJax_Math-italic;">E<spa=
+n style=3D"display: inline-block; overflow: hidden; height: 1px; width: 0.0=
+52em;"></span></span><span class=3D"mo" id=3D"MathJax-Span-465" style=3D"fo=
+nt-family: MathJax_Main;">(</span><span class=3D"mi" id=3D"MathJax-Span-466=
+" style=3D"font-family: MathJax_Math-italic;">X<span style=3D"display: inli=
+ne-block; overflow: hidden; height: 1px; width: 0.002em;"></span></span><sp=
+an class=3D"mo" id=3D"MathJax-Span-467" style=3D"font-family: MathJax_Main;=
+">)</span><span class=3D"mo" id=3D"MathJax-Span-468" style=3D"font-family: =
+MathJax_Main; padding-left: 0.3em;">=3D</span><span class=3D"munderover" id=
+=3D"MathJax-Span-469" style=3D"padding-left: 0.3em;"><span style=3D"display=
+: inline-block; position: relative; width: 1.441em; height: 0px;"><span sty=
+le=3D"position: absolute; clip: rect(2.929em, 1001.39em, 4.616em, -999.998e=
+m); top: -4.015em; left: 0em;"><span class=3D"mo" id=3D"MathJax-Span-470" s=
+tyle=3D"font-family: MathJax_Size2; vertical-align: 0em;">=E2=88=91</span><=
+span style=3D"display: inline-block; width: 0px; height: 4.02em;"></span></=
+span><span style=3D"position: absolute; clip: rect(3.375em, 1001.39em, 4.31=
+8em, -999.998em); top: -2.924em; left: 0.052em;"><span class=3D"texatom" id=
+=3D"MathJax-Span-471"><span class=3D"mrow" id=3D"MathJax-Span-472"><span cl=
+ass=3D"mi" id=3D"MathJax-Span-473" style=3D"font-size: 70.7%; font-family: =
+MathJax_Math-italic;">x</span><span class=3D"mo" id=3D"MathJax-Span-474" st=
+yle=3D"font-size: 70.7%; font-family: MathJax_Main;">=E2=88=88</span><span =
+class=3D"texatom" id=3D"MathJax-Span-475"><span class=3D"mrow" id=3D"MathJa=
+x-Span-476"><span class=3D"mi" id=3D"MathJax-Span-477" style=3D"font-size: =
+70.7%; font-family: MathJax_AMS;">R</span></span></span></span></span><span=
+ style=3D"display: inline-block; width: 0px; height: 4.02em;"></span></span=
+></span></span><span class=3D"mi" id=3D"MathJax-Span-478" style=3D"font-fam=
+ily: MathJax_Math-italic; padding-left: 0.151em;">x</span><span class=3D"mo=
+" id=3D"MathJax-Span-479" style=3D"font-family: MathJax_Main; padding-left:=
+ 0.201em;">=E2=8B=85</span><span class=3D"mi" id=3D"MathJax-Span-480" style=
+=3D"font-family: MathJax_Math-italic; padding-left: 0.201em;">P<span style=
+=3D"display: inline-block; overflow: hidden; height: 1px; width: 0.102em;">=
+</span></span><span class=3D"mi" id=3D"MathJax-Span-481" style=3D"font-fami=
+ly: MathJax_Math-italic;">r</span><span class=3D"mo" id=3D"MathJax-Span-482=
+" style=3D"font-family: MathJax_Main;">(</span><span class=3D"mi" id=3D"Mat=
+hJax-Span-483" style=3D"font-family: MathJax_Math-italic;">X<span style=3D"=
+display: inline-block; overflow: hidden; height: 1px; width: 0.002em;"></sp=
+an></span><span class=3D"mo" id=3D"MathJax-Span-484" style=3D"font-family: =
+MathJax_Main; padding-left: 0.3em;">=3D</span><span class=3D"mi" id=3D"Math=
+Jax-Span-485" style=3D"font-family: MathJax_Math-italic; padding-left: 0.3e=
+m;">x</span><span class=3D"mo" id=3D"MathJax-Span-486" style=3D"font-family=
+: MathJax_Main;">)</span></span><span style=3D"display: inline-block; width=
+: 0px; height: 2.433em;"></span></span></span><span style=3D"display: inlin=
+e-block; overflow: hidden; vertical-align: -1.622em; border-left: 0px solid=
+; width: 0px; height: 2.878em;"></span></span></nobr><span class=3D"MJX_Ass=
+istive_MathML MJX_Assistive_MathML_Block" role=3D"presentation"><math xmlns=
+=3D"http://www.w3.org/1998/Math/MathML" display=3D"block"><mi>E</mi><mo str=
+etchy=3D"false">(</mo><mi>X</mi><mo stretchy=3D"false">)</mo><mo>=3D</mo><m=
+under><mo>=E2=88=91</mo><mrow class=3D"MJX-TeXAtom-ORD"><mi>x</mi><mo>=E2=
+=88=88</mo><mrow class=3D"MJX-TeXAtom-ORD"><mi mathvariant=3D"double-struck=
+">R</mi></mrow></mrow></munder><mi>x</mi><mo>=E2=8B=85</mo><mi>P</mi><mi>r<=
+/mi><mo stretchy=3D"false">(</mo><mi>X</mi><mo>=3D</mo><mi>x</mi><mo stretc=
+hy=3D"false">)</mo></math></span></span></div></span></p>
+<p><strong>Proof sketch:</strong> this is just grouping together the terms =
+in the original definition for the outcomes with the same <span class=3D"ma=
+th inline"><span class=3D"MathJax_Preview" style=3D"color: inherit; display=
+: none;"></span><span class=3D"MathJax" id=3D"MathJax-Element-62-Frame" tab=
+index=3D"0" data-mathml=3D"&lt;math xmlns=3D&quot;http://www.w3.org/1998/Ma=
+th/MathML&quot;&gt;&lt;mi&gt;X&lt;/mi&gt;&lt;/math&gt;" role=3D"presentatio=
+n" style=3D"position: relative;"><nobr aria-hidden=3D"true"><span class=3D"=
+math" id=3D"MathJax-Span-487" style=3D"width: 1.094em; display: inline-bloc=
+k;"><span style=3D"display: inline-block; position: relative; width: 0.846e=
+m; height: 0px; font-size: 126%;"><span style=3D"position: absolute; clip: =
+rect(1.044em, 1000.85em, 2.036em, -999.998em); top: -1.882em; left: 0em;"><=
+span class=3D"mrow" id=3D"MathJax-Span-488"><span class=3D"mi" id=3D"MathJa=
+x-Span-489" style=3D"font-family: MathJax_Math-italic;">X<span style=3D"dis=
+play: inline-block; overflow: hidden; height: 1px; width: 0.002em;"></span>=
+</span></span><span style=3D"display: inline-block; width: 0px; height: 1.8=
+87em;"></span></span></span><span style=3D"display: inline-block; overflow:=
+ hidden; vertical-align: -0.059em; border-left: 0px solid; width: 0px; heig=
+ht: 1.003em;"></span></span></nobr><span class=3D"MJX_Assistive_MathML" rol=
+e=3D"presentation"><math xmlns=3D"http://www.w3.org/1998/Math/MathML"><mi>X=
+</mi></math></span></span></span> value.</p>
+<p><strong>Note:</strong> You may be concerned about "<span class=3D"math i=
+nline"><span class=3D"MathJax_Preview" style=3D"color: inherit; display: no=
+ne;"></span><span class=3D"MathJax" id=3D"MathJax-Element-63-Frame" tabinde=
+x=3D"0" data-mathml=3D"&lt;math xmlns=3D&quot;http://www.w3.org/1998/Math/M=
+athML&quot;&gt;&lt;munder&gt;&lt;mo&gt;&amp;#x2211;&lt;/mo&gt;&lt;mrow clas=
+s=3D&quot;MJX-TeXAtom-ORD&quot;&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mo&gt;&amp;#x2=
+208;&lt;/mo&gt;&lt;mrow class=3D&quot;MJX-TeXAtom-ORD&quot;&gt;&lt;mi mathv=
+ariant=3D&quot;double-struck&quot;&gt;R&lt;/mi&gt;&lt;/mrow&gt;&lt;/mrow&gt=
+;&lt;/munder&gt;&lt;/math&gt;" role=3D"presentation" style=3D"position: rel=
+ative;"><nobr aria-hidden=3D"true"><span class=3D"math" id=3D"MathJax-Span-=
+490" style=3D"width: 3.227em; display: inline-block;"><span style=3D"displa=
+y: inline-block; position: relative; width: 2.532em; height: 0px; font-size=
+: 126%;"><span style=3D"position: absolute; clip: rect(0.102em, 1002.53em, =
+1.441em, -999.998em); top: -0.99em; left: 0em;"><span class=3D"mrow" id=3D"=
+MathJax-Span-491"><span class=3D"munderover" id=3D"MathJax-Span-492"><span =
+style=3D"display: inline-block; position: relative; width: 2.532em; height:=
+ 0px;"><span style=3D"position: absolute; clip: rect(3.127em, 1001em, 4.417=
+em, -999.998em); top: -4.015em; left: 0em;"><span class=3D"mo" id=3D"MathJa=
+x-Span-493" style=3D"font-family: MathJax_Size1; vertical-align: 0em;">=E2=
+=88=91</span><span style=3D"display: inline-block; width: 0px; height: 4.02=
+em;"></span></span><span style=3D"position: absolute; top: -3.718em; left: =
+1.044em;"><span class=3D"texatom" id=3D"MathJax-Span-494"><span class=3D"mr=
+ow" id=3D"MathJax-Span-495"><span class=3D"mi" id=3D"MathJax-Span-496" styl=
+e=3D"font-size: 70.7%; font-family: MathJax_Math-italic;">x</span><span cla=
+ss=3D"mo" id=3D"MathJax-Span-497" style=3D"font-size: 70.7%; font-family: M=
+athJax_Main;">=E2=88=88</span><span class=3D"texatom" id=3D"MathJax-Span-49=
+8"><span class=3D"mrow" id=3D"MathJax-Span-499"><span class=3D"mi" id=3D"Ma=
+thJax-Span-500" style=3D"font-size: 70.7%; font-family: MathJax_AMS;">R</sp=
+an></span></span></span></span><span style=3D"display: inline-block; width:=
+ 0px; height: 4.02em;"></span></span></span></span></span><span style=3D"di=
+splay: inline-block; width: 0px; height: 0.995em;"></span></span></span><sp=
+an style=3D"display: inline-block; overflow: hidden; vertical-align: -0.434=
+em; border-left: 0px solid; width: 0px; height: 1.441em;"></span></span></n=
+obr><span class=3D"MJX_Assistive_MathML" role=3D"presentation"><math xmlns=
+=3D"http://www.w3.org/1998/Math/MathML"><munder><mo>=E2=88=91</mo><mrow cla=
+ss=3D"MJX-TeXAtom-ORD"><mi>x</mi><mo>=E2=88=88</mo><mrow class=3D"MJX-TeXAt=
+om-ORD"><mi mathvariant=3D"double-struck">R</mi></mrow></mrow></munder></ma=
+th></span></span></span>. In discrete examples, <span class=3D"math inline"=
+><span class=3D"MathJax_Preview" style=3D"color: inherit; display: none;"><=
+/span><span class=3D"MathJax" id=3D"MathJax-Element-64-Frame" tabindex=3D"0=
+" data-mathml=3D"&lt;math xmlns=3D&quot;http://www.w3.org/1998/Math/MathML&=
+quot;&gt;&lt;mi&gt;P&lt;/mi&gt;&lt;mi&gt;r&lt;/mi&gt;&lt;mo stretchy=3D&quo=
+t;false&quot;&gt;(&lt;/mo&gt;&lt;mi&gt;X&lt;/mi&gt;&lt;mo&gt;=3D&lt;/mo&gt;=
+&lt;mi&gt;x&lt;/mi&gt;&lt;mo stretchy=3D&quot;false&quot;&gt;)&lt;/mo&gt;&l=
+t;mo&gt;=3D&lt;/mo&gt;&lt;mn&gt;0&lt;/mn&gt;&lt;/math&gt;" role=3D"presenta=
+tion" style=3D"position: relative;"><nobr aria-hidden=3D"true"><span class=
+=3D"math" id=3D"MathJax-Span-501" style=3D"width: 8.385em; display: inline-=
+block;"><span style=3D"display: inline-block; position: relative; width: 6.=
+649em; height: 0px; font-size: 126%;"><span style=3D"position: absolute; cl=
+ip: rect(1.243em, 1006.6em, 2.532em, -999.998em); top: -2.13em; left: 0em;"=
+><span class=3D"mrow" id=3D"MathJax-Span-502"><span class=3D"mi" id=3D"Math=
+Jax-Span-503" style=3D"font-family: MathJax_Math-italic;">P<span style=3D"d=
+isplay: inline-block; overflow: hidden; height: 1px; width: 0.102em;"></spa=
+n></span><span class=3D"mi" id=3D"MathJax-Span-504" style=3D"font-family: M=
+athJax_Math-italic;">r</span><span class=3D"mo" id=3D"MathJax-Span-505" sty=
+le=3D"font-family: MathJax_Main;">(</span><span class=3D"mi" id=3D"MathJax-=
+Span-506" style=3D"font-family: MathJax_Math-italic;">X<span style=3D"displ=
+ay: inline-block; overflow: hidden; height: 1px; width: 0.002em;"></span></=
+span><span class=3D"mo" id=3D"MathJax-Span-507" style=3D"font-family: MathJ=
+ax_Main; padding-left: 0.3em;">=3D</span><span class=3D"mi" id=3D"MathJax-S=
+pan-508" style=3D"font-family: MathJax_Math-italic; padding-left: 0.3em;">x=
+</span><span class=3D"mo" id=3D"MathJax-Span-509" style=3D"font-family: Mat=
+hJax_Main;">)</span><span class=3D"mo" id=3D"MathJax-Span-510" style=3D"fon=
+t-family: MathJax_Main; padding-left: 0.3em;">=3D</span><span class=3D"mn" =
+id=3D"MathJax-Span-511" style=3D"font-family: MathJax_Main; padding-left: 0=
+.3em;">0</span></span><span style=3D"display: inline-block; width: 0px; hei=
+ght: 2.135em;"></span></span></span><span style=3D"display: inline-block; o=
+verflow: hidden; vertical-align: -0.372em; border-left: 0px solid; width: 0=
+px; height: 1.378em;"></span></span></nobr><span class=3D"MJX_Assistive_Mat=
+hML" role=3D"presentation"><math xmlns=3D"http://www.w3.org/1998/Math/MathM=
+L"><mi>P</mi><mi>r</mi><mo stretchy=3D"false">(</mo><mi>X</mi><mo>=3D</mo><=
+mi>x</mi><mo stretchy=3D"false">)</mo><mo>=3D</mo><mn>0</mn></math></span><=
+/span></span> almost everywhere, so this sum reduces to a finite or at leas=
+t countable sum. In non-discrete example, this summation can be replaced by=
+ an integral. Measure theory is a branch of mathematics that puts this dist=
+inction on firmer theoretical footing by replacing both the summation and t=
+he integral with the so-called "Lebesgue integral". In this course, we will=
+ simply use "<span class=3D"math inline"><span class=3D"MathJax_Preview" st=
+yle=3D"color: inherit; display: none;"></span><span class=3D"MathJax" id=3D=
+"MathJax-Element-65-Frame" tabindex=3D"0" data-mathml=3D"&lt;math xmlns=3D&=
+quot;http://www.w3.org/1998/Math/MathML&quot;&gt;&lt;mo&gt;&amp;#x2211;&lt;=
+/mo&gt;&lt;/math&gt;" role=3D"presentation" style=3D"position: relative;"><=
+nobr aria-hidden=3D"true"><span class=3D"math" id=3D"MathJax-Span-512" styl=
+e=3D"width: 1.342em; display: inline-block;"><span style=3D"display: inline=
+-block; position: relative; width: 1.044em; height: 0px; font-size: 126%;">=
+<span style=3D"position: absolute; clip: rect(1.292em, 1001em, 2.582em, -99=
+9.998em); top: -2.18em; left: 0em;"><span class=3D"mrow" id=3D"MathJax-Span=
+-513"><span class=3D"mo" id=3D"MathJax-Span-514" style=3D"font-family: Math=
+Jax_Size1; vertical-align: 0em;">=E2=88=91</span></span><span style=3D"disp=
+lay: inline-block; width: 0px; height: 2.185em;"></span></span></span><span=
+ style=3D"display: inline-block; overflow: hidden; vertical-align: -0.372em=
+; border-left: 0px solid; width: 0px; height: 1.378em;"></span></span></nob=
+r><span class=3D"MJX_Assistive_MathML" role=3D"presentation"><math xmlns=3D=
+"http://www.w3.org/1998/Math/MathML"><mo>=E2=88=91</mo></math></span></span=
+></span>" with the understanding that it becomes an integral when the rando=
+m variable is continuous.</p>
+</div>
+
+
+
+<div style=3D"position: absolute; width: 0px; height: 0px; overflow: hidden=
+; padding: 0px; border: 0px; margin: 0px;"><div id=3D"MathJax_Font_Test" st=
+yle=3D"position: absolute; visibility: hidden; top: 0px; left: 0px; width: =
+auto; padding: 0px; border: 0px; margin: 0px; white-space: nowrap; text-ali=
+gn: left; text-indent: 0px; text-transform: none; line-height: normal; lett=
+er-spacing: normal; word-spacing: normal; font-size: 40px; font-weight: nor=
+mal; font-style: normal; font-size-adjust: none; font-family: MathJax_Size2=
+, sans-serif;"></div></div></body></html><!--
+---- vim: ai et syntax=3Dmarkdown
+ -->
+------MultipartBoundary--Cqg4BVMXU4wIeazB2Pw9XODetxKXzwNnV9AWiHDR5i----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://www.cs.cornell.edu/courses/cs2800/2017fa/style.css
+
+@charset "utf-8";
+
+#schedule { width: 100%; color: rgb(31, 38, 26); padding: 0px; border-spaci=
+ng: 5px; }
+
+table { margin: auto; border-spacing: 1ex; }
+
+td.topic { border-right: 3px solid rgb(94, 115, 78); width: 1in; }
+
+#sched-tbl th { border-bottom-width: medium; border-bottom-style: none; bor=
+der-bottom-color: currentcolor; }
+
+th { text-align: left; margin: 1em; border-bottom: 1px solid rgb(94, 115, 7=
+8); }
+
+td { margin-left: 1em; vertical-align: top; }
+
+h1 { color: rgb(125, 154, 104); margin-left: -30px; margin-bottom: 0px; dis=
+play: inline-block; }
+
+h2 { margin-left: -30px; color: rgb(125, 154, 104); }
+
+a { color: rgb(31, 38, 26); }
+
+a:hover { color: rgb(94, 115, 78); }
+
+#body { width: 50em; margin: 0px auto; padding: 2em 4em 5em 5em; background=
+: white; border-left: 3px solid rgb(94, 115, 78); color: rgb(31, 38, 26); }
+
+body { margin-top: 0px; padding-top: 0px; background: rgb(125, 154, 104); }
+
+#nav { margin-top: -1em; font-size: small; margin-left: auto; text-align: r=
+ight; }
+
+#nav ul li { display: inline-block; border-left: 3px solid rgb(94, 115, 78)=
+; padding: 0px 1em; }
+
+#nav ul li:first-child { border-left-width: medium; border-left-style: none=
+; border-left-color: currentcolor; }
+
+#nav ul li:last-child { padding-right: 0px; }
+
+ul { padding-left: 1.5em; }
+
+ul li { list-style-type: square; }
+
+.figure { margin: auto; text-align: center; }
+------MultipartBoundary--Cqg4BVMXU4wIeazB2Pw9XODetxKXzwNnV9AWiHDR5i----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-90a0a0b4-196c-4ea7-9199-edec95a3515c@mhtml.blink
+
+@charset "utf-8";
+
+@font-face { font-family: MathJax_AMS; src: url("https://cdnjs.cloudflare.c=
+om/ajax/libs/mathjax/2.7.1/fonts/HTML-CSS/TeX/woff/MathJax_AMS-Regular.woff=
+?V=3D2.7.1") format("woff"), url("https://cdnjs.cloudflare.com/ajax/libs/ma=
+thjax/2.7.1/fonts/HTML-CSS/TeX/otf/MathJax_AMS-Regular.otf?V=3D2.7.1") form=
+at("opentype"); }
+------MultipartBoundary--Cqg4BVMXU4wIeazB2Pw9XODetxKXzwNnV9AWiHDR5i----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-eb001ac4-aa87-4bf0-95f8-2e0d9ad44e5b@mhtml.blink
+
+@charset "utf-8";
+
+.MathJax_Display { text-align: center; margin: 1em 0em; position: relative;=
+ text-indent: 0px; max-width: none; max-height: none; min-width: 0px; min-h=
+eight: 0px; width: 100%; display: block !important; }
+
+.MathJax .merror { background-color: rgb(255, 255, 136); color: rgb(204, 0,=
+ 0); border: 1px solid rgb(204, 0, 0); padding: 1px 3px; font-style: normal=
+; font-size: 90%; }
+
+.MathJax .MJX-monospace { font-family: monospace; }
+
+.MathJax .MJX-sans-serif { font-family: sans-serif; }
+
+#MathJax_Tooltip { background-color: infobackground; color: infotext; borde=
+r: 1px solid black; box-shadow: rgb(170, 170, 170) 2px 2px 5px; padding: 3p=
+x 4px; z-index: 401; position: absolute; left: 0px; top: 0px; width: auto; =
+height: auto; display: none; }
+
+.MathJax { display: inline; font-style: normal; font-weight: normal; line-h=
+eight: normal; font-size: 100%; font-size-adjust: none; text-indent: 0px; t=
+ext-align: left; text-transform: none; letter-spacing: normal; word-spacing=
+: normal; overflow-wrap: normal; white-space: nowrap; float: none; directio=
+n: ltr; max-width: none; max-height: none; min-width: 0px; min-height: 0px;=
+ border: 0px; padding: 0px; margin: 0px; }
+
+.MathJax:focus, body :focus .MathJax { display: inline-table; }
+
+.MathJax.MathJax_FullWidth { text-align: center; display: table-cell !impor=
+tant; width: 10000em !important; }
+
+.MathJax img, .MathJax nobr, .MathJax a { border: 0px; padding: 0px; margin=
+: 0px; max-width: none; max-height: none; min-width: 0px; min-height: 0px; =
+vertical-align: 0px; line-height: normal; text-decoration: none; }
+
+img.MathJax_strut { border: 0px !important; padding: 0px !important; margin=
+: 0px !important; vertical-align: 0px !important; }
+
+.MathJax span { display: inline; position: static; border: 0px; padding: 0p=
+x; margin: 0px; vertical-align: 0px; line-height: normal; text-decoration: =
+none; }
+
+.MathJax nobr { white-space: nowrap !important; }
+
+.MathJax img { display: inline !important; float: none !important; }
+
+.MathJax * { transition: none; }
+
+.MathJax_Processing { visibility: hidden; position: fixed; width: 0px; heig=
+ht: 0px; overflow: hidden; }
+
+.MathJax_Processed { display: none !important; }
+
+.MathJax_ExBox { overflow: hidden; width: 1px; height: 60ex; min-height: 0p=
+x; max-height: none; display: block !important; }
+
+.MathJax .MathJax_EmBox { overflow: hidden; width: 1px; height: 60em; min-h=
+eight: 0px; max-height: none; display: block !important; }
+
+.MathJax_LineBox { display: table !important; }
+
+.MathJax_LineBox span { min-width: 0px; max-width: none; padding: 0px; bord=
+er: 0px; margin: 0px; display: table-cell !important; width: 10000em !impor=
+tant; }
+
+.MathJax .MathJax_HitBox { cursor: text; background: white; opacity: 0; }
+
+.MathJax .MathJax_HitBox * { filter: none; opacity: 1; background: transpar=
+ent; }
+
+#MathJax_Tooltip * { filter: none; opacity: 1; background: transparent; }
+
+@font-face { font-family: MathJax_Main; src: url("https://cdnjs.cloudflare.=
+com/ajax/libs/mathjax/2.7.1/fonts/HTML-CSS/TeX/woff/MathJax_Main-Regular.wo=
+ff?V=3D2.7.1") format("woff"), url("https://cdnjs.cloudflare.com/ajax/libs/=
+mathjax/2.7.1/fonts/HTML-CSS/TeX/otf/MathJax_Main-Regular.otf?V=3D2.7.1") f=
+ormat("opentype"); }
+
+@font-face { font-family: MathJax_Main-bold; src: url("https://cdnjs.cloudf=
+lare.com/ajax/libs/mathjax/2.7.1/fonts/HTML-CSS/TeX/woff/MathJax_Main-Bold.=
+woff?V=3D2.7.1") format("woff"), url("https://cdnjs.cloudflare.com/ajax/lib=
+s/mathjax/2.7.1/fonts/HTML-CSS/TeX/otf/MathJax_Main-Bold.otf?V=3D2.7.1") fo=
+rmat("opentype"); }
+
+@font-face { font-family: MathJax_Main-italic; src: url("https://cdnjs.clou=
+dflare.com/ajax/libs/mathjax/2.7.1/fonts/HTML-CSS/TeX/woff/MathJax_Main-Ita=
+lic.woff?V=3D2.7.1") format("woff"), url("https://cdnjs.cloudflare.com/ajax=
+/libs/mathjax/2.7.1/fonts/HTML-CSS/TeX/otf/MathJax_Main-Italic.otf?V=3D2.7.=
+1") format("opentype"); }
+
+@font-face { font-family: MathJax_Math-italic; src: url("https://cdnjs.clou=
+dflare.com/ajax/libs/mathjax/2.7.1/fonts/HTML-CSS/TeX/woff/MathJax_Math-Ita=
+lic.woff?V=3D2.7.1") format("woff"), url("https://cdnjs.cloudflare.com/ajax=
+/libs/mathjax/2.7.1/fonts/HTML-CSS/TeX/otf/MathJax_Math-Italic.otf?V=3D2.7.=
+1") format("opentype"); }
+
+@font-face { font-family: MathJax_Caligraphic; src: url("https://cdnjs.clou=
+dflare.com/ajax/libs/mathjax/2.7.1/fonts/HTML-CSS/TeX/woff/MathJax_Caligrap=
+hic-Regular.woff?V=3D2.7.1") format("woff"), url("https://cdnjs.cloudflare.=
+com/ajax/libs/mathjax/2.7.1/fonts/HTML-CSS/TeX/otf/MathJax_Caligraphic-Regu=
+lar.otf?V=3D2.7.1") format("opentype"); }
+
+@font-face { font-family: MathJax_Size1; src: url("https://cdnjs.cloudflare=
+.com/ajax/libs/mathjax/2.7.1/fonts/HTML-CSS/TeX/woff/MathJax_Size1-Regular.=
+woff?V=3D2.7.1") format("woff"), url("https://cdnjs.cloudflare.com/ajax/lib=
+s/mathjax/2.7.1/fonts/HTML-CSS/TeX/otf/MathJax_Size1-Regular.otf?V=3D2.7.1"=
+) format("opentype"); }
+
+@font-face { font-family: MathJax_Size2; src: url("https://cdnjs.cloudflare=
+.com/ajax/libs/mathjax/2.7.1/fonts/HTML-CSS/TeX/woff/MathJax_Size2-Regular.=
+woff?V=3D2.7.1") format("woff"), url("https://cdnjs.cloudflare.com/ajax/lib=
+s/mathjax/2.7.1/fonts/HTML-CSS/TeX/otf/MathJax_Size2-Regular.otf?V=3D2.7.1"=
+) format("opentype"); }
+
+@font-face { font-family: MathJax_Size3; src: url("https://cdnjs.cloudflare=
+.com/ajax/libs/mathjax/2.7.1/fonts/HTML-CSS/TeX/woff/MathJax_Size3-Regular.=
+woff?V=3D2.7.1") format("woff"), url("https://cdnjs.cloudflare.com/ajax/lib=
+s/mathjax/2.7.1/fonts/HTML-CSS/TeX/otf/MathJax_Size3-Regular.otf?V=3D2.7.1"=
+) format("opentype"); }
+
+@font-face { font-family: MathJax_Size4; src: url("https://cdnjs.cloudflare=
+.com/ajax/libs/mathjax/2.7.1/fonts/HTML-CSS/TeX/woff/MathJax_Size4-Regular.=
+woff?V=3D2.7.1") format("woff"), url("https://cdnjs.cloudflare.com/ajax/lib=
+s/mathjax/2.7.1/fonts/HTML-CSS/TeX/otf/MathJax_Size4-Regular.otf?V=3D2.7.1"=
+) format("opentype"); }
+
+.MathJax .noError { font-size: 90%; text-align: left; color: black; padding=
+: 1px 3px; border: 1px solid; }
+------MultipartBoundary--Cqg4BVMXU4wIeazB2Pw9XODetxKXzwNnV9AWiHDR5i----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-a7e56ff7-799b-4d8d-92a2-ae3d87df9409@mhtml.blink
+
+@charset "utf-8";
+
+.MJXp-script { font-size: 0.8em; }
+
+.MJXp-right { transform-origin: right center; }
+
+.MJXp-bold { font-weight: bold; }
+
+.MJXp-italic { font-style: italic; }
+
+.MJXp-scr { font-family: MathJax_Script, "Times New Roman", Times, STIXGene=
+ral, serif; }
+
+.MJXp-frak { font-family: MathJax_Fraktur, "Times New Roman", Times, STIXGe=
+neral, serif; }
+
+.MJXp-sf { font-family: MathJax_SansSerif, "Times New Roman", Times, STIXGe=
+neral, serif; }
+
+.MJXp-cal { font-family: MathJax_Caligraphic, "Times New Roman", Times, STI=
+XGeneral, serif; }
+
+.MJXp-mono { font-family: MathJax_Typewriter, "Times New Roman", Times, STI=
+XGeneral, serif; }
+
+.MJXp-largeop { font-size: 150%; }
+
+.MJXp-largeop.MJXp-int { vertical-align: -0.2em; }
+
+.MJXp-math { display: inline-block; line-height: 1.2; text-indent: 0px; fon=
+t-family: "Times New Roman", Times, STIXGeneral, serif; white-space: nowrap=
+; border-collapse: collapse; }
+
+.MJXp-display { display: block; text-align: center; margin: 1em 0px; }
+
+.MJXp-math span { display: inline-block; }
+
+.MJXp-box { text-align: center; display: block !important; }
+
+.MJXp-box::after { content: " "; }
+
+.MJXp-rule { margin-top: 0.1em; display: block !important; }
+
+.MJXp-char { display: block !important; }
+
+.MJXp-mo { margin: 0px 0.15em; }
+
+.MJXp-mfrac { margin: 0px 0.125em; vertical-align: 0.25em; }
+
+.MJXp-denom { width: 100%; display: inline-table !important; }
+
+.MJXp-denom > * { display: table-row !important; }
+
+.MJXp-surd { vertical-align: top; }
+
+.MJXp-surd > * { display: block !important; }
+
+.MJXp-script-box > * { height: 50%; display: table !important; }
+
+.MJXp-script-box > * > * { vertical-align: top; display: table-cell !import=
+ant; }
+
+.MJXp-script-box > :last-child > * { vertical-align: bottom; }
+
+.MJXp-script-box > * > * > * { display: block !important; }
+
+.MJXp-mphantom { visibility: hidden; }
+
+.MJXp-munderover { display: inline-table !important; }
+
+.MJXp-over { text-align: center; display: inline-block !important; }
+
+.MJXp-over > * { display: block !important; }
+
+.MJXp-munderover > * { display: table-row !important; }
+
+.MJXp-mtable { vertical-align: 0.25em; margin: 0px 0.125em; }
+
+.MJXp-mtable > * { vertical-align: middle; display: inline-table !important=
+; }
+
+.MJXp-mtr { display: table-row !important; }
+
+.MJXp-mtd { text-align: center; padding: 0.5em 0px 0px 0.5em; display: tabl=
+e-cell !important; }
+
+.MJXp-mtr > .MJXp-mtd:first-child { padding-left: 0px; }
+
+.MJXp-mtr:first-child > .MJXp-mtd { padding-top: 0px; }
+
+.MJXp-mlabeledtr { display: table-row !important; }
+
+.MJXp-mlabeledtr > .MJXp-mtd:first-child { padding-left: 0px; }
+
+.MJXp-mlabeledtr:first-child > .MJXp-mtd { padding-top: 0px; }
+
+.MJXp-merror { background-color: rgb(255, 255, 136); color: rgb(204, 0, 0);=
+ border: 1px solid rgb(204, 0, 0); padding: 1px 3px; font-style: normal; fo=
+nt-size: 90%; }
+
+.MJXp-scale0 { transform: scaleX(0); }
+
+.MJXp-scale1 { transform: scaleX(0.1); }
+
+.MJXp-scale2 { transform: scaleX(0.2); }
+
+.MJXp-scale3 { transform: scaleX(0.3); }
+
+.MJXp-scale4 { transform: scaleX(0.4); }
+
+.MJXp-scale5 { transform: scaleX(0.5); }
+
+.MJXp-scale6 { transform: scaleX(0.6); }
+
+.MJXp-scale7 { transform: scaleX(0.7); }
+
+.MJXp-scale8 { transform: scaleX(0.8); }
+
+.MJXp-scale9 { transform: scaleX(0.9); }
+
+.MathJax_PHTML .noError { font-size: 90%; text-align: left; color: black; p=
+adding: 1px 3px; border: 1px solid; }
+------MultipartBoundary--Cqg4BVMXU4wIeazB2Pw9XODetxKXzwNnV9AWiHDR5i----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-39080a5c-30f5-4b0b-83e3-2a33f2201ef4@mhtml.blink
+
+@charset "utf-8";
+
+.MathJax_Preview { color: rgb(136, 136, 136); }
+
+#MathJax_Message { position: fixed; left: 1em; bottom: 1.5em; background-co=
+lor: rgb(230, 230, 230); border: 1px solid rgb(149, 149, 149); margin: 0px;=
+ padding: 2px 8px; z-index: 102; color: black; font-size: 80%; width: auto;=
+ white-space: nowrap; }
+
+#MathJax_MSIE_Frame { position: absolute; top: 0px; left: 0px; width: 0px; =
+z-index: 101; border: 0px; margin: 0px; padding: 0px; }
+
+.MathJax_Error { color: rgb(204, 0, 0); font-style: italic; }
+------MultipartBoundary--Cqg4BVMXU4wIeazB2Pw9XODetxKXzwNnV9AWiHDR5i----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-0ebc51ae-3087-42af-b055-d5d1a05ef427@mhtml.blink
+
+@charset "utf-8";
+
+#MathJax_Zoom { position: absolute; background-color: rgb(240, 240, 240); o=
+verflow: auto; display: block; z-index: 301; padding: 0.5em; border: 1px so=
+lid black; margin: 0px; font-weight: normal; font-style: normal; text-align=
+: left; text-indent: 0px; text-transform: none; line-height: normal; letter=
+-spacing: normal; word-spacing: normal; overflow-wrap: normal; white-space:=
+ nowrap; float: none; box-sizing: content-box; box-shadow: rgb(170, 170, 17=
+0) 5px 5px 15px; }
+
+#MathJax_ZoomOverlay { position: absolute; left: 0px; top: 0px; z-index: 30=
+0; display: inline-block; width: 100%; height: 100%; border: 0px; padding: =
+0px; margin: 0px; background-color: white; opacity: 0; }
+
+#MathJax_ZoomFrame { position: relative; display: inline-block; height: 0px=
+; width: 0px; }
+
+#MathJax_ZoomEventTrap { position: absolute; left: 0px; top: 0px; z-index: =
+302; display: inline-block; border: 0px; padding: 0px; margin: 0px; backgro=
+und-color: white; opacity: 0; }
+------MultipartBoundary--Cqg4BVMXU4wIeazB2Pw9XODetxKXzwNnV9AWiHDR5i----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-66ef28e8-5988-4738-a9d5-776df902a98d@mhtml.blink
+
+@charset "utf-8";
+
+.MJX_Assistive_MathML { top: 0px; left: 0px; clip: rect(1px, 1px, 1px, 1px)=
+; user-select: none; position: absolute !important; padding: 1px 0px 0px !i=
+mportant; border: 0px !important; height: 1px !important; width: 1px !impor=
+tant; overflow: hidden !important; display: block !important; }
+
+.MJX_Assistive_MathML.MJX_Assistive_MathML_Block { width: 100% !important; }
+------MultipartBoundary--Cqg4BVMXU4wIeazB2Pw9XODetxKXzwNnV9AWiHDR5i----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-8a51fd7f-9cd5-45c2-b098-e148ef41fa70@mhtml.blink
+
+@charset "utf-8";
+
+.MathJax_Preview .MJXf-math { color: inherit !important; }
+------MultipartBoundary--Cqg4BVMXU4wIeazB2Pw9XODetxKXzwNnV9AWiHDR5i----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-65377e77-56d8-438e-b2ac-d9338705652c@mhtml.blink
+
+@charset "utf-8";
+
+#MathJax_About { position: fixed; left: 50%; width: auto; text-align: cente=
+r; border: 3px outset; padding: 1em 2em; background-color: rgb(221, 221, 22=
+1); color: black; cursor: default; font-family: message-box; font-size: 120=
+%; font-style: normal; text-indent: 0px; text-transform: none; line-height:=
+ normal; letter-spacing: normal; word-spacing: normal; overflow-wrap: norma=
+l; white-space: nowrap; float: none; z-index: 201; border-radius: 15px; box=
+-shadow: rgb(128, 128, 128) 0px 10px 20px; }
+
+#MathJax_About.MathJax_MousePost { outline: none; }
+
+.MathJax_Menu { position: absolute; background-color: white; color: black; =
+width: auto; padding: 2px; border: 1px solid rgb(204, 204, 204); margin: 0p=
+x; cursor: default; font-style: ; font-variant: normal; font-weight: ; font=
+-stretch: ; font-size: ; font-family: ; font-optical-sizing: ; font-size-ad=
+just: ; font-kerning: ; font-feature-settings: ; font-variation-settings: ;=
+ font-language-override: ; text-align: left; text-indent: 0px; text-transfo=
+rm: none; line-height: normal; letter-spacing: normal; word-spacing: normal=
+; overflow-wrap: normal; white-space: nowrap; float: none; z-index: 201; bo=
+x-shadow: rgb(128, 128, 128) 0px 10px 20px; }
+
+.MathJax_MenuItem { padding: 2px 2em; background: transparent; }
+
+.MathJax_MenuArrow { position: absolute; right: 0.5em; padding-top: 0.25em;=
+ color: rgb(102, 102, 102); font-size: 0.75em; }
+
+.MathJax_MenuActive .MathJax_MenuArrow { color: white; }
+
+.MathJax_MenuArrow.RTL { left: 0.5em; right: auto; }
+
+.MathJax_MenuCheck { position: absolute; left: 0.7em; }
+
+.MathJax_MenuCheck.RTL { right: 0.7em; left: auto; }
+
+.MathJax_MenuRadioCheck { position: absolute; left: 1em; }
+
+.MathJax_MenuRadioCheck.RTL { right: 1em; left: auto; }
+
+.MathJax_MenuLabel { padding: 2px 2em 4px 1.33em; font-style: italic; }
+
+.MathJax_MenuRule { border-top: 1px solid rgb(204, 204, 204); margin: 4px 1=
+px 0px; }
+
+.MathJax_MenuDisabled { color: graytext; }
+
+.MathJax_MenuActive { background-color: highlight; color: highlighttext; }
+
+.MathJax_MenuDisabled:focus, .MathJax_MenuLabel:focus { background-color: r=
+gb(232, 232, 232); }
+
+.MathJax_ContextMenu:focus { outline: none; }
+
+.MathJax_ContextMenu .MathJax_MenuItem:focus { outline: none; }
+
+#MathJax_AboutClose { top: 0.2em; right: 0.2em; }
+
+.MathJax_Menu .MathJax_MenuClose { top: -10px; left: -10px; }
+
+.MathJax_MenuClose { position: absolute; cursor: pointer; display: inline-b=
+lock; border: 2px solid rgb(170, 170, 170); border-radius: 18px; font-famil=
+y: "Courier New", Courier; font-size: 24px; color: rgb(240, 240, 240); }
+
+.MathJax_MenuClose span { display: block; background-color: rgb(170, 170, 1=
+70); border: 1.5px solid; border-radius: 18px; line-height: 0; padding: 8px=
+ 0px 6px; }
+
+.MathJax_MenuClose:hover { color: white !important; border: 2px solid rgb(2=
+04, 204, 204) !important; }
+
+.MathJax_MenuClose:hover span { background-color: rgb(204, 204, 204) !impor=
+tant; }
+
+.MathJax_MenuClose:hover:focus { outline: none; }
+------MultipartBoundary--Cqg4BVMXU4wIeazB2Pw9XODetxKXzwNnV9AWiHDR5i----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-d7880dba-b5dc-471b-afb8-aa7db97a0692@mhtml.blink
+
+@charset "utf-8";
+
+.MathJax_Hover_Frame { border-radius: 0.25em; box-shadow: rgb(136, 51, 170)=
+ 0px 0px 15px; display: inline-block; position: absolute; border: 1px solid=
+ rgb(170, 102, 221) !important; }
+
+.MathJax_Menu_Button .MathJax_Hover_Arrow { position: absolute; cursor: poi=
+nter; display: inline-block; border: 2px solid rgb(170, 170, 170); border-r=
+adius: 4px; font-family: "Courier New", Courier; font-size: 9px; color: rgb=
+(240, 240, 240); }
+
+.MathJax_Menu_Button .MathJax_Hover_Arrow span { display: block; background=
+-color: rgb(170, 170, 170); border: 1px solid; border-radius: 3px; line-hei=
+ght: 0; padding: 4px; }
+
+.MathJax_Hover_Arrow:hover { color: white !important; border: 2px solid rgb=
+(204, 204, 204) !important; }
+
+.MathJax_Hover_Arrow:hover span { background-color: rgb(204, 204, 204) !imp=
+ortant; }
+------MultipartBoundary--Cqg4BVMXU4wIeazB2Pw9XODetxKXzwNnV9AWiHDR5i----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-c50142dc-0891-44b7-9c3d-c035da278432@mhtml.blink
+
+@charset "utf-8";
+
+th, td { border: 1px solid rgb(128, 22, 22); padding: 1ex; text-align: cent=
+er; }
+
+table { border-spacing: 0px; border-collapse: collapse; }
+------MultipartBoundary--Cqg4BVMXU4wIeazB2Pw9XODetxKXzwNnV9AWiHDR5i------

@@ -1,0 +1,1010 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://www.cs.cornell.edu/courses/cs2800/2017sp/lectures/lec11-permutations.html
+Subject: Permutations and combinations (CS 2800, Spring 2017)
+Date: Thu, 19 Nov 2026 13:39:58 GMT
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--RvbhzaeULZRGwBHZEzsI9JSzbx2a3Rpq2rVhpPuR0x----"
+
+
+------MultipartBoundary--RvbhzaeULZRGwBHZEzsI9JSzbx2a3Rpq2rVhpPuR0x----
+Content-Type: text/html
+Content-ID: <frame-426397AFBFACDC023EEDB7AB361526C6@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://www.cs.cornell.edu/courses/cs2800/2017sp/lectures/lec11-permutations.html
+
+<html><head><meta http-equiv=3D"Content-Type" content=3D"text/html; charset=
+=3DUTF-8"><link rel=3D"stylesheet" type=3D"text/css" href=3D"cid:css-b4dfa0=
+31-e0d8-45a9-9d89-db06272700a6@mhtml.blink" /><link rel=3D"stylesheet" type=
+=3D"text/css" href=3D"cid:css-9b17c8de-f3e8-4319-b293-49635ef715ee@mhtml.bl=
+ink" /><link rel=3D"stylesheet" type=3D"text/css" href=3D"cid:css-b2f2bb9f-=
+9235-4416-af26-d436b93cf98a@mhtml.blink" /><link rel=3D"stylesheet" type=3D=
+"text/css" href=3D"cid:css-dbcdaa7a-7ff9-4602-8c2e-ae4a2bcc1fda@mhtml.blink=
+" /><link rel=3D"stylesheet" type=3D"text/css" href=3D"cid:css-c4194a9a-590=
+3-4f7c-b1e8-510f9782ae00@mhtml.blink" /><link rel=3D"stylesheet" type=3D"te=
+xt/css" href=3D"cid:css-ea5611e5-05a8-4028-a9ff-7c258333c849@mhtml.blink" /=
+><link rel=3D"stylesheet" type=3D"text/css" href=3D"cid:css-3e0591dd-31a3-4=
+28e-9536-68a5f0fefa2f@mhtml.blink" />
+<title>
+Permutations and combinations (CS 2800, Spring 2017)
+</title>
+<link rel=3D"stylesheet" type=3D"text/css" href=3D"https://www.cs.cornell.e=
+du/courses/cs2800/2017sp/style.css">
+
+
+</head>
+<body><div id=3D"MathJax_Message" style=3D"">Processing math: 74%</div>
+<div id=3D"body">
+<h1 id=3D"lecture-11-permutations-and-combinations">Lecture 11: Permutation=
+s and combinations</h1>
+<ul>
+<li>reading: MCS <a href=3D"https://www.cs.cornell.edu/courses/cs2800/2017s=
+p/handouts/mcs.pdf#page=3D611">15.4=E2=80=9315.7</a></li>
+<li>division rule, counting permutations and combinations</li>
+</ul>
+<h2 id=3D"generalized-product-rule">Generalized product rule</h2>
+<p>Suppose we want to compute the size of a set of elements that are constr=
+ucted by some process. At each step of the process, we can chose from among=
+ several options. Suppose that the number of available options is the same =
+regardless of the choices made earlier in the process. Then we can find the=
+ size of the set by multiplying together the number of choices.</p>
+<p><strong>Example:</strong> Suppose we want to count the number of ways to=
+ arrange the letters "BAR". We first choose the first letter. There are 3 p=
+ossibilities. We then choose the second letter; there are only two to choos=
+e from. Finally, we choose the third letter; there is only one choice remai=
+ning. The number of strings is therefore <span class=3D"math inline"><span =
+class=3D"MathJax_Preview" style=3D"color: inherit;"><span class=3D"MJXp-mat=
+h" id=3D"MJXp-Span-1"><span class=3D"MJXp-mn" id=3D"MJXp-Span-2">3</span><s=
+pan class=3D"MJXp-mo" id=3D"MJXp-Span-3" style=3D"margin-left: 0.267em; mar=
+gin-right: 0.267em;">=E2=8B=85</span><span class=3D"MJXp-mn" id=3D"MJXp-Spa=
+n-4">2</span><span class=3D"MJXp-mo" id=3D"MJXp-Span-5" style=3D"margin-lef=
+t: 0.267em; margin-right: 0.267em;">=E2=8B=85</span><span class=3D"MJXp-mn"=
+ id=3D"MJXp-Span-6">1</span><span class=3D"MJXp-mo" id=3D"MJXp-Span-7" styl=
+e=3D"margin-left: 0.333em; margin-right: 0.333em;">=3D</span><span class=3D=
+"MJXp-mn" id=3D"MJXp-Span-8">3</span><span class=3D"MJXp-mo" id=3D"MJXp-Spa=
+n-9" style=3D"margin-left: 0.111em; margin-right: 0em;">!</span></span></sp=
+an></span>.</p>
+<p><strong>Example:</strong> Suppose we want to count the number of subsets=
+ of <span class=3D"math inline"><span class=3D"MathJax_Preview" style=3D"co=
+lor: inherit;"><span class=3D"MJXp-math" id=3D"MJXp-Span-10"><span class=3D=
+"MJXp-mo" id=3D"MJXp-Span-11" style=3D"margin-left: 0em; margin-right: 0em;=
+">{</span><span class=3D"MJXp-mn" id=3D"MJXp-Span-12">1</span><span class=
+=3D"MJXp-mo" id=3D"MJXp-Span-13" style=3D"margin-left: 0em; margin-right: 0=
+.222em;">,</span><span class=3D"MJXp-mn" id=3D"MJXp-Span-14">2</span><span =
+class=3D"MJXp-mo" id=3D"MJXp-Span-15" style=3D"margin-left: 0em; margin-rig=
+ht: 0.222em;">,</span><span class=3D"MJXp-mn" id=3D"MJXp-Span-16">3</span><=
+span class=3D"MJXp-mo" id=3D"MJXp-Span-17" style=3D"margin-left: 0em; margi=
+n-right: 0.222em;">,</span><span class=3D"MJXp-mn" id=3D"MJXp-Span-18">4</s=
+pan><span class=3D"MJXp-mo" id=3D"MJXp-Span-19" style=3D"margin-left: 0em; =
+margin-right: 0.222em;">,</span><span class=3D"MJXp-mn" id=3D"MJXp-Span-20"=
+>5</span><span class=3D"MJXp-mo" id=3D"MJXp-Span-21" style=3D"margin-left: =
+0em; margin-right: 0em;">}</span></span></span></span>. We can construct a =
+subset by first choosing whether or not to include <span class=3D"math inli=
+ne"><span class=3D"MathJax_Preview" style=3D"color: inherit;"><span class=
+=3D"MJXp-math" id=3D"MJXp-Span-22"><span class=3D"MJXp-mn" id=3D"MJXp-Span-=
+23">1</span></span></span></span> (There are two choices), then whether or =
+not to inlcude 2 (2 choices), whether or not to include 3 (2 choices) and s=
+o on. Thus there are <span class=3D"math inline"><span class=3D"MathJax_Pre=
+view" style=3D"color: inherit;"><span class=3D"MJXp-math" id=3D"MJXp-Span-2=
+4"><span class=3D"MJXp-mn" id=3D"MJXp-Span-25">2</span><span class=3D"MJXp-=
+mo" id=3D"MJXp-Span-26" style=3D"margin-left: 0.267em; margin-right: 0.267e=
+m;">=E2=8B=85</span><span class=3D"MJXp-mn" id=3D"MJXp-Span-27">2</span><sp=
+an class=3D"MJXp-mo" id=3D"MJXp-Span-28" style=3D"margin-left: 0em; margin-=
+right: 0em;">=E2=8B=AF</span><span class=3D"MJXp-mn" id=3D"MJXp-Span-29">2<=
+/span><span class=3D"MJXp-mo" id=3D"MJXp-Span-30" style=3D"margin-left: 0.3=
+33em; margin-right: 0.333em;">=3D</span><span class=3D"MJXp-msubsup" id=3D"=
+MJXp-Span-31"><span class=3D"MJXp-mn" id=3D"MJXp-Span-32" style=3D"margin-r=
+ight: 0.05em;">2</span><span class=3D"MJXp-mn MJXp-script" id=3D"MJXp-Span-=
+33" style=3D"vertical-align: 0.5em;">5</span></span></span></span></span> p=
+ossible subsets.</p>
+<p><strong>Example:</strong> <span class=3D"math inline"><span class=3D"Mat=
+hJax_Preview" style=3D"color: inherit;"><span class=3D"MJXp-math" id=3D"MJX=
+p-Span-34"><span class=3D"MJXp-mrow" id=3D"MJXp-Span-35"><span class=3D"MJX=
+p-mo" id=3D"MJXp-Span-36" style=3D"margin-left: 0.167em; margin-right: 0.16=
+7em;">|</span></span><span class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-37=
+">A</span><span class=3D"MJXp-mo" id=3D"MJXp-Span-38" style=3D"margin-left:=
+ 0.267em; margin-right: 0.267em;">=C3=97</span><span class=3D"MJXp-mi MJXp-=
+italic" id=3D"MJXp-Span-39">B</span><span class=3D"MJXp-mrow" id=3D"MJXp-Sp=
+an-40"><span class=3D"MJXp-mo" id=3D"MJXp-Span-41" style=3D"margin-left: 0.=
+167em; margin-right: 0.167em;">|</span></span><span class=3D"MJXp-mo" id=3D=
+"MJXp-Span-42" style=3D"margin-left: 0.333em; margin-right: 0.333em;">=3D</=
+span><span class=3D"MJXp-mrow" id=3D"MJXp-Span-43"><span class=3D"MJXp-mo" =
+id=3D"MJXp-Span-44" style=3D"margin-left: 0.167em; margin-right: 0.167em;">=
+|</span></span><span class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-45">A</s=
+pan><span class=3D"MJXp-mrow" id=3D"MJXp-Span-46"><span class=3D"MJXp-mo" i=
+d=3D"MJXp-Span-47" style=3D"margin-left: 0.167em; margin-right: 0.167em;">|=
+</span></span><span class=3D"MJXp-mrow" id=3D"MJXp-Span-48"><span class=3D"=
+MJXp-mo" id=3D"MJXp-Span-49" style=3D"margin-left: 0.167em; margin-right: 0=
+.167em;">|</span></span><span class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span=
+-50">B</span><span class=3D"MJXp-mrow" id=3D"MJXp-Span-51"><span class=3D"M=
+JXp-mo" id=3D"MJXp-Span-52" style=3D"margin-left: 0.167em; margin-right: 0.=
+167em;">|</span></span></span></span></span>.</p>
+<p><strong>Example:</strong> Suppose we want to count the number of 4-eleme=
+nt strings formed from the 7 characters MICHAEL. There are 7 choices for th=
+e first, 6 for the second, 5 for the third, and 4 for the fourth, so there =
+are <span class=3D"math inline"><span class=3D"MathJax_Preview" style=3D"co=
+lor: inherit;"><span class=3D"MJXp-math" id=3D"MJXp-Span-53"><span class=3D=
+"MJXp-mn" id=3D"MJXp-Span-54">7</span><span class=3D"MJXp-mo" id=3D"MJXp-Sp=
+an-55" style=3D"margin-left: 0.267em; margin-right: 0.267em;">=E2=8B=85</sp=
+an><span class=3D"MJXp-mn" id=3D"MJXp-Span-56">6</span><span class=3D"MJXp-=
+mo" id=3D"MJXp-Span-57" style=3D"margin-left: 0.267em; margin-right: 0.267e=
+m;">=E2=8B=85</span><span class=3D"MJXp-mn" id=3D"MJXp-Span-58">5</span><sp=
+an class=3D"MJXp-mo" id=3D"MJXp-Span-59" style=3D"margin-left: 0.267em; mar=
+gin-right: 0.267em;">=E2=8B=85</span><span class=3D"MJXp-mn" id=3D"MJXp-Spa=
+n-60">4</span></span></span></span> such strings. A compact way to write th=
+is is <span class=3D"math inline"><span class=3D"MathJax_Preview" style=3D"=
+color: inherit;"><span class=3D"MJXp-math" id=3D"MJXp-Span-61"><span class=
+=3D"MJXp-mn" id=3D"MJXp-Span-62">7</span><span class=3D"MJXp-mo" id=3D"MJXp=
+-Span-63" style=3D"margin-left: 0.111em; margin-right: 0em;">!</span><span =
+class=3D"MJXp-mrow" id=3D"MJXp-Span-64"><span class=3D"MJXp-mo" id=3D"MJXp-=
+Span-65" style=3D"margin-left: 0.111em; margin-right: 0.111em;">/</span></s=
+pan><span class=3D"MJXp-mn" id=3D"MJXp-Span-66">3</span><span class=3D"MJXp=
+-mo" id=3D"MJXp-Span-67" style=3D"margin-left: 0.111em; margin-right: 0em;"=
+>!</span></span></span></span>.</p>
+<p>Why is this justified? Each time we make a choice among <span class=3D"m=
+ath inline"><span class=3D"MathJax_Preview" style=3D"color: inherit;"><span=
+ class=3D"MJXp-math" id=3D"MJXp-Span-68"><span class=3D"MJXp-mi MJXp-italic=
+" id=3D"MJXp-Span-69">k</span></span></span></span> options while construct=
+ing an element of the set <span class=3D"math inline"><span class=3D"MathJa=
+x_Preview" style=3D"color: inherit;"><span class=3D"MJXp-math" id=3D"MJXp-S=
+pan-70"><span class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-71">X</span></s=
+pan></span></span>, we are subdividing <span class=3D"math inline"><span cl=
+ass=3D"MathJax_Preview" style=3D"color: inherit;"><span class=3D"MJXp-math"=
+ id=3D"MJXp-Span-72"><span class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-73=
+">X</span></span></span></span> into disjoint subsets: those elements of <s=
+pan class=3D"math inline"><span class=3D"MathJax_Preview" style=3D"color: i=
+nherit;"><span class=3D"MJXp-math" id=3D"MJXp-Span-74"><span class=3D"MJXp-=
+mi MJXp-italic" id=3D"MJXp-Span-75">X</span></span></span></span> where we =
+chose option 1, those where we chose option 2, and so on. Because future ch=
+oices don't depend on the choices we made, each subset has the same size (s=
+ay <span class=3D"math inline"><span class=3D"MathJax_Preview" style=3D"col=
+or: inherit;"><span class=3D"MJXp-math" id=3D"MJXp-Span-76"><span class=3D"=
+MJXp-mi MJXp-italic" id=3D"MJXp-Span-77">n</span></span></span></span>), so=
+ we can use the sum rule to find the total size of <span class=3D"math inli=
+ne"><span class=3D"MathJax_Preview" style=3D"color: inherit;"><span class=
+=3D"MJXp-math" id=3D"MJXp-Span-78"><span class=3D"MJXp-mi MJXp-italic" id=
+=3D"MJXp-Span-79">X</span></span></span></span>; <span class=3D"math inline=
+"><span class=3D"MathJax_Preview" style=3D"color: inherit;"><span class=3D"=
+MJXp-math" id=3D"MJXp-Span-80"><span class=3D"MJXp-mi MJXp-italic" id=3D"MJ=
+Xp-Span-81">X</span></span></span></span> is the union of <span class=3D"ma=
+th inline"><span class=3D"MathJax_Preview" style=3D"color: inherit;"><span =
+class=3D"MJXp-math" id=3D"MJXp-Span-82"><span class=3D"MJXp-mi MJXp-italic"=
+ id=3D"MJXp-Span-83">k</span></span></span></span> subsets of size <span cl=
+ass=3D"math inline"><span class=3D"MathJax_Preview" style=3D"color: inherit=
+;"><span class=3D"MJXp-math" id=3D"MJXp-Span-84"><span class=3D"MJXp-mi MJX=
+p-italic" id=3D"MJXp-Span-85">n</span></span></span></span>, so <span class=
+=3D"math inline"><span class=3D"MathJax_Preview" style=3D"color: inherit;">=
+<span class=3D"MJXp-math" id=3D"MJXp-Span-86"><span class=3D"MJXp-mrow" id=
+=3D"MJXp-Span-87"><span class=3D"MJXp-mo" id=3D"MJXp-Span-88" style=3D"marg=
+in-left: 0.167em; margin-right: 0.167em;">|</span></span><span class=3D"MJX=
+p-mi MJXp-italic" id=3D"MJXp-Span-89">X</span><span class=3D"MJXp-mrow" id=
+=3D"MJXp-Span-90"><span class=3D"MJXp-mo" id=3D"MJXp-Span-91" style=3D"marg=
+in-left: 0.167em; margin-right: 0.167em;">|</span></span><span class=3D"MJX=
+p-mo" id=3D"MJXp-Span-92" style=3D"margin-left: 0.333em; margin-right: 0.33=
+3em;">=3D</span><span class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-93">n</=
+span><span class=3D"MJXp-mo" id=3D"MJXp-Span-94" style=3D"margin-left: 0.26=
+7em; margin-right: 0.267em;">+</span><span class=3D"MJXp-mi MJXp-italic" id=
+=3D"MJXp-Span-95">n</span><span class=3D"MJXp-mo" id=3D"MJXp-Span-96" style=
+=3D"margin-left: 0.267em; margin-right: 0.267em;">+</span><span class=3D"MJ=
+Xp-mi MJXp-italic" id=3D"MJXp-Span-97">n</span><span class=3D"MJXp-mo" id=
+=3D"MJXp-Span-98" style=3D"margin-left: 0.267em; margin-right: 0.267em;">+<=
+/span><span class=3D"MJXp-mo" id=3D"MJXp-Span-99" style=3D"margin-left: 0em=
+; margin-right: 0em;">=E2=8B=AF</span><span class=3D"MJXp-mo" id=3D"MJXp-Sp=
+an-100" style=3D"margin-left: 0.267em; margin-right: 0.267em;">+</span><spa=
+n class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-101">n</span><span class=3D=
+"MJXp-mo" id=3D"MJXp-Span-102" style=3D"margin-left: 0.333em; margin-right:=
+ 0.333em;">=3D</span><span class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-10=
+3">k</span><span class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-104">n</span=
+></span></span></span>.</p>
+<p>Note that this requires that the subsets are disjoint; if making two dif=
+ferent choices could potentially yield the same element <span class=3D"math=
+ inline"><span class=3D"MathJax_Preview" style=3D"color: inherit;"><span cl=
+ass=3D"MJXp-math" id=3D"MJXp-Span-105"><span class=3D"MJXp-mi MJXp-italic" =
+id=3D"MJXp-Span-106">x</span></span></span></span> of <span class=3D"math i=
+nline"><span class=3D"MathJax_Preview" style=3D"color: inherit;"><span clas=
+s=3D"MJXp-math" id=3D"MJXp-Span-107"><span class=3D"MJXp-mi MJXp-italic" id=
+=3D"MJXp-Span-108">X</span></span></span></span>, then we will be double co=
+unting <span class=3D"math inline"><span class=3D"MathJax_Preview" style=3D=
+"color: inherit;"><span class=3D"MJXp-math" id=3D"MJXp-Span-109"><span clas=
+s=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-110">x</span></span></span></span=
+>; in this case the product rule will give the wrong answer.</p>
+<h2 id=3D"division-rule">Division rule</h2>
+<p>Suppose we don't care about some of the structure of the elements of <sp=
+an class=3D"math inline"><span class=3D"MathJax_Preview" style=3D"color: in=
+herit;"><span class=3D"MJXp-math" id=3D"MJXp-Span-111"><span class=3D"MJXp-=
+mi MJXp-italic" id=3D"MJXp-Span-112">X</span></span></span></span>. For exa=
+mple, suppose we want to count the rearrangements of the string <span class=
+=3D"math inline"><span class=3D"MathJax_Preview" style=3D"color: inherit;">=
+<span class=3D"MJXp-math" id=3D"MJXp-Span-113"><span class=3D"MJXp-mi MJXp-=
+italic" id=3D"MJXp-Span-114">F</span><span class=3D"MJXp-mi MJXp-italic" id=
+=3D"MJXp-Span-115">O</span><span class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-S=
+pan-116">O</span></span></span></span>. We could start by counting all of t=
+he rearrangements of <span class=3D"math inline"><span class=3D"MathJax_Pre=
+view" style=3D"color: inherit;"><span class=3D"MJXp-math" id=3D"MJXp-Span-1=
+17"><span class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-118">F</span><span =
+class=3D"MJXp-msubsup" id=3D"MJXp-Span-119"><span class=3D"MJXp-mi MJXp-ita=
+lic" id=3D"MJXp-Span-120" style=3D"margin-right: 0.05em;">O</span><span cla=
+ss=3D"MJXp-mn MJXp-script" id=3D"MJXp-Span-121" style=3D"vertical-align: -0=
+.4em;">1</span></span><span class=3D"MJXp-msubsup" id=3D"MJXp-Span-122"><sp=
+an class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-123" style=3D"margin-right=
+: 0.05em;">O</span><span class=3D"MJXp-mn MJXp-script" id=3D"MJXp-Span-124"=
+ style=3D"vertical-align: -0.4em;">2</span></span></span></span></span>, bu=
+t we would be overcounting: we want to consider <span class=3D"math inline"=
+><span class=3D"MathJax_Preview" style=3D"color: inherit;"><span class=3D"M=
+JXp-math" id=3D"MJXp-Span-125"><span class=3D"MJXp-mi MJXp-italic" id=3D"MJ=
+Xp-Span-126">F</span><span class=3D"MJXp-msubsup" id=3D"MJXp-Span-127"><spa=
+n class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-128" style=3D"margin-right:=
+ 0.05em;">O</span><span class=3D"MJXp-mn MJXp-script" id=3D"MJXp-Span-129" =
+style=3D"vertical-align: -0.4em;">1</span></span><span class=3D"MJXp-msubsu=
+p" id=3D"MJXp-Span-130"><span class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span=
+-131" style=3D"margin-right: 0.05em;">O</span><span class=3D"MJXp-mn MJXp-s=
+cript" id=3D"MJXp-Span-132" style=3D"vertical-align: -0.4em;">2</span></spa=
+n></span></span></span> to be the same as <span class=3D"math inline"><span=
+ class=3D"MathJax_Preview" style=3D"color: inherit;"><span class=3D"MJXp-ma=
+th" id=3D"MJXp-Span-133"><span class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Spa=
+n-134">F</span><span class=3D"MJXp-msubsup" id=3D"MJXp-Span-135"><span clas=
+s=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-136" style=3D"margin-right: 0.05e=
+m;">O</span><span class=3D"MJXp-mn MJXp-script" id=3D"MJXp-Span-137" style=
+=3D"vertical-align: -0.4em;">2</span></span><span class=3D"MJXp-msubsup" id=
+=3D"MJXp-Span-138"><span class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-139"=
+ style=3D"margin-right: 0.05em;">O</span><span class=3D"MJXp-mn MJXp-script=
+" id=3D"MJXp-Span-140" style=3D"vertical-align: -0.4em;">1</span></span></s=
+pan></span></span>.</p>
+<p>What we really want to count is not strings, but equivalence classes of =
+strings. We have an equivalence relation on strings: <span class=3D"math in=
+line"><span class=3D"MathJax_Preview" style=3D"color: inherit;"><span class=
+=3D"MJXp-math" id=3D"MJXp-Span-141"><span class=3D"MJXp-mi MJXp-italic" id=
+=3D"MJXp-Span-142">x</span><span class=3D"MJXp-mo" id=3D"MJXp-Span-143" sty=
+le=3D"margin-left: 0.333em; margin-right: 0.333em;">=E2=88=BC</span><span c=
+lass=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-144">y</span></span></span></s=
+pan> if we can rearrange the O's of <span class=3D"math inline"><span class=
+=3D"MathJax_Preview" style=3D"color: inherit;"><span class=3D"MJXp-math" id=
+=3D"MJXp-Span-145"><span class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-146"=
+>x</span></span></span></span> to form <span class=3D"math inline"><span cl=
+ass=3D"MathJax_Preview" style=3D"color: inherit;"><span class=3D"MJXp-math"=
+ id=3D"MJXp-Span-147"><span class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-1=
+48">y</span></span></span></span>. Under this relation, <span class=3D"math=
+ inline"><span class=3D"MathJax_Preview" style=3D"color: inherit;"><span cl=
+ass=3D"MJXp-math" id=3D"MJXp-Span-149"><span class=3D"MJXp-mi MJXp-italic" =
+id=3D"MJXp-Span-150">F</span><span class=3D"MJXp-msubsup" id=3D"MJXp-Span-1=
+51"><span class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-152" style=3D"margi=
+n-right: 0.05em;">O</span><span class=3D"MJXp-mn MJXp-script" id=3D"MJXp-Sp=
+an-153" style=3D"vertical-align: -0.4em;">1</span></span><span class=3D"MJX=
+p-msubsup" id=3D"MJXp-Span-154"><span class=3D"MJXp-mi MJXp-italic" id=3D"M=
+JXp-Span-155" style=3D"margin-right: 0.05em;">O</span><span class=3D"MJXp-m=
+n MJXp-script" id=3D"MJXp-Span-156" style=3D"vertical-align: -0.4em;">2</sp=
+an></span><span class=3D"MJXp-mo" id=3D"MJXp-Span-157" style=3D"margin-left=
+: 0.333em; margin-right: 0.333em;">=E2=88=BC</span><span class=3D"MJXp-mi M=
+JXp-italic" id=3D"MJXp-Span-158">F</span><span class=3D"MJXp-msubsup" id=3D=
+"MJXp-Span-159"><span class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-160" st=
+yle=3D"margin-right: 0.05em;">O</span><span class=3D"MJXp-mn MJXp-script" i=
+d=3D"MJXp-Span-161" style=3D"vertical-align: -0.4em;">2</span></span><span =
+class=3D"MJXp-msubsup" id=3D"MJXp-Span-162"><span class=3D"MJXp-mi MJXp-ita=
+lic" id=3D"MJXp-Span-163" style=3D"margin-right: 0.05em;">O</span><span cla=
+ss=3D"MJXp-mn MJXp-script" id=3D"MJXp-Span-164" style=3D"vertical-align: -0=
+.4em;">1</span></span></span></span></span>; and we want to count this equi=
+valence class as a single element.</p>
+<p>Each equivalence class has 2 strings in it, because we can swap the two =
+O's. Thus we have 6 strings total, divided up into equivalence classes; eac=
+h class has two elements, so the total number of equivalence classes is 6/2=
+.</p>
+<p>In general, we have the <strong>division rule:</strong> if <span class=
+=3D"math inline"><span class=3D"MathJax_Preview" style=3D"color: inherit;">=
+<span class=3D"MJXp-math" id=3D"MJXp-Span-165"><span class=3D"MJXp-mi MJXp-=
+italic" id=3D"MJXp-Span-166">R</span></span></span></span> is an equivalenc=
+e relation on <span class=3D"math inline"><span class=3D"MathJax_Preview" s=
+tyle=3D"color: inherit;"><span class=3D"MJXp-math" id=3D"MJXp-Span-167"><sp=
+an class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-168">A</span></span></span=
+></span>, and every equivalence class of <span class=3D"math inline"><span =
+class=3D"MathJax_Preview" style=3D"color: inherit;"><span class=3D"MJXp-mat=
+h" id=3D"MJXp-Span-169"><span class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span=
+-170">R</span></span></span></span> has <span class=3D"math inline"><span c=
+lass=3D"MathJax_Preview" style=3D"color: inherit;"><span class=3D"MJXp-math=
+" id=3D"MJXp-Span-171"><span class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-=
+172">k</span></span></span></span> elements, then <span class=3D"math inlin=
+e"><span class=3D"MathJax_Preview" style=3D"color: inherit;"><span class=3D=
+"MJXp-math" id=3D"MJXp-Span-173"><span class=3D"MJXp-mrow" id=3D"MJXp-Span-=
+174"><span class=3D"MJXp-mo" id=3D"MJXp-Span-175" style=3D"margin-left: 0.1=
+67em; margin-right: 0.167em;">|</span></span><span class=3D"MJXp-mi MJXp-it=
+alic" id=3D"MJXp-Span-176">A</span><span class=3D"MJXp-mrow" id=3D"MJXp-Spa=
+n-177"><span class=3D"MJXp-mo" id=3D"MJXp-Span-178" style=3D"margin-left: 0=
+.111em; margin-right: 0.111em;">/</span></span><span class=3D"MJXp-mi MJXp-=
+italic" id=3D"MJXp-Span-179">R</span><span class=3D"MJXp-mrow" id=3D"MJXp-S=
+pan-180"><span class=3D"MJXp-mo" id=3D"MJXp-Span-181" style=3D"margin-left:=
+ 0.167em; margin-right: 0.167em;">|</span></span><span class=3D"MJXp-mo" id=
+=3D"MJXp-Span-182" style=3D"margin-left: 0.333em; margin-right: 0.333em;">=
+=3D</span><span class=3D"MJXp-mrow" id=3D"MJXp-Span-183"><span class=3D"MJX=
+p-mo" id=3D"MJXp-Span-184" style=3D"margin-left: 0.167em; margin-right: 0.1=
+67em;">|</span></span><span class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-1=
+85">A</span><span class=3D"MJXp-mrow" id=3D"MJXp-Span-186"><span class=3D"M=
+JXp-mo" id=3D"MJXp-Span-187" style=3D"margin-left: 0.167em; margin-right: 0=
+.167em;">|</span></span><span class=3D"MJXp-mrow" id=3D"MJXp-Span-188"><spa=
+n class=3D"MJXp-mo" id=3D"MJXp-Span-189" style=3D"margin-left: 0.111em; mar=
+gin-right: 0.111em;">/</span></span><span class=3D"MJXp-mi MJXp-italic" id=
+=3D"MJXp-Span-190">k</span></span></span></span>.</p>
+<p><strong>Example:</strong> Suppose we want to count the number of ways to=
+ rearrange the string <span class=3D"math inline"><span class=3D"MathJax_Pr=
+eview" style=3D"color: inherit;"><span class=3D"MJXp-math" id=3D"MJXp-Span-=
+191"><span class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-192">M</span><span=
+ class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-193">I</span><span class=3D"=
+MJXp-mi MJXp-italic" id=3D"MJXp-Span-194">S</span><span class=3D"MJXp-mi MJ=
+Xp-italic" id=3D"MJXp-Span-195">S</span><span class=3D"MJXp-mi MJXp-italic"=
+ id=3D"MJXp-Span-196">I</span><span class=3D"MJXp-mi MJXp-italic" id=3D"MJX=
+p-Span-197">S</span><span class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-198=
+">S</span><span class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-199">I</span>=
+<span class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-200">P</span><span clas=
+s=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-201">P</span><span class=3D"MJXp-=
+mi MJXp-italic" id=3D"MJXp-Span-202">I</span></span></span></span> (one M, =
+2 P's, 4 I's, and 4 S's). We can start by finding the number of ways of rea=
+rranging the string <span class=3D"math inline"><span class=3D"MathJax_Prev=
+iew" style=3D"color: inherit;"><span class=3D"MJXp-math" id=3D"MJXp-Span-20=
+3"><span class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-204">M</span><span c=
+lass=3D"MJXp-msubsup" id=3D"MJXp-Span-205"><span class=3D"MJXp-mi MJXp-ital=
+ic" id=3D"MJXp-Span-206" style=3D"margin-right: 0.05em;">I</span><span clas=
+s=3D"MJXp-mn MJXp-script" id=3D"MJXp-Span-207" style=3D"vertical-align: -0.=
+4em;">1</span></span><span class=3D"MJXp-msubsup" id=3D"MJXp-Span-208"><spa=
+n class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-209" style=3D"margin-right:=
+ 0.05em;">S</span><span class=3D"MJXp-mn MJXp-script" id=3D"MJXp-Span-210" =
+style=3D"vertical-align: -0.4em;">1</span></span><span class=3D"MJXp-msubsu=
+p" id=3D"MJXp-Span-211"><span class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span=
+-212" style=3D"margin-right: 0.05em;">S</span><span class=3D"MJXp-mn MJXp-s=
+cript" id=3D"MJXp-Span-213" style=3D"vertical-align: -0.4em;">2</span></spa=
+n><span class=3D"MJXp-msubsup" id=3D"MJXp-Span-214"><span class=3D"MJXp-mi =
+MJXp-italic" id=3D"MJXp-Span-215" style=3D"margin-right: 0.05em;">I</span><=
+span class=3D"MJXp-mn MJXp-script" id=3D"MJXp-Span-216" style=3D"vertical-a=
+lign: -0.4em;">2</span></span><span class=3D"MJXp-msubsup" id=3D"MJXp-Span-=
+217"><span class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-218" style=3D"marg=
+in-right: 0.05em;">S</span><span class=3D"MJXp-mn MJXp-script" id=3D"MJXp-S=
+pan-219" style=3D"vertical-align: -0.4em;">3</span></span><span class=3D"MJ=
+Xp-msubsup" id=3D"MJXp-Span-220"><span class=3D"MJXp-mi MJXp-italic" id=3D"=
+MJXp-Span-221" style=3D"margin-right: 0.05em;">S</span><span class=3D"MJXp-=
+mn MJXp-script" id=3D"MJXp-Span-222" style=3D"vertical-align: -0.4em;">4</s=
+pan></span><span class=3D"MJXp-msubsup" id=3D"MJXp-Span-223"><span class=3D=
+"MJXp-mi MJXp-italic" id=3D"MJXp-Span-224" style=3D"margin-right: 0.05em;">=
+I</span><span class=3D"MJXp-mn MJXp-script" id=3D"MJXp-Span-225" style=3D"v=
+ertical-align: -0.4em;">3</span></span><span class=3D"MJXp-msubsup" id=3D"M=
+JXp-Span-226"><span class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-227" styl=
+e=3D"margin-right: 0.05em;">P</span><span class=3D"MJXp-mn MJXp-script" id=
+=3D"MJXp-Span-228" style=3D"vertical-align: -0.4em;">1</span></span><span c=
+lass=3D"MJXp-msubsup" id=3D"MJXp-Span-229"><span class=3D"MJXp-mi MJXp-ital=
+ic" id=3D"MJXp-Span-230" style=3D"margin-right: 0.05em;">P</span><span clas=
+s=3D"MJXp-mn MJXp-script" id=3D"MJXp-Span-231" style=3D"vertical-align: -0.=
+4em;">2</span></span><span class=3D"MJXp-msubsup" id=3D"MJXp-Span-232"><spa=
+n class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-233" style=3D"margin-right:=
+ 0.05em;">I</span><span class=3D"MJXp-mn MJXp-script" id=3D"MJXp-Span-234" =
+style=3D"vertical-align: -0.4em;">4</span></span></span></span></span>. We =
+can then consider two of these strings equal if we can rearrange the subscr=
+ipts.</p>
+<p>There are 11 characters total, so there are 11! ways to rearrange the st=
+ring. We then want to mod out by the relation given by <span class=3D"math =
+inline"><span class=3D"MathJax_Preview" style=3D"color: inherit;"><span cla=
+ss=3D"MJXp-math" id=3D"MJXp-Span-235"><span class=3D"MJXp-mi MJXp-italic" i=
+d=3D"MJXp-Span-236">x</span><span class=3D"MJXp-mo" id=3D"MJXp-Span-237" st=
+yle=3D"margin-left: 0.333em; margin-right: 0.333em;">=E2=88=BC</span><span =
+class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-238">y</span></span></span></=
+span> if we can rearrange the O's, the I's, the P's, and the S's</p>
+<p>How many elements are in each equivalence class? This is the same as ask=
+ing, if I give you a string, how many other strings are equivalent to it? W=
+e can use the product rule to count them: to find an equivalent string, fir=
+st choose one of the 4! permutations of the I's. Then, choose one of the 4!=
+ permutations of the S's. Then, chose one of the 2! permutations of the P's=
+. If you want, you can choose one of the 1! permutations of the M's. Applyi=
+ng these permutations to your string yields an equivalent string. Thus, the=
+re are <span class=3D"math inline"><span class=3D"MathJax_Preview" style=3D=
+"color: inherit;"><span class=3D"MJXp-math" id=3D"MJXp-Span-239"><span clas=
+s=3D"MJXp-mn" id=3D"MJXp-Span-240">4</span><span class=3D"MJXp-mo" id=3D"MJ=
+Xp-Span-241" style=3D"margin-left: 0.111em; margin-right: 0em;">!</span><sp=
+an class=3D"MJXp-mn" id=3D"MJXp-Span-242">4</span><span class=3D"MJXp-mo" i=
+d=3D"MJXp-Span-243" style=3D"margin-left: 0.111em; margin-right: 0em;">!</s=
+pan><span class=3D"MJXp-mn" id=3D"MJXp-Span-244">2</span><span class=3D"MJX=
+p-mo" id=3D"MJXp-Span-245" style=3D"margin-left: 0.111em; margin-right: 0em=
+;">!</span><span class=3D"MJXp-mn" id=3D"MJXp-Span-246">1</span><span class=
+=3D"MJXp-mo" id=3D"MJXp-Span-247" style=3D"margin-left: 0.111em; margin-rig=
+ht: 0em;">!</span></span></span></span> elements of each equivalence class.=
+</p>
+<p>Thus, the total number of equivalence classes is <span class=3D"math inl=
+ine"><span class=3D"MathJax_Preview" style=3D"color: inherit;"><span class=
+=3D"MJXp-math" id=3D"MJXp-Span-248"><span class=3D"MJXp-mfrac" id=3D"MJXp-S=
+pan-249" style=3D"vertical-align: 0.25em;"><span class=3D"MJXp-box MJXp-scr=
+ipt"><span class=3D"MJXp-mn" id=3D"MJXp-Span-250">11</span><span class=3D"M=
+JXp-mo" id=3D"MJXp-Span-251">!</span></span><span class=3D"MJXp-box" style=
+=3D"margin-top: -0.9em;"><span class=3D"MJXp-denom"><span><span class=3D"MJ=
+Xp-rule" style=3D"height: 1em; border-top-width: medium; border-top-style: =
+none; border-top-color: currentcolor; border-bottom: 1px solid; margin: 0.1=
+em 0px;"></span></span><span><span class=3D"MJXp-box MJXp-script"><span cla=
+ss=3D"MJXp-mn" id=3D"MJXp-Span-252">4</span><span class=3D"MJXp-mo" id=3D"M=
+JXp-Span-253">!</span><span class=3D"MJXp-mn" id=3D"MJXp-Span-254">4</span>=
+<span class=3D"MJXp-mo" id=3D"MJXp-Span-255">!</span><span class=3D"MJXp-mn=
+" id=3D"MJXp-Span-256">2</span><span class=3D"MJXp-mo" id=3D"MJXp-Span-257"=
+>!</span><span class=3D"MJXp-mn" id=3D"MJXp-Span-258">1</span><span class=
+=3D"MJXp-mo" id=3D"MJXp-Span-259">!</span></span></span></span></span></spa=
+n></span></span></span>; this is the total number of ways to rearrange the =
+string MISSISSIPPI.</p>
+<h2 id=3D"counting-combinations">Counting combinations</h2>
+<p>We can use the product and division rules to count the number of ways to=
+ choose <span class=3D"math inline"><span class=3D"MathJax_Preview" style=
+=3D"color: inherit;"><span class=3D"MJXp-math" id=3D"MJXp-Span-260"><span c=
+lass=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-261">k</span></span></span></s=
+pan> elements from a set of <span class=3D"math inline"><span class=3D"Math=
+Jax_Preview" style=3D"color: inherit;"><span class=3D"MJXp-math" id=3D"MJXp=
+-Span-262"><span class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-263">n</span=
+></span></span></span> elements (where we don't care about the order).</p>
+<p>We start by choosing a string of <span class=3D"math inline"><span class=
+=3D"MathJax_Preview" style=3D"color: inherit;"><span class=3D"MJXp-math" id=
+=3D"MJXp-Span-264"><span class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-265"=
+>k</span></span></span></span> distinct elements. To construct a string, we=
+ have <span class=3D"math inline"><span class=3D"MathJax_Preview" style=3D"=
+color: inherit;"><span class=3D"MJXp-math" id=3D"MJXp-Span-266"><span class=
+=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-267">n</span></span></span></span>=
+ choices for the first element, <span class=3D"math inline"><span class=3D"=
+MathJax_Preview" style=3D"color: inherit;"><span class=3D"MJXp-math" id=3D"=
+MJXp-Span-268"><span class=3D"MJXp-mo" id=3D"MJXp-Span-269" style=3D"margin=
+-left: 0em; margin-right: 0em;">(</span><span class=3D"MJXp-mi MJXp-italic"=
+ id=3D"MJXp-Span-270">n</span><span class=3D"MJXp-mo" id=3D"MJXp-Span-271" =
+style=3D"margin-left: 0.267em; margin-right: 0.267em;">=E2=88=92</span><spa=
+n class=3D"MJXp-mn" id=3D"MJXp-Span-272">1</span><span class=3D"MJXp-mo" id=
+=3D"MJXp-Span-273" style=3D"margin-left: 0em; margin-right: 0em;">)</span><=
+/span></span></span> choices for the second, <span class=3D"math inline"><s=
+pan class=3D"MathJax_Preview" style=3D"color: inherit;"><span class=3D"MJXp=
+-math" id=3D"MJXp-Span-274"><span class=3D"MJXp-mo" id=3D"MJXp-Span-275" st=
+yle=3D"margin-left: 0em; margin-right: 0em;">(</span><span class=3D"MJXp-mi=
+ MJXp-italic" id=3D"MJXp-Span-276">n</span><span class=3D"MJXp-mo" id=3D"MJ=
+Xp-Span-277" style=3D"margin-left: 0.267em; margin-right: 0.267em;">=E2=88=
+=92</span><span class=3D"MJXp-mn" id=3D"MJXp-Span-278">2</span><span class=
+=3D"MJXp-mo" id=3D"MJXp-Span-279" style=3D"margin-left: 0em; margin-right: =
+0em;">)</span></span></span></span> for the third, up to <span class=3D"mat=
+h inline"><span class=3D"MathJax_Preview" style=3D"color: inherit;"><span c=
+lass=3D"MJXp-math" id=3D"MJXp-Span-280"><span class=3D"MJXp-mo" id=3D"MJXp-=
+Span-281" style=3D"margin-left: 0em; margin-right: 0em;">(</span><span clas=
+s=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-282">n</span><span class=3D"MJXp-=
+mo" id=3D"MJXp-Span-283" style=3D"margin-left: 0.267em; margin-right: 0.267=
+em;">=E2=88=92</span><span class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-28=
+4">k</span><span class=3D"MJXp-mo" id=3D"MJXp-Span-285" style=3D"margin-lef=
+t: 0.267em; margin-right: 0.267em;">+</span><span class=3D"MJXp-mn" id=3D"M=
+JXp-Span-286">1</span><span class=3D"MJXp-mo" id=3D"MJXp-Span-287" style=3D=
+"margin-left: 0em; margin-right: 0em;">)</span></span></span></span> choice=
+s for the <span class=3D"math inline"><span class=3D"MathJax_Preview" style=
+=3D"color: inherit;"><span class=3D"MJXp-math" id=3D"MJXp-Span-288"><span c=
+lass=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-289">k</span></span></span></s=
+pan>th. Thus there are</p>
+<p><span class=3D"math display"><span class=3D"MathJax_Preview" style=3D"co=
+lor: inherit;"><span class=3D"MJXp-math MJXp-display" id=3D"MJXp-Span-290">=
+<span class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-291">n</span><span clas=
+s=3D"MJXp-mo" id=3D"MJXp-Span-292" style=3D"margin-left: 0em; margin-right:=
+ 0em;">(</span><span class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-293">n</=
+span><span class=3D"MJXp-mo" id=3D"MJXp-Span-294" style=3D"margin-left: 0.2=
+67em; margin-right: 0.267em;">=E2=88=92</span><span class=3D"MJXp-mn" id=3D=
+"MJXp-Span-295">1</span><span class=3D"MJXp-mo" id=3D"MJXp-Span-296" style=
+=3D"margin-left: 0em; margin-right: 0em;">)</span><span class=3D"MJXp-mo" i=
+d=3D"MJXp-Span-297" style=3D"margin-left: 0em; margin-right: 0em;">=E2=8B=
+=AF</span><span class=3D"MJXp-mo" id=3D"MJXp-Span-298" style=3D"margin-left=
+: 0em; margin-right: 0em;">(</span><span class=3D"MJXp-mi MJXp-italic" id=
+=3D"MJXp-Span-299">n</span><span class=3D"MJXp-mo" id=3D"MJXp-Span-300" sty=
+le=3D"margin-left: 0.267em; margin-right: 0.267em;">=E2=88=92</span><span c=
+lass=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-301">k</span><span class=3D"MJ=
+Xp-mo" id=3D"MJXp-Span-302" style=3D"margin-left: 0.267em; margin-right: 0.=
+267em;">+</span><span class=3D"MJXp-mn" id=3D"MJXp-Span-303">1</span><span =
+class=3D"MJXp-mo" id=3D"MJXp-Span-304" style=3D"margin-left: 0em; margin-ri=
+ght: 0em;">)</span><span class=3D"MJXp-mo" id=3D"MJXp-Span-305" style=3D"ma=
+rgin-left: 0.333em; margin-right: 0.333em;">=3D</span><span class=3D"MJXp-m=
+i MJXp-italic" id=3D"MJXp-Span-306">n</span><span class=3D"MJXp-mo" id=3D"M=
+JXp-Span-307" style=3D"margin-left: 0em; margin-right: 0em;">(</span><span =
+class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-308">n</span><span class=3D"M=
+JXp-mo" id=3D"MJXp-Span-309" style=3D"margin-left: 0.267em; margin-right: 0=
+.267em;">=E2=88=92</span><span class=3D"MJXp-mn" id=3D"MJXp-Span-310">1</sp=
+an><span class=3D"MJXp-mo" id=3D"MJXp-Span-311" style=3D"margin-left: 0em; =
+margin-right: 0em;">)</span><span class=3D"MJXp-mo" id=3D"MJXp-Span-312" st=
+yle=3D"margin-left: 0em; margin-right: 0em;">=E2=8B=AF</span><span class=3D=
+"MJXp-mo" id=3D"MJXp-Span-313" style=3D"margin-left: 0em; margin-right: 0em=
+;">(</span><span class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-314">n</span=
+><span class=3D"MJXp-mo" id=3D"MJXp-Span-315" style=3D"margin-left: 0.267em=
+; margin-right: 0.267em;">=E2=88=92</span><span class=3D"MJXp-mi MJXp-itali=
+c" id=3D"MJXp-Span-316">k</span><span class=3D"MJXp-mo" id=3D"MJXp-Span-317=
+" style=3D"margin-left: 0.267em; margin-right: 0.267em;">+</span><span clas=
+s=3D"MJXp-mn" id=3D"MJXp-Span-318">1</span><span class=3D"MJXp-mo" id=3D"MJ=
+Xp-Span-319" style=3D"margin-left: 0em; margin-right: 0em;">)</span><span c=
+lass=3D"MJXp-mfrac" id=3D"MJXp-Span-320" style=3D"vertical-align: 0.25em;">=
+<span class=3D"MJXp-box"><span class=3D"MJXp-mo" id=3D"MJXp-Span-321" style=
+=3D"margin-left: 0em; margin-right: 0em;">(</span><span class=3D"MJXp-mi MJ=
+Xp-italic" id=3D"MJXp-Span-322">n</span><span class=3D"MJXp-mo" id=3D"MJXp-=
+Span-323" style=3D"margin-left: 0.267em; margin-right: 0.267em;">=E2=88=92<=
+/span><span class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-324">k</span><spa=
+n class=3D"MJXp-mo" id=3D"MJXp-Span-325" style=3D"margin-left: 0em; margin-=
+right: 0em;">)</span><span class=3D"MJXp-mo" id=3D"MJXp-Span-326" style=3D"=
+margin-left: 0em; margin-right: 0em;">(</span><span class=3D"MJXp-mi MJXp-i=
+talic" id=3D"MJXp-Span-327">n</span><span class=3D"MJXp-mo" id=3D"MJXp-Span=
+-328" style=3D"margin-left: 0.267em; margin-right: 0.267em;">=E2=88=92</spa=
+n><span class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-329">k</span><span cl=
+ass=3D"MJXp-mo" id=3D"MJXp-Span-330" style=3D"margin-left: 0.267em; margin-=
+right: 0.267em;">=E2=88=92</span><span class=3D"MJXp-mn" id=3D"MJXp-Span-33=
+1">1</span><span class=3D"MJXp-mo" id=3D"MJXp-Span-332" style=3D"margin-lef=
+t: 0em; margin-right: 0em;">)</span><span class=3D"MJXp-mo" id=3D"MJXp-Span=
+-333" style=3D"margin-left: 0em; margin-right: 0em;">=E2=8B=AF</span><span =
+class=3D"MJXp-mn" id=3D"MJXp-Span-334">2</span><span class=3D"MJXp-mo" id=
+=3D"MJXp-Span-335" style=3D"margin-left: 0.267em; margin-right: 0.267em;">=
+=E2=8B=85</span><span class=3D"MJXp-mn" id=3D"MJXp-Span-336">1</span></span=
+><span class=3D"MJXp-box" style=3D"margin-top: -0.9em;"><span class=3D"MJXp=
+-denom"><span><span class=3D"MJXp-rule" style=3D"height: 1em; border-top-wi=
+dth: medium; border-top-style: none; border-top-color: currentcolor; border=
+-bottom: 1px solid; margin: 0.1em 0px;"></span></span><span><span class=3D"=
+MJXp-box"><span class=3D"MJXp-mo" id=3D"MJXp-Span-337" style=3D"margin-left=
+: 0em; margin-right: 0em;">(</span><span class=3D"MJXp-mi MJXp-italic" id=
+=3D"MJXp-Span-338">n</span><span class=3D"MJXp-mo" id=3D"MJXp-Span-339" sty=
+le=3D"margin-left: 0.267em; margin-right: 0.267em;">=E2=88=92</span><span c=
+lass=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-340">k</span><span class=3D"MJ=
+Xp-mo" id=3D"MJXp-Span-341" style=3D"margin-left: 0em; margin-right: 0em;">=
+)</span><span class=3D"MJXp-mo" id=3D"MJXp-Span-342" style=3D"margin-left: =
+0em; margin-right: 0em;">(</span><span class=3D"MJXp-mi MJXp-italic" id=3D"=
+MJXp-Span-343">n</span><span class=3D"MJXp-mo" id=3D"MJXp-Span-344" style=
+=3D"margin-left: 0.267em; margin-right: 0.267em;">=E2=88=92</span><span cla=
+ss=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-345">k</span><span class=3D"MJXp=
+-mo" id=3D"MJXp-Span-346" style=3D"margin-left: 0.267em; margin-right: 0.26=
+7em;">=E2=88=92</span><span class=3D"MJXp-mn" id=3D"MJXp-Span-347">1</span>=
+<span class=3D"MJXp-mo" id=3D"MJXp-Span-348" style=3D"margin-left: 0em; mar=
+gin-right: 0em;">)</span><span class=3D"MJXp-mo" id=3D"MJXp-Span-349" style=
+=3D"margin-left: 0em; margin-right: 0em;">=E2=8B=AF</span><span class=3D"MJ=
+Xp-mn" id=3D"MJXp-Span-350">2</span><span class=3D"MJXp-mo" id=3D"MJXp-Span=
+-351" style=3D"margin-left: 0.267em; margin-right: 0.267em;">=E2=8B=85</spa=
+n><span class=3D"MJXp-mn" id=3D"MJXp-Span-352">1</span></span></span></span=
+></span></span><span class=3D"MJXp-mo" id=3D"MJXp-Span-353" style=3D"margin=
+-left: 0.333em; margin-right: 0.333em;">=3D</span><span class=3D"MJXp-mfrac=
+" id=3D"MJXp-Span-354" style=3D"vertical-align: 0.25em;"><span class=3D"MJX=
+p-box"><span class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-355">n</span><sp=
+an class=3D"MJXp-mo" id=3D"MJXp-Span-356" style=3D"margin-left: 0.111em; ma=
+rgin-right: 0em;">!</span></span><span class=3D"MJXp-box" style=3D"margin-t=
+op: -0.9em;"><span class=3D"MJXp-denom"><span><span class=3D"MJXp-rule" sty=
+le=3D"height: 1em; border-top-width: medium; border-top-style: none; border=
+-top-color: currentcolor; border-bottom: 1px solid; margin: 0.1em 0px;"></s=
+pan></span><span><span class=3D"MJXp-box"><span class=3D"MJXp-mo" id=3D"MJX=
+p-Span-357" style=3D"margin-left: 0em; margin-right: 0em;">(</span><span cl=
+ass=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-358">n</span><span class=3D"MJX=
+p-mo" id=3D"MJXp-Span-359" style=3D"margin-left: 0.267em; margin-right: 0.2=
+67em;">=E2=88=92</span><span class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-=
+360">k</span><span class=3D"MJXp-mo" id=3D"MJXp-Span-361" style=3D"margin-l=
+eft: 0em; margin-right: 0em;">)</span><span class=3D"MJXp-mo" id=3D"MJXp-Sp=
+an-362" style=3D"margin-left: 0.111em; margin-right: 0em;">!</span></span><=
+/span></span></span></span></span></span></span></p>
+<p>strings of length <span class=3D"math inline"><span class=3D"MathJax_Pre=
+view" style=3D"color: inherit;"><span class=3D"MJXp-math" id=3D"MJXp-Span-3=
+63"><span class=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-364">k</span></span=
+></span></span>. We don't care about the order though, so we want to consid=
+er two strings to be equivalent if we can rearrange one into the other. The=
+re are <span class=3D"math inline"><span class=3D"MathJax_Preview" style=3D=
+"color: inherit;"><span class=3D"MJXp-math" id=3D"MJXp-Span-365"><span clas=
+s=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-366">k</span></span></span></span=
+> characters in the string, so each string is equivalent to the <span class=
+=3D"math inline"><span class=3D"MathJax_Preview" style=3D"color: inherit;">=
+<span class=3D"MJXp-math" id=3D"MJXp-Span-367"><span class=3D"MJXp-mi MJXp-=
+italic" id=3D"MJXp-Span-368">k</span><span class=3D"MJXp-mo" id=3D"MJXp-Spa=
+n-369" style=3D"margin-left: 0.111em; margin-right: 0em;">!</span></span></=
+span></span> permutations of itself. Thus each equivalence class has <span =
+class=3D"math inline"><span class=3D"MathJax_Preview" style=3D"color: inher=
+it;"><span class=3D"MJXp-math" id=3D"MJXp-Span-370"><span class=3D"MJXp-mi =
+MJXp-italic" id=3D"MJXp-Span-371">k</span><span class=3D"MJXp-mo" id=3D"MJX=
+p-Span-372" style=3D"margin-left: 0.111em; margin-right: 0em;">!</span></sp=
+an></span></span> elements, so the number of equivalence classes is <span c=
+lass=3D"math inline"><span class=3D"MathJax_Preview" style=3D"color: inheri=
+t;"><span class=3D"MJXp-math" id=3D"MJXp-Span-373"><span class=3D"MJXp-mi M=
+JXp-italic" id=3D"MJXp-Span-374">n</span><span class=3D"MJXp-mo" id=3D"MJXp=
+-Span-375" style=3D"margin-left: 0.111em; margin-right: 0em;">!</span><span=
+ class=3D"MJXp-mrow" id=3D"MJXp-Span-376"><span class=3D"MJXp-mo" id=3D"MJX=
+p-Span-377" style=3D"margin-left: 0.111em; margin-right: 0.111em;">/</span>=
+</span><span class=3D"MJXp-mo" id=3D"MJXp-Span-378" style=3D"margin-left: 0=
+em; margin-right: 0em;">(</span><span class=3D"MJXp-mi MJXp-italic" id=3D"M=
+JXp-Span-379">n</span><span class=3D"MJXp-mo" id=3D"MJXp-Span-380" style=3D=
+"margin-left: 0.267em; margin-right: 0.267em;">=E2=88=92</span><span class=
+=3D"MJXp-mi MJXp-italic" id=3D"MJXp-Span-381">k</span><span class=3D"MJXp-m=
+o" id=3D"MJXp-Span-382" style=3D"margin-left: 0em; margin-right: 0em;">)</s=
+pan><span class=3D"MJXp-mo" id=3D"MJXp-Span-383" style=3D"margin-left: 0.11=
+1em; margin-right: 0em;">!</span><span class=3D"MJXp-mi MJXp-italic" id=3D"=
+MJXp-Span-384">k</span><span class=3D"MJXp-mo" id=3D"MJXp-Span-385" style=
+=3D"margin-left: 0.111em; margin-right: 0em;">!</span></span></span></span>=
+.</p>
+<p>This number is so useful that it has it's own notation: <span class=3D"m=
+ath inline"><span class=3D"MathJax_Preview">n \choose k</span></span>, (rea=
+d "<span class=3D"math inline"><span class=3D"MathJax_Preview">n</span></sp=
+an> choose <span class=3D"math inline"><span class=3D"MathJax_Preview">k</s=
+pan></span>") is defined as <span class=3D"math inline"><span class=3D"Math=
+Jax_Preview">{n \choose k} =3D n!/(n-k)!k!</span></span>, and is the number=
+ of ways of choosing a <span class=3D"math inline"><span class=3D"MathJax_P=
+review">k</span></span>-element subset of a set with <span class=3D"math in=
+line"><span class=3D"MathJax_Preview">n</span></span> elements.</p>
+<h2 id=3D"combining-techniques">Combining techniques</h2>
+<p>Sometimes the division rule is hard to apply because the equivalence cla=
+sses all have different sizes (or the multiplication rule is hard to apply,=
+ because different choices lead to different numbers of future choices).</p=
+>
+<p>In these cases, you can sometimes divide the set to be counted up into s=
+ubsets that are individually easy to count, and then use the sum rule to re=
+combine them.</p>
+<p><strong>Example:</strong> How many ways are there to choose a collection=
+ of 3 characters from CHANNEL? We could try using the division rule as abov=
+e: first choose a 3 element sequence, then consider two strings equivalent =
+if we can swap the two N's, then divide by the number of elements of each e=
+quivalence class.</p>
+<p>But this doesn't work, because some equivalence classes have different n=
+umbers of elements than others. For example, <span class=3D"math inline"><s=
+pan class=3D"MathJax_Preview">[CHAN]</span></span> has <span class=3D"math =
+inline"><span class=3D"MathJax_Preview">4!</span></span> elements, but <spa=
+n class=3D"math inline"><span class=3D"MathJax_Preview">[ANNE]</span></span=
+> has fewer: of the <span class=3D"math inline"><span class=3D"MathJax_Prev=
+iew">4!</span></span> permutations of <span class=3D"math inline"><span cla=
+ss=3D"MathJax_Preview">ANNE</span></span>, <span class=3D"math inline"><spa=
+n class=3D"MathJax_Preview">2!</span></span> of them are the same, so <span=
+ class=3D"math inline"><span class=3D"MathJax_Preview">[ANNE]</span></span>=
+ has <span class=3D"math inline"><span class=3D"MathJax_Preview">4!/2!</spa=
+n></span> elements. Since the different equivalence classes have different =
+numbers of elements, we don't know what to divide by.</p>
+<p>But if we break the set of equivalence classes into those containing 2 N=
+'s, those containing 1 N, and those containing no N's, we can use the divis=
+ion rule for each of those subsets, then add them together using the sum ru=
+le.</p>
+<p>To construct a collection of 4 characters containing 2 N's, we first tak=
+e the two N's, then we choose any two of the remaining 5 characters; there =
+are <span class=3D"math inline"><span class=3D"MathJax_Preview">5 \choose 2=
+</span></span> ways to do this. To construct a collection of 4 characters c=
+ontaining 1 N, we first take one N and throw out the other; we must then ch=
+oose 3 of the remaining 5 characters. Finally, to choose a set of four char=
+acters with no N's, we simply choose four characters out of the 5 available=
+ non-N characters. There are <span class=3D"math inline"><span class=3D"Mat=
+hJax_Preview">5 \choose 4</span></span> ways to do that.</p>
+<p>Thus in total, there are <span class=3D"math inline"><span class=3D"Math=
+Jax_Preview">{5 \choose 2} + {5 \choose 3} + {5 \choose 4}</span></span> wa=
+ys to construct a collection of 4 characters from <span class=3D"math inlin=
+e"><span class=3D"MathJax_Preview">CHANNEL</span></span>.</p>
+</div>
+
+
+
+</body></html><!--
+---- vim: ai et syntax=3Dmarkdown
+ -->
+------MultipartBoundary--RvbhzaeULZRGwBHZEzsI9JSzbx2a3Rpq2rVhpPuR0x----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://www.cs.cornell.edu/courses/cs2800/2017sp/style.css
+
+@charset "utf-8";
+
+#schedule { width: 100%; color: rgb(85, 0, 0); padding: 0px; border-spacing=
+: 5px; }
+
+table { margin: auto; border-spacing: 1ex; }
+
+td.topic { border-right: 3px solid rgb(128, 22, 22); width: 1in; }
+
+#schedule th { border-bottom-width: medium; border-bottom-style: none; bord=
+er-bottom-color: currentcolor; }
+
+th { text-align: left; margin: 1em; border-bottom: 1px solid rgb(128, 22, 2=
+2); }
+
+td { margin-left: 1em; vertical-align: top; }
+
+h1 { color: rgb(170, 57, 57); margin-left: -30px; margin-bottom: 0px; displ=
+ay: inline-block; }
+
+h2 { margin-left: -30px; color: rgb(170, 57, 57); }
+
+a { color: rgb(85, 0, 0); }
+
+a:hover { color: rgb(128, 22, 22); }
+
+#body { width: 50em; margin: 0px auto; padding: 2em 4em 5em 5em; background=
+: white; border-left: 3px solid rgb(128, 22, 22); color: rgb(85, 0, 0); }
+
+body { margin-top: 0px; padding-top: 0px; background: rgb(170, 57, 57); }
+
+#nav { margin-top: -1em; font-size: small; margin-left: auto; text-align: r=
+ight; }
+
+#nav ul li { display: inline-block; border-left: 3px solid rgb(128, 22, 22)=
+; padding: 0px 1em; }
+
+#nav ul li:first-child { border-left-width: medium; border-left-style: none=
+; border-left-color: currentcolor; }
+
+#nav ul li:last-child { padding-right: 0px; }
+
+ul { padding-left: 1.5em; }
+
+ul li { list-style-type: square; }
+
+.figure { margin: auto; text-align: center; }
+------MultipartBoundary--RvbhzaeULZRGwBHZEzsI9JSzbx2a3Rpq2rVhpPuR0x----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-3e0591dd-31a3-428e-9536-68a5f0fefa2f@mhtml.blink
+
+@charset "utf-8";
+
+.MJXp-script { font-size: 0.8em; }
+
+.MJXp-right { transform-origin: right center; }
+
+.MJXp-bold { font-weight: bold; }
+
+.MJXp-italic { font-style: italic; }
+
+.MJXp-scr { font-family: MathJax_Script, "Times New Roman", Times, STIXGene=
+ral, serif; }
+
+.MJXp-frak { font-family: MathJax_Fraktur, "Times New Roman", Times, STIXGe=
+neral, serif; }
+
+.MJXp-sf { font-family: MathJax_SansSerif, "Times New Roman", Times, STIXGe=
+neral, serif; }
+
+.MJXp-cal { font-family: MathJax_Caligraphic, "Times New Roman", Times, STI=
+XGeneral, serif; }
+
+.MJXp-mono { font-family: MathJax_Typewriter, "Times New Roman", Times, STI=
+XGeneral, serif; }
+
+.MJXp-largeop { font-size: 150%; }
+
+.MJXp-largeop.MJXp-int { vertical-align: -0.2em; }
+
+.MJXp-math { display: inline-block; line-height: 1.2; text-indent: 0px; fon=
+t-family: "Times New Roman", Times, STIXGeneral, serif; white-space: nowrap=
+; border-collapse: collapse; }
+
+.MJXp-display { display: block; text-align: center; margin: 1em 0px; }
+
+.MJXp-math span { display: inline-block; }
+
+.MJXp-box { text-align: center; display: block !important; }
+
+.MJXp-box::after { content: " "; }
+
+.MJXp-rule { margin-top: 0.1em; display: block !important; }
+
+.MJXp-char { display: block !important; }
+
+.MJXp-mo { margin: 0px 0.15em; }
+
+.MJXp-mfrac { margin: 0px 0.125em; vertical-align: 0.25em; }
+
+.MJXp-denom { width: 100%; display: inline-table !important; }
+
+.MJXp-denom > * { display: table-row !important; }
+
+.MJXp-surd { vertical-align: top; }
+
+.MJXp-surd > * { display: block !important; }
+
+.MJXp-script-box > * { height: 50%; display: table !important; }
+
+.MJXp-script-box > * > * { vertical-align: top; display: table-cell !import=
+ant; }
+
+.MJXp-script-box > :last-child > * { vertical-align: bottom; }
+
+.MJXp-script-box > * > * > * { display: block !important; }
+
+.MJXp-mphantom { visibility: hidden; }
+
+.MJXp-munderover { display: inline-table !important; }
+
+.MJXp-over { text-align: center; display: inline-block !important; }
+
+.MJXp-over > * { display: block !important; }
+
+.MJXp-munderover > * { display: table-row !important; }
+
+.MJXp-mtable { vertical-align: 0.25em; margin: 0px 0.125em; }
+
+.MJXp-mtable > * { vertical-align: middle; display: inline-table !important=
+; }
+
+.MJXp-mtr { display: table-row !important; }
+
+.MJXp-mtd { text-align: center; padding: 0.5em 0px 0px 0.5em; display: tabl=
+e-cell !important; }
+
+.MJXp-mtr > .MJXp-mtd:first-child { padding-left: 0px; }
+
+.MJXp-mtr:first-child > .MJXp-mtd { padding-top: 0px; }
+
+.MJXp-mlabeledtr { display: table-row !important; }
+
+.MJXp-mlabeledtr > .MJXp-mtd:first-child { padding-left: 0px; }
+
+.MJXp-mlabeledtr:first-child > .MJXp-mtd { padding-top: 0px; }
+
+.MJXp-merror { background-color: rgb(255, 255, 136); color: rgb(204, 0, 0);=
+ border: 1px solid rgb(204, 0, 0); padding: 1px 3px; font-style: normal; fo=
+nt-size: 90%; }
+
+.MJXp-scale0 { transform: scaleX(0); }
+
+.MJXp-scale1 { transform: scaleX(0.1); }
+
+.MJXp-scale2 { transform: scaleX(0.2); }
+
+.MJXp-scale3 { transform: scaleX(0.3); }
+
+.MJXp-scale4 { transform: scaleX(0.4); }
+
+.MJXp-scale5 { transform: scaleX(0.5); }
+
+.MJXp-scale6 { transform: scaleX(0.6); }
+
+.MJXp-scale7 { transform: scaleX(0.7); }
+
+.MJXp-scale8 { transform: scaleX(0.8); }
+
+.MJXp-scale9 { transform: scaleX(0.9); }
+
+.MathJax_PHTML .noError { font-size: 90%; text-align: left; color: black; p=
+adding: 1px 3px; border: 1px solid; }
+------MultipartBoundary--RvbhzaeULZRGwBHZEzsI9JSzbx2a3Rpq2rVhpPuR0x----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-ea5611e5-05a8-4028-a9ff-7c258333c849@mhtml.blink
+
+@charset "utf-8";
+
+.MathJax_Preview { color: rgb(136, 136, 136); }
+
+#MathJax_Message { position: fixed; left: 1em; bottom: 1.5em; background-co=
+lor: rgb(230, 230, 230); border: 1px solid rgb(149, 149, 149); margin: 0px;=
+ padding: 2px 8px; z-index: 102; color: black; font-size: 80%; width: auto;=
+ white-space: nowrap; }
+
+#MathJax_MSIE_Frame { position: absolute; top: 0px; left: 0px; width: 0px; =
+z-index: 101; border: 0px; margin: 0px; padding: 0px; }
+
+.MathJax_Error { color: rgb(204, 0, 0); font-style: italic; }
+------MultipartBoundary--RvbhzaeULZRGwBHZEzsI9JSzbx2a3Rpq2rVhpPuR0x----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-c4194a9a-5903-4f7c-b1e8-510f9782ae00@mhtml.blink
+
+@charset "utf-8";
+
+#MathJax_Zoom { position: absolute; background-color: rgb(240, 240, 240); o=
+verflow: auto; display: block; z-index: 301; padding: 0.5em; border: 1px so=
+lid black; margin: 0px; font-weight: normal; font-style: normal; text-align=
+: left; text-indent: 0px; text-transform: none; line-height: normal; letter=
+-spacing: normal; word-spacing: normal; overflow-wrap: normal; white-space:=
+ nowrap; float: none; box-sizing: content-box; box-shadow: rgb(170, 170, 17=
+0) 5px 5px 15px; }
+
+#MathJax_ZoomOverlay { position: absolute; left: 0px; top: 0px; z-index: 30=
+0; display: inline-block; width: 100%; height: 100%; border: 0px; padding: =
+0px; margin: 0px; background-color: white; opacity: 0; }
+
+#MathJax_ZoomFrame { position: relative; display: inline-block; height: 0px=
+; width: 0px; }
+
+#MathJax_ZoomEventTrap { position: absolute; left: 0px; top: 0px; z-index: =
+302; display: inline-block; border: 0px; padding: 0px; margin: 0px; backgro=
+und-color: white; opacity: 0; }
+------MultipartBoundary--RvbhzaeULZRGwBHZEzsI9JSzbx2a3Rpq2rVhpPuR0x----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-dbcdaa7a-7ff9-4602-8c2e-ae4a2bcc1fda@mhtml.blink
+
+@charset "utf-8";
+
+.MJX_Assistive_MathML { top: 0px; left: 0px; clip: rect(1px, 1px, 1px, 1px)=
+; user-select: none; position: absolute !important; padding: 1px 0px 0px !i=
+mportant; border: 0px !important; height: 1px !important; width: 1px !impor=
+tant; overflow: hidden !important; display: block !important; }
+
+.MJX_Assistive_MathML.MJX_Assistive_MathML_Block { width: 100% !important; }
+------MultipartBoundary--RvbhzaeULZRGwBHZEzsI9JSzbx2a3Rpq2rVhpPuR0x----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-b2f2bb9f-9235-4416-af26-d436b93cf98a@mhtml.blink
+
+@charset "utf-8";
+
+.MathJax_Preview .MJXf-math { color: inherit !important; }
+------MultipartBoundary--RvbhzaeULZRGwBHZEzsI9JSzbx2a3Rpq2rVhpPuR0x----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-9b17c8de-f3e8-4319-b293-49635ef715ee@mhtml.blink
+
+@charset "utf-8";
+
+#MathJax_About { position: fixed; left: 50%; width: auto; text-align: cente=
+r; border: 3px outset; padding: 1em 2em; background-color: rgb(221, 221, 22=
+1); color: black; cursor: default; font-family: message-box; font-size: 120=
+%; font-style: normal; text-indent: 0px; text-transform: none; line-height:=
+ normal; letter-spacing: normal; word-spacing: normal; overflow-wrap: norma=
+l; white-space: nowrap; float: none; z-index: 201; border-radius: 15px; box=
+-shadow: rgb(128, 128, 128) 0px 10px 20px; }
+
+#MathJax_About.MathJax_MousePost { outline: none; }
+
+.MathJax_Menu { position: absolute; background-color: white; color: black; =
+width: auto; padding: 2px; border: 1px solid rgb(204, 204, 204); margin: 0p=
+x; cursor: default; font-style: ; font-variant: normal; font-weight: ; font=
+-stretch: ; font-size: ; font-family: ; font-optical-sizing: ; font-size-ad=
+just: ; font-kerning: ; font-feature-settings: ; font-variation-settings: ;=
+ font-language-override: ; text-align: left; text-indent: 0px; text-transfo=
+rm: none; line-height: normal; letter-spacing: normal; word-spacing: normal=
+; overflow-wrap: normal; white-space: nowrap; float: none; z-index: 201; bo=
+x-shadow: rgb(128, 128, 128) 0px 10px 20px; }
+
+.MathJax_MenuItem { padding: 2px 2em; background: transparent; }
+
+.MathJax_MenuArrow { position: absolute; right: 0.5em; padding-top: 0.25em;=
+ color: rgb(102, 102, 102); font-size: 0.75em; }
+
+.MathJax_MenuActive .MathJax_MenuArrow { color: white; }
+
+.MathJax_MenuArrow.RTL { left: 0.5em; right: auto; }
+
+.MathJax_MenuCheck { position: absolute; left: 0.7em; }
+
+.MathJax_MenuCheck.RTL { right: 0.7em; left: auto; }
+
+.MathJax_MenuRadioCheck { position: absolute; left: 1em; }
+
+.MathJax_MenuRadioCheck.RTL { right: 1em; left: auto; }
+
+.MathJax_MenuLabel { padding: 2px 2em 4px 1.33em; font-style: italic; }
+
+.MathJax_MenuRule { border-top: 1px solid rgb(204, 204, 204); margin: 4px 1=
+px 0px; }
+
+.MathJax_MenuDisabled { color: graytext; }
+
+.MathJax_MenuActive { background-color: highlight; color: highlighttext; }
+
+.MathJax_MenuDisabled:focus, .MathJax_MenuLabel:focus { background-color: r=
+gb(232, 232, 232); }
+
+.MathJax_ContextMenu:focus { outline: none; }
+
+.MathJax_ContextMenu .MathJax_MenuItem:focus { outline: none; }
+
+#MathJax_AboutClose { top: 0.2em; right: 0.2em; }
+
+.MathJax_Menu .MathJax_MenuClose { top: -10px; left: -10px; }
+
+.MathJax_MenuClose { position: absolute; cursor: pointer; display: inline-b=
+lock; border: 2px solid rgb(170, 170, 170); border-radius: 18px; font-famil=
+y: "Courier New", Courier; font-size: 24px; color: rgb(240, 240, 240); }
+
+.MathJax_MenuClose span { display: block; background-color: rgb(170, 170, 1=
+70); border: 1.5px solid; border-radius: 18px; line-height: 0; padding: 8px=
+ 0px 6px; }
+
+.MathJax_MenuClose:hover { color: white !important; border: 2px solid rgb(2=
+04, 204, 204) !important; }
+
+.MathJax_MenuClose:hover span { background-color: rgb(204, 204, 204) !impor=
+tant; }
+
+.MathJax_MenuClose:hover:focus { outline: none; }
+------MultipartBoundary--RvbhzaeULZRGwBHZEzsI9JSzbx2a3Rpq2rVhpPuR0x----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-b4dfa031-e0d8-45a9-9d89-db06272700a6@mhtml.blink
+
+@charset "utf-8";
+
+.MathJax_Hover_Frame { border-radius: 0.25em; box-shadow: rgb(136, 51, 170)=
+ 0px 0px 15px; display: inline-block; position: absolute; border: 1px solid=
+ rgb(170, 102, 221) !important; }
+
+.MathJax_Menu_Button .MathJax_Hover_Arrow { position: absolute; cursor: poi=
+nter; display: inline-block; border: 2px solid rgb(170, 170, 170); border-r=
+adius: 4px; font-family: "Courier New", Courier; font-size: 9px; color: rgb=
+(240, 240, 240); }
+
+.MathJax_Menu_Button .MathJax_Hover_Arrow span { display: block; background=
+-color: rgb(170, 170, 170); border: 1px solid; border-radius: 3px; line-hei=
+ght: 0; padding: 4px; }
+
+.MathJax_Hover_Arrow:hover { color: white !important; border: 2px solid rgb=
+(204, 204, 204) !important; }
+
+.MathJax_Hover_Arrow:hover span { background-color: rgb(204, 204, 204) !imp=
+ortant; }
+------MultipartBoundary--RvbhzaeULZRGwBHZEzsI9JSzbx2a3Rpq2rVhpPuR0x------
