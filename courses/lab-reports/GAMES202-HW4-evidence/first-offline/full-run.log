@@ -1,0 +1,233 @@
+lut	UNKNOWN STEP	﻿2026-11-19T12:43:53.5224179Z Current runner version: '2.338.2'
+lut	UNKNOWN STEP	2026-11-19T12:43:53.5261347Z ##[group]Runner Image Provisioner
+lut	UNKNOWN STEP	2026-11-19T12:43:53.5262743Z Hosted Compute Agent
+lut	UNKNOWN STEP	2026-11-19T12:43:53.5263867Z Version: 20261103.629
+lut	UNKNOWN STEP	2026-11-19T12:43:53.5264983Z Commit: 15dbd9ccb5dbf34fae002b6ed1a2670f52df37bc
+lut	UNKNOWN STEP	2026-11-19T12:43:53.5266261Z Build Date: 2026-11-03T17:26:59Z
+lut	UNKNOWN STEP	2026-11-19T12:43:53.5267925Z Worker ID: {67788e6a-c70d-4fd7-9ee5-aac9ff0d47d6}
+lut	UNKNOWN STEP	2026-11-19T12:43:53.5269139Z Region: eastus
+lut	UNKNOWN STEP	2026-11-19T12:43:53.5270094Z Cloud: Azure
+lut	UNKNOWN STEP	2026-11-19T12:43:53.5271118Z ##[endgroup]
+lut	UNKNOWN STEP	2026-11-19T12:43:53.5273397Z ##[group]Operating System
+lut	UNKNOWN STEP	2026-11-19T12:43:53.5274588Z Ubuntu
+lut	UNKNOWN STEP	2026-11-19T12:43:53.5275514Z 22.04.5
+lut	UNKNOWN STEP	2026-11-19T12:43:53.5276893Z LTS
+lut	UNKNOWN STEP	2026-11-19T12:43:53.5277789Z ##[endgroup]
+lut	UNKNOWN STEP	2026-11-19T12:43:53.5278690Z ##[group]Runner Image
+lut	UNKNOWN STEP	2026-11-19T12:43:53.5279892Z Image: ubuntu-22.04
+lut	UNKNOWN STEP	2026-11-19T12:43:53.5280939Z Version: 20261111.360.2
+lut	UNKNOWN STEP	2026-11-19T12:43:53.5283221Z Included Software: https://github.com/actions/runner-images/blob/ubuntu22/20261111.360/images/ubuntu/Ubuntu2204-Readme.md
+lut	UNKNOWN STEP	2026-11-19T12:43:53.5285972Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu22%2F20261111.360
+lut	UNKNOWN STEP	2026-11-19T12:43:53.5288155Z ##[endgroup]
+lut	UNKNOWN STEP	2026-11-19T12:43:53.5290700Z ##[group]GITHUB_TOKEN Permissions
+lut	UNKNOWN STEP	2026-11-19T12:43:53.5293722Z Contents: read
+lut	UNKNOWN STEP	2026-11-19T12:43:53.5294778Z Metadata: read
+lut	UNKNOWN STEP	2026-11-19T12:43:53.5295855Z ##[endgroup]
+lut	UNKNOWN STEP	2026-11-19T12:43:53.5299304Z Secret source: Actions
+lut	UNKNOWN STEP	2026-11-19T12:43:53.5301062Z Cache mode: write
+lut	UNKNOWN STEP	2026-11-19T12:43:53.5302496Z Prepare workflow directory
+lut	UNKNOWN STEP	2026-11-19T12:43:53.5790725Z Prepare all required actions
+lut	UNKNOWN STEP	2026-11-19T12:43:53.5862938Z Getting action download info
+lut	UNKNOWN STEP	2026-11-19T12:43:53.8022749Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+lut	UNKNOWN STEP	2026-11-19T12:43:53.9890532Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+lut	UNKNOWN STEP	2026-11-19T12:43:54.2571702Z Complete job name: lut
+lut	UNKNOWN STEP	2026-11-19T12:43:54.3498651Z ##[group]Run actions/checkout@v4
+lut	UNKNOWN STEP	2026-11-19T12:43:54.3499578Z with:
+lut	UNKNOWN STEP	2026-11-19T12:43:54.3500088Z   repository: edidada/games202-official-starters
+lut	UNKNOWN STEP	2026-11-19T12:43:54.3503923Z   token: ***
+lut	UNKNOWN STEP	2026-11-19T12:43:54.3504389Z   ssh-strict: true
+lut	UNKNOWN STEP	2026-11-19T12:43:54.3504837Z   ssh-user: git
+lut	UNKNOWN STEP	2026-11-19T12:43:54.3505294Z   persist-credentials: true
+lut	UNKNOWN STEP	2026-11-19T12:43:54.3505794Z   clean: true
+lut	UNKNOWN STEP	2026-11-19T12:43:54.3506256Z   sparse-checkout-cone-mode: true
+lut	UNKNOWN STEP	2026-11-19T12:43:54.3507010Z   fetch-depth: 1
+lut	UNKNOWN STEP	2026-11-19T12:43:54.3507459Z   fetch-tags: false
+lut	UNKNOWN STEP	2026-11-19T12:43:54.3507914Z   show-progress: true
+lut	UNKNOWN STEP	2026-11-19T12:43:54.3508370Z   lfs: false
+lut	UNKNOWN STEP	2026-11-19T12:43:54.3508795Z   submodules: false
+lut	UNKNOWN STEP	2026-11-19T12:43:54.3509266Z   set-safe-directory: true
+lut	UNKNOWN STEP	2026-11-19T12:43:54.3509797Z   allow-unsafe-pr-checkout: false
+lut	UNKNOWN STEP	2026-11-19T12:43:54.3510733Z ##[endgroup]
+lut	UNKNOWN STEP	2026-11-19T12:43:54.6174469Z Syncing repository: edidada/games202-official-starters
+lut	UNKNOWN STEP	2026-11-19T12:43:54.6177719Z ##[group]Getting Git version info
+lut	UNKNOWN STEP	2026-11-19T12:43:54.6179485Z Working directory is '/home/runner/work/games202-official-starters/games202-official-starters'
+lut	UNKNOWN STEP	2026-11-19T12:43:54.6181927Z [command]/usr/bin/git version
+lut	UNKNOWN STEP	2026-11-19T12:43:54.6313541Z git version 2.56.1
+lut	UNKNOWN STEP	2026-11-19T12:43:54.6347166Z ##[endgroup]
+lut	UNKNOWN STEP	2026-11-19T12:43:54.6355507Z Temporarily overriding HOME='/home/runner/work/_temp/4790918a-ba42-4897-a2b5-4b14e1fa6cb6' before making global git config changes
+lut	UNKNOWN STEP	2026-11-19T12:43:54.6361591Z Adding repository directory to the temporary git global config as a safe directory
+lut	UNKNOWN STEP	2026-11-19T12:43:54.6364500Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/games202-official-starters/games202-official-starters
+lut	UNKNOWN STEP	2026-11-19T12:43:54.6421096Z Deleting the contents of '/home/runner/work/games202-official-starters/games202-official-starters'
+lut	UNKNOWN STEP	2026-11-19T12:43:54.6426563Z ##[group]Initializing the repository
+lut	UNKNOWN STEP	2026-11-19T12:43:54.6438627Z [command]/usr/bin/git init /home/runner/work/games202-official-starters/games202-official-starters
+lut	UNKNOWN STEP	2026-11-19T12:43:54.6581867Z hint: Using 'master' as the name for the initial branch. This default branch name
+lut	UNKNOWN STEP	2026-11-19T12:43:54.6584012Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+lut	UNKNOWN STEP	2026-11-19T12:43:54.6585786Z hint: to use in all of your new repositories, which will suppress this warning,
+lut	UNKNOWN STEP	2026-11-19T12:43:54.6587347Z hint: call:
+lut	UNKNOWN STEP	2026-11-19T12:43:54.6588011Z hint:
+lut	UNKNOWN STEP	2026-11-19T12:43:54.6588834Z hint: 	git config --global init.defaultBranch <name>
+lut	UNKNOWN STEP	2026-11-19T12:43:54.6589848Z hint:
+lut	UNKNOWN STEP	2026-11-19T12:43:54.6590802Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+lut	UNKNOWN STEP	2026-11-19T12:43:54.6592305Z hint: 'development'. The just-created branch can be renamed via this command:
+lut	UNKNOWN STEP	2026-11-19T12:43:54.6593566Z hint:
+lut	UNKNOWN STEP	2026-11-19T12:43:54.6594309Z hint: 	git branch -m <name>
+lut	UNKNOWN STEP	2026-11-19T12:43:54.6595094Z hint:
+lut	UNKNOWN STEP	2026-11-19T12:43:54.6596092Z hint: Disable this message with "git config set advice.defaultBranchName false"
+lut	UNKNOWN STEP	2026-11-19T12:43:54.6598389Z Initialized empty Git repository in /home/runner/work/games202-official-starters/games202-official-starters/.git/
+lut	UNKNOWN STEP	2026-11-19T12:43:54.6602075Z [command]/usr/bin/git remote add origin https://github.com/edidada/games202-official-starters
+lut	UNKNOWN STEP	2026-11-19T12:43:54.6647978Z ##[endgroup]
+lut	UNKNOWN STEP	2026-11-19T12:43:54.6649167Z ##[group]Disabling automatic garbage collection
+lut	UNKNOWN STEP	2026-11-19T12:43:54.6652236Z [command]/usr/bin/git config --local gc.auto 0
+lut	UNKNOWN STEP	2026-11-19T12:43:54.6690935Z ##[endgroup]
+lut	UNKNOWN STEP	2026-11-19T12:43:54.6692050Z ##[group]Setting up auth
+lut	UNKNOWN STEP	2026-11-19T12:43:54.6699447Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+lut	UNKNOWN STEP	2026-11-19T12:43:54.6743368Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+lut	UNKNOWN STEP	2026-11-19T12:43:54.7188184Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+lut	UNKNOWN STEP	2026-11-19T12:43:54.7229866Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+lut	UNKNOWN STEP	2026-11-19T12:43:54.7499666Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+lut	UNKNOWN STEP	2026-11-19T12:43:54.7543067Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+lut	UNKNOWN STEP	2026-11-19T12:43:54.7816061Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+lut	UNKNOWN STEP	2026-11-19T12:43:54.7865259Z ##[endgroup]
+lut	UNKNOWN STEP	2026-11-19T12:43:54.7867056Z ##[group]Fetching the repository
+lut	UNKNOWN STEP	2026-11-19T12:43:54.7876960Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +336d67707d110c490520d39acb0f48ab71ad6a9a:refs/remotes/origin/edidada/hw4
+lut	UNKNOWN STEP	2026-11-19T12:43:56.5254418Z From https://github.com/edidada/games202-official-starters
+lut	UNKNOWN STEP	2026-11-19T12:43:56.5256083Z  * [new ref]         336d67707d110c490520d39acb0f48ab71ad6a9a -> origin/edidada/hw4
+lut	UNKNOWN STEP	2026-11-19T12:43:56.5264366Z ##[endgroup]
+lut	UNKNOWN STEP	2026-11-19T12:43:56.5266748Z ##[group]Determining the checkout info
+lut	UNKNOWN STEP	2026-11-19T12:43:56.5269031Z ##[endgroup]
+lut	UNKNOWN STEP	2026-11-19T12:43:56.5273811Z [command]/usr/bin/git sparse-checkout disable
+lut	UNKNOWN STEP	2026-11-19T12:43:56.5330871Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+lut	UNKNOWN STEP	2026-11-19T12:43:56.5367986Z ##[group]Checking out the ref
+lut	UNKNOWN STEP	2026-11-19T12:43:56.5379886Z [command]/usr/bin/git checkout --progress --force -B edidada/hw4 refs/remotes/origin/edidada/hw4
+lut	UNKNOWN STEP	2026-11-19T12:43:57.4766920Z Switched to a new branch 'edidada/hw4'
+lut	UNKNOWN STEP	2026-11-19T12:43:57.4768887Z branch 'edidada/hw4' set up to track 'origin/edidada/hw4'.
+lut	UNKNOWN STEP	2026-11-19T12:43:57.4822014Z ##[endgroup]
+lut	UNKNOWN STEP	2026-11-19T12:43:57.4872451Z [command]/usr/bin/git log -1 --format=%H
+lut	UNKNOWN STEP	2026-11-19T12:43:57.4904978Z 336d67707d110c490520d39acb0f48ab71ad6a9a
+lut	UNKNOWN STEP	2026-11-19T12:43:57.5143788Z ##[group]Run bash ci/verify-hw4.sh
+lut	UNKNOWN STEP	2026-11-19T12:43:57.5144338Z ^[[36;1mbash ci/verify-hw4.sh^[[0m
+lut	UNKNOWN STEP	2026-11-19T12:43:57.5223656Z shell: /usr/bin/bash -e {0}
+lut	UNKNOWN STEP	2026-11-19T12:43:57.5224322Z ##[endgroup]
+lut	UNKNOWN STEP	2026-11-19T12:43:58.3710203Z -- The C compiler identification is GNU 11.4.0
+lut	UNKNOWN STEP	2026-11-19T12:43:59.2005473Z -- The CXX compiler identification is GNU 11.4.0
+lut	UNKNOWN STEP	2026-11-19T12:43:59.3027627Z -- Detecting C compiler ABI info
+lut	UNKNOWN STEP	2026-11-19T12:43:59.5308968Z -- Detecting C compiler ABI info - done
+lut	UNKNOWN STEP	2026-11-19T12:43:59.5498228Z -- Check for working C compiler: /usr/bin/cc - skipped
+lut	UNKNOWN STEP	2026-11-19T12:43:59.5544865Z -- Detecting C compile features
+lut	UNKNOWN STEP	2026-11-19T12:43:59.5553068Z -- Detecting C compile features - done
+lut	UNKNOWN STEP	2026-11-19T12:43:59.5815360Z -- Detecting CXX compiler ABI info
+lut	UNKNOWN STEP	2026-11-19T12:43:59.6902955Z -- Detecting CXX compiler ABI info - done
+lut	UNKNOWN STEP	2026-11-19T12:43:59.7083826Z -- Check for working CXX compiler: /usr/bin/c++ - skipped
+lut	UNKNOWN STEP	2026-11-19T12:43:59.7107262Z -- Detecting CXX compile features
+lut	UNKNOWN STEP	2026-11-19T12:43:59.7108029Z -- Detecting CXX compile features - done
+lut	UNKNOWN STEP	2026-11-19T12:43:59.7210783Z -- Configuring done (1.7s)
+lut	UNKNOWN STEP	2026-11-19T12:43:59.7326791Z -- Generating done (0.0s)
+lut	UNKNOWN STEP	2026-11-19T12:43:59.7331355Z -- Build files have been written to: /home/runner/work/games202-official-starters/games202-official-starters/hw4/lut-gen/build-normal
+lut	UNKNOWN STEP	2026-11-19T12:43:59.7557247Z [ 10%] Building CXX object CMakeFiles/lut-Emu-MC.dir/Emu_MC.cpp.o
+lut	UNKNOWN STEP	2026-11-19T12:43:59.7561001Z [ 20%] Building CXX object CMakeFiles/lut-Eavg-MC.dir/Eavg_MC.cpp.o
+lut	UNKNOWN STEP	2026-11-19T12:44:05.5500712Z [ 30%] Linking CXX executable lut-Eavg-MC
+lut	UNKNOWN STEP	2026-11-19T12:44:05.6151588Z [ 30%] Built target lut-Eavg-MC
+lut	UNKNOWN STEP	2026-11-19T12:44:05.6236050Z [ 40%] Building CXX object CMakeFiles/lut-Emu-IS.dir/Emu_IS.cpp.o
+lut	UNKNOWN STEP	2026-11-19T12:44:05.6593246Z [ 50%] Linking CXX executable lut-Emu-MC
+lut	UNKNOWN STEP	2026-11-19T12:44:05.7224284Z [ 50%] Built target lut-Emu-MC
+lut	UNKNOWN STEP	2026-11-19T12:44:05.7310405Z [ 60%] Building CXX object CMakeFiles/lut-Eavg-IS.dir/Eavg_IS.cpp.o
+lut	UNKNOWN STEP	2026-11-19T12:44:10.4917276Z [ 70%] Linking CXX executable lut-Emu-IS
+lut	UNKNOWN STEP	2026-11-19T12:44:10.5622555Z [ 70%] Built target lut-Emu-IS
+lut	UNKNOWN STEP	2026-11-19T12:44:10.5718611Z [ 80%] Building CXX object CMakeFiles/brdf-tests.dir/tests.cpp.o
+lut	UNKNOWN STEP	2026-11-19T12:44:10.7716227Z [ 90%] Linking CXX executable lut-Eavg-IS
+lut	UNKNOWN STEP	2026-11-19T12:44:10.8483897Z [ 90%] Built target lut-Eavg-IS
+lut	UNKNOWN STEP	2026-11-19T12:44:11.2861299Z [100%] Linking CXX executable brdf-tests
+lut	UNKNOWN STEP	2026-11-19T12:44:11.3470139Z [100%] Built target brdf-tests
+lut	UNKNOWN STEP	2026-11-19T12:44:11.4246834Z QUADRATURE rough=0.5 mu=0.2 reference=0.406697602692 IS=0.406694620777 MC=0.406715875439 split_colored=0.175141954311
+lut	UNKNOWN STEP	2026-11-19T12:44:11.4959100Z QUADRATURE rough=0.5 mu=0.5 reference=0.585264529512 IS=0.585261637049 MC=0.5852634782 split_colored=0.224648967556
+lut	UNKNOWN STEP	2026-11-19T12:44:11.5675266Z QUADRATURE rough=0.5 mu=0.9 reference=0.811723250246 IS=0.811721620538 MC=0.811722653903 split_colored=0.30048324606
+lut	UNKNOWN STEP	2026-11-19T12:44:11.6382167Z QUADRATURE rough=0.8 mu=0.2 reference=0.508620587904 IS=0.508616171415 MC=0.508622190119 split_colored=0.198282652078
+lut	UNKNOWN STEP	2026-11-19T12:44:11.7090133Z QUADRATURE rough=0.8 mu=0.5 reference=0.490898142348 IS=0.4908978544 MC=0.490898352986 split_colored=0.184649492477
+lut	UNKNOWN STEP	2026-11-19T12:44:11.7802145Z QUADRATURE rough=0.8 mu=0.9 reference=0.506856145517 IS=0.506856387418 MC=0.506856268033 split_colored=0.187696073795
+lut	UNKNOWN STEP	2026-11-19T12:44:11.8511224Z QUADRATURE rough=1 mu=0.2 reference=0.511421564415 IS=0.511419162826 MC=0.511421362718 split_colored=0.194998995183
+lut	UNKNOWN STEP	2026-11-19T12:44:11.9219323Z QUADRATURE rough=1 mu=0.5 reference=0.409137251532 IS=0.409139005207 MC=0.409137090175 split_colored=0.152928520976
+lut	UNKNOWN STEP	2026-11-19T12:44:11.9926638Z QUADRATURE rough=1 mu=0.9 reference=0.323003093315 IS=0.323002402718 MC=0.323002965927 split_colored=0.119612142051
+lut	UNKNOWN STEP	2026-11-19T12:44:11.9957512Z PASS 9 energy/colored quadratures, 3 NDF integrals, 3 white furnaces, reciprocity/Fresnel/limits; worst_IS=4.41648856564e-06
+lut	UNKNOWN STEP	2026-11-19T12:44:18.8105694Z ENERGY mode=cosine resolution=128 samples=4096 raw_above_one=219
+lut	UNKNOWN STEP	2026-11-19T12:44:22.5966730Z ENERGY mode=GGX resolution=128 samples=4096 raw_above_one=0
+lut	UNKNOWN STEP	2026-11-19T12:44:22.6486936Z -- The C compiler identification is GNU 11.4.0
+lut	UNKNOWN STEP	2026-11-19T12:44:22.7065703Z -- The CXX compiler identification is GNU 11.4.0
+lut	UNKNOWN STEP	2026-11-19T12:44:22.7188382Z -- Detecting C compiler ABI info
+lut	UNKNOWN STEP	2026-11-19T12:44:22.7748398Z -- Detecting C compiler ABI info - done
+lut	UNKNOWN STEP	2026-11-19T12:44:22.7928648Z -- Check for working C compiler: /usr/bin/cc - skipped
+lut	UNKNOWN STEP	2026-11-19T12:44:22.7932326Z -- Detecting C compile features
+lut	UNKNOWN STEP	2026-11-19T12:44:22.7937848Z -- Detecting C compile features - done
+lut	UNKNOWN STEP	2026-11-19T12:44:22.8053555Z -- Detecting CXX compiler ABI info
+lut	UNKNOWN STEP	2026-11-19T12:44:22.8726529Z -- Detecting CXX compiler ABI info - done
+lut	UNKNOWN STEP	2026-11-19T12:44:22.8912669Z -- Check for working CXX compiler: /usr/bin/c++ - skipped
+lut	UNKNOWN STEP	2026-11-19T12:44:22.8916791Z -- Detecting CXX compile features
+lut	UNKNOWN STEP	2026-11-19T12:44:22.8923885Z -- Detecting CXX compile features - done
+lut	UNKNOWN STEP	2026-11-19T12:44:22.8987030Z -- Configuring done (0.3s)
+lut	UNKNOWN STEP	2026-11-19T12:44:22.9075585Z -- Generating done (0.0s)
+lut	UNKNOWN STEP	2026-11-19T12:44:22.9080291Z -- Build files have been written to: /home/runner/work/games202-official-starters/games202-official-starters/hw4/lut-gen/build-sanitized
+lut	UNKNOWN STEP	2026-11-19T12:44:22.9289513Z [ 10%] Building CXX object CMakeFiles/lut-Emu-MC.dir/Emu_MC.cpp.o
+lut	UNKNOWN STEP	2026-11-19T12:44:22.9292803Z [ 20%] Building CXX object CMakeFiles/lut-Eavg-MC.dir/Eavg_MC.cpp.o
+lut	UNKNOWN STEP	2026-11-19T12:44:39.7596712Z [ 30%] Linking CXX executable lut-Eavg-MC
+lut	UNKNOWN STEP	2026-11-19T12:44:40.0122513Z [ 30%] Built target lut-Eavg-MC
+lut	UNKNOWN STEP	2026-11-19T12:44:40.0208547Z [ 40%] Building CXX object CMakeFiles/lut-Emu-IS.dir/Emu_IS.cpp.o
+lut	UNKNOWN STEP	2026-11-19T12:44:40.5129405Z [ 50%] Linking CXX executable lut-Emu-MC
+lut	UNKNOWN STEP	2026-11-19T12:44:40.5957889Z [ 50%] Built target lut-Emu-MC
+lut	UNKNOWN STEP	2026-11-19T12:44:40.6044016Z [ 60%] Building CXX object CMakeFiles/lut-Eavg-IS.dir/Eavg_IS.cpp.o
+lut	UNKNOWN STEP	2026-11-19T12:44:56.6019540Z [ 70%] Linking CXX executable lut-Emu-IS
+lut	UNKNOWN STEP	2026-11-19T12:44:56.6836500Z [ 70%] Built target lut-Emu-IS
+lut	UNKNOWN STEP	2026-11-19T12:44:56.6918632Z [ 80%] Building CXX object CMakeFiles/brdf-tests.dir/tests.cpp.o
+lut	UNKNOWN STEP	2026-11-19T12:44:57.0652557Z [ 90%] Linking CXX executable lut-Eavg-IS
+lut	UNKNOWN STEP	2026-11-19T12:44:57.1463081Z [ 90%] Built target lut-Eavg-IS
+lut	UNKNOWN STEP	2026-11-19T12:44:57.7620645Z [100%] Linking CXX executable brdf-tests
+lut	UNKNOWN STEP	2026-11-19T12:44:57.8186465Z [100%] Built target brdf-tests
+lut	UNKNOWN STEP	2026-11-19T12:44:58.0227172Z QUADRATURE rough=0.5 mu=0.2 reference=0.406697602692 IS=0.406694620777 MC=0.406715875439 split_colored=0.175141954311
+lut	UNKNOWN STEP	2026-11-19T12:44:58.1160611Z QUADRATURE rough=0.5 mu=0.5 reference=0.585264529512 IS=0.585261637049 MC=0.5852634782 split_colored=0.224648967556
+lut	UNKNOWN STEP	2026-11-19T12:44:58.2098524Z QUADRATURE rough=0.5 mu=0.9 reference=0.811723250246 IS=0.811721620538 MC=0.811722653903 split_colored=0.30048324606
+lut	UNKNOWN STEP	2026-11-19T12:44:58.3026043Z QUADRATURE rough=0.8 mu=0.2 reference=0.508620587904 IS=0.508616171415 MC=0.508622190119 split_colored=0.198282652078
+lut	UNKNOWN STEP	2026-11-19T12:44:58.3957172Z QUADRATURE rough=0.8 mu=0.5 reference=0.490898142348 IS=0.4908978544 MC=0.490898352986 split_colored=0.184649492477
+lut	UNKNOWN STEP	2026-11-19T12:44:58.4887538Z QUADRATURE rough=0.8 mu=0.9 reference=0.506856145517 IS=0.506856387418 MC=0.506856268033 split_colored=0.187696073795
+lut	UNKNOWN STEP	2026-11-19T12:44:58.5814722Z QUADRATURE rough=1 mu=0.2 reference=0.511421564415 IS=0.511419162826 MC=0.511421362718 split_colored=0.194998995183
+lut	UNKNOWN STEP	2026-11-19T12:44:58.6766067Z QUADRATURE rough=1 mu=0.5 reference=0.409137251532 IS=0.409139005207 MC=0.409137090175 split_colored=0.152928520976
+lut	UNKNOWN STEP	2026-11-19T12:44:58.7692025Z QUADRATURE rough=1 mu=0.9 reference=0.323003093315 IS=0.323002402718 MC=0.323002965927 split_colored=0.119612142051
+lut	UNKNOWN STEP	2026-11-19T12:44:58.7732825Z PASS 9 energy/colored quadratures, 3 NDF integrals, 3 white furnaces, reciprocity/Fresnel/limits; worst_IS=4.41648856564e-06
+lut	UNKNOWN STEP	2026-11-19T12:45:09.1838435Z ENERGY mode=cosine resolution=128 samples=4096 raw_above_one=219
+lut	UNKNOWN STEP	2026-11-19T12:45:15.8512547Z ENERGY mode=GGX resolution=128 samples=4096 raw_above_one=0
+lut	UNKNOWN STEP	2026-11-19T12:45:15.9040841Z ##[group]Run actions/upload-artifact@v4
+lut	UNKNOWN STEP	2026-11-19T12:45:15.9041157Z with:
+lut	UNKNOWN STEP	2026-11-19T12:45:15.9041354Z   name: hw4-evidence
+lut	UNKNOWN STEP	2026-11-19T12:45:15.9041564Z   path: evidence/
+lut	UNKNOWN STEP	2026-11-19T12:45:15.9041777Z   if-no-files-found: warn
+lut	UNKNOWN STEP	2026-11-19T12:45:15.9042014Z   compression-level: 6
+lut	UNKNOWN STEP	2026-11-19T12:45:15.9042441Z   overwrite: false
+lut	UNKNOWN STEP	2026-11-19T12:45:15.9042660Z   include-hidden-files: false
+lut	UNKNOWN STEP	2026-11-19T12:45:15.9042905Z ##[endgroup]
+lut	UNKNOWN STEP	2026-11-19T12:45:16.0825724Z (node:2394) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+lut	UNKNOWN STEP	2026-11-19T12:45:16.0827013Z (Use `node --trace-deprecation ...` to show where the warning was created)
+lut	UNKNOWN STEP	2026-11-19T12:45:16.0967776Z With the provided path, there will be 28 files uploaded
+lut	UNKNOWN STEP	2026-11-19T12:45:16.0969568Z Artifact name is valid!
+lut	UNKNOWN STEP	2026-11-19T12:45:16.0970339Z Root directory input is valid!
+lut	UNKNOWN STEP	2026-11-19T12:45:16.3091657Z Beginning upload of artifact content to blob storage
+lut	UNKNOWN STEP	2026-11-19T12:45:16.6163770Z (node:2394) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+lut	UNKNOWN STEP	2026-11-19T12:45:16.7279095Z Uploaded bytes 2139534
+lut	UNKNOWN STEP	2026-11-19T12:45:16.7507497Z Finished uploading artifact content to blob storage!
+lut	UNKNOWN STEP	2026-11-19T12:45:16.7508776Z SHA256 digest of uploaded artifact zip is e2dea2926236a03c93525994af58207729c59b5f4938c4d6159412987cd0905e
+lut	UNKNOWN STEP	2026-11-19T12:45:16.7510888Z Finalizing artifact upload
+lut	UNKNOWN STEP	2026-11-19T12:45:17.1019024Z Artifact hw4-evidence.zip successfully finalized. Artifact ID 14532990052
+lut	UNKNOWN STEP	2026-11-19T12:45:17.1020418Z Artifact hw4-evidence has been successfully uploaded! Final size is 2139534 bytes. Artifact ID is 14532990052
+lut	UNKNOWN STEP	2026-11-19T12:45:17.1029859Z Artifact download URL: https://github.com/edidada/games202-official-starters/actions/runs/44526591410/artifacts/14532990052
+lut	UNKNOWN STEP	2026-11-19T12:45:17.1324201Z Post job cleanup.
+lut	UNKNOWN STEP	2026-11-19T12:45:17.2240519Z [command]/usr/bin/git version
+lut	UNKNOWN STEP	2026-11-19T12:45:17.2289766Z git version 2.56.1
+lut	UNKNOWN STEP	2026-11-19T12:45:17.2336161Z Temporarily overriding HOME='/home/runner/work/_temp/40d1511d-5d9c-4bb5-93aa-bf29774911f0' before making global git config changes
+lut	UNKNOWN STEP	2026-11-19T12:45:17.2337745Z Adding repository directory to the temporary git global config as a safe directory
+lut	UNKNOWN STEP	2026-11-19T12:45:17.2343314Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/games202-official-starters/games202-official-starters
+lut	UNKNOWN STEP	2026-11-19T12:45:17.2388718Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+lut	UNKNOWN STEP	2026-11-19T12:45:17.2430706Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+lut	UNKNOWN STEP	2026-11-19T12:45:17.2765879Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+lut	UNKNOWN STEP	2026-11-19T12:45:17.2795384Z http.https://github.com/.extraheader
+lut	UNKNOWN STEP	2026-11-19T12:45:17.2810268Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+lut	UNKNOWN STEP	2026-11-19T12:45:17.2854683Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+lut	UNKNOWN STEP	2026-11-19T12:45:17.3168496Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+lut	UNKNOWN STEP	2026-11-19T12:45:17.3214662Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+lut	UNKNOWN STEP	2026-11-19T12:45:17.3669155Z Cleaning up orphan processes
+lut	UNKNOWN STEP	2026-11-19T12:45:17.3998491Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

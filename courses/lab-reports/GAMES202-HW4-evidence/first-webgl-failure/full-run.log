@@ -1,0 +1,524 @@
+lut	UNKNOWN STEP	﻿2026-11-19T12:47:48.1976688Z Current runner version: '2.338.2'
+lut	UNKNOWN STEP	2026-11-19T12:47:48.2013469Z ##[group]Runner Image Provisioner
+lut	UNKNOWN STEP	2026-11-19T12:47:48.2015034Z Hosted Compute Agent
+lut	UNKNOWN STEP	2026-11-19T12:47:48.2016163Z Version: 20261103.629
+lut	UNKNOWN STEP	2026-11-19T12:47:48.2017755Z Commit: 15dbd9ccb5dbf34fae002b6ed1a2670f52df37bc
+lut	UNKNOWN STEP	2026-11-19T12:47:48.2019245Z Build Date: 2026-11-03T17:26:59Z
+lut	UNKNOWN STEP	2026-11-19T12:47:48.2020456Z Worker ID: {3cb4824a-e2dc-42c0-ab7a-8e0d6234d580}
+lut	UNKNOWN STEP	2026-11-19T12:47:48.2021715Z Region: southcentralus
+lut	UNKNOWN STEP	2026-11-19T12:47:48.2022903Z Cloud: Azure
+lut	UNKNOWN STEP	2026-11-19T12:47:48.2023885Z ##[endgroup]
+lut	UNKNOWN STEP	2026-11-19T12:47:48.2026315Z ##[group]Operating System
+lut	UNKNOWN STEP	2026-11-19T12:47:48.2027772Z Ubuntu
+lut	UNKNOWN STEP	2026-11-19T12:47:48.2028699Z 22.04.5
+lut	UNKNOWN STEP	2026-11-19T12:47:48.2029786Z LTS
+lut	UNKNOWN STEP	2026-11-19T12:47:48.2030779Z ##[endgroup]
+lut	UNKNOWN STEP	2026-11-19T12:47:48.2031940Z ##[group]Runner Image
+lut	UNKNOWN STEP	2026-11-19T12:47:48.2033113Z Image: ubuntu-22.04
+lut	UNKNOWN STEP	2026-11-19T12:47:48.2034193Z Version: 20261111.360.2
+lut	UNKNOWN STEP	2026-11-19T12:47:48.2036699Z Included Software: https://github.com/actions/runner-images/blob/ubuntu22/20261111.360/images/ubuntu/Ubuntu2204-Readme.md
+lut	UNKNOWN STEP	2026-11-19T12:47:48.2039980Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu22%2F20261111.360
+lut	UNKNOWN STEP	2026-11-19T12:47:48.2041829Z ##[endgroup]
+lut	UNKNOWN STEP	2026-11-19T12:47:48.2043856Z ##[group]GITHUB_TOKEN Permissions
+lut	UNKNOWN STEP	2026-11-19T12:47:48.2046597Z Contents: read
+lut	UNKNOWN STEP	2026-11-19T12:47:48.2047882Z Metadata: read
+lut	UNKNOWN STEP	2026-11-19T12:47:48.2048685Z ##[endgroup]
+lut	UNKNOWN STEP	2026-11-19T12:47:48.2050860Z Secret source: Actions
+lut	UNKNOWN STEP	2026-11-19T12:47:48.2052364Z Cache mode: write
+lut	UNKNOWN STEP	2026-11-19T12:47:48.2053130Z Prepare workflow directory
+lut	UNKNOWN STEP	2026-11-19T12:47:48.2488542Z Prepare all required actions
+lut	UNKNOWN STEP	2026-11-19T12:47:48.2560468Z Getting action download info
+lut	UNKNOWN STEP	2026-11-19T12:47:48.5536694Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+lut	UNKNOWN STEP	2026-11-19T12:47:48.7064278Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+lut	UNKNOWN STEP	2026-11-19T12:47:48.9375826Z Complete job name: lut
+lut	UNKNOWN STEP	2026-11-19T12:47:49.0276597Z ##[group]Run actions/checkout@v4
+lut	UNKNOWN STEP	2026-11-19T12:47:49.0278060Z with:
+lut	UNKNOWN STEP	2026-11-19T12:47:49.0278582Z   repository: edidada/games202-official-starters
+lut	UNKNOWN STEP	2026-11-19T12:47:49.0282805Z   token: ***
+lut	UNKNOWN STEP	2026-11-19T12:47:49.0283239Z   ssh-strict: true
+lut	UNKNOWN STEP	2026-11-19T12:47:49.0283675Z   ssh-user: git
+lut	UNKNOWN STEP	2026-11-19T12:47:49.0284126Z   persist-credentials: true
+lut	UNKNOWN STEP	2026-11-19T12:47:49.0284622Z   clean: true
+lut	UNKNOWN STEP	2026-11-19T12:47:49.0285067Z   sparse-checkout-cone-mode: true
+lut	UNKNOWN STEP	2026-11-19T12:47:49.0285594Z   fetch-depth: 1
+lut	UNKNOWN STEP	2026-11-19T12:47:49.0286018Z   fetch-tags: false
+lut	UNKNOWN STEP	2026-11-19T12:47:49.0286472Z   show-progress: true
+lut	UNKNOWN STEP	2026-11-19T12:47:49.0287136Z   lfs: false
+lut	UNKNOWN STEP	2026-11-19T12:47:49.0287560Z   submodules: false
+lut	UNKNOWN STEP	2026-11-19T12:47:49.0288020Z   set-safe-directory: true
+lut	UNKNOWN STEP	2026-11-19T12:47:49.0288531Z   allow-unsafe-pr-checkout: false
+lut	UNKNOWN STEP	2026-11-19T12:47:49.0289370Z ##[endgroup]
+lut	UNKNOWN STEP	2026-11-19T12:47:49.2945518Z Syncing repository: edidada/games202-official-starters
+lut	UNKNOWN STEP	2026-11-19T12:47:49.2949022Z ##[group]Getting Git version info
+lut	UNKNOWN STEP	2026-11-19T12:47:49.2950795Z Working directory is '/home/runner/work/games202-official-starters/games202-official-starters'
+lut	UNKNOWN STEP	2026-11-19T12:47:49.2953138Z [command]/usr/bin/git version
+lut	UNKNOWN STEP	2026-11-19T12:47:49.3055253Z git version 2.56.1
+lut	UNKNOWN STEP	2026-11-19T12:47:49.3080990Z ##[endgroup]
+lut	UNKNOWN STEP	2026-11-19T12:47:49.3097677Z Temporarily overriding HOME='/home/runner/work/_temp/4365a18a-6694-41f4-b18b-37d5fc3f3b50' before making global git config changes
+lut	UNKNOWN STEP	2026-11-19T12:47:49.3100376Z Adding repository directory to the temporary git global config as a safe directory
+lut	UNKNOWN STEP	2026-11-19T12:47:49.3104271Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/games202-official-starters/games202-official-starters
+lut	UNKNOWN STEP	2026-11-19T12:47:49.3163293Z Deleting the contents of '/home/runner/work/games202-official-starters/games202-official-starters'
+lut	UNKNOWN STEP	2026-11-19T12:47:49.3168855Z ##[group]Initializing the repository
+lut	UNKNOWN STEP	2026-11-19T12:47:49.3174026Z [command]/usr/bin/git init /home/runner/work/games202-official-starters/games202-official-starters
+lut	UNKNOWN STEP	2026-11-19T12:47:49.3299566Z hint: Using 'master' as the name for the initial branch. This default branch name
+lut	UNKNOWN STEP	2026-11-19T12:47:49.3301690Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+lut	UNKNOWN STEP	2026-11-19T12:47:49.3303205Z hint: to use in all of your new repositories, which will suppress this warning,
+lut	UNKNOWN STEP	2026-11-19T12:47:49.3304456Z hint: call:
+lut	UNKNOWN STEP	2026-11-19T12:47:49.3305108Z hint:
+lut	UNKNOWN STEP	2026-11-19T12:47:49.3305981Z hint: 	git config --global init.defaultBranch <name>
+lut	UNKNOWN STEP	2026-11-19T12:47:49.3307234Z hint:
+lut	UNKNOWN STEP	2026-11-19T12:47:49.3308161Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+lut	UNKNOWN STEP	2026-11-19T12:47:49.3309720Z hint: 'development'. The just-created branch can be renamed via this command:
+lut	UNKNOWN STEP	2026-11-19T12:47:49.3310962Z hint:
+lut	UNKNOWN STEP	2026-11-19T12:47:49.3311655Z hint: 	git branch -m <name>
+lut	UNKNOWN STEP	2026-11-19T12:47:49.3312417Z hint:
+lut	UNKNOWN STEP	2026-11-19T12:47:49.3313403Z hint: Disable this message with "git config set advice.defaultBranchName false"
+lut	UNKNOWN STEP	2026-11-19T12:47:49.3315430Z Initialized empty Git repository in /home/runner/work/games202-official-starters/games202-official-starters/.git/
+lut	UNKNOWN STEP	2026-11-19T12:47:49.3339503Z [command]/usr/bin/git remote add origin https://github.com/edidada/games202-official-starters
+lut	UNKNOWN STEP	2026-11-19T12:47:49.3391677Z ##[endgroup]
+lut	UNKNOWN STEP	2026-11-19T12:47:49.3392555Z ##[group]Disabling automatic garbage collection
+lut	UNKNOWN STEP	2026-11-19T12:47:49.3396261Z [command]/usr/bin/git config --local gc.auto 0
+lut	UNKNOWN STEP	2026-11-19T12:47:49.3441894Z ##[endgroup]
+lut	UNKNOWN STEP	2026-11-19T12:47:49.3442760Z ##[group]Setting up auth
+lut	UNKNOWN STEP	2026-11-19T12:47:49.3451618Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+lut	UNKNOWN STEP	2026-11-19T12:47:49.3495571Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+lut	UNKNOWN STEP	2026-11-19T12:47:49.4007285Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+lut	UNKNOWN STEP	2026-11-19T12:47:49.4054873Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+lut	UNKNOWN STEP	2026-11-19T12:47:49.4340076Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+lut	UNKNOWN STEP	2026-11-19T12:47:49.4388620Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+lut	UNKNOWN STEP	2026-11-19T12:47:49.4677690Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+lut	UNKNOWN STEP	2026-11-19T12:47:49.4729605Z ##[endgroup]
+lut	UNKNOWN STEP	2026-11-19T12:47:49.4731039Z ##[group]Fetching the repository
+lut	UNKNOWN STEP	2026-11-19T12:47:49.4741397Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +1a3f057f339b7fa7326ef7127f701361204abc8c:refs/remotes/origin/edidada/hw4
+lut	UNKNOWN STEP	2026-11-19T12:47:51.5332489Z From https://github.com/edidada/games202-official-starters
+lut	UNKNOWN STEP	2026-11-19T12:47:51.5333778Z  * [new ref]         1a3f057f339b7fa7326ef7127f701361204abc8c -> origin/edidada/hw4
+lut	UNKNOWN STEP	2026-11-19T12:47:51.5343709Z ##[endgroup]
+lut	UNKNOWN STEP	2026-11-19T12:47:51.5345447Z ##[group]Determining the checkout info
+lut	UNKNOWN STEP	2026-11-19T12:47:51.5347925Z ##[endgroup]
+lut	UNKNOWN STEP	2026-11-19T12:47:51.5353636Z [command]/usr/bin/git sparse-checkout disable
+lut	UNKNOWN STEP	2026-11-19T12:47:51.5413748Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+lut	UNKNOWN STEP	2026-11-19T12:47:51.5456498Z ##[group]Checking out the ref
+lut	UNKNOWN STEP	2026-11-19T12:47:51.5463557Z [command]/usr/bin/git checkout --progress --force -B edidada/hw4 refs/remotes/origin/edidada/hw4
+lut	UNKNOWN STEP	2026-11-19T12:47:52.4855745Z Switched to a new branch 'edidada/hw4'
+lut	UNKNOWN STEP	2026-11-19T12:47:52.4857496Z branch 'edidada/hw4' set up to track 'origin/edidada/hw4'.
+lut	UNKNOWN STEP	2026-11-19T12:47:52.4912542Z ##[endgroup]
+lut	UNKNOWN STEP	2026-11-19T12:47:52.4966437Z [command]/usr/bin/git log -1 --format=%H
+lut	UNKNOWN STEP	2026-11-19T12:47:52.5001075Z 1a3f057f339b7fa7326ef7127f701361204abc8c
+lut	UNKNOWN STEP	2026-11-19T12:47:52.5246702Z ##[group]Run bash ci/verify-hw4.sh
+lut	UNKNOWN STEP	2026-11-19T12:47:52.5247603Z ^[[36;1mbash ci/verify-hw4.sh^[[0m
+lut	UNKNOWN STEP	2026-11-19T12:47:52.5336783Z shell: /usr/bin/bash -e {0}
+lut	UNKNOWN STEP	2026-11-19T12:47:52.5337635Z ##[endgroup]
+lut	UNKNOWN STEP	2026-11-19T12:47:52.7393197Z -- The C compiler identification is GNU 11.4.0
+lut	UNKNOWN STEP	2026-11-19T12:47:52.8935894Z -- The CXX compiler identification is GNU 11.4.0
+lut	UNKNOWN STEP	2026-11-19T12:47:52.9113371Z -- Detecting C compiler ABI info
+lut	UNKNOWN STEP	2026-11-19T12:47:52.9812294Z -- Detecting C compiler ABI info - done
+lut	UNKNOWN STEP	2026-11-19T12:47:52.9992966Z -- Check for working C compiler: /usr/bin/cc - skipped
+lut	UNKNOWN STEP	2026-11-19T12:47:53.0000898Z -- Detecting C compile features
+lut	UNKNOWN STEP	2026-11-19T12:47:53.0010381Z -- Detecting C compile features - done
+lut	UNKNOWN STEP	2026-11-19T12:47:53.0219317Z -- Detecting CXX compiler ABI info
+lut	UNKNOWN STEP	2026-11-19T12:47:53.1008874Z -- Detecting CXX compiler ABI info - done
+lut	UNKNOWN STEP	2026-11-19T12:47:53.1194441Z -- Check for working CXX compiler: /usr/bin/c++ - skipped
+lut	UNKNOWN STEP	2026-11-19T12:47:53.1197802Z -- Detecting CXX compile features
+lut	UNKNOWN STEP	2026-11-19T12:47:53.1204469Z -- Detecting CXX compile features - done
+lut	UNKNOWN STEP	2026-11-19T12:47:53.1309912Z -- Configuring done (0.5s)
+lut	UNKNOWN STEP	2026-11-19T12:47:53.1411152Z -- Generating done (0.0s)
+lut	UNKNOWN STEP	2026-11-19T12:47:53.1414889Z -- Build files have been written to: /home/runner/work/games202-official-starters/games202-official-starters/hw4/lut-gen/build-normal
+lut	UNKNOWN STEP	2026-11-19T12:47:53.1638641Z [ 10%] Building CXX object CMakeFiles/lut-Emu-MC.dir/Emu_MC.cpp.o
+lut	UNKNOWN STEP	2026-11-19T12:47:53.1645063Z [ 20%] Building CXX object CMakeFiles/lut-Eavg-MC.dir/Eavg_MC.cpp.o
+lut	UNKNOWN STEP	2026-11-19T12:47:58.3455742Z [ 30%] Linking CXX executable lut-Eavg-MC
+lut	UNKNOWN STEP	2026-11-19T12:47:58.4087728Z [ 30%] Built target lut-Eavg-MC
+lut	UNKNOWN STEP	2026-11-19T12:47:58.4170492Z [ 40%] Building CXX object CMakeFiles/lut-Emu-IS.dir/Emu_IS.cpp.o
+lut	UNKNOWN STEP	2026-11-19T12:47:58.4560520Z [ 50%] Linking CXX executable lut-Emu-MC
+lut	UNKNOWN STEP	2026-11-19T12:47:58.5187655Z [ 50%] Built target lut-Emu-MC
+lut	UNKNOWN STEP	2026-11-19T12:47:58.5272688Z [ 60%] Building CXX object CMakeFiles/lut-Eavg-IS.dir/Eavg_IS.cpp.o
+lut	UNKNOWN STEP	2026-11-19T12:48:03.2733421Z [ 70%] Linking CXX executable lut-Eavg-IS
+lut	UNKNOWN STEP	2026-11-19T12:48:03.3363231Z [ 70%] Built target lut-Eavg-IS
+lut	UNKNOWN STEP	2026-11-19T12:48:03.3448012Z [ 80%] Building CXX object CMakeFiles/brdf-tests.dir/tests.cpp.o
+lut	UNKNOWN STEP	2026-11-19T12:48:03.4740230Z [ 90%] Linking CXX executable lut-Emu-IS
+lut	UNKNOWN STEP	2026-11-19T12:48:03.5396607Z [ 90%] Built target lut-Emu-IS
+lut	UNKNOWN STEP	2026-11-19T12:48:03.9903735Z [100%] Linking CXX executable brdf-tests
+lut	UNKNOWN STEP	2026-11-19T12:48:04.0521999Z [100%] Built target brdf-tests
+lut	UNKNOWN STEP	2026-11-19T12:48:04.1303450Z QUADRATURE rough=0.5 mu=0.2 reference=0.406697602692 IS=0.406694620777 MC=0.406715875439 split_colored=0.175141954311
+lut	UNKNOWN STEP	2026-11-19T12:48:04.2016156Z QUADRATURE rough=0.5 mu=0.5 reference=0.585264529512 IS=0.585261637049 MC=0.5852634782 split_colored=0.224648967556
+lut	UNKNOWN STEP	2026-11-19T12:48:04.2733453Z QUADRATURE rough=0.5 mu=0.9 reference=0.811723250246 IS=0.811721620538 MC=0.811722653903 split_colored=0.30048324606
+lut	UNKNOWN STEP	2026-11-19T12:48:04.3459450Z QUADRATURE rough=0.8 mu=0.2 reference=0.508620587904 IS=0.508616171415 MC=0.508622190119 split_colored=0.198282652078
+lut	UNKNOWN STEP	2026-11-19T12:48:04.4168200Z QUADRATURE rough=0.8 mu=0.5 reference=0.490898142348 IS=0.4908978544 MC=0.490898352986 split_colored=0.184649492477
+lut	UNKNOWN STEP	2026-11-19T12:48:04.4878337Z QUADRATURE rough=0.8 mu=0.9 reference=0.506856145517 IS=0.506856387418 MC=0.506856268033 split_colored=0.187696073795
+lut	UNKNOWN STEP	2026-11-19T12:48:04.5632276Z QUADRATURE rough=1 mu=0.2 reference=0.511421564415 IS=0.511419162826 MC=0.511421362718 split_colored=0.194998995183
+lut	UNKNOWN STEP	2026-11-19T12:48:04.6338457Z QUADRATURE rough=1 mu=0.5 reference=0.409137251532 IS=0.409139005207 MC=0.409137090175 split_colored=0.152928520976
+lut	UNKNOWN STEP	2026-11-19T12:48:04.7045934Z QUADRATURE rough=1 mu=0.9 reference=0.323003093315 IS=0.323002402718 MC=0.323002965927 split_colored=0.119612142051
+lut	UNKNOWN STEP	2026-11-19T12:48:04.7076700Z PASS 9 energy/colored quadratures, 3 NDF integrals, 3 white furnaces, reciprocity/Fresnel/limits; worst_IS=4.41648856564e-06
+lut	UNKNOWN STEP	2026-11-19T12:48:11.5259433Z ENERGY mode=cosine resolution=128 samples=4096 raw_above_one=219
+lut	UNKNOWN STEP	2026-11-19T12:48:15.3131479Z ENERGY mode=GGX resolution=128 samples=4096 raw_above_one=0
+lut	UNKNOWN STEP	2026-11-19T12:48:15.3648066Z -- The C compiler identification is GNU 11.4.0
+lut	UNKNOWN STEP	2026-11-19T12:48:15.4219685Z -- The CXX compiler identification is GNU 11.4.0
+lut	UNKNOWN STEP	2026-11-19T12:48:15.4307313Z -- Detecting C compiler ABI info
+lut	UNKNOWN STEP	2026-11-19T12:48:15.4864150Z -- Detecting C compiler ABI info - done
+lut	UNKNOWN STEP	2026-11-19T12:48:15.5046258Z -- Check for working C compiler: /usr/bin/cc - skipped
+lut	UNKNOWN STEP	2026-11-19T12:48:15.5049546Z -- Detecting C compile features
+lut	UNKNOWN STEP	2026-11-19T12:48:15.5056757Z -- Detecting C compile features - done
+lut	UNKNOWN STEP	2026-11-19T12:48:15.5211908Z -- Detecting CXX compiler ABI info
+lut	UNKNOWN STEP	2026-11-19T12:48:15.5925894Z -- Detecting CXX compiler ABI info - done
+lut	UNKNOWN STEP	2026-11-19T12:48:15.6109426Z -- Check for working CXX compiler: /usr/bin/c++ - skipped
+lut	UNKNOWN STEP	2026-11-19T12:48:15.6113944Z -- Detecting CXX compile features
+lut	UNKNOWN STEP	2026-11-19T12:48:15.6121231Z -- Detecting CXX compile features - done
+lut	UNKNOWN STEP	2026-11-19T12:48:15.6184022Z -- Configuring done (0.3s)
+lut	UNKNOWN STEP	2026-11-19T12:48:15.6273289Z -- Generating done (0.0s)
+lut	UNKNOWN STEP	2026-11-19T12:48:15.6278014Z -- Build files have been written to: /home/runner/work/games202-official-starters/games202-official-starters/hw4/lut-gen/build-sanitized
+lut	UNKNOWN STEP	2026-11-19T12:48:15.6491273Z [ 10%] Building CXX object CMakeFiles/lut-Emu-MC.dir/Emu_MC.cpp.o
+lut	UNKNOWN STEP	2026-11-19T12:48:15.6492109Z [ 20%] Building CXX object CMakeFiles/lut-Eavg-MC.dir/Eavg_MC.cpp.o
+lut	UNKNOWN STEP	2026-11-19T12:48:31.6886037Z [ 30%] Linking CXX executable lut-Eavg-MC
+lut	UNKNOWN STEP	2026-11-19T12:48:31.8930577Z [ 40%] Linking CXX executable lut-Emu-MC
+lut	UNKNOWN STEP	2026-11-19T12:48:32.0664013Z [ 40%] Built target lut-Eavg-MC
+lut	UNKNOWN STEP	2026-11-19T12:48:32.0666780Z [ 40%] Built target lut-Emu-MC
+lut	UNKNOWN STEP	2026-11-19T12:48:32.0748657Z [ 50%] Building CXX object CMakeFiles/lut-Emu-IS.dir/Emu_IS.cpp.o
+lut	UNKNOWN STEP	2026-11-19T12:48:32.0750927Z [ 60%] Building CXX object CMakeFiles/lut-Eavg-IS.dir/Eavg_IS.cpp.o
+lut	UNKNOWN STEP	2026-11-19T12:48:47.8742867Z [ 70%] Linking CXX executable lut-Eavg-IS
+lut	UNKNOWN STEP	2026-11-19T12:48:47.9694930Z [ 70%] Built target lut-Eavg-IS
+lut	UNKNOWN STEP	2026-11-19T12:48:47.9811438Z [ 80%] Building CXX object CMakeFiles/brdf-tests.dir/tests.cpp.o
+lut	UNKNOWN STEP	2026-11-19T12:48:48.1643158Z [ 90%] Linking CXX executable lut-Emu-IS
+lut	UNKNOWN STEP	2026-11-19T12:48:48.2466753Z [ 90%] Built target lut-Emu-IS
+lut	UNKNOWN STEP	2026-11-19T12:48:49.0578591Z [100%] Linking CXX executable brdf-tests
+lut	UNKNOWN STEP	2026-11-19T12:48:49.1145135Z [100%] Built target brdf-tests
+lut	UNKNOWN STEP	2026-11-19T12:48:49.2914529Z QUADRATURE rough=0.5 mu=0.2 reference=0.406697602692 IS=0.406694620777 MC=0.406715875439 split_colored=0.175141954311
+lut	UNKNOWN STEP	2026-11-19T12:48:49.3862730Z QUADRATURE rough=0.5 mu=0.5 reference=0.585264529512 IS=0.585261637049 MC=0.5852634782 split_colored=0.224648967556
+lut	UNKNOWN STEP	2026-11-19T12:48:49.4799236Z QUADRATURE rough=0.5 mu=0.9 reference=0.811723250246 IS=0.811721620538 MC=0.811722653903 split_colored=0.30048324606
+lut	UNKNOWN STEP	2026-11-19T12:48:49.5727169Z QUADRATURE rough=0.8 mu=0.2 reference=0.508620587904 IS=0.508616171415 MC=0.508622190119 split_colored=0.198282652078
+lut	UNKNOWN STEP	2026-11-19T12:48:49.6656103Z QUADRATURE rough=0.8 mu=0.5 reference=0.490898142348 IS=0.4908978544 MC=0.490898352986 split_colored=0.184649492477
+lut	UNKNOWN STEP	2026-11-19T12:48:49.7586432Z QUADRATURE rough=0.8 mu=0.9 reference=0.506856145517 IS=0.506856387418 MC=0.506856268033 split_colored=0.187696073795
+lut	UNKNOWN STEP	2026-11-19T12:48:49.8522007Z QUADRATURE rough=1 mu=0.2 reference=0.511421564415 IS=0.511419162826 MC=0.511421362718 split_colored=0.194998995183
+lut	UNKNOWN STEP	2026-11-19T12:48:49.9449512Z QUADRATURE rough=1 mu=0.5 reference=0.409137251532 IS=0.409139005207 MC=0.409137090175 split_colored=0.152928520976
+lut	UNKNOWN STEP	2026-11-19T12:48:50.0375462Z QUADRATURE rough=1 mu=0.9 reference=0.323003093315 IS=0.323002402718 MC=0.323002965927 split_colored=0.119612142051
+lut	UNKNOWN STEP	2026-11-19T12:48:50.0411874Z PASS 9 energy/colored quadratures, 3 NDF integrals, 3 white furnaces, reciprocity/Fresnel/limits; worst_IS=4.41648856564e-06
+lut	UNKNOWN STEP	2026-11-19T12:49:00.4332263Z ENERGY mode=cosine resolution=128 samples=4096 raw_above_one=219
+lut	UNKNOWN STEP	2026-11-19T12:49:06.9705332Z ENERGY mode=GGX resolution=128 samples=4096 raw_above_one=0
+lut	UNKNOWN STEP	2026-11-19T12:49:07.0378504Z ##[group]Run actions/upload-artifact@v4
+lut	UNKNOWN STEP	2026-11-19T12:49:07.0378829Z with:
+lut	UNKNOWN STEP	2026-11-19T12:49:07.0379044Z   name: hw4-evidence
+lut	UNKNOWN STEP	2026-11-19T12:49:07.0379272Z   path: evidence/
+lut	UNKNOWN STEP	2026-11-19T12:49:07.0379495Z   if-no-files-found: warn
+lut	UNKNOWN STEP	2026-11-19T12:49:07.0379750Z   compression-level: 6
+lut	UNKNOWN STEP	2026-11-19T12:49:07.0380256Z   overwrite: false
+lut	UNKNOWN STEP	2026-11-19T12:49:07.0380487Z   include-hidden-files: false
+lut	UNKNOWN STEP	2026-11-19T12:49:07.0380739Z ##[endgroup]
+lut	UNKNOWN STEP	2026-11-19T12:49:07.2147969Z (node:2382) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+lut	UNKNOWN STEP	2026-11-19T12:49:07.2148889Z (Use `node --trace-deprecation ...` to show where the warning was created)
+lut	UNKNOWN STEP	2026-11-19T12:49:07.2316009Z With the provided path, there will be 28 files uploaded
+lut	UNKNOWN STEP	2026-11-19T12:49:07.2317131Z Artifact name is valid!
+lut	UNKNOWN STEP	2026-11-19T12:49:07.2317560Z Root directory input is valid!
+lut	UNKNOWN STEP	2026-11-19T12:49:07.5276402Z Beginning upload of artifact content to blob storage
+lut	UNKNOWN STEP	2026-11-19T12:49:07.8000975Z (node:2382) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+lut	UNKNOWN STEP	2026-11-19T12:49:08.2632207Z Uploaded bytes 2139531
+lut	UNKNOWN STEP	2026-11-19T12:49:08.3124004Z Finished uploading artifact content to blob storage!
+lut	UNKNOWN STEP	2026-11-19T12:49:08.3125053Z SHA256 digest of uploaded artifact zip is 61fc3b8dc350980e66e8f8fe4f53ce742d44f9b6b9400840c577a8b624438ee5
+lut	UNKNOWN STEP	2026-11-19T12:49:08.3127372Z Finalizing artifact upload
+lut	UNKNOWN STEP	2026-11-19T12:49:08.7589361Z Artifact hw4-evidence.zip successfully finalized. Artifact ID 14531971010
+lut	UNKNOWN STEP	2026-11-19T12:49:08.7590660Z Artifact hw4-evidence has been successfully uploaded! Final size is 2139531 bytes. Artifact ID is 14531971010
+lut	UNKNOWN STEP	2026-11-19T12:49:08.7597583Z Artifact download URL: https://github.com/edidada/games202-official-starters/actions/runs/44527207776/artifacts/14531971010
+lut	UNKNOWN STEP	2026-11-19T12:49:08.7835133Z Post job cleanup.
+lut	UNKNOWN STEP	2026-11-19T12:49:08.8734597Z [command]/usr/bin/git version
+lut	UNKNOWN STEP	2026-11-19T12:49:08.8780546Z git version 2.56.1
+lut	UNKNOWN STEP	2026-11-19T12:49:08.8854854Z Temporarily overriding HOME='/home/runner/work/_temp/cd9d33f0-eb1b-4a63-a6ec-277bb4f51eb6' before making global git config changes
+lut	UNKNOWN STEP	2026-11-19T12:49:08.8856505Z Adding repository directory to the temporary git global config as a safe directory
+lut	UNKNOWN STEP	2026-11-19T12:49:08.8861293Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/games202-official-starters/games202-official-starters
+lut	UNKNOWN STEP	2026-11-19T12:49:08.8903884Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+lut	UNKNOWN STEP	2026-11-19T12:49:08.8942632Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+lut	UNKNOWN STEP	2026-11-19T12:49:08.9265791Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+lut	UNKNOWN STEP	2026-11-19T12:49:08.9297536Z http.https://github.com/.extraheader
+lut	UNKNOWN STEP	2026-11-19T12:49:08.9311058Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+lut	UNKNOWN STEP	2026-11-19T12:49:08.9357180Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+lut	UNKNOWN STEP	2026-11-19T12:49:08.9664708Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+lut	UNKNOWN STEP	2026-11-19T12:49:08.9712270Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+lut	UNKNOWN STEP	2026-11-19T12:49:09.0156046Z Cleaning up orphan processes
+lut	UNKNOWN STEP	2026-11-19T12:49:09.0532013Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+webgl	UNKNOWN STEP	﻿2026-11-19T12:49:13.9721747Z Current runner version: '2.338.2'
+webgl	UNKNOWN STEP	2026-11-19T12:49:13.9744876Z ##[group]Runner Image Provisioner
+webgl	UNKNOWN STEP	2026-11-19T12:49:13.9745731Z Hosted Compute Agent
+webgl	UNKNOWN STEP	2026-11-19T12:49:13.9746287Z Version: 20261103.629
+webgl	UNKNOWN STEP	2026-11-19T12:49:13.9746919Z Commit: 15dbd9ccb5dbf34fae002b6ed1a2670f52df37bc
+webgl	UNKNOWN STEP	2026-11-19T12:49:13.9747685Z Build Date: 2026-11-03T17:26:59Z
+webgl	UNKNOWN STEP	2026-11-19T12:49:13.9748351Z Worker ID: {ce75ae2e-6d9f-4dd9-93b1-823a3f4e6964}
+webgl	UNKNOWN STEP	2026-11-19T12:49:13.9749058Z Region: us-east-1
+webgl	UNKNOWN STEP	2026-11-19T12:49:13.9749612Z Cloud: AWS
+webgl	UNKNOWN STEP	2026-11-19T12:49:13.9750162Z ##[endgroup]
+webgl	UNKNOWN STEP	2026-11-19T12:49:13.9751967Z ##[group]Operating System
+webgl	UNKNOWN STEP	2026-11-19T12:49:13.9752616Z Ubuntu
+webgl	UNKNOWN STEP	2026-11-19T12:49:13.9753112Z 24.04.5
+webgl	UNKNOWN STEP	2026-11-19T12:49:13.9753568Z LTS
+webgl	UNKNOWN STEP	2026-11-19T12:49:13.9754108Z ##[endgroup]
+webgl	UNKNOWN STEP	2026-11-19T12:49:13.9754653Z ##[group]Runner Image
+webgl	UNKNOWN STEP	2026-11-19T12:49:13.9755230Z Image: ubuntu-24.04
+webgl	UNKNOWN STEP	2026-11-19T12:49:13.9755792Z Version: 20261111.127.1
+webgl	UNKNOWN STEP	2026-11-19T12:49:13.9757383Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261111.127/images/ubuntu/Ubuntu2404-Readme.md
+webgl	UNKNOWN STEP	2026-11-19T12:49:13.9758942Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261111.127
+webgl	UNKNOWN STEP	2026-11-19T12:49:13.9759934Z ##[endgroup]
+webgl	UNKNOWN STEP	2026-11-19T12:49:13.9761241Z ##[group]GITHUB_TOKEN Permissions
+webgl	UNKNOWN STEP	2026-11-19T12:49:13.9763560Z Contents: read
+webgl	UNKNOWN STEP	2026-11-19T12:49:13.9764281Z Metadata: read
+webgl	UNKNOWN STEP	2026-11-19T12:49:13.9764869Z ##[endgroup]
+webgl	UNKNOWN STEP	2026-11-19T12:49:13.9767093Z Secret source: Actions
+webgl	UNKNOWN STEP	2026-11-19T12:49:13.9767995Z Cache mode: write
+webgl	UNKNOWN STEP	2026-11-19T12:49:13.9768849Z Prepare workflow directory
+webgl	UNKNOWN STEP	2026-11-19T12:49:14.0172388Z Prepare all required actions
+webgl	UNKNOWN STEP	2026-11-19T12:49:14.0222677Z Getting action download info
+webgl	UNKNOWN STEP	2026-11-19T12:49:14.1986670Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+webgl	UNKNOWN STEP	2026-11-19T12:49:16.2718196Z Download action repository 'actions/setup-node@v4' (SHA:49933ea5288caeca8642d1e84afbd3f7d6820020)
+webgl	UNKNOWN STEP	2026-11-19T12:49:16.4644107Z Download action repository 'actions/download-artifact@v4' (SHA:d3f86a106a0bac45b974a628896c90dbdf5c8093)
+webgl	UNKNOWN STEP	2026-11-19T12:49:16.6091488Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+webgl	UNKNOWN STEP	2026-11-19T12:49:16.9632418Z Complete job name: webgl
+webgl	UNKNOWN STEP	2026-11-19T12:49:17.0115724Z ##[group]Checking docker version
+webgl	UNKNOWN STEP	2026-11-19T12:49:17.0125166Z ##[command]/usr/bin/docker version --format '{{.Server.APIVersion}}'
+webgl	UNKNOWN STEP	2026-11-19T12:49:18.2625241Z '1.48'
+webgl	UNKNOWN STEP	2026-11-19T12:49:18.2636402Z Docker daemon API version: '1.48'
+webgl	UNKNOWN STEP	2026-11-19T12:49:18.2636835Z ##[command]/usr/bin/docker version --format '{{.Client.APIVersion}}'
+webgl	UNKNOWN STEP	2026-11-19T12:49:18.2770544Z '1.48'
+webgl	UNKNOWN STEP	2026-11-19T12:49:18.2777718Z Docker client API version: '1.48'
+webgl	UNKNOWN STEP	2026-11-19T12:49:18.2782087Z ##[endgroup]
+webgl	UNKNOWN STEP	2026-11-19T12:49:18.2783663Z ##[group]Clean up resources from previous jobs
+webgl	UNKNOWN STEP	2026-11-19T12:49:18.2787068Z ##[command]/usr/bin/docker ps --all --quiet --no-trunc --filter "label=ac5e1c"
+webgl	UNKNOWN STEP	2026-11-19T12:49:18.2900524Z ##[command]/usr/bin/docker network prune --force --filter "label=ac5e1c"
+webgl	UNKNOWN STEP	2026-11-19T12:49:18.3006952Z ##[endgroup]
+webgl	UNKNOWN STEP	2026-11-19T12:49:18.3007323Z ##[group]Create local container network
+webgl	UNKNOWN STEP	2026-11-19T12:49:18.3014056Z ##[command]/usr/bin/docker network create --label ac5e1c github_network_9d1ca82a835d4acb87a6f8956d62fa8b
+webgl	UNKNOWN STEP	2026-11-19T12:49:18.3368346Z fb91bdcd08c2fb3a609ee497f59c9b15c2b4b556d7fa2204723370239b6b5bc2
+webgl	UNKNOWN STEP	2026-11-19T12:49:18.3379018Z ##[endgroup]
+webgl	UNKNOWN STEP	2026-11-19T12:49:18.3396510Z ##[group]Starting job container
+webgl	UNKNOWN STEP	2026-11-19T12:49:18.3411669Z ##[command]/usr/bin/docker pull mcr.microsoft.com/playwright:v1.56.0-noble
+webgl	UNKNOWN STEP	2026-11-19T12:49:18.4906895Z v1.56.0-noble: Pulling from playwright
+webgl	UNKNOWN STEP	2026-11-19T12:49:18.5332041Z 02bf5e209e4a: Pulling fs layer
+webgl	UNKNOWN STEP	2026-11-19T12:49:18.5332506Z 0583dec8dd1d: Pulling fs layer
+webgl	UNKNOWN STEP	2026-11-19T12:49:18.5332779Z 87cc6596c9a9: Pulling fs layer
+webgl	UNKNOWN STEP	2026-11-19T12:49:18.5333070Z cfd5daa1002d: Pulling fs layer
+webgl	UNKNOWN STEP	2026-11-19T12:49:18.5333392Z cfd5daa1002d: Waiting
+webgl	UNKNOWN STEP	2026-11-19T12:49:18.6191748Z 87cc6596c9a9: Verifying Checksum
+webgl	UNKNOWN STEP	2026-11-19T12:49:18.6192150Z 87cc6596c9a9: Download complete
+webgl	UNKNOWN STEP	2026-11-19T12:49:18.6991175Z 02bf5e209e4a: Verifying Checksum
+webgl	UNKNOWN STEP	2026-11-19T12:49:18.6992219Z 02bf5e209e4a: Download complete
+webgl	UNKNOWN STEP	2026-11-19T12:49:19.0095443Z 0583dec8dd1d: Verifying Checksum
+webgl	UNKNOWN STEP	2026-11-19T12:49:19.0096214Z 0583dec8dd1d: Download complete
+webgl	UNKNOWN STEP	2026-11-19T12:49:19.4267733Z 02bf5e209e4a: Pull complete
+webgl	UNKNOWN STEP	2026-11-19T12:49:21.3033930Z cfd5daa1002d: Verifying Checksum
+webgl	UNKNOWN STEP	2026-11-19T12:49:21.3034627Z cfd5daa1002d: Download complete
+webgl	UNKNOWN STEP	2026-11-19T12:49:21.7587945Z 0583dec8dd1d: Pull complete
+webgl	UNKNOWN STEP	2026-11-19T12:49:21.7712238Z 87cc6596c9a9: Pull complete
+webgl	UNKNOWN STEP	2026-11-19T12:49:31.6576103Z cfd5daa1002d: Pull complete
+webgl	UNKNOWN STEP	2026-11-19T12:49:31.6600188Z Digest: sha256:35246d87a7c88ea9b771c65d33171b2611b02a8253b4b12ce6f94376c55f99f2
+webgl	UNKNOWN STEP	2026-11-19T12:49:31.6612093Z Status: Downloaded newer image for mcr.microsoft.com/playwright:v1.56.0-noble
+webgl	UNKNOWN STEP	2026-11-19T12:49:31.6617254Z mcr.microsoft.com/playwright:v1.56.0-noble
+webgl	UNKNOWN STEP	2026-11-19T12:49:31.6681275Z ##[command]/usr/bin/docker create --name 25c7e47cad684a58b58769b24aad2dd1_mcrmicrosoftcomplaywrightv1560noble_3fdb48 --label ac5e1c --workdir /__w/games202-official-starters/games202-official-starters --network github_network_9d1ca82a835d4acb87a6f8956d62fa8b  -e "HOME=/github/home" -e GITHUB_ACTIONS=true -e CI=true -v "/var/run/docker.sock":"/var/run/docker.sock" -v "/home/runner/work":"/__w" -v "/home/runner/actions-runner/cached/2.338.2/externals":"/__e":ro -v "/home/runner/work/_temp":"/__w/_temp" -v "/home/runner/work/_actions":"/__w/_actions" -v "/opt/hostedtoolcache":"/__t" -v "/home/runner/work/_temp/_github_home":"/github/home" -v "/home/runner/work/_temp/_github_workflow":"/github/workflow" --entrypoint "tail" mcr.microsoft.com/playwright:v1.56.0-noble "-f" "/dev/null"
+webgl	UNKNOWN STEP	2026-11-19T12:49:35.9072131Z 9d791e334be6e6054539dbd777f1dc0de6ce44fe938b26c91aa647ab68365716
+webgl	UNKNOWN STEP	2026-11-19T12:49:35.9094189Z ##[command]/usr/bin/docker start 9d791e334be6e6054539dbd777f1dc0de6ce44fe938b26c91aa647ab68365716
+webgl	UNKNOWN STEP	2026-11-19T12:49:36.3769895Z 9d791e334be6e6054539dbd777f1dc0de6ce44fe938b26c91aa647ab68365716
+webgl	UNKNOWN STEP	2026-11-19T12:49:36.3807325Z ##[command]/usr/bin/docker ps --all --filter id=9d791e334be6e6054539dbd777f1dc0de6ce44fe938b26c91aa647ab68365716 --filter status=running --no-trunc --format "{{.ID}} {{.Status}}"
+webgl	UNKNOWN STEP	2026-11-19T12:49:36.3909044Z 9d791e334be6e6054539dbd777f1dc0de6ce44fe938b26c91aa647ab68365716 Up Less than a second
+webgl	UNKNOWN STEP	2026-11-19T12:49:36.3921926Z ##[command]/usr/bin/docker inspect --format "{{range .Config.Env}}{{println .}}{{end}}" 9d791e334be6e6054539dbd777f1dc0de6ce44fe938b26c91aa647ab68365716
+webgl	UNKNOWN STEP	2026-11-19T12:49:36.4015979Z HOME=/github/home
+webgl	UNKNOWN STEP	2026-11-19T12:49:36.4016338Z GITHUB_ACTIONS=true
+webgl	UNKNOWN STEP	2026-11-19T12:49:36.4016691Z CI=true
+webgl	UNKNOWN STEP	2026-11-19T12:49:36.4016994Z PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+webgl	UNKNOWN STEP	2026-11-19T12:49:36.4017327Z LANG=C.UTF-8
+webgl	UNKNOWN STEP	2026-11-19T12:49:36.4017561Z LC_ALL=C.UTF-8
+webgl	UNKNOWN STEP	2026-11-19T12:49:36.4017795Z PLAYWRIGHT_BROWSERS_PATH=/ms-playwright
+webgl	UNKNOWN STEP	2026-11-19T12:49:36.4029563Z ##[endgroup]
+webgl	UNKNOWN STEP	2026-11-19T12:49:36.4036901Z ##[group]Waiting for all services to be ready
+webgl	UNKNOWN STEP	2026-11-19T12:49:36.4038125Z ##[endgroup]
+webgl	UNKNOWN STEP	2026-11-19T12:49:36.4258790Z ##[group]Run actions/checkout@v4
+webgl	UNKNOWN STEP	2026-11-19T12:49:36.4259346Z with:
+webgl	UNKNOWN STEP	2026-11-19T12:49:36.4259661Z   repository: edidada/games202-official-starters
+webgl	UNKNOWN STEP	2026-11-19T12:49:36.4262035Z   token: ***
+webgl	UNKNOWN STEP	2026-11-19T12:49:36.4262299Z   ssh-strict: true
+webgl	UNKNOWN STEP	2026-11-19T12:49:36.4262536Z   ssh-user: git
+webgl	UNKNOWN STEP	2026-11-19T12:49:36.4262779Z   persist-credentials: true
+webgl	UNKNOWN STEP	2026-11-19T12:49:36.4263070Z   clean: true
+webgl	UNKNOWN STEP	2026-11-19T12:49:36.4263307Z   sparse-checkout-cone-mode: true
+webgl	UNKNOWN STEP	2026-11-19T12:49:36.4263570Z   fetch-depth: 1
+webgl	UNKNOWN STEP	2026-11-19T12:49:36.4263793Z   fetch-tags: false
+webgl	UNKNOWN STEP	2026-11-19T12:49:36.4264024Z   show-progress: true
+webgl	UNKNOWN STEP	2026-11-19T12:49:36.4264297Z   lfs: false
+webgl	UNKNOWN STEP	2026-11-19T12:49:36.4264547Z   submodules: false
+webgl	UNKNOWN STEP	2026-11-19T12:49:36.4264784Z   set-safe-directory: true
+webgl	UNKNOWN STEP	2026-11-19T12:49:36.4265051Z   allow-unsafe-pr-checkout: false
+webgl	UNKNOWN STEP	2026-11-19T12:49:36.4265458Z env:
+webgl	UNKNOWN STEP	2026-11-19T12:49:36.4265733Z   PLAYWRIGHT_BROWSERS_PATH: /ms-playwright
+webgl	UNKNOWN STEP	2026-11-19T12:49:36.4265999Z ##[endgroup]
+webgl	UNKNOWN STEP	2026-11-19T12:49:36.4314395Z ##[command]/usr/bin/docker exec  9d791e334be6e6054539dbd777f1dc0de6ce44fe938b26c91aa647ab68365716 sh -c "cat /etc/*release | grep ^ID"
+webgl	UNKNOWN STEP	2026-11-19T12:49:39.3751695Z Syncing repository: edidada/games202-official-starters
+webgl	UNKNOWN STEP	2026-11-19T12:49:39.3753440Z ##[group]Getting Git version info
+webgl	UNKNOWN STEP	2026-11-19T12:49:39.3754135Z Working directory is '/__w/games202-official-starters/games202-official-starters'
+webgl	UNKNOWN STEP	2026-11-19T12:49:39.3754952Z [command]/usr/bin/git version
+webgl	UNKNOWN STEP	2026-11-19T12:49:39.3755415Z git version 2.43.0
+webgl	UNKNOWN STEP	2026-11-19T12:49:39.3766456Z ##[endgroup]
+webgl	UNKNOWN STEP	2026-11-19T12:49:39.3779962Z Temporarily overriding HOME='/__w/_temp/ae5c1b1b-ea8a-40bc-aaeb-03b3fd01b1a5' before making global git config changes
+webgl	UNKNOWN STEP	2026-11-19T12:49:39.3781263Z Adding repository directory to the temporary git global config as a safe directory
+webgl	UNKNOWN STEP	2026-11-19T12:49:39.3782997Z [command]/usr/bin/git config --global --add safe.directory /__w/games202-official-starters/games202-official-starters
+webgl	UNKNOWN STEP	2026-11-19T12:49:39.3810330Z Deleting the contents of '/__w/games202-official-starters/games202-official-starters'
+webgl	UNKNOWN STEP	2026-11-19T12:49:39.3813946Z ##[group]Initializing the repository
+webgl	UNKNOWN STEP	2026-11-19T12:49:39.3816912Z [command]/usr/bin/git init /__w/games202-official-starters/games202-official-starters
+webgl	UNKNOWN STEP	2026-11-19T12:49:39.3843848Z hint: Using 'master' as the name for the initial branch. This default branch name
+webgl	UNKNOWN STEP	2026-11-19T12:49:39.3844643Z hint: is subject to change. To configure the initial branch name to use in all
+webgl	UNKNOWN STEP	2026-11-19T12:49:39.3845622Z hint: of your new repositories, which will suppress this warning, call:
+webgl	UNKNOWN STEP	2026-11-19T12:49:39.3846153Z hint: 
+webgl	UNKNOWN STEP	2026-11-19T12:49:39.3846618Z hint: 	git config --global init.defaultBranch <name>
+webgl	UNKNOWN STEP	2026-11-19T12:49:39.3847194Z hint: 
+webgl	UNKNOWN STEP	2026-11-19T12:49:39.3848022Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+webgl	UNKNOWN STEP	2026-11-19T12:49:39.3848847Z hint: 'development'. The just-created branch can be renamed via this command:
+webgl	UNKNOWN STEP	2026-11-19T12:49:39.3849619Z hint: 
+webgl	UNKNOWN STEP	2026-11-19T12:49:39.3850873Z hint: 	git branch -m <name>
+webgl	UNKNOWN STEP	2026-11-19T12:49:39.3851720Z Initialized empty Git repository in /__w/games202-official-starters/games202-official-starters/.git/
+webgl	UNKNOWN STEP	2026-11-19T12:49:39.3858883Z [command]/usr/bin/git remote add origin https://github.com/edidada/games202-official-starters
+webgl	UNKNOWN STEP	2026-11-19T12:49:39.3881095Z ##[endgroup]
+webgl	UNKNOWN STEP	2026-11-19T12:49:39.3883310Z ##[group]Disabling automatic garbage collection
+webgl	UNKNOWN STEP	2026-11-19T12:49:39.3884162Z [command]/usr/bin/git config --local gc.auto 0
+webgl	UNKNOWN STEP	2026-11-19T12:49:39.3903489Z ##[endgroup]
+webgl	UNKNOWN STEP	2026-11-19T12:49:39.3904060Z ##[group]Setting up auth
+webgl	UNKNOWN STEP	2026-11-19T12:49:39.3908158Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+webgl	UNKNOWN STEP	2026-11-19T12:49:39.3928470Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+webgl	UNKNOWN STEP	2026-11-19T12:49:39.4100425Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+webgl	UNKNOWN STEP	2026-11-19T12:49:39.4119458Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+webgl	UNKNOWN STEP	2026-11-19T12:49:39.4299557Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+webgl	UNKNOWN STEP	2026-11-19T12:49:39.4323251Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+webgl	UNKNOWN STEP	2026-11-19T12:49:39.4487783Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+webgl	UNKNOWN STEP	2026-11-19T12:49:39.4511670Z ##[endgroup]
+webgl	UNKNOWN STEP	2026-11-19T12:49:39.4512350Z ##[group]Fetching the repository
+webgl	UNKNOWN STEP	2026-11-19T12:49:39.4523364Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +1a3f057f339b7fa7326ef7127f701361204abc8c:refs/remotes/origin/edidada/hw4
+webgl	UNKNOWN STEP	2026-11-19T12:49:40.9881671Z From https://github.com/edidada/games202-official-starters
+webgl	UNKNOWN STEP	2026-11-19T12:49:40.9882343Z  * [new ref]         1a3f057f339b7fa7326ef7127f701361204abc8c -> origin/edidada/hw4
+webgl	UNKNOWN STEP	2026-11-19T12:49:40.9896047Z ##[endgroup]
+webgl	UNKNOWN STEP	2026-11-19T12:49:40.9896554Z ##[group]Determining the checkout info
+webgl	UNKNOWN STEP	2026-11-19T12:49:40.9897627Z ##[endgroup]
+webgl	UNKNOWN STEP	2026-11-19T12:49:40.9901567Z [command]/usr/bin/git sparse-checkout disable
+webgl	UNKNOWN STEP	2026-11-19T12:49:40.9928900Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+webgl	UNKNOWN STEP	2026-11-19T12:49:40.9949299Z ##[group]Checking out the ref
+webgl	UNKNOWN STEP	2026-11-19T12:49:40.9951865Z [command]/usr/bin/git checkout --progress --force -B edidada/hw4 refs/remotes/origin/edidada/hw4
+webgl	UNKNOWN STEP	2026-11-19T12:49:41.6862244Z Switched to a new branch 'edidada/hw4'
+webgl	UNKNOWN STEP	2026-11-19T12:49:41.6863024Z branch 'edidada/hw4' set up to track 'origin/edidada/hw4'.
+webgl	UNKNOWN STEP	2026-11-19T12:49:41.6888486Z ##[endgroup]
+webgl	UNKNOWN STEP	2026-11-19T12:49:41.6918127Z [command]/usr/bin/git log -1 --format=%H
+webgl	UNKNOWN STEP	2026-11-19T12:49:41.6937477Z 1a3f057f339b7fa7326ef7127f701361204abc8c
+webgl	UNKNOWN STEP	2026-11-19T12:49:41.7167030Z ##[group]Run actions/setup-node@v4
+webgl	UNKNOWN STEP	2026-11-19T12:49:41.7167286Z with:
+webgl	UNKNOWN STEP	2026-11-19T12:49:41.7167531Z   node-version: 22
+webgl	UNKNOWN STEP	2026-11-19T12:49:41.7167771Z   always-auth: false
+webgl	UNKNOWN STEP	2026-11-19T12:49:41.7168039Z   check-latest: false
+webgl	UNKNOWN STEP	2026-11-19T12:49:41.7169989Z   token: ***
+webgl	UNKNOWN STEP	2026-11-19T12:49:41.7170184Z env:
+webgl	UNKNOWN STEP	2026-11-19T12:49:41.7170432Z   PLAYWRIGHT_BROWSERS_PATH: /ms-playwright
+webgl	UNKNOWN STEP	2026-11-19T12:49:41.7170883Z ##[endgroup]
+webgl	UNKNOWN STEP	2026-11-19T12:49:41.7177085Z ##[command]/usr/bin/docker exec  9d791e334be6e6054539dbd777f1dc0de6ce44fe938b26c91aa647ab68365716 sh -c "cat /etc/*release | grep ^ID"
+webgl	UNKNOWN STEP	2026-11-19T12:49:41.9638597Z Found in cache @ /__t/node/22.23.4/x64
+webgl	UNKNOWN STEP	2026-11-19T12:49:41.9641153Z (node:146) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+webgl	UNKNOWN STEP	2026-11-19T12:49:41.9642233Z (Use `node --trace-deprecation ...` to show where the warning was created)
+webgl	UNKNOWN STEP	2026-11-19T12:49:41.9643421Z ##[group]Environment details
+webgl	UNKNOWN STEP	2026-11-19T12:49:45.3873735Z node: v22.23.4
+webgl	UNKNOWN STEP	2026-11-19T12:49:45.3874422Z npm: 10.9.9
+webgl	UNKNOWN STEP	2026-11-19T12:49:45.3874794Z yarn: 1.22.22
+webgl	UNKNOWN STEP	2026-11-19T12:49:45.3876476Z ##[endgroup]
+webgl	UNKNOWN STEP	2026-11-19T12:49:45.4004932Z ##[group]Run actions/download-artifact@v4
+webgl	UNKNOWN STEP	2026-11-19T12:49:45.4005270Z with:
+webgl	UNKNOWN STEP	2026-11-19T12:49:45.4005514Z   name: hw4-evidence
+webgl	UNKNOWN STEP	2026-11-19T12:49:45.4005742Z   path: offline
+webgl	UNKNOWN STEP	2026-11-19T12:49:45.4005977Z   merge-multiple: false
+webgl	UNKNOWN STEP	2026-11-19T12:49:45.4006255Z   repository: edidada/games202-official-starters
+webgl	UNKNOWN STEP	2026-11-19T12:49:45.4006560Z   run-id: 44527207776
+webgl	UNKNOWN STEP	2026-11-19T12:49:45.4006794Z env:
+webgl	UNKNOWN STEP	2026-11-19T12:49:45.4007022Z   PLAYWRIGHT_BROWSERS_PATH: /ms-playwright
+webgl	UNKNOWN STEP	2026-11-19T12:49:45.4007284Z ##[endgroup]
+webgl	UNKNOWN STEP	2026-11-19T12:49:45.4012841Z ##[command]/usr/bin/docker exec  9d791e334be6e6054539dbd777f1dc0de6ce44fe938b26c91aa647ab68365716 sh -c "cat /etc/*release | grep ^ID"
+webgl	UNKNOWN STEP	2026-11-19T12:49:45.5799395Z Downloading single artifact
+webgl	UNKNOWN STEP	2026-11-19T12:49:45.6298463Z (node:190) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+webgl	UNKNOWN STEP	2026-11-19T12:49:45.6299184Z (Use `node --trace-deprecation ...` to show where the warning was created)
+webgl	UNKNOWN STEP	2026-11-19T12:49:45.7394640Z Preparing to download the following artifacts:
+webgl	UNKNOWN STEP	2026-11-19T12:49:45.7395538Z - hw4-evidence (ID: 14531971010, Size: 2139531, Expected Digest: sha256:61fc3b8dc350980e66e8f8fe4f53ce742d44f9b6b9400840c577a8b624438ee5)
+webgl	UNKNOWN STEP	2026-11-19T12:49:45.8967928Z Redirecting to blob download url: https://productionresultssa13.blob.core.windows.net/actions-results/15c00820-f034-8bdc-994e-e012f59baa09/workflow-job-run-bbc47268-8049-5e43-89ea-01491fab662d/artifacts/14a8fb00c3c2a0db04369652ae6c21c0052fa145eee2c409da609c3964626e3e.zip
+webgl	UNKNOWN STEP	2026-11-19T12:49:45.8969158Z Starting download of artifact to: /__w/games202-official-starters/games202-official-starters/offline
+webgl	UNKNOWN STEP	2026-11-19T12:49:45.9660012Z (node:190) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+webgl	UNKNOWN STEP	2026-11-19T12:49:46.0289253Z SHA256 digest of downloaded artifact is 61fc3b8dc350980e66e8f8fe4f53ce742d44f9b6b9400840c577a8b624438ee5
+webgl	UNKNOWN STEP	2026-11-19T12:49:46.0290242Z Artifact download completed successfully.
+webgl	UNKNOWN STEP	2026-11-19T12:49:46.0290981Z Total of 1 artifact(s) downloaded
+webgl	UNKNOWN STEP	2026-11-19T12:49:46.0297308Z Download artifact has finished successfully
+webgl	UNKNOWN STEP	2026-11-19T12:49:46.0416964Z ##[group]Run cp offline/normal/GGX_E_LUT.png hw4/homework4/assets/ball/GGX_E_LUT.png
+webgl	UNKNOWN STEP	2026-11-19T12:49:46.0417540Z ^[[36;1mcp offline/normal/GGX_E_LUT.png hw4/homework4/assets/ball/GGX_E_LUT.png^[[0m
+webgl	UNKNOWN STEP	2026-11-19T12:49:46.0417989Z ^[[36;1mcp offline/normal/GGX_Eavg_LUT.png hw4/homework4/assets/ball/GGX_Eavg_LUT.png^[[0m
+webgl	UNKNOWN STEP	2026-11-19T12:49:46.0420274Z shell: sh -e {0}
+webgl	UNKNOWN STEP	2026-11-19T12:49:46.0420506Z env:
+webgl	UNKNOWN STEP	2026-11-19T12:49:46.0421605Z   PLAYWRIGHT_BROWSERS_PATH: /ms-playwright
+webgl	UNKNOWN STEP	2026-11-19T12:49:46.0421914Z ##[endgroup]
+webgl	UNKNOWN STEP	2026-11-19T12:49:46.2440211Z ##[group]Run npm install --no-save playwright@1.56.0
+webgl	UNKNOWN STEP	2026-11-19T12:49:46.2440575Z ^[[36;1mnpm install --no-save playwright@1.56.0^[[0m
+webgl	UNKNOWN STEP	2026-11-19T12:49:46.2441280Z shell: sh -e {0}
+webgl	UNKNOWN STEP	2026-11-19T12:49:46.2441487Z env:
+webgl	UNKNOWN STEP	2026-11-19T12:49:46.2441760Z   PLAYWRIGHT_BROWSERS_PATH: /ms-playwright
+webgl	UNKNOWN STEP	2026-11-19T12:49:46.2442045Z ##[endgroup]
+webgl	UNKNOWN STEP	2026-11-19T12:49:49.2006318Z 
+webgl	UNKNOWN STEP	2026-11-19T12:49:49.2007380Z added 2 packages in 3s
+webgl	UNKNOWN STEP	2026-11-19T12:49:49.2312638Z ##[group]Run node ci/verify-hw4-webgl.mjs
+webgl	UNKNOWN STEP	2026-11-19T12:49:49.2313031Z ^[[36;1mnode ci/verify-hw4-webgl.mjs^[[0m
+webgl	UNKNOWN STEP	2026-11-19T12:49:49.2313630Z shell: sh -e {0}
+webgl	UNKNOWN STEP	2026-11-19T12:49:49.2313878Z env:
+webgl	UNKNOWN STEP	2026-11-19T12:49:49.2314121Z   PLAYWRIGHT_BROWSERS_PATH: /ms-playwright
+webgl	UNKNOWN STEP	2026-11-19T12:49:49.2314428Z ##[endgroup]
+webgl	UNKNOWN STEP	2026-11-19T12:50:04.8468234Z node:internal/modules/run_main:123
+webgl	UNKNOWN STEP	2026-11-19T12:50:04.8468826Z     triggerUncaughtException(
+webgl	UNKNOWN STEP	2026-11-19T12:50:04.8469134Z     ^
+webgl	UNKNOWN STEP	2026-11-19T12:50:04.8469335Z 
+webgl	UNKNOWN STEP	2026-11-19T12:50:04.8469656Z AssertionError [ERR_ASSERTION]: High roughness compensation should be stronger
+webgl	UNKNOWN STEP	2026-11-19T12:50:04.8470420Z     at file:///__w/games202-official-starters/games202-official-starters/ci/verify-hw4-webgl.mjs:40:2 {
+webgl	UNKNOWN STEP	2026-11-19T12:50:04.8471397Z   generatedMessage: false,
+webgl	UNKNOWN STEP	2026-11-19T12:50:04.8471719Z   code: 'ERR_ASSERTION',
+webgl	UNKNOWN STEP	2026-11-19T12:50:04.8472062Z   actual: false,
+webgl	UNKNOWN STEP	2026-11-19T12:50:04.8472348Z   expected: true,
+webgl	UNKNOWN STEP	2026-11-19T12:50:04.8472646Z   operator: '==',
+webgl	UNKNOWN STEP	2026-11-19T12:50:04.8473091Z   diff: 'simple'
+webgl	UNKNOWN STEP	2026-11-19T12:50:04.8473372Z }
+webgl	UNKNOWN STEP	2026-11-19T12:50:04.8473567Z 
+webgl	UNKNOWN STEP	2026-11-19T12:50:04.8473682Z Node.js v22.23.4
+webgl	UNKNOWN STEP	2026-11-19T12:50:04.8815375Z ##[error]Process completed with exit code 1.
+webgl	UNKNOWN STEP	2026-11-19T12:50:04.8870217Z ##[group]Run actions/upload-artifact@v4
+webgl	UNKNOWN STEP	2026-11-19T12:50:04.8870495Z with:
+webgl	UNKNOWN STEP	2026-11-19T12:50:04.8870968Z   name: hw4-webgl-evidence
+webgl	UNKNOWN STEP	2026-11-19T12:50:04.8871225Z   path: evidence/
+webgl	UNKNOWN STEP	2026-11-19T12:50:04.8871472Z   if-no-files-found: warn
+webgl	UNKNOWN STEP	2026-11-19T12:50:04.8871737Z   compression-level: 6
+webgl	UNKNOWN STEP	2026-11-19T12:50:04.8871961Z   overwrite: false
+webgl	UNKNOWN STEP	2026-11-19T12:50:04.8872459Z   include-hidden-files: false
+webgl	UNKNOWN STEP	2026-11-19T12:50:04.8872742Z env:
+webgl	UNKNOWN STEP	2026-11-19T12:50:04.8872958Z   PLAYWRIGHT_BROWSERS_PATH: /ms-playwright
+webgl	UNKNOWN STEP	2026-11-19T12:50:04.8873245Z ##[endgroup]
+webgl	UNKNOWN STEP	2026-11-19T12:50:04.8876833Z ##[command]/usr/bin/docker exec  9d791e334be6e6054539dbd777f1dc0de6ce44fe938b26c91aa647ab68365716 sh -c "cat /etc/*release | grep ^ID"
+webgl	UNKNOWN STEP	2026-11-19T12:50:05.0721562Z (node:382) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+webgl	UNKNOWN STEP	2026-11-19T12:50:05.0722400Z (Use `node --trace-deprecation ...` to show where the warning was created)
+webgl	UNKNOWN STEP	2026-11-19T12:50:05.0768352Z With the provided path, there will be 6 files uploaded
+webgl	UNKNOWN STEP	2026-11-19T12:50:05.0771361Z Artifact name is valid!
+webgl	UNKNOWN STEP	2026-11-19T12:50:05.0782177Z Root directory input is valid!
+webgl	UNKNOWN STEP	2026-11-19T12:50:05.2589024Z Beginning upload of artifact content to blob storage
+webgl	UNKNOWN STEP	2026-11-19T12:50:05.3637967Z (node:382) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+webgl	UNKNOWN STEP	2026-11-19T12:50:05.4223589Z Uploaded bytes 684713
+webgl	UNKNOWN STEP	2026-11-19T12:50:05.4364543Z Finished uploading artifact content to blob storage!
+webgl	UNKNOWN STEP	2026-11-19T12:50:05.4365337Z SHA256 digest of uploaded artifact zip is a76c4599faa8a2a9f1a32fd036550cf946844626faf06c2212b82c8868aed004
+webgl	UNKNOWN STEP	2026-11-19T12:50:05.4366261Z Finalizing artifact upload
+webgl	UNKNOWN STEP	2026-11-19T12:50:05.7633903Z Artifact hw4-webgl-evidence.zip successfully finalized. Artifact ID 14531707244
+webgl	UNKNOWN STEP	2026-11-19T12:50:05.7635030Z Artifact hw4-webgl-evidence has been successfully uploaded! Final size is 684713 bytes. Artifact ID is 14531707244
+webgl	UNKNOWN STEP	2026-11-19T12:50:05.7638099Z Artifact download URL: https://github.com/edidada/games202-official-starters/actions/runs/44527207776/artifacts/14531707244
+webgl	UNKNOWN STEP	2026-11-19T12:50:05.7803647Z Post job cleanup.
+webgl	UNKNOWN STEP	2026-11-19T12:50:05.7811767Z ##[command]/usr/bin/docker exec  9d791e334be6e6054539dbd777f1dc0de6ce44fe938b26c91aa647ab68365716 sh -c "cat /etc/*release | grep ^ID"
+webgl	UNKNOWN STEP	2026-11-19T12:50:05.9091270Z [command]/usr/bin/git version
+webgl	UNKNOWN STEP	2026-11-19T12:50:05.9120491Z git version 2.43.0
+webgl	UNKNOWN STEP	2026-11-19T12:50:05.9153639Z Temporarily overriding HOME='/__w/_temp/76576404-cf31-46a6-a1d0-5039e4522587' before making global git config changes
+webgl	UNKNOWN STEP	2026-11-19T12:50:05.9154311Z Adding repository directory to the temporary git global config as a safe directory
+webgl	UNKNOWN STEP	2026-11-19T12:50:05.9157134Z [command]/usr/bin/git config --global --add safe.directory /__w/games202-official-starters/games202-official-starters
+webgl	UNKNOWN STEP	2026-11-19T12:50:05.9183015Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+webgl	UNKNOWN STEP	2026-11-19T12:50:05.9207333Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+webgl	UNKNOWN STEP	2026-11-19T12:50:05.9374353Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+webgl	UNKNOWN STEP	2026-11-19T12:50:05.9391746Z http.https://github.com/.extraheader
+webgl	UNKNOWN STEP	2026-11-19T12:50:05.9398237Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+webgl	UNKNOWN STEP	2026-11-19T12:50:05.9419050Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+webgl	UNKNOWN STEP	2026-11-19T12:50:05.9592767Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+webgl	UNKNOWN STEP	2026-11-19T12:50:05.9622076Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+webgl	UNKNOWN STEP	2026-11-19T12:50:05.9913124Z Stop and remove container: 25c7e47cad684a58b58769b24aad2dd1_mcrmicrosoftcomplaywrightv1560noble_3fdb48
+webgl	UNKNOWN STEP	2026-11-19T12:50:05.9919047Z ##[command]/usr/bin/docker rm --force 9d791e334be6e6054539dbd777f1dc0de6ce44fe938b26c91aa647ab68365716
+webgl	UNKNOWN STEP	2026-11-19T12:50:06.1029106Z 9d791e334be6e6054539dbd777f1dc0de6ce44fe938b26c91aa647ab68365716
+webgl	UNKNOWN STEP	2026-11-19T12:50:06.1045705Z Remove container network: github_network_9d1ca82a835d4acb87a6f8956d62fa8b
+webgl	UNKNOWN STEP	2026-11-19T12:50:06.1048944Z ##[command]/usr/bin/docker network rm github_network_9d1ca82a835d4acb87a6f8956d62fa8b
+webgl	UNKNOWN STEP	2026-11-19T12:50:06.2210136Z github_network_9d1ca82a835d4acb87a6f8956d62fa8b
+webgl	UNKNOWN STEP	2026-11-19T12:50:06.2269568Z Cleaning up orphan processes
+webgl	UNKNOWN STEP	2026-11-19T12:50:06.2534311Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/download-artifact@v4, actions/setup-node@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

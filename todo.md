@@ -1,3 +1,10 @@
+## 2026-11-20 GAMES202 HW4 离线通过与实时修正中
+
+- 独立games202-hw4/edidada/hw4初版336d677/run44526591410离线completed/success：GGX余弦/重要性E、Eavg、Split Sum，普通/ASan-UBSan-leak及完整图/CSV字节一致，9独立积分max_IS4.41649e-6、NDF/白炉/互易等通过，LUT图已看。
+- 首实时1a3f057/run44527207776 failure在高roughness补偿增益断言；已渲染但测量混入视角和非黑像素集合。926e73d改固定球位置与全帧分母，断言保留，另修常量albedo Gamma；结果需新run证明。
+- PDF第10页渲染确认题目fadd分子单Favg，3bc182a修正此前平方形式；白炉不能验证有色公式，仍需GPU独立检查。最新f04788d895636bfd9799c069c7bf64fcce826b28/run44640529225当前in_progress，含0.15两球/12组积分，41网格。
+- GAMES202-HW4报告/results/首离线与首实时原始工件SHA256已归档，尚无最终验收/源码包复现。继续看新run真实日志/图，补GPU公式、LUT量化行和独立包；其他课程保持，Ruby/Java跳过，本地未运行实验。
+
 ## 2026-11-19 GAMES202 HW3 核心范围最终验证
 
 - edidada/hw3最终93647ce2b07fddb455697788ea13a2ccb472bc11/run44524999295 completed/success，远端HEAD一致。生产RayMarch两解析命中/四未命中与五组直接光辐射度/遮挡对照通过；cube1/cube2/cave共2/2/12网格、四模式320×240真实WebGL，间接增量9048/7544/69569通道。
