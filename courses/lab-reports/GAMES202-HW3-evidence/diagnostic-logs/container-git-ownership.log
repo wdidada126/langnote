@@ -1,0 +1,288 @@
+webgl	Set up job	﻿2026-11-19T12:31:18.7226670Z Current runner version: '2.338.2'
+webgl	Set up job	2026-11-19T12:31:18.7243106Z ##[group]Runner Image Provisioner
+webgl	Set up job	2026-11-19T12:31:18.7243773Z Hosted Compute Agent
+webgl	Set up job	2026-11-19T12:31:18.7244290Z Version: 20261111.635
+webgl	Set up job	2026-11-19T12:31:18.7245010Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+webgl	Set up job	2026-11-19T12:31:18.7245537Z Build Date: 2026-11-11T01:49:01Z
+webgl	Set up job	2026-11-19T12:31:18.7246099Z Worker ID: {1a5df1fd-883c-44ce-a3b9-c1d0c8e66574}
+webgl	Set up job	2026-11-19T12:31:18.7246615Z Region: us-west-2
+webgl	Set up job	2026-11-19T12:31:18.7247061Z Cloud: AWS
+webgl	Set up job	2026-11-19T12:31:18.7247495Z ##[endgroup]
+webgl	Set up job	2026-11-19T12:31:18.7248412Z ##[group]Operating System
+webgl	Set up job	2026-11-19T12:31:18.7248880Z Ubuntu
+webgl	Set up job	2026-11-19T12:31:18.7249244Z 24.04.5
+webgl	Set up job	2026-11-19T12:31:18.7249631Z LTS
+webgl	Set up job	2026-11-19T12:31:18.7249997Z ##[endgroup]
+webgl	Set up job	2026-11-19T12:31:18.7250395Z ##[group]Runner Image
+webgl	Set up job	2026-11-19T12:31:18.7250818Z Image: ubuntu-24.04
+webgl	Set up job	2026-11-19T12:31:18.7251219Z Version: 20261116.133.1
+webgl	Set up job	2026-11-19T12:31:18.7251960Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261116.133/images/ubuntu/Ubuntu2404-Readme.md
+webgl	Set up job	2026-11-19T12:31:18.7253246Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261116.133
+webgl	Set up job	2026-11-19T12:31:18.7253942Z ##[endgroup]
+webgl	Set up job	2026-11-19T12:31:18.7254921Z ##[group]GITHUB_TOKEN Permissions
+webgl	Set up job	2026-11-19T12:31:18.7256442Z Contents: read
+webgl	Set up job	2026-11-19T12:31:18.7256849Z Metadata: read
+webgl	Set up job	2026-11-19T12:31:18.7257507Z ##[endgroup]
+webgl	Set up job	2026-11-19T12:31:18.7259032Z Secret source: Actions
+webgl	Set up job	2026-11-19T12:31:18.7259671Z Cache mode: write
+webgl	Set up job	2026-11-19T12:31:18.7260184Z Prepare workflow directory
+webgl	Set up job	2026-11-19T12:31:18.7543184Z Prepare all required actions
+webgl	Set up job	2026-11-19T12:31:18.7579246Z Getting action download info
+webgl	Set up job	2026-11-19T12:31:19.1553219Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+webgl	Set up job	2026-11-19T12:31:20.7721524Z Download action repository 'actions/setup-node@v4' (SHA:49933ea5288caeca8642d1e84afbd3f7d6820020)
+webgl	Set up job	2026-11-19T12:31:20.9999335Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+webgl	Set up job	2026-11-19T12:31:21.3055378Z Complete job name: webgl
+webgl	Initialize containers	﻿2026-11-19T12:31:21.3506229Z ##[group]Checking docker version
+webgl	Initialize containers	2026-11-19T12:31:21.3516546Z ##[command]/usr/bin/docker version --format '{{.Server.APIVersion}}'
+webgl	Initialize containers	2026-11-19T12:31:22.5498132Z '1.48'
+webgl	Initialize containers	2026-11-19T12:31:22.5507083Z Docker daemon API version: '1.48'
+webgl	Initialize containers	2026-11-19T12:31:22.5507649Z ##[command]/usr/bin/docker version --format '{{.Client.APIVersion}}'
+webgl	Initialize containers	2026-11-19T12:31:22.5640685Z '1.48'
+webgl	Initialize containers	2026-11-19T12:31:22.5643090Z Docker client API version: '1.48'
+webgl	Initialize containers	2026-11-19T12:31:22.5647051Z ##[endgroup]
+webgl	Initialize containers	2026-11-19T12:31:22.5648673Z ##[group]Clean up resources from previous jobs
+webgl	Initialize containers	2026-11-19T12:31:22.5652423Z ##[command]/usr/bin/docker ps --all --quiet --no-trunc --filter "label=1d28a6"
+webgl	Initialize containers	2026-11-19T12:31:22.5764905Z ##[command]/usr/bin/docker network prune --force --filter "label=1d28a6"
+webgl	Initialize containers	2026-11-19T12:31:22.5864881Z ##[endgroup]
+webgl	Initialize containers	2026-11-19T12:31:22.5865322Z ##[group]Create local container network
+webgl	Initialize containers	2026-11-19T12:31:22.5871685Z ##[command]/usr/bin/docker network create --label 1d28a6 github_network_43875d327d784d81b1f34c5caaeffddd
+webgl	Initialize containers	2026-11-19T12:31:22.6223959Z 8f2b53571deafd1fa8c3a0f8270abe39db0cbaadd153793df089ef5b327e403f
+webgl	Initialize containers	2026-11-19T12:31:22.6235778Z ##[endgroup]
+webgl	Initialize containers	2026-11-19T12:31:22.6256034Z ##[group]Starting job container
+webgl	Initialize containers	2026-11-19T12:31:22.6271725Z ##[command]/usr/bin/docker pull mcr.microsoft.com/playwright:v1.56.0-noble
+webgl	Initialize containers	2026-11-19T12:31:23.1084865Z v1.56.0-noble: Pulling from playwright
+webgl	Initialize containers	2026-11-19T12:31:23.2894350Z 02bf5e209e4a: Pulling fs layer
+webgl	Initialize containers	2026-11-19T12:31:23.2895468Z 0583dec8dd1d: Pulling fs layer
+webgl	Initialize containers	2026-11-19T12:31:23.2895766Z 87cc6596c9a9: Pulling fs layer
+webgl	Initialize containers	2026-11-19T12:31:23.2896054Z cfd5daa1002d: Pulling fs layer
+webgl	Initialize containers	2026-11-19T12:31:23.2896353Z cfd5daa1002d: Waiting
+webgl	Initialize containers	2026-11-19T12:31:23.6239828Z 87cc6596c9a9: Verifying Checksum
+webgl	Initialize containers	2026-11-19T12:31:23.6240450Z 87cc6596c9a9: Download complete
+webgl	Initialize containers	2026-11-19T12:31:23.8206661Z 02bf5e209e4a: Verifying Checksum
+webgl	Initialize containers	2026-11-19T12:31:23.8208304Z 02bf5e209e4a: Download complete
+webgl	Initialize containers	2026-11-19T12:31:24.0739701Z 0583dec8dd1d: Verifying Checksum
+webgl	Initialize containers	2026-11-19T12:31:24.0740858Z 0583dec8dd1d: Download complete
+webgl	Initialize containers	2026-11-19T12:31:24.4944220Z 02bf5e209e4a: Pull complete
+webgl	Initialize containers	2026-11-19T12:31:26.8500538Z 0583dec8dd1d: Pull complete
+webgl	Initialize containers	2026-11-19T12:31:26.8612025Z 87cc6596c9a9: Pull complete
+webgl	Initialize containers	2026-11-19T12:31:26.8786096Z cfd5daa1002d: Verifying Checksum
+webgl	Initialize containers	2026-11-19T12:31:26.8786751Z cfd5daa1002d: Download complete
+webgl	Initialize containers	2026-11-19T12:31:36.4513502Z cfd5daa1002d: Pull complete
+webgl	Initialize containers	2026-11-19T12:31:36.4541426Z Digest: sha256:35246d87a7c88ea9b771c65d33171b2611b02a8253b4b12ce6f94376c55f99f2
+webgl	Initialize containers	2026-11-19T12:31:36.4553254Z Status: Downloaded newer image for mcr.microsoft.com/playwright:v1.56.0-noble
+webgl	Initialize containers	2026-11-19T12:31:36.4559757Z mcr.microsoft.com/playwright:v1.56.0-noble
+webgl	Initialize containers	2026-11-19T12:31:36.4622753Z ##[command]/usr/bin/docker create --name a7b4daee67a34fb1b9e18f80e4f1bfcf_mcrmicrosoftcomplaywrightv1560noble_e00c69 --label 1d28a6 --workdir /__w/games202-official-starters/games202-official-starters --network github_network_43875d327d784d81b1f34c5caaeffddd  -e "HOME=/github/home" -e GITHUB_ACTIONS=true -e CI=true -v "/var/run/docker.sock":"/var/run/docker.sock" -v "/home/runner/work":"/__w" -v "/home/runner/actions-runner/cached/2.338.2/externals":"/__e":ro -v "/home/runner/work/_temp":"/__w/_temp" -v "/home/runner/work/_actions":"/__w/_actions" -v "/opt/hostedtoolcache":"/__t" -v "/home/runner/work/_temp/_github_home":"/github/home" -v "/home/runner/work/_temp/_github_workflow":"/github/workflow" --entrypoint "tail" mcr.microsoft.com/playwright:v1.56.0-noble "-f" "/dev/null"
+webgl	Initialize containers	2026-11-19T12:31:40.2942324Z 58beb033812b0a19816ef3e5b6410b3b6221f6aedf18d72f0189acaaabd9fd00
+webgl	Initialize containers	2026-11-19T12:31:40.2961152Z ##[command]/usr/bin/docker start 58beb033812b0a19816ef3e5b6410b3b6221f6aedf18d72f0189acaaabd9fd00
+webgl	Initialize containers	2026-11-19T12:31:40.8410370Z 58beb033812b0a19816ef3e5b6410b3b6221f6aedf18d72f0189acaaabd9fd00
+webgl	Initialize containers	2026-11-19T12:31:40.8421344Z ##[command]/usr/bin/docker ps --all --filter id=58beb033812b0a19816ef3e5b6410b3b6221f6aedf18d72f0189acaaabd9fd00 --filter status=running --no-trunc --format "{{.ID}} {{.Status}}"
+webgl	Initialize containers	2026-11-19T12:31:40.8524243Z 58beb033812b0a19816ef3e5b6410b3b6221f6aedf18d72f0189acaaabd9fd00 Up Less than a second
+webgl	Initialize containers	2026-11-19T12:31:40.8539010Z ##[command]/usr/bin/docker inspect --format "{{range .Config.Env}}{{println .}}{{end}}" 58beb033812b0a19816ef3e5b6410b3b6221f6aedf18d72f0189acaaabd9fd00
+webgl	Initialize containers	2026-11-19T12:31:40.8636470Z HOME=/github/home
+webgl	Initialize containers	2026-11-19T12:31:40.8637041Z GITHUB_ACTIONS=true
+webgl	Initialize containers	2026-11-19T12:31:40.8637299Z CI=true
+webgl	Initialize containers	2026-11-19T12:31:40.8638126Z PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+webgl	Initialize containers	2026-11-19T12:31:40.8638542Z LANG=C.UTF-8
+webgl	Initialize containers	2026-11-19T12:31:40.8638846Z LC_ALL=C.UTF-8
+webgl	Initialize containers	2026-11-19T12:31:40.8639163Z PLAYWRIGHT_BROWSERS_PATH=/ms-playwright
+webgl	Initialize containers	2026-11-19T12:31:40.8652293Z ##[endgroup]
+webgl	Initialize containers	2026-11-19T12:31:40.8659893Z ##[group]Waiting for all services to be ready
+webgl	Initialize containers	2026-11-19T12:31:40.8661164Z ##[endgroup]
+webgl	Run actions/checkout@v4	﻿2026-11-19T12:31:40.8886535Z ##[group]Run actions/checkout@v4
+webgl	Run actions/checkout@v4	2026-11-19T12:31:40.8886978Z with:
+webgl	Run actions/checkout@v4	2026-11-19T12:31:40.8887342Z   repository: edidada/games202-official-starters
+webgl	Run actions/checkout@v4	2026-11-19T12:31:40.8889482Z   token: ***
+webgl	Run actions/checkout@v4	2026-11-19T12:31:40.8889712Z   ssh-strict: true
+webgl	Run actions/checkout@v4	2026-11-19T12:31:40.8889951Z   ssh-user: git
+webgl	Run actions/checkout@v4	2026-11-19T12:31:40.8890170Z   persist-credentials: true
+webgl	Run actions/checkout@v4	2026-11-19T12:31:40.8890481Z   clean: true
+webgl	Run actions/checkout@v4	2026-11-19T12:31:40.8890708Z   sparse-checkout-cone-mode: true
+webgl	Run actions/checkout@v4	2026-11-19T12:31:40.8890964Z   fetch-depth: 1
+webgl	Run actions/checkout@v4	2026-11-19T12:31:40.8891190Z   fetch-tags: false
+webgl	Run actions/checkout@v4	2026-11-19T12:31:40.8891426Z   show-progress: true
+webgl	Run actions/checkout@v4	2026-11-19T12:31:40.8891650Z   lfs: false
+webgl	Run actions/checkout@v4	2026-11-19T12:31:40.8891877Z   submodules: false
+webgl	Run actions/checkout@v4	2026-11-19T12:31:40.8892095Z   set-safe-directory: true
+webgl	Run actions/checkout@v4	2026-11-19T12:31:40.8892374Z   allow-unsafe-pr-checkout: false
+webgl	Run actions/checkout@v4	2026-11-19T12:31:40.8892720Z env:
+webgl	Run actions/checkout@v4	2026-11-19T12:31:40.8892958Z   PLAYWRIGHT_BROWSERS_PATH: /ms-playwright
+webgl	Run actions/checkout@v4	2026-11-19T12:31:40.8893214Z ##[endgroup]
+webgl	Run actions/checkout@v4	2026-11-19T12:31:40.8941713Z ##[command]/usr/bin/docker exec  58beb033812b0a19816ef3e5b6410b3b6221f6aedf18d72f0189acaaabd9fd00 sh -c "cat /etc/*release | grep ^ID"
+webgl	Run actions/checkout@v4	2026-11-19T12:31:42.5362992Z Syncing repository: edidada/games202-official-starters
+webgl	Run actions/checkout@v4	2026-11-19T12:31:42.5365472Z ##[group]Getting Git version info
+webgl	Run actions/checkout@v4	2026-11-19T12:31:42.5366209Z Working directory is '/__w/games202-official-starters/games202-official-starters'
+webgl	Run actions/checkout@v4	2026-11-19T12:31:42.5367073Z [command]/usr/bin/git version
+webgl	Run actions/checkout@v4	2026-11-19T12:31:42.5367426Z git version 2.43.0
+webgl	Run actions/checkout@v4	2026-11-19T12:31:42.5368688Z ##[endgroup]
+webgl	Run actions/checkout@v4	2026-11-19T12:31:42.5377707Z Temporarily overriding HOME='/__w/_temp/8b1f749d-6a35-4862-bcf3-d96511508789' before making global git config changes
+webgl	Run actions/checkout@v4	2026-11-19T12:31:42.5378554Z Adding repository directory to the temporary git global config as a safe directory
+webgl	Run actions/checkout@v4	2026-11-19T12:31:42.5381448Z [command]/usr/bin/git config --global --add safe.directory /__w/games202-official-starters/games202-official-starters
+webgl	Run actions/checkout@v4	2026-11-19T12:31:42.5410549Z Deleting the contents of '/__w/games202-official-starters/games202-official-starters'
+webgl	Run actions/checkout@v4	2026-11-19T12:31:42.5414683Z ##[group]Initializing the repository
+webgl	Run actions/checkout@v4	2026-11-19T12:31:42.5416184Z [command]/usr/bin/git init /__w/games202-official-starters/games202-official-starters
+webgl	Run actions/checkout@v4	2026-11-19T12:31:42.5440307Z hint: Using 'master' as the name for the initial branch. This default branch name
+webgl	Run actions/checkout@v4	2026-11-19T12:31:42.5440856Z hint: is subject to change. To configure the initial branch name to use in all
+webgl	Run actions/checkout@v4	2026-11-19T12:31:42.5441288Z hint: of your new repositories, which will suppress this warning, call:
+webgl	Run actions/checkout@v4	2026-11-19T12:31:42.5441629Z hint: 
+webgl	Run actions/checkout@v4	2026-11-19T12:31:42.5441949Z hint: 	git config --global init.defaultBranch <name>
+webgl	Run actions/checkout@v4	2026-11-19T12:31:42.5442254Z hint: 
+webgl	Run actions/checkout@v4	2026-11-19T12:31:42.5442552Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+webgl	Run actions/checkout@v4	2026-11-19T12:31:42.5442956Z hint: 'development'. The just-created branch can be renamed via this command:
+webgl	Run actions/checkout@v4	2026-11-19T12:31:42.5443291Z hint: 
+webgl	Run actions/checkout@v4	2026-11-19T12:31:42.5443503Z hint: 	git branch -m <name>
+webgl	Run actions/checkout@v4	2026-11-19T12:31:42.5453178Z Initialized empty Git repository in /__w/games202-official-starters/games202-official-starters/.git/
+webgl	Run actions/checkout@v4	2026-11-19T12:31:42.5461898Z [command]/usr/bin/git remote add origin https://github.com/edidada/games202-official-starters
+webgl	Run actions/checkout@v4	2026-11-19T12:31:42.5478957Z ##[endgroup]
+webgl	Run actions/checkout@v4	2026-11-19T12:31:42.5479638Z ##[group]Disabling automatic garbage collection
+webgl	Run actions/checkout@v4	2026-11-19T12:31:42.5482305Z [command]/usr/bin/git config --local gc.auto 0
+webgl	Run actions/checkout@v4	2026-11-19T12:31:42.5502947Z ##[endgroup]
+webgl	Run actions/checkout@v4	2026-11-19T12:31:42.5503479Z ##[group]Setting up auth
+webgl	Run actions/checkout@v4	2026-11-19T12:31:42.5507625Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+webgl	Run actions/checkout@v4	2026-11-19T12:31:42.5538367Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+webgl	Run actions/checkout@v4	2026-11-19T12:31:42.5700687Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+webgl	Run actions/checkout@v4	2026-11-19T12:31:42.5724236Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+webgl	Run actions/checkout@v4	2026-11-19T12:31:42.5887537Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+webgl	Run actions/checkout@v4	2026-11-19T12:31:42.5908570Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+webgl	Run actions/checkout@v4	2026-11-19T12:31:42.6065375Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+webgl	Run actions/checkout@v4	2026-11-19T12:31:42.6086526Z ##[endgroup]
+webgl	Run actions/checkout@v4	2026-11-19T12:31:42.6097126Z ##[group]Fetching the repository
+webgl	Run actions/checkout@v4	2026-11-19T12:31:42.6097989Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +f96c21925819ca2c2760a0f8d407cdbfc9b8bc01:refs/remotes/origin/edidada/hw3
+webgl	Run actions/checkout@v4	2026-11-19T12:31:44.4192776Z From https://github.com/edidada/games202-official-starters
+webgl	Run actions/checkout@v4	2026-11-19T12:31:44.4193430Z  * [new ref]         f96c21925819ca2c2760a0f8d407cdbfc9b8bc01 -> origin/edidada/hw3
+webgl	Run actions/checkout@v4	2026-11-19T12:31:44.4207317Z ##[endgroup]
+webgl	Run actions/checkout@v4	2026-11-19T12:31:44.4207805Z ##[group]Determining the checkout info
+webgl	Run actions/checkout@v4	2026-11-19T12:31:44.4209423Z ##[endgroup]
+webgl	Run actions/checkout@v4	2026-11-19T12:31:44.4213135Z [command]/usr/bin/git sparse-checkout disable
+webgl	Run actions/checkout@v4	2026-11-19T12:31:44.4241542Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+webgl	Run actions/checkout@v4	2026-11-19T12:31:44.4267265Z ##[group]Checking out the ref
+webgl	Run actions/checkout@v4	2026-11-19T12:31:44.4271912Z [command]/usr/bin/git checkout --progress --force -B edidada/hw3 refs/remotes/origin/edidada/hw3
+webgl	Run actions/checkout@v4	2026-11-19T12:31:45.2243308Z Switched to a new branch 'edidada/hw3'
+webgl	Run actions/checkout@v4	2026-11-19T12:31:45.2243916Z branch 'edidada/hw3' set up to track 'origin/edidada/hw3'.
+webgl	Run actions/checkout@v4	2026-11-19T12:31:45.2271959Z ##[endgroup]
+webgl	Run actions/checkout@v4	2026-11-19T12:31:45.2305000Z [command]/usr/bin/git log -1 --format=%H
+webgl	Run actions/checkout@v4	2026-11-19T12:31:45.2323964Z f96c21925819ca2c2760a0f8d407cdbfc9b8bc01
+webgl	Run actions/setup-node@v4	﻿2026-11-19T12:31:45.2540822Z ##[group]Run actions/setup-node@v4
+webgl	Run actions/setup-node@v4	2026-11-19T12:31:45.2541084Z with:
+webgl	Run actions/setup-node@v4	2026-11-19T12:31:45.2541293Z   node-version: 22
+webgl	Run actions/setup-node@v4	2026-11-19T12:31:45.2541511Z   always-auth: false
+webgl	Run actions/setup-node@v4	2026-11-19T12:31:45.2541747Z   check-latest: false
+webgl	Run actions/setup-node@v4	2026-11-19T12:31:45.2543721Z   token: ***
+webgl	Run actions/setup-node@v4	2026-11-19T12:31:45.2543927Z env:
+webgl	Run actions/setup-node@v4	2026-11-19T12:31:45.2544153Z   PLAYWRIGHT_BROWSERS_PATH: /ms-playwright
+webgl	Run actions/setup-node@v4	2026-11-19T12:31:45.2544420Z ##[endgroup]
+webgl	Run actions/setup-node@v4	2026-11-19T12:31:45.2550812Z ##[command]/usr/bin/docker exec  58beb033812b0a19816ef3e5b6410b3b6221f6aedf18d72f0189acaaabd9fd00 sh -c "cat /etc/*release | grep ^ID"
+webgl	Run actions/setup-node@v4	2026-11-19T12:31:45.6361801Z Found in cache @ /__t/node/22.23.5/x64
+webgl	Run actions/setup-node@v4	2026-11-19T12:31:45.6368863Z (node:146) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+webgl	Run actions/setup-node@v4	2026-11-19T12:31:45.6369657Z (Use `node --trace-deprecation ...` to show where the warning was created)
+webgl	Run actions/setup-node@v4	2026-11-19T12:31:45.6371914Z ##[group]Environment details
+webgl	Run actions/setup-node@v4	2026-11-19T12:31:48.8995645Z node: v22.23.5
+webgl	Run actions/setup-node@v4	2026-11-19T12:31:48.8996236Z npm: 10.9.9
+webgl	Run actions/setup-node@v4	2026-11-19T12:31:48.8996516Z yarn: 1.22.22
+webgl	Run actions/setup-node@v4	2026-11-19T12:31:48.8997471Z ##[endgroup]
+webgl	Run npm install --no-save playwright@1.56.0	﻿2026-11-19T12:31:48.9115657Z ##[group]Run npm install --no-save playwright@1.56.0
+webgl	Run npm install --no-save playwright@1.56.0	2026-11-19T12:31:48.9116091Z ^[[36;1mnpm install --no-save playwright@1.56.0^[[0m
+webgl	Run npm install --no-save playwright@1.56.0	2026-11-19T12:31:48.9118889Z shell: sh -e {0}
+webgl	Run npm install --no-save playwright@1.56.0	2026-11-19T12:31:48.9119359Z env:
+webgl	Run npm install --no-save playwright@1.56.0	2026-11-19T12:31:48.9119618Z   PLAYWRIGHT_BROWSERS_PATH: /ms-playwright
+webgl	Run npm install --no-save playwright@1.56.0	2026-11-19T12:31:48.9119901Z ##[endgroup]
+webgl	Run npm install --no-save playwright@1.56.0	2026-11-19T12:31:51.3164107Z 
+webgl	Run npm install --no-save playwright@1.56.0	2026-11-19T12:31:51.3170139Z added 2 packages in 2s
+webgl	Run node ci/verify-hw3.mjs	﻿2026-11-19T12:31:51.3471605Z ##[group]Run node ci/verify-hw3.mjs
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.3471941Z ^[[36;1mnode ci/verify-hw3.mjs^[[0m
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.3472277Z shell: sh -e {0}
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.3472533Z env:
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.3472759Z   PLAYWRIGHT_BROWSERS_PATH: /ms-playwright
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.3473018Z ##[endgroup]
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6139352Z fatal: detected dubious ownership in repository at '/__w/games202-official-starters/games202-official-starters'
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6140333Z To add an exception for this directory, call:
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6140632Z 
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6141055Z 	git config --global --add safe.directory /__w/games202-official-starters/games202-official-starters
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6147422Z node:internal/errors:983
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6147935Z   const err = new Error(message);
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6148246Z               ^
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6148422Z 
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6148603Z Error: Command failed: git rev-parse HEAD
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6149143Z fatal: detected dubious ownership in repository at '/__w/games202-official-starters/games202-official-starters'
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6149761Z To add an exception for this directory, call:
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6149957Z 
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6150268Z 	git config --global --add safe.directory /__w/games202-official-starters/games202-official-starters
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6150539Z 
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6150754Z     at genericNodeError (node:internal/errors:983:15)
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6151077Z     at wrappedFn (node:internal/errors:537:14)
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6151389Z     at checkExecSyncError (node:child_process:916:11)
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6151740Z     at execFileSync (node:child_process:952:15)
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6152213Z     at file:///__w/games202-official-starters/games202-official-starters/ci/verify-hw3.mjs:8:80 {
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6152857Z   status: 128,
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6153074Z   signal: null,
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6153322Z   output: [
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6153554Z     null,
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6153864Z     Buffer(0) [Uint8Array] [],
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6154164Z     Buffer(260) [Uint8Array] [
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6154463Z       102,  97, 116,  97, 108,  58,  32, 100, 101, 116, 101,  99,
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6155043Z       116, 101, 100,  32, 100, 117,  98, 105, 111, 117, 115,  32,
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6155504Z       111, 119, 110, 101, 114, 115, 104, 105, 112,  32, 105, 110,
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6155952Z        32, 114, 101, 112, 111, 115, 105, 116, 111, 114, 121,  32,
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6156405Z        97, 116,  32,  39,  47,  95,  95, 119,  47, 103,  97, 109,
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6156829Z       101, 115,  50,  48,  50,  45, 111, 102, 102, 105,  99, 105,
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6157248Z        97, 108,  45, 115, 116,  97, 114, 116, 101, 114, 115,  47,
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6157745Z       103,  97, 109, 101, 115,  50,  48,  50,  45, 111, 102, 102,
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6158253Z       105,  99, 105,  97,
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6158582Z       ... 160 more items
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6158881Z     ]
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6159171Z   ],
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6159647Z   pid: 217,
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6160068Z   stdout: Buffer(0) [Uint8Array] [],
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6160492Z   stderr: Buffer(260) [Uint8Array] [
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6160934Z     102,  97, 116,  97, 108,  58,  32, 100, 101, 116, 101,  99,
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6161411Z     116, 101, 100,  32, 100, 117,  98, 105, 111, 117, 115,  32,
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6161907Z     111, 119, 110, 101, 114, 115, 104, 105, 112,  32, 105, 110,
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6162403Z      32, 114, 101, 112, 111, 115, 105, 116, 111, 114, 121,  32,
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6162877Z      97, 116,  32,  39,  47,  95,  95, 119,  47, 103,  97, 109,
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6163307Z     101, 115,  50,  48,  50,  45, 111, 102, 102, 105,  99, 105,
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6163769Z      97, 108,  45, 115, 116,  97, 114, 116, 101, 114, 115,  47,
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6164262Z     103,  97, 109, 101, 115,  50,  48,  50,  45, 111, 102, 102,
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6164935Z     105,  99, 105,  97,
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6165289Z     ... 160 more items
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6165597Z   ]
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6165871Z }
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6166344Z 
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6166470Z Node.js v22.23.5
+webgl	Run node ci/verify-hw3.mjs	2026-11-19T12:31:51.6238479Z ##[error]Process completed with exit code 1.
+webgl	Run actions/upload-artifact@v4	﻿2026-11-19T12:31:51.6293559Z ##[group]Run actions/upload-artifact@v4
+webgl	Run actions/upload-artifact@v4	2026-11-19T12:31:51.6293825Z with:
+webgl	Run actions/upload-artifact@v4	2026-11-19T12:31:51.6294019Z   name: hw3-evidence
+webgl	Run actions/upload-artifact@v4	2026-11-19T12:31:51.6294256Z   path: evidence/
+webgl	Run actions/upload-artifact@v4	2026-11-19T12:31:51.6294487Z   if-no-files-found: warn
+webgl	Run actions/upload-artifact@v4	2026-11-19T12:31:51.6295003Z   compression-level: 6
+webgl	Run actions/upload-artifact@v4	2026-11-19T12:31:51.6295244Z   overwrite: false
+webgl	Run actions/upload-artifact@v4	2026-11-19T12:31:51.6295469Z   include-hidden-files: false
+webgl	Run actions/upload-artifact@v4	2026-11-19T12:31:51.6295758Z env:
+webgl	Run actions/upload-artifact@v4	2026-11-19T12:31:51.6295983Z   PLAYWRIGHT_BROWSERS_PATH: /ms-playwright
+webgl	Run actions/upload-artifact@v4	2026-11-19T12:31:51.6296254Z ##[endgroup]
+webgl	Run actions/upload-artifact@v4	2026-11-19T12:31:51.6300070Z ##[command]/usr/bin/docker exec  58beb033812b0a19816ef3e5b6410b3b6221f6aedf18d72f0189acaaabd9fd00 sh -c "cat /etc/*release | grep ^ID"
+webgl	Run actions/upload-artifact@v4	2026-11-19T12:31:51.8183347Z (node:226) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+webgl	Run actions/upload-artifact@v4	2026-11-19T12:31:51.8184042Z (Use `node --trace-deprecation ...` to show where the warning was created)
+webgl	Run actions/upload-artifact@v4	2026-11-19T12:31:51.8231194Z ##[warning]No files were found with the provided path: evidence/. No artifacts will be uploaded.
+webgl	Post Run actions/checkout@v4	﻿2026-11-19T12:31:51.8415238Z Post job cleanup.
+webgl	Post Run actions/checkout@v4	2026-11-19T12:31:51.8426080Z ##[command]/usr/bin/docker exec  58beb033812b0a19816ef3e5b6410b3b6221f6aedf18d72f0189acaaabd9fd00 sh -c "cat /etc/*release | grep ^ID"
+webgl	Post Run actions/checkout@v4	2026-11-19T12:31:51.9776697Z [command]/usr/bin/git version
+webgl	Post Run actions/checkout@v4	2026-11-19T12:31:51.9801972Z git version 2.43.0
+webgl	Post Run actions/checkout@v4	2026-11-19T12:31:51.9831226Z Temporarily overriding HOME='/__w/_temp/606baca0-040c-432a-9910-0594685b99c4' before making global git config changes
+webgl	Post Run actions/checkout@v4	2026-11-19T12:31:51.9837370Z Adding repository directory to the temporary git global config as a safe directory
+webgl	Post Run actions/checkout@v4	2026-11-19T12:31:51.9839391Z [command]/usr/bin/git config --global --add safe.directory /__w/games202-official-starters/games202-official-starters
+webgl	Post Run actions/checkout@v4	2026-11-19T12:31:51.9860200Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+webgl	Post Run actions/checkout@v4	2026-11-19T12:31:51.9908118Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+webgl	Post Run actions/checkout@v4	2026-11-19T12:31:52.0073254Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+webgl	Post Run actions/checkout@v4	2026-11-19T12:31:52.0088550Z http.https://github.com/.extraheader
+webgl	Post Run actions/checkout@v4	2026-11-19T12:31:52.0099272Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+webgl	Post Run actions/checkout@v4	2026-11-19T12:31:52.0120038Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+webgl	Post Run actions/checkout@v4	2026-11-19T12:31:52.0291156Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+webgl	Post Run actions/checkout@v4	2026-11-19T12:31:52.0310728Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+webgl	Stop containers	﻿2026-11-19T12:31:52.0580288Z Stop and remove container: a7b4daee67a34fb1b9e18f80e4f1bfcf_mcrmicrosoftcomplaywrightv1560noble_e00c69
+webgl	Stop containers	2026-11-19T12:31:52.0583982Z ##[command]/usr/bin/docker rm --force 58beb033812b0a19816ef3e5b6410b3b6221f6aedf18d72f0189acaaabd9fd00
+webgl	Stop containers	2026-11-19T12:31:52.2559335Z 58beb033812b0a19816ef3e5b6410b3b6221f6aedf18d72f0189acaaabd9fd00
+webgl	Stop containers	2026-11-19T12:31:52.2608133Z Remove container network: github_network_43875d327d784d81b1f34c5caaeffddd
+webgl	Stop containers	2026-11-19T12:31:52.2611310Z ##[command]/usr/bin/docker network rm github_network_43875d327d784d81b1f34c5caaeffddd
+webgl	Stop containers	2026-11-19T12:31:52.3605347Z github_network_43875d327d784d81b1f34c5caaeffddd
+webgl	Complete job	﻿2026-11-19T12:31:52.3666679Z Cleaning up orphan processes
+webgl	Complete job	2026-11-19T12:31:52.3926270Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-node@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

@@ -1,3 +1,9 @@
+## 2026-11-19 GAMES202 HW3 核心范围最终验证
+
+- edidada/hw3最终93647ce2b07fddb455697788ea13a2ccb472bc11/run44524999295 completed/success，远端HEAD一致。生产RayMarch两解析命中/四未命中与五组直接光辐射度/遮挡对照通过；cube1/cube2/cave共2/2/12网格、四模式320×240真实WebGL，间接增量9048/7544/69569通道。
+- 修复空阴影纹素、归一化深度及依赖503/容器Git归属；16样本，最终图已查看，cave仍噪声/高光裁切，不声称无噪声或生产质量。源码ZIP恢复官方依赖后12完整RGBA复现，12PNG/RGBA与35源码Git blob一致；原始证据/SHA256归档GAMES202-HW3-*。
+- 核心公开自学范围通过，未做Mipmap/Hi-Z bonus/正式MC收敛/硬件性能/SmartChair评分；屏幕空间与固定步长限制见报告。历史待验状态由本条取代；下一步HW4及HW5/其他课程，Ruby/Java跳过，本地未运行实验，全目标继续。
+
 ## 2026-11-19 GAMES202 HW3 浏览器依赖503修复
 
 - da250a6/run44523759912 completed/failure，未进入shader测试，Playwright安装阶段Ubuntu archive/security多个包连续503；不是求交oracle失败。旧79c77c5/run44524376781最近仍活跃，不因观察超时重启。

@@ -4,23 +4,23 @@
     {
       "scene": "cube1",
       "meshes": 2,
-      "direct_lit_channels": 94264,
-      "indirect_channels": 6015,
-      "combined_gain_channels": 5685
+      "direct_lit_channels": 94321,
+      "indirect_channels": 10020,
+      "combined_gain_channels": 9048
     },
     {
       "scene": "cube2",
       "meshes": 2,
-      "direct_lit_channels": 100422,
-      "indirect_channels": 7885,
-      "combined_gain_channels": 4864
+      "direct_lit_channels": 100479,
+      "indirect_channels": 18802,
+      "combined_gain_channels": 7544
     },
     {
       "scene": "cave",
       "meshes": 12,
-      "direct_lit_channels": 22209,
-      "indirect_channels": 30342,
-      "combined_gain_channels": 29219
+      "direct_lit_channels": 22215,
+      "indirect_channels": 76305,
+      "combined_gain_channels": 69569
     }
   ],
   "errors": [],
@@ -28,18 +28,502 @@
   "lab": "HW3",
   "repository": "edidada/games202-official-starters",
   "branch": "edidada/hw3",
-  "status": "core-implementation-final-validation-pending",
-  "first_tested_commit": "e2076d631c601acc9c1704380f088655d7ca371f",
-  "first_run_url": "https://github.com/edidada/games202-official-starters/actions/runs/44523603590",
-  "first_conclusion": "success",
-  "latest_commit": "79c77c53960f8d70cf242961d04368a3c1c8fa20",
-  "latest_run_url": "https://github.com/edidada/games202-official-starters/actions/runs/44524376781",
-  "note": "First 3-scene renders pass, cave noise/exposure reviewed. New synthetic ray oracle, normalized shadow far clear and 16 samples require final-HEAD CI and image review; no final acceptance.",
+  "commit": "93647ce2b07fddb455697788ea13a2ccb472bc11",
+  "starter_commit": "127ee7962255bfb6108440e8ad5c48993b2e9cda",
+  "run_url": "https://github.com/edidada/games202-official-starters/actions/runs/44524999295",
+  "conclusion": "success",
+  "status": "public-assignment-core-verified",
+  "verified_at": "2026-11-19",
+  "width": 320,
+  "height": 240,
+  "hemisphere_samples": 16,
+  "raymarch_max_steps": 128,
+  "raymarch_step_length": 0.1,
+  "raymarch_refinement_steps": 8,
+  "shader_oracle": {
+    "cases": [
+      {
+        "origin": [
+          0,
+          0,
+          -1
+        ],
+        "direction": [
+          0,
+          0,
+          -1
+        ],
+        "expected": true,
+        "found": true,
+        "hit": [
+          0.03137254901960773,
+          0.03137254901960773,
+          -3.984313725490196
+        ]
+      },
+      {
+        "origin": [
+          0,
+          0,
+          -1
+        ],
+        "direction": [
+          0.2,
+          0.1,
+          -1
+        ],
+        "expected": true,
+        "found": true,
+        "hit": [
+          0.5333333333333332,
+          0.28235294117647136,
+          -3.984313725490196
+        ]
+      },
+      {
+        "origin": [
+          0,
+          0,
+          -1
+        ],
+        "direction": [
+          1,
+          0,
+          0
+        ],
+        "expected": false,
+        "found": false,
+        "hit": [
+          0.03137254901960773,
+          0.03137254901960773,
+          0.03137254901960773
+        ]
+      },
+      {
+        "origin": [
+          0,
+          0,
+          -1
+        ],
+        "direction": [
+          0,
+          0,
+          1
+        ],
+        "expected": false,
+        "found": false,
+        "hit": [
+          0.03137254901960773,
+          0.03137254901960773,
+          0.03137254901960773
+        ]
+      },
+      {
+        "origin": [
+          0,
+          0,
+          -6
+        ],
+        "direction": [
+          0,
+          0,
+          -1
+        ],
+        "expected": false,
+        "found": false,
+        "hit": [
+          0.03137254901960773,
+          0.03137254901960773,
+          0.03137254901960773
+        ]
+      }
+    ],
+    "empty_found": false,
+    "directCases": [
+      {
+        "visibility": 0,
+        "lightZ": 1,
+        "outZ": 1,
+        "pixel": [
+          0,
+          0,
+          0,
+          255
+        ]
+      },
+      {
+        "visibility": 0.25,
+        "lightZ": 1,
+        "outZ": 1,
+        "pixel": [
+          9,
+          3,
+          43,
+          255
+        ]
+      },
+      {
+        "visibility": 1,
+        "lightZ": 1,
+        "outZ": 1,
+        "pixel": [
+          35,
+          12,
+          172,
+          255
+        ]
+      },
+      {
+        "visibility": 1,
+        "lightZ": -1,
+        "outZ": 1,
+        "pixel": [
+          0,
+          0,
+          0,
+          255
+        ]
+      },
+      {
+        "visibility": 1,
+        "lightZ": 1,
+        "outZ": -1,
+        "pixel": [
+          0,
+          0,
+          0,
+          255
+        ]
+      }
+    ],
+    "error": 0
+  },
+  "package_complete_rgba_frames_exact": 12,
+  "png_rgba_exact": 12,
+  "source_zip_git_blobs_checked": 35,
+  "limitations": [
+    "Screen-space visible surfaces only",
+    "Fixed step/thickness can miss thin surfaces or accept discontinuities",
+    "16-sample noise and highlight clipping remain",
+    "No Mipmap/Hi-Z bonus or temporal denoising",
+    "No formal Monte Carlo convergence or hardware performance validation",
+    "No SmartChair submission or private grade"
+  ],
   "raw_evidence": [
     {
       "path": ".gitattributes",
       "bytes": 9,
       "sha256": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992"
+    },
+    {
+      "path": "before-package/full-run.log",
+      "bytes": 30122,
+      "sha256": "bcd30dab6c888e3e47ebd067ee092009c3d0e43b97be68d58d4b92aa3f13be6a"
+    },
+    {
+      "path": "before-package/hw3-evidence/browser-errors.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "path": "before-package/hw3-evidence/cave-combined.png",
+      "bytes": 137597,
+      "sha256": "e84f03738bd6f525f163fd7e5b3d8a8abcf91875f08ca8ddc9c7d772af998919"
+    },
+    {
+      "path": "before-package/hw3-evidence/cave-combined.rgba",
+      "bytes": 307200,
+      "sha256": "0468c6317a9300069f89d7ec584012f1c6fed6202169a3d25d2d3471161f9adc"
+    },
+    {
+      "path": "before-package/hw3-evidence/cave-direct.png",
+      "bytes": 29970,
+      "sha256": "e215eb1e633d82883d12ad6b72c0c9e9f6932171d549406b79ab80df1b4f53c1"
+    },
+    {
+      "path": "before-package/hw3-evidence/cave-direct.rgba",
+      "bytes": 307200,
+      "sha256": "d9e79a0d9e69e571081b79f4f1201fddc18902f0d7b3e2ea790a208e75b876ca"
+    },
+    {
+      "path": "before-package/hw3-evidence/cave-indirect.png",
+      "bytes": 126241,
+      "sha256": "56a5ee3f7d8e4ff94345d07814340ced887c8dbe9257a5197d059caca3b60a14"
+    },
+    {
+      "path": "before-package/hw3-evidence/cave-indirect.rgba",
+      "bytes": 307200,
+      "sha256": "c8d111ba35b6b32621226840e4a7f1034e963fbcc948cced3141e62e2b16ad9c"
+    },
+    {
+      "path": "before-package/hw3-evidence/cave-mirror.png",
+      "bytes": 179567,
+      "sha256": "ad2532f836c9b536eab85f18e96b3ac5d7c0f314cbe04e1f09af426a05ca2917"
+    },
+    {
+      "path": "before-package/hw3-evidence/cave-mirror.rgba",
+      "bytes": 307200,
+      "sha256": "6fc576e83f492b660d564d522d8bbb0e956872d77183ba8af2eac907faa33172"
+    },
+    {
+      "path": "before-package/hw3-evidence/commit.txt",
+      "bytes": 41,
+      "sha256": "5f13f546626ca052cc73742ed8c10ca82ef64f3593eb1ab0938e5d11873bc6f9"
+    },
+    {
+      "path": "before-package/hw3-evidence/cube1-combined.png",
+      "bytes": 28756,
+      "sha256": "59ed4aab12bfc03a1b84e0fd7d24ba3c3d903a8fe1a33c9a5a99781800795e51"
+    },
+    {
+      "path": "before-package/hw3-evidence/cube1-combined.rgba",
+      "bytes": 307200,
+      "sha256": "c4309b11e597456b5c7a138c8ec2f4c45a37b884e85ad820c422e25f86239c49"
+    },
+    {
+      "path": "before-package/hw3-evidence/cube1-direct.png",
+      "bytes": 17230,
+      "sha256": "f2df2c338d61326bceb1ca7770f27a99736f5e618b9c5f4efc96c6c813e951c1"
+    },
+    {
+      "path": "before-package/hw3-evidence/cube1-direct.rgba",
+      "bytes": 307200,
+      "sha256": "cc8a85b1a6c9b08177a1a600a92e205c827028970e7e7f18e732e41202cb9d1b"
+    },
+    {
+      "path": "before-package/hw3-evidence/cube1-indirect.png",
+      "bytes": 15477,
+      "sha256": "9a6ec082c94d2fe95f248d44e8ce9cd9f87ed183babe39f4669ce3b1768705e1"
+    },
+    {
+      "path": "before-package/hw3-evidence/cube1-indirect.rgba",
+      "bytes": 307200,
+      "sha256": "5d4c8adb3b2af07d7fa3a0502e93730a47fddd709d38d760012d03d92957a487"
+    },
+    {
+      "path": "before-package/hw3-evidence/cube1-mirror.png",
+      "bytes": 3748,
+      "sha256": "b8088b00966b6749862c626392178d182635182d8221072dad0babc758b2a6fd"
+    },
+    {
+      "path": "before-package/hw3-evidence/cube1-mirror.rgba",
+      "bytes": 307200,
+      "sha256": "3bff07b322f1f61c86287bc33c4ee007d06a0cc3217911c4854ee2f12549d856"
+    },
+    {
+      "path": "before-package/hw3-evidence/cube2-combined.png",
+      "bytes": 24808,
+      "sha256": "b03c4267870544532fd78696c833e3ff4993cf5d687bb57afb8d23151e16800f"
+    },
+    {
+      "path": "before-package/hw3-evidence/cube2-combined.rgba",
+      "bytes": 307200,
+      "sha256": "5b9912e5db0f3e39e498afae7a15750c36023b51274d6ea2a057bd02f80259ed"
+    },
+    {
+      "path": "before-package/hw3-evidence/cube2-direct.png",
+      "bytes": 6746,
+      "sha256": "ac8e4245c0bd7a6b58f9e0648cb3375ecdf0710d826bdda948d74eb545739ba5"
+    },
+    {
+      "path": "before-package/hw3-evidence/cube2-direct.rgba",
+      "bytes": 307200,
+      "sha256": "86d0d9b86fbba5c75c3948608081525148dd274887de9f0e816366fe74c4882f"
+    },
+    {
+      "path": "before-package/hw3-evidence/cube2-indirect.png",
+      "bytes": 25878,
+      "sha256": "373091c57a40d755f59881dc903f8e876eae3ec99f33c8472224573a65f49e57"
+    },
+    {
+      "path": "before-package/hw3-evidence/cube2-indirect.rgba",
+      "bytes": 307200,
+      "sha256": "e86d78d39f0bc671bb73caf32dc7951e7b30c1fae80bfed0753e8bc588b8fadc"
+    },
+    {
+      "path": "before-package/hw3-evidence/cube2-mirror.png",
+      "bytes": 8738,
+      "sha256": "8882bd462d0636b02691618dad7fb5d26dbc9030f6eee2352addbe8e0de54915"
+    },
+    {
+      "path": "before-package/hw3-evidence/cube2-mirror.rgba",
+      "bytes": 307200,
+      "sha256": "9b769fbac4b5340ac028dc1fe3807f4961ef8db741b7a0ee536bcc181e685b9b"
+    },
+    {
+      "path": "before-package/hw3-evidence/raymarch-oracle.json",
+      "bytes": 2255,
+      "sha256": "f9d1dd0999b7177b5181494f156727015f83016c6ac0569ec82e88d6bbc8cd95"
+    },
+    {
+      "path": "before-package/hw3-evidence/results.json",
+      "bytes": 558,
+      "sha256": "cbbec85b18be67e98904ce922825b81c865702cd47cdf53dc2de18ce53bec146"
+    },
+    {
+      "path": "diagnostic-logs/container-git-ownership.log",
+      "bytes": 31872,
+      "sha256": "0aca32e94ac6fa8dc35a222bfb0a7c893f072fa60249c1e839b5d5b34c5164e1"
+    },
+    {
+      "path": "diagnostic-logs/ubuntu-dependency-503.log",
+      "bytes": 45598,
+      "sha256": "984c23ca4ca3a626369c3eec558d274a7129d136c95c7a519472434bf9439fae"
+    },
+    {
+      "path": "final/full-run.log",
+      "bytes": 30254,
+      "sha256": "4312f6fafb94dc688184964baea1a041fe6c25706f7ae19bb054605cfccb5ee2"
+    },
+    {
+      "path": "final/hw3-evidence/browser-errors.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "path": "final/hw3-evidence/cave-combined.png",
+      "bytes": 137597,
+      "sha256": "e84f03738bd6f525f163fd7e5b3d8a8abcf91875f08ca8ddc9c7d772af998919"
+    },
+    {
+      "path": "final/hw3-evidence/cave-combined.rgba",
+      "bytes": 307200,
+      "sha256": "0468c6317a9300069f89d7ec584012f1c6fed6202169a3d25d2d3471161f9adc"
+    },
+    {
+      "path": "final/hw3-evidence/cave-direct.png",
+      "bytes": 29970,
+      "sha256": "e215eb1e633d82883d12ad6b72c0c9e9f6932171d549406b79ab80df1b4f53c1"
+    },
+    {
+      "path": "final/hw3-evidence/cave-direct.rgba",
+      "bytes": 307200,
+      "sha256": "d9e79a0d9e69e571081b79f4f1201fddc18902f0d7b3e2ea790a208e75b876ca"
+    },
+    {
+      "path": "final/hw3-evidence/cave-indirect.png",
+      "bytes": 126241,
+      "sha256": "56a5ee3f7d8e4ff94345d07814340ced887c8dbe9257a5197d059caca3b60a14"
+    },
+    {
+      "path": "final/hw3-evidence/cave-indirect.rgba",
+      "bytes": 307200,
+      "sha256": "c8d111ba35b6b32621226840e4a7f1034e963fbcc948cced3141e62e2b16ad9c"
+    },
+    {
+      "path": "final/hw3-evidence/cave-mirror.png",
+      "bytes": 179567,
+      "sha256": "ad2532f836c9b536eab85f18e96b3ac5d7c0f314cbe04e1f09af426a05ca2917"
+    },
+    {
+      "path": "final/hw3-evidence/cave-mirror.rgba",
+      "bytes": 307200,
+      "sha256": "6fc576e83f492b660d564d522d8bbb0e956872d77183ba8af2eac907faa33172"
+    },
+    {
+      "path": "final/hw3-evidence/commit.txt",
+      "bytes": 41,
+      "sha256": "adcfa3b66a3ed4bcba2fe9a199c5611216420bbcd8cfa125739a535d30fbfca6"
+    },
+    {
+      "path": "final/hw3-evidence/cube1-combined.png",
+      "bytes": 28756,
+      "sha256": "59ed4aab12bfc03a1b84e0fd7d24ba3c3d903a8fe1a33c9a5a99781800795e51"
+    },
+    {
+      "path": "final/hw3-evidence/cube1-combined.rgba",
+      "bytes": 307200,
+      "sha256": "c4309b11e597456b5c7a138c8ec2f4c45a37b884e85ad820c422e25f86239c49"
+    },
+    {
+      "path": "final/hw3-evidence/cube1-direct.png",
+      "bytes": 17230,
+      "sha256": "f2df2c338d61326bceb1ca7770f27a99736f5e618b9c5f4efc96c6c813e951c1"
+    },
+    {
+      "path": "final/hw3-evidence/cube1-direct.rgba",
+      "bytes": 307200,
+      "sha256": "cc8a85b1a6c9b08177a1a600a92e205c827028970e7e7f18e732e41202cb9d1b"
+    },
+    {
+      "path": "final/hw3-evidence/cube1-indirect.png",
+      "bytes": 15477,
+      "sha256": "9a6ec082c94d2fe95f248d44e8ce9cd9f87ed183babe39f4669ce3b1768705e1"
+    },
+    {
+      "path": "final/hw3-evidence/cube1-indirect.rgba",
+      "bytes": 307200,
+      "sha256": "5d4c8adb3b2af07d7fa3a0502e93730a47fddd709d38d760012d03d92957a487"
+    },
+    {
+      "path": "final/hw3-evidence/cube1-mirror.png",
+      "bytes": 3748,
+      "sha256": "b8088b00966b6749862c626392178d182635182d8221072dad0babc758b2a6fd"
+    },
+    {
+      "path": "final/hw3-evidence/cube1-mirror.rgba",
+      "bytes": 307200,
+      "sha256": "3bff07b322f1f61c86287bc33c4ee007d06a0cc3217911c4854ee2f12549d856"
+    },
+    {
+      "path": "final/hw3-evidence/cube2-combined.png",
+      "bytes": 24808,
+      "sha256": "b03c4267870544532fd78696c833e3ff4993cf5d687bb57afb8d23151e16800f"
+    },
+    {
+      "path": "final/hw3-evidence/cube2-combined.rgba",
+      "bytes": 307200,
+      "sha256": "5b9912e5db0f3e39e498afae7a15750c36023b51274d6ea2a057bd02f80259ed"
+    },
+    {
+      "path": "final/hw3-evidence/cube2-direct.png",
+      "bytes": 6746,
+      "sha256": "ac8e4245c0bd7a6b58f9e0648cb3375ecdf0710d826bdda948d74eb545739ba5"
+    },
+    {
+      "path": "final/hw3-evidence/cube2-direct.rgba",
+      "bytes": 307200,
+      "sha256": "86d0d9b86fbba5c75c3948608081525148dd274887de9f0e816366fe74c4882f"
+    },
+    {
+      "path": "final/hw3-evidence/cube2-indirect.png",
+      "bytes": 25878,
+      "sha256": "373091c57a40d755f59881dc903f8e876eae3ec99f33c8472224573a65f49e57"
+    },
+    {
+      "path": "final/hw3-evidence/cube2-indirect.rgba",
+      "bytes": 307200,
+      "sha256": "e86d78d39f0bc671bb73caf32dc7951e7b30c1fae80bfed0753e8bc588b8fadc"
+    },
+    {
+      "path": "final/hw3-evidence/cube2-mirror.png",
+      "bytes": 8738,
+      "sha256": "8882bd462d0636b02691618dad7fb5d26dbc9030f6eee2352addbe8e0de54915"
+    },
+    {
+      "path": "final/hw3-evidence/cube2-mirror.rgba",
+      "bytes": 307200,
+      "sha256": "9b769fbac4b5340ac028dc1fe3807f4961ef8db741b7a0ee536bcc181e685b9b"
+    },
+    {
+      "path": "final/hw3-evidence/edidada_Homework3.zip",
+      "bytes": 629939,
+      "sha256": "ddfc8e300f8d9a1e59e06eb4ac87feecb2618b2c97d51e64065e8ef43bd8df6c"
+    },
+    {
+      "path": "final/hw3-evidence/package.result",
+      "bytes": 91,
+      "sha256": "95af4c5bc0c6fab82b66b6647a7f1a6622738a13b5d46d1ba4292c0270c1c352"
+    },
+    {
+      "path": "final/hw3-evidence/raymarch-oracle.json",
+      "bytes": 2255,
+      "sha256": "f9d1dd0999b7177b5181494f156727015f83016c6ac0569ec82e88d6bbc8cd95"
+    },
+    {
+      "path": "final/hw3-evidence/results.json",
+      "bytes": 558,
+      "sha256": "cbbec85b18be67e98904ce922825b81c865702cd47cdf53dc2de18ce53bec146"
     },
     {
       "path": "first-scenes/full-run.log",
