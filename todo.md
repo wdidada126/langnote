@@ -1,3 +1,9 @@
+## 2026-11-19 GAMES202 HW3 实现与首轮三场景
+
+- 独立工作树games202-hw3、edidada/hw3从main127ee79建立。直接光/SSR步进二分/间接一次反弹及四模式初版e2076d6/run44523603590 completed/success，2/2/12网格真实三场景，间接增量5685/4864/29219通道，图片已查看；cave噪声/明暗仍需复核，不验收后续HEAD。
+- da250a6加入生产RayMarch人工平面两命中/四未命中oracle；随后16采样、阴影空纹素/视锥边界和归一化深度修复。最新79c77c53960f8d70cf242961d04368a3c1c8fa20/run44524376781当前in_progress，继续看终态与三图；不重启活跃任务。
+- GAMES202-HW3-analysis/results/evidence归档首轮原始图/RGBA/日志/SHA256。仍需独立直接光/SSR验证、线性累积/收敛、正式图及源码ZIP独立复现；Mipmap bonus未做。其他课程目标保持，Ruby/Java跳过、本地未运行实验。
+
 ## 2026-11-19 GAMES202 HW2 核心范围最终验证
 
 - edidada/hw2最终5cfe67c7c74456acd7bf8410d7b7909f52b20e1b/run44430323682 completed/success，远端一致。环境54RGB解析/4pi面积，三环境各54000传输系数max0.000439915/RMS0.000106163；矩形独立160000单元积分与16384方向9系数max0.000781774通过。
