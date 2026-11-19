@@ -1,3 +1,8 @@
+## 2026-11-19 GAMES202 HW3 浏览器依赖503修复
+
+- da250a6/run44523759912 completed/failure，未进入shader测试，Playwright安装阶段Ubuntu archive/security多个包连续503；不是求交oracle失败。旧79c77c5/run44524376781最近仍活跃，不因观察超时重启。
+- 最新f96c219改用官方mcr.microsoft.com/playwright:v1.56.0-noble容器、同版npm与/ms-playwright预装浏览器，移除不稳定的全量apt安装；代码测试/三场景/独立RayMarch检查不删减。继续跟进该最终HEAD的新run及图像，尚未验收；其他课程目标保持。
+
 ## 2026-11-19 GAMES202 HW3 实现与首轮三场景
 
 - 独立工作树games202-hw3、edidada/hw3从main127ee79建立。直接光/SSR步进二分/间接一次反弹及四模式初版e2076d6/run44523603590 completed/success，2/2/12网格真实三场景，间接增量5685/4864/29219通道，图片已查看；cave噪声/明暗仍需复核，不验收后续HEAD。
