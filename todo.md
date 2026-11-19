@@ -1,3 +1,8 @@
+## 2026-11-19 GAMES202 HW2 第二轮构建修复
+
+- 4b155ba/run44428060015 completed/failure，已越过NanoGUI资源生成，Nori编译因归档缺Eigen/Core失败；尚未运行预计算。d5b7c35改用系统libeigen3-dev/Eigen3::Eigen，并显式要求Nori/warptest C++17，已推送edidada/hw2，需跟进新run及真实编译日志。
+- HW1 96f5436/run44427166965最近仍in_progress，不重启同一活跃任务；最后结论须以终态/地面像素回归与图像复核为准。两Lab均未完成验收，其他课程目标继续，Ruby/Java跳过。
+
 ## 2026-11-19 GAMES202 HW2 独立离线CI首次构建
 
 - c5c1a6b新增独立hw2.yml及verify-hw2.sh，原Nori构建/--precompute、三个官方环境×有无阴影六组预计算；使用与WebGL相同bunny.obj避免面序错配，尚不含完整WebGL/解析oracle/源码包验收。
