@@ -1,3 +1,9 @@
+## 2026-11-20 GAMES202 HW4 受控GPU公式验证断点
+
+- 固定几何后926e73d/run44640312353仍失败于旧跨粗糙度画布均值比断言，不能认为仅统计调整已解决；整球色调映射均值并非半球能量积分的不变量。保留逐组增亮/无变暗与原诊断，改用受控方向能量与完整shader公式对照。
+- f04788d/run44640529225离线12组积分（含0.15）/sanitizer/完整LUT一致性通过，max_IS0.000245496；总体仍旧断言failure，未验收。原数值与日志已追加GAMES202-HW4-evidence。
+- 最新8deb3ce3259bbd5a4830fc47e19760f731f5e7fc/run44640985473当前in_progress，12组生产PBR/KC shader对照独立CPU公式/LUT双线性读取与tone/Gamma；固定入射/出射角的高粗糙度补偿检查保留。继续看终态，补源码包/量化行与看图后再验收；Ruby/Java跳过，本地未运行实验，全目标保持。
+
 ## 2026-11-20 GAMES202 HW4 离线通过与实时修正中
 
 - 独立games202-hw4/edidada/hw4初版336d677/run44526591410离线completed/success：GGX余弦/重要性E、Eavg、Split Sum，普通/ASan-UBSan-leak及完整图/CSV字节一致，9独立积分max_IS4.41649e-6、NDF/白炉/互易等通过，LUT图已看。
