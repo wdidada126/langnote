@@ -87,4 +87,62 @@ clion_vcpkg.png
 
 对标vs
 
+---
+
+## 2026-11-18 · WSL 下 Debug 报「不支持的执行环境」
+
+> 项目：`cpp-houjie-study`（侯捷 C++ 学习仓库，纯标准 C++17）。
+> 现象：CLion 运行配置 `01_complex`，CMake profile `Debug-WSL`（构建目录 `cmake-build-debug-wsl/`），
+> 点 Debug 报 `Unsupported execution environment`；构建本身是成功的。
+
+### 含义
+
+`cmake-build-debug-wsl/src/01_complex` 是 WSL(Ubuntu) 用 `/usr/bin/g++` 编出来的
+**Linux ELF**（`file` 确认：`ELF 64-bit ... for GNU/Linux`，不是 `.exe`），只能在 WSL 里跑。
+
+但报错不在编译，而在**启动调试**这一步。CLion 2026.2 日志堆栈：
+
+```
+Error running '01_complex': Unsupported execution environment
+com.intellij.execution.ExecutionException: Unsupported execution environment
+  at CLionLldbDebugProfileType.createDriverConfiguration(...:87)
+  at CLionLauncher.getDebuggerDriverConfiguration(...:268)
+  at CLionLauncher.createDebugProcess(...:129)
+```
+
+CLion 这次要用 **LLDB** 驱动，而 CLion 的 LLDB 后端**不支持 WSL 作为执行环境**
+（JetBrains 已知限制）。所以：
+
+- **只有 Debug 会炸**，直接 Run 一般没事；
+- 与代码无关；WSL 里 `cmake / ninja / g++ / gdb` 全都装着（`/usr/bin/gdb` 存在），不是缺 gdb；
+- `.idea/workspace.xml:31` 的 `Debug-WSL` / `TOOLCHAIN_NAME="WSL"` 和 `:51` 的
+  `SELECTED_TARGET="CMakeBuildProfile:Debug-WSL"` 是一致的，运行配置没写错，卡的是调试器选择。
+
+一句话：**二进制是 Linux 的，CLion 挑的 LLDB 调试器只能在 Windows 本地干活，两边不匹配。**
+
+### 修（二选一）
+
+**A. 继续用 WSL —— 把调试器从 LLDB 换成 GDB**
+
+- `Settings → Build, Execution, Deployment → Toolchains → WSL`：Debugger 选 `/usr/bin/gdb`
+- `Settings → ... → Debugger`：C/C++ 调试器从 LLDB 改成 **GDB**（别留 Auto，Auto 会挑 LLDB）
+- 重新 Debug
+
+**B. 最省事（推荐）—— 切回 Windows 本地 toolchain**
+
+- 该仓库纯标准 C++17、无 Linux 依赖；本地 MSVC 已验证 `ctest` 5/5 通过，MinGW g++ 也在
+- `Settings → Build, Execution, Deployment → CMake`：把 `Debug-WSL` 的 Toolchain 改成
+  `MinGW` 或 `Visual Studio`（或新建本地 Debug profile 并选中）
+- `Tools → CMake → Reset Cache and Reload`，构建目录变成 `cmake-build-debug`，再 Debug，断点即可命中
+- `cmake-build-debug-wsl/` 留着不影响，不用删
+
+### 排查命令备忘
+
+```bash
+file cmake-build-debug-wsl/src/01_complex          # 确认是不是 ELF
+wsl -e bash -lc 'command -v gdb cmake g++ ninja'   # 用 PowerShell 调用，避免 Git Bash 下 UTF-16 输出乱码
+grep -n -i "Unsupported execution environment" "$LOCALAPPDATA/JetBrains/CLion2026.2/log/idea.log"
+```
+
+
 
