@@ -1,0 +1,415 @@
+webgl	UNKNOWN STEP	﻿2026-11-18T14:57:45.2807784Z Current runner version: '2.338.2'
+webgl	UNKNOWN STEP	2026-11-18T14:57:45.2835408Z ##[group]Runner Image Provisioner
+webgl	UNKNOWN STEP	2026-11-18T14:57:45.2836255Z Hosted Compute Agent
+webgl	UNKNOWN STEP	2026-11-18T14:57:45.2836880Z Version: 20261103.629
+webgl	UNKNOWN STEP	2026-11-18T14:57:45.2837497Z Commit: 15dbd9ccb5dbf34fae002b6ed1a2670f52df37bc
+webgl	UNKNOWN STEP	2026-11-18T14:57:45.2838217Z Build Date: 2026-11-03T17:26:59Z
+webgl	UNKNOWN STEP	2026-11-18T14:57:45.2838947Z Worker ID: {686f17c8-2a46-47d5-8d91-58981311d318}
+webgl	UNKNOWN STEP	2026-11-18T14:57:45.2839612Z Region: us-east-1
+webgl	UNKNOWN STEP	2026-11-18T14:57:45.2840136Z Cloud: AWS
+webgl	UNKNOWN STEP	2026-11-18T14:57:45.2840813Z ##[endgroup]
+webgl	UNKNOWN STEP	2026-11-18T14:57:45.2842658Z ##[group]Operating System
+webgl	UNKNOWN STEP	2026-11-18T14:57:45.2843358Z Ubuntu
+webgl	UNKNOWN STEP	2026-11-18T14:57:45.2843879Z 24.04.5
+webgl	UNKNOWN STEP	2026-11-18T14:57:45.2844367Z LTS
+webgl	UNKNOWN STEP	2026-11-18T14:57:45.2844880Z ##[endgroup]
+webgl	UNKNOWN STEP	2026-11-18T14:57:45.2845409Z ##[group]Runner Image
+webgl	UNKNOWN STEP	2026-11-18T14:57:45.2846046Z Image: ubuntu-24.04
+webgl	UNKNOWN STEP	2026-11-18T14:57:45.2846598Z Version: 20261111.127.1
+webgl	UNKNOWN STEP	2026-11-18T14:57:45.2847929Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261111.127/images/ubuntu/Ubuntu2404-Readme.md
+webgl	UNKNOWN STEP	2026-11-18T14:57:45.2849805Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261111.127
+webgl	UNKNOWN STEP	2026-11-18T14:57:45.2850839Z ##[endgroup]
+webgl	UNKNOWN STEP	2026-11-18T14:57:45.2852339Z ##[group]GITHUB_TOKEN Permissions
+webgl	UNKNOWN STEP	2026-11-18T14:57:45.2854752Z Contents: read
+webgl	UNKNOWN STEP	2026-11-18T14:57:45.2855371Z Metadata: read
+webgl	UNKNOWN STEP	2026-11-18T14:57:45.2855915Z ##[endgroup]
+webgl	UNKNOWN STEP	2026-11-18T14:57:45.2858087Z Secret source: Actions
+webgl	UNKNOWN STEP	2026-11-18T14:57:45.2859033Z Cache mode: write
+webgl	UNKNOWN STEP	2026-11-18T14:57:45.2859855Z Prepare workflow directory
+webgl	UNKNOWN STEP	2026-11-18T14:57:45.3187107Z Prepare all required actions
+webgl	UNKNOWN STEP	2026-11-18T14:57:45.3238575Z Getting action download info
+webgl	UNKNOWN STEP	2026-11-18T14:57:45.5333960Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+webgl	UNKNOWN STEP	2026-11-18T14:57:46.5876603Z Download action repository 'actions/setup-node@v4' (SHA:49933ea5288caeca8642d1e84afbd3f7d6820020)
+webgl	UNKNOWN STEP	2026-11-18T14:57:46.6932513Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+webgl	UNKNOWN STEP	2026-11-18T14:57:46.9127638Z Complete job name: webgl
+webgl	UNKNOWN STEP	2026-11-18T14:57:46.9717622Z ##[group]Run actions/checkout@v4
+webgl	UNKNOWN STEP	2026-11-18T14:57:46.9718220Z with:
+webgl	UNKNOWN STEP	2026-11-18T14:57:46.9718540Z   repository: edidada/games202-official-starters
+webgl	UNKNOWN STEP	2026-11-18T14:57:46.9720890Z   token: ***
+webgl	UNKNOWN STEP	2026-11-18T14:57:46.9721375Z   ssh-strict: true
+webgl	UNKNOWN STEP	2026-11-18T14:57:46.9721696Z   ssh-user: git
+webgl	UNKNOWN STEP	2026-11-18T14:57:46.9722033Z   persist-credentials: true
+webgl	UNKNOWN STEP	2026-11-18T14:57:46.9722344Z   clean: true
+webgl	UNKNOWN STEP	2026-11-18T14:57:46.9722632Z   sparse-checkout-cone-mode: true
+webgl	UNKNOWN STEP	2026-11-18T14:57:46.9723050Z   fetch-depth: 1
+webgl	UNKNOWN STEP	2026-11-18T14:57:46.9723320Z   fetch-tags: false
+webgl	UNKNOWN STEP	2026-11-18T14:57:46.9723616Z   show-progress: true
+webgl	UNKNOWN STEP	2026-11-18T14:57:46.9723901Z   lfs: false
+webgl	UNKNOWN STEP	2026-11-18T14:57:46.9724166Z   submodules: false
+webgl	UNKNOWN STEP	2026-11-18T14:57:46.9724472Z   set-safe-directory: true
+webgl	UNKNOWN STEP	2026-11-18T14:57:46.9724792Z   allow-unsafe-pr-checkout: false
+webgl	UNKNOWN STEP	2026-11-18T14:57:46.9725400Z ##[endgroup]
+webgl	UNKNOWN STEP	2026-11-18T14:57:50.5659723Z Syncing repository: edidada/games202-official-starters
+webgl	UNKNOWN STEP	2026-11-18T14:57:50.5661405Z ##[group]Getting Git version info
+webgl	UNKNOWN STEP	2026-11-18T14:57:50.5662020Z Working directory is '/home/runner/work/games202-official-starters/games202-official-starters'
+webgl	UNKNOWN STEP	2026-11-18T14:57:50.5662768Z [command]/usr/bin/git version
+webgl	UNKNOWN STEP	2026-11-18T14:57:50.6828863Z git version 2.56.1
+webgl	UNKNOWN STEP	2026-11-18T14:57:50.6842951Z ##[endgroup]
+webgl	UNKNOWN STEP	2026-11-18T14:57:50.6853758Z Temporarily overriding HOME='/home/runner/work/_temp/8ed280c7-26d5-4640-a0e0-b11069b18f9c' before making global git config changes
+webgl	UNKNOWN STEP	2026-11-18T14:57:50.6854574Z Adding repository directory to the temporary git global config as a safe directory
+webgl	UNKNOWN STEP	2026-11-18T14:57:50.6857923Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/games202-official-starters/games202-official-starters
+webgl	UNKNOWN STEP	2026-11-18T14:57:50.6909535Z Deleting the contents of '/home/runner/work/games202-official-starters/games202-official-starters'
+webgl	UNKNOWN STEP	2026-11-18T14:57:50.6911891Z ##[group]Initializing the repository
+webgl	UNKNOWN STEP	2026-11-18T14:57:50.6914960Z [command]/usr/bin/git init /home/runner/work/games202-official-starters/games202-official-starters
+webgl	UNKNOWN STEP	2026-11-18T14:57:50.7041932Z hint: Using 'master' as the name for the initial branch. This default branch name
+webgl	UNKNOWN STEP	2026-11-18T14:57:50.7042839Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+webgl	UNKNOWN STEP	2026-11-18T14:57:50.7043375Z hint: to use in all of your new repositories, which will suppress this warning,
+webgl	UNKNOWN STEP	2026-11-18T14:57:50.7043799Z hint: call:
+webgl	UNKNOWN STEP	2026-11-18T14:57:50.7044200Z hint:
+webgl	UNKNOWN STEP	2026-11-18T14:57:50.7044569Z hint: 	git config --global init.defaultBranch <name>
+webgl	UNKNOWN STEP	2026-11-18T14:57:50.7045309Z hint:
+webgl	UNKNOWN STEP	2026-11-18T14:57:50.7045680Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+webgl	UNKNOWN STEP	2026-11-18T14:57:50.7046351Z hint: 'development'. The just-created branch can be renamed via this command:
+webgl	UNKNOWN STEP	2026-11-18T14:57:50.7046833Z hint:
+webgl	UNKNOWN STEP	2026-11-18T14:57:50.7047150Z hint: 	git branch -m <name>
+webgl	UNKNOWN STEP	2026-11-18T14:57:50.7047482Z hint:
+webgl	UNKNOWN STEP	2026-11-18T14:57:50.7048011Z hint: Disable this message with "git config set advice.defaultBranchName false"
+webgl	UNKNOWN STEP	2026-11-18T14:57:50.7048758Z Initialized empty Git repository in /home/runner/work/games202-official-starters/games202-official-starters/.git/
+webgl	UNKNOWN STEP	2026-11-18T14:57:50.7055550Z [command]/usr/bin/git remote add origin https://github.com/edidada/games202-official-starters
+webgl	UNKNOWN STEP	2026-11-18T14:57:50.7113855Z ##[endgroup]
+webgl	UNKNOWN STEP	2026-11-18T14:57:50.7114575Z ##[group]Disabling automatic garbage collection
+webgl	UNKNOWN STEP	2026-11-18T14:57:50.7116858Z [command]/usr/bin/git config --local gc.auto 0
+webgl	UNKNOWN STEP	2026-11-18T14:57:50.7142359Z ##[endgroup]
+webgl	UNKNOWN STEP	2026-11-18T14:57:50.7142931Z ##[group]Setting up auth
+webgl	UNKNOWN STEP	2026-11-18T14:57:50.7147136Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+webgl	UNKNOWN STEP	2026-11-18T14:57:50.7173262Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+webgl	UNKNOWN STEP	2026-11-18T14:57:50.8975203Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+webgl	UNKNOWN STEP	2026-11-18T14:57:50.9001024Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+webgl	UNKNOWN STEP	2026-11-18T14:57:50.9163192Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+webgl	UNKNOWN STEP	2026-11-18T14:57:50.9189443Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+webgl	UNKNOWN STEP	2026-11-18T14:57:50.9344139Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+webgl	UNKNOWN STEP	2026-11-18T14:57:50.9375361Z ##[endgroup]
+webgl	UNKNOWN STEP	2026-11-18T14:57:50.9376675Z ##[group]Fetching the repository
+webgl	UNKNOWN STEP	2026-11-18T14:57:50.9387468Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +1f675a9bcb86dd0127106582ca0be76ac6788794:refs/remotes/origin/edidada/hw1
+webgl	UNKNOWN STEP	2026-11-18T14:57:52.3241371Z From https://github.com/edidada/games202-official-starters
+webgl	UNKNOWN STEP	2026-11-18T14:57:52.3242158Z  * [new ref]         1f675a9bcb86dd0127106582ca0be76ac6788794 -> origin/edidada/hw1
+webgl	UNKNOWN STEP	2026-11-18T14:57:52.3244770Z ##[endgroup]
+webgl	UNKNOWN STEP	2026-11-18T14:57:52.3250632Z ##[group]Determining the checkout info
+webgl	UNKNOWN STEP	2026-11-18T14:57:52.3251303Z ##[endgroup]
+webgl	UNKNOWN STEP	2026-11-18T14:57:52.3252734Z [command]/usr/bin/git sparse-checkout disable
+webgl	UNKNOWN STEP	2026-11-18T14:57:52.3314085Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+webgl	UNKNOWN STEP	2026-11-18T14:57:52.3335797Z ##[group]Checking out the ref
+webgl	UNKNOWN STEP	2026-11-18T14:57:52.3345940Z [command]/usr/bin/git checkout --progress --force -B edidada/hw1 refs/remotes/origin/edidada/hw1
+webgl	UNKNOWN STEP	2026-11-18T14:57:53.0172243Z Switched to a new branch 'edidada/hw1'
+webgl	UNKNOWN STEP	2026-11-18T14:57:53.0177647Z branch 'edidada/hw1' set up to track 'origin/edidada/hw1'.
+webgl	UNKNOWN STEP	2026-11-18T14:57:53.0198025Z ##[endgroup]
+webgl	UNKNOWN STEP	2026-11-18T14:57:53.0237927Z [command]/usr/bin/git log -1 --format=%H
+webgl	UNKNOWN STEP	2026-11-18T14:57:53.0259623Z 1f675a9bcb86dd0127106582ca0be76ac6788794
+webgl	UNKNOWN STEP	2026-11-18T14:57:53.0470423Z ##[group]Run actions/setup-node@v4
+webgl	UNKNOWN STEP	2026-11-18T14:57:53.0470824Z with:
+webgl	UNKNOWN STEP	2026-11-18T14:57:53.0471031Z   node-version: 22
+webgl	UNKNOWN STEP	2026-11-18T14:57:53.0471513Z   always-auth: false
+webgl	UNKNOWN STEP	2026-11-18T14:57:53.0471745Z   check-latest: false
+webgl	UNKNOWN STEP	2026-11-18T14:57:53.0473675Z   token: ***
+webgl	UNKNOWN STEP	2026-11-18T14:57:53.0473892Z ##[endgroup]
+webgl	UNKNOWN STEP	2026-11-18T14:57:53.1969783Z (node:2167) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+webgl	UNKNOWN STEP	2026-11-18T14:57:53.1970684Z (Use `node --trace-deprecation ...` to show where the warning was created)
+webgl	UNKNOWN STEP	2026-11-18T14:57:53.1973988Z Found in cache @ /opt/hostedtoolcache/node/22.23.4/x64
+webgl	UNKNOWN STEP	2026-11-18T14:57:53.1974658Z ##[group]Environment details
+webgl	UNKNOWN STEP	2026-11-18T14:57:58.1197145Z node: v22.23.4
+webgl	UNKNOWN STEP	2026-11-18T14:57:58.1197734Z npm: 10.9.9
+webgl	UNKNOWN STEP	2026-11-18T14:57:58.1197985Z yarn: 1.22.22
+webgl	UNKNOWN STEP	2026-11-18T14:57:58.1198983Z ##[endgroup]
+webgl	UNKNOWN STEP	2026-11-18T14:57:58.1290262Z ##[group]Run npm install --no-save playwright@1.56.0
+webgl	UNKNOWN STEP	2026-11-18T14:57:58.1290816Z ^[[36;1mnpm install --no-save playwright@1.56.0^[[0m
+webgl	UNKNOWN STEP	2026-11-18T14:57:58.3020877Z shell: /usr/bin/bash -e {0}
+webgl	UNKNOWN STEP	2026-11-18T14:57:58.3021686Z ##[endgroup]
+webgl	UNKNOWN STEP	2026-11-18T14:58:01.2425380Z 
+webgl	UNKNOWN STEP	2026-11-18T14:58:01.2431024Z added 2 packages in 3s
+webgl	UNKNOWN STEP	2026-11-18T14:58:01.2670749Z ##[group]Run npx playwright install --with-deps chromium
+webgl	UNKNOWN STEP	2026-11-18T14:58:01.2671433Z ^[[36;1mnpx playwright install --with-deps chromium^[[0m
+webgl	UNKNOWN STEP	2026-11-18T14:58:01.2700064Z shell: /usr/bin/bash -e {0}
+webgl	UNKNOWN STEP	2026-11-18T14:58:01.2700375Z ##[endgroup]
+webgl	UNKNOWN STEP	2026-11-18T14:58:01.8112984Z Installing dependencies...
+webgl	UNKNOWN STEP	2026-11-18T14:58:01.8167858Z Switching to root user to install dependencies...
+webgl	UNKNOWN STEP	2026-11-18T14:58:01.9145097Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [152 B]
+webgl	UNKNOWN STEP	2026-11-18T14:58:01.9448042Z Get:5 https://packages.microsoft.com/ubuntu/24.04/prod noble InRelease [3600 B]
+webgl	UNKNOWN STEP	2026-11-18T14:58:02.0013609Z Get:6 https://packages.microsoft.com/ubuntu/24.04/prod noble/main arm64 Packages [723 kB]
+webgl	UNKNOWN STEP	2026-11-18T14:58:02.0182847Z Get:7 https://packages.microsoft.com/ubuntu/24.04/prod noble/main amd64 Packages [794 kB]
+webgl	UNKNOWN STEP	2026-11-18T14:58:02.0651324Z Get:8 http://security.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+webgl	UNKNOWN STEP	2026-11-18T14:58:02.4346880Z Get:9 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages [1198 kB]
+webgl	UNKNOWN STEP	2026-11-18T14:58:02.8486502Z Get:10 http://security.ubuntu.com/ubuntu noble-security/main Translation-en [239 kB]
+webgl	UNKNOWN STEP	2026-11-18T14:58:02.9354474Z Get:11 http://security.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1229 kB]
+webgl	UNKNOWN STEP	2026-11-18T14:58:03.0648728Z Get:12 http://security.ubuntu.com/ubuntu noble-security/universe Translation-en [248 kB]
+webgl	UNKNOWN STEP	2026-11-18T14:58:03.1493196Z Get:13 http://security.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [1792 kB]
+webgl	UNKNOWN STEP	2026-11-18T14:58:03.2892461Z Get:14 http://security.ubuntu.com/ubuntu noble-security/restricted Translation-en [414 kB]
+webgl	UNKNOWN STEP	2026-11-18T14:58:03.3759806Z Get:15 http://security.ubuntu.com/ubuntu noble-security/multiverse Translation-en [12.7 kB]
+webgl	UNKNOWN STEP	2026-11-18T14:58:09.0379924Z Hit:2 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble InRelease
+webgl	UNKNOWN STEP	2026-11-18T14:58:09.0538371Z Get:3 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+webgl	UNKNOWN STEP	2026-11-18T14:58:17.8486900Z Get:4 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+webgl	UNKNOWN STEP	2026-11-18T14:58:17.8995453Z Get:16 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1455 kB]
+webgl	UNKNOWN STEP	2026-11-18T14:58:17.9624358Z Get:17 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/main Translation-en [317 kB]
+webgl	UNKNOWN STEP	2026-11-18T14:58:33.0103059Z Get:18 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [1714 kB]
+webgl	UNKNOWN STEP	2026-11-18T14:58:33.1253505Z Get:19 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/universe Translation-en [345 kB]
+webgl	UNKNOWN STEP	2026-11-18T14:58:33.1386395Z Get:20 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [1887 kB]
+webgl	UNKNOWN STEP	2026-11-18T14:58:33.1806237Z Get:21 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/restricted Translation-en [433 kB]
+webgl	UNKNOWN STEP	2026-11-18T14:58:33.2031647Z Get:22 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/multiverse Translation-en [14.6 kB]
+webgl	UNKNOWN STEP	2026-11-18T14:58:39.4446703Z Fetched 13.2 MB in 32s (418 kB/s)
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.4394832Z Reading package lists...
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.4638042Z Reading package lists...
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.6923051Z Building dependency tree...
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.6929119Z Reading state information...
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8482627Z libasound2t64 is already the newest version (1.2.11-1ubuntu0.3).
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8483487Z libasound2t64 set to manually installed.
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8484004Z libatk-bridge2.0-0t64 is already the newest version (2.52.0-1build1).
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8484542Z libatk-bridge2.0-0t64 set to manually installed.
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8485062Z libatk1.0-0t64 is already the newest version (2.52.0-1build1).
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8485569Z libatk1.0-0t64 set to manually installed.
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8486029Z libatspi2.0-0t64 is already the newest version (2.52.0-1build1).
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8486665Z libatspi2.0-0t64 set to manually installed.
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8487123Z libcairo2 is already the newest version (1.18.0-3build1).
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8488183Z libcairo2 set to manually installed.
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8488656Z libcups2t64 is already the newest version (2.4.7-1.2ubuntu7.14).
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8489078Z libcups2t64 set to manually installed.
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8489559Z libdbus-1-3 is already the newest version (1.14.10-4ubuntu4.1).
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8489970Z libdbus-1-3 set to manually installed.
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8490478Z libdrm2 is already the newest version (2.4.125-1ubuntu0.1~24.04.2).
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8491020Z libdrm2 set to manually installed.
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8491711Z libglib2.0-0t64 is already the newest version (2.80.0-6ubuntu3.10).
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8492209Z libglib2.0-0t64 set to manually installed.
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8492676Z libnspr4 is already the newest version (2:4.35-1.1build1).
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8493037Z libnspr4 set to manually installed.
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8493412Z libnss3 is already the newest version (2:3.98-1ubuntu0.3).
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8493728Z libnss3 set to manually installed.
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8494145Z libpango-1.0-0 is already the newest version (1.52.1+ds-1build1).
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8494502Z libpango-1.0-0 set to manually installed.
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8494891Z libx11-6 is already the newest version (2:1.8.7-1ubuntu0.1).
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8495222Z libx11-6 set to manually installed.
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8495682Z libxcb1 is already the newest version (1.15-1ubuntu2).
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8496111Z libxcb1 set to manually installed.
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8496617Z libxcomposite1 is already the newest version (1:0.4.5-1build3).
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8497122Z libxcomposite1 set to manually installed.
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8497593Z libxdamage1 is already the newest version (1:1.1.6-1build1).
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8498042Z libxdamage1 set to manually installed.
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8498532Z libxext6 is already the newest version (2:1.3.4-1build2).
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8499014Z libxext6 set to manually installed.
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8499498Z libxfixes3 is already the newest version (1:6.0.0-2build1).
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8499982Z libxfixes3 set to manually installed.
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8500459Z libxkbcommon0 is already the newest version (1.6.0-1build1).
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8500985Z libxkbcommon0 set to manually installed.
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8501769Z libxrandr2 is already the newest version (2:1.5.2-2build1).
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8502378Z libxrandr2 set to manually installed.
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8502866Z xvfb is already the newest version (2:21.1.12-1ubuntu1.9).
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8503519Z fonts-noto-color-emoji is already the newest version (2.047-0ubuntu0.24.04.1).
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8504237Z libfontconfig1 is already the newest version (2.15.0-1.1ubuntu2).
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8504771Z libfontconfig1 set to manually installed.
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8505410Z libfreetype6 is already the newest version (2.13.2+dfsg-1ubuntu0.2).
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8505989Z libfreetype6 set to manually installed.
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8506808Z fonts-liberation is already the newest version (1:2.1.5-3).
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8507333Z fonts-liberation set to manually installed.
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8507833Z The following additional packages will be installed:
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8508438Z   libgl1-mesa-dri libglx-mesa0 mesa-libgallium xfonts-encodings xfonts-utils
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8508943Z Recommended packages:
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.8509276Z   fonts-ipafont-mincho fonts-tlwg-loma
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.9049939Z The following NEW packages will be installed:
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.9050508Z   fonts-freefont-ttf fonts-ipafont-gothic fonts-tlwg-loma-otf fonts-unifont
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.9062071Z   fonts-wqy-zenhei xfonts-cyrillic xfonts-encodings xfonts-scalable
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.9062598Z   xfonts-utils
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.9067442Z The following packages will be upgraded:
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.9073609Z   libgbm1 libgl1-mesa-dri libglx-mesa0 mesa-libgallium
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.9225172Z 4 upgraded, 9 newly installed, 0 to remove and 26 not upgraded.
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.9225809Z Need to get 32.1 MB of archives.
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.9226436Z After this operation, 79.7 MB of additional disk space will be used.
+webgl	UNKNOWN STEP	2026-11-18T14:58:40.9226865Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [152 B]
+webgl	UNKNOWN STEP	2026-11-18T14:58:41.3018447Z Get:2 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/universe amd64 fonts-ipafont-gothic all 00303-21ubuntu1 [3513 kB]
+webgl	UNKNOWN STEP	2026-11-18T14:59:43.1602468Z Get:3 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/main amd64 fonts-freefont-ttf all 20211204+svn4273-2 [5641 kB]
+webgl	UNKNOWN STEP	2026-11-18T14:59:44.5360865Z Get:4 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/universe amd64 fonts-tlwg-loma-otf all 1:0.7.3-1 [107 kB]
+webgl	UNKNOWN STEP	2026-11-18T14:59:46.6185326Z Get:5 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/universe amd64 fonts-unifont all 1:15.1.01-1build1 [2993 kB]
+webgl	UNKNOWN STEP	2026-11-18T15:00:36.9422773Z Get:6 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/universe amd64 fonts-wqy-zenhei all 0.9.45-8 [7472 kB]
+webgl	UNKNOWN STEP	2026-11-18T15:00:38.4213326Z Get:7 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/main amd64 libgl1-mesa-dri amd64 25.2.8-0ubuntu0.24.04.5 [38.0 kB]
+webgl	UNKNOWN STEP	2026-11-18T15:00:39.1271564Z Get:8 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/main amd64 libglx-mesa0 amd64 25.2.8-0ubuntu0.24.04.5 [110 kB]
+webgl	UNKNOWN STEP	2026-11-18T15:00:41.2894750Z Get:9 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/main amd64 libgbm1 amd64 25.2.8-0ubuntu0.24.04.5 [34.2 kB]
+webgl	UNKNOWN STEP	2026-11-18T15:00:42.2191093Z Get:10 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/main amd64 mesa-libgallium amd64 25.2.8-0ubuntu0.24.04.5 [10.8 MB]
+webgl	UNKNOWN STEP	2026-11-18T15:03:50.1044550Z Get:11 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/main amd64 xfonts-encodings all 1:1.0.5-0ubuntu2 [578 kB]
+webgl	UNKNOWN STEP	2026-11-18T15:04:05.2374929Z Get:12 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/main amd64 xfonts-utils amd64 1:7.7+6build3 [94.4 kB]
+webgl	UNKNOWN STEP	2026-11-18T15:04:06.7266657Z Get:13 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/universe amd64 xfonts-cyrillic all 1:1.0.5+nmu1 [384 kB]
+webgl	UNKNOWN STEP	2026-11-18T15:04:13.4226571Z Get:14 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/main amd64 xfonts-scalable all 1:1.0.3-1.3 [304 kB]
+webgl	UNKNOWN STEP	2026-11-18T15:04:14.2326425Z Fetched 32.1 MB in 5min 33s (96.4 kB/s)
+webgl	UNKNOWN STEP	2026-11-18T15:04:14.2900355Z Selecting previously unselected package fonts-ipafont-gothic.
+webgl	UNKNOWN STEP	2026-11-18T15:04:14.4470914Z (Reading database ... 
+webgl	UNKNOWN STEP	2026-11-18T15:04:14.4471719Z (Reading database ... 5%
+webgl	UNKNOWN STEP	2026-11-18T15:04:14.4472067Z (Reading database ... 10%
+webgl	UNKNOWN STEP	2026-11-18T15:04:14.4472316Z (Reading database ... 15%
+webgl	UNKNOWN STEP	2026-11-18T15:04:14.4472599Z (Reading database ... 20%
+webgl	UNKNOWN STEP	2026-11-18T15:04:14.4472845Z (Reading database ... 25%
+webgl	UNKNOWN STEP	2026-11-18T15:04:14.4473154Z (Reading database ... 30%
+webgl	UNKNOWN STEP	2026-11-18T15:04:14.4473398Z (Reading database ... 35%
+webgl	UNKNOWN STEP	2026-11-18T15:04:14.4473631Z (Reading database ... 40%
+webgl	UNKNOWN STEP	2026-11-18T15:04:14.4474015Z (Reading database ... 45%
+webgl	UNKNOWN STEP	2026-11-18T15:04:14.4474318Z (Reading database ... 50%
+webgl	UNKNOWN STEP	2026-11-18T15:04:14.5196779Z (Reading database ... 55%
+webgl	UNKNOWN STEP	2026-11-18T15:04:14.7490255Z (Reading database ... 60%
+webgl	UNKNOWN STEP	2026-11-18T15:04:14.8844831Z (Reading database ... 65%
+webgl	UNKNOWN STEP	2026-11-18T15:04:14.9829138Z (Reading database ... 70%
+webgl	UNKNOWN STEP	2026-11-18T15:04:15.0617227Z (Reading database ... 75%
+webgl	UNKNOWN STEP	2026-11-18T15:04:15.2236207Z (Reading database ... 80%
+webgl	UNKNOWN STEP	2026-11-18T15:04:15.8334598Z (Reading database ... 85%
+webgl	UNKNOWN STEP	2026-11-18T15:04:16.7651971Z (Reading database ... 90%
+webgl	UNKNOWN STEP	2026-11-18T15:04:17.5258372Z (Reading database ... 95%
+webgl	UNKNOWN STEP	2026-11-18T15:04:17.5258756Z (Reading database ... 100%
+webgl	UNKNOWN STEP	2026-11-18T15:04:17.5259354Z (Reading database ... 216380 files and directories currently installed.)
+webgl	UNKNOWN STEP	2026-11-18T15:04:17.5299072Z Preparing to unpack .../00-fonts-ipafont-gothic_00303-21ubuntu1_all.deb ...
+webgl	UNKNOWN STEP	2026-11-18T15:04:17.5372815Z Unpacking fonts-ipafont-gothic (00303-21ubuntu1) ...
+webgl	UNKNOWN STEP	2026-11-18T15:04:17.7334588Z Selecting previously unselected package fonts-freefont-ttf.
+webgl	UNKNOWN STEP	2026-11-18T15:04:17.7434191Z Preparing to unpack .../01-fonts-freefont-ttf_20211204+svn4273-2_all.deb ...
+webgl	UNKNOWN STEP	2026-11-18T15:04:17.7438185Z Unpacking fonts-freefont-ttf (20211204+svn4273-2) ...
+webgl	UNKNOWN STEP	2026-11-18T15:04:17.8112384Z Selecting previously unselected package fonts-tlwg-loma-otf.
+webgl	UNKNOWN STEP	2026-11-18T15:04:17.8211942Z Preparing to unpack .../02-fonts-tlwg-loma-otf_1%3a0.7.3-1_all.deb ...
+webgl	UNKNOWN STEP	2026-11-18T15:04:17.8217126Z Unpacking fonts-tlwg-loma-otf (1:0.7.3-1) ...
+webgl	UNKNOWN STEP	2026-11-18T15:04:17.8362096Z Selecting previously unselected package fonts-unifont.
+webgl	UNKNOWN STEP	2026-11-18T15:04:17.8462699Z Preparing to unpack .../03-fonts-unifont_1%3a15.1.01-1build1_all.deb ...
+webgl	UNKNOWN STEP	2026-11-18T15:04:17.8467747Z Unpacking fonts-unifont (1:15.1.01-1build1) ...
+webgl	UNKNOWN STEP	2026-11-18T15:04:17.9412711Z Selecting previously unselected package fonts-wqy-zenhei.
+webgl	UNKNOWN STEP	2026-11-18T15:04:17.9514790Z Preparing to unpack .../04-fonts-wqy-zenhei_0.9.45-8_all.deb ...
+webgl	UNKNOWN STEP	2026-11-18T15:04:17.9588477Z Unpacking fonts-wqy-zenhei (0.9.45-8) ...
+webgl	UNKNOWN STEP	2026-11-18T15:04:18.3730500Z Preparing to unpack .../05-libgl1-mesa-dri_25.2.8-0ubuntu0.24.04.5_amd64.deb ...
+webgl	UNKNOWN STEP	2026-11-18T15:04:18.3835275Z Unpacking libgl1-mesa-dri:amd64 (25.2.8-0ubuntu0.24.04.5) over (25.2.8-0ubuntu0.24.04.4) ...
+webgl	UNKNOWN STEP	2026-11-18T15:04:18.4531328Z Preparing to unpack .../06-libglx-mesa0_25.2.8-0ubuntu0.24.04.5_amd64.deb ...
+webgl	UNKNOWN STEP	2026-11-18T15:04:18.4552198Z Unpacking libglx-mesa0:amd64 (25.2.8-0ubuntu0.24.04.5) over (25.2.8-0ubuntu0.24.04.4) ...
+webgl	UNKNOWN STEP	2026-11-18T15:04:18.5149779Z Preparing to unpack .../07-libgbm1_25.2.8-0ubuntu0.24.04.5_amd64.deb ...
+webgl	UNKNOWN STEP	2026-11-18T15:04:18.5165685Z Unpacking libgbm1:amd64 (25.2.8-0ubuntu0.24.04.5) over (25.2.8-0ubuntu0.24.04.4) ...
+webgl	UNKNOWN STEP	2026-11-18T15:04:18.5434600Z Preparing to unpack .../08-mesa-libgallium_25.2.8-0ubuntu0.24.04.5_amd64.deb ...
+webgl	UNKNOWN STEP	2026-11-18T15:04:18.5449705Z Unpacking mesa-libgallium:amd64 (25.2.8-0ubuntu0.24.04.5) over (25.2.8-0ubuntu0.24.04.4) ...
+webgl	UNKNOWN STEP	2026-11-18T15:04:18.6900984Z Selecting previously unselected package xfonts-encodings.
+webgl	UNKNOWN STEP	2026-11-18T15:04:18.7008710Z Preparing to unpack .../09-xfonts-encodings_1%3a1.0.5-0ubuntu2_all.deb ...
+webgl	UNKNOWN STEP	2026-11-18T15:04:18.7012376Z Unpacking xfonts-encodings (1:1.0.5-0ubuntu2) ...
+webgl	UNKNOWN STEP	2026-11-18T15:04:18.7176065Z Selecting previously unselected package xfonts-utils.
+webgl	UNKNOWN STEP	2026-11-18T15:04:18.7276623Z Preparing to unpack .../10-xfonts-utils_1%3a7.7+6build3_amd64.deb ...
+webgl	UNKNOWN STEP	2026-11-18T15:04:18.7281103Z Unpacking xfonts-utils (1:7.7+6build3) ...
+webgl	UNKNOWN STEP	2026-11-18T15:04:18.7546628Z Selecting previously unselected package xfonts-cyrillic.
+webgl	UNKNOWN STEP	2026-11-18T15:04:18.7646720Z Preparing to unpack .../11-xfonts-cyrillic_1%3a1.0.5+nmu1_all.deb ...
+webgl	UNKNOWN STEP	2026-11-18T15:04:18.7650498Z Unpacking xfonts-cyrillic (1:1.0.5+nmu1) ...
+webgl	UNKNOWN STEP	2026-11-18T15:04:18.7828782Z Selecting previously unselected package xfonts-scalable.
+webgl	UNKNOWN STEP	2026-11-18T15:04:18.7925165Z Preparing to unpack .../12-xfonts-scalable_1%3a1.0.3-1.3_all.deb ...
+webgl	UNKNOWN STEP	2026-11-18T15:04:18.7930243Z Unpacking xfonts-scalable (1:1.0.3-1.3) ...
+webgl	UNKNOWN STEP	2026-11-18T15:04:18.8183905Z Setting up mesa-libgallium:amd64 (25.2.8-0ubuntu0.24.04.5) ...
+webgl	UNKNOWN STEP	2026-11-18T15:04:18.8195789Z Setting up libgbm1:amd64 (25.2.8-0ubuntu0.24.04.5) ...
+webgl	UNKNOWN STEP	2026-11-18T15:04:18.8205776Z Setting up libgl1-mesa-dri:amd64 (25.2.8-0ubuntu0.24.04.5) ...
+webgl	UNKNOWN STEP	2026-11-18T15:04:18.8254415Z Setting up fonts-wqy-zenhei (0.9.45-8) ...
+webgl	UNKNOWN STEP	2026-11-18T15:04:18.8328172Z Setting up fonts-freefont-ttf (20211204+svn4273-2) ...
+webgl	UNKNOWN STEP	2026-11-18T15:04:18.8338970Z Setting up fonts-tlwg-loma-otf (1:0.7.3-1) ...
+webgl	UNKNOWN STEP	2026-11-18T15:04:18.8348353Z Setting up xfonts-encodings (1:1.0.5-0ubuntu2) ...
+webgl	UNKNOWN STEP	2026-11-18T15:04:18.8358519Z Setting up fonts-ipafont-gothic (00303-21ubuntu1) ...
+webgl	UNKNOWN STEP	2026-11-18T15:04:18.8398033Z update-alternatives: using /usr/share/fonts/opentype/ipafont-gothic/ipag.ttf to provide /usr/share/fonts/truetype/fonts-japanese-gothic.ttf (fonts-japanese-gothic.ttf) in auto mode
+webgl	UNKNOWN STEP	2026-11-18T15:04:18.8407235Z Setting up fonts-unifont (1:15.1.01-1build1) ...
+webgl	UNKNOWN STEP	2026-11-18T15:04:18.8417891Z Setting up libglx-mesa0:amd64 (25.2.8-0ubuntu0.24.04.5) ...
+webgl	UNKNOWN STEP	2026-11-18T15:04:18.8428281Z Setting up xfonts-utils (1:7.7+6build3) ...
+webgl	UNKNOWN STEP	2026-11-18T15:04:18.8453840Z Setting up xfonts-cyrillic (1:1.0.5+nmu1) ...
+webgl	UNKNOWN STEP	2026-11-18T15:04:18.8686701Z Setting up xfonts-scalable (1:1.0.3-1.3) ...
+webgl	UNKNOWN STEP	2026-11-18T15:04:18.8872671Z Processing triggers for libc-bin (2.39-0ubuntu8.9) ...
+webgl	UNKNOWN STEP	2026-11-18T15:04:21.9170756Z Processing triggers for man-db (2.12.0-4build2) ...
+webgl	UNKNOWN STEP	2026-11-18T15:04:21.9190880Z Not building database; man-db/auto-update is not 'true'.
+webgl	UNKNOWN STEP	2026-11-18T15:04:21.9199259Z Processing triggers for fontconfig (2.15.0-1.1ubuntu2) ...
+webgl	UNKNOWN STEP	2026-11-18T15:04:22.5407395Z 
+webgl	UNKNOWN STEP	2026-11-18T15:04:22.5407948Z Running kernel seems to be up-to-date.
+webgl	UNKNOWN STEP	2026-11-18T15:04:22.5408354Z 
+webgl	UNKNOWN STEP	2026-11-18T15:04:22.5408523Z No services need to be restarted.
+webgl	UNKNOWN STEP	2026-11-18T15:04:22.5408670Z 
+webgl	UNKNOWN STEP	2026-11-18T15:04:22.5408820Z No containers need to be restarted.
+webgl	UNKNOWN STEP	2026-11-18T15:04:22.5408984Z 
+webgl	UNKNOWN STEP	2026-11-18T15:04:22.5409142Z No user sessions are running outdated binaries.
+webgl	UNKNOWN STEP	2026-11-18T15:04:22.5409349Z 
+webgl	UNKNOWN STEP	2026-11-18T15:04:22.5409606Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+webgl	UNKNOWN STEP	2026-11-18T15:04:23.3372813Z Downloading Chromium 141.0.7390.37 (playwright build v1194) from https://cdn.playwright.dev/dbazure/download/playwright/builds/chromium/1194/chromium-linux.zip
+webgl	UNKNOWN STEP	2026-11-18T15:04:23.4624993Z |                                                                                |   0% of 173.9 MiB
+webgl	UNKNOWN STEP	2026-11-18T15:04:23.5696865Z |■■■■■■■■                                                                        |  10% of 173.9 MiB
+webgl	UNKNOWN STEP	2026-11-18T15:04:23.6073702Z |■■■■■■■■■■■■■■■■                                                                |  20% of 173.9 MiB
+webgl	UNKNOWN STEP	2026-11-18T15:04:23.6495401Z |■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 173.9 MiB
+webgl	UNKNOWN STEP	2026-11-18T15:04:23.6936843Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 173.9 MiB
+webgl	UNKNOWN STEP	2026-11-18T15:04:23.7406775Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 173.9 MiB
+webgl	UNKNOWN STEP	2026-11-18T15:04:23.7862738Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 173.9 MiB
+webgl	UNKNOWN STEP	2026-11-18T15:04:23.8363801Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 173.9 MiB
+webgl	UNKNOWN STEP	2026-11-18T15:04:23.8820083Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 173.9 MiB
+webgl	UNKNOWN STEP	2026-11-18T15:04:23.9273616Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 173.9 MiB
+webgl	UNKNOWN STEP	2026-11-18T15:04:23.9758169Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 173.9 MiB
+webgl	UNKNOWN STEP	2026-11-18T15:04:26.7163883Z Chromium 141.0.7390.37 (playwright build v1194) downloaded to /home/runner/.cache/ms-playwright/chromium-1194
+webgl	UNKNOWN STEP	2026-11-18T15:04:26.7165028Z Downloading FFMPEG playwright build v1011 from https://cdn.playwright.dev/dbazure/download/playwright/builds/ffmpeg/1011/ffmpeg-linux.zip
+webgl	UNKNOWN STEP	2026-11-18T15:04:26.8316767Z |                                                                                |   0% of 2.3 MiB
+webgl	UNKNOWN STEP	2026-11-18T15:04:26.8354685Z |■■■■■■■■                                                                        |  10% of 2.3 MiB
+webgl	UNKNOWN STEP	2026-11-18T15:04:26.8386080Z |■■■■■■■■■■■■■■■■                                                                |  20% of 2.3 MiB
+webgl	UNKNOWN STEP	2026-11-18T15:04:26.8405511Z |■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 2.3 MiB
+webgl	UNKNOWN STEP	2026-11-18T15:04:26.8422902Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 2.3 MiB
+webgl	UNKNOWN STEP	2026-11-18T15:04:26.8455651Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 2.3 MiB
+webgl	UNKNOWN STEP	2026-11-18T15:04:26.8465418Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 2.3 MiB
+webgl	UNKNOWN STEP	2026-11-18T15:04:26.8477939Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 2.3 MiB
+webgl	UNKNOWN STEP	2026-11-18T15:04:26.8489073Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 2.3 MiB
+webgl	UNKNOWN STEP	2026-11-18T15:04:26.8495910Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 2.3 MiB
+webgl	UNKNOWN STEP	2026-11-18T15:04:26.8501073Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 2.3 MiB
+webgl	UNKNOWN STEP	2026-11-18T15:04:26.8888089Z FFMPEG playwright build v1011 downloaded to /home/runner/.cache/ms-playwright/ffmpeg-1011
+webgl	UNKNOWN STEP	2026-11-18T15:04:26.8890676Z Downloading Chromium Headless Shell 141.0.7390.37 (playwright build v1194) from https://cdn.playwright.dev/dbazure/download/playwright/builds/chromium/1194/chromium-headless-shell-linux.zip
+webgl	UNKNOWN STEP	2026-11-18T15:04:26.9908145Z |                                                                                |   0% of 104.3 MiB
+webgl	UNKNOWN STEP	2026-11-18T15:04:27.0316921Z |■■■■■■■■                                                                        |  10% of 104.3 MiB
+webgl	UNKNOWN STEP	2026-11-18T15:04:27.0705972Z |■■■■■■■■■■■■■■■■                                                                |  20% of 104.3 MiB
+webgl	UNKNOWN STEP	2026-11-18T15:04:27.1035658Z |■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 104.3 MiB
+webgl	UNKNOWN STEP	2026-11-18T15:04:27.1390920Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 104.3 MiB
+webgl	UNKNOWN STEP	2026-11-18T15:04:27.1700244Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 104.3 MiB
+webgl	UNKNOWN STEP	2026-11-18T15:04:27.2031508Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 104.3 MiB
+webgl	UNKNOWN STEP	2026-11-18T15:04:27.2368076Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 104.3 MiB
+webgl	UNKNOWN STEP	2026-11-18T15:04:27.2661810Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 104.3 MiB
+webgl	UNKNOWN STEP	2026-11-18T15:04:27.3009383Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 104.3 MiB
+webgl	UNKNOWN STEP	2026-11-18T15:04:27.3369171Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 104.3 MiB
+webgl	UNKNOWN STEP	2026-11-18T15:04:28.7995873Z Chromium Headless Shell 141.0.7390.37 (playwright build v1194) downloaded to /home/runner/.cache/ms-playwright/chromium_headless_shell-1194
+webgl	UNKNOWN STEP	2026-11-18T15:04:28.8532314Z ##[group]Run node ci/verify-hw1.mjs
+webgl	UNKNOWN STEP	2026-11-18T15:04:28.8532799Z ^[[36;1mnode ci/verify-hw1.mjs^[[0m
+webgl	UNKNOWN STEP	2026-11-18T15:04:28.8558608Z shell: /usr/bin/bash -e {0}
+webgl	UNKNOWN STEP	2026-11-18T15:04:28.8558899Z ##[endgroup]
+webgl	UNKNOWN STEP	2026-11-18T15:05:31.2717410Z node:internal/modules/run_main:123
+webgl	UNKNOWN STEP	2026-11-18T15:05:31.2717905Z     triggerUncaughtException(
+webgl	UNKNOWN STEP	2026-11-18T15:05:31.2718318Z     ^
+webgl	UNKNOWN STEP	2026-11-18T15:05:31.2718478Z 
+webgl	UNKNOWN STEP	2026-11-18T15:05:31.2718724Z page.waitForFunction: Timeout 60000ms exceeded.
+webgl	UNKNOWN STEP	2026-11-18T15:05:31.2719357Z     at /home/runner/work/games202-official-starters/games202-official-starters/ci/verify-hw1.mjs:27:13 {
+webgl	UNKNOWN STEP	2026-11-18T15:05:31.2719792Z   name: 'TimeoutError'
+webgl	UNKNOWN STEP	2026-11-18T15:05:31.2720028Z }
+webgl	UNKNOWN STEP	2026-11-18T15:05:31.2720154Z 
+webgl	UNKNOWN STEP	2026-11-18T15:05:31.2720248Z Node.js v22.23.4
+webgl	UNKNOWN STEP	2026-11-18T15:05:31.2778335Z ##[error]Process completed with exit code 1.
+webgl	UNKNOWN STEP	2026-11-18T15:05:31.2842568Z ##[group]Run actions/upload-artifact@v4
+webgl	UNKNOWN STEP	2026-11-18T15:05:31.2842861Z with:
+webgl	UNKNOWN STEP	2026-11-18T15:05:31.2843113Z   name: hw1-evidence
+webgl	UNKNOWN STEP	2026-11-18T15:05:31.2843345Z   path: evidence/
+webgl	UNKNOWN STEP	2026-11-18T15:05:31.2843558Z   if-no-files-found: warn
+webgl	UNKNOWN STEP	2026-11-18T15:05:31.2843830Z   compression-level: 6
+webgl	UNKNOWN STEP	2026-11-18T15:05:31.2844056Z   overwrite: false
+webgl	UNKNOWN STEP	2026-11-18T15:05:31.2844276Z   include-hidden-files: false
+webgl	UNKNOWN STEP	2026-11-18T15:05:31.2844541Z ##[endgroup]
+webgl	UNKNOWN STEP	2026-11-18T15:05:31.4175456Z (node:3218) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+webgl	UNKNOWN STEP	2026-11-18T15:05:31.4176445Z (Use `node --trace-deprecation ...` to show where the warning was created)
+webgl	UNKNOWN STEP	2026-11-18T15:05:31.4229514Z With the provided path, there will be 2 files uploaded
+webgl	UNKNOWN STEP	2026-11-18T15:05:31.4230699Z Artifact name is valid!
+webgl	UNKNOWN STEP	2026-11-18T15:05:31.4231394Z Root directory input is valid!
+webgl	UNKNOWN STEP	2026-11-18T15:05:31.7300131Z Beginning upload of artifact content to blob storage
+webgl	UNKNOWN STEP	2026-11-18T15:05:31.8265204Z (node:3218) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+webgl	UNKNOWN STEP	2026-11-18T15:05:31.8908907Z Uploaded bytes 310
+webgl	UNKNOWN STEP	2026-11-18T15:05:31.9161944Z Finished uploading artifact content to blob storage!
+webgl	UNKNOWN STEP	2026-11-18T15:05:31.9163047Z SHA256 digest of uploaded artifact zip is cad38ab0c76b3d5250d4f097c46cac1838f1c41dc2b8939124f92c9ae1fdc0a4
+webgl	UNKNOWN STEP	2026-11-18T15:05:31.9163694Z Finalizing artifact upload
+webgl	UNKNOWN STEP	2026-11-18T15:05:32.2600271Z Artifact hw1-evidence.zip successfully finalized. Artifact ID 14439312122
+webgl	UNKNOWN STEP	2026-11-18T15:05:32.2600938Z Artifact hw1-evidence has been successfully uploaded! Final size is 310 bytes. Artifact ID is 14439312122
+webgl	UNKNOWN STEP	2026-11-18T15:05:32.2604845Z Artifact download URL: https://github.com/edidada/games202-official-starters/actions/runs/44330065848/artifacts/14439312122
+webgl	UNKNOWN STEP	2026-11-18T15:05:32.2772693Z Post job cleanup.
+webgl	UNKNOWN STEP	2026-11-18T15:05:32.3434490Z [command]/usr/bin/git version
+webgl	UNKNOWN STEP	2026-11-18T15:05:32.3462493Z git version 2.56.1
+webgl	UNKNOWN STEP	2026-11-18T15:05:32.3493363Z Temporarily overriding HOME='/home/runner/work/_temp/8738095e-a27b-415f-86cb-3fd64eb81d5d' before making global git config changes
+webgl	UNKNOWN STEP	2026-11-18T15:05:32.3494250Z Adding repository directory to the temporary git global config as a safe directory
+webgl	UNKNOWN STEP	2026-11-18T15:05:32.3498099Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/games202-official-starters/games202-official-starters
+webgl	UNKNOWN STEP	2026-11-18T15:05:32.3528781Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+webgl	UNKNOWN STEP	2026-11-18T15:05:32.3553519Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+webgl	UNKNOWN STEP	2026-11-18T15:05:32.3724824Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+webgl	UNKNOWN STEP	2026-11-18T15:05:32.3746869Z http.https://github.com/.extraheader
+webgl	UNKNOWN STEP	2026-11-18T15:05:32.3755571Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+webgl	UNKNOWN STEP	2026-11-18T15:05:32.3780503Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+webgl	UNKNOWN STEP	2026-11-18T15:05:32.3956826Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+webgl	UNKNOWN STEP	2026-11-18T15:05:32.3979518Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+webgl	UNKNOWN STEP	2026-11-18T15:05:32.4265122Z Cleaning up orphan processes
+webgl	UNKNOWN STEP	2026-11-18T15:05:32.4537512Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-node@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

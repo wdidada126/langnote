@@ -1,3 +1,9 @@
+## 2026-11-19 GAMES202 HW1 加载修复已通过，深度编码待验
+
+- 1f675a9/run44330065848仍首页面超时；35bf30f显式await模型/材质/纹理及缓存fetch shader，run44425074082 completed/success，100矩阵/15 shader/5网格和ZIP四完整RGBA复现通过，四PNG与RGBA一致、25源码文件匹配当轮Git blob。
+- 查看图像发现大片地面自阴影，不能用绿灯直接交付。f468ceb7eb8091662acbd836e012fcaf52d071ff统一深度pack/unpack为255进制以匹配RGBA8；run44425430788当前in_progress（依赖安装），继续跟进同一run，最终看图后再验收。
+- GAMES202-HW1报告/results与两轮新增原始证据已补充；catalog不标通过。手动渲染不足以修复加载，GPU争用仅旧猜测，已如实记录。下一项HW2官方要求及prt.cpp入口已读，尚未实现；其他课程继续，Ruby/Java跳过、本地未运行实验。
+
 ## 2026-11-18 GAMES202 HW1 图片已复核，包加载待最终CI
 
 - cad3d53/run44327903967 failure在包页面等待：scene=true，meshes/shadows仅3/5，无浏览器错误。四张同步PNG已与RGBA逐字节核对一致，双模型/地面完整可见；修图有效，但不能以首场景通过代替包验收。
