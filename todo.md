@@ -1,3 +1,9 @@
+## 2026-11-19 GAMES202 HW1 过滤自阴影修复、HW2材质初版
+
+- f468ceb/run44425430788 completed/success且大块地面黑区消失，但查看PCF仍有地面颗粒自阴影，未验收。新96f54369826cfd4685a68265eac5b7dc65b64406增加斜率/滤波半径bias及四处无遮挡地面像素回归；run44427166965当前in_progress，继续跟进终态及三图，catalog不标通过。
+- HW2独立分支新增WIP d465069：PRTMaterial、球谐点积shader、系数文件解析/载入与环境切换，LT缓冲按mesh/env缓存替代每帧创建；离线预览和实时端白Lambert统一1/pi。JS静态语法通过，尚无构建/运行证据；下一步离线依赖构建、解析oracle、三环境正式模型与源码包独立CI。
+- HW1本轮原始工件与SHA256追加depth-fix-pcf-acne；其他课程目标保持，Ruby/Java跳过、本地未运行实验。
+
 ## 2026-11-19 GAMES202 HW2 离线端初版断点
 
 - HW1 f468ceb/run44425430788最近核对仍in_progress，停在Chromium依赖安装；未重启、未判失败/通过。继续等同一run终态，最终三图须复核异常地面自阴影是否消失。

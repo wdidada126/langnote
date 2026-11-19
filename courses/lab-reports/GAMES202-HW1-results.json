@@ -19,11 +19,11 @@
   "errors": [],
   "course": "GAMES202",
   "lab": "HW1",
-  "status": "pending-depth-encoding-validation",
+  "status": "pending-filter-bias-validation",
   "tested_commit": "351d01bd8b9081c930d79d796d039e230b321d47",
   "tested_run": "https://github.com/edidada/games202-official-starters/actions/runs/44326050385",
-  "latest_commit": "f468ceb7eb8091662acbd836e012fcaf52d071ff",
-  "note": "Explicit awaited model/material/texture loading fixed observed hangs; 35bf30f passed all numerical, 5-mesh, package and exact PNG/RGBA checks. Visual review then found abnormal broad floor self-shadow; f468ceb corrects RGBA8 depth arithmetic from base256 to base255. Final CI still live; no acceptance claimed.",
+  "latest_commit": "96f54369826cfd4685a68265eac5b7dc65b64406",
+  "note": "Base255 depth encoding removed large abnormal floor shadow, but visual review exposed PCF receiver-plane self-shadow. New slope/kernel bias and four unoccluded floor pixel regressions require final-HEAD CI and image review.",
   "raw_evidence": [
     {
       "path": ".gitattributes",
@@ -191,6 +191,86 @@
       "sha256": "70177ddffe3d9fb402cca4b9863f68c3c41768df8ca02a76efc17a1d2d222ad5"
     },
     {
+      "path": "depth-fix-pcf-acne/full-run.log",
+      "bytes": 57317,
+      "sha256": "2116ac84e446d6ee85545c62d971dadcda2ba33a259d156463c9a9ada85a0362"
+    },
+    {
+      "path": "depth-fix-pcf-acne/hw1-evidence/browser-errors.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "path": "depth-fix-pcf-acne/hw1-evidence/commit.txt",
+      "bytes": 41,
+      "sha256": "942f9efb52d22db37c9160e7a4d6250d6a5884ef3d983d94844ab9ca3fc54c09"
+    },
+    {
+      "path": "depth-fix-pcf-acne/hw1-evidence/edidada_Homework1.zip",
+      "bytes": 454145,
+      "sha256": "2ab94bf7d691b1beb93c7f0be0803c91f1d20ed1755455549a6660edc6e29b8c"
+    },
+    {
+      "path": "depth-fix-pcf-acne/hw1-evidence/matrix-checks.json",
+      "bytes": 54,
+      "sha256": "6a2622daf7d259f4dcc2497c6f56322210ce7e96b177b81b0016720a4a047424"
+    },
+    {
+      "path": "depth-fix-pcf-acne/hw1-evidence/package.result",
+      "bytes": 103,
+      "sha256": "424348fdc5bb20bdd9b17a8f239096b8ec3f464478caca8c41e0991143b9b28f"
+    },
+    {
+      "path": "depth-fix-pcf-acne/hw1-evidence/PCF_scene.png",
+      "bytes": 246144,
+      "sha256": "b69d836b9fda031095332e98e9b9923f03392fa7081e4def71dfc8ef92a1195e"
+    },
+    {
+      "path": "depth-fix-pcf-acne/hw1-evidence/PCF_scene.rgba",
+      "bytes": 2764800,
+      "sha256": "38453676544acda0cacb8134cdb22cc0326576143fdfc64254254fc3d639feb0"
+    },
+    {
+      "path": "depth-fix-pcf-acne/hw1-evidence/PCSS_scene.png",
+      "bytes": 105621,
+      "sha256": "4ea408b9c3851685486dcae01e59a52d6bc7a239088e4bfbd6bde293051bca34"
+    },
+    {
+      "path": "depth-fix-pcf-acne/hw1-evidence/PCSS_scene.rgba",
+      "bytes": 2764800,
+      "sha256": "8b68ee38ac41787d645d7268e687e1be7d42311cc06b3316aca49411127d1715"
+    },
+    {
+      "path": "depth-fix-pcf-acne/hw1-evidence/results.json",
+      "bytes": 290,
+      "sha256": "bb73f71518f690d911f220ba287f49ad1a9fe30ce23883d7064d0bad4e2da011"
+    },
+    {
+      "path": "depth-fix-pcf-acne/hw1-evidence/shader-oracle.json",
+      "bytes": 97682,
+      "sha256": "825cfbd1af2fe32b255c29d650c516ad4eb35efe4af8db6e4718d2d3ce3b8b23"
+    },
+    {
+      "path": "depth-fix-pcf-acne/hw1-evidence/SM_scene.png",
+      "bytes": 98979,
+      "sha256": "871b400c32a2519668ed8b3bec499de16d0d9c00dda78dd599bb60a889802698"
+    },
+    {
+      "path": "depth-fix-pcf-acne/hw1-evidence/SM_scene.rgba",
+      "bytes": 2764800,
+      "sha256": "a7bd16b9eeba86fed009eba7fbcf24fc5d9cc146eafe0cfd904f7bbf9bbfbe83"
+    },
+    {
+      "path": "depth-fix-pcf-acne/hw1-evidence/unshadowed.png",
+      "bytes": 101350,
+      "sha256": "dc81ea2cfeb2a1c916b645799d6c6b5d20655b02989e9e19dbc8fa4012bbb085"
+    },
+    {
+      "path": "depth-fix-pcf-acne/hw1-evidence/unshadowed.rgba",
+      "bytes": 2764800,
+      "sha256": "60d773f2f6da686bc239c73665f4cc0fcf0e9cb50680a35077508eb0411fdee1"
+    },
+    {
       "path": "first/hw1-evidence/browser-errors.json",
       "bytes": 2,
       "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
@@ -346,7 +426,7 @@
       "sha256": "3c6142989becc8f1924e47dd79316c9180c824980f42cbdf566c866ea115d75d"
     }
   ],
-  "latest_run": "https://github.com/edidada/games202-official-starters/actions/runs/44425430788",
+  "latest_run": "https://github.com/edidada/games202-official-starters/actions/runs/44427166965",
   "synchronous_png_rgba_exact": true,
   "package_timeout_state": {
     "scene": true,
@@ -355,5 +435,7 @@
   },
   "load_fix_commit": "35bf30f46e4338be773c907c37e13b8a9c5d5c52",
   "load_fix_run": "https://github.com/edidada/games202-official-starters/actions/runs/44425074082",
-  "load_fix_conclusion": "success"
+  "load_fix_conclusion": "success",
+  "depth_fix_run": "https://github.com/edidada/games202-official-starters/actions/runs/44425430788",
+  "depth_fix_conclusion": "success"
 }
