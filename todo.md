@@ -1,3 +1,9 @@
+## 2026-11-19 GAMES202 HW2 离线阶段首次成功
+
+- ac682d73713ec8f755084e8e2a35d0c349d077e9/run44428542656 completed/success，原Nori远程构建和六组预计算实际完成；常量/线性环境54 RGB系数解析对照最大误差2.7290972e-6，球面积12.5663710325≈4pi。
+- 下载系数检查：三环境×有无阴影每份光照27数，传输1016唯一顶点、6000面顶点×9，全部有限/维度正确；原始工件与SHA256归档GAMES202-HW2-evidence/offline-success。尚需传输oracle/可见性/sanitizer、完整WebGL和源码包验收，catalog不标HW2完成。
+- HW1最终96f5436/run44427166965核心范围已验收；langnote归档c70876cb的run44428875408因账户付款/支出上限未分配runner，steps为空，非代码测试失败，不改账户设置。继续HW2及其他课程，Ruby/Java跳过，本地未运行实验。
+
 ## 2026-11-19 GAMES202 HW1 核心范围最终验证
 
 - edidada/hw1最终96f54369826cfd4685a68265eac5b7dc65b64406/run44427166965 completed/success，远端HEAD一致。SM/PCF/PCSS、100独立矩阵/15真实shader、四处无遮挡地面回归通过；PCSS边宽70/211/314随距离增加，双模型完整可见。
