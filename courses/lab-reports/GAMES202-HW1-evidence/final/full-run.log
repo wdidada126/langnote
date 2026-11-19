@@ -1,0 +1,408 @@
+webgl	Set up job	﻿2026-11-19T00:12:53.1511859Z Current runner version: '2.338.2'
+webgl	Set up job	2026-11-19T00:12:53.1531508Z ##[group]Runner Image Provisioner
+webgl	Set up job	2026-11-19T00:12:53.1532238Z Hosted Compute Agent
+webgl	Set up job	2026-11-19T00:12:53.1532693Z Version: 20261103.629
+webgl	Set up job	2026-11-19T00:12:53.1533146Z Commit: 15dbd9ccb5dbf34fae002b6ed1a2670f52df37bc
+webgl	Set up job	2026-11-19T00:12:53.1533662Z Build Date: 2026-11-03T17:26:59Z
+webgl	Set up job	2026-11-19T00:12:53.1534174Z Worker ID: {98f00191-d81b-4cff-8430-1b6cd5669a39}
+webgl	Set up job	2026-11-19T00:12:53.1534704Z Region: us-west-2
+webgl	Set up job	2026-11-19T00:12:53.1535100Z Cloud: AWS
+webgl	Set up job	2026-11-19T00:12:53.1535769Z ##[endgroup]
+webgl	Set up job	2026-11-19T00:12:53.1536843Z ##[group]Operating System
+webgl	Set up job	2026-11-19T00:12:53.1537317Z Ubuntu
+webgl	Set up job	2026-11-19T00:12:53.1537704Z 24.04.5
+webgl	Set up job	2026-11-19T00:12:53.1538101Z LTS
+webgl	Set up job	2026-11-19T00:12:53.1538474Z ##[endgroup]
+webgl	Set up job	2026-11-19T00:12:53.1538863Z ##[group]Runner Image
+webgl	Set up job	2026-11-19T00:12:53.1539289Z Image: ubuntu-24.04
+webgl	Set up job	2026-11-19T00:12:53.1539708Z Version: 20261111.127.1
+webgl	Set up job	2026-11-19T00:12:53.1540455Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261111.127/images/ubuntu/Ubuntu2404-Readme.md
+webgl	Set up job	2026-11-19T00:12:53.1541751Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261111.127
+webgl	Set up job	2026-11-19T00:12:53.1542435Z ##[endgroup]
+webgl	Set up job	2026-11-19T00:12:53.1543251Z ##[group]GITHUB_TOKEN Permissions
+webgl	Set up job	2026-11-19T00:12:53.1544924Z Contents: read
+webgl	Set up job	2026-11-19T00:12:53.1545335Z Metadata: read
+webgl	Set up job	2026-11-19T00:12:53.1546212Z ##[endgroup]
+webgl	Set up job	2026-11-19T00:12:53.1547833Z Secret source: Actions
+webgl	Set up job	2026-11-19T00:12:53.1548460Z Cache mode: write
+webgl	Set up job	2026-11-19T00:12:53.1548981Z Prepare workflow directory
+webgl	Set up job	2026-11-19T00:12:53.1782193Z Prepare all required actions
+webgl	Set up job	2026-11-19T00:12:53.1819540Z Getting action download info
+webgl	Set up job	2026-11-19T00:12:53.5587588Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+webgl	Set up job	2026-11-19T00:12:55.8030311Z Download action repository 'actions/setup-node@v4' (SHA:49933ea5288caeca8642d1e84afbd3f7d6820020)
+webgl	Set up job	2026-11-19T00:12:56.0132519Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+webgl	Set up job	2026-11-19T00:12:56.3217922Z Complete job name: webgl
+webgl	Run actions/checkout@v4	﻿2026-11-19T00:12:56.3971990Z ##[group]Run actions/checkout@v4
+webgl	Run actions/checkout@v4	2026-11-19T00:12:56.3973222Z with:
+webgl	Run actions/checkout@v4	2026-11-19T00:12:56.3974164Z   repository: edidada/games202-official-starters
+webgl	Run actions/checkout@v4	2026-11-19T00:12:56.3981921Z   token: ***
+webgl	Run actions/checkout@v4	2026-11-19T00:12:56.3982770Z   ssh-strict: true
+webgl	Run actions/checkout@v4	2026-11-19T00:12:56.3983570Z   ssh-user: git
+webgl	Run actions/checkout@v4	2026-11-19T00:12:56.3984388Z   persist-credentials: true
+webgl	Run actions/checkout@v4	2026-11-19T00:12:56.3985295Z   clean: true
+webgl	Run actions/checkout@v4	2026-11-19T00:12:56.3986300Z   sparse-checkout-cone-mode: true
+webgl	Run actions/checkout@v4	2026-11-19T00:12:56.3987265Z   fetch-depth: 1
+webgl	Run actions/checkout@v4	2026-11-19T00:12:56.3988091Z   fetch-tags: false
+webgl	Run actions/checkout@v4	2026-11-19T00:12:56.3988917Z   show-progress: true
+webgl	Run actions/checkout@v4	2026-11-19T00:12:56.3989756Z   lfs: false
+webgl	Run actions/checkout@v4	2026-11-19T00:12:56.3990500Z   submodules: false
+webgl	Run actions/checkout@v4	2026-11-19T00:12:56.3991307Z   set-safe-directory: true
+webgl	Run actions/checkout@v4	2026-11-19T00:12:56.3992246Z   allow-unsafe-pr-checkout: false
+webgl	Run actions/checkout@v4	2026-11-19T00:12:56.3993367Z ##[endgroup]
+webgl	Run actions/checkout@v4	2026-11-19T00:13:01.0339972Z Syncing repository: edidada/games202-official-starters
+webgl	Run actions/checkout@v4	2026-11-19T00:13:01.0341777Z ##[group]Getting Git version info
+webgl	Run actions/checkout@v4	2026-11-19T00:13:01.0342495Z Working directory is '/home/runner/work/games202-official-starters/games202-official-starters'
+webgl	Run actions/checkout@v4	2026-11-19T00:13:01.0343416Z [command]/usr/bin/git version
+webgl	Run actions/checkout@v4	2026-11-19T00:13:01.2670717Z git version 2.56.1
+webgl	Run actions/checkout@v4	2026-11-19T00:13:01.2694380Z ##[endgroup]
+webgl	Run actions/checkout@v4	2026-11-19T00:13:01.2706350Z Temporarily overriding HOME='/home/runner/work/_temp/641cc64a-3966-43d1-b787-787fdbcafa38' before making global git config changes
+webgl	Run actions/checkout@v4	2026-11-19T00:13:01.2707401Z Adding repository directory to the temporary git global config as a safe directory
+webgl	Run actions/checkout@v4	2026-11-19T00:13:01.2711132Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/games202-official-starters/games202-official-starters
+webgl	Run actions/checkout@v4	2026-11-19T00:13:01.3085123Z Deleting the contents of '/home/runner/work/games202-official-starters/games202-official-starters'
+webgl	Run actions/checkout@v4	2026-11-19T00:13:01.3086587Z ##[group]Initializing the repository
+webgl	Run actions/checkout@v4	2026-11-19T00:13:01.3092620Z [command]/usr/bin/git init /home/runner/work/games202-official-starters/games202-official-starters
+webgl	Run actions/checkout@v4	2026-11-19T00:13:01.3967246Z hint: Using 'master' as the name for the initial branch. This default branch name
+webgl	Run actions/checkout@v4	2026-11-19T00:13:01.3968010Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+webgl	Run actions/checkout@v4	2026-11-19T00:13:01.3968449Z hint: to use in all of your new repositories, which will suppress this warning,
+webgl	Run actions/checkout@v4	2026-11-19T00:13:01.3968834Z hint: call:
+webgl	Run actions/checkout@v4	2026-11-19T00:13:01.3969075Z hint:
+webgl	Run actions/checkout@v4	2026-11-19T00:13:01.3969391Z hint: 	git config --global init.defaultBranch <name>
+webgl	Run actions/checkout@v4	2026-11-19T00:13:01.3970073Z hint:
+webgl	Run actions/checkout@v4	2026-11-19T00:13:01.3970385Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+webgl	Run actions/checkout@v4	2026-11-19T00:13:01.3970915Z hint: 'development'. The just-created branch can be renamed via this command:
+webgl	Run actions/checkout@v4	2026-11-19T00:13:01.3971308Z hint:
+webgl	Run actions/checkout@v4	2026-11-19T00:13:01.3971541Z hint: 	git branch -m <name>
+webgl	Run actions/checkout@v4	2026-11-19T00:13:01.3971839Z hint:
+webgl	Run actions/checkout@v4	2026-11-19T00:13:01.3972273Z hint: Disable this message with "git config set advice.defaultBranchName false"
+webgl	Run actions/checkout@v4	2026-11-19T00:13:01.3973108Z Initialized empty Git repository in /home/runner/work/games202-official-starters/games202-official-starters/.git/
+webgl	Run actions/checkout@v4	2026-11-19T00:13:01.3983253Z [command]/usr/bin/git remote add origin https://github.com/edidada/games202-official-starters
+webgl	Run actions/checkout@v4	2026-11-19T00:13:01.4038633Z ##[endgroup]
+webgl	Run actions/checkout@v4	2026-11-19T00:13:01.4039321Z ##[group]Disabling automatic garbage collection
+webgl	Run actions/checkout@v4	2026-11-19T00:13:01.4041781Z [command]/usr/bin/git config --local gc.auto 0
+webgl	Run actions/checkout@v4	2026-11-19T00:13:01.4065399Z ##[endgroup]
+webgl	Run actions/checkout@v4	2026-11-19T00:13:01.4066244Z ##[group]Setting up auth
+webgl	Run actions/checkout@v4	2026-11-19T00:13:01.4070726Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+webgl	Run actions/checkout@v4	2026-11-19T00:13:01.4098393Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+webgl	Run actions/checkout@v4	2026-11-19T00:13:01.8408860Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+webgl	Run actions/checkout@v4	2026-11-19T00:13:01.8432978Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+webgl	Run actions/checkout@v4	2026-11-19T00:13:01.8589393Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+webgl	Run actions/checkout@v4	2026-11-19T00:13:01.8614848Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+webgl	Run actions/checkout@v4	2026-11-19T00:13:01.8770751Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+webgl	Run actions/checkout@v4	2026-11-19T00:13:01.8798098Z ##[endgroup]
+webgl	Run actions/checkout@v4	2026-11-19T00:13:01.8798939Z ##[group]Fetching the repository
+webgl	Run actions/checkout@v4	2026-11-19T00:13:01.8811008Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +96f54369826cfd4685a68265eac5b7dc65b64406:refs/remotes/origin/edidada/hw1
+webgl	Run actions/checkout@v4	2026-11-19T00:13:04.3009573Z From https://github.com/edidada/games202-official-starters
+webgl	Run actions/checkout@v4	2026-11-19T00:13:04.3010446Z  * [new ref]         96f54369826cfd4685a68265eac5b7dc65b64406 -> origin/edidada/hw1
+webgl	Run actions/checkout@v4	2026-11-19T00:13:04.3013187Z ##[endgroup]
+webgl	Run actions/checkout@v4	2026-11-19T00:13:04.3013857Z ##[group]Determining the checkout info
+webgl	Run actions/checkout@v4	2026-11-19T00:13:04.3015270Z ##[endgroup]
+webgl	Run actions/checkout@v4	2026-11-19T00:13:04.3020968Z [command]/usr/bin/git sparse-checkout disable
+webgl	Run actions/checkout@v4	2026-11-19T00:13:04.3081007Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+webgl	Run actions/checkout@v4	2026-11-19T00:13:04.3104021Z ##[group]Checking out the ref
+webgl	Run actions/checkout@v4	2026-11-19T00:13:04.3107771Z [command]/usr/bin/git checkout --progress --force -B edidada/hw1 refs/remotes/origin/edidada/hw1
+webgl	Run actions/checkout@v4	2026-11-19T00:13:05.0052927Z Switched to a new branch 'edidada/hw1'
+webgl	Run actions/checkout@v4	2026-11-19T00:13:05.0054569Z branch 'edidada/hw1' set up to track 'origin/edidada/hw1'.
+webgl	Run actions/checkout@v4	2026-11-19T00:13:05.0106813Z ##[endgroup]
+webgl	Run actions/checkout@v4	2026-11-19T00:13:05.0124924Z [command]/usr/bin/git log -1 --format=%H
+webgl	Run actions/checkout@v4	2026-11-19T00:13:05.0141177Z 96f54369826cfd4685a68265eac5b7dc65b64406
+webgl	Run actions/setup-node@v4	﻿2026-11-19T00:13:05.0362437Z ##[group]Run actions/setup-node@v4
+webgl	Run actions/setup-node@v4	2026-11-19T00:13:05.0362870Z with:
+webgl	Run actions/setup-node@v4	2026-11-19T00:13:05.0363076Z   node-version: 22
+webgl	Run actions/setup-node@v4	2026-11-19T00:13:05.0363336Z   always-auth: false
+webgl	Run actions/setup-node@v4	2026-11-19T00:13:05.0363563Z   check-latest: false
+webgl	Run actions/setup-node@v4	2026-11-19T00:13:05.0365520Z   token: ***
+webgl	Run actions/setup-node@v4	2026-11-19T00:13:05.0365958Z ##[endgroup]
+webgl	Run actions/setup-node@v4	2026-11-19T00:13:05.2748353Z Found in cache @ /opt/hostedtoolcache/node/22.23.4/x64
+webgl	Run actions/setup-node@v4	2026-11-19T00:13:05.2752404Z (node:2142) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+webgl	Run actions/setup-node@v4	2026-11-19T00:13:05.2753219Z (Use `node --trace-deprecation ...` to show where the warning was created)
+webgl	Run actions/setup-node@v4	2026-11-19T00:13:05.2754919Z ##[group]Environment details
+webgl	Run actions/setup-node@v4	2026-11-19T00:13:11.2741469Z node: v22.23.4
+webgl	Run actions/setup-node@v4	2026-11-19T00:13:11.2742607Z npm: 10.9.9
+webgl	Run actions/setup-node@v4	2026-11-19T00:13:11.2743100Z yarn: 1.22.22
+webgl	Run actions/setup-node@v4	2026-11-19T00:13:11.2744085Z ##[endgroup]
+webgl	Run npm install --no-save playwright@1.56.0	﻿2026-11-19T00:13:11.2855264Z ##[group]Run npm install --no-save playwright@1.56.0
+webgl	Run npm install --no-save playwright@1.56.0	2026-11-19T00:13:11.2855943Z ^[[36;1mnpm install --no-save playwright@1.56.0^[[0m
+webgl	Run npm install --no-save playwright@1.56.0	2026-11-19T00:13:11.5889094Z shell: /usr/bin/bash -e {0}
+webgl	Run npm install --no-save playwright@1.56.0	2026-11-19T00:13:11.5889553Z ##[endgroup]
+webgl	Run npm install --no-save playwright@1.56.0	2026-11-19T00:13:14.8994471Z 
+webgl	Run npm install --no-save playwright@1.56.0	2026-11-19T00:13:14.9002151Z added 2 packages in 3s
+webgl	Run npx playwright install --with-deps chromium	﻿2026-11-19T00:13:14.9241302Z ##[group]Run npx playwright install --with-deps chromium
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:14.9241900Z ^[[36;1mnpx playwright install --with-deps chromium^[[0m
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:14.9269014Z shell: /usr/bin/bash -e {0}
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:14.9269309Z ##[endgroup]
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:15.4891356Z Installing dependencies...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:15.4943598Z Switching to root user to install dependencies...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:15.7661281Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [152 B]
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:15.8672039Z Get:5 https://packages.microsoft.com/ubuntu/24.04/prod noble InRelease [3600 B]
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:15.8744548Z Hit:2 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble InRelease
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:15.9244546Z Get:3 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:15.9284827Z Get:6 https://packages.microsoft.com/ubuntu/24.04/prod noble/main amd64 Packages [794 kB]
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:16.0186119Z Get:7 https://packages.microsoft.com/ubuntu/24.04/prod noble/main arm64 Packages [723 kB]
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:16.0823711Z Get:8 http://security.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:16.8575213Z Get:16 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages [1198 kB]
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:17.7231146Z Get:17 http://security.ubuntu.com/ubuntu noble-security/main Translation-en [239 kB]
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:17.8693897Z Get:4 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:17.9028423Z Get:18 http://security.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1230 kB]
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:18.0789624Z Get:9 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1455 kB]
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:18.1752812Z Get:19 http://security.ubuntu.com/ubuntu noble-security/universe Translation-en [248 kB]
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:18.3118075Z Get:10 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/main Translation-en [317 kB]
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:18.3519496Z Get:20 http://security.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [1792 kB]
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:18.3736515Z Get:11 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [1715 kB]
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:18.6491932Z Get:21 http://security.ubuntu.com/ubuntu noble-security/restricted Translation-en [414 kB]
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:18.8308786Z Get:22 http://security.ubuntu.com/ubuntu noble-security/multiverse Translation-en [12.7 kB]
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:22.2289235Z Get:12 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/universe Translation-en [346 kB]
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:22.4652366Z Get:13 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [1887 kB]
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:22.6128537Z Get:14 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/restricted Translation-en [433 kB]
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:22.6738850Z Get:15 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/multiverse Translation-en [14.6 kB]
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:35.0281903Z Fetched 13.2 MB in 7s (1883 kB/s)
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.0149932Z Reading package lists...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.0391027Z Reading package lists...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.2556265Z Building dependency tree...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.2561652Z Reading state information...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4122832Z libasound2t64 is already the newest version (1.2.11-1ubuntu0.3).
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4123967Z libasound2t64 set to manually installed.
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4124429Z libatk-bridge2.0-0t64 is already the newest version (2.52.0-1build1).
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4124827Z libatk-bridge2.0-0t64 set to manually installed.
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4125230Z libatk1.0-0t64 is already the newest version (2.52.0-1build1).
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4125788Z libatk1.0-0t64 set to manually installed.
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4126310Z libatspi2.0-0t64 is already the newest version (2.52.0-1build1).
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4126718Z libatspi2.0-0t64 set to manually installed.
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4127077Z libcairo2 is already the newest version (1.18.0-3build1).
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4127514Z libcairo2 set to manually installed.
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4128446Z libcups2t64 is already the newest version (2.4.7-1.2ubuntu7.14).
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4128829Z libcups2t64 set to manually installed.
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4129194Z libdbus-1-3 is already the newest version (1.14.10-4ubuntu4.1).
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4129545Z libdbus-1-3 set to manually installed.
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4129916Z libdrm2 is already the newest version (2.4.125-1ubuntu0.1~24.04.2).
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4130286Z libdrm2 set to manually installed.
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4130668Z libglib2.0-0t64 is already the newest version (2.80.0-6ubuntu3.10).
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4131130Z libglib2.0-0t64 set to manually installed.
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4131480Z libnspr4 is already the newest version (2:4.35-1.1build1).
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4131903Z libnspr4 set to manually installed.
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4132284Z libnss3 is already the newest version (2:3.98-1ubuntu0.3).
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4132603Z libnss3 set to manually installed.
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4133017Z libpango-1.0-0 is already the newest version (1.52.1+ds-1build1).
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4133376Z libpango-1.0-0 set to manually installed.
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4133818Z libx11-6 is already the newest version (2:1.8.7-1ubuntu0.1).
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4134203Z libx11-6 set to manually installed.
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4134572Z libxcb1 is already the newest version (1.15-1ubuntu2).
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4135091Z libxcb1 set to manually installed.
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4135454Z libxcomposite1 is already the newest version (1:0.4.5-1build3).
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4135989Z libxcomposite1 set to manually installed.
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4136341Z libxdamage1 is already the newest version (1:1.1.6-1build1).
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4136662Z libxdamage1 set to manually installed.
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4137020Z libxext6 is already the newest version (2:1.3.4-1build2).
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4137478Z libxext6 set to manually installed.
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4137873Z libxfixes3 is already the newest version (1:6.0.0-2build1).
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4138202Z libxfixes3 set to manually installed.
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4138534Z libxkbcommon0 is already the newest version (1.6.0-1build1).
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4138917Z libxkbcommon0 set to manually installed.
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4139265Z libxrandr2 is already the newest version (2:1.5.2-2build1).
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4139620Z libxrandr2 set to manually installed.
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4139946Z xvfb is already the newest version (2:21.1.12-1ubuntu1.9).
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4140365Z fonts-noto-color-emoji is already the newest version (2.047-0ubuntu0.24.04.1).
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4140835Z libfontconfig1 is already the newest version (2.15.0-1.1ubuntu2).
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4141215Z libfontconfig1 set to manually installed.
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4141610Z libfreetype6 is already the newest version (2.13.2+dfsg-1ubuntu0.2).
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4141970Z libfreetype6 set to manually installed.
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4142439Z fonts-liberation is already the newest version (1:2.1.5-3).
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4143116Z fonts-liberation set to manually installed.
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4143526Z The following additional packages will be installed:
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4143965Z   libgl1-mesa-dri libglx-mesa0 mesa-libgallium xfonts-encodings xfonts-utils
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4144320Z Recommended packages:
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.4145175Z   fonts-ipafont-mincho fonts-tlwg-loma
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.6098466Z The following NEW packages will be installed:
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.6099407Z   fonts-freefont-ttf fonts-ipafont-gothic fonts-tlwg-loma-otf fonts-unifont
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.6105133Z   fonts-wqy-zenhei xfonts-cyrillic xfonts-encodings xfonts-scalable
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.6105511Z   xfonts-utils
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.6109701Z The following packages will be upgraded:
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.6114627Z   libgbm1 libgl1-mesa-dri libglx-mesa0 mesa-libgallium
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.6276719Z 4 upgraded, 9 newly installed, 0 to remove and 27 not upgraded.
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.6277242Z Need to get 32.1 MB of archives.
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.6277702Z After this operation, 79.7 MB of additional disk space will be used.
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.6278413Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [152 B]
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:36.8459801Z Get:2 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/universe amd64 fonts-ipafont-gothic all 00303-21ubuntu1 [3513 kB]
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:13:38.3962829Z Get:3 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/main amd64 fonts-freefont-ttf all 20211204+svn4273-2 [5641 kB]
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:14:54.1952377Z Get:4 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/universe amd64 fonts-tlwg-loma-otf all 1:0.7.3-1 [107 kB]
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:14:54.6707224Z Get:5 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/universe amd64 fonts-unifont all 1:15.1.01-1build1 [2993 kB]
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:15:34.7571564Z Get:6 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/universe amd64 fonts-wqy-zenhei all 0.9.45-8 [7472 kB]
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:17:36.4196374Z Get:7 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/main amd64 libgl1-mesa-dri amd64 25.2.8-0ubuntu0.24.04.5 [38.0 kB]
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:17:36.7477782Z Get:8 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/main amd64 libglx-mesa0 amd64 25.2.8-0ubuntu0.24.04.5 [110 kB]
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:17:38.7114230Z Get:9 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/main amd64 libgbm1 amd64 25.2.8-0ubuntu0.24.04.5 [34.2 kB]
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:17:40.5504526Z Get:10 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble-updates/main amd64 mesa-libgallium amd64 25.2.8-0ubuntu0.24.04.5 [10.8 MB]
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:03.7108258Z Get:11 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/main amd64 xfonts-encodings all 1:1.0.5-0ubuntu2 [578 kB]
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:12.1061514Z Get:12 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/main amd64 xfonts-utils amd64 1:7.7+6build3 [94.4 kB]
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:20.5909888Z Get:13 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/universe amd64 xfonts-cyrillic all 1:1.0.5+nmu1 [384 kB]
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:28.3431373Z Get:14 http://us-east-2.ec2.archive.ubuntu.com/ubuntu noble/main amd64 xfonts-scalable all 1:1.0.3-1.3 [304 kB]
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:33.9495872Z Fetched 32.1 MB in 7min 56s (67.4 kB/s)
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:34.0464258Z Selecting previously unselected package fonts-ipafont-gothic.
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:34.5352056Z (Reading database ... 
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:34.5353004Z (Reading database ... 5%
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:34.5353355Z (Reading database ... 10%
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:34.5353720Z (Reading database ... 15%
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:34.5354084Z (Reading database ... 20%
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:34.5354369Z (Reading database ... 25%
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:34.5354684Z (Reading database ... 30%
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:34.5354929Z (Reading database ... 35%
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:34.5355186Z (Reading database ... 40%
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:34.5355444Z (Reading database ... 45%
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:34.5357886Z (Reading database ... 50%
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:34.6448234Z (Reading database ... 55%
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:35.7088082Z (Reading database ... 60%
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:35.9722524Z (Reading database ... 65%
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:36.1661974Z (Reading database ... 70%
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:36.3261472Z (Reading database ... 75%
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:36.5713447Z (Reading database ... 80%
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:38.5132627Z (Reading database ... 85%
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:40.7917542Z (Reading database ... 90%
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:42.6508897Z (Reading database ... 95%
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:42.6509918Z (Reading database ... 100%
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:42.6510533Z (Reading database ... 216380 files and directories currently installed.)
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:42.6556595Z Preparing to unpack .../00-fonts-ipafont-gothic_00303-21ubuntu1_all.deb ...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:42.6628533Z Unpacking fonts-ipafont-gothic (00303-21ubuntu1) ...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:42.8616472Z Selecting previously unselected package fonts-freefont-ttf.
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:42.8720794Z Preparing to unpack .../01-fonts-freefont-ttf_20211204+svn4273-2_all.deb ...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:42.8725200Z Unpacking fonts-freefont-ttf (20211204+svn4273-2) ...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:42.9971292Z Selecting previously unselected package fonts-tlwg-loma-otf.
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:43.0074980Z Preparing to unpack .../02-fonts-tlwg-loma-otf_1%3a0.7.3-1_all.deb ...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:43.0079195Z Unpacking fonts-tlwg-loma-otf (1:0.7.3-1) ...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:43.0234876Z Selecting previously unselected package fonts-unifont.
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:43.0337924Z Preparing to unpack .../03-fonts-unifont_1%3a15.1.01-1build1_all.deb ...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:43.0341296Z Unpacking fonts-unifont (1:15.1.01-1build1) ...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:43.1284429Z Selecting previously unselected package fonts-wqy-zenhei.
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:43.1386941Z Preparing to unpack .../04-fonts-wqy-zenhei_0.9.45-8_all.deb ...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:43.1462712Z Unpacking fonts-wqy-zenhei (0.9.45-8) ...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:43.5682449Z Preparing to unpack .../05-libgl1-mesa-dri_25.2.8-0ubuntu0.24.04.5_amd64.deb ...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:43.5794362Z Unpacking libgl1-mesa-dri:amd64 (25.2.8-0ubuntu0.24.04.5) over (25.2.8-0ubuntu0.24.04.4) ...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:43.6835275Z Preparing to unpack .../06-libglx-mesa0_25.2.8-0ubuntu0.24.04.5_amd64.deb ...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:43.7238589Z Unpacking libglx-mesa0:amd64 (25.2.8-0ubuntu0.24.04.5) over (25.2.8-0ubuntu0.24.04.4) ...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:43.7916108Z Preparing to unpack .../07-libgbm1_25.2.8-0ubuntu0.24.04.5_amd64.deb ...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:43.7930793Z Unpacking libgbm1:amd64 (25.2.8-0ubuntu0.24.04.5) over (25.2.8-0ubuntu0.24.04.4) ...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:43.8203188Z Preparing to unpack .../08-mesa-libgallium_25.2.8-0ubuntu0.24.04.5_amd64.deb ...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:43.8218245Z Unpacking mesa-libgallium:amd64 (25.2.8-0ubuntu0.24.04.5) over (25.2.8-0ubuntu0.24.04.4) ...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:43.9681497Z Selecting previously unselected package xfonts-encodings.
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:43.9792137Z Preparing to unpack .../09-xfonts-encodings_1%3a1.0.5-0ubuntu2_all.deb ...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:43.9796902Z Unpacking xfonts-encodings (1:1.0.5-0ubuntu2) ...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:43.9979171Z Selecting previously unselected package xfonts-utils.
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:44.0080600Z Preparing to unpack .../10-xfonts-utils_1%3a7.7+6build3_amd64.deb ...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:44.0085843Z Unpacking xfonts-utils (1:7.7+6build3) ...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:44.0344297Z Selecting previously unselected package xfonts-cyrillic.
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:44.0446479Z Preparing to unpack .../11-xfonts-cyrillic_1%3a1.0.5+nmu1_all.deb ...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:44.0451553Z Unpacking xfonts-cyrillic (1:1.0.5+nmu1) ...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:44.0647050Z Selecting previously unselected package xfonts-scalable.
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:44.0749217Z Preparing to unpack .../12-xfonts-scalable_1%3a1.0.3-1.3_all.deb ...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:44.0754156Z Unpacking xfonts-scalable (1:1.0.3-1.3) ...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:44.1026640Z Setting up mesa-libgallium:amd64 (25.2.8-0ubuntu0.24.04.5) ...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:44.1039555Z Setting up libgbm1:amd64 (25.2.8-0ubuntu0.24.04.5) ...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:44.1049604Z Setting up libgl1-mesa-dri:amd64 (25.2.8-0ubuntu0.24.04.5) ...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:44.1100731Z Setting up fonts-wqy-zenhei (0.9.45-8) ...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:44.1178029Z Setting up fonts-freefont-ttf (20211204+svn4273-2) ...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:44.1189197Z Setting up fonts-tlwg-loma-otf (1:0.7.3-1) ...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:44.1200472Z Setting up xfonts-encodings (1:1.0.5-0ubuntu2) ...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:44.1210418Z Setting up fonts-ipafont-gothic (00303-21ubuntu1) ...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:44.1251491Z update-alternatives: using /usr/share/fonts/opentype/ipafont-gothic/ipag.ttf to provide /usr/share/fonts/truetype/fonts-japanese-gothic.ttf (fonts-japanese-gothic.ttf) in auto mode
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:44.1260028Z Setting up fonts-unifont (1:15.1.01-1build1) ...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:44.1269530Z Setting up libglx-mesa0:amd64 (25.2.8-0ubuntu0.24.04.5) ...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:44.1279128Z Setting up xfonts-utils (1:7.7+6build3) ...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:44.1305340Z Setting up xfonts-cyrillic (1:1.0.5+nmu1) ...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:44.1549979Z Setting up xfonts-scalable (1:1.0.3-1.3) ...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:44.1750723Z Processing triggers for libc-bin (2.39-0ubuntu8.9) ...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:52.2118411Z Processing triggers for man-db (2.12.0-4build2) ...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:52.2140595Z Not building database; man-db/auto-update is not 'true'.
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:52.2150522Z Processing triggers for fontconfig (2.15.0-1.1ubuntu2) ...
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:53.5265085Z 
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:53.5266205Z Running kernel seems to be up-to-date.
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:53.5266505Z 
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:53.5266655Z No services need to be restarted.
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:53.5267046Z 
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:53.5267209Z No containers need to be restarted.
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:53.5267363Z 
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:53.5267549Z No user sessions are running outdated binaries.
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:53.5267746Z 
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:53.5268000Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:54.4043908Z Downloading Chromium 141.0.7390.37 (playwright build v1194) from https://cdn.playwright.dev/dbazure/download/playwright/builds/chromium/1194/chromium-linux.zip
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:54.5543736Z |                                                                                |   0% of 173.9 MiB
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:54.6687521Z |■■■■■■■■                                                                        |  10% of 173.9 MiB
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:54.7752025Z |■■■■■■■■■■■■■■■■                                                                |  20% of 173.9 MiB
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:54.8862507Z |■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 173.9 MiB
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:54.9479395Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 173.9 MiB
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:55.0497564Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 173.9 MiB
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:55.1433389Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 173.9 MiB
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:55.2382166Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 173.9 MiB
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:55.3270709Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 173.9 MiB
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:55.4267923Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 173.9 MiB
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:55.5382143Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 173.9 MiB
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:58.2817564Z Chromium 141.0.7390.37 (playwright build v1194) downloaded to /home/runner/.cache/ms-playwright/chromium-1194
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:58.2819446Z Downloading FFMPEG playwright build v1011 from https://cdn.playwright.dev/dbazure/download/playwright/builds/ffmpeg/1011/ffmpeg-linux.zip
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:58.4923727Z |                                                                                |   0% of 2.3 MiB
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:58.5460623Z |■■■■■■■■                                                                        |  10% of 2.3 MiB
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:58.5681059Z |■■■■■■■■■■■■■■■■                                                                |  20% of 2.3 MiB
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:58.5835250Z |■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 2.3 MiB
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:58.5920186Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 2.3 MiB
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:58.6007038Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 2.3 MiB
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:58.6071372Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 2.3 MiB
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:58.6128774Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 2.3 MiB
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:58.6174294Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 2.3 MiB
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:58.6213716Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 2.3 MiB
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:58.6250798Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 2.3 MiB
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:58.6652603Z FFMPEG playwright build v1011 downloaded to /home/runner/.cache/ms-playwright/ffmpeg-1011
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:58.6654692Z Downloading Chromium Headless Shell 141.0.7390.37 (playwright build v1194) from https://cdn.playwright.dev/dbazure/download/playwright/builds/chromium/1194/chromium-headless-shell-linux.zip
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:58.9013414Z |                                                                                |   0% of 104.3 MiB
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:58.9982522Z |■■■■■■■■                                                                        |  10% of 104.3 MiB
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:59.0797538Z |■■■■■■■■■■■■■■■■                                                                |  20% of 104.3 MiB
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:59.1691858Z |■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 104.3 MiB
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:59.2799806Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 104.3 MiB
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:59.3559620Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 104.3 MiB
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:59.4467560Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 104.3 MiB
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:59.5367052Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 104.3 MiB
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:59.6780409Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 104.3 MiB
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:59.7909982Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 104.3 MiB
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:21:59.9437358Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 104.3 MiB
+webgl	Run npx playwright install --with-deps chromium	2026-11-19T00:22:01.4142228Z Chromium Headless Shell 141.0.7390.37 (playwright build v1194) downloaded to /home/runner/.cache/ms-playwright/chromium_headless_shell-1194
+webgl	Run node ci/verify-hw1.mjs	﻿2026-11-19T00:22:01.4695391Z ##[group]Run node ci/verify-hw1.mjs
+webgl	Run node ci/verify-hw1.mjs	2026-11-19T00:22:01.4696130Z ^[[36;1mnode ci/verify-hw1.mjs^[[0m
+webgl	Run node ci/verify-hw1.mjs	2026-11-19T00:22:01.4722209Z shell: /usr/bin/bash -e {0}
+webgl	Run node ci/verify-hw1.mjs	2026-11-19T00:22:01.4722588Z ##[endgroup]
+webgl	Run node ci/verify-hw1.mjs	2026-11-19T00:23:15.9355198Z PASS initial shader oracle and official scene [ 70, 211, 314 ] [ 19516, 21666, 21267 ]
+webgl	Run actions/upload-artifact@v4	﻿2026-11-19T00:23:16.1064354Z ##[group]Run actions/upload-artifact@v4
+webgl	Run actions/upload-artifact@v4	2026-11-19T00:23:16.1064647Z with:
+webgl	Run actions/upload-artifact@v4	2026-11-19T00:23:16.1064856Z   name: hw1-evidence
+webgl	Run actions/upload-artifact@v4	2026-11-19T00:23:16.1065073Z   path: evidence/
+webgl	Run actions/upload-artifact@v4	2026-11-19T00:23:16.1065335Z   if-no-files-found: warn
+webgl	Run actions/upload-artifact@v4	2026-11-19T00:23:16.1066575Z   compression-level: 6
+webgl	Run actions/upload-artifact@v4	2026-11-19T00:23:16.1066846Z   overwrite: false
+webgl	Run actions/upload-artifact@v4	2026-11-19T00:23:16.1067087Z   include-hidden-files: false
+webgl	Run actions/upload-artifact@v4	2026-11-19T00:23:16.1067331Z ##[endgroup]
+webgl	Run actions/upload-artifact@v4	2026-11-19T00:23:16.2355031Z (node:3245) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+webgl	Run actions/upload-artifact@v4	2026-11-19T00:23:16.2355980Z (Use `node --trace-deprecation ...` to show where the warning was created)
+webgl	Run actions/upload-artifact@v4	2026-11-19T00:23:16.2427486Z With the provided path, there will be 15 files uploaded
+webgl	Run actions/upload-artifact@v4	2026-11-19T00:23:16.2428292Z Artifact name is valid!
+webgl	Run actions/upload-artifact@v4	2026-11-19T00:23:16.2428679Z Root directory input is valid!
+webgl	Run actions/upload-artifact@v4	2026-11-19T00:23:16.7883873Z Beginning upload of artifact content to blob storage
+webgl	Run actions/upload-artifact@v4	2026-11-19T00:23:17.1846775Z (node:3245) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+webgl	Run actions/upload-artifact@v4	2026-11-19T00:23:17.9941686Z Uploaded bytes 913934
+webgl	Run actions/upload-artifact@v4	2026-11-19T00:23:18.0923363Z Finished uploading artifact content to blob storage!
+webgl	Run actions/upload-artifact@v4	2026-11-19T00:23:18.0924100Z SHA256 digest of uploaded artifact zip is f7d8859f80676ff81286d5dcccb67a06280614846a2a9870844e39b37167dde4
+webgl	Run actions/upload-artifact@v4	2026-11-19T00:23:18.0924899Z Finalizing artifact upload
+webgl	Run actions/upload-artifact@v4	2026-11-19T00:23:18.5069263Z Artifact hw1-evidence.zip successfully finalized. Artifact ID 14485063500
+webgl	Run actions/upload-artifact@v4	2026-11-19T00:23:18.5069958Z Artifact hw1-evidence has been successfully uploaded! Final size is 913934 bytes. Artifact ID is 14485063500
+webgl	Run actions/upload-artifact@v4	2026-11-19T00:23:18.5074948Z Artifact download URL: https://github.com/edidada/games202-official-starters/actions/runs/44427166965/artifacts/14485063500
+webgl	Post Run actions/setup-node@v4	﻿2026-11-19T00:23:18.5235459Z Post job cleanup.
+webgl	Post Run actions/setup-node@v4	2026-11-19T00:23:18.6160264Z (node:3258) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+webgl	Post Run actions/setup-node@v4	2026-11-19T00:23:18.6160952Z (Use `node --trace-deprecation ...` to show where the warning was created)
+webgl	Post Run actions/checkout@v4	﻿2026-11-19T00:23:18.6299559Z Post job cleanup.
+webgl	Post Run actions/checkout@v4	2026-11-19T00:23:18.6965013Z [command]/usr/bin/git version
+webgl	Post Run actions/checkout@v4	2026-11-19T00:23:18.7000270Z git version 2.56.1
+webgl	Post Run actions/checkout@v4	2026-11-19T00:23:18.7032518Z Temporarily overriding HOME='/home/runner/work/_temp/74a41bb4-d75f-44cf-a738-ba8a8b711ee9' before making global git config changes
+webgl	Post Run actions/checkout@v4	2026-11-19T00:23:18.7033260Z Adding repository directory to the temporary git global config as a safe directory
+webgl	Post Run actions/checkout@v4	2026-11-19T00:23:18.7039123Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/games202-official-starters/games202-official-starters
+webgl	Post Run actions/checkout@v4	2026-11-19T00:23:18.7070531Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+webgl	Post Run actions/checkout@v4	2026-11-19T00:23:18.7096034Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+webgl	Post Run actions/checkout@v4	2026-11-19T00:23:18.7269681Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+webgl	Post Run actions/checkout@v4	2026-11-19T00:23:18.7281553Z http.https://github.com/.extraheader
+webgl	Post Run actions/checkout@v4	2026-11-19T00:23:18.7290802Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+webgl	Post Run actions/checkout@v4	2026-11-19T00:23:18.7319709Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+webgl	Post Run actions/checkout@v4	2026-11-19T00:23:18.7470012Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+webgl	Post Run actions/checkout@v4	2026-11-19T00:23:18.7495743Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+webgl	Complete job	﻿2026-11-19T00:23:18.7788855Z Cleaning up orphan processes
+webgl	Complete job	2026-11-19T00:23:18.8043455Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-node@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

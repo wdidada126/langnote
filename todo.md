@@ -1,3 +1,9 @@
+## 2026-11-19 GAMES202 HW1 核心范围最终验证
+
+- edidada/hw1最终96f54369826cfd4685a68265eac5b7dc65b64406/run44427166965 completed/success，远端HEAD一致。SM/PCF/PCSS、100独立矩阵/15真实shader、四处无遮挡地面回归通过；PCSS边宽70/211/314随距离增加，双模型完整可见。
+- 修复异步模型/纹理加载挂起、截图时序、RGBA8深度编码与PCF接收面自阴影；已看三图，大块黑区与地面颗粒消失。源码ZIP还原官方依赖后四完整RGBA一致，四PNG与RGBA一致，25源码Git blob一致；全部阶段原始证据/SHA256归档GAMES202-HW1-*。
+- 未做可选多光源/动态bonus，未提交SmartChair/私有评分，仅SwiftShader，无实体GPU/性能验收。历史HW1待验状态已由本条取代。HW2 ac682d7/run44428542656仍构建中，含新增解析环境SH/4pi oracle，继续跟进；其他课程目标保持，Ruby/Java跳过、本地未运行实验。
+
 ## 2026-11-19 GAMES202 HW2 第二轮构建修复
 
 - 4b155ba/run44428060015 completed/failure，已越过NanoGUI资源生成，Nori编译因归档缺Eigen/Core失败；尚未运行预计算。d5b7c35改用系统libeigen3-dev/Eigen3::Eigen，并显式要求Nori/warptest C++17，已推送edidada/hw2，需跟进新run及真实编译日志。

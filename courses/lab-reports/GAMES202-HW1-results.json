@@ -6,24 +6,38 @@
   },
   "shader_cases": 15,
   "pcss_partial_widths": [
-    69,
-    210,
-    313
+    70,
+    211,
+    314
   ],
   "shadow_darker_channels": [
-    69486,
-    77500,
-    73723
+    19516,
+    21666,
+    21267
   ],
   "meshes": 5,
   "errors": [],
   "course": "GAMES202",
   "lab": "HW1",
-  "status": "pending-filter-bias-validation",
-  "tested_commit": "351d01bd8b9081c930d79d796d039e230b321d47",
-  "tested_run": "https://github.com/edidada/games202-official-starters/actions/runs/44326050385",
-  "latest_commit": "96f54369826cfd4685a68265eac5b7dc65b64406",
-  "note": "Base255 depth encoding removed large abnormal floor shadow, but visual review exposed PCF receiver-plane self-shadow. New slope/kernel bias and four unoccluded floor pixel regressions require final-HEAD CI and image review.",
+  "repository": "edidada/games202-official-starters",
+  "branch": "edidada/hw1",
+  "commit": "96f54369826cfd4685a68265eac5b7dc65b64406",
+  "starter_commit": "127ee7962255bfb6108440e8ad5c48993b2e9cda",
+  "verified_at": "2026-11-19",
+  "status": "public-assignment-core-verified",
+  "conclusion": "success",
+  "run_url": "https://github.com/edidada/games202-official-starters/actions/runs/44427166965",
+  "synchronous_png_rgba_exact": true,
+  "source_zip_git_blobs_checked": 25,
+  "package_four_rgba_exact": true,
+  "unoccluded_floor_points": 4,
+  "visual_review": "SM/PCF/PCSS two complete models; abnormal large floor shadow and PCF grain removed",
+  "limitations": [
+    "No optional multi-light/dynamic bonus",
+    "No SmartChair submission or private grading",
+    "SwiftShader only; no physical GPU coverage",
+    "Slope/kernel bias is approximate; not universal acne/peter-panning elimination"
+  ],
   "raw_evidence": [
     {
       "path": ".gitattributes",
@@ -271,6 +285,86 @@
       "sha256": "60d773f2f6da686bc239c73665f4cc0fcf0e9cb50680a35077508eb0411fdee1"
     },
     {
+      "path": "final/full-run.log",
+      "bytes": 57314,
+      "sha256": "c6a39a76b2c675d208436e25b1c399e7f3cac26c39b5542623fdb5c19bb19c8e"
+    },
+    {
+      "path": "final/hw1-evidence/browser-errors.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "path": "final/hw1-evidence/commit.txt",
+      "bytes": 41,
+      "sha256": "ffc6286c85813fa066f28483b58e2904aaa514e6f2b5db7e98145fb7fc6617aa"
+    },
+    {
+      "path": "final/hw1-evidence/edidada_Homework1.zip",
+      "bytes": 310296,
+      "sha256": "a1aa302b9b97144cc74ce3a49496748a8ece8ca5624518918ebea22265e0e02b"
+    },
+    {
+      "path": "final/hw1-evidence/matrix-checks.json",
+      "bytes": 54,
+      "sha256": "6a2622daf7d259f4dcc2497c6f56322210ce7e96b177b81b0016720a4a047424"
+    },
+    {
+      "path": "final/hw1-evidence/package.result",
+      "bytes": 103,
+      "sha256": "424348fdc5bb20bdd9b17a8f239096b8ec3f464478caca8c41e0991143b9b28f"
+    },
+    {
+      "path": "final/hw1-evidence/PCF_scene.png",
+      "bytes": 103196,
+      "sha256": "848f10ab79ccf403a9337851b37bfb7ef3d2ba06d58e3d19bbad7e77963dcdb0"
+    },
+    {
+      "path": "final/hw1-evidence/PCF_scene.rgba",
+      "bytes": 2764800,
+      "sha256": "2c9f6ded2740085f869f7c62ffb0d01f40ad3bd3f71bac5188c9b1b88a635592"
+    },
+    {
+      "path": "final/hw1-evidence/PCSS_scene.png",
+      "bytes": 103498,
+      "sha256": "c9d3ea9bf818b7b6de152ed3a222a03657ea9bcb3624dd8ce7de5ba530dd19ec"
+    },
+    {
+      "path": "final/hw1-evidence/PCSS_scene.rgba",
+      "bytes": 2764800,
+      "sha256": "53cfcc8c5ca96415a9a39c1d195fa46a6fca9510cad3fab8f694a66ac51417c5"
+    },
+    {
+      "path": "final/hw1-evidence/results.json",
+      "bytes": 289,
+      "sha256": "69b39cd6711b5ece2d4151d98abfecb54e584ae06e768bf52ce72a0240226743"
+    },
+    {
+      "path": "final/hw1-evidence/shader-oracle.json",
+      "bytes": 97682,
+      "sha256": "825cfbd1af2fe32b255c29d650c516ad4eb35efe4af8db6e4718d2d3ce3b8b23"
+    },
+    {
+      "path": "final/hw1-evidence/SM_scene.png",
+      "bytes": 98979,
+      "sha256": "871b400c32a2519668ed8b3bec499de16d0d9c00dda78dd599bb60a889802698"
+    },
+    {
+      "path": "final/hw1-evidence/SM_scene.rgba",
+      "bytes": 2764800,
+      "sha256": "a7bd16b9eeba86fed009eba7fbcf24fc5d9cc146eafe0cfd904f7bbf9bbfbe83"
+    },
+    {
+      "path": "final/hw1-evidence/unshadowed.png",
+      "bytes": 101350,
+      "sha256": "dc81ea2cfeb2a1c916b645799d6c6b5d20655b02989e9e19dbc8fa4012bbb085"
+    },
+    {
+      "path": "final/hw1-evidence/unshadowed.rgba",
+      "bytes": 2764800,
+      "sha256": "60d773f2f6da686bc239c73665f4cc0fcf0e9cb50680a35077508eb0411fdee1"
+    },
+    {
       "path": "first/hw1-evidence/browser-errors.json",
       "bytes": 2,
       "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
@@ -425,17 +519,5 @@
       "bytes": 41,
       "sha256": "3c6142989becc8f1924e47dd79316c9180c824980f42cbdf566c866ea115d75d"
     }
-  ],
-  "latest_run": "https://github.com/edidada/games202-official-starters/actions/runs/44427166965",
-  "synchronous_png_rgba_exact": true,
-  "package_timeout_state": {
-    "scene": true,
-    "meshes": 3,
-    "shadows": 3
-  },
-  "load_fix_commit": "35bf30f46e4338be773c907c37e13b8a9c5d5c52",
-  "load_fix_run": "https://github.com/edidada/games202-official-starters/actions/runs/44425074082",
-  "load_fix_conclusion": "success",
-  "depth_fix_run": "https://github.com/edidada/games202-official-starters/actions/runs/44425430788",
-  "depth_fix_conclusion": "success"
+  ]
 }

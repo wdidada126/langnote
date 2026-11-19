@@ -6454,11 +6454,11 @@
           "local_commit": "127ee7962255bfb6108440e8ad5c48993b2e9cda",
           "verified_at": "2026-11-02",
           "checkout_status": "已导入官方发行包并建立实验分支",
-          "labs_status": "未实现；仅导入官方starter"
+          "labs_status": "HW0完整模型和shader像素校验通过（SwiftShader）；HW1 SM/PCF/PCSS、100矩阵/15 shader/四地面回归、双模型与源码包四完整帧复现通过，未做多光源/动态bonus或评分；HW2实现/构建中，HW3-HW5未实现"
         }
       ],
       "status": "官方2021 HW0-HW5归档已取得；未确证更新期次",
-      "labs_status": "HW0完整模型和shader像素校验通过（SwiftShader软件GPU）；HW1-HW5未实现",
+      "labs_status": "HW0完整模型和shader像素校验通过（SwiftShader）；HW1 SM/PCF/PCSS、100矩阵/15 shader/四地面回归、双模型与源码包四完整帧复现通过，未做多光源/动态bonus或评分；HW2实现/构建中，HW3-HW5未实现",
       "verified_at": "2026-11-03",
       "csdiy_source_path": "docs/计算机图形学/GAMES202.md",
       "csdiy_source_blob": "8fd2a5e186c6b77950244603bf69a923359e2703",
@@ -6501,6 +6501,16 @@
           "status": "完整Mary两子网格真实WebGL渲染；9945帧缓冲有色像素、3组独立像素oracle通过",
           "report": "https://github.com/edidada/games202-official-starters/blob/edidada/hw0/reports/hw0.md",
           "run_url": "https://github.com/edidada/games202-official-starters/actions/runs/41642263255"
+        },
+        {
+          "lab": "HW1",
+          "repository": "edidada/games202-official-starters",
+          "branch": "edidada/hw1",
+          "commit": "96f54369826cfd4685a68265eac5b7dc65b64406",
+          "run_url": "https://github.com/edidada/games202-official-starters/actions/runs/44427166965",
+          "status": "SM/PCF/PCSS核心范围、100矩阵/15 shader/四地面像素、三图与独立ZIP四完整RGBA复现通过；未做bonus/私有评分",
+          "report": "courses/lab-reports/GAMES202-HW1-analysis.md",
+          "evidence": "courses/lab-reports/GAMES202-HW1-results.json"
         }
       ]
     },
