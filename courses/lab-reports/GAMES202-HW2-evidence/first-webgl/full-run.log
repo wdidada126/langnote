@@ -1,0 +1,1324 @@
+prt	UNKNOWN STEP	﻿2026-11-19T00:27:50.8816982Z Current runner version: '2.338.2'
+prt	UNKNOWN STEP	2026-11-19T00:27:50.8843016Z ##[group]Runner Image Provisioner
+prt	UNKNOWN STEP	2026-11-19T00:27:50.8843980Z Hosted Compute Agent
+prt	UNKNOWN STEP	2026-11-19T00:27:50.8844698Z Version: 20261103.629
+prt	UNKNOWN STEP	2026-11-19T00:27:50.8845615Z Commit: 15dbd9ccb5dbf34fae002b6ed1a2670f52df37bc
+prt	UNKNOWN STEP	2026-11-19T00:27:50.8846398Z Build Date: 2026-11-03T17:26:59Z
+prt	UNKNOWN STEP	2026-11-19T00:27:50.8847231Z Worker ID: {3eac60c9-b2b4-4963-bd22-285403fe7e56}
+prt	UNKNOWN STEP	2026-11-19T00:27:50.8847962Z Region: westus3
+prt	UNKNOWN STEP	2026-11-19T00:27:50.8848591Z Cloud: Azure
+prt	UNKNOWN STEP	2026-11-19T00:27:50.8849167Z ##[endgroup]
+prt	UNKNOWN STEP	2026-11-19T00:27:50.8850723Z ##[group]Operating System
+prt	UNKNOWN STEP	2026-11-19T00:27:50.8851515Z Ubuntu
+prt	UNKNOWN STEP	2026-11-19T00:27:50.8852112Z 22.04.5
+prt	UNKNOWN STEP	2026-11-19T00:27:50.8852747Z LTS
+prt	UNKNOWN STEP	2026-11-19T00:27:50.8853362Z ##[endgroup]
+prt	UNKNOWN STEP	2026-11-19T00:27:50.8853998Z ##[group]Runner Image
+prt	UNKNOWN STEP	2026-11-19T00:27:50.8854730Z Image: ubuntu-22.04
+prt	UNKNOWN STEP	2026-11-19T00:27:50.8855635Z Version: 20261111.360.2
+prt	UNKNOWN STEP	2026-11-19T00:27:50.8857109Z Included Software: https://github.com/actions/runner-images/blob/ubuntu22/20261111.360/images/ubuntu/Ubuntu2204-Readme.md
+prt	UNKNOWN STEP	2026-11-19T00:27:50.8858726Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu22%2F20261111.360
+prt	UNKNOWN STEP	2026-11-19T00:27:50.8859823Z ##[endgroup]
+prt	UNKNOWN STEP	2026-11-19T00:27:50.8861044Z ##[group]GITHUB_TOKEN Permissions
+prt	UNKNOWN STEP	2026-11-19T00:27:50.8863636Z Contents: read
+prt	UNKNOWN STEP	2026-11-19T00:27:50.8864348Z Metadata: read
+prt	UNKNOWN STEP	2026-11-19T00:27:50.8865062Z ##[endgroup]
+prt	UNKNOWN STEP	2026-11-19T00:27:50.8867875Z Secret source: Actions
+prt	UNKNOWN STEP	2026-11-19T00:27:50.8868979Z Cache mode: write
+prt	UNKNOWN STEP	2026-11-19T00:27:50.8869761Z Prepare workflow directory
+prt	UNKNOWN STEP	2026-11-19T00:27:50.9237041Z Prepare all required actions
+prt	UNKNOWN STEP	2026-11-19T00:27:50.9288968Z Getting action download info
+prt	UNKNOWN STEP	2026-11-19T00:27:51.2512818Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+prt	UNKNOWN STEP	2026-11-19T00:27:51.3688107Z Download action repository 'actions/setup-node@v4' (SHA:49933ea5288caeca8642d1e84afbd3f7d6820020)
+prt	UNKNOWN STEP	2026-11-19T00:27:51.4656598Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+prt	UNKNOWN STEP	2026-11-19T00:27:51.6919398Z Complete job name: prt
+prt	UNKNOWN STEP	2026-11-19T00:27:51.7857179Z ##[group]Run actions/checkout@v4
+prt	UNKNOWN STEP	2026-11-19T00:27:51.7858087Z with:
+prt	UNKNOWN STEP	2026-11-19T00:27:51.7858599Z   repository: edidada/games202-official-starters
+prt	UNKNOWN STEP	2026-11-19T00:27:51.7862432Z   token: ***
+prt	UNKNOWN STEP	2026-11-19T00:27:51.7862910Z   ssh-strict: true
+prt	UNKNOWN STEP	2026-11-19T00:27:51.7863409Z   ssh-user: git
+prt	UNKNOWN STEP	2026-11-19T00:27:51.7863913Z   persist-credentials: true
+prt	UNKNOWN STEP	2026-11-19T00:27:51.7864463Z   clean: true
+prt	UNKNOWN STEP	2026-11-19T00:27:51.7864973Z   sparse-checkout-cone-mode: true
+prt	UNKNOWN STEP	2026-11-19T00:27:51.7865768Z   fetch-depth: 1
+prt	UNKNOWN STEP	2026-11-19T00:27:51.7866262Z   fetch-tags: false
+prt	UNKNOWN STEP	2026-11-19T00:27:51.7866773Z   show-progress: true
+prt	UNKNOWN STEP	2026-11-19T00:27:51.7867281Z   lfs: false
+prt	UNKNOWN STEP	2026-11-19T00:27:51.7867694Z   submodules: false
+prt	UNKNOWN STEP	2026-11-19T00:27:51.7868154Z   set-safe-directory: true
+prt	UNKNOWN STEP	2026-11-19T00:27:51.7868671Z   allow-unsafe-pr-checkout: false
+prt	UNKNOWN STEP	2026-11-19T00:27:51.7869485Z ##[endgroup]
+prt	UNKNOWN STEP	2026-11-19T00:27:52.0210215Z Syncing repository: edidada/games202-official-starters
+prt	UNKNOWN STEP	2026-11-19T00:27:52.0212266Z ##[group]Getting Git version info
+prt	UNKNOWN STEP	2026-11-19T00:27:52.0213655Z Working directory is '/home/runner/work/games202-official-starters/games202-official-starters'
+prt	UNKNOWN STEP	2026-11-19T00:27:52.0222677Z [command]/usr/bin/git version
+prt	UNKNOWN STEP	2026-11-19T00:27:52.0335946Z git version 2.56.1
+prt	UNKNOWN STEP	2026-11-19T00:27:52.0361531Z ##[endgroup]
+prt	UNKNOWN STEP	2026-11-19T00:27:52.0378515Z Temporarily overriding HOME='/home/runner/work/_temp/9bddc08d-f2af-45ba-aa8f-bcaaaae96619' before making global git config changes
+prt	UNKNOWN STEP	2026-11-19T00:27:52.0380325Z Adding repository directory to the temporary git global config as a safe directory
+prt	UNKNOWN STEP	2026-11-19T00:27:52.0385805Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/games202-official-starters/games202-official-starters
+prt	UNKNOWN STEP	2026-11-19T00:27:52.0455049Z Deleting the contents of '/home/runner/work/games202-official-starters/games202-official-starters'
+prt	UNKNOWN STEP	2026-11-19T00:27:52.0457769Z ##[group]Initializing the repository
+prt	UNKNOWN STEP	2026-11-19T00:27:52.0459300Z [command]/usr/bin/git init /home/runner/work/games202-official-starters/games202-official-starters
+prt	UNKNOWN STEP	2026-11-19T00:27:52.0574394Z hint: Using 'master' as the name for the initial branch. This default branch name
+prt	UNKNOWN STEP	2026-11-19T00:27:52.0576481Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+prt	UNKNOWN STEP	2026-11-19T00:27:52.0577486Z hint: to use in all of your new repositories, which will suppress this warning,
+prt	UNKNOWN STEP	2026-11-19T00:27:52.0578735Z hint: call:
+prt	UNKNOWN STEP	2026-11-19T00:27:52.0579493Z hint:
+prt	UNKNOWN STEP	2026-11-19T00:27:52.0580272Z hint: 	git config --global init.defaultBranch <name>
+prt	UNKNOWN STEP	2026-11-19T00:27:52.0580907Z hint:
+prt	UNKNOWN STEP	2026-11-19T00:27:52.0581919Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+prt	UNKNOWN STEP	2026-11-19T00:27:52.0583631Z hint: 'development'. The just-created branch can be renamed via this command:
+prt	UNKNOWN STEP	2026-11-19T00:27:52.0584998Z hint:
+prt	UNKNOWN STEP	2026-11-19T00:27:52.0586111Z hint: 	git branch -m <name>
+prt	UNKNOWN STEP	2026-11-19T00:27:52.0586969Z hint:
+prt	UNKNOWN STEP	2026-11-19T00:27:52.0588095Z hint: Disable this message with "git config set advice.defaultBranchName false"
+prt	UNKNOWN STEP	2026-11-19T00:27:52.0590542Z Initialized empty Git repository in /home/runner/work/games202-official-starters/games202-official-starters/.git/
+prt	UNKNOWN STEP	2026-11-19T00:27:52.0605917Z [command]/usr/bin/git remote add origin https://github.com/edidada/games202-official-starters
+prt	UNKNOWN STEP	2026-11-19T00:27:52.0643841Z ##[endgroup]
+prt	UNKNOWN STEP	2026-11-19T00:27:52.0645169Z ##[group]Disabling automatic garbage collection
+prt	UNKNOWN STEP	2026-11-19T00:27:52.0649474Z [command]/usr/bin/git config --local gc.auto 0
+prt	UNKNOWN STEP	2026-11-19T00:27:52.0691401Z ##[endgroup]
+prt	UNKNOWN STEP	2026-11-19T00:27:52.0692725Z ##[group]Setting up auth
+prt	UNKNOWN STEP	2026-11-19T00:27:52.0698825Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+prt	UNKNOWN STEP	2026-11-19T00:27:52.0738730Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+prt	UNKNOWN STEP	2026-11-19T00:27:52.1158678Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+prt	UNKNOWN STEP	2026-11-19T00:27:52.1208493Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+prt	UNKNOWN STEP	2026-11-19T00:27:52.1484992Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+prt	UNKNOWN STEP	2026-11-19T00:27:52.1530767Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+prt	UNKNOWN STEP	2026-11-19T00:27:52.1810801Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+prt	UNKNOWN STEP	2026-11-19T00:27:52.1861008Z ##[endgroup]
+prt	UNKNOWN STEP	2026-11-19T00:27:52.1861827Z ##[group]Fetching the repository
+prt	UNKNOWN STEP	2026-11-19T00:27:52.1872921Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +84ab2d0683a65b6ac32c165890911ca66b9c148b:refs/remotes/origin/edidada/hw2
+prt	UNKNOWN STEP	2026-11-19T00:27:54.4935112Z From https://github.com/edidada/games202-official-starters
+prt	UNKNOWN STEP	2026-11-19T00:27:54.4937615Z  * [new ref]         84ab2d0683a65b6ac32c165890911ca66b9c148b -> origin/edidada/hw2
+prt	UNKNOWN STEP	2026-11-19T00:27:54.4942883Z ##[endgroup]
+prt	UNKNOWN STEP	2026-11-19T00:27:54.4944934Z ##[group]Determining the checkout info
+prt	UNKNOWN STEP	2026-11-19T00:27:54.4947422Z ##[endgroup]
+prt	UNKNOWN STEP	2026-11-19T00:27:54.4952704Z [command]/usr/bin/git sparse-checkout disable
+prt	UNKNOWN STEP	2026-11-19T00:27:54.5008463Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+prt	UNKNOWN STEP	2026-11-19T00:27:54.5052099Z ##[group]Checking out the ref
+prt	UNKNOWN STEP	2026-11-19T00:27:54.5053848Z [command]/usr/bin/git checkout --progress --force -B edidada/hw2 refs/remotes/origin/edidada/hw2
+prt	UNKNOWN STEP	2026-11-19T00:27:55.4397205Z Switched to a new branch 'edidada/hw2'
+prt	UNKNOWN STEP	2026-11-19T00:27:55.4418644Z branch 'edidada/hw2' set up to track 'origin/edidada/hw2'.
+prt	UNKNOWN STEP	2026-11-19T00:27:55.4454332Z ##[endgroup]
+prt	UNKNOWN STEP	2026-11-19T00:27:55.4506347Z [command]/usr/bin/git log -1 --format=%H
+prt	UNKNOWN STEP	2026-11-19T00:27:55.4540948Z 84ab2d0683a65b6ac32c165890911ca66b9c148b
+prt	UNKNOWN STEP	2026-11-19T00:27:55.4791511Z ##[group]Run sudo apt-get update
+prt	UNKNOWN STEP	2026-11-19T00:27:55.4792298Z ^[[36;1msudo apt-get update^[[0m
+prt	UNKNOWN STEP	2026-11-19T00:27:55.4793116Z ^[[36;1msudo apt-get install -y --no-install-recommends cmake ninja-build libgl1-mesa-dev libxrandr-dev libxinerama-dev libxcursor-dev libxi-dev zlib1g-dev libeigen3-dev^[[0m
+prt	UNKNOWN STEP	2026-11-19T00:27:55.4873877Z shell: /usr/bin/bash -e {0}
+prt	UNKNOWN STEP	2026-11-19T00:27:55.4874252Z ##[endgroup]
+prt	UNKNOWN STEP	2026-11-19T00:27:55.6111078Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+prt	UNKNOWN STEP	2026-11-19T00:27:55.6553420Z Hit:2 http://azure.archive.ubuntu.com/ubuntu jammy InRelease
+prt	UNKNOWN STEP	2026-11-19T00:27:55.6587562Z Get:6 https://packages.microsoft.com/ubuntu/22.04/prod jammy InRelease [3632 B]
+prt	UNKNOWN STEP	2026-11-19T00:27:55.6589736Z Get:3 http://azure.archive.ubuntu.com/ubuntu jammy-updates InRelease [128 kB]
+prt	UNKNOWN STEP	2026-11-19T00:27:55.6635855Z Get:4 http://azure.archive.ubuntu.com/ubuntu jammy-backports InRelease [127 kB]
+prt	UNKNOWN STEP	2026-11-19T00:27:55.6677037Z Get:5 http://azure.archive.ubuntu.com/ubuntu jammy-security InRelease [129 kB]
+prt	UNKNOWN STEP	2026-11-19T00:27:55.8306891Z Get:7 https://packages.microsoft.com/ubuntu/22.04/prod jammy/main arm64 Packages [811 kB]
+prt	UNKNOWN STEP	2026-11-19T00:27:55.8488840Z Get:8 https://packages.microsoft.com/ubuntu/22.04/prod jammy/main amd64 Packages [1090 kB]
+prt	UNKNOWN STEP	2026-11-19T00:27:55.9382022Z Get:9 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 Packages [3986 kB]
+prt	UNKNOWN STEP	2026-11-19T00:27:55.9587063Z Get:10 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main Translation-en [585 kB]
+prt	UNKNOWN STEP	2026-11-19T00:27:55.9618429Z Get:11 http://azure.archive.ubuntu.com/ubuntu jammy-updates/restricted Translation-en [1317 kB]
+prt	UNKNOWN STEP	2026-11-19T00:27:55.9707714Z Get:12 http://azure.archive.ubuntu.com/ubuntu jammy-updates/universe amd64 Packages [1290 kB]
+prt	UNKNOWN STEP	2026-11-19T00:27:55.9788011Z Get:13 http://azure.archive.ubuntu.com/ubuntu jammy-updates/universe Translation-en [326 kB]
+prt	UNKNOWN STEP	2026-11-19T00:27:56.1209161Z Get:14 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 Packages [3718 kB]
+prt	UNKNOWN STEP	2026-11-19T00:27:56.1437565Z Get:15 http://azure.archive.ubuntu.com/ubuntu jammy-security/main Translation-en [519 kB]
+prt	UNKNOWN STEP	2026-11-19T00:27:56.1449219Z Get:16 http://azure.archive.ubuntu.com/ubuntu jammy-security/restricted amd64 Packages [6613 kB]
+prt	UNKNOWN STEP	2026-11-19T00:27:56.1757952Z Get:17 http://azure.archive.ubuntu.com/ubuntu jammy-security/restricted Translation-en [1272 kB]
+prt	UNKNOWN STEP	2026-11-19T00:27:56.1809368Z Get:18 http://azure.archive.ubuntu.com/ubuntu jammy-security/universe amd64 Packages [1057 kB]
+prt	UNKNOWN STEP	2026-11-19T00:28:01.9521987Z Fetched 23.0 MB in 3s (8607 kB/s)
+prt	UNKNOWN STEP	2026-11-19T00:28:03.7665212Z Reading package lists...
+prt	UNKNOWN STEP	2026-11-19T00:28:03.8404841Z Reading package lists...
+prt	UNKNOWN STEP	2026-11-19T00:28:04.1925701Z Building dependency tree...
+prt	UNKNOWN STEP	2026-11-19T00:28:04.1938063Z Reading state information...
+prt	UNKNOWN STEP	2026-11-19T00:28:04.3963294Z zlib1g-dev is already the newest version (1:1.2.11.dfsg-2ubuntu9.2).
+prt	UNKNOWN STEP	2026-11-19T00:28:04.3963963Z The following additional packages will be installed:
+prt	UNKNOWN STEP	2026-11-19T00:28:04.3965247Z   cmake-data dh-elpa-helper libegl-dev libegl-mesa0 libegl1 libgl-dev
+prt	UNKNOWN STEP	2026-11-19T00:28:04.3974622Z   libgles-dev libgles1 libgles2 libglvnd-core-dev libglvnd-dev libglx-dev
+prt	UNKNOWN STEP	2026-11-19T00:28:04.3975824Z   libjsoncpp25 libopengl-dev libopengl0 librhash0 libxfixes-dev
+prt	UNKNOWN STEP	2026-11-19T00:28:04.3983043Z Suggested packages:
+prt	UNKNOWN STEP	2026-11-19T00:28:04.3983483Z   cmake-doc cmake-format libeigen3-doc libmpfrc++-dev
+prt	UNKNOWN STEP	2026-11-19T00:28:04.4281278Z The following NEW packages will be installed:
+prt	UNKNOWN STEP	2026-11-19T00:28:04.4282800Z   cmake cmake-data dh-elpa-helper libegl-dev libegl-mesa0 libegl1
+prt	UNKNOWN STEP	2026-11-19T00:28:04.4283458Z   libeigen3-dev libgl-dev libgl1-mesa-dev libgles-dev libgles1 libgles2
+prt	UNKNOWN STEP	2026-11-19T00:28:04.4284267Z   libglvnd-core-dev libglvnd-dev libglx-dev libjsoncpp25 libopengl-dev
+prt	UNKNOWN STEP	2026-11-19T00:28:04.4285639Z   libopengl0 librhash0 libxcursor-dev libxfixes-dev libxi-dev libxinerama-dev
+prt	UNKNOWN STEP	2026-11-19T00:28:04.4291674Z   libxrandr-dev ninja-build
+prt	UNKNOWN STEP	2026-11-19T00:28:04.4493121Z 0 upgraded, 25 newly installed, 0 to remove and 23 not upgraded.
+prt	UNKNOWN STEP	2026-11-19T00:28:04.4493819Z Need to get 8993 kB of archives.
+prt	UNKNOWN STEP	2026-11-19T00:28:04.4494784Z After this operation, 45.8 MB of additional disk space will be used.
+prt	UNKNOWN STEP	2026-11-19T00:28:04.4495733Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+prt	UNKNOWN STEP	2026-11-19T00:28:04.5150499Z Get:2 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libjsoncpp25 amd64 1.9.5-3 [80.0 kB]
+prt	UNKNOWN STEP	2026-11-19T00:28:04.5630119Z Get:3 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 librhash0 amd64 1.4.2-1ubuntu1 [125 kB]
+prt	UNKNOWN STEP	2026-11-19T00:28:04.6099555Z Get:4 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 dh-elpa-helper all 2.0.9ubuntu1 [7610 B]
+prt	UNKNOWN STEP	2026-11-19T00:28:04.6563857Z Get:5 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 cmake-data all 3.22.1-1ubuntu1.22.04.2 [1913 kB]
+prt	UNKNOWN STEP	2026-11-19T00:28:04.7233478Z Get:6 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 cmake amd64 3.22.1-1ubuntu1.22.04.2 [5010 kB]
+prt	UNKNOWN STEP	2026-11-19T00:28:04.8670132Z Get:7 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 libegl-mesa0 amd64 23.2.1-1ubuntu3.1~22.04.4 [118 kB]
+prt	UNKNOWN STEP	2026-11-19T00:28:04.9140259Z Get:8 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libegl1 amd64 1.4.0-1 [28.6 kB]
+prt	UNKNOWN STEP	2026-11-19T00:28:04.9604120Z Get:9 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libglx-dev amd64 1.4.0-1 [14.1 kB]
+prt	UNKNOWN STEP	2026-11-19T00:28:05.0067891Z Get:10 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libgl-dev amd64 1.4.0-1 [101 kB]
+prt	UNKNOWN STEP	2026-11-19T00:28:05.0537205Z Get:11 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libegl-dev amd64 1.4.0-1 [18.0 kB]
+prt	UNKNOWN STEP	2026-11-19T00:28:05.1000714Z Get:12 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libgles1 amd64 1.4.0-1 [11.5 kB]
+prt	UNKNOWN STEP	2026-11-19T00:28:05.1463438Z Get:13 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libgles2 amd64 1.4.0-1 [18.0 kB]
+prt	UNKNOWN STEP	2026-11-19T00:28:05.1924178Z Get:14 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libgles-dev amd64 1.4.0-1 [49.4 kB]
+prt	UNKNOWN STEP	2026-11-19T00:28:05.2386662Z Get:15 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libopengl0 amd64 1.4.0-1 [36.5 kB]
+prt	UNKNOWN STEP	2026-11-19T00:28:05.2862978Z Get:16 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libopengl-dev amd64 1.4.0-1 [3400 B]
+prt	UNKNOWN STEP	2026-11-19T00:28:05.3329293Z Get:17 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libxfixes-dev amd64 1:6.0.0-1 [12.2 kB]
+prt	UNKNOWN STEP	2026-11-19T00:28:05.3794209Z Get:18 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libxcursor-dev amd64 1:1.2.0-2build4 [28.2 kB]
+prt	UNKNOWN STEP	2026-11-19T00:28:05.4259863Z Get:19 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libxi-dev amd64 2:1.8-1build1 [193 kB]
+prt	UNKNOWN STEP	2026-11-19T00:28:05.4731996Z Get:20 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libxinerama-dev amd64 2:1.1.4-3 [8104 B]
+prt	UNKNOWN STEP	2026-11-19T00:28:05.5200676Z Get:21 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libxrandr-dev amd64 2:1.5.2-1build1 [26.7 kB]
+prt	UNKNOWN STEP	2026-11-19T00:28:05.5662945Z Get:22 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 ninja-build amd64 1.10.1-1 [111 kB]
+prt	UNKNOWN STEP	2026-11-19T00:28:05.6130935Z Get:23 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libeigen3-dev all 3.4.0-2ubuntu2 [1056 kB]
+prt	UNKNOWN STEP	2026-11-19T00:28:05.6683327Z Get:24 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libglvnd-core-dev amd64 1.4.0-1 [12.7 kB]
+prt	UNKNOWN STEP	2026-11-19T00:28:05.7145578Z Get:25 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libglvnd-dev amd64 1.4.0-1 [3162 B]
+prt	UNKNOWN STEP	2026-11-19T00:28:05.7608391Z Get:26 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 libgl1-mesa-dev amd64 23.2.1-1ubuntu3.1~22.04.4 [7012 B]
+prt	UNKNOWN STEP	2026-11-19T00:28:06.1042872Z Fetched 8993 kB in 1s (6787 kB/s)
+prt	UNKNOWN STEP	2026-11-19T00:28:06.1359036Z Selecting previously unselected package libjsoncpp25:amd64.
+prt	UNKNOWN STEP	2026-11-19T00:28:06.1738695Z (Reading database ... 
+prt	UNKNOWN STEP	2026-11-19T00:28:06.1739160Z (Reading database ... 5%
+prt	UNKNOWN STEP	2026-11-19T00:28:06.1739491Z (Reading database ... 10%
+prt	UNKNOWN STEP	2026-11-19T00:28:06.1739809Z (Reading database ... 15%
+prt	UNKNOWN STEP	2026-11-19T00:28:06.1740378Z (Reading database ... 20%
+prt	UNKNOWN STEP	2026-11-19T00:28:06.1740696Z (Reading database ... 25%
+prt	UNKNOWN STEP	2026-11-19T00:28:06.1741136Z (Reading database ... 30%
+prt	UNKNOWN STEP	2026-11-19T00:28:06.1741438Z (Reading database ... 35%
+prt	UNKNOWN STEP	2026-11-19T00:28:06.1742121Z (Reading database ... 40%
+prt	UNKNOWN STEP	2026-11-19T00:28:06.1742625Z (Reading database ... 45%
+prt	UNKNOWN STEP	2026-11-19T00:28:06.1742925Z (Reading database ... 50%
+prt	UNKNOWN STEP	2026-11-19T00:28:06.2063475Z (Reading database ... 55%
+prt	UNKNOWN STEP	2026-11-19T00:28:06.3607025Z (Reading database ... 60%
+prt	UNKNOWN STEP	2026-11-19T00:28:06.6114625Z (Reading database ... 65%
+prt	UNKNOWN STEP	2026-11-19T00:28:06.7669331Z (Reading database ... 70%
+prt	UNKNOWN STEP	2026-11-19T00:28:06.9429357Z (Reading database ... 75%
+prt	UNKNOWN STEP	2026-11-19T00:28:07.0046136Z (Reading database ... 80%
+prt	UNKNOWN STEP	2026-11-19T00:28:07.1860351Z (Reading database ... 85%
+prt	UNKNOWN STEP	2026-11-19T00:28:07.3638681Z (Reading database ... 90%
+prt	UNKNOWN STEP	2026-11-19T00:28:07.5266520Z (Reading database ... 95%
+prt	UNKNOWN STEP	2026-11-19T00:28:07.5267152Z (Reading database ... 100%
+prt	UNKNOWN STEP	2026-11-19T00:28:07.5267913Z (Reading database ... 264803 files and directories currently installed.)
+prt	UNKNOWN STEP	2026-11-19T00:28:07.5324328Z Preparing to unpack .../00-libjsoncpp25_1.9.5-3_amd64.deb ...
+prt	UNKNOWN STEP	2026-11-19T00:28:07.5385630Z Unpacking libjsoncpp25:amd64 (1.9.5-3) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:07.5656286Z Selecting previously unselected package librhash0:amd64.
+prt	UNKNOWN STEP	2026-11-19T00:28:07.5866959Z Preparing to unpack .../01-librhash0_1.4.2-1ubuntu1_amd64.deb ...
+prt	UNKNOWN STEP	2026-11-19T00:28:07.5876492Z Unpacking librhash0:amd64 (1.4.2-1ubuntu1) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:07.6132270Z Selecting previously unselected package dh-elpa-helper.
+prt	UNKNOWN STEP	2026-11-19T00:28:07.6339529Z Preparing to unpack .../02-dh-elpa-helper_2.0.9ubuntu1_all.deb ...
+prt	UNKNOWN STEP	2026-11-19T00:28:07.6349283Z Unpacking dh-elpa-helper (2.0.9ubuntu1) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:07.6645670Z Selecting previously unselected package cmake-data.
+prt	UNKNOWN STEP	2026-11-19T00:28:07.6858913Z Preparing to unpack .../03-cmake-data_3.22.1-1ubuntu1.22.04.2_all.deb ...
+prt	UNKNOWN STEP	2026-11-19T00:28:07.6944509Z Unpacking cmake-data (3.22.1-1ubuntu1.22.04.2) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:08.2431222Z Selecting previously unselected package cmake.
+prt	UNKNOWN STEP	2026-11-19T00:28:08.2657711Z Preparing to unpack .../04-cmake_3.22.1-1ubuntu1.22.04.2_amd64.deb ...
+prt	UNKNOWN STEP	2026-11-19T00:28:08.2667704Z Unpacking cmake (3.22.1-1ubuntu1.22.04.2) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:08.3780368Z Selecting previously unselected package libegl-mesa0:amd64.
+prt	UNKNOWN STEP	2026-11-19T00:28:08.3996335Z Preparing to unpack .../05-libegl-mesa0_23.2.1-1ubuntu3.1~22.04.4_amd64.deb ...
+prt	UNKNOWN STEP	2026-11-19T00:28:08.4005708Z Unpacking libegl-mesa0:amd64 (23.2.1-1ubuntu3.1~22.04.4) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:08.4302195Z Selecting previously unselected package libegl1:amd64.
+prt	UNKNOWN STEP	2026-11-19T00:28:08.4540512Z Preparing to unpack .../06-libegl1_1.4.0-1_amd64.deb ...
+prt	UNKNOWN STEP	2026-11-19T00:28:08.4549896Z Unpacking libegl1:amd64 (1.4.0-1) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:08.4807188Z Selecting previously unselected package libglx-dev:amd64.
+prt	UNKNOWN STEP	2026-11-19T00:28:08.5020793Z Preparing to unpack .../07-libglx-dev_1.4.0-1_amd64.deb ...
+prt	UNKNOWN STEP	2026-11-19T00:28:08.5030280Z Unpacking libglx-dev:amd64 (1.4.0-1) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:08.5311280Z Selecting previously unselected package libgl-dev:amd64.
+prt	UNKNOWN STEP	2026-11-19T00:28:08.5525090Z Preparing to unpack .../08-libgl-dev_1.4.0-1_amd64.deb ...
+prt	UNKNOWN STEP	2026-11-19T00:28:08.5534317Z Unpacking libgl-dev:amd64 (1.4.0-1) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:08.5838993Z Selecting previously unselected package libegl-dev:amd64.
+prt	UNKNOWN STEP	2026-11-19T00:28:08.6051397Z Preparing to unpack .../09-libegl-dev_1.4.0-1_amd64.deb ...
+prt	UNKNOWN STEP	2026-11-19T00:28:08.6060948Z Unpacking libegl-dev:amd64 (1.4.0-1) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:08.6318695Z Selecting previously unselected package libgles1:amd64.
+prt	UNKNOWN STEP	2026-11-19T00:28:08.6531289Z Preparing to unpack .../10-libgles1_1.4.0-1_amd64.deb ...
+prt	UNKNOWN STEP	2026-11-19T00:28:08.6542577Z Unpacking libgles1:amd64 (1.4.0-1) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:08.6799135Z Selecting previously unselected package libgles2:amd64.
+prt	UNKNOWN STEP	2026-11-19T00:28:08.7016057Z Preparing to unpack .../11-libgles2_1.4.0-1_amd64.deb ...
+prt	UNKNOWN STEP	2026-11-19T00:28:08.7031780Z Unpacking libgles2:amd64 (1.4.0-1) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:08.7303748Z Selecting previously unselected package libgles-dev:amd64.
+prt	UNKNOWN STEP	2026-11-19T00:28:08.7557274Z Preparing to unpack .../12-libgles-dev_1.4.0-1_amd64.deb ...
+prt	UNKNOWN STEP	2026-11-19T00:28:08.7565271Z Unpacking libgles-dev:amd64 (1.4.0-1) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:08.7862084Z Selecting previously unselected package libopengl0:amd64.
+prt	UNKNOWN STEP	2026-11-19T00:28:08.8077873Z Preparing to unpack .../13-libopengl0_1.4.0-1_amd64.deb ...
+prt	UNKNOWN STEP	2026-11-19T00:28:08.8086360Z Unpacking libopengl0:amd64 (1.4.0-1) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:08.8331164Z Selecting previously unselected package libopengl-dev:amd64.
+prt	UNKNOWN STEP	2026-11-19T00:28:08.8546428Z Preparing to unpack .../14-libopengl-dev_1.4.0-1_amd64.deb ...
+prt	UNKNOWN STEP	2026-11-19T00:28:08.8554832Z Unpacking libopengl-dev:amd64 (1.4.0-1) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:08.8810848Z Selecting previously unselected package libxfixes-dev:amd64.
+prt	UNKNOWN STEP	2026-11-19T00:28:08.9037836Z Preparing to unpack .../15-libxfixes-dev_1%3a6.0.0-1_amd64.deb ...
+prt	UNKNOWN STEP	2026-11-19T00:28:08.9045253Z Unpacking libxfixes-dev:amd64 (1:6.0.0-1) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:08.9303563Z Selecting previously unselected package libxcursor-dev:amd64.
+prt	UNKNOWN STEP	2026-11-19T00:28:08.9517417Z Preparing to unpack .../16-libxcursor-dev_1%3a1.2.0-2build4_amd64.deb ...
+prt	UNKNOWN STEP	2026-11-19T00:28:08.9526091Z Unpacking libxcursor-dev:amd64 (1:1.2.0-2build4) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:08.9849919Z Selecting previously unselected package libxi-dev:amd64.
+prt	UNKNOWN STEP	2026-11-19T00:28:09.0064355Z Preparing to unpack .../17-libxi-dev_2%3a1.8-1build1_amd64.deb ...
+prt	UNKNOWN STEP	2026-11-19T00:28:09.0073257Z Unpacking libxi-dev:amd64 (2:1.8-1build1) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:09.0450642Z Selecting previously unselected package libxinerama-dev:amd64.
+prt	UNKNOWN STEP	2026-11-19T00:28:09.0669071Z Preparing to unpack .../18-libxinerama-dev_2%3a1.1.4-3_amd64.deb ...
+prt	UNKNOWN STEP	2026-11-19T00:28:09.0677498Z Unpacking libxinerama-dev:amd64 (2:1.1.4-3) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:09.0923033Z Selecting previously unselected package libxrandr-dev:amd64.
+prt	UNKNOWN STEP	2026-11-19T00:28:09.1135567Z Preparing to unpack .../19-libxrandr-dev_2%3a1.5.2-1build1_amd64.deb ...
+prt	UNKNOWN STEP	2026-11-19T00:28:09.1143979Z Unpacking libxrandr-dev:amd64 (2:1.5.2-1build1) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:09.1404186Z Selecting previously unselected package ninja-build.
+prt	UNKNOWN STEP	2026-11-19T00:28:09.1619662Z Preparing to unpack .../20-ninja-build_1.10.1-1_amd64.deb ...
+prt	UNKNOWN STEP	2026-11-19T00:28:09.1628156Z Unpacking ninja-build (1.10.1-1) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:09.1973132Z Selecting previously unselected package libeigen3-dev.
+prt	UNKNOWN STEP	2026-11-19T00:28:09.2186564Z Preparing to unpack .../21-libeigen3-dev_3.4.0-2ubuntu2_all.deb ...
+prt	UNKNOWN STEP	2026-11-19T00:28:09.2194933Z Unpacking libeigen3-dev (3.4.0-2ubuntu2) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:09.3677501Z Selecting previously unselected package libglvnd-core-dev:amd64.
+prt	UNKNOWN STEP	2026-11-19T00:28:09.3894433Z Preparing to unpack .../22-libglvnd-core-dev_1.4.0-1_amd64.deb ...
+prt	UNKNOWN STEP	2026-11-19T00:28:09.3903863Z Unpacking libglvnd-core-dev:amd64 (1.4.0-1) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:09.4148624Z Selecting previously unselected package libglvnd-dev:amd64.
+prt	UNKNOWN STEP	2026-11-19T00:28:09.4362706Z Preparing to unpack .../23-libglvnd-dev_1.4.0-1_amd64.deb ...
+prt	UNKNOWN STEP	2026-11-19T00:28:09.4371945Z Unpacking libglvnd-dev:amd64 (1.4.0-1) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:09.4612041Z Selecting previously unselected package libgl1-mesa-dev:amd64.
+prt	UNKNOWN STEP	2026-11-19T00:28:09.4868772Z Preparing to unpack .../24-libgl1-mesa-dev_23.2.1-1ubuntu3.1~22.04.4_amd64.deb ...
+prt	UNKNOWN STEP	2026-11-19T00:28:09.4878100Z Unpacking libgl1-mesa-dev:amd64 (23.2.1-1ubuntu3.1~22.04.4) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:09.5456448Z Setting up libglvnd-core-dev:amd64 (1.4.0-1) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:09.5480169Z Setting up libopengl0:amd64 (1.4.0-1) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:09.5499427Z Setting up ninja-build (1.10.1-1) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:09.5523995Z Setting up libxfixes-dev:amd64 (1:6.0.0-1) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:09.5544687Z Setting up libxrandr-dev:amd64 (2:1.5.2-1build1) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:09.5566189Z Setting up libegl-mesa0:amd64 (23.2.1-1ubuntu3.1~22.04.4) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:09.5586286Z Setting up libgles2:amd64 (1.4.0-1) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:09.5607748Z Setting up dh-elpa-helper (2.0.9ubuntu1) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:09.5630341Z Setting up libgles1:amd64 (1.4.0-1) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:09.5650923Z Setting up libeigen3-dev (3.4.0-2ubuntu2) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:09.5671025Z Setting up libjsoncpp25:amd64 (1.9.5-3) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:09.5694382Z Setting up libxinerama-dev:amd64 (2:1.1.4-3) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:09.5716050Z Setting up librhash0:amd64 (1.4.2-1ubuntu1) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:09.5736692Z Setting up libegl1:amd64 (1.4.0-1) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:09.5757931Z Setting up libglx-dev:amd64 (1.4.0-1) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:09.5778484Z Setting up cmake-data (3.22.1-1ubuntu1.22.04.2) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:09.6341770Z Setting up libopengl-dev:amd64 (1.4.0-1) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:09.6364392Z Setting up libxi-dev:amd64 (2:1.8-1build1) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:09.6387762Z Setting up libgl-dev:amd64 (1.4.0-1) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:09.6407875Z Setting up libegl-dev:amd64 (1.4.0-1) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:09.6429075Z Setting up libxcursor-dev:amd64 (1:1.2.0-2build4) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:09.6448979Z Setting up cmake (3.22.1-1ubuntu1.22.04.2) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:09.6474811Z Setting up libgles-dev:amd64 (1.4.0-1) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:09.6497440Z Setting up libglvnd-dev:amd64 (1.4.0-1) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:09.6518620Z Setting up libgl1-mesa-dev:amd64 (23.2.1-1ubuntu3.1~22.04.4) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:09.6547831Z Processing triggers for man-db (2.10.2-1) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:09.6572733Z Not building database; man-db/auto-update is not 'true'.
+prt	UNKNOWN STEP	2026-11-19T00:28:09.6588346Z Processing triggers for libc-bin (2.35-0ubuntu3.15) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:10.3381741Z 
+prt	UNKNOWN STEP	2026-11-19T00:28:10.3382427Z Running kernel seems to be up-to-date.
+prt	UNKNOWN STEP	2026-11-19T00:28:10.3382844Z 
+prt	UNKNOWN STEP	2026-11-19T00:28:10.3383035Z No services need to be restarted.
+prt	UNKNOWN STEP	2026-11-19T00:28:10.3383354Z 
+prt	UNKNOWN STEP	2026-11-19T00:28:10.3383520Z No containers need to be restarted.
+prt	UNKNOWN STEP	2026-11-19T00:28:10.3386163Z 
+prt	UNKNOWN STEP	2026-11-19T00:28:10.3386548Z No user sessions are running outdated binaries.
+prt	UNKNOWN STEP	2026-11-19T00:28:10.3387051Z 
+prt	UNKNOWN STEP	2026-11-19T00:28:10.3387483Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+prt	UNKNOWN STEP	2026-11-19T00:28:12.0105189Z ##[group]Run actions/setup-node@v4
+prt	UNKNOWN STEP	2026-11-19T00:28:12.0105821Z with:
+prt	UNKNOWN STEP	2026-11-19T00:28:12.0106037Z   node-version: 22
+prt	UNKNOWN STEP	2026-11-19T00:28:12.0106250Z   always-auth: false
+prt	UNKNOWN STEP	2026-11-19T00:28:12.0106470Z   check-latest: false
+prt	UNKNOWN STEP	2026-11-19T00:28:12.0108822Z   token: ***
+prt	UNKNOWN STEP	2026-11-19T00:28:12.0109029Z ##[endgroup]
+prt	UNKNOWN STEP	2026-11-19T00:28:12.1673140Z (node:2808) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+prt	UNKNOWN STEP	2026-11-19T00:28:12.1674209Z (Use `node --trace-deprecation ...` to show where the warning was created)
+prt	UNKNOWN STEP	2026-11-19T00:28:12.1684192Z Found in cache @ /opt/hostedtoolcache/node/22.23.4/x64
+prt	UNKNOWN STEP	2026-11-19T00:28:12.1684797Z ##[group]Environment details
+prt	UNKNOWN STEP	2026-11-19T00:28:12.5665763Z node: v22.23.4
+prt	UNKNOWN STEP	2026-11-19T00:28:12.5666222Z npm: 10.9.9
+prt	UNKNOWN STEP	2026-11-19T00:28:12.5666564Z yarn: 1.22.22
+prt	UNKNOWN STEP	2026-11-19T00:28:12.5668106Z ##[endgroup]
+prt	UNKNOWN STEP	2026-11-19T00:28:12.5812338Z ##[group]Run npm install --no-save playwright@1.56.0
+prt	UNKNOWN STEP	2026-11-19T00:28:12.5812788Z ^[[36;1mnpm install --no-save playwright@1.56.0^[[0m
+prt	UNKNOWN STEP	2026-11-19T00:28:12.5884002Z shell: /usr/bin/bash -e {0}
+prt	UNKNOWN STEP	2026-11-19T00:28:12.5884295Z ##[endgroup]
+prt	UNKNOWN STEP	2026-11-19T00:28:14.6311079Z 
+prt	UNKNOWN STEP	2026-11-19T00:28:14.6320769Z added 2 packages in 2s
+prt	UNKNOWN STEP	2026-11-19T00:28:14.6827674Z ##[group]Run npx playwright install --with-deps chromium
+prt	UNKNOWN STEP	2026-11-19T00:28:14.6828141Z ^[[36;1mnpx playwright install --with-deps chromium^[[0m
+prt	UNKNOWN STEP	2026-11-19T00:28:14.6896745Z shell: /usr/bin/bash -e {0}
+prt	UNKNOWN STEP	2026-11-19T00:28:14.6897024Z ##[endgroup]
+prt	UNKNOWN STEP	2026-11-19T00:28:15.5533162Z Installing dependencies...
+prt	UNKNOWN STEP	2026-11-19T00:28:15.5599705Z Switching to root user to install dependencies...
+prt	UNKNOWN STEP	2026-11-19T00:28:15.6619731Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+prt	UNKNOWN STEP	2026-11-19T00:28:15.7076993Z Hit:2 http://azure.archive.ubuntu.com/ubuntu jammy InRelease
+prt	UNKNOWN STEP	2026-11-19T00:28:15.7078495Z Hit:6 https://packages.microsoft.com/ubuntu/22.04/prod jammy InRelease
+prt	UNKNOWN STEP	2026-11-19T00:28:15.7098957Z Hit:3 http://azure.archive.ubuntu.com/ubuntu jammy-updates InRelease
+prt	UNKNOWN STEP	2026-11-19T00:28:15.7106491Z Hit:4 http://azure.archive.ubuntu.com/ubuntu jammy-backports InRelease
+prt	UNKNOWN STEP	2026-11-19T00:28:15.7112666Z Hit:5 http://azure.archive.ubuntu.com/ubuntu jammy-security InRelease
+prt	UNKNOWN STEP	2026-11-19T00:28:18.0163421Z Reading package lists...
+prt	UNKNOWN STEP	2026-11-19T00:28:18.0819689Z Reading package lists...
+prt	UNKNOWN STEP	2026-11-19T00:28:18.4083701Z Building dependency tree...
+prt	UNKNOWN STEP	2026-11-19T00:28:18.4097647Z Reading state information...
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6057142Z fonts-liberation is already the newest version (1:1.07.4-11).
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6058893Z fonts-liberation set to manually installed.
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6059926Z libatk-bridge2.0-0 is already the newest version (2.38.0-3).
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6060895Z libatk-bridge2.0-0 set to manually installed.
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6061842Z libatk1.0-0 is already the newest version (2.36.0-3build1).
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6062566Z libatk1.0-0 set to manually installed.
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6063097Z libatspi2.0-0 is already the newest version (2.44.0-3).
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6063612Z libatspi2.0-0 set to manually installed.
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6064194Z libfontconfig1 is already the newest version (2.13.1-4.2ubuntu5).
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6064750Z libfontconfig1 set to manually installed.
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6066060Z libxcb1 is already the newest version (1.14-3ubuntu3).
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6066914Z libxcb1 set to manually installed.
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6067846Z libxcomposite1 is already the newest version (1:0.4.5-1build2).
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6068647Z libxcomposite1 set to manually installed.
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6069449Z libxdamage1 is already the newest version (1:1.1.5-2build2).
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6070139Z libxdamage1 set to manually installed.
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6070827Z libxext6 is already the newest version (2:1.3.4-1build1).
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6071533Z libxext6 set to manually installed.
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6072174Z libxfixes3 is already the newest version (1:6.0.0-1).
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6072816Z libxfixes3 set to manually installed.
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6073296Z libxkbcommon0 is already the newest version (1.4.0-1).
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6073765Z libxkbcommon0 set to manually installed.
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6074222Z libxrandr2 is already the newest version (2:1.5.2-1build1).
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6074661Z libxrandr2 set to manually installed.
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6075204Z fonts-noto-color-emoji is already the newest version (2.047-0ubuntu0.22.04.1).
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6076161Z libasound2 is already the newest version (1.2.6.1-1ubuntu1.2).
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6076609Z libasound2 set to manually installed.
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6077073Z libcairo2 is already the newest version (1.16.0-5ubuntu2.1).
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6077505Z libcairo2 set to manually installed.
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6077963Z libcups2 is already the newest version (2.4.1op1-1ubuntu4.21).
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6078400Z libcups2 set to manually installed.
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6078859Z libdbus-1-3 is already the newest version (1.12.20-2ubuntu4.1).
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6079267Z libdbus-1-3 set to manually installed.
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6079706Z libdrm2 is already the newest version (2.4.113-2~ubuntu0.22.04.1).
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6080152Z libdrm2 set to manually installed.
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6080583Z libfreetype6 is already the newest version (2.11.1+dfsg-1ubuntu0.4).
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6081329Z libfreetype6 set to manually installed.
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6081784Z libgbm1 is already the newest version (23.2.1-1ubuntu3.1~22.04.4).
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6082201Z libgbm1 set to manually installed.
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6082617Z libglib2.0-0 is already the newest version (2.72.4-0ubuntu2.11).
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6083032Z libglib2.0-0 set to manually installed.
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6083460Z libnspr4 is already the newest version (2:4.35-0ubuntu0.22.04.1).
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6083955Z libnss3 is already the newest version (2:3.98-0ubuntu0.22.04.5).
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6084448Z libpango-1.0-0 is already the newest version (1.50.6+ds-2ubuntu1).
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6084854Z libpango-1.0-0 set to manually installed.
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6085638Z libwayland-client0 is already the newest version (1.20.0-1ubuntu0.1).
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6086287Z libwayland-client0 set to manually installed.
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6086732Z libx11-6 is already the newest version (2:1.7.5-1ubuntu0.4).
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6087136Z libx11-6 set to manually installed.
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6087548Z xvfb is already the newest version (2:21.1.4-2ubuntu1.7~22.04.16).
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6088003Z The following additional packages will be installed:
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6088351Z   xfonts-encodings xfonts-utils
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6088819Z Recommended packages:
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6089101Z   fonts-ipafont-mincho fonts-tlwg-loma
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6286336Z The following NEW packages will be installed:
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6287127Z   fonts-freefont-ttf fonts-ipafont-gothic fonts-tlwg-loma-otf fonts-unifont
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6293874Z   fonts-wqy-zenhei xfonts-cyrillic xfonts-encodings xfonts-scalable
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6497910Z   xfonts-utils
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6498410Z 0 upgraded, 9 newly installed, 0 to remove and 23 not upgraded.
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6498860Z Need to get 18.4 MB of archives.
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6499505Z After this operation, 56.8 MB of additional disk space will be used.
+prt	UNKNOWN STEP	2026-11-19T00:28:18.6500417Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+prt	UNKNOWN STEP	2026-11-19T00:28:18.7172285Z Get:2 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 fonts-ipafont-gothic all 00303-21ubuntu1 [3513 kB]
+prt	UNKNOWN STEP	2026-11-19T00:28:18.9518674Z Get:3 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 fonts-freefont-ttf all 20120503-10build1 [2388 kB]
+prt	UNKNOWN STEP	2026-11-19T00:28:19.1347816Z Get:4 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 fonts-tlwg-loma-otf all 1:0.7.3-1 [107 kB]
+prt	UNKNOWN STEP	2026-11-19T00:28:19.1814426Z Get:5 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 fonts-unifont all 1:14.0.01-1 [3551 kB]
+prt	UNKNOWN STEP	2026-11-19T00:28:19.4200927Z Get:6 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 fonts-wqy-zenhei all 0.9.45-8 [7472 kB]
+prt	UNKNOWN STEP	2026-11-19T00:28:19.8889988Z Get:7 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 xfonts-encodings all 1:1.0.5-0ubuntu2 [578 kB]
+prt	UNKNOWN STEP	2026-11-19T00:28:19.9434712Z Get:8 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 xfonts-utils amd64 1:7.7+6build2 [94.6 kB]
+prt	UNKNOWN STEP	2026-11-19T00:28:19.9896423Z Get:9 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 xfonts-cyrillic all 1:1.0.5 [386 kB]
+prt	UNKNOWN STEP	2026-11-19T00:28:20.0409552Z Get:10 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 xfonts-scalable all 1:1.0.3-1.2ubuntu1 [306 kB]
+prt	UNKNOWN STEP	2026-11-19T00:28:20.3783057Z Fetched 18.4 MB in 1s (13.1 MB/s)
+prt	UNKNOWN STEP	2026-11-19T00:28:20.4056314Z Selecting previously unselected package fonts-ipafont-gothic.
+prt	UNKNOWN STEP	2026-11-19T00:28:20.4142184Z (Reading database ... 
+prt	UNKNOWN STEP	2026-11-19T00:28:20.4143133Z (Reading database ... 5%
+prt	UNKNOWN STEP	2026-11-19T00:28:20.4143640Z (Reading database ... 10%
+prt	UNKNOWN STEP	2026-11-19T00:28:20.4144090Z (Reading database ... 15%
+prt	UNKNOWN STEP	2026-11-19T00:28:20.4144535Z (Reading database ... 20%
+prt	UNKNOWN STEP	2026-11-19T00:28:20.4144965Z (Reading database ... 25%
+prt	UNKNOWN STEP	2026-11-19T00:28:20.4145630Z (Reading database ... 30%
+prt	UNKNOWN STEP	2026-11-19T00:28:20.4146082Z (Reading database ... 35%
+prt	UNKNOWN STEP	2026-11-19T00:28:20.4146522Z (Reading database ... 40%
+prt	UNKNOWN STEP	2026-11-19T00:28:20.4146948Z (Reading database ... 45%
+prt	UNKNOWN STEP	2026-11-19T00:28:20.4147464Z (Reading database ... 50%
+prt	UNKNOWN STEP	2026-11-19T00:28:20.4178741Z (Reading database ... 55%
+prt	UNKNOWN STEP	2026-11-19T00:28:20.4205978Z (Reading database ... 60%
+prt	UNKNOWN STEP	2026-11-19T00:28:20.4237225Z (Reading database ... 65%
+prt	UNKNOWN STEP	2026-11-19T00:28:20.4366889Z (Reading database ... 70%
+prt	UNKNOWN STEP	2026-11-19T00:28:20.4535685Z (Reading database ... 75%
+prt	UNKNOWN STEP	2026-11-19T00:28:20.4604343Z (Reading database ... 80%
+prt	UNKNOWN STEP	2026-11-19T00:28:20.4872434Z (Reading database ... 85%
+prt	UNKNOWN STEP	2026-11-19T00:28:20.5148496Z (Reading database ... 90%
+prt	UNKNOWN STEP	2026-11-19T00:28:20.5264350Z (Reading database ... 95%
+prt	UNKNOWN STEP	2026-11-19T00:28:20.5264950Z (Reading database ... 100%
+prt	UNKNOWN STEP	2026-11-19T00:28:20.5266139Z (Reading database ... 268816 files and directories currently installed.)
+prt	UNKNOWN STEP	2026-11-19T00:28:20.5322020Z Preparing to unpack .../0-fonts-ipafont-gothic_00303-21ubuntu1_all.deb ...
+prt	UNKNOWN STEP	2026-11-19T00:28:20.5476703Z Unpacking fonts-ipafont-gothic (00303-21ubuntu1) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:20.8380051Z Selecting previously unselected package fonts-freefont-ttf.
+prt	UNKNOWN STEP	2026-11-19T00:28:20.8594705Z Preparing to unpack .../1-fonts-freefont-ttf_20120503-10build1_all.deb ...
+prt	UNKNOWN STEP	2026-11-19T00:28:20.8603277Z Unpacking fonts-freefont-ttf (20120503-10build1) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:21.0471787Z Selecting previously unselected package fonts-tlwg-loma-otf.
+prt	UNKNOWN STEP	2026-11-19T00:28:21.0685836Z Preparing to unpack .../2-fonts-tlwg-loma-otf_1%3a0.7.3-1_all.deb ...
+prt	UNKNOWN STEP	2026-11-19T00:28:21.0694537Z Unpacking fonts-tlwg-loma-otf (1:0.7.3-1) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:21.0953849Z Selecting previously unselected package fonts-unifont.
+prt	UNKNOWN STEP	2026-11-19T00:28:21.1170698Z Preparing to unpack .../3-fonts-unifont_1%3a14.0.01-1_all.deb ...
+prt	UNKNOWN STEP	2026-11-19T00:28:21.1180020Z Unpacking fonts-unifont (1:14.0.01-1) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:21.2059655Z Selecting previously unselected package fonts-wqy-zenhei.
+prt	UNKNOWN STEP	2026-11-19T00:28:21.2296837Z Preparing to unpack .../4-fonts-wqy-zenhei_0.9.45-8_all.deb ...
+prt	UNKNOWN STEP	2026-11-19T00:28:21.2391460Z Unpacking fonts-wqy-zenhei (0.9.45-8) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:21.7432966Z Selecting previously unselected package xfonts-encodings.
+prt	UNKNOWN STEP	2026-11-19T00:28:21.7647110Z Preparing to unpack .../5-xfonts-encodings_1%3a1.0.5-0ubuntu2_all.deb ...
+prt	UNKNOWN STEP	2026-11-19T00:28:21.7656256Z Unpacking xfonts-encodings (1:1.0.5-0ubuntu2) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:21.7980898Z Selecting previously unselected package xfonts-utils.
+prt	UNKNOWN STEP	2026-11-19T00:28:21.8193347Z Preparing to unpack .../6-xfonts-utils_1%3a7.7+6build2_amd64.deb ...
+prt	UNKNOWN STEP	2026-11-19T00:28:21.8202409Z Unpacking xfonts-utils (1:7.7+6build2) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:21.8578911Z Selecting previously unselected package xfonts-cyrillic.
+prt	UNKNOWN STEP	2026-11-19T00:28:21.8800700Z Preparing to unpack .../7-xfonts-cyrillic_1%3a1.0.5_all.deb ...
+prt	UNKNOWN STEP	2026-11-19T00:28:21.8836055Z Unpacking xfonts-cyrillic (1:1.0.5) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:21.9353872Z Selecting previously unselected package xfonts-scalable.
+prt	UNKNOWN STEP	2026-11-19T00:28:21.9578315Z Preparing to unpack .../8-xfonts-scalable_1%3a1.0.3-1.2ubuntu1_all.deb ...
+prt	UNKNOWN STEP	2026-11-19T00:28:21.9586575Z Unpacking xfonts-scalable (1:1.0.3-1.2ubuntu1) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:22.0161702Z Setting up fonts-wqy-zenhei (0.9.45-8) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:22.0294388Z Setting up fonts-freefont-ttf (20120503-10build1) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:22.0323387Z Setting up fonts-tlwg-loma-otf (1:0.7.3-1) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:22.0352395Z Setting up xfonts-encodings (1:1.0.5-0ubuntu2) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:22.0381652Z Setting up fonts-ipafont-gothic (00303-21ubuntu1) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:22.0477572Z update-alternatives: using /usr/share/fonts/opentype/ipafont-gothic/ipag.ttf to provide /usr/share/fonts/truetype/fonts-japanese-gothic.ttf (fonts-japanese-gothic.ttf) in auto mode
+prt	UNKNOWN STEP	2026-11-19T00:28:22.0496910Z Setting up fonts-unifont (1:14.0.01-1) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:22.0524386Z Setting up xfonts-utils (1:7.7+6build2) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:22.0581993Z Setting up xfonts-cyrillic (1:1.0.5) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:22.0943402Z Setting up xfonts-scalable (1:1.0.3-1.2ubuntu1) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:22.1261388Z Processing triggers for man-db (2.10.2-1) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:22.1278308Z Not building database; man-db/auto-update is not 'true'.
+prt	UNKNOWN STEP	2026-11-19T00:28:22.1290596Z Processing triggers for fontconfig (2.13.1-4.2ubuntu5) ...
+prt	UNKNOWN STEP	2026-11-19T00:28:22.7629077Z 
+prt	UNKNOWN STEP	2026-11-19T00:28:22.7630570Z Running kernel seems to be up-to-date.
+prt	UNKNOWN STEP	2026-11-19T00:28:22.7631081Z 
+prt	UNKNOWN STEP	2026-11-19T00:28:22.7631323Z No services need to be restarted.
+prt	UNKNOWN STEP	2026-11-19T00:28:22.7631638Z 
+prt	UNKNOWN STEP	2026-11-19T00:28:22.7631877Z No containers need to be restarted.
+prt	UNKNOWN STEP	2026-11-19T00:28:22.7632177Z 
+prt	UNKNOWN STEP	2026-11-19T00:28:22.7632469Z No user sessions are running outdated binaries.
+prt	UNKNOWN STEP	2026-11-19T00:28:22.7632815Z 
+prt	UNKNOWN STEP	2026-11-19T00:28:22.7633294Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+prt	UNKNOWN STEP	2026-11-19T00:28:24.4249391Z Downloading Chromium 141.0.7390.37 (playwright build v1194) from https://cdn.playwright.dev/dbazure/download/playwright/builds/chromium/1194/chromium-linux.zip
+prt	UNKNOWN STEP	2026-11-19T00:28:24.5868016Z |                                                                                |   0% of 173.9 MiB
+prt	UNKNOWN STEP	2026-11-19T00:28:24.7383787Z |■■■■■■■■                                                                        |  10% of 173.9 MiB
+prt	UNKNOWN STEP	2026-11-19T00:28:24.8272279Z |■■■■■■■■■■■■■■■■                                                                |  20% of 173.9 MiB
+prt	UNKNOWN STEP	2026-11-19T00:28:24.9146524Z |■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 173.9 MiB
+prt	UNKNOWN STEP	2026-11-19T00:28:24.9824429Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 173.9 MiB
+prt	UNKNOWN STEP	2026-11-19T00:28:25.0555641Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 173.9 MiB
+prt	UNKNOWN STEP	2026-11-19T00:28:25.1230479Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 173.9 MiB
+prt	UNKNOWN STEP	2026-11-19T00:28:25.1834963Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 173.9 MiB
+prt	UNKNOWN STEP	2026-11-19T00:28:25.2437041Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 173.9 MiB
+prt	UNKNOWN STEP	2026-11-19T00:28:25.3076956Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 173.9 MiB
+prt	UNKNOWN STEP	2026-11-19T00:28:25.3644261Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 173.9 MiB
+prt	UNKNOWN STEP	2026-11-19T00:28:28.9087294Z Chromium 141.0.7390.37 (playwright build v1194) downloaded to /home/runner/.cache/ms-playwright/chromium-1194
+prt	UNKNOWN STEP	2026-11-19T00:28:28.9089699Z Downloading FFMPEG playwright build v1011 from https://cdn.playwright.dev/dbazure/download/playwright/builds/ffmpeg/1011/ffmpeg-linux.zip
+prt	UNKNOWN STEP	2026-11-19T00:28:29.0672171Z |                                                                                |   0% of 2.3 MiB
+prt	UNKNOWN STEP	2026-11-19T00:28:29.0897317Z |■■■■■■■■                                                                        |  10% of 2.3 MiB
+prt	UNKNOWN STEP	2026-11-19T00:28:29.0942108Z |■■■■■■■■■■■■■■■■                                                                |  20% of 2.3 MiB
+prt	UNKNOWN STEP	2026-11-19T00:28:29.0986136Z |■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 2.3 MiB
+prt	UNKNOWN STEP	2026-11-19T00:28:29.1022203Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 2.3 MiB
+prt	UNKNOWN STEP	2026-11-19T00:28:29.1051137Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 2.3 MiB
+prt	UNKNOWN STEP	2026-11-19T00:28:29.1072340Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 2.3 MiB
+prt	UNKNOWN STEP	2026-11-19T00:28:29.1104340Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 2.3 MiB
+prt	UNKNOWN STEP	2026-11-19T00:28:29.1125903Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 2.3 MiB
+prt	UNKNOWN STEP	2026-11-19T00:28:29.1149294Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 2.3 MiB
+prt	UNKNOWN STEP	2026-11-19T00:28:29.1158625Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 2.3 MiB
+prt	UNKNOWN STEP	2026-11-19T00:28:29.1770103Z FFMPEG playwright build v1011 downloaded to /home/runner/.cache/ms-playwright/ffmpeg-1011
+prt	UNKNOWN STEP	2026-11-19T00:28:29.1773396Z Downloading Chromium Headless Shell 141.0.7390.37 (playwright build v1194) from https://cdn.playwright.dev/dbazure/download/playwright/builds/chromium/1194/chromium-headless-shell-linux.zip
+prt	UNKNOWN STEP	2026-11-19T00:28:29.3382895Z |                                                                                |   0% of 104.3 MiB
+prt	UNKNOWN STEP	2026-11-19T00:28:29.4847347Z |■■■■■■■■                                                                        |  10% of 104.3 MiB
+prt	UNKNOWN STEP	2026-11-19T00:28:29.5801511Z |■■■■■■■■■■■■■■■■                                                                |  20% of 104.3 MiB
+prt	UNKNOWN STEP	2026-11-19T00:28:29.6422399Z |■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 104.3 MiB
+prt	UNKNOWN STEP	2026-11-19T00:28:29.7052388Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 104.3 MiB
+prt	UNKNOWN STEP	2026-11-19T00:28:29.7723566Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 104.3 MiB
+prt	UNKNOWN STEP	2026-11-19T00:28:29.8207673Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 104.3 MiB
+prt	UNKNOWN STEP	2026-11-19T00:28:29.8671328Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 104.3 MiB
+prt	UNKNOWN STEP	2026-11-19T00:28:29.9151115Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 104.3 MiB
+prt	UNKNOWN STEP	2026-11-19T00:28:29.9610617Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 104.3 MiB
+prt	UNKNOWN STEP	2026-11-19T00:28:30.0167619Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 104.3 MiB
+prt	UNKNOWN STEP	2026-11-19T00:28:31.9665195Z Chromium Headless Shell 141.0.7390.37 (playwright build v1194) downloaded to /home/runner/.cache/ms-playwright/chromium_headless_shell-1194
+prt	UNKNOWN STEP	2026-11-19T00:28:32.0708406Z ##[group]Run bash ci/verify-hw2.sh
+prt	UNKNOWN STEP	2026-11-19T00:28:32.0708745Z ^[[36;1mbash ci/verify-hw2.sh^[[0m
+prt	UNKNOWN STEP	2026-11-19T00:28:32.0773318Z shell: /usr/bin/bash -e {0}
+prt	UNKNOWN STEP	2026-11-19T00:28:32.0773583Z ##[endgroup]
+prt	UNKNOWN STEP	2026-11-19T00:28:32.1188347Z CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+prt	UNKNOWN STEP	2026-11-19T00:28:32.1189145Z   Compatibility with CMake < 3.10 will be removed from a future version of
+prt	UNKNOWN STEP	2026-11-19T00:28:32.1189664Z   CMake.
+prt	UNKNOWN STEP	2026-11-19T00:28:32.1189811Z 
+prt	UNKNOWN STEP	2026-11-19T00:28:32.1190150Z   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+prt	UNKNOWN STEP	2026-11-19T00:28:32.1190879Z   to tell CMake that the project requires at least <min> but has been updated
+prt	UNKNOWN STEP	2026-11-19T00:28:32.1191530Z   to work with policies introduced by <max> or earlier.
+prt	UNKNOWN STEP	2026-11-19T00:28:32.1191835Z 
+prt	UNKNOWN STEP	2026-11-19T00:28:32.1191842Z 
+prt	UNKNOWN STEP	2026-11-19T00:28:32.2513806Z -- The C compiler identification is GNU 11.4.0
+prt	UNKNOWN STEP	2026-11-19T00:28:32.3564538Z -- The CXX compiler identification is GNU 11.4.0
+prt	UNKNOWN STEP	2026-11-19T00:28:32.3720607Z -- Detecting C compiler ABI info
+prt	UNKNOWN STEP	2026-11-19T00:28:32.4344087Z -- Detecting C compiler ABI info - done
+prt	UNKNOWN STEP	2026-11-19T00:28:32.4516325Z -- Check for working C compiler: /usr/bin/cc - skipped
+prt	UNKNOWN STEP	2026-11-19T00:28:32.4521615Z -- Detecting C compile features
+prt	UNKNOWN STEP	2026-11-19T00:28:32.4529091Z -- Detecting C compile features - done
+prt	UNKNOWN STEP	2026-11-19T00:28:32.4685901Z -- Detecting CXX compiler ABI info
+prt	UNKNOWN STEP	2026-11-19T00:28:32.5374143Z -- Detecting CXX compiler ABI info - done
+prt	UNKNOWN STEP	2026-11-19T00:28:32.5550239Z -- Check for working CXX compiler: /usr/bin/c++ - skipped
+prt	UNKNOWN STEP	2026-11-19T00:28:32.5553810Z -- Detecting CXX compile features
+prt	UNKNOWN STEP	2026-11-19T00:28:32.5561048Z -- Detecting CXX compile features - done
+prt	UNKNOWN STEP	2026-11-19T00:28:32.5681507Z -- Performing Test HAS_CPP14_FLAG
+prt	UNKNOWN STEP	2026-11-19T00:28:32.6323040Z -- Performing Test HAS_CPP14_FLAG - Success
+prt	UNKNOWN STEP	2026-11-19T00:28:32.6330408Z -- Performing Test HAS_CPP11_FLAG
+prt	UNKNOWN STEP	2026-11-19T00:28:32.6974690Z -- Performing Test HAS_CPP11_FLAG - Success
+prt	UNKNOWN STEP	2026-11-19T00:28:32.6990446Z CMake Deprecation Warning at ext/openexr/IlmBase/CMakeLists.txt:2 (CMAKE_MINIMUM_REQUIRED):
+prt	UNKNOWN STEP	2026-11-19T00:28:32.6991306Z   Compatibility with CMake < 3.10 will be removed from a future version of
+prt	UNKNOWN STEP	2026-11-19T00:28:32.6991708Z   CMake.
+prt	UNKNOWN STEP	2026-11-19T00:28:32.6991818Z 
+prt	UNKNOWN STEP	2026-11-19T00:28:32.6992080Z   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+prt	UNKNOWN STEP	2026-11-19T00:28:32.6992633Z   to tell CMake that the project requires at least <min> but has been updated
+prt	UNKNOWN STEP	2026-11-19T00:28:32.6993120Z   to work with policies introduced by <max> or earlier.
+prt	UNKNOWN STEP	2026-11-19T00:28:32.6993362Z 
+prt	UNKNOWN STEP	2026-11-19T00:28:32.6993368Z 
+prt	UNKNOWN STEP	2026-11-19T00:28:32.7146206Z CMake Deprecation Warning at ext/openexr/OpenEXR/CMakeLists.txt:1 (CMAKE_MINIMUM_REQUIRED):
+prt	UNKNOWN STEP	2026-11-19T00:28:32.7148020Z   Compatibility with CMake < 3.10 will be removed from a future version of
+prt	UNKNOWN STEP	2026-11-19T00:28:32.7149130Z   CMake.
+prt	UNKNOWN STEP	2026-11-19T00:28:32.7149545Z 
+prt	UNKNOWN STEP	2026-11-19T00:28:32.7150284Z   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+prt	UNKNOWN STEP	2026-11-19T00:28:32.7151488Z   to tell CMake that the project requires at least <min> but has been updated
+prt	UNKNOWN STEP	2026-11-19T00:28:32.7152621Z   to work with policies introduced by <max> or earlier.
+prt	UNKNOWN STEP	2026-11-19T00:28:32.7153137Z 
+prt	UNKNOWN STEP	2026-11-19T00:28:32.7153218Z 
+prt	UNKNOWN STEP	2026-11-19T00:28:32.7493482Z -- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.2.11")
+prt	UNKNOWN STEP	2026-11-19T00:28:32.7496318Z -- Performing Test HAVE_GCC_INLINE_ASM_AVX
+prt	UNKNOWN STEP	2026-11-19T00:28:32.8211179Z -- Performing Test HAVE_GCC_INLINE_ASM_AVX - Success
+prt	UNKNOWN STEP	2026-11-19T00:28:32.8211983Z -- Performing Test HAVE_SYSCONF_NPROCESSORS_ONLN
+prt	UNKNOWN STEP	2026-11-19T00:28:32.9070568Z -- Performing Test HAVE_SYSCONF_NPROCESSORS_ONLN - Success
+prt	UNKNOWN STEP	2026-11-19T00:28:32.9106976Z CMake Deprecation Warning at ext/tbb/CMakeLists.txt:1 (cmake_minimum_required):
+prt	UNKNOWN STEP	2026-11-19T00:28:32.9107743Z   Compatibility with CMake < 3.10 will be removed from a future version of
+prt	UNKNOWN STEP	2026-11-19T00:28:32.9108242Z   CMake.
+prt	UNKNOWN STEP	2026-11-19T00:28:32.9108383Z 
+prt	UNKNOWN STEP	2026-11-19T00:28:32.9108703Z   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+prt	UNKNOWN STEP	2026-11-19T00:28:32.9109694Z   to tell CMake that the project requires at least <min> but has been updated
+prt	UNKNOWN STEP	2026-11-19T00:28:32.9110315Z   to work with policies introduced by <max> or earlier.
+prt	UNKNOWN STEP	2026-11-19T00:28:32.9110609Z 
+prt	UNKNOWN STEP	2026-11-19T00:28:32.9110615Z 
+prt	UNKNOWN STEP	2026-11-19T00:28:32.9206598Z -- Performing Test SUPPORTS_STDCXX11
+prt	UNKNOWN STEP	2026-11-19T00:28:32.9923648Z -- Performing Test SUPPORTS_STDCXX11 - Success
+prt	UNKNOWN STEP	2026-11-19T00:28:32.9931863Z -- Performing Test SUPPORTS_MRTM
+prt	UNKNOWN STEP	2026-11-19T00:28:33.0598287Z -- Performing Test SUPPORTS_MRTM - Success
+prt	UNKNOWN STEP	2026-11-19T00:28:33.0606085Z -- Performing Test SUPPORTS_FLIFETIME
+prt	UNKNOWN STEP	2026-11-19T00:28:33.1258663Z -- Performing Test SUPPORTS_FLIFETIME - Success
+prt	UNKNOWN STEP	2026-11-19T00:28:33.1302306Z -- NanoGUI: using OpenGL backend.
+prt	UNKNOWN STEP	2026-11-19T00:28:33.1302946Z -- NanoGUI: building static library.
+prt	UNKNOWN STEP	2026-11-19T00:28:33.1334416Z -- Using X11 for window creation
+prt	UNKNOWN STEP	2026-11-19T00:28:33.1959937Z -- Found X11: /usr/include
+prt	UNKNOWN STEP	2026-11-19T00:28:33.1969312Z -- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so
+prt	UNKNOWN STEP	2026-11-19T00:28:33.2575171Z -- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so - found
+prt	UNKNOWN STEP	2026-11-19T00:28:33.2576462Z -- Looking for gethostbyname
+prt	UNKNOWN STEP	2026-11-19T00:28:33.3140681Z -- Looking for gethostbyname - found
+prt	UNKNOWN STEP	2026-11-19T00:28:33.3153281Z -- Looking for connect
+prt	UNKNOWN STEP	2026-11-19T00:28:33.3710137Z -- Looking for connect - found
+prt	UNKNOWN STEP	2026-11-19T00:28:33.3722913Z -- Looking for remove
+prt	UNKNOWN STEP	2026-11-19T00:28:33.4280927Z -- Looking for remove - found
+prt	UNKNOWN STEP	2026-11-19T00:28:33.4293312Z -- Looking for shmat
+prt	UNKNOWN STEP	2026-11-19T00:28:33.4846374Z -- Looking for shmat - found
+prt	UNKNOWN STEP	2026-11-19T00:28:33.4847031Z -- Looking for IceConnectionNumber in ICE
+prt	UNKNOWN STEP	2026-11-19T00:28:33.5441822Z -- Looking for IceConnectionNumber in ICE - found
+prt	UNKNOWN STEP	2026-11-19T00:28:33.5495704Z CMake Warning (dev) at ext/nanogui/CMakeLists.txt:308 (add_custom_command):
+prt	UNKNOWN STEP	2026-11-19T00:28:33.5496457Z   The following keywords are not supported when using
+prt	UNKNOWN STEP	2026-11-19T00:28:33.5496948Z   add_custom_command(OUTPUT): PRE_BUILD.
+prt	UNKNOWN STEP	2026-11-19T00:28:33.5497189Z 
+prt	UNKNOWN STEP	2026-11-19T00:28:33.5497486Z   Policy CMP0175 is not set: add_custom_command() rejects invalid arguments.
+prt	UNKNOWN STEP	2026-11-19T00:28:33.5498162Z   Run "cmake --help-policy CMP0175" for policy details.  Use the cmake_policy
+prt	UNKNOWN STEP	2026-11-19T00:28:33.5498738Z   command to set the policy and suppress this warning.
+prt	UNKNOWN STEP	2026-11-19T00:28:33.5499462Z This warning is for project developers.  Use -Wno-dev to suppress it.
+prt	UNKNOWN STEP	2026-11-19T00:28:33.5499872Z 
+prt	UNKNOWN STEP	2026-11-19T00:28:33.5500079Z -- NanoGUI: not building the Python plugin.
+prt	UNKNOWN STEP	2026-11-19T00:28:33.5577792Z -- Configuring done (1.4s)
+prt	UNKNOWN STEP	2026-11-19T00:28:33.6070254Z -- Generating done (0.0s)
+prt	UNKNOWN STEP	2026-11-19T00:28:33.6078787Z -- Build files have been written to: /home/runner/work/games202-official-starters/games202-official-starters/hw2/prt/build
+prt	UNKNOWN STEP	2026-11-19T00:28:33.9810113Z [1/242] Building CXX object ext_build/openexr/IlmBase/Half/CMakeFiles/eLut.dir/eLut.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:28:33.9904531Z [2/242] Building CXX object ext_build/openexr/IlmBase/Half/CMakeFiles/toFloat.dir/toFloat.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:28:34.0417777Z [3/242] Linking CXX executable ext_build/openexr/IlmBase/Half/eLut
+prt	UNKNOWN STEP	2026-11-19T00:28:34.0513463Z [4/242] Linking CXX executable ext_build/openexr/IlmBase/Half/toFloat
+prt	UNKNOWN STEP	2026-11-19T00:28:34.0539613Z [5/242] Generating eLut.h
+prt	UNKNOWN STEP	2026-11-19T00:28:34.0629641Z [6/242] Generating toFloat.h
+prt	UNKNOWN STEP	2026-11-19T00:28:34.3469641Z [7/242] Building CXX object ext_build/openexr/IlmBase/Iex/CMakeFiles/Iex.dir/IexBaseExc.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:28:34.7438679Z [8/242] Building CXX object ext_build/openexr/IlmBase/Iex/CMakeFiles/Iex.dir/IexThrowErrnoExc.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:28:34.7548823Z [9/242] Building CXX object ext_build/openexr/IlmBase/Half/CMakeFiles/Half.dir/half.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:28:34.7672520Z [10/242] Building CXX object ext_build/openexr/IlmBase/IlmThread/CMakeFiles/IlmThread.dir/IlmThread.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:28:34.7790882Z [11/242] Building CXX object ext_build/openexr/IlmBase/IlmThread/CMakeFiles/IlmThread.dir/IlmThreadMutex.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:28:35.0558235Z [12/242] Building CXX object ext_build/openexr/IlmBase/IlmThread/CMakeFiles/IlmThread.dir/IlmThreadMutexPosix.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:28:35.2582019Z [13/242] Linking CXX static library ext_build/openexr/IlmBase/Iex/libIex.a
+prt	UNKNOWN STEP	2026-11-19T00:28:35.4546353Z [14/242] Building CXX object ext_build/openexr/IlmBase/IlmThread/CMakeFiles/IlmThread.dir/IlmThreadPool.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:28:35.4674771Z [15/242] Building CXX object ext_build/openexr/IlmBase/IlmThread/CMakeFiles/IlmThread.dir/IlmThreadSemaphore.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:28:35.4795131Z [16/242] Building CXX object ext_build/openexr/IlmBase/IlmThread/CMakeFiles/IlmThread.dir/IlmThreadSemaphorePosixCompat.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:28:35.5405079Z [17/242] Building CXX object ext_build/openexr/IlmBase/IlmThread/CMakeFiles/IlmThread.dir/IlmThreadPosix.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:28:35.6413292Z [18/242] Linking CXX static library ext_build/openexr/IlmBase/Half/libHalf.a
+prt	UNKNOWN STEP	2026-11-19T00:28:35.7691339Z [19/242] Building CXX object ext_build/openexr/IlmBase/IlmThread/CMakeFiles/IlmThread.dir/IlmThreadSemaphorePosix.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:28:35.8459354Z [20/242] Building CXX object ext_build/openexr/IlmBase/Imath/CMakeFiles/Imath.dir/ImathRandom.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:28:35.9510870Z [21/242] Building CXX object ext_build/openexr/IlmBase/Imath/CMakeFiles/Imath.dir/ImathBox.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:28:36.1447729Z [22/242] Building CXX object ext_build/openexr/IlmBase/Imath/CMakeFiles/Imath.dir/ImathColorAlgo.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:28:36.1767301Z [23/242] Building CXX object ext_build/openexr/IlmBase/Imath/CMakeFiles/Imath.dir/ImathFun.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:28:36.2194752Z [24/242] Building CXX object ext_build/openexr/IlmBase/Imath/CMakeFiles/Imath.dir/ImathShear.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:28:36.6394392Z [25/242] Building CXX object ext_build/openexr/IlmBase/Imath/CMakeFiles/Imath.dir/ImathVec.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:28:36.7449390Z [26/242] Linking CXX static library ext_build/openexr/IlmBase/IlmThread/libIlmThread.a
+prt	UNKNOWN STEP	2026-11-19T00:28:37.0939456Z [27/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/b44ExpLogTable.dir/b44ExpLogTable.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:28:37.5004931Z [28/242] Building CXX object ext_build/openexr/IlmBase/Imath/CMakeFiles/Imath.dir/ImathMatrixAlgo.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:28:37.6030693Z [29/242] Linking CXX static library ext_build/openexr/IlmBase/Imath/libImath.a
+prt	UNKNOWN STEP	2026-11-19T00:28:37.6574589Z [30/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/dwaLookups.dir/dwaLookups.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:28:37.6680087Z [31/242] Linking CXX executable ext_build/openexr/OpenEXR/IlmImf/b44ExpLogTable
+prt	UNKNOWN STEP	2026-11-19T00:28:37.7344558Z [32/242] Linking CXX executable ext_build/openexr/OpenEXR/IlmImf/dwaLookups
+prt	UNKNOWN STEP	2026-11-19T00:28:37.8519683Z [33/242] Building C object ext_build/nanogui/ext/glfw/src/CMakeFiles/glfw_objects.dir/init.c.o
+prt	UNKNOWN STEP	2026-11-19T00:28:37.8837845Z [34/242] Building C object ext_build/nanogui/ext/glfw/src/CMakeFiles/glfw_objects.dir/context.c.o
+prt	UNKNOWN STEP	2026-11-19T00:28:38.0938599Z [35/242] Building C object ext_build/nanogui/ext/glfw/src/CMakeFiles/glfw_objects.dir/monitor.c.o
+prt	UNKNOWN STEP	2026-11-19T00:28:38.1443386Z [36/242] Building C object ext_build/nanogui/ext/glfw/src/CMakeFiles/glfw_objects.dir/input.c.o
+prt	UNKNOWN STEP	2026-11-19T00:28:38.1852086Z [37/242] Building C object ext_build/nanogui/ext/glfw/src/CMakeFiles/glfw_objects.dir/vulkan.c.o
+prt	UNKNOWN STEP	2026-11-19T00:28:38.3314868Z [38/242] Building C object ext_build/nanogui/ext/glfw/src/CMakeFiles/glfw_objects.dir/window.c.o
+prt	UNKNOWN STEP	2026-11-19T00:28:38.3955860Z [39/242] Building C object ext_build/nanogui/ext/glfw/src/CMakeFiles/glfw_objects.dir/x11_init.c.o
+prt	UNKNOWN STEP	2026-11-19T00:28:38.5022447Z [40/242] Building C object ext_build/nanogui/ext/glfw/src/CMakeFiles/glfw_objects.dir/x11_monitor.c.o
+prt	UNKNOWN STEP	2026-11-19T00:28:38.5632663Z [41/242] Building C object ext_build/nanogui/ext/glfw/src/CMakeFiles/glfw_objects.dir/xkb_unicode.c.o
+prt	UNKNOWN STEP	2026-11-19T00:28:38.6206695Z [42/242] Building C object ext_build/nanogui/ext/glfw/src/CMakeFiles/glfw_objects.dir/posix_time.c.o
+prt	UNKNOWN STEP	2026-11-19T00:28:38.6840383Z [43/242] Building C object ext_build/nanogui/ext/glfw/src/CMakeFiles/glfw_objects.dir/posix_thread.c.o
+prt	UNKNOWN STEP	2026-11-19T00:28:38.8297857Z [44/242] Building C object ext_build/nanogui/ext/glfw/src/CMakeFiles/glfw_objects.dir/glx_context.c.o
+prt	UNKNOWN STEP	2026-11-19T00:28:38.9488487Z [45/242] Building C object ext_build/nanogui/ext/glfw/src/CMakeFiles/glfw_objects.dir/x11_window.c.o
+prt	UNKNOWN STEP	2026-11-19T00:28:38.9878730Z [46/242] Building C object ext_build/nanogui/ext/glfw/src/CMakeFiles/glfw_objects.dir/egl_context.c.o
+prt	UNKNOWN STEP	2026-11-19T00:28:39.0504377Z [47/242] Building C object ext_build/nanogui/ext/glfw/src/CMakeFiles/glfw_objects.dir/osmesa_context.c.o
+prt	UNKNOWN STEP	2026-11-19T00:28:39.0646351Z [48/242] Generating b44ExpLogTable.h
+prt	UNKNOWN STEP	2026-11-19T00:28:39.1647072Z [49/242] Building C object ext_build/nanogui/ext/glfw/src/CMakeFiles/glfw_objects.dir/linux_joystick.c.o
+prt	UNKNOWN STEP	2026-11-19T00:28:40.7681297Z [50/242] Running bin2c
+prt	UNKNOWN STEP	2026-11-19T00:28:47.4666947Z [51/242] Building CXX object ext_build/CMakeFiles/pugixml.dir/pugixml/src/pugixml.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:28:48.9049058Z [52/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/old/concurrent_queue_v2.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:28:50.5072468Z [53/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/old/concurrent_vector_v2.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:28:51.6417066Z [54/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/old/spin_rw_mutex_v2.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:28:52.8261509Z [55/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/old/task_v2.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:28:54.8419798Z [56/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/arena.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:28:55.9672219Z [57/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/cache_aligned_allocator.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:28:56.6928492Z [58/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/concurrent_hash_map.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:28:57.3244196Z [59/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/concurrent_monitor.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1881995Z [60/242] Generating dwaLookups.h
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1882721Z  Building acceleration for DwaCompressor, 0.00 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1883470Z  Building acceleration for DwaCompressor, 0.61 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1884127Z  Building acceleration for DwaCompressor, 1.22 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1884841Z  Building acceleration for DwaCompressor, 1.83 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1885930Z  Building acceleration for DwaCompressor, 2.44 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1886756Z  Building acceleration for DwaCompressor, 3.05 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1887451Z  Building acceleration for DwaCompressor, 3.66 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1888144Z  Building acceleration for DwaCompressor, 4.27 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1888808Z  Building acceleration for DwaCompressor, 4.88 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1889475Z  Building acceleration for DwaCompressor, 5.49 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1890158Z  Building acceleration for DwaCompressor, 6.10 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1890831Z  Building acceleration for DwaCompressor, 6.71 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1891501Z  Building acceleration for DwaCompressor, 7.32 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1892199Z  Building acceleration for DwaCompressor, 7.93 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1892912Z  Building acceleration for DwaCompressor, 8.54 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1893596Z  Building acceleration for DwaCompressor, 9.16 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1894390Z  Building acceleration for DwaCompressor, 9.77 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1895103Z  Building acceleration for DwaCompressor, 10.38 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1896087Z  Building acceleration for DwaCompressor, 10.99 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1896792Z  Building acceleration for DwaCompressor, 11.60 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1897496Z  Building acceleration for DwaCompressor, 12.21 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1898201Z  Building acceleration for DwaCompressor, 12.82 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1898869Z  Building acceleration for DwaCompressor, 13.43 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1899575Z  Building acceleration for DwaCompressor, 14.04 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1900266Z  Building acceleration for DwaCompressor, 14.65 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1901260Z  Building acceleration for DwaCompressor, 15.26 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1902000Z  Building acceleration for DwaCompressor, 15.87 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1916509Z  Building acceleration for DwaCompressor, 16.48 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1917041Z  Building acceleration for DwaCompressor, 17.09 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1917458Z  Building acceleration for DwaCompressor, 17.70 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1917990Z  Building acceleration for DwaCompressor, 18.31 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1918413Z  Building acceleration for DwaCompressor, 18.92 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1918789Z  Building acceleration for DwaCompressor, 19.53 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1919170Z  Building acceleration for DwaCompressor, 20.14 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1919545Z  Building acceleration for DwaCompressor, 20.75 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1919914Z  Building acceleration for DwaCompressor, 21.36 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1920476Z  Building acceleration for DwaCompressor, 21.97 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1920862Z  Building acceleration for DwaCompressor, 22.58 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1921334Z  Building acceleration for DwaCompressor, 23.19 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1921804Z  Building acceleration for DwaCompressor, 23.80 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1922183Z  Building acceleration for DwaCompressor, 24.41 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1922707Z  Building acceleration for DwaCompressor, 25.02 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1923220Z  Building acceleration for DwaCompressor, 25.63 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1923861Z  Building acceleration for DwaCompressor, 26.25 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1924483Z  Building acceleration for DwaCompressor, 26.86 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1924870Z  Building acceleration for DwaCompressor, 27.47 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1925882Z  Building acceleration for DwaCompressor, 28.08 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1926268Z  Building acceleration for DwaCompressor, 28.69 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1926641Z  Building acceleration for DwaCompressor, 29.30 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1927026Z  Building acceleration for DwaCompressor, 29.91 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1927395Z  Building acceleration for DwaCompressor, 30.52 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1927764Z  Building acceleration for DwaCompressor, 31.13 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1928133Z  Building acceleration for DwaCompressor, 31.74 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1928502Z  Building acceleration for DwaCompressor, 32.35 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1928881Z  Building acceleration for DwaCompressor, 32.96 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1929252Z  Building acceleration for DwaCompressor, 33.57 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1929617Z  Building acceleration for DwaCompressor, 34.18 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1930029Z  Building acceleration for DwaCompressor, 34.79 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1930412Z  Building acceleration for DwaCompressor, 35.40 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1930794Z  Building acceleration for DwaCompressor, 36.01 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1931173Z  Building acceleration for DwaCompressor, 36.62 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1931544Z  Building acceleration for DwaCompressor, 37.23 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1931928Z  Building acceleration for DwaCompressor, 37.84 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1932307Z  Building acceleration for DwaCompressor, 38.45 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1932715Z  Building acceleration for DwaCompressor, 39.06 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1933211Z  Building acceleration for DwaCompressor, 39.67 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1933588Z  Building acceleration for DwaCompressor, 40.28 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1933958Z  Building acceleration for DwaCompressor, 40.89 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1934336Z  Building acceleration for DwaCompressor, 41.50 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1934726Z  Building acceleration for DwaCompressor, 42.11 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1935159Z  Building acceleration for DwaCompressor, 42.72 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1935771Z  Building acceleration for DwaCompressor, 43.33 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1936146Z  Building acceleration for DwaCompressor, 43.95 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1936705Z  Building acceleration for DwaCompressor, 44.56 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1937106Z  Building acceleration for DwaCompressor, 45.17 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1937481Z  Building acceleration for DwaCompressor, 45.78 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1937855Z  Building acceleration for DwaCompressor, 46.39 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1938229Z  Building acceleration for DwaCompressor, 47.00 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1938599Z  Building acceleration for DwaCompressor, 47.61 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1939410Z  Building acceleration for DwaCompressor, 48.22 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1940024Z  Building acceleration for DwaCompressor, 48.83 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1940639Z  Building acceleration for DwaCompressor, 49.44 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1941269Z  Building acceleration for DwaCompressor, 50.05 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1941895Z  Building acceleration for DwaCompressor, 50.66 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1942515Z  Building acceleration for DwaCompressor, 51.27 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1943031Z  Building acceleration for DwaCompressor, 51.88 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1943414Z  Building acceleration for DwaCompressor, 52.49 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1943802Z  Building acceleration for DwaCompressor, 53.10 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1944183Z  Building acceleration for DwaCompressor, 53.71 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1944565Z  Building acceleration for DwaCompressor, 54.32 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1944936Z  Building acceleration for DwaCompressor, 54.93 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1945599Z  Building acceleration for DwaCompressor, 55.54 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1946029Z  Building acceleration for DwaCompressor, 56.15 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1946402Z  Building acceleration for DwaCompressor, 56.76 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1947012Z  Building acceleration for DwaCompressor, 57.37 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1947386Z  Building acceleration for DwaCompressor, 57.98 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1947760Z  Building acceleration for DwaCompressor, 58.59 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1948144Z  Building acceleration for DwaCompressor, 59.20 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1948518Z  Building acceleration for DwaCompressor, 59.81 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1948886Z  Building acceleration for DwaCompressor, 60.42 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1949259Z  Building acceleration for DwaCompressor, 61.04 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1949633Z  Building acceleration for DwaCompressor, 61.65 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1950003Z  Building acceleration for DwaCompressor, 62.26 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1950372Z  Building acceleration for DwaCompressor, 62.87 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1950745Z  Building acceleration for DwaCompressor, 63.48 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1951121Z  Building acceleration for DwaCompressor, 64.09 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1951499Z  Building acceleration for DwaCompressor, 64.70 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1951873Z  Building acceleration for DwaCompressor, 65.31 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1952244Z  Building acceleration for DwaCompressor, 65.92 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1952625Z  Building acceleration for DwaCompressor, 66.53 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1953017Z  Building acceleration for DwaCompressor, 67.14 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1953387Z  Building acceleration for DwaCompressor, 67.75 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1953762Z  Building acceleration for DwaCompressor, 68.36 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1954133Z  Building acceleration for DwaCompressor, 68.97 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1954507Z  Building acceleration for DwaCompressor, 69.58 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1954887Z  Building acceleration for DwaCompressor, 70.19 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1955258Z  Building acceleration for DwaCompressor, 70.80 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1956386Z  Building acceleration for DwaCompressor, 71.41 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1956811Z  Building acceleration for DwaCompressor, 72.02 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1957201Z  Building acceleration for DwaCompressor, 72.63 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1957584Z  Building acceleration for DwaCompressor, 73.24 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1958133Z  Building acceleration for DwaCompressor, 73.85 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1958518Z  Building acceleration for DwaCompressor, 74.46 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1958888Z  Building acceleration for DwaCompressor, 75.07 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1959260Z  Building acceleration for DwaCompressor, 75.68 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1959657Z  Building acceleration for DwaCompressor, 76.29 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1960024Z  Building acceleration for DwaCompressor, 76.90 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1960394Z  Building acceleration for DwaCompressor, 77.51 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1960769Z  Building acceleration for DwaCompressor, 78.12 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1961138Z  Building acceleration for DwaCompressor, 78.74 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1961512Z  Building acceleration for DwaCompressor, 79.35 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1961884Z  Building acceleration for DwaCompressor, 79.96 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1962251Z  Building acceleration for DwaCompressor, 80.57 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1962628Z  Building acceleration for DwaCompressor, 81.18 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1963000Z  Building acceleration for DwaCompressor, 81.79 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1963371Z  Building acceleration for DwaCompressor, 82.40 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1963748Z  Building acceleration for DwaCompressor, 83.01 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1964126Z  Building acceleration for DwaCompressor, 83.62 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1964499Z  Building acceleration for DwaCompressor, 84.23 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1964874Z  Building acceleration for DwaCompressor, 84.84 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1965241Z  Building acceleration for DwaCompressor, 85.45 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1965889Z  Building acceleration for DwaCompressor, 86.06 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1966417Z  Building acceleration for DwaCompressor, 86.67 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1966784Z  Building acceleration for DwaCompressor, 87.28 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1967158Z  Building acceleration for DwaCompressor, 87.89 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1967529Z  Building acceleration for DwaCompressor, 88.50 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1967961Z  Building acceleration for DwaCompressor, 89.11 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1968330Z  Building acceleration for DwaCompressor, 89.72 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1968706Z  Building acceleration for DwaCompressor, 90.33 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1969090Z  Building acceleration for DwaCompressor, 90.94 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1969466Z  Building acceleration for DwaCompressor, 91.55 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1969842Z  Building acceleration for DwaCompressor, 92.16 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1970216Z  Building acceleration for DwaCompressor, 92.77 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1970590Z  Building acceleration for DwaCompressor, 93.38 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1970965Z  Building acceleration for DwaCompressor, 93.99 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1971333Z  Building acceleration for DwaCompressor, 94.60 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1971712Z  Building acceleration for DwaCompressor, 95.21 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1972081Z  Building acceleration for DwaCompressor, 95.83 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1972455Z  Building acceleration for DwaCompressor, 96.44 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1972825Z  Building acceleration for DwaCompressor, 97.05 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1973199Z  Building acceleration for DwaCompressor, 97.66 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1973572Z  Building acceleration for DwaCompressor, 98.27 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1973943Z  Building acceleration for DwaCompressor, 98.88 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1974312Z  Building acceleration for DwaCompressor, 99.49 %      
+prt	UNKNOWN STEP	2026-11-19T00:28:58.1974915Z [61/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/concurrent_queue.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:28:59.0418670Z [62/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfB44Compressor.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:28:59.4558762Z [63/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfAttribute.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:28:59.7606046Z [64/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfBoxAttribute.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:00.6386757Z [65/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfCRgbaFile.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:01.2136558Z [66/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfChannelList.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:01.5568692Z [67/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfChannelListAttribute.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:01.9663556Z [68/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfFloatAttribute.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:02.5617751Z [69/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfFrameBuffer.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:02.6479798Z [70/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfDwaCompressor.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:02.9069441Z [71/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfIO.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:03.6397957Z [72/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfInputFile.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:03.8789017Z [73/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfIntAttribute.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:04.1267157Z [74/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfLineOrderAttribute.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:04.3604965Z [75/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfHeader.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:04.5652058Z [76/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfMatrixAttribute.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:04.6606597Z [77/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfOpaqueAttribute.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:05.5546380Z [78/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfOutputFile.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:05.7920178Z [79/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfRgbaFile.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:05.8041468Z [80/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfStringAttribute.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:06.1171891Z [81/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfVecAttribute.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:06.1353055Z [82/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfThreading.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:06.2071739Z [83/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfWav.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:06.3025202Z [84/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfHuf.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:06.6071964Z [85/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfLut.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:06.7014802Z [86/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfCompressor.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:06.9253708Z [87/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfRleCompressor.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:07.0092818Z [88/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfZipCompressor.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:07.4676824Z [89/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfPizCompressor.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:07.7159377Z [90/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfCompressionAttribute.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:07.8764780Z [91/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfMisc.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:07.9565257Z [92/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfDoubleAttribute.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:08.1163553Z [93/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfConvert.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:08.2339880Z [94/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfPreviewImage.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:08.2522170Z [95/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfVersion.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:08.3758465Z [96/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfPreviewImageAttribute.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:08.7036751Z [97/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfChromaticities.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:08.7500937Z [98/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfChromaticitiesAttribute.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:08.9643886Z [99/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfKeyCode.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:09.0036983Z [100/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfKeyCodeAttribute.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:09.2509563Z [101/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfTimeCodeAttribute.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:09.2655908Z [102/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfTimeCode.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:09.3211655Z [103/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfRational.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:09.3545060Z [104/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfFramesPerSecond.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:09.5114447Z [105/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfRationalAttribute.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:09.8753554Z [106/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfStdIO.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:10.2212696Z [107/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfEnvmap.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:10.5101807Z [108/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfEnvmapAttribute.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:10.5351986Z [109/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfStandardAttributes.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:11.5680914Z [110/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfTiledInputFile.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:11.9380416Z [111/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfScanLineInputFile.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:12.0481619Z [112/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfTiledMisc.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:13.0109817Z [113/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfTiledRgbaFile.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:13.1999375Z [114/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfTiledOutputFile.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:13.2670011Z [115/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfTileDescriptionAttribute.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:13.8597665Z [116/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfRgbaYca.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:13.9242677Z [117/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfTileOffsets.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:14.2300916Z [118/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfTestFile.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:14.3621633Z [119/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfPxr24Compressor.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:14.5521367Z [120/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfStringVectorAttribute.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:14.9739833Z [121/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfMultiView.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:15.1640454Z [122/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfAcesFile.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:15.6036882Z [123/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfGenericOutputFile.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:15.9293944Z [124/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfOutputPartData.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:16.0174685Z [125/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfMultiPartOutputFile.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:16.3904505Z [126/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfGenericInputFile.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:16.5752664Z [127/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfPartType.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:16.9211684Z [128/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfInputPartData.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:17.1503767Z [129/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfMultiPartInputFile.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:17.2671392Z [130/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfOutputPart.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:17.5078535Z [131/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfTiledOutputPart.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:17.6359726Z [132/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfInputPart.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:17.8630746Z [133/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfTiledInputPart.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:17.9858723Z [134/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfDeepScanLineInputPart.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:18.2023761Z [135/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfDeepScanLineOutputPart.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:19.1959956Z [136/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfDeepScanLineInputFile.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:19.2397490Z [137/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfDeepScanLineOutputFile.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:19.5749708Z [138/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfDeepTiledInputPart.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:19.6061059Z [139/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfDeepTiledOutputPart.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:20.8386646Z [140/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfDeepTiledInputFile.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:20.9436951Z [141/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfDeepTiledOutputFile.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:21.1562248Z [142/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfDeepCompositing.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:21.2994650Z [143/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfDeepFrameBuffer.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:21.5468204Z [144/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfDeepImageStateAttribute.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:21.9938246Z [145/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfFastHuf.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:22.2672963Z [146/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfCompositeDeepScanLine.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:22.2975635Z [147/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfFloatVectorAttribute.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:22.3168932Z [148/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfRle.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:22.3504490Z [149/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfSystemSpecific.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:22.6369711Z [150/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfZip.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:23.2289726Z [151/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/condition_variable.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:23.2963554Z [152/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/concurrent_vector.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:23.8282374Z [153/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/critical_section.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:23.8426519Z [154/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/dynamic_link.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:24.3627711Z [155/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/itt_notify.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:24.5669721Z [156/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/governor.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:25.0904990Z [157/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/mutex.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:25.2584562Z [158/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/market.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:25.8247369Z [159/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/observer_proxy.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:26.0072546Z [160/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/pipeline.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:26.5347510Z [161/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/private_server.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:26.5598001Z [162/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/queuing_mutex.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:27.1878720Z [163/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/queuing_rw_mutex.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:27.2410219Z [164/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/reader_writer_lock.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:27.7055871Z [165/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/recursive_mutex.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:28.1980932Z [166/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/semaphore.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:28.5794293Z [167/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/scheduler.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:28.7296815Z [168/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/spin_mutex.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:29.1313026Z [169/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/spin_rw_mutex.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:29.4622625Z [170/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/task.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:29.9775009Z [171/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/task_group_context.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:30.2066008Z [172/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/tbb_main.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:30.6052039Z [173/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/tbb_misc.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:30.7334592Z [174/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/tbb_statistics.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:30.7623912Z [175/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/tbb_misc_ex.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:31.3206942Z [176/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/x86_rtm_rw_mutex.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:31.3271768Z [177/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/tbb_thread.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:31.4657352Z [178/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/rml/client/rml_tbb.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:32.1027402Z [179/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/texture_gl.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:32.9990096Z [180/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/shader_gl.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:33.6987805Z [181/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/renderpass_gl.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:34.1629442Z [182/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/opengl.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:34.6961566Z [183/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/nanogui_resources.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:35.8897522Z [184/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/common.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:36.6375236Z [185/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/widget.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:36.7172178Z [186/242] Building C object ext_build/nanogui/CMakeFiles/nanogui.dir/ext/nanovg/src/nanovg.c.o
+prt	UNKNOWN STEP	2026-11-19T00:29:37.2259192Z [187/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/theme.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:37.7474336Z [188/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/layout.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:38.2947971Z [189/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/label.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:38.6450860Z [190/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/screen.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:38.9353638Z [191/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/window.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:39.1839825Z [192/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/popup.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:39.5066740Z [193/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/checkbox.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:39.8292294Z [194/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/button.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:40.0924423Z [195/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/popupbutton.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:40.5177766Z [196/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/combobox.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:40.6520354Z [197/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/progressbar.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:41.0842748Z [198/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/slider.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:41.2297325Z [199/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/messagedialog.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:42.0822378Z [200/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/textarea.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:42.6811943Z [201/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/imagepanel.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:43.2673659Z [202/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/vscrollpanel.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:43.8886542Z [203/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/colorwheel.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:44.5416094Z [204/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/colorpicker.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:44.8119713Z [205/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/textbox.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:45.1166530Z [206/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/graph.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:45.7174218Z [207/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/canvas.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:45.9153644Z [208/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/tabwidget.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:46.2328416Z [209/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/texture.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:46.2855918Z [210/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/shader.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:46.5927708Z [211/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/traits.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:46.9827053Z [212/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/imageview.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:48.4274532Z [213/242] Building CXX object CMakeFiles/nori.dir/src/bitmap.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:49.8061030Z [214/242] Building CXX object CMakeFiles/nori.dir/src/block.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:51.3893007Z [215/242] Building CXX object CMakeFiles/nori.dir/src/accel.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:52.1163286Z [216/242] Building CXX object CMakeFiles/nori.dir/src/chi2test.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:53.7639679Z [217/242] Building CXX object CMakeFiles/nori.dir/src/common.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:53.8839229Z [218/242] Building CXX object CMakeFiles/nori.dir/src/diffuse.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:55.1436760Z [219/242] Building CXX object CMakeFiles/nori.dir/src/gui.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:55.6316953Z [220/242] Building CXX object CMakeFiles/nori.dir/src/independent.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:55.6317548Z 
+prt	UNKNOWN STEP	2026-11-19T00:29:55.6320644Z /home/runner/work/games202-official-starters/games202-official-starters/hw2/prt/src/independent.cpp: In member function ‘virtual std::unique_ptr<nori::Sampler> nori::Independent::clone() const’:
+prt	UNKNOWN STEP	2026-11-19T00:29:55.6323706Z /home/runner/work/games202-official-starters/games202-official-starters/hw2/prt/src/independent.cpp:45:25: warning: redundant move in return statement [-Wredundant-move]
+prt	UNKNOWN STEP	2026-11-19T00:29:55.6325181Z    45 |         return std::move(cloned);
+prt	UNKNOWN STEP	2026-11-19T00:29:55.6326011Z       |                ~~~~~~~~~^~~~~~~~
+prt	UNKNOWN STEP	2026-11-19T00:29:55.6327817Z /home/runner/work/games202-official-starters/games202-official-starters/hw2/prt/src/independent.cpp:45:25: note: remove ‘std::move’ call
+prt	UNKNOWN STEP	2026-11-19T00:29:57.5257816Z [221/242] Building CXX object CMakeFiles/nori.dir/src/main.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:58.0614950Z [222/242] Building CXX object CMakeFiles/nori.dir/src/mesh.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:29:59.6576450Z [223/242] Building CXX object CMakeFiles/nori.dir/src/object.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:30:00.3144226Z [224/242] Building CXX object CMakeFiles/nori.dir/src/obj.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:30:03.1608489Z [225/242] Building CXX object CMakeFiles/nori.dir/src/perspective.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:30:04.0148984Z [226/242] Building CXX object CMakeFiles/nori.dir/src/parser.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:30:05.0030320Z [227/242] Building CXX object CMakeFiles/nori.dir/src/proplist.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:30:05.6440511Z [228/242] Building CXX object CMakeFiles/nori.dir/src/rfilter.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:30:07.0187187Z [229/242] Building CXX object CMakeFiles/nori.dir/src/scene.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:30:08.1789656Z [230/242] Building CXX object CMakeFiles/nori.dir/src/ttest.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:30:08.7304090Z [231/242] Building CXX object CMakeFiles/nori.dir/src/warp.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:30:09.9316816Z [232/242] Building CXX object CMakeFiles/nori.dir/src/microfacet.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:30:10.2084245Z [233/242] Building CXX object CMakeFiles/nori.dir/src/mirror.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:30:11.6128757Z [234/242] Building CXX object CMakeFiles/nori.dir/src/dielectric.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:30:14.0941138Z [235/242] Building CXX object CMakeFiles/nori.dir/src/prt.cpp.o
+prt	UNKNOWN STEP	2026-11-19T00:30:14.0943876Z /home/runner/work/games202-official-starters/games202-official-starters/hw2/prt/src/prt.cpp: In function ‘std::vector<std::unique_ptr<float []> > nori::ProjEnv::LoadCubemapImages(const string&, int&, int&, int&)’:
+prt	UNKNOWN STEP	2026-11-19T00:30:14.0947107Z /home/runner/work/games202-official-starters/games202-official-starters/hw2/prt/src/prt.cpp:50:17: warning: unused variable ‘index’ [-Wunused-variable]
+prt	UNKNOWN STEP	2026-11-19T00:30:14.0950391Z    50 |             int index = (0 * 128 + 0) * channel;
+prt	UNKNOWN STEP	2026-11-19T00:30:14.0950909Z       |                 ^~~~~
+prt	UNKNOWN STEP	2026-11-19T00:30:14.0953064Z /home/runner/work/games202-official-starters/games202-official-starters/hw2/prt/src/prt.cpp: In member function ‘virtual void nori::PRTIntegrator::preprocess(const nori::Scene*)’:
+prt	UNKNOWN STEP	2026-11-19T00:30:14.0957461Z /home/runner/work/games202-official-starters/games202-official-starters/hw2/prt/src/prt.cpp:257:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Eigen::Array<float, 3, 1> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+prt	UNKNOWN STEP	2026-11-19T00:30:14.0959639Z   257 |         for (int i = 0; i < envCoeffs.size(); i++)
+prt	UNKNOWN STEP	2026-11-19T00:30:14.0960263Z       |                         ~~^~~~~~~~~~~~~~~~~~
+prt	UNKNOWN STEP	2026-11-19T00:30:14.0962772Z /home/runner/work/games202-official-starters/games202-official-starters/hw2/prt/src/prt.cpp:266:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘uint32_t’ {aka ‘unsigned int’} [-Wsign-compare]
+prt	UNKNOWN STEP	2026-11-19T00:30:14.0964645Z   266 |         for (int i = 0; i < mesh->getVertexCount(); i++)
+prt	UNKNOWN STEP	2026-11-19T00:30:14.0965293Z       |                         ~~^~~~~~~~~~~~~~~~~~~~~~~~
+prt	UNKNOWN STEP	2026-11-19T00:30:14.0968453Z /home/runner/work/games202-official-starters/games202-official-starters/hw2/prt/src/prt.cpp:290:31: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<double>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+prt	UNKNOWN STEP	2026-11-19T00:30:14.0970444Z   290 |             for (int j = 0; j < shCoeff->size(); j++)
+prt	UNKNOWN STEP	2026-11-19T00:30:14.0971082Z       |                             ~~^~~~~~~~~~~~~~~~~
+prt	UNKNOWN STEP	2026-11-19T00:30:14.0974051Z /home/runner/work/games202-official-starters/games202-official-starters/hw2/prt/src/prt.cpp:301:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘uint32_t’ {aka ‘unsigned int’} [-Wsign-compare]
+prt	UNKNOWN STEP	2026-11-19T00:30:14.0976592Z   301 |         for (int f = 0; f < mesh->getTriangleCount(); f++)
+prt	UNKNOWN STEP	2026-11-19T00:30:14.0977293Z       |                         ~~^~~~~~~~~~~~~~~~~~~~~~~~~~
+prt	UNKNOWN STEP	2026-11-19T00:30:15.2505223Z [236/242] Building CXX object CMakeFiles/nori.dir/ext/spherical-harmonics/sh/default_image.cc.o
+prt	UNKNOWN STEP	2026-11-19T00:30:15.3510898Z [237/242] Linking CXX static library ext_build/libpugixml.a
+prt	UNKNOWN STEP	2026-11-19T00:30:15.5623103Z [238/242] Linking CXX static library ext_build/openexr/OpenEXR/IlmImf/libIlmImf.a
+prt	UNKNOWN STEP	2026-11-19T00:30:15.6976356Z [239/242] Linking CXX static library ext_build/tbb/libtbb_static.a
+prt	UNKNOWN STEP	2026-11-19T00:30:15.8561719Z [240/242] Linking CXX static library ext_build/nanogui/libnanogui.a
+prt	UNKNOWN STEP	2026-11-19T00:30:25.2840461Z [241/242] Building CXX object CMakeFiles/nori.dir/ext/spherical-harmonics/sh/spherical_harmonics.cc.o
+prt	UNKNOWN STEP	2026-11-19T00:30:25.4862261Z [242/242] Linking CXX executable nori
+prt	UNKNOWN STEP	2026-11-19T00:30:25.4951076Z PRT_ENV_ORACLE PASS area=12.5663710325 max_error=2.72909717136e-06 cases=2 coefficients=54
+prt	UNKNOWN STEP	2026-11-19T00:30:25.5332123Z Loading "hw2/prt/scenes/webgl-bunny.obj" .. done. (V=1016, F=2000, took 3.0ms and 47.2 KiB)
+prt	UNKNOWN STEP	2026-11-19T00:30:25.5360649Z Octree build time: 2ms 
+prt	UNKNOWN STEP	2026-11-19T00:30:25.5361115Z Num nodes: 2145 
+prt	UNKNOWN STEP	2026-11-19T00:30:25.5361507Z Num leaf nodes: 1877 
+prt	UNKNOWN STEP	2026-11-19T00:30:25.5361973Z Num non-empty leaf nodes: 1497 
+prt	UNKNOWN STEP	2026-11-19T00:30:25.5362525Z Total number of saved triangles: 11127 
+prt	UNKNOWN STEP	2026-11-19T00:30:25.5363076Z Avg triangles per node: 5.187413 
+prt	UNKNOWN STEP	2026-11-19T00:30:25.5363529Z Recursion depth: 6 
+prt	UNKNOWN STEP	2026-11-19T00:30:25.5364068Z 
+prt	UNKNOWN STEP	2026-11-19T00:30:25.5364805Z Configuration: Scene[
+prt	UNKNOWN STEP	2026-11-19T00:30:25.5365247Z   integrator = PRTIntegrator[],
+prt	UNKNOWN STEP	2026-11-19T00:30:25.5365999Z   sampler = Independent[sampleCount=1]
+prt	UNKNOWN STEP	2026-11-19T00:30:25.5366484Z   camera = PerspectiveCamera[
+prt	UNKNOWN STEP	2026-11-19T00:30:25.5367041Z     cameraToWorld = [     -1,       0,       0,       0;
+prt	UNKNOWN STEP	2026-11-19T00:30:25.5367686Z                            0,  0.9487, -0.3162,       8;
+prt	UNKNOWN STEP	2026-11-19T00:30:25.5368249Z                           -0, -0.3162, -0.9487,      22;
+prt	UNKNOWN STEP	2026-11-19T00:30:25.5368805Z                            0,       0,       0,       1],
+prt	UNKNOWN STEP	2026-11-19T00:30:25.5369289Z     outputSize = [768, 768],
+prt	UNKNOWN STEP	2026-11-19T00:30:25.5369674Z     fov = 20.000000,
+prt	UNKNOWN STEP	2026-11-19T00:30:25.5370060Z     clip = [0.000100, 10000.000000],
+prt	UNKNOWN STEP	2026-11-19T00:30:25.5370665Z     rfilter = GaussianFilter[radius=2.000000, stddev=0.500000]
+prt	UNKNOWN STEP	2026-11-19T00:30:25.5371208Z   ],
+prt	UNKNOWN STEP	2026-11-19T00:30:25.5371501Z   meshes = {
+prt	UNKNOWN STEP	2026-11-19T00:30:25.5371817Z     Mesh[
+prt	UNKNOWN STEP	2026-11-19T00:30:25.5372220Z       name = "hw2/prt/scenes/webgl-bunny.obj",
+prt	UNKNOWN STEP	2026-11-19T00:30:25.5372717Z       vertexCount = 1016,
+prt	UNKNOWN STEP	2026-11-19T00:30:25.5373102Z       triangleCount = 2000,
+prt	UNKNOWN STEP	2026-11-19T00:30:25.5373484Z       bsdf = Diffuse[
+prt	UNKNOWN STEP	2026-11-19T00:30:25.5373923Z         albedo = [0.500000, 0.500000, 0.500000]
+prt	UNKNOWN STEP	2026-11-19T00:30:25.5374340Z       ],
+prt	UNKNOWN STEP	2026-11-19T00:30:25.5374633Z       emitter = null
+prt	UNKNOWN STEP	2026-11-19T00:30:25.5374949Z     ]
+prt	UNKNOWN STEP	2026-11-19T00:30:25.5375217Z   }
+prt	UNKNOWN STEP	2026-11-19T00:30:25.5375695Z ]
+prt	UNKNOWN STEP	2026-11-19T00:30:25.5375857Z 
+prt	UNKNOWN STEP	2026-11-19T00:30:25.6238073Z Computed light sh coeffs from: hw2/prt/scenes/cubemap/GraceCathedral to: hw2/prt/scenes/cubemap/GraceCathedral/light.txt
+prt	UNKNOWN STEP	2026-11-19T00:30:25.8766219Z Computed SH coeffs to: hw2/prt/scenes/cubemap/GraceCathedral/transport.txt
+prt	UNKNOWN STEP	2026-11-19T00:30:25.8939445Z Loading "hw2/prt/scenes/webgl-bunny.obj" .. done. (V=1016, F=2000, took 3.0ms and 47.2 KiB)
+prt	UNKNOWN STEP	2026-11-19T00:30:25.8965287Z Octree build time: 2ms 
+prt	UNKNOWN STEP	2026-11-19T00:30:25.8965946Z Num nodes: 2145 
+prt	UNKNOWN STEP	2026-11-19T00:30:25.8966400Z Num leaf nodes: 1877 
+prt	UNKNOWN STEP	2026-11-19T00:30:25.8966970Z Num non-empty leaf nodes: 1497 
+prt	UNKNOWN STEP	2026-11-19T00:30:25.8967611Z Total number of saved triangles: 11127 
+prt	UNKNOWN STEP	2026-11-19T00:30:25.8968267Z Avg triangles per node: 5.187413 
+prt	UNKNOWN STEP	2026-11-19T00:30:25.8968890Z Recursion depth: 6 
+prt	UNKNOWN STEP	2026-11-19T00:30:25.8969150Z 
+prt	UNKNOWN STEP	2026-11-19T00:30:25.8969359Z Configuration: Scene[
+prt	UNKNOWN STEP	2026-11-19T00:30:25.8970147Z   integrator = PRTIntegrator[],
+prt	UNKNOWN STEP	2026-11-19T00:30:25.8970765Z   sampler = Independent[sampleCount=1]
+prt	UNKNOWN STEP	2026-11-19T00:30:25.8971351Z   camera = PerspectiveCamera[
+prt	UNKNOWN STEP	2026-11-19T00:30:25.8972013Z     cameraToWorld = [     -1,       0,       0,       0;
+prt	UNKNOWN STEP	2026-11-19T00:30:25.8972755Z                            0,  0.9487, -0.3162,       8;
+prt	UNKNOWN STEP	2026-11-19T00:30:25.8973405Z                           -0, -0.3162, -0.9487,      22;
+prt	UNKNOWN STEP	2026-11-19T00:30:25.8973865Z                            0,       0,       0,       1],
+prt	UNKNOWN STEP	2026-11-19T00:30:25.8974239Z     outputSize = [768, 768],
+prt	UNKNOWN STEP	2026-11-19T00:30:25.8974534Z     fov = 20.000000,
+prt	UNKNOWN STEP	2026-11-19T00:30:25.8974812Z     clip = [0.000100, 10000.000000],
+prt	UNKNOWN STEP	2026-11-19T00:30:25.8975244Z     rfilter = GaussianFilter[radius=2.000000, stddev=0.500000]
+prt	UNKNOWN STEP	2026-11-19T00:30:25.8975938Z   ],
+prt	UNKNOWN STEP	2026-11-19T00:30:25.8976149Z   meshes = {
+prt	UNKNOWN STEP	2026-11-19T00:30:25.8976381Z     Mesh[
+prt	UNKNOWN STEP	2026-11-19T00:30:25.8976668Z       name = "hw2/prt/scenes/webgl-bunny.obj",
+prt	UNKNOWN STEP	2026-11-19T00:30:25.8977013Z       vertexCount = 1016,
+prt	UNKNOWN STEP	2026-11-19T00:30:25.8977303Z       triangleCount = 2000,
+prt	UNKNOWN STEP	2026-11-19T00:30:25.8977581Z       bsdf = Diffuse[
+prt	UNKNOWN STEP	2026-11-19T00:30:25.8977889Z         albedo = [0.500000, 0.500000, 0.500000]
+prt	UNKNOWN STEP	2026-11-19T00:30:25.8978219Z       ],
+prt	UNKNOWN STEP	2026-11-19T00:30:25.8978440Z       emitter = null
+prt	UNKNOWN STEP	2026-11-19T00:30:25.8978679Z     ]
+prt	UNKNOWN STEP	2026-11-19T00:30:25.8978884Z   }
+prt	UNKNOWN STEP	2026-11-19T00:30:25.8979088Z ]
+prt	UNKNOWN STEP	2026-11-19T00:30:25.8979205Z 
+prt	UNKNOWN STEP	2026-11-19T00:30:25.9828077Z Computed light sh coeffs from: hw2/prt/scenes/cubemap/GraceCathedral to: hw2/prt/scenes/cubemap/GraceCathedral/light.txt
+prt	UNKNOWN STEP	2026-11-19T00:30:26.8482778Z Computed SH coeffs to: hw2/prt/scenes/cubemap/GraceCathedral/transport.txt
+prt	UNKNOWN STEP	2026-11-19T00:30:26.8656112Z Loading "hw2/prt/scenes/webgl-bunny.obj" .. done. (V=1016, F=2000, took 3.0ms and 47.2 KiB)
+prt	UNKNOWN STEP	2026-11-19T00:30:26.8682723Z Octree build time: 2ms 
+prt	UNKNOWN STEP	2026-11-19T00:30:26.8683219Z Num nodes: 2145 
+prt	UNKNOWN STEP	2026-11-19T00:30:26.8683664Z Num leaf nodes: 1877 
+prt	UNKNOWN STEP	2026-11-19T00:30:26.8684055Z Num non-empty leaf nodes: 1497 
+prt	UNKNOWN STEP	2026-11-19T00:30:26.8684481Z Total number of saved triangles: 11127 
+prt	UNKNOWN STEP	2026-11-19T00:30:26.8684894Z Avg triangles per node: 5.187413 
+prt	UNKNOWN STEP	2026-11-19T00:30:26.8685229Z Recursion depth: 6 
+prt	UNKNOWN STEP	2026-11-19T00:30:26.8685655Z 
+prt	UNKNOWN STEP	2026-11-19T00:30:26.8687462Z Configuration: Scene[
+prt	UNKNOWN STEP	2026-11-19T00:30:26.8687996Z   integrator = PRTIntegrator[],
+prt	UNKNOWN STEP	2026-11-19T00:30:26.8688597Z   sampler = Independent[sampleCount=1]
+prt	UNKNOWN STEP	2026-11-19T00:30:26.8688990Z   camera = PerspectiveCamera[
+prt	UNKNOWN STEP	2026-11-19T00:30:26.8689434Z     cameraToWorld = [     -1,       0,       0,       0;
+prt	UNKNOWN STEP	2026-11-19T00:30:26.8689904Z                            0,  0.9487, -0.3162,       8;
+prt	UNKNOWN STEP	2026-11-19T00:30:26.8690328Z                           -0, -0.3162, -0.9487,      22;
+prt	UNKNOWN STEP	2026-11-19T00:30:26.8690757Z                            0,       0,       0,       1],
+prt	UNKNOWN STEP	2026-11-19T00:30:26.8691115Z     outputSize = [768, 768],
+prt	UNKNOWN STEP	2026-11-19T00:30:26.8691417Z     fov = 20.000000,
+prt	UNKNOWN STEP	2026-11-19T00:30:26.8691719Z     clip = [0.000100, 10000.000000],
+prt	UNKNOWN STEP	2026-11-19T00:30:26.8692175Z     rfilter = GaussianFilter[radius=2.000000, stddev=0.500000]
+prt	UNKNOWN STEP	2026-11-19T00:30:26.8692598Z   ],
+prt	UNKNOWN STEP	2026-11-19T00:30:26.8692820Z   meshes = {
+prt	UNKNOWN STEP	2026-11-19T00:30:26.8693055Z     Mesh[
+prt	UNKNOWN STEP	2026-11-19T00:30:26.8693376Z       name = "hw2/prt/scenes/webgl-bunny.obj",
+prt	UNKNOWN STEP	2026-11-19T00:30:26.8693757Z       vertexCount = 1016,
+prt	UNKNOWN STEP	2026-11-19T00:30:26.8694051Z       triangleCount = 2000,
+prt	UNKNOWN STEP	2026-11-19T00:30:26.8694321Z       bsdf = Diffuse[
+prt	UNKNOWN STEP	2026-11-19T00:30:26.8694613Z         albedo = [0.500000, 0.500000, 0.500000]
+prt	UNKNOWN STEP	2026-11-19T00:30:26.8694920Z       ],
+prt	UNKNOWN STEP	2026-11-19T00:30:26.8695149Z       emitter = null
+prt	UNKNOWN STEP	2026-11-19T00:30:26.8695708Z     ]
+prt	UNKNOWN STEP	2026-11-19T00:30:26.8695922Z   }
+prt	UNKNOWN STEP	2026-11-19T00:30:26.8696129Z ]
+prt	UNKNOWN STEP	2026-11-19T00:30:26.8696247Z 
+prt	UNKNOWN STEP	2026-11-19T00:30:27.2079720Z Computed light sh coeffs from: hw2/prt/scenes/cubemap/Indoor to: hw2/prt/scenes/cubemap/Indoor/light.txt
+prt	UNKNOWN STEP	2026-11-19T00:30:27.4616749Z Computed SH coeffs to: hw2/prt/scenes/cubemap/Indoor/transport.txt
+prt	UNKNOWN STEP	2026-11-19T00:30:27.4804782Z Loading "hw2/prt/scenes/webgl-bunny.obj" .. done. (V=1016, F=2000, took 3.0ms and 47.2 KiB)
+prt	UNKNOWN STEP	2026-11-19T00:30:27.4831791Z Octree build time: 2ms 
+prt	UNKNOWN STEP	2026-11-19T00:30:27.4832248Z Num nodes: 2145 
+prt	UNKNOWN STEP	2026-11-19T00:30:27.4832606Z Num leaf nodes: 1877 
+prt	UNKNOWN STEP	2026-11-19T00:30:27.4832927Z Num non-empty leaf nodes: 1497 
+prt	UNKNOWN STEP	2026-11-19T00:30:27.4833302Z Total number of saved triangles: 11127 
+prt	UNKNOWN STEP	2026-11-19T00:30:27.4833682Z Avg triangles per node: 5.187413 
+prt	UNKNOWN STEP	2026-11-19T00:30:27.4833994Z Recursion depth: 6 
+prt	UNKNOWN STEP	2026-11-19T00:30:27.4834150Z 
+prt	UNKNOWN STEP	2026-11-19T00:30:27.4856391Z Configuration: Scene[
+prt	UNKNOWN STEP	2026-11-19T00:30:27.4856873Z   integrator = PRTIntegrator[],
+prt	UNKNOWN STEP	2026-11-19T00:30:27.4857408Z   sampler = Independent[sampleCount=1]
+prt	UNKNOWN STEP	2026-11-19T00:30:27.4857806Z   camera = PerspectiveCamera[
+prt	UNKNOWN STEP	2026-11-19T00:30:27.4858189Z     cameraToWorld = [     -1,       0,       0,       0;
+prt	UNKNOWN STEP	2026-11-19T00:30:27.4858641Z                            0,  0.9487, -0.3162,       8;
+prt	UNKNOWN STEP	2026-11-19T00:30:27.4859027Z                           -0, -0.3162, -0.9487,      22;
+prt	UNKNOWN STEP	2026-11-19T00:30:27.4859406Z                            0,       0,       0,       1],
+prt	UNKNOWN STEP	2026-11-19T00:30:27.4859739Z     outputSize = [768, 768],
+prt	UNKNOWN STEP	2026-11-19T00:30:27.4860037Z     fov = 20.000000,
+prt	UNKNOWN STEP	2026-11-19T00:30:27.4860310Z     clip = [0.000100, 10000.000000],
+prt	UNKNOWN STEP	2026-11-19T00:30:27.4860727Z     rfilter = GaussianFilter[radius=2.000000, stddev=0.500000]
+prt	UNKNOWN STEP	2026-11-19T00:30:27.4861104Z   ],
+prt	UNKNOWN STEP	2026-11-19T00:30:27.4861307Z   meshes = {
+prt	UNKNOWN STEP	2026-11-19T00:30:27.4861529Z     Mesh[
+prt	UNKNOWN STEP	2026-11-19T00:30:27.4861820Z       name = "hw2/prt/scenes/webgl-bunny.obj",
+prt	UNKNOWN STEP	2026-11-19T00:30:27.4862164Z       vertexCount = 1016,
+prt	UNKNOWN STEP	2026-11-19T00:30:27.4862434Z       triangleCount = 2000,
+prt	UNKNOWN STEP	2026-11-19T00:30:27.4862706Z       bsdf = Diffuse[
+prt	UNKNOWN STEP	2026-11-19T00:30:27.4863000Z         albedo = [0.500000, 0.500000, 0.500000]
+prt	UNKNOWN STEP	2026-11-19T00:30:27.4863523Z       ],
+prt	UNKNOWN STEP	2026-11-19T00:30:27.4863747Z       emitter = null
+prt	UNKNOWN STEP	2026-11-19T00:30:27.4863978Z     ]
+prt	UNKNOWN STEP	2026-11-19T00:30:27.4864177Z   }
+prt	UNKNOWN STEP	2026-11-19T00:30:27.4864372Z ]
+prt	UNKNOWN STEP	2026-11-19T00:30:27.4864504Z 
+prt	UNKNOWN STEP	2026-11-19T00:30:27.8238228Z Computed light sh coeffs from: hw2/prt/scenes/cubemap/Indoor to: hw2/prt/scenes/cubemap/Indoor/light.txt
+prt	UNKNOWN STEP	2026-11-19T00:30:28.6860731Z Computed SH coeffs to: hw2/prt/scenes/cubemap/Indoor/transport.txt
+prt	UNKNOWN STEP	2026-11-19T00:30:28.7047951Z Loading "hw2/prt/scenes/webgl-bunny.obj" .. done. (V=1016, F=2000, took 3.0ms and 47.2 KiB)
+prt	UNKNOWN STEP	2026-11-19T00:30:28.7075519Z Octree build time: 2ms 
+prt	UNKNOWN STEP	2026-11-19T00:30:28.7076149Z Num nodes: 2145 
+prt	UNKNOWN STEP	2026-11-19T00:30:28.7076554Z Num leaf nodes: 1877 
+prt	UNKNOWN STEP	2026-11-19T00:30:28.7077052Z Num non-empty leaf nodes: 1497 
+prt	UNKNOWN STEP	2026-11-19T00:30:28.7077632Z Total number of saved triangles: 11127 
+prt	UNKNOWN STEP	2026-11-19T00:30:28.7078228Z Avg triangles per node: 5.187413 
+prt	UNKNOWN STEP	2026-11-19T00:30:28.7078734Z Recursion depth: 6 
+prt	UNKNOWN STEP	2026-11-19T00:30:28.7078976Z 
+prt	UNKNOWN STEP	2026-11-19T00:30:28.7086653Z Configuration: Scene[
+prt	UNKNOWN STEP	2026-11-19T00:30:28.7087025Z   integrator = PRTIntegrator[],
+prt	UNKNOWN STEP	2026-11-19T00:30:28.7087534Z   sampler = Independent[sampleCount=1]
+prt	UNKNOWN STEP	2026-11-19T00:30:28.7088061Z   camera = PerspectiveCamera[
+prt	UNKNOWN STEP	2026-11-19T00:30:28.7088613Z     cameraToWorld = [     -1,       0,       0,       0;
+prt	UNKNOWN STEP	2026-11-19T00:30:28.7089253Z                            0,  0.9487, -0.3162,       8;
+prt	UNKNOWN STEP	2026-11-19T00:30:28.7089850Z                           -0, -0.3162, -0.9487,      22;
+prt	UNKNOWN STEP	2026-11-19T00:30:28.7090258Z                            0,       0,       0,       1],
+prt	UNKNOWN STEP	2026-11-19T00:30:28.7090583Z     outputSize = [768, 768],
+prt	UNKNOWN STEP	2026-11-19T00:30:28.7090843Z     fov = 20.000000,
+prt	UNKNOWN STEP	2026-11-19T00:30:28.7091098Z     clip = [0.000100, 10000.000000],
+prt	UNKNOWN STEP	2026-11-19T00:30:28.7091489Z     rfilter = GaussianFilter[radius=2.000000, stddev=0.500000]
+prt	UNKNOWN STEP	2026-11-19T00:30:28.7091848Z   ],
+prt	UNKNOWN STEP	2026-11-19T00:30:28.7092038Z   meshes = {
+prt	UNKNOWN STEP	2026-11-19T00:30:28.7092239Z     Mesh[
+prt	UNKNOWN STEP	2026-11-19T00:30:28.7092508Z       name = "hw2/prt/scenes/webgl-bunny.obj",
+prt	UNKNOWN STEP	2026-11-19T00:30:28.7092826Z       vertexCount = 1016,
+prt	UNKNOWN STEP	2026-11-19T00:30:28.7093084Z       triangleCount = 2000,
+prt	UNKNOWN STEP	2026-11-19T00:30:28.7093341Z       bsdf = Diffuse[
+prt	UNKNOWN STEP	2026-11-19T00:30:28.7093631Z         albedo = [0.500000, 0.500000, 0.500000]
+prt	UNKNOWN STEP	2026-11-19T00:30:28.7093920Z       ],
+prt	UNKNOWN STEP	2026-11-19T00:30:28.7094120Z       emitter = null
+prt	UNKNOWN STEP	2026-11-19T00:30:28.7094333Z     ]
+prt	UNKNOWN STEP	2026-11-19T00:30:28.7094520Z   }
+prt	UNKNOWN STEP	2026-11-19T00:30:28.7094937Z ]
+prt	UNKNOWN STEP	2026-11-19T00:30:28.7095053Z 
+prt	UNKNOWN STEP	2026-11-19T00:30:28.7912467Z Computed light sh coeffs from: hw2/prt/scenes/cubemap/Skybox to: hw2/prt/scenes/cubemap/Skybox/light.txt
+prt	UNKNOWN STEP	2026-11-19T00:30:29.0450557Z Computed SH coeffs to: hw2/prt/scenes/cubemap/Skybox/transport.txt
+prt	UNKNOWN STEP	2026-11-19T00:30:29.0619192Z Loading "hw2/prt/scenes/webgl-bunny.obj" .. done. (V=1016, F=2000, took 3.0ms and 47.2 KiB)
+prt	UNKNOWN STEP	2026-11-19T00:30:29.0645114Z Octree build time: 2ms 
+prt	UNKNOWN STEP	2026-11-19T00:30:29.0645770Z Num nodes: 2145 
+prt	UNKNOWN STEP	2026-11-19T00:30:29.0646264Z Num leaf nodes: 1877 
+prt	UNKNOWN STEP	2026-11-19T00:30:29.0646876Z Num non-empty leaf nodes: 1497 
+prt	UNKNOWN STEP	2026-11-19T00:30:29.0647596Z Total number of saved triangles: 11127 
+prt	UNKNOWN STEP	2026-11-19T00:30:29.0648378Z Avg triangles per node: 5.187413 
+prt	UNKNOWN STEP	2026-11-19T00:30:29.0648985Z Recursion depth: 6 
+prt	UNKNOWN STEP	2026-11-19T00:30:29.0649282Z 
+prt	UNKNOWN STEP	2026-11-19T00:30:29.0649540Z Configuration: Scene[
+prt	UNKNOWN STEP	2026-11-19T00:30:29.0650116Z   integrator = PRTIntegrator[],
+prt	UNKNOWN STEP	2026-11-19T00:30:29.0650780Z   sampler = Independent[sampleCount=1]
+prt	UNKNOWN STEP	2026-11-19T00:30:29.0651451Z   camera = PerspectiveCamera[
+prt	UNKNOWN STEP	2026-11-19T00:30:29.0652188Z     cameraToWorld = [     -1,       0,       0,       0;
+prt	UNKNOWN STEP	2026-11-19T00:30:29.0653009Z                            0,  0.9487, -0.3162,       8;
+prt	UNKNOWN STEP	2026-11-19T00:30:29.0653692Z                           -0, -0.3162, -0.9487,      22;
+prt	UNKNOWN STEP	2026-11-19T00:30:29.0654153Z                            0,       0,       0,       1],
+prt	UNKNOWN STEP	2026-11-19T00:30:29.0654587Z     outputSize = [768, 768],
+prt	UNKNOWN STEP	2026-11-19T00:30:29.0654907Z     fov = 20.000000,
+prt	UNKNOWN STEP	2026-11-19T00:30:29.0655234Z     clip = [0.000100, 10000.000000],
+prt	UNKNOWN STEP	2026-11-19T00:30:29.0656292Z     rfilter = GaussianFilter[radius=2.000000, stddev=0.500000]
+prt	UNKNOWN STEP	2026-11-19T00:30:29.0657088Z   ],
+prt	UNKNOWN STEP	2026-11-19T00:30:29.0657336Z   meshes = {
+prt	UNKNOWN STEP	2026-11-19T00:30:29.0657601Z     Mesh[
+prt	UNKNOWN STEP	2026-11-19T00:30:29.0657946Z       name = "hw2/prt/scenes/webgl-bunny.obj",
+prt	UNKNOWN STEP	2026-11-19T00:30:29.0658358Z       vertexCount = 1016,
+prt	UNKNOWN STEP	2026-11-19T00:30:29.0658688Z       triangleCount = 2000,
+prt	UNKNOWN STEP	2026-11-19T00:30:29.0659020Z       bsdf = Diffuse[
+prt	UNKNOWN STEP	2026-11-19T00:30:29.0659384Z         albedo = [0.500000, 0.500000, 0.500000]
+prt	UNKNOWN STEP	2026-11-19T00:30:29.0659758Z       ],
+prt	UNKNOWN STEP	2026-11-19T00:30:29.0660013Z       emitter = null
+prt	UNKNOWN STEP	2026-11-19T00:30:29.0660294Z     ]
+prt	UNKNOWN STEP	2026-11-19T00:30:29.0660538Z   }
+prt	UNKNOWN STEP	2026-11-19T00:30:29.0660779Z ]
+prt	UNKNOWN STEP	2026-11-19T00:30:29.0660928Z 
+prt	UNKNOWN STEP	2026-11-19T00:30:29.1486645Z Computed light sh coeffs from: hw2/prt/scenes/cubemap/Skybox to: hw2/prt/scenes/cubemap/Skybox/light.txt
+prt	UNKNOWN STEP	2026-11-19T00:30:30.0177920Z Computed SH coeffs to: hw2/prt/scenes/cubemap/Skybox/transport.txt
+prt	UNKNOWN STEP	2026-11-19T00:31:23.2537709Z PASS six PRT environment/mode renders, shader oracle and buffer reuse [ 9676, 6694, 9078 ]
+prt	UNKNOWN STEP	2026-11-19T00:31:23.5554755Z ##[group]Run actions/upload-artifact@v4
+prt	UNKNOWN STEP	2026-11-19T00:31:23.5555081Z with:
+prt	UNKNOWN STEP	2026-11-19T00:31:23.5555273Z   name: hw2-evidence
+prt	UNKNOWN STEP	2026-11-19T00:31:23.5555850Z   path: evidence/
+prt	UNKNOWN STEP	2026-11-19T00:31:23.5556060Z   if-no-files-found: warn
+prt	UNKNOWN STEP	2026-11-19T00:31:23.5556296Z   compression-level: 6
+prt	UNKNOWN STEP	2026-11-19T00:31:23.5556503Z   overwrite: false
+prt	UNKNOWN STEP	2026-11-19T00:31:23.5556707Z   include-hidden-files: false
+prt	UNKNOWN STEP	2026-11-19T00:31:23.5556944Z ##[endgroup]
+prt	UNKNOWN STEP	2026-11-19T00:31:23.7424526Z (node:5126) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+prt	UNKNOWN STEP	2026-11-19T00:31:23.7425698Z (Use `node --trace-deprecation ...` to show where the warning was created)
+prt	UNKNOWN STEP	2026-11-19T00:31:23.7741626Z With the provided path, there will be 43 files uploaded
+prt	UNKNOWN STEP	2026-11-19T00:31:23.7743334Z Artifact name is valid!
+prt	UNKNOWN STEP	2026-11-19T00:31:23.7744155Z Root directory input is valid!
+prt	UNKNOWN STEP	2026-11-19T00:31:24.1154919Z Beginning upload of artifact content to blob storage
+prt	UNKNOWN STEP	2026-11-19T00:31:24.5248124Z (node:5126) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+prt	UNKNOWN STEP	2026-11-19T00:31:25.2120593Z Uploaded bytes 5629951
+prt	UNKNOWN STEP	2026-11-19T00:31:25.2776994Z Finished uploading artifact content to blob storage!
+prt	UNKNOWN STEP	2026-11-19T00:31:25.2778372Z SHA256 digest of uploaded artifact zip is ace73d9fff9e0ceded873b5c3997d30d0a13f457d0920e52acfd3775b6dcfff0
+prt	UNKNOWN STEP	2026-11-19T00:31:25.2779683Z Finalizing artifact upload
+prt	UNKNOWN STEP	2026-11-19T00:31:25.6832449Z Artifact hw2-evidence.zip successfully finalized. Artifact ID 14485089907
+prt	UNKNOWN STEP	2026-11-19T00:31:25.6834013Z Artifact hw2-evidence has been successfully uploaded! Final size is 5629951 bytes. Artifact ID is 14485089907
+prt	UNKNOWN STEP	2026-11-19T00:31:25.6841703Z Artifact download URL: https://github.com/edidada/games202-official-starters/actions/runs/44429181958/artifacts/14485089907
+prt	UNKNOWN STEP	2026-11-19T00:31:25.7049505Z Post job cleanup.
+prt	UNKNOWN STEP	2026-11-19T00:31:25.8363585Z (node:5140) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+prt	UNKNOWN STEP	2026-11-19T00:31:25.8364592Z (Use `node --trace-deprecation ...` to show where the warning was created)
+prt	UNKNOWN STEP	2026-11-19T00:31:25.8564474Z Post job cleanup.
+prt	UNKNOWN STEP	2026-11-19T00:31:25.9659953Z [command]/usr/bin/git version
+prt	UNKNOWN STEP	2026-11-19T00:31:25.9740993Z git version 2.56.1
+prt	UNKNOWN STEP	2026-11-19T00:31:25.9820760Z Temporarily overriding HOME='/home/runner/work/_temp/6bc9c700-6614-40f9-8fbd-f69e8383fc7e' before making global git config changes
+prt	UNKNOWN STEP	2026-11-19T00:31:25.9823095Z Adding repository directory to the temporary git global config as a safe directory
+prt	UNKNOWN STEP	2026-11-19T00:31:25.9825235Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/games202-official-starters/games202-official-starters
+prt	UNKNOWN STEP	2026-11-19T00:31:26.0016943Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+prt	UNKNOWN STEP	2026-11-19T00:31:26.0116534Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+prt	UNKNOWN STEP	2026-11-19T00:31:26.0500615Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+prt	UNKNOWN STEP	2026-11-19T00:31:26.0542028Z http.https://github.com/.extraheader
+prt	UNKNOWN STEP	2026-11-19T00:31:26.0564169Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+prt	UNKNOWN STEP	2026-11-19T00:31:26.0619041Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+prt	UNKNOWN STEP	2026-11-19T00:31:26.1005250Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+prt	UNKNOWN STEP	2026-11-19T00:31:26.1056811Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+prt	UNKNOWN STEP	2026-11-19T00:31:26.1486065Z Cleaning up orphan processes
+prt	UNKNOWN STEP	2026-11-19T00:31:26.1947042Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-node@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

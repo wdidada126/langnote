@@ -1,0 +1,37 @@
+Loading "hw2/prt/scenes/visibility-oracle.obj" .. done. (V=7, F=3, took 0.0ms and 204 B)
+Octree build time: 0ms 
+Num nodes: 1 
+Num leaf nodes: 1 
+Num non-empty leaf nodes: 1 
+Total number of saved triangles: 3 
+Avg triangles per node: 3.000000 
+Recursion depth: 0 
+
+Configuration: Scene[
+  integrator = PRTIntegrator[],
+  sampler = Independent[sampleCount=1]
+  camera = PerspectiveCamera[
+    cameraToWorld = [     -1,       0,       0,       0;
+                           0,  0.9487, -0.3162,       8;
+                          -0, -0.3162, -0.9487,      22;
+                           0,       0,       0,       1],
+    outputSize = [768, 768],
+    fov = 20.000000,
+    clip = [0.000100, 10000.000000],
+    rfilter = GaussianFilter[radius=2.000000, stddev=0.500000]
+  ],
+  meshes = {
+    Mesh[
+      name = "hw2/prt/scenes/visibility-oracle.obj",
+      vertexCount = 7,
+      triangleCount = 3,
+      bsdf = Diffuse[
+        albedo = [0.500000, 0.500000, 0.500000]
+      ],
+      emitter = null
+    ]
+  }
+]
+
+Computed light sh coeffs from: hw2/prt/scenes/cubemap/Indoor to: hw2/prt/scenes/cubemap/Indoor/light.txt
+Computed SH coeffs to: hw2/prt/scenes/cubemap/Indoor/transport.txt

@@ -1,0 +1,37 @@
+Loading "hw2/prt/scenes/webgl-bunny.obj" .. done. (V=1016, F=2000, took 3.0ms and 47.2 KiB)
+Octree build time: 2ms 
+Num nodes: 2145 
+Num leaf nodes: 1877 
+Num non-empty leaf nodes: 1497 
+Total number of saved triangles: 11127 
+Avg triangles per node: 5.187413 
+Recursion depth: 6 
+
+Configuration: Scene[
+  integrator = PRTIntegrator[],
+  sampler = Independent[sampleCount=1]
+  camera = PerspectiveCamera[
+    cameraToWorld = [     -1,       0,       0,       0;
+                           0,  0.9487, -0.3162,       8;
+                          -0, -0.3162, -0.9487,      22;
+                           0,       0,       0,       1],
+    outputSize = [768, 768],
+    fov = 20.000000,
+    clip = [0.000100, 10000.000000],
+    rfilter = GaussianFilter[radius=2.000000, stddev=0.500000]
+  ],
+  meshes = {
+    Mesh[
+      name = "hw2/prt/scenes/webgl-bunny.obj",
+      vertexCount = 1016,
+      triangleCount = 2000,
+      bsdf = Diffuse[
+        albedo = [0.500000, 0.500000, 0.500000]
+      ],
+      emitter = null
+    ]
+  }
+]
+
+Computed light sh coeffs from: hw2/prt/scenes/cubemap/Indoor to: hw2/prt/scenes/cubemap/Indoor/light.txt
+Computed SH coeffs to: hw2/prt/scenes/cubemap/Indoor/transport.txt

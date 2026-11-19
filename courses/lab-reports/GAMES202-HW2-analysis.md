@@ -1,3 +1,43 @@
+# GAMES202 HW2：PRT 核心范围验证
+
+最终独立分支 `edidada/hw2`，提交 `5cfe67c7c74456acd7bf8410d7b7909f52b20e1b`。[最终 run44430323682](https://github.com/edidada/games202-official-starters/actions/runs/44430323682) completed/success，远端HEAD一致。本地仅编辑、语法/Git及下载工件分析，构建和实验运行均在Actions。
+
+## 官方要求与实现
+
+依据官方assignment2.pdf，完成cubemap环境光球谐投影、Diffuse Unshadowed/Shadowed传输预计算，以及实时PRT材质。l=0..2共9个实基，顺序l*(l+1)+m；环境按像素球面立体角加权，修正六面方向/名称对应及RGB通道与stb释放方式。传输采用共同确定性等面积Fibonacci方向，预缓存SH基，积分cosine×visibility。模型固定、单mesh、单位反照率，离线预览与WebGL统一除pi，最终输出Gamma。
+
+实时端三环境GraceCathedral/Indoor/Skybox可切换，?mode=unshadowed/shadowed选择传输数据；以WebGL同一bunny.obj离线预计算，保留面顶点顺序。修复cubemap加载事件时序、shader请求错误处理与缓存；LT矩阵缓冲按mesh/env缓存，30帧切换不再分配。补齐官方导入缺失的资源生成脚本和Eigen依赖，场景/相机资源正确释放。
+
+## 离线独立检查
+
+普通Nori与ASan/UBSan应用源码构建通过，保留LeakSanitizer，没有关闭泄漏检测；环境自测及Indoor-shadowed/两种矩形fixture共三场景系数与普通构建完全一致。依赖库未全部instrument，不声称全依赖sanitizer覆盖或TSan。
+
+- 常量与线性环境54个RGB系数对照独立解析值，最大误差2.7290972e-6；cubemap面积12.5663710325≈4pi。
+- 三环境×有无阴影六组真实预计算，1016唯一顶点、6000面顶点；每环境54000标量传输系数与独立cosine SH卷积（各band核pi、2pi/3、pi/4）对照，max0.000439915、RMS0.000106163。DC非负且遮挡不增加DC，4001面顶点衰减超过0.01。
+- 独立上下平面fixture使用16384方向，与400×400矩形面积积分对照9个遮挡系数，最大误差0.000781774；不是用被测rayIntersect生成参考。
+
+## 真实WebGL、图像与交付包
+
+Chromium141/SwiftShader完成三环境×两模式六组实际渲染。模型每帧21720个>10的RGB通道；阴影模式相对无遮挡显著变化通道9625/6695/9112。三组生产PRT shader实际输出与独立CPU九项点积、1/pi、Gamma/负值裁切对照，各通道误差≤2，浏览器错误为空。每mesh三个环境缓存，后续30帧新增缓冲0。
+
+已查看最终环境与阴影图片；模型完整可见，三环境颜色不同且遮挡产生局部变化。六张isolated PNG和原始RGBA上下翻转后完全一致。
+
+![Grace无遮挡](GAMES202-HW2-evidence/final/hw2-evidence/PRT_Unshadowed_0.png)
+
+![Grace有阴影](GAMES202-HW2-evidence/final/hw2-evidence/PRT_Shadowed_0.png)
+
+![Indoor有阴影](GAMES202-HW2-evidence/final/hw2-evidence/PRT_Shadowed_1.png)
+
+![Skybox有阴影](GAMES202-HW2-evidence/final/hw2-evidence/PRT_Shadowed_2.png)
+
+源码ZIP包含README、C++/WebGL源码、六张要求命名的图片、生成系数和缺失脚本support，排除lib/assets/build/ext/include/scenes/PDF。新目录解压后按README仅补回依赖，Nori重新构建、自测及Indoor传输逐字节复现；页面六个完整RGBA帧也全部复现。包内58个源码文件与最终Git blob一致。原始系数、图片、日志、ZIP及SHA256见 [results.json](GAMES202-HW2-results.json)。
+
+## 范围限制
+
+核心公开自学范围通过；未实现间接反射和SH旋转bonus，未提交SmartChair/取得私有评分。只支持单静态mesh、白Lambert；低阶SH有平滑、负瓣裁切与可见性泄漏，法线偏移需适配场景。使用bunny模型，不声称已验证所有Mary子网格或任意模型映射。仅软件GPU，未验证实体GPU实时性能。HW3–5及其他课程继续，Ruby/Java跳过，全目标未完成。
+
+## 历史诊断（当时待验状态已被最终结果取代）
+
 # GAMES202 HW2：PRT（实现与构建中）
 
 官方 assignment2.pdf 要求环境光球谐投影、Diffuse Unshadowed/Shadowed 传输项和 WebGL PRT 材质；间接反射与球谐旋转为 bonus。独立工作树 D:/develops/git/github/js/games202-hw2，分支 edidada/hw2，尚未验收。

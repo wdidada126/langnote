@@ -1,3 +1,9 @@
+## 2026-11-19 GAMES202 HW2 核心范围最终验证
+
+- edidada/hw2最终5cfe67c7c74456acd7bf8410d7b7909f52b20e1b/run44430323682 completed/success，远端一致。环境54RGB解析/4pi面积，三环境各54000传输系数max0.000439915/RMS0.000106163；矩形独立160000单元积分与16384方向9系数max0.000781774通过。
+- ASan/UBSan/leak检测保留，三场景输出与普通构建一致。六组真实WebGL/3 shader CPU点积对照及30帧缓存复用通过；已看环境/遮挡图片，六PNG与RGBA一致。源码ZIP按题排除依赖，新目录补回依赖后Nori自测/传输与六完整WebGL帧复现，58源码Git blob一致；原始阶段工件/SHA256归档GAMES202-HW2-*。
+- 单静态bunny/白Lambert，仅SwiftShader，间接反射/SH旋转bonus未做，未提交SmartChair/私有评分；历史待验由本条取代。下一项HW3实时SSR官方要求与起点需读，HW3–5和其他课程继续；Ruby/Java跳过，本地未编译运行实验，全目标保持。
+
 ## 2026-11-19 GAMES202 HW2 真实WebGL与传输解析检查
 
 - 84ab2d0/run44429181958新增三环境×有无阴影六组真实Chromium/SwiftShader渲染；正式图/单独模型RGBA/有无阴影差异、三组独立CPU点积与实际PRT shader Gamma输出、30帧无新增LT缓冲检查。三环境离线系数复制到页面资产，CubeTexture事件先注册再发请求，shader缓存fetch。该run当前in_progress，尚无实时验收结论。

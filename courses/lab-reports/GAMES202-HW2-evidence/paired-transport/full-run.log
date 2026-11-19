@@ -1,0 +1,1322 @@
+prt	Set up job	﻿2026-11-19T00:29:08.8442221Z Current runner version: '2.338.2'
+prt	Set up job	2026-11-19T00:29:08.8470379Z ##[group]Runner Image Provisioner
+prt	Set up job	2026-11-19T00:29:08.8471435Z Hosted Compute Agent
+prt	Set up job	2026-11-19T00:29:08.8472075Z Version: 20261103.629
+prt	Set up job	2026-11-19T00:29:08.8472815Z Commit: 15dbd9ccb5dbf34fae002b6ed1a2670f52df37bc
+prt	Set up job	2026-11-19T00:29:08.8473659Z Build Date: 2026-11-03T17:26:59Z
+prt	Set up job	2026-11-19T00:29:08.8474378Z Worker ID: {4acb3f41-ab8d-4daa-8909-d0ac73d18b72}
+prt	Set up job	2026-11-19T00:29:08.8475207Z Region: westus
+prt	Set up job	2026-11-19T00:29:08.8476019Z Cloud: Azure
+prt	Set up job	2026-11-19T00:29:08.8476665Z ##[endgroup]
+prt	Set up job	2026-11-19T00:29:08.8478231Z ##[group]Operating System
+prt	Set up job	2026-11-19T00:29:08.8478935Z Ubuntu
+prt	Set up job	2026-11-19T00:29:08.8479568Z 22.04.5
+prt	Set up job	2026-11-19T00:29:08.8480127Z LTS
+prt	Set up job	2026-11-19T00:29:08.8480641Z ##[endgroup]
+prt	Set up job	2026-11-19T00:29:08.8481304Z ##[group]Runner Image
+prt	Set up job	2026-11-19T00:29:08.8482012Z Image: ubuntu-22.04
+prt	Set up job	2026-11-19T00:29:08.8482675Z Version: 20261111.360.2
+prt	Set up job	2026-11-19T00:29:08.8483805Z Included Software: https://github.com/actions/runner-images/blob/ubuntu22/20261111.360/images/ubuntu/Ubuntu2204-Readme.md
+prt	Set up job	2026-11-19T00:29:08.8486184Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu22%2F20261111.360
+prt	Set up job	2026-11-19T00:29:08.8487279Z ##[endgroup]
+prt	Set up job	2026-11-19T00:29:08.8488666Z ##[group]GITHUB_TOKEN Permissions
+prt	Set up job	2026-11-19T00:29:08.8491091Z Contents: read
+prt	Set up job	2026-11-19T00:29:08.8492320Z Metadata: read
+prt	Set up job	2026-11-19T00:29:08.8493000Z ##[endgroup]
+prt	Set up job	2026-11-19T00:29:08.8495632Z Secret source: Actions
+prt	Set up job	2026-11-19T00:29:08.8497217Z Cache mode: write
+prt	Set up job	2026-11-19T00:29:08.8497987Z Prepare workflow directory
+prt	Set up job	2026-11-19T00:29:08.8926673Z Prepare all required actions
+prt	Set up job	2026-11-19T00:29:08.8978331Z Getting action download info
+prt	Set up job	2026-11-19T00:29:09.2610635Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+prt	Set up job	2026-11-19T00:29:09.4205003Z Download action repository 'actions/setup-node@v4' (SHA:49933ea5288caeca8642d1e84afbd3f7d6820020)
+prt	Set up job	2026-11-19T00:29:09.5405592Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+prt	Set up job	2026-11-19T00:29:09.7940136Z Complete job name: prt
+prt	Run actions/checkout@v4	﻿2026-11-19T00:29:09.8883037Z ##[group]Run actions/checkout@v4
+prt	Run actions/checkout@v4	2026-11-19T00:29:09.8883981Z with:
+prt	Run actions/checkout@v4	2026-11-19T00:29:09.8884502Z   repository: edidada/games202-official-starters
+prt	Run actions/checkout@v4	2026-11-19T00:29:09.8889078Z   token: ***
+prt	Run actions/checkout@v4	2026-11-19T00:29:09.8889533Z   ssh-strict: true
+prt	Run actions/checkout@v4	2026-11-19T00:29:09.8889960Z   ssh-user: git
+prt	Run actions/checkout@v4	2026-11-19T00:29:09.8890395Z   persist-credentials: true
+prt	Run actions/checkout@v4	2026-11-19T00:29:09.8890878Z   clean: true
+prt	Run actions/checkout@v4	2026-11-19T00:29:09.8891314Z   sparse-checkout-cone-mode: true
+prt	Run actions/checkout@v4	2026-11-19T00:29:09.8891827Z   fetch-depth: 1
+prt	Run actions/checkout@v4	2026-11-19T00:29:09.8892248Z   fetch-tags: false
+prt	Run actions/checkout@v4	2026-11-19T00:29:09.8892680Z   show-progress: true
+prt	Run actions/checkout@v4	2026-11-19T00:29:09.8893126Z   lfs: false
+prt	Run actions/checkout@v4	2026-11-19T00:29:09.8893527Z   submodules: false
+prt	Run actions/checkout@v4	2026-11-19T00:29:09.8893971Z   set-safe-directory: true
+prt	Run actions/checkout@v4	2026-11-19T00:29:09.8894476Z   allow-unsafe-pr-checkout: false
+prt	Run actions/checkout@v4	2026-11-19T00:29:09.8895304Z ##[endgroup]
+prt	Run actions/checkout@v4	2026-11-19T00:29:10.3176759Z Syncing repository: edidada/games202-official-starters
+prt	Run actions/checkout@v4	2026-11-19T00:29:10.3181029Z ##[group]Getting Git version info
+prt	Run actions/checkout@v4	2026-11-19T00:29:10.3183376Z Working directory is '/home/runner/work/games202-official-starters/games202-official-starters'
+prt	Run actions/checkout@v4	2026-11-19T00:29:10.3187127Z [command]/usr/bin/git version
+prt	Run actions/checkout@v4	2026-11-19T00:29:10.3396289Z git version 2.56.1
+prt	Run actions/checkout@v4	2026-11-19T00:29:10.3510987Z ##[endgroup]
+prt	Run actions/checkout@v4	2026-11-19T00:29:10.3549489Z Temporarily overriding HOME='/home/runner/work/_temp/df9e7f97-f6e5-4199-a57e-39dac67b6e1b' before making global git config changes
+prt	Run actions/checkout@v4	2026-11-19T00:29:10.3554789Z Adding repository directory to the temporary git global config as a safe directory
+prt	Run actions/checkout@v4	2026-11-19T00:29:10.3588699Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/games202-official-starters/games202-official-starters
+prt	Run actions/checkout@v4	2026-11-19T00:29:10.3863033Z Deleting the contents of '/home/runner/work/games202-official-starters/games202-official-starters'
+prt	Run actions/checkout@v4	2026-11-19T00:29:10.3876779Z ##[group]Initializing the repository
+prt	Run actions/checkout@v4	2026-11-19T00:29:10.3882608Z [command]/usr/bin/git init /home/runner/work/games202-official-starters/games202-official-starters
+prt	Run actions/checkout@v4	2026-11-19T00:29:10.4058676Z hint: Using 'master' as the name for the initial branch. This default branch name
+prt	Run actions/checkout@v4	2026-11-19T00:29:10.4063136Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+prt	Run actions/checkout@v4	2026-11-19T00:29:10.4067535Z hint: to use in all of your new repositories, which will suppress this warning,
+prt	Run actions/checkout@v4	2026-11-19T00:29:10.4070925Z hint: call:
+prt	Run actions/checkout@v4	2026-11-19T00:29:10.4072779Z hint:
+prt	Run actions/checkout@v4	2026-11-19T00:29:10.4075210Z hint: 	git config --global init.defaultBranch <name>
+prt	Run actions/checkout@v4	2026-11-19T00:29:10.4080123Z hint:
+prt	Run actions/checkout@v4	2026-11-19T00:29:10.4082786Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+prt	Run actions/checkout@v4	2026-11-19T00:29:10.4087175Z hint: 'development'. The just-created branch can be renamed via this command:
+prt	Run actions/checkout@v4	2026-11-19T00:29:10.4090722Z hint:
+prt	Run actions/checkout@v4	2026-11-19T00:29:10.4092932Z hint: 	git branch -m <name>
+prt	Run actions/checkout@v4	2026-11-19T00:29:10.4096272Z hint:
+prt	Run actions/checkout@v4	2026-11-19T00:29:10.4099649Z hint: Disable this message with "git config set advice.defaultBranchName false"
+prt	Run actions/checkout@v4	2026-11-19T00:29:10.4105032Z Initialized empty Git repository in /home/runner/work/games202-official-starters/games202-official-starters/.git/
+prt	Run actions/checkout@v4	2026-11-19T00:29:10.4113738Z [command]/usr/bin/git remote add origin https://github.com/edidada/games202-official-starters
+prt	Run actions/checkout@v4	2026-11-19T00:29:10.4170139Z ##[endgroup]
+prt	Run actions/checkout@v4	2026-11-19T00:29:10.4173828Z ##[group]Disabling automatic garbage collection
+prt	Run actions/checkout@v4	2026-11-19T00:29:10.4176877Z [command]/usr/bin/git config --local gc.auto 0
+prt	Run actions/checkout@v4	2026-11-19T00:29:10.4238304Z ##[endgroup]
+prt	Run actions/checkout@v4	2026-11-19T00:29:10.4241497Z ##[group]Setting up auth
+prt	Run actions/checkout@v4	2026-11-19T00:29:10.4244636Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+prt	Run actions/checkout@v4	2026-11-19T00:29:10.4287597Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+prt	Run actions/checkout@v4	2026-11-19T00:29:10.4807949Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+prt	Run actions/checkout@v4	2026-11-19T00:29:10.4853905Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+prt	Run actions/checkout@v4	2026-11-19T00:29:10.5166164Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+prt	Run actions/checkout@v4	2026-11-19T00:29:10.5243906Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+prt	Run actions/checkout@v4	2026-11-19T00:29:10.5541764Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+prt	Run actions/checkout@v4	2026-11-19T00:29:10.5594659Z ##[endgroup]
+prt	Run actions/checkout@v4	2026-11-19T00:29:10.5598276Z ##[group]Fetching the repository
+prt	Run actions/checkout@v4	2026-11-19T00:29:10.5608799Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +63fbd9a64b4075e587774e81f28d7c525f6c8ee5:refs/remotes/origin/edidada/hw2
+prt	Run actions/checkout@v4	2026-11-19T00:29:12.7066476Z From https://github.com/edidada/games202-official-starters
+prt	Run actions/checkout@v4	2026-11-19T00:29:12.7067692Z  * [new ref]         63fbd9a64b4075e587774e81f28d7c525f6c8ee5 -> origin/edidada/hw2
+prt	Run actions/checkout@v4	2026-11-19T00:29:12.7073691Z ##[endgroup]
+prt	Run actions/checkout@v4	2026-11-19T00:29:12.7074212Z ##[group]Determining the checkout info
+prt	Run actions/checkout@v4	2026-11-19T00:29:12.7077040Z ##[endgroup]
+prt	Run actions/checkout@v4	2026-11-19T00:29:12.7082603Z [command]/usr/bin/git sparse-checkout disable
+prt	Run actions/checkout@v4	2026-11-19T00:29:12.7138465Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+prt	Run actions/checkout@v4	2026-11-19T00:29:12.7180367Z ##[group]Checking out the ref
+prt	Run actions/checkout@v4	2026-11-19T00:29:12.7186234Z [command]/usr/bin/git checkout --progress --force -B edidada/hw2 refs/remotes/origin/edidada/hw2
+prt	Run actions/checkout@v4	2026-11-19T00:29:13.6607732Z Switched to a new branch 'edidada/hw2'
+prt	Run actions/checkout@v4	2026-11-19T00:29:13.6618234Z branch 'edidada/hw2' set up to track 'origin/edidada/hw2'.
+prt	Run actions/checkout@v4	2026-11-19T00:29:13.6668214Z ##[endgroup]
+prt	Run actions/checkout@v4	2026-11-19T00:29:13.6734676Z [command]/usr/bin/git log -1 --format=%H
+prt	Run actions/checkout@v4	2026-11-19T00:29:13.6777598Z 63fbd9a64b4075e587774e81f28d7c525f6c8ee5
+prt	Install build dependencies	﻿2026-11-19T00:29:13.7043593Z ##[group]Run sudo apt-get update
+prt	Install build dependencies	2026-11-19T00:29:13.7044298Z ^[[36;1msudo apt-get update^[[0m
+prt	Install build dependencies	2026-11-19T00:29:13.7045070Z ^[[36;1msudo apt-get install -y --no-install-recommends cmake ninja-build libgl1-mesa-dev libxrandr-dev libxinerama-dev libxcursor-dev libxi-dev zlib1g-dev libeigen3-dev^[[0m
+prt	Install build dependencies	2026-11-19T00:29:13.7128125Z shell: /usr/bin/bash -e {0}
+prt	Install build dependencies	2026-11-19T00:29:13.7128429Z ##[endgroup]
+prt	Install build dependencies	2026-11-19T00:29:13.8307747Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+prt	Install build dependencies	2026-11-19T00:29:13.8589668Z Get:6 https://packages.microsoft.com/ubuntu/22.04/prod jammy InRelease [3632 B]
+prt	Install build dependencies	2026-11-19T00:29:13.8712293Z Hit:2 http://azure.archive.ubuntu.com/ubuntu jammy InRelease
+prt	Install build dependencies	2026-11-19T00:29:13.8726094Z Get:3 http://azure.archive.ubuntu.com/ubuntu jammy-updates InRelease [128 kB]
+prt	Install build dependencies	2026-11-19T00:29:13.8764799Z Get:4 http://azure.archive.ubuntu.com/ubuntu jammy-backports InRelease [127 kB]
+prt	Install build dependencies	2026-11-19T00:29:13.8787355Z Get:5 http://azure.archive.ubuntu.com/ubuntu jammy-security InRelease [129 kB]
+prt	Install build dependencies	2026-11-19T00:29:13.9519670Z Get:7 https://packages.microsoft.com/ubuntu/22.04/prod jammy/main arm64 Packages [811 kB]
+prt	Install build dependencies	2026-11-19T00:29:13.9791208Z Get:8 https://packages.microsoft.com/ubuntu/22.04/prod jammy/main amd64 Packages [1090 kB]
+prt	Install build dependencies	2026-11-19T00:29:14.1623977Z Get:9 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 Packages [3986 kB]
+prt	Install build dependencies	2026-11-19T00:29:14.1828937Z Get:10 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main Translation-en [585 kB]
+prt	Install build dependencies	2026-11-19T00:29:14.1866522Z Get:11 http://azure.archive.ubuntu.com/ubuntu jammy-updates/restricted Translation-en [1317 kB]
+prt	Install build dependencies	2026-11-19T00:29:14.1948036Z Get:12 http://azure.archive.ubuntu.com/ubuntu jammy-updates/universe amd64 Packages [1290 kB]
+prt	Install build dependencies	2026-11-19T00:29:14.2006389Z Get:13 http://azure.archive.ubuntu.com/ubuntu jammy-updates/universe Translation-en [326 kB]
+prt	Install build dependencies	2026-11-19T00:29:14.3623473Z Get:14 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 Packages [3719 kB]
+prt	Install build dependencies	2026-11-19T00:29:14.3838497Z Get:15 http://azure.archive.ubuntu.com/ubuntu jammy-security/main Translation-en [519 kB]
+prt	Install build dependencies	2026-11-19T00:29:14.3872651Z Get:16 http://azure.archive.ubuntu.com/ubuntu jammy-security/restricted amd64 Packages [6613 kB]
+prt	Install build dependencies	2026-11-19T00:29:14.4179585Z Get:17 http://azure.archive.ubuntu.com/ubuntu jammy-security/restricted Translation-en [1272 kB]
+prt	Install build dependencies	2026-11-19T00:29:14.4236291Z Get:18 http://azure.archive.ubuntu.com/ubuntu jammy-security/universe amd64 Packages [1058 kB]
+prt	Install build dependencies	2026-11-19T00:29:20.2594688Z Fetched 23.0 MB in 3s (8550 kB/s)
+prt	Install build dependencies	2026-11-19T00:29:22.0533218Z Reading package lists...
+prt	Install build dependencies	2026-11-19T00:29:22.1291062Z Reading package lists...
+prt	Install build dependencies	2026-11-19T00:29:22.4806355Z Building dependency tree...
+prt	Install build dependencies	2026-11-19T00:29:22.4818843Z Reading state information...
+prt	Install build dependencies	2026-11-19T00:29:22.7316843Z zlib1g-dev is already the newest version (1:1.2.11.dfsg-2ubuntu9.2).
+prt	Install build dependencies	2026-11-19T00:29:22.7317512Z The following additional packages will be installed:
+prt	Install build dependencies	2026-11-19T00:29:22.7319529Z   cmake-data dh-elpa-helper libegl-dev libegl-mesa0 libegl1 libgl-dev
+prt	Install build dependencies	2026-11-19T00:29:22.7320210Z   libgles-dev libgles1 libgles2 libglvnd-core-dev libglvnd-dev libglx-dev
+prt	Install build dependencies	2026-11-19T00:29:22.7330952Z   libjsoncpp25 libopengl-dev libopengl0 librhash0 libxfixes-dev
+prt	Install build dependencies	2026-11-19T00:29:22.7341190Z Suggested packages:
+prt	Install build dependencies	2026-11-19T00:29:22.7341641Z   cmake-doc cmake-format libeigen3-doc libmpfrc++-dev
+prt	Install build dependencies	2026-11-19T00:29:22.7658499Z The following NEW packages will be installed:
+prt	Install build dependencies	2026-11-19T00:29:22.7660352Z   cmake cmake-data dh-elpa-helper libegl-dev libegl-mesa0 libegl1
+prt	Install build dependencies	2026-11-19T00:29:22.7661139Z   libeigen3-dev libgl-dev libgl1-mesa-dev libgles-dev libgles1 libgles2
+prt	Install build dependencies	2026-11-19T00:29:22.7662214Z   libglvnd-core-dev libglvnd-dev libglx-dev libjsoncpp25 libopengl-dev
+prt	Install build dependencies	2026-11-19T00:29:22.7664408Z   libopengl0 librhash0 libxcursor-dev libxfixes-dev libxi-dev libxinerama-dev
+prt	Install build dependencies	2026-11-19T00:29:22.7672260Z   libxrandr-dev ninja-build
+prt	Install build dependencies	2026-11-19T00:29:22.7900251Z 0 upgraded, 25 newly installed, 0 to remove and 23 not upgraded.
+prt	Install build dependencies	2026-11-19T00:29:22.7901280Z Need to get 8993 kB of archives.
+prt	Install build dependencies	2026-11-19T00:29:22.7902178Z After this operation, 45.8 MB of additional disk space will be used.
+prt	Install build dependencies	2026-11-19T00:29:22.7903867Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+prt	Install build dependencies	2026-11-19T00:29:22.8714454Z Get:2 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libjsoncpp25 amd64 1.9.5-3 [80.0 kB]
+prt	Install build dependencies	2026-11-19T00:29:22.9400473Z Get:3 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 librhash0 amd64 1.4.2-1ubuntu1 [125 kB]
+prt	Install build dependencies	2026-11-19T00:29:23.0133804Z Get:4 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 dh-elpa-helper all 2.0.9ubuntu1 [7610 B]
+prt	Install build dependencies	2026-11-19T00:29:23.0731549Z Get:5 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 cmake-data all 3.22.1-1ubuntu1.22.04.2 [1913 kB]
+prt	Install build dependencies	2026-11-19T00:29:23.8012673Z Get:6 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 cmake amd64 3.22.1-1ubuntu1.22.04.2 [5010 kB]
+prt	Install build dependencies	2026-11-19T00:29:25.6923701Z Get:7 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 libegl-mesa0 amd64 23.2.1-1ubuntu3.1~22.04.4 [118 kB]
+prt	Install build dependencies	2026-11-19T00:29:25.7646393Z Get:8 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libegl1 amd64 1.4.0-1 [28.6 kB]
+prt	Install build dependencies	2026-11-19T00:29:25.8269253Z Get:9 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libglx-dev amd64 1.4.0-1 [14.1 kB]
+prt	Install build dependencies	2026-11-19T00:29:25.8879044Z Get:10 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libgl-dev amd64 1.4.0-1 [101 kB]
+prt	Install build dependencies	2026-11-19T00:29:25.9584688Z Get:11 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libegl-dev amd64 1.4.0-1 [18.0 kB]
+prt	Install build dependencies	2026-11-19T00:29:26.0197682Z Get:12 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libgles1 amd64 1.4.0-1 [11.5 kB]
+prt	Install build dependencies	2026-11-19T00:29:26.0801129Z Get:13 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libgles2 amd64 1.4.0-1 [18.0 kB]
+prt	Install build dependencies	2026-11-19T00:29:26.1408759Z Get:14 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libgles-dev amd64 1.4.0-1 [49.4 kB]
+prt	Install build dependencies	2026-11-19T00:29:26.2049365Z Get:15 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libopengl0 amd64 1.4.0-1 [36.5 kB]
+prt	Install build dependencies	2026-11-19T00:29:26.2678395Z Get:16 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libopengl-dev amd64 1.4.0-1 [3400 B]
+prt	Install build dependencies	2026-11-19T00:29:26.3274961Z Get:17 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libxfixes-dev amd64 1:6.0.0-1 [12.2 kB]
+prt	Install build dependencies	2026-11-19T00:29:26.3877972Z Get:18 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libxcursor-dev amd64 1:1.2.0-2build4 [28.2 kB]
+prt	Install build dependencies	2026-11-19T00:29:26.4495029Z Get:19 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libxi-dev amd64 2:1.8-1build1 [193 kB]
+prt	Install build dependencies	2026-11-19T00:29:26.5311083Z Get:20 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libxinerama-dev amd64 2:1.1.4-3 [8104 B]
+prt	Install build dependencies	2026-11-19T00:29:26.5912783Z Get:21 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libxrandr-dev amd64 2:1.5.2-1build1 [26.7 kB]
+prt	Install build dependencies	2026-11-19T00:29:26.6528783Z Get:22 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 ninja-build amd64 1.10.1-1 [111 kB]
+prt	Install build dependencies	2026-11-19T00:29:26.7244798Z Get:23 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libeigen3-dev all 3.4.0-2ubuntu2 [1056 kB]
+prt	Install build dependencies	2026-11-19T00:29:27.1906649Z Get:24 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libglvnd-core-dev amd64 1.4.0-1 [12.7 kB]
+prt	Install build dependencies	2026-11-19T00:29:27.2513157Z Get:25 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libglvnd-dev amd64 1.4.0-1 [3162 B]
+prt	Install build dependencies	2026-11-19T00:29:27.3139416Z Get:26 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 libgl1-mesa-dev amd64 23.2.1-1ubuntu3.1~22.04.4 [7012 B]
+prt	Install build dependencies	2026-11-19T00:29:27.6719513Z Fetched 8993 kB in 5s (1978 kB/s)
+prt	Install build dependencies	2026-11-19T00:29:27.7033749Z Selecting previously unselected package libjsoncpp25:amd64.
+prt	Install build dependencies	2026-11-19T00:29:27.7406502Z (Reading database ... 
+prt	Install build dependencies	2026-11-19T00:29:27.7407127Z (Reading database ... 5%
+prt	Install build dependencies	2026-11-19T00:29:27.7407666Z (Reading database ... 10%
+prt	Install build dependencies	2026-11-19T00:29:27.7408212Z (Reading database ... 15%
+prt	Install build dependencies	2026-11-19T00:29:27.7408718Z (Reading database ... 20%
+prt	Install build dependencies	2026-11-19T00:29:27.7409240Z (Reading database ... 25%
+prt	Install build dependencies	2026-11-19T00:29:27.7409740Z (Reading database ... 30%
+prt	Install build dependencies	2026-11-19T00:29:27.7410615Z (Reading database ... 35%
+prt	Install build dependencies	2026-11-19T00:29:27.7410873Z (Reading database ... 40%
+prt	Install build dependencies	2026-11-19T00:29:27.7411799Z (Reading database ... 45%
+prt	Install build dependencies	2026-11-19T00:29:27.7412077Z (Reading database ... 50%
+prt	Install build dependencies	2026-11-19T00:29:27.7789828Z (Reading database ... 55%
+prt	Install build dependencies	2026-11-19T00:29:27.9860711Z (Reading database ... 60%
+prt	Install build dependencies	2026-11-19T00:29:28.1850466Z (Reading database ... 65%
+prt	Install build dependencies	2026-11-19T00:29:28.3444311Z (Reading database ... 70%
+prt	Install build dependencies	2026-11-19T00:29:28.5415430Z (Reading database ... 75%
+prt	Install build dependencies	2026-11-19T00:29:28.6888197Z (Reading database ... 80%
+prt	Install build dependencies	2026-11-19T00:29:28.9148418Z (Reading database ... 85%
+prt	Install build dependencies	2026-11-19T00:29:29.0788746Z (Reading database ... 90%
+prt	Install build dependencies	2026-11-19T00:29:29.2567375Z (Reading database ... 95%
+prt	Install build dependencies	2026-11-19T00:29:29.2567827Z (Reading database ... 100%
+prt	Install build dependencies	2026-11-19T00:29:29.2568331Z (Reading database ... 264803 files and directories currently installed.)
+prt	Install build dependencies	2026-11-19T00:29:29.2626078Z Preparing to unpack .../00-libjsoncpp25_1.9.5-3_amd64.deb ...
+prt	Install build dependencies	2026-11-19T00:29:29.2665424Z Unpacking libjsoncpp25:amd64 (1.9.5-3) ...
+prt	Install build dependencies	2026-11-19T00:29:29.3045544Z Selecting previously unselected package librhash0:amd64.
+prt	Install build dependencies	2026-11-19T00:29:29.3261652Z Preparing to unpack .../01-librhash0_1.4.2-1ubuntu1_amd64.deb ...
+prt	Install build dependencies	2026-11-19T00:29:29.3271871Z Unpacking librhash0:amd64 (1.4.2-1ubuntu1) ...
+prt	Install build dependencies	2026-11-19T00:29:29.3519910Z Selecting previously unselected package dh-elpa-helper.
+prt	Install build dependencies	2026-11-19T00:29:29.3733221Z Preparing to unpack .../02-dh-elpa-helper_2.0.9ubuntu1_all.deb ...
+prt	Install build dependencies	2026-11-19T00:29:29.3741329Z Unpacking dh-elpa-helper (2.0.9ubuntu1) ...
+prt	Install build dependencies	2026-11-19T00:29:29.4008378Z Selecting previously unselected package cmake-data.
+prt	Install build dependencies	2026-11-19T00:29:29.4222930Z Preparing to unpack .../03-cmake-data_3.22.1-1ubuntu1.22.04.2_all.deb ...
+prt	Install build dependencies	2026-11-19T00:29:29.4310339Z Unpacking cmake-data (3.22.1-1ubuntu1.22.04.2) ...
+prt	Install build dependencies	2026-11-19T00:29:30.0034730Z Selecting previously unselected package cmake.
+prt	Install build dependencies	2026-11-19T00:29:30.0265121Z Preparing to unpack .../04-cmake_3.22.1-1ubuntu1.22.04.2_amd64.deb ...
+prt	Install build dependencies	2026-11-19T00:29:30.0274587Z Unpacking cmake (3.22.1-1ubuntu1.22.04.2) ...
+prt	Install build dependencies	2026-11-19T00:29:30.1436129Z Selecting previously unselected package libegl-mesa0:amd64.
+prt	Install build dependencies	2026-11-19T00:29:30.1654597Z Preparing to unpack .../05-libegl-mesa0_23.2.1-1ubuntu3.1~22.04.4_amd64.deb ...
+prt	Install build dependencies	2026-11-19T00:29:30.1666410Z Unpacking libegl-mesa0:amd64 (23.2.1-1ubuntu3.1~22.04.4) ...
+prt	Install build dependencies	2026-11-19T00:29:30.1956694Z Selecting previously unselected package libegl1:amd64.
+prt	Install build dependencies	2026-11-19T00:29:30.2174396Z Preparing to unpack .../06-libegl1_1.4.0-1_amd64.deb ...
+prt	Install build dependencies	2026-11-19T00:29:30.2183504Z Unpacking libegl1:amd64 (1.4.0-1) ...
+prt	Install build dependencies	2026-11-19T00:29:30.2442345Z Selecting previously unselected package libglx-dev:amd64.
+prt	Install build dependencies	2026-11-19T00:29:30.2665168Z Preparing to unpack .../07-libglx-dev_1.4.0-1_amd64.deb ...
+prt	Install build dependencies	2026-11-19T00:29:30.2673626Z Unpacking libglx-dev:amd64 (1.4.0-1) ...
+prt	Install build dependencies	2026-11-19T00:29:30.2946497Z Selecting previously unselected package libgl-dev:amd64.
+prt	Install build dependencies	2026-11-19T00:29:30.3166636Z Preparing to unpack .../08-libgl-dev_1.4.0-1_amd64.deb ...
+prt	Install build dependencies	2026-11-19T00:29:30.3175023Z Unpacking libgl-dev:amd64 (1.4.0-1) ...
+prt	Install build dependencies	2026-11-19T00:29:30.3474639Z Selecting previously unselected package libegl-dev:amd64.
+prt	Install build dependencies	2026-11-19T00:29:30.3694375Z Preparing to unpack .../09-libegl-dev_1.4.0-1_amd64.deb ...
+prt	Install build dependencies	2026-11-19T00:29:30.3703062Z Unpacking libegl-dev:amd64 (1.4.0-1) ...
+prt	Install build dependencies	2026-11-19T00:29:30.3962383Z Selecting previously unselected package libgles1:amd64.
+prt	Install build dependencies	2026-11-19T00:29:30.4182155Z Preparing to unpack .../10-libgles1_1.4.0-1_amd64.deb ...
+prt	Install build dependencies	2026-11-19T00:29:30.4206960Z Unpacking libgles1:amd64 (1.4.0-1) ...
+prt	Install build dependencies	2026-11-19T00:29:30.4466899Z Selecting previously unselected package libgles2:amd64.
+prt	Install build dependencies	2026-11-19T00:29:30.4683935Z Preparing to unpack .../11-libgles2_1.4.0-1_amd64.deb ...
+prt	Install build dependencies	2026-11-19T00:29:30.4694751Z Unpacking libgles2:amd64 (1.4.0-1) ...
+prt	Install build dependencies	2026-11-19T00:29:30.4946642Z Selecting previously unselected package libgles-dev:amd64.
+prt	Install build dependencies	2026-11-19T00:29:30.5163956Z Preparing to unpack .../12-libgles-dev_1.4.0-1_amd64.deb ...
+prt	Install build dependencies	2026-11-19T00:29:30.5172315Z Unpacking libgles-dev:amd64 (1.4.0-1) ...
+prt	Install build dependencies	2026-11-19T00:29:30.5481439Z Selecting previously unselected package libopengl0:amd64.
+prt	Install build dependencies	2026-11-19T00:29:30.5697366Z Preparing to unpack .../13-libopengl0_1.4.0-1_amd64.deb ...
+prt	Install build dependencies	2026-11-19T00:29:30.5707792Z Unpacking libopengl0:amd64 (1.4.0-1) ...
+prt	Install build dependencies	2026-11-19T00:29:30.5962629Z Selecting previously unselected package libopengl-dev:amd64.
+prt	Install build dependencies	2026-11-19T00:29:30.6177834Z Preparing to unpack .../14-libopengl-dev_1.4.0-1_amd64.deb ...
+prt	Install build dependencies	2026-11-19T00:29:30.6186967Z Unpacking libopengl-dev:amd64 (1.4.0-1) ...
+prt	Install build dependencies	2026-11-19T00:29:30.6429474Z Selecting previously unselected package libxfixes-dev:amd64.
+prt	Install build dependencies	2026-11-19T00:29:30.6646307Z Preparing to unpack .../15-libxfixes-dev_1%3a6.0.0-1_amd64.deb ...
+prt	Install build dependencies	2026-11-19T00:29:30.6654092Z Unpacking libxfixes-dev:amd64 (1:6.0.0-1) ...
+prt	Install build dependencies	2026-11-19T00:29:30.6935535Z Selecting previously unselected package libxcursor-dev:amd64.
+prt	Install build dependencies	2026-11-19T00:29:30.7149035Z Preparing to unpack .../16-libxcursor-dev_1%3a1.2.0-2build4_amd64.deb ...
+prt	Install build dependencies	2026-11-19T00:29:30.7157513Z Unpacking libxcursor-dev:amd64 (1:1.2.0-2build4) ...
+prt	Install build dependencies	2026-11-19T00:29:30.7475282Z Selecting previously unselected package libxi-dev:amd64.
+prt	Install build dependencies	2026-11-19T00:29:30.7691012Z Preparing to unpack .../17-libxi-dev_2%3a1.8-1build1_amd64.deb ...
+prt	Install build dependencies	2026-11-19T00:29:30.7699522Z Unpacking libxi-dev:amd64 (2:1.8-1build1) ...
+prt	Install build dependencies	2026-11-19T00:29:30.8075000Z Selecting previously unselected package libxinerama-dev:amd64.
+prt	Install build dependencies	2026-11-19T00:29:30.8292040Z Preparing to unpack .../18-libxinerama-dev_2%3a1.1.4-3_amd64.deb ...
+prt	Install build dependencies	2026-11-19T00:29:30.8304268Z Unpacking libxinerama-dev:amd64 (2:1.1.4-3) ...
+prt	Install build dependencies	2026-11-19T00:29:30.8555356Z Selecting previously unselected package libxrandr-dev:amd64.
+prt	Install build dependencies	2026-11-19T00:29:30.8772980Z Preparing to unpack .../19-libxrandr-dev_2%3a1.5.2-1build1_amd64.deb ...
+prt	Install build dependencies	2026-11-19T00:29:30.8782606Z Unpacking libxrandr-dev:amd64 (2:1.5.2-1build1) ...
+prt	Install build dependencies	2026-11-19T00:29:30.9047449Z Selecting previously unselected package ninja-build.
+prt	Install build dependencies	2026-11-19T00:29:30.9264316Z Preparing to unpack .../20-ninja-build_1.10.1-1_amd64.deb ...
+prt	Install build dependencies	2026-11-19T00:29:30.9273620Z Unpacking ninja-build (1.10.1-1) ...
+prt	Install build dependencies	2026-11-19T00:29:30.9617436Z Selecting previously unselected package libeigen3-dev.
+prt	Install build dependencies	2026-11-19T00:29:30.9832206Z Preparing to unpack .../21-libeigen3-dev_3.4.0-2ubuntu2_all.deb ...
+prt	Install build dependencies	2026-11-19T00:29:30.9840582Z Unpacking libeigen3-dev (3.4.0-2ubuntu2) ...
+prt	Install build dependencies	2026-11-19T00:29:31.1376386Z Selecting previously unselected package libglvnd-core-dev:amd64.
+prt	Install build dependencies	2026-11-19T00:29:31.1600253Z Preparing to unpack .../22-libglvnd-core-dev_1.4.0-1_amd64.deb ...
+prt	Install build dependencies	2026-11-19T00:29:31.1613185Z Unpacking libglvnd-core-dev:amd64 (1.4.0-1) ...
+prt	Install build dependencies	2026-11-19T00:29:31.1914077Z Selecting previously unselected package libglvnd-dev:amd64.
+prt	Install build dependencies	2026-11-19T00:29:31.2134160Z Preparing to unpack .../23-libglvnd-dev_1.4.0-1_amd64.deb ...
+prt	Install build dependencies	2026-11-19T00:29:31.2143340Z Unpacking libglvnd-dev:amd64 (1.4.0-1) ...
+prt	Install build dependencies	2026-11-19T00:29:31.2384991Z Selecting previously unselected package libgl1-mesa-dev:amd64.
+prt	Install build dependencies	2026-11-19T00:29:31.2609975Z Preparing to unpack .../24-libgl1-mesa-dev_23.2.1-1ubuntu3.1~22.04.4_amd64.deb ...
+prt	Install build dependencies	2026-11-19T00:29:31.2620559Z Unpacking libgl1-mesa-dev:amd64 (23.2.1-1ubuntu3.1~22.04.4) ...
+prt	Install build dependencies	2026-11-19T00:29:31.3205019Z Setting up libglvnd-core-dev:amd64 (1.4.0-1) ...
+prt	Install build dependencies	2026-11-19T00:29:31.3231444Z Setting up libopengl0:amd64 (1.4.0-1) ...
+prt	Install build dependencies	2026-11-19T00:29:31.3253386Z Setting up ninja-build (1.10.1-1) ...
+prt	Install build dependencies	2026-11-19T00:29:31.3277779Z Setting up libxfixes-dev:amd64 (1:6.0.0-1) ...
+prt	Install build dependencies	2026-11-19T00:29:31.3300433Z Setting up libxrandr-dev:amd64 (2:1.5.2-1build1) ...
+prt	Install build dependencies	2026-11-19T00:29:31.3325126Z Setting up libegl-mesa0:amd64 (23.2.1-1ubuntu3.1~22.04.4) ...
+prt	Install build dependencies	2026-11-19T00:29:31.3349460Z Setting up libgles2:amd64 (1.4.0-1) ...
+prt	Install build dependencies	2026-11-19T00:29:31.3375034Z Setting up dh-elpa-helper (2.0.9ubuntu1) ...
+prt	Install build dependencies	2026-11-19T00:29:31.3397849Z Setting up libgles1:amd64 (1.4.0-1) ...
+prt	Install build dependencies	2026-11-19T00:29:31.3419742Z Setting up libeigen3-dev (3.4.0-2ubuntu2) ...
+prt	Install build dependencies	2026-11-19T00:29:31.3440174Z Setting up libjsoncpp25:amd64 (1.9.5-3) ...
+prt	Install build dependencies	2026-11-19T00:29:31.3463187Z Setting up libxinerama-dev:amd64 (2:1.1.4-3) ...
+prt	Install build dependencies	2026-11-19T00:29:31.3485066Z Setting up librhash0:amd64 (1.4.2-1ubuntu1) ...
+prt	Install build dependencies	2026-11-19T00:29:31.3509852Z Setting up libegl1:amd64 (1.4.0-1) ...
+prt	Install build dependencies	2026-11-19T00:29:31.3532946Z Setting up libglx-dev:amd64 (1.4.0-1) ...
+prt	Install build dependencies	2026-11-19T00:29:31.3555307Z Setting up cmake-data (3.22.1-1ubuntu1.22.04.2) ...
+prt	Install build dependencies	2026-11-19T00:29:31.4108521Z Setting up libopengl-dev:amd64 (1.4.0-1) ...
+prt	Install build dependencies	2026-11-19T00:29:31.4128757Z Setting up libxi-dev:amd64 (2:1.8-1build1) ...
+prt	Install build dependencies	2026-11-19T00:29:31.4155623Z Setting up libgl-dev:amd64 (1.4.0-1) ...
+prt	Install build dependencies	2026-11-19T00:29:31.4180086Z Setting up libegl-dev:amd64 (1.4.0-1) ...
+prt	Install build dependencies	2026-11-19T00:29:31.4203338Z Setting up libxcursor-dev:amd64 (1:1.2.0-2build4) ...
+prt	Install build dependencies	2026-11-19T00:29:31.4224492Z Setting up cmake (3.22.1-1ubuntu1.22.04.2) ...
+prt	Install build dependencies	2026-11-19T00:29:31.4247025Z Setting up libgles-dev:amd64 (1.4.0-1) ...
+prt	Install build dependencies	2026-11-19T00:29:31.4272864Z Setting up libglvnd-dev:amd64 (1.4.0-1) ...
+prt	Install build dependencies	2026-11-19T00:29:31.4293874Z Setting up libgl1-mesa-dev:amd64 (23.2.1-1ubuntu3.1~22.04.4) ...
+prt	Install build dependencies	2026-11-19T00:29:31.4339941Z Processing triggers for man-db (2.10.2-1) ...
+prt	Install build dependencies	2026-11-19T00:29:31.4366033Z Not building database; man-db/auto-update is not 'true'.
+prt	Install build dependencies	2026-11-19T00:29:31.4380214Z Processing triggers for libc-bin (2.35-0ubuntu3.15) ...
+prt	Install build dependencies	2026-11-19T00:29:32.1314474Z 
+prt	Install build dependencies	2026-11-19T00:29:32.1315069Z Running kernel seems to be up-to-date.
+prt	Install build dependencies	2026-11-19T00:29:32.1315517Z 
+prt	Install build dependencies	2026-11-19T00:29:32.1315926Z No services need to be restarted.
+prt	Install build dependencies	2026-11-19T00:29:32.1316260Z 
+prt	Install build dependencies	2026-11-19T00:29:32.1316406Z No containers need to be restarted.
+prt	Install build dependencies	2026-11-19T00:29:32.1316666Z 
+prt	Install build dependencies	2026-11-19T00:29:32.1326861Z No user sessions are running outdated binaries.
+prt	Install build dependencies	2026-11-19T00:29:32.1327392Z 
+prt	Install build dependencies	2026-11-19T00:29:32.1327840Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+prt	Run actions/setup-node@v4	﻿2026-11-19T00:29:33.8559790Z ##[group]Run actions/setup-node@v4
+prt	Run actions/setup-node@v4	2026-11-19T00:29:33.8560100Z with:
+prt	Run actions/setup-node@v4	2026-11-19T00:29:33.8560304Z   node-version: 22
+prt	Run actions/setup-node@v4	2026-11-19T00:29:33.8560516Z   always-auth: false
+prt	Run actions/setup-node@v4	2026-11-19T00:29:33.8560722Z   check-latest: false
+prt	Run actions/setup-node@v4	2026-11-19T00:29:33.8563334Z   token: ***
+prt	Run actions/setup-node@v4	2026-11-19T00:29:33.8563540Z ##[endgroup]
+prt	Run actions/setup-node@v4	2026-11-19T00:29:34.0149089Z (node:2813) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+prt	Run actions/setup-node@v4	2026-11-19T00:29:34.0150831Z (Use `node --trace-deprecation ...` to show where the warning was created)
+prt	Run actions/setup-node@v4	2026-11-19T00:29:34.0151706Z Found in cache @ /opt/hostedtoolcache/node/22.23.4/x64
+prt	Run actions/setup-node@v4	2026-11-19T00:29:34.0152720Z ##[group]Environment details
+prt	Run actions/setup-node@v4	2026-11-19T00:29:34.4631157Z node: v22.23.4
+prt	Run actions/setup-node@v4	2026-11-19T00:29:34.4631654Z npm: 10.9.9
+prt	Run actions/setup-node@v4	2026-11-19T00:29:34.4632017Z yarn: 1.22.22
+prt	Run actions/setup-node@v4	2026-11-19T00:29:34.4632938Z ##[endgroup]
+prt	Run npm install --no-save playwright@1.56.0	﻿2026-11-19T00:29:34.4777301Z ##[group]Run npm install --no-save playwright@1.56.0
+prt	Run npm install --no-save playwright@1.56.0	2026-11-19T00:29:34.4777796Z ^[[36;1mnpm install --no-save playwright@1.56.0^[[0m
+prt	Run npm install --no-save playwright@1.56.0	2026-11-19T00:29:34.4852891Z shell: /usr/bin/bash -e {0}
+prt	Run npm install --no-save playwright@1.56.0	2026-11-19T00:29:34.4853207Z ##[endgroup]
+prt	Run npm install --no-save playwright@1.56.0	2026-11-19T00:29:36.5438654Z 
+prt	Run npm install --no-save playwright@1.56.0	2026-11-19T00:29:36.5445188Z added 2 packages in 2s
+prt	Run npx playwright install --with-deps chromium	﻿2026-11-19T00:29:36.5980206Z ##[group]Run npx playwright install --with-deps chromium
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:36.5980675Z ^[[36;1mnpx playwright install --with-deps chromium^[[0m
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:36.6045030Z shell: /usr/bin/bash -e {0}
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:36.6045353Z ##[endgroup]
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:37.6050769Z Installing dependencies...
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:37.6121293Z Switching to root user to install dependencies...
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:37.7065625Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:37.7507615Z Hit:6 https://packages.microsoft.com/ubuntu/22.04/prod jammy InRelease
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:37.7567244Z Hit:2 http://azure.archive.ubuntu.com/ubuntu jammy InRelease
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:37.7599320Z Hit:3 http://azure.archive.ubuntu.com/ubuntu jammy-updates InRelease
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:37.7609722Z Hit:4 http://azure.archive.ubuntu.com/ubuntu jammy-backports InRelease
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:37.7611310Z Hit:5 http://azure.archive.ubuntu.com/ubuntu jammy-security InRelease
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.1260136Z Reading package lists...
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.1918874Z Reading package lists...
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.5352847Z Building dependency tree...
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.5365371Z Reading state information...
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7705244Z fonts-liberation is already the newest version (1:1.07.4-11).
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7707071Z fonts-liberation set to manually installed.
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7707968Z libatk-bridge2.0-0 is already the newest version (2.38.0-3).
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7708831Z libatk-bridge2.0-0 set to manually installed.
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7709641Z libatk1.0-0 is already the newest version (2.36.0-3build1).
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7710719Z libatk1.0-0 set to manually installed.
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7711543Z libatspi2.0-0 is already the newest version (2.44.0-3).
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7712395Z libatspi2.0-0 set to manually installed.
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7713359Z libfontconfig1 is already the newest version (2.13.1-4.2ubuntu5).
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7714366Z libfontconfig1 set to manually installed.
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7715090Z libxcb1 is already the newest version (1.14-3ubuntu3).
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7716230Z libxcb1 set to manually installed.
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7717250Z libxcomposite1 is already the newest version (1:0.4.5-1build2).
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7718339Z libxcomposite1 set to manually installed.
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7719333Z libxdamage1 is already the newest version (1:1.1.5-2build2).
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7720288Z libxdamage1 set to manually installed.
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7721053Z libxext6 is already the newest version (2:1.3.4-1build1).
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7721821Z libxext6 set to manually installed.
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7722530Z libxfixes3 is already the newest version (1:6.0.0-1).
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7723195Z libxfixes3 set to manually installed.
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7723881Z libxkbcommon0 is already the newest version (1.4.0-1).
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7724590Z libxkbcommon0 set to manually installed.
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7725339Z libxrandr2 is already the newest version (2:1.5.2-1build1).
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7726352Z libxrandr2 set to manually installed.
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7727273Z fonts-noto-color-emoji is already the newest version (2.047-0ubuntu0.22.04.1).
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7728272Z libasound2 is already the newest version (1.2.6.1-1ubuntu1.2).
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7729035Z libasound2 set to manually installed.
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7729811Z libcairo2 is already the newest version (1.16.0-5ubuntu2.1).
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7730522Z libcairo2 set to manually installed.
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7731272Z libcups2 is already the newest version (2.4.1op1-1ubuntu4.21).
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7732026Z libcups2 set to manually installed.
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7732742Z libdbus-1-3 is already the newest version (1.12.20-2ubuntu4.1).
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7733520Z libdbus-1-3 set to manually installed.
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7734323Z libdrm2 is already the newest version (2.4.113-2~ubuntu0.22.04.1).
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7735077Z libdrm2 set to manually installed.
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7736166Z libfreetype6 is already the newest version (2.11.1+dfsg-1ubuntu0.4).
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7737017Z libfreetype6 set to manually installed.
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7738426Z libgbm1 is already the newest version (23.2.1-1ubuntu3.1~22.04.4).
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7739194Z libgbm1 set to manually installed.
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7739938Z libglib2.0-0 is already the newest version (2.72.4-0ubuntu2.11).
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7740702Z libglib2.0-0 set to manually installed.
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7741493Z libnspr4 is already the newest version (2:4.35-0ubuntu0.22.04.1).
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7742411Z libnss3 is already the newest version (2:3.98-0ubuntu0.22.04.5).
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7743323Z libpango-1.0-0 is already the newest version (1.50.6+ds-2ubuntu1).
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7744099Z libpango-1.0-0 set to manually installed.
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7744944Z libwayland-client0 is already the newest version (1.20.0-1ubuntu0.1).
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7746063Z libwayland-client0 set to manually installed.
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7746936Z libx11-6 is already the newest version (2:1.7.5-1ubuntu0.4).
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7747669Z libx11-6 set to manually installed.
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7748478Z xvfb is already the newest version (2:21.1.4-2ubuntu1.7~22.04.16).
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7749381Z The following additional packages will be installed:
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7750058Z   xfonts-encodings xfonts-utils
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7750970Z Recommended packages:
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7751465Z   fonts-ipafont-mincho fonts-tlwg-loma
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7954391Z The following NEW packages will be installed:
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7955299Z   fonts-freefont-ttf fonts-ipafont-gothic fonts-tlwg-loma-otf fonts-unifont
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7965356Z   fonts-wqy-zenhei xfonts-cyrillic xfonts-encodings xfonts-scalable
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.7966384Z   xfonts-utils
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.8181753Z 0 upgraded, 9 newly installed, 0 to remove and 23 not upgraded.
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.8182552Z Need to get 18.4 MB of archives.
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.8183300Z After this operation, 56.8 MB of additional disk space will be used.
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.8184166Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:40.8979144Z Get:2 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 fonts-ipafont-gothic all 00303-21ubuntu1 [3513 kB]
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:42.1657226Z Get:3 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 fonts-freefont-ttf all 20120503-10build1 [2388 kB]
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:43.0358391Z Get:4 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 fonts-tlwg-loma-otf all 1:0.7.3-1 [107 kB]
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:43.1077643Z Get:5 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 fonts-unifont all 1:14.0.01-1 [3551 kB]
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:44.3816310Z Get:6 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 fonts-wqy-zenhei all 0.9.45-8 [7472 kB]
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:47.0869582Z Get:7 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 xfonts-encodings all 1:1.0.5-0ubuntu2 [578 kB]
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:47.3490268Z Get:8 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 xfonts-utils amd64 1:7.7+6build2 [94.6 kB]
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:47.4186838Z Get:9 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 xfonts-cyrillic all 1:1.0.5 [386 kB]
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:47.6144380Z Get:10 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 xfonts-scalable all 1:1.0.3-1.2ubuntu1 [306 kB]
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:48.0363338Z Fetched 18.4 MB in 7s (2670 kB/s)
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:48.0650257Z Selecting previously unselected package fonts-ipafont-gothic.
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:48.0735603Z (Reading database ... 
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:48.0736413Z (Reading database ... 5%
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:48.0737043Z (Reading database ... 10%
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:48.0737541Z (Reading database ... 15%
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:48.0737998Z (Reading database ... 20%
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:48.0738447Z (Reading database ... 25%
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:48.0738887Z (Reading database ... 30%
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:48.0754030Z (Reading database ... 35%
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:48.0754528Z (Reading database ... 40%
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:48.0754980Z (Reading database ... 45%
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:48.0755596Z (Reading database ... 50%
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:48.0776930Z (Reading database ... 55%
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:48.0805072Z (Reading database ... 60%
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:48.0837544Z (Reading database ... 65%
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:48.0980552Z (Reading database ... 70%
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:48.1158737Z (Reading database ... 75%
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:48.1233644Z (Reading database ... 80%
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:48.1507090Z (Reading database ... 85%
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:48.1782752Z (Reading database ... 90%
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:48.1900130Z (Reading database ... 95%
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:48.1900805Z (Reading database ... 100%
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:48.1901765Z (Reading database ... 268816 files and directories currently installed.)
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:48.1963539Z Preparing to unpack .../0-fonts-ipafont-gothic_00303-21ubuntu1_all.deb ...
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:48.2052108Z Unpacking fonts-ipafont-gothic (00303-21ubuntu1) ...
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:48.4672829Z Selecting previously unselected package fonts-freefont-ttf.
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:48.4887911Z Preparing to unpack .../1-fonts-freefont-ttf_20120503-10build1_all.deb ...
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:48.5018561Z Unpacking fonts-freefont-ttf (20120503-10build1) ...
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:48.6947133Z Selecting previously unselected package fonts-tlwg-loma-otf.
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:48.7184431Z Preparing to unpack .../2-fonts-tlwg-loma-otf_1%3a0.7.3-1_all.deb ...
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:48.7185633Z Unpacking fonts-tlwg-loma-otf (1:0.7.3-1) ...
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:48.7422540Z Selecting previously unselected package fonts-unifont.
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:48.7637406Z Preparing to unpack .../3-fonts-unifont_1%3a14.0.01-1_all.deb ...
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:48.7646246Z Unpacking fonts-unifont (1:14.0.01-1) ...
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:48.8585556Z Selecting previously unselected package fonts-wqy-zenhei.
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:48.8797462Z Preparing to unpack .../4-fonts-wqy-zenhei_0.9.45-8_all.deb ...
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:48.8912066Z Unpacking fonts-wqy-zenhei (0.9.45-8) ...
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:49.4241251Z Selecting previously unselected package xfonts-encodings.
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:49.4453791Z Preparing to unpack .../5-xfonts-encodings_1%3a1.0.5-0ubuntu2_all.deb ...
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:49.4462935Z Unpacking xfonts-encodings (1:1.0.5-0ubuntu2) ...
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:49.4802889Z Selecting previously unselected package xfonts-utils.
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:49.5018976Z Preparing to unpack .../6-xfonts-utils_1%3a7.7+6build2_amd64.deb ...
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:49.5028565Z Unpacking xfonts-utils (1:7.7+6build2) ...
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:49.5417924Z Selecting previously unselected package xfonts-cyrillic.
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:49.5636077Z Preparing to unpack .../7-xfonts-cyrillic_1%3a1.0.5_all.deb ...
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:49.5645105Z Unpacking xfonts-cyrillic (1:1.0.5) ...
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:49.6151725Z Selecting previously unselected package xfonts-scalable.
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:49.6367697Z Preparing to unpack .../8-xfonts-scalable_1%3a1.0.3-1.2ubuntu1_all.deb ...
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:49.6377044Z Unpacking xfonts-scalable (1:1.0.3-1.2ubuntu1) ...
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:49.6959824Z Setting up fonts-wqy-zenhei (0.9.45-8) ...
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:49.7098272Z Setting up fonts-freefont-ttf (20120503-10build1) ...
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:49.7124255Z Setting up fonts-tlwg-loma-otf (1:0.7.3-1) ...
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:49.7147515Z Setting up xfonts-encodings (1:1.0.5-0ubuntu2) ...
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:49.7172439Z Setting up fonts-ipafont-gothic (00303-21ubuntu1) ...
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:49.7263590Z update-alternatives: using /usr/share/fonts/opentype/ipafont-gothic/ipag.ttf to provide /usr/share/fonts/truetype/fonts-japanese-gothic.ttf (fonts-japanese-gothic.ttf) in auto mode
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:49.7289365Z Setting up fonts-unifont (1:14.0.01-1) ...
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:49.7313401Z Setting up xfonts-utils (1:7.7+6build2) ...
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:49.7361777Z Setting up xfonts-cyrillic (1:1.0.5) ...
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:49.7710598Z Setting up xfonts-scalable (1:1.0.3-1.2ubuntu1) ...
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:49.8037834Z Processing triggers for man-db (2.10.2-1) ...
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:49.8056065Z Not building database; man-db/auto-update is not 'true'.
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:49.8072176Z Processing triggers for fontconfig (2.13.1-4.2ubuntu5) ...
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:50.4398904Z 
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:50.4399776Z Running kernel seems to be up-to-date.
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:50.4401048Z 
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:50.4401426Z No services need to be restarted.
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:50.4401892Z 
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:50.4402184Z No containers need to be restarted.
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:50.4402432Z 
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:50.4402670Z No user sessions are running outdated binaries.
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:50.4402956Z 
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:50.4403342Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:52.1666735Z Downloading Chromium 141.0.7390.37 (playwright build v1194) from https://cdn.playwright.dev/dbazure/download/playwright/builds/chromium/1194/chromium-linux.zip
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:52.3121147Z |                                                                                |   0% of 173.9 MiB
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:52.4440810Z |■■■■■■■■                                                                        |  10% of 173.9 MiB
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:52.5261898Z |■■■■■■■■■■■■■■■■                                                                |  20% of 173.9 MiB
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:52.6126901Z |■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 173.9 MiB
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:52.6799950Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 173.9 MiB
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:52.7867772Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 173.9 MiB
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:52.8901262Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 173.9 MiB
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:52.9838436Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 173.9 MiB
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:53.1106176Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 173.9 MiB
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:53.2331115Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 173.9 MiB
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:53.3422045Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 173.9 MiB
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:56.9220216Z Chromium 141.0.7390.37 (playwright build v1194) downloaded to /home/runner/.cache/ms-playwright/chromium-1194
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:56.9223384Z Downloading FFMPEG playwright build v1011 from https://cdn.playwright.dev/dbazure/download/playwright/builds/ffmpeg/1011/ffmpeg-linux.zip
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:57.0833260Z |                                                                                |   0% of 2.3 MiB
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:57.0872294Z |■■■■■■■■                                                                        |  10% of 2.3 MiB
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:57.0901218Z |■■■■■■■■■■■■■■■■                                                                |  20% of 2.3 MiB
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:57.0933997Z |■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 2.3 MiB
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:57.0951444Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 2.3 MiB
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:57.0973135Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 2.3 MiB
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:57.0990924Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 2.3 MiB
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:57.1010224Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 2.3 MiB
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:57.1029546Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 2.3 MiB
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:57.1047301Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 2.3 MiB
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:57.1064225Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 2.3 MiB
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:57.1723358Z FFMPEG playwright build v1011 downloaded to /home/runner/.cache/ms-playwright/ffmpeg-1011
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:57.1728099Z Downloading Chromium Headless Shell 141.0.7390.37 (playwright build v1194) from https://cdn.playwright.dev/dbazure/download/playwright/builds/chromium/1194/chromium-headless-shell-linux.zip
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:57.3177843Z |                                                                                |   0% of 104.3 MiB
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:57.4178471Z |■■■■■■■■                                                                        |  10% of 104.3 MiB
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:57.4876397Z |■■■■■■■■■■■■■■■■                                                                |  20% of 104.3 MiB
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:57.5517612Z |■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 104.3 MiB
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:57.6599479Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 104.3 MiB
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:57.7434841Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 104.3 MiB
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:57.8129200Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 104.3 MiB
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:57.9089698Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 104.3 MiB
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:57.9648292Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 104.3 MiB
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:58.0204864Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 104.3 MiB
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:29:58.0955053Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 104.3 MiB
+prt	Run npx playwright install --with-deps chromium	2026-11-19T00:30:00.0653958Z Chromium Headless Shell 141.0.7390.37 (playwright build v1194) downloaded to /home/runner/.cache/ms-playwright/chromium_headless_shell-1194
+prt	Run bash ci/verify-hw2.sh	﻿2026-11-19T00:30:00.1803178Z ##[group]Run bash ci/verify-hw2.sh
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:00.1803538Z ^[[36;1mbash ci/verify-hw2.sh^[[0m
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:00.1872632Z shell: /usr/bin/bash -e {0}
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:00.1872936Z ##[endgroup]
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:00.2348108Z CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:00.2349124Z   Compatibility with CMake < 3.10 will be removed from a future version of
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:00.2350047Z   CMake.
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:00.2350307Z 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:00.2350894Z   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:00.2351803Z   to tell CMake that the project requires at least <min> but has been updated
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:00.2352529Z   to work with policies introduced by <max> or earlier.
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:00.2352867Z 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:00.2352876Z 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:00.3697399Z -- The C compiler identification is GNU 11.4.0
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:00.4753663Z -- The CXX compiler identification is GNU 11.4.0
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:00.4907100Z -- Detecting C compiler ABI info
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:00.5541958Z -- Detecting C compiler ABI info - done
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:00.5715067Z -- Check for working C compiler: /usr/bin/cc - skipped
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:00.5721303Z -- Detecting C compile features
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:00.5729953Z -- Detecting C compile features - done
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:00.5897567Z -- Detecting CXX compiler ABI info
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:00.6639340Z -- Detecting CXX compiler ABI info - done
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:00.6816752Z -- Check for working CXX compiler: /usr/bin/c++ - skipped
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:00.6820350Z -- Detecting CXX compile features
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:00.6827684Z -- Detecting CXX compile features - done
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:00.6952002Z -- Performing Test HAS_CPP14_FLAG
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:00.7615615Z -- Performing Test HAS_CPP14_FLAG - Success
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:00.7623270Z -- Performing Test HAS_CPP11_FLAG
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:00.8292822Z -- Performing Test HAS_CPP11_FLAG - Success
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:00.8309601Z CMake Deprecation Warning at ext/openexr/IlmBase/CMakeLists.txt:2 (CMAKE_MINIMUM_REQUIRED):
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:00.8310784Z   Compatibility with CMake < 3.10 will be removed from a future version of
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:00.8311465Z   CMake.
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:00.8311646Z 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:00.8312099Z   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:00.8313067Z   to tell CMake that the project requires at least <min> but has been updated
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:00.8313750Z   to work with policies introduced by <max> or earlier.
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:00.8314015Z 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:00.8314022Z 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.0093977Z CMake Deprecation Warning at ext/openexr/OpenEXR/CMakeLists.txt:1 (CMAKE_MINIMUM_REQUIRED):
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.0095231Z   Compatibility with CMake < 3.10 will be removed from a future version of
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.0096209Z   CMake.
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.0096410Z 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.0096864Z   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.0097892Z   to tell CMake that the project requires at least <min> but has been updated
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.0098833Z   to work with policies introduced by <max> or earlier.
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.0099301Z 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.0099313Z 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.0429807Z -- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.2.11")
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.0433482Z -- Performing Test HAVE_GCC_INLINE_ASM_AVX
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.1144088Z -- Performing Test HAVE_GCC_INLINE_ASM_AVX - Success
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.1145544Z -- Performing Test HAVE_SYSCONF_NPROCESSORS_ONLN
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.1983265Z -- Performing Test HAVE_SYSCONF_NPROCESSORS_ONLN - Success
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.2020776Z CMake Deprecation Warning at ext/tbb/CMakeLists.txt:1 (cmake_minimum_required):
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.2021919Z   Compatibility with CMake < 3.10 will be removed from a future version of
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.2022611Z   CMake.
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.2022807Z 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.2023094Z   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.2023680Z   to tell CMake that the project requires at least <min> but has been updated
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.2024532Z   to work with policies introduced by <max> or earlier.
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.2024789Z 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.2024796Z 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.2042676Z -- Performing Test SUPPORTS_STDCXX11
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.2718827Z -- Performing Test SUPPORTS_STDCXX11 - Success
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.2727423Z -- Performing Test SUPPORTS_MRTM
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.3399012Z -- Performing Test SUPPORTS_MRTM - Success
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.3407447Z -- Performing Test SUPPORTS_FLIFETIME
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.4078482Z -- Performing Test SUPPORTS_FLIFETIME - Success
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.4122891Z -- NanoGUI: using OpenGL backend.
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.4123474Z -- NanoGUI: building static library.
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.4155358Z -- Using X11 for window creation
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.4799672Z -- Found X11: /usr/include
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.5225999Z -- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.6112208Z -- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so - found
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.6113268Z -- Looking for gethostbyname
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.6677788Z -- Looking for gethostbyname - found
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.6678447Z -- Looking for connect
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.7247451Z -- Looking for connect - found
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.7248540Z -- Looking for remove
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.7816698Z -- Looking for remove - found
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.7817316Z -- Looking for shmat
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.8547291Z -- Looking for shmat - found
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.8548078Z -- Looking for IceConnectionNumber in ICE
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.9901001Z -- Looking for IceConnectionNumber in ICE - found
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.9957206Z CMake Warning (dev) at ext/nanogui/CMakeLists.txt:308 (add_custom_command):
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.9958159Z   The following keywords are not supported when using
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.9958638Z   add_custom_command(OUTPUT): PRE_BUILD.
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.9958932Z 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.9959258Z   Policy CMP0175 is not set: add_custom_command() rejects invalid arguments.
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.9960093Z   Run "cmake --help-policy CMP0175" for policy details.  Use the cmake_policy
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.9961185Z   command to set the policy and suppress this warning.
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.9962224Z This warning is for project developers.  Use -Wno-dev to suppress it.
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.9962640Z 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:01.9962893Z -- NanoGUI: not building the Python plugin.
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:02.0034701Z -- Configuring done (1.8s)
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:02.0538268Z -- Generating done (0.0s)
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:02.0546688Z -- Build files have been written to: /home/runner/work/games202-official-starters/games202-official-starters/hw2/prt/build
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:02.4241089Z [1/242] Building CXX object ext_build/openexr/IlmBase/Half/CMakeFiles/eLut.dir/eLut.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:02.4315924Z [2/242] Building CXX object ext_build/openexr/IlmBase/Half/CMakeFiles/toFloat.dir/toFloat.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:02.4836446Z [3/242] Linking CXX executable ext_build/openexr/IlmBase/Half/eLut
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:02.4900149Z [4/242] Linking CXX executable ext_build/openexr/IlmBase/Half/toFloat
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:02.4927282Z [5/242] Generating eLut.h
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:02.5012441Z [6/242] Generating toFloat.h
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:02.7931916Z [7/242] Building CXX object ext_build/openexr/IlmBase/Iex/CMakeFiles/Iex.dir/IexBaseExc.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:03.1862082Z [8/242] Building CXX object ext_build/openexr/IlmBase/Iex/CMakeFiles/Iex.dir/IexThrowErrnoExc.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:03.2157234Z [9/242] Building CXX object ext_build/openexr/IlmBase/Half/CMakeFiles/Half.dir/half.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:03.2287525Z [10/242] Building CXX object ext_build/openexr/IlmBase/IlmThread/CMakeFiles/IlmThread.dir/IlmThread.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:03.2413779Z [11/242] Building CXX object ext_build/openexr/IlmBase/IlmThread/CMakeFiles/IlmThread.dir/IlmThreadMutex.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:03.5163363Z [12/242] Building CXX object ext_build/openexr/IlmBase/IlmThread/CMakeFiles/IlmThread.dir/IlmThreadMutexPosix.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:03.7058454Z [13/242] Linking CXX static library ext_build/openexr/IlmBase/Iex/libIex.a
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:03.8819947Z [14/242] Building CXX object ext_build/openexr/IlmBase/IlmThread/CMakeFiles/IlmThread.dir/IlmThreadPool.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:03.8944068Z [15/242] Building CXX object ext_build/openexr/IlmBase/IlmThread/CMakeFiles/IlmThread.dir/IlmThreadSemaphore.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:03.9066048Z [16/242] Building CXX object ext_build/openexr/IlmBase/IlmThread/CMakeFiles/IlmThread.dir/IlmThreadSemaphorePosixCompat.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:03.9477098Z [17/242] Building CXX object ext_build/openexr/IlmBase/IlmThread/CMakeFiles/IlmThread.dir/IlmThreadPosix.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:04.0470536Z [18/242] Linking CXX static library ext_build/openexr/IlmBase/Half/libHalf.a
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:04.1704224Z [19/242] Building CXX object ext_build/openexr/IlmBase/IlmThread/CMakeFiles/IlmThread.dir/IlmThreadSemaphorePosix.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:04.2479790Z [20/242] Building CXX object ext_build/openexr/IlmBase/Imath/CMakeFiles/Imath.dir/ImathRandom.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:04.3258714Z [21/242] Building CXX object ext_build/openexr/IlmBase/Imath/CMakeFiles/Imath.dir/ImathBox.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:04.5507905Z [22/242] Building CXX object ext_build/openexr/IlmBase/Imath/CMakeFiles/Imath.dir/ImathColorAlgo.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:04.5843165Z [23/242] Building CXX object ext_build/openexr/IlmBase/Imath/CMakeFiles/Imath.dir/ImathFun.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:04.5901921Z [24/242] Building CXX object ext_build/openexr/IlmBase/Imath/CMakeFiles/Imath.dir/ImathShear.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:05.0525358Z [25/242] Building CXX object ext_build/openexr/IlmBase/Imath/CMakeFiles/Imath.dir/ImathVec.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:05.1572698Z [26/242] Linking CXX static library ext_build/openexr/IlmBase/IlmThread/libIlmThread.a
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:05.5047799Z [27/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/b44ExpLogTable.dir/b44ExpLogTable.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:05.8889462Z [28/242] Building CXX object ext_build/openexr/IlmBase/Imath/CMakeFiles/Imath.dir/ImathMatrixAlgo.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:05.9939366Z [29/242] Linking CXX static library ext_build/openexr/IlmBase/Imath/libImath.a
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:06.0574893Z [30/242] Linking CXX executable ext_build/openexr/OpenEXR/IlmImf/b44ExpLogTable
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:06.0742866Z [31/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/dwaLookups.dir/dwaLookups.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:06.1489626Z [32/242] Linking CXX executable ext_build/openexr/OpenEXR/IlmImf/dwaLookups
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:06.3006021Z [33/242] Building C object ext_build/nanogui/ext/glfw/src/CMakeFiles/glfw_objects.dir/init.c.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:06.3328696Z [34/242] Building C object ext_build/nanogui/ext/glfw/src/CMakeFiles/glfw_objects.dir/context.c.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:06.5433557Z [35/242] Building C object ext_build/nanogui/ext/glfw/src/CMakeFiles/glfw_objects.dir/monitor.c.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:06.5944181Z [36/242] Building C object ext_build/nanogui/ext/glfw/src/CMakeFiles/glfw_objects.dir/input.c.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:06.6360168Z [37/242] Building C object ext_build/nanogui/ext/glfw/src/CMakeFiles/glfw_objects.dir/vulkan.c.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:06.7791609Z [38/242] Building C object ext_build/nanogui/ext/glfw/src/CMakeFiles/glfw_objects.dir/window.c.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:06.8452176Z [39/242] Building C object ext_build/nanogui/ext/glfw/src/CMakeFiles/glfw_objects.dir/x11_init.c.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:06.9482622Z [40/242] Building C object ext_build/nanogui/ext/glfw/src/CMakeFiles/glfw_objects.dir/x11_monitor.c.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:07.0075511Z [41/242] Building C object ext_build/nanogui/ext/glfw/src/CMakeFiles/glfw_objects.dir/xkb_unicode.c.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:07.0644474Z [42/242] Building C object ext_build/nanogui/ext/glfw/src/CMakeFiles/glfw_objects.dir/posix_time.c.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:07.1272841Z [43/242] Building C object ext_build/nanogui/ext/glfw/src/CMakeFiles/glfw_objects.dir/posix_thread.c.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:07.2740409Z [44/242] Building C object ext_build/nanogui/ext/glfw/src/CMakeFiles/glfw_objects.dir/glx_context.c.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:07.4008064Z [45/242] Building C object ext_build/nanogui/ext/glfw/src/CMakeFiles/glfw_objects.dir/x11_window.c.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:07.4414804Z [46/242] Building C object ext_build/nanogui/ext/glfw/src/CMakeFiles/glfw_objects.dir/egl_context.c.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:07.5127036Z [47/242] Building C object ext_build/nanogui/ext/glfw/src/CMakeFiles/glfw_objects.dir/osmesa_context.c.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:07.5267047Z [48/242] Generating b44ExpLogTable.h
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:07.6167385Z [49/242] Building C object ext_build/nanogui/ext/glfw/src/CMakeFiles/glfw_objects.dir/linux_joystick.c.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:09.4376706Z [50/242] Running bin2c
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:17.2957196Z [51/242] Building CXX object ext_build/CMakeFiles/pugixml.dir/pugixml/src/pugixml.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:18.6557336Z [52/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/old/concurrent_queue_v2.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:19.9998382Z [53/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/old/concurrent_vector_v2.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:21.4887263Z [54/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/old/spin_rw_mutex_v2.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:22.3487992Z [55/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/old/task_v2.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:23.8559610Z [56/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/arena.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:24.7287433Z [57/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/cache_aligned_allocator.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.5937279Z [58/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/concurrent_hash_map.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.7986730Z [59/242] Generating dwaLookups.h
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.7987484Z  Building acceleration for DwaCompressor, 0.00 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.7988204Z  Building acceleration for DwaCompressor, 0.61 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.7988878Z  Building acceleration for DwaCompressor, 1.22 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.7989589Z  Building acceleration for DwaCompressor, 1.83 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.7990285Z  Building acceleration for DwaCompressor, 2.44 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.7990972Z  Building acceleration for DwaCompressor, 3.05 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.7991441Z  Building acceleration for DwaCompressor, 3.66 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.7991828Z  Building acceleration for DwaCompressor, 4.27 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.7992220Z  Building acceleration for DwaCompressor, 4.88 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.7992645Z  Building acceleration for DwaCompressor, 5.49 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.7993034Z  Building acceleration for DwaCompressor, 6.10 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.7993419Z  Building acceleration for DwaCompressor, 6.71 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.7993785Z  Building acceleration for DwaCompressor, 7.32 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.7994150Z  Building acceleration for DwaCompressor, 7.93 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.7994526Z  Building acceleration for DwaCompressor, 8.54 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.7994909Z  Building acceleration for DwaCompressor, 9.16 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.7995278Z  Building acceleration for DwaCompressor, 9.77 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.7995656Z  Building acceleration for DwaCompressor, 10.38 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.7996606Z  Building acceleration for DwaCompressor, 10.99 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.7997094Z  Building acceleration for DwaCompressor, 11.60 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.7997474Z  Building acceleration for DwaCompressor, 12.21 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.7997848Z  Building acceleration for DwaCompressor, 12.82 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.7998220Z  Building acceleration for DwaCompressor, 13.43 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.7998600Z  Building acceleration for DwaCompressor, 14.04 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.7999288Z  Building acceleration for DwaCompressor, 14.65 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.7999951Z  Building acceleration for DwaCompressor, 15.26 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8000671Z  Building acceleration for DwaCompressor, 15.87 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8001424Z  Building acceleration for DwaCompressor, 16.48 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8002589Z  Building acceleration for DwaCompressor, 17.09 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8003317Z  Building acceleration for DwaCompressor, 17.70 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8004010Z  Building acceleration for DwaCompressor, 18.31 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8004715Z  Building acceleration for DwaCompressor, 18.92 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8005459Z  Building acceleration for DwaCompressor, 19.53 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8006402Z  Building acceleration for DwaCompressor, 20.14 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8007111Z  Building acceleration for DwaCompressor, 20.75 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8007823Z  Building acceleration for DwaCompressor, 21.36 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8008508Z  Building acceleration for DwaCompressor, 21.97 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8009213Z  Building acceleration for DwaCompressor, 22.58 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8009905Z  Building acceleration for DwaCompressor, 23.19 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8010586Z  Building acceleration for DwaCompressor, 23.80 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8011295Z  Building acceleration for DwaCompressor, 24.41 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8011971Z  Building acceleration for DwaCompressor, 25.02 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8012644Z  Building acceleration for DwaCompressor, 25.63 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8013317Z  Building acceleration for DwaCompressor, 26.25 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8013991Z  Building acceleration for DwaCompressor, 26.86 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8014679Z  Building acceleration for DwaCompressor, 27.47 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8015359Z  Building acceleration for DwaCompressor, 28.08 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8017840Z  Building acceleration for DwaCompressor, 28.69 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8018599Z  Building acceleration for DwaCompressor, 29.30 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8019345Z  Building acceleration for DwaCompressor, 29.91 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8020187Z  Building acceleration for DwaCompressor, 30.52 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8020892Z  Building acceleration for DwaCompressor, 31.13 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8021640Z  Building acceleration for DwaCompressor, 31.74 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8022358Z  Building acceleration for DwaCompressor, 32.35 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8023063Z  Building acceleration for DwaCompressor, 32.96 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8023776Z  Building acceleration for DwaCompressor, 33.57 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8024476Z  Building acceleration for DwaCompressor, 34.18 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8025174Z  Building acceleration for DwaCompressor, 34.79 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8026145Z  Building acceleration for DwaCompressor, 35.40 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8026890Z  Building acceleration for DwaCompressor, 36.01 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8027582Z  Building acceleration for DwaCompressor, 36.62 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8028241Z  Building acceleration for DwaCompressor, 37.23 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8028900Z  Building acceleration for DwaCompressor, 37.84 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8029593Z  Building acceleration for DwaCompressor, 38.45 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8030434Z  Building acceleration for DwaCompressor, 39.06 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8031133Z  Building acceleration for DwaCompressor, 39.67 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8031812Z  Building acceleration for DwaCompressor, 40.28 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8032480Z  Building acceleration for DwaCompressor, 40.89 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8033169Z  Building acceleration for DwaCompressor, 41.50 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8033877Z  Building acceleration for DwaCompressor, 42.11 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8034589Z  Building acceleration for DwaCompressor, 42.72 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8035304Z  Building acceleration for DwaCompressor, 43.33 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8036260Z  Building acceleration for DwaCompressor, 43.95 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8036977Z  Building acceleration for DwaCompressor, 44.56 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8037674Z  Building acceleration for DwaCompressor, 45.17 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8038361Z  Building acceleration for DwaCompressor, 45.78 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8039340Z  Building acceleration for DwaCompressor, 46.39 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8040036Z  Building acceleration for DwaCompressor, 47.00 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8041080Z  Building acceleration for DwaCompressor, 47.61 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8041775Z  Building acceleration for DwaCompressor, 48.22 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8042468Z  Building acceleration for DwaCompressor, 48.83 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8043152Z  Building acceleration for DwaCompressor, 49.44 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8043830Z  Building acceleration for DwaCompressor, 50.05 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8044541Z  Building acceleration for DwaCompressor, 50.66 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8045185Z  Building acceleration for DwaCompressor, 51.27 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8046163Z  Building acceleration for DwaCompressor, 51.88 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8046877Z  Building acceleration for DwaCompressor, 52.49 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8047561Z  Building acceleration for DwaCompressor, 53.10 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8048236Z  Building acceleration for DwaCompressor, 53.71 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8048895Z  Building acceleration for DwaCompressor, 54.32 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8049591Z  Building acceleration for DwaCompressor, 54.93 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8050312Z  Building acceleration for DwaCompressor, 55.54 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8051025Z  Building acceleration for DwaCompressor, 56.15 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8051704Z  Building acceleration for DwaCompressor, 56.76 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8052372Z  Building acceleration for DwaCompressor, 57.37 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8053325Z  Building acceleration for DwaCompressor, 57.98 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8054000Z  Building acceleration for DwaCompressor, 58.59 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8054661Z  Building acceleration for DwaCompressor, 59.20 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8055337Z  Building acceleration for DwaCompressor, 59.81 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8056350Z  Building acceleration for DwaCompressor, 60.42 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8057086Z  Building acceleration for DwaCompressor, 61.04 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8057799Z  Building acceleration for DwaCompressor, 61.65 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8058518Z  Building acceleration for DwaCompressor, 62.26 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8059247Z  Building acceleration for DwaCompressor, 62.87 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8059954Z  Building acceleration for DwaCompressor, 63.48 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8060644Z  Building acceleration for DwaCompressor, 64.09 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8061373Z  Building acceleration for DwaCompressor, 64.70 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8062094Z  Building acceleration for DwaCompressor, 65.31 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8062801Z  Building acceleration for DwaCompressor, 65.92 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8063500Z  Building acceleration for DwaCompressor, 66.53 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8064197Z  Building acceleration for DwaCompressor, 67.14 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8064909Z  Building acceleration for DwaCompressor, 67.75 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8065623Z  Building acceleration for DwaCompressor, 68.36 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8070768Z  Building acceleration for DwaCompressor, 68.97 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8071560Z  Building acceleration for DwaCompressor, 69.58 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8072296Z  Building acceleration for DwaCompressor, 70.19 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8073062Z  Building acceleration for DwaCompressor, 70.80 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8073800Z  Building acceleration for DwaCompressor, 71.41 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8074526Z  Building acceleration for DwaCompressor, 72.02 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8075248Z  Building acceleration for DwaCompressor, 72.63 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8076224Z  Building acceleration for DwaCompressor, 73.24 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8076953Z  Building acceleration for DwaCompressor, 73.85 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8077645Z  Building acceleration for DwaCompressor, 74.46 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8078344Z  Building acceleration for DwaCompressor, 75.07 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8079657Z  Building acceleration for DwaCompressor, 75.68 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8080392Z  Building acceleration for DwaCompressor, 76.29 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8081105Z  Building acceleration for DwaCompressor, 76.90 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8081800Z  Building acceleration for DwaCompressor, 77.51 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8082493Z  Building acceleration for DwaCompressor, 78.12 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8083180Z  Building acceleration for DwaCompressor, 78.74 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8083866Z  Building acceleration for DwaCompressor, 79.35 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8084572Z  Building acceleration for DwaCompressor, 79.96 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8085264Z  Building acceleration for DwaCompressor, 80.57 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8086256Z  Building acceleration for DwaCompressor, 81.18 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8086960Z  Building acceleration for DwaCompressor, 81.79 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8087651Z  Building acceleration for DwaCompressor, 82.40 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8088360Z  Building acceleration for DwaCompressor, 83.01 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8089057Z  Building acceleration for DwaCompressor, 83.62 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8089750Z  Building acceleration for DwaCompressor, 84.23 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8090445Z  Building acceleration for DwaCompressor, 84.84 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8091135Z  Building acceleration for DwaCompressor, 85.45 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8091788Z  Building acceleration for DwaCompressor, 86.06 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8092463Z  Building acceleration for DwaCompressor, 86.67 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8093420Z  Building acceleration for DwaCompressor, 87.28 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8094122Z  Building acceleration for DwaCompressor, 87.89 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:25.8094821Z  Building acceleration for DwaCompressor, 88.50 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:26.2522165Z  Building acceleration for DwaCompressor, 89.11 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:26.2523027Z  Building acceleration for DwaCompressor, 89.72 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:26.2523807Z  Building acceleration for DwaCompressor, 90.33 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:26.2524514Z  Building acceleration for DwaCompressor, 90.94 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:26.2525210Z  Building acceleration for DwaCompressor, 91.55 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:26.2526133Z  Building acceleration for DwaCompressor, 92.16 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:26.2526839Z  Building acceleration for DwaCompressor, 92.77 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:26.2527544Z  Building acceleration for DwaCompressor, 93.38 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:26.2528234Z  Building acceleration for DwaCompressor, 93.99 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:26.2528946Z  Building acceleration for DwaCompressor, 94.60 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:26.2529646Z  Building acceleration for DwaCompressor, 95.21 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:26.2530339Z  Building acceleration for DwaCompressor, 95.83 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:26.2531025Z  Building acceleration for DwaCompressor, 96.44 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:26.2531724Z  Building acceleration for DwaCompressor, 97.05 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:26.2532426Z  Building acceleration for DwaCompressor, 97.66 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:26.2533363Z  Building acceleration for DwaCompressor, 98.27 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:26.2534164Z  Building acceleration for DwaCompressor, 98.88 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:26.2534951Z  Building acceleration for DwaCompressor, 99.49 %      
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:26.2536403Z [60/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/concurrent_monitor.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:26.6664697Z [61/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfB44Compressor.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:27.0824198Z [62/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfAttribute.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:27.3908357Z [63/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfBoxAttribute.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:28.5336943Z [64/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfCRgbaFile.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:29.3410661Z [65/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfChannelList.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:29.8907660Z [66/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfChannelListAttribute.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:30.2024329Z [67/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfFloatAttribute.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:30.8338725Z [68/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfFrameBuffer.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:30.9045057Z [69/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfDwaCompressor.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:31.1727803Z [70/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfIO.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:31.9172514Z [71/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfInputFile.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:32.1607459Z [72/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfIntAttribute.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:32.4113913Z [73/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfLineOrderAttribute.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:32.6785644Z [74/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfHeader.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:32.8576803Z [75/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfMatrixAttribute.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:32.9905358Z [76/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfOpaqueAttribute.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:33.8739503Z [77/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfOutputFile.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:34.1279694Z [78/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfStringAttribute.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:34.1466518Z [79/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfRgbaFile.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:34.4632099Z [80/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfVecAttribute.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:34.4823175Z [81/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfThreading.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:34.5595550Z [82/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfWav.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:34.6496872Z [83/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfHuf.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:34.9740351Z [84/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfLut.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:35.0489805Z [85/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfCompressor.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:35.3052031Z [86/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfRleCompressor.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:35.3638971Z [87/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfZipCompressor.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:35.8681723Z [88/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfPizCompressor.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:36.1234551Z [89/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfCompressionAttribute.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:36.2373748Z [90/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfMisc.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:36.3717102Z [91/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfDoubleAttribute.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:36.4794480Z [92/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfConvert.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:36.6578414Z [93/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfPreviewImage.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:36.6765395Z [94/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfVersion.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:36.7405516Z [95/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfPreviewImageAttribute.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:37.1116115Z [96/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfChromaticitiesAttribute.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:37.1378227Z [97/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfChromaticities.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:37.3771787Z [98/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfKeyCode.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:37.3994080Z [99/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfKeyCodeAttribute.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:37.6530614Z [100/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfTimeCodeAttribute.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:37.6884456Z [101/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfTimeCode.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:37.7262644Z [102/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfRational.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:37.7612727Z [103/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfFramesPerSecond.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:37.9401693Z [104/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfRationalAttribute.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:38.3122831Z [105/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfStdIO.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:38.6674229Z [106/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfEnvmap.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:38.9610700Z [107/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfEnvmapAttribute.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:38.9634255Z [108/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfStandardAttributes.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:40.0275296Z [109/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfTiledInputFile.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:40.4171969Z [110/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfScanLineInputFile.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:40.5191462Z [111/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfTiledMisc.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:41.4997137Z [112/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfTiledRgbaFile.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:41.7067880Z [113/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfTiledOutputFile.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:41.7540231Z [114/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfTileDescriptionAttribute.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:42.3477166Z [115/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfRgbaYca.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:42.4340210Z [116/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfTileOffsets.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:42.7450371Z [117/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfTestFile.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:42.8626680Z [118/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfPxr24Compressor.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:43.0762341Z [119/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfStringVectorAttribute.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:43.4972613Z [120/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfMultiView.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:43.7020490Z [121/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfAcesFile.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:44.1451263Z [122/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfGenericOutputFile.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:44.4716431Z [123/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfOutputPartData.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:44.5516742Z [124/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfMultiPartOutputFile.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:44.9372172Z [125/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfGenericInputFile.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:45.1254144Z [126/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfPartType.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:45.4835427Z [127/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfInputPartData.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:45.7330116Z [128/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfMultiPartInputFile.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:45.8350975Z [129/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfOutputPart.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:46.1007122Z [130/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfTiledOutputPart.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:46.2180201Z [131/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfInputPart.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:46.4714909Z [132/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfTiledInputPart.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:46.5783923Z [133/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfDeepScanLineInputPart.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:46.8242236Z [134/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfDeepScanLineOutputPart.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:47.8219741Z [135/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfDeepScanLineInputFile.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:47.8845127Z [136/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfDeepScanLineOutputFile.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:48.1948906Z [137/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfDeepTiledInputPart.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:48.2539405Z [138/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfDeepTiledOutputPart.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:49.4633213Z [139/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfDeepTiledInputFile.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:49.5996254Z [140/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfDeepTiledOutputFile.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:49.8232617Z [141/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfDeepCompositing.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:49.9421821Z [142/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfDeepFrameBuffer.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:50.1972203Z [143/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfDeepImageStateAttribute.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:50.6410217Z [144/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfFastHuf.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:50.9496208Z [145/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfFloatVectorAttribute.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:50.9847866Z [146/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfCompositeDeepScanLine.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:50.9990408Z [147/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfRle.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:51.0368646Z [148/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfSystemSpecific.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:51.3211745Z [149/242] Building CXX object ext_build/openexr/OpenEXR/IlmImf/CMakeFiles/IlmImf.dir/ImfZip.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:51.9338173Z [150/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/concurrent_queue.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:52.2729421Z [151/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/concurrent_vector.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:52.5486352Z [152/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/condition_variable.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:52.8812728Z [153/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/critical_section.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:53.0925455Z [154/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/dynamic_link.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:53.6208391Z [155/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/itt_notify.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:53.6579172Z [156/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/governor.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:54.2004654Z [157/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/mutex.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:54.5545177Z [158/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/market.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:54.9610924Z [159/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/observer_proxy.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:55.3322726Z [160/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/pipeline.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:55.6911605Z [161/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/private_server.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:55.8904974Z [162/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/queuing_mutex.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:56.3693521Z [163/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/queuing_rw_mutex.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:56.6092380Z [164/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/reader_writer_lock.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:56.9114458Z [165/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/recursive_mutex.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:57.4306068Z [166/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/semaphore.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:57.9780153Z [167/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/spin_mutex.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:57.9940254Z [168/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/scheduler.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:58.5600465Z [169/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/spin_rw_mutex.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:58.7691990Z [170/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/task.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:59.4470519Z [171/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/task_group_context.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:30:59.5523991Z [172/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/tbb_main.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:00.0849952Z [173/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/tbb_misc.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:00.1391901Z [174/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/tbb_misc_ex.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:00.2184598Z [175/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/tbb_statistics.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:00.7709048Z [176/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/tbb_thread.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:00.7939312Z [177/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/tbb/x86_rtm_rw_mutex.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:00.9275347Z [178/242] Building CXX object ext_build/tbb/CMakeFiles/tbb_static.dir/src/rml/client/rml_tbb.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:01.5976399Z [179/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/texture_gl.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:02.5364311Z [180/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/shader_gl.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:03.2943534Z [181/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/renderpass_gl.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:03.7923139Z [182/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/opengl.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:04.3478291Z [183/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/nanogui_resources.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:05.6487923Z [184/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/common.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:06.3764214Z [185/242] Building C object ext_build/nanogui/CMakeFiles/nanogui.dir/ext/nanovg/src/nanovg.c.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:06.4686147Z [186/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/widget.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:06.9867923Z [187/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/theme.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:07.5438785Z [188/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/layout.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:08.1107599Z [189/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/label.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:08.4552064Z [190/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/screen.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:08.7727924Z [191/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/window.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:09.0209351Z [192/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/popup.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:09.3589318Z [193/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/checkbox.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:09.6792748Z [194/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/button.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:09.9639276Z [195/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/popupbutton.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:10.3841437Z [196/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/combobox.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:10.5108943Z [197/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/progressbar.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:10.9732306Z [198/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/slider.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:11.1213396Z [199/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/messagedialog.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:11.9968456Z [200/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/textarea.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:12.6174007Z [201/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/imagepanel.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:13.2136462Z [202/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/vscrollpanel.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:13.8532059Z [203/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/colorwheel.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:14.5379183Z [204/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/colorpicker.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:14.8276070Z [205/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/textbox.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:15.1291844Z [206/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/graph.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:15.7517770Z [207/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/canvas.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:15.9634695Z [208/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/tabwidget.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:16.2942860Z [209/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/texture.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:16.3470684Z [210/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/shader.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:16.6577896Z [211/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/traits.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:17.0548502Z [212/242] Building CXX object ext_build/nanogui/CMakeFiles/nanogui.dir/src/imageview.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:18.5203783Z [213/242] Building CXX object CMakeFiles/nori.dir/src/bitmap.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:20.0604077Z [214/242] Building CXX object CMakeFiles/nori.dir/src/block.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:21.6213118Z [215/242] Building CXX object CMakeFiles/nori.dir/src/accel.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:22.4702880Z [216/242] Building CXX object CMakeFiles/nori.dir/src/chi2test.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:24.0748191Z [217/242] Building CXX object CMakeFiles/nori.dir/src/common.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:24.2877477Z [218/242] Building CXX object CMakeFiles/nori.dir/src/diffuse.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:25.5744987Z [219/242] Building CXX object CMakeFiles/nori.dir/src/gui.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:26.1886313Z [220/242] Building CXX object CMakeFiles/nori.dir/src/independent.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:26.1886881Z 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:26.1889896Z /home/runner/work/games202-official-starters/games202-official-starters/hw2/prt/src/independent.cpp: In member function ‘virtual std::unique_ptr<nori::Sampler> nori::Independent::clone() const’:
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:26.1892848Z /home/runner/work/games202-official-starters/games202-official-starters/hw2/prt/src/independent.cpp:45:25: warning: redundant move in return statement [-Wredundant-move]
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:26.1894639Z    45 |         return std::move(cloned);
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:26.1895178Z       |                ~~~~~~~~~^~~~~~~~
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:26.1897299Z /home/runner/work/games202-official-starters/games202-official-starters/hw2/prt/src/independent.cpp:45:25: note: remove ‘std::move’ call
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:28.0602151Z [221/242] Building CXX object CMakeFiles/nori.dir/src/main.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:28.7982780Z [222/242] Building CXX object CMakeFiles/nori.dir/src/mesh.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:30.4857432Z [223/242] Building CXX object CMakeFiles/nori.dir/src/object.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:31.0077802Z [224/242] Building CXX object CMakeFiles/nori.dir/src/obj.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:33.9578103Z [225/242] Building CXX object CMakeFiles/nori.dir/src/perspective.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:35.0480921Z [226/242] Building CXX object CMakeFiles/nori.dir/src/parser.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:35.8525414Z [227/242] Building CXX object CMakeFiles/nori.dir/src/proplist.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:36.7860759Z [228/242] Building CXX object CMakeFiles/nori.dir/src/rfilter.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:37.9319857Z [229/242] Building CXX object CMakeFiles/nori.dir/src/scene.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:39.4111381Z [230/242] Building CXX object CMakeFiles/nori.dir/src/ttest.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:39.7093226Z [231/242] Building CXX object CMakeFiles/nori.dir/src/warp.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:41.2323836Z [232/242] Building CXX object CMakeFiles/nori.dir/src/microfacet.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:41.2467752Z [233/242] Building CXX object CMakeFiles/nori.dir/src/mirror.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:42.9484922Z [234/242] Building CXX object CMakeFiles/nori.dir/src/dielectric.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:45.2195579Z [235/242] Building CXX object CMakeFiles/nori.dir/src/prt.cpp.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:45.2198817Z /home/runner/work/games202-official-starters/games202-official-starters/hw2/prt/src/prt.cpp: In function ‘std::vector<std::unique_ptr<float []> > nori::ProjEnv::LoadCubemapImages(const string&, int&, int&, int&)’:
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:45.2201884Z /home/runner/work/games202-official-starters/games202-official-starters/hw2/prt/src/prt.cpp:50:17: warning: unused variable ‘index’ [-Wunused-variable]
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:45.2204945Z    50 |             int index = (0 * 128 + 0) * channel;
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:45.2205490Z       |                 ^~~~~
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:45.2207897Z /home/runner/work/games202-official-starters/games202-official-starters/hw2/prt/src/prt.cpp: In member function ‘virtual void nori::PRTIntegrator::preprocess(const nori::Scene*)’:
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:45.2212081Z /home/runner/work/games202-official-starters/games202-official-starters/hw2/prt/src/prt.cpp:257:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Eigen::Array<float, 3, 1> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:45.2214236Z   257 |         for (int i = 0; i < envCoeffs.size(); i++)
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:45.2214858Z       |                         ~~^~~~~~~~~~~~~~~~~~
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:45.2217650Z /home/runner/work/games202-official-starters/games202-official-starters/hw2/prt/src/prt.cpp:280:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘uint32_t’ {aka ‘unsigned int’} [-Wsign-compare]
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:45.2219519Z   280 |         for (int i = 0; i < mesh->getVertexCount(); i++)
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:45.2220155Z       |                         ~~^~~~~~~~~~~~~~~~~~~~~~~~
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:45.2222595Z /home/runner/work/games202-official-starters/games202-official-starters/hw2/prt/src/prt.cpp:307:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘uint32_t’ {aka ‘unsigned int’} [-Wsign-compare]
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:45.2224509Z   307 |         for (int f = 0; f < mesh->getTriangleCount(); f++)
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:45.2225193Z       |                         ~~^~~~~~~~~~~~~~~~~~~~~~~~~~
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:46.3926878Z [236/242] Building CXX object CMakeFiles/nori.dir/ext/spherical-harmonics/sh/default_image.cc.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:46.4950907Z [237/242] Linking CXX static library ext_build/libpugixml.a
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:46.7053250Z [238/242] Linking CXX static library ext_build/openexr/OpenEXR/IlmImf/libIlmImf.a
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:46.8373677Z [239/242] Linking CXX static library ext_build/tbb/libtbb_static.a
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:46.9947338Z [240/242] Linking CXX static library ext_build/nanogui/libnanogui.a
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.3100879Z [241/242] Building CXX object CMakeFiles/nori.dir/ext/spherical-harmonics/sh/spherical_harmonics.cc.o
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.5173788Z [242/242] Linking CXX executable nori
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.5265307Z PRT_ENV_ORACLE PASS area=12.5663710325 max_error=2.72909717136e-06 cases=2 coefficients=54
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.5654628Z Loading "hw2/prt/scenes/webgl-bunny.obj" .. done. (V=1016, F=2000, took 3.0ms and 47.2 KiB)
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.5681609Z Octree build time: 2ms 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.5682120Z Num nodes: 2145 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.5682528Z Num leaf nodes: 1877 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.5683010Z Num non-empty leaf nodes: 1497 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.5683598Z Total number of saved triangles: 11127 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.5684165Z Avg triangles per node: 5.187413 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.5684622Z Recursion depth: 6 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.5684846Z 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.5685037Z Configuration: Scene[
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.5685481Z   integrator = PRTIntegrator[],
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.5686237Z   sampler = Independent[sampleCount=1]
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.5686735Z   camera = PerspectiveCamera[
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.5687308Z     cameraToWorld = [     -1,       0,       0,       0;
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.5687951Z                            0,  0.9487, -0.3162,       8;
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.5688839Z                           -0, -0.3162, -0.9487,      22;
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.5689405Z                            0,       0,       0,       1],
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.5689888Z     outputSize = [768, 768],
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.5690278Z     fov = 20.000000,
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.5690670Z     clip = [0.000100, 10000.000000],
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.5691278Z     rfilter = GaussianFilter[radius=2.000000, stddev=0.500000]
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.5691842Z   ],
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.5692137Z   meshes = {
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.5692447Z     Mesh[
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.5692856Z       name = "hw2/prt/scenes/webgl-bunny.obj",
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.5693356Z       vertexCount = 1016,
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.5693745Z       triangleCount = 2000,
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.5694136Z       bsdf = Diffuse[
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.5694564Z         albedo = [0.500000, 0.500000, 0.500000]
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.5695002Z       ],
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.5695300Z       emitter = null
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.5695621Z     ]
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.5696128Z   }
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.5696414Z ]
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.5696573Z 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.6538708Z Computed light sh coeffs from: hw2/prt/scenes/cubemap/GraceCathedral to: hw2/prt/scenes/cubemap/GraceCathedral/light.txt
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.6827050Z Computed SH coeffs to: hw2/prt/scenes/cubemap/GraceCathedral/transport.txt
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.6997159Z Loading "hw2/prt/scenes/webgl-bunny.obj" .. done. (V=1016, F=2000, took 3.0ms and 47.2 KiB)
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.7023150Z Octree build time: 2ms 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.7023628Z Num nodes: 2145 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.7024041Z Num leaf nodes: 1877 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.7024462Z Num non-empty leaf nodes: 1497 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.7024846Z Total number of saved triangles: 11127 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.7025241Z Avg triangles per node: 5.187413 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.7025572Z Recursion depth: 6 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.7026025Z 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.7046860Z Configuration: Scene[
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.7047410Z   integrator = PRTIntegrator[],
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.7048018Z   sampler = Independent[sampleCount=1]
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.7048622Z   camera = PerspectiveCamera[
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.7049279Z     cameraToWorld = [     -1,       0,       0,       0;
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.7049941Z                            0,  0.9487, -0.3162,       8;
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.7050557Z                           -0, -0.3162, -0.9487,      22;
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.7051169Z                            0,       0,       0,       1],
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.7051808Z     outputSize = [768, 768],
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.7052089Z     fov = 20.000000,
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.7052382Z     clip = [0.000100, 10000.000000],
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.7052809Z     rfilter = GaussianFilter[radius=2.000000, stddev=0.500000]
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.7053196Z   ],
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.7053412Z   meshes = {
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.7053633Z     Mesh[
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.7053923Z       name = "hw2/prt/scenes/webgl-bunny.obj",
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.7054291Z       vertexCount = 1016,
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.7054569Z       triangleCount = 2000,
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.7054844Z       bsdf = Diffuse[
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.7055154Z         albedo = [0.500000, 0.500000, 0.500000]
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.7055485Z       ],
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.7055988Z       emitter = null
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.7056267Z     ]
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.7056473Z   }
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.7056680Z ]
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.7056796Z 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:57.7881130Z Computed light sh coeffs from: hw2/prt/scenes/cubemap/GraceCathedral to: hw2/prt/scenes/cubemap/GraceCathedral/light.txt
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.4192267Z Computed SH coeffs to: hw2/prt/scenes/cubemap/GraceCathedral/transport.txt
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.4366820Z Loading "hw2/prt/scenes/webgl-bunny.obj" .. done. (V=1016, F=2000, took 3.0ms and 47.2 KiB)
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.4393076Z Octree build time: 2ms 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.4393413Z Num nodes: 2145 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.4393706Z Num leaf nodes: 1877 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.4394058Z Num non-empty leaf nodes: 1497 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.4394461Z Total number of saved triangles: 11127 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.4394883Z Avg triangles per node: 5.187413 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.4395542Z Recursion depth: 6 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.4396056Z 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.4397665Z Configuration: Scene[
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.4398067Z   integrator = PRTIntegrator[],
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.4398464Z   sampler = Independent[sampleCount=1]
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.4398839Z   camera = PerspectiveCamera[
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.4399264Z     cameraToWorld = [     -1,       0,       0,       0;
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.4399750Z                            0,  0.9487, -0.3162,       8;
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.4400178Z                           -0, -0.3162, -0.9487,      22;
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.4400602Z                            0,       0,       0,       1],
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.4400968Z     outputSize = [768, 768],
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.4401263Z     fov = 20.000000,
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.4401561Z     clip = [0.000100, 10000.000000],
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.4402037Z     rfilter = GaussianFilter[radius=2.000000, stddev=0.500000]
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.4402457Z   ],
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.4402681Z   meshes = {
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.4402917Z     Mesh[
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.4403221Z       name = "hw2/prt/scenes/webgl-bunny.obj",
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.4403573Z       vertexCount = 1016,
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.4403855Z       triangleCount = 2000,
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.4404131Z       bsdf = Diffuse[
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.4404441Z         albedo = [0.500000, 0.500000, 0.500000]
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.4404766Z       ],
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.4404985Z       emitter = null
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.4405231Z     ]
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.4405441Z   }
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.4405643Z ]
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.4406075Z 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.7811182Z Computed light sh coeffs from: hw2/prt/scenes/cubemap/Indoor to: hw2/prt/scenes/cubemap/Indoor/light.txt
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.8099766Z Computed SH coeffs to: hw2/prt/scenes/cubemap/Indoor/transport.txt
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.8284903Z Loading "hw2/prt/scenes/webgl-bunny.obj" .. done. (V=1016, F=2000, took 3.0ms and 47.2 KiB)
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.8311307Z Octree build time: 2ms 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.8311860Z Num nodes: 2145 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.8312373Z Num leaf nodes: 1877 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.8312885Z Num non-empty leaf nodes: 1497 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.8313336Z Total number of saved triangles: 11127 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.8313800Z Avg triangles per node: 5.187413 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.8314189Z Recursion depth: 6 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.8314377Z 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.8317148Z Configuration: Scene[
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.8317559Z   integrator = PRTIntegrator[],
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.8318310Z   sampler = Independent[sampleCount=1]
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.8318727Z   camera = PerspectiveCamera[
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.8319200Z     cameraToWorld = [     -1,       0,       0,       0;
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.8319716Z                            0,  0.9487, -0.3162,       8;
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.8320186Z                           -0, -0.3162, -0.9487,      22;
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.8320652Z                            0,       0,       0,       1],
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.8321060Z     outputSize = [768, 768],
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.8321393Z     fov = 20.000000,
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.8321727Z     clip = [0.000100, 10000.000000],
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.8322238Z     rfilter = GaussianFilter[radius=2.000000, stddev=0.500000]
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.8322700Z   ],
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.8322948Z   meshes = {
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.8323211Z     Mesh[
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.8323553Z       name = "hw2/prt/scenes/webgl-bunny.obj",
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.8323977Z       vertexCount = 1016,
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.8324303Z       triangleCount = 2000,
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.8324632Z       bsdf = Diffuse[
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.8324985Z         albedo = [0.500000, 0.500000, 0.500000]
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.8325364Z       ],
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.8325620Z       emitter = null
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.8326204Z     ]
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.8326443Z   }
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.8326685Z ]
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:58.8326818Z 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.1698379Z Computed light sh coeffs from: hw2/prt/scenes/cubemap/Indoor to: hw2/prt/scenes/cubemap/Indoor/light.txt
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.8037071Z Computed SH coeffs to: hw2/prt/scenes/cubemap/Indoor/transport.txt
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.8224363Z Loading "hw2/prt/scenes/webgl-bunny.obj" .. done. (V=1016, F=2000, took 3.0ms and 47.2 KiB)
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.8251744Z Octree build time: 2ms 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.8252233Z Num nodes: 2145 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.8252631Z Num leaf nodes: 1877 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.8253108Z Num non-empty leaf nodes: 1497 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.8253648Z Total number of saved triangles: 11127 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.8254224Z Avg triangles per node: 5.187413 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.8254680Z Recursion depth: 6 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.8254894Z 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.8255081Z Configuration: Scene[
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.8255508Z   integrator = PRTIntegrator[],
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.8256242Z   sampler = Independent[sampleCount=1]
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.8256735Z   camera = PerspectiveCamera[
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.8257288Z     cameraToWorld = [     -1,       0,       0,       0;
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.8257908Z                            0,  0.9487, -0.3162,       8;
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.8258461Z                           -0, -0.3162, -0.9487,      22;
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.8259041Z                            0,       0,       0,       1],
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.8259525Z     outputSize = [768, 768],
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.8259917Z     fov = 20.000000,
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.8260323Z     clip = [0.000100, 10000.000000],
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.8260927Z     rfilter = GaussianFilter[radius=2.000000, stddev=0.500000]
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.8261478Z   ],
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.8261790Z   meshes = {
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.8262083Z     Mesh[
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.8262474Z       name = "hw2/prt/scenes/webgl-bunny.obj",
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.8262946Z       vertexCount = 1016,
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.8263311Z       triangleCount = 2000,
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.8263671Z       bsdf = Diffuse[
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.8264070Z         albedo = [0.500000, 0.500000, 0.500000]
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.8264480Z       ],
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.8264767Z       emitter = null
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.8265082Z     ]
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.8265346Z   }
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.8265610Z ]
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.8265963Z 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.9098841Z Computed light sh coeffs from: hw2/prt/scenes/cubemap/Skybox to: hw2/prt/scenes/cubemap/Skybox/light.txt
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.9387325Z Computed SH coeffs to: hw2/prt/scenes/cubemap/Skybox/transport.txt
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.9562867Z Loading "hw2/prt/scenes/webgl-bunny.obj" .. done. (V=1016, F=2000, took 3.0ms and 47.2 KiB)
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.9589624Z Octree build time: 2ms 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.9590096Z Num nodes: 2145 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.9590866Z Num leaf nodes: 1877 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.9591320Z Num non-empty leaf nodes: 1497 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.9591853Z Total number of saved triangles: 11127 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.9592403Z Avg triangles per node: 5.187413 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.9592867Z Recursion depth: 6 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.9593102Z 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.9593278Z Configuration: Scene[
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.9593705Z   integrator = PRTIntegrator[],
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.9594202Z   sampler = Independent[sampleCount=1]
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.9594694Z   camera = PerspectiveCamera[
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.9595243Z     cameraToWorld = [     -1,       0,       0,       0;
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.9596134Z                            0,  0.9487, -0.3162,       8;
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.9596714Z                           -0, -0.3162, -0.9487,      22;
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.9597274Z                            0,       0,       0,       1],
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.9597759Z     outputSize = [768, 768],
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.9598152Z     fov = 20.000000,
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.9598552Z     clip = [0.000100, 10000.000000],
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.9599158Z     rfilter = GaussianFilter[radius=2.000000, stddev=0.500000]
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.9599698Z   ],
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.9599993Z   meshes = {
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.9600314Z     Mesh[
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.9600718Z       name = "hw2/prt/scenes/webgl-bunny.obj",
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.9601204Z       vertexCount = 1016,
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.9601600Z       triangleCount = 2000,
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.9601994Z       bsdf = Diffuse[
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.9602392Z         albedo = [0.500000, 0.500000, 0.500000]
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.9602815Z       ],
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.9603344Z       emitter = null
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.9603660Z     ]
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.9603926Z   }
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.9604190Z ]
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:31:59.9604344Z 
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:32:00.0436671Z Computed light sh coeffs from: hw2/prt/scenes/cubemap/Skybox to: hw2/prt/scenes/cubemap/Skybox/light.txt
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:32:00.6767803Z Computed SH coeffs to: hw2/prt/scenes/cubemap/Skybox/transport.txt
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:32:00.8690572Z PASS analytic clamped-cosine SH and nonnegative visibility attenuation [{'environment': 'GraceCathedral', 'face_vertices': 6000, 'rgb_independent_transport_coefficients': 54000, 'max_error': 0.0004399146189136838, 'rms_error': 0.00010616315611565, 'occluded_vertices': 4001}, {'environment': 'Indoor', 'face_vertices': 6000, 'rgb_independent_transport_coefficients': 54000, 'max_error': 0.0004399146189136838, 'rms_error': 0.00010616315611565, 'occluded_vertices': 4001}, {'environment': 'Skybox', 'face_vertices': 6000, 'rgb_independent_transport_coefficients': 54000, 'max_error': 0.0004399146189136838, 'rms_error': 0.00010616315611565, 'occluded_vertices': 4001}]
+prt	Run bash ci/verify-hw2.sh	2026-11-19T00:32:54.3829811Z PASS six PRT environment/mode renders, shader oracle and buffer reuse [ 9625, 6695, 9112 ]
+prt	Run actions/upload-artifact@v4	﻿2026-11-19T00:32:54.6233472Z ##[group]Run actions/upload-artifact@v4
+prt	Run actions/upload-artifact@v4	2026-11-19T00:32:54.6233803Z with:
+prt	Run actions/upload-artifact@v4	2026-11-19T00:32:54.6233996Z   name: hw2-evidence
+prt	Run actions/upload-artifact@v4	2026-11-19T00:32:54.6234214Z   path: evidence/
+prt	Run actions/upload-artifact@v4	2026-11-19T00:32:54.6234424Z   if-no-files-found: warn
+prt	Run actions/upload-artifact@v4	2026-11-19T00:32:54.6234661Z   compression-level: 6
+prt	Run actions/upload-artifact@v4	2026-11-19T00:32:54.6234878Z   overwrite: false
+prt	Run actions/upload-artifact@v4	2026-11-19T00:32:54.6235093Z   include-hidden-files: false
+prt	Run actions/upload-artifact@v4	2026-11-19T00:32:54.6235324Z ##[endgroup]
+prt	Run actions/upload-artifact@v4	2026-11-19T00:32:54.8015618Z (node:5059) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+prt	Run actions/upload-artifact@v4	2026-11-19T00:32:54.8016801Z (Use `node --trace-deprecation ...` to show where the warning was created)
+prt	Run actions/upload-artifact@v4	2026-11-19T00:32:54.8202509Z With the provided path, there will be 44 files uploaded
+prt	Run actions/upload-artifact@v4	2026-11-19T00:32:54.8210281Z Artifact name is valid!
+prt	Run actions/upload-artifact@v4	2026-11-19T00:32:54.8211293Z Root directory input is valid!
+prt	Run actions/upload-artifact@v4	2026-11-19T00:32:55.2130429Z Beginning upload of artifact content to blob storage
+prt	Run actions/upload-artifact@v4	2026-11-19T00:32:55.6155223Z (node:5059) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+prt	Run actions/upload-artifact@v4	2026-11-19T00:32:56.3894419Z Uploaded bytes 5626791
+prt	Run actions/upload-artifact@v4	2026-11-19T00:32:56.4629851Z Finished uploading artifact content to blob storage!
+prt	Run actions/upload-artifact@v4	2026-11-19T00:32:56.4631412Z SHA256 digest of uploaded artifact zip is d402bb0c6202f25dd03039f8386f209c133f7ce84a31f39eab747bec19c029b7
+prt	Run actions/upload-artifact@v4	2026-11-19T00:32:56.4632403Z Finalizing artifact upload
+prt	Run actions/upload-artifact@v4	2026-11-19T00:32:56.8982903Z Artifact hw2-evidence.zip successfully finalized. Artifact ID 14486815382
+prt	Run actions/upload-artifact@v4	2026-11-19T00:32:56.8984061Z Artifact hw2-evidence has been successfully uploaded! Final size is 5626791 bytes. Artifact ID is 14486815382
+prt	Run actions/upload-artifact@v4	2026-11-19T00:32:56.8992138Z Artifact download URL: https://github.com/edidada/games202-official-starters/actions/runs/44429350915/artifacts/14486815382
+prt	Post Run actions/setup-node@v4	﻿2026-11-19T00:32:56.9211105Z Post job cleanup.
+prt	Post Run actions/setup-node@v4	2026-11-19T00:32:57.0562639Z (node:5071) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+prt	Post Run actions/setup-node@v4	2026-11-19T00:32:57.0563862Z (Use `node --trace-deprecation ...` to show where the warning was created)
+prt	Post Run actions/checkout@v4	﻿2026-11-19T00:32:57.0724225Z Post job cleanup.
+prt	Post Run actions/checkout@v4	2026-11-19T00:32:57.1816172Z [command]/usr/bin/git version
+prt	Post Run actions/checkout@v4	2026-11-19T00:32:57.1874669Z git version 2.56.1
+prt	Post Run actions/checkout@v4	2026-11-19T00:32:57.1929836Z Temporarily overriding HOME='/home/runner/work/_temp/b116275f-38b3-449d-a4f4-5f7feb45cf8b' before making global git config changes
+prt	Post Run actions/checkout@v4	2026-11-19T00:32:57.1932832Z Adding repository directory to the temporary git global config as a safe directory
+prt	Post Run actions/checkout@v4	2026-11-19T00:32:57.1938730Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/games202-official-starters/games202-official-starters
+prt	Post Run actions/checkout@v4	2026-11-19T00:32:57.2006785Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+prt	Post Run actions/checkout@v4	2026-11-19T00:32:57.2064776Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+prt	Post Run actions/checkout@v4	2026-11-19T00:32:57.2457107Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+prt	Post Run actions/checkout@v4	2026-11-19T00:32:57.2493806Z http.https://github.com/.extraheader
+prt	Post Run actions/checkout@v4	2026-11-19T00:32:57.2525082Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+prt	Post Run actions/checkout@v4	2026-11-19T00:32:57.2576476Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+prt	Post Run actions/checkout@v4	2026-11-19T00:32:57.2917858Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+prt	Post Run actions/checkout@v4	2026-11-19T00:32:57.2969714Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+prt	Complete job	﻿2026-11-19T00:32:57.3414378Z Cleaning up orphan processes
+prt	Complete job	2026-11-19T00:32:57.3921512Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-node@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

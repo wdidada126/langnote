@@ -1,19 +1,465 @@
 {
+  "browser": "141.0.7390.37",
+  "records": [
+    {
+      "mode": "unshadowed",
+      "env": 0,
+      "colored_channels": 21720,
+      "cached_buffers": 3,
+      "extra_buffers_after_30_frames": 0
+    },
+    {
+      "mode": "unshadowed",
+      "env": 1,
+      "colored_channels": 21720,
+      "cached_buffers": 3,
+      "extra_buffers_after_30_frames": 0
+    },
+    {
+      "mode": "unshadowed",
+      "env": 2,
+      "colored_channels": 21720,
+      "cached_buffers": 3,
+      "extra_buffers_after_30_frames": 0
+    },
+    {
+      "mode": "shadowed",
+      "env": 0,
+      "colored_channels": 21720,
+      "cached_buffers": 3,
+      "extra_buffers_after_30_frames": 0
+    },
+    {
+      "mode": "shadowed",
+      "env": 1,
+      "colored_channels": 21720,
+      "cached_buffers": 3,
+      "extra_buffers_after_30_frames": 0
+    },
+    {
+      "mode": "shadowed",
+      "env": 2,
+      "colored_channels": 21720,
+      "cached_buffers": 3,
+      "extra_buffers_after_30_frames": 0
+    }
+  ],
+  "shadow_difference_channels": [
+    9625,
+    6695,
+    9112
+  ],
+  "shader_oracle_cases": 3,
+  "errors": [],
   "course": "GAMES202",
   "lab": "HW2",
   "repository": "edidada/games202-official-starters",
   "branch": "edidada/hw2",
-  "commit": "ac682d73713ec8f755084e8e2a35d0c349d077e9",
-  "status": "offline-stage-verified-webgl-pending",
-  "run_url": "https://github.com/edidada/games202-official-starters/actions/runs/44428542656",
-  "first_run": "https://github.com/edidada/games202-official-starters/actions/runs/44427684186",
-  "first_failure": "NanoGUI references resources/bin2c.cmake absent from imported checkout; precomputation did not run",
-  "local_checks": "JavaScript syntax and git diff whitespace only; no local compile or runtime",
+  "commit": "5cfe67c7c74456acd7bf8410d7b7909f52b20e1b",
+  "starter_commit": "127ee7962255bfb6108440e8ad5c48993b2e9cda",
+  "run_url": "https://github.com/edidada/games202-official-starters/actions/runs/44430323682",
+  "conclusion": "success",
+  "status": "public-assignment-core-verified",
+  "verified_at": "2026-11-19",
+  "transport_oracle": [
+    {
+      "environment": "GraceCathedral",
+      "face_vertices": 6000,
+      "rgb_independent_transport_coefficients": 54000,
+      "max_error": 0.0004399146189136838,
+      "rms_error": 0.00010616315611565,
+      "occluded_vertices": 4001
+    },
+    {
+      "environment": "Indoor",
+      "face_vertices": 6000,
+      "rgb_independent_transport_coefficients": 54000,
+      "max_error": 0.0004399146189136838,
+      "rms_error": 0.00010616315611565,
+      "occluded_vertices": 4001
+    },
+    {
+      "environment": "Skybox",
+      "face_vertices": 6000,
+      "rgb_independent_transport_coefficients": 54000,
+      "max_error": 0.0004399146189136838,
+      "rms_error": 0.00010616315611565,
+      "occluded_vertices": 4001
+    }
+  ],
+  "visibility_oracle": {
+    "samples": 16384,
+    "independent_rectangle_cells": 160000,
+    "receiver_offset": 0.0001,
+    "expected_blocked": [
+      0.49112592731661187,
+      -2.6992822446626416e-18,
+      0.7172866179067419,
+      -9.414771208731548e-19,
+      -9.071722865093557e-19,
+      3.8398968114352824e-17,
+      0.6381286227434957,
+      -3.881316722556018e-18,
+      -7.760953358569879e-17
+    ],
+    "observed_blocked": [
+      0.490431071,
+      -8.0482226014e-05,
+      0.7165048439999999,
+      -0.00012646257448,
+      -0.00020362272208989998,
+      -0.00014679608166999998,
+      0.637916997,
+      -0.00016594094217,
+      0.00017776859739409998
+    ],
+    "max_error": 0.0007817739067419449
+  },
+  "environment_oracle": {
+    "constant_and_linear_cases": 2,
+    "rgb_coefficients": 54,
+    "sphere_area": 12.5663710325,
+    "max_error": 2.72909717136e-06
+  },
+  "sanitizer": {
+    "application_sources": [
+      "ASan",
+      "UBSan"
+    ],
+    "leak_detection": true,
+    "scenes": 3,
+    "coefficients_exact_to_normal": true,
+    "third_party_dependencies_not_fully_instrumented": true
+  },
+  "source_zip": {
+    "source_git_blobs_checked": 58,
+    "dependency_folders_excluded": true,
+    "fresh_nori_build_selftest": true,
+    "fresh_indoor_transport_exact": true,
+    "six_fresh_webgl_frames_exact": true
+  },
+  "six_png_rgba_exact": true,
+  "limitations": [
+    "No interreflection or SH rotation bonus",
+    "Single static mesh and unit albedo",
+    "SwiftShader only; no physical GPU performance acceptance",
+    "No SmartChair or private grading"
+  ],
   "raw_evidence": [
     {
       "path": ".gitattributes",
       "bytes": 9,
       "sha256": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992"
+    },
+    {
+      "path": "diagnostic-logs/missing-eigen.log",
+      "bytes": 106947,
+      "sha256": "7863ac87ebd5fac9689eb2d8de85baed29a25fc6d19c9b6d603c3242ba58a1c0"
+    },
+    {
+      "path": "diagnostic-logs/unpaired-sampling-oracle.log",
+      "bytes": 144449,
+      "sha256": "77214055c22f6abf4184c77ae51dc553cc7aa4f3050df0e20454a31d802b7b2f"
+    },
+    {
+      "path": "final/full-run.log",
+      "bytes": 222787,
+      "sha256": "950808185bbf118e0cad2ab98efb8524a3cb1a61a11b62a1e8561b453187ea40"
+    },
+    {
+      "path": "final/hw2-evidence/build-sanitized.log",
+      "bytes": 34600,
+      "sha256": "3223b3d140d47d57ac082c609a4524f887c2812270f3cbda62a840ca2ef6729d"
+    },
+    {
+      "path": "final/hw2-evidence/build.log",
+      "bytes": 34600,
+      "sha256": "cf89dc2a2c219395e55d30d479b2940d5a22136554b0ba7751051daa077eafdb"
+    },
+    {
+      "path": "final/hw2-evidence/commit.txt",
+      "bytes": 41,
+      "sha256": "0ecd75ae8f4632d036e66bf1b2bb62c595cc66bc406d443dfd019570585c70bf"
+    },
+    {
+      "path": "final/hw2-evidence/configure-sanitized.log",
+      "bytes": 4057,
+      "sha256": "ca46f02accd1c36fb16b05d372a035d4e22ffdaead210bfb59e0cfce783d607a"
+    },
+    {
+      "path": "final/hw2-evidence/configure.log",
+      "bytes": 4047,
+      "sha256": "a9a72c5a474d12852167fb4b5cf658ae8f6f4311ebf8ca0e10679500dad9071f"
+    },
+    {
+      "path": "final/hw2-evidence/edidada_Homework2.zip",
+      "bytes": 5479681,
+      "sha256": "ccb1ab9c0d85ab757c71fbe4d174a2a1d38488527cd86fcd4d240afcc2bbb12a"
+    },
+    {
+      "path": "final/hw2-evidence/environment-oracle-sanitized.log",
+      "bytes": 91,
+      "sha256": "c6b0a311246eb8eb140cf0a2ba8ce62f43777c8f9854912c9caeb3ca2b4a54b9"
+    },
+    {
+      "path": "final/hw2-evidence/environment-oracle.log",
+      "bytes": 91,
+      "sha256": "c6b0a311246eb8eb140cf0a2ba8ce62f43777c8f9854912c9caeb3ca2b4a54b9"
+    },
+    {
+      "path": "final/hw2-evidence/GraceCathedral-shadowed-light.txt",
+      "bytes": 344,
+      "sha256": "2252a86b8b6112b4bebf19cf71f3094d233b661dccb23ee7f8723b7f85aafdb9"
+    },
+    {
+      "path": "final/hw2-evidence/GraceCathedral-shadowed-transport.txt",
+      "bytes": 685305,
+      "sha256": "7ea3fb8eb149ea3c071709dfb30e83c94d717baee778a7e7fbc1e878fe30fb85"
+    },
+    {
+      "path": "final/hw2-evidence/GraceCathedral-shadowed.log",
+      "bytes": 1222,
+      "sha256": "e1ba5df67a499dc829ba41081150ceccb84b3553a395df4a3c69066188d1dc75"
+    },
+    {
+      "path": "final/hw2-evidence/GraceCathedral-unshadowed-light.txt",
+      "bytes": 344,
+      "sha256": "2252a86b8b6112b4bebf19cf71f3094d233b661dccb23ee7f8723b7f85aafdb9"
+    },
+    {
+      "path": "final/hw2-evidence/GraceCathedral-unshadowed-transport.txt",
+      "bytes": 686421,
+      "sha256": "b121adc0408dbd1a41288667ad0402d3d74376621eef948374f60325c2a95a60"
+    },
+    {
+      "path": "final/hw2-evidence/GraceCathedral-unshadowed.log",
+      "bytes": 1222,
+      "sha256": "e1ba5df67a499dc829ba41081150ceccb84b3553a395df4a3c69066188d1dc75"
+    },
+    {
+      "path": "final/hw2-evidence/Indoor-shadowed-light.txt",
+      "bytes": 354,
+      "sha256": "4295697219d8a49d5123a0d8e35ef481aa4394dcff88c8614d30352179c94bd8"
+    },
+    {
+      "path": "final/hw2-evidence/Indoor-shadowed-sanitized.log",
+      "bytes": 1201,
+      "sha256": "4b4ecbe3934dee3bdab1a1c03d34a393f77c3b6642685403e0597e49df0deb34"
+    },
+    {
+      "path": "final/hw2-evidence/Indoor-shadowed-transport.txt",
+      "bytes": 685305,
+      "sha256": "7ea3fb8eb149ea3c071709dfb30e83c94d717baee778a7e7fbc1e878fe30fb85"
+    },
+    {
+      "path": "final/hw2-evidence/Indoor-shadowed.log",
+      "bytes": 1198,
+      "sha256": "5b52f5861051fe8e63ed6a6f817404edcc70ab8c8cb7c2930a0fa918ce98bfc8"
+    },
+    {
+      "path": "final/hw2-evidence/Indoor-unshadowed-light.txt",
+      "bytes": 354,
+      "sha256": "4295697219d8a49d5123a0d8e35ef481aa4394dcff88c8614d30352179c94bd8"
+    },
+    {
+      "path": "final/hw2-evidence/Indoor-unshadowed-transport.txt",
+      "bytes": 686421,
+      "sha256": "b121adc0408dbd1a41288667ad0402d3d74376621eef948374f60325c2a95a60"
+    },
+    {
+      "path": "final/hw2-evidence/Indoor-unshadowed.log",
+      "bytes": 1198,
+      "sha256": "5b52f5861051fe8e63ed6a6f817404edcc70ab8c8cb7c2930a0fa918ce98bfc8"
+    },
+    {
+      "path": "final/hw2-evidence/package-build.log",
+      "bytes": 39602,
+      "sha256": "b689f8c4f640a52c22427bb45ceda21b91d132f9ebf97fde81a6de9bfc3de67a"
+    },
+    {
+      "path": "final/hw2-evidence/package.result",
+      "bytes": 123,
+      "sha256": "6af60ec73bac190d555dceec59969fb8ce776ca9eadbcf26b0458fcffc590409"
+    },
+    {
+      "path": "final/hw2-evidence/prt-shader-oracle.json",
+      "bytes": 2083,
+      "sha256": "d1be0fba4b4575b89eb6bf87afc5e381ece866df3010dea413e53d36ed51fdc2"
+    },
+    {
+      "path": "final/hw2-evidence/PRT_Shadowed_0-isolated.png",
+      "bytes": 28217,
+      "sha256": "240cb7d63aae0c6385dcb1b257d4691ea4bcdaa211df25040c92d6acaa437054"
+    },
+    {
+      "path": "final/hw2-evidence/PRT_Shadowed_0.png",
+      "bytes": 547902,
+      "sha256": "71d2712339c6e7d80833d931c949213ac3654339a6f9a2711eefc7515b40d200"
+    },
+    {
+      "path": "final/hw2-evidence/PRT_Shadowed_0.rgba",
+      "bytes": 1920000,
+      "sha256": "03e2e13ffd7a6bd25a1c1837a76bcf21bbd47a1d8b7c453d7deeaa451eab7c46"
+    },
+    {
+      "path": "final/hw2-evidence/PRT_Shadowed_1-isolated.png",
+      "bytes": 27741,
+      "sha256": "c3bc52bdf0b1983c013046186fdbfeadc9502388b29943d6d8588e42249e9458"
+    },
+    {
+      "path": "final/hw2-evidence/PRT_Shadowed_1.png",
+      "bytes": 853991,
+      "sha256": "d11ed5edd9c0071b43cdd7756deb37fc421ef9bbe8070b424593e226ea0cd2fa"
+    },
+    {
+      "path": "final/hw2-evidence/PRT_Shadowed_1.rgba",
+      "bytes": 1920000,
+      "sha256": "691a9211c6fc39c2b9059c6d6eb1dd28503850edcf01708ddde11ce370d5278e"
+    },
+    {
+      "path": "final/hw2-evidence/PRT_Shadowed_2-isolated.png",
+      "bytes": 28620,
+      "sha256": "5ced947f8ccd43a760ca80fa1d44b21626d72e7e27c1887f93758acc1499b70f"
+    },
+    {
+      "path": "final/hw2-evidence/PRT_Shadowed_2.png",
+      "bytes": 870958,
+      "sha256": "742d797c2e365d6b3c80f2bacbbbbebfa89beb2033fa23fc301ba7f9fa015222"
+    },
+    {
+      "path": "final/hw2-evidence/PRT_Shadowed_2.rgba",
+      "bytes": 1920000,
+      "sha256": "9881a613d584e9d30068e53c4a64453be77d15298c84e0a0a25ac2f813f878c1"
+    },
+    {
+      "path": "final/hw2-evidence/PRT_Unshadowed_0-isolated.png",
+      "bytes": 27865,
+      "sha256": "2e9de8f5ddab4e92e52068af3894f80ae0337d6f33b7558b26d7423c86967cec"
+    },
+    {
+      "path": "final/hw2-evidence/PRT_Unshadowed_0.png",
+      "bytes": 547654,
+      "sha256": "7ae19f3c0eda6675d100e1cc9adc1c3956362f3244f3bc63786057508d05e1ca"
+    },
+    {
+      "path": "final/hw2-evidence/PRT_Unshadowed_0.rgba",
+      "bytes": 1920000,
+      "sha256": "8cf6f065498d608a4b053ecd401351fc5f6ce2afe41d366dbf36551330de7dcd"
+    },
+    {
+      "path": "final/hw2-evidence/PRT_Unshadowed_1-isolated.png",
+      "bytes": 27433,
+      "sha256": "ef4ba852c24a7b732790f0a3dd1149b80f55f2bc249e5aff7d1ca85b73670bad"
+    },
+    {
+      "path": "final/hw2-evidence/PRT_Unshadowed_1.png",
+      "bytes": 853689,
+      "sha256": "91117864802d64ce1050f084461ac22946a21bc1a6751f25c2241f8b33577b84"
+    },
+    {
+      "path": "final/hw2-evidence/PRT_Unshadowed_1.rgba",
+      "bytes": 1920000,
+      "sha256": "dd5acf3a50ce756f59309c3f31f46702746a7fc93175e031cc11bbc48a41064a"
+    },
+    {
+      "path": "final/hw2-evidence/PRT_Unshadowed_2-isolated.png",
+      "bytes": 27712,
+      "sha256": "bdd6714f817dc156fdfe7f000664b1b35fc5072345fad65825b736e95fe227b3"
+    },
+    {
+      "path": "final/hw2-evidence/PRT_Unshadowed_2.png",
+      "bytes": 870323,
+      "sha256": "1bc7f34b4ba00acfced67c1560a580be329a861e2ccf90219b54d3ecd76eddab"
+    },
+    {
+      "path": "final/hw2-evidence/PRT_Unshadowed_2.rgba",
+      "bytes": 1920000,
+      "sha256": "1ca0731486a4116b22e99a2a8815602fde991ec75c22dd4bd2b47e3eacba6a26"
+    },
+    {
+      "path": "final/hw2-evidence/sanitized.result",
+      "bytes": 81,
+      "sha256": "72760b3e9a68e5e63df09bf9bbf452270a0a67e7a72a163d409b85350ab9c535"
+    },
+    {
+      "path": "final/hw2-evidence/Skybox-shadowed-light.txt",
+      "bytes": 348,
+      "sha256": "79c09928c4ee885b75edd7630113e17e8c4053acb85aad9980985c287ff66569"
+    },
+    {
+      "path": "final/hw2-evidence/Skybox-shadowed-transport.txt",
+      "bytes": 685305,
+      "sha256": "7ea3fb8eb149ea3c071709dfb30e83c94d717baee778a7e7fbc1e878fe30fb85"
+    },
+    {
+      "path": "final/hw2-evidence/Skybox-shadowed.log",
+      "bytes": 1198,
+      "sha256": "7da45a1f64ae25854a8fa03422e7cec8611a9d3cf41e9e2cfccfd20b8b132790"
+    },
+    {
+      "path": "final/hw2-evidence/Skybox-unshadowed-light.txt",
+      "bytes": 348,
+      "sha256": "79c09928c4ee885b75edd7630113e17e8c4053acb85aad9980985c287ff66569"
+    },
+    {
+      "path": "final/hw2-evidence/Skybox-unshadowed-transport.txt",
+      "bytes": 686421,
+      "sha256": "b121adc0408dbd1a41288667ad0402d3d74376621eef948374f60325c2a95a60"
+    },
+    {
+      "path": "final/hw2-evidence/Skybox-unshadowed.log",
+      "bytes": 1198,
+      "sha256": "7da45a1f64ae25854a8fa03422e7cec8611a9d3cf41e9e2cfccfd20b8b132790"
+    },
+    {
+      "path": "final/hw2-evidence/transport-oracle.json",
+      "bytes": 688,
+      "sha256": "8e4a4de0ccae101bf3bca7526d1d96cda5be3f6ded894c87218029d9db67bb49"
+    },
+    {
+      "path": "final/hw2-evidence/visibility-oracle.json",
+      "bytes": 641,
+      "sha256": "1c4d0f96d381321563b2173278a88bb9fd5de290ddb12858a814c6b791d2088e"
+    },
+    {
+      "path": "final/hw2-evidence/visibility-shadowed-sanitized.log",
+      "bytes": 1182,
+      "sha256": "afc4b00547052fca99c94567888935b53d9dada79f7a6a66596465d7e6dcfc4d"
+    },
+    {
+      "path": "final/hw2-evidence/visibility-shadowed-transport.txt",
+      "bytes": 1153,
+      "sha256": "8a8dce1d359eb7b020776ef970bedf1246123a10885170d4f053aab08a6252c4"
+    },
+    {
+      "path": "final/hw2-evidence/visibility-shadowed.log",
+      "bytes": 1182,
+      "sha256": "afc4b00547052fca99c94567888935b53d9dada79f7a6a66596465d7e6dcfc4d"
+    },
+    {
+      "path": "final/hw2-evidence/visibility-unshadowed-sanitized.log",
+      "bytes": 1182,
+      "sha256": "afc4b00547052fca99c94567888935b53d9dada79f7a6a66596465d7e6dcfc4d"
+    },
+    {
+      "path": "final/hw2-evidence/visibility-unshadowed-transport.txt",
+      "bytes": 1190,
+      "sha256": "a9667cb0229c7ee9776cf9784fd5df5a21459de910a75d14ce530cc8a8fcb036"
+    },
+    {
+      "path": "final/hw2-evidence/visibility-unshadowed.log",
+      "bytes": 1182,
+      "sha256": "afc4b00547052fca99c94567888935b53d9dada79f7a6a66596465d7e6dcfc4d"
+    },
+    {
+      "path": "final/hw2-evidence/webgl-errors.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "path": "final/hw2-evidence/webgl-results.json",
+      "bytes": 1105,
+      "sha256": "3e39654bbfca337a6c66506ba27d65db1f12c69cc645a74558c08caaa6bad906"
     },
     {
       "path": "first-build/full-run.log",
@@ -34,6 +480,226 @@
       "path": "first-build/hw2-evidence/configure.log",
       "bytes": 4047,
       "sha256": "4e7db6fc4122c22ae1bd716c93c41db7b532bbdb42be97ce482fe111baad6854"
+    },
+    {
+      "path": "first-webgl/full-run.log",
+      "bytes": 144623,
+      "sha256": "c49f862ec613437388e87c6002a59678f17983d10e24ae042d46f66f62994e4b"
+    },
+    {
+      "path": "first-webgl/hw2-evidence/build.log",
+      "bytes": 34984,
+      "sha256": "d48d5e1569c0e031afedf4cf8273f92c41aa9895f4654feb13d7bfa2bfddd3cc"
+    },
+    {
+      "path": "first-webgl/hw2-evidence/commit.txt",
+      "bytes": 41,
+      "sha256": "dd0d01e80b38b8d596b755eb03c8f52bf198651c8087b202deef4486e52a35cc"
+    },
+    {
+      "path": "first-webgl/hw2-evidence/configure.log",
+      "bytes": 4047,
+      "sha256": "66dc308e1f7ba0b5b4aae295addab2fde77fbdd215a7fe543ed0ff0f9b468646"
+    },
+    {
+      "path": "first-webgl/hw2-evidence/environment-oracle.log",
+      "bytes": 91,
+      "sha256": "c6b0a311246eb8eb140cf0a2ba8ce62f43777c8f9854912c9caeb3ca2b4a54b9"
+    },
+    {
+      "path": "first-webgl/hw2-evidence/GraceCathedral-shadowed-light.txt",
+      "bytes": 344,
+      "sha256": "2252a86b8b6112b4bebf19cf71f3094d233b661dccb23ee7f8723b7f85aafdb9"
+    },
+    {
+      "path": "first-webgl/hw2-evidence/GraceCathedral-shadowed-transport.txt",
+      "bytes": 685480,
+      "sha256": "f659e62835d997533535384107841d0c046b9171f1ce440b58394db81fa4bdb0"
+    },
+    {
+      "path": "first-webgl/hw2-evidence/GraceCathedral-shadowed.log",
+      "bytes": 1222,
+      "sha256": "e1ba5df67a499dc829ba41081150ceccb84b3553a395df4a3c69066188d1dc75"
+    },
+    {
+      "path": "first-webgl/hw2-evidence/GraceCathedral-unshadowed-light.txt",
+      "bytes": 344,
+      "sha256": "2252a86b8b6112b4bebf19cf71f3094d233b661dccb23ee7f8723b7f85aafdb9"
+    },
+    {
+      "path": "first-webgl/hw2-evidence/GraceCathedral-unshadowed-transport.txt",
+      "bytes": 685951,
+      "sha256": "a3ecb8b00293c831cf8d3ca9b045224f42627b253a6367020631a421043cba44"
+    },
+    {
+      "path": "first-webgl/hw2-evidence/GraceCathedral-unshadowed.log",
+      "bytes": 1222,
+      "sha256": "e1ba5df67a499dc829ba41081150ceccb84b3553a395df4a3c69066188d1dc75"
+    },
+    {
+      "path": "first-webgl/hw2-evidence/Indoor-shadowed-light.txt",
+      "bytes": 354,
+      "sha256": "4295697219d8a49d5123a0d8e35ef481aa4394dcff88c8614d30352179c94bd8"
+    },
+    {
+      "path": "first-webgl/hw2-evidence/Indoor-shadowed-transport.txt",
+      "bytes": 684952,
+      "sha256": "3006ceb74b5a75854c22c37109f9625f3a426d09b3b2df3816f28c2c9078bee3"
+    },
+    {
+      "path": "first-webgl/hw2-evidence/Indoor-shadowed.log",
+      "bytes": 1198,
+      "sha256": "5b52f5861051fe8e63ed6a6f817404edcc70ab8c8cb7c2930a0fa918ce98bfc8"
+    },
+    {
+      "path": "first-webgl/hw2-evidence/Indoor-unshadowed-light.txt",
+      "bytes": 354,
+      "sha256": "4295697219d8a49d5123a0d8e35ef481aa4394dcff88c8614d30352179c94bd8"
+    },
+    {
+      "path": "first-webgl/hw2-evidence/Indoor-unshadowed-transport.txt",
+      "bytes": 686011,
+      "sha256": "ddde9e104b7ef7d38c7e10aa208eeddaacdc7ae34a2926189d3c950c9941f2f1"
+    },
+    {
+      "path": "first-webgl/hw2-evidence/Indoor-unshadowed.log",
+      "bytes": 1198,
+      "sha256": "5b52f5861051fe8e63ed6a6f817404edcc70ab8c8cb7c2930a0fa918ce98bfc8"
+    },
+    {
+      "path": "first-webgl/hw2-evidence/prt-shader-oracle.json",
+      "bytes": 2083,
+      "sha256": "d1be0fba4b4575b89eb6bf87afc5e381ece866df3010dea413e53d36ed51fdc2"
+    },
+    {
+      "path": "first-webgl/hw2-evidence/PRT_Shadowed_0-isolated.png",
+      "bytes": 28270,
+      "sha256": "fff381df1e685c7f317e99d4c0a49ca6c5cb3e3826c0d37b73df21799c77fa23"
+    },
+    {
+      "path": "first-webgl/hw2-evidence/PRT_Shadowed_0.png",
+      "bytes": 547880,
+      "sha256": "80b26f826482f49202e9ff359167adb4fab6500ed699d7e437f79fe1a1c0093c"
+    },
+    {
+      "path": "first-webgl/hw2-evidence/PRT_Shadowed_0.rgba",
+      "bytes": 1920000,
+      "sha256": "6c6fd62ab7e09708302af796f1fce0fc5e82f510b8be4937eb132925f12da57a"
+    },
+    {
+      "path": "first-webgl/hw2-evidence/PRT_Shadowed_1-isolated.png",
+      "bytes": 27830,
+      "sha256": "4cc4556b0567cbb91211ae1b6c25bac0a6f95e3fe78a4ec5e97d4b96c98a31cc"
+    },
+    {
+      "path": "first-webgl/hw2-evidence/PRT_Shadowed_1.png",
+      "bytes": 853919,
+      "sha256": "6f54327026d535452dcd00b080b6782f35fe5c480ef15f2fa14a2a6ea1efe3d7"
+    },
+    {
+      "path": "first-webgl/hw2-evidence/PRT_Shadowed_1.rgba",
+      "bytes": 1920000,
+      "sha256": "3bc6c3a475bde91998b0e93049ac9ee076d62421f82a3f6f4f29b29365579ce6"
+    },
+    {
+      "path": "first-webgl/hw2-evidence/PRT_Shadowed_2-isolated.png",
+      "bytes": 28563,
+      "sha256": "fb11727019bb6a1111ba85b0a7ba30ac218930cc6914651bc2acde7a54a7e556"
+    },
+    {
+      "path": "first-webgl/hw2-evidence/PRT_Shadowed_2.png",
+      "bytes": 871070,
+      "sha256": "20f3e5f8db574f5f38f3a492157cfe9b0288d10940453346d401de2598280dc4"
+    },
+    {
+      "path": "first-webgl/hw2-evidence/PRT_Shadowed_2.rgba",
+      "bytes": 1920000,
+      "sha256": "bcd40088804b9eb68e1c064033cf9197030f5fa1d79f7c98fce2d405412e9515"
+    },
+    {
+      "path": "first-webgl/hw2-evidence/PRT_Unshadowed_0-isolated.png",
+      "bytes": 27942,
+      "sha256": "0d5fae9b76fa3b3f6ff633e4ae892f2bb0e16f3e30c336011b51c39acb3c8307"
+    },
+    {
+      "path": "first-webgl/hw2-evidence/PRT_Unshadowed_0.png",
+      "bytes": 547671,
+      "sha256": "9c08ca3090a8ac031855d3db91dbd4654c703c77f2b8eea2be5a64010b777ed7"
+    },
+    {
+      "path": "first-webgl/hw2-evidence/PRT_Unshadowed_0.rgba",
+      "bytes": 1920000,
+      "sha256": "015930503d907b4c198c74046a0a9a76b3f5520a45658cf891bbedd25202e84c"
+    },
+    {
+      "path": "first-webgl/hw2-evidence/PRT_Unshadowed_1-isolated.png",
+      "bytes": 27528,
+      "sha256": "c412830a86bee0fee16d17e07e0b44ab8f25c38a02764527e4b1853130b14fea"
+    },
+    {
+      "path": "first-webgl/hw2-evidence/PRT_Unshadowed_1.png",
+      "bytes": 853826,
+      "sha256": "13540bb093c41a085ac0b05c3417a28dd8420584864fdda7eff2d9f7e0307e28"
+    },
+    {
+      "path": "first-webgl/hw2-evidence/PRT_Unshadowed_1.rgba",
+      "bytes": 1920000,
+      "sha256": "c9e2dccd5451dd73ceb8ec84de13835cb7a503b6c180c91552fd2ea77ad66932"
+    },
+    {
+      "path": "first-webgl/hw2-evidence/PRT_Unshadowed_2-isolated.png",
+      "bytes": 27574,
+      "sha256": "9909f5e7cf336cda8df4ca4574bbd33c821f945f5b7647855c252baeef6b1056"
+    },
+    {
+      "path": "first-webgl/hw2-evidence/PRT_Unshadowed_2.png",
+      "bytes": 870263,
+      "sha256": "f38f924f5de106f56ffdb27b6256d358f1aaf72e2727c7f54cde2bfdcb774a0f"
+    },
+    {
+      "path": "first-webgl/hw2-evidence/PRT_Unshadowed_2.rgba",
+      "bytes": 1920000,
+      "sha256": "c59f6847098e76e9579d8b22d82751fdf7fbb70f757d781ae8085fa0583feaf5"
+    },
+    {
+      "path": "first-webgl/hw2-evidence/Skybox-shadowed-light.txt",
+      "bytes": 348,
+      "sha256": "79c09928c4ee885b75edd7630113e17e8c4053acb85aad9980985c287ff66569"
+    },
+    {
+      "path": "first-webgl/hw2-evidence/Skybox-shadowed-transport.txt",
+      "bytes": 685321,
+      "sha256": "06807bef0eca8988a330ed5c0fd7e53a31be0e35b187f0c20ed40ce8eb44a02d"
+    },
+    {
+      "path": "first-webgl/hw2-evidence/Skybox-shadowed.log",
+      "bytes": 1198,
+      "sha256": "7da45a1f64ae25854a8fa03422e7cec8611a9d3cf41e9e2cfccfd20b8b132790"
+    },
+    {
+      "path": "first-webgl/hw2-evidence/Skybox-unshadowed-light.txt",
+      "bytes": 348,
+      "sha256": "79c09928c4ee885b75edd7630113e17e8c4053acb85aad9980985c287ff66569"
+    },
+    {
+      "path": "first-webgl/hw2-evidence/Skybox-unshadowed-transport.txt",
+      "bytes": 686013,
+      "sha256": "15353f0944198ea3007ef548952978f3fabf8fa86f16060305a2f352759bf90e"
+    },
+    {
+      "path": "first-webgl/hw2-evidence/Skybox-unshadowed.log",
+      "bytes": 1198,
+      "sha256": "7da45a1f64ae25854a8fa03422e7cec8611a9d3cf41e9e2cfccfd20b8b132790"
+    },
+    {
+      "path": "first-webgl/hw2-evidence/webgl-errors.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "path": "first-webgl/hw2-evidence/webgl-results.json",
+      "bytes": 1105,
+      "sha256": "af61708c80fda4a548680b384cddc86e97e07094bb927940fefd7010ea0d886b"
     },
     {
       "path": "offline-success/hw2-evidence/build.log",
@@ -144,24 +810,481 @@
       "path": "offline-success/hw2-evidence/Skybox-unshadowed.log",
       "bytes": 1198,
       "sha256": "c9cbed0e2779e36813a813392d09c455068cc1be924aad209b30d7d64b492de7"
+    },
+    {
+      "path": "paired-transport/full-run.log",
+      "bytes": 166210,
+      "sha256": "462d0ba37a07f843d6606970d4576ee41e29d8e3a00c458509cd0cb98ccb741f"
+    },
+    {
+      "path": "paired-transport/hw2-evidence/build.log",
+      "bytes": 34600,
+      "sha256": "2ee2c84f17016507fee5e98a72cf463d3bdddef02df459532762783dca01d3f6"
+    },
+    {
+      "path": "paired-transport/hw2-evidence/commit.txt",
+      "bytes": 41,
+      "sha256": "88275009b2411c3c14021899c95507c42b00aa1b64fcfd294febda17f36876d5"
+    },
+    {
+      "path": "paired-transport/hw2-evidence/configure.log",
+      "bytes": 4047,
+      "sha256": "a9a72c5a474d12852167fb4b5cf658ae8f6f4311ebf8ca0e10679500dad9071f"
+    },
+    {
+      "path": "paired-transport/hw2-evidence/environment-oracle.log",
+      "bytes": 91,
+      "sha256": "c6b0a311246eb8eb140cf0a2ba8ce62f43777c8f9854912c9caeb3ca2b4a54b9"
+    },
+    {
+      "path": "paired-transport/hw2-evidence/GraceCathedral-shadowed-light.txt",
+      "bytes": 344,
+      "sha256": "2252a86b8b6112b4bebf19cf71f3094d233b661dccb23ee7f8723b7f85aafdb9"
+    },
+    {
+      "path": "paired-transport/hw2-evidence/GraceCathedral-shadowed-transport.txt",
+      "bytes": 685305,
+      "sha256": "7ea3fb8eb149ea3c071709dfb30e83c94d717baee778a7e7fbc1e878fe30fb85"
+    },
+    {
+      "path": "paired-transport/hw2-evidence/GraceCathedral-shadowed.log",
+      "bytes": 1222,
+      "sha256": "e1ba5df67a499dc829ba41081150ceccb84b3553a395df4a3c69066188d1dc75"
+    },
+    {
+      "path": "paired-transport/hw2-evidence/GraceCathedral-unshadowed-light.txt",
+      "bytes": 344,
+      "sha256": "2252a86b8b6112b4bebf19cf71f3094d233b661dccb23ee7f8723b7f85aafdb9"
+    },
+    {
+      "path": "paired-transport/hw2-evidence/GraceCathedral-unshadowed-transport.txt",
+      "bytes": 686421,
+      "sha256": "b121adc0408dbd1a41288667ad0402d3d74376621eef948374f60325c2a95a60"
+    },
+    {
+      "path": "paired-transport/hw2-evidence/GraceCathedral-unshadowed.log",
+      "bytes": 1222,
+      "sha256": "e1ba5df67a499dc829ba41081150ceccb84b3553a395df4a3c69066188d1dc75"
+    },
+    {
+      "path": "paired-transport/hw2-evidence/Indoor-shadowed-light.txt",
+      "bytes": 354,
+      "sha256": "4295697219d8a49d5123a0d8e35ef481aa4394dcff88c8614d30352179c94bd8"
+    },
+    {
+      "path": "paired-transport/hw2-evidence/Indoor-shadowed-transport.txt",
+      "bytes": 685305,
+      "sha256": "7ea3fb8eb149ea3c071709dfb30e83c94d717baee778a7e7fbc1e878fe30fb85"
+    },
+    {
+      "path": "paired-transport/hw2-evidence/Indoor-shadowed.log",
+      "bytes": 1198,
+      "sha256": "5b52f5861051fe8e63ed6a6f817404edcc70ab8c8cb7c2930a0fa918ce98bfc8"
+    },
+    {
+      "path": "paired-transport/hw2-evidence/Indoor-unshadowed-light.txt",
+      "bytes": 354,
+      "sha256": "4295697219d8a49d5123a0d8e35ef481aa4394dcff88c8614d30352179c94bd8"
+    },
+    {
+      "path": "paired-transport/hw2-evidence/Indoor-unshadowed-transport.txt",
+      "bytes": 686421,
+      "sha256": "b121adc0408dbd1a41288667ad0402d3d74376621eef948374f60325c2a95a60"
+    },
+    {
+      "path": "paired-transport/hw2-evidence/Indoor-unshadowed.log",
+      "bytes": 1198,
+      "sha256": "5b52f5861051fe8e63ed6a6f817404edcc70ab8c8cb7c2930a0fa918ce98bfc8"
+    },
+    {
+      "path": "paired-transport/hw2-evidence/prt-shader-oracle.json",
+      "bytes": 2083,
+      "sha256": "d1be0fba4b4575b89eb6bf87afc5e381ece866df3010dea413e53d36ed51fdc2"
+    },
+    {
+      "path": "paired-transport/hw2-evidence/PRT_Shadowed_0-isolated.png",
+      "bytes": 28217,
+      "sha256": "240cb7d63aae0c6385dcb1b257d4691ea4bcdaa211df25040c92d6acaa437054"
+    },
+    {
+      "path": "paired-transport/hw2-evidence/PRT_Shadowed_0.png",
+      "bytes": 547902,
+      "sha256": "71d2712339c6e7d80833d931c949213ac3654339a6f9a2711eefc7515b40d200"
+    },
+    {
+      "path": "paired-transport/hw2-evidence/PRT_Shadowed_0.rgba",
+      "bytes": 1920000,
+      "sha256": "03e2e13ffd7a6bd25a1c1837a76bcf21bbd47a1d8b7c453d7deeaa451eab7c46"
+    },
+    {
+      "path": "paired-transport/hw2-evidence/PRT_Shadowed_1-isolated.png",
+      "bytes": 27741,
+      "sha256": "c3bc52bdf0b1983c013046186fdbfeadc9502388b29943d6d8588e42249e9458"
+    },
+    {
+      "path": "paired-transport/hw2-evidence/PRT_Shadowed_1.png",
+      "bytes": 853991,
+      "sha256": "d11ed5edd9c0071b43cdd7756deb37fc421ef9bbe8070b424593e226ea0cd2fa"
+    },
+    {
+      "path": "paired-transport/hw2-evidence/PRT_Shadowed_1.rgba",
+      "bytes": 1920000,
+      "sha256": "691a9211c6fc39c2b9059c6d6eb1dd28503850edcf01708ddde11ce370d5278e"
+    },
+    {
+      "path": "paired-transport/hw2-evidence/PRT_Shadowed_2-isolated.png",
+      "bytes": 28620,
+      "sha256": "5ced947f8ccd43a760ca80fa1d44b21626d72e7e27c1887f93758acc1499b70f"
+    },
+    {
+      "path": "paired-transport/hw2-evidence/PRT_Shadowed_2.png",
+      "bytes": 870958,
+      "sha256": "742d797c2e365d6b3c80f2bacbbbbebfa89beb2033fa23fc301ba7f9fa015222"
+    },
+    {
+      "path": "paired-transport/hw2-evidence/PRT_Shadowed_2.rgba",
+      "bytes": 1920000,
+      "sha256": "9881a613d584e9d30068e53c4a64453be77d15298c84e0a0a25ac2f813f878c1"
+    },
+    {
+      "path": "paired-transport/hw2-evidence/PRT_Unshadowed_0-isolated.png",
+      "bytes": 27865,
+      "sha256": "2e9de8f5ddab4e92e52068af3894f80ae0337d6f33b7558b26d7423c86967cec"
+    },
+    {
+      "path": "paired-transport/hw2-evidence/PRT_Unshadowed_0.png",
+      "bytes": 547654,
+      "sha256": "7ae19f3c0eda6675d100e1cc9adc1c3956362f3244f3bc63786057508d05e1ca"
+    },
+    {
+      "path": "paired-transport/hw2-evidence/PRT_Unshadowed_0.rgba",
+      "bytes": 1920000,
+      "sha256": "8cf6f065498d608a4b053ecd401351fc5f6ce2afe41d366dbf36551330de7dcd"
+    },
+    {
+      "path": "paired-transport/hw2-evidence/PRT_Unshadowed_1-isolated.png",
+      "bytes": 27433,
+      "sha256": "ef4ba852c24a7b732790f0a3dd1149b80f55f2bc249e5aff7d1ca85b73670bad"
+    },
+    {
+      "path": "paired-transport/hw2-evidence/PRT_Unshadowed_1.png",
+      "bytes": 853689,
+      "sha256": "91117864802d64ce1050f084461ac22946a21bc1a6751f25c2241f8b33577b84"
+    },
+    {
+      "path": "paired-transport/hw2-evidence/PRT_Unshadowed_1.rgba",
+      "bytes": 1920000,
+      "sha256": "dd5acf3a50ce756f59309c3f31f46702746a7fc93175e031cc11bbc48a41064a"
+    },
+    {
+      "path": "paired-transport/hw2-evidence/PRT_Unshadowed_2-isolated.png",
+      "bytes": 27712,
+      "sha256": "bdd6714f817dc156fdfe7f000664b1b35fc5072345fad65825b736e95fe227b3"
+    },
+    {
+      "path": "paired-transport/hw2-evidence/PRT_Unshadowed_2.png",
+      "bytes": 870323,
+      "sha256": "1bc7f34b4ba00acfced67c1560a580be329a861e2ccf90219b54d3ecd76eddab"
+    },
+    {
+      "path": "paired-transport/hw2-evidence/PRT_Unshadowed_2.rgba",
+      "bytes": 1920000,
+      "sha256": "1ca0731486a4116b22e99a2a8815602fde991ec75c22dd4bd2b47e3eacba6a26"
+    },
+    {
+      "path": "paired-transport/hw2-evidence/Skybox-shadowed-light.txt",
+      "bytes": 348,
+      "sha256": "79c09928c4ee885b75edd7630113e17e8c4053acb85aad9980985c287ff66569"
+    },
+    {
+      "path": "paired-transport/hw2-evidence/Skybox-shadowed-transport.txt",
+      "bytes": 685305,
+      "sha256": "7ea3fb8eb149ea3c071709dfb30e83c94d717baee778a7e7fbc1e878fe30fb85"
+    },
+    {
+      "path": "paired-transport/hw2-evidence/Skybox-shadowed.log",
+      "bytes": 1198,
+      "sha256": "7da45a1f64ae25854a8fa03422e7cec8611a9d3cf41e9e2cfccfd20b8b132790"
+    },
+    {
+      "path": "paired-transport/hw2-evidence/Skybox-unshadowed-light.txt",
+      "bytes": 348,
+      "sha256": "79c09928c4ee885b75edd7630113e17e8c4053acb85aad9980985c287ff66569"
+    },
+    {
+      "path": "paired-transport/hw2-evidence/Skybox-unshadowed-transport.txt",
+      "bytes": 686421,
+      "sha256": "b121adc0408dbd1a41288667ad0402d3d74376621eef948374f60325c2a95a60"
+    },
+    {
+      "path": "paired-transport/hw2-evidence/Skybox-unshadowed.log",
+      "bytes": 1198,
+      "sha256": "7da45a1f64ae25854a8fa03422e7cec8611a9d3cf41e9e2cfccfd20b8b132790"
+    },
+    {
+      "path": "paired-transport/hw2-evidence/transport-oracle.json",
+      "bytes": 688,
+      "sha256": "8e4a4de0ccae101bf3bca7526d1d96cda5be3f6ded894c87218029d9db67bb49"
+    },
+    {
+      "path": "paired-transport/hw2-evidence/webgl-errors.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "path": "paired-transport/hw2-evidence/webgl-results.json",
+      "bytes": 1105,
+      "sha256": "3e39654bbfca337a6c66506ba27d65db1f12c69cc645a74558c08caaa6bad906"
+    },
+    {
+      "path": "rectangle-visibility/full-run.log",
+      "bytes": 173015,
+      "sha256": "6297eeea2014eaa5916d9015cdd4a34ed6ffe52385ece8afd549398446dda8d7"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/build.log",
+      "bytes": 34600,
+      "sha256": "47c3b72705902edb0df7be6038d9127187b3c8f7d32a40efda3863d8fd78d419"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/commit.txt",
+      "bytes": 41,
+      "sha256": "a65d1e54b5d42a9ce47a0f3e6e0a94046657f1851ad4b9d6af52bd8d7265a79e"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/configure.log",
+      "bytes": 4047,
+      "sha256": "5fed974fa804fbd1bc60d7b661f3e94f3cb6001b4fe2ea98e659ac4f708ffbd4"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/environment-oracle.log",
+      "bytes": 91,
+      "sha256": "c6b0a311246eb8eb140cf0a2ba8ce62f43777c8f9854912c9caeb3ca2b4a54b9"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/GraceCathedral-shadowed-light.txt",
+      "bytes": 344,
+      "sha256": "2252a86b8b6112b4bebf19cf71f3094d233b661dccb23ee7f8723b7f85aafdb9"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/GraceCathedral-shadowed-transport.txt",
+      "bytes": 685305,
+      "sha256": "7ea3fb8eb149ea3c071709dfb30e83c94d717baee778a7e7fbc1e878fe30fb85"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/GraceCathedral-shadowed.log",
+      "bytes": 1222,
+      "sha256": "e1ba5df67a499dc829ba41081150ceccb84b3553a395df4a3c69066188d1dc75"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/GraceCathedral-unshadowed-light.txt",
+      "bytes": 344,
+      "sha256": "2252a86b8b6112b4bebf19cf71f3094d233b661dccb23ee7f8723b7f85aafdb9"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/GraceCathedral-unshadowed-transport.txt",
+      "bytes": 686421,
+      "sha256": "b121adc0408dbd1a41288667ad0402d3d74376621eef948374f60325c2a95a60"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/GraceCathedral-unshadowed.log",
+      "bytes": 1222,
+      "sha256": "e1ba5df67a499dc829ba41081150ceccb84b3553a395df4a3c69066188d1dc75"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/Indoor-shadowed-light.txt",
+      "bytes": 354,
+      "sha256": "4295697219d8a49d5123a0d8e35ef481aa4394dcff88c8614d30352179c94bd8"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/Indoor-shadowed-transport.txt",
+      "bytes": 685305,
+      "sha256": "7ea3fb8eb149ea3c071709dfb30e83c94d717baee778a7e7fbc1e878fe30fb85"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/Indoor-shadowed.log",
+      "bytes": 1198,
+      "sha256": "5b52f5861051fe8e63ed6a6f817404edcc70ab8c8cb7c2930a0fa918ce98bfc8"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/Indoor-unshadowed-light.txt",
+      "bytes": 354,
+      "sha256": "4295697219d8a49d5123a0d8e35ef481aa4394dcff88c8614d30352179c94bd8"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/Indoor-unshadowed-transport.txt",
+      "bytes": 686421,
+      "sha256": "b121adc0408dbd1a41288667ad0402d3d74376621eef948374f60325c2a95a60"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/Indoor-unshadowed.log",
+      "bytes": 1198,
+      "sha256": "5b52f5861051fe8e63ed6a6f817404edcc70ab8c8cb7c2930a0fa918ce98bfc8"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/prt-shader-oracle.json",
+      "bytes": 2083,
+      "sha256": "d1be0fba4b4575b89eb6bf87afc5e381ece866df3010dea413e53d36ed51fdc2"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/PRT_Shadowed_0-isolated.png",
+      "bytes": 28217,
+      "sha256": "240cb7d63aae0c6385dcb1b257d4691ea4bcdaa211df25040c92d6acaa437054"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/PRT_Shadowed_0.png",
+      "bytes": 547902,
+      "sha256": "71d2712339c6e7d80833d931c949213ac3654339a6f9a2711eefc7515b40d200"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/PRT_Shadowed_0.rgba",
+      "bytes": 1920000,
+      "sha256": "03e2e13ffd7a6bd25a1c1837a76bcf21bbd47a1d8b7c453d7deeaa451eab7c46"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/PRT_Shadowed_1-isolated.png",
+      "bytes": 27741,
+      "sha256": "c3bc52bdf0b1983c013046186fdbfeadc9502388b29943d6d8588e42249e9458"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/PRT_Shadowed_1.png",
+      "bytes": 853991,
+      "sha256": "d11ed5edd9c0071b43cdd7756deb37fc421ef9bbe8070b424593e226ea0cd2fa"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/PRT_Shadowed_1.rgba",
+      "bytes": 1920000,
+      "sha256": "691a9211c6fc39c2b9059c6d6eb1dd28503850edcf01708ddde11ce370d5278e"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/PRT_Shadowed_2-isolated.png",
+      "bytes": 28620,
+      "sha256": "5ced947f8ccd43a760ca80fa1d44b21626d72e7e27c1887f93758acc1499b70f"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/PRT_Shadowed_2.png",
+      "bytes": 870958,
+      "sha256": "742d797c2e365d6b3c80f2bacbbbbebfa89beb2033fa23fc301ba7f9fa015222"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/PRT_Shadowed_2.rgba",
+      "bytes": 1920000,
+      "sha256": "9881a613d584e9d30068e53c4a64453be77d15298c84e0a0a25ac2f813f878c1"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/PRT_Unshadowed_0-isolated.png",
+      "bytes": 27865,
+      "sha256": "2e9de8f5ddab4e92e52068af3894f80ae0337d6f33b7558b26d7423c86967cec"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/PRT_Unshadowed_0.png",
+      "bytes": 547654,
+      "sha256": "7ae19f3c0eda6675d100e1cc9adc1c3956362f3244f3bc63786057508d05e1ca"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/PRT_Unshadowed_0.rgba",
+      "bytes": 1920000,
+      "sha256": "8cf6f065498d608a4b053ecd401351fc5f6ce2afe41d366dbf36551330de7dcd"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/PRT_Unshadowed_1-isolated.png",
+      "bytes": 27433,
+      "sha256": "ef4ba852c24a7b732790f0a3dd1149b80f55f2bc249e5aff7d1ca85b73670bad"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/PRT_Unshadowed_1.png",
+      "bytes": 853689,
+      "sha256": "91117864802d64ce1050f084461ac22946a21bc1a6751f25c2241f8b33577b84"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/PRT_Unshadowed_1.rgba",
+      "bytes": 1920000,
+      "sha256": "dd5acf3a50ce756f59309c3f31f46702746a7fc93175e031cc11bbc48a41064a"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/PRT_Unshadowed_2-isolated.png",
+      "bytes": 27712,
+      "sha256": "bdd6714f817dc156fdfe7f000664b1b35fc5072345fad65825b736e95fe227b3"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/PRT_Unshadowed_2.png",
+      "bytes": 870323,
+      "sha256": "1bc7f34b4ba00acfced67c1560a580be329a861e2ccf90219b54d3ecd76eddab"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/PRT_Unshadowed_2.rgba",
+      "bytes": 1920000,
+      "sha256": "1ca0731486a4116b22e99a2a8815602fde991ec75c22dd4bd2b47e3eacba6a26"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/Skybox-shadowed-light.txt",
+      "bytes": 348,
+      "sha256": "79c09928c4ee885b75edd7630113e17e8c4053acb85aad9980985c287ff66569"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/Skybox-shadowed-transport.txt",
+      "bytes": 685305,
+      "sha256": "7ea3fb8eb149ea3c071709dfb30e83c94d717baee778a7e7fbc1e878fe30fb85"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/Skybox-shadowed.log",
+      "bytes": 1198,
+      "sha256": "7da45a1f64ae25854a8fa03422e7cec8611a9d3cf41e9e2cfccfd20b8b132790"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/Skybox-unshadowed-light.txt",
+      "bytes": 348,
+      "sha256": "79c09928c4ee885b75edd7630113e17e8c4053acb85aad9980985c287ff66569"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/Skybox-unshadowed-transport.txt",
+      "bytes": 686421,
+      "sha256": "b121adc0408dbd1a41288667ad0402d3d74376621eef948374f60325c2a95a60"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/Skybox-unshadowed.log",
+      "bytes": 1198,
+      "sha256": "7da45a1f64ae25854a8fa03422e7cec8611a9d3cf41e9e2cfccfd20b8b132790"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/transport-oracle.json",
+      "bytes": 688,
+      "sha256": "8e4a4de0ccae101bf3bca7526d1d96cda5be3f6ded894c87218029d9db67bb49"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/visibility-oracle.json",
+      "bytes": 641,
+      "sha256": "1c4d0f96d381321563b2173278a88bb9fd5de290ddb12858a814c6b791d2088e"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/visibility-shadowed-transport.txt",
+      "bytes": 1153,
+      "sha256": "8a8dce1d359eb7b020776ef970bedf1246123a10885170d4f053aab08a6252c4"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/visibility-shadowed.log",
+      "bytes": 1182,
+      "sha256": "afc4b00547052fca99c94567888935b53d9dada79f7a6a66596465d7e6dcfc4d"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/visibility-unshadowed-transport.txt",
+      "bytes": 1190,
+      "sha256": "a9667cb0229c7ee9776cf9784fd5df5a21459de910a75d14ce530cc8a8fcb036"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/visibility-unshadowed.log",
+      "bytes": 1182,
+      "sha256": "afc4b00547052fca99c94567888935b53d9dada79f7a6a66596465d7e6dcfc4d"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/webgl-errors.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "path": "rectangle-visibility/hw2-evidence/webgl-results.json",
+      "bytes": 1105,
+      "sha256": "3e39654bbfca337a6c66506ba27d65db1f12c69cc645a74558c08caaa6bad906"
     }
-  ],
-  "offline_conclusion": "success",
-  "analytic_environment_oracle": {
-    "cases": 2,
-    "rgb_coefficients": 54,
-    "sphere_area": 12.5663710325,
-    "max_error": 2.72909717136e-06
-  },
-  "offline_outputs": {
-    "environments": 3,
-    "modes": [
-      "unshadowed",
-      "shadowed"
-    ],
-    "unique_vertices": 1016,
-    "face_vertices": 6000,
-    "light_coefficients_rgb": 27,
-    "finite_and_dimensions_checked": true
-  }
+  ]
 }
