@@ -1,3 +1,10 @@
+## 2026-11-19 GAMES202 HW2 离线端初版断点
+
+- HW1 f468ceb/run44425430788最近核对仍in_progress，停在Chromium依赖安装；未重启、未判失败/通过。继续等同一run终态，最终三图须复核异常地面自阴影是否消失。
+- 等待期间新独立工作树 D:/develops/git/github/js/games202-hw2，分支edidada/hw2从官方main127ee79建立；WIP提交118e871已推送，仅改hw2/prt/src/prt.cpp，未新增Python源文件，未编译运行/未验收。
+- 初版补cubemap环境球谐积分、无阴影max(cos,0)/有阴影射线可见性传输项；修正六面方向与名称顺序、stb malloc与delete[]不匹配（复制到new[]并stbi_image_free）、强制RGB通道及输出精度；限制当前单mesh索引，删除零结果伪装法线显示。仍需实现实时PRT材质、数据加载与远程独立YAML/解析oracle/正式模型/源码包验证；interreflection/SH旋转bonus也尚未实现。Li的Lambert归一化和渲染端约定需核对，不当作完整实现。
+- 下一步先跟进HW1最终run，再补HW2全部链路并只在Actions构建运行。catalog未标HW2通过，其他课程目标保持，Ruby/Java跳过。
+
 ## 2026-11-19 GAMES202 HW1 加载修复已通过，深度编码待验
 
 - 1f675a9/run44330065848仍首页面超时；35bf30f显式await模型/材质/纹理及缓存fetch shader，run44425074082 completed/success，100矩阵/15 shader/5网格和ZIP四完整RGBA复现通过，四PNG与RGBA一致、25源码文件匹配当轮Git blob。
