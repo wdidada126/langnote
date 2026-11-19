@@ -1,3 +1,9 @@
+## 2026-11-19 GAMES202 HW2 独立离线CI首次构建
+
+- c5c1a6b新增独立hw2.yml及verify-hw2.sh，原Nori构建/--precompute、三个官方环境×有无阴影六组预计算；使用与WebGL相同bunny.obj避免面序错配，尚不含完整WebGL/解析oracle/源码包验收。
+- 首轮run44427684186 failure为NanoGUI缺resources/bin2c.cmake，未运行预计算；原始构建/日志/SHA256归档GAMES202-HW2-*。4b155ba2f1b348c1d6ed8252ac69aad317fb3300补资源生成脚本，run44428060015当前in_progress，继续看终态修复。
+- HW1 96f5436/run44427166965仍in_progress/Chromium安装，跟进同一run，须新地面像素回归及看图通过后再验收。两项catalog均不提前标通过；其他课程继续，Ruby/Java跳过、本地未编译运行实验。
+
 ## 2026-11-19 GAMES202 HW1 过滤自阴影修复、HW2材质初版
 
 - f468ceb/run44425430788 completed/success且大块地面黑区消失，但查看PCF仍有地面颗粒自阴影，未验收。新96f54369826cfd4685a68265eac5b7dc65b64406增加斜率/滤波半径bias及四处无遮挡地面像素回归；run44427166965当前in_progress，继续跟进终态及三图，catalog不标通过。
