@@ -1,0 +1,139 @@
+{
+  "course": "PKU-Compilers",
+  "lab": "Lv2-code-gen",
+  "repository": "edidada/pku-sysy-rust",
+  "branch": "edidada/lv2-code-gen",
+  "commit": "8d1b3f6718e541e17e264074e3500012ab592d6c",
+  "run_url": "https://github.com/edidada/pku-sysy-rust/actions/runs/44720896190",
+  "conclusion": "success",
+  "official_koopa_passed": 7,
+  "official_riscv_passed": 7,
+  "rv32_full_register_checks": 234,
+  "negative_same_low_byte_rejected": true,
+  "elf_class": 32,
+  "elf_machine": "RISC-V",
+  "local_compilation": false,
+  "scope": "Lv2 single main returning nonnegative integer; not expressions or full SysY",
+  "raw_evidence": [
+    {
+      "path": ".gitattributes",
+      "bytes": 9,
+      "sha256": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992"
+    },
+    {
+      "path": "full-run.log",
+      "bytes": 71733,
+      "sha256": "18644909ebaca86c6b15fdc3c872b664b6e90e37cde2a7639bf67b6a1e419721"
+    },
+    {
+      "path": "lv2-official/lv2-koopa-official.txt",
+      "bytes": 2799,
+      "sha256": "d906da6c07a7cad26fad985a94ac0a40ce6796fcca8df2c384eb0a936d74d4c9"
+    },
+    {
+      "path": "lv2-official/lv2-riscv-official.txt",
+      "bytes": 530,
+      "sha256": "a2cdd8ae40e0e000475b3a4ade0d80d6e049b667e80f4293e7d50c486a5f1ad2"
+    },
+    {
+      "path": "lv2-runtime/evidence/rv32/checks.json",
+      "bytes": 18576,
+      "sha256": "b525d48e8f428ad64e3a131a6cba400c978d428f7ba356b3cba1fa5c94094a8e"
+    },
+    {
+      "path": "lv2-runtime/evidence/rv32/input.c",
+      "bytes": 56,
+      "sha256": "d3db63b8e8fee19518a22c7c1db38d3282d34ebb1ec8c1cde337b1e682117d9d"
+    },
+    {
+      "path": "lv2-runtime/evidence/rv32/main.o",
+      "bytes": 632,
+      "sha256": "ec9dec84a6d48bb1eaac961a91d6ac8cb649c7bd9f1b074ae160098dcf49b2c5"
+    },
+    {
+      "path": "lv2-runtime/evidence/rv32/main.s",
+      "bytes": 65,
+      "sha256": "d4000de8b333287b321e3ab755cae3fdf6312cead53f293bcbba57c9c29308a6"
+    },
+    {
+      "path": "lv2-runtime/evidence/rv32/negative-control.json",
+      "bytes": 80,
+      "sha256": "7bfec5a2be813608893a501c22035bb44df596703203a8c53c3edc134845e049"
+    },
+    {
+      "path": "lv2-runtime/evidence/rv32/program",
+      "bytes": 924,
+      "sha256": "3cbf391c05582985633d3483d4a86de06c343c90f61e8586d8fc962c0995888d"
+    },
+    {
+      "path": "lv2-runtime/evidence/rv32/start.o",
+      "bytes": 816,
+      "sha256": "89fd350eb6d0bae1568206111a954c9560e40b182d24e7d1f4cb0ceb4ab647fe"
+    },
+    {
+      "path": "lv2-runtime/evidence/rv32/start.s",
+      "bytes": 134,
+      "sha256": "0802de52d5139f1082e0b52510cb32570500f7fd10844e6bcea4bb1d03767215"
+    },
+    {
+      "path": "lv2-runtime/evidence/rv32/wrong-program",
+      "bytes": 924,
+      "sha256": "cf871c180d6f1b91438df1519373f1dd7eb6761f15a9dd09f5710faddfe519f4"
+    },
+    {
+      "path": "lv2-runtime/evidence/rv32/wrong.o",
+      "bytes": 628,
+      "sha256": "a82d99fd21d85f3b6c88749b17a0c523f5ba0e9184d534eeea334a8bf8a08361"
+    },
+    {
+      "path": "lv2-runtime/evidence/rv32/wrong.s",
+      "bytes": 58,
+      "sha256": "856c29e518878f733d125a6fa6d6d7921a97534a80bf7fbd4bf3176b1a3cb78f"
+    },
+    {
+      "path": "lv2-runtime/rv32-runtime.log",
+      "bytes": 72,
+      "sha256": "ab5f7113d93561247faccd509edfd5f062a567f19a6000ef5d322dca9f149a6a"
+    },
+    {
+      "path": "source/.github/workflows/lv2-code-gen.yml",
+      "bytes": 1682,
+      "sha256": "6c2b0cdb43998d27cdddbdedfb2b4cdeb9975291c7d63c6e5a6f9a680ef013a1"
+    },
+    {
+      "path": "source/Cargo.lock",
+      "bytes": 157,
+      "sha256": "d9ef6e5583f7d890f0d04e62618cb6e2f0d0ce5c73120d0ea55346c92b1fcc29"
+    },
+    {
+      "path": "source/Cargo.toml",
+      "bytes": 84,
+      "sha256": "84ce2e3c76aee5f050edcc7d0a70f8dc62b0cd9b2cbb6903d427b4acad3057e4"
+    },
+    {
+      "path": "source/reports/lv2-code-gen.md",
+      "bytes": 1161,
+      "sha256": "c29bae23b5b2f14c2893539818811c934a1b69a5d45ac5310a99e548b7603b7f"
+    },
+    {
+      "path": "source/scripts/verify-rv32.sh",
+      "bytes": 2411,
+      "sha256": "ab38e712976da6a33b9a425033ede5a28972479237efbb959bcb0cd26616d2a3"
+    },
+    {
+      "path": "source/src/ir.rs",
+      "bytes": 3058,
+      "sha256": "7a878605f576ee91b3cf84f8061c90020401d7a84fcd5eb8371231fa96c434b3"
+    },
+    {
+      "path": "source/src/lib.rs",
+      "bytes": 4841,
+      "sha256": "b4efcb96959052b85f3df841e15165d6c2dcb9c65104f333de41ea123bf55027"
+    },
+    {
+      "path": "source/src/main.rs",
+      "bytes": 657,
+      "sha256": "7b0c6a76f61e3a2501035d5bcf4bbe7c19c52b459707b1463cf423b731dd4b0d"
+    }
+  ]
+}

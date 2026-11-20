@@ -5561,14 +5561,14 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/pku-sysy-rust",
           "local_path": "D:\\develops\\git\\github\\rust\\pku-sysy-rust",
-          "labs_status": "未实现；仅建立源码工作区",
+          "labs_status": "Lv1官方Koopa7/7；Lv2内存IR/目标代码生成、官方Koopa和RISC-V各7/7、234完整a0 QEMU及负对照、Rust/CLI通过；Lv3及后续未实现",
           "work_branch": "edidada/pku-compilers-labs",
           "checkout_status": "已克隆并建立实验分支",
           "local_commit": "17bb0febbbf83f4d15b3e6466d658bde88f223c4"
         }
       ],
       "status": "待核实最新期次",
-      "labs_status": "Lv1 官方7/7及Rust单元/CLI通过；后续等级未实现",
+      "labs_status": "Lv1官方Koopa7/7；Lv2内存IR/目标代码生成、官方Koopa和RISC-V各7/7、234完整a0 QEMU及负对照、Rust/CLI通过；Lv3及后续未实现",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/编译原理/PKU-Compilers.md",
       "csdiy_source_blob": "8d3748d029ca463a26d0df4ba8fbd931c31d0fae",
@@ -5602,6 +5602,15 @@
           "status": "官方compiler-dev Koopa Lv1 7/7；单元及CLI通过",
           "report": "https://github.com/edidada/pku-sysy-rust/blob/edidada/lv1-main/reports/lv1-main.md",
           "run_url": "https://github.com/edidada/pku-sysy-rust/actions/runs/41455541555"
+        },
+        {
+          "lab": "lv2-code-gen",
+          "branch": "edidada/lv2-code-gen",
+          "commit": "8d1b3f6718e541e17e264074e3500012ab592d6c",
+          "status": "内存IR与目标生成、官方两模式各7/7、234 RV32完整寄存器与负例通过；非完整SysY",
+          "report": "courses/lab-reports/PKU-Compilers-Lv2-analysis.md",
+          "evidence": "courses/lab-reports/PKU-Compilers-Lv2-results.json",
+          "run_url": "https://github.com/edidada/pku-sysy-rust/actions/runs/44720896190"
         }
       ]
     },

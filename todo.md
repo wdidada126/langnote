@@ -1,3 +1,9 @@
+## 2026-11-20 PKU 编译实践Lv2官方与RV32验证通过
+
+- 复读官方Lv2要求，从已验Lv1建立独立edidada/lv2-code-gen；8d1b3f6补Program/Function/Block/Return内存IR，两后端共用遍历。不是把Lv1已有汇编字符串当作完整Lv2。
+- 最终8d1b3f6/run44720896190 completed/success：官方Koopa/RISC-V各7/7，Rust六单元/CLI及234组完整32位a0真实QEMU通过；同低8位错误负对照正确拒绝。32位RISC-V ELF头、原始日志/源码/结果SHA256已归档PKU-Compilers-Lv2-*；Lv3+继续未实现。
+- GAMES101 HW3官方更正页再读成功，但清华403、SmartChair HTTP/HTTPS500重现，source-audit已更新；不导入旧框架。HW5官方数据缺口保留。Ruby/Java跳过，本地未编译运行，全目标保持。
+
 ## 2026-11-20 GAMES202 HW5 À-Trous与源码包合成验证
 
 - 最终bbf05afaf156a5b6891f9757da83862178e7644e/run44644477868 completed/success；双边/À-Trous四组12帧，移动历史与每模式11次显露背景拒绝、旋转/缩放/齐次解析、小波单层与膨胀冲激通过。普通/sanitizer完整输出一致。
