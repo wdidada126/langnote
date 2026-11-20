@@ -1,0 +1,562 @@
+lut	Set up job	﻿2026-11-19T23:57:37.4285539Z Current runner version: '2.338.2'
+lut	Set up job	2026-11-19T23:57:37.4322974Z ##[group]Runner Image Provisioner
+lut	Set up job	2026-11-19T23:57:37.4324491Z Hosted Compute Agent
+lut	Set up job	2026-11-19T23:57:37.4325857Z Version: 20261103.629
+lut	Set up job	2026-11-19T23:57:37.4327121Z Commit: 15dbd9ccb5dbf34fae002b6ed1a2670f52df37bc
+lut	Set up job	2026-11-19T23:57:37.4328718Z Build Date: 2026-11-03T17:26:59Z
+lut	Set up job	2026-11-19T23:57:37.4330039Z Worker ID: {7c453511-083e-440a-a95f-74ce366cfdbf}
+lut	Set up job	2026-11-19T23:57:37.4331660Z Region: canadaeast
+lut	Set up job	2026-11-19T23:57:37.4332826Z Cloud: Azure
+lut	Set up job	2026-11-19T23:57:37.4333868Z ##[endgroup]
+lut	Set up job	2026-11-19T23:57:37.4336091Z ##[group]Operating System
+lut	Set up job	2026-11-19T23:57:37.4337474Z Ubuntu
+lut	Set up job	2026-11-19T23:57:37.4338483Z 22.04.5
+lut	Set up job	2026-11-19T23:57:37.4339558Z LTS
+lut	Set up job	2026-11-19T23:57:37.4340545Z ##[endgroup]
+lut	Set up job	2026-11-19T23:57:37.4341877Z ##[group]Runner Image
+lut	Set up job	2026-11-19T23:57:37.4343077Z Image: ubuntu-22.04
+lut	Set up job	2026-11-19T23:57:37.4344057Z Version: 20261111.360.2
+lut	Set up job	2026-11-19T23:57:37.4345981Z Included Software: https://github.com/actions/runner-images/blob/ubuntu22/20261111.360/images/ubuntu/Ubuntu2204-Readme.md
+lut	Set up job	2026-11-19T23:57:37.4348903Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu22%2F20261111.360
+lut	Set up job	2026-11-19T23:57:37.4350960Z ##[endgroup]
+lut	Set up job	2026-11-19T23:57:37.4352849Z ##[group]GITHUB_TOKEN Permissions
+lut	Set up job	2026-11-19T23:57:37.4355790Z Contents: read
+lut	Set up job	2026-11-19T23:57:37.4356774Z Metadata: read
+lut	Set up job	2026-11-19T23:57:37.4357758Z ##[endgroup]
+lut	Set up job	2026-11-19T23:57:37.4361393Z Secret source: Actions
+lut	Set up job	2026-11-19T23:57:37.4363452Z Cache mode: write
+lut	Set up job	2026-11-19T23:57:37.4365443Z Prepare workflow directory
+lut	Set up job	2026-11-19T23:57:37.4751573Z Prepare all required actions
+lut	Set up job	2026-11-19T23:57:37.4802589Z Getting action download info
+lut	Set up job	2026-11-19T23:57:37.7193026Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+lut	Set up job	2026-11-19T23:57:37.8787372Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+lut	Set up job	2026-11-19T23:57:38.1461268Z Complete job name: lut
+lut	Run actions/checkout@v4	﻿2026-11-19T23:57:38.2346950Z ##[group]Run actions/checkout@v4
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.2347908Z with:
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.2348448Z   repository: edidada/games202-official-starters
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.2352700Z   token: ***
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.2353192Z   ssh-strict: true
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.2353665Z   ssh-user: git
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.2354165Z   persist-credentials: true
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.2354688Z   clean: true
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.2355174Z   sparse-checkout-cone-mode: true
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.2355728Z   fetch-depth: 1
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.2356192Z   fetch-tags: false
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.2356682Z   show-progress: true
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.2357169Z   lfs: false
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.2357627Z   submodules: false
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.2358122Z   set-safe-directory: true
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.2358668Z   allow-unsafe-pr-checkout: false
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.2359535Z ##[endgroup]
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.4708251Z Syncing repository: edidada/games202-official-starters
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.4711428Z ##[group]Getting Git version info
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.4713132Z Working directory is '/home/runner/work/games202-official-starters/games202-official-starters'
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.4747564Z [command]/usr/bin/git version
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.5715896Z git version 2.56.1
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.5739516Z ##[endgroup]
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.5757090Z Temporarily overriding HOME='/home/runner/work/_temp/9b5d2ce2-9497-42b7-9942-fb313243a8b0' before making global git config changes
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.5759523Z Adding repository directory to the temporary git global config as a safe directory
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.5764363Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/games202-official-starters/games202-official-starters
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.5909880Z Deleting the contents of '/home/runner/work/games202-official-starters/games202-official-starters'
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.5915137Z ##[group]Initializing the repository
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.5920551Z [command]/usr/bin/git init /home/runner/work/games202-official-starters/games202-official-starters
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.6246775Z hint: Using 'master' as the name for the initial branch. This default branch name
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.6248801Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.6249901Z hint: to use in all of your new repositories, which will suppress this warning,
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.6251080Z hint: call:
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.6251551Z hint:
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.6252129Z hint: 	git config --global init.defaultBranch <name>
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.6252834Z hint:
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.6253491Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.6254498Z hint: 'development'. The just-created branch can be renamed via this command:
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.6255292Z hint:
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.6255732Z hint: 	git branch -m <name>
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.6256248Z hint:
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.6256925Z hint: Disable this message with "git config set advice.defaultBranchName false"
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.6287202Z Initialized empty Git repository in /home/runner/work/games202-official-starters/games202-official-starters/.git/
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.6300057Z [command]/usr/bin/git remote add origin https://github.com/edidada/games202-official-starters
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.6387365Z ##[endgroup]
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.6388516Z ##[group]Disabling automatic garbage collection
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.6393082Z [command]/usr/bin/git config --local gc.auto 0
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.6435181Z ##[endgroup]
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.6436446Z ##[group]Setting up auth
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.6442942Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.6484253Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.7924589Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.7965702Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.8227656Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.8266944Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.8522792Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.8568339Z ##[endgroup]
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.8569725Z ##[group]Fetching the repository
+lut	Run actions/checkout@v4	2026-11-19T23:57:38.8579246Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +681a4fe4af75e90e77b0c42de244b4942e9051e8:refs/remotes/origin/edidada/hw4
+lut	Run actions/checkout@v4	2026-11-19T23:57:40.8681353Z From https://github.com/edidada/games202-official-starters
+lut	Run actions/checkout@v4	2026-11-19T23:57:40.8684053Z  * [new ref]         681a4fe4af75e90e77b0c42de244b4942e9051e8 -> origin/edidada/hw4
+lut	Run actions/checkout@v4	2026-11-19T23:57:40.8689766Z ##[endgroup]
+lut	Run actions/checkout@v4	2026-11-19T23:57:40.8692002Z ##[group]Determining the checkout info
+lut	Run actions/checkout@v4	2026-11-19T23:57:40.8694238Z ##[endgroup]
+lut	Run actions/checkout@v4	2026-11-19T23:57:40.8699719Z [command]/usr/bin/git sparse-checkout disable
+lut	Run actions/checkout@v4	2026-11-19T23:57:40.8798884Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+lut	Run actions/checkout@v4	2026-11-19T23:57:40.8835245Z ##[group]Checking out the ref
+lut	Run actions/checkout@v4	2026-11-19T23:57:40.8839122Z [command]/usr/bin/git checkout --progress --force -B edidada/hw4 refs/remotes/origin/edidada/hw4
+lut	Run actions/checkout@v4	2026-11-19T23:57:41.8347051Z Switched to a new branch 'edidada/hw4'
+lut	Run actions/checkout@v4	2026-11-19T23:57:41.8348294Z branch 'edidada/hw4' set up to track 'origin/edidada/hw4'.
+lut	Run actions/checkout@v4	2026-11-19T23:57:41.8399618Z ##[endgroup]
+lut	Run actions/checkout@v4	2026-11-19T23:57:41.8453473Z [command]/usr/bin/git log -1 --format=%H
+lut	Run actions/checkout@v4	2026-11-19T23:57:41.8486693Z 681a4fe4af75e90e77b0c42de244b4942e9051e8
+lut	Run bash ci/verify-hw4.sh	﻿2026-11-19T23:57:41.8734298Z ##[group]Run bash ci/verify-hw4.sh
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:41.8734994Z ^[[36;1mbash ci/verify-hw4.sh^[[0m
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:41.8815298Z shell: /usr/bin/bash -e {0}
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:41.8816100Z ##[endgroup]
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:42.9971563Z -- The C compiler identification is GNU 11.4.0
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:43.5811121Z -- The CXX compiler identification is GNU 11.4.0
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:43.6639503Z -- Detecting C compiler ABI info
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:43.8390381Z -- Detecting C compiler ABI info - done
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:43.8588168Z -- Check for working C compiler: /usr/bin/cc - skipped
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:43.8630781Z -- Detecting C compile features
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:43.8638480Z -- Detecting C compile features - done
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:43.8880364Z -- Detecting CXX compiler ABI info
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:43.9889844Z -- Detecting CXX compiler ABI info - done
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:44.0068692Z -- Check for working CXX compiler: /usr/bin/c++ - skipped
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:44.0081484Z -- Detecting CXX compile features
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:44.0082531Z -- Detecting CXX compile features - done
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:44.0187782Z -- Configuring done (1.8s)
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:44.0303940Z -- Generating done (0.0s)
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:44.0307875Z -- Build files have been written to: /home/runner/work/games202-official-starters/games202-official-starters/hw4/lut-gen/build-normal
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:44.0532114Z [  8%] Building CXX object CMakeFiles/lut-Emu-MC.dir/Emu_MC.cpp.o
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:44.0541661Z [ 16%] Building CXX object CMakeFiles/lut-Eavg-MC.dir/Eavg_MC.cpp.o
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:49.7387896Z [ 25%] Linking CXX executable lut-Eavg-MC
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:49.8006792Z [ 25%] Built target lut-Eavg-MC
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:49.8077704Z [ 33%] Linking CXX executable lut-Emu-MC
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:49.8094386Z [ 41%] Building CXX object CMakeFiles/lut-Emu-IS.dir/Emu_IS.cpp.o
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:49.8721978Z [ 41%] Built target lut-Emu-MC
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:49.8806440Z [ 50%] Building CXX object CMakeFiles/lut-Eavg-IS.dir/Eavg_IS.cpp.o
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:54.5448014Z [ 58%] Linking CXX executable lut-Eavg-IS
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:54.6076835Z [ 58%] Built target lut-Eavg-IS
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:54.6160286Z [ 66%] Building CXX object CMakeFiles/brdf-tests.dir/tests.cpp.o
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:54.9361477Z [ 75%] Linking CXX executable lut-Emu-IS
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:55.0007459Z [ 75%] Built target lut-Emu-IS
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:55.0111936Z [ 83%] Building CXX object CMakeFiles/lut-check.dir/lut_check.cpp.o
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:55.2838789Z [ 91%] Linking CXX executable brdf-tests
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:55.3548962Z [ 91%] Built target brdf-tests
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:58.5980241Z [100%] Linking CXX executable lut-check
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:58.6599209Z [100%] Built target lut-check
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:58.7382572Z QUADRATURE rough=0.15 mu=0.2 reference=0.365005427134 IS=0.36525092302 MC=0.356642812036 split_colored=0.206728328486
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:58.8096945Z QUADRATURE rough=0.15 mu=0.5 reference=0.734465096385 IS=0.73444998782 MC=0.735848696983 split_colored=0.286284508205
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:58.8813677Z QUADRATURE rough=0.15 mu=0.9 reference=0.962387663169 IS=0.962385241612 MC=0.962417425376 split_colored=0.356092466407
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:58.9526220Z QUADRATURE rough=0.5 mu=0.2 reference=0.406697602692 IS=0.406694620777 MC=0.406715875439 split_colored=0.175141954311
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:59.0256231Z QUADRATURE rough=0.5 mu=0.5 reference=0.585264529512 IS=0.585261637049 MC=0.5852634782 split_colored=0.224648967556
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:59.0971538Z QUADRATURE rough=0.5 mu=0.9 reference=0.811723250246 IS=0.811721620538 MC=0.811722653903 split_colored=0.30048324606
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:59.1689605Z QUADRATURE rough=0.8 mu=0.2 reference=0.508620587904 IS=0.508616171415 MC=0.508622190119 split_colored=0.198282652078
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:59.2401248Z QUADRATURE rough=0.8 mu=0.5 reference=0.490898142348 IS=0.4908978544 MC=0.490898352986 split_colored=0.184649492477
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:59.3111515Z QUADRATURE rough=0.8 mu=0.9 reference=0.506856145517 IS=0.506856387418 MC=0.506856268033 split_colored=0.187696073795
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:59.3868293Z QUADRATURE rough=1 mu=0.2 reference=0.511421564415 IS=0.511419162826 MC=0.511421362718 split_colored=0.194998995183
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:59.4577402Z QUADRATURE rough=1 mu=0.5 reference=0.409137251532 IS=0.409139005207 MC=0.409137090175 split_colored=0.152928520976
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:59.5290373Z QUADRATURE rough=1 mu=0.9 reference=0.323003093315 IS=0.323002402718 MC=0.323002965927 split_colored=0.119612142051
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:57:59.5323672Z PASS 12 energy/colored quadratures, 3 NDF integrals, 3 white furnaces, reciprocity/Fresnel/limits; worst_IS=0.000245495885874
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:06.3451085Z ENERGY mode=cosine resolution=128 samples=4096 raw_above_one=219
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:10.1228977Z ENERGY mode=GGX resolution=128 samples=4096 raw_above_one=0
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:10.1519740Z LUT_CHECK GGX_E_MC_LUT energy_rows=16384 average_rows=128 raw_clipped_for_display=219 max_split_partition_error=1.47479e-13
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:10.1755876Z LUT_CHECK GGX_E_LUT energy_rows=16384 average_rows=128 raw_clipped_for_display=0 max_split_partition_error=7.136e-15
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:10.1757191Z PASS LUT orientation/quantization, average weighted integral and constant rows
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:10.2240462Z -- The C compiler identification is GNU 11.4.0
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:10.2811420Z -- The CXX compiler identification is GNU 11.4.0
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:10.2898084Z -- Detecting C compiler ABI info
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:10.3450233Z -- Detecting C compiler ABI info - done
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:10.3631569Z -- Check for working C compiler: /usr/bin/cc - skipped
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:10.3635071Z -- Detecting C compile features
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:10.3639530Z -- Detecting C compile features - done
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:10.3752828Z -- Detecting CXX compiler ABI info
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:10.4405980Z -- Detecting CXX compiler ABI info - done
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:10.4586169Z -- Check for working CXX compiler: /usr/bin/c++ - skipped
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:10.4589865Z -- Detecting CXX compile features
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:10.4596655Z -- Detecting CXX compile features - done
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:10.4657299Z -- Configuring done (0.3s)
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:10.4796716Z -- Generating done (0.0s)
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:10.4801464Z -- Build files have been written to: /home/runner/work/games202-official-starters/games202-official-starters/hw4/lut-gen/build-sanitized
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:10.5011998Z [  8%] Building CXX object CMakeFiles/lut-Emu-MC.dir/Emu_MC.cpp.o
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:10.5015595Z [ 16%] Building CXX object CMakeFiles/lut-Eavg-MC.dir/Eavg_MC.cpp.o
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:26.3953241Z [ 25%] Linking CXX executable lut-Eavg-MC
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:26.6263930Z [ 25%] Built target lut-Eavg-MC
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:26.6349828Z [ 33%] Building CXX object CMakeFiles/lut-Emu-IS.dir/Emu_IS.cpp.o
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:26.6799981Z [ 41%] Linking CXX executable lut-Emu-MC
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:26.7616568Z [ 41%] Built target lut-Emu-MC
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:26.7698445Z [ 50%] Building CXX object CMakeFiles/lut-Eavg-IS.dir/Eavg_IS.cpp.o
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:42.6969433Z [ 58%] Linking CXX executable lut-Eavg-IS
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:42.7776380Z [ 58%] Built target lut-Eavg-IS
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:42.7858985Z [ 66%] Building CXX object CMakeFiles/brdf-tests.dir/tests.cpp.o
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:42.8756735Z [ 75%] Linking CXX executable lut-Emu-IS
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:42.9576736Z [ 75%] Built target lut-Emu-IS
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:42.9659050Z [ 83%] Building CXX object CMakeFiles/lut-check.dir/lut_check.cpp.o
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:43.8647111Z [ 91%] Linking CXX executable brdf-tests
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:43.9223339Z [ 91%] Built target brdf-tests
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:54.5289806Z [100%] Linking CXX executable lut-check
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:54.6115361Z [100%] Built target lut-check
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:54.9104995Z QUADRATURE rough=0.15 mu=0.2 reference=0.365005427134 IS=0.36525092302 MC=0.356642812036 split_colored=0.206728328486
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:55.0057810Z QUADRATURE rough=0.15 mu=0.5 reference=0.734465096385 IS=0.73444998782 MC=0.735848696983 split_colored=0.286284508205
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:55.0999679Z QUADRATURE rough=0.15 mu=0.9 reference=0.962387663169 IS=0.962385241612 MC=0.962417425376 split_colored=0.356092466407
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:55.1928438Z QUADRATURE rough=0.5 mu=0.2 reference=0.406697602692 IS=0.406694620777 MC=0.406715875439 split_colored=0.175141954311
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:55.2859156Z QUADRATURE rough=0.5 mu=0.5 reference=0.585264529512 IS=0.585261637049 MC=0.5852634782 split_colored=0.224648967556
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:55.3793428Z QUADRATURE rough=0.5 mu=0.9 reference=0.811723250246 IS=0.811721620538 MC=0.811722653903 split_colored=0.30048324606
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:55.4719530Z QUADRATURE rough=0.8 mu=0.2 reference=0.508620587904 IS=0.508616171415 MC=0.508622190119 split_colored=0.198282652078
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:55.5658105Z QUADRATURE rough=0.8 mu=0.5 reference=0.490898142348 IS=0.4908978544 MC=0.490898352986 split_colored=0.184649492477
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:55.6588337Z QUADRATURE rough=0.8 mu=0.9 reference=0.506856145517 IS=0.506856387418 MC=0.506856268033 split_colored=0.187696073795
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:55.7512919Z QUADRATURE rough=1 mu=0.2 reference=0.511421564415 IS=0.511419162826 MC=0.511421362718 split_colored=0.194998995183
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:55.8441705Z QUADRATURE rough=1 mu=0.5 reference=0.409137251532 IS=0.409139005207 MC=0.409137090175 split_colored=0.152928520976
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:55.9365435Z QUADRATURE rough=1 mu=0.9 reference=0.323003093315 IS=0.323002402718 MC=0.323002965927 split_colored=0.119612142051
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:58:55.9410262Z PASS 12 energy/colored quadratures, 3 NDF integrals, 3 white furnaces, reciprocity/Fresnel/limits; worst_IS=0.000245495885874
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:59:06.3492333Z ENERGY mode=cosine resolution=128 samples=4096 raw_above_one=219
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:59:12.8747606Z ENERGY mode=GGX resolution=128 samples=4096 raw_above_one=0
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:59:12.9809468Z LUT_CHECK GGX_E_MC_LUT energy_rows=16384 average_rows=128 raw_clipped_for_display=219 max_split_partition_error=1.47479e-13
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:59:13.0436591Z LUT_CHECK GGX_E_LUT energy_rows=16384 average_rows=128 raw_clipped_for_display=0 max_split_partition_error=7.136e-15
+lut	Run bash ci/verify-hw4.sh	2026-11-19T23:59:13.0437821Z PASS LUT orientation/quantization, average weighted integral and constant rows
+lut	Run actions/upload-artifact@v4	﻿2026-11-19T23:59:38.1885330Z ##[group]Run actions/upload-artifact@v4
+lut	Run actions/upload-artifact@v4	2026-11-19T23:59:38.1885644Z with:
+lut	Run actions/upload-artifact@v4	2026-11-19T23:59:38.1885842Z   name: hw4-evidence
+lut	Run actions/upload-artifact@v4	2026-11-19T23:59:38.1886051Z   path: evidence/
+lut	Run actions/upload-artifact@v4	2026-11-19T23:59:38.1886277Z   if-no-files-found: warn
+lut	Run actions/upload-artifact@v4	2026-11-19T23:59:38.1886505Z   compression-level: 6
+lut	Run actions/upload-artifact@v4	2026-11-19T23:59:38.1886711Z   overwrite: false
+lut	Run actions/upload-artifact@v4	2026-11-19T23:59:38.1886915Z   include-hidden-files: false
+lut	Run actions/upload-artifact@v4	2026-11-19T23:59:38.1887142Z ##[endgroup]
+lut	Run actions/upload-artifact@v4	2026-11-19T23:59:38.3792115Z (node:2701) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+lut	Run actions/upload-artifact@v4	2026-11-19T23:59:38.3793064Z (Use `node --trace-deprecation ...` to show where the warning was created)
+lut	Run actions/upload-artifact@v4	2026-11-19T23:59:38.3936660Z With the provided path, there will be 31 files uploaded
+lut	Run actions/upload-artifact@v4	2026-11-19T23:59:38.3961295Z Artifact name is valid!
+lut	Run actions/upload-artifact@v4	2026-11-19T23:59:38.3961928Z Root directory input is valid!
+lut	Run actions/upload-artifact@v4	2026-11-19T23:59:38.6470049Z Beginning upload of artifact content to blob storage
+lut	Run actions/upload-artifact@v4	2026-11-19T23:59:39.0069145Z (node:2701) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+lut	Run actions/upload-artifact@v4	2026-11-19T23:59:39.3650470Z Uploaded bytes 3244872
+lut	Run actions/upload-artifact@v4	2026-11-19T23:59:39.4048374Z Finished uploading artifact content to blob storage!
+lut	Run actions/upload-artifact@v4	2026-11-19T23:59:39.4049507Z SHA256 digest of uploaded artifact zip is beb1f3bf98c0f3bdde30c55963439e6fdfbda7f3cacc0f830bc386c7535760e8
+lut	Run actions/upload-artifact@v4	2026-11-19T23:59:39.4051923Z Finalizing artifact upload
+lut	Run actions/upload-artifact@v4	2026-11-19T23:59:39.7473128Z Artifact hw4-evidence.zip successfully finalized. Artifact ID 14586971764
+lut	Run actions/upload-artifact@v4	2026-11-19T23:59:39.7474464Z Artifact hw4-evidence has been successfully uploaded! Final size is 3244872 bytes. Artifact ID is 14586971764
+lut	Run actions/upload-artifact@v4	2026-11-19T23:59:39.7481084Z Artifact download URL: https://github.com/edidada/games202-official-starters/actions/runs/44641909297/artifacts/14586971764
+lut	Post Run actions/checkout@v4	﻿2026-11-19T23:59:39.7726776Z Post job cleanup.
+lut	Post Run actions/checkout@v4	2026-11-19T23:59:39.8675533Z [command]/usr/bin/git version
+lut	Post Run actions/checkout@v4	2026-11-19T23:59:39.8723872Z git version 2.56.1
+lut	Post Run actions/checkout@v4	2026-11-19T23:59:39.8764369Z Temporarily overriding HOME='/home/runner/work/_temp/92544efd-154a-4f57-baf7-a62f570a46c4' before making global git config changes
+lut	Post Run actions/checkout@v4	2026-11-19T23:59:39.8766072Z Adding repository directory to the temporary git global config as a safe directory
+lut	Post Run actions/checkout@v4	2026-11-19T23:59:39.8769616Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/games202-official-starters/games202-official-starters
+lut	Post Run actions/checkout@v4	2026-11-19T23:59:39.8811636Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+lut	Post Run actions/checkout@v4	2026-11-19T23:59:39.8852077Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+lut	Post Run actions/checkout@v4	2026-11-19T23:59:39.9188775Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+lut	Post Run actions/checkout@v4	2026-11-19T23:59:39.9221290Z http.https://github.com/.extraheader
+lut	Post Run actions/checkout@v4	2026-11-19T23:59:39.9233618Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+lut	Post Run actions/checkout@v4	2026-11-19T23:59:39.9287033Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+lut	Post Run actions/checkout@v4	2026-11-19T23:59:39.9583697Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+lut	Post Run actions/checkout@v4	2026-11-19T23:59:39.9643230Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+lut	Complete job	﻿2026-11-19T23:59:40.0129755Z Cleaning up orphan processes
+lut	Complete job	2026-11-19T23:59:40.0498613Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+webgl	Set up job	﻿2026-11-19T23:59:45.7053231Z Current runner version: '2.338.2'
+webgl	Set up job	2026-11-19T23:59:45.7076678Z ##[group]Runner Image Provisioner
+webgl	Set up job	2026-11-19T23:59:45.7077455Z Hosted Compute Agent
+webgl	Set up job	2026-11-19T23:59:45.7078071Z Version: 20261103.629
+webgl	Set up job	2026-11-19T23:59:45.7078633Z Commit: 15dbd9ccb5dbf34fae002b6ed1a2670f52df37bc
+webgl	Set up job	2026-11-19T23:59:45.7079259Z Build Date: 2026-11-03T17:26:59Z
+webgl	Set up job	2026-11-19T23:59:45.7079931Z Worker ID: {168221f9-2161-46d9-ba97-3f02efacdafe}
+webgl	Set up job	2026-11-19T23:59:45.7080530Z Region: westus3
+webgl	Set up job	2026-11-19T23:59:45.7080987Z Cloud: Azure
+webgl	Set up job	2026-11-19T23:59:45.7081504Z ##[endgroup]
+webgl	Set up job	2026-11-19T23:59:45.7082836Z ##[group]Operating System
+webgl	Set up job	2026-11-19T23:59:45.7083427Z Ubuntu
+webgl	Set up job	2026-11-19T23:59:45.7083932Z 24.04.5
+webgl	Set up job	2026-11-19T23:59:45.7084376Z LTS
+webgl	Set up job	2026-11-19T23:59:45.7084914Z ##[endgroup]
+webgl	Set up job	2026-11-19T23:59:45.7085399Z ##[group]Runner Image
+webgl	Set up job	2026-11-19T23:59:45.7085960Z Image: ubuntu-24.04
+webgl	Set up job	2026-11-19T23:59:45.7086468Z Version: 20261111.370.1
+webgl	Set up job	2026-11-19T23:59:45.7087359Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261111.370/images/ubuntu/Ubuntu2404-Readme.md
+webgl	Set up job	2026-11-19T23:59:45.7088967Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261111.370
+webgl	Set up job	2026-11-19T23:59:45.7089833Z ##[endgroup]
+webgl	Set up job	2026-11-19T23:59:45.7090827Z ##[group]GITHUB_TOKEN Permissions
+webgl	Set up job	2026-11-19T23:59:45.7093049Z Contents: read
+webgl	Set up job	2026-11-19T23:59:45.7093606Z Metadata: read
+webgl	Set up job	2026-11-19T23:59:45.7094119Z ##[endgroup]
+webgl	Set up job	2026-11-19T23:59:45.7096015Z Secret source: Actions
+webgl	Set up job	2026-11-19T23:59:45.7096840Z Cache mode: write
+webgl	Set up job	2026-11-19T23:59:45.7097524Z Prepare workflow directory
+webgl	Set up job	2026-11-19T23:59:45.7489367Z Prepare all required actions
+webgl	Set up job	2026-11-19T23:59:45.7531391Z Getting action download info
+webgl	Set up job	2026-11-19T23:59:46.0695623Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+webgl	Set up job	2026-11-19T23:59:46.2021010Z Download action repository 'actions/setup-node@v4' (SHA:49933ea5288caeca8642d1e84afbd3f7d6820020)
+webgl	Set up job	2026-11-19T23:59:46.3158737Z Download action repository 'actions/download-artifact@v4' (SHA:d3f86a106a0bac45b974a628896c90dbdf5c8093)
+webgl	Set up job	2026-11-19T23:59:46.9558637Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+webgl	Set up job	2026-11-19T23:59:47.3597732Z Complete job name: webgl
+webgl	Initialize containers	﻿2026-11-19T23:59:47.4186043Z ##[group]Checking docker version
+webgl	Initialize containers	2026-11-19T23:59:47.4197559Z ##[command]/usr/bin/docker version --format '{{.Server.APIVersion}}'
+webgl	Initialize containers	2026-11-19T23:59:47.4839650Z '1.48'
+webgl	Initialize containers	2026-11-19T23:59:47.4857469Z Docker daemon API version: '1.48'
+webgl	Initialize containers	2026-11-19T23:59:47.4858791Z ##[command]/usr/bin/docker version --format '{{.Client.APIVersion}}'
+webgl	Initialize containers	2026-11-19T23:59:47.5036610Z '1.48'
+webgl	Initialize containers	2026-11-19T23:59:47.5053173Z Docker client API version: '1.48'
+webgl	Initialize containers	2026-11-19T23:59:47.5058978Z ##[endgroup]
+webgl	Initialize containers	2026-11-19T23:59:47.5062033Z ##[group]Clean up resources from previous jobs
+webgl	Initialize containers	2026-11-19T23:59:47.5068548Z ##[command]/usr/bin/docker ps --all --quiet --no-trunc --filter "label=c2d499"
+webgl	Initialize containers	2026-11-19T23:59:47.5233067Z ##[command]/usr/bin/docker network prune --force --filter "label=c2d499"
+webgl	Initialize containers	2026-11-19T23:59:47.5379649Z ##[endgroup]
+webgl	Initialize containers	2026-11-19T23:59:47.5380620Z ##[group]Create local container network
+webgl	Initialize containers	2026-11-19T23:59:47.5390574Z ##[command]/usr/bin/docker network create --label c2d499 github_network_e9e7431016e540f39e77a26b78dd32c2
+webgl	Initialize containers	2026-11-19T23:59:47.6044570Z 2384f23c78c3edf75c2b9e27bb54e6fc4084b86378cb57cda3ac8255d7441145
+webgl	Initialize containers	2026-11-19T23:59:47.6064916Z ##[endgroup]
+webgl	Initialize containers	2026-11-19T23:59:47.6087100Z ##[group]Starting job container
+webgl	Initialize containers	2026-11-19T23:59:47.6106448Z ##[command]/usr/bin/docker pull mcr.microsoft.com/playwright:v1.56.0-noble
+webgl	Initialize containers	2026-11-19T23:59:47.9187536Z v1.56.0-noble: Pulling from playwright
+webgl	Initialize containers	2026-11-19T23:59:48.0412244Z 02bf5e209e4a: Pulling fs layer
+webgl	Initialize containers	2026-11-19T23:59:48.0414360Z 0583dec8dd1d: Pulling fs layer
+webgl	Initialize containers	2026-11-19T23:59:48.0415845Z 87cc6596c9a9: Pulling fs layer
+webgl	Initialize containers	2026-11-19T23:59:48.0417123Z cfd5daa1002d: Pulling fs layer
+webgl	Initialize containers	2026-11-19T23:59:48.0418115Z cfd5daa1002d: Waiting
+webgl	Initialize containers	2026-11-19T23:59:48.2533601Z 87cc6596c9a9: Verifying Checksum
+webgl	Initialize containers	2026-11-19T23:59:48.2536684Z 87cc6596c9a9: Download complete
+webgl	Initialize containers	2026-11-19T23:59:48.3235558Z 02bf5e209e4a: Verifying Checksum
+webgl	Initialize containers	2026-11-19T23:59:48.3237555Z 02bf5e209e4a: Download complete
+webgl	Initialize containers	2026-11-19T23:59:48.6498026Z 0583dec8dd1d: Verifying Checksum
+webgl	Initialize containers	2026-11-19T23:59:48.6505428Z 0583dec8dd1d: Download complete
+webgl	Initialize containers	2026-11-19T23:59:49.3354419Z 02bf5e209e4a: Pull complete
+webgl	Initialize containers	2026-11-19T23:59:51.6198671Z cfd5daa1002d: Verifying Checksum
+webgl	Initialize containers	2026-11-19T23:59:51.6199789Z cfd5daa1002d: Download complete
+webgl	Initialize containers	2026-11-19T23:59:59.7749891Z 0583dec8dd1d: Pull complete
+webgl	Initialize containers	2026-11-19T23:59:59.8196413Z 87cc6596c9a9: Pull complete
+webgl	Initialize containers	2026-11-20T00:00:18.2572158Z cfd5daa1002d: Pull complete
+webgl	Initialize containers	2026-11-20T00:00:18.2614619Z Digest: sha256:35246d87a7c88ea9b771c65d33171b2611b02a8253b4b12ce6f94376c55f99f2
+webgl	Initialize containers	2026-11-20T00:00:18.2629181Z Status: Downloaded newer image for mcr.microsoft.com/playwright:v1.56.0-noble
+webgl	Initialize containers	2026-11-20T00:00:18.2636671Z mcr.microsoft.com/playwright:v1.56.0-noble
+webgl	Initialize containers	2026-11-20T00:00:18.2715451Z ##[command]/usr/bin/docker create --name aa6135184e7548308bc964d955e27092_mcrmicrosoftcomplaywrightv1560noble_004af4 --label c2d499 --workdir /__w/games202-official-starters/games202-official-starters --network github_network_e9e7431016e540f39e77a26b78dd32c2  -e "HOME=/github/home" -e GITHUB_ACTIONS=true -e CI=true -v "/var/run/docker.sock":"/var/run/docker.sock" -v "/home/runner/work":"/__w" -v "/home/runner/actions-runner/cached/2.338.2/externals":"/__e":ro -v "/home/runner/work/_temp":"/__w/_temp" -v "/home/runner/work/_actions":"/__w/_actions" -v "/opt/hostedtoolcache":"/__t" -v "/home/runner/work/_temp/_github_home":"/github/home" -v "/home/runner/work/_temp/_github_workflow":"/github/workflow" --entrypoint "tail" mcr.microsoft.com/playwright:v1.56.0-noble "-f" "/dev/null"
+webgl	Initialize containers	2026-11-20T00:00:18.3053697Z 1495425ef333f828a447008bfedf7386456e08ad5a4a5d9c67f6b40a18aeffa1
+webgl	Initialize containers	2026-11-20T00:00:18.3079756Z ##[command]/usr/bin/docker start 1495425ef333f828a447008bfedf7386456e08ad5a4a5d9c67f6b40a18aeffa1
+webgl	Initialize containers	2026-11-20T00:00:18.4982644Z 1495425ef333f828a447008bfedf7386456e08ad5a4a5d9c67f6b40a18aeffa1
+webgl	Initialize containers	2026-11-20T00:00:18.5018522Z ##[command]/usr/bin/docker ps --all --filter id=1495425ef333f828a447008bfedf7386456e08ad5a4a5d9c67f6b40a18aeffa1 --filter status=running --no-trunc --format "{{.ID}} {{.Status}}"
+webgl	Initialize containers	2026-11-20T00:00:18.5152118Z 1495425ef333f828a447008bfedf7386456e08ad5a4a5d9c67f6b40a18aeffa1 Up Less than a second
+webgl	Initialize containers	2026-11-20T00:00:18.5177550Z ##[command]/usr/bin/docker inspect --format "{{range .Config.Env}}{{println .}}{{end}}" 1495425ef333f828a447008bfedf7386456e08ad5a4a5d9c67f6b40a18aeffa1
+webgl	Initialize containers	2026-11-20T00:00:18.5318323Z CI=true
+webgl	Initialize containers	2026-11-20T00:00:18.5318719Z HOME=/github/home
+webgl	Initialize containers	2026-11-20T00:00:18.5319013Z GITHUB_ACTIONS=true
+webgl	Initialize containers	2026-11-20T00:00:18.5319410Z PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+webgl	Initialize containers	2026-11-20T00:00:18.5319844Z LANG=C.UTF-8
+webgl	Initialize containers	2026-11-20T00:00:18.5320087Z LC_ALL=C.UTF-8
+webgl	Initialize containers	2026-11-20T00:00:18.5320363Z PLAYWRIGHT_BROWSERS_PATH=/ms-playwright
+webgl	Initialize containers	2026-11-20T00:00:18.5347052Z ##[endgroup]
+webgl	Initialize containers	2026-11-20T00:00:18.5355246Z ##[group]Waiting for all services to be ready
+webgl	Initialize containers	2026-11-20T00:00:18.5356721Z ##[endgroup]
+webgl	Run actions/checkout@v4	﻿2026-11-20T00:00:18.5682548Z ##[group]Run actions/checkout@v4
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.5683055Z with:
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.5683286Z   repository: edidada/games202-official-starters
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.5685464Z   token: ***
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.5685683Z   ssh-strict: true
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.5685863Z   ssh-user: git
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.5686043Z   persist-credentials: true
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.5686242Z   clean: true
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.5686428Z   sparse-checkout-cone-mode: true
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.5686652Z   fetch-depth: 1
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.5686827Z   fetch-tags: false
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.5687015Z   show-progress: true
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.5687195Z   lfs: false
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.5687359Z   submodules: false
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.5687533Z   set-safe-directory: true
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.5687742Z   allow-unsafe-pr-checkout: false
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.5688073Z env:
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.5688261Z   PLAYWRIGHT_BROWSERS_PATH: /ms-playwright
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.5688493Z ##[endgroup]
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.5740993Z ##[command]/usr/bin/docker exec  1495425ef333f828a447008bfedf7386456e08ad5a4a5d9c67f6b40a18aeffa1 sh -c "cat /etc/*release | grep ^ID"
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.8751040Z Syncing repository: edidada/games202-official-starters
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.8753340Z ##[group]Getting Git version info
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.8753968Z Working directory is '/__w/games202-official-starters/games202-official-starters'
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.8754850Z [command]/usr/bin/git version
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.8755151Z git version 2.43.0
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.8764397Z ##[endgroup]
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.8779649Z Temporarily overriding HOME='/__w/_temp/a2d85cee-aa19-4bad-90f1-be94c811b9eb' before making global git config changes
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.8780954Z Adding repository directory to the temporary git global config as a safe directory
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.8784459Z [command]/usr/bin/git config --global --add safe.directory /__w/games202-official-starters/games202-official-starters
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.8824113Z Deleting the contents of '/__w/games202-official-starters/games202-official-starters'
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.8828711Z ##[group]Initializing the repository
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.8833112Z [command]/usr/bin/git init /__w/games202-official-starters/games202-official-starters
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.8885357Z hint: Using 'master' as the name for the initial branch. This default branch name
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.8886158Z hint: is subject to change. To configure the initial branch name to use in all
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.8886875Z hint: of your new repositories, which will suppress this warning, call:
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.8887506Z hint: 
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.8887890Z hint: 	git config --global init.defaultBranch <name>
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.8888272Z hint: 
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.8888636Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.8889240Z hint: 'development'. The just-created branch can be renamed via this command:
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.8889714Z hint: 
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.8889960Z hint: 	git branch -m <name>
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.8890527Z Initialized empty Git repository in /__w/games202-official-starters/games202-official-starters/.git/
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.8903801Z [command]/usr/bin/git remote add origin https://github.com/edidada/games202-official-starters
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.8939877Z ##[endgroup]
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.8940308Z ##[group]Disabling automatic garbage collection
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.8940666Z [command]/usr/bin/git config --local gc.auto 0
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.8975537Z ##[endgroup]
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.8975928Z ##[group]Setting up auth
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.8982897Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.9018074Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.9274392Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.9325195Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.9573471Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.9614080Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.9848780Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.9895964Z ##[endgroup]
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.9896836Z ##[group]Fetching the repository
+webgl	Run actions/checkout@v4	2026-11-20T00:00:18.9914642Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +681a4fe4af75e90e77b0c42de244b4942e9051e8:refs/remotes/origin/edidada/hw4
+webgl	Run actions/checkout@v4	2026-11-20T00:00:21.7144754Z From https://github.com/edidada/games202-official-starters
+webgl	Run actions/checkout@v4	2026-11-20T00:00:21.7145448Z  * [new ref]         681a4fe4af75e90e77b0c42de244b4942e9051e8 -> origin/edidada/hw4
+webgl	Run actions/checkout@v4	2026-11-20T00:00:21.7166316Z ##[endgroup]
+webgl	Run actions/checkout@v4	2026-11-20T00:00:21.7166812Z ##[group]Determining the checkout info
+webgl	Run actions/checkout@v4	2026-11-20T00:00:21.7169051Z ##[endgroup]
+webgl	Run actions/checkout@v4	2026-11-20T00:00:21.7173984Z [command]/usr/bin/git sparse-checkout disable
+webgl	Run actions/checkout@v4	2026-11-20T00:00:21.7220637Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+webgl	Run actions/checkout@v4	2026-11-20T00:00:21.7258963Z ##[group]Checking out the ref
+webgl	Run actions/checkout@v4	2026-11-20T00:00:21.7263268Z [command]/usr/bin/git checkout --progress --force -B edidada/hw4 refs/remotes/origin/edidada/hw4
+webgl	Run actions/checkout@v4	2026-11-20T00:00:22.4425888Z Switched to a new branch 'edidada/hw4'
+webgl	Run actions/checkout@v4	2026-11-20T00:00:22.4426438Z branch 'edidada/hw4' set up to track 'origin/edidada/hw4'.
+webgl	Run actions/checkout@v4	2026-11-20T00:00:22.4476447Z ##[endgroup]
+webgl	Run actions/checkout@v4	2026-11-20T00:00:22.4534478Z [command]/usr/bin/git log -1 --format=%H
+webgl	Run actions/checkout@v4	2026-11-20T00:00:22.4559475Z 681a4fe4af75e90e77b0c42de244b4942e9051e8
+webgl	Run actions/setup-node@v4	﻿2026-11-20T00:00:22.4821082Z ##[group]Run actions/setup-node@v4
+webgl	Run actions/setup-node@v4	2026-11-20T00:00:22.4821332Z with:
+webgl	Run actions/setup-node@v4	2026-11-20T00:00:22.4821502Z   node-version: 22
+webgl	Run actions/setup-node@v4	2026-11-20T00:00:22.4821698Z   always-auth: false
+webgl	Run actions/setup-node@v4	2026-11-20T00:00:22.4821881Z   check-latest: false
+webgl	Run actions/setup-node@v4	2026-11-20T00:00:22.4823875Z   token: ***
+webgl	Run actions/setup-node@v4	2026-11-20T00:00:22.4824039Z env:
+webgl	Run actions/setup-node@v4	2026-11-20T00:00:22.4824237Z   PLAYWRIGHT_BROWSERS_PATH: /ms-playwright
+webgl	Run actions/setup-node@v4	2026-11-20T00:00:22.4824466Z ##[endgroup]
+webgl	Run actions/setup-node@v4	2026-11-20T00:00:22.4830178Z ##[command]/usr/bin/docker exec  1495425ef333f828a447008bfedf7386456e08ad5a4a5d9c67f6b40a18aeffa1 sh -c "cat /etc/*release | grep ^ID"
+webgl	Run actions/setup-node@v4	2026-11-20T00:00:22.6979400Z Found in cache @ /__t/node/22.23.4/x64
+webgl	Run actions/setup-node@v4	2026-11-20T00:00:22.6983721Z (node:146) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+webgl	Run actions/setup-node@v4	2026-11-20T00:00:22.6984929Z (Use `node --trace-deprecation ...` to show where the warning was created)
+webgl	Run actions/setup-node@v4	2026-11-20T00:00:22.6986498Z ##[group]Environment details
+webgl	Run actions/setup-node@v4	2026-11-20T00:00:23.1004833Z node: v22.23.4
+webgl	Run actions/setup-node@v4	2026-11-20T00:00:23.1005319Z npm: 10.9.9
+webgl	Run actions/setup-node@v4	2026-11-20T00:00:23.1005550Z yarn: 1.22.22
+webgl	Run actions/setup-node@v4	2026-11-20T00:00:23.1006732Z ##[endgroup]
+webgl	Run actions/download-artifact@v4	﻿2026-11-20T00:00:23.1169040Z ##[group]Run actions/download-artifact@v4
+webgl	Run actions/download-artifact@v4	2026-11-20T00:00:23.1169305Z with:
+webgl	Run actions/download-artifact@v4	2026-11-20T00:00:23.1169469Z   name: hw4-evidence
+webgl	Run actions/download-artifact@v4	2026-11-20T00:00:23.1169646Z   path: offline
+webgl	Run actions/download-artifact@v4	2026-11-20T00:00:23.1169823Z   merge-multiple: false
+webgl	Run actions/download-artifact@v4	2026-11-20T00:00:23.1170046Z   repository: edidada/games202-official-starters
+webgl	Run actions/download-artifact@v4	2026-11-20T00:00:23.1170284Z   run-id: 44641909297
+webgl	Run actions/download-artifact@v4	2026-11-20T00:00:23.1170457Z env:
+webgl	Run actions/download-artifact@v4	2026-11-20T00:00:23.1170648Z   PLAYWRIGHT_BROWSERS_PATH: /ms-playwright
+webgl	Run actions/download-artifact@v4	2026-11-20T00:00:23.1170874Z ##[endgroup]
+webgl	Run actions/download-artifact@v4	2026-11-20T00:00:23.1175715Z ##[command]/usr/bin/docker exec  1495425ef333f828a447008bfedf7386456e08ad5a4a5d9c67f6b40a18aeffa1 sh -c "cat /etc/*release | grep ^ID"
+webgl	Run actions/download-artifact@v4	2026-11-20T00:00:23.3369730Z Downloading single artifact
+webgl	Run actions/download-artifact@v4	2026-11-20T00:00:23.3526671Z (node:191) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+webgl	Run actions/download-artifact@v4	2026-11-20T00:00:23.3527713Z (Use `node --trace-deprecation ...` to show where the warning was created)
+webgl	Run actions/download-artifact@v4	2026-11-20T00:00:23.5694271Z Preparing to download the following artifacts:
+webgl	Run actions/download-artifact@v4	2026-11-20T00:00:23.5695896Z - hw4-evidence (ID: 14586971764, Size: 3244872, Expected Digest: sha256:beb1f3bf98c0f3bdde30c55963439e6fdfbda7f3cacc0f830bc386c7535760e8)
+webgl	Run actions/download-artifact@v4	2026-11-20T00:00:23.7635966Z Redirecting to blob download url: https://productionresultssa14.blob.core.windows.net/actions-results/24168da3-0fb6-8dc6-b087-6112b59a2a12/workflow-job-run-fd7d9126-3e4d-5d75-b932-363f168c83ce/artifacts/14a8fb00c3c2a0db04369652ae6c21c0052fa145eee2c409da609c3964626e3e.zip
+webgl	Run actions/download-artifact@v4	2026-11-20T00:00:23.7637581Z Starting download of artifact to: /__w/games202-official-starters/games202-official-starters/offline
+webgl	Run actions/download-artifact@v4	2026-11-20T00:00:24.0722966Z (node:191) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+webgl	Run actions/download-artifact@v4	2026-11-20T00:00:24.5780096Z SHA256 digest of downloaded artifact is beb1f3bf98c0f3bdde30c55963439e6fdfbda7f3cacc0f830bc386c7535760e8
+webgl	Run actions/download-artifact@v4	2026-11-20T00:00:24.5781251Z Artifact download completed successfully.
+webgl	Run actions/download-artifact@v4	2026-11-20T00:00:24.5781712Z Total of 1 artifact(s) downloaded
+webgl	Run actions/download-artifact@v4	2026-11-20T00:00:24.5784081Z Download artifact has finished successfully
+webgl	Run cp offline/normal/GGX_E_LUT.png hw4/homework4/assets/ball/GGX_E_LUT.png	﻿2026-11-20T00:00:24.5990226Z ##[group]Run cp offline/normal/GGX_E_LUT.png hw4/homework4/assets/ball/GGX_E_LUT.png
+webgl	Run cp offline/normal/GGX_E_LUT.png hw4/homework4/assets/ball/GGX_E_LUT.png	2026-11-20T00:00:24.5990803Z ^[[36;1mcp offline/normal/GGX_E_LUT.png hw4/homework4/assets/ball/GGX_E_LUT.png^[[0m
+webgl	Run cp offline/normal/GGX_E_LUT.png hw4/homework4/assets/ball/GGX_E_LUT.png	2026-11-20T00:00:24.5991240Z ^[[36;1mcp offline/normal/GGX_Eavg_LUT.png hw4/homework4/assets/ball/GGX_Eavg_LUT.png^[[0m
+webgl	Run cp offline/normal/GGX_E_LUT.png hw4/homework4/assets/ball/GGX_E_LUT.png	2026-11-20T00:00:24.5994027Z shell: sh -e {0}
+webgl	Run cp offline/normal/GGX_E_LUT.png hw4/homework4/assets/ball/GGX_E_LUT.png	2026-11-20T00:00:24.5994231Z env:
+webgl	Run cp offline/normal/GGX_E_LUT.png hw4/homework4/assets/ball/GGX_E_LUT.png	2026-11-20T00:00:24.5994426Z   PLAYWRIGHT_BROWSERS_PATH: /ms-playwright
+webgl	Run cp offline/normal/GGX_E_LUT.png hw4/homework4/assets/ball/GGX_E_LUT.png	2026-11-20T00:00:24.5994667Z ##[endgroup]
+webgl	Run npm install --no-save playwright@1.56.0 fflate@0.8.2	﻿2026-11-20T00:00:24.6547860Z ##[group]Run npm install --no-save playwright@1.56.0 fflate@0.8.2
+webgl	Run npm install --no-save playwright@1.56.0 fflate@0.8.2	2026-11-20T00:00:24.6548274Z ^[[36;1mnpm install --no-save playwright@1.56.0 fflate@0.8.2^[[0m
+webgl	Run npm install --no-save playwright@1.56.0 fflate@0.8.2	2026-11-20T00:00:24.6548651Z shell: sh -e {0}
+webgl	Run npm install --no-save playwright@1.56.0 fflate@0.8.2	2026-11-20T00:00:24.6548825Z env:
+webgl	Run npm install --no-save playwright@1.56.0 fflate@0.8.2	2026-11-20T00:00:24.6549008Z   PLAYWRIGHT_BROWSERS_PATH: /ms-playwright
+webgl	Run npm install --no-save playwright@1.56.0 fflate@0.8.2	2026-11-20T00:00:24.6549260Z ##[endgroup]
+webgl	Run npm install --no-save playwright@1.56.0 fflate@0.8.2	2026-11-20T00:00:26.5965016Z 
+webgl	Run npm install --no-save playwright@1.56.0 fflate@0.8.2	2026-11-20T00:00:26.5965899Z added 3 packages in 2s
+webgl	Run node ci/verify-hw4-webgl.mjs	﻿2026-11-20T00:00:26.6580343Z ##[group]Run node ci/verify-hw4-webgl.mjs
+webgl	Run node ci/verify-hw4-webgl.mjs	2026-11-20T00:00:26.6580653Z ^[[36;1mnode ci/verify-hw4-webgl.mjs^[[0m
+webgl	Run node ci/verify-hw4-webgl.mjs	2026-11-20T00:00:26.6581100Z shell: sh -e {0}
+webgl	Run node ci/verify-hw4-webgl.mjs	2026-11-20T00:00:26.6581277Z env:
+webgl	Run node ci/verify-hw4-webgl.mjs	2026-11-20T00:00:26.6581465Z   PLAYWRIGHT_BROWSERS_PATH: /ms-playwright
+webgl	Run node ci/verify-hw4-webgl.mjs	2026-11-20T00:00:26.6581697Z ##[endgroup]
+webgl	Run node ci/verify-hw4-webgl.mjs	2026-11-20T00:01:05.0876883Z PASS initial Kulla-Conty scene and compensation comparison [
+webgl	Run node ci/verify-hw4-webgl.mjs	2026-11-20T00:01:05.0879912Z   {
+webgl	Run node ci/verify-hw4-webgl.mjs	2026-11-20T00:01:05.0880720Z     roughness: 0.15,
+webgl	Run node ci/verify-hw4-webgl.mjs	2026-11-20T00:01:05.0903578Z     single_mean: 0.08193196614583333,
+webgl	Run node ci/verify-hw4-webgl.mjs	2026-11-20T00:01:05.0918333Z     compensated_mean: 0.2642648654513889,
+webgl	Run node ci/verify-hw4-webgl.mjs	2026-11-20T00:01:05.0918850Z     ratio: 3.2254183303866455
+webgl	Run node ci/verify-hw4-webgl.mjs	2026-11-20T00:01:05.0919196Z   },
+webgl	Run node ci/verify-hw4-webgl.mjs	2026-11-20T00:01:05.0919481Z   {
+webgl	Run node ci/verify-hw4-webgl.mjs	2026-11-20T00:01:05.0919778Z     roughness: 0.35,
+webgl	Run node ci/verify-hw4-webgl.mjs	2026-11-20T00:01:05.0920128Z     single_mean: 0.18230577256944444,
+webgl	Run node ci/verify-hw4-webgl.mjs	2026-11-20T00:01:05.0920543Z     compensated_mean: 0.3424945746527778,
+webgl	Run node ci/verify-hw4-webgl.mjs	2026-11-20T00:01:05.0920911Z     ratio: 1.8786820067494778
+webgl	Run node ci/verify-hw4-webgl.mjs	2026-11-20T00:01:05.0921240Z   },
+webgl	Run node ci/verify-hw4-webgl.mjs	2026-11-20T00:01:05.0921566Z   {
+webgl	Run node ci/verify-hw4-webgl.mjs	2026-11-20T00:01:05.0921848Z     roughness: 0.55,
+webgl	Run node ci/verify-hw4-webgl.mjs	2026-11-20T00:01:05.0922183Z     single_mean: 0.2733658854166667,
+webgl	Run node ci/verify-hw4-webgl.mjs	2026-11-20T00:01:05.0922903Z     compensated_mean: 0.40271701388888886,
+webgl	Run node ci/verify-hw4-webgl.mjs	2026-11-20T00:01:05.0923382Z     ratio: 1.4731794835155239
+webgl	Run node ci/verify-hw4-webgl.mjs	2026-11-20T00:01:05.0923800Z   },
+webgl	Run node ci/verify-hw4-webgl.mjs	2026-11-20T00:01:05.0924344Z   {
+webgl	Run node ci/verify-hw4-webgl.mjs	2026-11-20T00:01:05.0924766Z     roughness: 0.75,
+webgl	Run node ci/verify-hw4-webgl.mjs	2026-11-20T00:01:05.0930058Z     single_mean: 0.3267963324652778,
+webgl	Run node ci/verify-hw4-webgl.mjs	2026-11-20T00:01:05.0930589Z     compensated_mean: 0.43477213541666665,
+webgl	Run node ci/verify-hw4-webgl.mjs	2026-11-20T00:01:05.0931070Z     ratio: 1.3304070218195039
+webgl	Run node ci/verify-hw4-webgl.mjs	2026-11-20T00:01:05.0931482Z   },
+webgl	Run node ci/verify-hw4-webgl.mjs	2026-11-20T00:01:05.0931821Z   {
+webgl	Run node ci/verify-hw4-webgl.mjs	2026-11-20T00:01:05.0932159Z     roughness: 0.95,
+webgl	Run node ci/verify-hw4-webgl.mjs	2026-11-20T00:01:05.0932735Z     single_mean: 0.34289442274305554,
+webgl	Run node ci/verify-hw4-webgl.mjs	2026-11-20T00:01:05.0933219Z     compensated_mean: 0.4504443359375,
+webgl	Run node ci/verify-hw4-webgl.mjs	2026-11-20T00:01:05.0933675Z     ratio: 1.3136531423698188
+webgl	Run node ci/verify-hw4-webgl.mjs	2026-11-20T00:01:05.0934084Z   }
+webgl	Run node ci/verify-hw4-webgl.mjs	2026-11-20T00:01:05.0934418Z ]
+webgl	Run actions/upload-artifact@v4	﻿2026-11-20T00:01:05.3071302Z ##[group]Run actions/upload-artifact@v4
+webgl	Run actions/upload-artifact@v4	2026-11-20T00:01:05.3071567Z with:
+webgl	Run actions/upload-artifact@v4	2026-11-20T00:01:05.3071742Z   name: hw4-webgl-evidence
+webgl	Run actions/upload-artifact@v4	2026-11-20T00:01:05.3071939Z   path: evidence/
+webgl	Run actions/upload-artifact@v4	2026-11-20T00:01:05.3072125Z   if-no-files-found: warn
+webgl	Run actions/upload-artifact@v4	2026-11-20T00:01:05.3072641Z   compression-level: 6
+webgl	Run actions/upload-artifact@v4	2026-11-20T00:01:05.3072828Z   overwrite: false
+webgl	Run actions/upload-artifact@v4	2026-11-20T00:01:05.3073010Z   include-hidden-files: false
+webgl	Run actions/upload-artifact@v4	2026-11-20T00:01:05.3073215Z env:
+webgl	Run actions/upload-artifact@v4	2026-11-20T00:01:05.3073397Z   PLAYWRIGHT_BROWSERS_PATH: /ms-playwright
+webgl	Run actions/upload-artifact@v4	2026-11-20T00:01:05.3073627Z ##[endgroup]
+webgl	Run actions/upload-artifact@v4	2026-11-20T00:01:05.3076896Z ##[command]/usr/bin/docker exec  1495425ef333f828a447008bfedf7386456e08ad5a4a5d9c67f6b40a18aeffa1 sh -c "cat /etc/*release | grep ^ID"
+webgl	Run actions/upload-artifact@v4	2026-11-20T00:01:05.5369333Z (node:397) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+webgl	Run actions/upload-artifact@v4	2026-11-20T00:01:05.5370955Z (Use `node --trace-deprecation ...` to show where the warning was created)
+webgl	Run actions/upload-artifact@v4	2026-11-20T00:01:05.5455185Z With the provided path, there will be 11 files uploaded
+webgl	Run actions/upload-artifact@v4	2026-11-20T00:01:05.5461567Z Artifact name is valid!
+webgl	Run actions/upload-artifact@v4	2026-11-20T00:01:05.5462585Z Root directory input is valid!
+webgl	Run actions/upload-artifact@v4	2026-11-20T00:01:05.8715593Z Beginning upload of artifact content to blob storage
+webgl	Run actions/upload-artifact@v4	2026-11-20T00:01:06.0014678Z (node:397) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+webgl	Run actions/upload-artifact@v4	2026-11-20T00:01:06.6555438Z Uploaded bytes 2336235
+webgl	Run actions/upload-artifact@v4	2026-11-20T00:01:06.7194192Z Finished uploading artifact content to blob storage!
+webgl	Run actions/upload-artifact@v4	2026-11-20T00:01:06.7195190Z SHA256 digest of uploaded artifact zip is 2f75736555c6795bfc3e85398ab20e208e26495051ce11aacc0a370792d695db
+webgl	Run actions/upload-artifact@v4	2026-11-20T00:01:06.7195877Z Finalizing artifact upload
+webgl	Run actions/upload-artifact@v4	2026-11-20T00:01:07.0942815Z Artifact hw4-webgl-evidence.zip successfully finalized. Artifact ID 14586926684
+webgl	Run actions/upload-artifact@v4	2026-11-20T00:01:07.0943968Z Artifact hw4-webgl-evidence has been successfully uploaded! Final size is 2336235 bytes. Artifact ID is 14586926684
+webgl	Run actions/upload-artifact@v4	2026-11-20T00:01:07.0949344Z Artifact download URL: https://github.com/edidada/games202-official-starters/actions/runs/44641909297/artifacts/14586926684
+webgl	Post Run actions/setup-node@v4	﻿2026-11-20T00:01:07.1160960Z Post job cleanup.
+webgl	Post Run actions/setup-node@v4	2026-11-20T00:01:07.1166437Z ##[command]/usr/bin/docker exec  1495425ef333f828a447008bfedf7386456e08ad5a4a5d9c67f6b40a18aeffa1 sh -c "cat /etc/*release | grep ^ID"
+webgl	Post Run actions/setup-node@v4	2026-11-20T00:01:07.3087880Z (node:422) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+webgl	Post Run actions/setup-node@v4	2026-11-20T00:01:07.3088566Z (Use `node --trace-deprecation ...` to show where the warning was created)
+webgl	Post Run actions/checkout@v4	﻿2026-11-20T00:01:07.3379580Z Post job cleanup.
+webgl	Post Run actions/checkout@v4	2026-11-20T00:01:07.3390888Z ##[command]/usr/bin/docker exec  1495425ef333f828a447008bfedf7386456e08ad5a4a5d9c67f6b40a18aeffa1 sh -c "cat /etc/*release | grep ^ID"
+webgl	Post Run actions/checkout@v4	2026-11-20T00:01:07.4956679Z [command]/usr/bin/git version
+webgl	Post Run actions/checkout@v4	2026-11-20T00:01:07.4996086Z git version 2.43.0
+webgl	Post Run actions/checkout@v4	2026-11-20T00:01:07.5034799Z Temporarily overriding HOME='/__w/_temp/4053c106-4466-4588-94fb-4d96a34e65fa' before making global git config changes
+webgl	Post Run actions/checkout@v4	2026-11-20T00:01:07.5035800Z Adding repository directory to the temporary git global config as a safe directory
+webgl	Post Run actions/checkout@v4	2026-11-20T00:01:07.5039006Z [command]/usr/bin/git config --global --add safe.directory /__w/games202-official-starters/games202-official-starters
+webgl	Post Run actions/checkout@v4	2026-11-20T00:01:07.5076744Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+webgl	Post Run actions/checkout@v4	2026-11-20T00:01:07.5111164Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+webgl	Post Run actions/checkout@v4	2026-11-20T00:01:07.5376230Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+webgl	Post Run actions/checkout@v4	2026-11-20T00:01:07.5415545Z http.https://github.com/.extraheader
+webgl	Post Run actions/checkout@v4	2026-11-20T00:01:07.5420081Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+webgl	Post Run actions/checkout@v4	2026-11-20T00:01:07.5476903Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+webgl	Post Run actions/checkout@v4	2026-11-20T00:01:07.5860159Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+webgl	Post Run actions/checkout@v4	2026-11-20T00:01:07.5904248Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+webgl	Stop containers	﻿2026-11-20T00:01:07.6286437Z Stop and remove container: aa6135184e7548308bc964d955e27092_mcrmicrosoftcomplaywrightv1560noble_004af4
+webgl	Stop containers	2026-11-20T00:01:07.6290205Z ##[command]/usr/bin/docker rm --force 1495425ef333f828a447008bfedf7386456e08ad5a4a5d9c67f6b40a18aeffa1
+webgl	Stop containers	2026-11-20T00:01:07.9148287Z 1495425ef333f828a447008bfedf7386456e08ad5a4a5d9c67f6b40a18aeffa1
+webgl	Stop containers	2026-11-20T00:01:07.9181982Z Remove container network: github_network_e9e7431016e540f39e77a26b78dd32c2
+webgl	Stop containers	2026-11-20T00:01:07.9185793Z ##[command]/usr/bin/docker network rm github_network_e9e7431016e540f39e77a26b78dd32c2
+webgl	Stop containers	2026-11-20T00:01:08.0004418Z github_network_e9e7431016e540f39e77a26b78dd32c2
+webgl	Complete job	﻿2026-11-20T00:01:08.0070389Z Cleaning up orphan processes
+webgl	Complete job	2026-11-20T00:01:08.0370478Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/download-artifact@v4, actions/setup-node@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

@@ -1,0 +1,5 @@
+ENERGY mode=cosine resolution=128 samples=4096 raw_above_one=219
+ENERGY mode=GGX resolution=128 samples=4096 raw_above_one=0
+LUT_CHECK GGX_E_MC_LUT energy_rows=16384 average_rows=128 raw_clipped_for_display=219 max_split_partition_error=1.47479e-13
+LUT_CHECK GGX_E_LUT energy_rows=16384 average_rows=128 raw_clipped_for_display=0 max_split_partition_error=7.136e-15
+PASS LUT orientation/quantization, average weighted integral and constant rows

@@ -3,21 +3,236 @@
   "lab": "HW4",
   "repository": "edidada/games202-official-starters",
   "branch": "edidada/hw4",
-  "status": "controlled-gpu-formula-validation-pending",
-  "latest_commit": "8deb3ce3259bbd5a4830fc47e19760f731f5e7fc",
-  "latest_run_url": "https://github.com/edidada/games202-official-starters/actions/runs/44640985473",
+  "status": "verified-public-self-study-scope",
+  "latest_commit": "681a4fe4af75e90e77b0c42de244b4942e9051e8",
+  "latest_run_url": "https://github.com/edidada/games202-official-starters/actions/runs/44641909297",
   "first_offline_run": "https://github.com/edidada/games202-official-starters/actions/runs/44526591410",
   "first_offline_conclusion": "success",
   "first_offline_worst_importance_error": 4.41648856564e-06,
   "first_webgl_run": "https://github.com/edidada/games202-official-starters/actions/runs/44527207776",
   "first_webgl_conclusion": "failure",
   "first_webgl_failure": "High-roughness compensation comparison used varying scene position and varying nonblack-pixel sets; replaced with fixed geometry and full-frame denominator, assertion retained",
-  "formula_note": "Official PDF page10 uses Favg*Eavg numerator; CPU and GPU changed to match, latest CI required",
+  "formula_note": "Official PDF page10 single Favg numerator; 24 white/copper GPU cases include one distinguishing the old squared formula",
   "raw_evidence": [
     {
       "path": ".gitattributes",
       "bytes": 9,
       "sha256": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992"
+    },
+    {
+      "path": "final/full-run.log",
+      "bytes": 65479,
+      "sha256": "44b128cfef87249269cc5e1f949455f9f957296363d473fe31eb826cf66bc7c2"
+    },
+    {
+      "path": "final/hw4-evidence/base-source.zip",
+      "bytes": 1107276,
+      "sha256": "b883f9df9b4f8ddfa109cb09c9ce39e8731682c19292166379b4b493c79635f5"
+    },
+    {
+      "path": "final/hw4-evidence/build-normal.log",
+      "bytes": 835,
+      "sha256": "f9697c7b5be5d7f1554fce7dc3293d1420cc7c0ca04d4536a9a4a6032c9dffe0"
+    },
+    {
+      "path": "final/hw4-evidence/build-sanitized.log",
+      "bytes": 835,
+      "sha256": "4ee2a7cf4ced6d26c18bc9c3fce025595140dee687ee52b95b4f9ada24e7e8d6"
+    },
+    {
+      "path": "final/hw4-evidence/commit.txt",
+      "bytes": 41,
+      "sha256": "5b915c5180c672cad592f779907c83bb9dce07d2bcc648fddbd472ea5f25115d"
+    },
+    {
+      "path": "final/hw4-evidence/configure-normal.log",
+      "bytes": 692,
+      "sha256": "5e0699cc6e62922be91bb549a193419494e8cb81de9f8c8726b72dafbbafdef6"
+    },
+    {
+      "path": "final/hw4-evidence/configure-sanitized.log",
+      "bytes": 695,
+      "sha256": "412ea16b3c4c866d80b202d4524171916794b9f1b53294c45ba13b8132c16c6f"
+    },
+    {
+      "path": "final/hw4-evidence/lut-normal.log",
+      "bytes": 445,
+      "sha256": "3192f230e43f5d305dca048adc73f2047ba3f2d407e0aa85f44360eb06928d8a"
+    },
+    {
+      "path": "final/hw4-evidence/lut-sanitized.log",
+      "bytes": 445,
+      "sha256": "3192f230e43f5d305dca048adc73f2047ba3f2d407e0aa85f44360eb06928d8a"
+    },
+    {
+      "path": "final/hw4-evidence/native-package.result",
+      "bytes": 81,
+      "sha256": "1b1e204ebb4471b7bec118165d5209d6b92d0fe82d61e814d61d62494fefa3df"
+    },
+    {
+      "path": "final/hw4-evidence/normal/GGX_E_LUT.csv",
+      "bytes": 1367136,
+      "sha256": "71fab5cfe8c3f6e4446a69576a8e03f17fd1c5732ce0fa40bf7a8beeb5ed594c"
+    },
+    {
+      "path": "final/hw4-evidence/normal/GGX_E_LUT.png",
+      "bytes": 5855,
+      "sha256": "d49f165216e944626f726adcc3a7c584a0b11279c0d554e861e32000a0146a3c"
+    },
+    {
+      "path": "final/hw4-evidence/normal/GGX_E_MC_LUT.csv",
+      "bytes": 1372111,
+      "sha256": "18e094c04c1b7f749beb3f87466d4a6425821f32df295bfc1b65b6e05cf88a22"
+    },
+    {
+      "path": "final/hw4-evidence/normal/GGX_E_MC_LUT.png",
+      "bytes": 8848,
+      "sha256": "2905dcf14cfe503932109610c268e1b9a41d078779c7b00ebad1d7d4c32ae107"
+    },
+    {
+      "path": "final/hw4-evidence/normal/GGX_Eavg_LUT.csv",
+      "bytes": 3970,
+      "sha256": "1608d9bc3f21249793ac30afe39f1ec4aaa7ffd76ca1fc772814ca4d596f0261"
+    },
+    {
+      "path": "final/hw4-evidence/normal/GGX_Eavg_LUT.png",
+      "bytes": 669,
+      "sha256": "cecc2b3166a26b544be7ee165b761747e390bc3d3848f5303fa3746756223644"
+    },
+    {
+      "path": "final/hw4-evidence/normal/GGX_Eavg_MC_LUT.csv",
+      "bytes": 3971,
+      "sha256": "a1af147edfddbb7079258bc92a03fee1de6fa7bb837ba79c4f0d8ec223ec6e2b"
+    },
+    {
+      "path": "final/hw4-evidence/normal/GGX_Eavg_MC_LUT.png",
+      "bytes": 726,
+      "sha256": "64ee7eea7394db04deca65324d41eb2dc7237c49c4bf554857525d055a620486"
+    },
+    {
+      "path": "final/hw4-evidence/normal/GGX_SplitSum_LUT.png",
+      "bytes": 12143,
+      "sha256": "de67a75ce8e204da90846b5ec39fca7f6955bbcf514a18eed17196e8b8b1a6b8"
+    },
+    {
+      "path": "final/hw4-evidence/offline.result",
+      "bytes": 73,
+      "sha256": "316f725471445dee9ea90acc4855245bae14f34e180a74d1259d745a07b2ace8"
+    },
+    {
+      "path": "final/hw4-evidence/package-build.log",
+      "bytes": 3443,
+      "sha256": "a6f5ea562aa0e47f048d932941cb455c2ee71bf87b3a8592b9b6da98d70fbcbe"
+    },
+    {
+      "path": "final/hw4-evidence/sanitized/GGX_E_LUT.csv",
+      "bytes": 1367136,
+      "sha256": "71fab5cfe8c3f6e4446a69576a8e03f17fd1c5732ce0fa40bf7a8beeb5ed594c"
+    },
+    {
+      "path": "final/hw4-evidence/sanitized/GGX_E_LUT.png",
+      "bytes": 5855,
+      "sha256": "d49f165216e944626f726adcc3a7c584a0b11279c0d554e861e32000a0146a3c"
+    },
+    {
+      "path": "final/hw4-evidence/sanitized/GGX_E_MC_LUT.csv",
+      "bytes": 1372111,
+      "sha256": "18e094c04c1b7f749beb3f87466d4a6425821f32df295bfc1b65b6e05cf88a22"
+    },
+    {
+      "path": "final/hw4-evidence/sanitized/GGX_E_MC_LUT.png",
+      "bytes": 8848,
+      "sha256": "2905dcf14cfe503932109610c268e1b9a41d078779c7b00ebad1d7d4c32ae107"
+    },
+    {
+      "path": "final/hw4-evidence/sanitized/GGX_Eavg_LUT.csv",
+      "bytes": 3970,
+      "sha256": "1608d9bc3f21249793ac30afe39f1ec4aaa7ffd76ca1fc772814ca4d596f0261"
+    },
+    {
+      "path": "final/hw4-evidence/sanitized/GGX_Eavg_LUT.png",
+      "bytes": 669,
+      "sha256": "cecc2b3166a26b544be7ee165b761747e390bc3d3848f5303fa3746756223644"
+    },
+    {
+      "path": "final/hw4-evidence/sanitized/GGX_Eavg_MC_LUT.csv",
+      "bytes": 3971,
+      "sha256": "a1af147edfddbb7079258bc92a03fee1de6fa7bb837ba79c4f0d8ec223ec6e2b"
+    },
+    {
+      "path": "final/hw4-evidence/sanitized/GGX_Eavg_MC_LUT.png",
+      "bytes": 726,
+      "sha256": "64ee7eea7394db04deca65324d41eb2dc7237c49c4bf554857525d055a620486"
+    },
+    {
+      "path": "final/hw4-evidence/sanitized/GGX_SplitSum_LUT.png",
+      "bytes": 12143,
+      "sha256": "de67a75ce8e204da90846b5ec39fca7f6955bbcf514a18eed17196e8b8b1a6b8"
+    },
+    {
+      "path": "final/hw4-evidence/tests-normal.log",
+      "bytes": 1532,
+      "sha256": "eb8c1648a20a695de094c1050479a1bb4dc0902092b0cd26b14408a637770547"
+    },
+    {
+      "path": "final/hw4-evidence/tests-sanitized.log",
+      "bytes": 1532,
+      "sha256": "eb8c1648a20a695de094c1050479a1bb4dc0902092b0cd26b14408a637770547"
+    },
+    {
+      "path": "final/hw4-webgl-evidence/browser-errors.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "path": "final/hw4-webgl-evidence/commit.txt",
+      "bytes": 41,
+      "sha256": "5b915c5180c672cad592f779907c83bb9dce07d2bcc648fddbd472ea5f25115d"
+    },
+    {
+      "path": "final/hw4-webgl-evidence/edidada_Homework4.zip",
+      "bytes": 1586271,
+      "sha256": "82a647a99f99540b90fb7029bb90564160a850214ebcdb59d5f4a176e00d39fa"
+    },
+    {
+      "path": "final/hw4-webgl-evidence/kulla-conty.png",
+      "bytes": 236620,
+      "sha256": "c33d3ea9568106d9b177212f79f705537f7befaabd22b4cbbcd4e83ed7c726c6"
+    },
+    {
+      "path": "final/hw4-webgl-evidence/kulla-conty.rgba",
+      "bytes": 2457600,
+      "sha256": "aacd88a93a8acbc72c0751b38c52d5539bb037de706d6aa30971d3b00532f221"
+    },
+    {
+      "path": "final/hw4-webgl-evidence/package.result",
+      "bytes": 111,
+      "sha256": "b40c19f900fbf8cb79dec1842297f9ce7a9449d3c0c9a395409a91d05b1d9f2e"
+    },
+    {
+      "path": "final/hw4-webgl-evidence/roughness-groups.json",
+      "bytes": 739,
+      "sha256": "4c7172e9a7a7c192a0ae934d28c7fd2f07c35b36b307955c95c5055df6f6c34d"
+    },
+    {
+      "path": "final/hw4-webgl-evidence/shader-oracle.json",
+      "bytes": 6985,
+      "sha256": "891e4164dd34d5c310abd1cdf3e7b595a54c5f4e4e4e47dce98f78a60e5b6205"
+    },
+    {
+      "path": "final/hw4-webgl-evidence/single-scattering.png",
+      "bytes": 231707,
+      "sha256": "1323638fdd6ed5b8374ce58f073b464660bc71c1e88b0cd83753cdb4a581d5fb"
+    },
+    {
+      "path": "final/hw4-webgl-evidence/single-scattering.rgba",
+      "bytes": 2457600,
+      "sha256": "e8cae09c144ab6567dc0fbf5e49c41826c9d9e9111bea3ec418295ad9cd0a0ed"
+    },
+    {
+      "path": "final/hw4-webgl-evidence/webgl-results.json",
+      "bytes": 933,
+      "sha256": "0c30c26c155c41581685062dcee733b153d82e7547bc982b11b7eafc3d1303b1"
     },
     {
       "path": "first-offline/full-run.log",
@@ -526,5 +741,17 @@
     "worst_importance_error": 0.000245495885874,
     "offline_stage": "passed, overall failed at old scene-average assertion"
   },
-  "measurement_correction": "Whole-object tone-mapped average compensation ratio is not a monotonic energy invariant. Keep per-object brightening and full diagnostics; replace cross-roughness average assertion with actual GPU formula oracle and fixed incoming/outgoing-direction gain test."
+  "measurement_correction": "Whole-object tone-mapped average compensation ratio is not a monotonic energy invariant. Keep per-object brightening and full diagnostics; replace cross-roughness average assertion with actual GPU formula oracle and fixed incoming/outgoing-direction gain test.",
+  "conclusion": "success",
+  "final_checks": {
+    "independent_quadratures": 12,
+    "worst_importance_error": 0.000245495885874,
+    "gpu_cases": 24,
+    "max_rgb_error": 0,
+    "source_blobs_exact": 41,
+    "package_full_rgba_frames_exact": 2,
+    "normal_sanitized_luts_exact": true,
+    "native_package_rebuild_exact": true,
+    "local_lab_execution": false
+  }
 }

@@ -1,0 +1,51 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done (0.3s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/hw4-independent-n2oio813/build
+[  8%] Building CXX object CMakeFiles/lut-Emu-MC.dir/Emu_MC.cpp.o
+[ 16%] Building CXX object CMakeFiles/lut-Eavg-MC.dir/Eavg_MC.cpp.o
+[ 25%] Linking CXX executable lut-Eavg-MC
+[ 25%] Built target lut-Eavg-MC
+[ 33%] Building CXX object CMakeFiles/lut-Emu-IS.dir/Emu_IS.cpp.o
+[ 41%] Linking CXX executable lut-Emu-MC
+[ 41%] Built target lut-Emu-MC
+[ 50%] Building CXX object CMakeFiles/lut-Eavg-IS.dir/Eavg_IS.cpp.o
+[ 58%] Linking CXX executable lut-Eavg-IS
+[ 66%] Linking CXX executable lut-Emu-IS
+[ 66%] Built target lut-Eavg-IS
+[ 75%] Building CXX object CMakeFiles/brdf-tests.dir/tests.cpp.o
+[ 75%] Built target lut-Emu-IS
+[ 83%] Building CXX object CMakeFiles/lut-check.dir/lut_check.cpp.o
+[ 91%] Linking CXX executable brdf-tests
+[ 91%] Built target brdf-tests
+[100%] Linking CXX executable lut-check
+[100%] Built target lut-check
+QUADRATURE rough=0.15 mu=0.2 reference=0.365005427134 IS=0.36525092302 MC=0.356642812036 split_colored=0.206728328486
+QUADRATURE rough=0.15 mu=0.5 reference=0.734465096385 IS=0.73444998782 MC=0.735848696983 split_colored=0.286284508205
+QUADRATURE rough=0.15 mu=0.9 reference=0.962387663169 IS=0.962385241612 MC=0.962417425376 split_colored=0.356092466407
+QUADRATURE rough=0.5 mu=0.2 reference=0.406697602692 IS=0.406694620777 MC=0.406715875439 split_colored=0.175141954311
+QUADRATURE rough=0.5 mu=0.5 reference=0.585264529512 IS=0.585261637049 MC=0.5852634782 split_colored=0.224648967556
+QUADRATURE rough=0.5 mu=0.9 reference=0.811723250246 IS=0.811721620538 MC=0.811722653903 split_colored=0.30048324606
+QUADRATURE rough=0.8 mu=0.2 reference=0.508620587904 IS=0.508616171415 MC=0.508622190119 split_colored=0.198282652078
+QUADRATURE rough=0.8 mu=0.5 reference=0.490898142348 IS=0.4908978544 MC=0.490898352986 split_colored=0.184649492477
+QUADRATURE rough=0.8 mu=0.9 reference=0.506856145517 IS=0.506856387418 MC=0.506856268033 split_colored=0.187696073795
+QUADRATURE rough=1 mu=0.2 reference=0.511421564415 IS=0.511419162826 MC=0.511421362718 split_colored=0.194998995183
+QUADRATURE rough=1 mu=0.5 reference=0.409137251532 IS=0.409139005207 MC=0.409137090175 split_colored=0.152928520976
+QUADRATURE rough=1 mu=0.9 reference=0.323003093315 IS=0.323002402718 MC=0.323002965927 split_colored=0.119612142051
+PASS 12 energy/colored quadratures, 3 NDF integrals, 3 white furnaces, reciprocity/Fresnel/limits; worst_IS=0.000245495885874
+ENERGY mode=cosine resolution=128 samples=4096 raw_above_one=219
+ENERGY mode=GGX resolution=128 samples=4096 raw_above_one=0
+LUT_CHECK GGX_E_MC_LUT energy_rows=16384 average_rows=128 raw_clipped_for_display=219 max_split_partition_error=1.47479e-13
+LUT_CHECK GGX_E_LUT energy_rows=16384 average_rows=128 raw_clipped_for_display=0 max_split_partition_error=7.136e-15
+PASS LUT orientation/quantization, average weighted integral and constant rows

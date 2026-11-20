@@ -1,3 +1,20 @@
+# GAMES202 HW4：最终公开自学范围验证
+
+最终提交 `681a4fe4af75e90e77b0c42de244b4942e9051e8`，分支 `edidada/hw4`；[Actions 44641909297](https://github.com/edidada/games202-official-starters/actions/runs/44641909297) 两阶段 completed/success。核心 E/Eavg、PBR、Kulla-Conty，以及 GGX 重要性采样、Split Sum 已实现并在以下范围验证。下方历史待验状态由本节取代。
+
+- 普通与 ASan/UBSan/leak 构建：12 组独立数值积分，最坏 IS 误差 0.000245495885874；3 组 NDF、3 组白炉、互易/Fresnel/极限检查通过。全部 LUT PNG/CSV 字节一致。
+- 两种 E 各 16384 个表项与 PNG 坐标/量化、各 128 个 Eavg 行独立积分验证；原始 MC 219 项超过 1，保留 CSV，仅显示 PNG 钳制。IS 无超过 1 表项；Split Sum A+B=E。
+- 24 组生产 PBR/KC shader、白色/铜色、三粗糙度和两方向独立 CPU 对照，最大 RGB 误差 0。包含能区分旧 Favg 平方错误的有色情形；采用题目 PDF 单 Favg 公式。受控方向高/低粗糙度增亮分别 25/0。
+- 41 网格实际 WebGL；补偿增加 63795 个通道，无变暗。两张最终 PNG 与完整 RGBA 一致，图片已查看。跨粗糙度整球色调映射均值比仅作诊断，不当作半球积分不变量。
+- 最终源码 ZIP 的 41 个源文件与 Git blob 一致；新目录恢复官方依赖后原生重建、全部 LUT PNG/CSV 精确复现，浏览器两张完整 RGBA 精确复现。
+
+![单次散射](GAMES202-HW4-evidence/final/hw4-webgl-evidence/single-scattering.png)
+![Kulla-Conty](GAMES202-HW4-evidence/final/hw4-webgl-evidence/kulla-conty.png)
+
+原始日志、图像、数值 CSV、源码 ZIP 和 SHA256 见 results.json / evidence/final。验证使用 Chromium SwiftShader，128×128 LUT、4096 样本；MC 有低粗糙度方差及 PNG 量化，不能外推任意参数、实体 GPU 性能或严格有色能量守恒。未提交 SmartChair/私有评分。本地仅静态处理与工件分析，没有编译或运行实验。HW5 和其他课程继续，Ruby/Java 跳过。
+
+## 历史记录（非当前状态）
+
 # GAMES202 HW4：Kulla-Conty（实现与最终验证中）
 
 官方assignment4.pdf要求离线E(mu)、Eavg、实时PBR及Kulla-Conty补偿，两项bonus为GGX重要性采样与Split Sum。独立工作树D:/develops/git/github/js/games202-hw4，edidada/hw4从官方main127ee79建立，尚未验收。
