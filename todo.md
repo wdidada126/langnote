@@ -1,3 +1,9 @@
+## 2026-11-20 GAMES202 HW5 初版与远端验证中
+
+- 独立edidada/hw5补联合双边核、对象/相机重投影、7×7方差钳制和EMA，b6e5a3e/run44643518275 completed/success（合成范围）。另修TinyEXR分配释放错误，加入EXR往返/CLI与普通-sanitizer合成输出检查；普通/sanitizer全部输出一致，EXR/CLI通过；12帧合成MSE原始0.0301726→单帧0.00182593→时域0.000435449，图已查看，原始工件/哈希归档，官方范围仍未验收。
+- 官方数据公告已读取，7h3z解锁examples.zip（1409342270字节）元数据，但未登录下载errno2，尚无box/pink-room真实数据验收；bonus/正式视频和源码包复现仍待。报告GAMES202-HW5-analysis.md；Ruby/Java跳过，本地未运行实验，总目标继续。
+- HW4归档d64b003f已推送、144原始文件磁盘/Git哈希一致。langnote对应run44643053209在steps=[]前因账户付款/额度失败，实际注释已查；这不等于HW4实验CI失败。
+
 ## 2026-11-20 GAMES202 HW4 最终验证与归档
 
 - edidada/hw4 最终681a4fe4af75e90e77b0c42de244b4942e9051e8，run44641909297 completed/success；12独立积分最坏IS0.000245496，24白色/铜色GPU公式对照最大RGB误差0，覆盖单Favg与错误平方形式区别。
