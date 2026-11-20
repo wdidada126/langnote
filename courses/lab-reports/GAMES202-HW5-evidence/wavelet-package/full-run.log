@@ -1,0 +1,1060 @@
+denoise	UNKNOWN STEP	﻿2026-11-20T00:16:13.3288555Z Current runner version: '2.338.2'
+denoise	UNKNOWN STEP	2026-11-20T00:16:13.3317359Z ##[group]Runner Image Provisioner
+denoise	UNKNOWN STEP	2026-11-20T00:16:13.3318360Z Hosted Compute Agent
+denoise	UNKNOWN STEP	2026-11-20T00:16:13.3319220Z Version: 20261103.629
+denoise	UNKNOWN STEP	2026-11-20T00:16:13.3320003Z Commit: 15dbd9ccb5dbf34fae002b6ed1a2670f52df37bc
+denoise	UNKNOWN STEP	2026-11-20T00:16:13.3320939Z Build Date: 2026-11-03T17:26:59Z
+denoise	UNKNOWN STEP	2026-11-20T00:16:13.3322186Z Worker ID: {87dc0491-03cd-4c61-9f49-db533018b5f3}
+denoise	UNKNOWN STEP	2026-11-20T00:16:13.3323090Z Region: westus3
+denoise	UNKNOWN STEP	2026-11-20T00:16:13.3323877Z Cloud: Azure
+denoise	UNKNOWN STEP	2026-11-20T00:16:13.3324599Z ##[endgroup]
+denoise	UNKNOWN STEP	2026-11-20T00:16:13.3326418Z ##[group]Operating System
+denoise	UNKNOWN STEP	2026-11-20T00:16:13.3327358Z Ubuntu
+denoise	UNKNOWN STEP	2026-11-20T00:16:13.3328028Z 22.04.5
+denoise	UNKNOWN STEP	2026-11-20T00:16:13.3328757Z LTS
+denoise	UNKNOWN STEP	2026-11-20T00:16:13.3329446Z ##[endgroup]
+denoise	UNKNOWN STEP	2026-11-20T00:16:13.3330159Z ##[group]Runner Image
+denoise	UNKNOWN STEP	2026-11-20T00:16:13.3331004Z Image: ubuntu-22.04
+denoise	UNKNOWN STEP	2026-11-20T00:16:13.3331854Z Version: 20261111.360.2
+denoise	UNKNOWN STEP	2026-11-20T00:16:13.3333591Z Included Software: https://github.com/actions/runner-images/blob/ubuntu22/20261111.360/images/ubuntu/Ubuntu2204-Readme.md
+denoise	UNKNOWN STEP	2026-11-20T00:16:13.3335629Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu22%2F20261111.360
+denoise	UNKNOWN STEP	2026-11-20T00:16:13.3337009Z ##[endgroup]
+denoise	UNKNOWN STEP	2026-11-20T00:16:13.3338601Z ##[group]GITHUB_TOKEN Permissions
+denoise	UNKNOWN STEP	2026-11-20T00:16:13.3341105Z Contents: read
+denoise	UNKNOWN STEP	2026-11-20T00:16:13.3342058Z Metadata: read
+denoise	UNKNOWN STEP	2026-11-20T00:16:13.3342929Z Packages: read
+denoise	UNKNOWN STEP	2026-11-20T00:16:13.3343649Z ##[endgroup]
+denoise	UNKNOWN STEP	2026-11-20T00:16:13.3346072Z Secret source: Actions
+denoise	UNKNOWN STEP	2026-11-20T00:16:13.3347710Z Cache mode: write
+denoise	UNKNOWN STEP	2026-11-20T00:16:13.3348614Z Prepare workflow directory
+denoise	UNKNOWN STEP	2026-11-20T00:16:13.3674761Z Prepare all required actions
+denoise	UNKNOWN STEP	2026-11-20T00:16:13.3712956Z Getting action download info
+denoise	UNKNOWN STEP	2026-11-20T00:16:13.6962978Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+denoise	UNKNOWN STEP	2026-11-20T00:16:13.8423160Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.0982924Z Complete job name: denoise
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.1680210Z ##[group]Run actions/checkout@v4
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.1680930Z with:
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.1681385Z   repository: edidada/games202-official-starters
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.1684758Z   token: ***
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.1685153Z   ssh-strict: true
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.1685548Z   ssh-user: git
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.1685939Z   persist-credentials: true
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.1686365Z   clean: true
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.1686754Z   sparse-checkout-cone-mode: true
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.1687208Z   fetch-depth: 1
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.1687589Z   fetch-tags: false
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.1687977Z   show-progress: true
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.1688368Z   lfs: false
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.1688737Z   submodules: false
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.1689143Z   set-safe-directory: true
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.1689592Z   allow-unsafe-pr-checkout: false
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.1690266Z ##[endgroup]
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.3240145Z Syncing repository: edidada/games202-official-starters
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.3242629Z ##[group]Getting Git version info
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.3244090Z Working directory is '/home/runner/work/games202-official-starters/games202-official-starters'
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.3245870Z [command]/usr/bin/git version
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.3256029Z git version 2.56.1
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.3271391Z ##[endgroup]
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.3282938Z Temporarily overriding HOME='/home/runner/work/_temp/68db340a-88e1-4c74-af9e-2168bff07d2b' before making global git config changes
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.3284896Z Adding repository directory to the temporary git global config as a safe directory
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.3286869Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/games202-official-starters/games202-official-starters
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.3318984Z Deleting the contents of '/home/runner/work/games202-official-starters/games202-official-starters'
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.3326291Z ##[group]Initializing the repository
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.3327653Z [command]/usr/bin/git init /home/runner/work/games202-official-starters/games202-official-starters
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.3395674Z hint: Using 'master' as the name for the initial branch. This default branch name
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.3397341Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.3398886Z hint: to use in all of your new repositories, which will suppress this warning,
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.3400762Z hint: call:
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.3401945Z hint:
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.3402803Z hint: 	git config --global init.defaultBranch <name>
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.3403850Z hint:
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.3404940Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.3406512Z hint: 'development'. The just-created branch can be renamed via this command:
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.3407934Z hint:
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.3408750Z hint: 	git branch -m <name>
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.3409372Z hint:
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.3410085Z hint: Disable this message with "git config set advice.defaultBranchName false"
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.3411924Z Initialized empty Git repository in /home/runner/work/games202-official-starters/games202-official-starters/.git/
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.3415326Z [command]/usr/bin/git remote add origin https://github.com/edidada/games202-official-starters
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.3438836Z ##[endgroup]
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.3439950Z ##[group]Disabling automatic garbage collection
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.3442806Z [command]/usr/bin/git config --local gc.auto 0
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.3474108Z ##[endgroup]
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.3475132Z ##[group]Setting up auth
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.3479863Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.3509778Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.3859450Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.3906093Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.4168493Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.4210378Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.4430302Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.4469213Z ##[endgroup]
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.4470311Z ##[group]Fetching the repository
+denoise	UNKNOWN STEP	2026-11-20T00:16:14.4477710Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +bbf05afaf156a5b6891f9757da83862178e7644e:refs/remotes/origin/edidada/hw5
+denoise	UNKNOWN STEP	2026-11-20T00:16:17.1626424Z From https://github.com/edidada/games202-official-starters
+denoise	UNKNOWN STEP	2026-11-20T00:16:17.1628792Z  * [new ref]         bbf05afaf156a5b6891f9757da83862178e7644e -> origin/edidada/hw5
+denoise	UNKNOWN STEP	2026-11-20T00:16:17.1631796Z ##[endgroup]
+denoise	UNKNOWN STEP	2026-11-20T00:16:17.1633173Z ##[group]Determining the checkout info
+denoise	UNKNOWN STEP	2026-11-20T00:16:17.1634182Z ##[endgroup]
+denoise	UNKNOWN STEP	2026-11-20T00:16:17.1636190Z [command]/usr/bin/git sparse-checkout disable
+denoise	UNKNOWN STEP	2026-11-20T00:16:17.1705403Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+denoise	UNKNOWN STEP	2026-11-20T00:16:17.1736373Z ##[group]Checking out the ref
+denoise	UNKNOWN STEP	2026-11-20T00:16:17.1739079Z [command]/usr/bin/git checkout --progress --force -B edidada/hw5 refs/remotes/origin/edidada/hw5
+denoise	UNKNOWN STEP	2026-11-20T00:16:17.9398955Z Switched to a new branch 'edidada/hw5'
+denoise	UNKNOWN STEP	2026-11-20T00:16:17.9399684Z branch 'edidada/hw5' set up to track 'origin/edidada/hw5'.
+denoise	UNKNOWN STEP	2026-11-20T00:16:17.9454987Z ##[endgroup]
+denoise	UNKNOWN STEP	2026-11-20T00:16:17.9505167Z [command]/usr/bin/git log -1 --format=%H
+denoise	UNKNOWN STEP	2026-11-20T00:16:17.9527306Z bbf05afaf156a5b6891f9757da83862178e7644e
+denoise	UNKNOWN STEP	2026-11-20T00:16:17.9715941Z ##[group]Run sudo apt-get update && sudo apt-get install -y zlib1g-dev ffmpeg
+denoise	UNKNOWN STEP	2026-11-20T00:16:17.9716669Z ^[[36;1msudo apt-get update && sudo apt-get install -y zlib1g-dev ffmpeg^[[0m
+denoise	UNKNOWN STEP	2026-11-20T00:16:17.9786688Z shell: /usr/bin/bash -e {0}
+denoise	UNKNOWN STEP	2026-11-20T00:16:17.9786925Z ##[endgroup]
+denoise	UNKNOWN STEP	2026-11-20T00:16:18.0663637Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+denoise	UNKNOWN STEP	2026-11-20T00:16:18.0905453Z Get:6 https://packages.microsoft.com/ubuntu/22.04/prod jammy InRelease [3632 B]
+denoise	UNKNOWN STEP	2026-11-20T00:16:18.2898890Z Hit:2 http://azure.archive.ubuntu.com/ubuntu jammy InRelease
+denoise	UNKNOWN STEP	2026-11-20T00:16:18.2910410Z Get:3 http://azure.archive.ubuntu.com/ubuntu jammy-updates InRelease [128 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:18.2944403Z Get:4 http://azure.archive.ubuntu.com/ubuntu jammy-backports InRelease [127 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:18.2979544Z Get:5 http://azure.archive.ubuntu.com/ubuntu jammy-security InRelease [129 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:18.5145411Z Get:7 https://packages.microsoft.com/ubuntu/22.04/prod jammy/main arm64 Packages [811 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:18.5306612Z Get:8 https://packages.microsoft.com/ubuntu/22.04/prod jammy/main amd64 Packages [1090 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:18.7727138Z Get:9 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 Packages [4013 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:18.7942566Z Get:10 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main Translation-en [587 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:18.7982844Z Get:11 http://azure.archive.ubuntu.com/ubuntu jammy-updates/restricted amd64 Packages [6888 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:18.8261344Z Get:12 http://azure.archive.ubuntu.com/ubuntu jammy-updates/restricted Translation-en [1326 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:18.8574173Z Get:13 http://azure.archive.ubuntu.com/ubuntu jammy-updates/universe amd64 Packages [1291 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:18.8625686Z Get:14 http://azure.archive.ubuntu.com/ubuntu jammy-updates/universe Translation-en [326 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:18.9242274Z Get:15 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 Packages [3739 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:18.9387421Z Get:16 http://azure.archive.ubuntu.com/ubuntu jammy-security/main Translation-en [520 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:18.9414471Z Get:17 http://azure.archive.ubuntu.com/ubuntu jammy-security/restricted amd64 Packages [6635 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:18.9661678Z Get:18 http://azure.archive.ubuntu.com/ubuntu jammy-security/restricted Translation-en [1277 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:19.0523169Z Get:19 http://azure.archive.ubuntu.com/ubuntu jammy-security/universe amd64 Packages [1058 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:27.2480235Z Fetched 30.0 MB in 3s (8938 kB/s)
+denoise	UNKNOWN STEP	2026-11-20T00:16:28.6128857Z Reading package lists...
+denoise	UNKNOWN STEP	2026-11-20T00:16:28.6735494Z Reading package lists...
+denoise	UNKNOWN STEP	2026-11-20T00:16:28.9477593Z Building dependency tree...
+denoise	UNKNOWN STEP	2026-11-20T00:16:28.9487664Z Reading state information...
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.1003436Z zlib1g-dev is already the newest version (1:1.2.11.dfsg-2ubuntu9.2).
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.1004028Z The following additional packages will be installed:
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.1004510Z   i965-va-driver intel-media-va-driver libaacs0 libass9 libasyncns0
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.1004894Z   libavc1394-0 libavcodec58 libavdevice58 libavfilter7 libavformat58
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.1005289Z   libavutil56 libbdplus0 libbluray2 libbs2b0 libcaca0 libcdio-cdda2
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.1005818Z   libcdio-paranoia2 libcdio19 libchromaprint1 libcodec2-1.0 libdc1394-25
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.1006318Z   libdecor-0-0 libdecor-0-plugin-1-cairo libflac8 libflite1 libgme0 libgsm1
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.1006867Z   libiec61883-0 libigdgmm12 libjack-jackd2-0 liblilv-0-0 libmfx1 libmp3lame0
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.1007397Z   libmpg123-0 libmysofa1 libopenal-data libopenal1 libopenmpt0 libopus0
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.1007925Z   libpocketsphinx3 libpostproc55 libpulse0 libraw1394-11 librubberband2
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.1008488Z   libsamplerate0 libsdl2-2.0-0 libserd-0-0 libshine3 libsndfile1 libsndio7.0
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.1009131Z   libsord-0-0 libsoxr0 libspeex1 libsphinxbase3 libsratom-0-0 libsrt1.4-gnutls
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.1017091Z   libssh-gcrypt-4 libswresample3 libswscale5 libtheora0 libtwolame0
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.1017953Z   libudfread0 libva-drm2 libva-x11-2 libva2 libvdpau1 libvidstab1.1
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.1018558Z   libvorbisenc2 libvpx7 libx264-163 libxcb-shape0 libxv1 libxvidcore4 libzimg2
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.1019081Z   libzvbi-common libzvbi0 mesa-va-drivers mesa-vdpau-drivers
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.1019426Z   ocl-icd-libopencl1 pocketsphinx-en-us va-driver-all vdpau-driver-all
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.1019716Z Suggested packages:
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.1019977Z   ffmpeg-doc i965-va-driver-shaders libcuda1 libnvcuvid1 libnvidia-encode1
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.1020372Z   libbluray-bdj jackd2 libportaudio2 opus-tools pulseaudio libraw1394-doc
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.1020717Z   serdi sndiod sordi speex opencl-icd libvdpau-va-gl1
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.1388883Z The following NEW packages will be installed:
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.1389486Z   ffmpeg i965-va-driver intel-media-va-driver libaacs0 libass9 libasyncns0
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.1390104Z   libavc1394-0 libavcodec58 libavdevice58 libavfilter7 libavformat58
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.1390742Z   libavutil56 libbdplus0 libbluray2 libbs2b0 libcaca0 libcdio-cdda2
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.1391352Z   libcdio-paranoia2 libcdio19 libchromaprint1 libcodec2-1.0 libdc1394-25
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.1392212Z   libdecor-0-0 libdecor-0-plugin-1-cairo libflac8 libflite1 libgme0 libgsm1
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.1392996Z   libiec61883-0 libigdgmm12 libjack-jackd2-0 liblilv-0-0 libmfx1 libmp3lame0
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.1393677Z   libmpg123-0 libmysofa1 libopenal-data libopenal1 libopenmpt0 libopus0
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.1394268Z   libpocketsphinx3 libpostproc55 libpulse0 libraw1394-11 librubberband2
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.1394900Z   libsamplerate0 libsdl2-2.0-0 libserd-0-0 libshine3 libsndfile1 libsndio7.0
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.1395531Z   libsord-0-0 libsoxr0 libspeex1 libsphinxbase3 libsratom-0-0 libsrt1.4-gnutls
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.1396141Z   libssh-gcrypt-4 libswresample3 libswscale5 libtheora0 libtwolame0
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.1396745Z   libudfread0 libva-drm2 libva-x11-2 libva2 libvdpau1 libvidstab1.1
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.1397439Z   libvorbisenc2 libvpx7 libx264-163 libxcb-shape0 libxv1 libxvidcore4 libzimg2
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.1402196Z   libzvbi-common libzvbi0 mesa-va-drivers mesa-vdpau-drivers
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.1402808Z   ocl-icd-libopencl1 pocketsphinx-en-us va-driver-all vdpau-driver-all
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.1570665Z 0 upgraded, 83 newly installed, 0 to remove and 39 not upgraded.
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.1571137Z Need to get 85.1 MB of archives.
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.1571674Z After this operation, 202 MB of additional disk space will be used.
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.1572004Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.2361659Z Get:2 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libva2 amd64 2.14.0-1 [65.0 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.2832273Z Get:3 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libmfx1 amd64 22.3.0-1 [3105 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.4173947Z Get:4 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libva-drm2 amd64 2.14.0-1 [7502 B]
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.4632819Z Get:5 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libva-x11-2 amd64 2.14.0-1 [12.6 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.5090063Z Get:6 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libvdpau1 amd64 1.4-3build2 [27.0 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.5550090Z Get:7 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 ocl-icd-libopencl1 amd64 2.2.14-3 [39.1 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.6010103Z Get:8 http://azure.archive.ubuntu.com/ubuntu jammy-updates/universe amd64 libavutil56 amd64 7:4.4.2-0ubuntu0.22.04.1 [290 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.6538369Z Get:9 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libcodec2-1.0 amd64 1.0.1-3 [8435 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.9495881Z Get:10 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libgsm1 amd64 1.0.19-1 [27.7 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:29.9953510Z Get:11 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libmp3lame0 amd64 3.100-3build2 [141 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:30.0446987Z Get:12 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libopus0 amd64 1.3.1-0.1build2 [203 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:30.0945113Z Get:13 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libshine3 amd64 3.1.1-2 [23.2 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:30.1402072Z Get:14 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libspeex1 amd64 1.2~rc1.2-1.1ubuntu3 [57.9 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:30.1943566Z Get:15 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libsoxr0 amd64 0.1.3-4build2 [79.8 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:30.2406515Z Get:16 http://azure.archive.ubuntu.com/ubuntu jammy-updates/universe amd64 libswresample3 amd64 7:4.4.2-0ubuntu0.22.04.1 [62.2 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:30.2869187Z Get:17 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libtheora0 amd64 1.1.1+dfsg.1-15ubuntu4 [209 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:30.3373233Z Get:18 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libtwolame0 amd64 0.4.0-2build2 [52.5 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:30.3836552Z Get:19 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libvorbisenc2 amd64 1.3.7-1build2 [82.6 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:30.4304394Z Get:20 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 libvpx7 amd64 1.11.0-2ubuntu2.5 [1078 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:30.5057992Z Get:21 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libx264-163 amd64 2:0.163.3060+git5db6aa6-2build1 [591 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:30.5671093Z Get:22 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libxvidcore4 amd64 2:1.3.7-1 [201 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:30.6168894Z Get:23 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libzvbi-common all 0.2.35-19 [35.5 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:30.6628234Z Get:24 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libzvbi0 amd64 0.2.35-19 [262 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:30.7152904Z Get:25 http://azure.archive.ubuntu.com/ubuntu jammy-updates/universe amd64 libavcodec58 amd64 7:4.4.2-0ubuntu0.22.04.1 [5567 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:30.9232325Z Get:26 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libraw1394-11 amd64 2.1.2-2build2 [27.0 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:30.9694952Z Get:27 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libavc1394-0 amd64 0.5.4-5build2 [17.0 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:31.0154040Z Get:28 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libass9 amd64 1:0.15.2-1 [97.5 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:31.0628422Z Get:29 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libudfread0 amd64 1.1.2-1 [16.2 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:31.1086274Z Get:30 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libbluray2 amd64 1:1.3.1-1 [159 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:31.1579479Z Get:31 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libchromaprint1 amd64 1.5.1-2 [28.4 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:31.2038548Z Get:32 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libgme0 amd64 0.6.3-2 [127 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:31.2555588Z Get:33 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 libmpg123-0 amd64 1.29.3-1ubuntu0.1 [172 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:31.3054318Z Get:34 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libopenmpt0 amd64 0.6.1-1 [592 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:31.3750587Z Get:35 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libsrt1.4-gnutls amd64 1.4.4-4 [309 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:31.4311985Z Get:36 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 libssh-gcrypt-4 amd64 0.9.6-2ubuntu0.22.04.8 [226 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:31.4809261Z Get:37 http://azure.archive.ubuntu.com/ubuntu jammy-updates/universe amd64 libavformat58 amd64 7:4.4.2-0ubuntu0.22.04.1 [1103 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:31.5567888Z Get:38 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libbs2b0 amd64 3.1.0+dfsg-2.2build1 [10.2 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:31.6030066Z Get:39 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libflite1 amd64 2.2-3 [13.7 MB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:32.0541999Z Get:40 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libserd-0-0 amd64 0.30.10-2 [40.8 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:32.1002532Z Get:41 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libsord-0-0 amd64 0.16.8-2 [21.2 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:32.1460847Z Get:42 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libsratom-0-0 amd64 0.6.8-1 [17.0 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:32.1920266Z Get:43 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 liblilv-0-0 amd64 0.24.12-2 [42.8 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:32.2381401Z Get:44 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libmysofa1 amd64 1.2.1~dfsg0-1 [1157 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:32.3157708Z Get:45 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libasyncns0 amd64 0.8-6build2 [12.8 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:32.3620239Z Get:46 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 libflac8 amd64 1.3.3-2ubuntu0.2 [111 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:32.4094359Z Get:47 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 libsndfile1 amd64 1.0.31-2ubuntu0.2 [196 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:32.4670781Z Get:48 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 libpulse0 amd64 1:15.99.1+dfsg1-1ubuntu2.2 [298 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:32.5123850Z Get:49 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libsphinxbase3 amd64 0.8+5prealpha+1-13build1 [126 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:32.5606976Z Get:50 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libpocketsphinx3 amd64 0.8.0+real5prealpha+1-14ubuntu1 [132 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:32.6091652Z Get:51 http://azure.archive.ubuntu.com/ubuntu jammy-updates/universe amd64 libpostproc55 amd64 7:4.4.2-0ubuntu0.22.04.1 [60.1 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:32.6557102Z Get:52 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libsamplerate0 amd64 0.2.2-1build1 [1359 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:32.7385449Z Get:53 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 librubberband2 amd64 2.0.0-2 [90.0 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:32.7857679Z Get:54 http://azure.archive.ubuntu.com/ubuntu jammy-updates/universe amd64 libswscale5 amd64 7:4.4.2-0ubuntu0.22.04.1 [180 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:32.8352612Z Get:55 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libvidstab1.1 amd64 1.1.0-2 [35.0 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:32.8811827Z Get:56 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libzimg2 amd64 3.0.3+ds1-1 [241 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:32.9328094Z Get:57 http://azure.archive.ubuntu.com/ubuntu jammy-updates/universe amd64 libavfilter7 amd64 7:4.4.2-0ubuntu0.22.04.1 [1496 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:33.0240186Z Get:58 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 libcaca0 amd64 0.99.beta19-2.2ubuntu4.2 [224 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:33.0748321Z Get:59 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 libcdio19 amd64 2.1.0-3ubuntu0.2 [63.6 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:33.1211926Z Get:60 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libcdio-cdda2 amd64 10.2+2.0.0-1build3 [16.7 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:33.1671660Z Get:61 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libcdio-paranoia2 amd64 10.2+2.0.0-1build3 [15.9 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:33.2135565Z Get:62 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libdc1394-25 amd64 2.2.6-4 [88.8 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:33.2604425Z Get:63 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libiec61883-0 amd64 1.2.0-4build3 [25.9 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:33.3063087Z Get:64 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libjack-jackd2-0 amd64 1.9.20~dfsg-1 [293 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:33.3593735Z Get:65 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libopenal-data all 1:1.19.1-2build3 [164 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:33.4085659Z Get:66 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libsndio7.0 amd64 1.8.1-1.1 [29.3 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:33.4545881Z Get:67 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libopenal1 amd64 1:1.19.1-2build3 [535 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:33.5611991Z Get:68 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libdecor-0-0 amd64 0.1.0-3build1 [15.1 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:33.6512420Z Get:69 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 libsdl2-2.0-0 amd64 2.0.20+dfsg-2ubuntu1.22.04.1 [582 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:33.9121872Z Get:70 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libxcb-shape0 amd64 1.14-3ubuntu3 [6158 B]
+denoise	UNKNOWN STEP	2026-11-20T00:16:33.9580687Z Get:71 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libxv1 amd64 2:1.0.11-1build2 [11.2 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:34.0046712Z Get:72 http://azure.archive.ubuntu.com/ubuntu jammy-updates/universe amd64 libavdevice58 amd64 7:4.4.2-0ubuntu0.22.04.1 [87.5 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:34.0543684Z Get:73 http://azure.archive.ubuntu.com/ubuntu jammy-updates/universe amd64 ffmpeg amd64 7:4.4.2-0ubuntu0.22.04.1 [1696 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:34.1921858Z Get:74 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libigdgmm12 amd64 22.1.2+ds1-1 [139 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:34.2410815Z Get:75 http://azure.archive.ubuntu.com/ubuntu jammy-updates/universe amd64 intel-media-va-driver amd64 22.3.1+dfsg1-1ubuntu2 [2283 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:34.3438959Z Get:76 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libaacs0 amd64 0.11.1-1 [64.1 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:34.3900206Z Get:77 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libbdplus0 amd64 0.2.0-1 [52.2 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:34.4359735Z Get:78 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libdecor-0-plugin-1-cairo amd64 0.1.0-3build1 [20.4 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:34.4818380Z Get:79 http://azure.archive.ubuntu.com/ubuntu jammy-updates/universe amd64 mesa-va-drivers amd64 23.2.1-1ubuntu3.1~22.04.4 [4100 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:34.6261327Z Get:80 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 mesa-vdpau-drivers amd64 23.2.1-1ubuntu3.1~22.04.4 [3820 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:34.7675431Z Get:81 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 i965-va-driver amd64 2.4.1+dfsg1-1 [302 kB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:34.8150439Z Get:82 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 va-driver-all amd64 2.14.0-1 [3984 B]
+denoise	UNKNOWN STEP	2026-11-20T00:16:34.8606650Z Get:83 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 vdpau-driver-all amd64 1.4-3build2 [4510 B]
+denoise	UNKNOWN STEP	2026-11-20T00:16:34.9076597Z Get:84 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 pocketsphinx-en-us all 0.8.0+real5prealpha+1-14ubuntu1 [27.6 MB]
+denoise	UNKNOWN STEP	2026-11-20T00:16:36.1174542Z Fetched 85.1 MB in 7s (12.9 MB/s)
+denoise	UNKNOWN STEP	2026-11-20T00:16:36.1425060Z Selecting previously unselected package libva2:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:36.1672362Z (Reading database ... 
+denoise	UNKNOWN STEP	2026-11-20T00:16:36.1672739Z (Reading database ... 5%
+denoise	UNKNOWN STEP	2026-11-20T00:16:36.1673216Z (Reading database ... 10%
+denoise	UNKNOWN STEP	2026-11-20T00:16:36.1673440Z (Reading database ... 15%
+denoise	UNKNOWN STEP	2026-11-20T00:16:36.1673632Z (Reading database ... 20%
+denoise	UNKNOWN STEP	2026-11-20T00:16:36.1673814Z (Reading database ... 25%
+denoise	UNKNOWN STEP	2026-11-20T00:16:36.1674003Z (Reading database ... 30%
+denoise	UNKNOWN STEP	2026-11-20T00:16:36.1674227Z (Reading database ... 35%
+denoise	UNKNOWN STEP	2026-11-20T00:16:36.1674506Z (Reading database ... 40%
+denoise	UNKNOWN STEP	2026-11-20T00:16:36.1674765Z (Reading database ... 45%
+denoise	UNKNOWN STEP	2026-11-20T00:16:36.1675019Z (Reading database ... 50%
+denoise	UNKNOWN STEP	2026-11-20T00:16:36.1865526Z (Reading database ... 55%
+denoise	UNKNOWN STEP	2026-11-20T00:16:36.4343159Z (Reading database ... 60%
+denoise	UNKNOWN STEP	2026-11-20T00:16:36.6470982Z (Reading database ... 65%
+denoise	UNKNOWN STEP	2026-11-20T00:16:36.7947498Z (Reading database ... 70%
+denoise	UNKNOWN STEP	2026-11-20T00:16:37.0540868Z (Reading database ... 75%
+denoise	UNKNOWN STEP	2026-11-20T00:16:37.2410944Z (Reading database ... 80%
+denoise	UNKNOWN STEP	2026-11-20T00:16:37.4539780Z (Reading database ... 85%
+denoise	UNKNOWN STEP	2026-11-20T00:16:37.6864277Z (Reading database ... 90%
+denoise	UNKNOWN STEP	2026-11-20T00:16:37.9056096Z (Reading database ... 95%
+denoise	UNKNOWN STEP	2026-11-20T00:16:37.9056440Z (Reading database ... 100%
+denoise	UNKNOWN STEP	2026-11-20T00:16:37.9056872Z (Reading database ... 264803 files and directories currently installed.)
+denoise	UNKNOWN STEP	2026-11-20T00:16:37.9115862Z Preparing to unpack .../00-libva2_2.14.0-1_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:37.9229653Z Unpacking libva2:amd64 (2.14.0-1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:37.9636938Z Selecting previously unselected package libmfx1:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:37.9820039Z Preparing to unpack .../01-libmfx1_22.3.0-1_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:37.9827967Z Unpacking libmfx1:amd64 (22.3.0-1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.1752252Z Selecting previously unselected package libva-drm2:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.1936475Z Preparing to unpack .../02-libva-drm2_2.14.0-1_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.1943601Z Unpacking libva-drm2:amd64 (2.14.0-1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.2140261Z Selecting previously unselected package libva-x11-2:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.2318655Z Preparing to unpack .../03-libva-x11-2_2.14.0-1_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.2325995Z Unpacking libva-x11-2:amd64 (2.14.0-1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.2524299Z Selecting previously unselected package libvdpau1:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.2698299Z Preparing to unpack .../04-libvdpau1_1.4-3build2_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.2705279Z Unpacking libvdpau1:amd64 (1.4-3build2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.2912546Z Selecting previously unselected package ocl-icd-libopencl1:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.3087845Z Preparing to unpack .../05-ocl-icd-libopencl1_2.2.14-3_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.3095015Z Unpacking ocl-icd-libopencl1:amd64 (2.2.14-3) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.3324258Z Selecting previously unselected package libavutil56:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.3503921Z Preparing to unpack .../06-libavutil56_7%3a4.4.2-0ubuntu0.22.04.1_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.3510286Z Unpacking libavutil56:amd64 (7:4.4.2-0ubuntu0.22.04.1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.3947121Z Selecting previously unselected package libcodec2-1.0:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.4128447Z Preparing to unpack .../07-libcodec2-1.0_1.0.1-3_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.4141626Z Unpacking libcodec2-1.0:amd64 (1.0.1-3) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.5441021Z Selecting previously unselected package libgsm1:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.5625909Z Preparing to unpack .../08-libgsm1_1.0.19-1_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.5634639Z Unpacking libgsm1:amd64 (1.0.19-1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.6002853Z Selecting previously unselected package libmp3lame0:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.6181747Z Preparing to unpack .../09-libmp3lame0_3.100-3build2_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.6188544Z Unpacking libmp3lame0:amd64 (3.100-3build2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.6408868Z Selecting previously unselected package libopus0:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.6585823Z Preparing to unpack .../10-libopus0_1.3.1-0.1build2_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.6593440Z Unpacking libopus0:amd64 (1.3.1-0.1build2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.6813444Z Selecting previously unselected package libshine3:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.6992857Z Preparing to unpack .../11-libshine3_3.1.1-2_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.7008941Z Unpacking libshine3:amd64 (3.1.1-2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.7210221Z Selecting previously unselected package libspeex1:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.7387053Z Preparing to unpack .../12-libspeex1_1.2~rc1.2-1.1ubuntu3_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.7394891Z Unpacking libspeex1:amd64 (1.2~rc1.2-1.1ubuntu3) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.7591390Z Selecting previously unselected package libsoxr0:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.7767019Z Preparing to unpack .../13-libsoxr0_0.1.3-4build2_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.7774178Z Unpacking libsoxr0:amd64 (0.1.3-4build2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.8168557Z Selecting previously unselected package libswresample3:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.8347578Z Preparing to unpack .../14-libswresample3_7%3a4.4.2-0ubuntu0.22.04.1_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.8355195Z Unpacking libswresample3:amd64 (7:4.4.2-0ubuntu0.22.04.1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.8569698Z Selecting previously unselected package libtheora0:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.8745280Z Preparing to unpack .../15-libtheora0_1.1.1+dfsg.1-15ubuntu4_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.8751675Z Unpacking libtheora0:amd64 (1.1.1+dfsg.1-15ubuntu4) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.8993281Z Selecting previously unselected package libtwolame0:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.9171767Z Preparing to unpack .../16-libtwolame0_0.4.0-2build2_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.9179665Z Unpacking libtwolame0:amd64 (0.4.0-2build2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.9384359Z Selecting previously unselected package libvorbisenc2:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.9560649Z Preparing to unpack .../17-libvorbisenc2_1.3.7-1build2_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.9568558Z Unpacking libvorbisenc2:amd64 (1.3.7-1build2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.9792547Z Selecting previously unselected package libvpx7:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.9969059Z Preparing to unpack .../18-libvpx7_1.11.0-2ubuntu2.5_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:38.9979245Z Unpacking libvpx7:amd64 (1.11.0-2ubuntu2.5) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.0414964Z Selecting previously unselected package libx264-163:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.0595886Z Preparing to unpack .../19-libx264-163_2%3a0.163.3060+git5db6aa6-2build1_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.0603769Z Unpacking libx264-163:amd64 (2:0.163.3060+git5db6aa6-2build1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.0930360Z Selecting previously unselected package libxvidcore4:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.1109406Z Preparing to unpack .../20-libxvidcore4_2%3a1.3.7-1_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.1118055Z Unpacking libxvidcore4:amd64 (2:1.3.7-1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.1426168Z Selecting previously unselected package libzvbi-common.
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.1605548Z Preparing to unpack .../21-libzvbi-common_0.2.35-19_all.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.1614035Z Unpacking libzvbi-common (0.2.35-19) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.1940256Z Selecting previously unselected package libzvbi0:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.2118234Z Preparing to unpack .../22-libzvbi0_0.2.35-19_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.2125713Z Unpacking libzvbi0:amd64 (0.2.35-19) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.2376090Z Selecting previously unselected package libavcodec58:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.2553819Z Preparing to unpack .../23-libavcodec58_7%3a4.4.2-0ubuntu0.22.04.1_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.2561075Z Unpacking libavcodec58:amd64 (7:4.4.2-0ubuntu0.22.04.1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.3896824Z Selecting previously unselected package libraw1394-11:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.4082690Z Preparing to unpack .../24-libraw1394-11_2.1.2-2build2_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.4094272Z Unpacking libraw1394-11:amd64 (2.1.2-2build2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.4291788Z Selecting previously unselected package libavc1394-0:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.4469346Z Preparing to unpack .../25-libavc1394-0_0.5.4-5build2_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.4477213Z Unpacking libavc1394-0:amd64 (0.5.4-5build2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.4678417Z Selecting previously unselected package libass9:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.4852302Z Preparing to unpack .../26-libass9_1%3a0.15.2-1_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.4911954Z Unpacking libass9:amd64 (1:0.15.2-1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.5133135Z Selecting previously unselected package libudfread0:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.5309571Z Preparing to unpack .../27-libudfread0_1.1.2-1_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.5317522Z Unpacking libudfread0:amd64 (1.1.2-1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.5519628Z Selecting previously unselected package libbluray2:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.5695160Z Preparing to unpack .../28-libbluray2_1%3a1.3.1-1_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.5703323Z Unpacking libbluray2:amd64 (1:1.3.1-1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.5911753Z Selecting previously unselected package libchromaprint1:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.6087256Z Preparing to unpack .../29-libchromaprint1_1.5.1-2_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.6095428Z Unpacking libchromaprint1:amd64 (1.5.1-2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.6292605Z Selecting previously unselected package libgme0:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.6468548Z Preparing to unpack .../30-libgme0_0.6.3-2_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.6475768Z Unpacking libgme0:amd64 (0.6.3-2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.6757645Z Selecting previously unselected package libmpg123-0:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.6937774Z Preparing to unpack .../31-libmpg123-0_1.29.3-1ubuntu0.1_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.6945313Z Unpacking libmpg123-0:amd64 (1.29.3-1ubuntu0.1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.7158927Z Selecting previously unselected package libopenmpt0:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.7335901Z Preparing to unpack .../32-libopenmpt0_0.6.1-1_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.7342905Z Unpacking libopenmpt0:amd64 (0.6.1-1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.7647391Z Selecting previously unselected package libsrt1.4-gnutls:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.7825882Z Preparing to unpack .../33-libsrt1.4-gnutls_1.4.4-4_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.7833545Z Unpacking libsrt1.4-gnutls:amd64 (1.4.4-4) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.8071378Z Selecting previously unselected package libssh-gcrypt-4:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.8247696Z Preparing to unpack .../34-libssh-gcrypt-4_0.9.6-2ubuntu0.22.04.8_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.8255312Z Unpacking libssh-gcrypt-4:amd64 (0.9.6-2ubuntu0.22.04.8) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.8494701Z Selecting previously unselected package libavformat58:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.8672220Z Preparing to unpack .../35-libavformat58_7%3a4.4.2-0ubuntu0.22.04.1_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.8679519Z Unpacking libavformat58:amd64 (7:4.4.2-0ubuntu0.22.04.1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.9074470Z Selecting previously unselected package libbs2b0:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.9254926Z Preparing to unpack .../36-libbs2b0_3.1.0+dfsg-2.2build1_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.9263386Z Unpacking libbs2b0:amd64 (3.1.0+dfsg-2.2build1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.9530002Z Selecting previously unselected package libflite1:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.9707627Z Preparing to unpack .../37-libflite1_2.2-3_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:39.9716719Z Unpacking libflite1:amd64 (2.2-3) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.1280338Z Selecting previously unselected package libserd-0-0:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.1464077Z Preparing to unpack .../38-libserd-0-0_0.30.10-2_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.1506018Z Unpacking libserd-0-0:amd64 (0.30.10-2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.1714355Z Selecting previously unselected package libsord-0-0:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.1893108Z Preparing to unpack .../39-libsord-0-0_0.16.8-2_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.1900740Z Unpacking libsord-0-0:amd64 (0.16.8-2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.2104994Z Selecting previously unselected package libsratom-0-0:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.2279534Z Preparing to unpack .../40-libsratom-0-0_0.6.8-1_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.2287296Z Unpacking libsratom-0-0:amd64 (0.6.8-1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.2490112Z Selecting previously unselected package liblilv-0-0:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.2665741Z Preparing to unpack .../41-liblilv-0-0_0.24.12-2_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.2673655Z Unpacking liblilv-0-0:amd64 (0.24.12-2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.2891047Z Selecting previously unselected package libmysofa1:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.3069100Z Preparing to unpack .../42-libmysofa1_1.2.1~dfsg0-1_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.3077198Z Unpacking libmysofa1:amd64 (1.2.1~dfsg0-1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.3336256Z Selecting previously unselected package libasyncns0:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.3515192Z Preparing to unpack .../43-libasyncns0_0.8-6build2_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.3522557Z Unpacking libasyncns0:amd64 (0.8-6build2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.3719408Z Selecting previously unselected package libflac8:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.3895804Z Preparing to unpack .../44-libflac8_1.3.3-2ubuntu0.2_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.3902995Z Unpacking libflac8:amd64 (1.3.3-2ubuntu0.2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.4106518Z Selecting previously unselected package libsndfile1:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.4285570Z Preparing to unpack .../45-libsndfile1_1.0.31-2ubuntu0.2_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.4294457Z Unpacking libsndfile1:amd64 (1.0.31-2ubuntu0.2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.4760565Z Selecting previously unselected package libpulse0:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.4941595Z Preparing to unpack .../46-libpulse0_1%3a15.99.1+dfsg1-1ubuntu2.2_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.5011841Z Unpacking libpulse0:amd64 (1:15.99.1+dfsg1-1ubuntu2.2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.5276253Z Selecting previously unselected package libsphinxbase3:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.5457795Z Preparing to unpack .../47-libsphinxbase3_0.8+5prealpha+1-13build1_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.5465364Z Unpacking libsphinxbase3:amd64 (0.8+5prealpha+1-13build1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.5671857Z Selecting previously unselected package libpocketsphinx3:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.5846565Z Preparing to unpack .../48-libpocketsphinx3_0.8.0+real5prealpha+1-14ubuntu1_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.5853965Z Unpacking libpocketsphinx3:amd64 (0.8.0+real5prealpha+1-14ubuntu1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.6073210Z Selecting previously unselected package libpostproc55:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.6250362Z Preparing to unpack .../49-libpostproc55_7%3a4.4.2-0ubuntu0.22.04.1_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.6258363Z Unpacking libpostproc55:amd64 (7:4.4.2-0ubuntu0.22.04.1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.6462026Z Selecting previously unselected package libsamplerate0:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.6637806Z Preparing to unpack .../50-libsamplerate0_0.2.2-1build1_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.6646327Z Unpacking libsamplerate0:amd64 (0.2.2-1build1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.6937702Z Selecting previously unselected package librubberband2:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.7115951Z Preparing to unpack .../51-librubberband2_2.0.0-2_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.7123034Z Unpacking librubberband2:amd64 (2.0.0-2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.7329072Z Selecting previously unselected package libswscale5:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.7509577Z Preparing to unpack .../52-libswscale5_7%3a4.4.2-0ubuntu0.22.04.1_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.7517201Z Unpacking libswscale5:amd64 (7:4.4.2-0ubuntu0.22.04.1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.7750106Z Selecting previously unselected package libvidstab1.1:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.7928817Z Preparing to unpack .../53-libvidstab1.1_1.1.0-2_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.7937397Z Unpacking libvidstab1.1:amd64 (1.1.0-2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.8150162Z Selecting previously unselected package libzimg2:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.8325458Z Preparing to unpack .../54-libzimg2_3.0.3+ds1-1_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.8333199Z Unpacking libzimg2:amd64 (3.0.3+ds1-1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.8596412Z Selecting previously unselected package libavfilter7:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.8773684Z Preparing to unpack .../55-libavfilter7_7%3a4.4.2-0ubuntu0.22.04.1_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.8781916Z Unpacking libavfilter7:amd64 (7:4.4.2-0ubuntu0.22.04.1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.9354789Z Selecting previously unselected package libcaca0:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.9539407Z Preparing to unpack .../56-libcaca0_0.99.beta19-2.2ubuntu4.2_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.9546576Z Unpacking libcaca0:amd64 (0.99.beta19-2.2ubuntu4.2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.9792977Z Selecting previously unselected package libcdio19:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.9968757Z Preparing to unpack .../57-libcdio19_2.1.0-3ubuntu0.2_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:40.9977006Z Unpacking libcdio19:amd64 (2.1.0-3ubuntu0.2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.0212259Z Selecting previously unselected package libcdio-cdda2:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.0388928Z Preparing to unpack .../58-libcdio-cdda2_10.2+2.0.0-1build3_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.0396990Z Unpacking libcdio-cdda2:amd64 (10.2+2.0.0-1build3) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.0595140Z Selecting previously unselected package libcdio-paranoia2:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.0773212Z Preparing to unpack .../59-libcdio-paranoia2_10.2+2.0.0-1build3_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.0780643Z Unpacking libcdio-paranoia2:amd64 (10.2+2.0.0-1build3) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.0978122Z Selecting previously unselected package libdc1394-25:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.1154544Z Preparing to unpack .../60-libdc1394-25_2.2.6-4_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.1161956Z Unpacking libdc1394-25:amd64 (2.2.6-4) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.1371843Z Selecting previously unselected package libiec61883-0:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.1548411Z Preparing to unpack .../61-libiec61883-0_1.2.0-4build3_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.1556908Z Unpacking libiec61883-0:amd64 (1.2.0-4build3) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.1758110Z Selecting previously unselected package libjack-jackd2-0:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.1935671Z Preparing to unpack .../62-libjack-jackd2-0_1.9.20~dfsg-1_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.1942872Z Unpacking libjack-jackd2-0:amd64 (1.9.20~dfsg-1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.2183402Z Selecting previously unselected package libopenal-data.
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.2360675Z Preparing to unpack .../63-libopenal-data_1%3a1.19.1-2build3_all.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.2368884Z Unpacking libopenal-data (1:1.19.1-2build3) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.2581102Z Selecting previously unselected package libsndio7.0:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.2758937Z Preparing to unpack .../64-libsndio7.0_1.8.1-1.1_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.2766535Z Unpacking libsndio7.0:amd64 (1.8.1-1.1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.2972968Z Selecting previously unselected package libopenal1:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.3152366Z Preparing to unpack .../65-libopenal1_1%3a1.19.1-2build3_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.3160829Z Unpacking libopenal1:amd64 (1:1.19.1-2build3) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.3421673Z Selecting previously unselected package libdecor-0-0:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.3602460Z Preparing to unpack .../66-libdecor-0-0_0.1.0-3build1_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.3610504Z Unpacking libdecor-0-0:amd64 (0.1.0-3build1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.3812356Z Selecting previously unselected package libsdl2-2.0-0:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.3988717Z Preparing to unpack .../67-libsdl2-2.0-0_2.0.20+dfsg-2ubuntu1.22.04.1_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.4002457Z Unpacking libsdl2-2.0-0:amd64 (2.0.20+dfsg-2ubuntu1.22.04.1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.4318089Z Selecting previously unselected package libxcb-shape0:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.4500013Z Preparing to unpack .../68-libxcb-shape0_1.14-3ubuntu3_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.4508247Z Unpacking libxcb-shape0:amd64 (1.14-3ubuntu3) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.4708082Z Selecting previously unselected package libxv1:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.4884720Z Preparing to unpack .../69-libxv1_2%3a1.0.11-1build2_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.4891871Z Unpacking libxv1:amd64 (2:1.0.11-1build2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.5092432Z Selecting previously unselected package libavdevice58:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.5269248Z Preparing to unpack .../70-libavdevice58_7%3a4.4.2-0ubuntu0.22.04.1_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.5276153Z Unpacking libavdevice58:amd64 (7:4.4.2-0ubuntu0.22.04.1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.5500112Z Selecting previously unselected package ffmpeg.
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.5676709Z Preparing to unpack .../71-ffmpeg_7%3a4.4.2-0ubuntu0.22.04.1_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.5684871Z Unpacking ffmpeg (7:4.4.2-0ubuntu0.22.04.1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.6030108Z Selecting previously unselected package libigdgmm12:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.6210540Z Preparing to unpack .../72-libigdgmm12_22.1.2+ds1-1_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.6217994Z Unpacking libigdgmm12:amd64 (22.1.2+ds1-1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.6423883Z Selecting previously unselected package intel-media-va-driver:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.6603193Z Preparing to unpack .../73-intel-media-va-driver_22.3.1+dfsg1-1ubuntu2_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.6610820Z Unpacking intel-media-va-driver:amd64 (22.3.1+dfsg1-1ubuntu2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.7397283Z Selecting previously unselected package libaacs0:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.7582399Z Preparing to unpack .../74-libaacs0_0.11.1-1_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.7590633Z Unpacking libaacs0:amd64 (0.11.1-1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.7797378Z Selecting previously unselected package libbdplus0:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.7973678Z Preparing to unpack .../75-libbdplus0_0.2.0-1_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.7980856Z Unpacking libbdplus0:amd64 (0.2.0-1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.8175368Z Selecting previously unselected package libdecor-0-plugin-1-cairo:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.8350786Z Preparing to unpack .../76-libdecor-0-plugin-1-cairo_0.1.0-3build1_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.8359133Z Unpacking libdecor-0-plugin-1-cairo:amd64 (0.1.0-3build1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.8561218Z Selecting previously unselected package mesa-va-drivers:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.8738565Z Preparing to unpack .../77-mesa-va-drivers_23.2.1-1ubuntu3.1~22.04.4_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:41.8745266Z Unpacking mesa-va-drivers:amd64 (23.2.1-1ubuntu3.1~22.04.4) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.0060607Z Selecting previously unselected package mesa-vdpau-drivers:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.0247369Z Preparing to unpack .../78-mesa-vdpau-drivers_23.2.1-1ubuntu3.1~22.04.4_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.0255098Z Unpacking mesa-vdpau-drivers:amd64 (23.2.1-1ubuntu3.1~22.04.4) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.1466122Z Selecting previously unselected package i965-va-driver:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.1651920Z Preparing to unpack .../79-i965-va-driver_2.4.1+dfsg1-1_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.1658749Z Unpacking i965-va-driver:amd64 (2.4.1+dfsg1-1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.2104497Z Selecting previously unselected package va-driver-all:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.2288906Z Preparing to unpack .../80-va-driver-all_2.14.0-1_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.2295313Z Unpacking va-driver-all:amd64 (2.14.0-1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.2477201Z Selecting previously unselected package vdpau-driver-all:amd64.
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.2654242Z Preparing to unpack .../81-vdpau-driver-all_1.4-3build2_amd64.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.2661152Z Unpacking vdpau-driver-all:amd64 (1.4-3build2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.2843192Z Selecting previously unselected package pocketsphinx-en-us.
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.3018104Z Preparing to unpack .../82-pocketsphinx-en-us_0.8.0+real5prealpha+1-14ubuntu1_all.deb ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.3024570Z Unpacking pocketsphinx-en-us (0.8.0+real5prealpha+1-14ubuntu1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.6409612Z Setting up libgme0:amd64 (0.6.3-2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.6454752Z Setting up libssh-gcrypt-4:amd64 (0.9.6-2ubuntu0.22.04.8) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.6470565Z Setting up libsrt1.4-gnutls:amd64 (1.4.4-4) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.6487588Z Setting up libudfread0:amd64 (1.1.2-1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.6502078Z Setting up libraw1394-11:amd64 (2.1.2-2build2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.6516197Z Setting up libcodec2-1.0:amd64 (1.0.1-3) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.6530220Z Setting up libmpg123-0:amd64 (1.29.3-1ubuntu0.1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.6543066Z Setting up libspeex1:amd64 (1.2~rc1.2-1.1ubuntu3) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.6556284Z Setting up libshine3:amd64 (3.1.1-2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.6569561Z Setting up libcaca0:amd64 (0.99.beta19-2.2ubuntu4.2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.6583141Z Setting up libtwolame0:amd64 (0.4.0-2build2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.6596358Z Setting up libgsm1:amd64 (1.0.19-1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.6610347Z Setting up libsoxr0:amd64 (0.1.3-4build2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.6623223Z Setting up libmysofa1:amd64 (1.2.1~dfsg0-1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.6636241Z Setting up libxcb-shape0:amd64 (1.14-3ubuntu3) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.6650848Z Setting up libigdgmm12:amd64 (22.1.2+ds1-1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.6664833Z Setting up libcdio19:amd64 (2.1.0-3ubuntu0.2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.6679006Z Setting up libxvidcore4:amd64 (2:1.3.7-1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.6693663Z Setting up libflac8:amd64 (1.3.3-2ubuntu0.2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.6707504Z Setting up libass9:amd64 (1:0.15.2-1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.6722974Z Setting up libva2:amd64 (2.14.0-1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.6783057Z Setting up libx264-163:amd64 (2:0.163.3060+git5db6aa6-2build1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.6802072Z Setting up libopus0:amd64 (1.3.1-0.1build2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.6815500Z Setting up libdc1394-25:amd64 (2.2.6-4) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.6829015Z Setting up intel-media-va-driver:amd64 (22.3.1+dfsg1-1ubuntu2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.6842395Z Setting up libxv1:amd64 (2:1.0.11-1build2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7004727Z Setting up libaacs0:amd64 (0.11.1-1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7018598Z Setting up pocketsphinx-en-us (0.8.0+real5prealpha+1-14ubuntu1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7031601Z Setting up libsndio7.0:amd64 (1.8.1-1.1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7044782Z Setting up libbdplus0:amd64 (0.2.0-1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7057938Z Setting up libvidstab1.1:amd64 (1.1.0-2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7071348Z Setting up libflite1:amd64 (2.2-3) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7084436Z Setting up libva-drm2:amd64 (2.14.0-1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7097486Z Setting up ocl-icd-libopencl1:amd64 (2.2.14-3) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7110720Z Setting up libasyncns0:amd64 (0.8-6build2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7125618Z Setting up libvdpau1:amd64 (1.4-3build2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7144451Z Setting up libbs2b0:amd64 (3.1.0+dfsg-2.2build1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7157784Z Setting up libtheora0:amd64 (1.1.1+dfsg.1-15ubuntu4) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7173550Z Setting up libdecor-0-0:amd64 (0.1.0-3build1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7187160Z Setting up libzimg2:amd64 (3.0.3+ds1-1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7202162Z Setting up libopenal-data (1:1.19.1-2build3) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7220594Z Setting up libvpx7:amd64 (1.11.0-2ubuntu2.5) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7233852Z Setting up mesa-va-drivers:amd64 (23.2.1-1ubuntu3.1~22.04.4) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7248697Z Setting up libmfx1:amd64 (22.3.0-1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7261271Z Setting up libbluray2:amd64 (1:1.3.1-1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7274592Z Setting up libsamplerate0:amd64 (0.2.2-1build1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7292162Z Setting up libva-x11-2:amd64 (2.14.0-1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7307167Z Setting up libopenmpt0:amd64 (0.6.1-1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7323067Z Setting up libzvbi-common (0.2.35-19) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7335836Z Setting up libmp3lame0:amd64 (3.100-3build2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7349391Z Setting up i965-va-driver:amd64 (2.4.1+dfsg1-1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7362821Z Setting up libvorbisenc2:amd64 (1.3.7-1build2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7382963Z Setting up libiec61883-0:amd64 (1.2.0-4build3) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7397702Z Setting up libserd-0-0:amd64 (0.30.10-2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7412441Z Setting up libavc1394-0:amd64 (0.5.4-5build2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7427007Z Setting up mesa-vdpau-drivers:amd64 (23.2.1-1ubuntu3.1~22.04.4) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7441641Z Setting up libzvbi0:amd64 (0.2.35-19) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7457126Z Setting up libcdio-cdda2:amd64 (10.2+2.0.0-1build3) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7471006Z Setting up libcdio-paranoia2:amd64 (10.2+2.0.0-1build3) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7484761Z Setting up libopenal1:amd64 (1:1.19.1-2build3) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7500201Z Setting up libavutil56:amd64 (7:4.4.2-0ubuntu0.22.04.1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7513828Z Setting up va-driver-all:amd64 (2.14.0-1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7527359Z Setting up libdecor-0-plugin-1-cairo:amd64 (0.1.0-3build1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7542508Z Setting up libpostproc55:amd64 (7:4.4.2-0ubuntu0.22.04.1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7556194Z Setting up librubberband2:amd64 (2.0.0-2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7571670Z Setting up libjack-jackd2-0:amd64 (1.9.20~dfsg-1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7584267Z Setting up vdpau-driver-all:amd64 (1.4-3build2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7602110Z Setting up libsord-0-0:amd64 (0.16.8-2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7617666Z Setting up libsratom-0-0:amd64 (0.6.8-1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7631530Z Setting up libswscale5:amd64 (7:4.4.2-0ubuntu0.22.04.1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7645975Z Setting up libsndfile1:amd64 (1.0.31-2ubuntu0.2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7661353Z Setting up liblilv-0-0:amd64 (0.24.12-2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7675463Z Setting up libpulse0:amd64 (1:15.99.1+dfsg1-1ubuntu2.2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7738639Z Setting up libswresample3:amd64 (7:4.4.2-0ubuntu0.22.04.1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7752922Z Setting up libavcodec58:amd64 (7:4.4.2-0ubuntu0.22.04.1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7768697Z Setting up libsdl2-2.0-0:amd64 (2.0.20+dfsg-2ubuntu1.22.04.1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7783952Z Setting up libchromaprint1:amd64 (1.5.1-2) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7798038Z Setting up libsphinxbase3:amd64 (0.8+5prealpha+1-13build1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7814019Z Setting up libavformat58:amd64 (7:4.4.2-0ubuntu0.22.04.1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7828033Z Setting up libpocketsphinx3:amd64 (0.8.0+real5prealpha+1-14ubuntu1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7842044Z Setting up libavfilter7:amd64 (7:4.4.2-0ubuntu0.22.04.1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7857261Z Setting up libavdevice58:amd64 (7:4.4.2-0ubuntu0.22.04.1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.7870936Z Setting up ffmpeg (7:4.4.2-0ubuntu0.22.04.1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.8306329Z Processing triggers for man-db (2.10.2-1) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.8325094Z Not building database; man-db/auto-update is not 'true'.
+denoise	UNKNOWN STEP	2026-11-20T00:16:42.8334131Z Processing triggers for libc-bin (2.35-0ubuntu3.15) ...
+denoise	UNKNOWN STEP	2026-11-20T00:16:45.6395561Z 
+denoise	UNKNOWN STEP	2026-11-20T00:16:45.6396122Z Running kernel seems to be up-to-date.
+denoise	UNKNOWN STEP	2026-11-20T00:16:45.6396336Z 
+denoise	UNKNOWN STEP	2026-11-20T00:16:45.6396427Z No services need to be restarted.
+denoise	UNKNOWN STEP	2026-11-20T00:16:45.6396577Z 
+denoise	UNKNOWN STEP	2026-11-20T00:16:45.6396665Z No containers need to be restarted.
+denoise	UNKNOWN STEP	2026-11-20T00:16:45.6396812Z 
+denoise	UNKNOWN STEP	2026-11-20T00:16:45.6402081Z No user sessions are running outdated binaries.
+denoise	UNKNOWN STEP	2026-11-20T00:16:45.6402301Z 
+denoise	UNKNOWN STEP	2026-11-20T00:16:45.6402735Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+denoise	UNKNOWN STEP	2026-11-20T00:16:46.8799363Z ##[group]Run bash ci/verify-hw5.sh
+denoise	UNKNOWN STEP	2026-11-20T00:16:46.8799633Z ^[[36;1mbash ci/verify-hw5.sh^[[0m
+denoise	UNKNOWN STEP	2026-11-20T00:16:46.8853435Z shell: /usr/bin/bash -e {0}
+denoise	UNKNOWN STEP	2026-11-20T00:16:46.8853653Z ##[endgroup]
+denoise	UNKNOWN STEP	2026-11-20T00:16:46.9873938Z -- The CXX compiler identification is GNU 11.4.0
+denoise	UNKNOWN STEP	2026-11-20T00:16:46.9986359Z -- Detecting CXX compiler ABI info
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.0558660Z -- Detecting CXX compiler ABI info - done
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.0694859Z -- Check for working CXX compiler: /usr/bin/c++ - skipped
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.0700171Z -- Detecting CXX compile features
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.0729607Z -- Detecting CXX compile features - done
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.2371065Z -- Found OpenMP_CXX: -fopenmp (found version "4.5")
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.2373849Z -- Found OpenMP: TRUE (found version "4.5")
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.2552157Z -- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.2.11")
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.2556256Z -- Configuring done (0.3s)
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.2634997Z -- Generating done (0.0s)
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.2637845Z -- Build files have been written to: /home/runner/work/games202-official-starters/games202-official-starters/build-normal
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.2813414Z [  7%] Building CXX object CMakeFiles/denoiser.dir/src/denoiser.cpp.o
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.2814247Z [ 15%] Building CXX object CMakeFiles/denoiser.dir/src/util/mathutil.cpp.o
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.6996395Z In file included from /home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/image.h:3,
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.6997452Z                  from /home/runner/work/games202-official-starters/games202-official-starters/hw5/src/denoiser.h:8,
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.6998400Z                  from /home/runner/work/games202-official-starters/games202-official-starters/hw5/src/denoiser.cpp:1:
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.7006108Z /home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/buffer.h: In instantiation of ‘Buffer<T>::Buffer(T*, const int&) [with T = Float3]’:
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.7007929Z /home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/buffer.h:46:79:   required from ‘Buffer2D<T>::Buffer2D() [with T = Float3]’
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.7009213Z /home/runner/work/games202-official-starters/games202-official-starters/hw5/src/denoiser.h:11:8:   required from here
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.7010881Z /home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/buffer.h:15:26: warning: ‘Buffer<Float3>::m_buffer’ will be initialized after [-Wreorder]
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.7012088Z    15 |     std::shared_ptr<T[]> m_buffer = nullptr;
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.7012461Z       |                          ^~~~~~~~
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.7013520Z /home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/buffer.h:14:9: warning:   ‘int Buffer<Float3>::m_size’ [-Wreorder]
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.7014327Z    14 |     int m_size;
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.7014607Z       |         ^~~~~~
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.7015384Z /home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/buffer.h:19:8: warning:   when initialized here [-Wreorder]
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.7016404Z    19 | inline Buffer<T>::Buffer(T *buffer, const int &size) : m_buffer(buffer), m_size(size) {}
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.7016935Z       |        ^~~~~~~~~
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.7018039Z /home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/buffer.h: In instantiation of ‘Buffer<T>::Buffer(T*, const int&) [with T = float]’:
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.7019664Z /home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/buffer.h:46:79:   required from ‘Buffer2D<T>::Buffer2D() [with T = float]’
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.7020889Z /home/runner/work/games202-official-starters/games202-official-starters/hw5/src/denoiser.h:11:8:   required from here
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.7022791Z /home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/buffer.h:15:26: warning: ‘Buffer<float>::m_buffer’ will be initialized after [-Wreorder]
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.7024397Z    15 |     std::shared_ptr<T[]> m_buffer = nullptr;
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.7024766Z       |                          ^~~~~~~~
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.7025805Z /home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/buffer.h:14:9: warning:   ‘int Buffer<float>::m_size’ [-Wreorder]
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.7026600Z    14 |     int m_size;
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.7026850Z       |         ^~~~~~
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.7027555Z /home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/buffer.h:19:8: warning:   when initialized here [-Wreorder]
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.7028550Z    19 | inline Buffer<T>::Buffer(T *buffer, const int &size) : m_buffer(buffer), m_size(size) {}
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.7029073Z       |        ^~~~~~~~~
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.7030182Z /home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/buffer.h: In instantiation of ‘Buffer<T>::Buffer(T*, const int&) [with T = bool]’:
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.7032002Z /home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/buffer.h:46:79:   required from ‘Buffer2D<T>::Buffer2D() [with T = bool]’
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.7033222Z /home/runner/work/games202-official-starters/games202-official-starters/hw5/src/denoiser.cpp:6:44:   required from here
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.7034759Z /home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/buffer.h:15:26: warning: ‘Buffer<bool>::m_buffer’ will be initialized after [-Wreorder]
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.7035670Z    15 |     std::shared_ptr<T[]> m_buffer = nullptr;
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.7035984Z       |                          ^~~~~~~~
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.7036949Z /home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/buffer.h:14:9: warning:   ‘int Buffer<bool>::m_size’ [-Wreorder]
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.7037690Z    14 |     int m_size;
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.7037922Z       |         ^~~~~~
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.7038631Z /home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/buffer.h:19:8: warning:   when initialized here [-Wreorder]
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.7039523Z    19 | inline Buffer<T>::Buffer(T *buffer, const int &size) : m_buffer(buffer), m_size(size) {}
+denoise	UNKNOWN STEP	2026-11-20T00:16:47.7039971Z       |        ^~~~~~~~~
+denoise	UNKNOWN STEP	2026-11-20T00:16:48.2474339Z [ 23%] Linking CXX static library libdenoiser.a
+denoise	UNKNOWN STEP	2026-11-20T00:16:48.3508419Z [ 23%] Built target denoiser
+denoise	UNKNOWN STEP	2026-11-20T00:16:48.3579289Z [ 30%] Building CXX object CMakeFiles/Denoise.dir/src/main.cpp.o
+denoise	UNKNOWN STEP	2026-11-20T00:16:48.3580071Z [ 38%] Building CXX object CMakeFiles/denoiser-tests.dir/tests/denoiser-tests.cpp.o
+denoise	UNKNOWN STEP	2026-11-20T00:16:49.5199581Z [ 46%] Building CXX object CMakeFiles/Denoise.dir/src/util/image.cpp.o
+denoise	UNKNOWN STEP	2026-11-20T00:16:49.9754826Z [ 53%] Building CXX object CMakeFiles/Denoise.dir/src/util/imageutil.cpp.o
+denoise	UNKNOWN STEP	2026-11-20T00:16:49.9875149Z [ 61%] Linking CXX executable denoiser-tests
+denoise	UNKNOWN STEP	2026-11-20T00:16:50.0472619Z [ 61%] Built target denoiser-tests
+denoise	UNKNOWN STEP	2026-11-20T00:16:50.0519021Z [ 69%] Building CXX object CMakeFiles/io-tests.dir/tests/io-tests.cpp.o
+denoise	UNKNOWN STEP	2026-11-20T00:16:50.8124261Z [ 76%] Building CXX object CMakeFiles/io-tests.dir/src/util/image.cpp.o
+denoise	UNKNOWN STEP	2026-11-20T00:16:51.2686887Z [ 84%] Building CXX object CMakeFiles/io-tests.dir/src/util/imageutil.cpp.o
+denoise	UNKNOWN STEP	2026-11-20T00:16:53.3387771Z [ 92%] Linking CXX executable Denoise
+denoise	UNKNOWN STEP	2026-11-20T00:16:53.4612690Z [ 92%] Built target Denoise
+denoise	UNKNOWN STEP	2026-11-20T00:16:54.5412571Z [100%] Linking CXX executable io-tests
+denoise	UNKNOWN STEP	2026-11-20T00:16:54.5950466Z [100%] Built target io-tests
+denoise	UNKNOWN STEP	2026-11-20T00:16:55.6512129Z PASS filter constant, independent kernel, opposite normals, parallel planes
+denoise	UNKNOWN STEP	2026-11-20T00:16:55.6512756Z PASS object/camera/rotation/scale/homogeneous reprojection, bounds, background, object ID
+denoise	UNKNOWN STEP	2026-11-20T00:16:55.6513408Z PASS 7x7 population variance clamp, EMA, invalid fallback, resize, malformed frame
+denoise	UNKNOWN STEP	2026-11-20T00:16:55.6514048Z PASS atrous constant/boundaries, B3 impulse response, normal edge, invalid levels
+denoise	UNKNOWN STEP	2026-11-20T00:16:55.6514890Z PASS synthetic sequence noise reduction 0.0301726 0.00182593 0.000435449
+denoise	UNKNOWN STEP	2026-11-20T00:16:55.6515430Z PASS moving sequence/disocclusion noise reduction 0.0300475 0.00155551 0.00044041
+denoise	UNKNOWN STEP	2026-11-20T00:16:55.6515796Z PASS synthetic sequence noise reduction 0.0301726 0.000570433 0.000141712
+denoise	UNKNOWN STEP	2026-11-20T00:16:55.6516173Z PASS moving sequence/disocclusion noise reduction 0.0300475 5.26163e-05 5.21388e-05
+denoise	UNKNOWN STEP	2026-11-20T00:16:55.6539212Z PASS EXR scalar/RGB roundtrip and two-frame CLI input generated
+denoise	UNKNOWN STEP	2026-11-20T00:16:55.6556822Z Frame: 0
+denoise	UNKNOWN STEP	2026-11-20T00:16:55.6560701Z Frame: 1
+denoise	UNKNOWN STEP	2026-11-20T00:16:55.6581218Z Frame: 0
+denoise	UNKNOWN STEP	2026-11-20T00:16:55.6584832Z Frame: 1
+denoise	UNKNOWN STEP	2026-11-20T00:16:55.7080310Z -- The CXX compiler identification is GNU 11.4.0
+denoise	UNKNOWN STEP	2026-11-20T00:16:55.7152172Z -- Detecting CXX compiler ABI info
+denoise	UNKNOWN STEP	2026-11-20T00:16:55.7700080Z -- Detecting CXX compiler ABI info - done
+denoise	UNKNOWN STEP	2026-11-20T00:16:55.7836196Z -- Check for working CXX compiler: /usr/bin/c++ - skipped
+denoise	UNKNOWN STEP	2026-11-20T00:16:55.7839437Z -- Detecting CXX compile features
+denoise	UNKNOWN STEP	2026-11-20T00:16:55.7845039Z -- Detecting CXX compile features - done
+denoise	UNKNOWN STEP	2026-11-20T00:16:55.9204986Z -- Found OpenMP_CXX: -fopenmp (found version "4.5")
+denoise	UNKNOWN STEP	2026-11-20T00:16:55.9207641Z -- Found OpenMP: TRUE (found version "4.5")
+denoise	UNKNOWN STEP	2026-11-20T00:16:55.9372208Z -- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.2.11")
+denoise	UNKNOWN STEP	2026-11-20T00:16:55.9376328Z -- Configuring done (0.3s)
+denoise	UNKNOWN STEP	2026-11-20T00:16:55.9454787Z -- Generating done (0.0s)
+denoise	UNKNOWN STEP	2026-11-20T00:16:55.9457942Z -- Build files have been written to: /home/runner/work/games202-official-starters/games202-official-starters/build-sanitized
+denoise	UNKNOWN STEP	2026-11-20T00:16:55.9632902Z [  7%] Building CXX object CMakeFiles/denoiser.dir/src/denoiser.cpp.o
+denoise	UNKNOWN STEP	2026-11-20T00:16:55.9638393Z [ 15%] Building CXX object CMakeFiles/denoiser.dir/src/util/mathutil.cpp.o
+denoise	UNKNOWN STEP	2026-11-20T00:16:56.3601870Z In file included from /home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/image.h:3,
+denoise	UNKNOWN STEP	2026-11-20T00:16:56.3602887Z                  from /home/runner/work/games202-official-starters/games202-official-starters/hw5/src/denoiser.h:8,
+denoise	UNKNOWN STEP	2026-11-20T00:16:56.3603840Z                  from /home/runner/work/games202-official-starters/games202-official-starters/hw5/src/denoiser.cpp:1:
+denoise	UNKNOWN STEP	2026-11-20T00:16:56.3605658Z /home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/buffer.h: In instantiation of ‘Buffer<T>::Buffer(T*, const int&) [with T = Float3]’:
+denoise	UNKNOWN STEP	2026-11-20T00:16:56.3607326Z /home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/buffer.h:46:79:   required from ‘Buffer2D<T>::Buffer2D() [with T = Float3]’
+denoise	UNKNOWN STEP	2026-11-20T00:16:56.3608511Z /home/runner/work/games202-official-starters/games202-official-starters/hw5/src/denoiser.h:11:8:   required from here
+denoise	UNKNOWN STEP	2026-11-20T00:16:56.3610166Z /home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/buffer.h:15:26: warning: ‘Buffer<Float3>::m_buffer’ will be initialized after [-Wreorder]
+denoise	UNKNOWN STEP	2026-11-20T00:16:56.3611304Z    15 |     std::shared_ptr<T[]> m_buffer = nullptr;
+denoise	UNKNOWN STEP	2026-11-20T00:16:56.3633438Z       |                          ^~~~~~~~
+denoise	UNKNOWN STEP	2026-11-20T00:16:56.3634749Z /home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/buffer.h:14:9: warning:   ‘int Buffer<Float3>::m_size’ [-Wreorder]
+denoise	UNKNOWN STEP	2026-11-20T00:16:56.3635566Z    14 |     int m_size;
+denoise	UNKNOWN STEP	2026-11-20T00:16:56.3635818Z       |         ^~~~~~
+denoise	UNKNOWN STEP	2026-11-20T00:16:56.3636528Z /home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/buffer.h:19:8: warning:   when initialized here [-Wreorder]
+denoise	UNKNOWN STEP	2026-11-20T00:16:56.3637500Z    19 | inline Buffer<T>::Buffer(T *buffer, const int &size) : m_buffer(buffer), m_size(size) {}
+denoise	UNKNOWN STEP	2026-11-20T00:16:56.3638028Z       |        ^~~~~~~~~
+denoise	UNKNOWN STEP	2026-11-20T00:16:56.3639411Z /home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/buffer.h: In instantiation of ‘Buffer<T>::Buffer(T*, const int&) [with T = float]’:
+denoise	UNKNOWN STEP	2026-11-20T00:16:56.3648437Z /home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/buffer.h:46:79:   required from ‘Buffer2D<T>::Buffer2D() [with T = float]’
+denoise	UNKNOWN STEP	2026-11-20T00:16:56.3650405Z /home/runner/work/games202-official-starters/games202-official-starters/hw5/src/denoiser.h:11:8:   required from here
+denoise	UNKNOWN STEP	2026-11-20T00:16:56.3652299Z /home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/buffer.h:15:26: warning: ‘Buffer<float>::m_buffer’ will be initialized after [-Wreorder]
+denoise	UNKNOWN STEP	2026-11-20T00:16:56.3653313Z    15 |     std::shared_ptr<T[]> m_buffer = nullptr;
+denoise	UNKNOWN STEP	2026-11-20T00:16:56.3658325Z       |                          ^~~~~~~~
+denoise	UNKNOWN STEP	2026-11-20T00:16:56.3659523Z /home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/buffer.h:14:9: warning:   ‘int Buffer<float>::m_size’ [-Wreorder]
+denoise	UNKNOWN STEP	2026-11-20T00:16:56.3660477Z    14 |     int m_size;
+denoise	UNKNOWN STEP	2026-11-20T00:16:56.3660840Z       |         ^~~~~~
+denoise	UNKNOWN STEP	2026-11-20T00:16:56.3661757Z /home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/buffer.h:19:8: warning:   when initialized here [-Wreorder]
+denoise	UNKNOWN STEP	2026-11-20T00:16:56.3662873Z    19 | inline Buffer<T>::Buffer(T *buffer, const int &size) : m_buffer(buffer), m_size(size) {}
+denoise	UNKNOWN STEP	2026-11-20T00:16:56.3663477Z       |        ^~~~~~~~~
+denoise	UNKNOWN STEP	2026-11-20T00:16:56.3664567Z /home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/buffer.h: In instantiation of ‘Buffer<T>::Buffer(T*, const int&) [with T = bool]’:
+denoise	UNKNOWN STEP	2026-11-20T00:16:56.3666304Z /home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/buffer.h:46:79:   required from ‘Buffer2D<T>::Buffer2D() [with T = bool]’
+denoise	UNKNOWN STEP	2026-11-20T00:16:56.3667581Z /home/runner/work/games202-official-starters/games202-official-starters/hw5/src/denoiser.cpp:6:44:   required from here
+denoise	UNKNOWN STEP	2026-11-20T00:16:56.3669232Z /home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/buffer.h:15:26: warning: ‘Buffer<bool>::m_buffer’ will be initialized after [-Wreorder]
+denoise	UNKNOWN STEP	2026-11-20T00:16:56.3670380Z    15 |     std::shared_ptr<T[]> m_buffer = nullptr;
+denoise	UNKNOWN STEP	2026-11-20T00:16:56.3677486Z       |                          ^~~~~~~~
+denoise	UNKNOWN STEP	2026-11-20T00:16:56.3678671Z /home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/buffer.h:14:9: warning:   ‘int Buffer<bool>::m_size’ [-Wreorder]
+denoise	UNKNOWN STEP	2026-11-20T00:16:56.3679593Z    14 |     int m_size;
+denoise	UNKNOWN STEP	2026-11-20T00:16:56.3679853Z       |         ^~~~~~
+denoise	UNKNOWN STEP	2026-11-20T00:16:56.3680535Z /home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/buffer.h:19:8: warning:   when initialized here [-Wreorder]
+denoise	UNKNOWN STEP	2026-11-20T00:16:56.3681759Z    19 | inline Buffer<T>::Buffer(T *buffer, const int &size) : m_buffer(buffer), m_size(size) {}
+denoise	UNKNOWN STEP	2026-11-20T00:16:56.3682361Z       |        ^~~~~~~~~
+denoise	UNKNOWN STEP	2026-11-20T00:17:01.0825040Z [ 23%] Linking CXX static library libdenoiser.a
+denoise	UNKNOWN STEP	2026-11-20T00:17:01.1819021Z [ 23%] Built target denoiser
+denoise	UNKNOWN STEP	2026-11-20T00:17:01.1889281Z [ 30%] Building CXX object CMakeFiles/Denoise.dir/src/main.cpp.o
+denoise	UNKNOWN STEP	2026-11-20T00:17:01.1890899Z [ 38%] Building CXX object CMakeFiles/denoiser-tests.dir/tests/denoiser-tests.cpp.o
+denoise	UNKNOWN STEP	2026-11-20T00:17:05.9875326Z [ 46%] Building CXX object CMakeFiles/Denoise.dir/src/util/image.cpp.o
+denoise	UNKNOWN STEP	2026-11-20T00:17:06.8593151Z [ 53%] Building CXX object CMakeFiles/Denoise.dir/src/util/imageutil.cpp.o
+denoise	UNKNOWN STEP	2026-11-20T00:17:08.4762999Z [ 61%] Linking CXX executable denoiser-tests
+denoise	UNKNOWN STEP	2026-11-20T00:17:08.5474745Z [ 61%] Built target denoiser-tests
+denoise	UNKNOWN STEP	2026-11-20T00:17:08.5545187Z [ 69%] Building CXX object CMakeFiles/io-tests.dir/tests/io-tests.cpp.o
+denoise	UNKNOWN STEP	2026-11-20T00:17:10.3117341Z [ 76%] Building CXX object CMakeFiles/io-tests.dir/src/util/image.cpp.o
+denoise	UNKNOWN STEP	2026-11-20T00:17:11.1813736Z [ 84%] Building CXX object CMakeFiles/io-tests.dir/src/util/imageutil.cpp.o
+denoise	UNKNOWN STEP	2026-11-20T00:17:22.7613479Z [ 92%] Linking CXX executable Denoise
+denoise	UNKNOWN STEP	2026-11-20T00:17:22.8571376Z [ 92%] Built target Denoise
+denoise	UNKNOWN STEP	2026-11-20T00:17:26.8856961Z [100%] Linking CXX executable io-tests
+denoise	UNKNOWN STEP	2026-11-20T00:17:26.9658126Z [100%] Built target io-tests
+denoise	UNKNOWN STEP	2026-11-20T00:17:31.9679616Z PASS filter constant, independent kernel, opposite normals, parallel planes
+denoise	UNKNOWN STEP	2026-11-20T00:17:31.9680668Z PASS object/camera/rotation/scale/homogeneous reprojection, bounds, background, object ID
+denoise	UNKNOWN STEP	2026-11-20T00:17:31.9681626Z PASS 7x7 population variance clamp, EMA, invalid fallback, resize, malformed frame
+denoise	UNKNOWN STEP	2026-11-20T00:17:31.9682288Z PASS atrous constant/boundaries, B3 impulse response, normal edge, invalid levels
+denoise	UNKNOWN STEP	2026-11-20T00:17:31.9682914Z PASS synthetic sequence noise reduction 0.0301726 0.00182593 0.000435449
+denoise	UNKNOWN STEP	2026-11-20T00:17:31.9683308Z PASS moving sequence/disocclusion noise reduction 0.0300475 0.00155551 0.00044041
+denoise	UNKNOWN STEP	2026-11-20T00:17:31.9683678Z PASS synthetic sequence noise reduction 0.0301726 0.000570433 0.000141712
+denoise	UNKNOWN STEP	2026-11-20T00:17:31.9684076Z PASS moving sequence/disocclusion noise reduction 0.0300475 5.26163e-05 5.21388e-05
+denoise	UNKNOWN STEP	2026-11-20T00:17:31.9864583Z PASS EXR scalar/RGB roundtrip and two-frame CLI input generated
+denoise	UNKNOWN STEP	2026-11-20T00:17:32.0024244Z Frame: 0
+denoise	UNKNOWN STEP	2026-11-20T00:17:32.0066512Z Frame: 1
+denoise	UNKNOWN STEP	2026-11-20T00:17:32.0263776Z Frame: 0
+denoise	UNKNOWN STEP	2026-11-20T00:17:32.0319476Z Frame: 1
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6172117Z PASS filter constant, independent kernel, opposite normals, parallel planes
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6173081Z PASS object/camera/rotation/scale/homogeneous reprojection, bounds, background, object ID
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6173992Z PASS 7x7 population variance clamp, EMA, invalid fallback, resize, malformed frame
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6174669Z PASS atrous constant/boundaries, B3 impulse response, normal edge, invalid levels
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6175251Z PASS synthetic sequence noise reduction 0.0301726 0.00182593 0.000435449
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6175795Z PASS moving sequence/disocclusion noise reduction 0.0300475 0.00155551 0.00044041
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6176335Z PASS synthetic sequence noise reduction 0.0301726 0.000570433 0.000141712
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6176914Z PASS moving sequence/disocclusion noise reduction 0.0300475 5.26163e-05 5.21388e-05
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6511077Z ffmpeg version 4.4.2-0ubuntu0.22.04.1 Copyright (c) 2000-2021 the FFmpeg developers
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6511632Z   built with gcc 11 (Ubuntu 11.2.0-19ubuntu1)
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6516946Z   configuration: --prefix=/usr --extra-version=0ubuntu0.22.04.1 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --enable-gnutls --enable-ladspa --enable-libaom --enable-libass --enable-libbluray --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libgme --enable-libgsm --enable-libjack --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-libpulse --enable-librabbitmq --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libsrt --enable-libssh --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-libzmq --enable-libzvbi --enable-lv2 --enable-omx --enable-openal --enable-opencl --enable-opengl --enable-sdl2 --enable-pocketsphinx --enable-librsvg --enable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-libx264 --enable-shared
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6520772Z   libavutil      56. 70.100 / 56. 70.100
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6520988Z   libavcodec     58.134.100 / 58.134.100
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6521184Z   libavformat    58. 76.100 / 58. 76.100
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6521377Z   libavdevice    58. 13.100 / 58. 13.100
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6521752Z   libavfilter     7.110.100 /  7.110.100
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6521955Z   libswscale      5.  9.100 /  5.  9.100
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6522156Z   libswresample   3.  9.100 /  3.  9.100
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6522369Z   libpostproc    55.  9.100 / 55.  9.100
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6522630Z Input #0, image2, from 'evidence/normal/result-%02d.ppm':
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6523009Z   Duration: 00:00:02.00, start: 0.000000, bitrate: N/A
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6523598Z   Stream #0:0: Video: ppm, rgb24, 64x40, 6 fps, 6 tbr, 6 tbn, 6 tbc
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6523980Z Stream mapping:
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6524180Z   Stream #0:0 -> #0:0 (ppm (native) -> h264 (libx264))
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6524532Z Press [q] to stop, [?] for help
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6534785Z [libx264 @ 0x5560171be800] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2 AVX512
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6537153Z [libx264 @ 0x5560171be800] profile High, level 1.0, 4:2:0, 8-bit
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6540055Z [libx264 @ 0x5560171be800] 264 - core 163 r3060 5db6aa6 - H.264/MPEG-4 AVC codec - Copyleft 2003-2021 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=1 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=250 keyint_min=6 scenecut=40 intra_refresh=0 rc_lookahead=40 rc=crf mbtree=1 crf=23.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6545463Z Output #0, mp4, to 'evidence/synthetic-result.mp4':
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6545863Z   Metadata:
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6546101Z     encoder         : Lavf58.76.100
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6546655Z   Stream #0:0: Video: h264 (avc1 / 0x31637661), yuv420p(tv, progressive), 64x40, q=2-31, 6 fps, 12288 tbn
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6547213Z     Metadata:
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6547475Z       encoder         : Lavc58.134.100 libx264
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6547803Z     Side data:
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6548127Z       cpb: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6576807Z frame=    1 fps=0.0 q=0.0 size=       0kB time=00:00:00.00 bitrate=N/A speed=   0x    
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6577574Z frame=   12 fps=0.0 q=23.0 Lsize=       4kB time=00:00:01.50 bitrate=  23.5kbits/s speed= 283x    
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6578344Z video:3kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 29.119110%
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6578989Z [libx264 @ 0x5560171be800] frame I:1     Avg QP:23.00  size:   777
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6579471Z [libx264 @ 0x5560171be800] frame P:3     Avg QP:19.39  size:   419
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6579925Z [libx264 @ 0x5560171be800] frame B:8     Avg QP:20.12  size:    87
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6580407Z [libx264 @ 0x5560171be800] consecutive B-frames:  8.3%  0.0% 25.0% 66.7%
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6580888Z [libx264 @ 0x5560171be800] mb I  I16..4:  0.0%  0.0% 100.0%
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6581593Z [libx264 @ 0x5560171be800] mb P  I16..4:  0.0% 38.9% 11.1%  P16..4: 13.9% 27.8%  8.3%  0.0%  0.0%    skip: 0.0%
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6582335Z [libx264 @ 0x5560171be800] mb B  I16..4:  0.0%  0.0%  0.0%  B16..8: 18.8%  0.0%  6.8%  direct:28.1%  skip:46.9%  L0:13.3% L1:46.9% BI:39.8%
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6582979Z [libx264 @ 0x5560171be800] 8x8 transform intra:46.7% inter:53.8%
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6583515Z [libx264 @ 0x5560171be800] coded y,uvDC,uvAC intra: 95.8% 0.0% 0.0% inter: 43.0% 0.0% 0.0%
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6584134Z [libx264 @ 0x5560171be800] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 18%  7% 50% 12%  0%  0%  2%  7%  4%
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6584733Z [libx264 @ 0x5560171be800] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 26% 10% 27%  9%  6%  4%  7%  5%  6%
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6585235Z [libx264 @ 0x5560171be800] i8c dc,h,v,p: 100%  0%  0%  0%
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6585651Z [libx264 @ 0x5560171be800] Weighted P-Frames: Y:0.0% UV:0.0%
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6586020Z [libx264 @ 0x5560171be800] ref P L0: 56.9% 30.6% 12.5%
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6586373Z [libx264 @ 0x5560171be800] ref B L0: 95.1%  4.9%
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6586707Z [libx264 @ 0x5560171be800] kb/s:10.92
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6940909Z ffmpeg version 4.4.2-0ubuntu0.22.04.1 Copyright (c) 2000-2021 the FFmpeg developers
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6941624Z   built with gcc 11 (Ubuntu 11.2.0-19ubuntu1)
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6947390Z   configuration: --prefix=/usr --extra-version=0ubuntu0.22.04.1 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --enable-gnutls --enable-ladspa --enable-libaom --enable-libass --enable-libbluray --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libgme --enable-libgsm --enable-libjack --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-libpulse --enable-librabbitmq --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libsrt --enable-libssh --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-libzmq --enable-libzvbi --enable-lv2 --enable-omx --enable-openal --enable-opencl --enable-opengl --enable-sdl2 --enable-pocketsphinx --enable-librsvg --enable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-libx264 --enable-shared
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6953592Z   libavutil      56. 70.100 / 56. 70.100
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6953905Z   libavcodec     58.134.100 / 58.134.100
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6954215Z   libavformat    58. 76.100 / 58. 76.100
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6954517Z   libavdevice    58. 13.100 / 58. 13.100
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6954810Z   libavfilter     7.110.100 /  7.110.100
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6955137Z   libswscale      5.  9.100 /  5.  9.100
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6955474Z   libswresample   3.  9.100 /  3.  9.100
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6955775Z   libpostproc    55.  9.100 / 55.  9.100
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6956211Z Input #0, image2, from 'evidence/normal/moving/result-%02d.ppm':
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6956681Z   Duration: 00:00:02.00, start: 0.000000, bitrate: N/A
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6957123Z   Stream #0:0: Video: ppm, rgb24, 64x40, 6 fps, 6 tbr, 6 tbn, 6 tbc
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6957524Z Stream mapping:
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6957832Z   Stream #0:0 -> #0:0 (ppm (native) -> h264 (libx264))
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6958199Z Press [q] to stop, [?] for help
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6966140Z [libx264 @ 0x559242bfe800] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2 AVX512
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6968451Z [libx264 @ 0x559242bfe800] profile High, level 1.0, 4:2:0, 8-bit
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6971328Z [libx264 @ 0x559242bfe800] 264 - core 163 r3060 5db6aa6 - H.264/MPEG-4 AVC codec - Copyleft 2003-2021 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=1 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=250 keyint_min=6 scenecut=40 intra_refresh=0 rc_lookahead=40 rc=crf mbtree=1 crf=23.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6974364Z Output #0, mp4, to 'evidence/synthetic-moving-result.mp4':
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6974758Z   Metadata:
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6974993Z     encoder         : Lavf58.76.100
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6975532Z   Stream #0:0: Video: h264 (avc1 / 0x31637661), yuv420p(tv, progressive), 64x40, q=2-31, 6 fps, 12288 tbn
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6976072Z     Metadata:
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6976332Z       encoder         : Lavc58.134.100 libx264
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6976670Z     Side data:
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.6977002Z       cpb: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7012529Z frame=    1 fps=0.0 q=0.0 size=       0kB time=00:00:00.00 bitrate=N/A speed=N/A    
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7013389Z frame=   12 fps=0.0 q=23.0 Lsize=       5kB time=00:00:01.50 bitrate=  26.3kbits/s speed= 257x    
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7014081Z video:4kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 23.234341%
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7014954Z [libx264 @ 0x559242bfe800] frame I:1     Avg QP:22.50  size:   796
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7015442Z [libx264 @ 0x559242bfe800] frame P:10    Avg QP:20.79  size:   247
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7015741Z [libx264 @ 0x559242bfe800] frame B:1     Avg QP:22.00  size:    54
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7016057Z [libx264 @ 0x559242bfe800] consecutive B-frames: 83.3% 16.7%  0.0%  0.0%
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7016365Z [libx264 @ 0x559242bfe800] mb I  I16..4:  0.0%  0.0% 100.0%
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7016729Z [libx264 @ 0x559242bfe800] mb P  I16..4:  0.0%  0.0%  2.5%  P16..4: 26.7% 38.3% 30.0%  0.0%  0.0%    skip: 2.5%
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7022470Z [libx264 @ 0x559242bfe800] mb B  I16..4:  0.0%  0.0%  0.0%  B16..8: 50.0%  8.3%  0.0%  direct: 0.0%  skip:41.7%  L0:14.3% L1:64.3% BI:21.4%
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7023164Z [libx264 @ 0x559242bfe800] 8x8 transform intra:0.0% inter:44.0%
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7023524Z [libx264 @ 0x559242bfe800] coded y,uvDC,uvAC intra: 98.3% 0.0% 0.0% inter: 62.0% 0.0% 0.0%
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7023948Z [libx264 @ 0x559242bfe800] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 20%  6% 38%  5%  4%  5%  6%  9%  6%
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7024289Z [libx264 @ 0x559242bfe800] i8c dc,h,v,p: 100%  0%  0%  0%
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7024572Z [libx264 @ 0x559242bfe800] Weighted P-Frames: Y:0.0% UV:0.0%
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7024864Z [libx264 @ 0x559242bfe800] ref P L0: 73.9% 23.9%  1.8%  0.4%
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7025104Z [libx264 @ 0x559242bfe800] kb/s:13.28
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7374957Z ffmpeg version 4.4.2-0ubuntu0.22.04.1 Copyright (c) 2000-2021 the FFmpeg developers
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7375318Z   built with gcc 11 (Ubuntu 11.2.0-19ubuntu1)
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7378717Z   configuration: --prefix=/usr --extra-version=0ubuntu0.22.04.1 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --enable-gnutls --enable-ladspa --enable-libaom --enable-libass --enable-libbluray --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libgme --enable-libgsm --enable-libjack --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-libpulse --enable-librabbitmq --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libsrt --enable-libssh --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-libzmq --enable-libzvbi --enable-lv2 --enable-omx --enable-openal --enable-opencl --enable-opengl --enable-sdl2 --enable-pocketsphinx --enable-librsvg --enable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-libx264 --enable-shared
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7382443Z   libavutil      56. 70.100 / 56. 70.100
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7382651Z   libavcodec     58.134.100 / 58.134.100
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7382854Z   libavformat    58. 76.100 / 58. 76.100
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7383188Z   libavdevice    58. 13.100 / 58. 13.100
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7383508Z   libavfilter     7.110.100 /  7.110.100
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7383819Z   libswscale      5.  9.100 /  5.  9.100
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7384138Z   libswresample   3.  9.100 /  3.  9.100
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7384393Z   libpostproc    55.  9.100 / 55.  9.100
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7384674Z Input #0, image2, from 'evidence/normal/atrous/moving/result-%02d.ppm':
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7384995Z   Duration: 00:00:02.00, start: 0.000000, bitrate: N/A
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7385282Z   Stream #0:0: Video: ppm, rgb24, 64x40, 6 fps, 6 tbr, 6 tbn, 6 tbc
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7385607Z Stream mapping:
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7385907Z   Stream #0:0 -> #0:0 (ppm (native) -> h264 (libx264))
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7386277Z Press [q] to stop, [?] for help
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7396738Z [libx264 @ 0x55667df909c0] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2 AVX512
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7398822Z [libx264 @ 0x55667df909c0] profile High, level 1.0, 4:2:0, 8-bit
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7401628Z [libx264 @ 0x55667df909c0] 264 - core 163 r3060 5db6aa6 - H.264/MPEG-4 AVC codec - Copyleft 2003-2021 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=1 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=250 keyint_min=6 scenecut=40 intra_refresh=0 rc_lookahead=40 rc=crf mbtree=1 crf=23.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7403323Z Output #0, mp4, to 'evidence/synthetic-atrous-moving-result.mp4':
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7403598Z   Metadata:
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7403764Z     encoder         : Lavf58.76.100
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7404117Z   Stream #0:0: Video: h264 (avc1 / 0x31637661), yuv420p(tv, progressive), 64x40, q=2-31, 6 fps, 12288 tbn
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7404443Z     Metadata:
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7404615Z       encoder         : Lavc58.134.100 libx264
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7404828Z     Side data:
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7405048Z       cpb: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7429389Z frame=    1 fps=0.0 q=0.0 size=       0kB time=00:00:00.00 bitrate=N/A speed=N/A    
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7430046Z frame=   12 fps=0.0 q=23.0 Lsize=       2kB time=00:00:01.50 bitrate=  12.9kbits/s speed= 348x    
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7430762Z video:1kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 65.054497%
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7432662Z [libx264 @ 0x55667df909c0] frame I:1     Avg QP:16.92  size:   140
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7433173Z [libx264 @ 0x55667df909c0] frame P:8     Avg QP:14.85  size:    64
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7433658Z [libx264 @ 0x55667df909c0] frame B:3     Avg QP:18.08  size:    43
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7434198Z [libx264 @ 0x55667df909c0] consecutive B-frames: 66.7%  0.0%  0.0% 33.3%
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7434555Z [libx264 @ 0x55667df909c0] mb I  I16..4: 25.0% 58.3% 16.7%
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7434911Z [libx264 @ 0x55667df909c0] mb P  I16..4:  8.3% 11.5%  3.1%  P16..4: 44.8% 11.5%  5.2%  0.0%  0.0%    skip:15.6%
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7435380Z [libx264 @ 0x55667df909c0] mb B  I16..4:  8.3% 11.1%  0.0%  B16..8: 36.1%  8.3%  0.0%  direct: 2.8%  skip:33.3%  L0:40.6% L1:59.4% BI: 0.0%
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7435802Z [libx264 @ 0x55667df909c0] 8x8 transform intra:53.7% inter:97.3%
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7436168Z [libx264 @ 0x55667df909c0] coded y,uvDC,uvAC intra: 31.1% 0.0% 0.0% inter: 18.2% 0.0% 0.0%
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7436516Z [libx264 @ 0x55667df909c0] i16 v,h,dc,p: 29% 50% 21%  0%
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7436864Z [libx264 @ 0x55667df909c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 31% 18% 40%  1%  2%  0%  1%  3%  3%
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7437256Z [libx264 @ 0x55667df909c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 14% 24% 55%  2%  4%  0%  0%  0%  1%
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7437604Z [libx264 @ 0x55667df909c0] i8c dc,h,v,p: 100%  0%  0%  0%
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7437892Z [libx264 @ 0x55667df909c0] Weighted P-Frames: Y:12.5% UV:0.0%
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7438176Z [libx264 @ 0x55667df909c0] ref P L0: 69.9%  4.2% 17.4%  8.5%
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7438430Z [libx264 @ 0x55667df909c0] ref B L0: 69.2% 30.8%
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.7438651Z [libx264 @ 0x55667df909c0] kb/s:3.12
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.8490203Z -- The CXX compiler identification is GNU 11.4.0
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.8567936Z -- Detecting CXX compiler ABI info
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.9121249Z -- Detecting CXX compiler ABI info - done
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.9257374Z -- Check for working CXX compiler: /usr/bin/c++ - skipped
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.9260453Z -- Detecting CXX compile features
+denoise	UNKNOWN STEP	2026-11-20T00:17:33.9265813Z -- Detecting CXX compile features - done
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.0649528Z -- Found OpenMP_CXX: -fopenmp (found version "4.5")
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.0651992Z -- Found OpenMP: TRUE (found version "4.5")
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.0824226Z -- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.2.11")
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.0827994Z -- Configuring done (0.3s)
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.0905200Z -- Generating done (0.0s)
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.0908161Z -- Build files have been written to: /tmp/tmp.d7wb39usap/build
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.1085317Z [  7%] Building CXX object CMakeFiles/denoiser.dir/src/denoiser.cpp.o
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.1087570Z [ 15%] Building CXX object CMakeFiles/denoiser.dir/src/util/mathutil.cpp.o
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.5029697Z In file included from /tmp/tmp.d7wb39usap/src/util/image.h:3,
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.5030083Z                  from /tmp/tmp.d7wb39usap/src/denoiser.h:8,
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.5030368Z                  from /tmp/tmp.d7wb39usap/src/denoiser.cpp:1:
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.5031220Z /tmp/tmp.d7wb39usap/src/util/buffer.h: In instantiation of ‘Buffer<T>::Buffer(T*, const int&) [with T = Float3]’:
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.5032022Z /tmp/tmp.d7wb39usap/src/util/buffer.h:46:79:   required from ‘Buffer2D<T>::Buffer2D() [with T = Float3]’
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.5032512Z /tmp/tmp.d7wb39usap/src/denoiser.h:11:8:   required from here
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.5033072Z /tmp/tmp.d7wb39usap/src/util/buffer.h:15:26: warning: ‘Buffer<Float3>::m_buffer’ will be initialized after [-Wreorder]
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.5033525Z    15 |     std::shared_ptr<T[]> m_buffer = nullptr;
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.5033765Z       |                          ^~~~~~~~
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.5034176Z /tmp/tmp.d7wb39usap/src/util/buffer.h:14:9: warning:   ‘int Buffer<Float3>::m_size’ [-Wreorder]
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.5034514Z    14 |     int m_size;
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.5034686Z       |         ^~~~~~
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.5034963Z /tmp/tmp.d7wb39usap/src/util/buffer.h:19:8: warning:   when initialized here [-Wreorder]
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.5035400Z    19 | inline Buffer<T>::Buffer(T *buffer, const int &size) : m_buffer(buffer), m_size(size) {}
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.5035715Z       |        ^~~~~~~~~
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.5036471Z /tmp/tmp.d7wb39usap/src/util/buffer.h: In instantiation of ‘Buffer<T>::Buffer(T*, const int&) [with T = float]’:
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.5037090Z /tmp/tmp.d7wb39usap/src/util/buffer.h:46:79:   required from ‘Buffer2D<T>::Buffer2D() [with T = float]’
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.5037492Z /tmp/tmp.d7wb39usap/src/denoiser.h:11:8:   required from here
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.5038009Z /tmp/tmp.d7wb39usap/src/util/buffer.h:15:26: warning: ‘Buffer<float>::m_buffer’ will be initialized after [-Wreorder]
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.5038413Z    15 |     std::shared_ptr<T[]> m_buffer = nullptr;
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.5038636Z       |                          ^~~~~~~~
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.5039031Z /tmp/tmp.d7wb39usap/src/util/buffer.h:14:9: warning:   ‘int Buffer<float>::m_size’ [-Wreorder]
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.5039353Z    14 |     int m_size;
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.5039525Z       |         ^~~~~~
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.5039806Z /tmp/tmp.d7wb39usap/src/util/buffer.h:19:8: warning:   when initialized here [-Wreorder]
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.5040530Z    19 | inline Buffer<T>::Buffer(T *buffer, const int &size) : m_buffer(buffer), m_size(size) {}
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.5041010Z       |        ^~~~~~~~~
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.5047361Z /tmp/tmp.d7wb39usap/src/util/buffer.h: In instantiation of ‘Buffer<T>::Buffer(T*, const int&) [with T = bool]’:
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.5048393Z /tmp/tmp.d7wb39usap/src/util/buffer.h:46:79:   required from ‘Buffer2D<T>::Buffer2D() [with T = bool]’
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.5049081Z /tmp/tmp.d7wb39usap/src/denoiser.cpp:6:44:   required from here
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.5050002Z /tmp/tmp.d7wb39usap/src/util/buffer.h:15:26: warning: ‘Buffer<bool>::m_buffer’ will be initialized after [-Wreorder]
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.5050722Z    15 |     std::shared_ptr<T[]> m_buffer = nullptr;
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.5051084Z       |                          ^~~~~~~~
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.5051913Z /tmp/tmp.d7wb39usap/src/util/buffer.h:14:9: warning:   ‘int Buffer<bool>::m_size’ [-Wreorder]
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.5052450Z    14 |     int m_size;
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.5052698Z       |         ^~~~~~
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.5053392Z /tmp/tmp.d7wb39usap/src/util/buffer.h:19:8: warning:   when initialized here [-Wreorder]
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.5054283Z    19 | inline Buffer<T>::Buffer(T *buffer, const int &size) : m_buffer(buffer), m_size(size) {}
+denoise	UNKNOWN STEP	2026-11-20T00:17:34.5054771Z       |        ^~~~~~~~~
+denoise	UNKNOWN STEP	2026-11-20T00:17:35.0550775Z [ 23%] Linking CXX static library libdenoiser.a
+denoise	UNKNOWN STEP	2026-11-20T00:17:35.1412895Z [ 23%] Built target denoiser
+denoise	UNKNOWN STEP	2026-11-20T00:17:35.1482693Z [ 30%] Building CXX object CMakeFiles/Denoise.dir/src/main.cpp.o
+denoise	UNKNOWN STEP	2026-11-20T00:17:35.1483658Z [ 38%] Building CXX object CMakeFiles/denoiser-tests.dir/tests/denoiser-tests.cpp.o
+denoise	UNKNOWN STEP	2026-11-20T00:17:36.3301812Z [ 46%] Building CXX object CMakeFiles/Denoise.dir/src/util/image.cpp.o
+denoise	UNKNOWN STEP	2026-11-20T00:17:36.8345955Z [ 53%] Building CXX object CMakeFiles/Denoise.dir/src/util/imageutil.cpp.o
+denoise	UNKNOWN STEP	2026-11-20T00:17:36.8379133Z [ 61%] Linking CXX executable denoiser-tests
+denoise	UNKNOWN STEP	2026-11-20T00:17:36.8962172Z [ 61%] Built target denoiser-tests
+denoise	UNKNOWN STEP	2026-11-20T00:17:36.9031869Z [ 69%] Building CXX object CMakeFiles/io-tests.dir/tests/io-tests.cpp.o
+denoise	UNKNOWN STEP	2026-11-20T00:17:37.6715090Z [ 76%] Building CXX object CMakeFiles/io-tests.dir/src/util/image.cpp.o
+denoise	UNKNOWN STEP	2026-11-20T00:17:38.1320067Z [ 84%] Building CXX object CMakeFiles/io-tests.dir/src/util/imageutil.cpp.o
+denoise	UNKNOWN STEP	2026-11-20T00:17:40.0910427Z [ 92%] Linking CXX executable Denoise
+denoise	UNKNOWN STEP	2026-11-20T00:17:40.1519575Z [ 92%] Built target Denoise
+denoise	UNKNOWN STEP	2026-11-20T00:17:41.3732722Z [100%] Linking CXX executable io-tests
+denoise	UNKNOWN STEP	2026-11-20T00:17:41.4297416Z [100%] Built target io-tests
+denoise	UNKNOWN STEP	2026-11-20T00:17:43.5032578Z PASS filter constant, independent kernel, opposite normals, parallel planes
+denoise	UNKNOWN STEP	2026-11-20T00:17:43.5033213Z PASS object/camera/rotation/scale/homogeneous reprojection, bounds, background, object ID
+denoise	UNKNOWN STEP	2026-11-20T00:17:43.5033828Z PASS 7x7 population variance clamp, EMA, invalid fallback, resize, malformed frame
+denoise	UNKNOWN STEP	2026-11-20T00:17:43.5034485Z PASS atrous constant/boundaries, B3 impulse response, normal edge, invalid levels
+denoise	UNKNOWN STEP	2026-11-20T00:17:43.5035057Z PASS synthetic sequence noise reduction 0.0301726 0.00182593 0.000435449
+denoise	UNKNOWN STEP	2026-11-20T00:17:43.5035572Z PASS moving sequence/disocclusion noise reduction 0.0300475 0.00155551 0.00044041
+denoise	UNKNOWN STEP	2026-11-20T00:17:43.5035957Z PASS synthetic sequence noise reduction 0.0301726 0.000570433 0.000141712
+denoise	UNKNOWN STEP	2026-11-20T00:17:43.5036338Z PASS moving sequence/disocclusion noise reduction 0.0300475 5.26163e-05 5.21388e-05
+denoise	UNKNOWN STEP	2026-11-20T00:17:43.6823542Z Frame: 0
+denoise	UNKNOWN STEP	2026-11-20T00:17:43.6825643Z Frame: 1
+denoise	UNKNOWN STEP	2026-11-20T00:17:43.6857963Z Frame: 0
+denoise	UNKNOWN STEP	2026-11-20T00:17:43.6860454Z Frame: 1
+denoise	UNKNOWN STEP	2026-11-20T00:17:43.7030333Z ##[group]Run actions/upload-artifact@v4
+denoise	UNKNOWN STEP	2026-11-20T00:17:43.7030557Z with:
+denoise	UNKNOWN STEP	2026-11-20T00:17:43.7030716Z   name: hw5-evidence
+denoise	UNKNOWN STEP	2026-11-20T00:17:43.7030889Z   path: evidence/
+denoise	UNKNOWN STEP	2026-11-20T00:17:43.7031061Z   if-no-files-found: warn
+denoise	UNKNOWN STEP	2026-11-20T00:17:43.7031246Z   compression-level: 6
+denoise	UNKNOWN STEP	2026-11-20T00:17:43.7031656Z   overwrite: false
+denoise	UNKNOWN STEP	2026-11-20T00:17:43.7031879Z   include-hidden-files: false
+denoise	UNKNOWN STEP	2026-11-20T00:17:43.7032074Z ##[endgroup]
+denoise	UNKNOWN STEP	2026-11-20T00:17:43.8386808Z (node:3925) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+denoise	UNKNOWN STEP	2026-11-20T00:17:43.8387425Z (Use `node --trace-deprecation ...` to show where the warning was created)
+denoise	UNKNOWN STEP	2026-11-20T00:17:43.9102544Z With the provided path, there will be 578 files uploaded
+denoise	UNKNOWN STEP	2026-11-20T00:17:43.9109000Z Artifact name is valid!
+denoise	UNKNOWN STEP	2026-11-20T00:17:43.9109566Z Root directory input is valid!
+denoise	UNKNOWN STEP	2026-11-20T00:17:44.2597317Z Beginning upload of artifact content to blob storage
+denoise	UNKNOWN STEP	2026-11-20T00:17:44.5821268Z (node:3925) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+denoise	UNKNOWN STEP	2026-11-20T00:17:45.1568982Z Uploaded bytes 1859329
+denoise	UNKNOWN STEP	2026-11-20T00:17:45.2125138Z Finished uploading artifact content to blob storage!
+denoise	UNKNOWN STEP	2026-11-20T00:17:45.2125892Z SHA256 digest of uploaded artifact zip is c0c193a6e2523bc9638514bf0beba1d14e20a6ebcbeacec3fbd3cf5c18022848
+denoise	UNKNOWN STEP	2026-11-20T00:17:45.2126750Z Finalizing artifact upload
+denoise	UNKNOWN STEP	2026-11-20T00:17:45.5780853Z Artifact hw5-evidence.zip successfully finalized. Artifact ID 14587557837
+denoise	UNKNOWN STEP	2026-11-20T00:17:45.5782301Z Artifact hw5-evidence has been successfully uploaded! Final size is 1859329 bytes. Artifact ID is 14587557837
+denoise	UNKNOWN STEP	2026-11-20T00:17:45.5787583Z Artifact download URL: https://github.com/edidada/games202-official-starters/actions/runs/44644477868/artifacts/14587557837
+denoise	UNKNOWN STEP	2026-11-20T00:17:45.6015176Z Post job cleanup.
+denoise	UNKNOWN STEP	2026-11-20T00:17:45.6716880Z [command]/usr/bin/git version
+denoise	UNKNOWN STEP	2026-11-20T00:17:45.6782035Z git version 2.56.1
+denoise	UNKNOWN STEP	2026-11-20T00:17:45.6812436Z Temporarily overriding HOME='/home/runner/work/_temp/3080ff20-1a8b-4f0a-8007-4498e265ec1a' before making global git config changes
+denoise	UNKNOWN STEP	2026-11-20T00:17:45.6815525Z Adding repository directory to the temporary git global config as a safe directory
+denoise	UNKNOWN STEP	2026-11-20T00:17:45.6817311Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/games202-official-starters/games202-official-starters
+denoise	UNKNOWN STEP	2026-11-20T00:17:45.6854357Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+denoise	UNKNOWN STEP	2026-11-20T00:17:45.6888386Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+denoise	UNKNOWN STEP	2026-11-20T00:17:45.7137196Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+denoise	UNKNOWN STEP	2026-11-20T00:17:45.7161538Z http.https://github.com/.extraheader
+denoise	UNKNOWN STEP	2026-11-20T00:17:45.7170567Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+denoise	UNKNOWN STEP	2026-11-20T00:17:45.7209996Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+denoise	UNKNOWN STEP	2026-11-20T00:17:45.7449555Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+denoise	UNKNOWN STEP	2026-11-20T00:17:45.7489155Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+denoise	UNKNOWN STEP	2026-11-20T00:17:45.7845769Z Cleaning up orphan processes
+denoise	UNKNOWN STEP	2026-11-20T00:17:45.8144300Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

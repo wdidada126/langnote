@@ -1,0 +1,56 @@
+[  7%] Building CXX object CMakeFiles/denoiser.dir/src/denoiser.cpp.o
+[ 15%] Building CXX object CMakeFiles/denoiser.dir/src/util/mathutil.cpp.o
+In file included from /home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/image.h:3,
+                 from /home/runner/work/games202-official-starters/games202-official-starters/hw5/src/denoiser.h:8,
+                 from /home/runner/work/games202-official-starters/games202-official-starters/hw5/src/denoiser.cpp:1:
+/home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/buffer.h: In instantiation of ‘Buffer<T>::Buffer(T*, const int&) [with T = Float3]’:
+/home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/buffer.h:46:79:   required from ‘Buffer2D<T>::Buffer2D() [with T = Float3]’
+/home/runner/work/games202-official-starters/games202-official-starters/hw5/src/denoiser.h:11:8:   required from here
+/home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/buffer.h:15:26: warning: ‘Buffer<Float3>::m_buffer’ will be initialized after [-Wreorder]
+   15 |     std::shared_ptr<T[]> m_buffer = nullptr;
+      |                          ^~~~~~~~
+/home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/buffer.h:14:9: warning:   ‘int Buffer<Float3>::m_size’ [-Wreorder]
+   14 |     int m_size;
+      |         ^~~~~~
+/home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/buffer.h:19:8: warning:   when initialized here [-Wreorder]
+   19 | inline Buffer<T>::Buffer(T *buffer, const int &size) : m_buffer(buffer), m_size(size) {}
+      |        ^~~~~~~~~
+/home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/buffer.h: In instantiation of ‘Buffer<T>::Buffer(T*, const int&) [with T = float]’:
+/home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/buffer.h:46:79:   required from ‘Buffer2D<T>::Buffer2D() [with T = float]’
+/home/runner/work/games202-official-starters/games202-official-starters/hw5/src/denoiser.h:11:8:   required from here
+/home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/buffer.h:15:26: warning: ‘Buffer<float>::m_buffer’ will be initialized after [-Wreorder]
+   15 |     std::shared_ptr<T[]> m_buffer = nullptr;
+      |                          ^~~~~~~~
+/home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/buffer.h:14:9: warning:   ‘int Buffer<float>::m_size’ [-Wreorder]
+   14 |     int m_size;
+      |         ^~~~~~
+/home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/buffer.h:19:8: warning:   when initialized here [-Wreorder]
+   19 | inline Buffer<T>::Buffer(T *buffer, const int &size) : m_buffer(buffer), m_size(size) {}
+      |        ^~~~~~~~~
+/home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/buffer.h: In instantiation of ‘Buffer<T>::Buffer(T*, const int&) [with T = bool]’:
+/home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/buffer.h:46:79:   required from ‘Buffer2D<T>::Buffer2D() [with T = bool]’
+/home/runner/work/games202-official-starters/games202-official-starters/hw5/src/denoiser.cpp:6:44:   required from here
+/home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/buffer.h:15:26: warning: ‘Buffer<bool>::m_buffer’ will be initialized after [-Wreorder]
+   15 |     std::shared_ptr<T[]> m_buffer = nullptr;
+      |                          ^~~~~~~~
+/home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/buffer.h:14:9: warning:   ‘int Buffer<bool>::m_size’ [-Wreorder]
+   14 |     int m_size;
+      |         ^~~~~~
+/home/runner/work/games202-official-starters/games202-official-starters/hw5/src/util/buffer.h:19:8: warning:   when initialized here [-Wreorder]
+   19 | inline Buffer<T>::Buffer(T *buffer, const int &size) : m_buffer(buffer), m_size(size) {}
+      |        ^~~~~~~~~
+[ 23%] Linking CXX static library libdenoiser.a
+[ 23%] Built target denoiser
+[ 30%] Building CXX object CMakeFiles/Denoise.dir/src/main.cpp.o
+[ 38%] Building CXX object CMakeFiles/denoiser-tests.dir/tests/denoiser-tests.cpp.o
+[ 46%] Building CXX object CMakeFiles/Denoise.dir/src/util/image.cpp.o
+[ 53%] Building CXX object CMakeFiles/Denoise.dir/src/util/imageutil.cpp.o
+[ 61%] Linking CXX executable denoiser-tests
+[ 61%] Built target denoiser-tests
+[ 69%] Building CXX object CMakeFiles/io-tests.dir/tests/io-tests.cpp.o
+[ 76%] Building CXX object CMakeFiles/io-tests.dir/src/util/image.cpp.o
+[ 84%] Building CXX object CMakeFiles/io-tests.dir/src/util/imageutil.cpp.o
+[ 92%] Linking CXX executable Denoise
+[ 92%] Built target Denoise
+[100%] Linking CXX executable io-tests
+[100%] Built target io-tests
