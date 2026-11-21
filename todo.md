@@ -1,3 +1,13 @@
+## 2026-11-21 PKU 编译实践Lv4常量变量验收
+
+- Ruby/Java及cs61b-fa26继续跳过；本地只静态读写/语法检查，没有编译运行实验，没有新增Python源文件。
+- 独立worktree D:/develops/git/github/rust/pku-sysy-lv4，分支edidada/lv4-const-n-var，从已验Lv3 cd24f08建立；最终3f69c28c6824986375c62c10a7209b70564e7596已推送且远端HEAD一致；独立.github/workflows/lv4-const-n-var.yml，run44919450824 completed/success。
+- 平坦声明/逗号多定义、常量编译期求值、变量alloc/load/store与赋值、符号诊断、首return后语义检查与IR终止已实现；FuncDef按IDENT支持任意合法单函数名，纠正旧main限制。源程序函数调用未实现。
+- 官方Lv4 Koopa/RISC-V各14/14（Lv1各7/7、Lv3各28/28），十一单元/CLI通过。366 GCC参考程序两执行链逐项比完整i32：181声明/赋值+185编译期折叠（IR无运行期算术/存取）；53命名入口，800局部槽，sp/全部12保存寄存器及同低字节负例通过；13非法源码×2模式诊断/保留输出共26检查。旧234常量、185表达式双链保留。
+- f052ac4/run44918430211初版通过；9f8c918/run44918812396补常量全运算折叠通过；2caf901/run44919193317修正函数标识符通过；最终3f69c28/run44919450824再次通过，不用旧绿灯替代最终HEAD。
+- 实验报告reports/lv4-const-n-var.md与README路由已提交；台账分析/结果/原始工件/源码SHA256在courses/lab-reports/PKU-Compilers-Lv4-*。本地工件D:/develops/git/github/rust/pku-sysy-lv4-evidence-44919450824；跨机gh run download 44919450824 -R edidada/pku-sysy-rust。官方规范blob0ab12f56163b9c745f030a25d059d3a108a31c6c，工具镜像固定摘要沿用Lv3。
+- 下一步按PKU-Compilers-Lv5-scope-audit.md从最终Lv4建立独立edidada/lv5-block-n-scope，完成嵌套块/遮蔽恢复/表达式和空语句、同层重复/跨块失效诊断，再官方/旧回归与独立双链验证。当前未建立Lv5分支或实现Lv5；Lv6–9及其他课程仍待，全目标active，不称整门课完成。
+
 ## 2026-11-21 PKU 编译实践Lv3双后端表达式验收
 
 - 已核对后续状态，不重复旧CS61C Lab02依赖排障；Ruby/Java及cs61b-fa26继续跳过。本地未编译运行实验，没有新增Python源文件。

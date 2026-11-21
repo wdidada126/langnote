@@ -1,3 +1,7 @@
+## 2026-11-21验收回填
+
+本审计已落地：最终3f69c28/run44919450824 completed/success，官方两模式各14/14，366程序双后端、185编译期折叠、53命名入口、十一单元/CLI及26诊断通过。详见PKU-Compilers-Lv4-analysis.md与results.json。下方保留实施前范围记录；其中“尚未实现/下一分支”已由本条取代，后续转Lv5。
+
 # PKU 编译实践Lv4范围审计（2026-11-21）
 
 [官方Lv4规范](https://github.com/pku-minic/online-doc/blob/master/docs/lv4-const-n-var/README.md)已读取。当前Lv3只支持单main返回表达式，Lv4尚未实现；不能用Lv3绿色记录计入Lv4。
