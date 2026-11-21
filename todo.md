@@ -1,3 +1,11 @@
+## 2026-11-21 PKU 编译实践Lv3双后端表达式验收
+
+- 已核对后续状态，不重复旧CS61C Lab02依赖排障；Ruby/Java及cs61b-fa26继续跳过。本地未编译运行实验，没有新增Python源文件。
+- worktree D:/develops/git/github/rust/pku-sysy-lv3，分支edidada/lv3-expr，最终cd24f085709684ef66b3de71334e361368b89bcd已推送且远端HEAD匹配；独立.github/workflows/lv3-expr.yml，run44917662938 completed/success。
+- 官方Lv3 Koopa/RISC-V各28/28（Lv1各7/7回归），七单元/CLI，234常量完整a0及185 GCC参考表达式双链（RV32/QEMU、官方Koopa/LLVM/native）通过。185两链输入/期望逐项核对；sp/s0、大帧与同低字节负对照通过。
+- 审计修正tee未显式pipefail，并固定两个job实际同一compiler-dev镜像摘要5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70。运行原始工件/源码/哈希归档courses/lab-reports/PKU-Compilers-Lv3-*，本地工件D:/develops/git/github/rust/pku-sysy-lv3-evidence-44917662938；跨机gh run download 44917662938 -R edidada/pku-sysy-rust。
+- 下一步按PKU-Compilers-Lv4-scope-audit.md从最终Lv3建立独立edidada/lv4-const-n-var，完成平坦声明/编译期常量/赋值/alloc-load-store和两链验证；当前尚未建立Lv4分支或实现Lv4。Lv5–9及其他课程仍待，不把本次通过替代全目标。
+
 ## 2026-11-20 PKU 编译实践Lv2官方与RV32验证通过
 
 - 复读官方Lv2要求，从已验Lv1建立独立edidada/lv2-code-gen；8d1b3f6补Program/Function/Block/Return内存IR，两后端共用遍历。不是把Lv1已有汇编字符串当作完整Lv2。
