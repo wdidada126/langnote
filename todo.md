@@ -1,3 +1,11 @@
+## 2026-11-23 Lv8 官方通过、ABI负例定位已修正（最新断点）
+
+- 94e3525的run45078284332官方Lv8两模式各12/12，真实工件已下载至D:/develops/git/github/rust/pku-sysy-lv8-evidence-45078284332/lv8-official，含递归/超8参/库/全局/调用短路。尚非最终HEAD验收。
+- ffe7e50/run45078420975及3836096/run45078461830均completed/failure：官方成功、旧回归通过，新增98完整程序的ABI负例定位在第二个程序断言失败。真实失败日志<stdin>:65对应脚本第70行，通用sp+0 store片段在callee临时保存和main第9参两处出现（count2），不是已发现编译器算错。第一程序基线/去ra负例及第二程序基线已执行通过，但98整体未完成。
+- 最新832b618已推送，scripts/verify-functions.sh将第9参破坏严格限定到main调用现场，仍要求该范围唯一、仍保留两个ABI负例和所有正例/40诊断。接着gh run list -R edidada/pku-sysy-rust --branch edidada/lv8-func-n-global找到832b618的push运行并观察；不能用旧官方绿灯代替该新HEAD完整验收。
+- 失败工件D:/develops/git/github/rust/pku-sysy-lv8-evidence-45078461830/lv8-runtime；需后续永久归档失败日志/旧探针与修复对照。源worktree D:/develops/git/github/rust/pku-sysy-lv8，分支edidada/lv8-func-n-global，无本地编译实验/无新增Python源文件。最终通过后仍需报告/README最终提交及最终HEAD再验、分析/results/raw SHA256/catalog/render/validate/提交台账。
+- Lv8尚未验收完成，Lv9/其他课程仍待，全目标active；Ruby/Java/cs61b-fa26跳过。
+
 ## 2026-11-23 Lv8 多函数/全局及完整RV32标量ABI已接入（远程待验）
 
 - 源worktree D:/develops/git/github/rust/pku-sysy-lv8，分支edidada/lv8-func-n-global。94e352514fb51b3d211ca9e662577e59008fa90e接入CompilationUnit按顺序语义降低、全局/函数/库共享符号、直接递归、返回/实参数量检查、全局常量和零初始化、call及全局load/store双后端；run45078284332运行中。24单元及CLI构建步骤已通过，官方/全部旧运行时仍待最终结论。
