@@ -1,0 +1,1 @@
+int main(){int i=0,r=0;while(i<6){i=i+1;if(i%2)continue;r=r+(i>2&&7);}return r;}

@@ -1,0 +1,1094 @@
+[
+  {
+    "source": "int answer_0(){int a=1,b=2;{int a=2;b=b+a;}return b;}",
+    "expression": null,
+    "gcc_i32": 4,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=1;{int x=5;x=x+1;}return x;}",
+    "expression": null,
+    "gcc_i32": 1,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=1;{x=5;}return x;}",
+    "expression": null,
+    "gcc_i32": 5,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){const int x=3;int r=0;{int x=7;x=x+1;r=x;}return x+r;}",
+    "expression": null,
+    "gcc_i32": 11,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=3,r=0;{const int x=7;r=x;}x=x+1;return x+r;}",
+    "expression": null,
+    "gcc_i32": 11,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=1,r=0;{int x=2;{int x=3;r=r+x;}r=r+x;}return r+x;}",
+    "expression": null,
+    "gcc_i32": 6,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int r=0;{int x=1;r=r+x;}{int x=2;r=r+x;}return r;}",
+    "expression": null,
+    "gcc_i32": 3,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_7(){int x=1,r=0;{int prior=x;int x=prior+2;r=x;}return r*10+x;}",
+    "expression": null,
+    "gcc_i32": 31,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){const int x=3;int r=0;{const int prior=x;const int x=prior+2;r=x;}return r+x;}",
+    "expression": null,
+    "gcc_i32": 8,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=1;;{}{{}}x;1+2;!x;(x+1);return x;}",
+    "expression": null,
+    "gcc_i32": 1,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int a=1,b=2;a==b;a!=b;a<b;a+b;return a+b;}",
+    "expression": null,
+    "gcc_i32": 3,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=3;{return x;x=9;}x=7;return x;}",
+    "expression": null,
+    "gcc_i32": 3,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=1;{{{return 42;}}}return x;}",
+    "expression": null,
+    "gcc_i32": 42,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int main=1;{int main=2;main=main+1;}return main;}",
+    "expression": null,
+    "gcc_i32": 1,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_14(){int x=1,r=0;{int x=2,y=x+1;r=y;}return x+r;}",
+    "expression": null,
+    "gcc_i32": 4,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){const int x=3;int r=0;{const int y=x*7;r=y;}return r;}",
+    "expression": null,
+    "gcc_i32": 21,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=4,r=0;{int y=x;{const int x=7;r=x+y;}}return r+x;}",
+    "expression": null,
+    "gcc_i32": 15,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=1;{x=x+1;{int x=8;x=x+1;}x=x+1;}return x;}",
+    "expression": null,
+    "gcc_i32": 3,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int r=0;{int x=2;{const int x=5;r=x;}x=x+1;r=r+x;}return r;}",
+    "expression": null,
+    "gcc_i32": 8,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=5;{;{;}x*3;}return x;}",
+    "expression": null,
+    "gcc_i32": 5,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=17,y=2,result=0;{const int c=9;int x=c+11;int y=3;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=1;const int x=c+12;int y=12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=6;const int x=c+13;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=12;const int x=c+14;int y=3;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=16;const int x=c+5;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 4080,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_21(){int x=3,y=2,result=0;{const int c=7;int x=c+12;int y=17;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=14;const int x=c+7;int y=6;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=5;int x=c+12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=14;int x=c+9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=17;const int x=c+8;int y=15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 1659,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=17,y=2,result=0;{const int c=13;int x=c+4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=16;int x=c+13;int y=4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=15;int x=c+4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=6;int x=c+9;int y=1;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=19;int x=c+16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=10;int x=c+16;int y=18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=5;int x=c+17;int y=18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=17;int x=c+16;int y=4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -6537,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=12,y=2,result=0;{const int c=13;int x=c+19;int y=9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=1;const int x=c+6;int y=15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=19;const int x=c+16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=10;int x=c+9;int y=16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=3;const int x=c+18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 8051,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=2,y=2,result=0;{const int c=2;const int x=c+2;int y=7;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=13;const int x=c+6;int y=17;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=18;const int x=c+10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=6;const int x=c+18;int y=19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=16;int x=c+7;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 3219,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=18,y=2,result=0;{const int c=17;const int x=c+9;int y=14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=4;const int x=c+19;int y=6;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=8;int x=c+11;int y=9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=7;int x=c+2;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=19;const int x=c+17;int y=8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=17;int x=c+13;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=3;int x=c+18;int y=11;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -9073,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=9,y=2,result=0;{const int c=2;const int x=c+15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=2;int x=c+11;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=14;const int x=c+12;int y=6;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=4;int x=c+1;int y=16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=8;const int x=c+10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=4;int x=c+13;int y=10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -1191,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=2,y=2,result=0;{const int c=18;const int x=c+10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=16;const int x=c+7;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=12;int x=c+16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=19;int x=c+15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=8;int x=c+10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -172,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_28(){int x=7,y=2,result=0;{const int c=10;int x=c+1;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=8;const int x=c+1;int y=18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=15;int x=c+9;int y=18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=13;const int x=c+7;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=5;const int x=c+5;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 2752,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=4,y=2,result=0;{const int c=2;int x=c+16;int y=18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=11;int x=c+7;int y=3;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=14;int x=c+10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=8;int x=c+14;int y=5;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=11;int x=c+17;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=6;int x=c+2;int y=1;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=18;int x=c+6;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=11;const int x=c+18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 85,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=4,y=2,result=0;{const int c=2;int x=c+18;int y=4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=3;int x=c+14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=10;const int x=c+1;int y=18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=2;int x=c+16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=15;int x=c+14;int y=15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -917,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=1,y=2,result=0;{const int c=6;const int x=c+11;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=13;int x=c+8;int y=1;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=6;int x=c+1;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=8;const int x=c+8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=18;const int x=c+3;int y=9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 8276,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=15,y=2,result=0;{const int c=8;const int x=c+5;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=15;const int x=c+6;int y=10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=16;int x=c+8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=5;int x=c+14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=9;int x=c+15;int y=10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=3;const int x=c+8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 7717,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=17,y=2,result=0;{const int c=16;const int x=c+10;int y=1;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=10;int x=c+11;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=8;const int x=c+11;int y=5;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=5;const int x=c+2;int y=10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=7;const int x=c+19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=1;const int x=c+10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -4969,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=9,y=2,result=0;{const int c=13;int x=c+19;int y=1;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=10;const int x=c+7;int y=18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=16;int x=c+5;int y=1;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=4;const int x=c+8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=19;int x=c+7;int y=19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=17;const int x=c+12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=2;int x=c+4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=1;int x=c+10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -1460,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_35(){int x=19,y=2,result=0;{const int c=17;const int x=c+1;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=19;int x=c+13;int y=12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=18;const int x=c+4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=11;const int x=c+5;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=16;const int x=c+4;int y=5;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=9;const int x=c+12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 9077,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=11,y=2,result=0;{const int c=12;int x=c+9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=4;int x=c+19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=10;const int x=c+15;int y=7;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=7;const int x=c+19;int y=7;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=13;int x=c+14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=16;int x=c+14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=14;int x=c+7;int y=2;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -1546,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=6,y=2,result=0;{const int c=4;int x=c+6;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=14;int x=c+12;int y=15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=17;const int x=c+19;int y=4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=13;const int x=c+13;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=12;int x=c+4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 9328,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=9,y=2,result=0;{const int c=12;int x=c+11;int y=13;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=19;int x=c+6;int y=9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=19;const int x=c+19;int y=4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=2;const int x=c+8;int y=5;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=15;int x=c+9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=19;int x=c+17;int y=10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -3566,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=1,y=2,result=0;{const int c=16;const int x=c+6;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=17;const int x=c+8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=16;int x=c+8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=1;const int x=c+2;int y=13;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=10;int x=c+12;int y=13;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -41,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=3,y=2,result=0;{const int c=17;const int x=c+10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=18;const int x=c+17;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=2;const int x=c+6;int y=9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=11;const int x=c+17;int y=19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=6;const int x=c+3;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=15;int x=c+18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=11;int x=c+9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=2;int x=c+4;int y=13;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -3423,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=5,y=2,result=0;{const int c=11;int x=c+14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=11;int x=c+14;int y=10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=2;const int x=c+10;int y=17;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=9;int x=c+11;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=12;int x=c+16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=16;int x=c+1;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=3;int x=c+8;int y=11;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=17;int x=c+19;int y=9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -1980,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_42(){int x=11,y=2,result=0;{const int c=5;int x=c+14;int y=8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=1;int x=c+6;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=3;int x=c+5;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 949,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=1,y=2,result=0;{const int c=4;const int x=c+4;int y=2;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=16;int x=c+4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=12;int x=c+16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=12;const int x=c+13;int y=3;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=5;int x=c+4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=18;int x=c+17;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=15;const int x=c+3;int y=1;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=3;int x=c+12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -257,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=16,y=2,result=0;{const int c=19;const int x=c+4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=3;int x=c+2;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=4;const int x=c+6;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=3;const int x=c+18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=14;int x=c+16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 5536,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=3,y=2,result=0;{const int c=3;int x=c+11;int y=5;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=17;int x=c+14;int y=9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=15;const int x=c+4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=1;const int x=c+18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 1705,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=17,y=2,result=0;{const int c=18;int x=c+10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=4;const int x=c+18;int y=18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=8;int x=c+15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=6;const int x=c+12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=9;int x=c+1;int y=1;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=3;int x=c+3;int y=4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 8561,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=16,y=2,result=0;{const int c=16;const int x=c+10;int y=14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=9;int x=c+4;int y=17;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=10;int x=c+4;int y=15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=2;const int x=c+5;int y=7;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=5;const int x=c+13;int y=9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -3098,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=11,y=2,result=0;{const int c=12;int x=c+9;int y=11;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=16;const int x=c+17;int y=8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=17;int x=c+17;int y=8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=6;int x=c+14;int y=12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=8;const int x=c+18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=16;int x=c+15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=11;const int x=c+7;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=16;const int x=c+5;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 360,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_49(){int x=3,y=2,result=0;{const int c=14;const int x=c+18;int y=5;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=2;int x=c+17;int y=8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=9;const int x=c+1;int y=7;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 1260,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=9,y=2,result=0;{const int c=1;const int x=c+19;int y=17;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=8;int x=c+7;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=11;const int x=c+18;int y=15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 1283,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=16,y=2,result=0;{const int c=19;int x=c+15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=4;int x=c+16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=18;const int x=c+11;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=14;const int x=c+3;int y=14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=12;int x=c+16;int y=16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 2849,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=5,y=2,result=0;{const int c=1;const int x=c+5;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=16;const int x=c+2;int y=12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=2;int x=c+16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=11;const int x=c+15;int y=12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=17;const int x=c+14;int y=1;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 5222,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=10,y=2,result=0;{const int c=5;const int x=c+1;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=14;int x=c+19;int y=8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=9;int x=c+9;int y=18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=18;int x=c+2;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=1;const int x=c+14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=19;int x=c+13;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 250,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=6,y=2,result=0;{const int c=8;const int x=c+5;int y=2;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=8;const int x=c+15;int y=19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=17;int x=c+3;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=19;const int x=c+7;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 3140,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=6,y=2,result=0;{const int c=10;const int x=c+16;int y=10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=7;const int x=c+6;int y=6;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=4;int x=c+4;int y=3;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=15;const int x=c+16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 664,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_56(){int x=15,y=2,result=0;{const int c=3;int x=c+10;int y=16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=13;const int x=c+5;int y=2;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=5;const int x=c+14;int y=18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=10;const int x=c+6;int y=13;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=13;int x=c+13;int y=5;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=7;int x=c+5;int y=10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 608,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=15,y=2,result=0;{const int c=18;int x=c+3;int y=2;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=5;const int x=c+17;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=3;const int x=c+15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=13;const int x=c+16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=6;const int x=c+16;int y=1;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 2026,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=13,y=2,result=0;{const int c=3;const int x=c+4;int y=13;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=2;const int x=c+16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=15;int x=c+1;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=9;const int x=c+10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=8;int x=c+15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=3;int x=c+5;int y=19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -11,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=4,y=2,result=0;{const int c=15;const int x=c+4;int y=11;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=18;const int x=c+12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=2;const int x=c+14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=7;const int x=c+4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=9;const int x=c+6;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 8063,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=11,y=2,result=0;{const int c=5;const int x=c+13;int y=15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=3;int x=c+5;int y=15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=8;int x=c+10;int y=5;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=2;const int x=c+2;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=15;int x=c+13;int y=12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -2992,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=2,y=2,result=0;{const int c=11;const int x=c+10;int y=1;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=18;const int x=c+9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=2;const int x=c+8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=18;const int x=c+11;int y=2;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=2;const int x=c+19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=17;int x=c+5;int y=19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -8968,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=9,y=2,result=0;{const int c=8;int x=c+5;int y=14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=9;const int x=c+6;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=9;const int x=c+4;int y=3;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=13;int x=c+19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=9;int x=c+14;int y=8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=5;int x=c+17;int y=2;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -321,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_63(){int x=19,y=2,result=0;{const int c=8;int x=c+17;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=7;int x=c+13;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=12;const int x=c+6;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=19;const int x=c+19;int y=18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=12;int x=c+19;int y=18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=12;int x=c+8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=19;int x=c+12;int y=7;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -5953,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=12,y=2,result=0;{const int c=8;const int x=c+1;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=3;int x=c+1;int y=15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=4;int x=c+15;int y=6;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 514,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=5,y=2,result=0;{const int c=3;const int x=c+16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=9;int x=c+8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=14;int x=c+11;int y=12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=4;const int x=c+7;int y=9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=11;const int x=c+16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=3;const int x=c+7;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=6;int x=c+18;int y=15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -5309,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=3,y=2,result=0;{const int c=15;const int x=c+3;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=10;int x=c+13;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=19;const int x=c+10;int y=17;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=19;const int x=c+12;int y=9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 4177,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=6,y=2,result=0;{const int c=13;int x=c+6;int y=12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=16;int x=c+14;int y=4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=10;int x=c+15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 1320,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=3,y=2,result=0;{const int c=5;int x=c+3;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=15;const int x=c+18;int y=13;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=9;const int x=c+19;int y=19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=3;int x=c+1;int y=10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=9;const int x=c+3;int y=4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=9;int x=c+11;int y=2;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 544,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=7,y=2,result=0;{const int c=4;const int x=c+4;int y=13;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=15;const int x=c+13;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=8;const int x=c+11;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=17;int x=c+12;int y=19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=15;int x=c+17;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 6748,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_70(){int x=2,y=2,result=0;{const int c=1;const int x=c+18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=16;int x=c+12;int y=3;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=16;int x=c+6;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=17;int x=c+16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=14;const int x=c+5;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=5;const int x=c+14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=8;int x=c+14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=18;const int x=c+6;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 4711,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=4,y=2,result=0;{const int c=13;int x=c+4;int y=15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=13;int x=c+8;int y=16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=6;int x=c+17;int y=11;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=5;const int x=c+19;int y=12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=1;int x=c+15;int y=2;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=4;int x=c+18;int y=9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 2226,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=13,y=2,result=0;{const int c=8;const int x=c+10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=9;const int x=c+16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=14;int x=c+17;int y=11;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=4;int x=c+9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=2;int x=c+8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 1116,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=16,y=2,result=0;{const int c=17;const int x=c+11;int y=7;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=7;int x=c+3;int y=19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=9;int x=c+18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=7;int x=c+12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=18;int x=c+10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=11;int x=c+12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=1;int x=c+15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=11;const int x=c+18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -3710,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=15,y=2,result=0;{const int c=15;const int x=c+15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=4;int x=c+11;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=12;int x=c+4;int y=1;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=5;int x=c+14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=16;const int x=c+9;int y=4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=19;const int x=c+17;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=7;int x=c+14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -1542,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=7,y=2,result=0;{const int c=16;int x=c+7;int y=12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=18;int x=c+6;int y=3;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=3;int x=c+5;int y=15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=3;const int x=c+19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=7;int x=c+10;int y=13;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=17;const int x=c+14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -8246,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=1,y=2,result=0;{const int c=9;int x=c+2;int y=14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=10;const int x=c+9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=4;const int x=c+5;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=4;const int x=c+14;int y=19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=10;const int x=c+4;int y=10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 4889,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_77(){int x=5,y=2,result=0;{const int c=14;const int x=c+16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=4;const int x=c+1;int y=11;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=8;int x=c+5;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 1164,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=15,y=2,result=0;{const int c=2;int x=c+14;int y=17;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=17;const int x=c+5;int y=16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=1;const int x=c+16;int y=7;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=14;const int x=c+17;int y=10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=18;const int x=c+7;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -2888,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=7,y=2,result=0;{const int c=10;int x=c+12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=12;const int x=c+9;int y=17;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=2;const int x=c+8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=9;int x=c+15;int y=13;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=1;const int x=c+12;int y=11;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=5;int x=c+8;int y=9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=13;const int x=c+13;int y=5;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -4048,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=9,y=2,result=0;{const int c=6;int x=c+1;int y=3;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=10;int x=c+13;int y=4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=14;int x=c+6;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=7;const int x=c+18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=14;const int x=c+16;int y=2;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=13;const int x=c+14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=16;int x=c+4;int y=6;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -9456,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=6,y=2,result=0;{const int c=16;int x=c+3;int y=13;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=14;const int x=c+19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=19;const int x=c+17;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 1875,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=18,y=2,result=0;{const int c=7;const int x=c+14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=9;const int x=c+7;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=6;const int x=c+3;int y=2;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=8;int x=c+9;int y=17;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=8;const int x=c+1;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 2511,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=16,y=2,result=0;{const int c=17;int x=c+4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=13;int x=c+10;int y=19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=4;int x=c+8;int y=18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=3;int x=c+11;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=13;const int x=c+7;int y=11;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 340,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_84(){int x=10,y=2,result=0;{const int c=6;const int x=c+11;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=18;const int x=c+4;int y=9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=12;int x=c+6;int y=8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=17;int x=c+15;int y=11;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=17;int x=c+18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=7;int x=c+2;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=8;const int x=c+10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 1480,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=18,y=2,result=0;{const int c=13;const int x=c+12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=6;const int x=c+14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=18;int x=c+2;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=19;const int x=c+4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 3500,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=14,y=2,result=0;{const int c=16;const int x=c+6;int y=11;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=3;int x=c+16;int y=2;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=14;const int x=c+2;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=7;int x=c+17;int y=2;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=6;const int x=c+19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=4;const int x=c+12;int y=14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=13;const int x=c+7;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=17;const int x=c+10;int y=18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -4285,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=13,y=2,result=0;{const int c=15;int x=c+10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=17;const int x=c+1;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=3;const int x=c+7;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=16;int x=c+9;int y=4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=5;const int x=c+10;int y=9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=18;const int x=c+18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=13;int x=c+12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=8;const int x=c+4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -2780,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=4,y=2,result=0;{const int c=4;const int x=c+7;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=9;int x=c+6;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=7;const int x=c+4;int y=13;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=19;int x=c+19;int y=14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 2791,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=2,y=2,result=0;{const int c=10;const int x=c+14;int y=8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=16;int x=c+13;int y=9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=12;const int x=c+15;int y=18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=12;int x=c+5;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=13;const int x=c+17;int y=7;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 394,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=18,y=2,result=0;{const int c=8;int x=c+6;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=5;const int x=c+8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=1;const int x=c+1;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 1271,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_91(){int x=14,y=2,result=0;{const int c=2;const int x=c+7;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=14;const int x=c+9;int y=14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=9;const int x=c+9;int y=6;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=7;const int x=c+3;int y=15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=3;const int x=c+19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 166,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=15,y=2,result=0;{const int c=2;const int x=c+19;int y=6;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=3;int x=c+10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=13;const int x=c+1;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=18;const int x=c+10;int y=18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=5;const int x=c+17;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -2537,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=11,y=2,result=0;{const int c=19;int x=c+3;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=7;const int x=c+8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=11;int x=c+19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=11;int x=c+18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=3;const int x=c+11;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=7;const int x=c+19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -2438,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=4,y=2,result=0;{const int c=13;const int x=c+8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=15;int x=c+19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=9;const int x=c+12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=18;const int x=c+11;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=11;const int x=c+11;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=3;int x=c+16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -6898,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=4,y=2,result=0;{const int c=18;const int x=c+13;int y=8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=12;int x=c+6;int y=14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=18;const int x=c+3;int y=5;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=10;int x=c+11;int y=4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=8;const int x=c+14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=10;int x=c+16;int y=15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 8424,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=7,y=2,result=0;{const int c=18;const int x=c+11;int y=8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=8;int x=c+19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=5;const int x=c+19;int y=19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=14;int x=c+19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=8;const int x=c+14;int y=6;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 4665,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=14,y=2,result=0;{const int c=8;int x=c+10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=4;const int x=c+7;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=12;const int x=c+4;int y=9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=12;const int x=c+14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=4;const int x=c+19;int y=8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=6;const int x=c+14;int y=10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 5569,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_98(){int x=11,y=2,result=0;{const int c=8;const int x=c+5;int y=3;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=16;const int x=c+5;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=14;int x=c+8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=11;const int x=c+2;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=15;int x=c+12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 6990,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=1,y=2,result=0;{const int c=17;int x=c+5;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=11;const int x=c+3;int y=8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=18;const int x=c+9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=3;int x=c+14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=12;const int x=c+15;int y=8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=6;const int x=c+15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -3453,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=15,y=2,result=0;{const int c=13;int x=c+18;int y=7;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=10;int x=c+5;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=18;int x=c+18;int y=16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=16;const int x=c+7;int y=16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 4651,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=2,y=2,result=0;{const int c=9;int x=c+13;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=3;int x=c+7;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=10;const int x=c+14;int y=16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=2;const int x=c+5;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=2;int x=c+16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=6;int x=c+16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 6774,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=4,y=2,result=0;{const int c=7;const int x=c+13;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=1;int x=c+6;int y=5;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=13;int x=c+1;int y=15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=4;int x=c+10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=11;const int x=c+8;int y=15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=1;int x=c+17;int y=11;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=13;const int x=c+7;int y=7;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 6792,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=4,y=2,result=0;{const int c=13;const int x=c+19;int y=16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=16;int x=c+2;int y=12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=10;int x=c+6;int y=18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=2;const int x=c+16;int y=10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=15;int x=c+8;int y=5;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=5;int x=c+6;int y=2;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -8222,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=13,y=2,result=0;{const int c=14;int x=c+10;int y=9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=4;int x=c+9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=19;int x=c+2;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=12;const int x=c+3;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=18;int x=c+5;int y=15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=1;int x=c+11;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 2201,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_105(){int x=6,y=2,result=0;{const int c=3;const int x=c+9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=10;const int x=c+9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=14;int x=c+19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=5;int x=c+14;int y=16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 3019,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=19,y=2,result=0;{const int c=19;const int x=c+9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=2;const int x=c+4;int y=2;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=4;int x=c+11;int y=16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=5;const int x=c+9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 2698,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=11,y=2,result=0;{const int c=5;int x=c+5;int y=5;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=18;int x=c+16;int y=13;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=12;const int x=c+11;int y=11;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=6;int x=c+11;int y=8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=6;int x=c+16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 3694,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=6,y=2,result=0;{const int c=11;const int x=c+12;int y=17;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=5;const int x=c+4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=15;int x=c+1;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=9;const int x=c+2;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=18;const int x=c+2;int y=12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=1;const int x=c+12;int y=11;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -1032,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=7,y=2,result=0;{const int c=10;const int x=c+5;int y=8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=8;int x=c+1;int y=12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=12;int x=c+18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=1;int x=c+9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=10;const int x=c+4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=1;int x=c+17;int y=17;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=18;int x=c+12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=1;int x=c+14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -296,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=10,y=2,result=0;{const int c=11;int x=c+4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=11;const int x=c+2;int y=13;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=1;int x=c+19;int y=15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 894,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=18,y=2,result=0;{const int c=8;int x=c+6;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=5;const int x=c+6;int y=2;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=9;int x=c+19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=18;int x=c+11;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=3;const int x=c+8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 8197,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_112(){int x=5,y=2,result=0;{const int c=9;const int x=c+6;int y=4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=14;const int x=c+15;int y=5;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=6;int x=c+16;int y=7;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=12;int x=c+1;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=7;int x=c+4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 991,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=11,y=2,result=0;{const int c=7;const int x=c+3;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=12;int x=c+19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=18;const int x=c+1;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=16;int x=c+6;int y=18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=2;int x=c+10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 1931,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=10,y=2,result=0;{const int c=1;int x=c+7;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=4;int x=c+4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=2;int x=c+11;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=11;const int x=c+7;int y=15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=7;int x=c+17;int y=14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=15;const int x=c+1;int y=4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 1261,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=1,y=2,result=0;{const int c=14;int x=c+8;int y=7;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=13;const int x=c+18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=13;int x=c+12;int y=18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=13;int x=c+13;int y=10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=14;int x=c+11;int y=19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=9;const int x=c+9;int y=3;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=14;int x=c+9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -8595,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=6,y=2,result=0;{const int c=7;int x=c+18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=15;int x=c+4;int y=17;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=5;int x=c+8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=19;int x=c+8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=14;const int x=c+19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 9001,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=8,y=2,result=0;{const int c=7;int x=c+19;int y=17;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=6;const int x=c+8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=17;const int x=c+15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=3;const int x=c+11;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=19;int x=c+10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=3;int x=c+13;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=8;int x=c+7;int y=7;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -7281,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=11,y=2,result=0;{const int c=18;const int x=c+16;int y=3;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=7;const int x=c+12;int y=1;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=9;int x=c+15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=3;const int x=c+19;int y=2;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=18;int x=c+4;int y=16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 1646,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_119(){int x=17,y=2,result=0;{const int c=15;int x=c+19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=6;int x=c+11;int y=10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=8;int x=c+3;int y=13;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=11;const int x=c+8;int y=14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 1522,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=13,y=2,result=0;{const int c=18;const int x=c+17;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=14;int x=c+3;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=6;const int x=c+6;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=17;const int x=c+12;int y=17;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=19;const int x=c+13;int y=4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=3;int x=c+3;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=15;const int x=c+9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -2838,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=3,y=2,result=0;{const int c=8;const int x=c+11;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=7;const int x=c+4;int y=14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=1;int x=c+17;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=8;const int x=c+7;int y=6;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=15;int x=c+19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 6370,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=16,y=2,result=0;{const int c=1;int x=c+8;int y=1;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=11;const int x=c+8;int y=6;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=14;const int x=c+14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=4;int x=c+16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=13;int x=c+7;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=5;const int x=c+8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 8523,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=1,y=2,result=0;{const int c=18;int x=c+10;int y=13;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=12;const int x=c+15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=7;int x=c+18;int y=5;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=8;int x=c+19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=10;const int x=c+18;int y=17;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=12;int x=c+6;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=2;int x=c+13;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=11;const int x=c+16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -6042,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=17,y=2,result=0;{const int c=1;int x=c+17;int y=12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=8;const int x=c+11;int y=9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=1;int x=c+2;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=2;const int x=c+12;int y=6;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=13;const int x=c+9;int y=12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -2439,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=5,y=2,result=0;{const int c=8;int x=c+4;int y=11;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=12;const int x=c+8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=14;const int x=c+9;int y=18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=11;int x=c+17;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=17;const int x=c+12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 9518,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_126(){int x=8,y=2,result=0;{const int c=15;int x=c+5;int y=16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=18;int x=c+3;int y=11;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=9;const int x=c+12;int y=5;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=7;const int x=c+19;int y=11;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=19;const int x=c+3;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=14;const int x=c+11;int y=18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 2108,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=9,y=2,result=0;{const int c=17;const int x=c+10;int y=18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=18;const int x=c+8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=18;const int x=c+11;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=7;const int x=c+12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=9;const int x=c+12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=9;const int x=c+9;int y=19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=5;const int x=c+7;int y=12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -637,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=10,y=2,result=0;{const int c=7;int x=c+13;int y=3;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=1;const int x=c+3;int y=18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=9;int x=c+18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=12;const int x=c+4;int y=3;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=1;const int x=c+6;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=5;const int x=c+11;int y=2;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=12;const int x=c+12;int y=15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -4100,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=3,y=2,result=0;{const int c=1;const int x=c+8;int y=4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=12;const int x=c+4;int y=16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=17;const int x=c+4;int y=10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=18;int x=c+11;int y=10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=4;const int x=c+18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=2;const int x=c+19;int y=4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=11;int x=c+14;int y=17;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -3833,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=1,y=2,result=0;{const int c=14;int x=c+5;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=11;const int x=c+13;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=19;const int x=c+8;int y=14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=18;int x=c+15;int y=10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=16;int x=c+14;int y=9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 1883,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=12,y=2,result=0;{const int c=15;int x=c+11;int y=14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=10;const int x=c+19;int y=5;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=7;int x=c+11;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=9;const int x=c+2;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=15;int x=c+2;int y=9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=4;const int x=c+19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -37,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=17,y=2,result=0;{const int c=12;const int x=c+12;int y=13;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=5;const int x=c+10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=10;const int x=c+15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=15;int x=c+17;int y=17;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=5;const int x=c+6;int y=12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=6;int x=c+11;int y=18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 2401,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_133(){int x=19,y=2,result=0;{const int c=4;int x=c+5;int y=1;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=2;const int x=c+11;int y=2;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=2;const int x=c+16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 744,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=8,y=2,result=0;{const int c=5;int x=c+8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=4;int x=c+8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=7;int x=c+6;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=13;const int x=c+7;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=17;const int x=c+10;int y=17;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=3;const int x=c+14;int y=4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -5956,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=2,y=2,result=0;{const int c=2;const int x=c+6;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=15;const int x=c+19;int y=6;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=2;int x=c+14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=17;const int x=c+14;int y=15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=8;int x=c+1;int y=13;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 4898,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=6,y=2,result=0;{const int c=4;int x=c+1;int y=12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=16;int x=c+18;int y=8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=6;int x=c+16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=13;int x=c+9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=15;int x=c+6;int y=18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=13;const int x=c+8;int y=8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 2136,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=5,y=2,result=0;{const int c=13;int x=c+7;int y=15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=18;int x=c+17;int y=19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=7;const int x=c+14;int y=14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=2;const int x=c+10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=4;int x=c+17;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=6;int x=c+8;int y=12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -1557,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=11,y=2,result=0;{const int c=1;int x=c+3;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=7;int x=c+3;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=6;const int x=c+7;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=18;const int x=c+12;int y=3;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=12;const int x=c+8;int y=13;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=6;const int x=c+9;int y=3;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=1;const int x=c+13;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 2118,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=19,y=2,result=0;{const int c=5;const int x=c+2;int y=1;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=5;const int x=c+2;int y=10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=5;int x=c+8;int y=17;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=11;const int x=c+13;int y=8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=10;int x=c+18;int y=16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=7;int x=c+4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=11;int x=c+12;int y=15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -7022,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_140(){int x=18,y=2,result=0;{const int c=3;const int x=c+16;int y=9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=15;const int x=c+18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=19;int x=c+16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=3;int x=c+4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=19;const int x=c+7;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=15;int x=c+17;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -6877,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=1,y=2,result=0;{const int c=12;const int x=c+9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=6;int x=c+14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=10;int x=c+5;int y=19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=17;int x=c+13;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=15;int x=c+18;int y=3;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 660,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=11,y=2,result=0;{const int c=2;const int x=c+9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=12;const int x=c+14;int y=6;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=7;int x=c+15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 1188,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=4,y=2,result=0;{const int c=6;const int x=c+15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=9;const int x=c+17;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=1;const int x=c+10;int y=10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=10;int x=c+6;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 1818,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=7,y=2,result=0;{const int c=14;int x=c+11;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=11;const int x=c+16;int y=4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=6;int x=c+2;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 1534,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=17,y=2,result=0;{const int c=7;const int x=c+12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=1;int x=c+3;int y=9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=10;int x=c+14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=10;int x=c+12;int y=7;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 2118,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=9,y=2,result=0;{const int c=16;int x=c+8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=14;const int x=c+4;int y=7;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=16;int x=c+7;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=10;int x=c+19;int y=19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=3;int x=c+16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 9319,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_147(){int x=19,y=2,result=0;{const int c=18;const int x=c+19;int y=7;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=15;const int x=c+8;int y=9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=1;const int x=c+13;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=1;int x=c+3;int y=14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 1502,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=11,y=2,result=0;{const int c=16;const int x=c+9;int y=3;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=18;const int x=c+17;int y=10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=1;const int x=c+6;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=15;int x=c+14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=19;const int x=c+6;int y=14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 2967,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=10,y=2,result=0;{const int c=3;const int x=c+12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=9;int x=c+5;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=13;int x=c+9;int y=15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=17;const int x=c+5;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=11;const int x=c+13;int y=8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=6;int x=c+18;int y=17;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=1;int x=c+14;int y=18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=8;int x=c+18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 71,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=17,y=2,result=0;{const int c=1;const int x=c+16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=10;int x=c+3;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=9;int x=c+14;int y=4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=6;int x=c+3;int y=16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=11;int x=c+4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 3342,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=15,y=2,result=0;{const int c=13;const int x=c+11;int y=16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=11;int x=c+9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=1;int x=c+11;int y=5;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=15;const int x=c+14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 4305,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=16,y=2,result=0;{const int c=10;int x=c+13;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=7;int x=c+13;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=13;int x=c+16;int y=19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=7;const int x=c+16;int y=9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=11;int x=c+7;int y=12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=14;const int x=c+7;int y=15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=8;int x=c+19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -1771,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=8,y=2,result=0;{const int c=14;int x=c+18;int y=10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=17;const int x=c+4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=13;const int x=c+3;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=6;int x=c+9;int y=4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=6;int x=c+17;int y=2;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=6;int x=c+8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 6305,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_154(){int x=12,y=2,result=0;{const int c=13;const int x=c+17;int y=6;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=5;int x=c+8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=6;int x=c+10;int y=12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=18;int x=c+12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=7;const int x=c+11;int y=10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=16;const int x=c+16;int y=17;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=12;int x=c+9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -1232,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=10,y=2,result=0;{const int c=14;int x=c+13;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=11;const int x=c+15;int y=9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=6;int x=c+7;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=8;const int x=c+12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=7;int x=c+4;int y=1;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 1367,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=1,y=2,result=0;{const int c=6;int x=c+3;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=15;const int x=c+10;int y=7;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=15;const int x=c+7;int y=2;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=12;int x=c+1;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=10;int x=c+6;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 1203,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=17,y=2,result=0;{const int c=5;const int x=c+4;int y=2;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=7;const int x=c+14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=12;int x=c+3;int y=10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 975,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=2,y=2,result=0;{const int c=1;int x=c+14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=19;int x=c+12;int y=13;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=16;const int x=c+2;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=18;const int x=c+3;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=19;int x=c+1;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=15;const int x=c+13;int y=15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 5727,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=1,y=2,result=0;{const int c=3;const int x=c+12;int y=4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=14;const int x=c+12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=12;int x=c+18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=5;const int x=c+15;int y=1;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=8;int x=c+1;int y=10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -786,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=11,y=2,result=0;{const int c=17;const int x=c+14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=13;const int x=c+13;int y=6;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=13;const int x=c+4;int y=11;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=12;int x=c+4;int y=16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=8;int x=c+10;int y=8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=16;int x=c+3;int y=3;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 3817,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_161(){int x=17,y=2,result=0;{const int c=16;int x=c+17;int y=10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=18;int x=c+2;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=7;int x=c+14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=6;const int x=c+14;int y=15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=9;const int x=c+18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=18;int x=c+1;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -4854,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=11,y=2,result=0;{const int c=2;const int x=c+9;int y=12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=12;int x=c+11;int y=1;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=16;const int x=c+12;int y=19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=6;int x=c+4;int y=10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 2134,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=4,y=2,result=0;{const int c=12;const int x=c+1;int y=8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=8;const int x=c+15;int y=9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=16;const int x=c+19;int y=13;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=19;const int x=c+12;int y=12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=15;int x=c+13;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=7;int x=c+6;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=11;int x=c+7;int y=19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -2181,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=8,y=2,result=0;{const int c=18;const int x=c+5;int y=3;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=15;const int x=c+15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=10;const int x=c+2;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=10;int x=c+10;int y=14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=18;const int x=c+3;int y=9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=1;const int x=c+12;int y=7;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=11;const int x=c+5;int y=9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=4;const int x=c+3;int y=4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -519,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=18,y=2,result=0;{const int c=19;int x=c+4;int y=19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=8;int x=c+8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=5;int x=c+2;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=17;int x=c+2;int y=11;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=13;const int x=c+15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=14;const int x=c+18;int y=7;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=5;const int x=c+6;int y=13;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=11;const int x=c+9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -666,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=2,y=2,result=0;{const int c=16;const int x=c+13;int y=18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=8;const int x=c+13;int y=16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=15;const int x=c+18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=13;int x=c+8;int y=14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=14;int x=c+17;int y=16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=19;const int x=c+16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=10;const int x=c+5;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=13;int x=c+7;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -834,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=12,y=2,result=0;{const int c=5;const int x=c+12;int y=10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=15;const int x=c+8;int y=3;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=17;int x=c+16;int y=4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=15;int x=c+14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=17;int x=c+9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=2;int x=c+8;int y=13;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 9842,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_168(){int x=3,y=2,result=0;{const int c=5;const int x=c+17;int y=12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=18;const int x=c+14;int y=4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=7;const int x=c+12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=4;int x=c+2;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=7;const int x=c+3;int y=6;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=14;const int x=c+13;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=18;int x=c+11;int y=14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -2808,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=11,y=2,result=0;{const int c=4;int x=c+3;int y=14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=19;int x=c+16;int y=1;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=14;const int x=c+19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=13;const int x=c+18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=6;int x=c+6;int y=4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 3975,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=4,y=2,result=0;{const int c=12;int x=c+9;int y=6;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=4;int x=c+17;int y=1;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=19;const int x=c+2;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=9;int x=c+11;int y=14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=8;int x=c+8;int y=14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=4;const int x=c+11;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=5;const int x=c+12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=17;int x=c+5;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -2807,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=3,y=2,result=0;{const int c=16;const int x=c+18;int y=12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=13;int x=c+9;int y=6;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=4;const int x=c+2;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=13;const int x=c+19;int y=10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=11;int x=c+6;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 1034,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=12,y=2,result=0;{const int c=2;int x=c+11;int y=1;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=10;const int x=c+4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=11;const int x=c+5;int y=4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=4;int x=c+19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=4;int x=c+10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 3142,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=12,y=2,result=0;{const int c=17;const int x=c+14;int y=19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=3;int x=c+14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=12;int x=c+17;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=12;const int x=c+15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=10;const int x=c+17;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=18;const int x=c+13;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 9842,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=8,y=2,result=0;{const int c=5;const int x=c+5;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=6;int x=c+18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=6;const int x=c+18;int y=3;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=5;const int x=c+4;int y=12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=5;int x=c+13;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=4;const int x=c+4;int y=2;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=12;const int x=c+19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -8497,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_175(){int x=8,y=2,result=0;{const int c=4;int x=c+8;int y=12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=14;int x=c+18;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=7;const int x=c+12;int y=2;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=17;int x=c+6;int y=4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=15;int x=c+8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=13;const int x=c+14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=7;const int x=c+6;int y=17;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=4;const int x=c+16;int y=19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -9275,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=18,y=2,result=0;{const int c=13;const int x=c+1;int y=8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=11;const int x=c+9;int y=9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=12;const int x=c+9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=5;int x=c+10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=3;int x=c+16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 3294,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=12,y=2,result=0;{const int c=14;const int x=c+17;int y=13;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=11;const int x=c+4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=2;int x=c+2;int y=14;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=19;const int x=c+16;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=17;const int x=c+6;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=13;int x=c+13;int y=15;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -3612,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=16,y=2,result=0;{const int c=19;const int x=c+16;int y=17;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=17;int x=c+9;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=5;int x=c+17;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=19;int x=c+12;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=5;const int x=c+10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": 1018,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=14,y=2,result=0;{const int c=9;int x=c+10;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=15;const int x=c+19;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=15;const int x=c+17;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}{const int c=12;const int x=c+4;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}{const int c=19;int x=c+15;int y=8;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;{const int c=10;int x=c+3;y=(y*3+x)%997;result=(result*3+x-y)%10007;x+y;;{}x=x+2;result=(result+x*7+y)%10007;}result=(result+x*7+y)%10007;}result=(result+x+y)%10007;return result+y-x;}",
+    "expression": null,
+    "gcc_i32": -6460,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int result=0;{int v=0;result=result+v;}{int v=1;result=result+v;}{int v=2;result=result+v;}{int v=3;result=result+v;}{int v=4;result=result+v;}{int v=5;result=result+v;}{int v=6;result=result+v;}{int v=7;result=result+v;}{int v=8;result=result+v;}{int v=9;result=result+v;}{int v=10;result=result+v;}{int v=11;result=result+v;}{int v=12;result=result+v;}{int v=13;result=result+v;}{int v=14;result=result+v;}{int v=15;result=result+v;}{int v=16;result=result+v;}{int v=17;result=result+v;}{int v=18;result=result+v;}{int v=19;result=result+v;}{int v=20;result=result+v;}{int v=21;result=result+v;}{int v=22;result=result+v;}{int v=23;result=result+v;}{int v=24;result=result+v;}{int v=25;result=result+v;}{int v=26;result=result+v;}{int v=27;result=result+v;}{int v=28;result=result+v;}{int v=29;result=result+v;}{int v=30;result=result+v;}{int v=31;result=result+v;}{int v=32;result=result+v;}{int v=33;result=result+v;}{int v=34;result=result+v;}{int v=35;result=result+v;}{int v=36;result=result+v;}{int v=37;result=result+v;}{int v=38;result=result+v;}{int v=39;result=result+v;}{int v=40;result=result+v;}{int v=41;result=result+v;}{int v=42;result=result+v;}{int v=43;result=result+v;}{int v=44;result=result+v;}{int v=45;result=result+v;}{int v=46;result=result+v;}{int v=47;result=result+v;}{int v=48;result=result+v;}{int v=49;result=result+v;}{int v=50;result=result+v;}{int v=51;result=result+v;}{int v=52;result=result+v;}{int v=53;result=result+v;}{int v=54;result=result+v;}{int v=55;result=result+v;}{int v=56;result=result+v;}{int v=57;result=result+v;}{int v=58;result=result+v;}{int v=59;result=result+v;}{int v=60;result=result+v;}{int v=61;result=result+v;}{int v=62;result=result+v;}{int v=63;result=result+v;}{int v=64;result=result+v;}{int v=65;result=result+v;}{int v=66;result=result+v;}{int v=67;result=result+v;}{int v=68;result=result+v;}{int v=69;result=result+v;}{int v=70;result=result+v;}{int v=71;result=result+v;}{int v=72;result=result+v;}{int v=73;result=result+v;}{int v=74;result=result+v;}{int v=75;result=result+v;}{int v=76;result=result+v;}{int v=77;result=result+v;}{int v=78;result=result+v;}{int v=79;result=result+v;}{int v=80;result=result+v;}{int v=81;result=result+v;}{int v=82;result=result+v;}{int v=83;result=result+v;}{int v=84;result=result+v;}{int v=85;result=result+v;}{int v=86;result=result+v;}{int v=87;result=result+v;}{int v=88;result=result+v;}{int v=89;result=result+v;}{int v=90;result=result+v;}{int v=91;result=result+v;}{int v=92;result=result+v;}{int v=93;result=result+v;}{int v=94;result=result+v;}{int v=95;result=result+v;}{int v=96;result=result+v;}{int v=97;result=result+v;}{int v=98;result=result+v;}{int v=99;result=result+v;}{int v=100;result=result+v;}{int v=101;result=result+v;}{int v=102;result=result+v;}{int v=103;result=result+v;}{int v=104;result=result+v;}{int v=105;result=result+v;}{int v=106;result=result+v;}{int v=107;result=result+v;}{int v=108;result=result+v;}{int v=109;result=result+v;}{int v=110;result=result+v;}{int v=111;result=result+v;}{int v=112;result=result+v;}{int v=113;result=result+v;}{int v=114;result=result+v;}{int v=115;result=result+v;}{int v=116;result=result+v;}{int v=117;result=result+v;}{int v=118;result=result+v;}{int v=119;result=result+v;}{int v=120;result=result+v;}{int v=121;result=result+v;}{int v=122;result=result+v;}{int v=123;result=result+v;}{int v=124;result=result+v;}{int v=125;result=result+v;}{int v=126;result=result+v;}{int v=127;result=result+v;}{int v=128;result=result+v;}{int v=129;result=result+v;}{int v=130;result=result+v;}{int v=131;result=result+v;}{int v=132;result=result+v;}{int v=133;result=result+v;}{int v=134;result=result+v;}{int v=135;result=result+v;}{int v=136;result=result+v;}{int v=137;result=result+v;}{int v=138;result=result+v;}{int v=139;result=result+v;}{int v=140;result=result+v;}{int v=141;result=result+v;}{int v=142;result=result+v;}{int v=143;result=result+v;}{int v=144;result=result+v;}{int v=145;result=result+v;}{int v=146;result=result+v;}{int v=147;result=result+v;}{int v=148;result=result+v;}{int v=149;result=result+v;}{int v=150;result=result+v;}{int v=151;result=result+v;}{int v=152;result=result+v;}{int v=153;result=result+v;}{int v=154;result=result+v;}{int v=155;result=result+v;}{int v=156;result=result+v;}{int v=157;result=result+v;}{int v=158;result=result+v;}{int v=159;result=result+v;}{int v=160;result=result+v;}{int v=161;result=result+v;}{int v=162;result=result+v;}{int v=163;result=result+v;}{int v=164;result=result+v;}{int v=165;result=result+v;}{int v=166;result=result+v;}{int v=167;result=result+v;}{int v=168;result=result+v;}{int v=169;result=result+v;}{int v=170;result=result+v;}{int v=171;result=result+v;}{int v=172;result=result+v;}{int v=173;result=result+v;}{int v=174;result=result+v;}{int v=175;result=result+v;}{int v=176;result=result+v;}{int v=177;result=result+v;}{int v=178;result=result+v;}{int v=179;result=result+v;}{int v=180;result=result+v;}{int v=181;result=result+v;}{int v=182;result=result+v;}{int v=183;result=result+v;}{int v=184;result=result+v;}{int v=185;result=result+v;}{int v=186;result=result+v;}{int v=187;result=result+v;}{int v=188;result=result+v;}{int v=189;result=result+v;}{int v=190;result=result+v;}{int v=191;result=result+v;}{int v=192;result=result+v;}{int v=193;result=result+v;}{int v=194;result=result+v;}{int v=195;result=result+v;}{int v=196;result=result+v;}{int v=197;result=result+v;}{int v=198;result=result+v;}{int v=199;result=result+v;}{int v=200;result=result+v;}{int v=201;result=result+v;}{int v=202;result=result+v;}{int v=203;result=result+v;}{int v=204;result=result+v;}{int v=205;result=result+v;}{int v=206;result=result+v;}{int v=207;result=result+v;}{int v=208;result=result+v;}{int v=209;result=result+v;}{int v=210;result=result+v;}{int v=211;result=result+v;}{int v=212;result=result+v;}{int v=213;result=result+v;}{int v=214;result=result+v;}{int v=215;result=result+v;}{int v=216;result=result+v;}{int v=217;result=result+v;}{int v=218;result=result+v;}{int v=219;result=result+v;}{int v=220;result=result+v;}{int v=221;result=result+v;}{int v=222;result=result+v;}{int v=223;result=result+v;}{int v=224;result=result+v;}{int v=225;result=result+v;}{int v=226;result=result+v;}{int v=227;result=result+v;}{int v=228;result=result+v;}{int v=229;result=result+v;}{int v=230;result=result+v;}{int v=231;result=result+v;}{int v=232;result=result+v;}{int v=233;result=result+v;}{int v=234;result=result+v;}{int v=235;result=result+v;}{int v=236;result=result+v;}{int v=237;result=result+v;}{int v=238;result=result+v;}{int v=239;result=result+v;}{int v=240;result=result+v;}{int v=241;result=result+v;}{int v=242;result=result+v;}{int v=243;result=result+v;}{int v=244;result=result+v;}{int v=245;result=result+v;}{int v=246;result=result+v;}{int v=247;result=result+v;}{int v=248;result=result+v;}{int v=249;result=result+v;}{int v=250;result=result+v;}{int v=251;result=result+v;}{int v=252;result=result+v;}{int v=253;result=result+v;}{int v=254;result=result+v;}{int v=255;result=result+v;}{int v=256;result=result+v;}{int v=257;result=result+v;}{int v=258;result=result+v;}{int v=259;result=result+v;}{int v=260;result=result+v;}{int v=261;result=result+v;}{int v=262;result=result+v;}{int v=263;result=result+v;}{int v=264;result=result+v;}{int v=265;result=result+v;}{int v=266;result=result+v;}{int v=267;result=result+v;}{int v=268;result=result+v;}{int v=269;result=result+v;}{int v=270;result=result+v;}{int v=271;result=result+v;}{int v=272;result=result+v;}{int v=273;result=result+v;}{int v=274;result=result+v;}{int v=275;result=result+v;}{int v=276;result=result+v;}{int v=277;result=result+v;}{int v=278;result=result+v;}{int v=279;result=result+v;}{int v=280;result=result+v;}{int v=281;result=result+v;}{int v=282;result=result+v;}{int v=283;result=result+v;}{int v=284;result=result+v;}{int v=285;result=result+v;}{int v=286;result=result+v;}{int v=287;result=result+v;}{int v=288;result=result+v;}{int v=289;result=result+v;}{int v=290;result=result+v;}{int v=291;result=result+v;}{int v=292;result=result+v;}{int v=293;result=result+v;}{int v=294;result=result+v;}{int v=295;result=result+v;}{int v=296;result=result+v;}{int v=297;result=result+v;}{int v=298;result=result+v;}{int v=299;result=result+v;}{int v=300;result=result+v;}{int v=301;result=result+v;}{int v=302;result=result+v;}{int v=303;result=result+v;}{int v=304;result=result+v;}{int v=305;result=result+v;}{int v=306;result=result+v;}{int v=307;result=result+v;}{int v=308;result=result+v;}{int v=309;result=result+v;}{int v=310;result=result+v;}{int v=311;result=result+v;}{int v=312;result=result+v;}{int v=313;result=result+v;}{int v=314;result=result+v;}{int v=315;result=result+v;}{int v=316;result=result+v;}{int v=317;result=result+v;}{int v=318;result=result+v;}{int v=319;result=result+v;}{int v=320;result=result+v;}{int v=321;result=result+v;}{int v=322;result=result+v;}{int v=323;result=result+v;}{int v=324;result=result+v;}{int v=325;result=result+v;}{int v=326;result=result+v;}{int v=327;result=result+v;}{int v=328;result=result+v;}{int v=329;result=result+v;}{int v=330;result=result+v;}{int v=331;result=result+v;}{int v=332;result=result+v;}{int v=333;result=result+v;}{int v=334;result=result+v;}{int v=335;result=result+v;}{int v=336;result=result+v;}{int v=337;result=result+v;}{int v=338;result=result+v;}{int v=339;result=result+v;}{int v=340;result=result+v;}{int v=341;result=result+v;}{int v=342;result=result+v;}{int v=343;result=result+v;}{int v=344;result=result+v;}{int v=345;result=result+v;}{int v=346;result=result+v;}{int v=347;result=result+v;}{int v=348;result=result+v;}{int v=349;result=result+v;}{int v=350;result=result+v;}{int v=351;result=result+v;}{int v=352;result=result+v;}{int v=353;result=result+v;}{int v=354;result=result+v;}{int v=355;result=result+v;}{int v=356;result=result+v;}{int v=357;result=result+v;}{int v=358;result=result+v;}{int v=359;result=result+v;}{int v=360;result=result+v;}{int v=361;result=result+v;}{int v=362;result=result+v;}{int v=363;result=result+v;}{int v=364;result=result+v;}{int v=365;result=result+v;}{int v=366;result=result+v;}{int v=367;result=result+v;}{int v=368;result=result+v;}{int v=369;result=result+v;}{int v=370;result=result+v;}{int v=371;result=result+v;}{int v=372;result=result+v;}{int v=373;result=result+v;}{int v=374;result=result+v;}{int v=375;result=result+v;}{int v=376;result=result+v;}{int v=377;result=result+v;}{int v=378;result=result+v;}{int v=379;result=result+v;}{int v=380;result=result+v;}{int v=381;result=result+v;}{int v=382;result=result+v;}{int v=383;result=result+v;}{int v=384;result=result+v;}{int v=385;result=result+v;}{int v=386;result=result+v;}{int v=387;result=result+v;}{int v=388;result=result+v;}{int v=389;result=result+v;}{int v=390;result=result+v;}{int v=391;result=result+v;}{int v=392;result=result+v;}{int v=393;result=result+v;}{int v=394;result=result+v;}{int v=395;result=result+v;}{int v=396;result=result+v;}{int v=397;result=result+v;}{int v=398;result=result+v;}{int v=399;result=result+v;}{int v=400;result=result+v;}{int v=401;result=result+v;}{int v=402;result=result+v;}{int v=403;result=result+v;}{int v=404;result=result+v;}{int v=405;result=result+v;}{int v=406;result=result+v;}{int v=407;result=result+v;}{int v=408;result=result+v;}{int v=409;result=result+v;}{int v=410;result=result+v;}{int v=411;result=result+v;}{int v=412;result=result+v;}{int v=413;result=result+v;}{int v=414;result=result+v;}{int v=415;result=result+v;}{int v=416;result=result+v;}{int v=417;result=result+v;}{int v=418;result=result+v;}{int v=419;result=result+v;}{int v=420;result=result+v;}{int v=421;result=result+v;}{int v=422;result=result+v;}{int v=423;result=result+v;}{int v=424;result=result+v;}{int v=425;result=result+v;}{int v=426;result=result+v;}{int v=427;result=result+v;}{int v=428;result=result+v;}{int v=429;result=result+v;}{int v=430;result=result+v;}{int v=431;result=result+v;}{int v=432;result=result+v;}{int v=433;result=result+v;}{int v=434;result=result+v;}{int v=435;result=result+v;}{int v=436;result=result+v;}{int v=437;result=result+v;}{int v=438;result=result+v;}{int v=439;result=result+v;}{int v=440;result=result+v;}{int v=441;result=result+v;}{int v=442;result=result+v;}{int v=443;result=result+v;}{int v=444;result=result+v;}{int v=445;result=result+v;}{int v=446;result=result+v;}{int v=447;result=result+v;}{int v=448;result=result+v;}{int v=449;result=result+v;}{int v=450;result=result+v;}{int v=451;result=result+v;}{int v=452;result=result+v;}{int v=453;result=result+v;}{int v=454;result=result+v;}{int v=455;result=result+v;}{int v=456;result=result+v;}{int v=457;result=result+v;}{int v=458;result=result+v;}{int v=459;result=result+v;}{int v=460;result=result+v;}{int v=461;result=result+v;}{int v=462;result=result+v;}{int v=463;result=result+v;}{int v=464;result=result+v;}{int v=465;result=result+v;}{int v=466;result=result+v;}{int v=467;result=result+v;}{int v=468;result=result+v;}{int v=469;result=result+v;}{int v=470;result=result+v;}{int v=471;result=result+v;}{int v=472;result=result+v;}{int v=473;result=result+v;}{int v=474;result=result+v;}{int v=475;result=result+v;}{int v=476;result=result+v;}{int v=477;result=result+v;}{int v=478;result=result+v;}{int v=479;result=result+v;}{int v=480;result=result+v;}{int v=481;result=result+v;}{int v=482;result=result+v;}{int v=483;result=result+v;}{int v=484;result=result+v;}{int v=485;result=result+v;}{int v=486;result=result+v;}{int v=487;result=result+v;}{int v=488;result=result+v;}{int v=489;result=result+v;}{int v=490;result=result+v;}{int v=491;result=result+v;}{int v=492;result=result+v;}{int v=493;result=result+v;}{int v=494;result=result+v;}{int v=495;result=result+v;}{int v=496;result=result+v;}{int v=497;result=result+v;}{int v=498;result=result+v;}{int v=499;result=result+v;}{int v=500;result=result+v;}{int v=501;result=result+v;}{int v=502;result=result+v;}{int v=503;result=result+v;}{int v=504;result=result+v;}{int v=505;result=result+v;}{int v=506;result=result+v;}{int v=507;result=result+v;}{int v=508;result=result+v;}{int v=509;result=result+v;}{int v=510;result=result+v;}{int v=511;result=result+v;}{int v=512;result=result+v;}{int v=513;result=result+v;}{int v=514;result=result+v;}{int v=515;result=result+v;}{int v=516;result=result+v;}{int v=517;result=result+v;}{int v=518;result=result+v;}{int v=519;result=result+v;}{int v=520;result=result+v;}{int v=521;result=result+v;}{int v=522;result=result+v;}{int v=523;result=result+v;}{int v=524;result=result+v;}{int v=525;result=result+v;}{int v=526;result=result+v;}{int v=527;result=result+v;}{int v=528;result=result+v;}{int v=529;result=result+v;}{int v=530;result=result+v;}{int v=531;result=result+v;}{int v=532;result=result+v;}{int v=533;result=result+v;}{int v=534;result=result+v;}{int v=535;result=result+v;}{int v=536;result=result+v;}{int v=537;result=result+v;}{int v=538;result=result+v;}{int v=539;result=result+v;}{int v=540;result=result+v;}{int v=541;result=result+v;}{int v=542;result=result+v;}{int v=543;result=result+v;}{int v=544;result=result+v;}{int v=545;result=result+v;}{int v=546;result=result+v;}{int v=547;result=result+v;}{int v=548;result=result+v;}{int v=549;result=result+v;}{int v=550;result=result+v;}{int v=551;result=result+v;}{int v=552;result=result+v;}{int v=553;result=result+v;}{int v=554;result=result+v;}{int v=555;result=result+v;}{int v=556;result=result+v;}{int v=557;result=result+v;}{int v=558;result=result+v;}{int v=559;result=result+v;}{int v=560;result=result+v;}{int v=561;result=result+v;}{int v=562;result=result+v;}{int v=563;result=result+v;}{int v=564;result=result+v;}{int v=565;result=result+v;}{int v=566;result=result+v;}{int v=567;result=result+v;}{int v=568;result=result+v;}{int v=569;result=result+v;}{int v=570;result=result+v;}{int v=571;result=result+v;}{int v=572;result=result+v;}{int v=573;result=result+v;}{int v=574;result=result+v;}{int v=575;result=result+v;}{int v=576;result=result+v;}{int v=577;result=result+v;}{int v=578;result=result+v;}{int v=579;result=result+v;}{int v=580;result=result+v;}{int v=581;result=result+v;}{int v=582;result=result+v;}{int v=583;result=result+v;}{int v=584;result=result+v;}{int v=585;result=result+v;}{int v=586;result=result+v;}{int v=587;result=result+v;}{int v=588;result=result+v;}{int v=589;result=result+v;}{int v=590;result=result+v;}{int v=591;result=result+v;}{int v=592;result=result+v;}{int v=593;result=result+v;}{int v=594;result=result+v;}{int v=595;result=result+v;}{int v=596;result=result+v;}{int v=597;result=result+v;}{int v=598;result=result+v;}{int v=599;result=result+v;}{int v=600;result=result+v;}{int v=601;result=result+v;}{int v=602;result=result+v;}{int v=603;result=result+v;}{int v=604;result=result+v;}{int v=605;result=result+v;}{int v=606;result=result+v;}{int v=607;result=result+v;}{int v=608;result=result+v;}{int v=609;result=result+v;}{int v=610;result=result+v;}{int v=611;result=result+v;}{int v=612;result=result+v;}{int v=613;result=result+v;}{int v=614;result=result+v;}{int v=615;result=result+v;}{int v=616;result=result+v;}{int v=617;result=result+v;}{int v=618;result=result+v;}{int v=619;result=result+v;}{int v=620;result=result+v;}{int v=621;result=result+v;}{int v=622;result=result+v;}{int v=623;result=result+v;}{int v=624;result=result+v;}{int v=625;result=result+v;}{int v=626;result=result+v;}{int v=627;result=result+v;}{int v=628;result=result+v;}{int v=629;result=result+v;}{int v=630;result=result+v;}{int v=631;result=result+v;}{int v=632;result=result+v;}{int v=633;result=result+v;}{int v=634;result=result+v;}{int v=635;result=result+v;}{int v=636;result=result+v;}{int v=637;result=result+v;}{int v=638;result=result+v;}{int v=639;result=result+v;}{int v=640;result=result+v;}{int v=641;result=result+v;}{int v=642;result=result+v;}{int v=643;result=result+v;}{int v=644;result=result+v;}{int v=645;result=result+v;}{int v=646;result=result+v;}{int v=647;result=result+v;}{int v=648;result=result+v;}{int v=649;result=result+v;}{int v=650;result=result+v;}{int v=651;result=result+v;}{int v=652;result=result+v;}{int v=653;result=result+v;}{int v=654;result=result+v;}{int v=655;result=result+v;}{int v=656;result=result+v;}{int v=657;result=result+v;}{int v=658;result=result+v;}{int v=659;result=result+v;}{int v=660;result=result+v;}{int v=661;result=result+v;}{int v=662;result=result+v;}{int v=663;result=result+v;}{int v=664;result=result+v;}{int v=665;result=result+v;}{int v=666;result=result+v;}{int v=667;result=result+v;}{int v=668;result=result+v;}{int v=669;result=result+v;}{int v=670;result=result+v;}{int v=671;result=result+v;}{int v=672;result=result+v;}{int v=673;result=result+v;}{int v=674;result=result+v;}{int v=675;result=result+v;}{int v=676;result=result+v;}{int v=677;result=result+v;}{int v=678;result=result+v;}{int v=679;result=result+v;}{int v=680;result=result+v;}{int v=681;result=result+v;}{int v=682;result=result+v;}{int v=683;result=result+v;}{int v=684;result=result+v;}{int v=685;result=result+v;}{int v=686;result=result+v;}{int v=687;result=result+v;}{int v=688;result=result+v;}{int v=689;result=result+v;}{int v=690;result=result+v;}{int v=691;result=result+v;}{int v=692;result=result+v;}{int v=693;result=result+v;}{int v=694;result=result+v;}{int v=695;result=result+v;}{int v=696;result=result+v;}{int v=697;result=result+v;}{int v=698;result=result+v;}{int v=699;result=result+v;}{int v=700;result=result+v;}{int v=701;result=result+v;}{int v=702;result=result+v;}{int v=703;result=result+v;}{int v=704;result=result+v;}{int v=705;result=result+v;}{int v=706;result=result+v;}{int v=707;result=result+v;}{int v=708;result=result+v;}{int v=709;result=result+v;}{int v=710;result=result+v;}{int v=711;result=result+v;}{int v=712;result=result+v;}{int v=713;result=result+v;}{int v=714;result=result+v;}{int v=715;result=result+v;}{int v=716;result=result+v;}{int v=717;result=result+v;}{int v=718;result=result+v;}{int v=719;result=result+v;}{int v=720;result=result+v;}{int v=721;result=result+v;}{int v=722;result=result+v;}{int v=723;result=result+v;}{int v=724;result=result+v;}{int v=725;result=result+v;}{int v=726;result=result+v;}{int v=727;result=result+v;}{int v=728;result=result+v;}{int v=729;result=result+v;}{int v=730;result=result+v;}{int v=731;result=result+v;}{int v=732;result=result+v;}{int v=733;result=result+v;}{int v=734;result=result+v;}{int v=735;result=result+v;}{int v=736;result=result+v;}{int v=737;result=result+v;}{int v=738;result=result+v;}{int v=739;result=result+v;}{int v=740;result=result+v;}{int v=741;result=result+v;}{int v=742;result=result+v;}{int v=743;result=result+v;}{int v=744;result=result+v;}{int v=745;result=result+v;}{int v=746;result=result+v;}{int v=747;result=result+v;}{int v=748;result=result+v;}{int v=749;result=result+v;}{int v=750;result=result+v;}{int v=751;result=result+v;}{int v=752;result=result+v;}{int v=753;result=result+v;}{int v=754;result=result+v;}{int v=755;result=result+v;}{int v=756;result=result+v;}{int v=757;result=result+v;}{int v=758;result=result+v;}{int v=759;result=result+v;}{int v=760;result=result+v;}{int v=761;result=result+v;}{int v=762;result=result+v;}{int v=763;result=result+v;}{int v=764;result=result+v;}{int v=765;result=result+v;}{int v=766;result=result+v;}{int v=767;result=result+v;}{int v=768;result=result+v;}{int v=769;result=result+v;}{int v=770;result=result+v;}{int v=771;result=result+v;}{int v=772;result=result+v;}{int v=773;result=result+v;}{int v=774;result=result+v;}{int v=775;result=result+v;}{int v=776;result=result+v;}{int v=777;result=result+v;}{int v=778;result=result+v;}{int v=779;result=result+v;}{int v=780;result=result+v;}{int v=781;result=result+v;}{int v=782;result=result+v;}{int v=783;result=result+v;}{int v=784;result=result+v;}{int v=785;result=result+v;}{int v=786;result=result+v;}{int v=787;result=result+v;}{int v=788;result=result+v;}{int v=789;result=result+v;}{int v=790;result=result+v;}{int v=791;result=result+v;}{int v=792;result=result+v;}{int v=793;result=result+v;}{int v=794;result=result+v;}{int v=795;result=result+v;}{int v=796;result=result+v;}{int v=797;result=result+v;}{int v=798;result=result+v;}{int v=799;result=result+v;}return result;}",
+    "expression": null,
+    "gcc_i32": 319600,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int x=7,result=0;{int x=1;result=(result+x)%10007;{int x=2;result=(result+x)%10007;{int x=3;result=(result+x)%10007;{int x=4;result=(result+x)%10007;{int x=5;result=(result+x)%10007;{int x=6;result=(result+x)%10007;{int x=7;result=(result+x)%10007;{int x=8;result=(result+x)%10007;{int x=9;result=(result+x)%10007;{int x=10;result=(result+x)%10007;{int x=11;result=(result+x)%10007;{int x=12;result=(result+x)%10007;{int x=13;result=(result+x)%10007;{int x=14;result=(result+x)%10007;{int x=15;result=(result+x)%10007;{int x=16;result=(result+x)%10007;{int x=17;result=(result+x)%10007;{int x=18;result=(result+x)%10007;{int x=19;result=(result+x)%10007;{int x=20;result=(result+x)%10007;{int x=21;result=(result+x)%10007;{int x=22;result=(result+x)%10007;{int x=23;result=(result+x)%10007;{int x=24;result=(result+x)%10007;{int x=25;result=(result+x)%10007;{int x=26;result=(result+x)%10007;{int x=27;result=(result+x)%10007;{int x=28;result=(result+x)%10007;{int x=29;result=(result+x)%10007;{int x=30;result=(result+x)%10007;{int x=31;result=(result+x)%10007;{int x=32;result=(result+x)%10007;{int x=33;result=(result+x)%10007;{int x=34;result=(result+x)%10007;{int x=35;result=(result+x)%10007;{int x=36;result=(result+x)%10007;{int x=37;result=(result+x)%10007;{int x=38;result=(result+x)%10007;{int x=39;result=(result+x)%10007;{int x=40;result=(result+x)%10007;{int x=41;result=(result+x)%10007;{int x=42;result=(result+x)%10007;{int x=43;result=(result+x)%10007;{int x=44;result=(result+x)%10007;{int x=45;result=(result+x)%10007;{int x=46;result=(result+x)%10007;{int x=47;result=(result+x)%10007;{int x=48;result=(result+x)%10007;{int x=49;result=(result+x)%10007;{int x=50;result=(result+x)%10007;{int x=51;result=(result+x)%10007;{int x=52;result=(result+x)%10007;{int x=53;result=(result+x)%10007;{int x=54;result=(result+x)%10007;{int x=55;result=(result+x)%10007;{int x=56;result=(result+x)%10007;{int x=57;result=(result+x)%10007;{int x=58;result=(result+x)%10007;{int x=59;result=(result+x)%10007;{int x=60;result=(result+x)%10007;{int x=61;result=(result+x)%10007;{int x=62;result=(result+x)%10007;{int x=63;result=(result+x)%10007;{int x=64;result=(result+x)%10007;{int x=65;result=(result+x)%10007;{int x=66;result=(result+x)%10007;{int x=67;result=(result+x)%10007;{int x=68;result=(result+x)%10007;{int x=69;result=(result+x)%10007;{int x=70;result=(result+x)%10007;{int x=71;result=(result+x)%10007;{int x=72;result=(result+x)%10007;{int x=73;result=(result+x)%10007;{int x=74;result=(result+x)%10007;{int x=75;result=(result+x)%10007;{int x=76;result=(result+x)%10007;{int x=77;result=(result+x)%10007;{int x=78;result=(result+x)%10007;{int x=79;result=(result+x)%10007;{int x=80;result=(result+x)%10007;{int x=81;result=(result+x)%10007;{int x=82;result=(result+x)%10007;{int x=83;result=(result+x)%10007;{int x=84;result=(result+x)%10007;{int x=85;result=(result+x)%10007;{int x=86;result=(result+x)%10007;{int x=87;result=(result+x)%10007;{int x=88;result=(result+x)%10007;{int x=89;result=(result+x)%10007;{int x=90;result=(result+x)%10007;{int x=91;result=(result+x)%10007;{int x=92;result=(result+x)%10007;{int x=93;result=(result+x)%10007;{int x=94;result=(result+x)%10007;{int x=95;result=(result+x)%10007;{int x=96;result=(result+x)%10007;{int x=97;result=(result+x)%10007;{int x=98;result=(result+x)%10007;{int x=99;result=(result+x)%10007;{int x=100;result=(result+x)%10007;{int x=101;result=(result+x)%10007;{int x=102;result=(result+x)%10007;{int x=103;result=(result+x)%10007;{int x=104;result=(result+x)%10007;{int x=105;result=(result+x)%10007;{int x=106;result=(result+x)%10007;{int x=107;result=(result+x)%10007;{int x=108;result=(result+x)%10007;{int x=109;result=(result+x)%10007;{int x=110;result=(result+x)%10007;{int x=111;result=(result+x)%10007;{int x=112;result=(result+x)%10007;{int x=113;result=(result+x)%10007;{int x=114;result=(result+x)%10007;{int x=115;result=(result+x)%10007;{int x=116;result=(result+x)%10007;{int x=117;result=(result+x)%10007;{int x=118;result=(result+x)%10007;{int x=119;result=(result+x)%10007;{int x=120;result=(result+x)%10007;{int x=121;result=(result+x)%10007;{int x=122;result=(result+x)%10007;{int x=123;result=(result+x)%10007;{int x=124;result=(result+x)%10007;{int x=125;result=(result+x)%10007;{int x=126;result=(result+x)%10007;{int x=127;result=(result+x)%10007;{int x=128;result=(result+x)%10007;result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}result=(result+x)%10007;}return result+x;}",
+    "expression": null,
+    "gcc_i32": 6512,
+    "official_koopa_llvm_i32_match": true
+  }
+]

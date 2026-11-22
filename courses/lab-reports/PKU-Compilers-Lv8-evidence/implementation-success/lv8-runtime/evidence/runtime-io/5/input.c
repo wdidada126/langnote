@@ -1,0 +1,1 @@
+int g;void read(){g=getint();}int twice(int x){return x*2;}int main(){read();putint(twice(g));putch(10);return 0;}

@@ -1,0 +1,1 @@
+int __sysy_global_0(){return 4;}int g=7;int main(){return g+__sysy_global_0();}

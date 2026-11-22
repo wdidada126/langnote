@@ -1,3 +1,11 @@
+## 2026-11-23 Lv8 99程序及真实I/O通过，最终报告HEAD待验（最新）
+
+- b92a8e4/run45079746192 completed/success，下载工件D:/develops/git/github/rust/pku-sysy-lv8-evidence-45079746192并逐项核验99完整i32程序双链、递归main=25、6真实libsysy三链stdout/状态、25单元/CLI、40诊断及ABI负例/全部旧项。官方Lv8两模式各12/12。
+- 报告reports/lv8-func-n-global.md与README已定稿提交99928b98609e7ec6c9824b9b7bd838a99e575545推送；run45080297422当前in_progress。必须观察最终HEAD，不用旧绿灯替代，不重复启动。源worktree D:/develops/git/github/rust/pku-sysy-lv8，分支edidada/lv8-func-n-global。
+- 已归档implementation-success原始文本、最终报告源码快照和两次历史失败至PKU-Compilers-Lv8-evidence；results.json含逐文件SHA256及明确final-report-head-pending状态。catalog尚未登记Lv8最终验收。
+- 下一步最终run成功后下载最终工件复核99/6/40/25与全部旧项，追加final-success归档，补Lv8-analysis与范围审计回填、results最终SHA/run/success、catalog/render/validate，提交推送并逐Git blob核验哈希。之后按Lv9-scope-audit从最终Lv8建立独立数组分支；Lv9及其他课程未完成，全目标active。
+- CS148公开HW3下载资源已补目录/剩余源索引并本机下载，跨机URL/hash见CS148-source-audit-20261123.json。独立GitHub starter仍未确认。Ruby/Java/cs61b-fa26过滤，无本地编译实验/无新增Python源文件。
+
 ## 2026-11-23 Lv8真实I/O修复已验，99程序版本待结论（最新）
 
 - 3cf3613/run45079590792已completed/success。下载工件D:/develops/git/github/rust/pku-sysy-lv8-evidence-45079590792/lv8-runtime并逐项核验6组三链真实libsysy stdout hex=expected、returncode0；包括保留合法read函数名的第6例，生成完整程序非main符号隔离/C参考宏隔离均有效。native库SHA256 1ae140c33ce50417e5405c1eff4e013b72e8f3e5baae743cfd74e7842f339c94；RV32库4dff844c2c851e0054d630882b616f844faaf7e68cc42e378bc9966407fe7ce1。

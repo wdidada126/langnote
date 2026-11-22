@@ -1,0 +1,957 @@
+official	Set up job	﻿2026-11-22T22:48:26.1858120Z Current runner version: '2.338.2'
+official	Set up job	2026-11-22T22:48:26.1877599Z ##[group]Runner Image Provisioner
+official	Set up job	2026-11-22T22:48:26.1878367Z Hosted Compute Agent
+official	Set up job	2026-11-22T22:48:26.1878832Z Version: 20261111.635
+official	Set up job	2026-11-22T22:48:26.1879274Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+official	Set up job	2026-11-22T22:48:26.1879825Z Build Date: 2026-11-11T01:49:01Z
+official	Set up job	2026-11-22T22:48:26.1880311Z Worker ID: {befb71b5-b67a-4b31-ab75-e9d911c1480d}
+official	Set up job	2026-11-22T22:48:26.1880836Z Region: us-west-2
+official	Set up job	2026-11-22T22:48:26.1881233Z Cloud: AWS
+official	Set up job	2026-11-22T22:48:26.1881616Z ##[endgroup]
+official	Set up job	2026-11-22T22:48:26.1882508Z ##[group]Operating System
+official	Set up job	2026-11-22T22:48:26.1882940Z Ubuntu
+official	Set up job	2026-11-22T22:48:26.1883534Z 24.04.5
+official	Set up job	2026-11-22T22:48:26.1883935Z LTS
+official	Set up job	2026-11-22T22:48:26.1884498Z ##[endgroup]
+official	Set up job	2026-11-22T22:48:26.1884932Z ##[group]Runner Image
+official	Set up job	2026-11-22T22:48:26.1885351Z Image: ubuntu-24.04
+official	Set up job	2026-11-22T22:48:26.1885756Z Version: 20261116.133.1
+official	Set up job	2026-11-22T22:48:26.1886543Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261116.133/images/ubuntu/Ubuntu2404-Readme.md
+official	Set up job	2026-11-22T22:48:26.1887812Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261116.133
+official	Set up job	2026-11-22T22:48:26.1888507Z ##[endgroup]
+official	Set up job	2026-11-22T22:48:26.1889382Z ##[group]GITHUB_TOKEN Permissions
+official	Set up job	2026-11-22T22:48:26.1891074Z Contents: read
+official	Set up job	2026-11-22T22:48:26.1891477Z Metadata: read
+official	Set up job	2026-11-22T22:48:26.1891902Z ##[endgroup]
+official	Set up job	2026-11-22T22:48:26.1893406Z Secret source: Actions
+official	Set up job	2026-11-22T22:48:26.1894538Z Cache mode: write
+official	Set up job	2026-11-22T22:48:26.1895060Z Prepare workflow directory
+official	Set up job	2026-11-22T22:48:26.2126359Z Prepare all required actions
+official	Set up job	2026-11-22T22:48:26.2162500Z Getting action download info
+official	Set up job	2026-11-22T22:48:26.5788730Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+official	Set up job	2026-11-22T22:48:28.2032659Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+official	Set up job	2026-11-22T22:48:28.5490826Z Complete job name: official
+official	Run actions/checkout@v4	﻿2026-11-22T22:48:28.6081271Z ##[group]Run actions/checkout@v4
+official	Run actions/checkout@v4	2026-11-22T22:48:28.6081883Z with:
+official	Run actions/checkout@v4	2026-11-22T22:48:28.6082252Z   repository: edidada/pku-sysy-rust
+official	Run actions/checkout@v4	2026-11-22T22:48:28.6085103Z   token: ***
+official	Run actions/checkout@v4	2026-11-22T22:48:28.6085416Z   ssh-strict: true
+official	Run actions/checkout@v4	2026-11-22T22:48:28.6085709Z   ssh-user: git
+official	Run actions/checkout@v4	2026-11-22T22:48:28.6085990Z   persist-credentials: true
+official	Run actions/checkout@v4	2026-11-22T22:48:28.6086319Z   clean: true
+official	Run actions/checkout@v4	2026-11-22T22:48:28.6086601Z   sparse-checkout-cone-mode: true
+official	Run actions/checkout@v4	2026-11-22T22:48:28.6086911Z   fetch-depth: 1
+official	Run actions/checkout@v4	2026-11-22T22:48:28.6087195Z   fetch-tags: false
+official	Run actions/checkout@v4	2026-11-22T22:48:28.6087473Z   show-progress: true
+official	Run actions/checkout@v4	2026-11-22T22:48:28.6087812Z   lfs: false
+official	Run actions/checkout@v4	2026-11-22T22:48:28.6088086Z   submodules: false
+official	Run actions/checkout@v4	2026-11-22T22:48:28.6088355Z   set-safe-directory: true
+official	Run actions/checkout@v4	2026-11-22T22:48:28.6088700Z   allow-unsafe-pr-checkout: false
+official	Run actions/checkout@v4	2026-11-22T22:48:28.6089183Z ##[endgroup]
+official	Run actions/checkout@v4	2026-11-22T22:48:31.8816255Z Syncing repository: edidada/pku-sysy-rust
+official	Run actions/checkout@v4	2026-11-22T22:48:31.8817653Z ##[group]Getting Git version info
+official	Run actions/checkout@v4	2026-11-22T22:48:31.8818094Z Working directory is '/home/runner/work/pku-sysy-rust/pku-sysy-rust'
+official	Run actions/checkout@v4	2026-11-22T22:48:31.8818936Z [command]/usr/bin/git version
+official	Run actions/checkout@v4	2026-11-22T22:48:32.0771464Z git version 2.56.1
+official	Run actions/checkout@v4	2026-11-22T22:48:32.0785372Z ##[endgroup]
+official	Run actions/checkout@v4	2026-11-22T22:48:32.0796477Z Temporarily overriding HOME='/home/runner/work/_temp/0946721b-4c2b-4cf6-8534-18fe69e3fbaf' before making global git config changes
+official	Run actions/checkout@v4	2026-11-22T22:48:32.0797238Z Adding repository directory to the temporary git global config as a safe directory
+official	Run actions/checkout@v4	2026-11-22T22:48:32.0800382Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/pku-sysy-rust/pku-sysy-rust
+official	Run actions/checkout@v4	2026-11-22T22:48:32.0847683Z Deleting the contents of '/home/runner/work/pku-sysy-rust/pku-sysy-rust'
+official	Run actions/checkout@v4	2026-11-22T22:48:32.0850441Z ##[group]Initializing the repository
+official	Run actions/checkout@v4	2026-11-22T22:48:32.0853778Z [command]/usr/bin/git init /home/runner/work/pku-sysy-rust/pku-sysy-rust
+official	Run actions/checkout@v4	2026-11-22T22:48:32.1561929Z hint: Using 'master' as the name for the initial branch. This default branch name
+official	Run actions/checkout@v4	2026-11-22T22:48:32.1562845Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+official	Run actions/checkout@v4	2026-11-22T22:48:32.1563758Z hint: to use in all of your new repositories, which will suppress this warning,
+official	Run actions/checkout@v4	2026-11-22T22:48:32.1564185Z hint: call:
+official	Run actions/checkout@v4	2026-11-22T22:48:32.1564715Z hint:
+official	Run actions/checkout@v4	2026-11-22T22:48:32.1565111Z hint: 	git config --global init.defaultBranch <name>
+official	Run actions/checkout@v4	2026-11-22T22:48:32.1565424Z hint:
+official	Run actions/checkout@v4	2026-11-22T22:48:32.1565799Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+official	Run actions/checkout@v4	2026-11-22T22:48:32.1566328Z hint: 'development'. The just-created branch can be renamed via this command:
+official	Run actions/checkout@v4	2026-11-22T22:48:32.1566836Z hint:
+official	Run actions/checkout@v4	2026-11-22T22:48:32.1567151Z hint: 	git branch -m <name>
+official	Run actions/checkout@v4	2026-11-22T22:48:32.1567484Z hint:
+official	Run actions/checkout@v4	2026-11-22T22:48:32.1567880Z hint: Disable this message with "git config set advice.defaultBranchName false"
+official	Run actions/checkout@v4	2026-11-22T22:48:32.1568500Z Initialized empty Git repository in /home/runner/work/pku-sysy-rust/pku-sysy-rust/.git/
+official	Run actions/checkout@v4	2026-11-22T22:48:32.1577680Z [command]/usr/bin/git remote add origin https://github.com/edidada/pku-sysy-rust
+official	Run actions/checkout@v4	2026-11-22T22:48:32.1626683Z ##[endgroup]
+official	Run actions/checkout@v4	2026-11-22T22:48:32.1627464Z ##[group]Disabling automatic garbage collection
+official	Run actions/checkout@v4	2026-11-22T22:48:32.1629782Z [command]/usr/bin/git config --local gc.auto 0
+official	Run actions/checkout@v4	2026-11-22T22:48:32.1653824Z ##[endgroup]
+official	Run actions/checkout@v4	2026-11-22T22:48:32.1654499Z ##[group]Setting up auth
+official	Run actions/checkout@v4	2026-11-22T22:48:32.1659485Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+official	Run actions/checkout@v4	2026-11-22T22:48:32.1685608Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+official	Run actions/checkout@v4	2026-11-22T22:48:32.4226794Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+official	Run actions/checkout@v4	2026-11-22T22:48:32.4252152Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+official	Run actions/checkout@v4	2026-11-22T22:48:32.4413017Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+official	Run actions/checkout@v4	2026-11-22T22:48:32.4440909Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+official	Run actions/checkout@v4	2026-11-22T22:48:32.4596949Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+official	Run actions/checkout@v4	2026-11-22T22:48:32.4624163Z ##[endgroup]
+official	Run actions/checkout@v4	2026-11-22T22:48:32.4625787Z ##[group]Fetching the repository
+official	Run actions/checkout@v4	2026-11-22T22:48:32.4635647Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +b92a8e437c4ae408df338107d183569fccaedcb4:refs/remotes/origin/edidada/lv8-func-n-global
+official	Run actions/checkout@v4	2026-11-22T22:48:32.9010388Z From https://github.com/edidada/pku-sysy-rust
+official	Run actions/checkout@v4	2026-11-22T22:48:32.9011202Z  * [new ref]         b92a8e437c4ae408df338107d183569fccaedcb4 -> origin/edidada/lv8-func-n-global
+official	Run actions/checkout@v4	2026-11-22T22:48:32.9013629Z ##[endgroup]
+official	Run actions/checkout@v4	2026-11-22T22:48:32.9014179Z ##[group]Determining the checkout info
+official	Run actions/checkout@v4	2026-11-22T22:48:32.9016068Z ##[endgroup]
+official	Run actions/checkout@v4	2026-11-22T22:48:32.9021103Z [command]/usr/bin/git sparse-checkout disable
+official	Run actions/checkout@v4	2026-11-22T22:48:32.9078766Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+official	Run actions/checkout@v4	2026-11-22T22:48:32.9101149Z ##[group]Checking out the ref
+official	Run actions/checkout@v4	2026-11-22T22:48:32.9105160Z [command]/usr/bin/git checkout --progress --force -B edidada/lv8-func-n-global refs/remotes/origin/edidada/lv8-func-n-global
+official	Run actions/checkout@v4	2026-11-22T22:48:32.9176629Z Switched to a new branch 'edidada/lv8-func-n-global'
+official	Run actions/checkout@v4	2026-11-22T22:48:32.9182937Z branch 'edidada/lv8-func-n-global' set up to track 'origin/edidada/lv8-func-n-global'.
+official	Run actions/checkout@v4	2026-11-22T22:48:32.9188106Z ##[endgroup]
+official	Run actions/checkout@v4	2026-11-22T22:48:32.9219561Z [command]/usr/bin/git log -1 --format=%H
+official	Run actions/checkout@v4	2026-11-22T22:48:32.9238115Z b92a8e437c4ae408df338107d183569fccaedcb4
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	﻿2026-11-22T22:48:32.9401862Z ##[group]Run set -euo pipefail
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:32.9402291Z ^[[36;1mset -euo pipefail^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:32.9402618Z ^[[36;1mfor level in lv1 lv3 lv4 lv5 lv6 lv7 lv8; do^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:32.9402931Z ^[[36;1m  for mode in koopa riscv; do^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:32.9403754Z ^[[36;1m    docker run --rm -v "$PWD:/root/compiler" maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70 autotest -"$mode" -s "$level" /root/compiler 2>&1 | tee "lv8-$mode-$level.txt"^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:32.9404797Z ^[[36;1m  done^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:32.9405047Z ^[[36;1mdone^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:32.9405255Z ^[[36;1mpython3 - <<'PY'^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:32.9405512Z ^[[36;1mimport re^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:32.9405821Z ^[[36;1mfrom pathlib import Path^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:32.9406137Z ^[[36;1mfor level in ['lv1','lv3','lv4','lv5','lv6','lv7','lv8']:^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:32.9406504Z ^[[36;1m    for mode in ['koopa','riscv']:^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:32.9406887Z ^[[36;1m        text=re.sub(r'\x1b\[[0-9;]*m','',Path(f'lv8-{mode}-{level}.txt').read_text())^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:32.9407450Z ^[[36;1m        summary=re.findall(r'PASSED \((\d+)/(\d+)\)',text)^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:32.9407840Z ^[[36;1m        assert summary and int(summary[-1][0])>0 and summary[-1][0]==summary[-1][1],text^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:32.9408236Z ^[[36;1mPY^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:33.1995935Z shell: /usr/bin/bash -e {0}
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:33.1996487Z ##[endgroup]
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:34.2283539Z Unable to find image 'maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70' locally
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:34.8055012Z docker.io/maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70: Pulling from maxxing/compiler-dev
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:35.0360317Z 20043066d3d5: Pulling fs layer
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:35.0363724Z d5a36a0a9786: Pulling fs layer
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:35.0364673Z ef590d1fb586: Pulling fs layer
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:35.0365018Z 9e23fbf08d09: Pulling fs layer
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:35.0365284Z 4f4fb700ef54: Pulling fs layer
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:35.0365579Z 725eaddc026a: Pulling fs layer
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:35.0365833Z 0c675d0b5a94: Pulling fs layer
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:35.0366093Z 3d110f7b3027: Pulling fs layer
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:35.0366334Z 9d7a51ab2367: Pulling fs layer
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:35.0366633Z c862685eb309: Pulling fs layer
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:35.0366878Z 4de965d884b6: Pulling fs layer
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:35.0367184Z 9d7a51ab2367: Waiting
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:35.0367442Z 725eaddc026a: Waiting
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:35.0374834Z 1b789ab431c6: Pulling fs layer
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:35.0375244Z a6635fd141ce: Pulling fs layer
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:35.0375485Z 0c675d0b5a94: Waiting
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:35.0375719Z 95a7dba18920: Pulling fs layer
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:35.0375987Z 627b7c412911: Pulling fs layer
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:35.0376238Z 3d110f7b3027: Waiting
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:35.0376485Z c862685eb309: Waiting
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:35.0376703Z 4de965d884b6: Waiting
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:35.0376916Z 1b789ab431c6: Waiting
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:35.0377136Z a6635fd141ce: Waiting
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:35.0377376Z 95a7dba18920: Waiting
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:35.0377625Z 627b7c412911: Waiting
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:35.0377834Z 9e23fbf08d09: Waiting
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:35.0378047Z 4f4fb700ef54: Waiting
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:35.2394489Z d5a36a0a9786: Verifying Checksum
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:35.2395075Z d5a36a0a9786: Download complete
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:35.3675656Z 20043066d3d5: Verifying Checksum
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:35.3676203Z 20043066d3d5: Download complete
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:35.3887519Z ef590d1fb586: Verifying Checksum
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:35.3888002Z ef590d1fb586: Download complete
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:35.5657459Z 4f4fb700ef54: Verifying Checksum
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:35.5658998Z 4f4fb700ef54: Download complete
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:35.5978417Z 725eaddc026a: Verifying Checksum
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:35.5979222Z 725eaddc026a: Download complete
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:35.7705599Z 0c675d0b5a94: Verifying Checksum
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:35.7709547Z 0c675d0b5a94: Download complete
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:36.0042369Z 9d7a51ab2367: Verifying Checksum
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:36.0043318Z 9d7a51ab2367: Download complete
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:36.1267414Z 20043066d3d5: Pull complete
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:36.1344793Z d5a36a0a9786: Pull complete
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:36.2727611Z c862685eb309: Verifying Checksum
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:36.2729670Z c862685eb309: Download complete
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:36.4851022Z 4de965d884b6: Verifying Checksum
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:36.4855270Z 4de965d884b6: Download complete
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:36.6024562Z ef590d1fb586: Pull complete
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:36.7143965Z 1b789ab431c6: Verifying Checksum
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:36.7144571Z 1b789ab431c6: Download complete
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:36.8148824Z 3d110f7b3027: Verifying Checksum
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:36.8153379Z 3d110f7b3027: Download complete
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:36.9187639Z a6635fd141ce: Verifying Checksum
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:36.9191968Z a6635fd141ce: Download complete
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:37.0229045Z 95a7dba18920: Verifying Checksum
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:37.0229464Z 95a7dba18920: Download complete
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:37.1445553Z 9e23fbf08d09: Verifying Checksum
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:37.1446083Z 9e23fbf08d09: Download complete
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:37.2197639Z 627b7c412911: Verifying Checksum
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:37.2198074Z 627b7c412911: Download complete
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:44.3872764Z 9e23fbf08d09: Pull complete
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:44.3914802Z 4f4fb700ef54: Pull complete
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:44.3964516Z 725eaddc026a: Pull complete
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:44.4049249Z 0c675d0b5a94: Pull complete
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:53.6245402Z 3d110f7b3027: Pull complete
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:53.6288531Z 9d7a51ab2367: Pull complete
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:53.7042726Z c862685eb309: Pull complete
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:53.7164388Z 4de965d884b6: Pull complete
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:53.7246416Z 1b789ab431c6: Pull complete
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:53.7347074Z a6635fd141ce: Pull complete
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:53.7409739Z 95a7dba18920: Pull complete
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:53.9838692Z 627b7c412911: Pull complete
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:53.9894067Z Digest: sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:53.9900949Z Status: Downloaded newer image for maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:59.1835389Z run test in "-koopa" mode
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:59.1837942Z working directory: /tmp/tmpvuowfq1j
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:48:59.2504965Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:00.4633319Z     Finished `release` profile [optimized] target(s) in 1.24s
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:00.5430602Z running test "0_main" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:00.6198283Z running test "1_comments" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:00.6969005Z running test "2_int_dec" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:00.7750302Z running test "3_int_oct" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:00.8533269Z running test "4_int_hex" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:00.9316186Z running test "5_compact" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:01.0113166Z running test "6_whitespaces" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:01.0113707Z ^[[0;32mPASSED^[[0m (7/7)
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:01.1891505Z run test in "-riscv" mode
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:01.1892610Z working directory: /tmp/tmpapf5uk84
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:01.2561829Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:02.4584212Z     Finished `release` profile [optimized] target(s) in 1.23s
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:02.5560680Z running test "0_main" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:02.6530617Z running test "1_comments" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:02.7492486Z running test "2_int_dec" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:02.8477682Z running test "3_int_oct" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:02.9413932Z running test "4_int_hex" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:03.0389180Z running test "5_compact" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:03.1361570Z running test "6_whitespaces" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:03.1362225Z ^[[0;32mPASSED^[[0m (7/7)
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:03.3086844Z run test in "-koopa" mode
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:03.3089026Z working directory: /tmp/tmpdk3mf_o7
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:03.3731957Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:04.5781976Z     Finished `release` profile [optimized] target(s) in 1.23s
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:04.6591064Z running test "00_pos" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:04.7365659Z running test "01_neg_0" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:04.8150377Z running test "02_neg_2" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:04.8955765Z running test "03_neg_max" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:04.9761393Z running test "04_not_0" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:05.0572814Z running test "05_not_10" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:05.1358946Z running test "06_complex_unary" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:05.2153441Z running test "07_add" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:05.2935729Z running test "08_add_neg" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:05.3719859Z running test "09_sub" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:05.4497422Z running test "10_sub_neg" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:05.5270476Z running test "11_mul" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:05.6046720Z running test "12_mul_neg" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:05.6831823Z running test "13_div" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:05.7623225Z running test "14_div_neg" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:05.8413354Z running test "15_mod" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:05.9206542Z running test "16_mod_neg" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:06.0011183Z running test "17_lt" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:06.0813047Z running test "18_gt" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:06.1611734Z running test "19_le" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:06.2399474Z running test "20_ge" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:06.3186033Z running test "21_eq" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:06.3971276Z running test "22_ne" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:06.4776131Z running test "23_lor" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:06.5580088Z running test "24_land" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:06.6367492Z running test "25_int_min" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:06.7147612Z running test "26_parentheses" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:06.7930025Z running test "27_complex_binary" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:06.7930471Z ^[[0;32mPASSED^[[0m (28/28)
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:06.9674531Z run test in "-riscv" mode
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:06.9676215Z working directory: /tmp/tmp__w0jmlm
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:07.0353897Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:08.2560910Z     Finished `release` profile [optimized] target(s) in 1.25s
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:08.3554721Z running test "00_pos" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:08.4546454Z running test "01_neg_0" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:08.5525133Z running test "02_neg_2" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:08.6507694Z running test "03_neg_max" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:08.7491930Z running test "04_not_0" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:08.8460966Z running test "05_not_10" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:08.9430316Z running test "06_complex_unary" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:09.0423359Z running test "07_add" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:09.1404684Z running test "08_add_neg" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:09.2366852Z running test "09_sub" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:09.3362923Z running test "10_sub_neg" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:09.4327283Z running test "11_mul" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:09.5303794Z running test "12_mul_neg" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:09.6293961Z running test "13_div" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:09.7281837Z running test "14_div_neg" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:09.8271688Z running test "15_mod" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:09.9266027Z running test "16_mod_neg" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:10.0244791Z running test "17_lt" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:10.1202970Z running test "18_gt" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:10.2204003Z running test "19_le" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:10.3159104Z running test "20_ge" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:10.4121221Z running test "21_eq" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:10.5080855Z running test "22_ne" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:10.6047210Z running test "23_lor" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:10.6974785Z running test "24_land" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:10.7955970Z running test "25_int_min" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:10.8945345Z running test "26_parentheses" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:10.9931352Z running test "27_complex_binary" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:10.9932181Z ^[[0;32mPASSED^[[0m (28/28)
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:11.1755987Z run test in "-koopa" mode
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:11.1758008Z working directory: /tmp/tmpzy_iqs69
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:11.2430056Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:12.4670369Z     Finished `release` profile [optimized] target(s) in 1.25s
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:12.5479779Z running test "00_const" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:12.6267446Z running test "01_const_expr" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:12.7062618Z running test "02_multiple_consts" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:12.7843156Z running test "03_complex_const" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:12.8621790Z running test "04_var" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:12.9403184Z running test "05_var_init" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:13.0185643Z running test "06_var_expr" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:13.0969436Z running test "07_var_main" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:13.1763231Z running test "08_multiple_vars" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:13.2564556Z running test "09_complex_vars" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:13.3368494Z running test "10_assign" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:13.4183679Z running test "11_assign_read" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:13.4982352Z running test "12_multiple_assigns" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:13.5793169Z running test "13_complex" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:13.5793918Z ^[[0;32mPASSED^[[0m (14/14)
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:13.7560121Z run test in "-riscv" mode
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:13.7562493Z working directory: /tmp/tmprfk4zmzv
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:13.8226690Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:15.0280492Z     Finished `release` profile [optimized] target(s) in 1.23s
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:15.1261790Z running test "00_const" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:15.2270484Z running test "01_const_expr" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:15.3247331Z running test "02_multiple_consts" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:15.4212541Z running test "03_complex_const" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:15.5153769Z running test "04_var" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:15.6099169Z running test "05_var_init" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:15.7071936Z running test "06_var_expr" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:15.8049282Z running test "07_var_main" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:15.9044122Z running test "08_multiple_vars" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:16.0017905Z running test "09_complex_vars" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:16.1000807Z running test "10_assign" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:16.1969851Z running test "11_assign_read" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:16.2926132Z running test "12_multiple_assigns" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:16.3876416Z running test "13_complex" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:16.3877536Z ^[[0;32mPASSED^[[0m (14/14)
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:16.5745570Z run test in "-koopa" mode
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:16.5747105Z working directory: /tmp/tmpvt0qahzu
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:16.6397298Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:17.8448963Z     Finished `release` profile [optimized] target(s) in 1.23s
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:17.9250298Z running test "0_block" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:18.0031423Z running test "1_ret_from_block" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:18.0825228Z running test "2_blocks" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:18.1622040Z running test "3_exp" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:18.2401597Z running test "4_empty_exp" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:18.3201004Z running test "5_scope" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:18.4009551Z running test "6_complex_scopes" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:18.4010364Z ^[[0;32mPASSED^[[0m (7/7)
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:18.5733658Z run test in "-riscv" mode
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:18.5735314Z working directory: /tmp/tmpsijm5o12
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:18.6399239Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:19.8605549Z     Finished `release` profile [optimized] target(s) in 1.25s
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:19.9593674Z running test "0_block" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:20.0547279Z running test "1_ret_from_block" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:20.1504720Z running test "2_blocks" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:20.2455444Z running test "3_exp" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:20.3410477Z running test "4_empty_exp" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:20.4379414Z running test "5_scope" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:20.5408307Z running test "6_complex_scopes" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:20.5408863Z ^[[0;32mPASSED^[[0m (7/7)
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:20.7263544Z run test in "-koopa" mode
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:20.7265628Z working directory: /tmp/tmpis7yo70a
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:20.7937573Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:22.0028625Z     Finished `release` profile [optimized] target(s) in 1.24s
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:22.0856047Z running test "0_if" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:22.1654852Z running test "1_if_else" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:22.2441401Z running test "2_multiple_if_else" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:22.3229737Z running test "3_nested_if" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:22.4021381Z running test "4_logical" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:22.4840696Z running test "5_more_logical" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:22.5628048Z running test "6_multiple_returns" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:22.6431739Z running test "7_complex" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:22.6432239Z ^[[0;32mPASSED^[[0m (8/8)
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:22.8209034Z run test in "-riscv" mode
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:22.8210672Z working directory: /tmp/tmpmn_l9_m2
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:22.8880515Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:24.1123981Z     Finished `release` profile [optimized] target(s) in 1.25s
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:24.2115985Z running test "0_if" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:24.3064939Z running test "1_if_else" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:24.4063540Z running test "2_multiple_if_else" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:24.5033016Z running test "3_nested_if" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:24.6006449Z running test "4_logical" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:24.6985575Z running test "5_more_logical" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:24.7939000Z running test "6_multiple_returns" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:24.8898898Z running test "7_complex" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:24.8900005Z ^[[0;32mPASSED^[[0m (8/8)
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:25.0706667Z run test in "-koopa" mode
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:25.0707640Z working directory: /tmp/tmpf9hoxt1r
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:25.1383258Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:26.3722811Z     Finished `release` profile [optimized] target(s) in 1.26s
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:26.4552102Z running test "00_while" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:26.5357868Z running test "01_while_pow" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:26.6151290Z running test "02_while_false" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:26.6928030Z running test "03_while_true" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:26.7728579Z running test "04_while_if" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:26.8524747Z running test "05_if_while" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:26.9332782Z running test "06_nested_while" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:27.0143926Z running test "07_break" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:27.0936221Z running test "08_if_break" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:27.1745255Z running test "09_continue" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:27.2547045Z running test "10_if_continue" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:27.3353983Z running test "11_complex" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:27.3354618Z ^[[0;32mPASSED^[[0m (12/12)
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:27.5147702Z run test in "-riscv" mode
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:27.5148592Z working directory: /tmp/tmpy5p9stow
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:27.5816474Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:28.7863550Z     Finished `release` profile [optimized] target(s) in 1.23s
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:28.8842072Z running test "00_while" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:28.9780740Z running test "01_while_pow" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:29.0779266Z running test "02_while_false" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:29.1744183Z running test "03_while_true" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:29.2686446Z running test "04_while_if" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:29.3627778Z running test "05_if_while" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:29.4589395Z running test "06_nested_while" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:29.5562861Z running test "07_break" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:29.6519514Z running test "08_if_break" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:29.7515594Z running test "09_continue" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:29.8443467Z running test "10_if_continue" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:29.9432652Z running test "11_complex" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:29.9433924Z ^[[0;32mPASSED^[[0m (12/12)
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:30.1301287Z run test in "-koopa" mode
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:30.1302413Z working directory: /tmp/tmp_5iv14go
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:30.1980365Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:31.4052010Z     Finished `release` profile [optimized] target(s) in 1.23s
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:31.4865251Z running test "00_int_func" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:31.5654884Z running test "01_void_func" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:31.6453280Z running test "02_params" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:31.7243411Z running test "03_more_params" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:31.8036801Z running test "04_param_name" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:31.8837707Z running test "05_func_name" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:31.9656052Z running test "06_complex_call" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:32.0459597Z running test "07_recursion" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:32.1249720Z running test "08_lib_funcs" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:32.2061700Z running test "09_globals" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:32.2874825Z running test "10_complex" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:32.3704811Z running test "11_short_circuit" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:32.3705561Z ^[[0;32mPASSED^[[0m (12/12)
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:32.5460249Z run test in "-riscv" mode
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:32.5460738Z working directory: /tmp/tmpuj4uu2pt
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:32.6128595Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:33.8282348Z     Finished `release` profile [optimized] target(s) in 1.24s
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:33.9252884Z running test "00_int_func" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:34.0225581Z running test "01_void_func" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:34.1158913Z running test "02_params" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:34.2120228Z running test "03_more_params" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:34.3110034Z running test "04_param_name" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:34.4077173Z running test "05_func_name" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:34.5097455Z running test "06_complex_call" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:34.6070714Z running test "07_recursion" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:34.7050803Z running test "08_lib_funcs" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:34.8001326Z running test "09_globals" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:34.8953775Z running test "10_complex" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:34.9918036Z running test "11_short_circuit" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv8 suites	2026-11-22T22:49:34.9920864Z ^[[0;32mPASSED^[[0m (12/12)
+official	Run actions/upload-artifact@v4	﻿2026-11-22T22:49:35.0795046Z ##[group]Run actions/upload-artifact@v4
+official	Run actions/upload-artifact@v4	2026-11-22T22:49:35.0795469Z with:
+official	Run actions/upload-artifact@v4	2026-11-22T22:49:35.0795683Z   name: lv8-official
+official	Run actions/upload-artifact@v4	2026-11-22T22:49:35.0795935Z   path: lv8-*.txt
+official	Run actions/upload-artifact@v4	2026-11-22T22:49:35.0796153Z   if-no-files-found: warn
+official	Run actions/upload-artifact@v4	2026-11-22T22:49:35.0796399Z   compression-level: 6
+official	Run actions/upload-artifact@v4	2026-11-22T22:49:35.0796617Z   overwrite: false
+official	Run actions/upload-artifact@v4	2026-11-22T22:49:35.0796860Z   include-hidden-files: false
+official	Run actions/upload-artifact@v4	2026-11-22T22:49:35.0797120Z ##[endgroup]
+official	Run actions/upload-artifact@v4	2026-11-22T22:49:35.2111432Z (node:6866) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+official	Run actions/upload-artifact@v4	2026-11-22T22:49:35.2112286Z (Use `node --trace-deprecation ...` to show where the warning was created)
+official	Run actions/upload-artifact@v4	2026-11-22T22:49:35.2183293Z With the provided path, there will be 14 files uploaded
+official	Run actions/upload-artifact@v4	2026-11-22T22:49:35.2184016Z Artifact name is valid!
+official	Run actions/upload-artifact@v4	2026-11-22T22:49:35.2184592Z Root directory input is valid!
+official	Run actions/upload-artifact@v4	2026-11-22T22:49:35.6335033Z Beginning upload of artifact content to blob storage
+official	Run actions/upload-artifact@v4	2026-11-22T22:49:35.6920145Z (node:6866) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+official	Run actions/upload-artifact@v4	2026-11-22T22:49:36.0247097Z Uploaded bytes 6166
+official	Run actions/upload-artifact@v4	2026-11-22T22:49:36.1150134Z Finished uploading artifact content to blob storage!
+official	Run actions/upload-artifact@v4	2026-11-22T22:49:36.1151246Z SHA256 digest of uploaded artifact zip is 943a119e6ca1baef7aba248dd9718461bfc0a4e943fd9871663cc4e6f8a8a5c0
+official	Run actions/upload-artifact@v4	2026-11-22T22:49:36.1151858Z Finalizing artifact upload
+official	Run actions/upload-artifact@v4	2026-11-22T22:49:36.5346408Z Artifact lv8-official.zip successfully finalized. Artifact ID 14776787411
+official	Run actions/upload-artifact@v4	2026-11-22T22:49:36.5347379Z Artifact lv8-official has been successfully uploaded! Final size is 6166 bytes. Artifact ID is 14776787411
+official	Run actions/upload-artifact@v4	2026-11-22T22:49:36.5352315Z Artifact download URL: https://github.com/edidada/pku-sysy-rust/actions/runs/45079746192/artifacts/14776787411
+official	Post Run actions/checkout@v4	﻿2026-11-22T22:49:36.5534921Z Post job cleanup.
+official	Post Run actions/checkout@v4	2026-11-22T22:49:36.6189588Z [command]/usr/bin/git version
+official	Post Run actions/checkout@v4	2026-11-22T22:49:36.6220241Z git version 2.56.1
+official	Post Run actions/checkout@v4	2026-11-22T22:49:36.6243753Z Temporarily overriding HOME='/home/runner/work/_temp/870b0b9f-ad66-45d2-96cb-d6aee958cdfc' before making global git config changes
+official	Post Run actions/checkout@v4	2026-11-22T22:49:36.6245145Z Adding repository directory to the temporary git global config as a safe directory
+official	Post Run actions/checkout@v4	2026-11-22T22:49:36.6247495Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/pku-sysy-rust/pku-sysy-rust
+official	Post Run actions/checkout@v4	2026-11-22T22:49:36.6276423Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+official	Post Run actions/checkout@v4	2026-11-22T22:49:36.6299768Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+official	Post Run actions/checkout@v4	2026-11-22T22:49:36.6492281Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+official	Post Run actions/checkout@v4	2026-11-22T22:49:36.6513911Z http.https://github.com/.extraheader
+official	Post Run actions/checkout@v4	2026-11-22T22:49:36.6521632Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+official	Post Run actions/checkout@v4	2026-11-22T22:49:36.6545396Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+official	Post Run actions/checkout@v4	2026-11-22T22:49:36.6713284Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+official	Post Run actions/checkout@v4	2026-11-22T22:49:36.6740674Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+official	Complete job	﻿2026-11-22T22:49:36.7026626Z Cleaning up orphan processes
+official	Complete job	2026-11-22T22:49:36.7314768Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+runtime	Set up job	﻿2026-11-22T22:48:25.8721194Z Current runner version: '2.338.2'
+runtime	Set up job	2026-11-22T22:48:25.8748263Z ##[group]Runner Image Provisioner
+runtime	Set up job	2026-11-22T22:48:25.8749183Z Hosted Compute Agent
+runtime	Set up job	2026-11-22T22:48:25.8749847Z Version: 20261111.635
+runtime	Set up job	2026-11-22T22:48:25.8750566Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+runtime	Set up job	2026-11-22T22:48:25.8751360Z Build Date: 2026-11-11T01:49:01Z
+runtime	Set up job	2026-11-22T22:48:25.8752109Z Worker ID: {4baf9241-70d1-48dd-a89f-3d7e9ab4228f}
+runtime	Set up job	2026-11-22T22:48:25.8752836Z Region: westus
+runtime	Set up job	2026-11-22T22:48:25.8753449Z Cloud: Azure
+runtime	Set up job	2026-11-22T22:48:25.8754270Z ##[endgroup]
+runtime	Set up job	2026-11-22T22:48:25.8755797Z ##[group]Operating System
+runtime	Set up job	2026-11-22T22:48:25.8756564Z Ubuntu
+runtime	Set up job	2026-11-22T22:48:25.8757111Z 24.04.5
+runtime	Set up job	2026-11-22T22:48:25.8757608Z LTS
+runtime	Set up job	2026-11-22T22:48:25.8758196Z ##[endgroup]
+runtime	Set up job	2026-11-22T22:48:25.8758792Z ##[group]Runner Image
+runtime	Set up job	2026-11-22T22:48:25.8759410Z Image: ubuntu-24.04
+runtime	Set up job	2026-11-22T22:48:25.8759995Z Version: 20261116.376.1
+runtime	Set up job	2026-11-22T22:48:25.8761064Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261116.376/images/ubuntu/Ubuntu2404-Readme.md
+runtime	Set up job	2026-11-22T22:48:25.8763400Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261116.376
+runtime	Set up job	2026-11-22T22:48:25.8764968Z ##[endgroup]
+runtime	Set up job	2026-11-22T22:48:25.8766120Z ##[group]GITHUB_TOKEN Permissions
+runtime	Set up job	2026-11-22T22:48:25.8768443Z Contents: read
+runtime	Set up job	2026-11-22T22:48:25.8769093Z Metadata: read
+runtime	Set up job	2026-11-22T22:48:25.8769647Z ##[endgroup]
+runtime	Set up job	2026-11-22T22:48:25.8771840Z Secret source: Actions
+runtime	Set up job	2026-11-22T22:48:25.8772818Z Cache mode: write
+runtime	Set up job	2026-11-22T22:48:25.8774004Z Prepare workflow directory
+runtime	Set up job	2026-11-22T22:48:25.9121972Z Prepare all required actions
+runtime	Set up job	2026-11-22T22:48:25.9172209Z Getting action download info
+runtime	Set up job	2026-11-22T22:48:26.2954025Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+runtime	Set up job	2026-11-22T22:48:26.4334337Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+runtime	Set up job	2026-11-22T22:48:26.6734386Z Complete job name: runtime
+runtime	Run actions/checkout@v4	﻿2026-11-22T22:48:26.7759459Z ##[group]Run actions/checkout@v4
+runtime	Run actions/checkout@v4	2026-11-22T22:48:26.7760539Z with:
+runtime	Run actions/checkout@v4	2026-11-22T22:48:26.7761000Z   repository: edidada/pku-sysy-rust
+runtime	Run actions/checkout@v4	2026-11-22T22:48:26.7764976Z   token: ***
+runtime	Run actions/checkout@v4	2026-11-22T22:48:26.7765421Z   ssh-strict: true
+runtime	Run actions/checkout@v4	2026-11-22T22:48:26.7765847Z   ssh-user: git
+runtime	Run actions/checkout@v4	2026-11-22T22:48:26.7766280Z   persist-credentials: true
+runtime	Run actions/checkout@v4	2026-11-22T22:48:26.7766760Z   clean: true
+runtime	Run actions/checkout@v4	2026-11-22T22:48:26.7767207Z   sparse-checkout-cone-mode: true
+runtime	Run actions/checkout@v4	2026-11-22T22:48:26.7767716Z   fetch-depth: 1
+runtime	Run actions/checkout@v4	2026-11-22T22:48:26.7768142Z   fetch-tags: false
+runtime	Run actions/checkout@v4	2026-11-22T22:48:26.7768581Z   show-progress: true
+runtime	Run actions/checkout@v4	2026-11-22T22:48:26.7769018Z   lfs: false
+runtime	Run actions/checkout@v4	2026-11-22T22:48:26.7769422Z   submodules: false
+runtime	Run actions/checkout@v4	2026-11-22T22:48:26.7769870Z   set-safe-directory: true
+runtime	Run actions/checkout@v4	2026-11-22T22:48:26.7770379Z   allow-unsafe-pr-checkout: false
+runtime	Run actions/checkout@v4	2026-11-22T22:48:26.7771150Z ##[endgroup]
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.0651248Z Syncing repository: edidada/pku-sysy-rust
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.0653143Z ##[group]Getting Git version info
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.0654206Z Working directory is '/home/runner/work/pku-sysy-rust/pku-sysy-rust'
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.0655383Z [command]/usr/bin/git version
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.0811003Z git version 2.56.1
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.0834901Z ##[endgroup]
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.0851742Z Temporarily overriding HOME='/home/runner/work/_temp/826f732c-d80a-40ee-9b76-b638a0f3b831' before making global git config changes
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.0854313Z Adding repository directory to the temporary git global config as a safe directory
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.0859179Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/pku-sysy-rust/pku-sysy-rust
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.0917440Z Deleting the contents of '/home/runner/work/pku-sysy-rust/pku-sysy-rust'
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.0946032Z ##[group]Initializing the repository
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.0955040Z [command]/usr/bin/git init /home/runner/work/pku-sysy-rust/pku-sysy-rust
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.1086876Z hint: Using 'master' as the name for the initial branch. This default branch name
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.1088482Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.1090075Z hint: to use in all of your new repositories, which will suppress this warning,
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.1090967Z hint: call:
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.1091438Z hint:
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.1092007Z hint: 	git config --global init.defaultBranch <name>
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.1092762Z hint:
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.1094055Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.1095763Z hint: 'development'. The just-created branch can be renamed via this command:
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.1097092Z hint:
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.1097780Z hint: 	git branch -m <name>
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.1098620Z hint:
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.1099674Z hint: Disable this message with "git config set advice.defaultBranchName false"
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.1100861Z Initialized empty Git repository in /home/runner/work/pku-sysy-rust/pku-sysy-rust/.git/
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.1110683Z [command]/usr/bin/git remote add origin https://github.com/edidada/pku-sysy-rust
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.1179550Z ##[endgroup]
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.1181065Z ##[group]Disabling automatic garbage collection
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.1185406Z [command]/usr/bin/git config --local gc.auto 0
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.1223299Z ##[endgroup]
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.1224724Z ##[group]Setting up auth
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.1231725Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.1273666Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.1724665Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.1771618Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.2032419Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.2078970Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.2322528Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.2372697Z ##[endgroup]
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.2374512Z ##[group]Fetching the repository
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.2387294Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +b92a8e437c4ae408df338107d183569fccaedcb4:refs/remotes/origin/edidada/lv8-func-n-global
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.6431669Z From https://github.com/edidada/pku-sysy-rust
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.6433278Z  * [new ref]         b92a8e437c4ae408df338107d183569fccaedcb4 -> origin/edidada/lv8-func-n-global
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.6437911Z ##[endgroup]
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.6439862Z ##[group]Determining the checkout info
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.6441982Z ##[endgroup]
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.6447536Z [command]/usr/bin/git sparse-checkout disable
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.6521176Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.6565311Z ##[group]Checking out the ref
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.6570752Z [command]/usr/bin/git checkout --progress --force -B edidada/lv8-func-n-global refs/remotes/origin/edidada/lv8-func-n-global
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.6679482Z Switched to a new branch 'edidada/lv8-func-n-global'
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.6685078Z branch 'edidada/lv8-func-n-global' set up to track 'origin/edidada/lv8-func-n-global'.
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.6691395Z ##[endgroup]
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.6744550Z [command]/usr/bin/git log -1 --format=%H
+runtime	Run actions/checkout@v4	2026-11-22T22:48:27.6778265Z b92a8e437c4ae408df338107d183569fccaedcb4
+runtime	Run rustup update stable && rustup default stable	﻿2026-11-22T22:48:27.7067969Z ##[group]Run rustup update stable && rustup default stable
+runtime	Run rustup update stable && rustup default stable	2026-11-22T22:48:27.7069810Z ^[[36;1mrustup update stable && rustup default stable^[[0m
+runtime	Run rustup update stable && rustup default stable	2026-11-22T22:48:27.7096023Z shell: /usr/bin/bash -e {0}
+runtime	Run rustup update stable && rustup default stable	2026-11-22T22:48:27.7097393Z ##[endgroup]
+runtime	Run rustup update stable && rustup default stable	2026-11-22T22:48:28.1306050Z info: syncing channel updates for stable-x86_64-unknown-linux-gnu
+runtime	Run rustup update stable && rustup default stable	2026-11-22T22:48:28.2005964Z 
+runtime	Run rustup update stable && rustup default stable	2026-11-22T22:48:28.2090883Z   stable-x86_64-unknown-linux-gnu unchanged - rustc 1.100.0 (0ef1bc386 2026-11-09)
+runtime	Run rustup update stable && rustup default stable	2026-11-22T22:48:28.2092094Z 
+runtime	Run rustup update stable && rustup default stable	2026-11-22T22:48:28.2162474Z info: using existing install for stable-x86_64-unknown-linux-gnu
+runtime	Run rustup update stable && rustup default stable	2026-11-22T22:48:28.2171850Z info: default toolchain set to stable-x86_64-unknown-linux-gnu
+runtime	Run rustup update stable && rustup default stable	2026-11-22T22:48:28.2172429Z 
+runtime	Run rustup update stable && rustup default stable	2026-11-22T22:48:28.2250457Z   stable-x86_64-unknown-linux-gnu unchanged - rustc 1.100.0 (0ef1bc386 2026-11-09)
+runtime	Run rustup update stable && rustup default stable	2026-11-22T22:48:28.2251270Z 
+runtime	Run cargo test --locked && cargo build --release --locked	﻿2026-11-22T22:48:28.2390848Z ##[group]Run cargo test --locked && cargo build --release --locked
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:28.2391750Z ^[[36;1mcargo test --locked && cargo build --release --locked^[[0m
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:28.2412475Z shell: /usr/bin/bash -e {0}
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:28.2412997Z ##[endgroup]
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:28.8763110Z    Compiling sysy_compiler v0.1.0 (/home/runner/work/pku-sysy-rust/pku-sysy-rust)
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:36.9352054Z     Finished `test` profile [unoptimized + debuginfo] target(s) in 8.65s
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:36.9412390Z      Running unittests src/lib.rs (target/debug/build/sysy_compiler/ef0df9bb985ba45a/out/sysy_compiler-ef0df9bb985ba45a)
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:36.9426722Z 
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:36.9426935Z running 25 tests
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:36.9443241Z test conditional_tests::dangling_else_binds_to_nearest_if ... ok
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:36.9445215Z test conditional_tests::short_circuit_constants_still_validate_identifiers ... ok
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:36.9446844Z test declaration_tests::constants_are_folded_and_variables_get_storage ... ok
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:36.9454904Z test declaration_tests::local_main_and_unreachable_statements ... ok
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:36.9462085Z test ir::tests::backend_uses_ir_names_and_values ... ok
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:36.9463591Z test declaration_tests::reject_invalid_bindings_and_constant_arithmetic ... ok
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:36.9464971Z test ir::tests::lower_logical_booleans ... ok
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:36.9465902Z test function_name_tests::function_identifier_follows_the_grammar ... ok
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:36.9466839Z test loop_tests::loop_control_is_lexically_checked_even_when_unreachable ... ok
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:36.9467707Z test loop_tests::nearest_loop_targets_and_condition_reentry ... ok
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:36.9468665Z test lv8_lowering_tests::functions_globals_recursion_and_void_lower_to_shared_ir ... ok
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:36.9469728Z test lv8_lowering_tests::signatures_scope_and_return_contracts_are_checked ... ok
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:36.9470708Z test lv8_syntax_tests::compilation_unit_retains_declaration_order_and_calls ... ok
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:36.9471701Z test lv8_syntax_tests::program_entry_contract_and_malformed_call_syntax ... ok
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:36.9472580Z test lv8_syntax_tests::arbitrary_scalar_parameter_and_argument_lists ... ok
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:36.9473488Z test lv8_lowering_tests::stack_arguments_and_symbol_collisions_are_preserved ... ok
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:36.9474622Z test scope_tests::expression_and_empty_statements_and_blocks ... ok
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:36.9475610Z test runtime_symbol_tests::complete_program_does_not_export_runtime_colliding_function_names ... ok
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:36.9476588Z test scope_tests::lexical_visibility_and_nearest_binding ... ok
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:36.9477571Z test tests::comments_and_malformed_inputs ... ok
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:36.9480008Z test tests::modes_share_ir ... ok
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:36.9481663Z test tests::precedence_associativity_and_unary ... ok
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:36.9504974Z test scope_tests::nested_return_terminates_the_entire_function ... ok
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:36.9505757Z test ir::tests::stack_handles_large_offsets ... ok
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:36.9925177Z test tests::bases_and_boundaries ... ok
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:36.9925506Z 
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:36.9925819Z test result: ok. 25 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:36.9926201Z 
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:36.9928639Z      Running unittests src/main.rs (target/debug/build/sysy_compiler/4e67b33422706ad8/out/sysy_compiler-4e67b33422706ad8)
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:36.9940365Z 
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:36.9940578Z running 0 tests
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:36.9940845Z 
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:36.9941290Z test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:36.9941854Z 
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:36.9942690Z    Doc-tests sysy_compiler
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:37.8298845Z 
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:37.8299436Z running 0 tests
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:37.8299933Z 
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:37.8471830Z test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:37.8472981Z 
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:37.8958096Z    Compiling sysy_compiler v0.1.0 (/home/runner/work/pku-sysy-rust/pku-sysy-rust)
+runtime	Run cargo test --locked && cargo build --release --locked	2026-11-22T22:48:39.5369151Z     Finished `release` profile [optimized] target(s) in 1.64s
+runtime	Run python3 scripts/check_cli.py	﻿2026-11-22T22:48:39.5426062Z ##[group]Run python3 scripts/check_cli.py
+runtime	Run python3 scripts/check_cli.py	2026-11-22T22:48:39.5426438Z ^[[36;1mpython3 scripts/check_cli.py^[[0m
+runtime	Run python3 scripts/check_cli.py	2026-11-22T22:48:39.5446838Z shell: /usr/bin/bash -e {0}
+runtime	Run python3 scripts/check_cli.py	2026-11-22T22:48:39.5447126Z ##[endgroup]
+runtime	Run python3 scripts/check_cli.py	2026-11-22T22:48:39.5790743Z invalid or out-of-range integer at byte 18
+runtime	Run python3 scripts/check_cli.py	2026-11-22T22:48:39.5799498Z usage: sysy_compiler [--object] -koopa|-riscv|-perf INPUT -o OUTPUT
+runtime	Run python3 scripts/check_cli.py	2026-11-22T22:48:39.5804935Z CLI input/output, diagnostics, and invalid-output preservation passed
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	﻿2026-11-22T22:48:39.5890262Z ##[group]Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:39.5890969Z ^[[36;1msudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user^[[0m
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:39.5910532Z shell: /usr/bin/bash -e {0}
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:39.5910804Z ##[endgroup]
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:39.6697497Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:39.6997058Z Hit:2 http://azure.archive.ubuntu.com/ubuntu noble InRelease
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:39.6998561Z Get:6 https://packages.microsoft.com/ubuntu/24.04/prod noble InRelease [3600 B]
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:39.7009917Z Get:3 http://azure.archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:39.7034778Z Get:4 http://azure.archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:39.7084833Z Get:5 http://azure.archive.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:39.8491476Z Get:7 https://packages.microsoft.com/ubuntu/24.04/prod noble/main arm64 Packages [762 kB]
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:39.8725785Z Get:8 https://packages.microsoft.com/ubuntu/24.04/prod noble/main amd64 Packages [832 kB]
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:39.9075215Z Get:9 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1475 kB]
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:39.9130675Z Get:10 http://azure.archive.ubuntu.com/ubuntu noble-updates/main Translation-en [319 kB]
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:39.9155290Z Get:11 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [1716 kB]
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:39.9285526Z Get:12 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe Translation-en [346 kB]
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:39.9314712Z Get:13 http://azure.archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [1922 kB]
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:39.9414780Z Get:14 http://azure.archive.ubuntu.com/ubuntu noble-updates/restricted Translation-en [443 kB]
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:40.0207213Z Get:15 http://azure.archive.ubuntu.com/ubuntu noble-security/main amd64 Packages [1198 kB]
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:40.0272371Z Get:16 http://azure.archive.ubuntu.com/ubuntu noble-security/main Translation-en [239 kB]
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:40.0305191Z Get:17 http://azure.archive.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1231 kB]
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:40.0362061Z Get:18 http://azure.archive.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [1792 kB]
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:40.0858566Z Get:19 http://azure.archive.ubuntu.com/ubuntu noble-security/restricted Translation-en [414 kB]
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:43.5465725Z Fetched 13.1 MB in 1s (10.0 MB/s)
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:44.8420587Z Reading package lists...
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:44.8807354Z Reading package lists...
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:45.1184752Z Building dependency tree...
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:45.1192101Z Reading state information...
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:45.2586089Z The following additional packages will be installed:
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:45.2586775Z   qemu-user-binfmt
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:45.2591885Z Suggested packages:
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:45.2592346Z   binutils-doc
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:45.2774344Z The following NEW packages will be installed:
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:45.2781408Z   binutils-riscv64-linux-gnu qemu-user qemu-user-binfmt
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:45.2981059Z 0 upgraded, 3 newly installed, 0 to remove and 68 not upgraded.
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:45.2981836Z Need to get 11.1 MB of archives.
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:45.2982439Z After this operation, 75.2 MB of additional disk space will be used.
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:45.2982926Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:45.3748220Z Get:2 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 binutils-riscv64-linux-gnu amd64 2.42-4ubuntu2.10 [1425 kB]
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:45.4985356Z Get:3 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe amd64 qemu-user amd64 1:8.2.2+ds-0ubuntu1.18 [9635 kB]
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:45.9971160Z Get:4 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe amd64 qemu-user-binfmt amd64 1:8.2.2+ds-0ubuntu1.18 [3638 B]
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:46.2686585Z Fetched 11.1 MB in 1s (15.5 MB/s)
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:46.2934748Z Selecting previously unselected package binutils-riscv64-linux-gnu.
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:46.3211653Z (Reading database ... 
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:46.3212207Z (Reading database ... 5%
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:46.3212567Z (Reading database ... 10%
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:46.3212892Z (Reading database ... 15%
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:46.3213213Z (Reading database ... 20%
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:46.3213520Z (Reading database ... 25%
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:46.3214622Z (Reading database ... 30%
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:46.3215401Z (Reading database ... 35%
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:46.3215896Z (Reading database ... 40%
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:46.3216253Z (Reading database ... 45%
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:46.3216611Z (Reading database ... 50%
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:46.3267924Z (Reading database ... 55%
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:46.5033399Z (Reading database ... 60%
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:46.7025680Z (Reading database ... 65%
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:46.8478661Z (Reading database ... 70%
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:47.0546391Z (Reading database ... 75%
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:47.1945036Z (Reading database ... 80%
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:47.4034326Z (Reading database ... 85%
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:47.6521843Z (Reading database ... 90%
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:47.8100846Z (Reading database ... 95%
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:47.8101586Z (Reading database ... 100%
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:47.8102549Z (Reading database ... 217092 files and directories currently installed.)
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:47.8147616Z Preparing to unpack .../binutils-riscv64-linux-gnu_2.42-4ubuntu2.10_amd64.deb ...
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:47.8187620Z Unpacking binutils-riscv64-linux-gnu (2.42-4ubuntu2.10) ...
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:47.9258070Z Selecting previously unselected package qemu-user.
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:47.9405466Z Preparing to unpack .../qemu-user_1%3a8.2.2+ds-0ubuntu1.18_amd64.deb ...
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:47.9416195Z Unpacking qemu-user (1:8.2.2+ds-0ubuntu1.18) ...
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:48.1728919Z Selecting previously unselected package qemu-user-binfmt.
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:48.1875896Z Preparing to unpack .../qemu-user-binfmt_1%3a8.2.2+ds-0ubuntu1.18_amd64.deb ...
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:48.1885811Z Unpacking qemu-user-binfmt (1:8.2.2+ds-0ubuntu1.18) ...
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:48.2383277Z Setting up binutils-riscv64-linux-gnu (2.42-4ubuntu2.10) ...
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:48.2411691Z Setting up qemu-user (1:8.2.2+ds-0ubuntu1.18) ...
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:48.2436092Z Setting up qemu-user-binfmt (1:8.2.2+ds-0ubuntu1.18) ...
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:48.2491840Z Processing triggers for systemd (255.4-1ubuntu8.18) ...
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:48.2759444Z Processing triggers for man-db (2.12.0-4build2) ...
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:48.2787396Z Not building database; man-db/auto-update is not 'true'.
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:48.2802470Z Processing triggers for libc-bin (2.39-0ubuntu8.12) ...
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:48.9869045Z 
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:48.9869654Z Running kernel seems to be up-to-date.
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:48.9870352Z 
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:48.9870511Z No services need to be restarted.
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:48.9870774Z 
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:48.9870938Z No containers need to be restarted.
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:48.9871211Z 
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:48.9871396Z No user sessions are running outdated binaries.
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:48.9871729Z 
+runtime	Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user	2026-11-22T22:48:48.9872044Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+runtime	Run set -euo pipefail	﻿2026-11-22T22:48:49.9480047Z ##[group]Run set -euo pipefail
+runtime	Run set -euo pipefail	2026-11-22T22:48:49.9480601Z ^[[36;1mset -euo pipefail^[[0m
+runtime	Run set -euo pipefail	2026-11-22T22:48:49.9481035Z ^[[36;1mbash scripts/verify-rv32.sh | tee rv32-runtime.log^[[0m
+runtime	Run set -euo pipefail	2026-11-22T22:48:49.9500771Z shell: /usr/bin/bash -e {0}
+runtime	Run set -euo pipefail	2026-11-22T22:48:49.9501034Z ##[endgroup]
+runtime	Run set -euo pipefail	2026-11-22T22:48:53.1175326Z PASS 234 RV32 runtime checks of complete 32-bit a0, three integer bases
+runtime	Run set -euo pipefail	﻿2026-11-22T22:48:53.1280853Z ##[group]Run set -euo pipefail
+runtime	Run set -euo pipefail	2026-11-22T22:48:53.1281370Z ^[[36;1mset -euo pipefail^[[0m
+runtime	Run set -euo pipefail	2026-11-22T22:48:53.1281990Z ^[[36;1mbash scripts/verify-expressions.sh | tee expressions-runtime.log^[[0m
+runtime	Run set -euo pipefail	2026-11-22T22:48:53.1309135Z shell: /usr/bin/bash -e {0}
+runtime	Run set -euo pipefail	2026-11-22T22:48:53.1309547Z ##[endgroup]
+runtime	Run set -euo pipefail	2026-11-22T22:48:56.1555245Z PASS 185 GCC-oracle/RV32 expression cases, signed full a0, stack and callee-saved checks
+runtime	Execute generated expressions using official Koopa and LLVM	﻿2026-11-22T22:48:56.1647431Z ##[group]Run set -euo pipefail
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:56.1647789Z ^[[36;1mset -euo pipefail^[[0m
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:56.1648810Z ^[[36;1mdocker run --rm -v "$PWD:/root/compiler" -w /root/compiler maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70 bash scripts/verify-koopa-expressions.sh 2>&1 | tee koopa-expressions-runtime.log^[[0m
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:56.1669283Z shell: /usr/bin/bash -e {0}
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:56.1669565Z ##[endgroup]
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:56.2652692Z Unable to find image 'maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70' locally
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:56.8902615Z docker.io/maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70: Pulling from maxxing/compiler-dev
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:57.1584824Z 20043066d3d5: Pulling fs layer
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:57.1591039Z d5a36a0a9786: Pulling fs layer
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:57.1591770Z ef590d1fb586: Pulling fs layer
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:57.1592497Z 9e23fbf08d09: Pulling fs layer
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:57.1593029Z 4f4fb700ef54: Pulling fs layer
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:57.1593495Z 725eaddc026a: Pulling fs layer
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:57.1594137Z 0c675d0b5a94: Pulling fs layer
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:57.1594566Z 3d110f7b3027: Pulling fs layer
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:57.1594969Z 9d7a51ab2367: Pulling fs layer
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:57.1595394Z c862685eb309: Pulling fs layer
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:57.1595826Z 4de965d884b6: Pulling fs layer
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:57.1596247Z 1b789ab431c6: Pulling fs layer
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:57.1596669Z a6635fd141ce: Pulling fs layer
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:57.1597082Z 95a7dba18920: Pulling fs layer
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:57.1597489Z 627b7c412911: Pulling fs layer
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:57.1597883Z c862685eb309: Waiting
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:57.1598270Z 4de965d884b6: Waiting
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:57.1598632Z 1b789ab431c6: Waiting
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:57.1598982Z a6635fd141ce: Waiting
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:57.1599339Z 0c675d0b5a94: Waiting
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:57.1599635Z 3d110f7b3027: Waiting
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:57.1599824Z 9e23fbf08d09: Waiting
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:57.1600023Z 9d7a51ab2367: Waiting
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:57.1600220Z 4f4fb700ef54: Waiting
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:57.1600412Z 725eaddc026a: Waiting
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:57.1600601Z 95a7dba18920: Waiting
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:57.3788428Z d5a36a0a9786: Verifying Checksum
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:57.3789966Z d5a36a0a9786: Download complete
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:57.4805276Z 20043066d3d5: Verifying Checksum
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:57.4806289Z 20043066d3d5: Download complete
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:57.5208274Z ef590d1fb586: Verifying Checksum
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:57.6933209Z ef590d1fb586: Download complete
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:57.6934669Z 4f4fb700ef54: Verifying Checksum
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:57.6935152Z 4f4fb700ef54: Download complete
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:57.7417739Z 725eaddc026a: Download complete
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:57.9132257Z 0c675d0b5a94: Download complete
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:58.1279192Z 9d7a51ab2367: Verifying Checksum
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:58.1348780Z 9d7a51ab2367: Download complete
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:58.3808112Z c862685eb309: Download complete
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:58.6080849Z 4de965d884b6: Verifying Checksum
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:58.6081736Z 4de965d884b6: Download complete
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:58.8269781Z 1b789ab431c6: Verifying Checksum
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:58.8270950Z 1b789ab431c6: Download complete
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:58.9308295Z 20043066d3d5: Pull complete
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:59.0364249Z 3d110f7b3027: Verifying Checksum
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:59.0369531Z 3d110f7b3027: Download complete
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:59.0568581Z a6635fd141ce: Verifying Checksum
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:59.0569619Z a6635fd141ce: Download complete
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:59.2529424Z 95a7dba18920: Verifying Checksum
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:59.2529815Z 95a7dba18920: Download complete
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:59.3004828Z 9e23fbf08d09: Download complete
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:59.3279266Z 627b7c412911: Verifying Checksum
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:48:59.3279680Z 627b7c412911: Download complete
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:49:01.6100505Z d5a36a0a9786: Pull complete
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:49:02.1085706Z ef590d1fb586: Pull complete
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:49:16.2674292Z 9e23fbf08d09: Pull complete
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:49:16.2791408Z 4f4fb700ef54: Pull complete
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:49:16.2977367Z 725eaddc026a: Pull complete
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:49:16.3206971Z 0c675d0b5a94: Pull complete
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:49:36.9690231Z 3d110f7b3027: Pull complete
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:49:36.9794129Z 9d7a51ab2367: Pull complete
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:49:37.1067753Z c862685eb309: Pull complete
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:49:37.1218349Z 4de965d884b6: Pull complete
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:49:37.1355391Z 1b789ab431c6: Pull complete
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:49:37.1527364Z a6635fd141ce: Pull complete
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:49:37.1720397Z 95a7dba18920: Pull complete
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:49:37.5234676Z 627b7c412911: Pull complete
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:49:37.5342976Z Digest: sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:49:37.5349678Z Status: Downloaded newer image for maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70
+runtime	Execute generated expressions using official Koopa and LLVM	2026-11-22T22:49:51.8510062Z PASS 185 official Koopa/LLVM native i32 expression cases; same-low-byte negative control rejected
+runtime	Verify declaration semantics on RV32 and official Koopa/LLVM	﻿2026-11-22T22:49:51.9424998Z ##[group]Run set -euo pipefail
+runtime	Verify declaration semantics on RV32 and official Koopa/LLVM	2026-11-22T22:49:51.9425383Z ^[[36;1mset -euo pipefail^[[0m
+runtime	Verify declaration semantics on RV32 and official Koopa/LLVM	2026-11-22T22:49:51.9425798Z ^[[36;1mbash scripts/verify-declarations.sh 2>&1 | tee declarations-runtime.log^[[0m
+runtime	Verify declaration semantics on RV32 and official Koopa/LLVM	2026-11-22T22:49:51.9427210Z ^[[36;1mdocker run --rm -v "$PWD:/root/compiler" -w /root/compiler maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70 bash scripts/verify-koopa-expressions.sh evidence/declarations/checks.json 366 evidence/koopa-declarations 2>&1 | tee koopa-declarations-runtime.log^[[0m
+runtime	Verify declaration semantics on RV32 and official Koopa/LLVM	2026-11-22T22:49:51.9447700Z shell: /usr/bin/bash -e {0}
+runtime	Verify declaration semantics on RV32 and official Koopa/LLVM	2026-11-22T22:49:51.9447975Z ##[endgroup]
+runtime	Verify declaration semantics on RV32 and official Koopa/LLVM	2026-11-22T22:49:58.3420657Z PASS 366 GCC/RV32 scalar program cases, full a0, sp and all 12 saved registers; same-low-byte negative rejected; 26 invalid diagnostics preserved outputs
+runtime	Verify declaration semantics on RV32 and official Koopa/LLVM	2026-11-22T22:50:27.7858185Z PASS 366 official Koopa/LLVM native i32 expression cases; same-low-byte negative control rejected
+runtime	Verify lexical scopes on RV32 and official Koopa/LLVM	﻿2026-11-22T22:50:27.8705120Z ##[group]Run set -euo pipefail
+runtime	Verify lexical scopes on RV32 and official Koopa/LLVM	2026-11-22T22:50:27.8705476Z ^[[36;1mset -euo pipefail^[[0m
+runtime	Verify lexical scopes on RV32 and official Koopa/LLVM	2026-11-22T22:50:27.8705833Z ^[[36;1mbash scripts/verify-scopes.sh 2>&1 | tee scopes-runtime.log^[[0m
+runtime	Verify lexical scopes on RV32 and official Koopa/LLVM	2026-11-22T22:50:27.8707141Z ^[[36;1mdocker run --rm -v "$PWD:/root/compiler" -w /root/compiler maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70 bash scripts/verify-koopa-expressions.sh evidence/scopes/checks.json 182 evidence/koopa-scopes 2>&1 | tee koopa-scopes-runtime.log^[[0m
+runtime	Verify lexical scopes on RV32 and official Koopa/LLVM	2026-11-22T22:50:27.8727843Z shell: /usr/bin/bash -e {0}
+runtime	Verify lexical scopes on RV32 and official Koopa/LLVM	2026-11-22T22:50:27.8728108Z ##[endgroup]
+runtime	Verify lexical scopes on RV32 and official Koopa/LLVM	2026-11-22T22:50:31.8745521Z PASS 182 GCC/RV32 scalar program cases, full a0, sp and all 12 saved registers; same-low-byte negative rejected; 40 invalid diagnostics preserved outputs
+runtime	Verify lexical scopes on RV32 and official Koopa/LLVM	2026-11-22T22:50:47.8176829Z PASS 182 official Koopa/LLVM native i32 expression cases; same-low-byte negative control rejected
+runtime	Verify conditionals and short circuit execution paths	﻿2026-11-22T22:50:47.9081606Z ##[group]Run set -euo pipefail
+runtime	Verify conditionals and short circuit execution paths	2026-11-22T22:50:47.9081993Z ^[[36;1mset -euo pipefail^[[0m
+runtime	Verify conditionals and short circuit execution paths	2026-11-22T22:50:47.9082413Z ^[[36;1mbash scripts/verify-conditions.sh 2>&1 | tee conditions-runtime.log^[[0m
+runtime	Verify conditionals and short circuit execution paths	2026-11-22T22:50:47.9084503Z ^[[36;1mdocker run --rm -v "$PWD:/root/compiler" -w /root/compiler maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70 bash scripts/verify-koopa-expressions.sh evidence/conditions/checks.json 186 evidence/koopa-conditions 2>&1 | tee koopa-conditions-runtime.log^[[0m
+runtime	Verify conditionals and short circuit execution paths	2026-11-22T22:50:47.9086179Z ^[[36;1mbash scripts/verify-short-circuit.sh 2>&1 | tee short-circuit-runtime.log^[[0m
+runtime	Verify conditionals and short circuit execution paths	2026-11-22T22:50:47.9087517Z ^[[36;1mdocker run --rm -v "$PWD:/root/compiler" -w /root/compiler maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70 bash scripts/verify-short-circuit-koopa.sh 2>&1 | tee short-circuit-koopa-runtime.log^[[0m
+runtime	Verify conditionals and short circuit execution paths	2026-11-22T22:50:47.9109305Z shell: /usr/bin/bash -e {0}
+runtime	Verify conditionals and short circuit execution paths	2026-11-22T22:50:47.9109578Z ##[endgroup]
+runtime	Verify conditionals and short circuit execution paths	2026-11-22T22:50:47.9992750Z evidence/conditions/oracle.c: In function ‘case_20’:
+runtime	Verify conditionals and short circuit execution paths	2026-11-22T22:50:47.9996338Z evidence/conditions/oracle.c:22:39: warning: division by zero [-Wdiv-by-zero]
+runtime	Verify conditionals and short circuit execution paths	2026-11-22T22:50:47.9997275Z    22 | int case_20(void){int a=0;return a&&(1/0);}
+runtime	Verify conditionals and short circuit execution paths	2026-11-22T22:50:47.9997735Z       |                                       ^
+runtime	Verify conditionals and short circuit execution paths	2026-11-22T22:50:47.9998268Z evidence/conditions/oracle.c: In function ‘case_21’:
+runtime	Verify conditionals and short circuit execution paths	2026-11-22T22:50:47.9998840Z evidence/conditions/oracle.c:23:39: warning: division by zero [-Wdiv-by-zero]
+runtime	Verify conditionals and short circuit execution paths	2026-11-22T22:50:47.9999413Z    23 | int case_21(void){int a=1;return a||(1/0);}
+runtime	Verify conditionals and short circuit execution paths	2026-11-22T22:50:47.9999785Z       |                                       ^
+runtime	Verify conditionals and short circuit execution paths	2026-11-22T22:50:52.3156605Z PASS 186 GCC/RV32 scalar program cases, full a0, sp and all 12 saved registers; same-low-byte negative rejected; 40 invalid diagnostics preserved outputs
+runtime	Verify conditionals and short circuit execution paths	2026-11-22T22:51:12.6544142Z PASS 186 official Koopa/LLVM native i32 expression cases; same-low-byte negative control rejected
+runtime	Verify conditionals and short circuit execution paths	2026-11-22T22:51:18.2042650Z PASS 12 RV32 baselines and 18 RHS trap probes: 10 executed, 8 skipped
+runtime	Verify conditionals and short circuit execution paths	2026-11-22T22:51:24.5438539Z PASS 18 official Koopa/LLVM RHS abort probes: 10 executed, 8 skipped
+runtime	Verify loops, repeated RHS paths and liveness	﻿2026-11-22T22:51:24.6811044Z ##[group]Run set -euo pipefail
+runtime	Verify loops, repeated RHS paths and liveness	2026-11-22T22:51:24.6811579Z ^[[36;1mset -euo pipefail^[[0m
+runtime	Verify loops, repeated RHS paths and liveness	2026-11-22T22:51:24.6812128Z ^[[36;1mbash scripts/verify-loops.sh 2>&1 | tee loops-runtime.log^[[0m
+runtime	Verify loops, repeated RHS paths and liveness	2026-11-22T22:51:24.6815063Z ^[[36;1mdocker run --rm -v "$PWD:/root/compiler" -w /root/compiler maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70 bash scripts/verify-koopa-expressions.sh evidence/loops/checks.json 186 evidence/koopa-loops 2>&1 | tee koopa-loops-runtime.log^[[0m
+runtime	Verify loops, repeated RHS paths and liveness	2026-11-22T22:51:24.6817269Z ^[[36;1mbash scripts/verify-loop-paths.sh 2>&1 | tee loop-paths-runtime.log^[[0m
+runtime	Verify loops, repeated RHS paths and liveness	2026-11-22T22:51:24.6819166Z ^[[36;1mdocker run --rm -v "$PWD:/root/compiler" -w /root/compiler maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70 bash scripts/verify-loop-paths-koopa.sh 2>&1 | tee loop-paths-koopa-runtime.log^[[0m
+runtime	Verify loops, repeated RHS paths and liveness	2026-11-22T22:51:24.6848047Z shell: /usr/bin/bash -e {0}
+runtime	Verify loops, repeated RHS paths and liveness	2026-11-22T22:51:24.6848541Z ##[endgroup]
+runtime	Verify loops, repeated RHS paths and liveness	2026-11-22T22:52:41.6378537Z PASS 186 GCC/RV32 scalar program cases, full a0, sp and all 12 saved registers; same-low-byte negative rejected; 40 invalid diagnostics preserved outputs
+runtime	Verify loops, repeated RHS paths and liveness	2026-11-22T22:53:00.5071523Z PASS 186 official Koopa/LLVM native i32 expression cases; same-low-byte negative control rejected
+runtime	Verify loops, repeated RHS paths and liveness	2026-11-22T22:53:01.8092435Z PASS 6 RV32 per-iteration RHS counters and terminating/timeout liveness controls
+runtime	Verify loops, repeated RHS paths and liveness	2026-11-22T22:53:03.1138514Z warning: basic block '%while_body_2' is unreachable, skipped
+runtime	Verify loops, repeated RHS paths and liveness	2026-11-22T22:53:03.1139211Z   at evidence/loop-paths/liveness/native-wrong/program.koopa:10:1
+runtime	Verify loops, repeated RHS paths and liveness	2026-11-22T22:53:03.1139641Z    |
+runtime	Verify loops, repeated RHS paths and liveness	2026-11-22T22:53:03.1139853Z 10 |   %while_body_2:
+runtime	Verify loops, repeated RHS paths and liveness	2026-11-22T22:53:03.1140598Z    |  _^
+runtime	Verify loops, repeated RHS paths and liveness	2026-11-22T22:53:03.1140974Z 11 | |   %t2 = load %v0
+runtime	Verify loops, repeated RHS paths and liveness	2026-11-22T22:53:03.1141354Z 12 | |   %t3 = add %t2, 1
+runtime	Verify loops, repeated RHS paths and liveness	2026-11-22T22:53:03.1141625Z 13 | |   store %t3, %v0
+runtime	Verify loops, repeated RHS paths and liveness	2026-11-22T22:53:03.1141884Z 14 | |   jump %while_cond_1
+runtime	Verify loops, repeated RHS paths and liveness	2026-11-22T22:53:03.1142159Z 15 | | %while_end_3:
+runtime	Verify loops, repeated RHS paths and liveness	2026-11-22T22:53:03.1142392Z    | |____________^
+runtime	Verify loops, repeated RHS paths and liveness	2026-11-22T22:53:03.1142545Z 
+runtime	Verify loops, repeated RHS paths and liveness	2026-11-22T22:53:03.1142650Z 1 warning emitted
+runtime	Verify loops, repeated RHS paths and liveness	2026-11-22T22:53:04.1898973Z PASS 6 official Koopa/LLVM per-iteration RHS counters and terminating/timeout liveness controls
+runtime	Verify full-program functions, globals and scalar ABI	﻿2026-11-22T22:53:04.2733131Z ##[group]Run set -euo pipefail
+runtime	Verify full-program functions, globals and scalar ABI	2026-11-22T22:53:04.2733558Z ^[[36;1mset -euo pipefail^[[0m
+runtime	Verify full-program functions, globals and scalar ABI	2026-11-22T22:53:04.2734328Z ^[[36;1mbash scripts/verify-functions.sh 2>&1 | tee functions-runtime.log^[[0m
+runtime	Verify full-program functions, globals and scalar ABI	2026-11-22T22:53:04.2735894Z ^[[36;1mdocker run --rm -v "$PWD:/root/compiler" -w /root/compiler maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70 bash scripts/verify-koopa-expressions.sh evidence/functions/checks.json 99 evidence/koopa-functions 2>&1 | tee koopa-functions-runtime.log^[[0m
+runtime	Verify full-program functions, globals and scalar ABI	2026-11-22T22:53:04.2757494Z shell: /usr/bin/bash -e {0}
+runtime	Verify full-program functions, globals and scalar ABI	2026-11-22T22:53:04.2757767Z ##[endgroup]
+runtime	Verify full-program functions, globals and scalar ABI	2026-11-22T22:53:14.5188800Z PASS 99 GCC/RV32 multi-function programs, recursive/global/0-160 argument calls, every entry alignment, sp/12 saved registers; 2 ABI corruptions and 40 invalid/output-preservation checks detected
+runtime	Verify full-program functions, globals and scalar ABI	2026-11-22T22:53:23.0633469Z PASS 99 official Koopa/LLVM native i32 expression cases; same-low-byte negative control rejected
+runtime	Verify real SysY runtime input and output	﻿2026-11-22T22:53:23.1536736Z ##[group]Run set -euo pipefail
+runtime	Verify real SysY runtime input and output	2026-11-22T22:53:23.1537297Z ^[[36;1mset -euo pipefail^[[0m
+runtime	Verify real SysY runtime input and output	2026-11-22T22:53:23.1538904Z ^[[36;1mdocker run --rm -v "$PWD:/root/compiler" -w /root/compiler maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70 bash scripts/verify-runtime-io.sh 2>&1 | tee runtime-io-runtime.log^[[0m
+runtime	Verify real SysY runtime input and output	2026-11-22T22:53:23.1563001Z shell: /usr/bin/bash -e {0}
+runtime	Verify real SysY runtime input and output	2026-11-22T22:53:23.1563274Z ##[endgroup]
+runtime	Verify real SysY runtime input and output	2026-11-22T22:53:24.3190788Z PASS 6 real SysY runtime I/O cases: C reference, Koopa/LLVM and RV32 byte-exact stdout; actual library hashes recorded
+runtime	Run actions/upload-artifact@v4	﻿2026-11-22T22:53:24.4067758Z ##[group]Run actions/upload-artifact@v4
+runtime	Run actions/upload-artifact@v4	2026-11-22T22:53:24.4068084Z with:
+runtime	Run actions/upload-artifact@v4	2026-11-22T22:53:24.4068278Z   name: lv8-runtime
+runtime	Run actions/upload-artifact@v4	2026-11-22T22:53:24.4068500Z   path: evidence/
+runtime	Run actions/upload-artifact@v4	*-runtime.log
+runtime	Run actions/upload-artifact@v4	
+runtime	Run actions/upload-artifact@v4	2026-11-22T22:53:24.4068756Z   if-no-files-found: warn
+runtime	Run actions/upload-artifact@v4	2026-11-22T22:53:24.4068983Z   compression-level: 6
+runtime	Run actions/upload-artifact@v4	2026-11-22T22:53:24.4069193Z   overwrite: false
+runtime	Run actions/upload-artifact@v4	2026-11-22T22:53:24.4069411Z   include-hidden-files: false
+runtime	Run actions/upload-artifact@v4	2026-11-22T22:53:24.4069640Z ##[endgroup]
+runtime	Run actions/upload-artifact@v4	2026-11-22T22:53:24.5945851Z (node:25510) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+runtime	Run actions/upload-artifact@v4	2026-11-22T22:53:24.5946844Z (Use `node --trace-deprecation ...` to show where the warning was created)
+runtime	Run actions/upload-artifact@v4	2026-11-22T22:53:24.8943397Z With the provided path, there will be 1646 files uploaded
+runtime	Run actions/upload-artifact@v4	2026-11-22T22:53:24.8949345Z Artifact name is valid!
+runtime	Run actions/upload-artifact@v4	2026-11-22T22:53:24.8949987Z Root directory input is valid!
+runtime	Run actions/upload-artifact@v4	2026-11-22T22:53:25.3012148Z Beginning upload of artifact content to blob storage
+runtime	Run actions/upload-artifact@v4	2026-11-22T22:53:26.3835888Z (node:25510) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+runtime	Run actions/upload-artifact@v4	2026-11-22T22:53:27.1008028Z Uploaded bytes 2731228
+runtime	Run actions/upload-artifact@v4	2026-11-22T22:53:27.1737766Z Finished uploading artifact content to blob storage!
+runtime	Run actions/upload-artifact@v4	2026-11-22T22:53:27.1739234Z SHA256 digest of uploaded artifact zip is f62ffbc5cc59d503eb2bfa175252226c5ef8de9e24b443c65b94a1fde2c9f631
+runtime	Run actions/upload-artifact@v4	2026-11-22T22:53:27.1740573Z Finalizing artifact upload
+runtime	Run actions/upload-artifact@v4	2026-11-22T22:53:27.5641762Z Artifact lv8-runtime.zip successfully finalized. Artifact ID 14776444419
+runtime	Run actions/upload-artifact@v4	2026-11-22T22:53:27.5643679Z Artifact lv8-runtime has been successfully uploaded! Final size is 2731228 bytes. Artifact ID is 14776444419
+runtime	Run actions/upload-artifact@v4	2026-11-22T22:53:27.5652278Z Artifact download URL: https://github.com/edidada/pku-sysy-rust/actions/runs/45079746192/artifacts/14776444419
+runtime	Post Run actions/checkout@v4	﻿2026-11-22T22:53:27.6030068Z Post job cleanup.
+runtime	Post Run actions/checkout@v4	2026-11-22T22:53:27.6990382Z [command]/usr/bin/git version
+runtime	Post Run actions/checkout@v4	2026-11-22T22:53:27.7043416Z git version 2.56.1
+runtime	Post Run actions/checkout@v4	2026-11-22T22:53:27.7092252Z Temporarily overriding HOME='/home/runner/work/_temp/b20a65a0-9067-4140-b7e6-168df5057f9b' before making global git config changes
+runtime	Post Run actions/checkout@v4	2026-11-22T22:53:27.7093990Z Adding repository directory to the temporary git global config as a safe directory
+runtime	Post Run actions/checkout@v4	2026-11-22T22:53:27.7100035Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/pku-sysy-rust/pku-sysy-rust
+runtime	Post Run actions/checkout@v4	2026-11-22T22:53:27.7152537Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+runtime	Post Run actions/checkout@v4	2026-11-22T22:53:27.7203317Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+runtime	Post Run actions/checkout@v4	2026-11-22T22:53:27.7563045Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+runtime	Post Run actions/checkout@v4	2026-11-22T22:53:27.7617190Z http.https://github.com/.extraheader
+runtime	Post Run actions/checkout@v4	2026-11-22T22:53:27.7636113Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+runtime	Post Run actions/checkout@v4	2026-11-22T22:53:27.7689253Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+runtime	Post Run actions/checkout@v4	2026-11-22T22:53:27.8037637Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+runtime	Post Run actions/checkout@v4	2026-11-22T22:53:27.8096617Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+runtime	Complete job	﻿2026-11-22T22:53:27.8552665Z Cleaning up orphan processes
+runtime	Complete job	2026-11-22T22:53:27.9084739Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

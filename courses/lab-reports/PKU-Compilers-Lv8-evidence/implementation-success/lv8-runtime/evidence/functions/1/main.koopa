@@ -1,0 +1,57 @@
+fun @__sysy_function_0(%arg0: i32, %arg1: i32, %arg2: i32, %arg3: i32, %arg4: i32, %arg5: i32, %arg6: i32, %arg7: i32, %arg8: i32, %arg9: i32): i32 {
+%entry:
+  %v0 = alloc i32
+  %v1 = alloc i32
+  %v2 = alloc i32
+  %v3 = alloc i32
+  %v4 = alloc i32
+  %v5 = alloc i32
+  %v6 = alloc i32
+  %v7 = alloc i32
+  %v8 = alloc i32
+  %v9 = alloc i32
+  store %arg0, %v0
+  store %arg1, %v1
+  store %arg2, %v2
+  store %arg3, %v3
+  store %arg4, %v4
+  store %arg5, %v5
+  store %arg6, %v6
+  store %arg7, %v7
+  store %arg8, %v8
+  store %arg9, %v9
+  %t0 = load %v0
+  %t1 = load %v1
+  %t2 = mul 2, %t1
+  %t3 = add %t0, %t2
+  %t4 = load %v2
+  %t5 = mul 3, %t4
+  %t6 = add %t3, %t5
+  %t7 = load %v3
+  %t8 = mul 4, %t7
+  %t9 = add %t6, %t8
+  %t10 = load %v4
+  %t11 = mul 5, %t10
+  %t12 = add %t9, %t11
+  %t13 = load %v5
+  %t14 = mul 6, %t13
+  %t15 = add %t12, %t14
+  %t16 = load %v6
+  %t17 = mul 7, %t16
+  %t18 = add %t15, %t17
+  %t19 = load %v7
+  %t20 = mul 8, %t19
+  %t21 = add %t18, %t20
+  %t22 = load %v8
+  %t23 = mul 9, %t22
+  %t24 = add %t21, %t23
+  %t25 = load %v9
+  %t26 = mul 10, %t25
+  %t27 = add %t24, %t26
+  ret %t27
+}
+fun @main(): i32 {
+%entry:
+  %t0 = call @__sysy_function_0(1, 2, 3, 4, 5, 6, 7, 8, 9, 10)
+  ret %t0
+}

@@ -1,0 +1,1 @@
+int v0(int arg0){int entry=arg0+2;return entry;}int main(){return v0(8);}

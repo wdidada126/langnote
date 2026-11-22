@@ -1,0 +1,14 @@
+warning: basic block '%while_body_2' is unreachable, skipped
+  at evidence/loop-paths/liveness/native-wrong/program.koopa:10:1
+   |
+10 |   %while_body_2:
+   |  _^
+11 | |   %t2 = load %v0
+12 | |   %t3 = add %t2, 1
+13 | |   store %t3, %v0
+14 | |   jump %while_cond_1
+15 | | %while_end_3:
+   | |____________^
+
+1 warning emitted
+PASS 6 official Koopa/LLVM per-iteration RHS counters and terminating/timeout liveness controls
