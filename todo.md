@@ -2,6 +2,7 @@
 
 - 已从Lv7最终8ce1d52建立 D:/develops/git/github/rust/pku-sysy-lv8，分支edidada/lv8-func-n-global；首个提交df0ba81已推送。新增独立.github/workflows/lv8-func-n-global.yml，目前仅前端里程碑cargo单元/旧CLI，不能作为Lv8官方验收。
 - AST新增CompilationUnit/TopLevel、函数parameters/returns_void、Call和ReturnVoid；parse_compilation_unit保留顶层声明/函数顺序，解析任意数量标量参数/实参、嵌套调用、void/裸return。validate_entry表达完整SysY唯一无参int main契约；parse仍为旧单函数片段接口。
+- df0ba8183e80c26273a2a49d7f1ed313f2c6d459/run45077904940已completed/success；真实日志21单元通过（含3个新增Lv8语法测试）及CLI通过，仅前端里程碑，不是Lv8官方验收。
 - 三个新单元覆盖AST嵌套与顺序、0/1/8/9/10/40参列表、main契约与非法调用语法。IR对调用/void/形参仍明确拒绝；compile尚未切换完整编译单元，Lv8未实现完，未登记catalog成功。
 - 下一步：先核对该分支Actions真实结果；扩展Program/FunctionIr全局、签名、参数和可选返回值，顺序符号作用域与递归、call/全局load-store；RV32实现ra/16字节帧/栈出参区/入口参数落槽和超8参读取，活跃临时保存在栈。再接官方库与完整Lv8两模式和全部旧回归/GCC双链/真实I/O/ABI负例。
 - CLI完整程序必须应用main契约；为旧任意命名单函数对象回归增加显式object入口并更新脚本调用，不能悄悄删旧回归或将无main程序当完整SysY验收。数组/指针实参继续Lv9，库声明应保留指针签名。
