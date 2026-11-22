@@ -1,0 +1,1547 @@
+fun @main(): i32 {
+%entry:
+  %v0 = alloc i32
+  store 7, %v0
+  %v1 = alloc i32
+  store 0, %v1
+  %v2 = alloc i32
+  store 1, %v2
+  %t0 = load %v1
+  %t1 = load %v2
+  %t2 = add %t0, %t1
+  %t3 = mod %t2, 10007
+  store %t3, %v1
+  %v3 = alloc i32
+  store 2, %v3
+  %t4 = load %v1
+  %t5 = load %v3
+  %t6 = add %t4, %t5
+  %t7 = mod %t6, 10007
+  store %t7, %v1
+  %v4 = alloc i32
+  store 3, %v4
+  %t8 = load %v1
+  %t9 = load %v4
+  %t10 = add %t8, %t9
+  %t11 = mod %t10, 10007
+  store %t11, %v1
+  %v5 = alloc i32
+  store 4, %v5
+  %t12 = load %v1
+  %t13 = load %v5
+  %t14 = add %t12, %t13
+  %t15 = mod %t14, 10007
+  store %t15, %v1
+  %v6 = alloc i32
+  store 5, %v6
+  %t16 = load %v1
+  %t17 = load %v6
+  %t18 = add %t16, %t17
+  %t19 = mod %t18, 10007
+  store %t19, %v1
+  %v7 = alloc i32
+  store 6, %v7
+  %t20 = load %v1
+  %t21 = load %v7
+  %t22 = add %t20, %t21
+  %t23 = mod %t22, 10007
+  store %t23, %v1
+  %v8 = alloc i32
+  store 7, %v8
+  %t24 = load %v1
+  %t25 = load %v8
+  %t26 = add %t24, %t25
+  %t27 = mod %t26, 10007
+  store %t27, %v1
+  %v9 = alloc i32
+  store 8, %v9
+  %t28 = load %v1
+  %t29 = load %v9
+  %t30 = add %t28, %t29
+  %t31 = mod %t30, 10007
+  store %t31, %v1
+  %v10 = alloc i32
+  store 9, %v10
+  %t32 = load %v1
+  %t33 = load %v10
+  %t34 = add %t32, %t33
+  %t35 = mod %t34, 10007
+  store %t35, %v1
+  %v11 = alloc i32
+  store 10, %v11
+  %t36 = load %v1
+  %t37 = load %v11
+  %t38 = add %t36, %t37
+  %t39 = mod %t38, 10007
+  store %t39, %v1
+  %v12 = alloc i32
+  store 11, %v12
+  %t40 = load %v1
+  %t41 = load %v12
+  %t42 = add %t40, %t41
+  %t43 = mod %t42, 10007
+  store %t43, %v1
+  %v13 = alloc i32
+  store 12, %v13
+  %t44 = load %v1
+  %t45 = load %v13
+  %t46 = add %t44, %t45
+  %t47 = mod %t46, 10007
+  store %t47, %v1
+  %v14 = alloc i32
+  store 13, %v14
+  %t48 = load %v1
+  %t49 = load %v14
+  %t50 = add %t48, %t49
+  %t51 = mod %t50, 10007
+  store %t51, %v1
+  %v15 = alloc i32
+  store 14, %v15
+  %t52 = load %v1
+  %t53 = load %v15
+  %t54 = add %t52, %t53
+  %t55 = mod %t54, 10007
+  store %t55, %v1
+  %v16 = alloc i32
+  store 15, %v16
+  %t56 = load %v1
+  %t57 = load %v16
+  %t58 = add %t56, %t57
+  %t59 = mod %t58, 10007
+  store %t59, %v1
+  %v17 = alloc i32
+  store 16, %v17
+  %t60 = load %v1
+  %t61 = load %v17
+  %t62 = add %t60, %t61
+  %t63 = mod %t62, 10007
+  store %t63, %v1
+  %v18 = alloc i32
+  store 17, %v18
+  %t64 = load %v1
+  %t65 = load %v18
+  %t66 = add %t64, %t65
+  %t67 = mod %t66, 10007
+  store %t67, %v1
+  %v19 = alloc i32
+  store 18, %v19
+  %t68 = load %v1
+  %t69 = load %v19
+  %t70 = add %t68, %t69
+  %t71 = mod %t70, 10007
+  store %t71, %v1
+  %v20 = alloc i32
+  store 19, %v20
+  %t72 = load %v1
+  %t73 = load %v20
+  %t74 = add %t72, %t73
+  %t75 = mod %t74, 10007
+  store %t75, %v1
+  %v21 = alloc i32
+  store 20, %v21
+  %t76 = load %v1
+  %t77 = load %v21
+  %t78 = add %t76, %t77
+  %t79 = mod %t78, 10007
+  store %t79, %v1
+  %v22 = alloc i32
+  store 21, %v22
+  %t80 = load %v1
+  %t81 = load %v22
+  %t82 = add %t80, %t81
+  %t83 = mod %t82, 10007
+  store %t83, %v1
+  %v23 = alloc i32
+  store 22, %v23
+  %t84 = load %v1
+  %t85 = load %v23
+  %t86 = add %t84, %t85
+  %t87 = mod %t86, 10007
+  store %t87, %v1
+  %v24 = alloc i32
+  store 23, %v24
+  %t88 = load %v1
+  %t89 = load %v24
+  %t90 = add %t88, %t89
+  %t91 = mod %t90, 10007
+  store %t91, %v1
+  %v25 = alloc i32
+  store 24, %v25
+  %t92 = load %v1
+  %t93 = load %v25
+  %t94 = add %t92, %t93
+  %t95 = mod %t94, 10007
+  store %t95, %v1
+  %v26 = alloc i32
+  store 25, %v26
+  %t96 = load %v1
+  %t97 = load %v26
+  %t98 = add %t96, %t97
+  %t99 = mod %t98, 10007
+  store %t99, %v1
+  %v27 = alloc i32
+  store 26, %v27
+  %t100 = load %v1
+  %t101 = load %v27
+  %t102 = add %t100, %t101
+  %t103 = mod %t102, 10007
+  store %t103, %v1
+  %v28 = alloc i32
+  store 27, %v28
+  %t104 = load %v1
+  %t105 = load %v28
+  %t106 = add %t104, %t105
+  %t107 = mod %t106, 10007
+  store %t107, %v1
+  %v29 = alloc i32
+  store 28, %v29
+  %t108 = load %v1
+  %t109 = load %v29
+  %t110 = add %t108, %t109
+  %t111 = mod %t110, 10007
+  store %t111, %v1
+  %v30 = alloc i32
+  store 29, %v30
+  %t112 = load %v1
+  %t113 = load %v30
+  %t114 = add %t112, %t113
+  %t115 = mod %t114, 10007
+  store %t115, %v1
+  %v31 = alloc i32
+  store 30, %v31
+  %t116 = load %v1
+  %t117 = load %v31
+  %t118 = add %t116, %t117
+  %t119 = mod %t118, 10007
+  store %t119, %v1
+  %v32 = alloc i32
+  store 31, %v32
+  %t120 = load %v1
+  %t121 = load %v32
+  %t122 = add %t120, %t121
+  %t123 = mod %t122, 10007
+  store %t123, %v1
+  %v33 = alloc i32
+  store 32, %v33
+  %t124 = load %v1
+  %t125 = load %v33
+  %t126 = add %t124, %t125
+  %t127 = mod %t126, 10007
+  store %t127, %v1
+  %v34 = alloc i32
+  store 33, %v34
+  %t128 = load %v1
+  %t129 = load %v34
+  %t130 = add %t128, %t129
+  %t131 = mod %t130, 10007
+  store %t131, %v1
+  %v35 = alloc i32
+  store 34, %v35
+  %t132 = load %v1
+  %t133 = load %v35
+  %t134 = add %t132, %t133
+  %t135 = mod %t134, 10007
+  store %t135, %v1
+  %v36 = alloc i32
+  store 35, %v36
+  %t136 = load %v1
+  %t137 = load %v36
+  %t138 = add %t136, %t137
+  %t139 = mod %t138, 10007
+  store %t139, %v1
+  %v37 = alloc i32
+  store 36, %v37
+  %t140 = load %v1
+  %t141 = load %v37
+  %t142 = add %t140, %t141
+  %t143 = mod %t142, 10007
+  store %t143, %v1
+  %v38 = alloc i32
+  store 37, %v38
+  %t144 = load %v1
+  %t145 = load %v38
+  %t146 = add %t144, %t145
+  %t147 = mod %t146, 10007
+  store %t147, %v1
+  %v39 = alloc i32
+  store 38, %v39
+  %t148 = load %v1
+  %t149 = load %v39
+  %t150 = add %t148, %t149
+  %t151 = mod %t150, 10007
+  store %t151, %v1
+  %v40 = alloc i32
+  store 39, %v40
+  %t152 = load %v1
+  %t153 = load %v40
+  %t154 = add %t152, %t153
+  %t155 = mod %t154, 10007
+  store %t155, %v1
+  %v41 = alloc i32
+  store 40, %v41
+  %t156 = load %v1
+  %t157 = load %v41
+  %t158 = add %t156, %t157
+  %t159 = mod %t158, 10007
+  store %t159, %v1
+  %v42 = alloc i32
+  store 41, %v42
+  %t160 = load %v1
+  %t161 = load %v42
+  %t162 = add %t160, %t161
+  %t163 = mod %t162, 10007
+  store %t163, %v1
+  %v43 = alloc i32
+  store 42, %v43
+  %t164 = load %v1
+  %t165 = load %v43
+  %t166 = add %t164, %t165
+  %t167 = mod %t166, 10007
+  store %t167, %v1
+  %v44 = alloc i32
+  store 43, %v44
+  %t168 = load %v1
+  %t169 = load %v44
+  %t170 = add %t168, %t169
+  %t171 = mod %t170, 10007
+  store %t171, %v1
+  %v45 = alloc i32
+  store 44, %v45
+  %t172 = load %v1
+  %t173 = load %v45
+  %t174 = add %t172, %t173
+  %t175 = mod %t174, 10007
+  store %t175, %v1
+  %v46 = alloc i32
+  store 45, %v46
+  %t176 = load %v1
+  %t177 = load %v46
+  %t178 = add %t176, %t177
+  %t179 = mod %t178, 10007
+  store %t179, %v1
+  %v47 = alloc i32
+  store 46, %v47
+  %t180 = load %v1
+  %t181 = load %v47
+  %t182 = add %t180, %t181
+  %t183 = mod %t182, 10007
+  store %t183, %v1
+  %v48 = alloc i32
+  store 47, %v48
+  %t184 = load %v1
+  %t185 = load %v48
+  %t186 = add %t184, %t185
+  %t187 = mod %t186, 10007
+  store %t187, %v1
+  %v49 = alloc i32
+  store 48, %v49
+  %t188 = load %v1
+  %t189 = load %v49
+  %t190 = add %t188, %t189
+  %t191 = mod %t190, 10007
+  store %t191, %v1
+  %v50 = alloc i32
+  store 49, %v50
+  %t192 = load %v1
+  %t193 = load %v50
+  %t194 = add %t192, %t193
+  %t195 = mod %t194, 10007
+  store %t195, %v1
+  %v51 = alloc i32
+  store 50, %v51
+  %t196 = load %v1
+  %t197 = load %v51
+  %t198 = add %t196, %t197
+  %t199 = mod %t198, 10007
+  store %t199, %v1
+  %v52 = alloc i32
+  store 51, %v52
+  %t200 = load %v1
+  %t201 = load %v52
+  %t202 = add %t200, %t201
+  %t203 = mod %t202, 10007
+  store %t203, %v1
+  %v53 = alloc i32
+  store 52, %v53
+  %t204 = load %v1
+  %t205 = load %v53
+  %t206 = add %t204, %t205
+  %t207 = mod %t206, 10007
+  store %t207, %v1
+  %v54 = alloc i32
+  store 53, %v54
+  %t208 = load %v1
+  %t209 = load %v54
+  %t210 = add %t208, %t209
+  %t211 = mod %t210, 10007
+  store %t211, %v1
+  %v55 = alloc i32
+  store 54, %v55
+  %t212 = load %v1
+  %t213 = load %v55
+  %t214 = add %t212, %t213
+  %t215 = mod %t214, 10007
+  store %t215, %v1
+  %v56 = alloc i32
+  store 55, %v56
+  %t216 = load %v1
+  %t217 = load %v56
+  %t218 = add %t216, %t217
+  %t219 = mod %t218, 10007
+  store %t219, %v1
+  %v57 = alloc i32
+  store 56, %v57
+  %t220 = load %v1
+  %t221 = load %v57
+  %t222 = add %t220, %t221
+  %t223 = mod %t222, 10007
+  store %t223, %v1
+  %v58 = alloc i32
+  store 57, %v58
+  %t224 = load %v1
+  %t225 = load %v58
+  %t226 = add %t224, %t225
+  %t227 = mod %t226, 10007
+  store %t227, %v1
+  %v59 = alloc i32
+  store 58, %v59
+  %t228 = load %v1
+  %t229 = load %v59
+  %t230 = add %t228, %t229
+  %t231 = mod %t230, 10007
+  store %t231, %v1
+  %v60 = alloc i32
+  store 59, %v60
+  %t232 = load %v1
+  %t233 = load %v60
+  %t234 = add %t232, %t233
+  %t235 = mod %t234, 10007
+  store %t235, %v1
+  %v61 = alloc i32
+  store 60, %v61
+  %t236 = load %v1
+  %t237 = load %v61
+  %t238 = add %t236, %t237
+  %t239 = mod %t238, 10007
+  store %t239, %v1
+  %v62 = alloc i32
+  store 61, %v62
+  %t240 = load %v1
+  %t241 = load %v62
+  %t242 = add %t240, %t241
+  %t243 = mod %t242, 10007
+  store %t243, %v1
+  %v63 = alloc i32
+  store 62, %v63
+  %t244 = load %v1
+  %t245 = load %v63
+  %t246 = add %t244, %t245
+  %t247 = mod %t246, 10007
+  store %t247, %v1
+  %v64 = alloc i32
+  store 63, %v64
+  %t248 = load %v1
+  %t249 = load %v64
+  %t250 = add %t248, %t249
+  %t251 = mod %t250, 10007
+  store %t251, %v1
+  %v65 = alloc i32
+  store 64, %v65
+  %t252 = load %v1
+  %t253 = load %v65
+  %t254 = add %t252, %t253
+  %t255 = mod %t254, 10007
+  store %t255, %v1
+  %v66 = alloc i32
+  store 65, %v66
+  %t256 = load %v1
+  %t257 = load %v66
+  %t258 = add %t256, %t257
+  %t259 = mod %t258, 10007
+  store %t259, %v1
+  %v67 = alloc i32
+  store 66, %v67
+  %t260 = load %v1
+  %t261 = load %v67
+  %t262 = add %t260, %t261
+  %t263 = mod %t262, 10007
+  store %t263, %v1
+  %v68 = alloc i32
+  store 67, %v68
+  %t264 = load %v1
+  %t265 = load %v68
+  %t266 = add %t264, %t265
+  %t267 = mod %t266, 10007
+  store %t267, %v1
+  %v69 = alloc i32
+  store 68, %v69
+  %t268 = load %v1
+  %t269 = load %v69
+  %t270 = add %t268, %t269
+  %t271 = mod %t270, 10007
+  store %t271, %v1
+  %v70 = alloc i32
+  store 69, %v70
+  %t272 = load %v1
+  %t273 = load %v70
+  %t274 = add %t272, %t273
+  %t275 = mod %t274, 10007
+  store %t275, %v1
+  %v71 = alloc i32
+  store 70, %v71
+  %t276 = load %v1
+  %t277 = load %v71
+  %t278 = add %t276, %t277
+  %t279 = mod %t278, 10007
+  store %t279, %v1
+  %v72 = alloc i32
+  store 71, %v72
+  %t280 = load %v1
+  %t281 = load %v72
+  %t282 = add %t280, %t281
+  %t283 = mod %t282, 10007
+  store %t283, %v1
+  %v73 = alloc i32
+  store 72, %v73
+  %t284 = load %v1
+  %t285 = load %v73
+  %t286 = add %t284, %t285
+  %t287 = mod %t286, 10007
+  store %t287, %v1
+  %v74 = alloc i32
+  store 73, %v74
+  %t288 = load %v1
+  %t289 = load %v74
+  %t290 = add %t288, %t289
+  %t291 = mod %t290, 10007
+  store %t291, %v1
+  %v75 = alloc i32
+  store 74, %v75
+  %t292 = load %v1
+  %t293 = load %v75
+  %t294 = add %t292, %t293
+  %t295 = mod %t294, 10007
+  store %t295, %v1
+  %v76 = alloc i32
+  store 75, %v76
+  %t296 = load %v1
+  %t297 = load %v76
+  %t298 = add %t296, %t297
+  %t299 = mod %t298, 10007
+  store %t299, %v1
+  %v77 = alloc i32
+  store 76, %v77
+  %t300 = load %v1
+  %t301 = load %v77
+  %t302 = add %t300, %t301
+  %t303 = mod %t302, 10007
+  store %t303, %v1
+  %v78 = alloc i32
+  store 77, %v78
+  %t304 = load %v1
+  %t305 = load %v78
+  %t306 = add %t304, %t305
+  %t307 = mod %t306, 10007
+  store %t307, %v1
+  %v79 = alloc i32
+  store 78, %v79
+  %t308 = load %v1
+  %t309 = load %v79
+  %t310 = add %t308, %t309
+  %t311 = mod %t310, 10007
+  store %t311, %v1
+  %v80 = alloc i32
+  store 79, %v80
+  %t312 = load %v1
+  %t313 = load %v80
+  %t314 = add %t312, %t313
+  %t315 = mod %t314, 10007
+  store %t315, %v1
+  %v81 = alloc i32
+  store 80, %v81
+  %t316 = load %v1
+  %t317 = load %v81
+  %t318 = add %t316, %t317
+  %t319 = mod %t318, 10007
+  store %t319, %v1
+  %v82 = alloc i32
+  store 81, %v82
+  %t320 = load %v1
+  %t321 = load %v82
+  %t322 = add %t320, %t321
+  %t323 = mod %t322, 10007
+  store %t323, %v1
+  %v83 = alloc i32
+  store 82, %v83
+  %t324 = load %v1
+  %t325 = load %v83
+  %t326 = add %t324, %t325
+  %t327 = mod %t326, 10007
+  store %t327, %v1
+  %v84 = alloc i32
+  store 83, %v84
+  %t328 = load %v1
+  %t329 = load %v84
+  %t330 = add %t328, %t329
+  %t331 = mod %t330, 10007
+  store %t331, %v1
+  %v85 = alloc i32
+  store 84, %v85
+  %t332 = load %v1
+  %t333 = load %v85
+  %t334 = add %t332, %t333
+  %t335 = mod %t334, 10007
+  store %t335, %v1
+  %v86 = alloc i32
+  store 85, %v86
+  %t336 = load %v1
+  %t337 = load %v86
+  %t338 = add %t336, %t337
+  %t339 = mod %t338, 10007
+  store %t339, %v1
+  %v87 = alloc i32
+  store 86, %v87
+  %t340 = load %v1
+  %t341 = load %v87
+  %t342 = add %t340, %t341
+  %t343 = mod %t342, 10007
+  store %t343, %v1
+  %v88 = alloc i32
+  store 87, %v88
+  %t344 = load %v1
+  %t345 = load %v88
+  %t346 = add %t344, %t345
+  %t347 = mod %t346, 10007
+  store %t347, %v1
+  %v89 = alloc i32
+  store 88, %v89
+  %t348 = load %v1
+  %t349 = load %v89
+  %t350 = add %t348, %t349
+  %t351 = mod %t350, 10007
+  store %t351, %v1
+  %v90 = alloc i32
+  store 89, %v90
+  %t352 = load %v1
+  %t353 = load %v90
+  %t354 = add %t352, %t353
+  %t355 = mod %t354, 10007
+  store %t355, %v1
+  %v91 = alloc i32
+  store 90, %v91
+  %t356 = load %v1
+  %t357 = load %v91
+  %t358 = add %t356, %t357
+  %t359 = mod %t358, 10007
+  store %t359, %v1
+  %v92 = alloc i32
+  store 91, %v92
+  %t360 = load %v1
+  %t361 = load %v92
+  %t362 = add %t360, %t361
+  %t363 = mod %t362, 10007
+  store %t363, %v1
+  %v93 = alloc i32
+  store 92, %v93
+  %t364 = load %v1
+  %t365 = load %v93
+  %t366 = add %t364, %t365
+  %t367 = mod %t366, 10007
+  store %t367, %v1
+  %v94 = alloc i32
+  store 93, %v94
+  %t368 = load %v1
+  %t369 = load %v94
+  %t370 = add %t368, %t369
+  %t371 = mod %t370, 10007
+  store %t371, %v1
+  %v95 = alloc i32
+  store 94, %v95
+  %t372 = load %v1
+  %t373 = load %v95
+  %t374 = add %t372, %t373
+  %t375 = mod %t374, 10007
+  store %t375, %v1
+  %v96 = alloc i32
+  store 95, %v96
+  %t376 = load %v1
+  %t377 = load %v96
+  %t378 = add %t376, %t377
+  %t379 = mod %t378, 10007
+  store %t379, %v1
+  %v97 = alloc i32
+  store 96, %v97
+  %t380 = load %v1
+  %t381 = load %v97
+  %t382 = add %t380, %t381
+  %t383 = mod %t382, 10007
+  store %t383, %v1
+  %v98 = alloc i32
+  store 97, %v98
+  %t384 = load %v1
+  %t385 = load %v98
+  %t386 = add %t384, %t385
+  %t387 = mod %t386, 10007
+  store %t387, %v1
+  %v99 = alloc i32
+  store 98, %v99
+  %t388 = load %v1
+  %t389 = load %v99
+  %t390 = add %t388, %t389
+  %t391 = mod %t390, 10007
+  store %t391, %v1
+  %v100 = alloc i32
+  store 99, %v100
+  %t392 = load %v1
+  %t393 = load %v100
+  %t394 = add %t392, %t393
+  %t395 = mod %t394, 10007
+  store %t395, %v1
+  %v101 = alloc i32
+  store 100, %v101
+  %t396 = load %v1
+  %t397 = load %v101
+  %t398 = add %t396, %t397
+  %t399 = mod %t398, 10007
+  store %t399, %v1
+  %v102 = alloc i32
+  store 101, %v102
+  %t400 = load %v1
+  %t401 = load %v102
+  %t402 = add %t400, %t401
+  %t403 = mod %t402, 10007
+  store %t403, %v1
+  %v103 = alloc i32
+  store 102, %v103
+  %t404 = load %v1
+  %t405 = load %v103
+  %t406 = add %t404, %t405
+  %t407 = mod %t406, 10007
+  store %t407, %v1
+  %v104 = alloc i32
+  store 103, %v104
+  %t408 = load %v1
+  %t409 = load %v104
+  %t410 = add %t408, %t409
+  %t411 = mod %t410, 10007
+  store %t411, %v1
+  %v105 = alloc i32
+  store 104, %v105
+  %t412 = load %v1
+  %t413 = load %v105
+  %t414 = add %t412, %t413
+  %t415 = mod %t414, 10007
+  store %t415, %v1
+  %v106 = alloc i32
+  store 105, %v106
+  %t416 = load %v1
+  %t417 = load %v106
+  %t418 = add %t416, %t417
+  %t419 = mod %t418, 10007
+  store %t419, %v1
+  %v107 = alloc i32
+  store 106, %v107
+  %t420 = load %v1
+  %t421 = load %v107
+  %t422 = add %t420, %t421
+  %t423 = mod %t422, 10007
+  store %t423, %v1
+  %v108 = alloc i32
+  store 107, %v108
+  %t424 = load %v1
+  %t425 = load %v108
+  %t426 = add %t424, %t425
+  %t427 = mod %t426, 10007
+  store %t427, %v1
+  %v109 = alloc i32
+  store 108, %v109
+  %t428 = load %v1
+  %t429 = load %v109
+  %t430 = add %t428, %t429
+  %t431 = mod %t430, 10007
+  store %t431, %v1
+  %v110 = alloc i32
+  store 109, %v110
+  %t432 = load %v1
+  %t433 = load %v110
+  %t434 = add %t432, %t433
+  %t435 = mod %t434, 10007
+  store %t435, %v1
+  %v111 = alloc i32
+  store 110, %v111
+  %t436 = load %v1
+  %t437 = load %v111
+  %t438 = add %t436, %t437
+  %t439 = mod %t438, 10007
+  store %t439, %v1
+  %v112 = alloc i32
+  store 111, %v112
+  %t440 = load %v1
+  %t441 = load %v112
+  %t442 = add %t440, %t441
+  %t443 = mod %t442, 10007
+  store %t443, %v1
+  %v113 = alloc i32
+  store 112, %v113
+  %t444 = load %v1
+  %t445 = load %v113
+  %t446 = add %t444, %t445
+  %t447 = mod %t446, 10007
+  store %t447, %v1
+  %v114 = alloc i32
+  store 113, %v114
+  %t448 = load %v1
+  %t449 = load %v114
+  %t450 = add %t448, %t449
+  %t451 = mod %t450, 10007
+  store %t451, %v1
+  %v115 = alloc i32
+  store 114, %v115
+  %t452 = load %v1
+  %t453 = load %v115
+  %t454 = add %t452, %t453
+  %t455 = mod %t454, 10007
+  store %t455, %v1
+  %v116 = alloc i32
+  store 115, %v116
+  %t456 = load %v1
+  %t457 = load %v116
+  %t458 = add %t456, %t457
+  %t459 = mod %t458, 10007
+  store %t459, %v1
+  %v117 = alloc i32
+  store 116, %v117
+  %t460 = load %v1
+  %t461 = load %v117
+  %t462 = add %t460, %t461
+  %t463 = mod %t462, 10007
+  store %t463, %v1
+  %v118 = alloc i32
+  store 117, %v118
+  %t464 = load %v1
+  %t465 = load %v118
+  %t466 = add %t464, %t465
+  %t467 = mod %t466, 10007
+  store %t467, %v1
+  %v119 = alloc i32
+  store 118, %v119
+  %t468 = load %v1
+  %t469 = load %v119
+  %t470 = add %t468, %t469
+  %t471 = mod %t470, 10007
+  store %t471, %v1
+  %v120 = alloc i32
+  store 119, %v120
+  %t472 = load %v1
+  %t473 = load %v120
+  %t474 = add %t472, %t473
+  %t475 = mod %t474, 10007
+  store %t475, %v1
+  %v121 = alloc i32
+  store 120, %v121
+  %t476 = load %v1
+  %t477 = load %v121
+  %t478 = add %t476, %t477
+  %t479 = mod %t478, 10007
+  store %t479, %v1
+  %v122 = alloc i32
+  store 121, %v122
+  %t480 = load %v1
+  %t481 = load %v122
+  %t482 = add %t480, %t481
+  %t483 = mod %t482, 10007
+  store %t483, %v1
+  %v123 = alloc i32
+  store 122, %v123
+  %t484 = load %v1
+  %t485 = load %v123
+  %t486 = add %t484, %t485
+  %t487 = mod %t486, 10007
+  store %t487, %v1
+  %v124 = alloc i32
+  store 123, %v124
+  %t488 = load %v1
+  %t489 = load %v124
+  %t490 = add %t488, %t489
+  %t491 = mod %t490, 10007
+  store %t491, %v1
+  %v125 = alloc i32
+  store 124, %v125
+  %t492 = load %v1
+  %t493 = load %v125
+  %t494 = add %t492, %t493
+  %t495 = mod %t494, 10007
+  store %t495, %v1
+  %v126 = alloc i32
+  store 125, %v126
+  %t496 = load %v1
+  %t497 = load %v126
+  %t498 = add %t496, %t497
+  %t499 = mod %t498, 10007
+  store %t499, %v1
+  %v127 = alloc i32
+  store 126, %v127
+  %t500 = load %v1
+  %t501 = load %v127
+  %t502 = add %t500, %t501
+  %t503 = mod %t502, 10007
+  store %t503, %v1
+  %v128 = alloc i32
+  store 127, %v128
+  %t504 = load %v1
+  %t505 = load %v128
+  %t506 = add %t504, %t505
+  %t507 = mod %t506, 10007
+  store %t507, %v1
+  %v129 = alloc i32
+  store 128, %v129
+  %t508 = load %v1
+  %t509 = load %v129
+  %t510 = add %t508, %t509
+  %t511 = mod %t510, 10007
+  store %t511, %v1
+  %t512 = load %v1
+  %t513 = load %v129
+  %t514 = add %t512, %t513
+  %t515 = mod %t514, 10007
+  store %t515, %v1
+  %t516 = load %v1
+  %t517 = load %v128
+  %t518 = add %t516, %t517
+  %t519 = mod %t518, 10007
+  store %t519, %v1
+  %t520 = load %v1
+  %t521 = load %v127
+  %t522 = add %t520, %t521
+  %t523 = mod %t522, 10007
+  store %t523, %v1
+  %t524 = load %v1
+  %t525 = load %v126
+  %t526 = add %t524, %t525
+  %t527 = mod %t526, 10007
+  store %t527, %v1
+  %t528 = load %v1
+  %t529 = load %v125
+  %t530 = add %t528, %t529
+  %t531 = mod %t530, 10007
+  store %t531, %v1
+  %t532 = load %v1
+  %t533 = load %v124
+  %t534 = add %t532, %t533
+  %t535 = mod %t534, 10007
+  store %t535, %v1
+  %t536 = load %v1
+  %t537 = load %v123
+  %t538 = add %t536, %t537
+  %t539 = mod %t538, 10007
+  store %t539, %v1
+  %t540 = load %v1
+  %t541 = load %v122
+  %t542 = add %t540, %t541
+  %t543 = mod %t542, 10007
+  store %t543, %v1
+  %t544 = load %v1
+  %t545 = load %v121
+  %t546 = add %t544, %t545
+  %t547 = mod %t546, 10007
+  store %t547, %v1
+  %t548 = load %v1
+  %t549 = load %v120
+  %t550 = add %t548, %t549
+  %t551 = mod %t550, 10007
+  store %t551, %v1
+  %t552 = load %v1
+  %t553 = load %v119
+  %t554 = add %t552, %t553
+  %t555 = mod %t554, 10007
+  store %t555, %v1
+  %t556 = load %v1
+  %t557 = load %v118
+  %t558 = add %t556, %t557
+  %t559 = mod %t558, 10007
+  store %t559, %v1
+  %t560 = load %v1
+  %t561 = load %v117
+  %t562 = add %t560, %t561
+  %t563 = mod %t562, 10007
+  store %t563, %v1
+  %t564 = load %v1
+  %t565 = load %v116
+  %t566 = add %t564, %t565
+  %t567 = mod %t566, 10007
+  store %t567, %v1
+  %t568 = load %v1
+  %t569 = load %v115
+  %t570 = add %t568, %t569
+  %t571 = mod %t570, 10007
+  store %t571, %v1
+  %t572 = load %v1
+  %t573 = load %v114
+  %t574 = add %t572, %t573
+  %t575 = mod %t574, 10007
+  store %t575, %v1
+  %t576 = load %v1
+  %t577 = load %v113
+  %t578 = add %t576, %t577
+  %t579 = mod %t578, 10007
+  store %t579, %v1
+  %t580 = load %v1
+  %t581 = load %v112
+  %t582 = add %t580, %t581
+  %t583 = mod %t582, 10007
+  store %t583, %v1
+  %t584 = load %v1
+  %t585 = load %v111
+  %t586 = add %t584, %t585
+  %t587 = mod %t586, 10007
+  store %t587, %v1
+  %t588 = load %v1
+  %t589 = load %v110
+  %t590 = add %t588, %t589
+  %t591 = mod %t590, 10007
+  store %t591, %v1
+  %t592 = load %v1
+  %t593 = load %v109
+  %t594 = add %t592, %t593
+  %t595 = mod %t594, 10007
+  store %t595, %v1
+  %t596 = load %v1
+  %t597 = load %v108
+  %t598 = add %t596, %t597
+  %t599 = mod %t598, 10007
+  store %t599, %v1
+  %t600 = load %v1
+  %t601 = load %v107
+  %t602 = add %t600, %t601
+  %t603 = mod %t602, 10007
+  store %t603, %v1
+  %t604 = load %v1
+  %t605 = load %v106
+  %t606 = add %t604, %t605
+  %t607 = mod %t606, 10007
+  store %t607, %v1
+  %t608 = load %v1
+  %t609 = load %v105
+  %t610 = add %t608, %t609
+  %t611 = mod %t610, 10007
+  store %t611, %v1
+  %t612 = load %v1
+  %t613 = load %v104
+  %t614 = add %t612, %t613
+  %t615 = mod %t614, 10007
+  store %t615, %v1
+  %t616 = load %v1
+  %t617 = load %v103
+  %t618 = add %t616, %t617
+  %t619 = mod %t618, 10007
+  store %t619, %v1
+  %t620 = load %v1
+  %t621 = load %v102
+  %t622 = add %t620, %t621
+  %t623 = mod %t622, 10007
+  store %t623, %v1
+  %t624 = load %v1
+  %t625 = load %v101
+  %t626 = add %t624, %t625
+  %t627 = mod %t626, 10007
+  store %t627, %v1
+  %t628 = load %v1
+  %t629 = load %v100
+  %t630 = add %t628, %t629
+  %t631 = mod %t630, 10007
+  store %t631, %v1
+  %t632 = load %v1
+  %t633 = load %v99
+  %t634 = add %t632, %t633
+  %t635 = mod %t634, 10007
+  store %t635, %v1
+  %t636 = load %v1
+  %t637 = load %v98
+  %t638 = add %t636, %t637
+  %t639 = mod %t638, 10007
+  store %t639, %v1
+  %t640 = load %v1
+  %t641 = load %v97
+  %t642 = add %t640, %t641
+  %t643 = mod %t642, 10007
+  store %t643, %v1
+  %t644 = load %v1
+  %t645 = load %v96
+  %t646 = add %t644, %t645
+  %t647 = mod %t646, 10007
+  store %t647, %v1
+  %t648 = load %v1
+  %t649 = load %v95
+  %t650 = add %t648, %t649
+  %t651 = mod %t650, 10007
+  store %t651, %v1
+  %t652 = load %v1
+  %t653 = load %v94
+  %t654 = add %t652, %t653
+  %t655 = mod %t654, 10007
+  store %t655, %v1
+  %t656 = load %v1
+  %t657 = load %v93
+  %t658 = add %t656, %t657
+  %t659 = mod %t658, 10007
+  store %t659, %v1
+  %t660 = load %v1
+  %t661 = load %v92
+  %t662 = add %t660, %t661
+  %t663 = mod %t662, 10007
+  store %t663, %v1
+  %t664 = load %v1
+  %t665 = load %v91
+  %t666 = add %t664, %t665
+  %t667 = mod %t666, 10007
+  store %t667, %v1
+  %t668 = load %v1
+  %t669 = load %v90
+  %t670 = add %t668, %t669
+  %t671 = mod %t670, 10007
+  store %t671, %v1
+  %t672 = load %v1
+  %t673 = load %v89
+  %t674 = add %t672, %t673
+  %t675 = mod %t674, 10007
+  store %t675, %v1
+  %t676 = load %v1
+  %t677 = load %v88
+  %t678 = add %t676, %t677
+  %t679 = mod %t678, 10007
+  store %t679, %v1
+  %t680 = load %v1
+  %t681 = load %v87
+  %t682 = add %t680, %t681
+  %t683 = mod %t682, 10007
+  store %t683, %v1
+  %t684 = load %v1
+  %t685 = load %v86
+  %t686 = add %t684, %t685
+  %t687 = mod %t686, 10007
+  store %t687, %v1
+  %t688 = load %v1
+  %t689 = load %v85
+  %t690 = add %t688, %t689
+  %t691 = mod %t690, 10007
+  store %t691, %v1
+  %t692 = load %v1
+  %t693 = load %v84
+  %t694 = add %t692, %t693
+  %t695 = mod %t694, 10007
+  store %t695, %v1
+  %t696 = load %v1
+  %t697 = load %v83
+  %t698 = add %t696, %t697
+  %t699 = mod %t698, 10007
+  store %t699, %v1
+  %t700 = load %v1
+  %t701 = load %v82
+  %t702 = add %t700, %t701
+  %t703 = mod %t702, 10007
+  store %t703, %v1
+  %t704 = load %v1
+  %t705 = load %v81
+  %t706 = add %t704, %t705
+  %t707 = mod %t706, 10007
+  store %t707, %v1
+  %t708 = load %v1
+  %t709 = load %v80
+  %t710 = add %t708, %t709
+  %t711 = mod %t710, 10007
+  store %t711, %v1
+  %t712 = load %v1
+  %t713 = load %v79
+  %t714 = add %t712, %t713
+  %t715 = mod %t714, 10007
+  store %t715, %v1
+  %t716 = load %v1
+  %t717 = load %v78
+  %t718 = add %t716, %t717
+  %t719 = mod %t718, 10007
+  store %t719, %v1
+  %t720 = load %v1
+  %t721 = load %v77
+  %t722 = add %t720, %t721
+  %t723 = mod %t722, 10007
+  store %t723, %v1
+  %t724 = load %v1
+  %t725 = load %v76
+  %t726 = add %t724, %t725
+  %t727 = mod %t726, 10007
+  store %t727, %v1
+  %t728 = load %v1
+  %t729 = load %v75
+  %t730 = add %t728, %t729
+  %t731 = mod %t730, 10007
+  store %t731, %v1
+  %t732 = load %v1
+  %t733 = load %v74
+  %t734 = add %t732, %t733
+  %t735 = mod %t734, 10007
+  store %t735, %v1
+  %t736 = load %v1
+  %t737 = load %v73
+  %t738 = add %t736, %t737
+  %t739 = mod %t738, 10007
+  store %t739, %v1
+  %t740 = load %v1
+  %t741 = load %v72
+  %t742 = add %t740, %t741
+  %t743 = mod %t742, 10007
+  store %t743, %v1
+  %t744 = load %v1
+  %t745 = load %v71
+  %t746 = add %t744, %t745
+  %t747 = mod %t746, 10007
+  store %t747, %v1
+  %t748 = load %v1
+  %t749 = load %v70
+  %t750 = add %t748, %t749
+  %t751 = mod %t750, 10007
+  store %t751, %v1
+  %t752 = load %v1
+  %t753 = load %v69
+  %t754 = add %t752, %t753
+  %t755 = mod %t754, 10007
+  store %t755, %v1
+  %t756 = load %v1
+  %t757 = load %v68
+  %t758 = add %t756, %t757
+  %t759 = mod %t758, 10007
+  store %t759, %v1
+  %t760 = load %v1
+  %t761 = load %v67
+  %t762 = add %t760, %t761
+  %t763 = mod %t762, 10007
+  store %t763, %v1
+  %t764 = load %v1
+  %t765 = load %v66
+  %t766 = add %t764, %t765
+  %t767 = mod %t766, 10007
+  store %t767, %v1
+  %t768 = load %v1
+  %t769 = load %v65
+  %t770 = add %t768, %t769
+  %t771 = mod %t770, 10007
+  store %t771, %v1
+  %t772 = load %v1
+  %t773 = load %v64
+  %t774 = add %t772, %t773
+  %t775 = mod %t774, 10007
+  store %t775, %v1
+  %t776 = load %v1
+  %t777 = load %v63
+  %t778 = add %t776, %t777
+  %t779 = mod %t778, 10007
+  store %t779, %v1
+  %t780 = load %v1
+  %t781 = load %v62
+  %t782 = add %t780, %t781
+  %t783 = mod %t782, 10007
+  store %t783, %v1
+  %t784 = load %v1
+  %t785 = load %v61
+  %t786 = add %t784, %t785
+  %t787 = mod %t786, 10007
+  store %t787, %v1
+  %t788 = load %v1
+  %t789 = load %v60
+  %t790 = add %t788, %t789
+  %t791 = mod %t790, 10007
+  store %t791, %v1
+  %t792 = load %v1
+  %t793 = load %v59
+  %t794 = add %t792, %t793
+  %t795 = mod %t794, 10007
+  store %t795, %v1
+  %t796 = load %v1
+  %t797 = load %v58
+  %t798 = add %t796, %t797
+  %t799 = mod %t798, 10007
+  store %t799, %v1
+  %t800 = load %v1
+  %t801 = load %v57
+  %t802 = add %t800, %t801
+  %t803 = mod %t802, 10007
+  store %t803, %v1
+  %t804 = load %v1
+  %t805 = load %v56
+  %t806 = add %t804, %t805
+  %t807 = mod %t806, 10007
+  store %t807, %v1
+  %t808 = load %v1
+  %t809 = load %v55
+  %t810 = add %t808, %t809
+  %t811 = mod %t810, 10007
+  store %t811, %v1
+  %t812 = load %v1
+  %t813 = load %v54
+  %t814 = add %t812, %t813
+  %t815 = mod %t814, 10007
+  store %t815, %v1
+  %t816 = load %v1
+  %t817 = load %v53
+  %t818 = add %t816, %t817
+  %t819 = mod %t818, 10007
+  store %t819, %v1
+  %t820 = load %v1
+  %t821 = load %v52
+  %t822 = add %t820, %t821
+  %t823 = mod %t822, 10007
+  store %t823, %v1
+  %t824 = load %v1
+  %t825 = load %v51
+  %t826 = add %t824, %t825
+  %t827 = mod %t826, 10007
+  store %t827, %v1
+  %t828 = load %v1
+  %t829 = load %v50
+  %t830 = add %t828, %t829
+  %t831 = mod %t830, 10007
+  store %t831, %v1
+  %t832 = load %v1
+  %t833 = load %v49
+  %t834 = add %t832, %t833
+  %t835 = mod %t834, 10007
+  store %t835, %v1
+  %t836 = load %v1
+  %t837 = load %v48
+  %t838 = add %t836, %t837
+  %t839 = mod %t838, 10007
+  store %t839, %v1
+  %t840 = load %v1
+  %t841 = load %v47
+  %t842 = add %t840, %t841
+  %t843 = mod %t842, 10007
+  store %t843, %v1
+  %t844 = load %v1
+  %t845 = load %v46
+  %t846 = add %t844, %t845
+  %t847 = mod %t846, 10007
+  store %t847, %v1
+  %t848 = load %v1
+  %t849 = load %v45
+  %t850 = add %t848, %t849
+  %t851 = mod %t850, 10007
+  store %t851, %v1
+  %t852 = load %v1
+  %t853 = load %v44
+  %t854 = add %t852, %t853
+  %t855 = mod %t854, 10007
+  store %t855, %v1
+  %t856 = load %v1
+  %t857 = load %v43
+  %t858 = add %t856, %t857
+  %t859 = mod %t858, 10007
+  store %t859, %v1
+  %t860 = load %v1
+  %t861 = load %v42
+  %t862 = add %t860, %t861
+  %t863 = mod %t862, 10007
+  store %t863, %v1
+  %t864 = load %v1
+  %t865 = load %v41
+  %t866 = add %t864, %t865
+  %t867 = mod %t866, 10007
+  store %t867, %v1
+  %t868 = load %v1
+  %t869 = load %v40
+  %t870 = add %t868, %t869
+  %t871 = mod %t870, 10007
+  store %t871, %v1
+  %t872 = load %v1
+  %t873 = load %v39
+  %t874 = add %t872, %t873
+  %t875 = mod %t874, 10007
+  store %t875, %v1
+  %t876 = load %v1
+  %t877 = load %v38
+  %t878 = add %t876, %t877
+  %t879 = mod %t878, 10007
+  store %t879, %v1
+  %t880 = load %v1
+  %t881 = load %v37
+  %t882 = add %t880, %t881
+  %t883 = mod %t882, 10007
+  store %t883, %v1
+  %t884 = load %v1
+  %t885 = load %v36
+  %t886 = add %t884, %t885
+  %t887 = mod %t886, 10007
+  store %t887, %v1
+  %t888 = load %v1
+  %t889 = load %v35
+  %t890 = add %t888, %t889
+  %t891 = mod %t890, 10007
+  store %t891, %v1
+  %t892 = load %v1
+  %t893 = load %v34
+  %t894 = add %t892, %t893
+  %t895 = mod %t894, 10007
+  store %t895, %v1
+  %t896 = load %v1
+  %t897 = load %v33
+  %t898 = add %t896, %t897
+  %t899 = mod %t898, 10007
+  store %t899, %v1
+  %t900 = load %v1
+  %t901 = load %v32
+  %t902 = add %t900, %t901
+  %t903 = mod %t902, 10007
+  store %t903, %v1
+  %t904 = load %v1
+  %t905 = load %v31
+  %t906 = add %t904, %t905
+  %t907 = mod %t906, 10007
+  store %t907, %v1
+  %t908 = load %v1
+  %t909 = load %v30
+  %t910 = add %t908, %t909
+  %t911 = mod %t910, 10007
+  store %t911, %v1
+  %t912 = load %v1
+  %t913 = load %v29
+  %t914 = add %t912, %t913
+  %t915 = mod %t914, 10007
+  store %t915, %v1
+  %t916 = load %v1
+  %t917 = load %v28
+  %t918 = add %t916, %t917
+  %t919 = mod %t918, 10007
+  store %t919, %v1
+  %t920 = load %v1
+  %t921 = load %v27
+  %t922 = add %t920, %t921
+  %t923 = mod %t922, 10007
+  store %t923, %v1
+  %t924 = load %v1
+  %t925 = load %v26
+  %t926 = add %t924, %t925
+  %t927 = mod %t926, 10007
+  store %t927, %v1
+  %t928 = load %v1
+  %t929 = load %v25
+  %t930 = add %t928, %t929
+  %t931 = mod %t930, 10007
+  store %t931, %v1
+  %t932 = load %v1
+  %t933 = load %v24
+  %t934 = add %t932, %t933
+  %t935 = mod %t934, 10007
+  store %t935, %v1
+  %t936 = load %v1
+  %t937 = load %v23
+  %t938 = add %t936, %t937
+  %t939 = mod %t938, 10007
+  store %t939, %v1
+  %t940 = load %v1
+  %t941 = load %v22
+  %t942 = add %t940, %t941
+  %t943 = mod %t942, 10007
+  store %t943, %v1
+  %t944 = load %v1
+  %t945 = load %v21
+  %t946 = add %t944, %t945
+  %t947 = mod %t946, 10007
+  store %t947, %v1
+  %t948 = load %v1
+  %t949 = load %v20
+  %t950 = add %t948, %t949
+  %t951 = mod %t950, 10007
+  store %t951, %v1
+  %t952 = load %v1
+  %t953 = load %v19
+  %t954 = add %t952, %t953
+  %t955 = mod %t954, 10007
+  store %t955, %v1
+  %t956 = load %v1
+  %t957 = load %v18
+  %t958 = add %t956, %t957
+  %t959 = mod %t958, 10007
+  store %t959, %v1
+  %t960 = load %v1
+  %t961 = load %v17
+  %t962 = add %t960, %t961
+  %t963 = mod %t962, 10007
+  store %t963, %v1
+  %t964 = load %v1
+  %t965 = load %v16
+  %t966 = add %t964, %t965
+  %t967 = mod %t966, 10007
+  store %t967, %v1
+  %t968 = load %v1
+  %t969 = load %v15
+  %t970 = add %t968, %t969
+  %t971 = mod %t970, 10007
+  store %t971, %v1
+  %t972 = load %v1
+  %t973 = load %v14
+  %t974 = add %t972, %t973
+  %t975 = mod %t974, 10007
+  store %t975, %v1
+  %t976 = load %v1
+  %t977 = load %v13
+  %t978 = add %t976, %t977
+  %t979 = mod %t978, 10007
+  store %t979, %v1
+  %t980 = load %v1
+  %t981 = load %v12
+  %t982 = add %t980, %t981
+  %t983 = mod %t982, 10007
+  store %t983, %v1
+  %t984 = load %v1
+  %t985 = load %v11
+  %t986 = add %t984, %t985
+  %t987 = mod %t986, 10007
+  store %t987, %v1
+  %t988 = load %v1
+  %t989 = load %v10
+  %t990 = add %t988, %t989
+  %t991 = mod %t990, 10007
+  store %t991, %v1
+  %t992 = load %v1
+  %t993 = load %v9
+  %t994 = add %t992, %t993
+  %t995 = mod %t994, 10007
+  store %t995, %v1
+  %t996 = load %v1
+  %t997 = load %v8
+  %t998 = add %t996, %t997
+  %t999 = mod %t998, 10007
+  store %t999, %v1
+  %t1000 = load %v1
+  %t1001 = load %v7
+  %t1002 = add %t1000, %t1001
+  %t1003 = mod %t1002, 10007
+  store %t1003, %v1
+  %t1004 = load %v1
+  %t1005 = load %v6
+  %t1006 = add %t1004, %t1005
+  %t1007 = mod %t1006, 10007
+  store %t1007, %v1
+  %t1008 = load %v1
+  %t1009 = load %v5
+  %t1010 = add %t1008, %t1009
+  %t1011 = mod %t1010, 10007
+  store %t1011, %v1
+  %t1012 = load %v1
+  %t1013 = load %v4
+  %t1014 = add %t1012, %t1013
+  %t1015 = mod %t1014, 10007
+  store %t1015, %v1
+  %t1016 = load %v1
+  %t1017 = load %v3
+  %t1018 = add %t1016, %t1017
+  %t1019 = mod %t1018, 10007
+  store %t1019, %v1
+  %t1020 = load %v1
+  %t1021 = load %v2
+  %t1022 = add %t1020, %t1021
+  %t1023 = mod %t1022, 10007
+  store %t1023, %v1
+  %t1024 = load %v1
+  %t1025 = load %v0
+  %t1026 = add %t1024, %t1025
+  ret %t1026
+}

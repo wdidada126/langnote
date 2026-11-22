@@ -1,0 +1,16 @@
+fun @main(): i32 {
+%entry:
+  %t0 = eq 29, 33
+  %t1 = mod %t0, 997
+  %t2 = mul 73, 17
+  %t3 = mod %t2, 997
+  %t4 = mul %t1, %t3
+  %t5 = mod %t4, 997
+  %t6 = add 68, 23
+  %t7 = mod %t6, 997
+  %t8 = mul %t7, 64
+  %t9 = mod %t8, 997
+  %t10 = gt %t5, %t9
+  %t11 = mod %t10, 997
+  ret %t11
+}

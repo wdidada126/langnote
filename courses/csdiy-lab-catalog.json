@@ -5611,6 +5611,46 @@
           "report": "courses/lab-reports/PKU-Compilers-Lv2-analysis.md",
           "evidence": "courses/lab-reports/PKU-Compilers-Lv2-results.json",
           "run_url": "https://github.com/edidada/pku-sysy-rust/actions/runs/44720896190"
+        },
+        {
+          "lab": "lv3-expr",
+          "repository": "edidada/pku-sysy-rust",
+          "branch": "edidada/lv3-expr",
+          "commit": "cd24f085709684ef66b3de71334e361368b89bcd",
+          "status": "官方Lv3两模式各28/28，七单元/CLI，185 GCC→RV32与Koopa→LLVM完整i32双链及234常量回归通过；Lv4+未实现",
+          "report": "courses/lab-reports/PKU-Compilers-Lv3-analysis.md",
+          "evidence": "courses/lab-reports/PKU-Compilers-Lv3-results.json",
+          "run_url": "https://github.com/edidada/pku-sysy-rust/actions/runs/44917662938"
+        },
+        {
+          "lab": "lv4-const-n-var",
+          "repository": "edidada/pku-sysy-rust",
+          "branch": "edidada/lv4-const-n-var",
+          "commit": "3f69c28c6824986375c62c10a7209b70564e7596",
+          "status": "官方两模式各14/14；366程序双后端（185编译期折叠）、53命名入口、十一单元/CLI及26诊断通过；Lv5+未实现",
+          "report": "courses/lab-reports/PKU-Compilers-Lv4-analysis.md",
+          "evidence": "courses/lab-reports/PKU-Compilers-Lv4-results.json",
+          "run_url": "https://github.com/edidada/pku-sysy-rust/actions/runs/44919450824"
+        },
+        {
+          "lab": "lv5-block-n-scope",
+          "repository": "edidada/pku-sysy-rust",
+          "branch": "edidada/lv5-block-n-scope",
+          "commit": "dede93306c7f75a6d24b65274292746724b3a3f4",
+          "status": "官方两模式各7/7，182作用域程序双后端、十四单元/CLI及40诊断通过；Lv6+未实现",
+          "report": "courses/lab-reports/PKU-Compilers-Lv5-analysis.md",
+          "evidence": "courses/lab-reports/PKU-Compilers-Lv5-results.json",
+          "run_url": "https://github.com/edidada/pku-sysy-rust/actions/runs/45021064167"
+        },
+        {
+          "lab": "lv6-if",
+          "repository": "edidada/pku-sysy-rust",
+          "branch": "edidada/lv6-if",
+          "commit": "5e2e24526bc1e31c45205e72be983e9f9d6ff03b",
+          "status": "官方两模式各8/8，186条件程序双链、18 RHS位置各10执行/8跳过、十六单元/CLI与40诊断通过；Lv7+未实现",
+          "report": "courses/lab-reports/PKU-Compilers-Lv6-analysis.md",
+          "evidence": "courses/lab-reports/PKU-Compilers-Lv6-results.json",
+          "run_url": "https://github.com/edidada/pku-sysy-rust/actions/runs/45022857388"
         }
       ]
     },
@@ -9787,5 +9827,5 @@
       ]
     }
   ],
-  "progress_as_of": "2026-11-11"
+  "progress_as_of": "2026-11-22"
 }

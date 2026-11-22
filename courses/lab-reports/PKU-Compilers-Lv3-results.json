@@ -1,0 +1,197 @@
+{
+  "course": "PKU-Compilers",
+  "lab": "Lv3-expr",
+  "repository": "edidada/pku-sysy-rust",
+  "branch": "edidada/lv3-expr",
+  "commit": "cd24f085709684ef66b3de71334e361368b89bcd",
+  "run_url": "https://github.com/edidada/pku-sysy-rust/actions/runs/44917662938",
+  "conclusion": "success",
+  "official": {
+    "lv3-koopa-lv1.txt": 7,
+    "lv3-koopa-lv3.txt": 28,
+    "lv3-riscv-lv1.txt": 7,
+    "lv3-riscv-lv3.txt": 28
+  },
+  "rust_unit_tests": 7,
+  "cli_checked": true,
+  "rv32_full_register_checks": 234,
+  "gcc_rv32_expression_checks": 185,
+  "official_koopa_llvm_expression_checks": 185,
+  "same_low_byte_negative_controls_rejected": true,
+  "compiler_dev_digest": "sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70",
+  "spec_blob": "2bcf88412d72b48e862353e1ba29dc5bd8f558b4",
+  "local_compilation": false,
+  "scope": "Lv3 single-main expressions; no declarations, assignment, control flow or calls; short circuit not required at this level",
+  "raw_evidence": [
+    {
+      "path": ".gitattributes",
+      "bytes": 9,
+      "sha256": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992"
+    },
+    {
+      "path": "full-run.log",
+      "bytes": 91254,
+      "sha256": "39919e24294b1dc70403bc11c106901e7a4063ed6c09ff60f08ae37ffc29a829"
+    },
+    {
+      "path": "lv3-official/lv3-koopa-lv1.txt",
+      "bytes": 3058,
+      "sha256": "29e055308ce08bc52506fd9934b4b24ae1a930d76d38b03d4bcb67d18d59af72"
+    },
+    {
+      "path": "lv3-official/lv3-koopa-lv3.txt",
+      "bytes": 1494,
+      "sha256": "d3b49df86f2a28302f5c1a4ccae68c45e789972aa4fda43e57374f0deeca36c9"
+    },
+    {
+      "path": "lv3-official/lv3-riscv-lv1.txt",
+      "bytes": 530,
+      "sha256": "423834a9b5f4eed409fe0233ea64372d148ec2708e77ce1af7665368ba90b718"
+    },
+    {
+      "path": "lv3-official/lv3-riscv-lv3.txt",
+      "bytes": 1494,
+      "sha256": "b78e61f8e18a207904901d96e8a1db025761a51bdcd64c98e352f9fac20a1aea"
+    },
+    {
+      "path": "lv3-runtime/evidence/expressions/checks.json",
+      "bytes": 92652,
+      "sha256": "3bcf0170f009d84a3cfa607c11d1aec9fb29bd555652b80168aa5665e7728259"
+    },
+    {
+      "path": "lv3-runtime/evidence/expressions/input.c",
+      "bytes": 123,
+      "sha256": "1e14bf5122c9a30ccab564a3e5037b4878da6c7c8c68310aa5446ccccf8d5903"
+    },
+    {
+      "path": "lv3-runtime/evidence/expressions/last.koopa",
+      "bytes": 286,
+      "sha256": "5bf84545046c7b848a572aef09e71d63e47359feb9db083d3014e3f9f34c70c2"
+    },
+    {
+      "path": "lv3-runtime/evidence/expressions/main.s",
+      "bytes": 1533,
+      "sha256": "70f3f808bf15536e741fa9783da9cccabad3204e38048b96326f8fc61b746c13"
+    },
+    {
+      "path": "lv3-runtime/evidence/expressions/oracle.c",
+      "bytes": 17452,
+      "sha256": "57301afca2a542be717b3de85d51e01a05039b42ae11e2a30d1ccf9381bc9576"
+    },
+    {
+      "path": "lv3-runtime/evidence/expressions/start.s",
+      "bytes": 208,
+      "sha256": "d5868c9b0c82ceffdf5640191a8fbe1c998bf250d1162bd936ca607b50dc6f62"
+    },
+    {
+      "path": "lv3-runtime/evidence/koopa-expressions/case.koopa",
+      "bytes": 295,
+      "sha256": "7d6f496184a621dff972622e6469c223ce02534cc4cf75f7bd73b5d33f1baa92"
+    },
+    {
+      "path": "lv3-runtime/evidence/koopa-expressions/checks.json",
+      "bytes": 29857,
+      "sha256": "3d3e81cc0a0f37ea86e058a3ac62e1d24d178f4f2f1e38ce3513fb266678ac5a"
+    },
+    {
+      "path": "lv3-runtime/evidence/koopa-expressions/harness.c",
+      "bytes": 112,
+      "sha256": "f609468271102f6399264ca7cf6bcb63f9d0943f7376bb7ed0f7bc7b0d71c81d"
+    },
+    {
+      "path": "lv3-runtime/evidence/rv32/checks.json",
+      "bytes": 18576,
+      "sha256": "b525d48e8f428ad64e3a131a6cba400c978d428f7ba356b3cba1fa5c94094a8e"
+    },
+    {
+      "path": "lv3-runtime/evidence/rv32/input.c",
+      "bytes": 56,
+      "sha256": "d3db63b8e8fee19518a22c7c1db38d3282d34ebb1ec8c1cde337b1e682117d9d"
+    },
+    {
+      "path": "lv3-runtime/evidence/rv32/main.s",
+      "bytes": 65,
+      "sha256": "d4000de8b333287b321e3ab755cae3fdf6312cead53f293bcbba57c9c29308a6"
+    },
+    {
+      "path": "lv3-runtime/evidence/rv32/negative-control.json",
+      "bytes": 80,
+      "sha256": "7bfec5a2be813608893a501c22035bb44df596703203a8c53c3edc134845e049"
+    },
+    {
+      "path": "lv3-runtime/evidence/rv32/start.s",
+      "bytes": 134,
+      "sha256": "0802de52d5139f1082e0b52510cb32570500f7fd10844e6bcea4bb1d03767215"
+    },
+    {
+      "path": "lv3-runtime/evidence/rv32/wrong.s",
+      "bytes": 58,
+      "sha256": "856c29e518878f733d125a6fa6d6d7921a97534a80bf7fbd4bf3176b1a3cb78f"
+    },
+    {
+      "path": "lv3-runtime/expressions-runtime.log",
+      "bytes": 89,
+      "sha256": "eed5f4387cd7ced8d50566f56accc82b7342ab88ffb18dbb835b78a29abbbaa2"
+    },
+    {
+      "path": "lv3-runtime/koopa-expressions-runtime.log",
+      "bytes": 2560,
+      "sha256": "3834e20cee5adc8ffb02a536b4da78db544bb0f74289eddd94be8cfa9d7410e9"
+    },
+    {
+      "path": "lv3-runtime/rv32-runtime.log",
+      "bytes": 72,
+      "sha256": "ab5f7113d93561247faccd509edfd5f062a567f19a6000ef5d322dca9f149a6a"
+    },
+    {
+      "path": "source/.github/workflows/lv3-expr.yml.txt",
+      "bytes": 2373,
+      "sha256": "8b4af8613ec34d14970cc6295aae651716c60b53cd90c53255d8aacb448630d1"
+    },
+    {
+      "path": "source/Cargo.lock.txt",
+      "bytes": 157,
+      "sha256": "d9ef6e5583f7d890f0d04e62618cb6e2f0d0ce5c73120d0ea55346c92b1fcc29"
+    },
+    {
+      "path": "source/Cargo.toml.txt",
+      "bytes": 84,
+      "sha256": "84ce2e3c76aee5f050edcc7d0a70f8dc62b0cd9b2cbb6903d427b4acad3057e4"
+    },
+    {
+      "path": "source/reports/lv3-expr.md.txt",
+      "bytes": 2187,
+      "sha256": "92c813f0594f76cd1a042b192a6621a5ac3340d1775a3ee46890804b8b7651b1"
+    },
+    {
+      "path": "source/scripts/verify-expressions.sh.txt",
+      "bytes": 3167,
+      "sha256": "7ce8c4842db620432dfed3e7c7f8833b6ad444e5cdd0a0df297bb6f78ae98f10"
+    },
+    {
+      "path": "source/scripts/verify-koopa-expressions.sh.txt",
+      "bytes": 1725,
+      "sha256": "c62b5a29e8f2d89541b29eb288f3be7443aa46e8cc6ada0899a5ae5c5639ebe7"
+    },
+    {
+      "path": "source/scripts/verify-rv32.sh.txt",
+      "bytes": 2411,
+      "sha256": "ab38e712976da6a33b9a425033ede5a28972479237efbb959bcb0cd26616d2a3"
+    },
+    {
+      "path": "source/src/ir.rs.txt",
+      "bytes": 6993,
+      "sha256": "c72a8e03ae00e3eb0eaead5dd99f784bf9218b3d0544041b5a54bbbc43451f34"
+    },
+    {
+      "path": "source/src/lib.rs.txt",
+      "bytes": 7632,
+      "sha256": "9f02923e17447b8a89740797e3ff776627f82230bbe9913fd97e944fcd6547f9"
+    },
+    {
+      "path": "source/src/main.rs.txt",
+      "bytes": 657,
+      "sha256": "7b0c6a76f61e3a2501035d5bcf4bbe7c19c52b459707b1463cf423b731dd4b0d"
+    }
+  ]
+}

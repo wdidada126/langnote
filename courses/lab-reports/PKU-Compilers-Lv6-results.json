@@ -1,0 +1,1187 @@
+{
+  "course": "PKU-Compilers",
+  "lab": "Lv6-if",
+  "repository": "edidada/pku-sysy-rust",
+  "branch": "edidada/lv6-if",
+  "commit": "5e2e24526bc1e31c45205e72be983e9f9d6ff03b",
+  "run_url": "https://github.com/edidada/pku-sysy-rust/actions/runs/45022857388",
+  "conclusion": "success",
+  "official": {
+    "lv6-koopa-lv1.txt": 7,
+    "lv6-koopa-lv3.txt": 28,
+    "lv6-koopa-lv4.txt": 14,
+    "lv6-koopa-lv5.txt": 7,
+    "lv6-koopa-lv6.txt": 8,
+    "lv6-riscv-lv1.txt": 7,
+    "lv6-riscv-lv3.txt": 28,
+    "lv6-riscv-lv4.txt": 14,
+    "lv6-riscv-lv5.txt": 7,
+    "lv6-riscv-lv6.txt": 8
+  },
+  "rust_unit_tests": 16,
+  "cli_checked": true,
+  "dual_backend_condition_programs": 186,
+  "named_function_entries": 27,
+  "invalid_diagnostics_checks": 40,
+  "large_branch_statement_count": 2000,
+  "large_branch_true_and_false_executed": true,
+  "rhs_baseline_programs": 12,
+  "rhs_probe_positions_per_backend": 18,
+  "rhs_executed": 10,
+  "rhs_skipped": 8,
+  "rhs_rv32_statuses": [
+    -5,
+    0
+  ],
+  "rhs_native_statuses": [
+    -6,
+    0
+  ],
+  "rhs_instrumentation": "test artifacts only: RV32 ebreak or Koopa abort at actual RHS lowering blocks",
+  "all_12_callee_saved_and_sp_checked": true,
+  "same_low_byte_negative_controls_rejected": true,
+  "legacy_cases": {
+    "declarations": 366,
+    "koopa-declarations": 366,
+    "scopes": 182,
+    "koopa-scopes": 182,
+    "expressions": 185,
+    "koopa-expressions": 185,
+    "rv32": 234
+  },
+  "elf_class": 32,
+  "elf_machine": "RISC-V",
+  "compiler_dev_digest": "sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70",
+  "spec_blobs": {
+    "README.md": "43201f731ed8d29c0e6be396007b295e00a4890d",
+    "short-circuit.md": "0af5a2d0f776394dafd1c538e6c1dce3eb89983a"
+  },
+  "local_compilation": false,
+  "scope": "Lv6 CFG conditionals and logical/constant short circuit; no loops, source calls, globals or arrays",
+  "historical_failure": {
+    "run": 45022083485,
+    "reason": "Probe received expected SIGTRAP -5 but incorrectly required a stderr message; fixed without dropping path checks"
+  },
+  "raw_evidence": [
+    {
+      "path": ".gitattributes",
+      "bytes": 9,
+      "sha256": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992"
+    },
+    {
+      "path": "full-run.log",
+      "bytes": 112769,
+      "sha256": "507ae93a1aaeb6228d5e0939598c883d39003fa5cd14876ba687c51c7c3ae1fd"
+    },
+    {
+      "path": "history/45022083485/failed-probe.log",
+      "bytes": 3936,
+      "sha256": "d98fb69c04700dd69205df666fd6ca9b6770305d83eb02054eea0b6ce916e258"
+    },
+    {
+      "path": "history/45022083485/initial-probe-script.sh.txt",
+      "bytes": 2952,
+      "sha256": "458991f55229f1203933035af76c8bee3b8293bd5f2cd1cd20a0fd436e06a331"
+    },
+    {
+      "path": "history/45022083485/input.c",
+      "bytes": 40,
+      "sha256": "6647df9531c7df16b11f712c77f81795f1431b16eff890fe0d4928bdb88479ae"
+    },
+    {
+      "path": "history/45022083485/original.koopa",
+      "bytes": 313,
+      "sha256": "03e931a2292fcf1301fd5ffccc5f715cabb3149a4a898e668522edb225b8128f"
+    },
+    {
+      "path": "history/45022083485/original.s",
+      "bytes": 1110,
+      "sha256": "81e531848f1185f6592c6caefeb6617fab3d4d3b09d003440a9d1589ac254486"
+    },
+    {
+      "path": "history/45022083485/program.s",
+      "bytes": 1119,
+      "sha256": "92d107ae76577a956cf9e8c0ab1dc39c8ece5f1f90fb90b1ac47ef7b07ebe50b"
+    },
+    {
+      "path": "history/45022083485/start.s",
+      "bytes": 119,
+      "sha256": "d832ca9354a4418322fa97755e58e346e7b256bd86dab98d5f257ef1ac2b30e3"
+    },
+    {
+      "path": "lv6-official/lv6-koopa-lv1.txt",
+      "bytes": 3124,
+      "sha256": "3ca977f259be45f118e5f0c30bd546fd4b50c9d8280160e0c3a5aac99314a26a"
+    },
+    {
+      "path": "lv6-official/lv6-koopa-lv3.txt",
+      "bytes": 1494,
+      "sha256": "4265961ad7e5ef58a30a0451192a826fd25ee2119cb8b4a606cafd8616eb7379"
+    },
+    {
+      "path": "lv6-official/lv6-koopa-lv4.txt",
+      "bytes": 910,
+      "sha256": "dcc34655dcd8819b1a3ad3acc29545bdd077b96c1424463b318a89a0b2c50e20"
+    },
+    {
+      "path": "lv6-official/lv6-koopa-lv5.txt",
+      "bytes": 535,
+      "sha256": "f10891f610af8a530c5c11fb9d671d33864419fe4d6bde24029ae4afcd40656f"
+    },
+    {
+      "path": "lv6-official/lv6-koopa-lv6.txt",
+      "bytes": 595,
+      "sha256": "53008bd0f11d94ca30289d20bdb88adcf46929f7c8bd68547c92dbceb5cc0fa3"
+    },
+    {
+      "path": "lv6-official/lv6-riscv-lv1.txt",
+      "bytes": 530,
+      "sha256": "38373805fda877c835b9578e5e64ae1d2ca61551c1cde65291ca72dc4b14b6cd"
+    },
+    {
+      "path": "lv6-official/lv6-riscv-lv3.txt",
+      "bytes": 1494,
+      "sha256": "7f4a81e44b01d019c3b010e084286ebc1a408e0d25bac274b4dabfcb422cc13e"
+    },
+    {
+      "path": "lv6-official/lv6-riscv-lv4.txt",
+      "bytes": 910,
+      "sha256": "e7a5455340c3c965ab4bd4032c2cfc8378697b30a88c1d367c6b557d597a4bed"
+    },
+    {
+      "path": "lv6-official/lv6-riscv-lv5.txt",
+      "bytes": 535,
+      "sha256": "d98a9a850d544cae21967c6a2a0e7d9ce58281b75d4e3e81e913495cb58c5d57"
+    },
+    {
+      "path": "lv6-official/lv6-riscv-lv6.txt",
+      "bytes": 595,
+      "sha256": "e1d677103834492989b2aede38f2bc833a75cf91c28ae418216060784e367754"
+    },
+    {
+      "path": "lv6-runtime/conditions-runtime.log",
+      "bytes": 624,
+      "sha256": "eba995a2803f3c727da6e191bc8bb04e9f2fbbd8a3eb2eb8c4f56d4f65050536"
+    },
+    {
+      "path": "lv6-runtime/declarations-runtime.log",
+      "bytes": 154,
+      "sha256": "6bf038e499906ee368586aa2727712f2764da57272b621eee4f16ed2e60d17bb"
+    },
+    {
+      "path": "lv6-runtime/evidence/conditions/bodies.json",
+      "bytes": 161548,
+      "sha256": "e875717f084f316da8ac9df2f90d869fdb377c39bb61ca41b14fefde7eb1367c"
+    },
+    {
+      "path": "lv6-runtime/evidence/conditions/checks.json",
+      "bytes": 1637376,
+      "sha256": "b50c20de827ffbaf4d77f677cede96188a51d7297690710f0eab4df1b789851e"
+    },
+    {
+      "path": "lv6-runtime/evidence/conditions/elf-header.txt",
+      "bytes": 935,
+      "sha256": "4b396d84d9422a9fd07a7534fd74e58ddaa534eff5889331793f01e7fdea2440"
+    },
+    {
+      "path": "lv6-runtime/evidence/conditions/input.c",
+      "bytes": 24056,
+      "sha256": "5bb77cc22290e3b8fed7ecf819243403e2529e1adbfff6cc15f897e80c08b1a2"
+    },
+    {
+      "path": "lv6-runtime/evidence/conditions/invalid-bodies.json",
+      "bytes": 704,
+      "sha256": "07009d493c38d8f783cd5796f7c75efd3d95d8475ac80bffa1607f7722ff1892"
+    },
+    {
+      "path": "lv6-runtime/evidence/conditions/invalid-checks.json",
+      "bytes": 853,
+      "sha256": "f881fcf588d5dd1ddfb1cf8fa52698daf12c0f5c83a2929e26de56fba24cbae0"
+    },
+    {
+      "path": "lv6-runtime/evidence/conditions/invalid.c",
+      "bytes": 42,
+      "sha256": "8c0e0699c95569606fcd6e96789fe2fa45bd0d1117469088ea270bc3be7f89b5"
+    },
+    {
+      "path": "lv6-runtime/evidence/conditions/main.koopa",
+      "bytes": 182048,
+      "sha256": "5d0e1da9f790996a8a7029228f11ba280c6c4588d2d6961f297d79756d9a5a0e"
+    },
+    {
+      "path": "lv6-runtime/evidence/conditions/main.s",
+      "bytes": 863219,
+      "sha256": "849285a3b7ab2114e9c607026dc13d0bce2577a74398adb82ccb4464ebb6a51c"
+    },
+    {
+      "path": "lv6-runtime/evidence/conditions/oracle.c",
+      "bytes": 168995,
+      "sha256": "613c86012a08996e37a9fbee40e031e210876f28aa98979085e52202cb83bd49"
+    },
+    {
+      "path": "lv6-runtime/evidence/conditions/start.s",
+      "bytes": 821,
+      "sha256": "ed4cb937d10163ab2b2025fd16c017421351c5fbb26d38b52d20ef813ecb087b"
+    },
+    {
+      "path": "lv6-runtime/evidence/conditions/wrong-start.s",
+      "bytes": 827,
+      "sha256": "4b3794f0b2397ff81d8ccc3b14dd81f3352a1abd9b731f3442ba48b7865d5e9b"
+    },
+    {
+      "path": "lv6-runtime/evidence/declarations/checks.json",
+      "bytes": 429066,
+      "sha256": "a4467c652e6d88a9f90970d2146a48c72a34da7387f65f38206fd8f1ec3941c8"
+    },
+    {
+      "path": "lv6-runtime/evidence/declarations/elf-header.txt",
+      "bytes": 933,
+      "sha256": "7695896a002abec46b9f6291096dae19cb680458b60376a53e7f91455b21ab51"
+    },
+    {
+      "path": "lv6-runtime/evidence/declarations/input.c",
+      "bytes": 147,
+      "sha256": "a42cbc9f70ac8027330c00a951b7b7e65db1d16879c058d1c5ce8a69e6108943"
+    },
+    {
+      "path": "lv6-runtime/evidence/declarations/invalid-checks.json",
+      "bytes": 517,
+      "sha256": "1793a0f6610babbd7f9b3da9189a6ec1a22c508a8fa17410495f07165f37423e"
+    },
+    {
+      "path": "lv6-runtime/evidence/declarations/invalid.c",
+      "bytes": 30,
+      "sha256": "564e21445bacf09ff07219827985f73ba0a86954cf54b96339bdd4d044e922bc"
+    },
+    {
+      "path": "lv6-runtime/evidence/declarations/main.koopa",
+      "bytes": 37,
+      "sha256": "5c87c31419c632cf95e4623cac28d0355e48c7a5adb3a025f22c73e4830596e3"
+    },
+    {
+      "path": "lv6-runtime/evidence/declarations/main.s",
+      "bytes": 56,
+      "sha256": "403f7378e259a3aa3c9542273c6f3313dd92bd4f997b964fa3fd5de0f5cd07d6"
+    },
+    {
+      "path": "lv6-runtime/evidence/declarations/oracle.c",
+      "bytes": 80736,
+      "sha256": "2f12cdc661e47d2a3616aac8ea2155ea94e7cecb43f4c1a965a6f4f110a10f23"
+    },
+    {
+      "path": "lv6-runtime/evidence/declarations/start.s",
+      "bytes": 821,
+      "sha256": "e5ca42f837a30f85459c43fa390ac569a6be64aa82ecef3b625a80d07457e6b3"
+    },
+    {
+      "path": "lv6-runtime/evidence/declarations/wrong-start.s",
+      "bytes": 827,
+      "sha256": "148892a48804ea182b06d07e8c9ed1af7a9679a49473ff8ad377e012f0e26c86"
+    },
+    {
+      "path": "lv6-runtime/evidence/expressions/checks.json",
+      "bytes": 103368,
+      "sha256": "806d5d66fffdfaba2eb1bd04d8ada3b7cbe1a024a7480c0483f234c40368aaf0"
+    },
+    {
+      "path": "lv6-runtime/evidence/expressions/input.c",
+      "bytes": 123,
+      "sha256": "1e14bf5122c9a30ccab564a3e5037b4878da6c7c8c68310aa5446ccccf8d5903"
+    },
+    {
+      "path": "lv6-runtime/evidence/expressions/last.koopa",
+      "bytes": 286,
+      "sha256": "5bf84545046c7b848a572aef09e71d63e47359feb9db083d3014e3f9f34c70c2"
+    },
+    {
+      "path": "lv6-runtime/evidence/expressions/main.s",
+      "bytes": 1533,
+      "sha256": "70f3f808bf15536e741fa9783da9cccabad3204e38048b96326f8fc61b746c13"
+    },
+    {
+      "path": "lv6-runtime/evidence/expressions/oracle.c",
+      "bytes": 17452,
+      "sha256": "57301afca2a542be717b3de85d51e01a05039b42ae11e2a30d1ccf9381bc9576"
+    },
+    {
+      "path": "lv6-runtime/evidence/expressions/start.s",
+      "bytes": 208,
+      "sha256": "d5868c9b0c82ceffdf5640191a8fbe1c998bf250d1162bd936ca607b50dc6f62"
+    },
+    {
+      "path": "lv6-runtime/evidence/koopa-conditions/case.koopa",
+      "bytes": 182057,
+      "sha256": "388daafafd6fe0482621fea381070ee81b40fc0933ac3ee888894daea079928c"
+    },
+    {
+      "path": "lv6-runtime/evidence/koopa-conditions/case.ll",
+      "bytes": 254180,
+      "sha256": "963974e54021fa14d74194fff7a385210ca23060320965e1362d036f6cf9cad1"
+    },
+    {
+      "path": "lv6-runtime/evidence/koopa-conditions/checks.json",
+      "bytes": 183784,
+      "sha256": "a69009d4fb7b856750acf7ab4a7049e6e7cef52be89e9df9e5b2a5e12f6ae643"
+    },
+    {
+      "path": "lv6-runtime/evidence/koopa-conditions/harness.c",
+      "bytes": 112,
+      "sha256": "8c2ca424adcbab049ca1613669d1f4953dbba776ce88b1c55b8639663a6ae103"
+    },
+    {
+      "path": "lv6-runtime/evidence/koopa-declarations/case.koopa",
+      "bytes": 46,
+      "sha256": "87e299584029dc986984eb11d7859b09c3eea8abed633d3278da52218516db59"
+    },
+    {
+      "path": "lv6-runtime/evidence/koopa-declarations/case.ll",
+      "bytes": 52,
+      "sha256": "c693487e13d015a72a9a3fa7c9a8d920beb45c954d417597b7ac49d0faa8079a"
+    },
+    {
+      "path": "lv6-runtime/evidence/koopa-declarations/checks.json",
+      "bytes": 109205,
+      "sha256": "98066c85cf5188e7ba13b596361965bd4af06e529053d0413b87a3e251183108"
+    },
+    {
+      "path": "lv6-runtime/evidence/koopa-declarations/harness.c",
+      "bytes": 112,
+      "sha256": "f609468271102f6399264ca7cf6bcb63f9d0943f7376bb7ed0f7bc7b0d71c81d"
+    },
+    {
+      "path": "lv6-runtime/evidence/koopa-expressions/case.koopa",
+      "bytes": 295,
+      "sha256": "7d6f496184a621dff972622e6469c223ce02534cc4cf75f7bd73b5d33f1baa92"
+    },
+    {
+      "path": "lv6-runtime/evidence/koopa-expressions/case.ll",
+      "bytes": 444,
+      "sha256": "bbaae7e7fdf92136ce45249365c0abb700510070f4f995aea6e5a0ddef3866f7"
+    },
+    {
+      "path": "lv6-runtime/evidence/koopa-expressions/checks.json",
+      "bytes": 33557,
+      "sha256": "31ad38c0d1f8b5207438a4e396a278acd34e79b709affd9f6e0ea27a67f01210"
+    },
+    {
+      "path": "lv6-runtime/evidence/koopa-expressions/harness.c",
+      "bytes": 112,
+      "sha256": "f609468271102f6399264ca7cf6bcb63f9d0943f7376bb7ed0f7bc7b0d71c81d"
+    },
+    {
+      "path": "lv6-runtime/evidence/koopa-scopes/case.koopa",
+      "bytes": 33403,
+      "sha256": "47960b57d38087ef7a6293da6d1afd54ded01b9843edf186b55461a183ac34ce"
+    },
+    {
+      "path": "lv6-runtime/evidence/koopa-scopes/case.ll",
+      "bytes": 47545,
+      "sha256": "985cde7dfd63ebe2b373b6b12db937f31cb43bd61e3c80a3d2308a491e2734f5"
+    },
+    {
+      "path": "lv6-runtime/evidence/koopa-scopes/checks.json",
+      "bytes": 167293,
+      "sha256": "a0834ebd4b2c3aa447b129d4ad03b572181f180b9849a49fb651d3557003d8e1"
+    },
+    {
+      "path": "lv6-runtime/evidence/koopa-scopes/harness.c",
+      "bytes": 115,
+      "sha256": "de340872c7cdb536b4aa60d750ea3244c18378833e94148203acc77d9ed4b42e"
+    },
+    {
+      "path": "lv6-runtime/evidence/rv32/checks.json",
+      "bytes": 18576,
+      "sha256": "b525d48e8f428ad64e3a131a6cba400c978d428f7ba356b3cba1fa5c94094a8e"
+    },
+    {
+      "path": "lv6-runtime/evidence/rv32/input.c",
+      "bytes": 56,
+      "sha256": "d3db63b8e8fee19518a22c7c1db38d3282d34ebb1ec8c1cde337b1e682117d9d"
+    },
+    {
+      "path": "lv6-runtime/evidence/rv32/main.s",
+      "bytes": 65,
+      "sha256": "d4000de8b333287b321e3ab755cae3fdf6312cead53f293bcbba57c9c29308a6"
+    },
+    {
+      "path": "lv6-runtime/evidence/rv32/negative-control.json",
+      "bytes": 80,
+      "sha256": "7bfec5a2be813608893a501c22035bb44df596703203a8c53c3edc134845e049"
+    },
+    {
+      "path": "lv6-runtime/evidence/rv32/start.s",
+      "bytes": 134,
+      "sha256": "0802de52d5139f1082e0b52510cb32570500f7fd10844e6bcea4bb1d03767215"
+    },
+    {
+      "path": "lv6-runtime/evidence/rv32/wrong.s",
+      "bytes": 58,
+      "sha256": "856c29e518878f733d125a6fa6d6d7921a97534a80bf7fbd4bf3176b1a3cb78f"
+    },
+    {
+      "path": "lv6-runtime/evidence/scopes/bodies.json",
+      "bytes": 145339,
+      "sha256": "c137e4fb8b4f741fb652794dbee00d65f2a287f1ae9ab83dfe1c28d04ffa3230"
+    },
+    {
+      "path": "lv6-runtime/evidence/scopes/checks.json",
+      "bytes": 914302,
+      "sha256": "f0f8f16c05d4b4a03daae0923308db4e20fe6fb107ca9d3bb5cd4341a0c11cf7"
+    },
+    {
+      "path": "lv6-runtime/evidence/scopes/elf-header.txt",
+      "bytes": 934,
+      "sha256": "1ab3db46d39cd18b8ae75dae39b4230a3e709236ea9104a3ea2b5e784ec4dd69"
+    },
+    {
+      "path": "lv6-runtime/evidence/scopes/input.c",
+      "bytes": 7617,
+      "sha256": "99044e179971ea505c82cd0578c53ed84d48b2b60631fffa22d7e48d0a15c443"
+    },
+    {
+      "path": "lv6-runtime/evidence/scopes/invalid-bodies.json",
+      "bytes": 714,
+      "sha256": "beaf07bbdac985454e7fe354b4b2007a411c2b05806e3eeb03b558710848afac"
+    },
+    {
+      "path": "lv6-runtime/evidence/scopes/invalid-checks.json",
+      "bytes": 863,
+      "sha256": "d25715eb4b89551d1159abfbb5ec4f24ab26aa21e3f27eea2853379f75a28048"
+    },
+    {
+      "path": "lv6-runtime/evidence/scopes/invalid.c",
+      "bytes": 45,
+      "sha256": "4f8ae83916577353885bcf3213df2b22c9c8d600052d1a56dc1af30c921b7395"
+    },
+    {
+      "path": "lv6-runtime/evidence/scopes/main.koopa",
+      "bytes": 33394,
+      "sha256": "617d61cac4f109824d9d5d998507f9d300106f389cec6ad8c248430b3b126412"
+    },
+    {
+      "path": "lv6-runtime/evidence/scopes/main.s",
+      "bytes": 149574,
+      "sha256": "605c65dde4a5d758954e3da651efbaedbd09a724036a9074bc4d004f3eba8504"
+    },
+    {
+      "path": "lv6-runtime/evidence/scopes/oracle.c",
+      "bytes": 152622,
+      "sha256": "eb116bfa0e7559dc55da48ec7040bd45b75cb25af3e8d1cee3435e9d310de834"
+    },
+    {
+      "path": "lv6-runtime/evidence/scopes/start.s",
+      "bytes": 824,
+      "sha256": "b05de5fcd1b23459e9980cd24066467abefd2463f3b12d75724caa3f3497743a"
+    },
+    {
+      "path": "lv6-runtime/evidence/scopes/wrong-start.s",
+      "bytes": 827,
+      "sha256": "84b978cfe662446127c666b43cb161b1dfbb2e234503f73a4ded4e6540c57c14"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/0/input.c",
+      "bytes": 40,
+      "sha256": "ef4bc222bc6f1a2fdad9842a3f1583e5bc0df788cc4948d05e7d071f3976d152"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/0/original.koopa",
+      "bytes": 313,
+      "sha256": "9b92b3400f17af111b244dc712829b97cc98e1e59e105d9eb16a951929a1d6fe"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/0/original.s",
+      "bytes": 1110,
+      "sha256": "7c44e91b7471c3816d4f3a21a3f6f4dfb9d2efb1273f06ba4143b4e10aa93ee0"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/0/program.s",
+      "bytes": 1119,
+      "sha256": "8eb93b95be0ff9e778b71e2938245974c6f0aa67b6247dd40a9b381bece2801f"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/0/start.s",
+      "bytes": 119,
+      "sha256": "3f6861a602a657d2fbb7e0f692816b75064797155663581d566a8a4196a1933e"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/1/input.c",
+      "bytes": 40,
+      "sha256": "6647df9531c7df16b11f712c77f81795f1431b16eff890fe0d4928bdb88479ae"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/1/original.koopa",
+      "bytes": 313,
+      "sha256": "03e931a2292fcf1301fd5ffccc5f715cabb3149a4a898e668522edb225b8128f"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/1/original.s",
+      "bytes": 1110,
+      "sha256": "81e531848f1185f6592c6caefeb6617fab3d4d3b09d003440a9d1589ac254486"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/1/program.s",
+      "bytes": 1119,
+      "sha256": "92d107ae76577a956cf9e8c0ab1dc39c8ece5f1f90fb90b1ac47ef7b07ebe50b"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/1/start.s",
+      "bytes": 119,
+      "sha256": "d832ca9354a4418322fa97755e58e346e7b256bd86dab98d5f257ef1ac2b30e3"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/10/input.c",
+      "bytes": 45,
+      "sha256": "8812b2032917d005dded308d98a61bfc8872e553af8377f1d5ddab614c861240"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/10/original.koopa",
+      "bytes": 499,
+      "sha256": "a9844dd2ed9c622de50b83130b6b69319ab96cf365e505d4794690fa73415e24"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/10/original.s",
+      "bytes": 1704,
+      "sha256": "5a442538d0d7a3fa47bdde31d56a0a5b1c5290fe73dacafc2a9e5b79eefc8ab6"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/10/program.s",
+      "bytes": 1713,
+      "sha256": "bd914a725d8dc1050bd795b7d8e7dab18a375d83aa859b31180d693ec3c2e900"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/10/start.s",
+      "bytes": 119,
+      "sha256": "d832ca9354a4418322fa97755e58e346e7b256bd86dab98d5f257ef1ac2b30e3"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/11/input.c",
+      "bytes": 45,
+      "sha256": "b397d841c451c44a04ebc1ca1451304c9ff96cfb5158802cbf664f973ce0218e"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/11/original.koopa",
+      "bytes": 499,
+      "sha256": "6688ac9f41614f760839062edd2baa77096f18a6b75e7b7956e410cedbff7d53"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/11/original.s",
+      "bytes": 1704,
+      "sha256": "652dfaf0e7cec4bd8c48942411c359a41c038fc3fe038324dc7e1292c04df0f0"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/11/program.s",
+      "bytes": 1713,
+      "sha256": "e8a1dd734647c436eb810eed2cba114344b0966fffee1747510f90206bb961ca"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/11/start.s",
+      "bytes": 119,
+      "sha256": "d832ca9354a4418322fa97755e58e346e7b256bd86dab98d5f257ef1ac2b30e3"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/2/input.c",
+      "bytes": 41,
+      "sha256": "d90f018b176ed9f70e9ad414be126ece90126e9498babcee280e6b9d1af8f07c"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/2/original.koopa",
+      "bytes": 332,
+      "sha256": "4aec1593b2373c3ac30e059fe24ffe030e9889aa9e264408560c74e14e3a6cb6"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/2/original.s",
+      "bytes": 1226,
+      "sha256": "5f94443a84b9477861feed332e5784881ef48d1fdff8b7ca1043f71e2218c436"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/2/program.s",
+      "bytes": 1235,
+      "sha256": "a9c4bad1fc946862f110635b04fbf273f0f012fb2a25bee508719e1eff146321"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/2/start.s",
+      "bytes": 119,
+      "sha256": "d832ca9354a4418322fa97755e58e346e7b256bd86dab98d5f257ef1ac2b30e3"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/3/input.c",
+      "bytes": 40,
+      "sha256": "91f8c20334221dbb18bd4092b233019557351578ef77a2d9d9d64e1c19ce6921"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/3/original.koopa",
+      "bytes": 313,
+      "sha256": "14b462952abae1271c05e92a7f73690d2f264fdda1905d47acadabf361d4291e"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/3/original.s",
+      "bytes": 1110,
+      "sha256": "9a505ecf4dac61ff9c2073489bd239c06ca8bd5a8345618de0f784ff15fc25b2"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/3/program.s",
+      "bytes": 1119,
+      "sha256": "f687a824ac25d1d141154343a6c807c542b0531d94070d1bdb36e0ad4503b428"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/3/start.s",
+      "bytes": 119,
+      "sha256": "d832ca9354a4418322fa97755e58e346e7b256bd86dab98d5f257ef1ac2b30e3"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/4/input.c",
+      "bytes": 40,
+      "sha256": "225ef5b0cc68a05c61b7a0197dd9fb8c36696638836fa1748b15680be168a836"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/4/original.koopa",
+      "bytes": 313,
+      "sha256": "b157923d9119a98818d773e08c26b23a09dfe49a348696c3f3ab8e9821bb6bc4"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/4/original.s",
+      "bytes": 1110,
+      "sha256": "9e5f09d3597afa88f4ffa2623cd6cf83c60b9e91a1d4c471b346976b12be636c"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/4/program.s",
+      "bytes": 1119,
+      "sha256": "d6616d96523c68a45c1df0a368ef9133b6cda54efe93092eceba874c5a3009aa"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/4/start.s",
+      "bytes": 119,
+      "sha256": "d832ca9354a4418322fa97755e58e346e7b256bd86dab98d5f257ef1ac2b30e3"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/5/input.c",
+      "bytes": 41,
+      "sha256": "726dc11c72aaef858ff1a90e844e2ad38a0bc14b6cbe8cb87f0582f2d216f3ac"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/5/original.koopa",
+      "bytes": 332,
+      "sha256": "3edda096985c5749c58631daa7c1a98f841cd7a15433200dede4807e6b43e6bb"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/5/original.s",
+      "bytes": 1226,
+      "sha256": "a0b07fa0d92de132816aeed4b3daac8020600afb64c2a2a1dadcb266094a4f4c"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/5/program.s",
+      "bytes": 1235,
+      "sha256": "5b17e0e07e2ee14c7f25683802b5d8eb07261033586b5f54ed2d97976f6e24d4"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/5/start.s",
+      "bytes": 119,
+      "sha256": "d832ca9354a4418322fa97755e58e346e7b256bd86dab98d5f257ef1ac2b30e3"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/6/input.c",
+      "bytes": 45,
+      "sha256": "14ac1f899d0f0ce44bb72692ab9da5544496e1daf13ef2e6a47089ff4d8f9c10"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/6/original.koopa",
+      "bytes": 499,
+      "sha256": "5ce5097969c4c823bcf68824a9b1ff39224c713aab0d2c9d6656d2cf21f18f25"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/6/original.s",
+      "bytes": 1704,
+      "sha256": "c8dbd255d5ac29284201004cde61b228f73603987d038cab5cf920bac6520340"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/6/program.s",
+      "bytes": 1713,
+      "sha256": "791b7ca3211a628114f0437d307c903054f97b92dbf9ae62c150ba4ca0f8aab2"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/6/start.s",
+      "bytes": 119,
+      "sha256": "3f6861a602a657d2fbb7e0f692816b75064797155663581d566a8a4196a1933e"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/7/input.c",
+      "bytes": 45,
+      "sha256": "e2c6dcd421eb1863f7e2fc29513439583411b34d497df17122494c164b350659"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/7/original.koopa",
+      "bytes": 499,
+      "sha256": "48a7884ff1bf11c71e335a5356bc37c656f5adfc2b3b5d8ffe807ffc8a55070b"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/7/original.s",
+      "bytes": 1704,
+      "sha256": "aeb36a0255572bd02d71c06caeece4bd3ddf7946209ea39b509658deaf5c7301"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/7/program.s",
+      "bytes": 1713,
+      "sha256": "e660ef4a3c52186be464e49081f945595b60679aba54e706ae7ba1af2c17123f"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/7/start.s",
+      "bytes": 119,
+      "sha256": "d832ca9354a4418322fa97755e58e346e7b256bd86dab98d5f257ef1ac2b30e3"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/8/input.c",
+      "bytes": 45,
+      "sha256": "df4cafdafb3cc60ef078173170c6fac3ea4d7bb88c1e0930c160f44d8cd9f23a"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/8/original.koopa",
+      "bytes": 499,
+      "sha256": "81ab59a04f0b32e407bba53c64a64687ee306e6edfa8a8a6d2f678ff12fc8b99"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/8/original.s",
+      "bytes": 1704,
+      "sha256": "625fb07fa53fd9ca0087a1b20943a327563fbc12dc7a8808fcacd0a3ce6d3542"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/8/program.s",
+      "bytes": 1713,
+      "sha256": "5d480139afdb7195090a9858903ed289b8795548b96270ed38e93bc7baed0ba3"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/8/start.s",
+      "bytes": 119,
+      "sha256": "d832ca9354a4418322fa97755e58e346e7b256bd86dab98d5f257ef1ac2b30e3"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/9/input.c",
+      "bytes": 45,
+      "sha256": "642c6aee1adcfd305008af9f681f717abd38cf7e272bf775ffc415b3a4deeb73"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/9/original.koopa",
+      "bytes": 499,
+      "sha256": "1cb9392721ec431b26d10a0a3e8ebd4b32aa053d2ab8a20ca6317894b06902d7"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/9/original.s",
+      "bytes": 1704,
+      "sha256": "1a44b5429a80b644faae26780e8f0ba71f9005474e6dae44c0877f430e24ed4a"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/9/program.s",
+      "bytes": 1713,
+      "sha256": "086dc14ec0d5bf9c09265fe033b969a3c563663d280e933f6dfe072a99fd7956"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/9/start.s",
+      "bytes": 119,
+      "sha256": "d832ca9354a4418322fa97755e58e346e7b256bd86dab98d5f257ef1ac2b30e3"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-0/harness.c",
+      "bytes": 101,
+      "sha256": "3d5ce77dbedf3ff23a22760bf9e58c4bb62cbb7d20b22972ce879ed07cf36600"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-0/program.koopa",
+      "bytes": 352,
+      "sha256": "9e718eab56b526e2569f54d4987822d022d192d7c108afc9e09a4d425d6507a7"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-0/program.ll",
+      "bytes": 552,
+      "sha256": "0c3161c6a771fb2925236002d296e61b612e9df6520115c8f42aa29a61c829dc"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-1/harness.c",
+      "bytes": 101,
+      "sha256": "a20c746d86b57e2c834d2077e02ce8081e1f1750a6954dcf456692030fccf12f"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-1/program.koopa",
+      "bytes": 352,
+      "sha256": "9ccfe09d61bb5361fe7eb56b4e9b8d856a1d7fbf96bedec5025a21b8329e82cb"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-1/program.ll",
+      "bytes": 552,
+      "sha256": "ad0b914e274be25933c48e7c9c5ce6c29229cb54e35194e1a6ebbf9ac71a501f"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-10/harness.c",
+      "bytes": 101,
+      "sha256": "a20c746d86b57e2c834d2077e02ce8081e1f1750a6954dcf456692030fccf12f"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-10/program.koopa",
+      "bytes": 538,
+      "sha256": "5a193188d80c4152cd959b1eebcaf3b24002acc0d5feba6f32a267f7af8f9f50"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-10/program.ll",
+      "bytes": 881,
+      "sha256": "1776cb43854498f4e5de148e46e87c65385861f28ef0fb38180f7fb832aadaaa"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-11/harness.c",
+      "bytes": 101,
+      "sha256": "a20c746d86b57e2c834d2077e02ce8081e1f1750a6954dcf456692030fccf12f"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-11/program.koopa",
+      "bytes": 538,
+      "sha256": "2b4fcc899ec79582e3e699960641ecc6980751fc39741f31d5aeed5f56e7837c"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-11/program.ll",
+      "bytes": 881,
+      "sha256": "df86167033471e099e273406e1d41d2937040999c4c961313c3618ce56bc5ace"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-12/harness.c",
+      "bytes": 101,
+      "sha256": "a20c746d86b57e2c834d2077e02ce8081e1f1750a6954dcf456692030fccf12f"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-12/program.koopa",
+      "bytes": 538,
+      "sha256": "3d65f0a9896e8c7ab19ba7587b0f574b47348e771539d0452f256f11c6b415ee"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-12/program.ll",
+      "bytes": 881,
+      "sha256": "301362b493e118a3de243a6228fe33f8003b40b905c2f6e2d8ac19a1010a7c15"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-13/harness.c",
+      "bytes": 101,
+      "sha256": "a20c746d86b57e2c834d2077e02ce8081e1f1750a6954dcf456692030fccf12f"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-13/program.koopa",
+      "bytes": 538,
+      "sha256": "7176bb5cc7247a0e0a73e6bb7f1e7148bff9a606e7fba500a132798e730ceabc"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-13/program.ll",
+      "bytes": 881,
+      "sha256": "0f66b622b933b4324ba759edcebe9dc538dd6658b7fd7a5d2049887cbaf0be42"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-14/harness.c",
+      "bytes": 101,
+      "sha256": "a20c746d86b57e2c834d2077e02ce8081e1f1750a6954dcf456692030fccf12f"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-14/program.koopa",
+      "bytes": 538,
+      "sha256": "d88e2eec76659f7b8f6835159ac465e8310776ae3d524a7c5f0f29678f383f30"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-14/program.ll",
+      "bytes": 881,
+      "sha256": "c9dc9b70d1d813002cae5fc8b7868fbe4a9d80b6c68c56fd2ea83aacf54d4b4a"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-15/harness.c",
+      "bytes": 101,
+      "sha256": "a20c746d86b57e2c834d2077e02ce8081e1f1750a6954dcf456692030fccf12f"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-15/program.koopa",
+      "bytes": 538,
+      "sha256": "d21d47ca141aeb7a45946f83e1f598e72524da2d437d8d786f8b27f0348660f9"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-15/program.ll",
+      "bytes": 881,
+      "sha256": "fca503386e10ad721f7ef3fa1fe3744dc5b4520c28d20ca2ca713b491c43234c"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-16/harness.c",
+      "bytes": 101,
+      "sha256": "a20c746d86b57e2c834d2077e02ce8081e1f1750a6954dcf456692030fccf12f"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-16/program.koopa",
+      "bytes": 538,
+      "sha256": "8d22ac6d9a5aa6656c80de5339a0432831118d771c06f250c6dd80124bd9f43b"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-16/program.ll",
+      "bytes": 881,
+      "sha256": "ccb8990029ce6a6009617a8b6525fa23ba681bfb2231395c5947b12c6f719d6f"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-17/harness.c",
+      "bytes": 101,
+      "sha256": "a20c746d86b57e2c834d2077e02ce8081e1f1750a6954dcf456692030fccf12f"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-17/program.koopa",
+      "bytes": 538,
+      "sha256": "cb3b8660e8e0e5ac12b03908ce1ebe3ab585e48bd43e1e8a4cbf60745f9eb9a3"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-17/program.ll",
+      "bytes": 881,
+      "sha256": "5048bc7235e205911c8aa0ce679c7e8ed13f95755bac82b4b9bed5e5132f23a8"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-2/harness.c",
+      "bytes": 101,
+      "sha256": "a20c746d86b57e2c834d2077e02ce8081e1f1750a6954dcf456692030fccf12f"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-2/program.koopa",
+      "bytes": 371,
+      "sha256": "935672b986402d937b6ebfc8e9d56467fec42b8a029d2ba9eba700c36b088b25"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-2/program.ll",
+      "bytes": 577,
+      "sha256": "331cf41dfc057964cabc9a3b6c38cd2ba331fe4cc29ec8039ff6a7d9b5443988"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-3/harness.c",
+      "bytes": 101,
+      "sha256": "a20c746d86b57e2c834d2077e02ce8081e1f1750a6954dcf456692030fccf12f"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-3/program.koopa",
+      "bytes": 352,
+      "sha256": "9dec98cdde2edcdcf5df71583481ff8c7b7ea45a0731fd69462bf9f420fc7f9a"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-3/program.ll",
+      "bytes": 552,
+      "sha256": "bd27dbb620294e20593bf5f230110dff8516a180ad51ef108d5085b20f4332ba"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-4/harness.c",
+      "bytes": 101,
+      "sha256": "a20c746d86b57e2c834d2077e02ce8081e1f1750a6954dcf456692030fccf12f"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-4/program.koopa",
+      "bytes": 352,
+      "sha256": "618060033250b83dfe5531609257ce7c388119bb80c961649475a95928fdf628"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-4/program.ll",
+      "bytes": 552,
+      "sha256": "3b796dcf632f10e387518a483fa229580d52558aa9849a72566eb936f5908287"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-5/harness.c",
+      "bytes": 101,
+      "sha256": "a20c746d86b57e2c834d2077e02ce8081e1f1750a6954dcf456692030fccf12f"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-5/program.koopa",
+      "bytes": 371,
+      "sha256": "eca65b1c37c871dea21b05dda40599036ed6646bb2c170eb12b99e1db8106958"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-5/program.ll",
+      "bytes": 577,
+      "sha256": "0dfe57aeda0193079077d721ec1cae88842c7aea120e5fded545fe463fe81443"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-6/harness.c",
+      "bytes": 101,
+      "sha256": "3d5ce77dbedf3ff23a22760bf9e58c4bb62cbb7d20b22972ce879ed07cf36600"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-6/program.koopa",
+      "bytes": 538,
+      "sha256": "d330ce8ecb88d143f287b2b7111ee68d2c0a55a114c1254eb995d2f6f4518f20"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-6/program.ll",
+      "bytes": 881,
+      "sha256": "2a4f0ff866c28e08e39d5c314c2d4e90a44f3a399666168bae98d31250491946"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-7/harness.c",
+      "bytes": 101,
+      "sha256": "3d5ce77dbedf3ff23a22760bf9e58c4bb62cbb7d20b22972ce879ed07cf36600"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-7/program.koopa",
+      "bytes": 538,
+      "sha256": "377fd01bbcd2e4062574a773ad785a7996e8ccb830950e37060b591ac383e87b"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-7/program.ll",
+      "bytes": 881,
+      "sha256": "d52034bed4392e128f2d45a4137028409e0e0e554501eb9aa82f75a16a21312e"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-8/harness.c",
+      "bytes": 101,
+      "sha256": "a20c746d86b57e2c834d2077e02ce8081e1f1750a6954dcf456692030fccf12f"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-8/program.koopa",
+      "bytes": 538,
+      "sha256": "d6c978117e660fe28a91096034bc97c5d8da1d17e6941bdc89a771acc302edde"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-8/program.ll",
+      "bytes": 881,
+      "sha256": "54c1c2565961fee9459369bdfc55ecd48f8924007f3e779dc2702cbde84c0760"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-9/harness.c",
+      "bytes": 101,
+      "sha256": "a20c746d86b57e2c834d2077e02ce8081e1f1750a6954dcf456692030fccf12f"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-9/program.koopa",
+      "bytes": 538,
+      "sha256": "f41a9be661395c0f0a073404fa0c9a63a0fb155346e4f538da7da61fb282c149"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-9/program.ll",
+      "bytes": 881,
+      "sha256": "6c197439dc8e546d4e725fe393868eaf2af4adac0342ca18515fc43730956ccd"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/native-probes.json",
+      "bytes": 1861,
+      "sha256": "8c1ea6776af590b95cb595364c6b0bda38a568fb366c489027b402efc90ba28c"
+    },
+    {
+      "path": "lv6-runtime/evidence/short-circuit/probes.json",
+      "bytes": 12463,
+      "sha256": "2adba1a00695647235034f456c118f5e0d9eb2d17e39d243144f514fe17a5e8d"
+    },
+    {
+      "path": "lv6-runtime/expressions-runtime.log",
+      "bytes": 89,
+      "sha256": "eed5f4387cd7ced8d50566f56accc82b7342ab88ffb18dbb835b78a29abbbaa2"
+    },
+    {
+      "path": "lv6-runtime/koopa-conditions-runtime.log",
+      "bytes": 98,
+      "sha256": "e5f98ce5565625d5f45b327b812183516da6f25ffb285d012aed148f574d64d4"
+    },
+    {
+      "path": "lv6-runtime/koopa-declarations-runtime.log",
+      "bytes": 98,
+      "sha256": "6305dc5a69dca0e704de277ca81fc464c65ddb00257f0e4219d6358a22597b5d"
+    },
+    {
+      "path": "lv6-runtime/koopa-expressions-runtime.log",
+      "bytes": 2692,
+      "sha256": "c37e5b25159fec48b09f04221a29911a3b4e463597526949b40a20903f5e8dd4"
+    },
+    {
+      "path": "lv6-runtime/koopa-scopes-runtime.log",
+      "bytes": 98,
+      "sha256": "4b251bc28167a043fc3dc22626340e4b39935dd2a40d65dd1119c6932d31098d"
+    },
+    {
+      "path": "lv6-runtime/rv32-runtime.log",
+      "bytes": 72,
+      "sha256": "ab5f7113d93561247faccd509edfd5f062a567f19a6000ef5d322dca9f149a6a"
+    },
+    {
+      "path": "lv6-runtime/scopes-runtime.log",
+      "bytes": 154,
+      "sha256": "2a3a2a6b8cc790c544bc915770db17bd6b66244ed1d920884c42f7ac237ce6c9"
+    },
+    {
+      "path": "lv6-runtime/short-circuit-koopa-runtime.log",
+      "bytes": 69,
+      "sha256": "32a604d4e1ce5f0124c6c5c8814570236b4ba44b87d965b2ad9c121c881c5646"
+    },
+    {
+      "path": "lv6-runtime/short-circuit-runtime.log",
+      "bytes": 70,
+      "sha256": "18ec6e7e73c75855a14579cf54f1502ec88e24def16f2712afbbd530c546427c"
+    },
+    {
+      "path": "source/.github/workflows/lv6-if.yml.txt",
+      "bytes": 4229,
+      "sha256": "2bcdc68f2330ba9eb524d436b4b6bc430ec67446ea0a8e1455f2c28ea2b943ef"
+    },
+    {
+      "path": "source/Cargo.lock.txt",
+      "bytes": 157,
+      "sha256": "d9ef6e5583f7d890f0d04e62618cb6e2f0d0ce5c73120d0ea55346c92b1fcc29"
+    },
+    {
+      "path": "source/Cargo.toml.txt",
+      "bytes": 84,
+      "sha256": "84ce2e3c76aee5f050edcc7d0a70f8dc62b0cd9b2cbb6903d427b4acad3057e4"
+    },
+    {
+      "path": "source/README.md.txt",
+      "bytes": 2272,
+      "sha256": "72776a78a4c52e3de0a7051538e7cad46f4275ff2452eb929a3acd84283f607c"
+    },
+    {
+      "path": "source/reports/lv6-if.md.txt",
+      "bytes": 3074,
+      "sha256": "5d19c35b340981b458ecc9777d0da46a2de61d5d9034df67b3474dd6bebba18e"
+    },
+    {
+      "path": "source/scripts/verify-conditions.sh.txt",
+      "bytes": 3132,
+      "sha256": "417ba9331aa8a34801dd610d322b10c02d5a786c8e3ca4d51d9fce9a9f766a7d"
+    },
+    {
+      "path": "source/scripts/verify-declarations.sh.txt",
+      "bytes": 6671,
+      "sha256": "ca8a992af794b6c106d7e0d430d3596bdbe6c9ab281daae1436dce17102c79e2"
+    },
+    {
+      "path": "source/scripts/verify-expressions.sh.txt",
+      "bytes": 3167,
+      "sha256": "7ce8c4842db620432dfed3e7c7f8833b6ad444e5cdd0a0df297bb6f78ae98f10"
+    },
+    {
+      "path": "source/scripts/verify-koopa-expressions.sh.txt",
+      "bytes": 1909,
+      "sha256": "d60b6415fb693fad7623b2238f3f3f5356793f77820eabfaaad0b62b29a2b0fa"
+    },
+    {
+      "path": "source/scripts/verify-rv32.sh.txt",
+      "bytes": 2411,
+      "sha256": "ab38e712976da6a33b9a425033ede5a28972479237efbb959bcb0cd26616d2a3"
+    },
+    {
+      "path": "source/scripts/verify-scopes.sh.txt",
+      "bytes": 3240,
+      "sha256": "14cea31fb17e390dc9dce8cc25fd552c6580dafb45310efd58e7a946d1e95d5f"
+    },
+    {
+      "path": "source/scripts/verify-short-circuit-koopa.sh.txt",
+      "bytes": 1854,
+      "sha256": "df429bada303ca1b0e61e67abbe411d3db54abd7d48f7fee4969e0dcf71fbde1"
+    },
+    {
+      "path": "source/scripts/verify-short-circuit.sh.txt",
+      "bytes": 2948,
+      "sha256": "1d14f48c3f5795705f2d7165a478855a2fda50de7af424c7bc77264085bf7f80"
+    },
+    {
+      "path": "source/src/ir.rs.txt",
+      "bytes": 18453,
+      "sha256": "e8562d838c76a284dc3bc22a340e2eb1e91a5d05f98b27d1c936eb8577209771"
+    },
+    {
+      "path": "source/src/lib.rs.txt",
+      "bytes": 15391,
+      "sha256": "31749db9f9808e31fdeabaefd4ebc2eaf49d1b09730065a99542b19d66c7fbeb"
+    },
+    {
+      "path": "source/src/main.rs.txt",
+      "bytes": 657,
+      "sha256": "7b0c6a76f61e3a2501035d5bcf4bbe7c19c52b459707b1463cf423b731dd4b0d"
+    }
+  ]
+}
