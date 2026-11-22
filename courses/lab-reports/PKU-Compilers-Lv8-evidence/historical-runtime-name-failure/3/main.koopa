@@ -1,0 +1,27 @@
+decl @putint(i32)
+decl @putch(i32)
+fun @emit(%arg0: i32) {
+%entry:
+  %v0 = alloc i32
+  store %arg0, %v0
+  %t0 = load %v0
+  br %t0, %if_then_1, %if_else_2
+%if_then_1:
+  %t1 = load %v0
+  call @putint(%t1)
+  call @putch(32)
+  %t2 = load %v0
+  %t3 = sub %t2, 1
+  call @emit(%t3)
+  jump %if_end_3
+%if_else_2:
+  jump %if_end_3
+%if_end_3:
+  ret
+}
+fun @main(): i32 {
+%entry:
+  call @emit(4)
+  call @putch(10)
+  ret 0
+}

@@ -1,0 +1,12 @@
+{
+  "run": 45079121307,
+  "failing_case": 5,
+  "failing_backend": "Clang C reference linked with actual native libsysy",
+  "returncode": -11,
+  "source_function": "read",
+  "observed_compiler_backend_case5_failure": false,
+  "fix": "isolate reference user functions and all full-program generated non-main functions; preserve explicit object exports",
+  "fixed_commit": "3cf3613ad1375c1ab62e8ad0cb276174531f0496",
+  "fixed_run": 45079590792,
+  "fixed_run_status": "in_progress"
+}

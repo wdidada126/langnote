@@ -1,3 +1,12 @@
+## 2026-11-23 Lv8 ABI复验通过，真实I/O宿主符号冲突已修复（最新）
+
+- 832b618/run45078967776 completed/success：真实工件98 GCC/RV32和Koopa-LLVM完整i32配对、40诊断输出保留均已逐项核验；去ra负例实际-11，破坏第9参负例状态1，均被拒绝。工件D:/develops/git/github/rust/pku-sysy-lv8-evidence-45078967776/lv8-runtime。尚不是当前最新HEAD。
+- 2a450c4/run45079121307 completed/failure：官方成功、全部98与旧回归通过，新增真实libsysy I/O在第6例的Clang C参考程序因合法用户函数名read与宿主符号冲突SIGSEGV；该例尚未执行生成代码，不能把此日志宣称为已复现的编译器运行错误。前5例三链输出工件存在。
+- 最新3cf3613ad1375c1ab62e8ad0cb276174531f0496已推送，run45079590792 in_progress。完整程序非main函数统一内部名称并改写调用，避免生成代码也暴露同类宿主符号；显式--object/API保留导出名称。C参考源同步宏隔离用户函数，仍保留read这个合法测试名和全部输出断言。新增函数命名隔离单元；旧检查原导出名的IR单元明确走object API。
+- 失败证据courses/lab-reports/PKU-Compilers-Lv8-evidence/historical-runtime-name-failure含原始失败日志、六例输入/期望/已生成文本、旧脚本和精确diagnosis。已验98结果不能替代最新含符号修复/I/O的完整验收。继续观察45079590792，实际成功后确认6组三链字节/实际库SHA256及所有旧项，再重写报告中旧pending I/O状态、更新README提交并验证最终HEAD、归档results/source/raw SHA256/catalog/render/validate。
+- 已读取Lv9全部五章节并新增PKU-Compilers-Lv9-scope-audit.md，涵盖多维混合初始化/边界补0、getptr/getelemptr、子数组/地址参数和真实getarray/putarray。尚未建立或实现Lv9。
+- source D:/develops/git/github/rust/pku-sysy-lv8，branch edidada/lv8-func-n-global。Lv8仍未最终验收；全目标active，Ruby/Java/cs61b-fa26过滤，无本地编译实验、无新增Python源文件。
+
 ## 2026-11-23 Lv8 真实官方运行时I/O验证已补充（最新断点）
 
 - 源分支edidada/lv8-func-n-global最新2a450c407e14d926c0413da2e6f52f5055d8a871已推送，run45079121307当前in_progress；包含此前832b618/run45078967776的ABI负例定位修复。观察这两个特定run，不重复启动，最终以最新HEAD完整结果为准。
