@@ -1,0 +1,22 @@
+runtime	Verify conditionals and short circuit execution paths	﻿2026-11-22T12:26:23.8185009Z ##[group]Run set -euo pipefail
+runtime	Verify conditionals and short circuit execution paths	2026-11-22T12:26:23.8185502Z ^[[36;1mset -euo pipefail^[[0m
+runtime	Verify conditionals and short circuit execution paths	2026-11-22T12:26:23.8186012Z ^[[36;1mbash scripts/verify-conditions.sh 2>&1 | tee conditions-runtime.log^[[0m
+runtime	Verify conditionals and short circuit execution paths	2026-11-22T12:26:23.8187457Z ^[[36;1mdocker run --rm -v "$PWD:/root/compiler" -w /root/compiler maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70 bash scripts/verify-koopa-expressions.sh evidence/conditions/checks.json 186 evidence/koopa-conditions 2>&1 | tee koopa-conditions-runtime.log^[[0m
+runtime	Verify conditionals and short circuit execution paths	2026-11-22T12:26:23.8188963Z ^[[36;1mbash scripts/verify-short-circuit.sh 2>&1 | tee short-circuit-runtime.log^[[0m
+runtime	Verify conditionals and short circuit execution paths	2026-11-22T12:26:23.8190198Z ^[[36;1mdocker run --rm -v "$PWD:/root/compiler" -w /root/compiler maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70 bash scripts/verify-short-circuit-koopa.sh 2>&1 | tee short-circuit-koopa-runtime.log^[[0m
+runtime	Verify conditionals and short circuit execution paths	2026-11-22T12:26:23.8217846Z shell: /usr/bin/bash -e {0}
+runtime	Verify conditionals and short circuit execution paths	2026-11-22T12:26:23.8218250Z ##[endgroup]
+runtime	Verify conditionals and short circuit execution paths	2026-11-22T12:26:23.8837992Z evidence/conditions/oracle.c: In function ‘case_20’:
+runtime	Verify conditionals and short circuit execution paths	2026-11-22T12:26:23.8839361Z evidence/conditions/oracle.c:22:39: warning: division by zero [-Wdiv-by-zero]
+runtime	Verify conditionals and short circuit execution paths	2026-11-22T12:26:23.8839985Z    22 | int case_20(void){int a=0;return a&&(1/0);}
+runtime	Verify conditionals and short circuit execution paths	2026-11-22T12:26:23.8840863Z       |                                       ^
+runtime	Verify conditionals and short circuit execution paths	2026-11-22T12:26:23.8841864Z evidence/conditions/oracle.c: In function ‘case_21’:
+runtime	Verify conditionals and short circuit execution paths	2026-11-22T12:26:23.8842559Z evidence/conditions/oracle.c:23:39: warning: division by zero [-Wdiv-by-zero]
+runtime	Verify conditionals and short circuit execution paths	2026-11-22T12:26:23.8843172Z    23 | int case_21(void){int a=1;return a||(1/0);}
+runtime	Verify conditionals and short circuit execution paths	2026-11-22T12:26:23.8843589Z       |                                       ^
+runtime	Verify conditionals and short circuit execution paths	2026-11-22T12:26:26.5943011Z PASS 186 GCC/RV32 scalar program cases, full a0, sp and all 12 saved registers; same-low-byte negative rejected; 40 invalid diagnostics preserved outputs
+runtime	Verify conditionals and short circuit execution paths	2026-11-22T12:26:41.1067245Z PASS 186 official Koopa/LLVM native i32 expression cases; same-low-byte negative control rejected
+runtime	Verify conditionals and short circuit execution paths	2026-11-22T12:26:41.4823567Z Traceback (most recent call last):
+runtime	Verify conditionals and short circuit execution paths	2026-11-22T12:26:41.4824148Z   File "<stdin>", line 36, in <module>
+runtime	Verify conditionals and short circuit execution paths	2026-11-22T12:26:41.4825626Z AssertionError: ({'source': 'int main(){int a=2,b=7;return a&&(b+3);}', 'expected': 1, 'rhs_executed': [True]}, 'sc_rhs_1', CompletedProcess(args=['qemu-riscv32', 'evidence/short-circuit/1/program'], returncode=-5, stdout='', stderr=''))
+runtime	Verify conditionals and short circuit execution paths	2026-11-22T12:26:41.4986009Z ##[error]Process completed with exit code 1.

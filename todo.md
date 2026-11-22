@@ -1,3 +1,13 @@
+## 2026-11-22 PKU 编译实践Lv6条件/短路验收
+
+- Ruby/Java及cs61b-fa26继续跳过；本地只静态检查，没有编译运行实验，没有新增Python源文件。
+- 独立worktree D:/develops/git/github/rust/pku-sysy-lv6，分支edidada/lv6-if，从已验Lv5 dede933建立；最终5e2e24526bc1e31c45205e72be983e9f9d6ff03b已推送且远端HEAD一致；独立.github/workflows/lv6-if.yml，run45022857388 completed/success。
+- CFG/当前块替换单first_terminator，br/jump/ret终止与目标检查、最近else、0/非0条件、各return组合、入口alloc提升、逻辑及常量短路、未执行路径静态检查、RV32远跳转与帧恢复已实现。
+- 官方Lv6 Koopa/RISC-V各8/8（Lv1各7/7、Lv3各28/28、Lv4各14/14、Lv5各7/7），十六单元/CLI。186 GCC条件程序双链逐项完整i32，27命名入口、两个2000语句大分支、sp/12保存寄存器及同低字节负例；20非法×2模式40诊断/旧输出保留。全部旧366声明/折叠、182作用域、185表达式、234常量回归保留。
+- 12原始程序/18 RHS位置，两链各10执行/8跳过；只在测试工件的实际RHS块插入RV32 ebreak或Koopa abort，实际状态-5/-6或0，生产编译器无探针/文件名专用行为。不是仅测0&&(1/0)返回值。
+- 首8c052a1/run45022083485因SIGTRAP无stderr而被探针误判；42a31f7修正信号判定并禁core dump，run45022404677全部通过；最终5e2e245/run45022857388再次通过。首失败日志/旧探针与样例、最终原始工件/源码SHA256归档courses/lab-reports/PKU-Compilers-Lv6-*；本机D:/develops/git/github/rust/pku-sysy-lv6-evidence-45022857388，跨机gh run download 45022857388 -R edidada/pku-sysy-rust。报告reports/lv6-if.md及README路由已提交。
+- 下一步按PKU-Compilers-Lv7-scope-audit.md从最终Lv6建立独立edidada/lv7-while，实现while/最近层break-continue/循环上下文栈与条件重检，再官方与全旧回归和独立双链/活性负例。当前未建立Lv7分支或实现Lv7；Lv8/9及其他课程仍待，全目标active。
+
 ## 2026-11-22 PKU 编译实践Lv5作用域验收
 
 - Ruby/Java及cs61b-fa26继续跳过；本地只静态读写/语法检查，没有编译运行实验，没有新增Python源文件。

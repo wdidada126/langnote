@@ -1,3 +1,7 @@
+## 2026-11-22验收回填
+
+本审计已落地：最终5e2e245/run45022857388 completed/success，官方两模式各8/8，186双链条件程序、十六单元/CLI及40诊断通过；18 RHS位置两链逐项10执行/8跳过。详见Lv6-analysis/results；下方“尚未建立/实现”已由本条取代，后续转Lv7。
+
 # PKU Lv6范围审计（2026-11-22）
 
 已读取官方[语法规约](https://github.com/pku-minic/online-doc/blob/master/docs/lv6-if/README.md)、[if/else生成](https://github.com/pku-minic/online-doc/blob/master/docs/lv6-if/if-else.md)、[短路求值](https://github.com/pku-minic/online-doc/blob/master/docs/lv6-if/short-circuit.md)和[两模式测试](https://github.com/pku-minic/online-doc/blob/master/docs/lv6-if/testing.md)。Lv6不仅是if/else语法，还要求&&/||短路。
