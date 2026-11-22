@@ -1,3 +1,12 @@
+## 2026-11-23 PKU Lv7 实现与远程复验断点（覆盖下方旧待开始状态）
+
+- 全目标 active；Ruby、Java、cs61b-fa26继续过滤。本地未编译、未运行实验；未新增Python源文件。
+- 已建立 D:/develops/git/github/rust/pku-sysy-lv7，分支 edidada/lv7-while，从Lv6最终5e2e245派生；实现while、最近层break/continue、条件重检、不可达代码控制语义检查。独立工作流 .github/workflows/lv7-while.yml；报告 reports/lv7-while.md 尚待最终验收回填。
+- 初版909bac5cbf984a32bda254b4b64e788b251dc6cf：run45023840296 completed/failure，其中official成功，runtime失败。186循环GCC/RV32及186 Koopa/LLVM完整i32对照均通过，旧回归和短路探针通过；新增RHS动态计数探针首个程序SIGSEGV，不能称Lv7验收完成。
+- 4b0b3181cd4296ae04f2bb594b6dc2dc7987ffe1已推送：独立RV32计数探针启动代码加入.option norelax，防止没有初始化gp的裸启动代码被链接器改成gp相对数据地址。生产编译器未因此改动。run45076704100当前queued，需继续观察同一run，不能因观察超时重复启动。
+- 下一步：gh run view 45076704100 -R edidada/pku-sysy-rust；失败则读取真实日志修复；成功则下载工件核验官方分数、186双链、6个RHS计数及两链活性超时负例。之后更新源码报告/README提交推送，验证最终HEAD Actions，再把原始文本工件/源码SHA256、分析及results.json纳入langnote，更新catalog并render/validate，接着Lv8。Lv7当前仍未最终验收，Lv8/9及其他课程未完成。
+- 台账隔离worktree D:/develops/git/github/langnote-csdiy-20261121；不要覆盖原langnote用户笔记。跨机源代码可 git clone --branch edidada/lv7-while https://github.com/edidada/pku-sysy-rust.git；全部构建测试继续只在GitHub Actions执行。
+
 ## 2026-11-22 PKU 编译实践Lv6条件/短路验收
 
 - Ruby/Java及cs61b-fa26继续跳过；本地只静态检查，没有编译运行实验，没有新增Python源文件。
