@@ -1,3 +1,11 @@
+## 2026-11-23 Lv8 真实官方运行时I/O验证已补充（最新断点）
+
+- 源分支edidada/lv8-func-n-global最新2a450c407e14d926c0413da2e6f52f5055d8a871已推送，run45079121307当前in_progress；包含此前832b618/run45078967776的ABI负例定位修复。观察这两个特定run，不重复启动，最终以最新HEAD完整结果为准。
+- 新scripts/verify-runtime-io.sh在固定compiler-dev镜像中链接实际/opt/lib/native及riscv32/libsysy.a，6组程序比独立Clang C参考/Koopa-LLVM/RV32的stdin、完整stdout字节和状态0；包括getint运算、getch回显、调用副作用短路、递归输出、INT_MIN/MAX及计时库、全局读入。保存库SHA256、各链stdout/stderr及checks；计时stderr只归档不作确定性比较，不能称已通过，结果仍待。
+- scripts/verify-functions.sh仍有98 GCC完整i32双链、入口对齐/sp/12保存寄存器、两类ABI破坏和40诊断/输出保留；最新工作流包含全部旧回归和官方Lv8两模式。首个实现94e3525的官方Lv8各12/12已确认，不能代替当前HEAD最终验收。
+- 已永久归档courses/lab-reports/PKU-Compilers-Lv8-evidence/historical-probe-failure：run45078461830失败日志、0/1程序文本工件、修复前后探针和diagnosis.json。静态复核旧全文件marker count2、main caller内count1，与真实失败断言相符。后续最终results清单须包含这些历史文件SHA256。
+- 源worktree D:/develops/git/github/rust/pku-sysy-lv8。完成全部CI后需读工件实际98/6/40计数及负例、重写源报告/README并提交、再次验证最终HEAD、归档分析/results/源码/原始文本SHA256、更新catalog并render/validate/提交推送。Lv8尚未验收完成；Lv9和其他课程仍待，全目标active；Ruby/Java/cs61b-fa26跳过，本地未编译运行实验，无新增Python源文件。
+
 ## 2026-11-23 Lv8 官方通过、ABI负例定位已修正（最新断点）
 
 - 94e3525的run45078284332官方Lv8两模式各12/12，真实工件已下载至D:/develops/git/github/rust/pku-sysy-lv8-evidence-45078284332/lv8-official，含递归/超8参/库/全局/调用短路。尚非最终HEAD验收。

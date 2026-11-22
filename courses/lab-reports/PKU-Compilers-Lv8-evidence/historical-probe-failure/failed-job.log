@@ -1,0 +1,10 @@
+runtime	Verify full-program functions, globals and scalar ABI	﻿2026-11-22T22:38:19.1378723Z ##[group]Run set -euo pipefail
+runtime	Verify full-program functions, globals and scalar ABI	2026-11-22T22:38:19.1379086Z ^[[36;1mset -euo pipefail^[[0m
+runtime	Verify full-program functions, globals and scalar ABI	2026-11-22T22:38:19.1379459Z ^[[36;1mbash scripts/verify-functions.sh 2>&1 | tee functions-runtime.log^[[0m
+runtime	Verify full-program functions, globals and scalar ABI	2026-11-22T22:38:19.1380788Z ^[[36;1mdocker run --rm -v "$PWD:/root/compiler" -w /root/compiler maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70 bash scripts/verify-koopa-expressions.sh evidence/functions/checks.json 98 evidence/koopa-functions 2>&1 | tee koopa-functions-runtime.log^[[0m
+runtime	Verify full-program functions, globals and scalar ABI	2026-11-22T22:38:19.1401503Z shell: /usr/bin/bash -e {0}
+runtime	Verify full-program functions, globals and scalar ABI	2026-11-22T22:38:19.1401759Z ##[endgroup]
+runtime	Verify full-program functions, globals and scalar ABI	2026-11-22T22:38:19.7808542Z Traceback (most recent call last):
+runtime	Verify full-program functions, globals and scalar ABI	2026-11-22T22:38:19.7809180Z   File "<stdin>", line 65, in <module>
+runtime	Verify full-program functions, globals and scalar ABI	2026-11-22T22:38:19.7809631Z AssertionError
+runtime	Verify full-program functions, globals and scalar ABI	2026-11-22T22:38:19.7985569Z ##[error]Process completed with exit code 1.
