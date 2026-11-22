@@ -1,3 +1,10 @@
+## 2026-11-23 Lv8递归main覆盖及CS148官方公开工程补录（最新）
+
+- PKU源分支最新b92a8e437c4ae408df338107d183569fccaedcb4已推送，run45079746192当前in_progress（官方成功、runtime执行中）。98基线之外增加main递归正例，共99完整程序；native独立验证器重命名入口时也改写递归调用，避免把递归调用误留在C harness main。此前3cf3613/run45079590792仍观察中，含真实I/O和用户函数符号隔离；最终以最新HEAD全部结果为准，不重启已有运行。
+- CS148 Fall2026官方HW3 PDF注释提取出两份匿名公开.blend工程，完整GET均200、头BLENDER，已下载D:/develops/git/github/py/cs148-fa26-assets/hw3；官方直链、文件字节及SHA256见CS148-source-audit-20261123.json，说明见同名.md。修正“工程都需登录”范围：HW1原有访问边界保留，HW3已公开；独立GitHub starter仍未确认，因此未fork/未伪造实验完成。HW8官网已列，具体附件仍待审计。
+- catalog/csdiy.md已补CS148新公开资源并render/validate通过（83行）。全部只做下载元数据核验，无Blender/本地编译实验，无新增Python源文件。新文件不是GitHub仓库，跨机按JSON官方URL重新下载并验哈希。
+- 后续先完成Lv8最新99程序与6组三链真实I/O、25单元/CLI、官方两模式和全部旧回归的工件核对，再源报告/README最终提交及最终HEADCI、分析/results/raw SHA256/catalog验收；Lv9和其他课程仍待，全目标active；Ruby/Java/cs61b-fa26过滤。
+
 ## 2026-11-23 Lv8 ABI复验通过，真实I/O宿主符号冲突已修复（最新）
 
 - 832b618/run45078967776 completed/success：真实工件98 GCC/RV32和Koopa-LLVM完整i32配对、40诊断输出保留均已逐项核验；去ra负例实际-11，破坏第9参负例状态1，均被拒绝。工件D:/develops/git/github/rust/pku-sysy-lv8-evidence-45078967776/lv8-runtime。尚不是当前最新HEAD。
