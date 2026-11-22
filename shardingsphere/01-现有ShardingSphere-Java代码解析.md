@@ -357,4 +357,4 @@ ANTLR 视角（呼应你的编译背景）：ShardingSphere 用 ANTLR 的 .g4 �
 | Hint 强制路由 | 删除，改用分区裁剪 + 索引 |
 | props: sql-show | 换成 TiDB/OB 自身慢查询日志 |
 
-下一步：02-迁移到TiDB与OceanBase.md —— 按阶段执行迁移。
+下一步：[02-迁移到TiDB与OceanBase.md](02-迁移到TiDB与OceanBase.md) —— 按阶段执行迁移。

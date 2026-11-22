@@ -172,7 +172,7 @@ WHERE o.created_at > '2026-01-01'
 ORDER BY o.created_at DESC LIMIT 100;
 ```
 
-### 3.5 删除清单（对照 01-现有ShardingSphere-Java代码解析.md）
+### 3.5 删除清单（对照 [01-现有ShardingSphere-Java代码解析.md](01-现有ShardingSphere-Java代码解析.md)）
 
 | 删除 | 替换 |
 | --- | --- |
@@ -293,4 +293,4 @@ TiDB: t_order  （一张逻辑表，HASH 分区 16）
 - 平凯数据库社区：中小电商 64 张子表合并为 1 张逻辑表、2.1TB、Lightning 11 小时、DM 延迟优化到 500ms 内
 - OceanBase 官方：OMA/OMS 迁移工具、MySQL/Oracle 兼容、多租户、RPO=0 / RTO<8s
 
-下一步：03-国内外工业界案例.md —— 谁迁了、效果如何、代价是什么。
+下一步：[03-国内外工业界案例.md](03-国内外工业界案例.md) —— 谁迁了、效果如何、代价是什么。
