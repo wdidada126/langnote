@@ -1,3 +1,10 @@
+## 2026-11-23 PKU Lv7 最终验收完成（最新断点）
+
+- 最终源码8ce1d528d93bf1a51a91f5453dc9ba597c4ae4c1，edidada/pku-sysy-rust分支edidada/lv7-while；独立lv7-while.yml，run45077185923 completed/success。远端HEAD一致。源码worktree D:/develops/git/github/rust/pku-sysy-lv7。
+- 官方Lv7两模式各12/12、18 Rust单元/CLI；186循环GCC参考完整i32双链、sp/12保存寄存器、40诊断、6动态RHS计数与双链1秒错误边活性负例、所有旧回归通过。报告/README已提交，最终工件也已下载复核。
+- 工件D:/develops/git/github/rust/pku-sysy-lv7-evidence-45077185923；跨机gh run download 45077185923 -R edidada/pku-sysy-rust。台账PKU-Compilers-Lv7-analysis.md/results.json/evidence含初次/最终原始文本和最终源码快照SHA256。catalog已登记Lv7并修正课程总状态，旧历史快照不代表当前状态。
+- 下一步从最终Lv7建立独立edidada/lv8-func-n-global，实现已读取的PKU-Compilers-Lv8-scope-audit.md完整范围；Lv8尚未实现，Lv9及其他课程仍待，全目标active。Ruby/Java/cs61b-fa26继续跳过，本地不编译/不运行实验，无新增Python源文件。
+
 ## 2026-11-23 Lv7 实现复验通过、最终报告HEAD待验（最新断点）
 
 - 4b0b318/run45076704100 completed/success：官方Lv7 Koopa/RISC-V各12/12，18 Rust单元及CLI、186循环程序双链完整i32、6 RHS计数两链3/3/5/3/2/2、两链错误条件边1秒活性负例及全部旧回归通过。已下载并检查实际工件。

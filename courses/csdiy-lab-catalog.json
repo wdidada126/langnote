@@ -5561,14 +5561,14 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/pku-sysy-rust",
           "local_path": "D:\\develops\\git\\github\\rust\\pku-sysy-rust",
-          "labs_status": "Lv1官方Koopa7/7；Lv2内存IR/目标代码生成、官方Koopa和RISC-V各7/7、234完整a0 QEMU及负对照、Rust/CLI通过；Lv3及后续未实现",
+          "labs_status": "Lv1–Lv7已按独立分支/工作流远程验收，Lv7两模式各12/12及186循环双链通过；Lv8函数/全局、Lv9数组未实现",
           "work_branch": "edidada/pku-compilers-labs",
           "checkout_status": "已克隆并建立实验分支",
           "local_commit": "17bb0febbbf83f4d15b3e6466d658bde88f223c4"
         }
       ],
       "status": "待核实最新期次",
-      "labs_status": "Lv1官方Koopa7/7；Lv2内存IR/目标代码生成、官方Koopa和RISC-V各7/7、234完整a0 QEMU及负对照、Rust/CLI通过；Lv3及后续未实现",
+      "labs_status": "Lv1–Lv7已按独立分支/工作流远程验收，Lv7两模式各12/12及186循环双链通过；Lv8函数/全局、Lv9数组未实现",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/编译原理/PKU-Compilers.md",
       "csdiy_source_blob": "8d3748d029ca463a26d0df4ba8fbd931c31d0fae",
@@ -5651,6 +5651,16 @@
           "report": "courses/lab-reports/PKU-Compilers-Lv6-analysis.md",
           "evidence": "courses/lab-reports/PKU-Compilers-Lv6-results.json",
           "run_url": "https://github.com/edidada/pku-sysy-rust/actions/runs/45022857388"
+        },
+        {
+          "lab": "lv7-while",
+          "repository": "edidada/pku-sysy-rust",
+          "branch": "edidada/lv7-while",
+          "commit": "8ce1d528d93bf1a51a91f5453dc9ba597c4ae4c1",
+          "status": "官方两模式各12/12，186循环双链、6 RHS计数/双链活性负例、18单元及CLI和旧回归通过；Lv8/9未实现",
+          "report": "courses/lab-reports/PKU-Compilers-Lv7-analysis.md",
+          "evidence": "courses/lab-reports/PKU-Compilers-Lv7-results.json",
+          "run_url": "https://github.com/edidada/pku-sysy-rust/actions/runs/45077185923"
         }
       ]
     },
@@ -9827,5 +9837,5 @@
       ]
     }
   ],
-  "progress_as_of": "2026-11-22"
+  "progress_as_of": "2026-11-23"
 }

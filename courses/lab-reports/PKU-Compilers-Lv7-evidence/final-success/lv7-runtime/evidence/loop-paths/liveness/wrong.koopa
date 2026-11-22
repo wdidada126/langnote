@@ -1,0 +1,18 @@
+fun @main(): i32 {
+%entry:
+  %v0 = alloc i32
+  store 0, %v0
+  jump %while_cond_1
+%while_cond_1:
+  %t0 = load %v0
+  %t1 = lt %t0, 3
+  br %t1, %while_cond_1, %while_end_3
+%while_body_2:
+  %t2 = load %v0
+  %t3 = add %t2, 1
+  store %t3, %v0
+  jump %while_cond_1
+%while_end_3:
+  %t4 = load %v0
+  ret %t4
+}

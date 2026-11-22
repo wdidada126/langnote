@@ -1,0 +1,31 @@
+fun @main(): i32 {
+%entry:
+  %v0 = alloc i32
+  %v1 = alloc i32
+  %v2 = alloc i32
+  %v3 = alloc i32
+  %v4 = alloc i32
+  store 1, %v0
+  store 0, %v1
+  store 7, %v2
+  %t0 = load %v0
+  store 0, %v3
+  br %t0, %sc_rhs_1, %sc_end_2
+%sc_rhs_1:
+  %t1 = load %v1
+  %t2 = ne %t1, 0
+  store %t2, %v3
+  jump %sc_end_2
+%sc_end_2:
+  %t3 = load %v3
+  store 1, %v4
+  br %t3, %sc_end_4, %sc_rhs_3
+%sc_rhs_3:
+  %t4 = load %v2
+  %t5 = ne %t4, 0
+  store %t5, %v4
+  jump %sc_end_4
+%sc_end_4:
+  %t6 = load %v4
+  ret %t6
+}
