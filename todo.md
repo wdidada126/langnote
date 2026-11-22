@@ -1,3 +1,13 @@
+## 2026-11-23 Lv8 多函数/全局及完整RV32标量ABI已接入（远程待验）
+
+- 源worktree D:/develops/git/github/rust/pku-sysy-lv8，分支edidada/lv8-func-n-global。94e352514fb51b3d211ca9e662577e59008fa90e接入CompilationUnit按顺序语义降低、全局/函数/库共享符号、直接递归、返回/实参数量检查、全局常量和零初始化、call及全局load/store双后端；run45078284332运行中。24单元及CLI构建步骤已通过，官方/全部旧运行时仍待最终结论。
+- RV32最大出参区+临时/局部+ra帧向16对齐；a0-a7和第9参起caller sp+0；callee读取新sp+frame；形参落私有槽、实参先全部求值、临时栈存跨调用保留；全局/局部符号冲突规避，数据寻址norelax。
+- CLI默认compile_program执行唯一无参int main契约；--object显式保留旧命名单函数/对象片段回归，旧脚本已相应修改；compile API为对象入口。库保留getarray/putarray指针声明，数组实参仍Lv9并明确拒绝。
+- ffe7e5027b2f16923b9994b79ca02b59563bf46e新增scripts/verify-functions.sh：98 GCC参考完整程序及RV32完整i32、入口对齐/sp/12保存寄存器，递归/全局/嵌套调用/0-160参/800局部大帧，去ra恢复与破坏第9参两类受控ABI负例；native复用verify-koopa-expressions.sh对98份完整IR独立执行。run45078420975运行中。
+- 最新3836096已推送：另加20非法完整程序×两模式40诊断/旧输出保留检查。继续gh run list -R edidada/pku-sysy-rust --branch edidada/lv8-func-n-global找该SHA对应run，读取真实失败日志修复。不要重启尚在运行的run；最新提交后新增run由push触发，旧run不作为最终HEAD结论。
+- 独立lv8-func-n-global.yml已恢复全部旧运行时/短路/循环和官方Lv1/3/4/5/6/7/8双模式，不再仅前端。需最终HEAD全部通过、查看官方实际Lv8 I/O覆盖与真实运行时结果，补报告/README、下载工件/源码SHA256、分析/results/catalog/render/validate并推送台账。尚未登记Lv8验收，未声称完整课程完成。
+- 本地仅文本/嵌入Python AST检查，无编译实验，无新增Python源文件。Ruby/Java/cs61b-fa26跳过；Lv9及其他课程仍待，全目标active。
+
 ## 2026-11-23 PKU Lv8 前端实现断点（最新）
 
 - 已从Lv7最终8ce1d52建立 D:/develops/git/github/rust/pku-sysy-lv8，分支edidada/lv8-func-n-global；首个提交df0ba81已推送。新增独立.github/workflows/lv8-func-n-global.yml，目前仅前端里程碑cargo单元/旧CLI，不能作为Lv8官方验收。
