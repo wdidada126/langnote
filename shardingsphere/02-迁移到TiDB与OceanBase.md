@@ -1,6 +1,6 @@
-# 从 ShardingSphere 迁移到 TiDB / OceanBase：工程实施指南
+# 从 ShardingSphere 5.5.3 迁移到 TiDB / OceanBase：工程实施指南
 
-> **一句话**：迁移不是「换个 JDBC URL」这么简单，而是**五阶段工程**——评估 → 全量导出 → 批量导入 → 增量同步 → 灰度切流（保留回滚）。真正容易翻车的是**第一阶段（兼容性）**和**最后一阶段（切流与回滚）**，中间的数据搬运反而最可控。
+> 一句话：迁移不是「换个 JDBC URL」这么简单，而是五阶段工程 —— 评估 → 全量导出 → 批量导入 → 增量同步 → 灰度切流（保留回滚）。真正容易翻车的是第一阶段（兼容性）和最后一阶段（切流与回滚），中间的数据搬运反而最可控。
 
 ---
 
@@ -11,7 +11,7 @@
 | 数据量 < 1 亿、单机 MySQL 加索引/缓存够用 | 先别迁，ShardingSphere 不是瓶颈 |
 | 强依赖复杂存储过程、UDF、特定 MySQL 方言 | 先做兼容评估，改造成本可能超过收益 |
 | 团队无法承担灰度 + 回滚演练 | 暂缓；硬切是最大风险 |
-| 正在做 ShardingSphere 大版本升级（3.x→5.x） | 先稳定一个版本再迁，避免双重变量 |
+| 刚升级到 5.5.3、配置尚未稳定 | 先跑稳一个版本再迁，避免双重变量 |
 
 ---
 
@@ -21,15 +21,15 @@
 | --- | --- | --- | --- |
 | MySQL 协议/语法 | 兼容 MySQL 5.7 协议，大部分 SQL 可用 | 兼容 MySQL 与 Oracle 双模式 | 用官方评估工具扫一遍 |
 | 存储过程 / 触发器 / 函数 | 部分支持，复杂逻辑建议上移到业务层 | 支持存储过程、触发器（Oracle 模式更完整） | 下沉到业务代码 |
-| 分区表语法 | 支持 `PARTITION BY RANGE/HASH/LIST` | 支持 Hash/Range/Key 分区 | 把原分片规则改成分区表达式 |
-| `AUTO_INCREMENT` | 支持；高并发写入建议 `AUTO_RANDOM` 避免热点 | 支持自增/序列 | 显式主键，避免隐式 `_tidb_rowid` 热点 |
-| 外键约束 | 语法兼容但**不强制**执行 | 视版本/模式 | 完整性校验放应用层 |
+| 分区表语法 | 支持 PARTITION BY RANGE/HASH/LIST | 支持 Hash/Range/Key 分区 | 把原分片规则改成分区表达式 |
+| AUTO_INCREMENT | 支持；高并发写入建议 AUTO_RANDOM 避免热点 | 支持自增/序列 | 显式主键，避免隐式 _tidb_rowid 热点 |
+| 外键约束 | 语法兼容但不强制执行 | 视版本/模式 | 完整性校验放应用层 |
 | 事务隔离级别 | 快照隔离（SI）/ 读已提交 | 读已提交 / 可重复读（Oracle 模式） | 核对业务对隔离级别的假设 |
-| 跨库 JOIN | 原生支持，优化器下推 | 原生支持 | 删掉绑定表/广播表配置 |
-| 字符集/排序规则 | 注意 `utf8mb4_bin` vs `general_ci` | 类似 | 统一大小写敏感语义 |
+| 跨库 JOIN | 原生支持，优化器下推 | 原生支持 | 删掉 binding-tables / !BROADCAST 配置 |
+| 字符集/排序规则 | 注意 utf8mb4_bin vs general_ci | 类似 | 统一大小写敏感语义 |
 | 大事务 | 有事务大小限制 | 有大事务限制 | 拆批，避免超大批量 DML |
 
-> 工具：TiDB 侧用官方兼容性扫描/评估；OceanBase 侧用 **OMA**（评估）与 **OMS**（迁移与校验）。
+工具：TiDB 侧用官方兼容性扫描/评估；OceanBase 侧用 OMA（评估）与 OMS（迁移与校验）。
 
 ---
 
@@ -37,12 +37,27 @@
 
 把「N 个物理库 × M 张物理表」合并成「一张逻辑大表 + 分区」。
 
-### 2.1 迁移前（ShardingSphere）
+### 2.1 迁移前（ShardingSphere 5.5.3）
 
-```
-ds_0.t_order_0 ... ds_0.t_order_9
-ds_1.t_order_0 ... ds_1.t_order_9
-逻辑表 t_order，分片键 order_id / user_id
+```yaml
+rules:
+  - !SHARDING
+    tables:
+      t_order:
+        actualDataNodes: ds_${0..1}.t_order_${0..1}
+        databaseStrategy:
+          standard:
+            shardingColumn: user_id
+            shardingAlgorithmName: database_inline
+        tableStrategy:
+          standard:
+            shardingColumn: order_id
+            shardingAlgorithmName: table_inline
+        keyGenerateStrategy:
+          column: order_id
+          keyGeneratorName: snowflake
+    bindingTables:
+      - t_order,t_order_item
 ```
 
 ### 2.2 迁移后（TiDB）
@@ -62,11 +77,12 @@ PARTITION BY HASH(user_id) PARTITIONS 16;
 -- PARTITION BY RANGE COLUMNS(created_at) (...)
 ```
 
-**关键决策**：
-- 分区键尽量选**查询高频且分布均匀**的列（user_id / tenant_id）；
-- 高频时间范围查询 + 历史清理 → 用 `RANGE COLUMNS(created_at)`；
-- 高并发写入不要用连续自增主键 → `AUTO_RANDOM` 或 `SHARD_ROW_ID_BITS`；
-- 不再需要 `t_order_item` 与主表「绑定表」——优化器直接做分布式 JOIN。
+关键决策：
+
+- 分区键尽量选查询高频且分布均匀的列（user_id / tenant_id）
+- 高频时间范围查询 + 历史清理 → 用 RANGE COLUMNS(created_at)
+- 高并发写入不要用连续自增主键 → AUTO_RANDOM 或 SHARD_ROW_ID_BITS
+- 不再需要 t_order_item 与主表「绑定表」—— 优化器直接做分布式 JOIN
 
 ### 2.3 迁移后（OceanBase）
 
@@ -85,13 +101,14 @@ CREATE TABLE `t_order` (
 
 ## 3. 阶段三：Java 代码改造（前后对照）
 
-### 3.1 DataSource：从 Sharding 到普通数据源
+### 3.1 DataSource：从 ShardingSphere 到普通数据源
 
 ```java
-// ===== 迁移前：ShardingSphere 3.x =====
-@Autowired private ShardingDataSource shardingDataSource;   // 多数据源 Map + 分片规则
+// 迁移前：ShardingSphere 5.5.3
+DataSource ds = YamlShardingSphereDataSourceFactory.createDataSource(
+        new File("config-sharding.yaml"));
 
-// ===== 迁移后：TiDB / OceanBase =====
+// 迁移后：TiDB / OceanBase
 @Bean
 public DataSource tidbDataSource() {
     HikariConfig cfg = new HikariConfig();
@@ -104,14 +121,13 @@ public DataSource tidbDataSource() {
 // 业务 DAO 不变：JdbcTemplate / MyBatis 照常操作逻辑表 t_order
 ```
 
-> TiDB 用 MySQL 协议端口 **4000**；OceanBase MySQL 模式默认 **2881**（2882 为 RPC）。改连接串即可，JDBC 驱动不变。
+TiDB 用 MySQL 协议端口 4000；OceanBase MySQL 模式默认 2881（2882 为 RPC）。改连接串即可，JDBC 驱动不变。
 
 ### 3.2 主键：从 SNOWFLAKE 到库内生成
 
 ```java
-// 迁移前（README.md:53）：setKeyGeneratorColumnName("order_id") + SNOWFLAKE 全局 ID
-// 迁移后：让数据库生成，Java 侧不再需要 IdWorker / ShardingKeyGenerator
-// INSERT 后 JDBC 取回自增主键：
+// 迁移前（5.5.3）：keyGenerators: SNOWFLAKE，Java 侧无感知
+// 迁移后：让数据库生成，Java 侧 JDBC 取回自增主键
 GeneratedKeyHolder holder = new GeneratedKeyHolder();
 jdbcTemplate.update(con -> {
     PreparedStatement ps = con.prepareStatement(
@@ -123,10 +139,10 @@ jdbcTemplate.update(con -> {
 Long orderId = holder.getKey().longValue();
 ```
 
-### 3.3 事务：从 XA/Seata 注解到原生事务
+### 3.3 事务：从 XA/BASE 注解到原生事务
 
 ```java
-// 迁移前：@ShardingSphereTransactionType(TransactionType.XA) + @Transactional
+// 迁移前：transaction.defaultType: XA + @ShardingSphereTransactionType(TransactionType.XA)
 // 迁移后：普通 @Transactional，分布式事务由内核保证
 @Transactional
 public void createOrderWithItem(Order o, OrderItem item) {
@@ -156,29 +172,31 @@ WHERE o.created_at > '2026-01-01'
 ORDER BY o.created_at DESC LIMIT 100;
 ```
 
-### 3.5 删除清单（对照 [`01`](01-现有ShardingSphere-Java代码解析.md) 第 7 节）
+### 3.5 删除清单（对照 01-现有ShardingSphere-Java代码解析.md）
 
 | 删除 | 替换 |
 | --- | --- |
-| `ShardingDataSourceFactory` / `ShardingRuleConfiguration` | HikariCP / Druid 普通 `DataSource` |
-| `PreciseShardingAlgorithm` / `RangeShardingAlgorithm` 实现类 | 库内 `PARTITION BY` |
-| `key-generate-strategy: SNOWFLAKE` | `AUTO_INCREMENT` / `AUTO_RANDOM` / 序列 |
-| `@ShardingSphereTransactionType(XA)` | 原生 `@Transactional` |
-| `binding-tables` / `broadcast-tables` | 优化器 JOIN / 复制表 |
-| `Hint` 强制路由、`sql.show` | 分区裁剪 + 数据库慢查询日志 |
+| ShardingSphereDataSourceFactory / YamlShardingSphereDataSourceFactory | HikariCP / Druid 普通 DataSource |
+| actualDataNodes / shardingAlgorithms | 库内 PARTITION BY |
+| 分片算法实现类 + META-INF/services SPI 文件 | 无 |
+| keyGenerators: SNOWFLAKE | AUTO_INCREMENT / AUTO_RANDOM / 序列 |
+| transaction.defaultType: XA / @ShardingSphereTransactionType | 原生 @Transactional |
+| binding-tables / !BROADCAST | 优化器 JOIN / 复制表 |
+| Hint 强制路由、sql-show | 分区裁剪 + 数据库慢查询日志 |
+| DistSQL 运维脚本 | TiDB Dashboard / OB OCP + SQL |
 
 ---
 
 ## 4. 阶段四：数据迁移（五阶段流水线）
 
-来自 PingCAP 官方 playbook 的五阶段：**assess → export → bulk load → replicate → cutover**。
+来自 PingCAP 官方 playbook 的五阶段：assess → export → bulk load → replicate → cutover。
 
 | 阶段 | TiDB 工具 | OceanBase 工具 | 要点 |
 | --- | --- | --- | --- |
-| 1 评估 | 兼容性扫描 | **OMA** | 先找出不能平滑迁移的特性 |
-| 2 全量导出 | **Dumpling** | **OMS** | Dumpling 会记录 **binlog position**（在 metadata 里），丢失就要重导 |
-| 3 批量导入 | **TiDB Lightning** | OMS / `LOAD DATA` | `backend=local` 直接写 SST，最快但导入期间目标表**不可服务**；`backend=tidb` 走 SQL 保持在线但慢 |
-| 4 增量同步 | **DM**（读 binlog）/ **TiCDC** | OMS 增量 | 延迟降到 0 才能切流 |
+| 1 评估 | 兼容性扫描 | OMA | 先找出不能平滑迁移的特性 |
+| 2 全量导出 | Dumpling | OMS | Dumpling 会记录 binlog position（在 metadata 里），丢失就要重导 |
+| 3 批量导入 | TiDB Lightning | OMS / LOAD DATA | backend=local 直接写 SST，最快但导入期间目标表不可服务；backend=tidb 走 SQL 保持在线但慢 |
+| 4 增量同步 | DM（读 binlog）/ TiCDC | OMS 增量 | 延迟降到 0 才能切流 |
 | 5 切流 | 改连接串 + 灰度 | 同左 | 源库保留 1~2 周作为回滚目标 |
 
 ### 4.1 全量 + 增量命令示意（TiDB）
@@ -204,7 +222,7 @@ tiup tidb-lightning -config tidb-lightning.toml
 tiup dmctl --master-addr 127.0.0.1:8261 start-task dm-task.yaml
 ```
 
-**速度量级**（官方文档）：DM 约 30–50 GiB/h；Lightning `local` 后端最高约 **500 GiB/h**。所以 ≥1 TiB 的数据集必须用 Dumpling + Lightning，而不是只靠 DM。
+速度量级（官方文档）：DM 约 30–50 GiB/h；Lightning local 后端最高约 500 GiB/h。所以 ≥1 TiB 的数据集必须用 Dumpling + Lightning，而不是只靠 DM。
 
 ### 4.2 多张分片表 → 一张逻辑表
 
@@ -213,7 +231,8 @@ MySQL: ds_0.t_order_0 ... ds_1.t_order_9  （64 张子表）
    ↓ Dumpling 导出 + Lightning 导入时按正则合并
 TiDB: t_order  （一张逻辑表，HASH 分区 16）
 ```
-导入时可用 `table-filter` 把 `t_order_*` 统一映射到 `t_order`；应用侧从此只认一张表。
+
+导入时可用 table-filter 把 t_order_* 统一映射到 t_order；应用侧从此只认一张表。
 
 ---
 
@@ -240,18 +259,18 @@ TiDB: t_order  （一张逻辑表，HASH 分区 16）
 
 | 规矩 | 原因 |
 | --- | --- |
-| **不要一次性全切** | 灰度 + 可快速回滚是唯一保险绳 |
-| 新库写失败**不能阻断主流程** | 记日志/告警 + 补偿队列异步重试；靠 binlog 同步与对账补齐 |
+| 不要一次性全切 | 灰度 + 可快速回滚是唯一保险绳 |
+| 新库写失败不能阻断主流程 | 记日志/告警 + 补偿队列异步重试；靠 binlog 同步与对账补齐 |
 | 双写持续到最后一刻 | 任何时刻都能一键切回旧库 |
-| 回滚脚本上线前演练 3 次 | 真实回滚时不能「摸着石头过河」 |
+| 回滚脚本上线前演练 3 次 | 真实回滚时不能摸着石头过河 |
 | 旧库先只读保留 1~2 周 | 覆盖未被测试发现的边界场景 |
 
 ### 5.3 三层数据校验（缺一不可）
 
 | 层次 | 方法 | 作用 |
 | --- | --- | --- |
-| 行数校验 | `COUNT(*)` / 分片计数 | 秒级发现数量差异 |
-| 分片哈希 | 按分片键范围做 `SUM`/`HASH` 对比 | 分钟级定位不一致批次 |
+| 行数校验 | COUNT(*) / 分片计数 | 秒级发现数量差异 |
+| 分片哈希 | 按分片键范围做 SUM/HASH 对比 | 分钟级定位不一致批次 |
 | 逐行对比 | 抽样/全量字段级比对 | 精确定位字段错位 |
 
 ---
@@ -260,7 +279,7 @@ TiDB: t_order  （一张逻辑表，HASH 分区 16）
 
 | 产品 | 要点 |
 | --- | --- |
-| TiDB | 热点 Region 用 `SHARD_ROW_ID_BITS` / `AUTO_RANDOM`；关注 Region 大小与均衡；慢查询用 `EXPLAIN` + 结构化慢日志；HTAP 用 TiFlash 承接分析查询 |
+| TiDB | 热点 Region 用 SHARD_ROW_ID_BITS / AUTO_RANDOM；关注 Region 大小与均衡；慢查询用 EXPLAIN + 结构化慢日志；HTAP 用 TiFlash 承接分析查询 |
 | OceanBase | 分区键选择决定负载均衡；多租户做资源隔离；利用行列混合存储承接实时分析；压缩降低存储（案例中 22.7TB→2.9TB） |
 | 两者通用 | 大事务拆批；DDL 在线执行但仍应避开高峰；监控从第一天就开始（慢 SQL、错误率、延迟） |
 
@@ -268,10 +287,10 @@ TiDB: t_order  （一张逻辑表，HASH 分区 16）
 
 ## 7. 来源
 
-- PingCAP: *Legacy Database Migration to TiDB: A Step-by-Step Playbook*（五阶段、Dumpling/Lightning/DM、保留回滚 1~2 周、MNC Bank 案例）
-- PingCAP Docs: *Migrate MySQL of Large Datasets to TiDB*（DM 30–50 GiB/h、Lightning local 最高 500 GiB/h、binlog 位点）
+- PingCAP: Legacy Database Migration to TiDB: A Step-by-Step Playbook（五阶段、Dumpling/Lightning/DM、保留回滚 1~2 周、MNC Bank 案例）
+- PingCAP Docs: Migrate MySQL of Large Datasets to TiDB（DM 30–50 GiB/h、Lightning local 最高 500 GiB/h、binlog 位点）
 - CSDN 实践复盘：3.5TB、灰度 5%→50%→100%、零停机、P99 85ms→12ms、三层校验、回滚演练 3 次
 - 平凯数据库社区：中小电商 64 张子表合并为 1 张逻辑表、2.1TB、Lightning 11 小时、DM 延迟优化到 500ms 内
 - OceanBase 官方：OMA/OMS 迁移工具、MySQL/Oracle 兼容、多租户、RPO=0 / RTO<8s
 
-**下一步**：[`03-国内外工业界案例.md`](03-国内外工业界案例.md) —— 谁迁了、效果如何、代价是什么。
+下一步：03-国内外工业界案例.md —— 谁迁了、效果如何、代价是什么。

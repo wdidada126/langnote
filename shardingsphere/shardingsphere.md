@@ -23,8 +23,6 @@ DBCP，C3P0，Druid, HikariCP 数据库连接池
 
 支持读写分离
 
-
-
 5.0 快照版
 
 ```shell
@@ -70,21 +68,9 @@ Caused by: org.xml.sax.SAXParseException; lineNumber: 55; columnNumber: 127; cvc
 	... 14 more
 ```
 
-
-
-
-
-
-
 http://www.iocoder.cn/Sharding-JDBC/sql-parse-1/?github&1602
 
 1.5版本的ss
-
-
-
-
-
-
 
 ORCHESTRATE WORKLOADS是什么？
 这是orchestration的使用场景。与“container”不同，“orchestration”这个词完美地描述了Kubernetes所扮演的角色。虽然有些人已经用乐队指挥来说明这个概念，但是在音乐和分布式应用中，指挥家和orchestrator之间存在着很大的区别。orchestration的行为为单个应用程序提供了协同工作的模式，就像乐队中的乐器一样。当作曲家创作出软件的原始模式，包括它的旋律线条和节奏（组装一个软件容器的术语实际上是作曲）时，管弦乐师会让乐曲听起来。
@@ -112,24 +98,13 @@ KUBERNETES 是平台，还是其他什么？
 
 然而，正如Gracely的评论本身所表明的那样，由于这些集合的任何一个产品都无疑是一个平台，而Kubernetes是其中心的推动者，那么所有这些结果都应该是“Kubernetes平台”。Red Hat的OpenShift就是一个突出的例子，还有最新2.0版本的Rancher。
 
-
-
-
-
-
 tps高的应用，使用ss后，启动慢
 
 因为要预解析sql
 
-
-
 [sharding-jdbc之ANTLR4 SQL解析]( https://www.liangzl.com/get-article-detail-142604.html )
 
-
-
 AddColumnDefinitionExtractor
-
-
 
 解析sql语句的语法是
 
@@ -140,28 +115,17 @@ org.antlr.v4.runtime.tree.ParseTree
 grammarName_Lexer
 grammarName_Parser
 
-
-
 ```
 antlr-v4-grammar-plugin idea插件，有图形界面Java grammar viewhttps://www.crifan.com/antlr_v3_syntax_fragment/
 ```
 
-
-
 ### opentracing
-
-
 
 不同编程语言实现
 
 https://opentracing.io/registry/
 
-
-
-
 ### Mockito
-
-
 
 Meituan-Dianping Zebra  ss竞品
 
@@ -173,20 +137,17 @@ Meituan-Dianping Zebra  ss竞品
     <version>1.1</version>
 </dependency>
 
-
-
 io.shardingsphere:sharding-jdbc
 
 ss版本
 Apache官方发布从4.0.0版本开始
 3.1.0	04-Jan-2019
 3.1.0.M1	19-Dec-2018
-‎3.0.0	23-Oct-2018
-‎3.0.0.M4	28-Sep-2018
+3.0.0	23-Oct-2018
+3.0.0.M4	28-Sep-2018
 3.0.0.M3	05-Sep-2018
 3.0.0.M2	08-Aug-2018
-‎3.0.0.M1	21-May-2018
-
+3.0.0.M1	21-May-2018
 
 ### issure 3813
 Oracle all syntax
@@ -211,7 +172,6 @@ ss版本4.0 RC 1
 ROADMAP.md
 Sharding-JDBC-ROADMAP.md
 
-
 #### 功能
 
 ###### 数据分片
@@ -225,7 +185,6 @@ Sharding-JDBC-ROADMAP.md
 - XA强一致事务
 - 柔性事务
 
-
 ###### 数据库治理
 配置动态化
 编排 & 治理
@@ -233,12 +192,9 @@ Sharding-JDBC-ROADMAP.md
 可视化链路追踪
 弹性伸缩(规划中)
 
-
-
 分享从当今分布式数据库所关注的6大重点（分布式存储、计算存储分离、分布式事务、弹性伸缩、多数据副本、HTAP）切入主题，重点阐述了Apache ShardingSphere在数据分片、分布式事务、弹性伸缩和分布式治理的方面的核心功能，以及如何使用Apache ShardingSphere搭建分布式数据库生态。其中，在受到广泛关注的分布式事务部分，重点介绍了京东数科自研的高性能分布式事务中间件JDTX解决方案。在探讨Apache ShardingSphere的未来规划时，可插拔架构、SQL兼容度提升、多数据副本、云原生和多元数据融合平台等几方面话题成为了关注的重点。分享的尾声着重介绍了如何参与和回馈Apache ShardingSphere社区，期待对开源感兴趣的小伙伴能够越来越多的参与到社区建设中。
 
 https://zhuanlan.zhihu.com/p/93984576
-
 
 #### git操作
 
@@ -261,27 +217,22 @@ git push origin dev
 
 #### ss使用的三方库
 
-
 #### yaml
 
 snakeyyaml这个库来解析
-
 
 原理：java bean直接序列化到yaml文件
 yaml文件直接逆序列化到java bean
 
 类比：json Gson
 
-
 github.com/edidada/testyaml
-
 
 org.apache.shardingsphere.shardingjdbc.api.yaml.YamlEncryptDataSourceFactory
 org.apache.shardingsphere.core.yaml.engine.DefaultYamlRepresenter
 
 对应的java bean类
 YamlRootEncryptRuleConfiguration
-
 
 ss配置文件
 YamlConfiguration
@@ -293,14 +244,12 @@ YamlRootEncryptRuleConfiguration
 
 sharding 3.0 4.0版本，对应的xsd文件不一样 dubbo也有类似的问题
 
-
 springboot-shardingJDBC 使用Spring Boot + Sharding-JDBC 快速简单地实现数据库读写分离
 
 zk在ss中的作用是？
 orchestration中要用
 存储配置数据，相当于配置中心
 shardingsphere 2.0添加的
-
 
 ShardingSphere官网操作指南补充和重点整理-分布式事务-参考示例（十二）
 https://blog.csdn.net/penker_zhao/article/details/100934123
@@ -310,19 +259,14 @@ ShardingSphere默认的XA事务管理器为Atomikos，在项目的logs目录中�
 也可以通过在项目的classpath中添加jta.properties来定制化Atomikos配置项。具体的配置规则请参考Atomikos的官方文档。
 原文链接：https://blog.csdn.net/penker_zhao/article/details/100934123
 
-
-
 ShardingProxy
 Sharding-Sidecar
 
 1.0
 
-
-
 ### yaml
 
 snakeyaml
-
 
 三方框架
 
@@ -349,9 +293,6 @@ io.shardingsphere.core.AllCoreTests
 手册：https://shardingsphere.apache.org/document/current/cn/manual/
 
 看javadoc api
-
-
-
 
 《未来架构：从服务化到云原生》读书笔记
 
@@ -406,14 +347,12 @@ ss有哪些jar包，分别是什么作用，如果要实现分库？
 - subquery
 - case when
 
-
 java.util.Properties
 ShardingProperties(final Properties props)
 
 io.shardingsphere.core.constant.properties.ShardingProperties
 
 io.shardingsphere.core.constant.DatabaseType
-
 
 ConnectionMode是enum，MEMORY_STRICTLY, CONNECTION_STRICTLY
 
@@ -422,7 +361,6 @@ java jdbc的代码，在哪儿实现的查询？
 
 ShardingDatabasesConfiguration
 
-
 ShardingDataSource
 
     @Override
@@ -430,8 +368,6 @@ ShardingDataSource
         return new ShardingConnection(dataSourceMap, shardingContext);
     }
 
-
-​	
 ShardingConnection
 
 AbstractConnectionAdapter
@@ -446,7 +382,6 @@ io.shardingsphere.shardingjdbc.jdbc.core.statement.ShardingStatement
 ShardingStatement
 
 statement int executeUpdate(String sql)
-
 
 io.shardingsphere.shardingjdbc.jdbc.core.resultset.ShardingResultSet
 
@@ -474,7 +409,6 @@ SQLToken 抽象类
 官方文档
 https://shardingsphere.apache.org/document/legacy/3.x/document/cn/overview/
 
-
 垂直拆分
 水平拆分
 逻辑表
@@ -488,8 +422,6 @@ https://shardingsphere.apache.org/document/legacy/3.x/document/cn/overview/
 指分片规则一致的主表和子表。例如：t_order表和t_order_item表，均按照order_id分片，则此两张表互为绑定表关系
 
 广播表
-
-
 
 分片算法
 通过分片算法将数据分片，支持通过=、BETWEEN和IN分片。分片算法需要应用方开发者自行实现，可实现的灵活度非常高。
@@ -505,17 +437,13 @@ Hint分片算法
 
 DQL、DML、DDL、DCL、TCL、MySQL的DAL
 
-
-
 源码
 
 io.shardingsphere.core.constant.properties.ShardingPropertiesConstant
 
-
 guava
 
 Optional
-
 
 源码
 
@@ -535,13 +463,10 @@ io.shardingsphere.api.algorithm.sharding.ShardingValue
 ShardingPreparedStatement
 PreparedStatementRoutingEngine
 
-
 文档
 limit 1000 10的实现，优化
 
 多看官方文档
-
-
 
 ![ss 架构](imgs/ss_architect.png)
 
@@ -551,7 +476,7 @@ limit 1000 10的实现，优化
 
 Apache ShardingSphere 是在既有数据库之上提供分片、读写分离、加密、脱敏、影子库、分布式事务、流量治理与迁移能力的 Database Plus 生态，不是自带分布式存储引擎。数据仍由 MySQL、PostgreSQL 等底层数据库保存，容量、复制、备份、SQL 兼容性和故障恢复不能因为引入中间件而自动解决。
 
-截至 2026-08，官方最新发布为 **5.5.3**，发布日期为 2026-03-01。旧笔记中的 1.x--4.x XML/XSD、`io.shardingsphere` 包名和 orchestration 配置不能与 5.x YAML/DistSQL/规则模型混用；升级必须以目标版本文档、依赖 BOM、完整 SQL 回归和灰度流量验证为准。
+截至 2026-08，官方最新发布为 5.5.3，发布日期为 2026-03-01。旧笔记中的 1.x--4.x XML/XSD、`io.shardingsphere` 包名和 orchestration 配置不能与 5.x YAML/DistSQL/规则模型混用；升级必须以目标版本文档、依赖 BOM、完整 SQL 回归和灰度流量验证为准。
 
 | 形态 | 部署位置 | 优势 | 主要代价 |
 | --- | --- | --- | --- |
@@ -631,11 +556,11 @@ POC 必测：单路由与全路由、绑定表 Join、广播表写、范围查�
 
 常见问题：
 
-- **ShardingSphere 是分布式数据库吗？** 它在上层提供分布式数据库能力，但不替代底层数据库的存储、复制与备份。
-- **为什么一定要有分片键？** 它决定路由范围；没有它往往广播所有分片，延迟和数据库负载线性放大。
-- **为何绑定表重要？** 相同分片规则使关联可在同一数据节点执行，避免无意义的跨片笛卡尔组合。
-- **分库分表后能否随意分页/排序？** 能否正确合并不等于性能可接受；深分页和全局排序会放大每片扫描与内存。
-- **为何不直接 XA？** XA 处理原子性，不解决热点、慢 SQL、幂等、外部服务和恢复运维成本。
+- ShardingSphere 是分布式数据库吗？ 它在上层提供分布式数据库能力，但不替代底层数据库的存储、复制与备份。
+- 为什么一定要有分片键？ 它决定路由范围；没有它往往广播所有分片，延迟和数据库负载线性放大。
+- 为何绑定表重要？ 相同分片规则使关联可在同一数据节点执行，避免无意义的跨片笛卡尔组合。
+- 分库分表后能否随意分页/排序？ 能否正确合并不等于性能可接受；深分页和全局排序会放大每片扫描与内存。
+- 为何不直接 XA？ XA 处理原子性，不解决热点、慢 SQL、幂等、外部服务和恢复运维成本。
 
 学习顺序：先读本目录的 [README](README.md)、[分片专项](ss.md)、[Shadow](shardingsphere_shadow.md) 与 [编排旧笔记](shardingsphere_orchestration.md)，再以 5.5.3 官方 Quick Start 建立两个数据源的最小单路由示例；随后加入绑定表、广播表、读写分离和迁移演练。真正掌握的标准是能说明一条业务 SQL 路由到哪里、为什么不会跨片、失败后如何恢复，以及扩容时数据如何安全迁移。
 
