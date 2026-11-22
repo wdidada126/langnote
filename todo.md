@@ -1,3 +1,11 @@
+## 2026-11-23 Lv8真实I/O修复已验，99程序版本待结论（最新）
+
+- 3cf3613/run45079590792已completed/success。下载工件D:/develops/git/github/rust/pku-sysy-lv8-evidence-45079590792/lv8-runtime并逐项核验6组三链真实libsysy stdout hex=expected、returncode0；包括保留合法read函数名的第6例，生成完整程序非main符号隔离/C参考宏隔离均有效。native库SHA256 1ae140c33ce50417e5405c1eff4e013b72e8f3e5baae743cfd74e7842f339c94；RV32库4dff844c2c851e0054d630882b616f844faaf7e68cc42e378bc9966407fe7ce1。
+- 最新b92a8e4/run45079746192仍in_progress（官方success、runtime循环阶段后续执行），包含递归main使完整程序集增99及native入口重命名同步递归调用。不要改回98或删新用例；观察同一run实际结果，不重复启动。source D:/develops/git/github/rust/pku-sysy-lv8、branch edidada/lv8-func-n-global。
+- 下一步99版本成功后下载核对99/6/40、25单元/CLI与ABI负例/全部旧项，重写reports/lv8-func-n-global.md中的旧pending I/O状态并更新README，提交推送后验证最终报告HEAD，再归档所有源码/原始文本/hash/分析/results/catalog和render/validate。当前catalog仍未登记Lv8最终验收；历史failure diagnosis的修复状态已回填实证。
+- CS148两份HW3匿名官方.blend已完整下载至D:/develops/git/github/py/cs148-fa26-assets/hw3，直链/hash及跨机恢复见CS148-source-audit-20261123.json/md，catalog和剩余源索引已同步（d5336910）。仍无已确认独立GitHub starter、未fork、未执行实验；不把下载或源码获取误计实验完成。
+- Lv9及其他课程仍待，全目标active；Ruby/Java/cs61b-fa26跳过，无本地编译实验/无新增Python源文件。
+
 ## 2026-11-23 Lv8递归main覆盖及CS148官方公开工程补录（最新）
 
 - PKU源分支最新b92a8e437c4ae408df338107d183569fccaedcb4已推送，run45079746192当前in_progress（官方成功、runtime执行中）。98基线之外增加main递归正例，共99完整程序；native独立验证器重命名入口时也改写递归调用，避免把递归调用误留在C harness main。此前3cf3613/run45079590792仍观察中，含真实I/O和用户函数符号隔离；最终以最新HEAD全部结果为准，不重启已有运行。
