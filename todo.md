@@ -1,3 +1,10 @@
+## 2026-11-23 Lv7 实现复验通过、最终报告HEAD待验（最新断点）
+
+- 4b0b318/run45076704100 completed/success：官方Lv7 Koopa/RISC-V各12/12，18 Rust单元及CLI、186循环程序双链完整i32、6 RHS计数两链3/3/5/3/2/2、两链错误条件边1秒活性负例及全部旧回归通过。已下载并检查实际工件。
+- 报告及README已更新，最终源码8ce1d528d93bf1a51a91f5453dc9ba597c4ae4c1推送到edidada/lv7-while；run45077185923当前in_progress，必须观察该最终HEAD结果，不重复启动或用前一次绿灯代替。
+- 本机工件D:/develops/git/github/rust/pku-sysy-lv7-evidence-45076704100；已归档287份原始文本至courses/lab-reports/PKU-Compilers-Lv7-evidence/initial-success，results.json保存逐文件SHA256及明确pending状态。最终报告HEAD通过后下载最终工件、更新results/分析/catalog与Lv7范围审计，再render/validate并提交推送；目前catalog尚未登记Lv7完成。
+- Lv8官方五章节已读取并写入PKU-Compilers-Lv8-scope-audit.md（3629163b已推送），包括超过8参ABI、递归、全局和真实库I/O。Lv8尚未实现，Lv9及其他课程仍待；全目标active，Ruby/Java/cs61b-fa26过滤、本地不编译不运行实验。
+
 ## 2026-11-23 PKU Lv7 实现与远程复验断点（覆盖下方旧待开始状态）
 
 - 全目标 active；Ruby、Java、cs61b-fa26继续过滤。本地未编译、未运行实验；未新增Python源文件。
