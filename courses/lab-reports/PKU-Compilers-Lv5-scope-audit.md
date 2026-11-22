@@ -1,3 +1,7 @@
+## 2026-11-22验收回填
+
+本审计已落地：最终dede933/run45021064167 completed/success，官方两模式各7/7，182作用域程序双链、十四单元/CLI、40诊断通过。详见PKU-Compilers-Lv5-analysis.md与results.json。下方实施前“尚未建立/实现”由本条取代；后续转Lv6。
+
 # PKU Lv5范围审计（2026-11-21）
 
 [官方Lv5文档](https://github.com/pku-minic/online-doc/blob/master/docs/lv5-block-n-scope/README.md)已读取。Lv5新增嵌套语句块、可选表达式语句和空语句。当前Lv4实现仍为平坦块，不能凭Lv4测试计为Lv5完成。

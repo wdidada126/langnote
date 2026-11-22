@@ -1,3 +1,12 @@
+## 2026-11-22 PKU 编译实践Lv5作用域验收
+
+- Ruby/Java及cs61b-fa26继续跳过；本地只静态读写/语法检查，没有编译运行实验，没有新增Python源文件。
+- 独立worktree D:/develops/git/github/rust/pku-sysy-lv5，分支edidada/lv5-block-n-scope，从已验Lv4 3f69c28建立；最终dede93306c7f75a6d24b65274292746724b3a3f4已推送且远端HEAD一致；独立.github/workflows/lv5-block-n-scope.yml，run45021064167 completed/success。
+- 嵌套块、作用域栈/最近查找、同层重名、遮蔽后恢复外层可写性、表达式/空语句、全函数唯一局部槽及嵌套return终止已实现。常量初始化占位，避免误读外层同名值。后续源码仍语义检查，但不生成首return后IR。
+- 官方Lv5 Koopa/RISC-V各7/7（Lv1各7/7、Lv3各28/28、Lv4各14/14），十四单元/CLI通过。182 GCC参考作用域程序双链逐项比完整i32，含26命名入口、128层嵌套、800兄弟块、sp/全部12保存寄存器与同低字节负例；20非法源码×2模式诊断/旧输出保留，共40检查。旧366声明/折叠、185表达式双链、234常量回归保留。
+- 初版7504191/run44920295381通过；报告/README归档后的dede933/run45021064167再次通过。台账分析/结果/原始工件/源码SHA256在courses/lab-reports/PKU-Compilers-Lv5-*；本地工件D:/develops/git/github/rust/pku-sysy-lv5-evidence-45021064167；跨机gh run download 45021064167 -R edidada/pku-sysy-rust。规范blob4aad5b2d9304876d7004b3503596afda2b4a378b，工具镜像固定摘要沿用Lv3。
+- 下一步按PKU-Compilers-Lv6-scope-audit.md从最终Lv5建立独立edidada/lv6-if。已读取官方if/else、短路和测试章节：需最近else、CFG/br/jump、各块终止、逻辑与常量短路及动态RHS路径证明；不能用当前单first_terminator代替CFG，也不能仅凭0&&(1/0)返回值证明RV短路。当前未建立Lv6分支或实现Lv6；Lv7–9及其他课程仍待，全目标active。
+
 ## 2026-11-21 PKU 编译实践Lv4常量变量验收
 
 - Ruby/Java及cs61b-fa26继续跳过；本地只静态读写/语法检查，没有编译运行实验，没有新增Python源文件。
