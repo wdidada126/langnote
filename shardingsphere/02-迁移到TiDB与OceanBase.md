@@ -114,7 +114,7 @@ public DataSource tidbDataSource() {
     HikariConfig cfg = new HikariConfig();
     cfg.setJdbcUrl("jdbc:mysql://tidb-host:4000/langnote?useSSL=false&serverTimezone=Asia/Shanghai");
     cfg.setUsername("app");
-    cfg.setPassword("***");
+    cfg.setPassword("<password>");
     cfg.setMaximumPoolSize(50);
     return new HikariDataSource(cfg);
 }

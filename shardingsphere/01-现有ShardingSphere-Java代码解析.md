@@ -38,13 +38,13 @@ spring:
         driver-class-name: com.mysql.cj.jdbc.Driver
         jdbc-url: jdbc:mysql://host0:3306/db0?serverTimezone=Asia/Shanghai
         username: app
-        password: "***"
+        password: "<password>"
       ds-1:
         type: com.zaxxer.hikari.HikariDataSource
         driver-class-name: com.mysql.cj.jdbc.Driver
         jdbc-url: jdbc:mysql://host1:3306/db1?serverTimezone=Asia/Shanghai
         username: app
-        password: "***"
+        password: "<password>"
     rules:
       sharding:
         tables:
