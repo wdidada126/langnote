@@ -1,3 +1,9 @@
+## 2026-11-24 三组参考调整已远端验证、PKU提升129/130（最新）
+
+- PKU a849253/run45280478178 completed/failure，已读真实official失败日志：现129/130，仅perf19_brainfuck-calculator TIME LIMIT EXCEEDED；先前perf18超时已消失，runtime success。不宣称Lv9完成，不调整120秒门槛。下一步归档完整日志/新runtime codegen，基于实际余下计算器路径继续通用优化，保留所有历史失败。
+- HW6集中382a13c078a4ca2c42974538dccc528727c71f44在已查看真实参考后修改雾竖构图/左侧点灯/道路树木与环境、列车配色低机位、前双浅色后四深色景深。固定包hw6-scene-tools-382a13c/hw6-scene-tools-382a13c.zip SHA256 6b867966f2657852abf2a82dd9a206648755123d7f1ffd66d1053feff5583b97。源5c537ac94ba50a4e8711f8829e89585404651c7e已推送，https://github.com/edidada/cs148-labs/actions/runs/45282684197 in_progress；三场景job均用该固定包，passes/references仍完整验证。报告解释简化/局限，新图尚未取得，不宣称参考重建验收。
+- 下次先读新run实际错误或下载图像逐张对照已归档真实照片，尤其雾环境与竖构图、双前排焦点是否合理；必要时继续改。全目标active，Ruby/Java/cs61b-fa26过滤，其余课程/来源未完成范围保持。本地仅AST/diff/工件读取，未编译或运行Blender。
+
 ## 2026-11-24 三参考照片已完整取得并据图修改（最新）
 
 - run45282311911 references job success，下载完成D:/develops/git/github/py/cs148-hw6-references-45282311911，三JPEG按工件sha256逐一核对并实际打开。原图/出处/哈希/visual-comparison.md永久归档CS148-HW6-evidence/references-45282311911。此前“参考未取得”对这三Pexels候选已过时；不表示原Commons候选可用或重建已验收。
