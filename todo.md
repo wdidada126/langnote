@@ -1,3 +1,9 @@
+## 2026-11-24 运动模糊真实图像与景深修正复验（最新）
+
+- run45281595555四job全部success；hw6-motion已完整下载D:/develops/git/github/py/cs148-labs-hw6-evidence-45281595555，全部EXR/PNG/.blend hash匹配，冻结与运动图实际打开：列车沿轨道方向模糊而轨道/站台清晰。JSON/PNG/审图记录永久归档CS148-HW6-evidence/motion-45281595555。参考照片未取得/对照，不登记TODO2或完整HW6验收；保留简化车体/无轮子/噪点局限。
+- 景深集中f180d18已发布hw6-scene-tools-f180d18/hw6-scene-tools-f180d18.zip，SHA256 08104d2eefe4eb30800e8f7c128fb0ce9b6027c3b8efb2093d081d27435d4c7b。仅dof job更新该包；HW6源5ebcbbfccd5bb4f6ef3b2508ada73e1418d7e06b已推送，新Actions需按完整SHA定位并等实际图像复验，不依据旧绿灯判断新尺度效果。报告已解释旧图不通过视觉审查及修正物理尺度理由。
+- PKU run45280478178最新仍in_progress，继续同run不重启。整体active，Ruby/Java/cs61b-fa26过滤，参考重建/现场问答及其余全部课程待办保持。
+
 ## 2026-11-24 雾效/景深工件实际审查及景深修正（最新）
 
 - run45281373263 fog/dof完整工件下载exec8141 exit0，目录D:/develops/git/github/py/cs148-labs-hw6-evidence-45281373263。逐文件hash验证原EXR/PNG/.blend均通过，四张PNG实际打开查看。结果/PNG/image-review.md归档CS148-HW6-evidence/scenes-45281373263。雾效可见三锥形暖光散射，与clear只有地面光斑有明确差别，但参考图未取得且噪点明显，不声明参考重建验收。
