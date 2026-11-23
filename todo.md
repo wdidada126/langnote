@@ -1,3 +1,11 @@
+## 2026-11-23 Lv9 全量性能失败已定位并提交优化（最新断点）
+
+- 最新源 **32d3eb676e5b46a576af5578baf8b46c833e3970** 已推送 `edidada/pku-sysy-rust` 的 `edidada/lv9-array`；本地 `D:/develops/git/github/rust/pku-sysy-lv9`。独立 workflow `lv9-array.yml` 新运行 [45179425148](https://github.com/edidada/pku-sysy-rust/actions/runs/45179425148) 已核实 official/runtime 两 job 正在执行，尚无验收结论。
+- 上一源 bc97207 的 run45175332995 已 completed/failure：runtime success；官方各章节两模式全部通过，Lv9 各22/22；不指定章节 Koopa 130/130；全量 RISC-V 的 `perf/18_brainfuck-bootstrap`、`perf/19_brainfuck-calculator` 均 TIME LIMIT EXCEEDED。因此不能登记 Lv9 最终完成，也不能以 runtime 绿色替代完整结果。
+- 本次修改 src/ir.rs 的 Operand::load：临时值栈偏移 <=2047 时直接生成 RV32 signed12-bit `lw reg, offset(sp)`，替代 li/add/lw 三指令；大偏移保留原序列。未删性能用例、未放宽120秒限制、未按测试名特判。仅本地 git diff --check，编译及实验全部由 Actions 执行。
+- 已下载上一 run 的18份官方原始日志，保存 `courses/lab-reports/PKU-Compilers-Lv9-evidence/historical-riscv-performance-failure/`；manifest.json 记录源/run/结论/逐文件 SHA256。恢复时先 `gh run view 45179425148 -R edidada/pku-sysy-rust --json status,conclusion,jobs`，终态再取日志及 artifacts；若仍超时，继续依据真实性能证据优化通用后端，保留完整测试集。
+- 后续仍需最终源报告/README提交再验、99数组/99函数/82诊断/8I/O/33单元/负例的实际工件核对、源码SHA256/analysis/results/catalog/render/validate。最新状态覆盖下方历史的 in_progress 描述；全目标仍 active，Ruby/Java/cs61b-fa26 继续过滤。
+
 ## 2026-11-23 Lv9 数组参考语言差异已修复（最新断点）
 
 - 最新源bc972072584438c4e2ae5c06b4133a25f16635f2已推送edidada/lv9-array，run45175332995 in_progress。source D:/develops/git/github/rust/pku-sysy-lv9；Typed数组双后端、99数组双链、82数组模式诊断、4 RV32/2 native布局负例和8真实I/O配置都保留，不能以配置声称验收。
