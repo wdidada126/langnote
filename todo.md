@@ -1,3 +1,9 @@
+## 2026-11-23 MIT6.102最新期次入口复核（最新断点）
+
+- 本轮主动复查未确认来源的MIT6.031后继6.102。真实匿名直连GET总入口https://web.mit.edu/6.102/www/仍跳转Spring2026 sp26/，200/23532字节，页面哈希fabffb1574409562c273565b1730108d946b7c73c5ed8c1ab2d6464addfdbf70。fa26/及fa26/psets/ps0/均实际404，未发现更近期匿名starter；不把404推广成无秋季课程。来源证据MIT6102-20261123-term-audit.json及MIT6031-source-audit.md已更新，保留历史6.005源码与当前身份限制区别，未新增虚假fork/完成数。
+- HW6下载exec82756仍确认live，实际已严格验证0-2228223/11002742字节（17段），.parts段/hash继续积累；完整PDF尚未发布。按既有参数继续同一进程，不重复启动。HW3最终图像下载exec94775再次确认live，当前只最终numerical完成，继续等终态，不重跑完整实验。
+- PKU8a81ad4/run45206502917最新runtime completed/success，official仍in_progress；保留完整测试及120秒门槛，不宣称性能已达标。
+- 全目标active，Ruby/Java/cs61b-fa26过滤；本轮仅来源核实与现有下载验证，无本地课程实验。HW5自学范围已验收，其余待办全部保留。
 ## 2026-11-23 HW8完整范围审计已保存，现有进程继续（最新）
 
 - 本轮直接读取官方HW8手册https://web.stanford.edu/class/cs148/hws/hw8/cs148-hw8.pdf，17页，确认是与最终项目结合的UV/纹理/原型制作任务，而非独立待填空代码仓库。范围保存courses/lab-reports/CS148-HW8-scope-audit.md，并更新handout-index。要求两个对象各自UV、两张参考图及两个纹理重建对象、项目场景原型/剩余计划和现场问答。后续必须真实Cycles图像、UV布局、来源/节点/制作报告，不用简单材质球或生成图片代替。未实现HW8，未新增虚假官方fork或实验完成数。

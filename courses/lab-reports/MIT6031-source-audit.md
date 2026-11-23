@@ -23,3 +23,7 @@
 通过教师组织API逐项检查 [compilers-labs-antlr](https://github.com/courses-at-nju-by-hfwei/compilers-labs-antlr)，固定提交 `5803ae4574406343fb659dfd020b7cd9797871fb`（2022-01-08）。该仓库只有Markdown、GitBook图片、LICENSE等；lab1～lab4的README仅标题，真正内容为补充指导文档。Lab1明确说明目标语言为C--，需要另读Project_1.pdf，指导中嵌入Main.java片段与TODO，而不是完整框架源文件。
 
 因此不能仅凭lab目录名把它登记为独立starter，也不能把此C--/ANTLR材料与同组织2022秋SysY的 [compiler-tutorial](https://github.com/courses-at-nju-by-hfwei/compiler-tutorial) 混用。2024-compilers-coding仍是课堂示例；没有证据可将它们称作2026完整实验框架。本次保留来源未确认状态，并补充确切排除理由。
+
+## 2026-11-23 最新期次入口复查
+
+匿名直连GET确认官方https://web.mit.edu/6.102/www/仍跳转sp26/（HTTP200、23532字节），页面链接仍指向6102-sp26组织、sp26的PS0–PS4和项目入口。fa26/及fa26/psets/ps0/实际HTTP404，网页工具读取失败已由真实状态码补证。不能把这些404说成课程永远没有秋季开课，也不能据旧历史ZIP声称取得当期starter。机器证据MIT6102-20261123-term-audit.json保存时间、完整页面哈希与链接；本轮不改变身份受限发放渠道或完成数。
