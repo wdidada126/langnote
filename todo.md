@@ -1,3 +1,9 @@
+## 2026-11-23 PKU寻址简化已推送，HW5最终HEAD面积阶段核验（最新）
+
+- PKU源8a81ad4e63b50372585ad5bf195db1b3c946734f，run https://github.com/edidada/pku-sysy-rust/actions/runs/45206502917 in_progress。src/ir.rs新增通用ElementPointer简化：零下标免偏移、常量字节偏移32位wrapping折叠、动态2幂步长移位，其他步长乘法。既有12字节行步长负例保持原样；不改变官方120秒或减少用例。此优化尚未证明性能达标，必须等runtime/official全部实际结果。源worktree/分支沿用前文，报告已保存未验边界。
+- HW5最终HEAD45193216207的area-single和area-four工件现已下载、核对源67340fb、480x480/深度3/样本1与4及PNG SHA256，并归档final-head-45193216207相应目录。连同先前numerical/indirect已核4个阶段；尚缺corput-four最终工件，原下载exec92986仍活着，不能因观察超时重复启动。输出路径沿用D:/develops/git/github/py/cs148-labs-evidence-45193216207。
+- HW3最终报告HEAD4aa840d/run45205663916仍in_progress，已确认正在上传工件，未重启；最终数值六负例已核，旧实现七图全核。下一步先读取终态并下载最终图像，完成结果登记。
+- 总目标active，Ruby/Java/cs61b-fa26过滤；其余未完成课程继续保留，本地只文本/工件检查，无课程编译实验。
 ## 2026-11-23 最终HEAD工件增量核验（最新断点）
 
 - HW5 67340fb/run45193216207 completed/success，最终HEAD数值5负例及indirect-sixteen元数据/480x480/16样本/深度3/PNG SHA256已实际核对并永久归档courses/lab-reports/CS148-HW5-evidence/final-head-45193216207。间接PNG SHA256 f31df4eef2900030c73f7479f30006109cfced07eb6a336bb5c30620c48d56ce，与此前完整运行一致。其余最终HEAD三组面积/Corput工件正在同一下载进程exec92986获取，路径D:/develops/git/github/py/cs148-labs-evidence-45193216207；该句柄确认live，不重复下载/重跑。等待终态，核对三组后再登记完整最终验收，旧实现四图已全部核过。
