@@ -1,3 +1,10 @@
+## 2026-11-24 HW3最终七图验收登记（最新）
+
+- 已读取全部最终HEAD七个检查点1/2a/2b/3/4/5/6的原始result.json与PNG，确认提交4aa840df026ceb8cea2a9e8c07766fa9c75b0cf9/run45205663916、960x540/100%/depth3，逐图实际SHA256等于元数据并匹配之前人工查看过的45194249570渲染。所有最终图与JSON永久归档CS148-HW3-evidence/final-head-checkpoint-*-45205663916，汇总final-head-image-audit-45205663916.json。最终数值及6负例此前已核归档。catalog课程lab_results及additional_projects.results登记自学范围验收，现场问答未评估，不表示课程全部完成或官方fork。
+- PKU0b783f0/run45210228771已读取真实失败日志，仍perf18/19 Brainfuck TIME LIMIT EXCEEDED，128/130；runtime成功。不得提高120秒限时或按测试特判。后续须取得新生成汇编并分析通用代码路径。
+- HW6 run45279835140本轮实际jobs显示正在Render nine passes步骤，说明工具包/官方工程校验及固定Blender安装已通过，尚未取得最终渲染/组合检查结论。继续同run，不重复触发。
+- 总目标active；Ruby/Java/cs61b-fa26保持过滤。HW6剩余三个非Cornell参考场景重建与其余课程未完成项全部保留。本地仅工件/JSON/哈希核验，无课程编译或Blender执行。
+
 ## 2026-11-24 HW6独立实现与首轮Actions已启动（最新）
 
 - 官方HW6场景下载exec75905已exit0，1102612字节，SHA256 267b808a404b9be94a63c9b01d3fab007ab90ebf0eca82679dafb0c70c5b47a2，路径D:/develops/git/github/py/cs148-fa26-assets/hw6-cornell-box.blend。
