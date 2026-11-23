@@ -1,0 +1,160 @@
+{
+  "acceptance": false,
+  "scope": "real starter import, script registration, and Text.as_string cross-check only; HW5 remains unimplemented",
+  "asset": {
+    "file": "hw5-4_4.blend",
+    "bytes": 1354341,
+    "sha256": "0540023e22bc01ed98be39e005ba86b837225bd14762077be8f970f5f9da9995",
+    "blender_file_version": "404",
+    "pointer_bytes": 8,
+    "inspection": "read-only DNA/Text parsing and Python AST; no Blender or embedded code execution"
+  },
+  "texts": [
+    {
+      "name": "simpleRT_plugin",
+      "line_records": 260,
+      "characters": 8597,
+      "source_sha256": "f897ee1791e389c1b0de85469fa56a85d29547a99b3029bc3501da676850bb5c",
+      "source_encoding": "UTF-8 lines joined with LF; no extra trailing newline",
+      "markers": [
+        {
+          "line": 64,
+          "text": "        # ADD CODE FOR AREA LIGHT HERE"
+        }
+      ],
+      "python_syntax_valid": true,
+      "functions": [
+        {
+          "name": "ray_cast",
+          "line": 26
+        },
+        {
+          "name": "RT_trace_ray",
+          "line": 30
+        },
+        {
+          "name": "corput",
+          "line": 126
+        },
+        {
+          "name": "RT_render_scene",
+          "line": 135
+        },
+        {
+          "name": "register",
+          "line": 251
+        },
+        {
+          "name": "unregister",
+          "line": 255
+        },
+        {
+          "name": "__init__",
+          "line": 182
+        },
+        {
+          "name": "__del__",
+          "line": 186
+        },
+        {
+          "name": "render",
+          "line": 189
+        },
+        {
+          "name": "render_scene",
+          "line": 204
+        }
+      ]
+    },
+    {
+      "name": "simpleRT_UIpanels",
+      "line_records": 232,
+      "characters": 7254,
+      "source_sha256": "fce9650a9151577ab740a6336a4fda95076f8c251dbd45c469bb6377bf8bd08e",
+      "source_encoding": "UTF-8 lines joined with LF; no extra trailing newline",
+      "markers": [],
+      "python_syntax_valid": true,
+      "functions": [
+        {
+          "name": "register",
+          "line": 203
+        },
+        {
+          "name": "unregister",
+          "line": 218
+        },
+        {
+          "name": "poll",
+          "line": 47
+        },
+        {
+          "name": "draw",
+          "line": 50
+        },
+        {
+          "name": "poll",
+          "line": 87
+        },
+        {
+          "name": "draw",
+          "line": 90
+        },
+        {
+          "name": "poll",
+          "line": 128
+        },
+        {
+          "name": "draw",
+          "line": 131
+        },
+        {
+          "name": "poll",
+          "line": 156
+        },
+        {
+          "name": "draw",
+          "line": 159
+        },
+        {
+          "name": "poll",
+          "line": 184
+        },
+        {
+          "name": "draw",
+          "line": 187
+        }
+      ]
+    }
+  ],
+  "blender_version": "4.4.0",
+  "numpy_version": "2.2.6",
+  "python_version": "3.11.18",
+  "scene": {
+    "name": "Scene",
+    "camera": "Camera",
+    "mesh_objects": [
+      "large_box",
+      "small_box",
+      "right_wall",
+      "left_wall",
+      "walls",
+      "glass_sphere",
+      "chrome_sphere"
+    ],
+    "lights": [
+      {
+        "name": "Area",
+        "type": "AREA"
+      }
+    ],
+    "resolution": [
+      480,
+      480
+    ],
+    "samples_property": 4,
+    "recursion_depth_property": 3
+  },
+  "script_sha256": "1ee763c22f6eaf7743d4109f6395a269e548abd9b1c1bff659e1eb21d7286d22",
+  "github_run_id": "45184478608",
+  "github_commit": "c092873d3885962cffee953c9a86cb9b5ff021da"
+}
