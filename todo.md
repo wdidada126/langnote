@@ -1,3 +1,9 @@
+## 2026-11-24 HW6三组参考对应审查与完整报告（最新）
+
+- 三场景下载exec32895已exit0，run45282684197的fog/dof/motion完整EXR/PNG/.blend逐文件hash核验通过。雾/列车新图已实际查看并对照真实参考，JSON/PNG/reference-comparison.md永久归档CS148-HW6-evidence/reference-aligned-45282684197。雾竖构图/左近灯/树影/纵深对应但偏暗、噪点/占位树；列车白身红条/低机位/横向模糊对应，但缺室内站台细节；景深前双浅色焦内/后四深色焦外，形状/材质占位差异明确。不能声称照片级复现。
+- 完整中文reports/hw6-advanced-rendering.md已重写提交b8f09a391e04cef94147413fc4cb1830233b1d69并推送独立HW6分支，覆盖九通道解释/线性组合/负例、三照片作者出处、真实参数/对照、失败修复、差异与噪点、现场问答未评估。该最终报告HEAD需全量Actions完成并按新提交核工件，再在catalog登记明确自学范围；不能直接用5c537ac旧绿灯替代新HEAD。
+- PKU最终5733192/run45282942988本轮runtime/official仍in_progress，继续原run。全目标active，Ruby/Java/cs61b-fa26过滤，其他课程/来源全部未完成项保留。本地无课程编译/Blender执行。
+
 ## 2026-11-24 参考调整景深实图与PKU991条汇编归档（最新）
 
 - HW6 5c537ac/run45282684197全部五job success。三场景下载exec32895本轮仍live，不重复启动。dof完整文件已落盘并逐文件hash核对，实际查看新景深图：前两浅色清晰、后四深色模糊，构图分组/光学层次接近已查看参考，形状/材质/背景仍有明确占位差异。JSON/PNG/审图归档CS148-HW6-evidence/reference-aligned-45282684197/dof。雾/运动仍待同下载完成后核图，不能按总绿灯直接登记重建完成。
