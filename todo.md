@@ -1,3 +1,14 @@
+## 2026-11-23 PKU Lv9 数组双后端及独立验证已接入（最新断点，待远程验收）
+
+- 源D:/develops/git/github/rust/pku-sysy-lv9，branch edidada/lv9-array。f9450d6b6808760ca3bd36101368863ae7a78832接入类型/数组IR/两后端，run45173527898：runtime已success（33单元/旧项及新增8真实I/O包含getarray/putarray），official仍in_progress。不要把单job通过当Lv9完成。
+- 836122a7e39bf370a0dfe8ecdfc92c448ef013d8/run45174108205增加99数组GCC程序；fbb3dcd5d6c9f8267889e1f1ba10a13637d4bab0/run45174288039修正先前形参对全局常量维度的遮蔽；最新289aa322a77650145174229ebba5a58ffc629a2d/run45174689598增加native布局负例。后三run当前in_progress，最终以最新HEAD完整结果为准；现有运行未重启。
+- src/ir.rs：Signature.pointers现为Vec<Option<Vec<usize>>>（None标量，Some数组指针尾维）；GlobalData(shape,values)、ArrayBinding(storage/shape/readonly)、FunctionIr.parameter_types；AllocateArray/AllocatePointer、ElementPointer(含stride及getptr/getelemptr类别)、间接load/store。RV32按实际字节布局各slot，临时/指针目标4字节；Koopa保留指针/嵌套数组类型，global aggregate/zeroinit与.data按形状输出。
+- src/array_lowering.rs新增子模块：常量维度、完整索引/子数组形状检查、整数组/子数组退化、参数首索引getptr、读写/const保护、局部运行期初始化及None补0；未初始化局部数组不补0。parameter_shapes按声明顺序安装先前参数，阻止被参数遮蔽的外层const错误用于后续数组维度。
+- scripts/verify-functions.sh已参数化SYSY_FULL_CASE_FILE/COUNT/ROOT/KIND，默认旧99函数程序集与行为保留；新verify-arrays.sh生成99数组程序（3D混合初始化、参数别名/递归/子数组、循环初始化、2048局部/4096全局大数组、40参中第9/40数组指针）。数组模式82诊断/输出保留检查，4 RV32负例：ra、第9参、row stride12→4、真实数组槽先poison99再删除一个隐式0存储。
+- scripts/verify-array-layout-koopa.sh两native负例：实际全局row地址改0；实际[0][1]先poison99、正常初始化基线先过，再删首隐式0 store必须失败。只修改测试工件；编译器无按文件名/fixture特殊行为。verify-runtime-io.sh现8组，新增实际getarray/putarray及子数组修改。
+- 独立lv9-array.yml已恢复全部旧自有回归，并官方Lv1/3/4/5/6/7/8/9两模式，再不指定章节全套两模式；所有计数/负例/官方分数需下载真实工件确认，尚未登记catalog验收。下一步观察上述runs，真实失败先读--log-failed修复，不因等待超时重启；通过后源报告/README最终提交再验、raw/source SHA256/analysis/results/catalog/render/validate及台账提交。
+- 源报告reports/lv9-array.md新“接入待验”节覆盖旧前端拒绝描述，最终验收时重写；无本地编译/运行实验，无新增Python源文件。Lv9及其他课程仍未完成，全目标active；Ruby/Java/cs61b-fa26过滤。
+
 ## 2026-11-23 PKU Lv9 前端/初始化布局已提交并远程验证（最新）
 
 - 从最终Lv8 99928b9建立D:/develops/git/github/rust/pku-sysy-lv9，branch edidada/lv9-array；b86f64b27245ac4ac5860609306fb9bcc83ea288已推送，独立lv9-array.yml，run45172234909 completed/success。真实日志30 Rust单元/CLI通过，checkpoint JSON及完整frontend.log在courses/lab-reports。
