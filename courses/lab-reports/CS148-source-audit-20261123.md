@@ -27,3 +27,9 @@ HW2/HW4/HW6/HW7/FinalProject 的网页读取受工具文件大小限制；工具
 - [Blender 4.4及以上工程](https://web.stanford.edu/class/cs148/hws/hw5/cs148-hw5-4_4.blend)：匿名HEAD 200，Content-Length 1,354,341。
 
 此时HEAD和手册注释已核实，工程完整下载/BLENDER头/哈希仍须单独核对；没有启动Blender或执行实验。完整PDF已放在D:/develops/git/github/py/cs148-fa26-assets/handouts/hw5.pdf，旧.partial仅为下载恢复残留，不代表最新手册状态。
+
+## HW5工程完整下载结果
+
+Blender 4.4+版本已完整分段下载并校验Content-Range，总计1,354,341字节，BLENDER头有效，SHA256 `0540023e22bc01ed98be39e005ba86b837225bd14762077be8f970f5f9da9995`。本地路径D:/develops/git/github/py/cs148-fa26-assets/hw5/cs148-hw5-4_4.blend。完整元数据见[HW5工程清单](CS148-hw5-assets-20261123.json)。这替代上节对该版本“待完整核验”的历史描述。
+
+4.4以前版本仅后两段完整，前两段仍待恢复；未把部分下载记录为成功。需要继续补齐的字节范围是0–328686，以及513071–657373（第二段已有328687–513070）；已下载片段在同目录的`.range-*`文件，不应从头覆盖已验证片段。没有启动Blender、补全内嵌Python、运行或验收实验；独立公开GitHub starter仍未确认。

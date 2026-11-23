@@ -1,3 +1,10 @@
+## 2026-11-23 CS148 HW5现代版本工程已完整取得（补充最新来源断点）
+
+- HW5 4.4+官方直链https://web.stanford.edu/class/cs148/hws/hw5/cs148-hw5-4_4.blend 已完整下载，1354341字节，SHA256 0540023e22bc01ed98be39e005ba86b837225bd14762077be8f970f5f9da9995，Content-Range与BLENDER头校验通过。路径D:/develops/git/github/py/cs148-fa26-assets/hw5/cs148-hw5-4_4.blend；清单courses/lab-reports/CS148-hw5-assets-20261123.json。没有运行Blender/实验，未伪造fork记录。
+- HW5旧版本before4_4还缺0–328686及513071–657373范围，已验证片段保存在同目录.range-*；第二段已有328687–513070(184384字节)。按范围补齐再拼接并验证1314748总字节及BLENDER头；不能把HEAD200或残片当完整工程。完整HW5 PDF已取得并验证11页，见下节。
+- 最新Lv9源仍e1af26b7e05a49ecfddc616753ed965db6858813/run45181383936，当前核实构建/单元/CLI及表达式/声明回归通过，runtime和official整体仍in_progress。大数组纯补零循环优化必须等最新完整工件验收，不能继承旧源绿色。
+- catalog渲染/验证已通过83课程检查，csdiy.md同步来源进展；全目标active，Ruby/Java/cs61b-fa26继续过滤，未本地编译或执行实验，未新增Python源文件。
+
 ## 2026-11-23 Lv9 大数组纯补零改为循环，CS148 HW5来源已取得（最新）
 
 - 最新源 **e1af26b7e05a49ecfddc616753ed965db6858813** 已推送edidada/pku-sysy-rust分支edidada/lv9-array；本地D:/develops/git/github/rust/pku-sysy-lv9。最新run [45181383936](https://github.com/edidada/pku-sysy-rust/actions/runs/45181383936) 已核实in_progress，不能登记最终验收。
