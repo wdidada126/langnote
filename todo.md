@@ -1,3 +1,10 @@
+## 2026-11-23 已读实际汇编并推送比较分支合并（最新）
+
+- PKU9bdb01e/run45208587888诊断工件个别文件已经完整落盘：两份官方源码/Koopa/RISC-V/perf按生成SHA清单逐文件验证通过，已永久归档courses/lab-reports/PKU-Compilers-Lv9-evidence/codegen-45208587888。静态1106条，lw218/sw207/jr107，riscv与perf同SHA574fe8014a3914ecd1e59ad8fdc20853e06c01ab8381d166675f0d94c16cfb56。静态计数不是动态热点，不据此宣称性能达标。整个runtime工件下载exec17398仍需等终态，当前仅确认上述文件完整。
+- 基于实际比较物化/写栈/紧接分支回读模式，新增通用比较分支融合：仅比较结果全函数单次使用、同块下一条Branch且条件正是该临时值才省略物化；六种signed比较用反条件近跳板，远目标la/jr保留。多用途/跨块再次读取比较结果不融合，新增“分支后返回比较结果”的保护单元。未改官方测试/120秒限时，不特判Brainfuck。源0b783f0a67c8d44325d00270e482ac45ac623092，https://github.com/edidada/pku-sysy-rust/actions/runs/45210228771 queued（新代码提交触发，非观察超时重启）。本地只文本检查，完整编译/运行回归/官方两模式待Actions。
+- 旧8a81ad4/run45206502917现completed/failure，实际日志仍RISC-V128/130，perf18/19各超时；日志归档上述codegen目录previous-official-45206502917.log。9bdb01e/run45208587888 runtime success、official仍待，不能把回归绿灯当Lv9完成。下步先读取新融合CI真实结果和新静态统计，再决定优化，保留全部失败。
+- HW6下载exec82756继续live，已实际验证0-8388607/11002742，8MiB，完整PDF仍未发布。HW3最终七图下载exec94775继续，已核numeric/2a/3，其余未完成；继续同句柄不重启。HW5既有自学范围验收保持。
+- 全目标active，Ruby/Java/cs61b-fa26过滤；其余所有课程待办保持，本地无课程编译或Blender实验，无新增Python文件。
 ## 2026-11-23 PKU诊断runtime通过、工件已产生（最新断点）
 
 - run45208587888实际runtime回归已完成，GitHub已产生lv9-runtime工件（3542701字节）；新下载exec17398 live，输出D:/develops/git/github/rust/pku-sysy-lv9-evidence-45208587888。其中evidence/perf-codegen应包含固定官方源码、实际Koopa/RISC-V/perf输出/哈希/静态统计，须等下载终态再读取分析，不以工作流步骤名当已读汇编。official仍待终态，旧45206502917也仍执行。不要重复启动编译或修改120秒门槛。

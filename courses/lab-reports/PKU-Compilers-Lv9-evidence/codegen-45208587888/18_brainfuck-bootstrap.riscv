@@ -1,0 +1,1246 @@
+  .option norelax
+  .data
+__sysy_global_0:
+  .word 0
+__sysy_global_1:
+  .zero 262144
+__sysy_global_2:
+  .zero 262144
+__sysy_global_3:
+  .zero 262144
+__sysy_global_4:
+  .word 0
+__sysy_global_5:
+  .zero 262144
+__sysy_global_6:
+  .word 0
+  .text
+  .globl __sysy_function_0
+__sysy_function_0:
+  li t3, 96
+  sub sp, sp, t3
+  li t3, 92
+  add t3, sp, t3
+  sw ra, 0(t3)
+  sw s0, 44(sp)
+  sw s1, 48(sp)
+  sw s2, 52(sp)
+  sw s3, 56(sp)
+  sw s4, 60(sp)
+  sw s5, 64(sp)
+  sw s6, 68(sp)
+  sw s7, 72(sp)
+  sw s8, 76(sp)
+.L0_entry:
+  call getch
+  sw a0, 0(sp)
+  lw t0, 0(sp)
+  mv s0, t0
+  la t3, .L0_while_cond_1
+  jr t3
+.L0_while_cond_1:
+  mv t0, s0
+  sw t0, 0(sp)
+  lw t0, 0(sp)
+  li t1, 62
+  xor t0, t0, t1
+  snez t0, t0
+  sw t0, 4(sp)
+  li t0, 0
+  mv s1, t0
+  lw t0, 4(sp)
+  beqz t0, .Lbranch_skip_0
+  la t3, .L0_sc_rhs_4
+  jr t3
+.Lbranch_skip_0:
+  la t3, .L0_sc_end_5
+  jr t3
+.L0_while_body_2:
+  call getch
+  sw a0, 0(sp)
+  lw t0, 0(sp)
+  mv s0, t0
+  la t3, .L0_while_cond_1
+  jr t3
+.L0_while_end_3:
+  mv t0, s0
+  sw t0, 0(sp)
+  lw a0, 0(sp)
+  lw s0, 44(sp)
+  lw s1, 48(sp)
+  lw s2, 52(sp)
+  lw s3, 56(sp)
+  lw s4, 60(sp)
+  lw s5, 64(sp)
+  lw s6, 68(sp)
+  lw s7, 72(sp)
+  lw s8, 76(sp)
+  li t3, 92
+  add t3, sp, t3
+  lw ra, 0(t3)
+  li t3, 96
+  add sp, sp, t3
+  ret
+.L0_sc_rhs_4:
+  mv t0, s0
+  sw t0, 0(sp)
+  lw t0, 0(sp)
+  li t1, 60
+  xor t0, t0, t1
+  snez t0, t0
+  sw t0, 4(sp)
+  lw t0, 4(sp)
+  li t1, 0
+  xor t0, t0, t1
+  snez t0, t0
+  sw t0, 0(sp)
+  lw t0, 0(sp)
+  mv s1, t0
+  la t3, .L0_sc_end_5
+  jr t3
+.L0_sc_end_5:
+  mv t0, s1
+  sw t0, 0(sp)
+  li t0, 0
+  mv s2, t0
+  lw t0, 0(sp)
+  beqz t0, .Lbranch_skip_1
+  la t3, .L0_sc_rhs_6
+  jr t3
+.Lbranch_skip_1:
+  la t3, .L0_sc_end_7
+  jr t3
+.L0_sc_rhs_6:
+  mv t0, s0
+  sw t0, 0(sp)
+  lw t0, 0(sp)
+  li t1, 43
+  xor t0, t0, t1
+  snez t0, t0
+  sw t0, 4(sp)
+  lw t0, 4(sp)
+  li t1, 0
+  xor t0, t0, t1
+  snez t0, t0
+  sw t0, 0(sp)
+  lw t0, 0(sp)
+  mv s2, t0
+  la t3, .L0_sc_end_7
+  jr t3
+.L0_sc_end_7:
+  mv t0, s2
+  sw t0, 0(sp)
+  li t0, 0
+  mv s3, t0
+  lw t0, 0(sp)
+  beqz t0, .Lbranch_skip_2
+  la t3, .L0_sc_rhs_8
+  jr t3
+.Lbranch_skip_2:
+  la t3, .L0_sc_end_9
+  jr t3
+.L0_sc_rhs_8:
+  mv t0, s0
+  sw t0, 0(sp)
+  lw t0, 0(sp)
+  li t1, 45
+  xor t0, t0, t1
+  snez t0, t0
+  sw t0, 4(sp)
+  lw t0, 4(sp)
+  li t1, 0
+  xor t0, t0, t1
+  snez t0, t0
+  sw t0, 0(sp)
+  lw t0, 0(sp)
+  mv s3, t0
+  la t3, .L0_sc_end_9
+  jr t3
+.L0_sc_end_9:
+  mv t0, s3
+  sw t0, 0(sp)
+  li t0, 0
+  mv s4, t0
+  lw t0, 0(sp)
+  beqz t0, .Lbranch_skip_3
+  la t3, .L0_sc_rhs_10
+  jr t3
+.Lbranch_skip_3:
+  la t3, .L0_sc_end_11
+  jr t3
+.L0_sc_rhs_10:
+  mv t0, s0
+  sw t0, 0(sp)
+  lw t0, 0(sp)
+  li t1, 91
+  xor t0, t0, t1
+  snez t0, t0
+  sw t0, 4(sp)
+  lw t0, 4(sp)
+  li t1, 0
+  xor t0, t0, t1
+  snez t0, t0
+  sw t0, 0(sp)
+  lw t0, 0(sp)
+  mv s4, t0
+  la t3, .L0_sc_end_11
+  jr t3
+.L0_sc_end_11:
+  mv t0, s4
+  sw t0, 0(sp)
+  li t0, 0
+  mv s5, t0
+  lw t0, 0(sp)
+  beqz t0, .Lbranch_skip_4
+  la t3, .L0_sc_rhs_12
+  jr t3
+.Lbranch_skip_4:
+  la t3, .L0_sc_end_13
+  jr t3
+.L0_sc_rhs_12:
+  mv t0, s0
+  sw t0, 0(sp)
+  lw t0, 0(sp)
+  li t1, 93
+  xor t0, t0, t1
+  snez t0, t0
+  sw t0, 4(sp)
+  lw t0, 4(sp)
+  li t1, 0
+  xor t0, t0, t1
+  snez t0, t0
+  sw t0, 0(sp)
+  lw t0, 0(sp)
+  mv s5, t0
+  la t3, .L0_sc_end_13
+  jr t3
+.L0_sc_end_13:
+  mv t0, s5
+  sw t0, 0(sp)
+  li t0, 0
+  mv s6, t0
+  lw t0, 0(sp)
+  beqz t0, .Lbranch_skip_5
+  la t3, .L0_sc_rhs_14
+  jr t3
+.Lbranch_skip_5:
+  la t3, .L0_sc_end_15
+  jr t3
+.L0_sc_rhs_14:
+  mv t0, s0
+  sw t0, 0(sp)
+  lw t0, 0(sp)
+  li t1, 46
+  xor t0, t0, t1
+  snez t0, t0
+  sw t0, 4(sp)
+  lw t0, 4(sp)
+  li t1, 0
+  xor t0, t0, t1
+  snez t0, t0
+  sw t0, 0(sp)
+  lw t0, 0(sp)
+  mv s6, t0
+  la t3, .L0_sc_end_15
+  jr t3
+.L0_sc_end_15:
+  mv t0, s6
+  sw t0, 0(sp)
+  li t0, 0
+  mv s7, t0
+  lw t0, 0(sp)
+  beqz t0, .Lbranch_skip_6
+  la t3, .L0_sc_rhs_16
+  jr t3
+.Lbranch_skip_6:
+  la t3, .L0_sc_end_17
+  jr t3
+.L0_sc_rhs_16:
+  mv t0, s0
+  sw t0, 0(sp)
+  lw t0, 0(sp)
+  li t1, 44
+  xor t0, t0, t1
+  snez t0, t0
+  sw t0, 4(sp)
+  lw t0, 4(sp)
+  li t1, 0
+  xor t0, t0, t1
+  snez t0, t0
+  sw t0, 0(sp)
+  lw t0, 0(sp)
+  mv s7, t0
+  la t3, .L0_sc_end_17
+  jr t3
+.L0_sc_end_17:
+  mv t0, s7
+  sw t0, 0(sp)
+  li t0, 0
+  mv s8, t0
+  lw t0, 0(sp)
+  beqz t0, .Lbranch_skip_7
+  la t3, .L0_sc_rhs_18
+  jr t3
+.Lbranch_skip_7:
+  la t3, .L0_sc_end_19
+  jr t3
+.L0_sc_rhs_18:
+  mv t0, s0
+  sw t0, 0(sp)
+  lw t0, 0(sp)
+  li t1, 35
+  xor t0, t0, t1
+  snez t0, t0
+  sw t0, 4(sp)
+  lw t0, 4(sp)
+  li t1, 0
+  xor t0, t0, t1
+  snez t0, t0
+  sw t0, 0(sp)
+  lw t0, 0(sp)
+  mv s8, t0
+  la t3, .L0_sc_end_19
+  jr t3
+.L0_sc_end_19:
+  mv t0, s8
+  sw t0, 0(sp)
+  lw t0, 0(sp)
+  beqz t0, .Lbranch_skip_8
+  la t3, .L0_while_body_2
+  jr t3
+.Lbranch_skip_8:
+  la t3, .L0_while_end_3
+  jr t3
+  .globl __sysy_function_1
+__sysy_function_1:
+  li t3, 48
+  sub sp, sp, t3
+  li t3, 44
+  add t3, sp, t3
+  sw ra, 0(t3)
+  sw s0, 24(sp)
+  sw s1, 28(sp)
+  sw s2, 32(sp)
+.L1_entry:
+  call __sysy_function_0
+  sw a0, 0(sp)
+  lw t0, 0(sp)
+  mv s0, t0
+  la t3, .L1_while_cond_1
+  jr t3
+.L1_while_cond_1:
+  mv t0, s0
+  sw t0, 0(sp)
+  lw t0, 0(sp)
+  li t1, 35
+  xor t0, t0, t1
+  snez t0, t0
+  sw t0, 4(sp)
+  lw t0, 4(sp)
+  beqz t0, .Lbranch_skip_9
+  la t3, .L1_while_body_2
+  jr t3
+.Lbranch_skip_9:
+  la t3, .L1_while_end_3
+  jr t3
+.L1_while_body_2:
+  la t3, __sysy_global_0
+  lw t0, 0(t3)
+  sw t0, 0(sp)
+  la t0, __sysy_global_1
+  lw t1, 0(sp)
+  slli t1, t1, 2
+  add t0, t0, t1
+  sw t0, 4(sp)
+  mv t0, s0
+  sw t0, 0(sp)
+  lw t1, 4(sp)
+  lw t0, 0(sp)
+  sw t0, 0(t1)
+  call __sysy_function_0
+  sw a0, 0(sp)
+  lw t0, 0(sp)
+  mv s0, t0
+  la t3, __sysy_global_0
+  lw t0, 0(t3)
+  sw t0, 0(sp)
+  lw t0, 0(sp)
+  li t1, 1
+  add t0, t0, t1
+  sw t0, 4(sp)
+  lw t0, 4(sp)
+  la t3, __sysy_global_0
+  sw t0, 0(t3)
+  la t3, .L1_while_cond_1
+  jr t3
+.L1_while_end_3:
+  call getch
+  sw a0, 0(sp)
+  lw t0, 0(sp)
+  mv s1, t0
+  mv t0, s1
+  sw t0, 0(sp)
+  lw t0, 0(sp)
+  li t1, 105
+  xor t0, t0, t1
+  snez t0, t0
+  sw t0, 4(sp)
+  lw t0, 4(sp)
+  beqz t0, .Lbranch_skip_10
+  la t3, .L1_if_then_4
+  jr t3
+.Lbranch_skip_10:
+  la t3, .L1_if_else_5
+  jr t3
+.L1_if_then_4:
+  lw s0, 24(sp)
+  lw s1, 28(sp)
+  lw s2, 32(sp)
+  li t3, 44
+  add t3, sp, t3
+  lw ra, 0(t3)
+  li t3, 48
+  add sp, sp, t3
+  ret
+.L1_if_else_5:
+  la t3, .L1_if_end_6
+  jr t3
+.L1_if_end_6:
+  call getint
+  sw a0, 0(sp)
+  lw t0, 0(sp)
+  la t3, __sysy_global_4
+  sw t0, 0(t3)
+  call getch
+  sw a0, 0(sp)
+  li t0, 0
+  mv s2, t0
+  la t3, .L1_while_cond_7
+  jr t3
+.L1_while_cond_7:
+  mv t0, s2
+  sw t0, 0(sp)
+  la t3, __sysy_global_4
+  lw t0, 0(t3)
+  sw t0, 4(sp)
+  lw t0, 0(sp)
+  lw t1, 4(sp)
+  slt t0, t0, t1
+  sw t0, 8(sp)
+  lw t0, 8(sp)
+  beqz t0, .Lbranch_skip_11
+  la t3, .L1_while_body_8
+  jr t3
+.Lbranch_skip_11:
+  la t3, .L1_while_end_9
+  jr t3
+.L1_while_body_8:
+  mv t0, s2
+  sw t0, 0(sp)
+  la t0, __sysy_global_3
+  lw t1, 0(sp)
+  slli t1, t1, 2
+  add t0, t0, t1
+  sw t0, 4(sp)
+  call getch
+  sw a0, 0(sp)
+  lw t1, 4(sp)
+  lw t0, 0(sp)
+  sw t0, 0(t1)
+  mv t0, s2
+  sw t0, 0(sp)
+  lw t0, 0(sp)
+  li t1, 1
+  add t0, t0, t1
+  sw t0, 4(sp)
+  lw t0, 4(sp)
+  mv s2, t0
+  la t3, .L1_while_cond_7
+  jr t3
+.L1_while_end_9:
+  lw s0, 24(sp)
+  lw s1, 28(sp)
+  lw s2, 32(sp)
+  li t3, 44
+  add t3, sp, t3
+  lw ra, 0(t3)
+  li t3, 48
+  add sp, sp, t3
+  ret
+  .globl __sysy_function_2
+__sysy_function_2:
+  li t3, 2144
+  sub sp, sp, t3
+  li t3, 2104
+  add t3, sp, t3
+  sw s0, 0(t3)
+  li t3, 2108
+  add t3, sp, t3
+  sw s1, 0(t3)
+  li t3, 2112
+  add t3, sp, t3
+  sw s2, 0(t3)
+  li t3, 2116
+  add t3, sp, t3
+  sw s3, 0(t3)
+  li t3, 2120
+  add t3, sp, t3
+  sw s4, 0(t3)
+  li t3, 2124
+  add t3, sp, t3
+  sw s5, 0(t3)
+  li t3, 2128
+  add t3, sp, t3
+  sw s6, 0(t3)
+  li t3, 2132
+  add t3, sp, t3
+  sw s7, 0(t3)
+  li t3, 2136
+  add t3, sp, t3
+  sw s8, 0(t3)
+.L2_entry:
+  li t0, 0
+  mv s0, t0
+  li t0, 0
+  mv s1, t0
+  li t0, 0
+  mv s2, t0
+  li t3, 32
+  add t0, sp, t3
+  sw t0, 0(sp)
+  li t0, 0
+  mv s3, t0
+  la t3, .L2_array_zero_cond_1
+  jr t3
+.L2_array_zero_cond_1:
+  mv t0, s3
+  sw t0, 4(sp)
+  lw t0, 4(sp)
+  li t1, 512
+  slt t0, t0, t1
+  sw t0, 8(sp)
+  lw t0, 8(sp)
+  beqz t0, .Lbranch_skip_12
+  la t3, .L2_array_zero_body_2
+  jr t3
+.Lbranch_skip_12:
+  la t3, .L2_array_zero_end_3
+  jr t3
+.L2_array_zero_body_2:
+  lw t0, 0(sp)
+  lw t1, 4(sp)
+  slli t1, t1, 2
+  add t0, t0, t1
+  sw t0, 8(sp)
+  lw t1, 8(sp)
+  li t0, 0
+  sw t0, 0(t1)
+  lw t0, 4(sp)
+  li t1, 1
+  add t0, t0, t1
+  sw t0, 8(sp)
+  lw t0, 8(sp)
+  mv s3, t0
+  la t3, .L2_array_zero_cond_1
+  jr t3
+.L2_array_zero_end_3:
+  li t0, 0
+  mv s4, t0
+  li t0, 0
+  la t3, __sysy_global_6
+  sw t0, 0(t3)
+  la t3, .L2_while_cond_4
+  jr t3
+.L2_while_cond_4:
+  mv t0, s0
+  sw t0, 8(sp)
+  la t3, __sysy_global_0
+  lw t0, 0(t3)
+  sw t0, 12(sp)
+  lw t0, 8(sp)
+  lw t1, 12(sp)
+  slt t0, t0, t1
+  sw t0, 16(sp)
+  lw t0, 16(sp)
+  beqz t0, .Lbranch_skip_13
+  la t3, .L2_while_body_5
+  jr t3
+.Lbranch_skip_13:
+  la t3, .L2_while_end_6
+  jr t3
+.L2_while_body_5:
+  mv t0, s0
+  sw t0, 8(sp)
+  la t0, __sysy_global_1
+  lw t1, 8(sp)
+  slli t1, t1, 2
+  add t0, t0, t1
+  sw t0, 12(sp)
+  lw t0, 12(sp)
+  lw t0, 0(t0)
+  sw t0, 8(sp)
+  lw t0, 8(sp)
+  mv s5, t0
+  mv t0, s5
+  sw t0, 8(sp)
+  lw t0, 8(sp)
+  li t1, 62
+  xor t0, t0, t1
+  seqz t0, t0
+  sw t0, 12(sp)
+  lw t0, 12(sp)
+  beqz t0, .Lbranch_skip_14
+  la t3, .L2_if_then_7
+  jr t3
+.Lbranch_skip_14:
+  la t3, .L2_if_else_8
+  jr t3
+.L2_while_end_6:
+  li t3, 2104
+  add t3, sp, t3
+  lw s0, 0(t3)
+  li t3, 2108
+  add t3, sp, t3
+  lw s1, 0(t3)
+  li t3, 2112
+  add t3, sp, t3
+  lw s2, 0(t3)
+  li t3, 2116
+  add t3, sp, t3
+  lw s3, 0(t3)
+  li t3, 2120
+  add t3, sp, t3
+  lw s4, 0(t3)
+  li t3, 2124
+  add t3, sp, t3
+  lw s5, 0(t3)
+  li t3, 2128
+  add t3, sp, t3
+  lw s6, 0(t3)
+  li t3, 2132
+  add t3, sp, t3
+  lw s7, 0(t3)
+  li t3, 2136
+  add t3, sp, t3
+  lw s8, 0(t3)
+  li t3, 2144
+  add sp, sp, t3
+  ret
+.L2_if_then_7:
+  mv t0, s1
+  sw t0, 8(sp)
+  lw t0, 8(sp)
+  li t1, 1
+  add t0, t0, t1
+  sw t0, 12(sp)
+  lw t0, 12(sp)
+  mv s1, t0
+  la t3, .L2_if_end_9
+  jr t3
+.L2_if_else_8:
+  mv t0, s5
+  sw t0, 8(sp)
+  lw t0, 8(sp)
+  li t1, 60
+  xor t0, t0, t1
+  seqz t0, t0
+  sw t0, 12(sp)
+  lw t0, 12(sp)
+  beqz t0, .Lbranch_skip_15
+  la t3, .L2_if_then_10
+  jr t3
+.Lbranch_skip_15:
+  la t3, .L2_if_else_11
+  jr t3
+.L2_if_end_9:
+  mv t0, s0
+  sw t0, 8(sp)
+  lw t0, 8(sp)
+  li t1, 1
+  add t0, t0, t1
+  sw t0, 12(sp)
+  lw t0, 12(sp)
+  mv s0, t0
+  la t3, .L2_while_cond_4
+  jr t3
+.L2_if_then_10:
+  mv t0, s1
+  sw t0, 8(sp)
+  lw t0, 8(sp)
+  li t1, 1
+  sub t0, t0, t1
+  sw t0, 12(sp)
+  lw t0, 12(sp)
+  mv s1, t0
+  la t3, .L2_if_end_12
+  jr t3
+.L2_if_else_11:
+  mv t0, s5
+  sw t0, 8(sp)
+  lw t0, 8(sp)
+  li t1, 43
+  xor t0, t0, t1
+  seqz t0, t0
+  sw t0, 12(sp)
+  lw t0, 12(sp)
+  beqz t0, .Lbranch_skip_16
+  la t3, .L2_if_then_13
+  jr t3
+.Lbranch_skip_16:
+  la t3, .L2_if_else_14
+  jr t3
+.L2_if_end_12:
+  la t3, .L2_if_end_9
+  jr t3
+.L2_if_then_13:
+  mv t0, s1
+  sw t0, 8(sp)
+  la t0, __sysy_global_2
+  lw t1, 8(sp)
+  slli t1, t1, 2
+  add t0, t0, t1
+  sw t0, 12(sp)
+  mv t0, s1
+  sw t0, 8(sp)
+  la t0, __sysy_global_2
+  lw t1, 8(sp)
+  slli t1, t1, 2
+  add t0, t0, t1
+  sw t0, 16(sp)
+  lw t0, 16(sp)
+  lw t0, 0(t0)
+  sw t0, 8(sp)
+  lw t0, 8(sp)
+  li t1, 1
+  add t0, t0, t1
+  sw t0, 16(sp)
+  lw t1, 12(sp)
+  lw t0, 16(sp)
+  sw t0, 0(t1)
+  la t3, .L2_if_end_15
+  jr t3
+.L2_if_else_14:
+  mv t0, s5
+  sw t0, 8(sp)
+  lw t0, 8(sp)
+  li t1, 45
+  xor t0, t0, t1
+  seqz t0, t0
+  sw t0, 12(sp)
+  lw t0, 12(sp)
+  beqz t0, .Lbranch_skip_17
+  la t3, .L2_if_then_16
+  jr t3
+.Lbranch_skip_17:
+  la t3, .L2_if_else_17
+  jr t3
+.L2_if_end_15:
+  la t3, .L2_if_end_12
+  jr t3
+.L2_if_then_16:
+  mv t0, s1
+  sw t0, 8(sp)
+  la t0, __sysy_global_2
+  lw t1, 8(sp)
+  slli t1, t1, 2
+  add t0, t0, t1
+  sw t0, 12(sp)
+  mv t0, s1
+  sw t0, 8(sp)
+  la t0, __sysy_global_2
+  lw t1, 8(sp)
+  slli t1, t1, 2
+  add t0, t0, t1
+  sw t0, 16(sp)
+  lw t0, 16(sp)
+  lw t0, 0(t0)
+  sw t0, 8(sp)
+  lw t0, 8(sp)
+  li t1, 1
+  sub t0, t0, t1
+  sw t0, 16(sp)
+  lw t1, 12(sp)
+  lw t0, 16(sp)
+  sw t0, 0(t1)
+  la t3, .L2_if_end_18
+  jr t3
+.L2_if_else_17:
+  mv t0, s5
+  sw t0, 8(sp)
+  lw t0, 8(sp)
+  li t1, 91
+  xor t0, t0, t1
+  seqz t0, t0
+  sw t0, 12(sp)
+  lw t0, 12(sp)
+  beqz t0, .Lbranch_skip_18
+  la t3, .L2_if_then_19
+  jr t3
+.Lbranch_skip_18:
+  la t3, .L2_if_else_20
+  jr t3
+.L2_if_end_18:
+  la t3, .L2_if_end_15
+  jr t3
+.L2_if_then_19:
+  mv t0, s1
+  sw t0, 8(sp)
+  la t0, __sysy_global_2
+  lw t1, 8(sp)
+  slli t1, t1, 2
+  add t0, t0, t1
+  sw t0, 12(sp)
+  lw t0, 12(sp)
+  lw t0, 0(t0)
+  sw t0, 8(sp)
+  lw t0, 8(sp)
+  mv s6, t0
+  mv t0, s6
+  sw t0, 8(sp)
+  lw t0, 8(sp)
+  li t1, 0
+  xor t0, t0, t1
+  snez t0, t0
+  sw t0, 12(sp)
+  lw t0, 12(sp)
+  beqz t0, .Lbranch_skip_19
+  la t3, .L2_if_then_22
+  jr t3
+.Lbranch_skip_19:
+  la t3, .L2_if_else_23
+  jr t3
+.L2_if_else_20:
+  mv t0, s5
+  sw t0, 8(sp)
+  lw t0, 8(sp)
+  li t1, 93
+  xor t0, t0, t1
+  seqz t0, t0
+  sw t0, 12(sp)
+  lw t0, 12(sp)
+  beqz t0, .Lbranch_skip_20
+  la t3, .L2_if_then_34
+  jr t3
+.Lbranch_skip_20:
+  la t3, .L2_if_else_35
+  jr t3
+.L2_if_end_21:
+  la t3, .L2_if_end_18
+  jr t3
+.L2_if_then_22:
+  mv t0, s4
+  sw t0, 8(sp)
+  li t3, 32
+  add t0, sp, t3
+  lw t1, 8(sp)
+  slli t1, t1, 2
+  add t0, t0, t1
+  sw t0, 12(sp)
+  mv t0, s0
+  sw t0, 8(sp)
+  lw t1, 12(sp)
+  lw t0, 8(sp)
+  sw t0, 0(t1)
+  mv t0, s4
+  sw t0, 8(sp)
+  lw t0, 8(sp)
+  li t1, 1
+  add t0, t0, t1
+  sw t0, 12(sp)
+  lw t0, 12(sp)
+  mv s4, t0
+  la t3, .L2_if_end_24
+  jr t3
+.L2_if_else_23:
+  li t0, 1
+  mv s7, t0
+  la t3, .L2_while_cond_25
+  jr t3
+.L2_if_end_24:
+  la t3, .L2_if_end_21
+  jr t3
+.L2_while_cond_25:
+  mv t0, s7
+  sw t0, 8(sp)
+  lw t0, 8(sp)
+  li t1, 0
+  slt t0, t1, t0
+  sw t0, 12(sp)
+  lw t0, 12(sp)
+  beqz t0, .Lbranch_skip_21
+  la t3, .L2_while_body_26
+  jr t3
+.Lbranch_skip_21:
+  la t3, .L2_while_end_27
+  jr t3
+.L2_while_body_26:
+  mv t0, s0
+  sw t0, 8(sp)
+  lw t0, 8(sp)
+  li t1, 1
+  add t0, t0, t1
+  sw t0, 12(sp)
+  lw t0, 12(sp)
+  mv s0, t0
+  mv t0, s0
+  sw t0, 8(sp)
+  la t0, __sysy_global_1
+  lw t1, 8(sp)
+  slli t1, t1, 2
+  add t0, t0, t1
+  sw t0, 12(sp)
+  lw t0, 12(sp)
+  lw t0, 0(t0)
+  sw t0, 8(sp)
+  lw t0, 8(sp)
+  li t1, 93
+  xor t0, t0, t1
+  seqz t0, t0
+  sw t0, 12(sp)
+  lw t0, 12(sp)
+  beqz t0, .Lbranch_skip_22
+  la t3, .L2_if_then_28
+  jr t3
+.Lbranch_skip_22:
+  la t3, .L2_if_else_29
+  jr t3
+.L2_while_end_27:
+  la t3, .L2_if_end_24
+  jr t3
+.L2_if_then_28:
+  mv t0, s7
+  sw t0, 8(sp)
+  lw t0, 8(sp)
+  li t1, 1
+  sub t0, t0, t1
+  sw t0, 12(sp)
+  lw t0, 12(sp)
+  mv s7, t0
+  la t3, .L2_if_end_30
+  jr t3
+.L2_if_else_29:
+  la t3, .L2_if_end_30
+  jr t3
+.L2_if_end_30:
+  mv t0, s0
+  sw t0, 8(sp)
+  la t0, __sysy_global_1
+  lw t1, 8(sp)
+  slli t1, t1, 2
+  add t0, t0, t1
+  sw t0, 12(sp)
+  lw t0, 12(sp)
+  lw t0, 0(t0)
+  sw t0, 8(sp)
+  lw t0, 8(sp)
+  li t1, 91
+  xor t0, t0, t1
+  seqz t0, t0
+  sw t0, 12(sp)
+  lw t0, 12(sp)
+  beqz t0, .Lbranch_skip_23
+  la t3, .L2_if_then_31
+  jr t3
+.Lbranch_skip_23:
+  la t3, .L2_if_else_32
+  jr t3
+.L2_if_then_31:
+  mv t0, s7
+  sw t0, 8(sp)
+  lw t0, 8(sp)
+  li t1, 1
+  add t0, t0, t1
+  sw t0, 12(sp)
+  lw t0, 12(sp)
+  mv s7, t0
+  la t3, .L2_if_end_33
+  jr t3
+.L2_if_else_32:
+  la t3, .L2_if_end_33
+  jr t3
+.L2_if_end_33:
+  la t3, .L2_while_cond_25
+  jr t3
+.L2_if_then_34:
+  mv t0, s1
+  sw t0, 8(sp)
+  la t0, __sysy_global_2
+  lw t1, 8(sp)
+  slli t1, t1, 2
+  add t0, t0, t1
+  sw t0, 12(sp)
+  lw t0, 12(sp)
+  lw t0, 0(t0)
+  sw t0, 8(sp)
+  lw t0, 8(sp)
+  mv s8, t0
+  mv t0, s8
+  sw t0, 8(sp)
+  lw t0, 8(sp)
+  li t1, 0
+  xor t0, t0, t1
+  seqz t0, t0
+  sw t0, 12(sp)
+  lw t0, 12(sp)
+  beqz t0, .Lbranch_skip_24
+  la t3, .L2_if_then_37
+  jr t3
+.Lbranch_skip_24:
+  la t3, .L2_if_else_38
+  jr t3
+.L2_if_else_35:
+  mv t0, s5
+  sw t0, 8(sp)
+  lw t0, 8(sp)
+  li t1, 46
+  xor t0, t0, t1
+  seqz t0, t0
+  sw t0, 12(sp)
+  lw t0, 12(sp)
+  beqz t0, .Lbranch_skip_25
+  la t3, .L2_if_then_40
+  jr t3
+.Lbranch_skip_25:
+  la t3, .L2_if_else_41
+  jr t3
+.L2_if_end_36:
+  la t3, .L2_if_end_21
+  jr t3
+.L2_if_then_37:
+  mv t0, s4
+  sw t0, 8(sp)
+  lw t0, 8(sp)
+  li t1, 1
+  sub t0, t0, t1
+  sw t0, 12(sp)
+  lw t0, 12(sp)
+  mv s4, t0
+  la t3, .L2_if_end_39
+  jr t3
+.L2_if_else_38:
+  mv t0, s4
+  sw t0, 8(sp)
+  lw t0, 8(sp)
+  li t1, 1
+  sub t0, t0, t1
+  sw t0, 12(sp)
+  li t3, 32
+  add t0, sp, t3
+  lw t1, 12(sp)
+  slli t1, t1, 2
+  add t0, t0, t1
+  sw t0, 8(sp)
+  lw t0, 8(sp)
+  lw t0, 0(t0)
+  sw t0, 12(sp)
+  lw t0, 12(sp)
+  mv s0, t0
+  la t3, .L2_if_end_39
+  jr t3
+.L2_if_end_39:
+  la t3, .L2_if_end_36
+  jr t3
+.L2_if_then_40:
+  la t3, __sysy_global_6
+  lw t0, 0(t3)
+  sw t0, 8(sp)
+  la t0, __sysy_global_5
+  lw t1, 8(sp)
+  slli t1, t1, 2
+  add t0, t0, t1
+  sw t0, 12(sp)
+  mv t0, s1
+  sw t0, 8(sp)
+  la t0, __sysy_global_2
+  lw t1, 8(sp)
+  slli t1, t1, 2
+  add t0, t0, t1
+  sw t0, 16(sp)
+  lw t0, 16(sp)
+  lw t0, 0(t0)
+  sw t0, 8(sp)
+  lw t1, 12(sp)
+  lw t0, 8(sp)
+  sw t0, 0(t1)
+  la t3, __sysy_global_6
+  lw t0, 0(t3)
+  sw t0, 8(sp)
+  lw t0, 8(sp)
+  li t1, 1
+  add t0, t0, t1
+  sw t0, 12(sp)
+  lw t0, 12(sp)
+  la t3, __sysy_global_6
+  sw t0, 0(t3)
+  la t3, .L2_if_end_42
+  jr t3
+.L2_if_else_41:
+  mv t0, s5
+  sw t0, 8(sp)
+  lw t0, 8(sp)
+  li t1, 44
+  xor t0, t0, t1
+  seqz t0, t0
+  sw t0, 12(sp)
+  lw t0, 12(sp)
+  beqz t0, .Lbranch_skip_26
+  la t3, .L2_if_then_43
+  jr t3
+.Lbranch_skip_26:
+  la t3, .L2_if_else_44
+  jr t3
+.L2_if_end_42:
+  la t3, .L2_if_end_36
+  jr t3
+.L2_if_then_43:
+  mv t0, s2
+  sw t0, 8(sp)
+  la t3, __sysy_global_4
+  lw t0, 0(t3)
+  sw t0, 12(sp)
+  lw t0, 8(sp)
+  lw t1, 12(sp)
+  slt t0, t0, t1
+  xori t0, t0, 1
+  sw t0, 16(sp)
+  lw t0, 16(sp)
+  beqz t0, .Lbranch_skip_27
+  la t3, .L2_if_then_46
+  jr t3
+.Lbranch_skip_27:
+  la t3, .L2_if_else_47
+  jr t3
+.L2_if_else_44:
+  la t3, .L2_if_end_45
+  jr t3
+.L2_if_end_45:
+  la t3, .L2_if_end_42
+  jr t3
+.L2_if_then_46:
+  mv t0, s1
+  sw t0, 8(sp)
+  la t0, __sysy_global_2
+  lw t1, 8(sp)
+  slli t1, t1, 2
+  add t0, t0, t1
+  sw t0, 12(sp)
+  lw t1, 12(sp)
+  li t0, 0
+  sw t0, 0(t1)
+  la t3, .L2_if_end_48
+  jr t3
+.L2_if_else_47:
+  mv t0, s1
+  sw t0, 8(sp)
+  la t0, __sysy_global_2
+  lw t1, 8(sp)
+  slli t1, t1, 2
+  add t0, t0, t1
+  sw t0, 12(sp)
+  mv t0, s2
+  sw t0, 8(sp)
+  la t0, __sysy_global_3
+  lw t1, 8(sp)
+  slli t1, t1, 2
+  add t0, t0, t1
+  sw t0, 16(sp)
+  lw t0, 16(sp)
+  lw t0, 0(t0)
+  sw t0, 8(sp)
+  lw t1, 12(sp)
+  lw t0, 8(sp)
+  sw t0, 0(t1)
+  mv t0, s2
+  sw t0, 8(sp)
+  lw t0, 8(sp)
+  li t1, 1
+  add t0, t0, t1
+  sw t0, 12(sp)
+  lw t0, 12(sp)
+  mv s2, t0
+  la t3, .L2_if_end_48
+  jr t3
+.L2_if_end_48:
+  la t3, .L2_if_end_45
+  jr t3
+  .globl __sysy_function_3
+__sysy_function_3:
+  li t3, 32
+  sub sp, sp, t3
+  li t3, 28
+  add t3, sp, t3
+  sw ra, 0(t3)
+  sw s0, 16(sp)
+.L3_entry:
+  li t0, 0
+  mv s0, t0
+  la t3, .L3_while_cond_1
+  jr t3
+.L3_while_cond_1:
+  mv t0, s0
+  sw t0, 0(sp)
+  la t3, __sysy_global_6
+  lw t0, 0(t3)
+  sw t0, 4(sp)
+  lw t0, 0(sp)
+  lw t1, 4(sp)
+  slt t0, t0, t1
+  sw t0, 8(sp)
+  lw t0, 8(sp)
+  beqz t0, .Lbranch_skip_28
+  la t3, .L3_while_body_2
+  jr t3
+.Lbranch_skip_28:
+  la t3, .L3_while_end_3
+  jr t3
+.L3_while_body_2:
+  mv t0, s0
+  sw t0, 0(sp)
+  la t0, __sysy_global_5
+  lw t1, 0(sp)
+  slli t1, t1, 2
+  add t0, t0, t1
+  sw t0, 4(sp)
+  lw t0, 4(sp)
+  lw t0, 0(t0)
+  sw t0, 0(sp)
+  lw a0, 0(sp)
+  call putch
+  mv t0, s0
+  sw t0, 0(sp)
+  lw t0, 0(sp)
+  li t1, 1
+  add t0, t0, t1
+  sw t0, 4(sp)
+  lw t0, 4(sp)
+  mv s0, t0
+  la t3, .L3_while_cond_1
+  jr t3
+.L3_while_end_3:
+  lw s0, 16(sp)
+  li t3, 28
+  add t3, sp, t3
+  lw ra, 0(t3)
+  li t3, 32
+  add sp, sp, t3
+  ret
+  .globl main
+main:
+  li t3, 16
+  sub sp, sp, t3
+  li t3, 12
+  add t3, sp, t3
+  sw ra, 0(t3)
+.L4_entry:
+  call __sysy_function_1
+  call starttime
+  call __sysy_function_2
+  call stoptime
+  call __sysy_function_3
+  li a0, 0
+  li t3, 12
+  add t3, sp, t3
+  lw ra, 0(t3)
+  li t3, 16
+  add sp, sp, t3
+  ret
