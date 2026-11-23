@@ -1,0 +1,201 @@
+frontend	Set up job	﻿2026-11-23T12:13:26.0977668Z Current runner version: '2.338.2'
+frontend	Set up job	2026-11-23T12:13:26.0999597Z ##[group]Runner Image Provisioner
+frontend	Set up job	2026-11-23T12:13:26.1000402Z Hosted Compute Agent
+frontend	Set up job	2026-11-23T12:13:26.1000962Z Version: 20261111.635
+frontend	Set up job	2026-11-23T12:13:26.1001528Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+frontend	Set up job	2026-11-23T12:13:26.1002128Z Build Date: 2026-11-11T01:49:01Z
+frontend	Set up job	2026-11-23T12:13:26.1002683Z Worker ID: {e8caf3f5-e1ad-40fe-92b9-90cee889edd2}
+frontend	Set up job	2026-11-23T12:13:26.1003322Z Region: westus2
+frontend	Set up job	2026-11-23T12:13:26.1003815Z Cloud: Azure
+frontend	Set up job	2026-11-23T12:13:26.1004318Z ##[endgroup]
+frontend	Set up job	2026-11-23T12:13:26.1005422Z ##[group]Operating System
+frontend	Set up job	2026-11-23T12:13:26.1005942Z Ubuntu
+frontend	Set up job	2026-11-23T12:13:26.1006432Z 24.04.5
+frontend	Set up job	2026-11-23T12:13:26.1006939Z LTS
+frontend	Set up job	2026-11-23T12:13:26.1007397Z ##[endgroup]
+frontend	Set up job	2026-11-23T12:13:26.1008131Z ##[group]Runner Image
+frontend	Set up job	2026-11-23T12:13:26.1008664Z Image: ubuntu-24.04
+frontend	Set up job	2026-11-23T12:13:26.1009181Z Version: 20261116.376.1
+frontend	Set up job	2026-11-23T12:13:26.1010087Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261116.376/images/ubuntu/Ubuntu2404-Readme.md
+frontend	Set up job	2026-11-23T12:13:26.1011578Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261116.376
+frontend	Set up job	2026-11-23T12:13:26.1012421Z ##[endgroup]
+frontend	Set up job	2026-11-23T12:13:26.1013396Z ##[group]GITHUB_TOKEN Permissions
+frontend	Set up job	2026-11-23T12:13:26.1015190Z Contents: read
+frontend	Set up job	2026-11-23T12:13:26.1015779Z Metadata: read
+frontend	Set up job	2026-11-23T12:13:26.1016252Z ##[endgroup]
+frontend	Set up job	2026-11-23T12:13:26.1018194Z Secret source: Actions
+frontend	Set up job	2026-11-23T12:13:26.1019146Z Cache mode: write
+frontend	Set up job	2026-11-23T12:13:26.1020061Z Prepare workflow directory
+frontend	Set up job	2026-11-23T12:13:26.1279130Z Prepare all required actions
+frontend	Set up job	2026-11-23T12:13:26.1318163Z Getting action download info
+frontend	Set up job	2026-11-23T12:13:26.4671803Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+frontend	Set up job	2026-11-23T12:13:26.7640341Z Complete job name: frontend
+frontend	Run actions/checkout@v4	﻿2026-11-23T12:13:26.8400830Z ##[group]Run actions/checkout@v4
+frontend	Run actions/checkout@v4	2026-11-23T12:13:26.8401510Z with:
+frontend	Run actions/checkout@v4	2026-11-23T12:13:26.8401884Z   repository: edidada/pku-sysy-rust
+frontend	Run actions/checkout@v4	2026-11-23T12:13:26.8404887Z   token: ***
+frontend	Run actions/checkout@v4	2026-11-23T12:13:26.8405253Z   ssh-strict: true
+frontend	Run actions/checkout@v4	2026-11-23T12:13:26.8405616Z   ssh-user: git
+frontend	Run actions/checkout@v4	2026-11-23T12:13:26.8405979Z   persist-credentials: true
+frontend	Run actions/checkout@v4	2026-11-23T12:13:26.8406368Z   clean: true
+frontend	Run actions/checkout@v4	2026-11-23T12:13:26.8406729Z   sparse-checkout-cone-mode: true
+frontend	Run actions/checkout@v4	2026-11-23T12:13:26.8407146Z   fetch-depth: 1
+frontend	Run actions/checkout@v4	2026-11-23T12:13:26.8407491Z   fetch-tags: false
+frontend	Run actions/checkout@v4	2026-11-23T12:13:26.8408127Z   show-progress: true
+frontend	Run actions/checkout@v4	2026-11-23T12:13:26.8408540Z   lfs: false
+frontend	Run actions/checkout@v4	2026-11-23T12:13:26.8408876Z   submodules: false
+frontend	Run actions/checkout@v4	2026-11-23T12:13:26.8409237Z   set-safe-directory: true
+frontend	Run actions/checkout@v4	2026-11-23T12:13:26.8409652Z   allow-unsafe-pr-checkout: false
+frontend	Run actions/checkout@v4	2026-11-23T12:13:26.8410287Z ##[endgroup]
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.0515102Z Syncing repository: edidada/pku-sysy-rust
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.0516634Z ##[group]Getting Git version info
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.0517527Z Working directory is '/home/runner/work/pku-sysy-rust/pku-sysy-rust'
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.0542159Z [command]/usr/bin/git version
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.0968438Z git version 2.56.1
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.0987384Z ##[endgroup]
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.1001414Z Temporarily overriding HOME='/home/runner/work/_temp/41344da9-1998-40e2-8736-650bf796d48f' before making global git config changes
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.1002582Z Adding repository directory to the temporary git global config as a safe directory
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.1006240Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/pku-sysy-rust/pku-sysy-rust
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.1053339Z Deleting the contents of '/home/runner/work/pku-sysy-rust/pku-sysy-rust'
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.1058075Z ##[group]Initializing the repository
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.1061865Z [command]/usr/bin/git init /home/runner/work/pku-sysy-rust/pku-sysy-rust
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.1547481Z hint: Using 'master' as the name for the initial branch. This default branch name
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.1549614Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.1551161Z hint: to use in all of your new repositories, which will suppress this warning,
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.1553019Z hint: call:
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.1553882Z hint:
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.1554700Z hint: 	git config --global init.defaultBranch <name>
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.1555630Z hint:
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.1556464Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.1557746Z hint: 'development'. The just-created branch can be renamed via this command:
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.1558952Z hint:
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.1559656Z hint: 	git branch -m <name>
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.1560344Z hint:
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.1561230Z hint: Disable this message with "git config set advice.defaultBranchName false"
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.1562860Z Initialized empty Git repository in /home/runner/work/pku-sysy-rust/pku-sysy-rust/.git/
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.1568192Z [command]/usr/bin/git remote add origin https://github.com/edidada/pku-sysy-rust
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.1643807Z ##[endgroup]
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.1644769Z ##[group]Disabling automatic garbage collection
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.1647479Z [command]/usr/bin/git config --local gc.auto 0
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.1693215Z ##[endgroup]
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.1699023Z ##[group]Setting up auth
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.1700007Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.1737118Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.2051523Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.2088763Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.2289918Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.2326791Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.2528441Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.3259222Z ##[endgroup]
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.3259985Z ##[group]Fetching the repository
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.3271239Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +b86f64b27245ac4ac5860609306fb9bcc83ea288:refs/remotes/origin/edidada/lv9-array
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.6325858Z From https://github.com/edidada/pku-sysy-rust
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.6326695Z  * [new ref]         b86f64b27245ac4ac5860609306fb9bcc83ea288 -> origin/edidada/lv9-array
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.6330210Z ##[endgroup]
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.6331112Z ##[group]Determining the checkout info
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.6333145Z ##[endgroup]
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.6338059Z [command]/usr/bin/git sparse-checkout disable
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.6394399Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.6429473Z ##[group]Checking out the ref
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.6439767Z [command]/usr/bin/git checkout --progress --force -B edidada/lv9-array refs/remotes/origin/edidada/lv9-array
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.6515263Z Switched to a new branch 'edidada/lv9-array'
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.6520244Z branch 'edidada/lv9-array' set up to track 'origin/edidada/lv9-array'.
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.6524852Z ##[endgroup]
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.6568051Z [command]/usr/bin/git log -1 --format=%H
+frontend	Run actions/checkout@v4	2026-11-23T12:13:27.6596511Z b86f64b27245ac4ac5860609306fb9bcc83ea288
+frontend	Run rustup update stable && rustup default stable	﻿2026-11-23T12:13:27.6802205Z ##[group]Run rustup update stable && rustup default stable
+frontend	Run rustup update stable && rustup default stable	2026-11-23T12:13:27.6802885Z ^[[36;1mrustup update stable && rustup default stable^[[0m
+frontend	Run rustup update stable && rustup default stable	2026-11-23T12:13:27.6823069Z shell: /usr/bin/bash -e {0}
+frontend	Run rustup update stable && rustup default stable	2026-11-23T12:13:27.6823526Z ##[endgroup]
+frontend	Run rustup update stable && rustup default stable	2026-11-23T12:13:31.1345716Z info: syncing channel updates for stable-x86_64-unknown-linux-gnu
+frontend	Run rustup update stable && rustup default stable	2026-11-23T12:13:31.8450545Z 
+frontend	Run rustup update stable && rustup default stable	2026-11-23T12:13:31.8526023Z   stable-x86_64-unknown-linux-gnu unchanged - rustc 1.100.0 (0ef1bc386 2026-11-09)
+frontend	Run rustup update stable && rustup default stable	2026-11-23T12:13:31.8527161Z 
+frontend	Run rustup update stable && rustup default stable	2026-11-23T12:13:31.8589778Z info: using existing install for stable-x86_64-unknown-linux-gnu
+frontend	Run rustup update stable && rustup default stable	2026-11-23T12:13:31.8598851Z info: default toolchain set to stable-x86_64-unknown-linux-gnu
+frontend	Run rustup update stable && rustup default stable	2026-11-23T12:13:31.8599179Z 
+frontend	Run rustup update stable && rustup default stable	2026-11-23T12:13:31.8671667Z   stable-x86_64-unknown-linux-gnu unchanged - rustc 1.100.0 (0ef1bc386 2026-11-09)
+frontend	Run rustup update stable && rustup default stable	2026-11-23T12:13:31.8672358Z 
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	﻿2026-11-23T12:13:31.8718032Z ##[group]Run cargo test --locked
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:31.8718481Z ^[[36;1mcargo test --locked^[[0m
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:31.8736462Z shell: /usr/bin/bash -e {0}
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:31.8736734Z ##[endgroup]
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:33.7512474Z    Compiling sysy_compiler v0.1.0 (/home/runner/work/pku-sysy-rust/pku-sysy-rust)
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:44.8593127Z     Finished `test` profile [unoptimized + debuginfo] target(s) in 12.53s
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:44.8777262Z      Running unittests src/lib.rs (target/debug/build/sysy_compiler/ef0df9bb985ba45a/out/sysy_compiler-ef0df9bb985ba45a)
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:44.8787410Z 
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:44.8787756Z running 30 tests
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:44.8796562Z test arrays::tests::misaligned_overfull_and_wrong_scalar_initializers_fail ... ok
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:44.8797412Z test arrays::tests::zero_extent_overflow_and_expression_order ... ok
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:44.8798254Z test conditional_tests::dangling_else_binds_to_nearest_if ... ok
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:44.8798944Z test arrays::tests::official_mixed_and_empty_subarray_examples ... ok
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:44.8799755Z test declaration_tests::constants_are_folded_and_variables_get_storage ... ok
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:44.8800504Z test conditional_tests::short_circuit_constants_still_validate_identifiers ... ok
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:44.8801213Z test declaration_tests::local_main_and_unreachable_statements ... ok
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:44.8801858Z test function_name_tests::function_identifier_follows_the_grammar ... ok
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:44.8802247Z test ir::tests::backend_uses_ir_names_and_values ... ok
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:44.8802579Z test ir::tests::lower_logical_booleans ... ok
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:44.8802962Z test declaration_tests::reject_invalid_bindings_and_constant_arithmetic ... ok
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:44.8805571Z test lv8_lowering_tests::functions_globals_recursion_and_void_lower_to_shared_ir ... ok
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:44.8808629Z test loop_tests::nearest_loop_targets_and_condition_reentry ... ok
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:44.8811638Z test lv8_lowering_tests::signatures_scope_and_return_contracts_are_checked ... ok
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:44.8812789Z test lv8_lowering_tests::stack_arguments_and_symbol_collisions_are_preserved ... ok
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:44.8815312Z test loop_tests::loop_control_is_lexically_checked_even_when_unreachable ... ok
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:44.8816288Z test lv8_syntax_tests::arbitrary_scalar_parameter_and_argument_lists ... ok
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:44.8817297Z test lv8_syntax_tests::compilation_unit_retains_declaration_order_and_calls ... ok
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:44.8818436Z test lv8_syntax_tests::program_entry_contract_and_malformed_call_syntax ... ok
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:44.8819128Z test lv9_syntax_tests::dimensions_aggregate_lists_subscripts_and_array_formals ... ok
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:44.8822290Z test lv9_syntax_tests::indexed_expression_statements_and_malformed_array_syntax ... ok
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:44.8823147Z test runtime_symbol_tests::complete_program_does_not_export_runtime_colliding_function_names ... ok
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:44.8823845Z test scope_tests::expression_and_empty_statements_and_blocks ... ok
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:44.8826302Z test scope_tests::lexical_visibility_and_nearest_binding ... ok
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:44.8827299Z test scope_tests::nested_return_terminates_the_entire_function ... ok
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:44.8828364Z test tests::comments_and_malformed_inputs ... ok
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:44.8829694Z test tests::modes_share_ir ... ok
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:44.8830081Z test tests::precedence_associativity_and_unary ... ok
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:44.8831898Z test ir::tests::stack_handles_large_offsets ... ok
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:44.9163631Z test tests::bases_and_boundaries ... ok
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:44.9164556Z 
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:44.9164924Z test result: ok. 30 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:44.9165366Z 
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:44.9166675Z      Running unittests src/main.rs (target/debug/build/sysy_compiler/4e67b33422706ad8/out/sysy_compiler-4e67b33422706ad8)
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:44.9176623Z 
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:44.9176798Z running 0 tests
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:44.9176995Z 
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:44.9177302Z test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:44.9178046Z 
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:44.9178279Z    Doc-tests sysy_compiler
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:45.6748768Z 
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:45.6749243Z running 0 tests
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:45.6749416Z 
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:45.7205351Z test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+frontend	Array frontend and initializer-layout milestone (not full Lv9 acceptance)	2026-11-23T12:13:45.7205873Z 
+frontend	Run cargo build --release --locked	﻿2026-11-23T12:13:45.7711376Z ##[group]Run cargo build --release --locked
+frontend	Run cargo build --release --locked	2026-11-23T12:13:45.7711704Z ^[[36;1mcargo build --release --locked^[[0m
+frontend	Run cargo build --release --locked	2026-11-23T12:13:45.7730002Z shell: /usr/bin/bash -e {0}
+frontend	Run cargo build --release --locked	2026-11-23T12:13:45.7730227Z ##[endgroup]
+frontend	Run cargo build --release --locked	2026-11-23T12:13:45.7979412Z    Compiling sysy_compiler v0.1.0 (/home/runner/work/pku-sysy-rust/pku-sysy-rust)
+frontend	Run cargo build --release --locked	2026-11-23T12:13:47.7124631Z     Finished `release` profile [optimized] target(s) in 1.92s
+frontend	Run python3 scripts/check_cli.py	﻿2026-11-23T12:13:47.7173068Z ##[group]Run python3 scripts/check_cli.py
+frontend	Run python3 scripts/check_cli.py	2026-11-23T12:13:47.7173370Z ^[[36;1mpython3 scripts/check_cli.py^[[0m
+frontend	Run python3 scripts/check_cli.py	2026-11-23T12:13:47.7190967Z shell: /usr/bin/bash -e {0}
+frontend	Run python3 scripts/check_cli.py	2026-11-23T12:13:47.7191195Z ##[endgroup]
+frontend	Run python3 scripts/check_cli.py	2026-11-23T12:13:47.7479845Z invalid or out-of-range integer at byte 18
+frontend	Run python3 scripts/check_cli.py	2026-11-23T12:13:47.7487196Z usage: sysy_compiler [--object] -koopa|-riscv|-perf INPUT -o OUTPUT
+frontend	Run python3 scripts/check_cli.py	2026-11-23T12:13:47.7493425Z CLI input/output, diagnostics, and invalid-output preservation passed
+frontend	Post Run actions/checkout@v4	﻿2026-11-23T12:13:47.7633296Z Post job cleanup.
+frontend	Post Run actions/checkout@v4	2026-11-23T12:13:47.8340077Z [command]/usr/bin/git version
+frontend	Post Run actions/checkout@v4	2026-11-23T12:13:47.8379285Z git version 2.56.1
+frontend	Post Run actions/checkout@v4	2026-11-23T12:13:47.8412920Z Temporarily overriding HOME='/home/runner/work/_temp/da7d79e6-5bf0-4a15-8477-25a5fac091f8' before making global git config changes
+frontend	Post Run actions/checkout@v4	2026-11-23T12:13:47.8413703Z Adding repository directory to the temporary git global config as a safe directory
+frontend	Post Run actions/checkout@v4	2026-11-23T12:13:47.8417405Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/pku-sysy-rust/pku-sysy-rust
+frontend	Post Run actions/checkout@v4	2026-11-23T12:13:47.8456015Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+frontend	Post Run actions/checkout@v4	2026-11-23T12:13:47.8524519Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+frontend	Post Run actions/checkout@v4	2026-11-23T12:13:47.8754772Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+frontend	Post Run actions/checkout@v4	2026-11-23T12:13:47.8781076Z http.https://github.com/.extraheader
+frontend	Post Run actions/checkout@v4	2026-11-23T12:13:47.8804339Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+frontend	Post Run actions/checkout@v4	2026-11-23T12:13:47.8839825Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+frontend	Post Run actions/checkout@v4	2026-11-23T12:13:47.9074556Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+frontend	Post Run actions/checkout@v4	2026-11-23T12:13:47.9115395Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+frontend	Complete job	﻿2026-11-23T12:13:47.9488903Z Cleaning up orphan processes
+frontend	Complete job	2026-11-23T12:13:47.9767761Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

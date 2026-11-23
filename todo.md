@@ -1,3 +1,13 @@
+## 2026-11-23 PKU Lv9 前端/初始化布局已提交并远程验证（最新）
+
+- 从最终Lv8 99928b9建立D:/develops/git/github/rust/pku-sysy-lv9，branch edidada/lv9-array；b86f64b27245ac4ac5860609306fb9bcc83ea288已推送，独立lv9-array.yml，run45172234909 completed/success。真实日志30 Rust单元/CLI通过，checkpoint JSON及完整frontend.log在courses/lab-reports。
+- src/lib.rs新增Expr::Index、Definition.dimensions、Initializer::Scalar/List、Assignment.indices、Function.parameter_dimensions（与parameters并行，None标量/Some尾维数组形参）；解析方括号、任意维索引、递归列表、首维省略参数。标量initializer通过as_scalar/into_scalar保持旧IR行为。
+- src/arrays.rs的flatten_initializer返回Vec<Option<Expr>>，None代表显式列表中的隐式0，保留表达式且不求值；按当前cursor最长尾维对齐选择子数组补0，拒绝误对齐/超量/错误标量数组初始化，检查RV32字节尺寸溢出并支持零长度空结构。3组布局测试+2组语法测试新增，官方混合初始化例和运行期表达式顺序均覆盖。
+- 当前IR仍明确拒绝数组分配/索引/赋值/形参，workflow仅前端里程碑；禁止把绿色当Lv9验收或登记catalog完成。源报告reports/lv9-array.md明确边界；尚未执行数组程序。
+- 下一步按Lv9-scope-audit完整实现：替换Signature.pointers布尔模型为标量/数组指针尾维类型，给Binding/IR加入数组形状与只读/存储信息；局部Allocate需按类型尺寸布局而非slot*4，参数指针槽与指针临时值RV32固定4字节、Koopa保持指针类型。加入getelemptr/getptr及间接load/store、全局aggregate/zeroinit，正确区分整数组/索引元素/部分子数组退化和数组形参首索引。将flatten输出接入全局恒定及局部运行期初始化，未初始化局部数组不可误补0。
+- 随后恢复全部Lv8旧自有回归、官方Lv9及不指定章节全套两模式，新增独立GCC数组双链、逐元素/校验和、子数组/别名/递归/超8参/大帧与真实getarray/putarray、步长/补0破坏负例；结果通过后源报告/README最终提交再验和原始工件/源码SHA256台账。全部编译实验只Actions，无新增Python源文件。
+- Lv1–Lv8验收状态保留，Lv9及其他课程未完成，全目标active；Ruby/Java/cs61b-fa26过滤。跨机git clone --branch edidada/lv9-array https://github.com/edidada/pku-sysy-rust.git即可恢复源码，完整脚本/路径/旧失败均见下方历史。
+
 ## 2026-11-23 PKU Lv8 最终验收完成（最新断点）
 
 - 最终99928b98609e7ec6c9824b9b7bd838a99e575545，edidada/pku-sysy-rust分支edidada/lv8-func-n-global；独立lv8-func-n-global.yml，run45080297422 completed/success，远端HEAD一致。源worktree D:/develops/git/github/rust/pku-sysy-lv8。

@@ -1,3 +1,7 @@
+## 2026-11-23 前端与布局里程碑回填（不是Lv9验收）
+
+独立edidada/lv9-array已从最终Lv8建立；b86f64b/run45172234909 completed/success，30单元与CLI通过。AST支持维度/索引/递归初始化/数组形参；src/arrays.rs实现官方混合初始化对齐补零，含误对齐、溢出、零长度与表达式保存。IR仍明确拒绝数组，尚未实施数组代码生成或官方Lv9。下文“未建立分支”是历史，完整要求仍待实现。
+
 # PKU Lv9 数组范围审计（2026-11-23）
 
 已读取[官方总规范](https://github.com/pku-minic/online-doc/blob/master/docs/lv9-array/README.md)、[一维数组](https://github.com/pku-minic/online-doc/blob/master/docs/lv9-array/1d-array.md)、[多维数组](https://github.com/pku-minic/online-doc/blob/master/docs/lv9-array/nd-array.md)、[数组参数](https://github.com/pku-minic/online-doc/blob/master/docs/lv9-array/array-param.md)及[测试](https://github.com/pku-minic/online-doc/blob/master/docs/lv9-array/testing.md)。Git blob依次2be87de94e15245b21755db94a2d14cf9ad5633e、30f8a355032c9ceb05f4d4b07cb4ef29ef539e29、4b014ce9042d7a75b55644b5f2cd26ac1ab0baa9、379b2cd7d25d6cb5f12c93b6f9518e8573825ffb、f24241bdcc49655bb0d290a52312bf753950eb15。
