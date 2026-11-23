@@ -1,3 +1,8 @@
+## 2026-11-24 PKU相邻基本块直落优化已推送（最新）
+
+- 源a849253169061dcd0db709e9098b077c3102a5a3，edidada/pku-sysy-rust分支edidada/lv9-array。依据最新实际汇编仍107条jr，通用删除目的恰为下一物理块的无条件跳转，以及条件分支else恰为下一块时false跳板的la/jr；回边/非相邻远目标仍保留原跳转，不引入branch距离溢出。新增相邻跳转直落与回边保留单元，报告同步。仅本地diff检查，未本地编译；新push触发的Actions需按完整SHA定位并等待runtime/official终态，不能根据静态改进宣称两性能项通过。
+- HW6 TODO1既有成功和逐图核验保持；三组非Cornell参考重建待实现。HW3/HW5既有自学验收保持。整体目标active，Ruby/Java/cs61b-fa26跳过，其余全部课程/来源待办保留。
+
 ## 2026-11-24 HW6九通道逐图核验（最新）
 
 - 已实际逐张打开九通道PNG，记录courses/lab-reports/CS148-HW6-evidence/passes-45279835140/image-review.md。直接漫反射两球黑、间接漫反射红绿渗色、材质色平涂、直接光泽只有灯光高光、间接光泽右球黑中心、Fresnel亮边、直接透射黑、间接透射仅玻璃球、透射权重仅右球，均与实际图像对应。combined此前已查看；噪点仍存在，不宣称收敛或完整HW6。
