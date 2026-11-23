@@ -1,3 +1,9 @@
+## 2026-11-24 三参考照片已完整取得并据图修改（最新）
+
+- run45282311911 references job success，下载完成D:/develops/git/github/py/cs148-hw6-references-45282311911，三JPEG按工件sha256逐一核对并实际打开。原图/出处/哈希/visual-comparison.md永久归档CS148-HW6-evidence/references-45282311911。此前“参考未取得”对这三Pexels候选已过时；不表示原Commons候选可用或重建已验收。
+- 实际差异：雾参考竖构图/左灯/道路/树影/亮雾，对当前三锥光束差异明显，仍待改；列车白身红边低机位，景深前双浅色清晰后四深色模糊。集中脚本7a64604ee1d536e98cb5bfe7efea753c97fbded0已据图修改motion配色/相机、dof分组/前排焦点/低机位，AST/diff通过，尚未打新包更新YAML。下次先完成雾参考构图调整，然后发布固定新工具包并远端复验，实际审图/中文差异报告不可省。
+- 原完整目标active，Ruby/Java/cs61b-fa26过滤；HW6和其余所有未完成项保留。本地只审图/hash/源码编辑，无Blender执行。PKU a849253/run45280478178此前仍live，不重复启动。
+
 ## 2026-11-24 参考照片获取独立任务（最新）
 
 - 三个Pexels候选页面已读取：雾夜街道6494669/KoolShooters、列车2990658/Markus Spiske、棋子5502523/Mike van Schoonderwalt。本机三图片HTTP403，未取得完整图，不声明看过照片或构图一致；Wikimedia原路灯仍429。换来源是获取可用候选，不将页面描述当图像证据。
