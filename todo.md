@@ -1,3 +1,9 @@
+## 2026-11-24 未确认来源独立复核（最新）
+
+- 新增courses/lab-reports/pending-eecs498-gr8201-20261124.json保存实际独立HTTP探测：Michigan WI2022原入口TLS握手超时；Columbia GR8201及summer-topics入口本机直连403。浏览工具同日原两个课程入口返回404。不同客户端结果不一致，不能据此武断宣布课程永久不存在，也不能把超时当作新starter证据。检索出现的2026 Michigan graphics/generative、其他EECS498主题及Columbia可变GR8201主题均未证明是原课程的新框架，不替换catalog课程身份，不新增虚假fork/完成数。
+- PKU最新run45280478178本轮实际official in_progress、runtime执行Koopa/LLVM表达式阶段；源码a849253。继续同run，等待完整回归与性能终态，不重启。HW6三组非Cornell参考重建、其余课程未完成项全部保留。
+- 上轮新增源码优化为实质进展；本轮新增来源访问差异证据并确认具体CI活任务。整体active，Ruby/Java/cs61b-fa26过滤。
+
 ## 2026-11-24 PKU相邻基本块直落优化已推送（最新）
 
 - 源a849253169061dcd0db709e9098b077c3102a5a3，edidada/pku-sysy-rust分支edidada/lv9-array。依据最新实际汇编仍107条jr，通用删除目的恰为下一物理块的无条件跳转，以及条件分支else恰为下一块时false跳板的la/jr；回边/非相邻远目标仍保留原跳转，不引入branch距离溢出。新增相邻跳转直落与回边保留单元，报告同步。仅本地diff检查，未本地编译；新push触发的Actions需按完整SHA定位并等待runtime/official终态，不能根据静态改进宣称两性能项通过。
