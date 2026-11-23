@@ -1,3 +1,8 @@
+## 2026-11-24 HW6雾效对照远端接线（最新）
+
+- 源bf28a35664bc5cf449a0c8c79810bf1df0b521ce已推送edidada/hw6-advanced-rendering，原独立HW6 YAML新增fog job，保留passes完整回归。fog调用集中py/render_cs148_fog.py固定c735614e6386833f5c8e3bf3e59fa319d5b593e8，公开任务包hw6-fog-tools-c735614/hw6-fog-tools-c735614.zip SHA256 c903372b94f5203a508a1094ea8d1974ef50c960eee2468bb69ee2e7b9b993d1，仅任务脚本/来源。固定Blender4.4.0轮子/NumPy2.2.6，640x426/128samples clear与fog两场景及图像差异验证，保存场景/PNG/运行元数据。新push触发实际Actions，下一步gh run list --repo edidada/cs148-labs --branch edidada/hw6-advanced-rendering匹配完整SHA并等fog/passes终态、读取真实失败或下载审图。
+- 此次是新实现接线触发验证，不是观察超时重启。参考原图429及visual match未核验限制继续保留；场景只是重建草稿，不声明TODO4验收。运动模糊、景深仍待实现，HW6整体未完成。PKU a849253/run45280478178保持原运行待终态；原44门/其余课程全目标active，Ruby/Java/cs61b-fa26过滤。
+
 ## 2026-11-24 HW6体积重建代码草稿（最新）
 
 - 新集中脚本ai_agent_scripts/py/render_cs148_fog.py及README索引已编写、AST/diff静态检查通过并提交推送。独立非Cornell夜间路灯场景：三灯柱/灯罩/暖色spot、路面、参与介质体积节点、密度0.07/anisotropy0.25；Actions入口保存clear/fog真实Cycles对照、两份.blend及hash/运行来源。尚未打包接入HW6 YAML或实际执行，不声称渲染或参考对应通过。下次先git -C ai_agent_scripts log -1取得完整工具SHA，再任务包发布并接入现有HW6独立YAML远端执行；新增Python仍只集中py目录，本地无Blender运行。
