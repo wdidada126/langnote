@@ -1,3 +1,12 @@
+## 2026-11-23 Lv9 数组参考语言差异已修复（最新断点）
+
+- 最新源bc972072584438c4e2ae5c06b4133a25f16635f2已推送edidada/lv9-array，run45175332995 in_progress。source D:/develops/git/github/rust/pku-sysy-lv9；Typed数组双后端、99数组双链、82数组模式诊断、4 RV32/2 native布局负例和8真实I/O配置都保留，不能以配置声称验收。
+- 旧836122a/run45174108205的runtime job137690791675已failure，official仍执行。通过API取到真实失败：第5索引正例const int n=3;const int a[n]={1,2}在GCC C11参考编译被当成VLA而拒绝带值初始化；尚非观察到的编译器运行错误。没有删除这个合法SysY用例。
+- bc97207只将array_mode参考改成GCC C++17/UBSan（兼容SysY常量维度）；原99函数模式仍GCC C11，保留C允许的递归main。每个checks条目记录oracle_language。后续结果/报告必须如实区分GCC C++17数组参考和C11旧参考，不写成全C11。
+- 历史失败runtime完整job.log、旧driver及diagnosis.json在courses/lab-reports/PKU-Compilers-Lv9-evidence/historical-c11-oracle-failure。整体run仍执行时gh run view --log-failed会拒绝，完成的单job可用gh api repos/edidada/pku-sysy-rust/actions/jobs/137690791675/logs --allow-escape-sequences读取；不因此重启run。
+- 已运行的f9450d6/run45173527898 runtime success、official未完成；836122a/run45174108205、fbb3dcd/run45174288039、289aa32/run45174689598是按真实新代码提交触发的历史运行，未重启。最新source带先前参数遮蔽修复及native布局负例；以45175332995最新HEAD最终结果为准，失败读实际job日志继续修复。
+- 全部通过后还需源报告/README最终提交再验、实际99数组/99函数/82诊断/8I/O/33单元/负例/官方Lv9及全套计数核对、raw源码SHA256/analysis/results/catalog/render/validate和台账提交。Lv9及其他课程未完成，全目标active；Ruby/Java/cs61b-fa26过滤，无本地编译实验/无新增Python源文件。
+
 ## 2026-11-23 PKU Lv9 数组双后端及独立验证已接入（最新断点，待远程验收）
 
 - 源D:/develops/git/github/rust/pku-sysy-lv9，branch edidada/lv9-array。f9450d6b6808760ca3bd36101368863ae7a78832接入类型/数组IR/两后端，run45173527898：runtime已success（33单元/旧项及新增8真实I/O包含getarray/putarray），official仍in_progress。不要把单job通过当Lv9完成。
