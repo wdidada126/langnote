@@ -1,3 +1,13 @@
+## 2026-11-23 HW3完整运行成功，PKU栈槽复用第二轮验证（最新断点）
+
+- 本轮属实质进展：新增HW3独立分支/YAML，修复检查器实际失败，七个检查点完整Actions成功；PKU新增保守栈槽复用、保留大偏移及表达式复用双重覆盖，第二轮全量Actions执行。全目标active，Ruby/Java/cs61b-fa26继续过滤，所有课程实验只Actions。
+- HW3本地worktree D:/develops/git/github/py/cs148-labs-hw3，repo edidada/cs148-labs，branch edidada/hw3-ray-tracing，独立.github/workflows/hw3-ray-tracing.yml。首提交6c6d6a53162d0785aff2a8b537b25897d530eeee/run45193746936失败：反转TIR受控负例返回None后np.allclose产生TypeError，检查器未正确记录；原始失败日志已归档courses/lab-reports/CS148-HW3-evidence/first-failure-45193746936.log。正常基线通过，未开始渲染。
+- 集中脚本库main新增fb00feb87839e6eec6525bd0fb8d0d182e2afccf：保留所有折射检查，增加法向入射必须非None的明确断言，不扩大捕获范围。发布本任务2脚本release hw3-tools-fb00feb/cs148-hw3-tools-fb00feb.zip，SHA256 49b34fa0b731f35b4da3be69e25b4fd26082a8fdbe3fe6fd86a8da2916839de0，来源提交/逐文件哈希在provenance.json；私有集中库未公开。
+- HW3最新源61c38cd0fa898888af6801e9bd5cf542c859e991，https://github.com/edidada/cs148-labs/actions/runs/45194249570 已完整success：6项受控负例和真实960x540、100%、深度3检查点1/2a/2b/3/4/5/6全部通过。实际Text API对照通过。已下载numerical与检查点1/2b，查看两张实际PNG（几何、硬阴影、光照/高光变化可见），工件归档CS148-HW3-evidence。其余5工件下载进程仍活着，连接已确认，不应因观察超时重复启动；本机exec session29695，gh PID17660。输出D:/develops/git/github/py/cs148-labs-hw3-evidence-45194249570。跨机先读已有工件/当前进程，不盲目重跑实验。
+- 下一步HW3：等待现有下载终态，检查其余5图尺寸/配置/哈希并逐图查看，归档；重写reports/hw3-ray-tracing.md完整报告，提交推送并检验最终HEAD全量Actions，再登记验收。报告现仍“待运行”历史，不能凭旧report登记完成。
+- HW5最终报告源67340fb342bfca434c6f4d1c26f7fa48443debaa，run45193216207仍in_progress，已到间接16样本；先前9b32126/run45185146659完整成功和四图核验保留。不要重启在执行的完整渲染；待最终HEAD完成并下载核验再写最终catalog结果。
+- PKU最新a6c6d77a318145ec00c211357fcfa10f35e3fef5，https://github.com/edidada/pku-sysy-rust/actions/runs/45194968080 正执行runtime/official。新增src/riscv_spills.rs：跨基本块值保留专用槽，块内按定义/最后使用区间复用局部槽，含所有指针/调用/返回操作数映射。此前b78e4366c78db0ec06c66dd85ecb96f714f8a221/run45194477863编译成功，34/35单元通过，旧测试强制期待800项加法的3200字节帧失败（该帧恰被优化）；改为900值跨块同时存活保留真实大偏移覆盖，同时新增800项加法紧凑帧检查。原始runtime日志已归档PKU-Compilers-Lv9-evidence/spill-reuse-45194477863。旧run的official仍活着，继续观察，不取消。新run尚未证明性能门槛改善，仍需两模式完整130项、运行回归/I/O/负例/工件与最终报告。
+- 来源复核报告courses/lab-reports/pending-source-recheck-20261123.md：CS229官网仍Summer2026且身份限制；CS143 PA5明确无单独starter、需基于PA4优化，手册日期/页脚混杂已记录；CMU当前页面工具读取失败不等于无公开代码。未新增虚假官方仓库，当前20条未确认来源保持，但最初44门和其余未完成实验的完整目标不缩小。
 ## 2026-11-23 HW5完整运行通过、报告最终HEAD复验中（当前断点）
 
 - 全目标仍active；Ruby、Java、cs61b-fa26继续过滤。本地未编译或运行Blender/课程实验。下文同日早期“尚未运行/official待定”条目是历史，以下最新实测覆盖。
