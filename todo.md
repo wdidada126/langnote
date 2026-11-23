@@ -1,3 +1,10 @@
+## 2026-11-23 补充工件审计与CS148来源断点
+
+- Lv9上一run45175332995的runtime原始JSON/log（47文件、5,206,720字节）已归档并核对，见下节；这不是最新32d3eb6验收。最新run45179425148当前核实official/runtime仍in_progress，继续跟踪同一run，不因观察等待重新运行。
+- CS148全部9个当期手册链接已逐个沿官方作业页核实，见courses/lab-reports/CS148-handout-index-20261123.json；HW5手册公开显示两份按Blender版本区分的工程，附件待核验。网页工具对大PDF的大小限制不能当404；HW4/最终项目分别约50.5MB/61.1MB，旧40MiB读取上限需修正。
+- HW5本地curl完整GET尝试45秒超时，仅收到360448/4104978字节；保留D:/develops/git/github/py/cs148-fa26-assets/handouts/hw5.pdf.partial，未解析、未执行。后续可续传或按新临时文件重取，完整长度/哈希/有效PDF核对后才改为.pdf；不能把.partial当成功手册。没有新增Python源文件。
+- 全目标active；Ruby/Java/cs61b-fa26继续过滤；所有编译实验只在Actions。
+
 ## 2026-11-23 Lv9 全量性能失败已定位并提交优化（最新断点）
 
 - 已独立核对旧run45175332995实际runtime工件：99数组/99函数各RV32+Koopa两链源程序及完整i32值一致，逐项ABI标志为真；82/40诊断均失败并保留输出；4/2 RV32破坏负例均非零；2 native布局负例及8组三链stdout/返回码符合预期。原始JSON/log和逐文件SHA256归档 `courses/lab-reports/PKU-Compilers-Lv9-evidence/runtime-45175332995/`，audit.json明确整体失败、不是32d3eb6验收。
