@@ -1,3 +1,12 @@
+## 2026-11-23 Lv9 临时值存储优化已推送（最新源断点）
+
+- 最新源 **f36d51e75a8a7636ed587003dbe192aaf30578df**，仓库edidada/pku-sysy-rust，分支edidada/lv9-array，本地D:/develops/git/github/rust/pku-sysy-lv9。最新独立workflow run [45180416111](https://github.com/edidada/pku-sysy-rust/actions/runs/45180416111) 已核实in_progress。
+- 32d3eb6/run45179425148的runtime job已success，official仍执行；保留这次历史运行，不因等待重跑。它已实际验证临时值读取直接寻址优化，但还不是f36d51e的结果。
+- f36d51e继续给临时值写回（算术/局部读取结果/全局读取结果/数组地址/间接读取/函数返回值）统一store_temporary：偏移<=2047用sw reg,offset(sp)，大偏移保留li/add/sw。参数传栈、ra保存恢复、局部槽写入的既有路径未改，现有ABI/row-stride/补0破坏探针保留；未删测试或放宽超时。新增0/2044/2048/65536边界单元检查，两侧寻址序列均覆盖，预期Rust单元数34须以实际CI确认。
+- 本地仅静态修改及git diff --check；完整构建/运行仅Actions。最终仍须检查最新HEAD两job完成、所有真实工件和官方全量130项；若仍perf18/19超时，继续通用后端优化，不能登记Lv9完成。
+- CS148 HW5 .partial正在同一curl进程续传（180秒上限），下载结束后先核对4104978总字节及有效PDF，再提取.blend注释链接。跨机恢复不依赖当前进程：见手册索引里的URL/partial路径和旧360448字节观察；partial尺寸可能随续传增长，以本地stat为准。
+- 全目标active；Ruby/Java/cs61b-fa26继续过滤。
+
 ## 2026-11-23 补充工件审计与CS148来源断点
 
 - Lv9上一run45175332995的runtime原始JSON/log（47文件、5,206,720字节）已归档并核对，见下节；这不是最新32d3eb6验收。最新run45179425148当前核实official/runtime仍in_progress，继续跟踪同一run，不因观察等待重新运行。
