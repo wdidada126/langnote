@@ -1,0 +1,34 @@
+decl @getch(): i32
+decl @putch(i32)
+fun @main(): i32 {
+%entry:
+  %v0 = alloc i32
+  %v1 = alloc i32
+  %t0 = call @getch()
+  store %t0, %v0
+  jump %while_cond_1
+%while_cond_1:
+  %t1 = load %v0
+  %t2 = ne %t1, 10
+  store 0, %v1
+  br %t2, %sc_rhs_4, %sc_end_5
+%while_body_2:
+  %t8 = load %v0
+  call @putch(%t8)
+  %t9 = call @getch()
+  store %t9, %v0
+  jump %while_cond_1
+%while_end_3:
+  call @putch(10)
+  ret 0
+%sc_rhs_4:
+  %t3 = load %v0
+  %t4 = sub 0, 1
+  %t5 = ne %t3, %t4
+  %t6 = ne %t5, 0
+  store %t6, %v1
+  jump %sc_end_5
+%sc_end_5:
+  %t7 = load %v1
+  br %t7, %while_body_2, %while_end_3
+}

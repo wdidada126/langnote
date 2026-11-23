@@ -1,0 +1,1 @@
+int main(){int i=0,r=0;while(i<8){if(i==3)break;r=r+((i%2)||0);i=i+1;}return r;}

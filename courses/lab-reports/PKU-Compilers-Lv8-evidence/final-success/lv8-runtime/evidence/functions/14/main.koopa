@@ -1,0 +1,19 @@
+global @__sysy_global_0 = alloc i32, 1
+fun @__sysy_function_0() {
+%entry:
+  %t0 = load @__sysy_global_0
+  br %t0, %if_then_1, %if_else_2
+%if_then_1:
+  ret
+%if_else_2:
+  jump %if_end_3
+%if_end_3:
+  store 4, @__sysy_global_0
+  ret
+}
+fun @main(): i32 {
+%entry:
+  call @__sysy_function_0()
+  %t0 = load @__sysy_global_0
+  ret %t0
+}

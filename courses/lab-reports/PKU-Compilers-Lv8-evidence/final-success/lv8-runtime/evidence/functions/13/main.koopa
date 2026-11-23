@@ -1,0 +1,12 @@
+global @__sysy_global_0 = alloc i32, 7
+fun @__sysy_function_0(): i32 {
+%entry:
+  ret 4
+}
+fun @main(): i32 {
+%entry:
+  %t0 = load @__sysy_global_0
+  %t1 = call @__sysy_function_0()
+  %t2 = add %t0, %t1
+  ret %t2
+}

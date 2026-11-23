@@ -1,0 +1,1 @@
+int g=5;int f(int g){g=g+3;return g;}int main(){int a=f(7);return a+g;}

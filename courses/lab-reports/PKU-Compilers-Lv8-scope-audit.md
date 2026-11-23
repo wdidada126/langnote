@@ -1,3 +1,7 @@
+## 2026-11-23 最终验收回填
+
+本范围已在独立edidada/lv8-func-n-global实现，最终99928b9/run45080297422 completed/success，官方两模式各12/12、99完整i32双链、6真实I/O三链、25单元/CLI、40诊断及ABI负例/全部旧项通过。见Lv8-analysis/results与原始工件SHA256；以下为实施前要求，旧“尚未实现”不代表当前状态。Lv9数组尚未实现。
+
 # PKU Lv8 范围审计（2026-11-23）
 
 已读取官方 [总规范](https://github.com/pku-minic/online-doc/blob/master/docs/lv8-func-n-global/README.md)、[函数定义和调用](https://github.com/pku-minic/online-doc/blob/master/docs/lv8-func-n-global/func-def-n-call.md)、[库函数](https://github.com/pku-minic/online-doc/blob/master/docs/lv8-func-n-global/lib-funcs.md)、[全局变量](https://github.com/pku-minic/online-doc/blob/master/docs/lv8-func-n-global/globals.md)及[测试](https://github.com/pku-minic/online-doc/blob/master/docs/lv8-func-n-global/testing.md)。对应Git blob依次为 c932d9b64558d91d432eaa4d715cf7fb2e24eed6、080307fda92153a6ae774531a061b3b8c95dcf18、eb26ab28c8ca69e68aff534be90717877ebaf468、f40946d515558ee9f86a066c86a0b646bfb5ceba、d3be79ccd19e39fc6c14816044d69f2eaa61850c。

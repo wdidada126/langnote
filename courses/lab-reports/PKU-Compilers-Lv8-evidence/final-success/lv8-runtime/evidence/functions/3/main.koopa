@@ -1,0 +1,27 @@
+fun @__sysy_function_0(%arg0: i32): i32 {
+%entry:
+  %v0 = alloc i32
+  store %arg0, %v0
+  %t0 = load %v0
+  %t1 = lt %t0, 2
+  br %t1, %if_then_1, %if_else_2
+%if_then_1:
+  %t2 = load %v0
+  ret %t2
+%if_else_2:
+  jump %if_end_3
+%if_end_3:
+  %t3 = load %v0
+  %t4 = sub %t3, 1
+  %t5 = call @__sysy_function_0(%t4)
+  %t6 = load %v0
+  %t7 = sub %t6, 2
+  %t8 = call @__sysy_function_0(%t7)
+  %t9 = add %t5, %t8
+  ret %t9
+}
+fun @main(): i32 {
+%entry:
+  %t0 = call @__sysy_function_0(12)
+  ret %t0
+}

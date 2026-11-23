@@ -1,0 +1,34 @@
+global @__sysy_global_0 = alloc i32, 0
+fun @__sysy_function_0(%arg0: i32): i32 {
+%entry:
+  %v0 = alloc i32
+  store %arg0, %v0
+  %t0 = load @__sysy_global_0
+  %t1 = add %t0, 1
+  store %t1, @__sysy_global_0
+  %t2 = load %v0
+  ret %t2
+}
+fun @__sysy_function_1(): i32 {
+%entry:
+  %v0 = alloc i32
+  store 17, %v0
+  %t0 = load %v0
+  ret %t0
+}
+fun @main(): i32 {
+%entry:
+  %v0 = alloc i32
+  %v1 = alloc i32
+  %t0 = load @__sysy_global_0
+  %t1 = add %t0, 100
+  store %t1, %v0
+  %t2 = call @__sysy_function_1()
+  store %t2, %v1
+  %t3 = load %v0
+  %t4 = load %v1
+  %t5 = add %t3, %t4
+  %t6 = load @__sysy_global_0
+  %t7 = add %t5, %t6
+  ret %t7
+}

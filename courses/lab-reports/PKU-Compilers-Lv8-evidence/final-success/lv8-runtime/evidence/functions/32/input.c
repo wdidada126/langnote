@@ -1,0 +1,1 @@
+int state=0;int bump(int x){state=state+1;return x;}int f(int p0,int p1,int p2,int p3,int p4,int p5,int p6,int p7,int p8){int r=p0*1+p1*5+p2*3+p3*2+p4*2+p5*4+p6*3+p7*5+p8*1;return r;}int main(){int saved=state+100;int v=f(bump(-18),bump(12),bump(-15),bump(-21),bump(46),bump(-2),bump(-27),bump(27),bump(49));return saved+v+state;}

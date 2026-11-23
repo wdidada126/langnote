@@ -1,0 +1,27 @@
+global @__sysy_global_0 = alloc i32, 0
+decl @getint(): i32
+decl @putint(i32)
+decl @putch(i32)
+fun @__sysy_function_0() {
+%entry:
+  %t0 = call @getint()
+  store %t0, @__sysy_global_0
+  ret
+}
+fun @__sysy_function_1(%arg0: i32): i32 {
+%entry:
+  %v0 = alloc i32
+  store %arg0, %v0
+  %t0 = load %v0
+  %t1 = mul %t0, 2
+  ret %t1
+}
+fun @main(): i32 {
+%entry:
+  call @__sysy_function_0()
+  %t0 = load @__sysy_global_0
+  %t1 = call @__sysy_function_1(%t0)
+  call @putint(%t1)
+  call @putch(10)
+  ret 0
+}

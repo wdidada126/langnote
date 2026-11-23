@@ -1,0 +1,9 @@
+fun @__sysy_function_0() {
+%entry:
+  ret
+}
+fun @main(): i32 {
+%entry:
+  call @__sysy_function_0()
+  ret 123456789
+}

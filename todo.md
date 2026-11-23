@@ -1,3 +1,11 @@
+## 2026-11-23 PKU Lv8 最终验收完成（最新断点）
+
+- 最终99928b98609e7ec6c9824b9b7bd838a99e575545，edidada/pku-sysy-rust分支edidada/lv8-func-n-global；独立lv8-func-n-global.yml，run45080297422 completed/success，远端HEAD一致。源worktree D:/develops/git/github/rust/pku-sysy-lv8。
+- 已下载并逐项复核官方Lv8两模式12/12、99完整i32双链（递归main=25/0-160参/大帧）、6真实libsysy I/O三链、25单元/CLI、40诊断、两ABI负例及全部旧项。两次历史探针/宿主名称冲突失败、修复和边界均保留真实证据。
+- 工件D:/develops/git/github/rust/pku-sysy-lv8-evidence-45080297422；跨机gh run download 45080297422 -R edidada/pku-sysy-rust。台账Lv8-analysis/results/evidence含原始文本、最终源码及逐文件SHA256；catalog已登记，旧pending记录是历史。源报告/README已在最终HEAD中。
+- 下一步按PKU-Compilers-Lv9-scope-audit.md从最终Lv8建立独立edidada/lv9-array，实现一/多维数组、混合初始化补0、数组参数/子数组/getptr/getelemptr及真实getarray/putarray。Lv9及其他课程仍待，全目标active，Ruby/Java/cs61b-fa26过滤；本地未编译实验、无新增Python源文件。
+- CS148新公开HW3工程及源审计已入目录，独立GitHub starter仍未确认，未fork或执行该课实验；本机两文件在D:/develops/git/github/py/cs148-fa26-assets/hw3，跨机按CS148-source-audit-20261123.json官方URL下载验哈希。
+
 ## 2026-11-23 Lv8 99程序及真实I/O通过，最终报告HEAD待验（最新）
 
 - b92a8e4/run45079746192 completed/success，下载工件D:/develops/git/github/rust/pku-sysy-lv8-evidence-45079746192并逐项核验99完整i32程序双链、递归main=25、6真实libsysy三链stdout/状态、25单元/CLI、40诊断及ABI负例/全部旧项。官方Lv8两模式各12/12。
