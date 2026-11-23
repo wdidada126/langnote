@@ -1,3 +1,9 @@
+## 2026-11-24 PKU补齐true后继相邻直落（最新）
+
+- 上轮a849253/run45280478178 runtime工件与官方失败完整日志下载exec54048已exit0，保存D:/develops/git/github/rust/pku-sysy-lv9-evidence-45280478178及pku-sysy-lv9-official-45280478178.log，待进一步实际代码gen核验归档。已知129/130，仅计算器perf19超时，不提高限时。
+- 新205b36dac1e30d7a8e0f37798e92c9b59b28b6c7补齐then目标恰为下一物理块时直落：反转近跳板条件，false远跳、true落入下一块；六对比较条件互反，普通条件bnez。新增手工IR保护true方向及无la true目标。比较结果复用原检查随新布局更新bnez但仍要求seqz物化和返回lw保留，后续测试提交已推送。下次git rev-parse HEAD确认最新完整SHA，gh run list --repo edidada/pku-sysy-rust --branch edidada/lv9-array匹配最终提交，等待全部回归/官方性能终态；本地仅diff，未编译。
+- HW6参考调整5c537ac/run45282684197此前in_progress，继续原运行后下载新图核参考对应。总目标active，Ruby/Java/cs61b-fa26过滤，其他来源与实验待办不缩减。
+
 ## 2026-11-24 三组参考调整已远端验证、PKU提升129/130（最新）
 
 - PKU a849253/run45280478178 completed/failure，已读真实official失败日志：现129/130，仅perf19_brainfuck-calculator TIME LIMIT EXCEEDED；先前perf18超时已消失，runtime success。不宣称Lv9完成，不调整120秒门槛。下一步归档完整日志/新runtime codegen，基于实际余下计算器路径继续通用优化，保留所有历史失败。
