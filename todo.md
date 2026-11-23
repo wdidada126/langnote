@@ -1,3 +1,13 @@
+## 2026-11-23 HW3七图已核验并报告提交，HW5最终HEAD成功（最新）
+
+- HW3 run45194249570全部工件下载已完成，原下载句柄29695已不存在，不再等待。七图1/2a/2b/3/4/5/6均960x540、100%、深度3，尺寸/配置/哈希逐项验证并全部人工查看。新增核图清单courses/lab-reports/CS148-HW3-evidence/image-review-45194249570.json及全部PNG/result.json。实际反射/Fresnel/透射与各点差异可见，不宣称逐像素对齐手册。
+- HW3完整中文报告已重写推送4aa840df026ceb8cea2a9e8c07766fa9c75b0cf9，最终HEAD全量复验 https://github.com/edidada/cs148-labs/actions/runs/45205663916 in_progress；待终态和最终工件核对再登记验收。源码分支edidada/hw3-ray-tracing、本地D:/develops/git/github/py/cs148-labs-hw3。完整实现中央fb00feb及ZIP来源沿用下节。
+- HW5报告最终HEAD67340fb342bfca434c6f4d1c26f7fa48443debaa/run45193216207现已completed/success；正在下载该最终运行的numerical和indirect-sixteen工件，输出D:/develops/git/github/py/cs148-labs-evidence-45193216207，本机exec6636仍活着。先核对实际JSON/图像哈希和最终commit再登记，不重复启动渲染。之前45185146659四图完整核验与永久归档保留。
+- PKU a6c6d77a318145ec00c211357fcfa10f35e3fef5/run45194968080已completed/failure：runtime success，official仍RISC-V128/130，perf18/19继续超时。原始最终官方日志归档PKU-Compilers-Lv9-evidence/spill-reuse-45194477863/final-official-45194968080.log。栈槽复用正确性回归通过，但未解决性能，不登记Lv9完成。后续需要真实汇编/执行热点证据再继续通用优化，禁止删测试/提高120秒绕过。
+- CS148 main已新增可用索引README，提交48bf65a6e0ff907723f9451f8548cc17b30fa8fb，链接HW3/HW5独立分支、YAML、报告与本todo。本地索引worktree D:/develops/git/github/py/cs148-labs-index；此docs变更不影响两实验正在验证的分支HEAD。
+- CMU11-785已用直连匿名GET实际读到动态作业页37994字节，SHA256仍0f864024e076e11822883b717286d136e28325945e5e5528d5fea235ffd938df，与11月11日相同，未出现新GitHub/ZIP/notebook入口；修正网页工具读取失败的局限，实际证据CMU11785-20261123-source-audit.json及scope报告。不能从页面不变推断登录平台没有更新。
+- 用户此前mit-65840-labs-2026 Actions修复请求本轮只读核对：最近run43223042906 completed/success，源f630bd0f773190bd460ed9f1975c4072b7e2b486、branch edidada/shardkv1；更早失败保留，未发现最新仍失败，不重复重跑或声称本轮修改该仓库。
+- 全目标仍active，Ruby/Java/cs61b-fa26过滤，本地未运行课程实验。下一步完成HW3最终HEAD与HW5最终工件验收并保存results/catalog，再继续其余未完成实验及当前20条未确认来源，不缩小最初44门整体目标。
 ## 2026-11-23 HW3完整运行成功，PKU栈槽复用第二轮验证（最新断点）
 
 - 本轮属实质进展：新增HW3独立分支/YAML，修复检查器实际失败，七个检查点完整Actions成功；PKU新增保守栈槽复用、保留大偏移及表达式复用双重覆盖，第二轮全量Actions执行。全目标active，Ruby/Java/cs61b-fa26继续过滤，所有课程实验只Actions。
