@@ -1,3 +1,10 @@
+## 2026-11-24 HW6制作范围与HW3最终检查点5（最新）
+
+- HW3最终HEAD 4aa840df/run45205663916的检查点5新工件已下载并核对960x540、100%、深度3、提交/run ID、PNG实际SHA256，匹配之前人工查看的图片07ee420a52a9647a663f95b98d0eb8a3707c643e53d60e994082ba3216cdf2ef。原始PNG与result.json归档courses/lab-reports/CS148-HW3-evidence/final-head-checkpoint-5-45205663916。至此最终已核numeric/2a/3/5，1/2b/4/6仍待同下载exec94775终态；不能把局部归档当整体验收。
+- HW6新增courses/lab-reports/CS148-HW6-scope-audit.md：逐项交付、九通道解释、线性组合验证与负例、三组非Cornell参考图重建、真实Cycles/现场问答边界。官方工程HTTP206 Content-Range证实全长1102612；新下载exec75905，命令在ai_agent_scripts目录执行python py/download_ranges.py https://web.stanford.edu/class/cs148/hws/hw6/cornell_box.blend D:/develops/git/github/py/cs148-fa26-assets/hw6-cornell-box.blend --size 1102612 --chunk-bytes 131072 --timeout 35 --direct。00:00最新已校验0-655359，进程live；不要重复下载，完成后校验完整SHA再创建独立HW6分支/YAML和集中实现。九通道解释只是基于手册的准备，实际节点和图像仍须远端验证。
+- PKU最新0b783f0/run45210228771 runtime现completed/success，official仍in_progress。已启动该run的lv9-runtime单次下载，输出D:/develops/git/github/rust/pku-sysy-lv9-evidence-45210228771，继续实际句柄/进程直到终态后读取新汇编统计，不重启实验、不宣称性能通过。前9bdb01e官方仍待，保留历史失败。
+- 本轮属于实质进展（新增最终图核验与完整制作清单）及具体活进程等待。总目标active，Ruby/Java/cs61b-fa26跳过；HW5已验收范围保持，其余全部未完成项保留。本地未运行课程编译或Blender实验，未新增Python文件。
+
 ## 2026-11-23 HW6完整手册与PKU逐例工件审计（最新）
 
 - HW6范围下载exec82756已exit0，完整PDF 11002742字节、13页、SHA256 8bf833aeb5bb9b67f004dab728aa151be990ac25238b185b7474f514afc09194。路径D:/develops/git/github/py/cs148-fa26-assets/handouts/hw6-verified.pdf；原截断hw6.pdf不得用作完整文件。完整读完手册，来源/链接/范围保存courses/lab-reports/CS148-HW6-handout-audit.json。下一步下载官方cornell_box.blend并验证完整性，按独立HW6分支/YAML实现九个Cycles渲染通道，以及运动模糊、景深、体积效果三组参考图与重建；后三项明确不能使用Cornell Box。需真实Cycles图像，不用生成图片代替；现场问答无法用CI验收。尚无HW6实现完成声明。
