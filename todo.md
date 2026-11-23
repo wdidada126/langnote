@@ -1,3 +1,9 @@
+## 2026-11-24 HW6运动模糊真实时间采样已接线（最新）
+
+- 新集中py/render_cs148_motion.py，源9cb0a27adab062317a8ffedcf383543d7db197b6，README/AST检查通过。非Cornell列车/站台、固定相机、位置关键帧1到20线性、24fps/第10帧/1帧快门（1/24秒）；冻结与真实Cycles时间积分对照，保存640x426/128samples EXR/PNG/.blend和来源参数。参考照片获取/对应与图像审查尚未完成，不能把草稿或差异检查当作验收。
+- 发布仅任务脚本及fog材质helper的hw6-motion-tools-9cb0a27/hw6-motion-tools-9cb0a27.zip，SHA256 6b3d2f74cf11aa987ff63a4c28fcf0b5106f088232579ac651d220f552fcfee3。现有HW6独立YAML新增motion job，保留passes/fog/dof完整验证；新HEAD已推送触发远端。下次按分支最新HEAD获取run，逐项等待真实结论/失败日志/工件和参考比对。先前f9cb223/run45281373263在执行，不因新实现而取消旧证据。
+- 所有新Python仅集中脚本库py，本地未运行Blender。HW6整体仍未验收；PKU a849253/run45280478178继续跟踪，其余全部课程/来源待办保持，总目标active，Ruby/Java/cs61b-fa26过滤。
+
 ## 2026-11-24 HW6雾效真实失败修复与景深接线（最新）
 
 - run45281012990 fog job138065163773实际失败：渲染已完成，Render Result.pixels长度0，foreach_get要求1090560导致TypeError。不是NumPy音频兼容警告本身阻止渲染；日志确认已进入实际Cycles。集中修复eb55f1c65d3abd5fff7bfc21c939a3a045eefa9e：fog/dof均保存32位EXR后重新载入读取线性像素，再生成PNG，保留有无效果场景及hash。仅AST/diff本地检查，待真实复验。
