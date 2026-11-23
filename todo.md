@@ -1,3 +1,9 @@
+## 2026-11-24 参考照片获取独立任务（最新）
+
+- 三个Pexels候选页面已读取：雾夜街道6494669/KoolShooters、列车2990658/Markus Spiske、棋子5502523/Mike van Schoonderwalt。本机三图片HTTP403，未取得完整图，不声明看过照片或构图一致；Wikimedia原路灯仍429。换来源是获取可用候选，不将页面描述当图像证据。
+- HW6源648e252b40a6906e5d49489b80f8398f79e39319已推送，独立YAML新增references job，从runner下载原站1280像素照片、验证JPEG头、保存file类型/sha256/来源TSV，失败立即退出并保存现有证据。references/README.md明确候选与未完成审图/许可/相机光照对应；下载成功后必须实际查看并调整重建，不能按同主题即验收。保持原四渲染job完整验证；新run按完整HEAD从gh run list定位。
+- 5ebcbbf/run45281890502现completed/success，景深修正图已核归档。PKU a849253/run45280478178本轮仍in_progress，继续原run。全目标active，Ruby/Java/cs61b-fa26过滤，其他全部未完成项保持。
+
 ## 2026-11-24 景深物理尺度修正已取得真实图像（最新）
 
 - 5ebcbbf/run45281890502的dof job success，下载exec89688 exit0，D:/develops/git/github/py/cs148-labs-hw6-evidence-45281890502/dof。全部EXR/PNG/.blend hash实际核对通过，源/run/geometry_scale_metres=.1一致。已打开针孔与景深两图：中间焦点棋子清楚，前后棋子及棋盘远近格线明显模糊，首轮效果太弱问题已解决。JSON/PNG/审图永久归档CS148-HW6-evidence/dof-45281890502。整run此前passes仍执行，不把dof绿灯当整个最终HEAD全部完成。
