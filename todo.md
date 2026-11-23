@@ -1,3 +1,9 @@
+## 2026-11-24 参考调整景深实图与PKU991条汇编归档（最新）
+
+- HW6 5c537ac/run45282684197全部五job success。三场景下载exec32895本轮仍live，不重复启动。dof完整文件已落盘并逐文件hash核对，实际查看新景深图：前两浅色清晰、后四深色模糊，构图分组/光学层次接近已查看参考，形状/材质/背景仍有明确占位差异。JSON/PNG/审图归档CS148-HW6-evidence/reference-aligned-45282684197/dof。雾/运动仍待同下载完成后核图，不能按总绿灯直接登记重建完成。
+- PKU a849253/run45280478178实际生成输出按原sha256清单全部核对，永久归档PKU-Compilers-Lv9-evidence/codegen-45280478178，含完整官方失败日志。静态991条（原1031），jr87（原107）、la116（原136）；日志明确perf18 PASSED，perf19超时129/130。静态计数非动态profile。最新573319231dc227768babab845cc01bc76d4cedc5/run45282942988此前in_progress，继续该最终HEAD；旧205b36d/run45282880328也保留，不当最终验收。
+- 下一步完成同下载雾/运动实际核图与参考比较，补可复用中文完整报告；检查PKU最终运行并基于真实剩余缺口继续。总目标active，Ruby/Java/cs61b-fa26过滤，全部其他课程与来源未完成项保留。本地未执行编译/Blender。
+
 ## 2026-11-24 PKU补齐true后继相邻直落（最新）
 
 - 上轮a849253/run45280478178 runtime工件与官方失败完整日志下载exec54048已exit0，保存D:/develops/git/github/rust/pku-sysy-lv9-evidence-45280478178及pku-sysy-lv9-official-45280478178.log，待进一步实际代码gen核验归档。已知129/130，仅计算器perf19超时，不提高限时。
