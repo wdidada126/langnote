@@ -1,3 +1,9 @@
+## 2026-11-24 雾效/景深工件实际审查及景深修正（最新）
+
+- run45281373263 fog/dof完整工件下载exec8141 exit0，目录D:/develops/git/github/py/cs148-labs-hw6-evidence-45281373263。逐文件hash验证原EXR/PNG/.blend均通过，四张PNG实际打开查看。结果/PNG/image-review.md归档CS148-HW6-evidence/scenes-45281373263。雾效可见三锥形暖光散射，与clear只有地面光斑有明确差别，但参考图未取得且噪点明显，不声明参考重建验收。
+- 景深虽CI成功，实际两图差别很弱，不能只凭mean difference=0.00116694验收。物理场景棋子约1m、相机约10m，新增集中修正f180d1868e796d83c3dbeb5a69121363189b9ca0：mesh位置/尺寸及相机/灯位置等比例0.1，面积灯尺寸0.1/能量0.01，保持构图和65mm/f1.4，让棋子约10cm、距离约1m。AST/diff检查通过未本地运行；尚未重新打包接入YAML。下一步发布包含fog/dof的f180d18固定任务包，更新dof job URL/SHA，推送远端再核实际焦内/焦外图像。
+- 当前最新运动提交759c1ff/run45281595555此前in_progress，继续同run。PKU a849253/run45280478178 runtime success、official仍in_progress。全目标active，Ruby/Java/cs61b-fa26过滤，其余未完成项完整保留。
+
 ## 2026-11-24 HW6运动模糊真实时间采样已接线（最新）
 
 - 新集中py/render_cs148_motion.py，源9cb0a27adab062317a8ffedcf383543d7db197b6，README/AST检查通过。非Cornell列车/站台、固定相机、位置关键帧1到20线性、24fps/第10帧/1帧快门（1/24秒）；冻结与真实Cycles时间积分对照，保存640x426/128samples EXR/PNG/.blend和来源参数。参考照片获取/对应与图像审查尚未完成，不能把草稿或差异检查当作验收。
