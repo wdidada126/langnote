@@ -1,3 +1,12 @@
+## 2026-11-23 范围续传工具已推送、HW6首段已验证（最新断点）
+
+- 原HW6下载exec79070已明确exit1，curl(28)在最后一次50秒重试后只取得360448/11002742字节。hw6.pdf是截断文件，不可当完整PDF/提取课程结论；保留不覆盖。
+- 指定集中库D:/develops/git/github/ai_agent_scripts/py新增download_ranges.py，并补py/README.md，main已提交推送a60dbe361ade01af47c9b7dcded878b14c31abc4。严格校验HTTP206、精确Content-Range及总大小，验证段保留.bin与SHA256，manifest防URL/参数串源，active.lock拒绝并发写入，最终输出不覆盖；指定--sha256时才固定内容身份，否则首次完整下载只计算哈希。未固定SHA时还须人工核对来源/资产版本，不将大小当身份保证。
+- 已用本地HTTP夹具验证多段拼接、重复执行、拒绝HTTP200忽略Range、拒绝截断段及失败后续传；这是下载器测试，不是课程实验，无本地Blender/编译。新Python只位于用户指定集中库py目录。
+- 实际HW6续传已启动，本机exec82756确认live，命令：python py/download_ranges.py https://web.stanford.edu/class/cs148/hws/hw6/cs148-hw6.pdf D:/develops/git/github/py/cs148-fa26-assets/handouts/hw6-verified.pdf --size 11002742 --chunk-bytes 131072 --timeout 35 --direct。已实际收到并验证首段bytes0-131071/11002742。输出.parts目录manifest/各段hash需一起保留，当前active.lock代表现存进程，勿并发再启；若进程明确终止且锁残留，先核实PID再人工处理，不能凭锁文件判断运行状态。跨机复制parts并用同参数/新本地输出路径继续。完整输出后须验证长度、PDF可解析、完整SHA及手册要求再实现HW6，当前不算实验完成。
+- PKU 8a81ad4/run45206502917最新runtime success，official仍in_progress；继续等官方完整终态，既有两个Brainfuck超时历史不抹除，不把runtime绿灯当最终完成。
+- HW3最终HEAD全量success已确认，七图下载exec94775仍live，当前最终numerical已完成；继续同一句柄，待图像工件核验后登记。HW5已验收范围不变。
+- 整体目标active，Ruby/Java/cs61b-fa26过滤，无新课程实验完成声明。下一步先接续现存进程和最终HEAD工件，再继续其余实验与20条未确认来源。
 ## 2026-11-23 HW5最终自学实现验收已登记（最新）
 
 - HW5最终源67340fb342bfca434c6f4d1c26f7fa48443debaa/run45193216207 completed/success，所有最终工件下载已结束（原exec92986 exit0）。四图area-single/area-four/corput-four/indirect-sixteen完整核对最终提交号、480x480/100%/深度3及样本1/4/4/16、PNG尺寸和SHA256；全部与之前已人工核图的实现运行45185146659图像哈希一致。最终numerical5个受控负例全detected。catalog的course.lab_results与自学补充项目results已登记HW5自学实现验收，证据CS148-HW5-evidence/final-head-45193216207/audit.json及四图/JSON，报告完整固定链接已保存。不包括现场问答、其他作业或整个CS148完成。
