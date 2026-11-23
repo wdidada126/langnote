@@ -1,3 +1,9 @@
+## 2026-11-23 PKU诊断runtime通过、工件已产生（最新断点）
+
+- run45208587888实际runtime回归已完成，GitHub已产生lv9-runtime工件（3542701字节）；新下载exec17398 live，输出D:/develops/git/github/rust/pku-sysy-lv9-evidence-45208587888。其中evidence/perf-codegen应包含固定官方源码、实际Koopa/RISC-V/perf输出/哈希/静态统计，须等下载终态再读取分析，不以工作流步骤名当已读汇编。official仍待终态，旧45206502917也仍执行。不要重复启动编译或修改120秒门槛。
+- HW3最终检查点2a刚下载完成并核对源4aa840d、960x540/深度3/PNG SHA256，完全匹配先前人工查看图像，永久保存CS148-HW3-evidence/final-head-checkpoint-2a-45205663916。当前最终已核numeric、2a、3；其余1/2b/4/5/6仍待原下载exec94775，不重复取同工件。整体HW3最终验收尚未登记。
+- HW6范围下载exec82756 live，已实际验证0-7340031/11002742（56段，7MiB），原始分段/校验文件保留。完整PDF尚未发布；继续原参数直到完成，再完整长度/hash/PDF解析及手册范围分析，不能从部分下载声明实验实现。
+- 本轮属于已确认活任务等待与新增最终图像证据；整体目标active，Ruby/Java/cs61b-fa26过滤，无本地课程编译实验或新Python源文件。HW5已验收范围及其余全部待办保持。
 ## 2026-11-23 三门未确认课程复核与剑桥新期次修正（最新）
 
 - 本轮实读三个官方入口并保存HTTP状态/完整大小/SHA256及结论courses/lab-reports/pending-three-course-audit-20261123.json。剑桥Semantics 2026–27材料页已存在、HTTP200，但明确尚无额外材料并转引上年；catalog新增2627入口、保留2526模型实现的历史身份，不冒充新starter。CMU17803仍Spring2026、作业Canvas/阅读CMU身份；CMU10708仍Spring2026、作业Piazza，未发现新公开starter。机器台账/csdiy.md/remaining-sources同步，83门渲染校验通过；未新增虚假fork或课程完成数。
