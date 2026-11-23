@@ -1,3 +1,12 @@
+## 2026-11-23 Lv9 大数组纯补零改为循环，CS148 HW5来源已取得（最新）
+
+- 最新源 **e1af26b7e05a49ecfddc616753ed965db6858813** 已推送edidada/pku-sysy-rust分支edidada/lv9-array；本地D:/develops/git/github/rust/pku-sysy-lv9。最新run [45181383936](https://github.com/edidada/pku-sysy-rust/actions/runs/45181383936) 已核实in_progress，不能登记最终验收。
+- 新发现：官方公开性能源的run_program含return_address[512]={}；旧逐元素展开为512个地址临时值，循环临时值随之超过2047字节范围，直接寻址优化不能惠及这些循环。现对>=64元素且全部隐式零的初始化改为通用IR循环，从首标量地址getptr逐字写0；带显式表达式仍按原顺序生成，不为用例名特判。99数组回归增强2048元素先读全0，以及8x9数组循环内写99后下一轮必须重新清0。源报告已重写以移除前端阶段的过时描述，并保留历史失败边界。
+- 公开上游性能源码/输入/完整commit和SHA256已保存courses/lab-reports/PKU-Compilers-Lv9-evidence/performance-source。明确尚未证明与固定Docker镜像内字节相同，仅作静态诊断；不得把源码阅读算本地运行实验。所有编译及实验仍只Actions。
+- 32d3eb6/run45179425148 runtime已success、official仍运行；f36d51e/run45180416111为临时存储优化历史run，也保留跟踪。当前最终判断必须针对e1af26b最新HEAD。
+- CS148 HW5 PDF已完整取得：4104978字节、11页、SHA256 0cd5978812b012c429d026424a0bd34e0ed437f1c185674df971802d639baea6。分段Content-Range校验、pypdf成功；路径D:/develops/git/github/py/cs148-fa26-assets/handouts/hw5.pdf。手册两份.blend直链已提取且匿名HEAD200，完整工程分段下载正在执行；见CS148-hw5-handout-20261123.json及手册索引。没有新增Python源文件/启动Blender/执行该课程实验。
+- 全目标active，Ruby/Java/cs61b-fa26继续过滤；最终需跟踪最新CI并处理真实失败、归档源码/工件及完成catalog验收登记，其余课程未完成。
+
 ## 2026-11-23 Lv9 临时值存储优化已推送（最新源断点）
 
 - 最新源 **f36d51e75a8a7636ed587003dbe192aaf30578df**，仓库edidada/pku-sysy-rust，分支edidada/lv9-array，本地D:/develops/git/github/rust/pku-sysy-lv9。最新独立workflow run [45180416111](https://github.com/edidada/pku-sysy-rust/actions/runs/45180416111) 已核实in_progress。

@@ -18,3 +18,12 @@
 HW2/HW4/HW6/HW7/FinalProject 的网页读取受工具文件大小限制；工具报告的大小分别为 25,675,887 / 50,524,495 / 11,002,742 / 11,444,511 / 61,089,003 字节。这不是404或身份验证失败。此前批量读取40MiB上限不足以容纳HW4和最终项目，后续下载器需流式读取并单项记录失败，不能因某份大文件而丢失整批清单。
 
 该索引补充来源和下一步操作，不表示新增GitHub仓库、不表示实验已完成。
+
+## HW5完整手册与两份官方工程直链
+
+分段下载均核对Content-Range后拼接，完整手册4,104,978字节，SHA256 `0cd5978812b012c429d026424a0bd34e0ed437f1c185674df971802d639baea6`，pypdf成功读取11页及链接注释。原始注释URL清单见[HW5手册记录](CS148-hw5-handout-20261123.json)。
+
+- [Blender 4.4以前工程](https://web.stanford.edu/class/cs148/hws/hw5/cs148-hw5-before4_4.blend)：匿名HEAD 200，Content-Length 1,314,748。
+- [Blender 4.4及以上工程](https://web.stanford.edu/class/cs148/hws/hw5/cs148-hw5-4_4.blend)：匿名HEAD 200，Content-Length 1,354,341。
+
+此时HEAD和手册注释已核实，工程完整下载/BLENDER头/哈希仍须单独核对；没有启动Blender或执行实验。完整PDF已放在D:/develops/git/github/py/cs148-fa26-assets/handouts/hw5.pdf，旧.partial仅为下载恢复残留，不代表最新手册状态。
