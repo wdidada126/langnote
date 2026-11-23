@@ -1,3 +1,9 @@
+## 2026-11-23 最终HEAD工件增量核验（最新断点）
+
+- HW5 67340fb/run45193216207 completed/success，最终HEAD数值5负例及indirect-sixteen元数据/480x480/16样本/深度3/PNG SHA256已实际核对并永久归档courses/lab-reports/CS148-HW5-evidence/final-head-45193216207。间接PNG SHA256 f31df4eef2900030c73f7479f30006109cfced07eb6a336bb5c30620c48d56ce，与此前完整运行一致。其余最终HEAD三组面积/Corput工件正在同一下载进程exec92986获取，路径D:/develops/git/github/py/cs148-labs-evidence-45193216207；该句柄确认live，不重复下载/重跑。等待终态，核对三组后再登记完整最终验收，旧实现四图已全部核过。
+- HW3 4aa840df026ceb8cea2a9e8c07766fa9c75b0cf9/run45205663916仍in_progress，实际正上传工件；不得因上传时间长而当实验失败或重启。最终HEAD数值工件已下载，确认commit与6个负例全部detected，永久保存CS148-HW3-evidence/final-head-numerical-45205663916/result.json。本地D:/develops/git/github/py/cs148-labs-hw3-evidence-45205663916。待完整终态，再取七图工件核对最终commit/PNG/hash，之前61c38cd完整七图核验和最终中文报告保留。
+- PKU a6c6d77/run45194968080失败的128/130性能边界不变，runtime success不可替代官方两模式全通过。后续仍需真实热点和汇编证据，禁止缩减用例或增加120秒限时绕过。
+- 本轮实际增加两个最终HEAD工件核验归档；整体目标active，Ruby/Java/cs61b-fa26过滤。所有课程实验仍只Actions，本地只读取工件/文本/哈希，无新Python文件。
 ## 2026-11-23 HW3七图已核验并报告提交，HW5最终HEAD成功（最新）
 
 - HW3 run45194249570全部工件下载已完成，原下载句柄29695已不存在，不再等待。七图1/2a/2b/3/4/5/6均960x540、100%、深度3，尺寸/配置/哈希逐项验证并全部人工查看。新增核图清单courses/lab-reports/CS148-HW3-evidence/image-review-45194249570.json及全部PNG/result.json。实际反射/Fresnel/透射与各点差异可见，不宣称逐像素对齐手册。
