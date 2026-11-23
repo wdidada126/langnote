@@ -1,3 +1,9 @@
+## 2026-11-24 HW6九通道逐图核验（最新）
+
+- 已实际逐张打开九通道PNG，记录courses/lab-reports/CS148-HW6-evidence/passes-45279835140/image-review.md。直接漫反射两球黑、间接漫反射红绿渗色、材质色平涂、直接光泽只有灯光高光、间接光泽右球黑中心、Fresnel亮边、直接透射黑、间接透射仅玻璃球、透射权重仅右球，均与实际图像对应。combined此前已查看；噪点仍存在，不宣称收敛或完整HW6。
+- 下一实现必须推进三组非Cornell参考与重建（运动模糊/景深/体积），保存参考出处、场景、真实Cycles对照图及相机光照解释。TODO1图像核验现已完成，尚不能登记整个HW6验收。当前课程源5e312e3/run45279835140 success保留，不为文档台账重复触发渲染。
+- 本轮新增可复查图像审查记录，整体目标active；Ruby/Java/cs61b-fa26过滤，其余课程未完成项保持。
+
 ## 2026-11-24 HW6 TODO1实际渲染成功与PKU新汇编（最新）
 
 - HW6 run45279835140 completed/success，工件下载exec40015 exit0，完整保存在D:/develops/git/github/py/cs148-labs-hw6-evidence-45279835140。实际Blender4.4.0/480x480/256samples，源5e312e350d16d25512df27b56190edf8a455ff1f，官方资产SHA匹配。逐文件验证result.json中的所有EXR/PNG/场景SHA通过；线性重建最大误差1.33514404296875e-05，两个破坏样例均检测。已查看combined图：红绿墙、镜面/玻璃球与箱体真实渲染，噪点仍可见。结果JSON与全部通道PNG永久归档CS148-HW6-evidence/passes-45279835140；原32位EXR及.blend保留完整本地工件/远端artifact。九个分通道还须逐图查看，报告最终提交与复验尚待；不宣称完整HW6，三组非Cornell参考重建和现场问答仍未完成。
