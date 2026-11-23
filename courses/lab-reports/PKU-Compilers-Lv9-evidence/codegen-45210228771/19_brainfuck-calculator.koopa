@@ -1,0 +1,445 @@
+global @__sysy_global_0 = alloc i32, 0
+global @__sysy_global_1 = alloc [i32, 65536], zeroinit
+global @__sysy_global_2 = alloc [i32, 65536], zeroinit
+global @__sysy_global_3 = alloc [i32, 65536], zeroinit
+global @__sysy_global_4 = alloc i32, 0
+global @__sysy_global_5 = alloc [i32, 65536], zeroinit
+global @__sysy_global_6 = alloc i32, 0
+decl @getint(): i32
+decl @getch(): i32
+decl @putch(i32)
+decl @starttime()
+decl @stoptime()
+fun @__sysy_function_0(): i32 {
+%entry:
+  %v0 = alloc i32
+  %v1 = alloc i32
+  %v2 = alloc i32
+  %v3 = alloc i32
+  %v4 = alloc i32
+  %v5 = alloc i32
+  %v6 = alloc i32
+  %v7 = alloc i32
+  %v8 = alloc i32
+  %t0 = call @getch()
+  store %t0, %v0
+  jump %while_cond_1
+%while_cond_1:
+  %t1 = load %v0
+  %t2 = ne %t1, 62
+  store 0, %v1
+  br %t2, %sc_rhs_4, %sc_end_5
+%while_body_2:
+  %t35 = call @getch()
+  store %t35, %v0
+  jump %while_cond_1
+%while_end_3:
+  %t36 = load %v0
+  ret %t36
+%sc_rhs_4:
+  %t3 = load %v0
+  %t4 = ne %t3, 60
+  %t5 = ne %t4, 0
+  store %t5, %v1
+  jump %sc_end_5
+%sc_end_5:
+  %t6 = load %v1
+  store 0, %v2
+  br %t6, %sc_rhs_6, %sc_end_7
+%sc_rhs_6:
+  %t7 = load %v0
+  %t8 = ne %t7, 43
+  %t9 = ne %t8, 0
+  store %t9, %v2
+  jump %sc_end_7
+%sc_end_7:
+  %t10 = load %v2
+  store 0, %v3
+  br %t10, %sc_rhs_8, %sc_end_9
+%sc_rhs_8:
+  %t11 = load %v0
+  %t12 = ne %t11, 45
+  %t13 = ne %t12, 0
+  store %t13, %v3
+  jump %sc_end_9
+%sc_end_9:
+  %t14 = load %v3
+  store 0, %v4
+  br %t14, %sc_rhs_10, %sc_end_11
+%sc_rhs_10:
+  %t15 = load %v0
+  %t16 = ne %t15, 91
+  %t17 = ne %t16, 0
+  store %t17, %v4
+  jump %sc_end_11
+%sc_end_11:
+  %t18 = load %v4
+  store 0, %v5
+  br %t18, %sc_rhs_12, %sc_end_13
+%sc_rhs_12:
+  %t19 = load %v0
+  %t20 = ne %t19, 93
+  %t21 = ne %t20, 0
+  store %t21, %v5
+  jump %sc_end_13
+%sc_end_13:
+  %t22 = load %v5
+  store 0, %v6
+  br %t22, %sc_rhs_14, %sc_end_15
+%sc_rhs_14:
+  %t23 = load %v0
+  %t24 = ne %t23, 46
+  %t25 = ne %t24, 0
+  store %t25, %v6
+  jump %sc_end_15
+%sc_end_15:
+  %t26 = load %v6
+  store 0, %v7
+  br %t26, %sc_rhs_16, %sc_end_17
+%sc_rhs_16:
+  %t27 = load %v0
+  %t28 = ne %t27, 44
+  %t29 = ne %t28, 0
+  store %t29, %v7
+  jump %sc_end_17
+%sc_end_17:
+  %t30 = load %v7
+  store 0, %v8
+  br %t30, %sc_rhs_18, %sc_end_19
+%sc_rhs_18:
+  %t31 = load %v0
+  %t32 = ne %t31, 35
+  %t33 = ne %t32, 0
+  store %t33, %v8
+  jump %sc_end_19
+%sc_end_19:
+  %t34 = load %v8
+  br %t34, %while_body_2, %while_end_3
+}
+fun @__sysy_function_1() {
+%entry:
+  %v0 = alloc i32
+  %v1 = alloc i32
+  %v2 = alloc i32
+  %t0 = call @__sysy_function_0()
+  store %t0, %v0
+  jump %while_cond_1
+%while_cond_1:
+  %t1 = load %v0
+  %t2 = ne %t1, 35
+  br %t2, %while_body_2, %while_end_3
+%while_body_2:
+  %t3 = load @__sysy_global_0
+  %t4 = getelemptr @__sysy_global_1, %t3
+  %t5 = load %v0
+  store %t5, %t4
+  %t6 = call @__sysy_function_0()
+  store %t6, %v0
+  %t7 = load @__sysy_global_0
+  %t8 = add %t7, 1
+  store %t8, @__sysy_global_0
+  jump %while_cond_1
+%while_end_3:
+  %t9 = call @getch()
+  store %t9, %v1
+  %t10 = load %v1
+  %t11 = ne %t10, 105
+  br %t11, %if_then_4, %if_else_5
+%if_then_4:
+  ret
+%if_else_5:
+  jump %if_end_6
+%if_end_6:
+  %t12 = call @getint()
+  store %t12, @__sysy_global_4
+  %t13 = call @getch()
+  store 0, %v2
+  jump %while_cond_7
+%while_cond_7:
+  %t14 = load %v2
+  %t15 = load @__sysy_global_4
+  %t16 = lt %t14, %t15
+  br %t16, %while_body_8, %while_end_9
+%while_body_8:
+  %t17 = load %v2
+  %t18 = getelemptr @__sysy_global_3, %t17
+  %t19 = call @getch()
+  store %t19, %t18
+  %t20 = load %v2
+  %t21 = add %t20, 1
+  store %t21, %v2
+  jump %while_cond_7
+%while_end_9:
+  ret
+}
+fun @__sysy_function_2() {
+%entry:
+  %v0 = alloc i32
+  %v1 = alloc i32
+  %v2 = alloc i32
+  %v3 = alloc [i32, 512]
+  %v4 = alloc i32
+  %v5 = alloc i32
+  %v6 = alloc i32
+  %v7 = alloc i32
+  %v8 = alloc i32
+  %v9 = alloc i32
+  store 0, %v0
+  store 0, %v1
+  store 0, %v2
+  %t0 = getelemptr %v3, 0
+  store 0, %v4
+  jump %array_zero_cond_1
+%array_zero_cond_1:
+  %t1 = load %v4
+  %t2 = lt %t1, 512
+  br %t2, %array_zero_body_2, %array_zero_end_3
+%array_zero_body_2:
+  %t3 = getptr %t0, %t1
+  store 0, %t3
+  %t4 = add %t1, 1
+  store %t4, %v4
+  jump %array_zero_cond_1
+%array_zero_end_3:
+  store 0, %v5
+  store 0, @__sysy_global_6
+  jump %while_cond_4
+%while_cond_4:
+  %t5 = load %v0
+  %t6 = load @__sysy_global_0
+  %t7 = lt %t5, %t6
+  br %t7, %while_body_5, %while_end_6
+%while_body_5:
+  %t8 = load %v0
+  %t9 = getelemptr @__sysy_global_1, %t8
+  %t10 = load %t9
+  store %t10, %v6
+  %t11 = load %v6
+  %t12 = eq %t11, 62
+  br %t12, %if_then_7, %if_else_8
+%while_end_6:
+  ret
+%if_then_7:
+  %t13 = load %v1
+  %t14 = add %t13, 1
+  store %t14, %v1
+  jump %if_end_9
+%if_else_8:
+  %t15 = load %v6
+  %t16 = eq %t15, 60
+  br %t16, %if_then_10, %if_else_11
+%if_end_9:
+  %t99 = load %v0
+  %t100 = add %t99, 1
+  store %t100, %v0
+  jump %while_cond_4
+%if_then_10:
+  %t17 = load %v1
+  %t18 = sub %t17, 1
+  store %t18, %v1
+  jump %if_end_12
+%if_else_11:
+  %t19 = load %v6
+  %t20 = eq %t19, 43
+  br %t20, %if_then_13, %if_else_14
+%if_end_12:
+  jump %if_end_9
+%if_then_13:
+  %t21 = load %v1
+  %t22 = getelemptr @__sysy_global_2, %t21
+  %t23 = load %v1
+  %t24 = getelemptr @__sysy_global_2, %t23
+  %t25 = load %t24
+  %t26 = add %t25, 1
+  store %t26, %t22
+  jump %if_end_15
+%if_else_14:
+  %t27 = load %v6
+  %t28 = eq %t27, 45
+  br %t28, %if_then_16, %if_else_17
+%if_end_15:
+  jump %if_end_12
+%if_then_16:
+  %t29 = load %v1
+  %t30 = getelemptr @__sysy_global_2, %t29
+  %t31 = load %v1
+  %t32 = getelemptr @__sysy_global_2, %t31
+  %t33 = load %t32
+  %t34 = sub %t33, 1
+  store %t34, %t30
+  jump %if_end_18
+%if_else_17:
+  %t35 = load %v6
+  %t36 = eq %t35, 91
+  br %t36, %if_then_19, %if_else_20
+%if_end_18:
+  jump %if_end_15
+%if_then_19:
+  %t37 = load %v1
+  %t38 = getelemptr @__sysy_global_2, %t37
+  %t39 = load %t38
+  store %t39, %v7
+  %t40 = load %v7
+  %t41 = ne %t40, 0
+  br %t41, %if_then_22, %if_else_23
+%if_else_20:
+  %t63 = load %v6
+  %t64 = eq %t63, 93
+  br %t64, %if_then_34, %if_else_35
+%if_end_21:
+  jump %if_end_18
+%if_then_22:
+  %t42 = load %v5
+  %t43 = getelemptr %v3, %t42
+  %t44 = load %v0
+  store %t44, %t43
+  %t45 = load %v5
+  %t46 = add %t45, 1
+  store %t46, %v5
+  jump %if_end_24
+%if_else_23:
+  store 1, %v8
+  jump %while_cond_25
+%if_end_24:
+  jump %if_end_21
+%while_cond_25:
+  %t47 = load %v8
+  %t48 = gt %t47, 0
+  br %t48, %while_body_26, %while_end_27
+%while_body_26:
+  %t49 = load %v0
+  %t50 = add %t49, 1
+  store %t50, %v0
+  %t51 = load %v0
+  %t52 = getelemptr @__sysy_global_1, %t51
+  %t53 = load %t52
+  %t54 = eq %t53, 93
+  br %t54, %if_then_28, %if_else_29
+%while_end_27:
+  jump %if_end_24
+%if_then_28:
+  %t55 = load %v8
+  %t56 = sub %t55, 1
+  store %t56, %v8
+  jump %if_end_30
+%if_else_29:
+  jump %if_end_30
+%if_end_30:
+  %t57 = load %v0
+  %t58 = getelemptr @__sysy_global_1, %t57
+  %t59 = load %t58
+  %t60 = eq %t59, 91
+  br %t60, %if_then_31, %if_else_32
+%if_then_31:
+  %t61 = load %v8
+  %t62 = add %t61, 1
+  store %t62, %v8
+  jump %if_end_33
+%if_else_32:
+  jump %if_end_33
+%if_end_33:
+  jump %while_cond_25
+%if_then_34:
+  %t65 = load %v1
+  %t66 = getelemptr @__sysy_global_2, %t65
+  %t67 = load %t66
+  store %t67, %v9
+  %t68 = load %v9
+  %t69 = eq %t68, 0
+  br %t69, %if_then_37, %if_else_38
+%if_else_35:
+  %t76 = load %v6
+  %t77 = eq %t76, 46
+  br %t77, %if_then_40, %if_else_41
+%if_end_36:
+  jump %if_end_21
+%if_then_37:
+  %t70 = load %v5
+  %t71 = sub %t70, 1
+  store %t71, %v5
+  jump %if_end_39
+%if_else_38:
+  %t72 = load %v5
+  %t73 = sub %t72, 1
+  %t74 = getelemptr %v3, %t73
+  %t75 = load %t74
+  store %t75, %v0
+  jump %if_end_39
+%if_end_39:
+  jump %if_end_36
+%if_then_40:
+  %t78 = load @__sysy_global_6
+  %t79 = getelemptr @__sysy_global_5, %t78
+  %t80 = load %v1
+  %t81 = getelemptr @__sysy_global_2, %t80
+  %t82 = load %t81
+  store %t82, %t79
+  %t83 = load @__sysy_global_6
+  %t84 = add %t83, 1
+  store %t84, @__sysy_global_6
+  jump %if_end_42
+%if_else_41:
+  %t85 = load %v6
+  %t86 = eq %t85, 44
+  br %t86, %if_then_43, %if_else_44
+%if_end_42:
+  jump %if_end_36
+%if_then_43:
+  %t87 = load %v2
+  %t88 = load @__sysy_global_4
+  %t89 = ge %t87, %t88
+  br %t89, %if_then_46, %if_else_47
+%if_else_44:
+  jump %if_end_45
+%if_end_45:
+  jump %if_end_42
+%if_then_46:
+  %t90 = load %v1
+  %t91 = getelemptr @__sysy_global_2, %t90
+  store 0, %t91
+  jump %if_end_48
+%if_else_47:
+  %t92 = load %v1
+  %t93 = getelemptr @__sysy_global_2, %t92
+  %t94 = load %v2
+  %t95 = getelemptr @__sysy_global_3, %t94
+  %t96 = load %t95
+  store %t96, %t93
+  %t97 = load %v2
+  %t98 = add %t97, 1
+  store %t98, %v2
+  jump %if_end_48
+%if_end_48:
+  jump %if_end_45
+}
+fun @__sysy_function_3() {
+%entry:
+  %v0 = alloc i32
+  store 0, %v0
+  jump %while_cond_1
+%while_cond_1:
+  %t0 = load %v0
+  %t1 = load @__sysy_global_6
+  %t2 = lt %t0, %t1
+  br %t2, %while_body_2, %while_end_3
+%while_body_2:
+  %t3 = load %v0
+  %t4 = getelemptr @__sysy_global_5, %t3
+  %t5 = load %t4
+  call @putch(%t5)
+  %t6 = load %v0
+  %t7 = add %t6, 1
+  store %t7, %v0
+  jump %while_cond_1
+%while_end_3:
+  ret
+}
+fun @main(): i32 {
+%entry:
+  call @__sysy_function_1()
+  call @starttime()
+  call @__sysy_function_2()
+  call @stoptime()
+  call @__sysy_function_3()
+  ret 0
+}

@@ -1,3 +1,9 @@
+## 2026-11-24 HW6 TODO1实际渲染成功与PKU新汇编（最新）
+
+- HW6 run45279835140 completed/success，工件下载exec40015 exit0，完整保存在D:/develops/git/github/py/cs148-labs-hw6-evidence-45279835140。实际Blender4.4.0/480x480/256samples，源5e312e350d16d25512df27b56190edf8a455ff1f，官方资产SHA匹配。逐文件验证result.json中的所有EXR/PNG/场景SHA通过；线性重建最大误差1.33514404296875e-05，两个破坏样例均检测。已查看combined图：红绿墙、镜面/玻璃球与箱体真实渲染，噪点仍可见。结果JSON与全部通道PNG永久归档CS148-HW6-evidence/passes-45279835140；原32位EXR及.blend保留完整本地工件/远端artifact。九个分通道还须逐图查看，报告最终提交与复验尚待；不宣称完整HW6，三组非Cornell参考重建和现场问答仍未完成。
+- PKU0b783f0最新runtime下载已完整文件落盘且无gh下载进程，perf-codegen实际静态指令1031（原1106），lw198/sw187（原218/207），jr仍107。两份源码与生成输出已永久归档PKU-Compilers-Lv9-evidence/codegen-45210228771；官方仍perf18/19超时128/130，静态改善不等于动态性能通过。后续继续基于实际IR/汇编分析通用优化，不按Brainfuck特判或放宽限时。
+- 上轮HW3最终七图自学验收已登记，保持。总目标active，Ruby/Java/cs61b-fa26跳过，其余来源与实验待办保留。本地只工件/图像/哈希读取，未执行课程编译或Blender。
+
 ## 2026-11-24 HW3最终七图验收登记（最新）
 
 - 已读取全部最终HEAD七个检查点1/2a/2b/3/4/5/6的原始result.json与PNG，确认提交4aa840df026ceb8cea2a9e8c07766fa9c75b0cf9/run45205663916、960x540/100%/depth3，逐图实际SHA256等于元数据并匹配之前人工查看过的45194249570渲染。所有最终图与JSON永久归档CS148-HW3-evidence/final-head-checkpoint-*-45205663916，汇总final-head-image-audit-45205663916.json。最终数值及6负例此前已核归档。catalog课程lab_results及additional_projects.results登记自学范围验收，现场问答未评估，不表示课程全部完成或官方fork。
