@@ -1,0 +1,496 @@
+﻿2026-11-23T13:11:09.1341166Z Current runner version: '2.338.2'
+2026-11-23T13:11:09.1363505Z ##[group]Runner Image Provisioner
+2026-11-23T13:11:09.1364331Z Hosted Compute Agent
+2026-11-23T13:11:09.1364863Z Version: 20261111.635
+2026-11-23T13:11:09.1365418Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-11-23T13:11:09.1366051Z Build Date: 2026-11-11T01:49:01Z
+2026-11-23T13:11:09.1366629Z Worker ID: {4eecc0f1-e949-4885-88aa-50778896f8c7}
+2026-11-23T13:11:09.1367457Z Region: westus3
+2026-11-23T13:11:09.1367996Z Cloud: Azure
+2026-11-23T13:11:09.1368441Z ##[endgroup]
+2026-11-23T13:11:09.1369675Z ##[group]Operating System
+2026-11-23T13:11:09.1370211Z Ubuntu
+2026-11-23T13:11:09.1370754Z 24.04.5
+2026-11-23T13:11:09.1371223Z LTS
+2026-11-23T13:11:09.1371624Z ##[endgroup]
+2026-11-23T13:11:09.1372486Z ##[group]Runner Image
+2026-11-23T13:11:09.1373025Z Image: ubuntu-24.04
+2026-11-23T13:11:09.1373530Z Version: 20261116.376.1
+2026-11-23T13:11:09.1374654Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261116.376/images/ubuntu/Ubuntu2404-Readme.md
+2026-11-23T13:11:09.1375975Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261116.376
+2026-11-23T13:11:09.1376784Z ##[endgroup]
+2026-11-23T13:11:09.1377913Z ##[group]GITHUB_TOKEN Permissions
+2026-11-23T13:11:09.1379863Z Contents: read
+2026-11-23T13:11:09.1380430Z Metadata: read
+2026-11-23T13:11:09.1380927Z ##[endgroup]
+2026-11-23T13:11:09.1382691Z Secret source: Actions
+2026-11-23T13:11:09.1383589Z Cache mode: write
+2026-11-23T13:11:09.1384177Z Prepare workflow directory
+2026-11-23T13:11:09.1648743Z Prepare all required actions
+2026-11-23T13:11:09.1688726Z Getting action download info
+2026-11-23T13:11:09.4880809Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-11-23T13:11:10.5542649Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-11-23T13:11:10.7913336Z Complete job name: runtime
+2026-11-23T13:11:10.8640596Z ##[group]Run actions/checkout@v4
+2026-11-23T13:11:10.8641298Z with:
+2026-11-23T13:11:10.8641661Z   repository: edidada/pku-sysy-rust
+2026-11-23T13:11:10.8644703Z   token: ***
+2026-11-23T13:11:10.8645065Z   ssh-strict: true
+2026-11-23T13:11:10.8645429Z   ssh-user: git
+2026-11-23T13:11:10.8645786Z   persist-credentials: true
+2026-11-23T13:11:10.8646178Z   clean: true
+2026-11-23T13:11:10.8646533Z   sparse-checkout-cone-mode: true
+2026-11-23T13:11:10.8646954Z   fetch-depth: 1
+2026-11-23T13:11:10.8647448Z   fetch-tags: false
+2026-11-23T13:11:10.8647811Z   show-progress: true
+2026-11-23T13:11:10.8648175Z   lfs: false
+2026-11-23T13:11:10.8648512Z   submodules: false
+2026-11-23T13:11:10.8648866Z   set-safe-directory: true
+2026-11-23T13:11:10.8649264Z   allow-unsafe-pr-checkout: false
+2026-11-23T13:11:10.8649839Z ##[endgroup]
+2026-11-23T13:11:11.8676379Z Syncing repository: edidada/pku-sysy-rust
+2026-11-23T13:11:11.8679587Z ##[group]Getting Git version info
+2026-11-23T13:11:11.8681250Z Working directory is '/home/runner/work/pku-sysy-rust/pku-sysy-rust'
+2026-11-23T13:11:11.8683629Z [command]/usr/bin/git version
+2026-11-23T13:11:11.8738363Z git version 2.56.1
+2026-11-23T13:11:11.8756527Z ##[endgroup]
+2026-11-23T13:11:11.8769336Z Temporarily overriding HOME='/home/runner/work/_temp/7d5013c7-880b-41f0-a768-dc8dbc626e4b' before making global git config changes
+2026-11-23T13:11:11.8772821Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-23T13:11:11.8776148Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/pku-sysy-rust/pku-sysy-rust
+2026-11-23T13:11:11.8821948Z Deleting the contents of '/home/runner/work/pku-sysy-rust/pku-sysy-rust'
+2026-11-23T13:11:11.8826970Z ##[group]Initializing the repository
+2026-11-23T13:11:11.8831623Z [command]/usr/bin/git init /home/runner/work/pku-sysy-rust/pku-sysy-rust
+2026-11-23T13:11:11.8921328Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-11-23T13:11:11.8923926Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-11-23T13:11:11.8927120Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-11-23T13:11:11.8929549Z hint: call:
+2026-11-23T13:11:11.8930820Z hint:
+2026-11-23T13:11:11.8932366Z hint: 	git config --global init.defaultBranch <name>
+2026-11-23T13:11:11.8934191Z hint:
+2026-11-23T13:11:11.8935914Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-11-23T13:11:11.8938891Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-11-23T13:11:11.8941974Z hint:
+2026-11-23T13:11:11.8943592Z hint: 	git branch -m <name>
+2026-11-23T13:11:11.8945398Z hint:
+2026-11-23T13:11:11.8947711Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-11-23T13:11:11.8950959Z Initialized empty Git repository in /home/runner/work/pku-sysy-rust/pku-sysy-rust/.git/
+2026-11-23T13:11:11.8954905Z [command]/usr/bin/git remote add origin https://github.com/edidada/pku-sysy-rust
+2026-11-23T13:11:11.8995637Z ##[endgroup]
+2026-11-23T13:11:11.8998126Z ##[group]Disabling automatic garbage collection
+2026-11-23T13:11:11.9000525Z [command]/usr/bin/git config --local gc.auto 0
+2026-11-23T13:11:11.9031680Z ##[endgroup]
+2026-11-23T13:11:11.9033372Z ##[group]Setting up auth
+2026-11-23T13:11:11.9037926Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-23T13:11:11.9071579Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-23T13:11:12.0047981Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-23T13:11:12.0086425Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-23T13:11:12.0297577Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-23T13:11:12.0336973Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-23T13:11:12.0551577Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-11-23T13:11:12.0595674Z ##[endgroup]
+2026-11-23T13:11:12.0597072Z ##[group]Fetching the repository
+2026-11-23T13:11:12.0606619Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +e1af26b7e05a49ecfddc616753ed965db6858813:refs/remotes/origin/edidada/lv9-array
+2026-11-23T13:11:12.8446308Z From https://github.com/edidada/pku-sysy-rust
+2026-11-23T13:11:12.8447048Z  * [new ref]         e1af26b7e05a49ecfddc616753ed965db6858813 -> origin/edidada/lv9-array
+2026-11-23T13:11:12.8448885Z ##[endgroup]
+2026-11-23T13:11:12.8449407Z ##[group]Determining the checkout info
+2026-11-23T13:11:12.8449905Z ##[endgroup]
+2026-11-23T13:11:12.8452018Z [command]/usr/bin/git sparse-checkout disable
+2026-11-23T13:11:12.9126452Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-11-23T13:11:12.9163866Z ##[group]Checking out the ref
+2026-11-23T13:11:12.9175353Z [command]/usr/bin/git checkout --progress --force -B edidada/lv9-array refs/remotes/origin/edidada/lv9-array
+2026-11-23T13:11:12.9251839Z Switched to a new branch 'edidada/lv9-array'
+2026-11-23T13:11:12.9256213Z branch 'edidada/lv9-array' set up to track 'origin/edidada/lv9-array'.
+2026-11-23T13:11:12.9261487Z ##[endgroup]
+2026-11-23T13:11:12.9306021Z [command]/usr/bin/git log -1 --format=%H
+2026-11-23T13:11:12.9334014Z e1af26b7e05a49ecfddc616753ed965db6858813
+2026-11-23T13:11:12.9547838Z ##[group]Run rustup update stable && rustup default stable
+2026-11-23T13:11:12.9548251Z [36;1mrustup update stable && rustup default stable[0m
+2026-11-23T13:11:12.9568270Z shell: /usr/bin/bash -e {0}
+2026-11-23T13:11:12.9568513Z ##[endgroup]
+2026-11-23T13:11:13.7315189Z info: syncing channel updates for stable-x86_64-unknown-linux-gnu
+2026-11-23T13:11:13.8858134Z 
+2026-11-23T13:11:13.8938954Z   stable-x86_64-unknown-linux-gnu unchanged - rustc 1.100.0 (0ef1bc386 2026-11-09)
+2026-11-23T13:11:13.8939334Z 
+2026-11-23T13:11:13.9004668Z info: using existing install for stable-x86_64-unknown-linux-gnu
+2026-11-23T13:11:13.9012922Z info: default toolchain set to stable-x86_64-unknown-linux-gnu
+2026-11-23T13:11:13.9013272Z 
+2026-11-23T13:11:13.9098203Z   stable-x86_64-unknown-linux-gnu unchanged - rustc 1.100.0 (0ef1bc386 2026-11-09)
+2026-11-23T13:11:13.9098684Z 
+2026-11-23T13:11:13.9138150Z ##[group]Run cargo test --locked && cargo build --release --locked
+2026-11-23T13:11:13.9138554Z [36;1mcargo test --locked && cargo build --release --locked[0m
+2026-11-23T13:11:13.9155911Z shell: /usr/bin/bash -e {0}
+2026-11-23T13:11:13.9156148Z ##[endgroup]
+2026-11-23T13:11:14.3193054Z    Compiling sysy_compiler v0.1.0 (/home/runner/work/pku-sysy-rust/pku-sysy-rust)
+2026-11-23T13:11:16.1171019Z     Finished `test` profile [unoptimized + debuginfo] target(s) in 1.91s
+2026-11-23T13:11:16.1179268Z      Running unittests src/lib.rs (target/debug/build/sysy_compiler/ef0df9bb985ba45a/out/sysy_compiler-ef0df9bb985ba45a)
+2026-11-23T13:11:16.1190801Z 
+2026-11-23T13:11:16.1191104Z running 34 tests
+2026-11-23T13:11:16.1203438Z test arrays::tests::misaligned_overfull_and_wrong_scalar_initializers_fail ... ok
+2026-11-23T13:11:16.1206831Z test arrays::tests::official_mixed_and_empty_subarray_examples ... ok
+2026-11-23T13:11:16.1215715Z test arrays::tests::zero_extent_overflow_and_expression_order ... ok
+2026-11-23T13:11:16.1229491Z test conditional_tests::dangling_else_binds_to_nearest_if ... ok
+2026-11-23T13:11:16.1231363Z test declaration_tests::constants_are_folded_and_variables_get_storage ... ok
+2026-11-23T13:11:16.1232020Z test declaration_tests::local_main_and_unreachable_statements ... ok
+2026-11-23T13:11:16.1232687Z test conditional_tests::short_circuit_constants_still_validate_identifiers ... ok
+2026-11-23T13:11:16.1233541Z test declaration_tests::reject_invalid_bindings_and_constant_arithmetic ... ok
+2026-11-23T13:11:16.1234449Z test function_name_tests::function_identifier_follows_the_grammar ... ok
+2026-11-23T13:11:16.1235353Z test ir::tests::backend_uses_ir_names_and_values ... ok
+2026-11-23T13:11:16.1236200Z test ir::tests::temporary_stack_displacement_boundary ... ok
+2026-11-23T13:11:16.1236914Z test ir::tests::lower_logical_booleans ... ok
+2026-11-23T13:11:16.1237765Z test loop_tests::nearest_loop_targets_and_condition_reentry ... ok
+2026-11-23T13:11:16.1238731Z test lv8_lowering_tests::functions_globals_recursion_and_void_lower_to_shared_ir ... ok
+2026-11-23T13:11:16.1239577Z test lv8_lowering_tests::signatures_scope_and_return_contracts_are_checked ... ok
+2026-11-23T13:11:16.1240258Z test loop_tests::loop_control_is_lexically_checked_even_when_unreachable ... ok
+2026-11-23T13:11:16.1241184Z test lv8_lowering_tests::stack_arguments_and_symbol_collisions_are_preserved ... ok
+2026-11-23T13:11:16.1242112Z test lv8_syntax_tests::compilation_unit_retains_declaration_order_and_calls ... ok
+2026-11-23T13:11:16.1243045Z test lv8_syntax_tests::program_entry_contract_and_malformed_call_syntax ... ok
+2026-11-23T13:11:16.1243945Z test lv8_syntax_tests::arbitrary_scalar_parameter_and_argument_lists ... ok
+2026-11-23T13:11:16.1244924Z test lv9_lowering_tests::arrays_have_types_readonly_rules_and_constant_dimensions ... ok
+2026-11-23T13:11:16.1245703Z test lv9_lowering_tests::subarray_decay_and_real_array_library_signatures ... ok
+2026-11-23T13:11:16.1246304Z test lv9_syntax_tests::dimensions_aggregate_lists_subscripts_and_array_formals ... ok
+2026-11-23T13:11:16.1246917Z test lv9_syntax_tests::indexed_expression_statements_and_malformed_array_syntax ... ok
+2026-11-23T13:11:16.1247914Z test lv9_lowering_tests::global_aggregate_local_arrays_and_parameter_address_steps ... ok
+2026-11-23T13:11:16.1248560Z test runtime_symbol_tests::complete_program_does_not_export_runtime_colliding_function_names ... ok
+2026-11-23T13:11:16.1249422Z test ir::tests::stack_handles_large_offsets ... ok
+2026-11-23T13:11:16.1249881Z test scope_tests::lexical_visibility_and_nearest_binding ... ok
+2026-11-23T13:11:16.1250379Z test scope_tests::expression_and_empty_statements_and_blocks ... ok
+2026-11-23T13:11:16.1250855Z test tests::comments_and_malformed_inputs ... ok
+2026-11-23T13:11:16.1251458Z test tests::modes_share_ir ... ok
+2026-11-23T13:11:16.1251923Z test tests::precedence_associativity_and_unary ... ok
+2026-11-23T13:11:16.1252408Z test scope_tests::nested_return_terminates_the_entire_function ... ok
+2026-11-23T13:11:16.1585101Z test tests::bases_and_boundaries ... ok
+2026-11-23T13:11:16.1585443Z 
+2026-11-23T13:11:16.1585680Z test result: ok. 34 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+2026-11-23T13:11:16.1585983Z 
+2026-11-23T13:11:16.1587812Z      Running unittests src/main.rs (target/debug/build/sysy_compiler/4e67b33422706ad8/out/sysy_compiler-4e67b33422706ad8)
+2026-11-23T13:11:16.1597765Z 
+2026-11-23T13:11:16.1597991Z running 0 tests
+2026-11-23T13:11:16.1598296Z 
+2026-11-23T13:11:16.1598772Z test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+2026-11-23T13:11:16.1599198Z 
+2026-11-23T13:11:16.1599650Z    Doc-tests sysy_compiler
+2026-11-23T13:11:16.9662002Z 
+2026-11-23T13:11:16.9662537Z running 0 tests
+2026-11-23T13:11:16.9662697Z 
+2026-11-23T13:11:16.9706707Z test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+2026-11-23T13:11:16.9707130Z 
+2026-11-23T13:11:17.0695342Z    Compiling sysy_compiler v0.1.0 (/home/runner/work/pku-sysy-rust/pku-sysy-rust)
+2026-11-23T13:11:18.8994879Z     Finished `release` profile [optimized] target(s) in 1.83s
+2026-11-23T13:11:18.9042736Z ##[group]Run python3 scripts/check_cli.py
+2026-11-23T13:11:18.9043018Z [36;1mpython3 scripts/check_cli.py[0m
+2026-11-23T13:11:18.9060380Z shell: /usr/bin/bash -e {0}
+2026-11-23T13:11:18.9060597Z ##[endgroup]
+2026-11-23T13:11:18.9352241Z invalid or out-of-range integer at byte 18
+2026-11-23T13:11:18.9359357Z usage: sysy_compiler [--object] -koopa|-riscv|-perf INPUT -o OUTPUT
+2026-11-23T13:11:18.9364652Z CLI input/output, diagnostics, and invalid-output preservation passed
+2026-11-23T13:11:18.9439416Z ##[group]Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user
+2026-11-23T13:11:18.9439924Z [36;1msudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user[0m
+2026-11-23T13:11:18.9457336Z shell: /usr/bin/bash -e {0}
+2026-11-23T13:11:18.9457588Z ##[endgroup]
+2026-11-23T13:11:19.0110484Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+2026-11-23T13:11:19.0325030Z Get:6 https://packages.microsoft.com/ubuntu/24.04/prod noble InRelease [3600 B]
+2026-11-23T13:11:19.0506567Z Hit:2 http://azure.archive.ubuntu.com/ubuntu noble InRelease
+2026-11-23T13:11:19.0526976Z Get:3 http://azure.archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+2026-11-23T13:11:19.0590049Z Get:4 http://azure.archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+2026-11-23T13:11:19.0591418Z Get:5 http://azure.archive.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+2026-11-23T13:11:19.1292274Z Get:7 https://packages.microsoft.com/ubuntu/24.04/prod noble/main arm64 Packages [762 kB]
+2026-11-23T13:11:19.1448756Z Get:8 https://packages.microsoft.com/ubuntu/24.04/prod noble/main amd64 Packages [832 kB]
+2026-11-23T13:11:19.3610006Z Get:9 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1475 kB]
+2026-11-23T13:11:19.3714193Z Get:10 http://azure.archive.ubuntu.com/ubuntu noble-updates/main Translation-en [319 kB]
+2026-11-23T13:11:19.3735759Z Get:11 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [1716 kB]
+2026-11-23T13:11:19.3883903Z Get:12 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe Translation-en [346 kB]
+2026-11-23T13:11:19.3917515Z Get:13 http://azure.archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [1922 kB]
+2026-11-23T13:11:19.4006243Z Get:14 http://azure.archive.ubuntu.com/ubuntu noble-updates/restricted Translation-en [443 kB]
+2026-11-23T13:11:19.4943814Z Get:15 http://azure.archive.ubuntu.com/ubuntu noble-security/main amd64 Packages [1198 kB]
+2026-11-23T13:11:19.5000545Z Get:16 http://azure.archive.ubuntu.com/ubuntu noble-security/main Translation-en [239 kB]
+2026-11-23T13:11:19.5021100Z Get:17 http://azure.archive.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1230 kB]
+2026-11-23T13:11:19.5079613Z Get:18 http://azure.archive.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [1792 kB]
+2026-11-23T13:11:19.6117738Z Get:19 http://azure.archive.ubuntu.com/ubuntu noble-security/restricted Translation-en [414 kB]
+2026-11-23T13:11:26.7370212Z Fetched 13.1 MB in 1s (10.5 MB/s)
+2026-11-23T13:11:27.7591324Z Reading package lists...
+2026-11-23T13:11:27.7927690Z Reading package lists...
+2026-11-23T13:11:28.0597741Z Building dependency tree...
+2026-11-23T13:11:28.0604155Z Reading state information...
+2026-11-23T13:11:28.2216795Z The following additional packages will be installed:
+2026-11-23T13:11:28.2217484Z   qemu-user-binfmt
+2026-11-23T13:11:28.2222009Z Suggested packages:
+2026-11-23T13:11:28.2222288Z   binutils-doc
+2026-11-23T13:11:28.4454173Z The following NEW packages will be installed:
+2026-11-23T13:11:28.4463763Z   binutils-riscv64-linux-gnu qemu-user qemu-user-binfmt
+2026-11-23T13:11:28.4645784Z 0 upgraded, 3 newly installed, 0 to remove and 68 not upgraded.
+2026-11-23T13:11:28.4646305Z Need to get 11.1 MB of archives.
+2026-11-23T13:11:28.4646760Z After this operation, 75.2 MB of additional disk space will be used.
+2026-11-23T13:11:28.4647505Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+2026-11-23T13:11:28.5289631Z Get:2 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 binutils-riscv64-linux-gnu amd64 2.42-4ubuntu2.10 [1425 kB]
+2026-11-23T13:11:28.5845400Z Get:3 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe amd64 qemu-user amd64 1:8.2.2+ds-0ubuntu1.18 [9635 kB]
+2026-11-23T13:11:28.8201901Z Get:4 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe amd64 qemu-user-binfmt amd64 1:8.2.2+ds-0ubuntu1.18 [3638 B]
+2026-11-23T13:11:29.0876975Z Fetched 11.1 MB in 0s (30.2 MB/s)
+2026-11-23T13:11:29.1278221Z Selecting previously unselected package binutils-riscv64-linux-gnu.
+2026-11-23T13:11:29.1474982Z (Reading database ... 
+2026-11-23T13:11:29.1475400Z (Reading database ... 5%
+2026-11-23T13:11:29.1475639Z (Reading database ... 10%
+2026-11-23T13:11:29.1475871Z (Reading database ... 15%
+2026-11-23T13:11:29.1476699Z (Reading database ... 20%
+2026-11-23T13:11:29.1476984Z (Reading database ... 25%
+2026-11-23T13:11:29.1477887Z (Reading database ... 30%
+2026-11-23T13:11:29.1478158Z (Reading database ... 35%
+2026-11-23T13:11:29.1478429Z (Reading database ... 40%
+2026-11-23T13:11:29.1478694Z (Reading database ... 45%
+2026-11-23T13:11:29.1478946Z (Reading database ... 50%
+2026-11-23T13:11:29.1524482Z (Reading database ... 55%
+2026-11-23T13:11:29.5343995Z (Reading database ... 60%
+2026-11-23T13:11:30.2033698Z (Reading database ... 65%
+2026-11-23T13:11:30.6407175Z (Reading database ... 70%
+2026-11-23T13:11:31.2803884Z (Reading database ... 75%
+2026-11-23T13:11:31.3801063Z (Reading database ... 80%
+2026-11-23T13:11:32.1852520Z (Reading database ... 85%
+2026-11-23T13:11:32.7929379Z (Reading database ... 90%
+2026-11-23T13:11:33.1903103Z (Reading database ... 95%
+2026-11-23T13:11:33.1903460Z (Reading database ... 100%
+2026-11-23T13:11:33.1903855Z (Reading database ... 217092 files and directories currently installed.)
+2026-11-23T13:11:33.1948622Z Preparing to unpack .../binutils-riscv64-linux-gnu_2.42-4ubuntu2.10_amd64.deb ...
+2026-11-23T13:11:33.2042061Z Unpacking binutils-riscv64-linux-gnu (2.42-4ubuntu2.10) ...
+2026-11-23T13:11:33.5193700Z Selecting previously unselected package qemu-user.
+2026-11-23T13:11:33.5321595Z Preparing to unpack .../qemu-user_1%3a8.2.2+ds-0ubuntu1.18_amd64.deb ...
+2026-11-23T13:11:33.5328990Z Unpacking qemu-user (1:8.2.2+ds-0ubuntu1.18) ...
+2026-11-23T13:11:33.9898224Z Selecting previously unselected package qemu-user-binfmt.
+2026-11-23T13:11:34.0022626Z Preparing to unpack .../qemu-user-binfmt_1%3a8.2.2+ds-0ubuntu1.18_amd64.deb ...
+2026-11-23T13:11:34.0029515Z Unpacking qemu-user-binfmt (1:8.2.2+ds-0ubuntu1.18) ...
+2026-11-23T13:11:34.0481297Z Setting up binutils-riscv64-linux-gnu (2.42-4ubuntu2.10) ...
+2026-11-23T13:11:34.0498662Z Setting up qemu-user (1:8.2.2+ds-0ubuntu1.18) ...
+2026-11-23T13:11:34.0526786Z Setting up qemu-user-binfmt (1:8.2.2+ds-0ubuntu1.18) ...
+2026-11-23T13:11:34.0567391Z Processing triggers for systemd (255.4-1ubuntu8.18) ...
+2026-11-23T13:11:34.3036383Z Processing triggers for man-db (2.12.0-4build2) ...
+2026-11-23T13:11:34.3057446Z Not building database; man-db/auto-update is not 'true'.
+2026-11-23T13:11:34.3069358Z Processing triggers for libc-bin (2.39-0ubuntu8.12) ...
+2026-11-23T13:11:36.0069739Z 
+2026-11-23T13:11:36.0070292Z Running kernel seems to be up-to-date.
+2026-11-23T13:11:36.0070650Z 
+2026-11-23T13:11:36.0070960Z No services need to be restarted.
+2026-11-23T13:11:36.0071200Z 
+2026-11-23T13:11:36.0071544Z No containers need to be restarted.
+2026-11-23T13:11:36.0071727Z 
+2026-11-23T13:11:36.0071846Z No user sessions are running outdated binaries.
+2026-11-23T13:11:36.0072077Z 
+2026-11-23T13:11:36.0072277Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+2026-11-23T13:11:37.0648528Z ##[group]Run set -euo pipefail
+2026-11-23T13:11:37.0648799Z [36;1mset -euo pipefail[0m
+2026-11-23T13:11:37.0649049Z [36;1mbash scripts/verify-rv32.sh | tee rv32-runtime.log[0m
+2026-11-23T13:11:37.0666212Z shell: /usr/bin/bash -e {0}
+2026-11-23T13:11:37.0666419Z ##[endgroup]
+2026-11-23T13:11:41.2931060Z PASS 234 RV32 runtime checks of complete 32-bit a0, three integer bases
+2026-11-23T13:11:41.3010326Z ##[group]Run set -euo pipefail
+2026-11-23T13:11:41.3010585Z [36;1mset -euo pipefail[0m
+2026-11-23T13:11:41.3010892Z [36;1mbash scripts/verify-expressions.sh | tee expressions-runtime.log[0m
+2026-11-23T13:11:41.3028241Z shell: /usr/bin/bash -e {0}
+2026-11-23T13:11:41.3028464Z ##[endgroup]
+2026-11-23T13:11:46.6575774Z PASS 185 GCC-oracle/RV32 expression cases, signed full a0, stack and callee-saved checks
+2026-11-23T13:11:46.6679777Z ##[group]Run set -euo pipefail
+2026-11-23T13:11:46.6680044Z [36;1mset -euo pipefail[0m
+2026-11-23T13:11:46.6680797Z [36;1mdocker run --rm -v "$PWD:/root/compiler" -w /root/compiler maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70 bash scripts/verify-koopa-expressions.sh 2>&1 | tee koopa-expressions-runtime.log[0m
+2026-11-23T13:11:46.6698946Z shell: /usr/bin/bash -e {0}
+2026-11-23T13:11:46.6699158Z ##[endgroup]
+2026-11-23T13:11:47.2224700Z Unable to find image 'maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70' locally
+2026-11-23T13:11:48.2579219Z docker.io/maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70: Pulling from maxxing/compiler-dev
+2026-11-23T13:11:48.5080249Z 20043066d3d5: Pulling fs layer
+2026-11-23T13:11:48.5080639Z d5a36a0a9786: Pulling fs layer
+2026-11-23T13:11:48.5080908Z ef590d1fb586: Pulling fs layer
+2026-11-23T13:11:48.5081210Z 9e23fbf08d09: Pulling fs layer
+2026-11-23T13:11:48.5081518Z 4f4fb700ef54: Pulling fs layer
+2026-11-23T13:11:48.5081769Z 725eaddc026a: Pulling fs layer
+2026-11-23T13:11:48.5081955Z 0c675d0b5a94: Pulling fs layer
+2026-11-23T13:11:48.5082151Z 3d110f7b3027: Pulling fs layer
+2026-11-23T13:11:48.5082394Z 9d7a51ab2367: Pulling fs layer
+2026-11-23T13:11:48.5082639Z c862685eb309: Pulling fs layer
+2026-11-23T13:11:48.5082821Z 4de965d884b6: Pulling fs layer
+2026-11-23T13:11:48.5083004Z 1b789ab431c6: Pulling fs layer
+2026-11-23T13:11:48.5083191Z a6635fd141ce: Pulling fs layer
+2026-11-23T13:11:48.5083393Z 95a7dba18920: Pulling fs layer
+2026-11-23T13:11:48.5083577Z 627b7c412911: Pulling fs layer
+2026-11-23T13:11:48.5083755Z 9e23fbf08d09: Waiting
+2026-11-23T13:11:48.5083929Z 4de965d884b6: Waiting
+2026-11-23T13:11:48.5084091Z 4f4fb700ef54: Waiting
+2026-11-23T13:11:48.5084484Z 1b789ab431c6: Waiting
+2026-11-23T13:11:48.5084644Z 725eaddc026a: Waiting
+2026-11-23T13:11:48.5084804Z 0c675d0b5a94: Waiting
+2026-11-23T13:11:48.5084966Z a6635fd141ce: Waiting
+2026-11-23T13:11:48.5085121Z 3d110f7b3027: Waiting
+2026-11-23T13:11:48.5085281Z 9d7a51ab2367: Waiting
+2026-11-23T13:11:48.5085459Z 95a7dba18920: Waiting
+2026-11-23T13:11:48.5085635Z 627b7c412911: Waiting
+2026-11-23T13:11:48.5085808Z c862685eb309: Waiting
+2026-11-23T13:11:48.7464921Z d5a36a0a9786: Verifying Checksum
+2026-11-23T13:11:48.7465427Z d5a36a0a9786: Download complete
+2026-11-23T13:11:48.8798509Z 20043066d3d5: Download complete
+2026-11-23T13:11:48.8992053Z ef590d1fb586: Verifying Checksum
+2026-11-23T13:11:48.8992757Z ef590d1fb586: Download complete
+2026-11-23T13:11:49.1074561Z 4f4fb700ef54: Download complete
+2026-11-23T13:11:49.1308378Z 725eaddc026a: Download complete
+2026-11-23T13:11:49.3323801Z 0c675d0b5a94: Verifying Checksum
+2026-11-23T13:11:49.3324198Z 0c675d0b5a94: Download complete
+2026-11-23T13:11:49.5339735Z 9d7a51ab2367: Verifying Checksum
+2026-11-23T13:11:49.5341531Z 9d7a51ab2367: Download complete
+2026-11-23T13:11:49.8526328Z c862685eb309: Verifying Checksum
+2026-11-23T13:11:49.8541552Z c862685eb309: Download complete
+2026-11-23T13:11:49.9187746Z 20043066d3d5: Pull complete
+2026-11-23T13:11:50.0983084Z 4de965d884b6: Download complete
+2026-11-23T13:11:50.1790363Z 3d110f7b3027: Verifying Checksum
+2026-11-23T13:11:50.1791205Z 3d110f7b3027: Download complete
+2026-11-23T13:11:50.2754797Z 9e23fbf08d09: Verifying Checksum
+2026-11-23T13:11:50.2755095Z 9e23fbf08d09: Download complete
+2026-11-23T13:11:50.3298300Z 1b789ab431c6: Verifying Checksum
+2026-11-23T13:11:50.3298689Z 1b789ab431c6: Download complete
+2026-11-23T13:11:50.3775812Z a6635fd141ce: Verifying Checksum
+2026-11-23T13:11:50.3776225Z a6635fd141ce: Download complete
+2026-11-23T13:11:50.4754239Z 95a7dba18920: Verifying Checksum
+2026-11-23T13:11:50.4754597Z 95a7dba18920: Download complete
+2026-11-23T13:11:50.6490874Z 627b7c412911: Verifying Checksum
+2026-11-23T13:11:50.6491284Z 627b7c412911: Download complete
+2026-11-23T13:11:56.1844143Z d5a36a0a9786: Pull complete
+2026-11-23T13:11:56.8647554Z ef590d1fb586: Pull complete
+2026-11-23T13:12:12.9110531Z 9e23fbf08d09: Pull complete
+2026-11-23T13:12:12.9196393Z 4f4fb700ef54: Pull complete
+2026-11-23T13:12:12.9361008Z 725eaddc026a: Pull complete
+2026-11-23T13:12:12.9511779Z 0c675d0b5a94: Pull complete
+2026-11-23T13:12:34.7667026Z 3d110f7b3027: Pull complete
+2026-11-23T13:12:34.7747134Z 9d7a51ab2367: Pull complete
+2026-11-23T13:12:34.9809391Z c862685eb309: Pull complete
+2026-11-23T13:12:34.9944890Z 4de965d884b6: Pull complete
+2026-11-23T13:12:35.0096314Z 1b789ab431c6: Pull complete
+2026-11-23T13:12:35.0324120Z a6635fd141ce: Pull complete
+2026-11-23T13:12:35.0442774Z 95a7dba18920: Pull complete
+2026-11-23T13:12:35.6381111Z 627b7c412911: Pull complete
+2026-11-23T13:12:35.6465510Z Digest: sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70
+2026-11-23T13:12:35.6470105Z Status: Downloaded newer image for maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70
+2026-11-23T13:12:48.9593392Z PASS 185 official Koopa/LLVM native i32 expression cases; same-low-byte negative control rejected
+2026-11-23T13:12:49.0597929Z ##[group]Run set -euo pipefail
+2026-11-23T13:12:49.0598334Z [36;1mset -euo pipefail[0m
+2026-11-23T13:12:49.0598810Z [36;1mbash scripts/verify-declarations.sh 2>&1 | tee declarations-runtime.log[0m
+2026-11-23T13:12:49.0600572Z [36;1mdocker run --rm -v "$PWD:/root/compiler" -w /root/compiler maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70 bash scripts/verify-koopa-expressions.sh evidence/declarations/checks.json 366 evidence/koopa-declarations 2>&1 | tee koopa-declarations-runtime.log[0m
+2026-11-23T13:12:49.0623738Z shell: /usr/bin/bash -e {0}
+2026-11-23T13:12:49.0623958Z ##[endgroup]
+2026-11-23T13:12:54.9001002Z PASS 366 GCC/RV32 scalar program cases, full a0, sp and all 12 saved registers; same-low-byte negative rejected; 26 invalid diagnostics preserved outputs
+2026-11-23T13:13:24.6056938Z PASS 366 official Koopa/LLVM native i32 expression cases; same-low-byte negative control rejected
+2026-11-23T13:13:24.7922378Z ##[group]Run set -euo pipefail
+2026-11-23T13:13:24.7922649Z [36;1mset -euo pipefail[0m
+2026-11-23T13:13:24.7922923Z [36;1mbash scripts/verify-scopes.sh 2>&1 | tee scopes-runtime.log[0m
+2026-11-23T13:13:24.7923875Z [36;1mdocker run --rm -v "$PWD:/root/compiler" -w /root/compiler maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70 bash scripts/verify-koopa-expressions.sh evidence/scopes/checks.json 182 evidence/koopa-scopes 2>&1 | tee koopa-scopes-runtime.log[0m
+2026-11-23T13:13:24.7942268Z shell: /usr/bin/bash -e {0}
+2026-11-23T13:13:24.7942485Z ##[endgroup]
+2026-11-23T13:13:29.2996178Z PASS 182 GCC/RV32 scalar program cases, full a0, sp and all 12 saved registers; same-low-byte negative rejected; 40 invalid diagnostics preserved outputs
+2026-11-23T13:13:44.1045087Z PASS 182 official Koopa/LLVM native i32 expression cases; same-low-byte negative control rejected
+2026-11-23T13:13:44.1865918Z ##[group]Run set -euo pipefail
+2026-11-23T13:13:44.1866192Z [36;1mset -euo pipefail[0m
+2026-11-23T13:13:44.1866484Z [36;1mbash scripts/verify-conditions.sh 2>&1 | tee conditions-runtime.log[0m
+2026-11-23T13:13:44.1868058Z [36;1mdocker run --rm -v "$PWD:/root/compiler" -w /root/compiler maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70 bash scripts/verify-koopa-expressions.sh evidence/conditions/checks.json 186 evidence/koopa-conditions 2>&1 | tee koopa-conditions-runtime.log[0m
+2026-11-23T13:13:44.1869128Z [36;1mbash scripts/verify-short-circuit.sh 2>&1 | tee short-circuit-runtime.log[0m
+2026-11-23T13:13:44.1870007Z [36;1mdocker run --rm -v "$PWD:/root/compiler" -w /root/compiler maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70 bash scripts/verify-short-circuit-koopa.sh 2>&1 | tee short-circuit-koopa-runtime.log[0m
+2026-11-23T13:13:44.1888029Z shell: /usr/bin/bash -e {0}
+2026-11-23T13:13:44.1888284Z ##[endgroup]
+2026-11-23T13:13:44.2592226Z evidence/conditions/oracle.c: In function ‘case_20’:
+2026-11-23T13:13:44.2594101Z evidence/conditions/oracle.c:22:39: warning: division by zero [-Wdiv-by-zero]
+2026-11-23T13:13:44.2594649Z    22 | int case_20(void){int a=0;return a&&(1/0);}
+2026-11-23T13:13:44.2594966Z       |                                       ^
+2026-11-23T13:13:44.2598009Z evidence/conditions/oracle.c: In function ‘case_21’:
+2026-11-23T13:13:44.2598567Z evidence/conditions/oracle.c:23:39: warning: division by zero [-Wdiv-by-zero]
+2026-11-23T13:13:44.2599012Z    23 | int case_21(void){int a=1;return a||(1/0);}
+2026-11-23T13:13:44.2599246Z       |                                       ^
+2026-11-23T13:13:49.1893470Z PASS 186 GCC/RV32 scalar program cases, full a0, sp and all 12 saved registers; same-low-byte negative rejected; 40 invalid diagnostics preserved outputs
+2026-11-23T13:14:06.5614326Z PASS 186 official Koopa/LLVM native i32 expression cases; same-low-byte negative control rejected
+2026-11-23T13:14:10.4239308Z PASS 12 RV32 baselines and 18 RHS trap probes: 10 executed, 8 skipped
+2026-11-23T13:14:15.8238769Z PASS 18 official Koopa/LLVM RHS abort probes: 10 executed, 8 skipped
+2026-11-23T13:14:15.9620547Z ##[group]Run set -euo pipefail
+2026-11-23T13:14:15.9620943Z [36;1mset -euo pipefail[0m
+2026-11-23T13:14:15.9621350Z [36;1mbash scripts/verify-loops.sh 2>&1 | tee loops-runtime.log[0m
+2026-11-23T13:14:15.9622880Z [36;1mdocker run --rm -v "$PWD:/root/compiler" -w /root/compiler maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70 bash scripts/verify-koopa-expressions.sh evidence/loops/checks.json 186 evidence/koopa-loops 2>&1 | tee koopa-loops-runtime.log[0m
+2026-11-23T13:14:15.9624423Z [36;1mbash scripts/verify-loop-paths.sh 2>&1 | tee loop-paths-runtime.log[0m
+2026-11-23T13:14:15.9625735Z [36;1mdocker run --rm -v "$PWD:/root/compiler" -w /root/compiler maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70 bash scripts/verify-loop-paths-koopa.sh 2>&1 | tee loop-paths-koopa-runtime.log[0m
+2026-11-23T13:14:15.9670400Z shell: /usr/bin/bash -e {0}
+2026-11-23T13:14:15.9670729Z ##[endgroup]
+2026-11-23T13:15:01.6741692Z PASS 186 GCC/RV32 scalar program cases, full a0, sp and all 12 saved registers; same-low-byte negative rejected; 40 invalid diagnostics preserved outputs
+2026-11-23T13:15:18.6195482Z PASS 186 official Koopa/LLVM native i32 expression cases; same-low-byte negative control rejected
+2026-11-23T13:15:19.8612574Z PASS 6 RV32 per-iteration RHS counters and terminating/timeout liveness controls
+2026-11-23T13:15:20.9222300Z warning: basic block '%while_body_2' is unreachable, skipped
+2026-11-23T13:15:20.9222920Z   at evidence/loop-paths/liveness/native-wrong/program.koopa:10:1
+2026-11-23T13:15:20.9223376Z    |
+2026-11-23T13:15:20.9223639Z 10 |   %while_body_2:
+2026-11-23T13:15:20.9223918Z    |  _^
+2026-11-23T13:15:20.9224224Z 11 | |   %t2 = load %v0
+2026-11-23T13:15:20.9224521Z 12 | |   %t3 = add %t2, 1
+2026-11-23T13:15:20.9224824Z 13 | |   store %t3, %v0
+2026-11-23T13:15:20.9225143Z 14 | |   jump %while_cond_1
+2026-11-23T13:15:20.9225548Z 15 | | %while_end_3:
+2026-11-23T13:15:20.9225841Z    | |____________^
+2026-11-23T13:15:20.9226012Z 
+2026-11-23T13:15:20.9226120Z 1 warning emitted
+2026-11-23T13:15:21.9887378Z PASS 6 official Koopa/LLVM per-iteration RHS counters and terminating/timeout liveness controls
+2026-11-23T13:15:22.0761593Z ##[group]Run set -euo pipefail
+2026-11-23T13:15:22.0761855Z [36;1mset -euo pipefail[0m
+2026-11-23T13:15:22.0762148Z [36;1mbash scripts/verify-functions.sh 2>&1 | tee functions-runtime.log[0m
+2026-11-23T13:15:22.0763145Z [36;1mdocker run --rm -v "$PWD:/root/compiler" -w /root/compiler maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70 bash scripts/verify-koopa-expressions.sh evidence/functions/checks.json 99 evidence/koopa-functions 2>&1 | tee koopa-functions-runtime.log[0m
+2026-11-23T13:15:22.0781180Z shell: /usr/bin/bash -e {0}
+2026-11-23T13:15:22.0781397Z ##[endgroup]
+2026-11-23T13:15:30.4378873Z PASS 99 GCC/RV32 full-program cases, every entry alignment, sp/12 saved registers; 2 controlled corruptions and 40 invalid/output-preservation checks detected
+2026-11-23T13:15:37.8540921Z PASS 99 official Koopa/LLVM native i32 expression cases; same-low-byte negative control rejected
+2026-11-23T13:15:37.9506226Z ##[group]Run set -euo pipefail
+2026-11-23T13:15:37.9506491Z [36;1mset -euo pipefail[0m
+2026-11-23T13:15:37.9506779Z [36;1mbash scripts/verify-arrays.sh 2>&1 | tee arrays-runtime.log[0m
+2026-11-23T13:15:37.9508124Z [36;1mdocker run --rm -v "$PWD:/root/compiler" -w /root/compiler maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70 bash scripts/verify-koopa-expressions.sh evidence/arrays/checks.json 99 evidence/koopa-arrays 2>&1 | tee koopa-arrays-runtime.log[0m
+2026-11-23T13:15:37.9526495Z shell: /usr/bin/bash -e {0}
+2026-11-23T13:15:37.9526814Z ##[endgroup]
+2026-11-23T13:15:48.6811254Z PASS 99 GCC/RV32 full-program cases, every entry alignment, sp/12 saved registers; 4 controlled corruptions and 82 invalid/output-preservation checks detected
+2026-11-23T13:15:56.1807173Z PASS 99 official Koopa/LLVM native i32 expression cases; same-low-byte negative control rejected
+2026-11-23T13:15:56.2825444Z ##[group]Run set -euo pipefail
+2026-11-23T13:15:56.2825702Z [36;1mset -euo pipefail[0m
+2026-11-23T13:15:56.2826458Z [36;1mdocker run --rm -v "$PWD:/root/compiler" -w /root/compiler maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70 bash scripts/verify-array-layout-koopa.sh 2>&1 | tee array-layout-koopa-runtime.log[0m
+2026-11-23T13:15:56.2844050Z shell: /usr/bin/bash -e {0}
+2026-11-23T13:15:56.2844260Z ##[endgroup]
+2026-11-23T13:15:56.7004734Z PASS 2 official Koopa/LLVM array address and poisoned implicit-zero negative controls
+2026-11-23T13:15:56.7851668Z ##[group]Run set -euo pipefail
+2026-11-23T13:15:56.7852326Z [36;1mset -euo pipefail[0m
+2026-11-23T13:15:56.7853502Z [36;1mdocker run --rm -v "$PWD:/root/compiler" -w /root/compiler maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70 bash scripts/verify-runtime-io.sh 2>&1 | tee runtime-io-runtime.log[0m
+2026-11-23T13:15:56.7872513Z shell: /usr/bin/bash -e {0}
+2026-11-23T13:15:56.7872730Z ##[endgroup]
+2026-11-23T13:15:58.0254357Z PASS 8 real SysY runtime I/O cases: C reference, Koopa/LLVM and RV32 byte-exact stdout; actual library hashes recorded
+2026-11-23T13:15:58.1206163Z ##[group]Run actions/upload-artifact@v4
+2026-11-23T13:15:58.1206399Z with:
+2026-11-23T13:15:58.1206556Z   name: lv9-runtime
+2026-11-23T13:15:58.1206733Z   path: evidence/
+*-runtime.log
+
+2026-11-23T13:15:58.1206935Z   if-no-files-found: warn
+2026-11-23T13:15:58.1207121Z   compression-level: 6
+2026-11-23T13:15:58.1207518Z   overwrite: false
+2026-11-23T13:15:58.1207694Z   include-hidden-files: false
+2026-11-23T13:15:58.1207907Z ##[endgroup]
+2026-11-23T13:15:58.2606240Z (node:27561) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-23T13:15:58.2606824Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-23T13:15:58.5401399Z With the provided path, there will be 2811 files uploaded
+2026-11-23T13:15:58.5405563Z Artifact name is valid!
+2026-11-23T13:15:58.5406110Z Root directory input is valid!
+2026-11-23T13:15:58.8949188Z Beginning upload of artifact content to blob storage
+2026-11-23T13:16:00.1404900Z (node:27561) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-11-23T13:16:00.8077584Z Uploaded bytes 3818927
+2026-11-23T13:16:00.8717821Z Finished uploading artifact content to blob storage!
+2026-11-23T13:16:00.8719839Z SHA256 digest of uploaded artifact zip is 7673819f3af20e6e3738915cbe12c514324e95c6e25aac20c2ff691b2a33473f
+2026-11-23T13:16:00.8721423Z Finalizing artifact upload
+2026-11-23T13:16:01.2590937Z Artifact lv9-runtime.zip successfully finalized. Artifact ID 14821682390
+2026-11-23T13:16:01.2591753Z Artifact lv9-runtime has been successfully uploaded! Final size is 3818927 bytes. Artifact ID is 14821682390
+2026-11-23T13:16:01.2598592Z Artifact download URL: https://github.com/edidada/pku-sysy-rust/actions/runs/45181383936/artifacts/14821682390
+2026-11-23T13:16:01.2939876Z Post job cleanup.
+2026-11-23T13:16:01.3670786Z [command]/usr/bin/git version
+2026-11-23T13:16:01.3741728Z git version 2.56.1
+2026-11-23T13:16:01.3773579Z Temporarily overriding HOME='/home/runner/work/_temp/61b4026b-769e-4f16-84d5-46856057a157' before making global git config changes
+2026-11-23T13:16:01.3774612Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-23T13:16:01.3778384Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/pku-sysy-rust/pku-sysy-rust
+2026-11-23T13:16:01.3817403Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-23T13:16:01.3850831Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-23T13:16:01.4083564Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-23T13:16:01.4114678Z http.https://github.com/.extraheader
+2026-11-23T13:16:01.4126010Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-11-23T13:16:01.4176619Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-23T13:16:01.4409507Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-23T13:16:01.4461086Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-23T13:16:01.4816737Z Cleaning up orphan processes
+2026-11-23T13:16:01.5213067Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

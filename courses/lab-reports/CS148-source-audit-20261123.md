@@ -33,3 +33,11 @@ HW2/HW4/HW6/HW7/FinalProject 的网页读取受工具文件大小限制；工具
 Blender 4.4+版本已完整分段下载并校验Content-Range，总计1,354,341字节，BLENDER头有效，SHA256 `0540023e22bc01ed98be39e005ba86b837225bd14762077be8f970f5f9da9995`。本地路径D:/develops/git/github/py/cs148-fa26-assets/hw5/cs148-hw5-4_4.blend。完整元数据见[HW5工程清单](CS148-hw5-assets-20261123.json)。这替代上节对该版本“待完整核验”的历史描述。
 
 4.4以前版本仅后两段完整，前两段仍待恢复；未把部分下载记录为成功。需要继续补齐的字节范围是0–328686，以及513071–657373（第二段已有328687–513070）；已下载片段在同目录的`.range-*`文件，不应从头覆盖已验证片段。没有启动Blender、补全内嵌Python、运行或验收实验；独立公开GitHub starter仍未确认。
+
+## 两版本工程已补齐，内嵌源码已静态核对（最新）
+
+旧版现已完整取得1,314,748字节，SHA256 `aabc37ccbe21ae54ba44d07da0dbabaa2181c5b7d8a10a9a601b9385f774e820`，各分段范围/总长度/BLENDER头均通过。因此上文“尚缺段”是历史状态。
+
+新增只读工具[inspect_blender_texts.py](https://github.com/edidada/ai_agent_scripts/blob/f5e329fb099d5793d3ac9d380b5968c67b845f79/py/inspect_blender_texts.py)，按用户要求仅保存在集中脚本库py目录，README索引已更新；没有执行内嵌代码。现代版插件260行、旧版259行；UI均232行且源哈希相同。插件差别为版本标识与RenderEngine构造函数，两个版本都保留面积光源填空、固定单样本等未实现内容。
+
+源码/行号/函数/哈希及静态语法结果见两份embedded-source JSON；工具尚未通过远端Blender Text.as_string交叉验证，不把自有解析器当课程验收。下一步按[HW5范围审计](CS148-HW5-scope-audit.md)在独立分支/workflow实现四项要求并生成真实规定尺寸图像；未执行实验、未登记完成，仍未确认官方GitHub starter。

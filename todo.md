@@ -1,3 +1,19 @@
+## 2026-11-23 Lv9最新runtime工件已复核（仍待official）
+
+- e1af26b7e05a49ecfddc616753ed965db6858813/run45181383936 的runtime job success，实际日志34单元通过；99数组与99函数两链的源码/i32及ABI标志逐项一致，82/40诊断保留输出，4/2 RV32负例和2 native布局负例、8组三链I/O均核对。归档courses/lab-reports/PKU-Compilers-Lv9-evidence/runtime-45181383936含原始JSON/log及SHA256。
+- 专门核对新增补零行为：数组case14的8x9循环内写99后再清零，结果4；case96先读取全部2048个隐式0后写入，结果30692；两链结果一致，Koopa中存在array_zero_cond。两例原始input/IR/汇编/ABI harness同时归档。不能将runtime success当最终验收，official仍执行，必须等两模式全套130项。
+- 旧f36d51e/run45180416111已读取完整失败job.log，确为全量RISC-V128/130，perf18/19各120秒超时；runtime success。历史日志及diagnosis.json保存historical-temporary-store-failure。最新e1af26b的补零循环旨在解决该静态栈临时值膨胀问题，但效果须看最新官方真实结果。
+- CS148两版本工程、集中只读检查工具和四项HW5实施要求均已保存，见下一节。课程实验尚未实现/运行。全目标active，Ruby/Java/cs61b-fa26过滤，编译实验只Actions。
+
+## 2026-11-23 CS148 HW5两版本与可复用源码检查工具已保存（最新）
+
+- HW5旧版已补齐：1314748字节，SHA256 aabc37ccbe21ae54ba44d07da0dbabaa2181c5b7d8a10a9a601b9385f774e820；现代版1354341字节，SHA256 0540023e22bc01ed98be39e005ba86b837225bd14762077be8f970f5f9da9995。完整文件在D:/develops/git/github/py/cs148-fa26-assets/hw5，清单courses/lab-reports/CS148-hw5-assets-20261123.json。下方“旧版缺段”现为历史。
+- 新Python脚本按要求仅放D:/develops/git/github/ai_agent_scripts/py/inspect_blender_texts.py，AGENTS已读，README索引更新。已推送edidada/ai_agent_scripts main **f5e329fb099d5793d3ac9d380b5968c67b845f79**。跨机clone该库后，`python py/inspect_blender_texts.py <下载的.blend路径> --include-source` 输出JSON；纯标准库，只读文件结构及Python AST，不启动Blender/不执行内嵌脚本。该工具尚需远端Blender API交叉验证，不能把解析器自身当课程运行验收。
+- 两工程均取到simpleRT_plugin（现代版260行/旧版259行）、simpleRT_UIpanels（两版232行且源码一致）；插件第64行还有面积光源填空，样本数仍硬编码1，其他采样/间接漫反射仍待实现。完整源码/函数/哈希/行号快照位于CS148-hw5[-before4_4]-embedded-source-20261123.json。不要把已有官方插件当成已完成作业。
+- 新增courses/lab-reports/CS148-HW5-scope-audit.md：四项实际交付、480x480/样本1与4及最终16/深度3、远端数值和破坏负例、真实PNG与配置/资产/脚本SHA记录。下一步实现全部四项并在独立edidada/hw5-*分支和独立workflow运行；没有官方GitHub starter时，自建仓库不得标记为官方fork。现场考核与自学程序结果分开记。
+- Lv9最新e1af26b/run45181383936 runtime已success，实际job日志确认34单元通过，official仍in_progress；正在下载最新runtime原始工件。较早f36d51e/run45180416111已failure，正在取真实失败日志，未因等待重跑；后续以最新源完整结果为准。所有编译/课程实验仅Actions。
+- 全目标active；Ruby/Java/cs61b-fa26继续过滤。源报告、源码、每lab workflow、旧失败历史及待办仍需按真实最终结果登记，不缩小整体目标。
+
 ## 2026-11-23 CS148 HW5现代版本工程已完整取得（补充最新来源断点）
 
 - HW5 4.4+官方直链https://web.stanford.edu/class/cs148/hws/hw5/cs148-hw5-4_4.blend 已完整下载，1354341字节，SHA256 0540023e22bc01ed98be39e005ba86b837225bd14762077be8f970f5f9da9995，Content-Range与BLENDER头校验通过。路径D:/develops/git/github/py/cs148-fa26-assets/hw5/cs148-hw5-4_4.blend；清单courses/lab-reports/CS148-hw5-assets-20261123.json。没有运行Blender/实验，未伪造fork记录。
