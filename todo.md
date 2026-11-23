@@ -1,3 +1,10 @@
+## 2026-11-23 HW5最终自学实现验收已登记（最新）
+
+- HW5最终源67340fb342bfca434c6f4d1c26f7fa48443debaa/run45193216207 completed/success，所有最终工件下载已结束（原exec92986 exit0）。四图area-single/area-four/corput-four/indirect-sixteen完整核对最终提交号、480x480/100%/深度3及样本1/4/4/16、PNG尺寸和SHA256；全部与之前已人工核图的实现运行45185146659图像哈希一致。最终numerical5个受控负例全detected。catalog的course.lab_results与自学补充项目results已登记HW5自学实现验收，证据CS148-HW5-evidence/final-head-45193216207/audit.json及四图/JSON，报告完整固定链接已保存。不包括现场问答、其他作业或整个CS148完成。
+- HW3最终源4aa840df026ceb8cea2a9e8c07766fa9c75b0cf9/run45205663916现已completed/success；最终数值6负例已核，七张最终图像工件下载exec94775仍活着，输出D:/develops/git/github/py/cs148-labs-hw3-evidence-45205663916；当前只numerical完成，不能把旧实现7图核验当成最终HEAD工件核验。下一步等待下载终态，逐图确认最终commit/配置/hash，与旧61c38cd七图比较并归档，再登记HW3范围验收。
+- PKU最新8a81ad4e63b50372585ad5bf195db1b3c946734f/run45206502917仍runtime/official in_progress；继续跟踪，不重启，不宣称数组寻址简化已经解决Brainfuck超时。旧a6c6d77失败证据保留。
+- HW6来源审计已启动官方 https://web.stanford.edu/class/cs148/hws/hw6/cs148-hw6.pdf 下载，本机exec79070仍活着（curl限时50秒/2次自动重试），输出D:/develops/git/github/py/cs148-fa26-assets/handouts/hw6.pdf目前只有部分字节，绝不能当完整PDF或有效资产来源。官方已知完整大小11002742；须等进程终态后核对长度/PDF解析/hash，再分析手册要求和附件。若限时失败，保留partial并采用范围续传，不重复整个下载或将网络慢写成身份限制。尚未实现HW6或新增workflow。
+- 全目标active，Ruby/Java/cs61b-fa26继续过滤；本地未执行Blender/编译实验，无新增Python源文件。83门catalog渲染/验证通过。此前同日“HW5尚缺工件/未验收”均为历史，本节最新验收覆盖。
 ## 2026-11-23 PKU寻址简化已推送，HW5最终HEAD面积阶段核验（最新）
 
 - PKU源8a81ad4e63b50372585ad5bf195db1b3c946734f，run https://github.com/edidada/pku-sysy-rust/actions/runs/45206502917 in_progress。src/ir.rs新增通用ElementPointer简化：零下标免偏移、常量字节偏移32位wrapping折叠、动态2幂步长移位，其他步长乘法。既有12字节行步长负例保持原样；不改变官方120秒或减少用例。此优化尚未证明性能达标，必须等runtime/official全部实际结果。源worktree/分支沿用前文，报告已保存未验边界。

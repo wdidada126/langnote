@@ -1,17 +1,33 @@
 {
   "run": 45193216207,
   "conclusion": "success",
+  "accepted_scope": "HW5 four specified renders, numerical contracts and five corruptions; self-study only, no live oral assessment",
+  "final_commit": "67340fb342bfca434c6f4d1c26f7fa48443debaa",
   "records": [
     {
-      "stage": "numerical",
-      "source_commit": "67340fb342bfca434c6f4d1c26f7fa48443debaa",
-      "verified": true
+      "stage": "area-single",
+      "samples": 1,
+      "png_sha256": "e3194d8d0607e7d402fafb5aeb5ed8bec48d6599b99ba16d10abbc1dc53f3c5b",
+      "source_commit": "67340fb342bfca434c6f4d1c26f7fa48443debaa"
+    },
+    {
+      "stage": "area-four",
+      "samples": 4,
+      "png_sha256": "f2b29b682befaa4cd339730d3cad5025bf6dab913ba3b37b2c0a0c1e77b4f28c",
+      "source_commit": "67340fb342bfca434c6f4d1c26f7fa48443debaa"
+    },
+    {
+      "stage": "corput-four",
+      "samples": 4,
+      "png_sha256": "4bc4cd3db28e93cf342885c145ad9d1094038eb626679576ceb98f5331063702",
+      "source_commit": "67340fb342bfca434c6f4d1c26f7fa48443debaa"
     },
     {
       "stage": "indirect-sixteen",
-      "source_commit": "67340fb342bfca434c6f4d1c26f7fa48443debaa",
-      "verified": true
+      "samples": 16,
+      "png_sha256": "f31df4eef2900030c73f7479f30006109cfced07eb6a336bb5c30620c48d56ce",
+      "source_commit": "67340fb342bfca434c6f4d1c26f7fa48443debaa"
     }
   ],
-  "remaining": "Final HEAD area-single, area-four, corput-four artifacts currently downloading; prior implementation run all four already reviewed"
+  "all_final_images_match_previous_visually_reviewed_images": true
 }
