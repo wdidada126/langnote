@@ -1,0 +1,219 @@
+{
+  "github_commit": "b8f09a391e04cef94147413fc4cb1830233b1d69",
+  "github_run_id": "45283401270",
+  "asset_sha256": "267b808a404b9be94a63c9b01d3fab007ab90ebf0eca82679dafb0c70c5b47a2",
+  "blender": "4.4.0",
+  "samples": 256,
+  "resolution": [
+    480,
+    480
+  ],
+  "camera": "Camera",
+  "objects": [
+    "Area",
+    "Camera",
+    "chrome_sphere",
+    "glass_sphere",
+    "large_box",
+    "left_wall",
+    "small_box"
+  ],
+  "pass_sockets": [
+    "Image",
+    "Alpha",
+    "Depth",
+    "DiffDir",
+    "DiffInd",
+    "DiffCol",
+    "GlossDir",
+    "GlossInd",
+    "GlossCol",
+    "TransDir",
+    "TransInd",
+    "TransCol",
+    "Emit",
+    "Env",
+    "Normal",
+    "UV",
+    "Vector",
+    "Position",
+    "Deprecated",
+    "Deprecated",
+    "Shadow",
+    "AO",
+    "Deprecated",
+    "Deprecated",
+    "Deprecated",
+    "IndexOB",
+    "IndexMA",
+    "Mist",
+    "SubsurfaceDir",
+    "SubsurfaceInd",
+    "SubsurfaceCol"
+  ],
+  "passes": {
+    "diffuse_direct": {
+      "linear_min": 0.0,
+      "linear_max": 2.17242431640625,
+      "mean_linear_rgb": [
+        0.3575485944747925,
+        0.35752472281455994,
+        0.35769978165626526
+      ],
+      "exr": "diffuse_direct-0001.exr"
+    },
+    "diffuse_indirect": {
+      "linear_min": 0.0,
+      "linear_max": 1.4055299758911133,
+      "mean_linear_rgb": [
+        0.12343064695596695,
+        0.12698400020599365,
+        0.0836845263838768
+      ],
+      "exr": "diffuse_indirect-0001.exr"
+    },
+    "diffuse_color": {
+      "linear_min": 0.0,
+      "linear_max": 0.5,
+      "mean_linear_rgb": [
+        0.34770676493644714,
+        0.3477098047733307,
+        0.263775110244751
+      ],
+      "exr": "diffuse_color-0001.exr"
+    },
+    "glossy_direct": {
+      "linear_min": 0.0,
+      "linear_max": 32.88954162597656,
+      "mean_linear_rgb": [
+        0.04587828740477562,
+        0.04587828740477562,
+        0.04587828740477562
+      ],
+      "exr": "glossy_direct-0001.exr"
+    },
+    "glossy_indirect": {
+      "linear_min": 0.0,
+      "linear_max": 18.982118606567383,
+      "mean_linear_rgb": [
+        0.01155551802366972,
+        0.012215455994009972,
+        0.00776233896613121
+      ],
+      "exr": "glossy_indirect-0001.exr"
+    },
+    "glossy_color": {
+      "linear_min": 0.0,
+      "linear_max": 0.856687068939209,
+      "mean_linear_rgb": [
+        0.019664376974105835,
+        0.019664376974105835,
+        0.019664376974105835
+      ],
+      "exr": "glossy_color-0001.exr"
+    },
+    "transmission_direct": {
+      "linear_min": 0.0,
+      "linear_max": 0.0,
+      "mean_linear_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "exr": "transmission_direct-0001.exr"
+    },
+    "transmission_indirect": {
+      "linear_min": 0.0,
+      "linear_max": 25.38263702392578,
+      "mean_linear_rgb": [
+        0.018413078039884567,
+        0.021952204406261444,
+        0.017860889434814453
+      ],
+      "exr": "transmission_indirect-0001.exr"
+    },
+    "transmission_color": {
+      "linear_min": 0.0,
+      "linear_max": 0.8304480910301208,
+      "mean_linear_rgb": [
+        0.02530084364116192,
+        0.02530084364116192,
+        0.02530084364116192
+      ],
+      "exr": "transmission_color-0001.exr"
+    },
+    "emission": {
+      "linear_min": 0.0,
+      "linear_max": 0.0,
+      "mean_linear_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "exr": "emission-0001.exr"
+    },
+    "environment": {
+      "linear_min": 0.0,
+      "linear_max": 0.0,
+      "mean_linear_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "exr": "environment-0001.exr"
+    },
+    "combined": {
+      "linear_min": 0.0,
+      "linear_max": 25.628984451293945,
+      "mean_linear_rgb": [
+        0.20543693006038666,
+        0.21331676840782166,
+        0.1313084214925766
+      ],
+      "exr": "combined-0001.exr"
+    }
+  },
+  "linear_reconstruction": {
+    "max_absolute_error": 1.33514404296875e-05,
+    "tolerance": 0.00512579689025879
+  },
+  "negative_controls": [
+    {
+      "zeroed": "glossy_direct",
+      "detected": true
+    },
+    {
+      "zeroed": "glossy_color",
+      "detected": true
+    }
+  ],
+  "scope": "HW6 TODO1 only. Three non-Cornell reference recreations and oral assessment remain.",
+  "accepted": false,
+  "files_sha256": {
+    "combined-0001.exr": "5e0063cf6ddbe3cd38bf6bcf1cbe0cef6611f1e44b30a533ed603388317aa059",
+    "combined.png": "8a4c7ac42e65f676828afb07ce7da6323cbfa18106ba87438cc895d2913bdaeb",
+    "cornell-passes.blend": "42ad0d7c17a61b07268abde9796f00a49c345bd415596a1610fff6c33122cc0a",
+    "diffuse_color-0001.exr": "778b33ed824a93a7a414309e26215a9d908ecd3caf173b6f3ff0d744090dc4f1",
+    "diffuse_color.png": "3b767e6f95e18c86f4627b4634ef0a341a8cec77e0d81eba1a0d58dc5e043df8",
+    "diffuse_direct-0001.exr": "0053184c71ab488f80594886880bcb965a9e7aa396a14fbebfc95f713dddd8c8",
+    "diffuse_direct.png": "3b94ac444b6e5ef8899b77f0c8b6783a811b77af21823fd6788e7032ef510f43",
+    "diffuse_indirect-0001.exr": "387822f8e41bf6b418bf4e629825c5885858506bb1eac4380e9ba6260c6a455e",
+    "diffuse_indirect.png": "1a89c375682cdeff838257331316c223ed0641f507aef8b7a47e9fc7f7bf4ab8",
+    "emission-0001.exr": "e28617e84f618c8e48a1f5e07117e1f197a35397520ad745b763203df1aedb66",
+    "emission.png": "63b2e9955a5929f898a357ab8265a0204ca89dc3744f99b0abb9dae139818dc2",
+    "environment-0001.exr": "e28617e84f618c8e48a1f5e07117e1f197a35397520ad745b763203df1aedb66",
+    "environment.png": "63b2e9955a5929f898a357ab8265a0204ca89dc3744f99b0abb9dae139818dc2",
+    "glossy_color-0001.exr": "66f4cdde14dd1919a7d87e95b51fe2edbc4cd1dc693b579f177e027fb6543ecb",
+    "glossy_color.png": "18e5851c8b67c6de0100ac99d5eb1a9bad7d5d3d2af2f169cd2ceea7b2eb6f4a",
+    "glossy_direct-0001.exr": "e57f858b179a25c9e9647a0f834bee1b331c2151fcd14bb5e17577bb2e2e4580",
+    "glossy_direct.png": "6b7536fd72e495ed9b11dec5e77757cd92affb5c7de7ed4130cb4f9cfb4dcfe8",
+    "glossy_indirect-0001.exr": "4680893ec5d104bd48959c79cffb051bb1937c63d90a08082b10748b70a72a02",
+    "glossy_indirect.png": "dbfecf49f889e78d9c10b5985b4a2879b3f33e2a2e942624c93af052e1c3435b",
+    "transmission_color-0001.exr": "3532dbff3463f8d004ab30ed896f126a9f4fedd687eac94416b4431841fe3390",
+    "transmission_color.png": "0c0abcb179e893c54601e247bf602b2aeee72b312ef4a74755fcb62bf910db62",
+    "transmission_direct-0001.exr": "e28617e84f618c8e48a1f5e07117e1f197a35397520ad745b763203df1aedb66",
+    "transmission_direct.png": "63b2e9955a5929f898a357ab8265a0204ca89dc3744f99b0abb9dae139818dc2",
+    "transmission_indirect-0001.exr": "b225e7dd20570494caa110451f34bd271d40ce5ee93f40d56be0018ed72f1976",
+    "transmission_indirect.png": "eb015211d9490bfea9b82d53fd87641044a0393b437df85e257a7ffefff36476"
+  }
+}

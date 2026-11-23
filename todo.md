@@ -1,3 +1,9 @@
+## 2026-11-24 HW6最终HEAD工件核验与PKU活性负例修复（最新）
+
+- HW6 b8f09a3/run45283401270五job全部success，下载exec49920 exit0。全部四渲染组记录的EXR/PNG/.blend SHA已逐文件核对，结果/PNG/audit.json归档CS148-HW6-evidence/final-head-45283401270。最终六张场景图已实际打开查看：雾散射/可见度、前排焦内后排焦外、车体模糊/轨道清晰均可见。PNG文件hash与旧图不能直接假定相等；进一步解码比较fog2/2、passes12/12像素完全一致，dof/motion各2图像素略有变化已直接查看，不伪报逐字相同。还须复核最终references附件及登记catalog明确自学范围，现场问答不评估。
+- PKU5733192/run45282942988 runtime failure真实日志显示39单元通过，内联loop-paths第35行断言失败。定位旧活性负例查找已被合法直落优化移除的la body。修复b5262dc8a8e9716d46ad45d7bb6542cfdb3dbc90：在唯一body标签入口插回condition远跳，兼容直落/跳入；仍要求原程序返回3、错误程序1秒超时和六组RHS计数正确，不减少验证。报告已说明，修复已推送，须按该最终SHA匹配新Actions复验；旧official仍等待，不重复触发。
+- HW7下载exec49030本轮已实际验证0-4980735/11444511，继续原进程不重启，完整后再读要求。整体目标active，Ruby/Java/cs61b-fa26过滤，其他全部未完成项保留。本地无课程编译或Blender执行。
+
 ## 2026-11-24 HW7官方手册分段下载与首页路由（最新）
 
 - 已核实官方https://web.stanford.edu/class/cs148/hws/hw7/cs148-hw7.pdf存在，浏览工具因11444511字节大小限制无法读全文，不能把工具报错当HTTP无资源。新原始下载exec49030仍live，使用集中py/download_ranges.py URL D:/develops/git/github/py/cs148-fa26-assets/handouts/hw7-verified.pdf --size 11444511 --chunk-bytes 262144 --timeout 35 --direct；本轮已校验0-2359295（2.25MiB）。继续同句柄不重复启动，完整后核总长度/hash/PDF页数、读取完整要求/附件，再决定HW7实现，不从部分下载宣称完成。
