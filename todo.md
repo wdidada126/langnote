@@ -1,3 +1,11 @@
+## 2026-11-24 HW6独立实现与首轮Actions已启动（最新）
+
+- 官方HW6场景下载exec75905已exit0，1102612字节，SHA256 267b808a404b9be94a63c9b01d3fab007ab90ebf0eca82679dafb0c70c5b47a2，路径D:/develops/git/github/py/cs148-fa26-assets/hw6-cornell-box.blend。
+- 新集中脚本py/render_cs148_passes.py，ai_agent_scripts源提交bb5315bba3f8e83799ece55389a218c1866b9ca6（实现a7c5639，随后README索引补齐）。本地AST检查通过，未执行Blender。公共任务包hw6-tools-bb5315b/hw6-tools-bb5315b.zip仅该脚本与provenance，SHA256 3e8618796a895a22d76c35e4236a31c277c766685223bf0c881de2d28a47bd6e；私有脚本库其余内容未公开。
+- 新工作区D:/develops/git/github/py/cs148-labs-hw6，分支edidada/hw6-advanced-rendering，提交5e312e350d16d25512df27b56190edf8a455ff1f，独立.github/workflows/hw6-advanced-rendering.yml及reports/hw6-advanced-rendering.md已推送。首轮https://github.com/edidada/cs148-labs/actions/runs/45279835140 in_progress。实现TODO1九通道/combined EXR与PNG、工程副本、256samples、线性组合及两受控破坏验证，尚待实际远端API/运行/图像核验。剩余三组非Cornell参考重建与现场问答全部保留，不把本阶段冒充完整HW6。
+- PKU最新0b783f0/run45210228771现completed/failure（runtime此前success），必须读取此次official实际日志后再判断原因。前9bdb01e/run45208587888真实失败日志已落盘D:/develops/git/github/rust/pku-sysy-lv9-official-45208587888.log，仍perf18/19 TIME LIMIT EXCEEDED、128/130。新runtime下载exec78543句柄已不存在，需检查目录文件及实际下载进程确认终态，不能凭句柄消失宣称所有工件完整或盲目重启。
+- HW3最终工件仍需核全1/2b/4/6，原下载94775此前live；最终已归档numeric/2a/3/5。其余全部课程待办不缩减，Ruby/Java/cs61b-fa26过滤，总目标active。
+
 ## 2026-11-24 HW6制作范围与HW3最终检查点5（最新）
 
 - HW3最终HEAD 4aa840df/run45205663916的检查点5新工件已下载并核对960x540、100%、深度3、提交/run ID、PNG实际SHA256，匹配之前人工查看的图片07ee420a52a9647a663f95b98d0eb8a3707c643e53d60e994082ba3216cdf2ef。原始PNG与result.json归档courses/lab-reports/CS148-HW3-evidence/final-head-checkpoint-5-45205663916。至此最终已核numeric/2a/3/5，1/2b/4/6仍待同下载exec94775终态；不能把局部归档当整体验收。
