@@ -1,3 +1,9 @@
+## 2026-11-24 HW7官方手册分段下载与首页路由（最新）
+
+- 已核实官方https://web.stanford.edu/class/cs148/hws/hw7/cs148-hw7.pdf存在，浏览工具因11444511字节大小限制无法读全文，不能把工具报错当HTTP无资源。新原始下载exec49030仍live，使用集中py/download_ranges.py URL D:/develops/git/github/py/cs148-fa26-assets/handouts/hw7-verified.pdf --size 11444511 --chunk-bytes 262144 --timeout 35 --direct；本轮已校验0-2359295（2.25MiB）。继续同句柄不重复启动，完整后核总长度/hash/PDF页数、读取完整要求/附件，再决定HW7实现，不从部分下载宣称完成。
+- HW6最终报告b8f09a391e04cef94147413fc4cb1830233b1d69/run45283401270本轮渲染job仍in_progress，references已success；继续原运行。main首页已新增HW6独立分支/YAML/报告入口并明确最终工件待复核，main文档提交3a87e01及随后表格排版修正已推送；不影响独立实验HEAD、不重复渲染。
+- PKU5733192/run45282942988本轮仍in_progress，原目标active，Ruby/Java/cs61b-fa26过滤，其余全部来源与实验未完成项保留。本地未执行课程编译或Blender。
+
 ## 2026-11-24 HW6三组参考对应审查与完整报告（最新）
 
 - 三场景下载exec32895已exit0，run45282684197的fog/dof/motion完整EXR/PNG/.blend逐文件hash核验通过。雾/列车新图已实际查看并对照真实参考，JSON/PNG/reference-comparison.md永久归档CS148-HW6-evidence/reference-aligned-45282684197。雾竖构图/左近灯/树影/纵深对应但偏暗、噪点/占位树；列车白身红条/低机位/横向模糊对应，但缺室内站台细节；景深前双浅色焦内/后四深色焦外，形状/材质占位差异明确。不能声称照片级复现。
