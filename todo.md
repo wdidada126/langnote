@@ -1,3 +1,10 @@
+## 2026-11-24 HW6雾效真实失败修复与景深接线（最新）
+
+- run45281012990 fog job138065163773实际失败：渲染已完成，Render Result.pixels长度0，foreach_get要求1090560导致TypeError。不是NumPy音频兼容警告本身阻止渲染；日志确认已进入实际Cycles。集中修复eb55f1c65d3abd5fff7bfc21c939a3a045eefa9e：fog/dof均保存32位EXR后重新载入读取线性像素，再生成PNG，保留有无效果场景及hash。仅AST/diff本地检查，待真实复验。
+- 新py/render_cs148_dof.py（初始023d2e1）非Cornell棋盘三距离棋子，65mm/f1.4、焦点中间棋子，640x426/128samples，针孔与有限孔径对照。参考候选Alan Marler Chess piece.jpg/CC BY-SA4.0，尚未取得查看参考，不能宣称对应。像素差异仅检查实际影响，不替代焦内焦外图像核验。运动模糊仍待实现。
+- 固定场景工具包release hw6-scene-tools-eb55f1c/hw6-scene-tools-eb55f1c.zip，SHA256 61caa336a134895f4098a1267c223c3c9ff7ae19d91557bbf07a73e556495488，包含fog/dof两脚本及来源。HW6独立YAML已更新该包并新增dof job，新的push触发passes/fog/dof验证；下次按最新完整HEAD从gh run list定位，先等实际终态、读失败或下载图像。旧失败保留，不当验收。
+- 整体active，Ruby/Java/cs61b-fa26过滤，其他全部来源和实验未完成项保留。HW6仍未整体验收，参考对应/运动模糊/现场问答未完成。
+
 ## 2026-11-24 HW6雾效对照远端接线（最新）
 
 - 源bf28a35664bc5cf449a0c8c79810bf1df0b521ce已推送edidada/hw6-advanced-rendering，原独立HW6 YAML新增fog job，保留passes完整回归。fog调用集中py/render_cs148_fog.py固定c735614e6386833f5c8e3bf3e59fa319d5b593e8，公开任务包hw6-fog-tools-c735614/hw6-fog-tools-c735614.zip SHA256 c903372b94f5203a508a1094ea8d1974ef50c960eee2468bb69ee2e7b9b993d1，仅任务脚本/来源。固定Blender4.4.0轮子/NumPy2.2.6，640x426/128samples clear与fog两场景及图像差异验证，保存场景/PNG/运行元数据。新push触发实际Actions，下一步gh run list --repo edidada/cs148-labs --branch edidada/hw6-advanced-rendering匹配完整SHA并等fog/passes终态、读取真实失败或下载审图。
