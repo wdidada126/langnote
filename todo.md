@@ -1,3 +1,11 @@
+## 2026-11-23 PKU固定源码/汇编诊断工作流已接入（最新）
+
+- 本轮不再只根据超时试改：实际读取官方pku-minic/compiler-dev-test-cases完整修订21984f1de592d3b19a0fc6914c4657a1927f4d36的两个Brainfuck源码，字节相同（各2845字节、SHA256 0cf3ed2d0665016142ed6c556ddb8f1c23799baefe63414b1930d6e350a316de），测试区别在输入。源码及来源blob/commit/hash永久保存PKU-Compilers-Lv9-evidence/official-perf-source。不使用学生解答替换，也不修改源码来特判测试。
+- PKU最新9bdb01ebeb44c5483c4b823e9bb62ba5141f9f10，run https://github.com/edidada/pku-sysy-rust/actions/runs/45208587888 in_progress。新增scripts/inspect-perf.sh及runtime步骤，Actions下载上述固定源码/校验完整SHA后，用本次编译器生成Koopa/RISC-V/perf并保存sha和静态指令统计到evidence/perf-codegen，随后完整既有回归/官方测试保持。静态统计不是运行热点或性能验收；当前上游修订也不冒充固定Docker镜像内部修订。下一步读该运行生成的实际汇编再定位通用开销。
+- 旧8a81ad4/run45206502917最新仍in_progress、runtime success，official继续执行；未取消或重启它。新运行因诊断代码提交触发，非观察超时重复启动。后续需核对两者真实终态，不将runtime通过当Lv9完成。
+- HW3最终HEAD检查点3工件已核提交4aa840d、960x540/深度3和PNG SHA256，与先前人工查看的图像完全一致，归档CS148-HW3-evidence/final-head-checkpoint-3-45205663916。其余最终图像仍下载exec94775，保持同句柄；最终numeric6负例已核，完整实验run45205663916 success，不重复重跑。
+- HW6范围下载exec82756实际已验证0-3538943/11002742（27段），仍live且未发布完整PDF。原截断hw6.pdf保留为失败历史，不能当已取得手册；继续等最终文件/完整hash/PDF解析再实现。
+- 全目标active，Ruby/Java/cs61b-fa26过滤；HW5既有自学验收保留，其余课程未完成。本轮只文本/来源/工件检查，未本地编译或运行课程实验，无新增Python源文件。
 ## 2026-11-23 MIT6.102最新期次入口复核（最新断点）
 
 - 本轮主动复查未确认来源的MIT6.031后继6.102。真实匿名直连GET总入口https://web.mit.edu/6.102/www/仍跳转Spring2026 sp26/，200/23532字节，页面哈希fabffb1574409562c273565b1730108d946b7c73c5ed8c1ab2d6464addfdbf70。fa26/及fa26/psets/ps0/均实际404，未发现更近期匿名starter；不把404推广成无秋季课程。来源证据MIT6102-20261123-term-audit.json及MIT6031-source-audit.md已更新，保留历史6.005源码与当前身份限制区别，未新增虚假fork/完成数。
