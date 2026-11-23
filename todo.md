@@ -1,3 +1,10 @@
+## 2026-11-23 HW6完整手册与PKU逐例工件审计（最新）
+
+- HW6范围下载exec82756已exit0，完整PDF 11002742字节、13页、SHA256 8bf833aeb5bb9b67f004dab728aa151be990ac25238b185b7474f514afc09194。路径D:/develops/git/github/py/cs148-fa26-assets/handouts/hw6-verified.pdf；原截断hw6.pdf不得用作完整文件。完整读完手册，来源/链接/范围保存courses/lab-reports/CS148-HW6-handout-audit.json。下一步下载官方cornell_box.blend并验证完整性，按独立HW6分支/YAML实现九个Cycles渲染通道，以及运动模糊、景深、体积效果三组参考图与重建；后三项明确不能使用Cornell Box。需真实Cycles图像，不用生成图片代替；现场问答无法用CI验收。尚无HW6实现完成声明。
+- PKU9bdb01e/run45208587888完整runtime工件已取得，逐例核对99数组+99函数的源码/GCC i32/Koopa LLVM匹配/RV32全i32返回/栈对齐/12保存寄存器，以及82+40诊断的失败码、诊断及输出保留，4+2 ABI负例、2 native布局负例、8组I/O三后端逐字节输出。全部通过，原始JSON及SHA256/audit.json永久保存courses/lab-reports/PKU-Compilers-Lv9-evidence/runtime-45208587888。这仅证明该提交runtime范围，不能替代官方性能验收。
+- 最新0b783f0/run45210228771已远端cargo test/build成功，runtime已进入循环回归，official仍in_progress；继续同run，不重启、不放宽120秒限制。HW3最终工件下载exec94775本轮仍live，PID15664，继续原进程；最终七图尚未全部核对，不登记整体完成。
+- 上一轮仅确认过滤规则，未新增实验进度；本轮新增完整手册与逐例审计证据。总目标保持active，Ruby/Java/cs61b-fa26过滤；HW5已有自学验收保持，其余全部待办不缩减。本地未编译或执行课程实验，未新增Python源文件。
+
 ## 2026-11-23 已读实际汇编并推送比较分支合并（最新）
 
 - PKU9bdb01e/run45208587888诊断工件个别文件已经完整落盘：两份官方源码/Koopa/RISC-V/perf按生成SHA清单逐文件验证通过，已永久归档courses/lab-reports/PKU-Compilers-Lv9-evidence/codegen-45208587888。静态1106条，lw218/sw207/jr107，riscv与perf同SHA574fe8014a3914ecd1e59ad8fdc20853e06c01ab8381d166675f0d94c16cfb56。静态计数不是动态热点，不据此宣称性能达标。整个runtime工件下载exec17398仍需等终态，当前仅确认上述文件完整。

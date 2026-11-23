@@ -1,0 +1,33 @@
+{
+  "run": 45208587888,
+  "commit": "9bdb01ebeb44c5483c4b823e9bb62ba5141f9f10",
+  "scope": "Runtime artifact only; official performance acceptance remains pending.",
+  "counts": {
+    "arrays": {
+      "matched_three_backends": 99,
+      "diagnostics": 82,
+      "abi_negative_controls": 4
+    },
+    "functions": {
+      "matched_three_backends": 99,
+      "diagnostics": 40,
+      "abi_negative_controls": 2
+    },
+    "runtime_io": 8,
+    "native_layout_negative_controls": 2
+  },
+  "files": {
+    "arrays\\abi-negatives.json": "39d369a3063094e7cdf6b2e3174a4c26af60dc6a592ee089bebcafe878a9837a",
+    "arrays\\checks.json": "e659ab22acbe304d57d61d2df10a360c59bea6f5c798dfa2ac3396176ff0573c",
+    "arrays\\diagnostics.json": "64bb345569a1e357b335ba30a0806f4caa4d2ad172a9cea349b99b3b768c65ad",
+    "arrays\\sources.json": "1ca79ee8f9984da9f2ac4b9176e268d3834cd820694a0950a333c03d05c11e2b",
+    "koopa-arrays\\checks.json": "fcf2bc63df5c20d6c362873a67d6e30f3922d31dcf9c7502387b1a2a6428fa0d",
+    "functions\\abi-negatives.json": "b9e176222ef6e484f118d6a065c721fbaf5158ae348e9a56c0d28149edd6d9a6",
+    "functions\\checks.json": "ada1c73fed7ba3a8392bca7add790f360bfb763aebeb9d8cd78d526b1f4341b3",
+    "functions\\diagnostics.json": "ff70948d23232cb549802198009564d264497824168d049f39e65796cfdfdd2d",
+    "koopa-functions\\checks.json": "c0118b5912825cbe3567441fc41b35648099311e9b15fdb2b06feff686235b86",
+    "runtime-io\\checks.json": "47eb5099ab731a779184e309561ccda7f181bca038f900062b44699a50a1e7ab",
+    "runtime-io\\runtime-libraries.json": "d630cab0c5f8232625eeb2be4479c2b7ab3ee412c9c28dda80b95a222d4dba92",
+    "array-layout-native\\checks.json": "bb12bfb11e4d1bb0d17ee491dda284d3c58cfca5e4ccf4468f3f641fba2409ec"
+  }
+}
