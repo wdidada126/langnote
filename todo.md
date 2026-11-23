@@ -1,3 +1,9 @@
+## 2026-11-23 三门未确认课程复核与剑桥新期次修正（最新）
+
+- 本轮实读三个官方入口并保存HTTP状态/完整大小/SHA256及结论courses/lab-reports/pending-three-course-audit-20261123.json。剑桥Semantics 2026–27材料页已存在、HTTP200，但明确尚无额外材料并转引上年；catalog新增2627入口、保留2526模型实现的历史身份，不冒充新starter。CMU17803仍Spring2026、作业Canvas/阅读CMU身份；CMU10708仍Spring2026、作业Piazza，未发现新公开starter。机器台账/csdiy.md/remaining-sources同步，83门渲染校验通过；未新增虚假fork或课程完成数。
+- PKU诊断提交9bdb01e/run45208587888最新runtime与official均in_progress，源码校验/实际生成代码步骤已success，仍需runtime工件下载后读汇编。前8a81ad4/run45206502917官方也仍在执行，不取消，不因观察窗口结束重复启动。
+- HW6范围下载exec82756已实际验证0-4587519/11002742（35段），继续live；完整PDF尚未取得。HW3最终图像下载exec94775继续live，已核最终numerical和checkpoint3，其他最终图尚未出现，不把旧七图当最终HEAD工件。
+- 下一步优先等待这两个已确认活着的下载终态及PKU官方结论，归档实际证据；同时继续新公开来源与其他未完成实验。整体active，Ruby/Java/cs61b-fa26过滤，本地无课程编译实验、无新Python源文件。HW5自学验收范围保持。
 ## 2026-11-23 PKU固定源码/汇编诊断工作流已接入（最新）
 
 - 本轮不再只根据超时试改：实际读取官方pku-minic/compiler-dev-test-cases完整修订21984f1de592d3b19a0fc6914c4657a1927f4d36的两个Brainfuck源码，字节相同（各2845字节、SHA256 0cf3ed2d0665016142ed6c556ddb8f1c23799baefe63414b1930d6e350a316de），测试区别在输入。源码及来源blob/commit/hash永久保存PKU-Compilers-Lv9-evidence/official-perf-source。不使用学生解答替换，也不修改源码来特判测试。
