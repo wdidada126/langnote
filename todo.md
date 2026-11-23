@@ -1,3 +1,9 @@
+## 2026-11-24 HW6体积重建代码草稿（最新）
+
+- 新集中脚本ai_agent_scripts/py/render_cs148_fog.py及README索引已编写、AST/diff静态检查通过并提交推送。独立非Cornell夜间路灯场景：三灯柱/灯罩/暖色spot、路面、参与介质体积节点、密度0.07/anisotropy0.25；Actions入口保存clear/fog真实Cycles对照、两份.blend及hash/运行来源。尚未打包接入HW6 YAML或实际执行，不声称渲染或参考对应通过。下次先git -C ai_agent_scripts log -1取得完整工具SHA，再任务包发布并接入现有HW6独立YAML远端执行；新增Python仍只集中py目录，本地无Blender运行。
+- 候选真实参考：https://commons.wikimedia.org/wiki/File:Streetlight_in_fog_(8187998658).jpg ，Thomas Sørenes，CC BY2.0；原图https://upload.wikimedia.org/wikipedia/commons/5/51/Streetlight_in_fog_%288187998658%29.jpg 本次下载429，未获得完整图，不绕过也不宣称已核图。脚本明确reference_visual_match_reviewed=false，后续必须取得/查看参考并调整相机灯光构图，不能把当前任意灯柱草稿直接验收为重建。运动模糊和景深参考也仍待完整选取/下载/核验及实现。
+- 既有HW6 TODO1成功和HW3/HW5自学验收保持；PKU a849253/run45280478178继续等真实结果。整体目标active，Ruby/Java/cs61b-fa26过滤，其他课程/来源未完成项保留。
+
 ## 2026-11-24 未确认来源独立复核（最新）
 
 - 新增courses/lab-reports/pending-eecs498-gr8201-20261124.json保存实际独立HTTP探测：Michigan WI2022原入口TLS握手超时；Columbia GR8201及summer-topics入口本机直连403。浏览工具同日原两个课程入口返回404。不同客户端结果不一致，不能据此武断宣布课程永久不存在，也不能把超时当作新starter证据。检索出现的2026 Michigan graphics/generative、其他EECS498主题及Columbia可变GR8201主题均未证明是原课程的新框架，不替换catalog课程身份，不新增虚假fork/完成数。
