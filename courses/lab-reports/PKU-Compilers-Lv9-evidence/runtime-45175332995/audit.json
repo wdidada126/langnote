@@ -1,0 +1,261 @@
+{
+  "run": 45175332995,
+  "source_commit": "bc972072584438c4e2ae5c06b4133a25f16635f2",
+  "runtime_job": "success",
+  "overall_run": "failure",
+  "acceptance": false,
+  "remaining": "Full RISC-V perf/18 and perf/19 timeout; optimization run45179425148 pending. These artifacts do not validate the later optimization commit.",
+  "verified_counts": {
+    "arrays": {
+      "rv32": 99,
+      "koopa_llvm": 99,
+      "invalid_diagnostics": 82,
+      "controlled_corruptions": 4
+    },
+    "functions": {
+      "rv32": 99,
+      "koopa_llvm": 99,
+      "invalid_diagnostics": 40,
+      "controlled_corruptions": 2
+    },
+    "native_layout_negatives": 2,
+    "runtime_io_three_chains": 8
+  },
+  "files": [
+    {
+      "path": "array-layout-koopa-runtime.log",
+      "bytes": 86,
+      "sha256": "9dc96cc57eaea98bed127794546b2c3008f2fd1a6408784e9fb1b6487409eb43"
+    },
+    {
+      "path": "arrays-runtime.log",
+      "bytes": 159,
+      "sha256": "f13e131551651ca91196b62a465a134e5472b1c83ca0473f514c6b240e246fa4"
+    },
+    {
+      "path": "conditions-runtime.log",
+      "bytes": 624,
+      "sha256": "eba995a2803f3c727da6e191bc8bb04e9f2fbbd8a3eb2eb8c4f56d4f65050536"
+    },
+    {
+      "path": "declarations-runtime.log",
+      "bytes": 154,
+      "sha256": "6bf038e499906ee368586aa2727712f2764da57272b621eee4f16ed2e60d17bb"
+    },
+    {
+      "path": "evidence/array-layout-native/checks.json",
+      "bytes": 294,
+      "sha256": "bb12bfb11e4d1bb0d17ee491dda284d3c58cfca5e4ccf4468f3f641fba2409ec"
+    },
+    {
+      "path": "evidence/arrays/abi-negatives.json",
+      "bytes": 410,
+      "sha256": "39d369a3063094e7cdf6b2e3174a4c26af60dc6a592ee089bebcafe878a9837a"
+    },
+    {
+      "path": "evidence/arrays/checks.json",
+      "bytes": 290472,
+      "sha256": "b228159f5459d45483eade7e03d0cc7d916dca29eab5823507609af3855f8cce"
+    },
+    {
+      "path": "evidence/arrays/diagnostics.json",
+      "bytes": 16567,
+      "sha256": "64bb345569a1e357b335ba30a0806f4caa4d2ad172a9cea349b99b3b768c65ad"
+    },
+    {
+      "path": "evidence/conditions/checks.json",
+      "bytes": 1637376,
+      "sha256": "b50c20de827ffbaf4d77f677cede96188a51d7297690710f0eab4df1b789851e"
+    },
+    {
+      "path": "evidence/declarations/checks.json",
+      "bytes": 429066,
+      "sha256": "a4467c652e6d88a9f90970d2146a48c72a34da7387f65f38206fd8f1ec3941c8"
+    },
+    {
+      "path": "evidence/expressions/checks.json",
+      "bytes": 103368,
+      "sha256": "806d5d66fffdfaba2eb1bd04d8ada3b7cbe1a024a7480c0483f234c40368aaf0"
+    },
+    {
+      "path": "evidence/functions/abi-negatives.json",
+      "bytes": 198,
+      "sha256": "b9e176222ef6e484f118d6a065c721fbaf5158ae348e9a56c0d28149edd6d9a6"
+    },
+    {
+      "path": "evidence/functions/checks.json",
+      "bytes": 349891,
+      "sha256": "ada1c73fed7ba3a8392bca7add790f360bfb763aebeb9d8cd78d526b1f4341b3"
+    },
+    {
+      "path": "evidence/functions/diagnostics.json",
+      "bytes": 7855,
+      "sha256": "ff70948d23232cb549802198009564d264497824168d049f39e65796cfdfdd2d"
+    },
+    {
+      "path": "evidence/koopa-arrays/checks.json",
+      "bytes": 27963,
+      "sha256": "0d9ed9c6cd99c3067f11b885208b43c712dd7233b9a5cfbf66ad6aab14b196b9"
+    },
+    {
+      "path": "evidence/koopa-conditions/checks.json",
+      "bytes": 183784,
+      "sha256": "a69009d4fb7b856750acf7ab4a7049e6e7cef52be89e9df9e5b2a5e12f6ae643"
+    },
+    {
+      "path": "evidence/koopa-declarations/checks.json",
+      "bytes": 109205,
+      "sha256": "98066c85cf5188e7ba13b596361965bd4af06e529053d0413b87a3e251183108"
+    },
+    {
+      "path": "evidence/koopa-expressions/checks.json",
+      "bytes": 33557,
+      "sha256": "31ad38c0d1f8b5207438a4e396a278acd34e79b709affd9f6e0ea27a67f01210"
+    },
+    {
+      "path": "evidence/koopa-functions/checks.json",
+      "bytes": 55402,
+      "sha256": "c0118b5912825cbe3567441fc41b35648099311e9b15fdb2b06feff686235b86"
+    },
+    {
+      "path": "evidence/koopa-loops/checks.json",
+      "bytes": 98771,
+      "sha256": "900b0f950942c3368156b795521fa1c2ed2395b106d0931b0ab9c51225d29743"
+    },
+    {
+      "path": "evidence/koopa-scopes/checks.json",
+      "bytes": 167293,
+      "sha256": "a0834ebd4b2c3aa447b129d4ad03b572181f180b9849a49fb651d3557003d8e1"
+    },
+    {
+      "path": "evidence/loop-paths/checks.json",
+      "bytes": 5540,
+      "sha256": "9055dd6e0e91e09249773960c8e4f0d370646d77e67beaf1c541b3a0464884bf"
+    },
+    {
+      "path": "evidence/loop-paths/liveness/native-check.json",
+      "bytes": 68,
+      "sha256": "f0bdb5de0222ee8dff2043de7c74d9abb033a5502c6baa62a012124d27e8b58e"
+    },
+    {
+      "path": "evidence/loop-paths/liveness/rv32-check.json",
+      "bytes": 110,
+      "sha256": "02e28f4a4de71f456b72d037766fb245cab7bb6387351232f8c6cc004a0de4c8"
+    },
+    {
+      "path": "evidence/loops/checks.json",
+      "bytes": 745664,
+      "sha256": "cc6094653b7a8a4bc41c0570a43e972f7fb334df496139dc04d54b66b88fcbdf"
+    },
+    {
+      "path": "evidence/runtime-io/checks.json",
+      "bytes": 5083,
+      "sha256": "47eb5099ab731a779184e309561ccda7f181bca038f900062b44699a50a1e7ab"
+    },
+    {
+      "path": "evidence/runtime-io/runtime-libraries.json",
+      "bytes": 202,
+      "sha256": "d630cab0c5f8232625eeb2be4479c2b7ab3ee412c9c28dda80b95a222d4dba92"
+    },
+    {
+      "path": "evidence/rv32/checks.json",
+      "bytes": 18576,
+      "sha256": "b525d48e8f428ad64e3a131a6cba400c978d428f7ba356b3cba1fa5c94094a8e"
+    },
+    {
+      "path": "evidence/rv32/negative-control.json",
+      "bytes": 80,
+      "sha256": "7bfec5a2be813608893a501c22035bb44df596703203a8c53c3edc134845e049"
+    },
+    {
+      "path": "evidence/scopes/checks.json",
+      "bytes": 914302,
+      "sha256": "f0f8f16c05d4b4a03daae0923308db4e20fe6fb107ca9d3bb5cd4341a0c11cf7"
+    },
+    {
+      "path": "expressions-runtime.log",
+      "bytes": 89,
+      "sha256": "eed5f4387cd7ced8d50566f56accc82b7342ab88ffb18dbb835b78a29abbbaa2"
+    },
+    {
+      "path": "functions-runtime.log",
+      "bytes": 159,
+      "sha256": "8828a68bf7a4d56682504b117ca626dd492d51cd5c489b12ee043bf9113a7ad4"
+    },
+    {
+      "path": "koopa-arrays-runtime.log",
+      "bytes": 97,
+      "sha256": "4b591170be370792dd7e146fad952da9fff668bdc75e01659075c32e454b1cec"
+    },
+    {
+      "path": "koopa-conditions-runtime.log",
+      "bytes": 98,
+      "sha256": "e5f98ce5565625d5f45b327b812183516da6f25ffb285d012aed148f574d64d4"
+    },
+    {
+      "path": "koopa-declarations-runtime.log",
+      "bytes": 98,
+      "sha256": "6305dc5a69dca0e704de277ca81fc464c65ddb00257f0e4219d6358a22597b5d"
+    },
+    {
+      "path": "koopa-expressions-runtime.log",
+      "bytes": 2626,
+      "sha256": "283b89897fbd9888ee8cac615a6ed65a7750958ffe7925d1889d4cb9ca285bed"
+    },
+    {
+      "path": "koopa-functions-runtime.log",
+      "bytes": 97,
+      "sha256": "4b591170be370792dd7e146fad952da9fff668bdc75e01659075c32e454b1cec"
+    },
+    {
+      "path": "koopa-loops-runtime.log",
+      "bytes": 98,
+      "sha256": "e5f98ce5565625d5f45b327b812183516da6f25ffb285d012aed148f574d64d4"
+    },
+    {
+      "path": "koopa-scopes-runtime.log",
+      "bytes": 98,
+      "sha256": "4b251bc28167a043fc3dc22626340e4b39935dd2a40d65dd1119c6932d31098d"
+    },
+    {
+      "path": "loop-paths-koopa-runtime.log",
+      "bytes": 421,
+      "sha256": "3ed7a7bf57e7360c9421080a429d1df62fe138eb3f3bddd8239510c71eafe54b"
+    },
+    {
+      "path": "loop-paths-runtime.log",
+      "bytes": 81,
+      "sha256": "10e4aaf853c751d86a727b6bcd0bbbc3913dba77b63501b6823a8a8dfed75876"
+    },
+    {
+      "path": "loops-runtime.log",
+      "bytes": 154,
+      "sha256": "4f22d733efd03ac1efdc660311bad3ecf17e41997a9d745b2910c8de310822b9"
+    },
+    {
+      "path": "runtime-io-runtime.log",
+      "bytes": 119,
+      "sha256": "ad446d41ec9668e1ed4e110cb10e909f676fec876bb04d4f94c88f275ef25bbf"
+    },
+    {
+      "path": "rv32-runtime.log",
+      "bytes": 72,
+      "sha256": "ab5f7113d93561247faccd509edfd5f062a567f19a6000ef5d322dca9f149a6a"
+    },
+    {
+      "path": "scopes-runtime.log",
+      "bytes": 154,
+      "sha256": "2a3a2a6b8cc790c544bc915770db17bd6b66244ed1d920884c42f7ac237ce6c9"
+    },
+    {
+      "path": "short-circuit-koopa-runtime.log",
+      "bytes": 69,
+      "sha256": "32a604d4e1ce5f0124c6c5c8814570236b4ba44b87d965b2ad9c121c881c5646"
+    },
+    {
+      "path": "short-circuit-runtime.log",
+      "bytes": 70,
+      "sha256": "18ec6e7e73c75855a14579cf54f1502ec88e24def16f2712afbbd530c546427c"
+    }
+  ]
+}

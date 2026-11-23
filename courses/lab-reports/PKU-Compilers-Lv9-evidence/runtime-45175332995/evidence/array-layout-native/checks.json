@@ -1,0 +1,15 @@
+[
+  {
+    "kind": "first_row_address_redirected_to_zero",
+    "baseline_i32": 22,
+    "wrong_returncode": 1,
+    "detected": true
+  },
+  {
+    "kind": "implicit_zero_store_removed_after_poison",
+    "baseline_i32": 0,
+    "poison_i32": 99,
+    "wrong_returncode": 1,
+    "detected": true
+  }
+]

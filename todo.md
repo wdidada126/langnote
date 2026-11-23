@@ -1,5 +1,7 @@
 ## 2026-11-23 Lv9 全量性能失败已定位并提交优化（最新断点）
 
+- 已独立核对旧run45175332995实际runtime工件：99数组/99函数各RV32+Koopa两链源程序及完整i32值一致，逐项ABI标志为真；82/40诊断均失败并保留输出；4/2 RV32破坏负例均非零；2 native布局负例及8组三链stdout/返回码符合预期。原始JSON/log和逐文件SHA256归档 `courses/lab-reports/PKU-Compilers-Lv9-evidence/runtime-45175332995/`，audit.json明确整体失败、不是32d3eb6验收。
+
 - 最新源 **32d3eb676e5b46a576af5578baf8b46c833e3970** 已推送 `edidada/pku-sysy-rust` 的 `edidada/lv9-array`；本地 `D:/develops/git/github/rust/pku-sysy-lv9`。独立 workflow `lv9-array.yml` 新运行 [45179425148](https://github.com/edidada/pku-sysy-rust/actions/runs/45179425148) 已核实 official/runtime 两 job 正在执行，尚无验收结论。
 - 上一源 bc97207 的 run45175332995 已 completed/failure：runtime success；官方各章节两模式全部通过，Lv9 各22/22；不指定章节 Koopa 130/130；全量 RISC-V 的 `perf/18_brainfuck-bootstrap`、`perf/19_brainfuck-calculator` 均 TIME LIMIT EXCEEDED。因此不能登记 Lv9 最终完成，也不能以 runtime 绿色替代完整结果。
 - 本次修改 src/ir.rs 的 Operand::load：临时值栈偏移 <=2047 时直接生成 RV32 signed12-bit `lw reg, offset(sp)`，替代 li/add/lw 三指令；大偏移保留原序列。未删性能用例、未放宽120秒限制、未按测试名特判。仅本地 git diff --check，编译及实验全部由 Actions 执行。
