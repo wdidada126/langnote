@@ -1,3 +1,9 @@
+## 2026-11-24 景深物理尺度修正已取得真实图像（最新）
+
+- 5ebcbbf/run45281890502的dof job success，下载exec89688 exit0，D:/develops/git/github/py/cs148-labs-hw6-evidence-45281890502/dof。全部EXR/PNG/.blend hash实际核对通过，源/run/geometry_scale_metres=.1一致。已打开针孔与景深两图：中间焦点棋子清楚，前后棋子及棋盘远近格线明显模糊，首轮效果太弱问题已解决。JSON/PNG/审图永久归档CS148-HW6-evidence/dof-45281890502。整run此前passes仍执行，不把dof绿灯当整个最终HEAD全部完成。
+- 参考路灯原图再次HTTP429，未取得完整图，不声称参考对应。棋子参考也未完成获取/对应，三组重建均保留该验收缺口；下一步获取可用真实参考，校准构图/照明并补报告，无法取得候选时换可访问来源且记录原因，不能伪造参考匹配。
+- PKU a849253/run45280478178本轮实际official仍in_progress，runtime completed/success，继续原run。总体active，Ruby/Java/cs61b-fa26过滤，原44门及其他未完成实验范围不缩减。本地只下载、工件hash和图像审查，无Blender/课程编译执行。
+
 ## 2026-11-24 运动模糊真实图像与景深修正复验（最新）
 
 - run45281595555四job全部success；hw6-motion已完整下载D:/develops/git/github/py/cs148-labs-hw6-evidence-45281595555，全部EXR/PNG/.blend hash匹配，冻结与运动图实际打开：列车沿轨道方向模糊而轨道/站台清晰。JSON/PNG/审图记录永久归档CS148-HW6-evidence/motion-45281595555。参考照片未取得/对照，不登记TODO2或完整HW6验收；保留简化车体/无轮子/噪点局限。
