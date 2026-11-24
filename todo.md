@@ -1,3 +1,8 @@
+## 2026-11-25 A2原始及补充测试已通过，全量训练中
+
+- run45505478640 / HEAD59f7b9f已真实查为in_progress：固定工具下载/来源哈希、CPU依赖安装、原始transition/model测试、额外forward/embedding-gradient/dropout/minibatch/toy检查均success。现在是完整数据十轮训练步骤in_progress，不再是安装阶段。
+- 该次实际API快照在 `courses/lab-reports/CS224n-W26-A2-run-45505478640.json`，未据此声称全量训练或独立test UAS已通过。继续原run，待工件a2-full-data完成后核实10epochs、loss<.08、dev>.87、独立test分数一致性及最佳检查点；不要重复触发。
+
 ## 2026-11-25 CS224n Winter2026 A2实现与全量CI已启动
 
 - 新worktree `D:/develops/git/github/py/cs224n-w26-a2`，独立分支`edidada/a2-dependency-parser`，提交 `59f7b9f59394b0bc135c76177dea31b720f74601` 已push。仓库是官方a1–a4 ZIP发行包镜像，不冒充GitHub官方fork。官方A2手册完整8页，507426字节，SHA `a6a3c3e6141c0ded7940bc41476717f0ad3ead77199b9deab099cbafaa62cf52`，已查看依存图；实际任务是Word2Vec书面推导+依存分析器，不是旧版word2vec编程。
