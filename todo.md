@@ -1,3 +1,11 @@
+## 2026-11-24 HW7独立实现已启动远程渲染（最新）
+
+- 新worktree D:/develops/git/github/py/cs148-labs-hw7，独立分支edidada/hw7-geometric-modeling，提交cd0a3301e9be39a8a54e058bc3f06956eb3bd4fb，已push。独立hw7-geometric-modeling.yml，reports/hw7-sketch.svg先行构图、reports/hw7-geometric-modeling.md记录方法和待核项。杯体/玻璃瓶封闭剖面建模、组合曲线把手、桌书窗框、全部材质、软光、50mm f/2.8景深与无景深对照；无外部模型、无生成渲染图。
+- 集中脚本py/render_cs148_modeling.py提交fac0c4d86aa72c2108f470e727a536041f371ddf（README随后8b3a3cf修正），已push；公开任务包https://github.com/edidada/cs148-labs/releases/tag/hw7-modeling-tools，ZIP SHA256 ad6f8f38bd97df03a80d6bacfe2d49b41411080a87c12ce48151c699405b3b6e，附固定源码及来源。新Python没有散落其他仓库。
+- Actions run45401847881/job138472180786 已实际查API确认in_progress，下载/固定hash/安装成功，正在Cycles渲染。继续该run，不重复触发。五组：960x540 16/32/64 samples、64 samples pinhole、1920x1080 16 samples；预期工件hw7-modeling含全部EXR/PNG、tea-table.blend、耗时、结构清单/hash。完成后必须下载核hash、实际看图对草图、记录差异再登记，当前不验收。HW8保持待实现。
+- PKU run45283826009完整下载进程11720已exit0；perf-codegen的8个原始SHA项均实际验证，14文件归档courses/lab-reports/PKU-Compilers-Lv9-evidence/codegen-45283826009。静态961条（上轮991），jr72/la101，lw198/sw187；这是静态统计，不是动态profile。loop-paths-runtime.log明确6组RV32计数和终止/超时负例通过。官方仍129/130，下一步继续通用代码生成优化，不更改限时、不以runtime绿灯代替Lv9验收。
+- Ruby/Java/cs61b-fa26过滤，其他全部未完成项继续，整体目标active。本地仅AST与工件hash检查，未编译课程或运行Blender。
+
 ## 2026-11-24 HW6登记、HW7完整要求与PKU最终失败断点
 
 - CS148 HW6最终b8f09a391e04cef94147413fc4cb1830233b1d69/run45283401270五job成功。最终四组渲染hash/图像已核；references三张JPEG逐文件SHA验证且与已查看旧参考逐字节一致，连同来源TSV/filetypes/SHA归档final-head-45283401270/references。catalog登记明确自学范围，口头问答与照片级复现不在验收声明内。
