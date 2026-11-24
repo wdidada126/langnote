@@ -5561,14 +5561,14 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/pku-sysy-rust",
           "local_path": "D:\\develops\\git\\github\\rust\\pku-sysy-rust",
-          "labs_status": "Lv1–Lv8已按独立分支/工作流远程验收；Lv8两模式各12/12、99完整程序双链及6真实I/O三链通过；Lv9数组未实现",
+          "labs_status": "Lv1–Lv9独立分支/工作流已远程验证；Lv9实现及报告提交均成功，官方完整Koopa/RISC-V各130/130，99数组/函数双链及8真实I/O三链通过",
           "work_branch": "edidada/pku-compilers-labs",
           "checkout_status": "已克隆并建立实验分支",
           "local_commit": "17bb0febbbf83f4d15b3e6466d658bde88f223c4"
         }
       ],
       "status": "待核实最新期次",
-      "labs_status": "Lv1–Lv8已验收；Lv9 a6c6d77 runtime通过、官方RISC-V128/130，两个Brainfuck性能超时仍待修复",
+      "labs_status": "Lv1–Lv9公开自学范围已远程验证；Lv9最终f0c9818官方两模式完整各130/130，性能超时已解决，原始逐例证据与报告已归档",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/编译原理/PKU-Compilers.md",
       "csdiy_source_blob": "8d3748d029ca463a26d0df4ba8fbd931c31d0fae",
@@ -5671,6 +5671,16 @@
           "report": "courses/lab-reports/PKU-Compilers-Lv8-analysis.md",
           "evidence": "courses/lab-reports/PKU-Compilers-Lv8-results.json",
           "run_url": "https://github.com/edidada/pku-sysy-rust/actions/runs/45080297422"
+        },
+        {
+          "lab": "lv9-array",
+          "repository": "edidada/pku-sysy-rust",
+          "branch": "edidada/lv9-array",
+          "commit": "f0c9818e93ce48f11d44ab7fa5d0744ae5cf25d9",
+          "status": "实现e5d7089与报告HEAD均Actions成功；官方两模式全量各130/130；实现工件396条数组/函数完整i32与ABI结果、8真实I/O三链逐字节核验；私有评分不在范围内",
+          "report": "https://github.com/edidada/pku-sysy-rust/blob/f0c9818e93ce48f11d44ab7fa5d0744ae5cf25d9/reports/lv9-array.md",
+          "evidence": "courses/lab-reports/PKU-Compilers-Lv9-evidence/run-45407607709/audit.json",
+          "run_url": "https://github.com/edidada/pku-sysy-rust/actions/runs/45410379169"
         }
       ]
     },
@@ -6699,7 +6709,7 @@
       "candidate_repositories": [],
       "verified_repositories": [],
       "status": "已复核Fall2026 HW3及HW5官方公开Blender工程；独立GitHub starter仍未取得",
-      "labs_status": "HW3/HW5/HW6明确自学范围已按最终HEAD运行及图像验收；HW7独立原型实现及修正版远程验证中，HW8/最终项目与现场问答未完成",
+      "labs_status": "HW3/HW5/HW6明确自学范围已按最终HEAD运行及图像验收；HW7图像/工件待核，HW8已实现UV与纹理并修复首轮API错误，修正版远程验证中；最终项目/现场问答未完成",
       "verified_at": "2026-11-23",
       "csdiy_source_path": "docs/计算机图形学/CS148.md",
       "csdiy_source_blob": "3227b45e66d8f0baed1a669148e8d3ed692e3087",
@@ -6848,6 +6858,15 @@
         "report": "https://github.com/edidada/cs148-labs/blob/8223d1c371a5f4bbe08e2012e56644bd9c71e95c/reports/hw7-geometric-modeling.md",
         "status": "实现与草图已推送；首轮success但轴心孔修复后须重新核验，不计验收",
         "scope_audit": "courses/lab-reports/CS148-HW7-scope-audit.md"
+      },
+      "self_study_hw8": {
+        "repository": "edidada/cs148-labs",
+        "branch": "edidada/hw8-texturing",
+        "commit": "a90eeb1bb32bc43f1d6b749910d1dbf56b413cf3",
+        "run_url": "https://github.com/edidada/cs148-labs/actions/runs/45407923818",
+        "report": "https://github.com/edidada/cs148-labs/blob/a90eeb1bb32bc43f1d6b749910d1dbf56b413cf3/reports/hw8-texturing.md",
+        "status": "实现a90eeb1运行成功；完整工件20项SHA核验、四图及UV已审查。高光/纹理尺度/噪声限制已记录，报告HEAD ed90813/run45500516307复验中，口头评估与最终项目未完成",
+        "source_tool_commit": "ff0da8c6d077c898d60572f9917c7ac5f812cae7"
       }
     },
     {

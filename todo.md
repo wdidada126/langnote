@@ -1,3 +1,11 @@
+## 2026-11-25 PKU Lv9 最终HEAD通过、HW8完整工件审查
+
+- PKU最终报告HEAD `f0c9818e93ce48f11d44ab7fa5d0744ae5cf25d9`，run45410379169已completed/success，runtime和official均成功。再次下载并逐份解析18份原始官方输出，各章节全过、两模式完整130/130；归档 `PKU-Compilers-Lv9-evidence/final-official-45410379169/`。catalog已登记Lv9结果，render/validate83门通过。无需再修改报告反复触发CI。
+- HW8 run45407923818完整工件 `hw8-complete` 已完成下载到 `D:/develops/git/github/py/cs148-hw8-complete-45407923818`，实际20项SHA全部一致，含blend、四组EXR/PNG、UV、六地图及负例。四图均已查看；两份UV JSON与首轮已查看图布局SHA一致。桌面高光偏强、布纹偏粗、噪声和木纹近景构图限制已明确记录。永久证据 `CS148-HW8-evidence/review-45407923818/`，完整工件审核另见complete-artifact-audit.json；此前review-audit的not_downloaded描述仅是当时审查包缺项，现已由完整下载核验补齐。
+- HW8中文报告更新并push `ed90813022c819bb362c07d98aa6635be0ce12ea`，独立分支 `edidada/hw8-texturing`，run https://github.com/edidada/cs148-labs/actions/runs/45500516307 当前in_progress。继续该run，不重复触发；未据旧SHA声称新HEAD成功。最终项目与口头考核仍未完成。
+- 原HW7完整下载现目录有16文件/68152200字节，旧下载进程已不存在，下一步按result逐文件核hash并审完16/32samples两图；不直接凭大小认定完整。FinalProject下载进程也不存在，PDF仍只有parts，需检查manifest并续传后完整阅读，不能声称已读全部要求。
+- `cs61b-fa26`、Ruby/Java过滤仍有效；本地没有执行课程编译、Blender或实验。全目标保持active，独立公开starter待确认项与其他实验继续推进。
+
 ## 2026-11-24 PKU Lv9 首次完整官方通过与报告复验
 
 - 实现 `e5d7089a695adfa22323ed7dfbb980f1788c76fc`，run https://github.com/edidada/pku-sysy-rust/actions/runs/45407607709 实际查询 completed/success。下载原始18份官方输出，去ANSI控制码后逐份解析末行：两模式完整130/130、前置各章节及Lv9全过，两个Brainfuck性能用例均通过；未放宽时限或删除测试。
