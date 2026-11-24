@@ -1,3 +1,10 @@
+## 2026-11-24 HW7封口修复与PKU临时寄存器优化（最新）
+
+- PKU新实现09d8630368c8429d03638023eba131261c38482e已push：仅同块全部使用、无跨调用的临时值分配t4/t5/t6，跨块/跨调用/压力溢出沿用栈，不改变栈布局/ABI/官方限时。新增区间压力及调用/跨块保护测试。run45402427431 runtime job138474215435、official job138474215871均真实API查为in_progress；编译/单元/CLI已success，完整运行和官方结论待核。继续该run，不重复触发。报告reports/lv9-array.md已说明优化与边界。
+- HW7首轮cd0a330/run45401847881 completed/success，67,510,488字节工件下载exec session86564仍live且gh进程18892有实际443连接；不可因无输出重启。源码复查发现1mm轴心半径留下贯穿底孔，首轮绿灯不能验收。集中脚本4bddd11改共享轴顶点与三角封口，增加边共享计数及Euler=2断言；新固定发布包hw7-capped-tools/hw7-capped-tools.zip SHA256 8724518644f50aa3c1db0f134e861497c5045291da395ca26bbb527d710fa59e。
+- HW7实验修复8223d1c371a5f4bbe08e2012e56644bd9c71e95c已push，独立YAML与报告记录失败原因/新工具；run45402760046真实API仍in_progress。下一步下载修正版工件，核SHA、实看草图与五幅Cycles图、记录采样/分辨率实际时间，再决定是否需改构图或景深；目前没有HW7验收声明。
+- catalog补self_study_hw7来源/最终SHA/报告/运行链接，更新remaining-sources历史状态说明，render与validate83门通过。整体目标active，Ruby/Java/cs61b-fa26过滤，本地无课程编译或Blender执行。
+
 ## 2026-11-24 HW7独立实现已启动远程渲染（最新）
 
 - 新worktree D:/develops/git/github/py/cs148-labs-hw7，独立分支edidada/hw7-geometric-modeling，提交cd0a3301e9be39a8a54e058bc3f06956eb3bd4fb，已push。独立hw7-geometric-modeling.yml，reports/hw7-sketch.svg先行构图、reports/hw7-geometric-modeling.md记录方法和待核项。杯体/玻璃瓶封闭剖面建模、组合曲线把手、桌书窗框、全部材质、软光、50mm f/2.8景深与无景深对照；无外部模型、无生成渲染图。
