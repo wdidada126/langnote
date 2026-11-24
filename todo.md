@@ -1,3 +1,12 @@
+## 2026-11-25 Final Project完整手册已读，CMU11-785公开入口复核
+
+- FinalProject下载会话87741已exit0，61,089,003字节，实际最终SHA256 `669351010b1780dd40208cb80317a6b7c5b0ce8b590451f0ed4881e839847692`。文件 `D:/develops/git/github/py/cs148-fa26-assets/handouts/final-project-verified-256k.pdf`；五页完整提取阅读，第3/4/5页实际渲染并查看。新增 `courses/lab-reports/CS148-FinalProject-scope-audit.md`，逐项列出要求/现有证据/差距。旧“仍在下载/尚未读完”的条目保留为历史。
+- 新确认：最终图短边>=1080且长边<=1920，另需不同相机Variant A、无纹理Variant B、PDF报告、完整打包blend及正式账号入口；不得合成后期修饰。现有960x540茶桌原型不足以替代最终交付。
+- 主体作者身份限制必须保留：手册允许AI生成次要背景和纹理，但不允许主体几何。现有杯子主体由助手脚本创建，不能据“从零生成”冒充学生本人建模。正式范围仍需用户本人建立主体与至少一半整体几何的来源证据；技术自学原型可以明确披露后保留，不能据此宣布正式Final Project完成。其他实验继续推进，不暂停全目标。
+- HW4下载会话76888仍live，最近核验到20185087/50524495；继续同一会话/缓存，尚未完整读取或实现。没有新增Python文件；本地仅下载/哈希/阅读PDF/查看图像，不运行课程编译或Blender。
+- CMU11-785官方F26 logistics再次完整GET200/37994字节，SHA `0f864024e076e11822883b717286d136e28325945e5e5528d5fea235ffd938df`。PyTorch starter经4次302到login.cmu.edu登录HTML；页面仍混用S26/S25 Autolab，无新公开notebook。原始入口/响应/跳转审计 `CMU11785-source-20261125.json`，catalog与remaining-sources同步，尚无独立公开starter仍20门。
+- HW7 scope-audit补最终HEAD逐项对照，原始清单17/17几何对象有材质；早期未实现计划已标历史。其余既有最终验收结论不变，过滤cs61b-fa26/Ruby/Java继续有效，全目标active。
+
 ## 2026-11-25 HW7最终HEAD完整复验完成，进入HW4来源审计
 
 - HW7最终 `838a5ef6d4122ee0082313d262c4804977e2a53e` / run45500779136 completed/success。完整工件下载会话28079已exit0，11项SHA全部核验；五张最终HEAD PNG实际逐张打开查看。各PNG与旧run哈希不同，没有用旧图覆盖新图。永久证据 `CS148-HW7-evidence/final-head-45500779136/` 包含result、全部PNG和audit。
