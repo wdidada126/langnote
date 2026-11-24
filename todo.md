@@ -1,3 +1,11 @@
+## 2026-11-25 HW7完整工件及五图核验，最终项目手册继续下载
+
+- HW7修正版run45402760046完整工件11项SHA实际逐一核验一致，五幅PNG全部查看。新增 `CS148-HW7-evidence/run-45402760046/complete-artifact-audit.json` 和剩余samples16/32/64原始PNG。杯口/把手/玻璃/书页/软阴影可辨，16samples噪点较多，64仍有噪声；景深背景更柔、主体清楚。不是课程现场演示或最终项目验收。
+- HW7中文报告已push `838a5ef6d4122ee0082313d262c4804977e2a53e`，run https://github.com/edidada/cs148-labs/actions/runs/45500779136 当前in_progress。保留旧实现工件，不把其结果自动覆盖到报告HEAD。HW8报告HEAD ed90813/run45500516307当前亦in_progress，实际查询仍在Cycles步骤，继续原run。
+- CS148 main索引已push `9fd6d2f`，补HW8独立分支/YAML/报告入口，准确标记两报告HEAD复验中和未完成HW1/2/4/Final。
+- FinalProject.pdf完整61,089,003字节尚未取得：确认无旧python下载进程、无active.lock后，继续同一256KiB校验缓存。当前本机exec session87741，已实际输出校验范围到10223615，进程仍live；不要因观察超时重启。命令：`python D:/develops/git/github/ai_agent_scripts/py/download_ranges.py https://web.stanford.edu/class/cs148/materials/FinalProject.pdf D:/develops/git/github/py/cs148-fa26-assets/handouts/final-project-verified-256k.pdf --size 61089003 --chunk-bytes 262144 --timeout 60 --direct`。其他电脑可复制完整.parts缓存；必须先核实旧进程终止，不能盲删锁。下载完成还需计算最终hash、完整阅读要求；无expected SHA固定源身份的限制仍存在。
+- 继续过滤cs61b-fa26及Ruby/Java。全目标未完成，来源清单20门尚无独立公开starter；本轮未改变这个数量。
+
 ## 2026-11-25 PKU Lv9 最终HEAD通过、HW8完整工件审查
 
 - PKU最终报告HEAD `f0c9818e93ce48f11d44ab7fa5d0744ae5cf25d9`，run45410379169已completed/success，runtime和official均成功。再次下载并逐份解析18份原始官方输出，各章节全过、两模式完整130/130；归档 `PKU-Compilers-Lv9-evidence/final-official-45410379169/`。catalog已登记Lv9结果，render/validate83门通过。无需再修改报告反复触发CI。

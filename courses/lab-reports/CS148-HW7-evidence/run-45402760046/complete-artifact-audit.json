@@ -1,0 +1,105 @@
+{
+  "renders": [
+    {
+      "name": "samples16",
+      "width": 960,
+      "height": 540,
+      "samples": 16,
+      "dof": true,
+      "render_seconds": 10.308256943000004
+    },
+    {
+      "name": "samples32",
+      "width": 960,
+      "height": 540,
+      "samples": 32,
+      "dof": true,
+      "render_seconds": 19.795290791999996
+    },
+    {
+      "name": "samples64",
+      "width": 960,
+      "height": 540,
+      "samples": 64,
+      "dof": true,
+      "render_seconds": 39.631031764
+    },
+    {
+      "name": "pinhole64",
+      "width": 960,
+      "height": 540,
+      "samples": 64,
+      "dof": false,
+      "render_seconds": 38.411565153
+    },
+    {
+      "name": "resolution1080",
+      "width": 1920,
+      "height": 1080,
+      "samples": 16,
+      "dof": true,
+      "render_seconds": 39.726322640999996
+    }
+  ],
+  "scope": "Own modeling, renders and parameter comparison; no instructor oral assessment or final-project acceptance.",
+  "run": "45402760046",
+  "visual_review": "All five PNGs viewed. Cup inner rim and handle, glass transmission, page block and soft shadows visible. Samples16 visibly grainier than32;64 reduces noise but glass/shadows remain noisy. Pinhole background sharper than f2.8 while cup remains clear. Blank window background and simplified scene remain limitations.",
+  "files": [
+    {
+      "sha256": "5c245ba26ee83bd4cfc88fd9d5c62cb35d13f50c3c8e7cd47b3e225c6fd7b371",
+      "file": "pinhole64.png",
+      "bytes": 2801898
+    },
+    {
+      "sha256": "97b9a4791d845d393248eb370379e258cd2ffaa54f19bc7d70b3400eb9e1c88e",
+      "file": "samples32.png",
+      "bytes": 2871590
+    },
+    {
+      "sha256": "f13cb369a72242dbbe03854038691f9965d6d751aaadacc6f123bc624b8de326",
+      "file": "pinhole64.exr",
+      "bytes": 5519180
+    },
+    {
+      "sha256": "d1213f1f2fca62fc465c5cc5907441e343341a408e3dd3877bf1bca14b05debe",
+      "file": "tea-table.blend",
+      "bytes": 740145
+    },
+    {
+      "sha256": "b73ed2d96cccd76cbb5ee45470bc8d42effcb97b8603ebdc4b56f492265e66f0",
+      "file": "resolution1080.exr",
+      "bytes": 22102876
+    },
+    {
+      "sha256": "231872c4ef346311f2e3347ed18d96565d125ea3848f31f03d05af950cf3e7b3",
+      "file": "samples16.png",
+      "bytes": 2937740
+    },
+    {
+      "sha256": "e1f596555c687406faead73f4fd36b2f05a507362a20fdca501110662cd5a10b",
+      "file": "samples64.exr",
+      "bytes": 5528300
+    },
+    {
+      "sha256": "f0deb5c855b2f3044c0aed6148c63f7baf8fa59075c0e3c114a9c320a7bfc61a",
+      "file": "samples64.png",
+      "bytes": 2809165
+    },
+    {
+      "sha256": "d68031c9f000af9e74997b5a99ef68e6ed8130d107125b43b17a922cdf50823e",
+      "file": "samples16.exr",
+      "bytes": 5557343
+    },
+    {
+      "sha256": "36d3ec0d33bde3ccf82ada1c05b378d62862ed5f1c2cb837c6a86635be7d7959",
+      "file": "resolution1080.png",
+      "bytes": 11698035
+    },
+    {
+      "sha256": "9432287ab4e825608b15ac64ad11d9a0ab066931f200c99ecb97dc9ae5ff417d",
+      "file": "samples32.exr",
+      "bytes": 5540759
+    }
+  ],
+  "commit": "8223d1c371a5f4bbe08e2012e56644bd9c71e95c"
+}
