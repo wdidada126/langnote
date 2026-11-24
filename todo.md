@@ -1,3 +1,11 @@
+## 2026-11-25 HW7最终HEAD完整复验完成，进入HW4来源审计
+
+- HW7最终 `838a5ef6d4122ee0082313d262c4804977e2a53e` / run45500779136 completed/success。完整工件下载会话28079已exit0，11项SHA全部核验；五张最终HEAD PNG实际逐张打开查看。各PNG与旧run哈希不同，没有用旧图覆盖新图。永久证据 `CS148-HW7-evidence/final-head-45500779136/` 包含result、全部PNG和audit。
+- 最终run的采样16/32/64、无景深64和1080p16实际耗时约7.35/14.49/28.79/27.99/28.92秒，原报告表格严格对应其标明的实现run45402760046，不能混称新run耗时。两次不同runner耗时不作为跨机器性能结论。自学建模和参数对照范围通过，口头评估、HW1/2/4及最终项目仍未完成。
+- CS148 main索引已push9352e79，标记HW7/HW8两最终HEAD与完整工件/图像均复核，catalog同样更新。20门无独立公开starter的数量未改变，不把自建仓库冒充官方fork。
+- 复查当前官方assignments页，HW4直链 https://web.stanford.edu/class/cs148/hws/hw4/cs148-hw4.pdf ，浏览工具因50524495字节大小限制读取失败，不是404。新下载本机会话76888已实际校验至3407871字节且仍live，目标 `D:/develops/git/github/py/cs148-fa26-assets/handouts/hw4-verified.pdf`；使用既有集中download_ranges.py，--size 50524495 --chunk-bytes 262144 --timeout 60 --direct。未完整读取要求、未实现HW4，不预设它与HW3/5同一模板。
+- FinalProject会话87741仍live，已校验至42205183/61089003，继续原会话。两个下载的.parts缓存和manifest保留；完整下载/最终hash/全部要求阅读前不宣布来源审计完成。本地无课程编译/Blender执行。全目标active，cs61b-fa26/Ruby/Java过滤保持。
+
 ## 2026-11-25 HW8最终HEAD完整复验完成
 
 - HW8报告HEAD `ed90813022c819bb362c07d98aa6635be0ce12ea` / run45500516307已completed/success。该HEAD新review和complete均实际下载；20项完整文件SHA再次逐项核验，两场景破坏检测通过，四张新PNG实际全部打开查看。PNG哈希与上轮不同，未用旧图冒充新图；UV JSON/SVG及负例记录保持一致，材质高光/织物尺度/噪声/近景构图限制仍在。证据 `CS148-HW8-evidence/final-review-45500516307/`。自学纹理原型范围通过，不计现场问答或最终项目完成。
