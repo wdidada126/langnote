@@ -1,3 +1,16 @@
+## 2026-11-24 PKU Lv9 首次完整官方通过与报告复验
+
+- 实现 `e5d7089a695adfa22323ed7dfbb980f1788c76fc`，run https://github.com/edidada/pku-sysy-rust/actions/runs/45407607709 实际查询 completed/success。下载原始18份官方输出，去ANSI控制码后逐份解析末行：两模式完整130/130、前置各章节及Lv9全过，两个Brainfuck性能用例均通过；未放宽时限或删除测试。
+- 同次21份运行日志均实际读取PASS末行；另核查并归档99数组、99函数双链共396条完整i32/ABI结果，8组真实I/O三链逐字节一致。永久原始证据与SHA审计在 `courses/lab-reports/PKU-Compilers-Lv9-evidence/run-45407607709/`。其余负例结论依实际运行日志，不能冒称本轮逐条审完所有负例JSON。
+- 中文报告已更新并push `f0c9818`（分支 `edidada/lv9-array`，本地 `D:/develops/git/github/rust/pku-sysy-lv9`）。下一步查该报告提交自身Actions，待最终HEAD成功后再登记最终验收；不重复触发实现提交。不据本实验成功结束整个课程长任务。
+- CS148 HW7/HW8仍有完整工件哈希和图像审查未完成；原有下载先检查进程/会话是否终止，不能仅因观察超时重启。上一轮顶部提到ff758仍在跑的记录已过时，实际其失败129/130后由e5d7089解决。
+
+## 2026-11-24 用户确认任务过滤：cs61b-fa26
+
+- 暂时过滤 `edidada/cs61b-fa26`：后续任务选择不安排该仓库的实验实现、分支修改或 Actions 修复/重跑；跨电脑恢复任务时同样跳过。
+- 保留已有仓库、历史提交、实验报告和 CI 记录；过滤不表示实验完成。恢复处理须以用户后续指示为准。
+- Ruby 仓库继续按用户此前要求跳过。
+
 ## 2026-11-24 HW7首图审查、HW8参考与PKU算术寄存器优化（最新）
 
 - PKU09d8630/run45402427431已completed/failure，runtime success、official仍129/130，仅perf19计算器TLE。后续ff758b3ba2fe4c2c13ee35d030dbdfdb0cfff605已push，算术直接读写分配的临时寄存器，不经t0/t1往返；新增Add/Sub/Div非交换操作保护测试。run45404823132 runtime已success、official仍in_progress；必须按最终SHA继续等结论，不重复触发。新增独立小工件lv9-perf-codegen，已完整下载、8个SHA核验、14文件归档codegen-45404823132：894静态指令、lw55/sw43、mv331、jr72/la101，不是动态profile或性能验收。

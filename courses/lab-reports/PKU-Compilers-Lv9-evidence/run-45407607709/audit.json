@@ -1,0 +1,222 @@
+{
+  "run": "https://github.com/edidada/pku-sysy-rust/actions/runs/45407607709",
+  "commit": "e5d7089a695adfa22323ed7dfbb980f1788c76fc",
+  "scope": "Downloaded original official outputs and runtime logs; per-case JSON audit remains separate.",
+  "official": [
+    {
+      "file": "lv9-koopa-full.txt",
+      "sha256": "3c4224dab50bbe576a2161fd28065b837a4002f02f8895584e90b4e24d6d2f9c",
+      "total": 130,
+      "passed": 130
+    },
+    {
+      "file": "lv9-koopa-lv1.txt",
+      "sha256": "2bee9fc1c667ff873efcfc007ce5a89c8e6f2803651848772561209acb26a51d",
+      "total": 7,
+      "passed": 7
+    },
+    {
+      "file": "lv9-koopa-lv3.txt",
+      "sha256": "c58a45b5aeeca0fe9ccfe8c8fd8f64a4a62cc4baa1457e9eba2fa75faacefd04",
+      "total": 28,
+      "passed": 28
+    },
+    {
+      "file": "lv9-koopa-lv4.txt",
+      "sha256": "d9ca1d51fb3082c9d800675d9393313f7d85729c51a716caa68cdd9bd92800b3",
+      "total": 14,
+      "passed": 14
+    },
+    {
+      "file": "lv9-koopa-lv5.txt",
+      "sha256": "cdc3cc940a373b738b4f4ce93fb5660692be155c62b890d3a68b5eac6b176fe3",
+      "total": 7,
+      "passed": 7
+    },
+    {
+      "file": "lv9-koopa-lv6.txt",
+      "sha256": "590e96ec4f4a21c0426f87765f446420442f8878d95fa9d674b97de34d4561cb",
+      "total": 8,
+      "passed": 8
+    },
+    {
+      "file": "lv9-koopa-lv7.txt",
+      "sha256": "61d24ede8e060f67be3df9ed605171a6eb4f2ee21b66ee213536d14a5c157616",
+      "total": 12,
+      "passed": 12
+    },
+    {
+      "file": "lv9-koopa-lv8.txt",
+      "sha256": "ed77a838f5e070ae24471fe03e578455f556dc323101f9508a91d28d1677238d",
+      "total": 12,
+      "passed": 12
+    },
+    {
+      "file": "lv9-koopa-lv9.txt",
+      "sha256": "e6d5bc8ad2048a454d4bc321cbffe187080cc1c9270f3d111b1dc937a61d80a2",
+      "total": 22,
+      "passed": 22
+    },
+    {
+      "file": "lv9-riscv-full.txt",
+      "sha256": "31c604b8e6a7165876f877c1d61b49809ba883670773840520d4f65b8f28f451",
+      "total": 130,
+      "passed": 130
+    },
+    {
+      "file": "lv9-riscv-lv1.txt",
+      "sha256": "dbf41e4938d684780c21d5fdd3cf5104c24636ef40e405957371dc54f3882c59",
+      "total": 7,
+      "passed": 7
+    },
+    {
+      "file": "lv9-riscv-lv3.txt",
+      "sha256": "fd3a1fe1aa19c50142213e058a564137bb40c8c24fb775b90691caa2b7975448",
+      "total": 28,
+      "passed": 28
+    },
+    {
+      "file": "lv9-riscv-lv4.txt",
+      "sha256": "c932d834e279291737395e04912827c507b78021e680bfbf2235e0d8babb7cf4",
+      "total": 14,
+      "passed": 14
+    },
+    {
+      "file": "lv9-riscv-lv5.txt",
+      "sha256": "169a5931c71e672f262bc670749377beac3b5015d33e23042e926861512eb6be",
+      "total": 7,
+      "passed": 7
+    },
+    {
+      "file": "lv9-riscv-lv6.txt",
+      "sha256": "4ba7d7b57ad16467886a33d3412573a59b87ef65dfc3e801a1a702b2e384a7f1",
+      "total": 8,
+      "passed": 8
+    },
+    {
+      "file": "lv9-riscv-lv7.txt",
+      "sha256": "caebba0ac98b7644598b97d8981971e4de49d6770328f97b838bf99abb935d25",
+      "total": 12,
+      "passed": 12
+    },
+    {
+      "file": "lv9-riscv-lv8.txt",
+      "sha256": "a46fcafaa5c8abc2e496bec258a868026c4c29f6e5ab9503501efad832c19013",
+      "total": 12,
+      "passed": 12
+    },
+    {
+      "file": "lv9-riscv-lv9.txt",
+      "sha256": "73f588b1765cab409b0ff5e7e2a50d0040f9c71af4bfb50da826264a0e8ac991",
+      "total": 22,
+      "passed": 22
+    }
+  ],
+  "runtime_logs": [
+    {
+      "file": "array-layout-koopa-runtime.log",
+      "sha256": "9dc96cc57eaea98bed127794546b2c3008f2fd1a6408784e9fb1b6487409eb43",
+      "summary": "PASS 2 official Koopa/LLVM array address and poisoned implicit-zero negative controls"
+    },
+    {
+      "file": "arrays-runtime.log",
+      "sha256": "f13e131551651ca91196b62a465a134e5472b1c83ca0473f514c6b240e246fa4",
+      "summary": "PASS 99 GCC/RV32 full-program cases, every entry alignment, sp/12 saved registers; 4 controlled corruptions and 82 invalid/output-preservation checks detected"
+    },
+    {
+      "file": "conditions-runtime.log",
+      "sha256": "eba995a2803f3c727da6e191bc8bb04e9f2fbbd8a3eb2eb8c4f56d4f65050536",
+      "summary": "PASS 186 GCC/RV32 scalar program cases, full a0, sp and all 12 saved registers; same-low-byte negative rejected; 40 invalid diagnostics preserved outputs"
+    },
+    {
+      "file": "declarations-runtime.log",
+      "sha256": "6bf038e499906ee368586aa2727712f2764da57272b621eee4f16ed2e60d17bb",
+      "summary": "PASS 366 GCC/RV32 scalar program cases, full a0, sp and all 12 saved registers; same-low-byte negative rejected; 26 invalid diagnostics preserved outputs"
+    },
+    {
+      "file": "expressions-runtime.log",
+      "sha256": "eed5f4387cd7ced8d50566f56accc82b7342ab88ffb18dbb835b78a29abbbaa2",
+      "summary": "PASS 185 GCC-oracle/RV32 expression cases, signed full a0, stack and callee-saved checks"
+    },
+    {
+      "file": "functions-runtime.log",
+      "sha256": "8828a68bf7a4d56682504b117ca626dd492d51cd5c489b12ee043bf9113a7ad4",
+      "summary": "PASS 99 GCC/RV32 full-program cases, every entry alignment, sp/12 saved registers; 2 controlled corruptions and 40 invalid/output-preservation checks detected"
+    },
+    {
+      "file": "koopa-arrays-runtime.log",
+      "sha256": "4b591170be370792dd7e146fad952da9fff668bdc75e01659075c32e454b1cec",
+      "summary": "PASS 99 official Koopa/LLVM native i32 expression cases; same-low-byte negative control rejected"
+    },
+    {
+      "file": "koopa-conditions-runtime.log",
+      "sha256": "e5f98ce5565625d5f45b327b812183516da6f25ffb285d012aed148f574d64d4",
+      "summary": "PASS 186 official Koopa/LLVM native i32 expression cases; same-low-byte negative control rejected"
+    },
+    {
+      "file": "koopa-declarations-runtime.log",
+      "sha256": "6305dc5a69dca0e704de277ca81fc464c65ddb00257f0e4219d6358a22597b5d",
+      "summary": "PASS 366 official Koopa/LLVM native i32 expression cases; same-low-byte negative control rejected"
+    },
+    {
+      "file": "koopa-expressions-runtime.log",
+      "sha256": "993bdcfcf8d6cf5925aa44c04a5b5f0e4e04c4a00a6b5c0d9d79b128ecfbf811",
+      "summary": "PASS 185 official Koopa/LLVM native i32 expression cases; same-low-byte negative control rejected"
+    },
+    {
+      "file": "koopa-functions-runtime.log",
+      "sha256": "4b591170be370792dd7e146fad952da9fff668bdc75e01659075c32e454b1cec",
+      "summary": "PASS 99 official Koopa/LLVM native i32 expression cases; same-low-byte negative control rejected"
+    },
+    {
+      "file": "koopa-loops-runtime.log",
+      "sha256": "e5f98ce5565625d5f45b327b812183516da6f25ffb285d012aed148f574d64d4",
+      "summary": "PASS 186 official Koopa/LLVM native i32 expression cases; same-low-byte negative control rejected"
+    },
+    {
+      "file": "koopa-scopes-runtime.log",
+      "sha256": "4b251bc28167a043fc3dc22626340e4b39935dd2a40d65dd1119c6932d31098d",
+      "summary": "PASS 182 official Koopa/LLVM native i32 expression cases; same-low-byte negative control rejected"
+    },
+    {
+      "file": "loop-paths-koopa-runtime.log",
+      "sha256": "3ed7a7bf57e7360c9421080a429d1df62fe138eb3f3bddd8239510c71eafe54b",
+      "summary": "PASS 6 official Koopa/LLVM per-iteration RHS counters and terminating/timeout liveness controls"
+    },
+    {
+      "file": "loop-paths-runtime.log",
+      "sha256": "10e4aaf853c751d86a727b6bcd0bbbc3913dba77b63501b6823a8a8dfed75876",
+      "summary": "PASS 6 RV32 per-iteration RHS counters and terminating/timeout liveness controls"
+    },
+    {
+      "file": "loops-runtime.log",
+      "sha256": "4f22d733efd03ac1efdc660311bad3ecf17e41997a9d745b2910c8de310822b9",
+      "summary": "PASS 186 GCC/RV32 scalar program cases, full a0, sp and all 12 saved registers; same-low-byte negative rejected; 40 invalid diagnostics preserved outputs"
+    },
+    {
+      "file": "runtime-io-runtime.log",
+      "sha256": "ad446d41ec9668e1ed4e110cb10e909f676fec876bb04d4f94c88f275ef25bbf",
+      "summary": "PASS 8 real SysY runtime I/O cases: C reference, Koopa/LLVM and RV32 byte-exact stdout; actual library hashes recorded"
+    },
+    {
+      "file": "rv32-runtime.log",
+      "sha256": "ab5f7113d93561247faccd509edfd5f062a567f19a6000ef5d322dca9f149a6a",
+      "summary": "PASS 234 RV32 runtime checks of complete 32-bit a0, three integer bases"
+    },
+    {
+      "file": "scopes-runtime.log",
+      "sha256": "2a3a2a6b8cc790c544bc915770db17bd6b66244ed1d920884c42f7ac237ce6c9",
+      "summary": "PASS 182 GCC/RV32 scalar program cases, full a0, sp and all 12 saved registers; same-low-byte negative rejected; 40 invalid diagnostics preserved outputs"
+    },
+    {
+      "file": "short-circuit-koopa-runtime.log",
+      "sha256": "32a604d4e1ce5f0124c6c5c8814570236b4ba44b87d965b2ad9c121c881c5646",
+      "summary": "PASS 18 official Koopa/LLVM RHS abort probes: 10 executed, 8 skipped"
+    },
+    {
+      "file": "short-circuit-runtime.log",
+      "sha256": "18ec6e7e73c75855a14579cf54f1502ec88e24def16f2712afbbd530c546427c",
+      "summary": "PASS 12 RV32 baselines and 18 RHS trap probes: 10 executed, 8 skipped"
+    }
+  ]
+}
