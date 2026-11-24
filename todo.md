@@ -1,3 +1,12 @@
+## 2026-11-25 HW2/HW4原始材料齐备、CS224n历史十轮训练证据恢复
+
+- HW4会话76888已exit0，50524495字节，SHA256 `03d77258eba3e06fc66eb5790faac80f409c2c4c4665cc2dc354018b849c4f9b`；27页完整提取阅读，第1/11页实际渲染查看。官方materials_example.blend与bunny.obj完整下载并核hash，资产会话29446已exit0。源材料在 `D:/develops/git/github/py/cs148-fa26-assets/hw4/`；要求清单/六TODO/政策/缺项在 `CS148-HW4-scope-audit.md`，资产机器审计 `CS148-HW4-assets-20261125.json`。尚未运行Blender或实现HW4。
+- HW2完整GET会话27136已exit0，手册25675887字节/21页、SHA `f7ff2869c516b8eaba36b6de1bb5b701660cc091c29a5064819696d55359260e`；第1/3页实际看图。新确认官方 https://web.stanford.edu/class/cs148/hws/hw2/hw2_files.zip 可匿名下载，129111字节、CRC全过、SHA `f322962fb636382e65b3677b7a6a24b3633338252a122798411fdd7c36fc6aeb`，含sphere.obj/myCube.obj/myTransformations.blend。本机源包在cs148-fa26-assets/hw2_files.zip；机器清单 `CS148-HW2-source-20261125.json`、完整要求 `CS148-HW2-scope-audit.md`。未发布或生成解答，不把源包获取算实验完成；GUI手工对照与禁止AI的正式要求保留为未满足。
+- CS224n历史重新核查：fork实际存在，上游main仍306e163，Part2远端/本地625aa2261b5f364d25c1dd7afc84c0f9d136cfed，run41317818289 success。历史run41317341050整体cancelled，但sonnet子job124880074935实际success，训练HEAD7c7bf62bd95fe15247e8ac7b3149e47ec6076f90，未与最终SHA混用。核心sonnet/model/optimizer/dataset代码与625aa22无diff，仅工作流、容量脚本、文档变化。
+- Sonnet工件13089064933大小13785981795字节，禁止整包无谓下载；既有集中 `fetch_zip_artifact.py` 已按Range/ETag/CRC仅取training.log和generated_sonnets.txt，实际校验文件SHA并归档 `CS224n-GPT2-sonnet-evidence/run-41317341050/`。十轮epoch0–9连续，loss4.705至3.519，生成编号0–11共12条。只实际查看文本开头两首，重复/韵律问题可见；没有完整人工评分、dev困惑度或消融，不能宣称生成质量提升。历史全量训练子任务证据已恢复，不需为补台账重复训练。
+- 新分析 `CS224n-GPT2-sonnet-analysis.md`；course总体“未开始”已修正，但Winter2026 a1–a4仍仅导入未实现，Quora、SST/CFIMDB完整指标复核和下游比较仍待完成。runner API本轮403，不能拿历史“为空”当当前事实，未自动开通付费GPU。
+- 本轮所有下载会话已正常结束；未启动课程训练/编译或本地Blender，未新增Python文件。全目标active，仍20门无独立公开starter，cs61b-fa26/Ruby/Java继续过滤。下一步可推进允许范围的技术自学实验，同时保留正式GUI/作者身份/课程AI规则差距，不伪造完成或提交。
+
 ## 2026-11-25 Final Project完整手册已读，CMU11-785公开入口复核
 
 - FinalProject下载会话87741已exit0，61,089,003字节，实际最终SHA256 `669351010b1780dd40208cb80317a6b7c5b0ce8b590451f0ed4881e839847692`。文件 `D:/develops/git/github/py/cs148-fa26-assets/handouts/final-project-verified-256k.pdf`；五页完整提取阅读，第3/4/5页实际渲染并查看。新增 `courses/lab-reports/CS148-FinalProject-scope-audit.md`，逐项列出要求/现有证据/差距。旧“仍在下载/尚未读完”的条目保留为历史。
