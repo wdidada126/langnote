@@ -1,3 +1,9 @@
+## 2026-11-25 HW8最终HEAD完整复验完成
+
+- HW8报告HEAD `ed90813022c819bb362c07d98aa6635be0ce12ea` / run45500516307已completed/success。该HEAD新review和complete均实际下载；20项完整文件SHA再次逐项核验，两场景破坏检测通过，四张新PNG实际全部打开查看。PNG哈希与上轮不同，未用旧图冒充新图；UV JSON/SVG及负例记录保持一致，材质高光/织物尺度/噪声/近景构图限制仍在。证据 `CS148-HW8-evidence/final-review-45500516307/`。自学纹理原型范围通过，不计现场问答或最终项目完成。
+- HW7报告HEAD838a5ef/run45500779136也已实际查询success；最终HEAD完整工件下载本机会话28079仍live，输出目标 `D:/develops/git/github/py/cs148-hw7-final-45500779136`，完成后继续核11项SHA及五新图。不要重启下载。
+- FinalProject下载会话87741仍live，已校验到23068671/61089003字节，完整读取要求尚未完成。较早“in_progress”日志是历史状态，以上为最新结论。
+
 ## 2026-11-25 HW7完整工件及五图核验，最终项目手册继续下载
 
 - HW7修正版run45402760046完整工件11项SHA实际逐一核验一致，五幅PNG全部查看。新增 `CS148-HW7-evidence/run-45402760046/complete-artifact-audit.json` 和剩余samples16/32/64原始PNG。杯口/把手/玻璃/书页/软阴影可辨，16samples噪点较多，64仍有噪声；景深背景更柔、主体清楚。不是课程现场演示或最终项目验收。
