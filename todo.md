@@ -1,3 +1,14 @@
+## 2026-11-24 HW6登记、HW7完整要求与PKU最终失败断点
+
+- CS148 HW6最终b8f09a391e04cef94147413fc4cb1830233b1d69/run45283401270五job成功。最终四组渲染hash/图像已核；references三张JPEG逐文件SHA验证且与已查看旧参考逐字节一致，连同来源TSV/filetypes/SHA归档final-head-45283401270/references。catalog登记明确自学范围，口头问答与照片级复现不在验收声明内。
+- HW7官方PDF完整11444511字节、14页、SHA256 15b2505e81c3e8ca527e8bcf3a7083aece37345ad951fc089197f4c92681eedf，已读取全部页并复读前四页交付要求。courses/lab-reports/CS148-HW7-scope-audit.md保存全部TODO、非计分采样/分辨率实验、可选教程与窗边茶桌连续项目方案。下一步先草图和杯/瓶模型，再独立分支/YAML远程Cycles验证；HW7尚未实现。
+- PKU b5262dc8a8e9716d46ad45d7bb6542cfdb3dbc90/run45283826009已completed/failure：runtime success（含修复后的loop liveness），official 129/130，仅perf/19_brainfuck-calculator TIME LIMIT EXCEEDED，perf18通过。不要重复触发同一HEAD。下载该run工件到D:/develops/git/github/rust/pku-sysy-lv9-evidence-45283826009，下载未完成前不宣称已核工件；后续基于实际codegen继续通用性能优化，不调宽官方限时。
+- Ruby/Java/cs61b-fa26继续过滤；其他来源与实验未完成项保留，整体目标active。本地没有课程编译或Blender执行。
+
+## 2026-11-24 用户确认过滤 cs61b-fa26
+
+- cs61b-fa26 暂时排除后续实验实现、工作流修改与新 CI 触发；保留既有成果和未完成记录，恢复须待用户明确通知。继续处理其他未被过滤的课程。
+
 ## 2026-11-24 HW6最终HEAD工件核验与PKU活性负例修复（最新）
 
 - HW6 b8f09a3/run45283401270五job全部success，下载exec49920 exit0。全部四渲染组记录的EXR/PNG/.blend SHA已逐文件核对，结果/PNG/audit.json归档CS148-HW6-evidence/final-head-45283401270。最终六张场景图已实际打开查看：雾散射/可见度、前排焦内后排焦外、车体模糊/轨道清晰均可见。PNG文件hash与旧图不能直接假定相等；进一步解码比较fog2/2、passes12/12像素完全一致，dof/motion各2图像素略有变化已直接查看，不伪报逐字相同。还须复核最终references附件及登记catalog明确自学范围，现场问答不评估。

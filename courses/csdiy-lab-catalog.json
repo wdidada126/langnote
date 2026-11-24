@@ -6699,7 +6699,7 @@
       "candidate_repositories": [],
       "verified_repositories": [],
       "status": "已复核Fall2026 HW3及HW5官方公开Blender工程；独立GitHub starter仍未取得",
-      "labs_status": "HW3/HW5自学实现已按最终HEAD图像、数值及负例验收；HW6 TODO1 Actions执行中，其他实验与现场问答未完成",
+      "labs_status": "HW3/HW5/HW6明确自学范围已按最终HEAD运行及图像验收；现场问答与其余作业/最终项目未完成",
       "verified_at": "2026-11-23",
       "csdiy_source_path": "docs/计算机图形学/CS148.md",
       "csdiy_source_blob": "3227b45e66d8f0baed1a669148e8d3ed692e3087",
@@ -6828,6 +6828,16 @@
           "report": "https://github.com/edidada/cs148-labs/blob/4aa840df026ceb8cea2a9e8c07766fa9c75b0cf9/reports/hw3-ray-tracing.md",
           "status": "自学实现验收：七个960x540/深度3真实场景检查点与数值/6项受控负例通过；最终HEAD七图与既有人工核图一致，现场问答未评测",
           "evidence": "courses/lab-reports/CS148-HW3-evidence/final-head-image-audit-45205663916.json"
+        },
+        {
+          "lab": "HW6-advanced-rendering",
+          "repository": "edidada/cs148-labs",
+          "branch": "edidada/hw6-advanced-rendering",
+          "commit": "b8f09a391e04cef94147413fc4cb1830233b1d69",
+          "run_url": "https://github.com/edidada/cs148-labs/actions/runs/45283401270",
+          "report": "https://github.com/edidada/cs148-labs/blob/b8f09a391e04cef94147413fc4cb1830233b1d69/reports/hw6-advanced-rendering.md",
+          "status": "自学范围验收：九通道/线性组合/两负例与三组非Cornell真实Cycles参考尝试及开关对照；最终HEAD工件hash和图像/参考已核，简化几何与噪点披露；现场问答未评估",
+          "evidence": "courses/lab-reports/CS148-HW6-evidence/final-head-45283401270/audit.json"
         }
       ]
     },
@@ -9922,7 +9932,7 @@
     {
       "id": "CS148-self-study",
       "repository": "edidada/cs148-labs",
-      "status": "自建自学库，非官方fork；HW3/HW5自学范围已验收，HW6实施中，其余未完成",
+      "status": "自建自学库，非官方fork；HW3/HW5/HW6明确自学范围已验收，现场问答及其余未完成",
       "report": "courses/lab-reports/CS148-HW5-scope-audit.md",
       "results": [
         {
@@ -9944,6 +9954,16 @@
           "report": "https://github.com/edidada/cs148-labs/blob/4aa840df026ceb8cea2a9e8c07766fa9c75b0cf9/reports/hw3-ray-tracing.md",
           "status": "自学实现验收：七个960x540/深度3真实场景检查点与数值/6项受控负例通过；最终HEAD七图与既有人工核图一致，现场问答未评测",
           "evidence": "courses/lab-reports/CS148-HW3-evidence/final-head-image-audit-45205663916.json"
+        },
+        {
+          "lab": "HW6-advanced-rendering",
+          "repository": "edidada/cs148-labs",
+          "branch": "edidada/hw6-advanced-rendering",
+          "commit": "b8f09a391e04cef94147413fc4cb1830233b1d69",
+          "run_url": "https://github.com/edidada/cs148-labs/actions/runs/45283401270",
+          "report": "https://github.com/edidada/cs148-labs/blob/b8f09a391e04cef94147413fc4cb1830233b1d69/reports/hw6-advanced-rendering.md",
+          "status": "自学范围验收：九通道/线性组合/两负例与三组非Cornell真实Cycles参考尝试及开关对照；最终HEAD工件hash和图像/参考已核，简化几何与噪点披露；现场问答未评估",
+          "evidence": "courses/lab-reports/CS148-HW6-evidence/final-head-45283401270/audit.json"
         }
       ]
     }
