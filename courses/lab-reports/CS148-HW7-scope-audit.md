@@ -19,3 +19,9 @@
 选择“窗边茶桌”作为HW7/HW8连续项目：桌面、带把手陶瓷杯、玻璃水瓶、书本与窗框。先保存标注草图，再从旋转剖面建立有内外壁和杯底的杯体、独立把手并parent成组；玻璃瓶作为第二个模型。相机朝向杯子，窗侧面积光制造软阴影，景深突出杯口与把手。HW8在同一场景给杯体与书本建立两个独立UV，并在获得真实照片及使用来源后制作纹理；当前不宣称已有纹理或参考图。
 
 后续独立分支 `edidada/hw7-geometric-modeling`，独立工作流 `hw7-geometric-modeling.yml`。所有新Python仅放集中脚本库 `ai_agent_scripts/py`，通过固定源码与hash的发布包供公开实验仓库调用。工件应包括.blend、草图、模型/材质/灯光参数、实际Cycles图像、时间记录和中文报告；结构断言不能替代图像审查。本地不运行Blender，当前没有HW7验收结论。
+
+## 2026-11-24 实现与复验断点
+
+独立分支及YAML已经创建。首轮 `cd0a330/run45401847881` success，但源码复查发现轴心1mm半径留下底部贯穿孔；修复为共享轴顶点、三角封口与Euler特征数2断言。修正版 `8223d1c371a5f4bbe08e2012e56644bd9c71e95c/run45402760046` 已completed/success，仍须下载工件核hash和实看图像，不能据绿灯登记验收。
+
+原始手册提取出的两个后续来源：[最终项目要求](https://web.stanford.edu/class/cs148/materials/FinalProject.pdf)、[Fall2026 kickoff](https://web.stanford.edu/class/cs148/materials/Final_Project_Kickoff_Fall_2026.pdf)。当前官方assignments页面列最终项目12月10日、HW8于11月30日；只是课程日程，不构成实际提交或评分。最终项目PDF浏览工具因61089003字节大小限制报错，本轮尚未完整读取，不能把工具错误说成官网无资料，也不能把茶桌原型视为已满足最终项目全部要求。

@@ -1,3 +1,10 @@
+## 2026-11-24 修正版远程通过及慢速工件下载断点（最新）
+
+- HW7 8223d1c371a5f4bbe08e2012e56644bd9c71e95c/run45402760046已completed/success，全部建模/拓扑/真实Cycles五组渲染步骤通过；尚未下载核验/实看图像，不登记验收。修正版下载命令：gh run download 45402760046 --repo edidada/cs148-labs --dir D:/develops/git/github/py/cs148-labs-hw7-evidence-45402760046，当前exec session64258/process33340仍live；旧run下载session86564/process18892也仍live。CIM两次观察WriteTransferCount分别从6.5MB/1.2MB增至8.0MB/3.7MB，实际增长，不能按无终端输出重启。换电脑先确认原进程与目标目录状态，再决定继续下载；本机下一轮继续poll原session。
+- PKU09d8630/run45402427431 runtime已completed/success，official仍in_progress；新增寄存器分配不得据runtime成功宣称官方全过。尝试读取已完成runtime job日志先遇转义限制，随后API TLS handshake timeout，属日志获取问题，不覆盖成功状态，也不重跑CI。完整官方结论仍待API复核。
+- HW7手册已提取最终项目FinalProject.pdf和Fall2026 kickoff来源链接，scope-audit附原始URL。FinalProject.pdf浏览工具因61089003字节大小限制不能读取；仍需完整下载/核hash/审计全部要求，不把茶桌原型或HW7绿灯说成最终项目完成。
+- catalog及生成remaining-sources的最新状态已从源字段修正并push至1440c65e，保留独立官方starter仍缺的来源结论。全目标active，Ruby/Java/cs61b-fa26过滤；本地未运行课程编译或Blender。
+
 ## 2026-11-24 HW7封口修复与PKU临时寄存器优化（最新）
 
 - PKU新实现09d8630368c8429d03638023eba131261c38482e已push：仅同块全部使用、无跨调用的临时值分配t4/t5/t6，跨块/跨调用/压力溢出沿用栈，不改变栈布局/ABI/官方限时。新增区间压力及调用/跨块保护测试。run45402427431 runtime job138474215435、official job138474215871均真实API查为in_progress；编译/单元/CLI已success，完整运行和官方结论待核。继续该run，不重复触发。报告reports/lv9-array.md已说明优化与边界。
