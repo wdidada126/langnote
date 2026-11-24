@@ -733,7 +733,7 @@
           "local_commit": "57548becb46993d5d4047041b7196ce1622a3ade",
           "verified_at": "2026-11-02",
           "checkout_status": "已导入官方发行包并建立实验分支",
-          "labs_status": "未实现；仅导入官方 starter"
+          "labs_status": "A2依存分析器已实现并建立独立分支/YAML，完整十轮训练run45505478640进行中，未验收；a1/a3/a4仍仅导入starter"
         }
       ],
       "status": "最新已核实完整公开OCW版为Spring2020；非2026期次",
@@ -9266,8 +9266,17 @@
         }
       ],
       "status": "官方源码已获取；非 GitHub 分发明确标为镜像",
-      "labs_status": "GPT2项目已有实现及正确性CI；历史Sonnet十轮训练日志和12条生成已核验；Quora及完整分类评估/消融未完成，Winter2026 a1–a4仍仅导入未实现",
+      "labs_status": "GPT2历史Sonnet十轮训练已核验，Quora及完整分类评估/消融未完成；Winter2026 A2已实现并启动全量远端训练待验收，a1/a3/a4仍未实现",
       "historical_training_audit": "courses/lab-reports/CS224n-GPT2-sonnet-analysis.md",
+      "w26_a2_implementation": {
+        "repository": "edidada/cs224n-w26",
+        "branch": "edidada/a2-dependency-parser",
+        "commit": "59f7b9f59394b0bc135c76177dea31b720f74601",
+        "run_url": "https://github.com/edidada/cs224n-w26/actions/runs/45505478640",
+        "report": "https://github.com/edidada/cs224n-w26/blob/59f7b9f59394b0bc135c76177dea31b720f74601/reports/a2-dependency-parser.md",
+        "status": "已实现，待完整数据十轮训练、目标loss/dev UAS、独立test UAS及工件复核；不计验收",
+        "tool_commit": "b81b3fcb1b01e89f1b8abd8d2f5e627989801c59"
+      },
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/深度学习/CS224n.md",
       "csdiy_source_blob": "a3f915b3aeb10364ee54b5b4ed1b3b3b36feb1e7",

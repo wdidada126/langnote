@@ -30,6 +30,6 @@
 - Quora全量训练与评估；历史job为cancelled，不能用smoke或Sonnet结果替代。
 - SST/CFIMDB两种训练模式的完整预测/指标复核，以及全部下游扩展的消融与质量评价。
 - Winter2026独立a1–a4的实现；官方ZIP导入不等于实现。
-- 当前GPU可用性：本轮查询self-hosted runner API返回403，无法核实；历史“runner为空”只代表当时状态，不直接当作当前事实。容量文档的CPU耗时仅为估算。
+- GPU可用性：首次查询因gh活动账号是wdidada126而返回403；后续使用命令内临时edidada凭据重新查询，API成功返回total_count=0、runners=[]，当前仓库没有注册self-hosted runner。不能把首次403解释成edidada无权限。未开通付费GPU；容量文档的CPU耗时仍仅为估算。
 
 本轮未启动训练、未修改实验源码、未在本地运行课程实验。

@@ -1,3 +1,13 @@
+## 2026-11-25 CS224n Winter2026 A2实现与全量CI已启动
+
+- 新worktree `D:/develops/git/github/py/cs224n-w26-a2`，独立分支`edidada/a2-dependency-parser`，提交 `59f7b9f59394b0bc135c76177dea31b720f74601` 已push。仓库是官方a1–a4 ZIP发行包镜像，不冒充GitHub官方fork。官方A2手册完整8页，507426字节，SHA `a6a3c3e6141c0ded7940bc41476717f0ad3ead77199b9deab099cbafaa62cf52`，已查看依存图；实际任务是Word2Vec书面推导+依存分析器，不是旧版word2vec编程。
+- 完成现有三个starter文件的TODO：PartialParse与minibatch、手工embedding/两组矩阵/ReLU/dropout、Adam与训练更新。无nn.Linear/nn.Embedding；增加固定seed、十轮指标、最佳dev checkpoint与test依存输出。原官方6组测试函数/类AST逐项相同，数据和utils10份Git blob SHA清单固定，未改测试/数据。中文MD报告含全部Word2Vec/Adam/dropout推导、16步给定树解析及模型导数，真实best dev/test UAS仍待远端产出。
+- 唯一新增Python在集中库`py/verify_cs224n_parser.py`，main `b81b3fcb1b01e89f1b8abd8d2f5e627989801c59`已push并更新README。独立检查重复索引梯度、高层参考前向、全部参数梯度、dropout切换、错误softmax负例和toy优化；训练后按完整数据/10epochs/loss<.08/best dev>.87核验，从raw test.conll独立重算UAS并检查单父无环。仅GITHUB_ACTIONS中运行，本地只有AST/源码/哈希检查。
+- 发布本任务工具包 https://github.com/edidada/cs224n-w26/releases/tag/a2-verifier-tools-20261125 ，ZIP SHA `8fdcef6f57e8a9a70dfd65f1c13780b8c5249d5dfc21d72e601ae715c5daed43`，只含验证脚本和provenance，没有公开整个私有工具库。独立 `.github/workflows/a2-dependency-parser.yml` 固定Python3.11/PyTorch2.1.2 CPU/NumPy1.26.4，全量训练不带-d，timeout90分钟，工件a2-full-data含模型、指标、依存、日志、工具来源。
+- 当前run https://github.com/edidada/cs224n-w26/actions/runs/45505478640 已实际查in_progress，正在安装官方版本环境。继续原run，不重复触发；完成后下载工件、核精确SHA/十轮/原测试/独立UAS，达到目标后补报告并验证最终HEAD。目前未验收。
+- 本次发现gh全局活动账号wdidada126只有目标仓库读权限，首次release失败由此造成；未改全局账号。写API时用命令内临时 `$env:GH_TOKEN=(gh auth token --hostname github.com --user edidada)`，不打印token；再运行gh命令。edidada对目标repo权限正常，工具包已发布。用同一凭据重查GPT2 repo runner成功返回0；首次403不再当当前事实。
+- a1/a3/a4、GPT2 Quora和完整分类评估/消融仍未完成。过滤cs61b-fa26/Ruby/Java不变，整体目标active，不以A2实现提交替代训练验收。
+
 ## 2026-11-25 HW2/HW4原始材料齐备、CS224n历史十轮训练证据恢复
 
 - HW4会话76888已exit0，50524495字节，SHA256 `03d77258eba3e06fc66eb5790faac80f409c2c4c4665cc2dc354018b849c4f9b`；27页完整提取阅读，第1/11页实际渲染查看。官方materials_example.blend与bunny.obj完整下载并核hash，资产会话29446已exit0。源材料在 `D:/develops/git/github/py/cs148-fa26-assets/hw4/`；要求清单/六TODO/政策/缺项在 `CS148-HW4-scope-audit.md`，资产机器审计 `CS148-HW4-assets-20261125.json`。尚未运行Blender或实现HW4。
