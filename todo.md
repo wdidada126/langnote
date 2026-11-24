@@ -1,3 +1,14 @@
+## 2026-11-24 HW7首图审查、HW8参考与PKU算术寄存器优化（最新）
+
+- PKU09d8630/run45402427431已completed/failure，runtime success、official仍129/130，仅perf19计算器TLE。后续ff758b3ba2fe4c2c13ee35d030dbdfdb0cfff605已push，算术直接读写分配的临时寄存器，不经t0/t1往返；新增Add/Sub/Div非交换操作保护测试。run45404823132 runtime已success、official仍in_progress；必须按最终SHA继续等结论，不重复触发。新增独立小工件lv9-perf-codegen，已完整下载、8个SHA核验、14文件归档codegen-45404823132：894静态指令、lw55/sw43、mv331、jr72/la101，不是动态profile或性能验收。
+- HW7修正版8223d1c/run45402760046 success。通过新集中工具取到result.json及tools-provenance.json，CRC校验通过，精确source/run匹配，Blender4.4.0。实际耗时：960x540 16/32/64 samples为10.308/19.795/39.631秒；64 pinhole38.412秒；1920x1080 16 samples39.726秒。景深差值0.012064仅证明图像有差异。
+- HW7 pinhole64.png已实际打开、SHA与result.json相符、960x540：杯口内壁与把手、瓶子和书本、左侧软光/投影清楚，布局对应草图；仍有噪点和简化窗外。只审了1/5图，不能验收HW7。永久证据courses/lab-reports/CS148-HW7-evidence/run-45402760046含原始JSON、来源、首图和metadata-audit.json。其余图仍下载session93992；全量新/旧工件session64258/86564仍live，保留原下载。
+- 新通用工具ai_agent_scripts/py/fetch_zip_artifact.py及5项安全测试已push至5186a82，README索引同步。通过gh认证但不打印token/签名URL，要求ETag/精确206范围/长度，ZipFile CRC、路径/符号链接/重复/覆盖/大小限制。仅工具测试本地运行，无课程代码。真实metadata选择提取已exit0；图像选择提取session93992仍live。复现：python py/fetch_zip_artifact.py edidada/cs148-labs 14923862986 OUTPUT --match '*.png' --match '*result.json' --match '*provenance.json' --match '*.svg' --direct。metadata-only输出D:/develops/git/github/py/cs148-hw7-metadata-45402760046，图像输出D:/develops/git/github/py/cs148-hw7-review-45402760046。
+- HW8重读17页官方要求，两张PolyHaven CC0表面参考wood_table_001/fabric_pattern_07已下载MD5/SHA核对并实际查看，归档CS148-HW8-evidence/references-20261124。深棕纵向木纹拟用于桌面，红白格经纬纹拟用于书封；明确UV/贴图/对照渲染和整体原型尚未实现，下一步独立分支/YAML，复用HW7修正版.blend并先核来源/hash。书桌代替最初杯子作为第一UV目标的理由已写scope-audit。主仓库main入口b300b3c已push，准确区分HW3/5/6自学范围和HW7/8待核状态。
+- 最终项目PDF下载session18729实际在2MB后读取超时exit1，已确认终止才按原大小/块长从缓存恢复为session74884，timeout60；保存前两个已核块，不重下载或宣称读完。目标61089003字节，D:/develops/git/github/py/cs148-fa26-assets/handouts/final-project-verified.pdf，完整后核hash/页数并审计要求。
+- NJU资源库6257项tree完整读取，实际提交3c103b0fc809b11e9e1be2268deaba7b1b7a185d为2024-12-01，compiler-tutorial ce69462c为2022-08-24；近期updated_at不能当源码更新。历史nju-cs-labs的8份PDF/irsim.zip记录保存NJU-compiler-source-20261124.json，不算当前SysY starter或新完成课程。未确认数仍20，全范围未完成项保留。
+- Ruby/Java/cs61b-fa26过滤；全目标active。本地只运行工具安全测试、静态语法/hash/图像查看，未编译课程或运行Blender。
+
 ## 2026-11-24 修正版远程通过及慢速工件下载断点（最新）
 
 - HW7 8223d1c371a5f4bbe08e2012e56644bd9c71e95c/run45402760046已completed/success，全部建模/拓扑/真实Cycles五组渲染步骤通过；尚未下载核验/实看图像，不登记验收。修正版下载命令：gh run download 45402760046 --repo edidada/cs148-labs --dir D:/develops/git/github/py/cs148-labs-hw7-evidence-45402760046，当前exec session64258/process33340仍live；旧run下载session86564/process18892也仍live。CIM两次观察WriteTransferCount分别从6.5MB/1.2MB增至8.0MB/3.7MB，实际增长，不能按无终端输出重启。换电脑先确认原进程与目标目录状态，再决定继续下载；本机下一轮继续poll原session。
