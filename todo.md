@@ -1,3 +1,11 @@
+## 2026-11-26 A4 配对比较图与可执行入口
+
+- 最新分支 `edidada/a4-llm-evals` 已推送 `36553f6d75afecb88f0eea944ecc4b9bb18a64f0`，独立工作流 https://github.com/edidada/cs224n-w26/actions/runs/45715798104 已 completed/success（watch退出0且API复核）。覆盖此前34f4e26，仍仅离线假客户端，非实验实测验收。
+- 新增 GSM8K 标准 A/B 和改进 A 的三柱图，比较前核验每模型100条唯一记录、布尔判分及题目/参考答案一致；错误数据不能生成看似可比的图。新增远端负例验证题目错配必拒绝。离线300次假调用，标准/改进A均99/100，配对差0，只是固定fixture，不宣称改进有效。
+- 从课程a4目录真实执行入口现可直接运行：`python gsm8k.py standard --allow-paid-calls`（200次请求），`python gsm8k.py improved --allow-paid-calls`（100次），`python gsm8k.py plot`；`python llm_judge.py evaluate --allow-paid-calls`（90次），`python llm_judge.py plot`。需要自行配置官方.env/ADC/GCP项目；--allow-paid-calls仅显式确认入口，不是费用硬上限，当前未配置预算控制/自动续跑，不可当作已授权付费。离线CI没有任何云调用。
+- 已向用户询问GCP项目和最高美元预算，禁止粘贴密钥；尚未收到答复。真实分数、人工5条及真实分歧、G/H/I攻击/失败策略未完成。等待条件不阻止继续其他课程。报告中上轮“比较图未实现”现应理解为真实结果比较尚未完成。
+- 最新工件已下载 `D:\develops\git\github\py\cs224n-a4-offline-45715798104`，名称 `a4-offline-fixtures-only`，可用gh run download重新取得。下一步建立实际预算/恢复控制、红队交互记录，或推进其他未过滤课程；仍过滤cs61b-fa26/Ruby/Java，全目标active。
+
 ## 2026-11-26 A4 离线流程完成，真实实验仍待验收
 
 - 分支 `edidada/cs224n-w26:edidada/a4-llm-evals` 最新已推送 `34f4e2639f36f4214ef6caa4c4fae20f3432a973`。独立 `.github/workflows/a4-llm-evals.yml` 最终运行 https://github.com/edidada/cs224n-w26/actions/runs/45715507478 已 API 确认 completed/success，watch进程退出0。首次45715385626因Actions临时脚本路径找不到client失败，已用显式工作目录导入修复，没有重试付费调用。
