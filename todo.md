@@ -1,3 +1,10 @@
+## 2026-11-25 A3快照与完整GPT2参考已通过，100步基线训练中
+
+- A3 run45626368108 / HEADbb7230e已真实查询：固定source/tool hash、CPU依赖、六项原始快照、独立因果性/梯度/generation检查、完整GPT2转换参考均success。当前Original-config TinyStories baseline for 100 batches步骤in_progress，未把模型数值检查通过当基线训练通过。API快照 `CS224n-W26-A3-run-45626368108.json`。
+- A2报告HEADf44b5d2/run45625608582仍in_progress，快照 `CS224n-W26-A2-run-45625608582.json`；实现run45505478640的真实指标和完整下载审计已保存，勿重复训练或改成小数据集。待最终HEAD完成再下载a2-full-data，核精确SHA、10轮指标、test依存和模型哈希，登记验收并另存最终检查点。
+- 下一步A3：等原run终态后下载a3-transformer-baseline，核commit/run、checks/pretrained/train JSON、100项loss/gradnorm、实际TinyStories revision、曲线PNG和weights SHA；实际查看曲线，记录GPT2最大logit误差及基线前后loss均值，不预填结果。若失败看原job日志诊断，不取消重启仅因等待。
+- 其他课程完整目标、20门公开starter待确认及cs61b-fa26/Ruby/Java过滤不变；本地没有执行课程模型或训练。
+
 ## 2026-11-25 A2全量结果已核、报告复验中；A3独立实现已启动
 
 - A2实现59f7b9f/run45505478640已completed/success，下载会话32762已exit0，完整工件8798767字节；实际核对metrics/dependencies/model.weights三项SHA。1,892,336训练实例、1700dev句、2416test句、十轮完整，最终loss0.0665227133，最佳dev0.88580900865，test0.88906922588。下载后按raw test.conll重新整数核分：56684词、50396正确，与远端一致；每句单父/无自环/无环检查通过。本地未运行模型。
