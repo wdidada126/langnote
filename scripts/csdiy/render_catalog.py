@@ -7,6 +7,11 @@ START = '<!-- csdiy-lab-catalog:start -->'
 END = '<!-- csdiy-lab-catalog:end -->'
 
 
+def report_link(path):
+    """Report paths in the catalog are rooted at the repository, not the index."""
+    return path if path.startswith(('http://', 'https://')) else '../' + path
+
+
 def render():
     data = json.loads(CATALOG.read_text(encoding='utf-8'))
     missing = [c for c in data['courses'] if not c['verified_repositories']]
@@ -41,7 +46,7 @@ def render():
             local = '未建立实验工作区'
             status = course.get('labs_status', '未开始')
         if course.get('lab_results'):
-            status += '<br>' + '<br>'.join('[' + r['lab'] + '](' + r['report'] + ')：' + r['status'] +
+            status += '<br>' + '<br>'.join('[' + r['lab'] + '](' + report_link(r['report']) + ')：' + r['status'] +
                                          (' [Actions](' + r['run_url'] + ')' if r.get('run_url') else '') for r in course['lab_results'])
         fields = [str(i), course['title'], version, repositories, local, status]
         lines.append('| ' + ' | '.join(f.replace('|', '\\|').replace('\n', ' ') for f in fields) + ' |')

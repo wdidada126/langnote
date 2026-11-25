@@ -733,7 +733,7 @@
           "local_commit": "57548becb46993d5d4047041b7196ce1622a3ade",
           "verified_at": "2026-11-02",
           "checkout_status": "已导入官方发行包并建立实验分支",
-          "labs_status": "A2实现提交全量训练/独立test核分成功，报告HEAD复验中；A3 Transformer实现并启动独立CI待验收；a1/a4仍仅导入starter"
+          "labs_status": "已导入官方starter；后续PS0–PS7进展见本课程labs_status及lab_results"
         }
       ],
       "status": "最新已核实完整公开OCW版为Spring2020；非2026期次",
@@ -9262,31 +9262,35 @@
           "local_commit": "cf16c607e71e9b7eb159773ba951737d028e37af",
           "verified_at": "2026-11-02",
           "checkout_status": "已导入官方发行包并建立实验分支",
-          "labs_status": "未实现；仅导入官方 starter"
+          "labs_status": "A1/A2/A3公开自学必做范围已按独立分支及最终HEAD验收；A4仍仅导入，实验分支和证据见本课程lab_results"
         }
       ],
       "status": "官方源码已获取；非 GitHub 分发明确标为镜像",
-      "labs_status": "GPT2 Quora及完整分类评估/消融未完成；Winter2026 A2十轮loss .06652、dev88.5809%/test88.9069%独立核验通过，报告HEAD复验中；A3实现CI中，a1/a4未实现",
+      "labs_status": "Winter2026 A1/A2/A3公开自学必做范围已最终HEAD验收，A4未实现；GPT2 Quora及完整分类评估/消融仍未完成",
       "historical_training_audit": "courses/lab-reports/CS224n-GPT2-sonnet-analysis.md",
       "w26_a2_implementation": {
         "repository": "edidada/cs224n-w26",
         "branch": "edidada/a2-dependency-parser",
-        "commit": "59f7b9f59394b0bc135c76177dea31b720f74601",
-        "run_url": "https://github.com/edidada/cs224n-w26/actions/runs/45505478640",
+        "commit": "f44b5d2db30150facb2991d66e379d1acc8c74b0",
+        "run_url": "https://github.com/edidada/cs224n-w26/actions/runs/45625608582",
         "report": "https://github.com/edidada/cs224n-w26/blob/f44b5d2db30150facb2991d66e379d1acc8c74b0/reports/a2-dependency-parser.md",
-        "status": "实现提交全量十轮成功，三项工件哈希/2416句56684词独立核分一致；报告HEAD f44b5d2/run45625608582复验中，未登记最终验收",
+        "status": "最终HEAD全量十轮通过：loss0.06659681，dev88.5286%，test88.5347%；2416句56684词独立核分一致，三项工件SHA及release模型digest通过",
         "report_head_commit": "f44b5d2db30150facb2991d66e379d1acc8c74b0",
         "report_head_run": "https://github.com/edidada/cs224n-w26/actions/runs/45625608582",
-        "tool_commit": "b81b3fcb1b01e89f1b8abd8d2f5e627989801c59"
+        "tool_commit": "b81b3fcb1b01e89f1b8abd8d2f5e627989801c59",
+        "implementation_commit": "59f7b9f59394b0bc135c76177dea31b720f74601",
+        "checkpoint_release": "https://github.com/edidada/cs224n-w26/releases/tag/a2-trained-f44b5d2"
       },
       "w26_a3_implementation": {
         "repository": "edidada/cs224n-w26",
         "branch": "edidada/a3-transformer",
-        "commit": "bb7230e4c3aa4edf7b4ba48dd013c41201fd048e",
-        "run_url": "https://github.com/edidada/cs224n-w26/actions/runs/45626368108",
-        "report": "https://github.com/edidada/cs224n-w26/blob/bb7230e4c3aa4edf7b4ba48dd013c41201fd048e/reports/a3-transformer.md",
-        "status": "六个核心函数及推导已实现；原始快照/补充检查/GPT2参考/100步原配置训练待远端结果，不计验收；可选bonus未实现",
-        "tool_commit": "4d99fb0a12c99d97beb0560ffa7fa19aa04b26d2"
+        "commit": "63dc486f5140edc44a37e12f9af7cc3f8728b6d9",
+        "run_url": "https://github.com/edidada/cs224n-w26/actions/runs/45631074887",
+        "report": "https://github.com/edidada/cs224n-w26/blob/63dc486f5140edc44a37e12f9af7cc3f8728b6d9/reports/a3-transformer.md",
+        "status": "最终HEAD必做范围通过：6原始快照、因果/梯度负例、完整GPT2参考logit误差0、TinyStories原配置100步/曲线/权重哈希复核；可选bonus未完成",
+        "tool_commit": "4d99fb0a12c99d97beb0560ffa7fa19aa04b26d2",
+        "implementation_commit": "bb7230e4c3aa4edf7b4ba48dd013c41201fd048e",
+        "checkpoint_release": "https://github.com/edidada/cs224n-w26/releases/tag/a3-baseline-63dc486"
       },
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/深度学习/CS224n.md",
@@ -9374,6 +9378,47 @@
         "https://web.stanford.edu/class/cs224n/",
         "https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1194/project.html",
         "https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1204/project.html"
+      ],
+      "w26_a1_implementation": {
+        "repository": "edidada/cs224n-w26",
+        "branch": "edidada/a1-word-vectors",
+        "commit": "05c0830c8f9e526d64c8e269dbd66e6f369106bb",
+        "run_url": "https://github.com/edidada/cs224n-w26/actions/runs/45632072348",
+        "report": "https://github.com/edidada/cs224n-w26/blob/05c0830c8f9e526d64c8e269dbd66e6f369106bb/reports/a1-word-vectors.md",
+        "tool_commit": "012f0a20a525c9f621496279ea7cc5667b68f87f",
+        "status": "最终HEAD25代码单元完整执行，400000x200 GloVe、150原题语料及320独立检查通过；三图和全部书面分析已审核，实际数据版本/模型SHA固定"
+      },
+      "lab_results": [
+        {
+          "lab": "W26-A1-word-vectors",
+          "repository": "edidada/cs224n-w26",
+          "branch": "edidada/a1-word-vectors",
+          "commit": "05c0830c8f9e526d64c8e269dbd66e6f369106bb",
+          "run_url": "https://github.com/edidada/cs224n-w26/actions/runs/45632072348",
+          "report": "https://github.com/edidada/cs224n-w26/blob/05c0830c8f9e526d64c8e269dbd66e6f369106bb/reports/a1-word-vectors.md",
+          "evidence": "courses/lab-reports/CS224n-W26-A1-evidence/final-head-45632072348/download-audit.json",
+          "status": "公开自学必做范围验收：完整notebook/原始测试/320独立共现检查/三图/全部书面分析与最终HEAD工件已核"
+        },
+        {
+          "lab": "W26-A2-dependency-parser",
+          "repository": "edidada/cs224n-w26",
+          "branch": "edidada/a2-dependency-parser",
+          "commit": "f44b5d2db30150facb2991d66e379d1acc8c74b0",
+          "run_url": "https://github.com/edidada/cs224n-w26/actions/runs/45625608582",
+          "report": "courses/lab-reports/CS224n-W26-A2-final-analysis.md",
+          "evidence": "courses/lab-reports/CS224n-W26-A2-evidence/final-head-45625608582/download-audit.json",
+          "status": "公开自学必做范围验收：完整十轮、loss .06659681、dev88.5286%/test88.5347%，原始测试/独立核分/树结构/模型SHA通过"
+        },
+        {
+          "lab": "W26-A3-transformer",
+          "repository": "edidada/cs224n-w26",
+          "branch": "edidada/a3-transformer",
+          "commit": "63dc486f5140edc44a37e12f9af7cc3f8728b6d9",
+          "run_url": "https://github.com/edidada/cs224n-w26/actions/runs/45631074887",
+          "report": "https://github.com/edidada/cs224n-w26/blob/63dc486f5140edc44a37e12f9af7cc3f8728b6d9/reports/a3-transformer.md",
+          "evidence": "courses/lab-reports/CS224n-W26-A3-evidence/final-head-45631074887/download-audit.json",
+          "status": "公开自学必做范围验收：6原始快照、独立因果/梯度/生成负例、完整GPT2参考、100步基线/曲线及最终工件通过；可选bonus未完成"
+        }
       ]
     },
     {
@@ -10020,5 +10065,5 @@
       ]
     }
   ],
-  "progress_as_of": "2026-11-23"
+  "progress_as_of": "2026-11-26"
 }

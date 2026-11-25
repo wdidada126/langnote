@@ -1,3 +1,27 @@
+## 2026-11-26 CS224n W26 A1/A2/A3最终验收与跨机恢复（最新）
+
+本节覆盖下方较早的“等待CI/待看图/下载中”状态；三个最终HEAD均已实际查API成功，并核对远端分支HEAD一致。全目标仍active：83门课程不是全部完成，尚无独立公开starter仍20门；cs61b-fa26/Ruby/Java继续过滤。
+
+| Lab | 独立分支 / 最终提交 | 最终Actions | 验收与边界 |
+| --- | --- | --- | --- |
+| A1 | edidada/a1-word-vectors / 05c0830c8f9e526d64c8e269dbd66e6f369106bb | https://github.com/edidada/cs224n-w26/actions/runs/45632072348 | 全部25个代码单元（24原始+1审计）、320独立oracle、原150篇及完整400000×200 GloVe、三图与全部书面分析通过；数据相关结论来自实际输出，不是猜测。 |
+| A2 | edidada/a2-dependency-parser / f44b5d2db30150facb2991d66e379d1acc8c74b0 | https://github.com/edidada/cs224n-w26/actions/runs/45625608582 | 完整十轮1,892,336实例；loss .0665968107、dev88.52855398%、test88.53468351%；2416句56684词独立核分50185正确，原始/补充检查、树结构及实际模型SHA通过。 |
+| A3 | edidada/a3-transformer / 63dc486f5140edc44a37e12f9af7cc3f8728b6d9 | https://github.com/edidada/cs224n-w26/actions/runs/45631074887 | 六原始快照、独立因果/梯度/负例、完整GPT2参考误差0、原配置100步基线/曲线及实际权重SHA通过。可选三项bonus尚未实现，不计加分。 |
+
+- 仓库 `edidada/cs224n-w26` 是官方a1–a4 ZIP镜像，非官方GitHub fork。三个独立YAML分别是a1-word-vectors.yml/a2-dependency-parser.yml/a3-transformer.yml。所有代码与中文报告已push；分支内reports目录含推导、实际图和测量说明。正式课堂提交/私有评阅/独立作者身份不在自学验收范围。
+- 永久原始证据在 `courses/lab-reports/CS224n-W26-A{1,2,3}-evidence/final-head-<上表run>/`，均含最终API回执、实际JSON/图像/哈希下载审计，A2保留完整测试依存。A1新的GloVe图与首轮哈希不同，已实际重新查看，所选词二维坐标最大差异3.278255e-7，其余两图逐字节相同；A3曲线和已查看首轮逐字节相同。没有以旧图冒称不同的新图。
+- A1数据已固定：IMDB revision e6281661ce1c48d982bc483cf8a173c1bbeb5d31，原题首150篇全部label0，共现词表5880。完整GloVe gzip264336934字节，SHA05a24fc412ff2b79bc15f67765fb561182619eef3bfba98bf3f739f33935f07a，最终执行器强制检查；原gzip由远端核验，未放入本地工件。notebook所有书面占位已填，已实际查看三图和官方参考、mouse双义、距离/类比及偏见原始近邻。
+- A2不要混用两次训练数值：早先实现run45505478640是dev88.5809%/test88.9069%，公开分支报告中的历史表明确标注该run；最终HEAD以本节88.5286%/88.5347%为准。两个SHA之间a2代码无diff，但未证明跨runner逐位确定性，不对数值差异作未测归因。最终说明 `CS224n-W26-A2-final-analysis.md` 已链接到课程表。
+- A2最终权重已持久化 https://github.com/edidada/cs224n-w26/releases/tag/a2-trained-f44b5d2 ，SHA ce21ccae2de79b67e4ac4519604de33cb5653d13dd3ab9117ff0e70ef93ed453；A3权重/100步指标/图已持久化 https://github.com/edidada/cs224n-w26/releases/tag/a3-baseline-63dc486 ，SHA66b2dc6a63467d3f41f50f514dea4e018f10f3de1463f0e763b8401633779df4。两次release均已发布，GitHub API资产digest与实际文件SHA匹配，回执在对应final-head/release-audit.json，避免只靠Actions保留期。
+- A3数据固定TinyStories f54c09fd23315a6f9c86f9dc80f725de7d8f9c64，首1%得到9049个512-token块，batch16/d33/3heads/3layers/lr1e-5/clip1/100步。前后10步loss均值10.83325071/10.76754246；梯度范数是裁剪前值。GPT2/tokenizer固定607a30d783dfa663caf39e06633721c8d4cfcd7e。数据缓存的SHA由runner记录，缓存未在工件中，不宣称本地核验过缓存。
+- 本机完整工件分别 `D:/develops/git/github/py/cs224n-a1-final-45632072348`、`cs224n-a2-final-45625608582`、`cs224n-a3-final-45631074887`。辅助Range下载/原始全量下载/发布会话均已exit0，没有需要继续等待的旧下载。之前的会话句柄仅是历史，勿据旧记录重复启动已验收训练。
+- 唯一新增Python均在 `D:/develops/git/github/ai_agent_scripts/py`，AGENTS.md/README索引已遵守；最新main为012f0a20a525c9f621496279ea7cc5667b68f87f。A2工具固定b81b3fc，A3工具4d99fb0，A1最终工具012f0a2；三个任务专用ZIP均公开在cs224n-w26 releases，工作流固定ZIP SHA并验证provenance，不需公开整个私有脚本库。A1最终包tag a1-pinned-tools-20261125，ZIP SHA f23aa2fe3b5e5bcf9ac4f18bb0ea814550b22df7ad7d8e443c613d2877d5ecba。
+- 新机器可clone `git@github.com:edidada/cs224n-w26.git` 到语言目录，再fetch。每Lab新建独立worktree，例如 `git -C D:/develops/git/github/py/cs224n-w26 worktree add --track -b edidada/a1-word-vectors D:/develops/git/github/py/cs224n-w26-a1 origin/edidada/a1-word-vectors`；已存在本地分支时去掉--track/-b，使用该分支，不重置其他工作区。A2/A3同理。需开发工具时clone私有ai_agent_scripts并先读AGENTS.md；仅重跑Actions不需要私有工具库权限，工作流取公开固定任务包。没有变更/失败/新疑点时不重复跑已通过检查。
+- gh全局活动账号仍可能是wdidada126；需要owner权限时仅在该命令进程中使用 `$env:GH_TOKEN=(gh auth token --hostname github.com --user edidada)`，不打印token、不改全局账号。原错误“需要workflow scope”曾由用错只读账号引起，已解决；edidada查询GPT2 repo self-hosted runner实际0。
+- 修正此前误落MIT6.006仓库项的A2/A3文字，按course id/repository精确归属。另修复render_catalog.py生成本地报告链接的目录层级问题，76条本地报告现均解析到实际文件；83门验证通过。progress_as_of更新2026-11-26，不代表全部来源都在今天重审。
+- 下一项A4已读当前_w26手册和starter：实际是LLM Evals，需要Vertex/GCP计费请求（100题GSM8K A/B及改进prompt、30题E/F+Z judge、5例人工复核、长度图、G/H/I受控密码红队）。本机a4/.env与gcloud均未配置/安装，尚未发起任何Vertex请求。可先实现无远端调用的记录/统计/fixture验证；真实运行还需明确项目、凭据及费用预算，不以mock结果替代，也不从源码倒推出密码冒充模型攻击成功。首页年份2025与后续2026不一致，保留来源差异，不擅自换期。
+- 仍待：A4全部实际评测；A3可选bonus；GPT2 Quora全量、SST/CFIMDB完整结果复核/消融；CS148 HW1/2/4、Final Project作者身份及其他交付；其余课程见catalog和旧todo各节。本地仅AST/源码/哈希/工件阅读审计，模型、训练和Blender实验均未在本地运行。
+
 ## 2026-11-25 A3快照与完整GPT2参考已通过，100步基线训练中
 
 - A3 run45626368108 / HEADbb7230e已真实查询：固定source/tool hash、CPU依赖、六项原始快照、独立因果性/梯度/generation检查、完整GPT2转换参考均success。当前Original-config TinyStories baseline for 100 batches步骤in_progress，未把模型数值检查通过当基线训练通过。API快照 `CS224n-W26-A3-run-45626368108.json`。
