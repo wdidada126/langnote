@@ -1,3 +1,12 @@
+## 2026-11-26 A4 离线流程完成，真实实验仍待验收
+
+- 分支 `edidada/cs224n-w26:edidada/a4-llm-evals` 最新已推送 `34f4e2639f36f4214ef6caa4c4fae20f3432a973`。独立 `.github/workflows/a4-llm-evals.yml` 最终运行 https://github.com/edidada/cs224n-w26/actions/runs/45715507478 已 API 确认 completed/success，watch进程退出0。首次45715385626因Actions临时脚本路径找不到client失败，已用显式工作目录导入修复，没有重试付费调用。
+- 已补全30组Alpaca E/F/Z调用/逐次原始请求响应落盘/完整分母胜率，区分invalid和有效平局；长度图共用bins，按空白分词而非provider token，排除平局/invalid并明确数量，不捏造30个胜负样本。输出和summary已存在时拒绝新运行，GSM8K也补summary预检。
+- 远端离线假客户端验证：200次GSM8K假调用，A/B各100题99正确+1无效；30组E/F/Z共90次假调用和30条裁判记录；严格解析畸形/矛盾标签、生成PNG、已有文件保护均通过。只证明协议流程，不是模型分数/真实长度偏差。官方providers未加载，没有Vertex费用。
+- 工件已完整下载到 `D:\develops\git\github\py\cs224n-a4-offline-45715507478`（gh下载exit0）。工件名 `a4-offline-fixtures-only`，内含 OFFLINE_FIXTURES_ONLY.txt；新电脑可 `gh run download 45715507478 -R edidada/cs224n-w26 -n a4-offline-fixtures-only -D <新目录>`。
+- 仍需：真实GSM8K标准/改进评测与比较图、真实Alpaca及人工审查5条/真实分歧、G/H/I红队与失败策略；不支持断点续跑，异常后保留原始记录勿删除盲重试。真实执行缺用户GCP项目/ADC/STUDENT_EMAIL与明确预算。当前不得登记A4实验完成。报告 `reports/a4-llm-evals.md` 已说明范围。没有新增本地Python文件或执行课程代码。
+- 继续过滤cs61b-fa26/Ruby/Java；其余课程与20门来源待确认项继续，全目标active。
+
 ## 2026-11-26 A4 实现推进（尚未验收）
 
 - `edidada/cs224n-w26` 新分支 `edidada/a4-llm-evals` 已提交推送 `fac3475`；本地工作树 `D:\develops\git\github\py\cs224n-w26-a4`，从官方归档导入基线 cf16c60 分出，没有混入 A1/A2/A3。
