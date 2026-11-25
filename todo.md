@@ -1,3 +1,13 @@
+## 2026-11-25 A2全量结果已核、报告复验中；A3独立实现已启动
+
+- A2实现59f7b9f/run45505478640已completed/success，下载会话32762已exit0，完整工件8798767字节；实际核对metrics/dependencies/model.weights三项SHA。1,892,336训练实例、1700dev句、2416test句、十轮完整，最终loss0.0665227133，最佳dev0.88580900865，test0.88906922588。下载后按raw test.conll重新整数核分：56684词、50396正确，与远端一致；每句单父/无自环/无环检查通过。本地未运行模型。
+- 原始runner-audit/checks/metrics/dependencies/provenance和下载审计已永久归档 `CS224n-W26-A2-evidence/run-45505478640/`；权重SHA `300c8d3783ff11e46248bc9ccba6757c5469c8e4d0b9e20b6380e19ffa917027`。完整本机工件 `D:/develops/git/github/py/cs224n-a2-evidence-45505478640`，原始Actions工件a2-full-data；注意工件保留期，最终验收后宜另存最终检查点到release。
+- A2报告已更新并push `f44b5d2db30150facb2991d66e379d1acc8c74b0`，对应run45625608582仍in_progress，完整训练步骤在跑。不要重复触发或把实现SHA结果冒称报告HEAD通过；待最终HEAD完整工件审核后再登记lab_results。
+- 新A3 worktree `D:/develops/git/github/py/cs224n-w26-a3`，独立`edidada/a3-transformer`，提交 `bb7230e4c3aa4edf7b4ba48dd013c41201fd048e` 已push。Winter2026 A3实际是Self-Attention/Transformer，非旧NMT。已读完整6页要求，完成attention/MLP/pre-LN残差/forward/贪心generate/shifted loss六函数；报告含全部attention、方差与多头、位置编码推导，必做基线100步，可选三项bonus尚未实现。
+- A3原始测试/快照/utils/pytest资源17份Git blob哈希固定，未修改任何官方测试。新Python仅集中 `py/verify_cs224n_transformer.py`，main `4d99fb0a12c99d97beb0560ffa7fa19aa04b26d2` 已push；独立参考/因果性/梯度/负例/完整GPT2权重对照及原配置TinyStories首1%训练100步。完整GPT2和tokenizer固定607a30d783dfa663caf39e06633721c8d4cfcd7e。TinyStories初次在Actions解析实际commit再按该commit载入、记录，非预先已知checksum；本机直连HF metadata曾连接超时，不是数据源消失，后续以Actions实际结果核实并固定复现。
+- 本任务ZIP发布 https://github.com/edidada/cs224n-w26/releases/tag/a3-verifier-tools-20261125 ，SHA `0929ebb11166351f766b0069ed263faa8c939d829d036b76551eb28a5914fd1e`，仅脚本与provenance。独立a3-transformer.yml固定Python3.10/PyTorch2.5.1 CPU及依赖，原配置d33/h3/layers3/context512/vocab50257/batch16/lr1e-5/clip1，不裁小模型或步数；输出曲线、100项loss/gradnorm、checkpoint和来源。run https://github.com/edidada/cs224n-w26/actions/runs/45626368108 当前in_progress，继续原run。任何OOM/下载/数值失败须看实际日志后修，不能凭计划判通过。
+- A1/A4、GPT2 Quora和完整分类比较仍未完成；过滤cs61b-fa26/Ruby/Java保持，全目标active。此次只有AST/源码/哈希/下载工件整数审计在本地执行，模型/训练全部Actions；写gh API继续命令内临时edidada token，勿打印凭据或改全局活动账号。
+
 ## 2026-11-25 A2原始及补充测试已通过，全量训练中
 
 - run45505478640 / HEAD59f7b9f已真实查为in_progress：固定工具下载/来源哈希、CPU依赖安装、原始transition/model测试、额外forward/embedding-gradient/dropout/minibatch/toy检查均success。现在是完整数据十轮训练步骤in_progress，不再是安装阶段。

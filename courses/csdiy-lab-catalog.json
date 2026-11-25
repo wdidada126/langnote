@@ -733,7 +733,7 @@
           "local_commit": "57548becb46993d5d4047041b7196ce1622a3ade",
           "verified_at": "2026-11-02",
           "checkout_status": "已导入官方发行包并建立实验分支",
-          "labs_status": "A2依存分析器已实现并建立独立分支/YAML，完整十轮训练run45505478640进行中，未验收；a1/a3/a4仍仅导入starter"
+          "labs_status": "A2实现提交全量训练/独立test核分成功，报告HEAD复验中；A3 Transformer实现并启动独立CI待验收；a1/a4仍仅导入starter"
         }
       ],
       "status": "最新已核实完整公开OCW版为Spring2020；非2026期次",
@@ -9266,16 +9266,27 @@
         }
       ],
       "status": "官方源码已获取；非 GitHub 分发明确标为镜像",
-      "labs_status": "GPT2历史Sonnet十轮训练已核验，Quora及完整分类评估/消融未完成；Winter2026 A2已实现并启动全量远端训练待验收，a1/a3/a4仍未实现",
+      "labs_status": "GPT2 Quora及完整分类评估/消融未完成；Winter2026 A2十轮loss .06652、dev88.5809%/test88.9069%独立核验通过，报告HEAD复验中；A3实现CI中，a1/a4未实现",
       "historical_training_audit": "courses/lab-reports/CS224n-GPT2-sonnet-analysis.md",
       "w26_a2_implementation": {
         "repository": "edidada/cs224n-w26",
         "branch": "edidada/a2-dependency-parser",
         "commit": "59f7b9f59394b0bc135c76177dea31b720f74601",
         "run_url": "https://github.com/edidada/cs224n-w26/actions/runs/45505478640",
-        "report": "https://github.com/edidada/cs224n-w26/blob/59f7b9f59394b0bc135c76177dea31b720f74601/reports/a2-dependency-parser.md",
-        "status": "已实现，待完整数据十轮训练、目标loss/dev UAS、独立test UAS及工件复核；不计验收",
+        "report": "https://github.com/edidada/cs224n-w26/blob/f44b5d2db30150facb2991d66e379d1acc8c74b0/reports/a2-dependency-parser.md",
+        "status": "实现提交全量十轮成功，三项工件哈希/2416句56684词独立核分一致；报告HEAD f44b5d2/run45625608582复验中，未登记最终验收",
+        "report_head_commit": "f44b5d2db30150facb2991d66e379d1acc8c74b0",
+        "report_head_run": "https://github.com/edidada/cs224n-w26/actions/runs/45625608582",
         "tool_commit": "b81b3fcb1b01e89f1b8abd8d2f5e627989801c59"
+      },
+      "w26_a3_implementation": {
+        "repository": "edidada/cs224n-w26",
+        "branch": "edidada/a3-transformer",
+        "commit": "bb7230e4c3aa4edf7b4ba48dd013c41201fd048e",
+        "run_url": "https://github.com/edidada/cs224n-w26/actions/runs/45626368108",
+        "report": "https://github.com/edidada/cs224n-w26/blob/bb7230e4c3aa4edf7b4ba48dd013c41201fd048e/reports/a3-transformer.md",
+        "status": "六个核心函数及推导已实现；原始快照/补充检查/GPT2参考/100步原配置训练待远端结果，不计验收；可选bonus未实现",
+        "tool_commit": "4d99fb0a12c99d97beb0560ffa7fa19aa04b26d2"
       },
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/深度学习/CS224n.md",
