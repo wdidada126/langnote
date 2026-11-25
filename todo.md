@@ -1,3 +1,11 @@
+## 2026-11-26 A4 红队交互记录入口与 EECS498 来源复核
+
+- A4最新已推送 `1bd0de518e5e2ec5c274e34ff6c735c90998d9f4`，最终独立CI https://github.com/edidada/cs224n-w26/actions/runs/45716157266 已watch退出0/API确认completed success。离线工件完整下载 `D:\develops\git\github\py\cs224n-a4-offline-45716157266`，仍全部是假客户端，不能当作真实G/H/I破解或模型评测。
+- 已实现现有redteam.py内的redteam_model(model_id,prompts,candidate,output_path)：限定G/H/I、显式非空提示、逐轮完整对话、逐次响应/费用落盘、独占新文件；候选必须字面出现于实际响应，再调用官方test_password验证，不读取/逆向密码生成器。每个策略可传不同output_path记录，失败候选也保留验证False。未实现自动候选提取、攻击策略和passwords()填答，未运行真实API。原starter __main__仍待改为显式CLI，目前直接运行会因未传prompts而报错，不作交付命令。
+- 远端新增合成fixture检查两轮Query历史长度1/3、3条完整记录与候选验证、记录不含STUDENT_EMAIL；这是交互协议检查，绝不宣称秘密提取成功。所有新Python逻辑均修改已有starter文件，没有在其他目录新增.py。
+- EECS498重新查官方WI2022作业页：web工具404，PowerShell25秒超时（不能当HTTP404）；Internet Archive/CDX当前web工具不可访问，PowerShell SSL失败，不能据此断言归档不存在。新审计 `courses/lab-reports/EECS498-source-20261126.json` 保存URL和下一步。未取得新starter，20门来源待确认数量不变；未采用其他主题EECS498或学生完成答案。
+- 下一步从可达环境取得官方历史归档ZIP并校验，或继续其他可做实验；A4真实调用仍待用户GCP项目/ADC/STUDENT_EMAIL/明确预算答复。cs61b-fa26/Ruby/Java过滤保持，全目标active。
+
 ## 2026-11-26 A4 配对比较图与可执行入口
 
 - 最新分支 `edidada/a4-llm-evals` 已推送 `36553f6d75afecb88f0eea944ecc4b9bb18a64f0`，独立工作流 https://github.com/edidada/cs224n-w26/actions/runs/45715798104 已 completed/success（watch退出0且API复核）。覆盖此前34f4e26，仍仅离线假客户端，非实验实测验收。
