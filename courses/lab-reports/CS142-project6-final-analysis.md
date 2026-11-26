@@ -1,3 +1,15 @@
+# 最新：Project6 必做及可选功能验收
+
+最终提交 `6455c0cce99a7250d1534a7348b8527ab9c0e6f8` 已推送同一独立分支。运行 https://github.com/edidada/cs142-s23-starters/actions/runs/45831381213 completed/success/headSha一致，watch退出0。
+
+新增绿色照片数、红色本人评论数，默认关闭；红色气泡打开本人全部评论及缩略图，点击文本或缩略图进入对应单照片及全部评论。新接口独立，不扩充必做API字段或schema；原Mocha断言保留，末尾追加describe两项，共13/13通过。
+
+严格原ESLint现覆盖webServer.js/loadDatabase.js及全部前端，webpack通过。独立API对照全照片核对6用户统计及全部本人评论，非法与不存在作者400；Chromium逐一点击13条评论的缩略图和文本，共26次验证正确单照片及评论，再后退恢复评论视图。必做数据库实增/零照片/投影、12照片13评论与刷新stepper回归通过，默认关闭气泡检查和390px无横溢、零pageerror通过。
+
+最终桌面及手机评论视图截图已实际查看，绿色/红色计数、两条April评论与缩略图正确，手机无溢出。永久证据 [final-advanced-45831381213](CS142-project6-evidence/final-advanced-45831381213/)；下载会话33069退出0。下方为历史必做记录，其“可选未实现/后端lint未覆盖”已由本节覆盖。无私有评分、生产验收或课程分数声明。没有本地课程运行。
+
+---
+
 # CS142 Project6 最终验收（必做范围）
 
 官方来源为 Spring2023 React 版，现有仓库是官方 ZIP 镜像，非官方 fork。分支 `edidada/project6`，提交 `ad2bb1c1ea961ed36226e507b6233043241524da`。

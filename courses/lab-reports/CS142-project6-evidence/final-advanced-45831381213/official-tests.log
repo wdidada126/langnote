@@ -1,0 +1,30 @@
+
+> project6test@1.0.0 test
+> mocha serverApiTest.js
+
+
+
+  CS142 Photo App: Web API Tests
+    test using model data
+      ✔ webServer does not use model data
+    test /user/list
+      ✔ can get the list of user
+      ✔ is an array
+      ✔ has the correct number elements
+      ✔ has an entry for each of the users
+    test /user/:id
+      ✔ can get the list of user
+      ✔ can get each of the user detail with /user/:id
+      ✔ can return a 400 status on an invalid user id
+    test /photosOfUser/:id
+      ✔ can get the list of user
+      ✔ can get each of the user photos with /photosOfUser/:id
+      ✔ can return a 400 status on an invalid id to photosOfUser
+
+  Advanced statistics and authored comments
+    ✔ matches counts and every authored comment against mandatory photo APIs (78ms)
+    ✔ rejects malformed and nonexistent authors
+
+
+  13 passing (137ms)
+

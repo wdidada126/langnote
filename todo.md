@@ -1,3 +1,10 @@
+## 2026-11-26 CS142 Project6 可选功能最终验收
+
+- 最终提交6455c0cce99a7250d1534a7348b8527ab9c0e6f8，edidada/project6已推送；Actions https://github.com/edidada/cs142-s23-starters/actions/runs/45831381213 completed/success/headSha与远端一致，watch33258退出0。
+- 实现绿照片数/红本人评论数、本人评论缩略图视图、文本/图片到照片级stepper；原Mocha11项保留追加独立describe2项，13/13通过。6用户计数与13评论26次浏览器跳转回退通过，必做回归与前后端严格lint/webpack通过；桌面/手机最终截图已实际核图。
+- 永久报告CS142-project6-final-analysis.md已更新；证据courses/lab-reports/CS142-project6-evidence/final-advanced-45831381213含API/hash/JSON/日志/PNG。下载33069退出0。跨机：gh run download 45831381213 -R edidada/cs142-s23-starters -n cs142-project6-browser-results -D <新目录>；克隆后checkout edidada/project6，工作树D:/develops/git/github/js/cs142-project6。
+- 首轮b10adff/run45831198071因严格后端对象换行及alt冗余失败，已修复，未放宽规则。下一步Project7或其他允许课程；Project1/7/8等及20门来源待确认继续，cs61b-fa26/Ruby/Java过滤保持，全目标active。没有本地课程执行或新增Python文件。
+
 ## 2026-11-26 CS142 Project6 必做验收与恢复点
 
 - 最终分支 `edidada/project6`，提交 `ad2bb1c1ea961ed36226e507b6233043241524da`；Actions https://github.com/edidada/cs142-s23-starters/actions/runs/45822618621 已重新查API completed/success/headSha一致。工作树 `D:\develops\git\github\js\cs142-project6`。
