@@ -1,3 +1,12 @@
+## 2026-11-26 CS142 Project4 五项功能最终验收
+
+- 官方Spring2023 React版 https://web.stanford.edu/class/cs142/project4-react.html （不是旧Angular或2026版），已有ZIP镜像，非fork；独立工作树 `D:\develops\git\github\js\cs142-project4`，分支 `edidada/project4`，最终 `05f846e1f6103c4c92e9ac948d1cc0e0e7fe2339` 已推送至edidada/cs142-s23-starters。
+- 实现五题：model姓名/motto及编辑、50州实时忽略大小写字面子串排序/无结果提示、四页共享原创CSS图形Header、p4双向切换、p5 HashRouter深链/工具栏。独立project4.yml最终运行 https://github.com/edidada/cs142-s23-starters/actions/runs/45819599611 completed/success且SHA一致，watch退出0。
+- 原npm lint吞错误，CI直接原配置ESLint --max-warnings0和原webpack。首次17b40d7原lock缺hooks peer失败；6c8ac85 JSX两处排版失败；9c297e5测试把output隐含status当无结果提示，修正选择器；最终通过。lock只新增eslint-plugin-react-hooks4.6.2，没有已有包版本变化/删除，其他变化为重算元数据。原package/ESLint/states模型/webServer保持原样。
+- Chromium检查50州/55过滤案例、model初值与motto编辑、四页Header、双向切换、深链刷新/浏览器前进后退、390px无水平溢出；pageerror空。已下载打开2张最终截图：桌面aL三州正确，手机Header/工具栏/单列50州自然显示。
+- 最终中文报告 `courses/lab-reports/CS142-project4-final-analysis.md`，永久证据 `CS142-project4-evidence/run-45819599611`；本地完整工件 `D:\develops\git\github\js\cs142-project4-evidence-45819599611`，下载exit0。跨机 `gh run download 45819599611 -R edidada/cs142-s23-starters -n cs142-project4-browser-results -D <新目录>`。JS验证scripts/verify-project4.cjs随分支；无新增Python文件。本地仅静态源码/锁元数据处理和核图，无课程编译/执行。
+- 公开自学功能范围验收，非校内私有评分。CS142 Project1/5/6/7/8等仍待办；其他20门来源待确认数量不变。A4真实Vertex仍待项目/预算答复。cs61b-fa26/Ruby/Java过滤保持，全目标active。
+
 ## 2026-11-26 CS142 Project3 自学功能最终验收
 
 - 已实现官方Spring2023 Project3两题（非2026新版）：DatePicker原生DOM按月4/5/6周、相邻月置灰不可选、回调与独立导航；TableTemplate复用P2模板逻辑，先表头再选列、缺属性空串、HTML纯文本安全。来源 https://web.stanford.edu/class/cs142/project3.html 。镜像不是官方fork。
