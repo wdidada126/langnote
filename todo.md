@@ -1,3 +1,12 @@
+## 2026-11-26 CS142 Project7 四项必做及刷新会话验收
+
+- 新独立工作树D:/develops/git/github/js/cs142-project7，分支edidada/project7，最终ce5b5f74755e9489b9aaa9329d265df0f14f3f7f已推送并核对远端；独立project7.yml。官方Spring2023 ZIP镜像，非fork/非2026starter。继承Project6，覆盖官方Project7 loader/test，原测试/loader未改。
+- 登录/注销、API会话授权、评论、照片上传、注册/密码确认/清空、主工具栏问候/Logout/Add Photo实现；/session支持刷新后服务端恢复身份。原Mocha31/31，前后端原严格lint/webpack、浏览器深链/错误密码/登录/刷新/新评论/真实JPEG/注销失效/注册确认及新用户登录/390px无横溢通过，零pageerror。
+- 最终Actions https://github.com/edidada/cs142-s23-starters/actions/runs/45833127275 completed/success/headSha一致。2张图下载实际核图，原及新增评论/2份测试JPEG、新用户手机布局正确，原生表单样式基础。报告courses/lab-reports/CS142-project7-final-analysis.md；永久证据CS142-project7-evidence/run-45833127275含日志/JSON/API/hash/PNG。
+- 跨机git clone edidada/cs142-s23-starters后checkout edidada/project7；gh run download 45833127275 -R edidada/cs142-s23-starters -n cs142-project7-results -D <新目录>。本地验证脚本scripts/verify-project7.cjs已在该分支。watch34683/下载82032/依赖元数据96872均退出0，工作树干净；无本地课程执行、新增Python或后台任务待接管。
+- 首轮9a3a395/run45832804125失败为import/JSX排版6项，0dbd5a0修复后run45833037024通过；ce5b5f7再将会话控件归入工具栏，以上最终回归通过。npm元数据生成8分钟持续官方registry查询，未重启；无依赖审计自动升级。
+- 盐化密码可选项未做（必做暂明文，仅课程测试账号）；内存session/旧依赖/静态文件服务器非生产。接下来补盐化密码或Project1/8及其他课程；20门来源仍待确认，cs61b-fa26/Ruby/Java过滤保持，全目标active。
+
 ## 2026-11-26 CS142 Project6 可选功能最终验收
 
 - 最终提交6455c0cce99a7250d1534a7348b8527ab9c0e6f8，edidada/project6已推送；Actions https://github.com/edidada/cs142-s23-starters/actions/runs/45831381213 completed/success/headSha与远端一致，watch33258退出0。
