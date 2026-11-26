@@ -1,3 +1,11 @@
+## 2026-11-26 CS142 Project5 可选stepper完成及最终回归
+
+- 本节覆盖上一条“可选stepper未实现”。原独立分支edidada/project5现最终 `f33cb58d956b364abe17f953fdcac9e3e0724219` 已推送；独立工作流 https://github.com/edidada/cs142-s23-starters/actions/runs/45821408941 completed/success/headSha一致，watch退出0。本地工作树仍 `D:\develops\git\github\js\cs142-project5`。
+- 补Advanced Features默认关闭复选框、照片ID hash URL、上一张/下一张边界禁用、照片书签Link；启用时单照片、关闭恢复原所有照片。直接照片深链仍默认关闭，启用后按URL选中；刷新保留URL但按要求重置开关关闭，再启用恢复选中。React Router Link提供正常前进后退；高级模式未知照片ID错误分支已实现但未专测。
+- 最终Chromium遍历6用户/12张stepper照片，逐张ID/书签href、首尾禁用、前后历史、默认关闭、关闭恢复所有照片/再启用及刷新关闭均通过；必做6用户/12照片/13评论、真实图片解码、并发XHR/HTTP和JSON错误/竞态/390px全部回归，零pageerror，严格原ESLint和webpack通过。未放宽测试或原规则。
+- 最终3张PNG均下载实际查看：1/1两方向禁用，默认列表开关未选中，手机开关与上下文自然换行、无横溢。下载进程50373退出0，完整工件 `D:\develops\git\github\js\cs142-project5-evidence-45821408941`，永久 `courses/lab-reports/CS142-project5-evidence/final-stepper-45821408941`；最终中文报告CS142-project5-final-analysis.md新增最新验收，保留历史必做证据。跨机下载 `gh run download 45821408941 -R edidada/cs142-s23-starters -n cs142-project5-browser-results -D <新目录>`。
+- catalog及csdiy已更新Project5必做+可选验收，不再称stepper待做。CS142 Project1/6/7/8及其他课程仍待办，20门来源确认不变；A4真实Vertex仍待项目/预算答复。cs61b-fa26/Ruby/Java过滤，全目标active。本地没有课程构建/运行或新增Python文件。
+
 ## 2026-11-26 CS142 Project5 两项必做最终验收
 
 - 官方Spring2023 React版 https://web.stanford.edu/class/cs142/project5-react.html ，既有ZIP镜像非fork；独立工作树 `D:\develops\git\github\js\cs142-project5`，分支 `edidada/project5`，最终 `ef84e54413a5788ceb2ce77c5d988812f192130d` 已推送。Project2/3/4分支和原工作区未修改。

@@ -1,4 +1,18 @@
-# CS142 Project5 必做范围最终验收
+# CS142 Project5 必做与可选 stepper 最终验收
+
+## 最新：可选功能及全部回归
+
+最终提交现为 f33cb58d956b364abe17f953fdcac9e3e0724219，[运行45821408941](https://github.com/edidada/cs142-s23-starters/actions/runs/45821408941) API completed/success且headSha一致，watch退出0。下方ef84e54为历史必做验收，不再表示stepper未实现。最新[中文源码报告](https://github.com/edidada/cs142-s23-starters/blob/f33cb58d956b364abe17f953fdcac9e3e0724219/reports/project5.md)。
+
+Advanced Features默认关闭，TopBar勾选才启用单照片stepper；URL携带照片ID，上一张/下一张以Link产生历史记录，第一/最后禁用对应方向。已在真实Chromium对全部6用户/12照片检查每张内容、书签href、边界按钮、前进后退、关闭恢复完整照片、再启用与刷新默认关闭；直接打开照片深链仍默认关闭，启用后恢复URL指定照片。这一行为同时保留课程的启动默认关闭和照片级可分享地址。未知照片ID错误分支已实现但本次未专门注入。
+
+原必做6用户/12照片/13评论、并发XHR/HTTP和JSON错误、竞态、390px与pageerror全部回归通过。最新三张PNG均下载实际打开：stepper显示1/1且两端均禁用，默认照片页开关未选中，手机开关/上下文自然换行无溢出。工件及哈希/API在 `CS142-project5-evidence/final-stepper-45821408941`；下载exit0。本地没有执行课程。
+
+![最终stepper](CS142-project5-evidence/final-stepper-45821408941/stepper.png)
+![最终默认列表](CS142-project5-evidence/final-stepper-45821408941/photos.png)
+![最终手机详情](CS142-project5-evidence/final-stepper-45821408941/mobile-detail.png)
+
+## 历史：必做两题验收
 
 依据[官方Spring2023 React作业](https://web.stanford.edu/class/cs142/project5-react.html)，在既有ZIP镜像edidada/cs142-s23-starters的独立分支edidada/project5实现。不是官方fork或2026新版。最终提交ef84e54413a5788ceb2ce77c5d988812f192130d，[独立工作流45820834678](https://github.com/edidada/cs142-s23-starters/actions/runs/45820834678) API completed/success且headSha一致，watch退出0。[源码及中文报告](https://github.com/edidada/cs142-s23-starters/blob/ef84e54413a5788ceb2ce77c5d988812f192130d/reports/project5.md)。
 
