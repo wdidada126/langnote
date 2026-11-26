@@ -1,3 +1,10 @@
+## 2026-11-26 CS142 Project7 盐化密码可选项完成
+
+- 最新edidada/project7=fde475583466dbfb9219f91a63d8f504a3fd879f已推送核对；Actions https://github.com/edidada/cs142-s23-starters/actions/runs/45834196929 completed/success/headSha一致，watch32741退出0。工作树D:/develops/git/github/js/cs142-project7。
+- cs142password模块8字节随机salt+SHA1摘要，schema移除明文password；loader/注册/登录同步。按官方要求npm test加入原passwordApiTest，三个官方测试文件未改，36/36通过。真实数据库全部用户无明文、salt唯一，新注册摘要独立重算和公开字段投影通过，全部必做与刷新会话浏览器回归/严格lint/webpack通过。
+- 两张最终PNG已下载实际核图；永久CS142-project7-evidence/final-salted-45834196929含JSON/日志/图片/API/hash，最终报告CS142-project7-final-analysis.md最新节覆盖旧明文/盐化待做状态。下载11189退出0，无遗留运行句柄。跨机gh run download 45834196929 -R edidada/cs142-s23-starters -n cs142-project7-results -D <新目录>，checkout edidada/project7即可。
+- 首轮cc3f643/run45834028811仅冗余strict声明失败，fde4755修复，规则未改。课程规定SHA1方案非生产密码存储，私有评分不宣称通过。下一步Project1/8或其他课程；20门来源待确认继续，cs61b-fa26/Ruby/Java过滤保持，全目标active。本地无课程运行或新增Python。
+
 ## 2026-11-26 CS142 Project7 四项必做及刷新会话验收
 
 - 新独立工作树D:/develops/git/github/js/cs142-project7，分支edidada/project7，最终ce5b5f74755e9489b9aaa9329d265df0f14f3f7f已推送并核对远端；独立project7.yml。官方Spring2023 ZIP镜像，非fork/非2026starter。继承Project6，覆盖官方Project7 loader/test，原测试/loader未改。
