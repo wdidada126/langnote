@@ -1,3 +1,11 @@
+## 2026-11-26 CS142 Project5 两项必做最终验收
+
+- 官方Spring2023 React版 https://web.stanford.edu/class/cs142/project5-react.html ，既有ZIP镜像非fork；独立工作树 `D:\develops\git\github\js\cs142-project5`，分支 `edidada/project5`，最终 `ef84e54413a5788ceb2ce77c5d988812f192130d` 已推送。Project2/3/4分支和原工作区未修改。
+- 两项必做：真实HTTP模型的用户/详情/照片/评论导航和TopBar上下文/版本；原生XHR并发Promise、status/statusText错误、组件按URL隔离旧响应。移除DOM模型脚本，浏览器无window.cs142models。独立project5.yml最终运行 https://github.com/edidada/cs142-s23-starters/actions/runs/45820834678 API completed/success与HEAD一致，watch退出0。
+- 原package/lock/ESLint/server/model与基线diff为空；原lint吞错误，改CI直接原配置零警告再原webpack。首轮c4b92d8两项lint修复；8aef7d8测试被描述尾空格/innerText规范化影响，使用textContent保留原文比较，未删断言。最终Chromium：6用户、12照片实际解码、13评论正文/作者href/时间属性，照片深链刷新、TopBar真实版本0、3并发XHR、HTTP400/错误JSON、800ms旧路由延迟、390px无溢出，pageerror空。网络/超时/中止未专门注入、评论链接未逐条点击，边界写入报告。
+- 2张最终PNG已实际核图：桌面照片/评论归属和可读时间、手机Ellen详情/入口/顶部上下文清楚。完整工件 `D:\develops\git\github\js\cs142-project5-evidence-45820834678` 下载exit0；永久 `courses/lab-reports/CS142-project5-evidence/run-45820834678`，最终报告 `CS142-project5-final-analysis.md`。跨机 `gh run download 45820834678 -R edidada/cs142-s23-starters -n cs142-project5-browser-results -D <新目录>`。JS验证脚本随分支，无新增.py；本地仅源码/锁元数据和工件查看，未编译/执行课程。
+- 仅必做公开自学验收：可选Advanced Features单照片stepper/照片级书签仍未实现；CS142 Project1/6/7/8等及其他课程待办保留。20门来源待确认数量不变，A4真实Vertex仍待项目/预算答复，cs61b-fa26/Ruby/Java过滤保持，全目标active。
+
 ## 2026-11-26 CS142 Project4 五项功能最终验收
 
 - 官方Spring2023 React版 https://web.stanford.edu/class/cs142/project4-react.html （不是旧Angular或2026版），已有ZIP镜像，非fork；独立工作树 `D:\develops\git\github\js\cs142-project4`，分支 `edidada/project4`，最终 `05f846e1f6103c4c92e9ac948d1cc0e0e7fe2339` 已推送至edidada/cs142-s23-starters。
