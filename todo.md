@@ -1,3 +1,12 @@
+## 2026-11-26 CS142 Project1 验收及Project8来源解除
+
+- 新工作树D:/develops/git/github/js/cs142-project1，独立分支edidada/project1，最终29b3c7d768b916370456e89e192416c3d0bc085d已推送。纯XHTML/CSS实现A/B和可选C，脚本仅Actions外部验证，页面无JS/外部CSS。尺寸采用border-box，边界解释写报告。
+- 最终Actions https://github.com/edidada/cs142-s23-starters/actions/runs/45835717598 completed/success/headSha一致；W3C XHTML Strict DTD/xmllint、四A/两B尺寸、间距、矮窗不重叠、F固定/不换行/悬停与C样式通过。4截图下载实际核图，B窄窗水平溢出为作业要求，零pageerror。
+- 永久CS142-project1-evidence/run-45835717598含JSON/DTD日志/4PNG/API/hash；报告CS142-project1-final-analysis.md。跨机checkout edidada/project1；gh run download 45835717598 -R edidada/cs142-s23-starters -n cs142-project1-results -D <新目录>。watch44399/下载42251退出0，无本地课程运行。
+- 旧ff78b9c/run45835249810及8d1e609/run45835291232等待同href stylesheet load不可靠，最新加唯一查询参数修复；两旧运行明确取消（不是成功/验收），旧watch75340退出1。最终无活动旧run需接管。
+- Project8详情 https://docs.google.com/document/d/1OysNeISYIMlqw4uwvrc_uUrakLcKAIbOXznEJaGx4w0/edit ，网页工具仅标题，但PowerShell直接/export?format=txt取得完整正文200；审计CS142-project8-source-20261126.json保留来源/hash/字数。无需Google登录即可导出，不再把正文列为不可达。要求选择完整故事至少12点（最多5故事参与评分）、submission.txt和带讲解短视频；目前尚未实现。下一轮重新按export读取故事细则并选择/实现，不能仅UI烟测或报告当完成。
+- 全课程20门独立公开starter待确认与其他未完成项继续；cs61b-fa26/Ruby/Java过滤，全目标active。没有新增Python脚本。
+
 ## 2026-11-26 CS142 Project7 盐化密码可选项完成
 
 - 最新edidada/project7=fde475583466dbfb9219f91a63d8f504a3fd879f已推送核对；Actions https://github.com/edidada/cs142-s23-starters/actions/runs/45834196929 completed/success/headSha一致，watch32741退出0。工作树D:/develops/git/github/js/cs142-project7。
