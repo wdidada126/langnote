@@ -1,3 +1,11 @@
+## 2026-11-26 CS142 Project3 自学功能最终验收
+
+- 已实现官方Spring2023 Project3两题（非2026新版）：DatePicker原生DOM按月4/5/6周、相邻月置灰不可选、回调与独立导航；TableTemplate复用P2模板逻辑，先表头再选列、缺属性空串、HTML纯文本安全。来源 https://web.stanford.edu/class/cs142/project3.html 。镜像不是官方fork。
+- 仓库 `edidada/cs142-s23-starters`，独立分支 `edidada/project3`，最终 `a2a732b38c1dec69cc07117aadf26349ddc8d692` 已推送；本地 `D:\develops\git\github\js\cs142-project3` worktree，基线5599afe，原P2工作区未改。独立 `.github/workflows/project3.yml` 运行 https://github.com/edidada/cs142-s23-starters/actions/runs/45818016192 completed/success且headSha一致，watch退出0。
+- 原ESLint零warning，原HTML/package/lock/ESLint与基线diff为空；真实Chromium对72个月逐格UTC日期oracle、世纪闰年、回调/禁用/跨年/实例独立、原3张表与参考逐格对照、模板缺字段/未知列/HTML文本边界均通过，pageerror空。两张下载截图已实际打开核对，无溢出、灰色补位清楚、原表参考一致。仅公开自学范围验收，非校内私有评分。
+- 证据/最终中文报告 `courses/lab-reports/CS142-project3-final-analysis.md`、`CS142-project3-evidence/run-45818016192`（JSON、2PNG、哈希和run API）；原分支报告reports/project3.md的待运行措辞由最终验收报告覆盖。工件完整下载 `D:\develops\git\github\js\cs142-project3-evidence-45818016192`；跨机 `gh run download 45818016192 -R edidada/cs142-s23-starters -n cs142-project3-browser-results -D <新目录>`。JS验证脚本scripts/verify-project3.cjs随分支公开，无新增Python文件。本地没有课程执行/编译。
+- catalog已追加project3 lab_result并生成csdiy索引；Project1/4/5/6/7/8及其他课程待办仍保留。下一步继续已有源码未完成项目；A4真实Vertex仍待项目/预算答复。20门来源待确认未减，cs61b-fa26/Ruby/Java仍过滤，全目标active。
+
 ## 2026-11-26 A4 红队交互记录入口与 EECS498 来源复核
 
 - A4最新已推送 `1bd0de518e5e2ec5c274e34ff6c735c90998d9f4`，最终独立CI https://github.com/edidada/cs224n-w26/actions/runs/45716157266 已watch退出0/API确认completed success。离线工件完整下载 `D:\develops\git\github\py\cs224n-a4-offline-45716157266`，仍全部是假客户端，不能当作真实G/H/I破解或模型评测。
