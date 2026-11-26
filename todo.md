@@ -1,3 +1,10 @@
+## 2026-11-26 CS142 Project6 必做验收与恢复点
+
+- 最终分支 `edidada/project6`，提交 `ad2bb1c1ea961ed36226e507b6233043241524da`；Actions https://github.com/edidada/cs142-s23-starters/actions/runs/45822618621 已重新查API completed/success/headSha一致。工作树 `D:\develops\git\github\js\cs142-project6`。
+- 原Mocha11/11通过；真实MongoDB装载及临时新增用户/零照片/投影/400检查，Axios浏览器6用户12照片13评论、刷新stepper、390px无横溢和零pageerror通过。2张最终PNG已实际核图。
+- 永久报告 `courses/lab-reports/CS142-project6-final-analysis.md`，证据 `courses/lab-reports/CS142-project6-evidence/run-45822618621` 含JSON/日志/PNG/API/hash。跨机下载：`gh run download 45822618621 -R edidada/cs142-s23-starters -n cs142-project6-browser-results -D <新目录>`。原始下载会话3247已退出0，无待观察下载。
+- 可选评论气泡/评论视图仍待做；前端严格lint通过但后端lint未覆盖，不扩大验收结论。下一步推进可选项/Project7及其他课程；20门来源待确认与其他实验待办不变，cs61b-fa26/Ruby/Java过滤保持，全目标active。无本地课程运行或新增Python文件。
+
 ## 2026-11-26 CS142 Project5 可选stepper完成及最终回归
 
 - 本节覆盖上一条“可选stepper未实现”。原独立分支edidada/project5现最终 `f33cb58d956b364abe17f953fdcac9e3e0724219` 已推送；独立工作流 https://github.com/edidada/cs142-s23-starters/actions/runs/45821408941 completed/success/headSha一致，watch退出0。本地工作树仍 `D:\develops\git\github\js\cs142-project5`。
