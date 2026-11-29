@@ -1,3 +1,10 @@
+## 2026-11-29 Project8 视频发布完成；跨机恢复以此为准
+
+- 最终源码 edidada/cs142-s23-starters，分支 edidada/project8，HEAD 7b781a44eaaf59923c672fb603b446bb583b2070；独立 .github/workflows/project8.yml。Actions 46269490199 completed/success，36原测试及所选四故事专项通过。
+- 视频 https://github.com/edidada/cs142-s23-starters/releases/download/project8-tour-20261129/project8-tour.mp4 已公开，标签 project8-tour-20261129 指向最终HEAD；HTTP200/GitHub资产SHA256核对一致，92.510023秒<168秒。五段帧已核看，明确合成英文讲解；无完整人工听音或私有评分声明。
+- 最终证据 courses/lab-reports/CS142-project8-evidence/final-46269490199（run/release API、测试、截图、manifest、哈希、video-audit）；结论见 CS142-project8-final-analysis.md。本地下载目录 D:\develops\git\github\js\cs142-project8-evidence-46269490199，下载已结束，没有待续下载/监视句柄。
+- 换电脑：git clone git@github.com:edidada/cs142-s23-starters.git；git checkout edidada/project8；核对上述HEAD。脚本 scripts/verify-project8-baseline.cjs、verify-project8.cjs、record-project8-tour.cjs 都已入此分支；无需复制本机临时脚本。工件可 gh run download 46269490199 -R edidada/cs142-s23-starters -n cs142-project8-results -D <新目录>；视频/manifest/哈希可从Release下载。台账仓库master保存所有恢复说明。
+- 全目标仍active：83门课程中20门独立公开starter待确认，其他实验仍有待办。cs61b-fa26/Ruby/Java继续过滤。下一步继续remaining-sources.md来源调查或允许课程未完成实验；CS224n A4真实云评测仍缺项目/预算等条件。没有新增Python文件或本地课程运行。
 ## 2026-11-29 Project8 功能验收与视频制作恢复点
 
 - 四故事#1资料摘要3/#4活动流4/#6点赞4/#8自动侧栏3=14点，功能基线5acc519a1a81f7c569b87eacf2d0ce556bc6d372/run45838035409已重新查completed/success。原Mocha36项、必做浏览器及14点专项通过：8用户摘要、20并发幂等点赞/多会话持久化、另一会话上传侧栏自动缩略图、前五/刷新/五事件类型、390px零pageerror。两活动图已实际核图，完整下载97728退出0。
