@@ -1,3 +1,10 @@
+## 2026-11-30 HW3 CPU/CUDA编译终态成功；HW4数据CI恢复点
+
+- HW3当前8b12a34f47827e183526105b6bed43b6e764c8b5/run46319617471 completed/success，两job完成，watch27400退出0。CPU72通过68 CUDA跳过，CUDA12.6.3/sm75成功编译链接扩展，无GPU运行。两job工件与run API已下载读取入courses/lab-reports/CMU10414-hw3-evidence/verified-46319617471/。覆盖下方“编译中”；HW3仍待真实GPU的68项测试及性能测量。
+- 新推进HW4 D:/develops/git/github/py/dlsys-hw4，独立edidada/hw4与hw4.yml，ff2ccf4ac68b301a158e0893f682b3eafc594fc5已推送。只实现CIFAR10/PTB数据管道、复用HW2 DataLoader/变换及HW3原生后端/CMake修复，未改测试。CIFAR完整数据作者归档MD5，PTB固定wojzaremba/lstm 76870253cfca069477f06b7056af87f98490b6eb并记录下载SHA256；CI只跑原test_cifar_ptb_data.py，不代表全HW4。
+- HW4 run46319943845已排队（push），下一步同run view/watch，不重复触发；若失败log-failed查真实日志。成功后下载dlsys-hw4-cpu-results到新目录，核对完整样本/词表、原数据测试与CUDA跳过；更新报告/catalog。无本地课程执行、编译或新增Python脚本。
+- HW4 ND算子、flip/pad、卷积/ResNet9、RNN/LSTM/Embedding/LanguageModel、完整CIFAR/PTB训练仍未实现；HW2训练差异仍待查。20门独立公开starter仍待确认，整体active；cs61b-fa26/Ruby/Java过滤保持。后续Python工具只放ai_agent_scripts/py。
+
 ## 2026-11-30 HW3实现与CPU验收，CUDA编译运行中
 
 - 覆盖下方HW3仅四视图状态。edidada/dlsys-hw3分支edidada/hw3，当前8b12a34f47827e183526105b6bed43b6e764c8b5已推送；Python四视图、CPU五部分、CUDA四部分源码已实现。新增独立.github/workflows/hw3.yml和reports/hw3.md；原测试/notebook未改，没有本地课程编译/运行，无新增Python脚本。
