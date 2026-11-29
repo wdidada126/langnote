@@ -1,3 +1,11 @@
+## 2026-11-30 HW4卷积与ResNet9进度/最终复验
+
+- 当前edidada/dlsys-hw4的edidada/hw4最终推送c0caf8ce6160d0107018a4de86363ac5be916d60，源码D:/develops/git/github/py/dlsys-hw4。已实现flip/pad、dilate/undilate、im2col卷积与Tensor组成的输入/权重梯度、nn.Conv；复用HW2 nn并保留BatchNorm2d。ResNet9按官方结构图实现，图中32→128连不上前层64，采用64→128；新增CIFAR完整epoch训练/评估接口与优化器device保留。没有本地课程运行/编译，原测试未改。
+- 83a8b2b/run46320513646 failure：ND原59通过59 CUDA跳过，卷积92通过/唯一ResNet9未实现失败/90 CUDA跳过/2训练未选。已下载读取工件/API并入courses/lab-reports/CMU10414-hw4-evidence/conv-46320513646/，没有用缩小测试解决失败。00a3c85补ResNet9后run46320661531原ND与卷积步骤success，仍在完整数据下载；尚不能用步骤成功当整run成功。
+- 最新c0caf8c/run46320692551已触发，新增数据之后的原test_train_cifar10一批回归；同run view/watch，勿重复触发。完整CIFAR/PTB下载与数据测试、原训练回归仍无终态结论。不要把一批训练当完整数据训练验收。终态后下载dlsys-hw4-cpu-results，核对ND/卷积/原数据/训练XML日志和数据哈希，再更新报告/catalog。
+- 旧run46319943845(ff2ccf4)与46320283591(a313422)因已被新代码取代、重复下载而主动cancel；非观察超时失败，也未据此重启相同代码。watch52236/25525可在原机收尾；失败卷积watch55974应退出1。保留00a3c85和最新c0caf8c运行观察，以API终态为准。
+- RNN/LSTM/Embedding/LanguageModel及完整CIFAR/PTB训练仍未完成；HW3真实GPU68项/性能、HW2训练复现差异仍待查。20门独立公开starter待确认，其余课程继续，cs61b-fa26/Ruby/Java过滤，整体active。新Python工具只放中央ai_agent_scripts/py。
+
 ## 2026-11-30 HW4 Part1实施与实际失败恢复点
 
 - 当前HW4 D:/develops/git/github/py/dlsys-hw4，edidada/hw4已推a31342205e7cb38faf2a5a13987b11445abe99f8。保留HW4新接口按函数迁移HW2自动微分/梯度与HW3视图；已实施原生ND前向、Tanh、稳定LogSumExp和Stack/Split互反梯度。没有本地课程执行，只有AST/差异检查。
