@@ -1,3 +1,10 @@
+## 2026-11-30 HW4 Part1实施与实际失败恢复点
+
+- 当前HW4 D:/develops/git/github/py/dlsys-hw4，edidada/hw4已推a31342205e7cb38faf2a5a13987b11445abe99f8。保留HW4新接口按函数迁移HW2自动微分/梯度与HW3视图；已实施原生ND前向、Tanh、稳定LogSumExp和Stack/Split互反梯度。没有本地课程执行，只有AST/差异检查。
+- 7ba1803/run46320173876 failure，原Part1 55 passed/4 failed/59 CUDA skipped；实际日志定位PowerScalar误用NumPy power API及Tanh的1-Tensor不支持。a313422改原生幂与负号加法，没有改测试。失败工件/API保存在courses/lab-reports/CMU10414-hw4-evidence/failed-46320173876/，watch40725已退出1。
+- 最新run46320283591正在复验（watch25525）；先查同run终态，不重复触发。早先仅数据版本ff2ccf4/run46319943845仍在Download complete public datasets，watch52236保留；未超时/失败前不凭等待重启。下载CIFAR官方URL已只读HEAD验证重定向cave.cs.toronto.edu并200/170498071字节，不代表远端数据下载成功。终态后下载dlsys-hw4-cpu-results，核对nd-tests、数据测试、数据哈希与CUDA跳过。
+- 尚缺flip/pad、Conv/ResNet9、RNN/LSTM/Embedding/LanguageModel和完整训练等；不能称HW4验收。HW3最终CPU72过/CUDA编译过，GPU运行68项及性能仍缺；HW2训练复现差异仍待查。20门独立公开starter来源待确认，其余实验继续，cs61b-fa26/Ruby/Java保持过滤，整体active。
+
 ## 2026-11-30 HW3 CPU/CUDA编译终态成功；HW4数据CI恢复点
 
 - HW3当前8b12a34f47827e183526105b6bed43b6e764c8b5/run46319617471 completed/success，两job完成，watch27400退出0。CPU72通过68 CUDA跳过，CUDA12.6.3/sm75成功编译链接扩展，无GPU运行。两job工件与run API已下载读取入courses/lab-reports/CMU10414-hw3-evidence/verified-46319617471/。覆盖下方“编译中”；HW3仍待真实GPU的68项测试及性能测量。
