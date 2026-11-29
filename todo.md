@@ -1,3 +1,9 @@
+## 2026-11-30 HW2实施与CI恢复点（未验收）
+
+- edidada/dlsys-hw2，本机D:/develops/git/github/py/dlsys-hw2，独立edidada/hw2与hw2.yml。官方基线efd456b97e22fd3ce49d338bad1249a104147816，按Q0导入HW1，已实现初始化/nn/稳定log算子/优化器/数据/三残差块MLPResNet。原测试/notebook/data未改，本地仅AST/差异。
+- b1bb8fe05f5897a0f72c940759489b156dcfc348/run46318396302失败：原93项80通过13失败，均优化器float64梯度写入float32参数断言，独立检查与十轮训练未执行。9f6c142已推送修复：优化器复制梯度并转换到参数dtype，不修改原grad；下一步gh run list -R edidada/dlsys-hw2 --branch edidada/hw2，检查9f6c142对应运行，勿把旧失败当新运行结论。
+- 中央脚本py/verify_dlsys_hw2.py已提交推送ai_agent_scripts/main 844e8385902183f2f3ddbbb79b4e4312b6930802；固定包ci/verification.tar.gz SHA256 239e50ff5802775a433ad92249ec85cf268807f594f65d0fe158db18153cc021，来源双哈希见ci/verification-source.json。包含稳定/二阶、优化器、BN、DataLoader及默认完整MNIST60000/10000十轮Adam；尚未执行通过。reports/hw2.md仍为实施报告，不能称验收。
+- watch36907已退出1（首轮真实失败），无运行中的watch/download句柄；后续新CI可能运行，需API确认。最终成功后下载工件、写报告/结果，再推最终报告HEAD复验并更新catalog/csdiy。HW3/4未实现，20门来源待确认不变，cs61b-fa26/Ruby/Java过滤，全目标active。
 ## 2026-11-29 CMU 10-414 HW1 最终验收 / 下一断点
 
 - 覆盖下方HW1未实现状态。现有fork edidada/dlsys-hw1，本机D:/develops/git/github/py/dlsys-hw1；独立edidada/hw1、.github/workflows/hw1.yml，最终76995e6c15289637be1071a6661b7efbe26b0bd1已推送，远端分支HEAD一致。官方2026课表仍指此库，但源码基线实际2025-09-25 aef53fc0a64652fb280a392d9194ee70d14d093a，不虚称2026源码更新。
