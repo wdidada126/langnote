@@ -1,0 +1,155 @@
+{
+  "nonuniformVJP": true,
+  "secondDerivativeSharedGraph": true,
+  "repeatBackward": true,
+  "longDagNodes": 1501,
+  "singletonBatchMatmul": true,
+  "scalarBroadcastNegativeAxis": true,
+  "zeroPowerAtZero": true,
+  "tailSGDOracle": [
+    {
+      "examples": 1,
+      "batch": 4
+    },
+    {
+      "examples": 7,
+      "batch": 3
+    },
+    {
+      "examples": 9,
+      "batch": 1
+    },
+    {
+      "examples": 12,
+      "batch": 4
+    }
+  ],
+  "trainExamples": 60000,
+  "testExamples": 10000,
+  "training": {
+    "epochs": [
+      {
+        "epoch": 0,
+        "train": [
+          0.19770026206970215,
+          0.060066666666666664
+        ],
+        "test": [
+          0.19681505858898163,
+          0.0585
+        ]
+      },
+      {
+        "epoch": 1,
+        "train": [
+          0.14128319919109344,
+          0.042916666666666665
+        ],
+        "test": [
+          0.14942368865013123,
+          0.0448
+        ]
+      },
+      {
+        "epoch": 2,
+        "train": [
+          0.11269423365592957,
+          0.03383333333333333
+        ],
+        "test": [
+          0.12848585844039917,
+          0.0395
+        ]
+      },
+      {
+        "epoch": 3,
+        "train": [
+          0.09516703337430954,
+          0.028583333333333332
+        ],
+        "test": [
+          0.11674676835536957,
+          0.0357
+        ]
+      },
+      {
+        "epoch": 4,
+        "train": [
+          0.08206041902303696,
+          0.024533333333333334
+        ],
+        "test": [
+          0.10848281532526016,
+          0.0341
+        ]
+      },
+      {
+        "epoch": 5,
+        "train": [
+          0.07268763333559036,
+          0.022116666666666666
+        ],
+        "test": [
+          0.10320758074522018,
+          0.0317
+        ]
+      },
+      {
+        "epoch": 6,
+        "train": [
+          0.06460276991128922,
+          0.0196
+        ],
+        "test": [
+          0.09839985519647598,
+          0.0302
+        ]
+      },
+      {
+        "epoch": 7,
+        "train": [
+          0.05832018330693245,
+          0.017266666666666666
+        ],
+        "test": [
+          0.09518933296203613,
+          0.0291
+        ]
+      },
+      {
+        "epoch": 8,
+        "train": [
+          0.05303477868437767,
+          0.015716666666666667
+        ],
+        "test": [
+          0.0931672677397728,
+          0.0277
+        ]
+      },
+      {
+        "epoch": 9,
+        "train": [
+          0.04820295050740242,
+          0.013866666666666666
+        ],
+        "test": [
+          0.09112715721130371,
+          0.0274
+        ]
+      }
+    ],
+    "hiddenDim": 100,
+    "lr": 0.2,
+    "batch": 100
+  },
+  "tensorCountBeforeTraining": 1788,
+  "tensorCountAfterTraining": 2148,
+  "privateGraderSubmitted": false,
+  "dataSha256": {
+    "t10k-images-idx3-ubyte.gz": "8be8d0bbf1280248939ffa7126e45f0af5476d9b7e23398415c58ac9976591df",
+    "t10k-labels-idx1-ubyte.gz": "dea1acd74f516a7fe5404d4f2afa815fd3da07dceb42585f6a240c3a81bf1b85",
+    "train-images-idx3-ubyte.gz": "98b0ce07d1fe42f39b6a61a1a510779a7ecd2aba907e0ab9a4e431882a941b07",
+    "train-labels-idx1-ubyte.gz": "ca44db0e0f1005aedc21eb1db26a59188434444bea20b9f7f18e5900e273def9"
+  }
+}

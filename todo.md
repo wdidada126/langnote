@@ -1,3 +1,13 @@
+## 2026-11-29 CMU 10-414 HW1 最终验收 / 下一断点
+
+- 覆盖下方HW1未实现状态。现有fork edidada/dlsys-hw1，本机D:/develops/git/github/py/dlsys-hw1；独立edidada/hw1、.github/workflows/hw1.yml，最终76995e6c15289637be1071a6661b7efbe26b0bd1已推送，远端分支HEAD一致。官方2026课表仍指此库，但源码基线实际2025-09-25 aef53fc0a64652fb280a392d9194ee70d14d093a，不虚称2026源码更新。
+- 最终Actions https://github.com/edidada/dlsys-hw1/actions/runs/46272787906 completed/success/head_sha一致，watch确认已终态success退出0；原29/29测试（原文件未改）、共享图/高阶导/非均匀VJP/1501节点DAG/标量广播和尾批SGD检查通过。完整MNIST60000训练/10000测试，100隐藏单元十轮最终test loss0.0911271572/error0.0274，准确率97.26%。这十轮为额外实验，原notebook没有额外十轮交付要求；私有mugrade未提交。
+- 最终工件已下载并实际检查，永久位置courses/lab-reports/CMU10414-hw1-evidence/final-46272787906/，报告CMU10414-hw1-final-analysis.md；含原pytest日志/XML、独立每轮JSON、run API/哈希/重复运行对照。实现4ab2cb0/run46272660567也success；两运行每轮错误率一致，loss最大差2.2351741790771484e-08，数值容差1e-6通过，不宣称逐bit复现。最初字符串比较提示后已补数值审计，不重跑或改变课程测试。
+- 新Python仅D:/develops/git/github/ai_agent_scripts/py/verify_dlsys_hw1.py，已读AGENTS并更新py/README，中央main提交98b500d1804be4785c45269c0c81823c106c4ef2已推送。课程ci/verification.tar.gz固定快照SHA256=9a3755ed9ab9e1be114438dc2c0f0127464208d780aa643099f2bb07c5c0baac，来源及脚本文件哈希ci/verification-source.json；中央库private，不需要向课程workflow注入跨仓库凭据。既有课程.py按要求填充，不新增其他路径Python脚本。
+- 跨机恢复：git clone git@github.com:edidada/dlsys-hw1.git；git checkout edidada/hw1；gh run download 46272787906 -R edidada/dlsys-hw1 -n dlsys-hw1-results -D <全新目录>。hashes.json对应原工件字节；Windows Git CRLF转换后的工作树不能直接冒充同一原始字节，应在重新下载目录核验。所有课程执行在Actions，本地仅AST/源码/哈希/工件检查。
+- 下一实际候选D:/develops/git/github/py/dlsys-hw2，edidada/dlsys-hw2，目前edidada/cmu10-414-labs，HEAD efd456b97e22fd3ce49d338bad1249a104147816（2026-09-24），只读检查且未修改。hw2.ipynb包含初始化器、nn模块、LogSumExp/LogSoftmax、归一化/dropout/residual、优化器、DataLoader和MLPResNet；下一步完整读取要求并对齐HW1继承接口，建立独立edidada/hw2/hw2.yml；HW2～4仍未实现。
+- 待确认独立公开starter仍20门，其他课程/CS224n A4真实云条件待办保留；cs61b-fa26/Ruby/Java继续过滤，全目标active。无下载/watch运行句柄遗留；本节完成后先render_catalog.py、validate_catalog.py校验83门，再推送langnote HEAD:master。
+
 ## 2026-11-29 CMU 10-414 HW0 最终验收 / 下一断点
 
 - 本节覆盖HW0未实现状态，不影响其余课程。源码仓库edidada/dlsys-hw0，本机D:/develops/git/github/py/dlsys-hw0，独立分支edidada/hw0与.github/workflows/hw0.yml；最终d02518f42f8281e4b59cd36c8b652d4a0b278396已推送，远端HEAD一致。
