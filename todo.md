@@ -1,3 +1,13 @@
+## 2026-11-29 CMU 10-414 HW0 最终验收 / 下一断点
+
+- 本节覆盖HW0未实现状态，不影响其余课程。源码仓库edidada/dlsys-hw0，本机D:/develops/git/github/py/dlsys-hw0，独立分支edidada/hw0与.github/workflows/hw0.yml；最终d02518f42f8281e4b59cd36c8b652d4a0b278396已推送，远端HEAD一致。
+- Actions https://github.com/edidada/dlsys-hw0/actions/runs/46271961333 completed/success/head_sha一致，watch41027退出0，最终工件已下载且核验。原始6/6 pytest、独立尾批梯度/稳定loss、完整MNIST60000训练/10000测试：NumPy/C++ softmax各10轮最终测试error均0.07970，400隐藏单元网络20轮0.01930；全部每轮日志/JSON已永久登记courses/lab-reports/CMU10414-hw0-evidence/final-46271961333/，分析CMU10414-hw0-final-analysis.md。未提交私有mugrade，不宣称课程成绩。
+- 新增Python仅D:/develops/git/github/ai_agent_scripts/py/verify_dlsys_hw0.py，已阅读中央AGENTS并更新py/README.md，中央main提交d89bd6e2c898c0b0e57924f60256604df346aea3。中央仓库private，首轮1ddd291/run46271617409跨仓库checkout失败；bbe30ff/run46271794684改用ci/verification.tar.gz固定快照成功。包SHA256为08dbc556e67ff457e26065bcbec07bb826dd6c30a2cef1e9ca8b5d7ffdbcef19，来源/文件哈希见课程ci/verification-source.json；其他电脑无需中央私有凭据即可重跑此固定包。
+- 跨机：git clone git@github.com:edidada/dlsys-hw0.git；git checkout edidada/hw0；gh run download 46271961333 -R edidada/dlsys-hw0 -n dlsys-hw0-results -D <全新目录>。课程代码不在本地编译/训练，Actions运行；gh写操作使用edidada现有认证，不输出令牌或改变全局账户。
+- 下一实际实现候选D:/develops/git/github/py/dlsys-hw1（edidada/dlsys-hw1，现edidada/cmu10-414-labs，尚未修改）：hw1.ipynb六题涵盖forward/backward、拓扑排序、reverse-mode、softmax、网络SGD，需独立edidada/hw1和hw1.yml；原tests保留，按notebook完整要求实施。HW2～4亦未实现。
+- CMU11-785实时来源另复核：F26作业页列Hohum和Canvas，匿名只取得Hohum JS外壳，未确证可下载starter；审计CMU11785-source-20261129.json。搜索缓存不能作为源码取得证据，待确认独立公开starter仍20门。npx浏览器CLI安装无输出后仅停止自己PID83188，未宣称完成浏览器/登录核查。无待处理下载/watch进程。
+- cs61b-fa26/Ruby/Java过滤保持；CS224n A4真实云项目/预算仍缺，其他实验继续，全目标active。83门索引和来源/结果校验应在提交前运行render_catalog.py、validate_catalog.py。
+
 ## 2026-11-29 Project8 视频发布完成；跨机恢复以此为准
 
 - 最终源码 edidada/cs142-s23-starters，分支 edidada/project8，HEAD 7b781a44eaaf59923c672fb603b446bb583b2070；独立 .github/workflows/project8.yml。Actions 46269490199 completed/success，36原测试及所选四故事专项通过。
