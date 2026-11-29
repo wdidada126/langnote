@@ -1,3 +1,11 @@
+## 2026-11-29 Project8 功能验收与视频制作恢复点
+
+- 四故事#1资料摘要3/#4活动流4/#6点赞4/#8自动侧栏3=14点，功能基线5acc519a1a81f7c569b87eacf2d0ce556bc6d372/run45838035409已重新查completed/success。原Mocha36项、必做浏览器及14点专项通过：8用户摘要、20并发幂等点赞/多会话持久化、另一会话上传侧栏自动缩略图、前五/刷新/五事件类型、390px零pageerror。两活动图已实际核图，完整下载97728退出0。
+- 永久报告CS142-project8-final-analysis.md、证据CS142-project8-evidence/functional-45838035409，含JSON/日志/PNG/API/hash。源码工作树D:/develops/git/github/js/cs142-project8，独立edidada/project8与project8.yml，原Project7盐化密码继承。官方模板ZIP已下载并保留submission-template.txt，填入submission.txt；SOURCE记录SHA256。模板陈旧示例按2023正文勘误，非官方fork。
+- 最新HEAD97afc4078dd39bfc219ab464275f044420f41ce3新增真实浏览器录制+明确标注合成英文讲解；最终Actions https://github.com/edidada/cs142-s23-starters/actions/runs/46269032621 正在运行，watch62850。另ebc957e/run46268997451是前一录制实现，不替代最终HEAD。先查这两运行终态，下载最终cs142-project8-results，检查MP4/manifest/截图，发布可复现链接并更新submission.txt。视频上限14×12=168秒；目前视频与URL仍PENDING，不称Project8全部完成。
+- 初始1b35426 lint失败，48efa87/3760e1e浏览器UserList因聚合$ROOT空记录崩溃；5acc519正确保留MongoDB双美元ROOT并添加结构断言，后续功能成功。新脚本均CJS，没有新增Python或本地课程运行。
+- 跨机先checkout edidada/project8；功能证据可gh run download 45838035409 -R edidada/cs142-s23-starters -n cs142-project8-results -D <新目录>。20门独立公开starter确认及其他未完成实验继续；cs61b-fa26/Ruby/Java过滤，全目标active。
+
 ## 2026-11-26 CS142 Project1 验收及Project8来源解除
 
 - 新工作树D:/develops/git/github/js/cs142-project1，独立分支edidada/project1，最终29b3c7d768b916370456e89e192416c3d0bc085d已推送。纯XHTML/CSS实现A/B和可选C，脚本仅Actions外部验证，页面无JS/外部CSS。尺寸采用border-box，边界解释写报告。
