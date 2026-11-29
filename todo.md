@@ -1,3 +1,10 @@
+## 2026-11-30 HW2最终CI已完成；HW3部分实现恢复点
+
+- 覆盖下方HW2“最终复验中”状态：c01d0d77dd4afd5e9ce3da551db0a8438ce5bd40/run46318820609 completed/success，原93/93含memory、全部独立检查和完整MNIST十轮通过。最终工件与run API已下载读取入courses/lab-reports/CMU10414-hw2-evidence/final-46318820609/，最终报告CMU10414-hw2-final-analysis.md。
+- 最终test error3.54%/loss0.11546254；前一实现run46318501858为2.77%/0.08930049。明显差异原因未定位，不能称可重复训练。保留两次完整证据，不选较优替代最终HEAD；后续可通过相同环境/模型状态指纹调查。无私有grader提交、本地无训练。
+- HW3 D:/develops/git/github/py/dlsys-hw3，edidada/hw3已推60c8aa763793d2aeab96fbfd6b0fa3ec759e81eb，远端HEAD一致。仅reshape/permute/broadcast_to/getitem元数据视图实现，AST/差异静态检查通过，尚无该lab工作流/运行验收。下一步按hw3.ipynb九部分实现CPU/CUDA后端并新增独立hw3.yml；当前仓库GPU runner查询为0，不能把CUDA跳过当运行通过。HW4未实现。
+- 中央新增Python仍只放ai_agent_scripts/py，HW2脚本/固定归档来源见最终报告；跨机git clone各fork后checkout指定分支，gh run view/download上述run可恢复证据。全目标active，20门独立公开来源待确认，其余实验未完成；cs61b-fa26/Ruby/Java继续过滤。
+
 ## 2026-11-30 HW2实现验收，最终报告HEAD复验中
 
 - 实现9f6c142267a8fc678cc817678818bf93a40af57d/run46318501858 completed/success，watch23424退出0；原93/93含memory checks与全部独立检查通过，工件已下载读取并保存courses/lab-reports/CMU10414-hw2-evidence/implementation-46318501858/（含run API）。完整60000/10000样本默认Adam十轮最终train error0.01466667/loss0.04812192，test error0.0277/loss0.08930049；没有私有评分。

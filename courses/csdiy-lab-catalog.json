@@ -8279,10 +8279,10 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/dlsys-hw2",
           "local_path": "D:\\develops\\git\\github\\py\\dlsys-hw2",
-          "labs_status": "未实现；仅建立源码工作区",
-          "work_branch": "edidada/cmu10-414-labs",
+          "labs_status": "原93/93含memory及独立检查、完整MNIST十轮通过；最终test error3.54%，跨运行训练差异待定位；非私有评分",
+          "work_branch": "edidada/hw2",
           "checkout_status": "已克隆并建立实验分支",
-          "local_commit": "efd456b97e22fd3ce49d338bad1249a104147816"
+          "local_commit": "c01d0d77dd4afd5e9ce3da551db0a8438ce5bd40"
         },
         {
           "course": "CMU10-414",
@@ -8297,10 +8297,10 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/dlsys-hw3",
           "local_path": "D:\\develops\\git\\github\\py\\dlsys-hw3",
-          "labs_status": "未实现；仅建立源码工作区",
-          "work_branch": "edidada/cmu10-414-labs",
+          "labs_status": "仅四项Python元数据视图已实现并推送；未CI验收，CPU/CUDA等其余部分待实现",
+          "work_branch": "edidada/hw3",
           "checkout_status": "已克隆并建立实验分支",
-          "local_commit": "b8e8825b983e7f0ef494d978a1e272406b482b72"
+          "local_commit": "60c8aa763793d2aeab96fbfd6b0fa3ec759e81eb"
         },
         {
           "course": "CMU10-414",
@@ -8322,7 +8322,7 @@
         }
       ],
       "status": "公开源码已核实；期次以各仓库说明为准",
-      "labs_status": "HW0六项/原6测及完整三组MNIST已验收；HW1自动微分六题/原29测、高阶导与完整十轮MNIST测试error2.74%已验收；私有grader未提交，HW2～4仍未实现",
+      "labs_status": "HW0/HW1公开功能与完整MNIST已验收；HW2原93测/独立检查/十轮通过，最终测试error3.54%，训练复现差异待查；非私有评分。HW3仅部分视图实现未验收，HW4待实现",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/机器学习系统/CMU10-414.md",
       "csdiy_source_blob": "0a2a8877805aa9b45d8cc80f71fbb3be546e3d08",
@@ -8417,6 +8417,16 @@
           "run_url": "https://github.com/edidada/dlsys-hw1/actions/runs/46272787906",
           "report": "courses/lab-reports/CMU10414-hw1-final-analysis.md",
           "evidence": "courses/lab-reports/CMU10414-hw1-evidence/final-46272787906/independent/results.json"
+        },
+        {
+          "lab": "hw2",
+          "repository": "edidada/dlsys-hw2",
+          "branch": "edidada/hw2",
+          "commit": "c01d0d77dd4afd5e9ce3da551db0a8438ce5bd40",
+          "status": "原93/93含memory及独立检查、完整MNIST十轮通过；最终test error3.54%，跨运行训练差异待定位；非私有评分",
+          "run_url": "https://github.com/edidada/dlsys-hw2/actions/runs/46318820609",
+          "report": "courses/lab-reports/CMU10414-hw2-final-analysis.md",
+          "evidence": "courses/lab-reports/CMU10414-hw2-evidence/final-46318820609/independent/results.json"
         }
       ]
     },
@@ -10150,5 +10160,5 @@
       ]
     }
   ],
-  "progress_as_of": "2026-11-29"
+  "progress_as_of": "2026-11-30"
 }
