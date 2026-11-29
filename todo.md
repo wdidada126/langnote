@@ -1,3 +1,9 @@
+## 2026-11-30 HW2实现验收，最终报告HEAD复验中
+
+- 实现9f6c142267a8fc678cc817678818bf93a40af57d/run46318501858 completed/success，watch23424退出0；原93/93含memory checks与全部独立检查通过，工件已下载读取并保存courses/lab-reports/CMU10414-hw2-evidence/implementation-46318501858/（含run API）。完整60000/10000样本默认Adam十轮最终train error0.01466667/loss0.04812192，test error0.0277/loss0.08930049；没有私有评分。
+- 报告/完整逐轮结果已入edidada/dlsys-hw2的edidada/hw2分支，最终c01d0d77dd4afd5e9ce3da551db0a8438ce5bd40已推送；最终Actions run46318820609目前in_progress，尚不能用实现版本成功代替最终HEAD。下一步gh run view/watch 46318820609，成功后下载dlsys-hw2-results到全新目录，核对93测试/独立检查/十轮指标，再更新catalog、csdiy、最终报告并推送台账。
+- 前一节HW2待执行状态仅历史记录。源码D:/develops/git/github/py/dlsys-hw2，中央脚本/固定包位置和哈希见下节，均已推送。没有仍在运行的本地watch/download；远端最终CI需续查。HW3只读检查：D:/develops/git/github/py/dlsys-hw3基线b8e8825b983e7f0ef494d978a1e272406b482b72，含Python数组/CPU/CUDA九部分，尚未修改或执行。
+- 全目标active，20门来源待确认及其余实验仍未完成；cs61b-fa26/Ruby/Java继续过滤。本地无课程训练/编译。
 ## 2026-11-30 HW2实施与CI恢复点（未验收）
 
 - edidada/dlsys-hw2，本机D:/develops/git/github/py/dlsys-hw2，独立edidada/hw2与hw2.yml。官方基线efd456b97e22fd3ce49d338bad1249a104147816，按Q0导入HW1，已实现初始化/nn/稳定log算子/优化器/数据/三残差块MLPResNet。原测试/notebook/data未改，本地仅AST/差异。
