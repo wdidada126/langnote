@@ -1,3 +1,11 @@
+## 2026-11-30 HW4序列模型与训练接口已实施，原模型步骤通过
+
+- 当前edidada/dlsys-hw4/edidada/hw4已推2c0eac6616da73c32c1ddd4a0d2334b5a742c0ec（本机D:/develops/git/github/py/dlsys-hw4）。新增RNNCell/RNN、LSTMCell/LSTM、Embedding、LanguageModel、稳定Sigmoid；隐藏状态默认零、多层与显式初值、bias/非线性选项依课程接口。Embedding按手册one-hot投影，不能宣称大词表内存优化。
+- PTB训练/评估已实施：跨批hidden.detach截断BPTT、尾段next-token、按token加权准确率/损失、可选全局梯度范数裁剪；SGD/Adam共用Optimizer裁剪。原数据/测试/notebook未改。AST/差异在本地检查，不执行课程。
+- run46321044476（watch74605）目前in_progress：原ND、卷积（含ResNet9）、序列模型步骤均success，仍在Download complete public datasets，不能称完整CI或训练通过。已保存API快照courses/lab-reports/CMU10414-hw4-evidence/sequence-46321044476/run-in-progress.json。下一步同run view/watch；终态后下载dlsys-hw4-cpu-results，读取sequence-tests.xml/log、数据哈希、原数据测试、CIFAR一批与PTB20行训练回归。成功后仍需独立检查和完整CIFAR/PTB训练，不能用小回归代替。
+- 早先46320692551(c0caf8c，watch8950)与46320661531(00a3c85)也在数据下载；没有重新触发相同提交。它们已被序列实现取代，可为减少重复下载主动取消，须记录主动cancel而非失败。46319943845/46320283591早已主动取消；失败46320513646工件保存。API瞬时TLS超时不是CI终态。
+- 尚待独立卷积二阶/随机VJP等检查，完整CIFAR训练、完整PTB的RNN/LSTM训练与真实GPU验证；既有原训练回归也尚无下载完成证据。HW3 GPU68项/性能、HW2训练复现差异、20门独立公开starter来源及其他课程继续，整体active；cs61b-fa26/Ruby/Java过滤保持。新Python工具只放ai_agent_scripts/py。
+
 ## 2026-11-30 HW4卷积与ResNet9进度/最终复验
 
 - 当前edidada/dlsys-hw4的edidada/hw4最终推送c0caf8ce6160d0107018a4de86363ac5be916d60，源码D:/develops/git/github/py/dlsys-hw4。已实现flip/pad、dilate/undilate、im2col卷积与Tensor组成的输入/权重梯度、nn.Conv；复用HW2 nn并保留BatchNorm2d。ResNet9按官方结构图实现，图中32→128连不上前层64，采用64→128；新增CIFAR完整epoch训练/评估接口与优化器device保留。没有本地课程运行/编译，原测试未改。

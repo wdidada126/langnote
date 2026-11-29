@@ -13,3 +13,7 @@ Part3已实施flip/pad、dilate/undilate、im2col卷积前向与Tensor算子组�
 RNN/LSTM/Embedding/LanguageModel及完整CIFAR/PTB训练仍待完成，以上实现尚待最终CI。原测试未修改。没有本地课程运行/编译，没有私有评分提交。CUDA运行依然需要GPU，跳过不算通过。
 
 00a3c85/run46320661531的原ND/卷积步骤已success，完整数据下载中；最终c0caf8ce6160d0107018a4de86363ac5be916d60/run46320692551新增原一批训练回归后复验，整run未完成。完整训练和序列模型仍待办。
+
+## 序列模型实施与当前证据（2026-11-30）
+
+当前2c0eac6616da73c32c1ddd4a0d2334b5a742c0ec已实现RNN/LSTM多层模型、Embedding、LanguageModel和PTB训练/评估（隐藏状态脱图、尾批、全局范数裁剪），稳定Sigmoid通过LogSumExp表达。run46321044476原ND/卷积/序列步骤均success，完整数据下载中；API快照保留，不当作终态成功。覆盖前文“序列未实现”；完整训练和GPU运行仍未验收。旧HW1遗留apps parse_mnist/softmax_loss/nn_epoch及非本次七部分必做的EWisePow仍为模板占位，不扩大为模板所有函数已完成。下一步核验原训练回归，再补独立检查与完整数据训练。
