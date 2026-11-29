@@ -1,3 +1,11 @@
+## 2026-11-30 HW3实现与CPU验收，CUDA编译运行中
+
+- 覆盖下方HW3仅四视图状态。edidada/dlsys-hw3分支edidada/hw3，当前8b12a34f47827e183526105b6bed43b6e764c8b5已推送；Python四视图、CPU五部分、CUDA四部分源码已实现。新增独立.github/workflows/hw3.yml和reports/hw3.md；原测试/notebook未改，没有本地课程编译/运行，无新增Python脚本。
+- 2e780fe/run46319406805编译后测试收集失败：CMake Python3.12与pytest3.11 ABI不符；dd74d51绑定同一解释器修复。run46319531536 completed/success，72通过68 CUDA跳过，工件/API入courses/lab-reports/CMU10414-hw3-evidence/cpu-46319531536/。同SHA重复push run46319528998主动取消，不是观察超时重跑。
+- 当前复验run46319617471（8b12a34）CPU job已success，CUDA12.6.3容器job正在Initialize containers；watch进程句柄27400尚在观察。跨机gh run view/watch 46319617471 -R edidada/dlsys-hw3，勿重复触发。终态后下载dlsys-hw3-cpu-results与dlsys-hw3-cuda-compile-results到新证据目录，检查CUDA编译日志/实际扩展，更新课程报告/catalog。若失败先gh run view --log-failed。
+- CUDA实现16x16共享内存矩阵乘及跨步/逐元素/归约核，目前无GPU runner，68 CUDA运行项和性能测量仍缺证据；compile通过也不算GPU运行通过。HW3未全验收，HW4未实现。HW2跨运行训练差异仍待查。
+- 全目标active，20门独立公开starter仍待确认，其余实验继续；cs61b-fa26/Ruby/Java过滤保持。详细报告courses/lab-reports/CMU10414-hw3-analysis.md。中央新增Python只能ai_agent_scripts/py，脚本需遵守AGENTS。
+
 ## 2026-11-30 HW2最终CI已完成；HW3部分实现恢复点
 
 - 覆盖下方HW2“最终复验中”状态：c01d0d77dd4afd5e9ce3da551db0a8438ce5bd40/run46318820609 completed/success，原93/93含memory、全部独立检查和完整MNIST十轮通过。最终工件与run API已下载读取入courses/lab-reports/CMU10414-hw2-evidence/final-46318820609/，最终报告CMU10414-hw2-final-analysis.md。
