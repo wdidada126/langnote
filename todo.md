@@ -1,3 +1,9 @@
+## 2026-11-30 HW2同runner双进程完整训练复现调查
+
+- 静态确认9f6c142到c01d0d77仅reports两文件变化，训练源码/工作流不变；历史2.77%与3.54%测试错误率差异仍未解释，不能归因报告改动或宣称确定性。
+- 已推dlsys-hw2/edidada/hw2 db223eb86c3bc06daef5012a6b4157d9d06534ca，新增独立hw2-reproducibility.yml：同runner两个新Python进程各跑完整原验证与默认MNIST十轮；保存lscpu/NumPy配置/pip版本，比较配置、完整epoch历史、最终指标和数据SHA256。run46427290861已确认in_progress；原回归46427290543也在运行。两进程相等也只能证明本次同机复现，不能单独解释跨runner历史差异。
+- HW4报告更新提交6decac4仅文档并skip ci；现有完整训练46424459740与原回归46426259202仍in_progress，没有重启。下一步读取上述已有run终态和工件；本地未运行课程代码，Ruby/Java/cs61b-fa26过滤及全目标保持。
+
 ## 2026-11-30 HW4最终HEAD独立数值检查复验
 
 - run46426259202的independent job已success，下载原日志/JSON确认commit f82fde4eca304c8902eb9e6f9ed221eef5cd18f7；三个非方形卷积随机VJP/混合二阶、稳定Sigmoid、序列续接、PTB尾批与全局裁剪通过。工件及哈希已归档independent-final-46426259202。
