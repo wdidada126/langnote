@@ -1,0 +1,54 @@
+{
+  "source_commit": "92d903bdc65c3139ce9bec1c73fa5c310d057bd6",
+  "notebook_sha256": "e78328fd5e06067aa7756de6814d5a29cd997c8183be6130213392ee32a7e9ba",
+  "cells": {
+    "70": {
+      "type": "markdown",
+      "source": "You will now use your convolutional layer to implement a model similar to _ResNet9_, which is known to be a reasonable model for getting good accuracy on CIFAR-10 quickly (see [here](https://github.com/davidcpage/cifar10-fast)). Our main change is that we used striding instead of pooling and divided all of the channels by 4 for the sake of performance (as our framework is not as well-optimized as industry-grade frameworks).\n\nIn the figure below, before the first linear layer, you should \"flatten\" the tensor. You can use the module `Flatten` in `nn_basic.py`, or you can simply use `.reshape` in the `forward()` method of your ResNet9.\n\nMake sure that you pass the device to all modules in your model; otherwise, you will get errors about mismatched devices when trying to run with CUDA.\n\n<center><img src=\"https://github.com/dlsyscourse/hw4/blob/main/ResNet9.png?raw=true\" alt=\"ResNet9\" style=\"width: 400px;\" /></center>\n\nWe have tried to make it easier to pass the tests here than for previous assignments where you have implemented models. In particular, we are just going to make sure it has the right number of parameters and similar accuracy and loss after 1 or 2 batches of CIFAR-10."
+    },
+    "77": {
+      "type": "markdown",
+      "source": "Now, you can train your model on CIFAR-10 using the following code. Note that this is likely going to be quite slow, and also  not all that accurate due to the lack of data augmentation. You should expect it to take around 500s per epoch."
+    },
+    "78": {
+      "type": "code",
+      "source": "import sys\nsys.path.append('./python')\nsys.path.append('./apps')\nimport needle as ndl\nfrom models import ResNet9\nfrom simple_ml import train_cifar10, evaluate_cifar10\n\ndevice = ndl.cpu()\ndataset = ndl.data.CIFAR10Dataset(\"data/cifar-10-batches-py\", train=True)\ndataloader = ndl.data.DataLoader(\\\n         dataset=dataset,\n         batch_size=128,\n         shuffle=True,)\nmodel = ResNet9(device=device, dtype=\"float32\")\ntrain_cifar10(model, dataloader, n_epochs=10, optimizer=ndl.optim.Adam,\n      lr=0.001, weight_decay=0.001)\nevaluate_cifar10(model, dataloader)"
+    },
+    "88": {
+      "type": "markdown",
+      "source": "## Part 7: Training a word-level language model [10 points]\n\nFinally, you will use the `RNN` and `LSTM` components you have written to construct a language model that we will train on the Penn Treebank dataset.\n\nFirst, in `python/needle/nn/nn_sequence.py` implement `Embedding`. Consider we have a dictionary with 1000 words. Then for a word which indexes into this dictionary, we can represent this word as a one-hot vector of size 1000, and then use a linear layer to project this to a vector of some embedding size.\n\nIn `apps/models.py`, you can now implement `LanguageModel`. Your language model should consist of \n\n- An embedding layer (which maps word IDs to embeddings) \n- A sequence model (either RNN or LSTM)\n- A linear layer (which outputs probabilities of the next word)\n\nIn `apps/simple_ml.py` implement `epoch_general_ptb`, `train_ptb`, and `evaluate_ptb`."
+    },
+    "92": {
+      "type": "markdown",
+      "source": "Now, you can train your language model on the Penn Treebank dataset:"
+    },
+    "93": {
+      "type": "code",
+      "source": "import needle as ndl\nsys.path.append('./apps')\nfrom models import LanguageModel\nfrom simple_ml import train_ptb, evaluate_ptb\n\ndevice = ndl.cpu()\ncorpus = ndl.data.Corpus(\"data/ptb\")\ntrain_data = ndl.data.batchify(corpus.train, batch_size=16, device=ndl.cpu(), dtype=\"float32\")\nmodel = LanguageModel(30, len(corpus.dictionary), hidden_size=10, num_layers=2, seq_model='rnn', device=ndl.cpu())\ntrain_ptb(model, train_data, seq_len=1, n_epochs=1, device=device)\nevaluate_ptb(model, train_data, seq_len=40, device=device)"
+    }
+  },
+  "current_run": 46424459740,
+  "current_scope": "full datasets one epoch; not exact notebook configuration",
+  "remaining_exact_examples": {
+    "cifar": {
+      "epochs": 10,
+      "batch_size": 128,
+      "optimizer": "Adam",
+      "lr": 0.001,
+      "weight_decay": 0.001,
+      "evaluation": "notebook uses training loader; additionally evaluate untouched test split"
+    },
+    "ptb": {
+      "model": "rnn",
+      "embedding_size": 30,
+      "hidden_size": 10,
+      "layers": 2,
+      "batch_size": 16,
+      "training_seq_len": 1,
+      "epochs": 1,
+      "evaluation_seq_len": 40,
+      "evaluation": "notebook uses train_data; additionally evaluate test_data"
+    }
+  },
+  "private_grader_submission": false
+}

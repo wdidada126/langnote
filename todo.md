@@ -1,3 +1,9 @@
+## 2026-11-30 HW4官方训练示例范围核对
+
+- 原notebook第78格CIFAR实际为10轮Adam，93格PTB为embedding30/hidden10/两层RNN/batch16/seq_len1一轮，评估seq_len40；不是当前诊断配置。原cell/整notebookSHA256已保存notebook-training-scope/scope.json，范围报告CMU10414-hw4-training-scope.md。
+- 当前run46424459740的三个job已复查仍活跃：CIFAR完整数据下载，RNN/LSTM完整一轮训练/测试。原回归46424099259也仍在下载，独立jobsuccess；没有据无输出判停。完成后读取工件再补官方示例配置，不把一轮诊断当10轮收敛/官方同配置。
+- 原示例评估训练集，后续需明确训练集与未参与更新的测试集；另保留完整数据/步数/逐轮指标与参数哈希。GPU/其他课程仍未验收，总目标active，Ruby/Java及cs61b-fa26继续跳过。
+
 ## 2026-11-30 HW4独立导数检查通过，完整数据一轮训练已启动
 
 - run46424099259独立job成功，已下载读取原JSON/日志：3非方形/不同stride-padding卷积随机VJP及混合二阶导数、极值Sigmoid前反向、RNN/LSTM分段续接、PTB尾批及SGD/Adam全局梯度裁剪通过。原始结果与SHA256归档independent-46424099259。主cpu下载仍活跃，不声称整个run通过。
