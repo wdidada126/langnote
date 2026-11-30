@@ -1,0 +1,65 @@
+Using needle backend
+{
+  "commit": "281f00a71cdcec87c2c779445328feda0c9e5f01",
+  "mode": "checks",
+  "device": "cpu()",
+  "epochs": 1,
+  "privateGraderSubmitted": false,
+  "status": "completed",
+  "nonuniformConvVjpAndMixedDerivative": [
+    {
+      "input": [
+        1,
+        5,
+        6,
+        2
+      ],
+      "kernel": [
+        3,
+        2,
+        2,
+        3
+      ],
+      "stride": 2,
+      "padding": 1,
+      "mixedDerivative": true
+    },
+    {
+      "input": [
+        2,
+        4,
+        5,
+        1
+      ],
+      "kernel": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "stride": 2,
+      "padding": 2,
+      "mixedDerivative": true
+    },
+    {
+      "input": [
+        1,
+        6,
+        7,
+        2
+      ],
+      "kernel": [
+        2,
+        3,
+        2,
+        2
+      ],
+      "stride": 3,
+      "padding": 0,
+      "mixedDerivative": true
+    }
+  ],
+  "stableSigmoidForwardBackward": true,
+  "sequenceContinuation": true,
+  "ptbTailAndGlobalNormClipping": true
+}
