@@ -1,0 +1,282 @@
+[
+  {
+    "source": "int f(){return 0;}",
+    "mode": "-koopa",
+    "returncode": 1,
+    "diagnostic": "program requires exactly one parameterless int main\n",
+    "output_preserved": true
+  },
+  {
+    "source": "int f(){return 0;}",
+    "mode": "-riscv",
+    "returncode": 1,
+    "diagnostic": "program requires exactly one parameterless int main\n",
+    "output_preserved": true
+  },
+  {
+    "source": "void main(){}",
+    "mode": "-koopa",
+    "returncode": 1,
+    "diagnostic": "program requires exactly one parameterless int main\n",
+    "output_preserved": true
+  },
+  {
+    "source": "void main(){}",
+    "mode": "-riscv",
+    "returncode": 1,
+    "diagnostic": "program requires exactly one parameterless int main\n",
+    "output_preserved": true
+  },
+  {
+    "source": "int main(int x){return x;}",
+    "mode": "-koopa",
+    "returncode": 1,
+    "diagnostic": "program requires exactly one parameterless int main\n",
+    "output_preserved": true
+  },
+  {
+    "source": "int main(int x){return x;}",
+    "mode": "-riscv",
+    "returncode": 1,
+    "diagnostic": "program requires exactly one parameterless int main\n",
+    "output_preserved": true
+  },
+  {
+    "source": "int main(){return 0;}int main(){return 1;}",
+    "mode": "-koopa",
+    "returncode": 1,
+    "diagnostic": "program requires exactly one parameterless int main\n",
+    "output_preserved": true
+  },
+  {
+    "source": "int main(){return 0;}int main(){return 1;}",
+    "mode": "-riscv",
+    "returncode": 1,
+    "diagnostic": "program requires exactly one parameterless int main\n",
+    "output_preserved": true
+  },
+  {
+    "source": "int main(){return missing();}",
+    "mode": "-koopa",
+    "returncode": 1,
+    "diagnostic": "undefined or shadowed function: missing\n",
+    "output_preserved": true
+  },
+  {
+    "source": "int main(){return missing();}",
+    "mode": "-riscv",
+    "returncode": 1,
+    "diagnostic": "undefined or shadowed function: missing\n",
+    "output_preserved": true
+  },
+  {
+    "source": "int main(){return f();}int f(){return 1;}",
+    "mode": "-koopa",
+    "returncode": 1,
+    "diagnostic": "undefined or shadowed function: f\n",
+    "output_preserved": true
+  },
+  {
+    "source": "int main(){return f();}int f(){return 1;}",
+    "mode": "-riscv",
+    "returncode": 1,
+    "diagnostic": "undefined or shadowed function: f\n",
+    "output_preserved": true
+  },
+  {
+    "source": "int f(int x){return x;}int main(){return f();}",
+    "mode": "-koopa",
+    "returncode": 1,
+    "diagnostic": "argument count mismatch: f\n",
+    "output_preserved": true
+  },
+  {
+    "source": "int f(int x){return x;}int main(){return f();}",
+    "mode": "-riscv",
+    "returncode": 1,
+    "diagnostic": "argument count mismatch: f\n",
+    "output_preserved": true
+  },
+  {
+    "source": "int f(int x){return x;}int main(){return f(1,2);}",
+    "mode": "-koopa",
+    "returncode": 1,
+    "diagnostic": "argument count mismatch: f\n",
+    "output_preserved": true
+  },
+  {
+    "source": "int f(int x){return x;}int main(){return f(1,2);}",
+    "mode": "-riscv",
+    "returncode": 1,
+    "diagnostic": "argument count mismatch: f\n",
+    "output_preserved": true
+  },
+  {
+    "source": "void f(){}int main(){return f();}",
+    "mode": "-koopa",
+    "returncode": 1,
+    "diagnostic": "void call used as a value\n",
+    "output_preserved": true
+  },
+  {
+    "source": "void f(){}int main(){return f();}",
+    "mode": "-riscv",
+    "returncode": 1,
+    "diagnostic": "void call used as a value\n",
+    "output_preserved": true
+  },
+  {
+    "source": "void f(){return 1;}int main(){return 0;}",
+    "mode": "-koopa",
+    "returncode": 1,
+    "diagnostic": "void function cannot return a value\n",
+    "output_preserved": true
+  },
+  {
+    "source": "void f(){return 1;}int main(){return 0;}",
+    "mode": "-riscv",
+    "returncode": 1,
+    "diagnostic": "void function cannot return a value\n",
+    "output_preserved": true
+  },
+  {
+    "source": "int main(){return;}",
+    "mode": "-koopa",
+    "returncode": 1,
+    "diagnostic": "int function requires a return value\n",
+    "output_preserved": true
+  },
+  {
+    "source": "int main(){return;}",
+    "mode": "-riscv",
+    "returncode": 1,
+    "diagnostic": "int function requires a return value\n",
+    "output_preserved": true
+  },
+  {
+    "source": "int f(int x,int x){return x;}int main(){return 0;}",
+    "mode": "-koopa",
+    "returncode": 1,
+    "diagnostic": "duplicate parameter: x\n",
+    "output_preserved": true
+  },
+  {
+    "source": "int f(int x,int x){return x;}int main(){return 0;}",
+    "mode": "-riscv",
+    "returncode": 1,
+    "diagnostic": "duplicate parameter: x\n",
+    "output_preserved": true
+  },
+  {
+    "source": "int g;int g(){return 1;}int main(){return 0;}",
+    "mode": "-koopa",
+    "returncode": 1,
+    "diagnostic": "duplicate or reserved global: g\n",
+    "output_preserved": true
+  },
+  {
+    "source": "int g;int g(){return 1;}int main(){return 0;}",
+    "mode": "-riscv",
+    "returncode": 1,
+    "diagnostic": "duplicate or reserved global: g\n",
+    "output_preserved": true
+  },
+  {
+    "source": "int getint(){return 1;}int main(){return 0;}",
+    "mode": "-koopa",
+    "returncode": 1,
+    "diagnostic": "duplicate or reserved global: getint\n",
+    "output_preserved": true
+  },
+  {
+    "source": "int getint(){return 1;}int main(){return 0;}",
+    "mode": "-riscv",
+    "returncode": 1,
+    "diagnostic": "duplicate or reserved global: getint\n",
+    "output_preserved": true
+  },
+  {
+    "source": "int g=1;int h=g;int main(){return h;}",
+    "mode": "-koopa",
+    "returncode": 1,
+    "diagnostic": "undefined, initializing or nonconstant identifier: g\n",
+    "output_preserved": true
+  },
+  {
+    "source": "int g=1;int h=g;int main(){return h;}",
+    "mode": "-riscv",
+    "returncode": 1,
+    "diagnostic": "undefined, initializing or nonconstant identifier: g\n",
+    "output_preserved": true
+  },
+  {
+    "source": "const int g=g;int main(){return g;}",
+    "mode": "-koopa",
+    "returncode": 1,
+    "diagnostic": "undefined, initializing or nonconstant identifier: g\n",
+    "output_preserved": true
+  },
+  {
+    "source": "const int g=g;int main(){return g;}",
+    "mode": "-riscv",
+    "returncode": 1,
+    "diagnostic": "undefined, initializing or nonconstant identifier: g\n",
+    "output_preserved": true
+  },
+  {
+    "source": "int f(){return 1;}int main(){int f=2;return f();}",
+    "mode": "-koopa",
+    "returncode": 1,
+    "diagnostic": "undefined or shadowed function: f\n",
+    "output_preserved": true
+  },
+  {
+    "source": "int f(){return 1;}int main(){int f=2;return f();}",
+    "mode": "-riscv",
+    "returncode": 1,
+    "diagnostic": "undefined or shadowed function: f\n",
+    "output_preserved": true
+  },
+  {
+    "source": "void f(){}int main(){return 1+f();}",
+    "mode": "-koopa",
+    "returncode": 1,
+    "diagnostic": "void call used as a value\n",
+    "output_preserved": true
+  },
+  {
+    "source": "void f(){}int main(){return 1+f();}",
+    "mode": "-riscv",
+    "returncode": 1,
+    "diagnostic": "void call used as a value\n",
+    "output_preserved": true
+  },
+  {
+    "source": "int main(){return putint(1);}",
+    "mode": "-koopa",
+    "returncode": 1,
+    "diagnostic": "void call used as a value\n",
+    "output_preserved": true
+  },
+  {
+    "source": "int main(){return putint(1);}",
+    "mode": "-riscv",
+    "returncode": 1,
+    "diagnostic": "void call used as a value\n",
+    "output_preserved": true
+  },
+  {
+    "source": "int main(){return 1;}int f(){return missing();}",
+    "mode": "-koopa",
+    "returncode": 1,
+    "diagnostic": "undefined or shadowed function: missing\n",
+    "output_preserved": true
+  },
+  {
+    "source": "int main(){return 1;}int f(){return missing();}",
+    "mode": "-riscv",
+    "returncode": 1,
+    "diagnostic": "undefined or shadowed function: missing\n",
+    "output_preserved": true
+  }
+]

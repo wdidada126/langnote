@@ -1,0 +1,9 @@
+evidence/conditions/oracle.c: In function ‘case_20’:
+evidence/conditions/oracle.c:22:39: warning: division by zero [-Wdiv-by-zero]
+   22 | int case_20(void){int a=0;return a&&(1/0);}
+      |                                       ^
+evidence/conditions/oracle.c: In function ‘case_21’:
+evidence/conditions/oracle.c:23:39: warning: division by zero [-Wdiv-by-zero]
+   23 | int case_21(void){int a=1;return a||(1/0);}
+      |                                       ^
+PASS 186 GCC/RV32 scalar program cases, full a0, sp and all 12 saved registers; same-low-byte negative rejected; 40 invalid diagnostics preserved outputs

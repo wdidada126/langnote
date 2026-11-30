@@ -1,0 +1,36 @@
+fun @__sysy_function_0(%arg0: i32): i32 {
+%entry:
+  %v0 = alloc i32
+  %v1 = alloc i32
+  store %arg0, %v0
+  store 0, %v1
+  jump %while_cond_1
+%while_cond_1:
+  %t0 = load %v0
+  br %t0, %while_body_2, %while_end_3
+%while_body_2:
+  %t1 = load %v0
+  %t2 = sub %t1, 1
+  store %t2, %v0
+  %t3 = load %v0
+  %t4 = mod %t3, 2
+  br %t4, %if_then_4, %if_else_5
+%while_end_3:
+  %t8 = load %v1
+  ret %t8
+%if_then_4:
+  jump %while_cond_1
+%if_else_5:
+  jump %if_end_6
+%if_end_6:
+  %t5 = load %v1
+  %t6 = load %v0
+  %t7 = add %t5, %t6
+  store %t7, %v1
+  jump %while_cond_1
+}
+fun @main(): i32 {
+%entry:
+  %t0 = call @__sysy_function_0(10)
+  ret %t0
+}

@@ -1,0 +1,1 @@
+int main(){int a=getint(),b=getint();putint(a*17+b);putch(32);putint(a-b);putch(10);return 0;}

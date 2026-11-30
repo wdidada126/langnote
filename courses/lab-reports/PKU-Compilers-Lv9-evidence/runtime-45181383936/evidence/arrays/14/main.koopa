@@ -1,0 +1,57 @@
+fun @main(): i32 {
+%entry:
+  %v0 = alloc i32
+  %v1 = alloc i32
+  %v2 = alloc [[i32, 9], 8]
+  %v3 = alloc i32
+  store 0, %v0
+  store 0, %v1
+  jump %while_cond_1
+%while_cond_1:
+  %t0 = load %v0
+  %t1 = lt %t0, 4
+  br %t1, %while_body_2, %while_end_3
+%while_body_2:
+  %t2 = getelemptr %v2, 0
+  %t3 = getelemptr %t2, 0
+  store 0, %v3
+  jump %array_zero_cond_4
+%while_end_3:
+  %t27 = load %v1
+  ret %t27
+%array_zero_cond_4:
+  %t4 = load %v3
+  %t5 = lt %t4, 72
+  br %t5, %array_zero_body_5, %array_zero_end_6
+%array_zero_body_5:
+  %t6 = getptr %t3, %t4
+  store 0, %t6
+  %t7 = add %t4, 1
+  store %t7, %v3
+  jump %array_zero_cond_4
+%array_zero_end_6:
+  %t8 = getelemptr %v2, 0
+  %t9 = getelemptr %t8, 0
+  %t10 = getelemptr %v2, 0
+  %t11 = getelemptr %t10, 0
+  %t12 = load %t11
+  %t13 = add %t12, 1
+  store %t13, %t9
+  %t14 = load %v1
+  %t15 = getelemptr %v2, 0
+  %t16 = getelemptr %t15, 0
+  %t17 = load %t16
+  %t18 = add %t14, %t17
+  %t19 = getelemptr %v2, 7
+  %t20 = getelemptr %t19, 8
+  %t21 = load %t20
+  %t22 = add %t18, %t21
+  store %t22, %v1
+  %t23 = getelemptr %v2, 7
+  %t24 = getelemptr %t23, 8
+  store 99, %t24
+  %t25 = load %v0
+  %t26 = add %t25, 1
+  store %t26, %v0
+  jump %while_cond_1
+}

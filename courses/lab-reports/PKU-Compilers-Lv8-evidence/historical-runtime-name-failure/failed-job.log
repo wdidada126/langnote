@@ -1,0 +1,10 @@
+runtime	Verify real SysY runtime input and output	﻿2026-11-22T22:45:28.6817937Z ##[group]Run set -euo pipefail
+runtime	Verify real SysY runtime input and output	2026-11-22T22:45:28.6818271Z ^[[36;1mset -euo pipefail^[[0m
+runtime	Verify real SysY runtime input and output	2026-11-22T22:45:28.6819018Z ^[[36;1mdocker run --rm -v "$PWD:/root/compiler" -w /root/compiler maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70 bash scripts/verify-runtime-io.sh 2>&1 | tee runtime-io-runtime.log^[[0m
+runtime	Verify real SysY runtime input and output	2026-11-22T22:45:28.6846054Z shell: /usr/bin/bash -e {0}
+runtime	Verify real SysY runtime input and output	2026-11-22T22:45:28.6846365Z ##[endgroup]
+runtime	Verify real SysY runtime input and output	2026-11-22T22:45:29.3560538Z Traceback (most recent call last):
+runtime	Verify real SysY runtime input and output	2026-11-22T22:45:29.3561011Z   File "<stdin>", line 22, in <module>
+runtime	Verify real SysY runtime input and output	2026-11-22T22:45:29.3561476Z   File "<stdin>", line 19, in run
+runtime	Verify real SysY runtime input and output	2026-11-22T22:45:29.3561900Z AssertionError: (5, 'reference', -11, b'', b'2469134\n', b'')
+runtime	Verify real SysY runtime input and output	2026-11-22T22:45:29.4107029Z ##[error]Process completed with exit code 1.

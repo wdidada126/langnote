@@ -1,0 +1,1 @@
+int main(){return 1;}int f(){return missing();}

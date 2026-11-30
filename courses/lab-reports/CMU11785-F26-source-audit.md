@@ -25,3 +25,7 @@
 ## 官方 GitHub 组织近期更新复核
 
 已检查 CMU-IDeeL 的公开仓库元数据、提交和完整目录树。HWP2-Submission-Backend-Student-New 是提交 ZIP 打包后端；HW2P2-Student-Utils 只有指标及提交辅助源码，不能视为完整模型实验模板。网站 F26 的 homework/HW 命名路径仅发现两份 Bootcamp 幻灯片，未发现正式作业 starter 笔记本。未替代先前 Canvas 身份入口，不减少待确认课程数。精确提交、UTC 请求时间及路径见 [GitHub 复核证据](CMU11785-F26-github-audit.json)。未运行代码或向课程平台提交。
+
+## 2026-11-23 实际HTTP复核
+
+网页工具读取错误后，使用不经代理的匿名GET成功取得F26动态作业片段：37994字节，SHA256 0f864024e076e11822883b717286d136e28325945e5e5528d5fea235ffd938df，与11月11日完整哈希一致。实际链接仍包含Canvas课程53621及此前四个文件入口，未新增独立GitHub/ZIP/notebook直链。机器证据CMU11785-20261123-source-audit.json记录UTC读取时间、状态、哈希及全部链接。页面不变不能证明登录平台未更新，也不改变当期完整starter仍未取得的状态。

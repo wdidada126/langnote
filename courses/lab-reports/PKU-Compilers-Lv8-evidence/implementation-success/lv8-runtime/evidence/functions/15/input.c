@@ -1,0 +1,1 @@
+int f(int x){if(x)return x;else return 9;}int main(){return f(0)+f(8);}

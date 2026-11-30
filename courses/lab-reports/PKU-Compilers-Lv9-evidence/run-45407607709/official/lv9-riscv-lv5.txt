@@ -1,0 +1,24 @@
+run test in "-riscv" mode
+working directory: /tmp/tmpdp1bt2sp
+   Compiling sysy_compiler v0.1.0 (/root/compiler)
+warning: method `load` is never used
+   --> src/ir.rs:383:8
+    |
+381 | impl Operand {
+    | ------------ method in this implementation
+382 |     fn text(&self) -> String {match self {Self::Integer(v)=>v.to_string(),Self::Temporary(id)=>format!("%t{id}")}}
+383 |     fn load(&self, register: &str, output: &mut String, base: usize) {
+    |        ^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `sysy_compiler` (lib) generated 1 warning
+    Finished `release` profile [optimized] target(s) in 2.00s
+running test "0_block" ... [0;32mPASSED[0m
+running test "1_ret_from_block" ... [0;32mPASSED[0m
+running test "2_blocks" ... [0;32mPASSED[0m
+running test "3_exp" ... [0;32mPASSED[0m
+running test "4_empty_exp" ... [0;32mPASSED[0m
+running test "5_scope" ... [0;32mPASSED[0m
+running test "6_complex_scopes" ... [0;32mPASSED[0m
+[0;32mPASSED[0m (7/7)

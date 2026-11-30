@@ -1,0 +1,10 @@
+{
+  "run": 45174108205,
+  "completed_failed_job": 137690791675,
+  "failed_case": 5,
+  "failing_component": "GCC C11 reference compilation",
+  "reason": "C11 const int bound is treated as VLA and cannot have this initializer; SysY accepts compile-time const int bounds",
+  "compiler_runtime_error_observed": false,
+  "fix": "Use GCC C++17/UBSan for array reference programs; keep GCC C11 for original function programs including recursive main",
+  "status": "fix committed, remote rerun pending"
+}

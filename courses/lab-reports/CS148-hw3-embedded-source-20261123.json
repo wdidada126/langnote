@@ -1,0 +1,191 @@
+{
+  "file": "cs148-hw3-blender4_4.blend",
+  "bytes": 2187031,
+  "sha256": "68edaa67bc3e50acfe83a4781f2e751ea34264b383b84da969cfcc4358835da7",
+  "blender_file_version": "405",
+  "pointer_bytes": 8,
+  "inspection": "read-only DNA/Text parsing and Python AST; no Blender or embedded code execution",
+  "texts": [
+    {
+      "name": "simpleRT_plugin",
+      "line_records": 421,
+      "characters": 16422,
+      "source_sha256": "c30051137bb903b80ffda03da3aff06aa1c877da8919ca7e423748a0bf2e9cb3",
+      "source_encoding": "UTF-8 lines joined with LF; no extra trailing newline",
+      "markers": [
+        {
+          "line": 124,
+          "text": "        # TODO 1: Shadow Ray"
+        },
+        {
+          "line": 133,
+          "text": "        light_vec = Vector(np.ones(3)).xyz # REPLACE WITH YOUR CODE"
+        },
+        {
+          "line": 136,
+          "text": "        light_dir = np.ones(3) # REPLACE WITH YOUR CODE"
+        },
+        {
+          "line": 140,
+          "text": "        new_orig = np.ones(3) # REPLACE WITH YOUR CODE"
+        },
+        {
+          "line": 152,
+          "text": "        # TODO 2: Blinn-Phong BRDF"
+        },
+        {
+          "line": 190,
+          "text": "        color += np.array(diffuse_color) # REPLACE WITH YOUR CODE"
+        },
+        {
+          "line": 195,
+          "text": "        # FILL WITH YOUR CODE"
+        },
+        {
+          "line": 204,
+          "text": "    # TODO 3: AMBIENT"
+        },
+        {
+          "line": 212,
+          "text": "        color += np.zeros(3) # REPLACE WITH YOUR CODE"
+        },
+        {
+          "line": 218,
+          "text": "    # TODO 5: FRESNEL"
+        },
+        {
+          "line": 227,
+          "text": "        # FILL IN YOUR CODE"
+        },
+        {
+          "line": 230,
+          "text": "        reflectivity = mat.mirror_reflectivity # REPLACE WITH YOUR CODE"
+        },
+        {
+          "line": 236,
+          "text": "    # TODO 4: RECURSION AND REFLECTION"
+        },
+        {
+          "line": 246,
+          "text": "        # FILL IN YOUR CODE"
+        },
+        {
+          "line": 249,
+          "text": "        reflect_color = np.zeros(3) # REPLACE WITH YOUR CODE"
+        },
+        {
+          "line": 258,
+          "text": "        # TODO 6: TRANSMISSION"
+        },
+        {
+          "line": 268,
+          "text": "            # FILL IN YOUR CODE"
+        },
+        {
+          "line": 270,
+          "text": "                color += np.zeros(3) # REPLACE WITH YOUR CODE"
+        }
+      ],
+      "python_syntax_valid": true,
+      "functions": [
+        {
+          "name": "ray_cast",
+          "line": 26
+        },
+        {
+          "name": "RT_trace_ray",
+          "line": 55
+        },
+        {
+          "name": "RT_render_scene",
+          "line": 278
+        },
+        {
+          "name": "register",
+          "line": 412
+        },
+        {
+          "name": "unregister",
+          "line": 416
+        },
+        {
+          "name": "__init__",
+          "line": 341
+        },
+        {
+          "name": "__del__",
+          "line": 347
+        },
+        {
+          "name": "render",
+          "line": 352
+        },
+        {
+          "name": "render_scene",
+          "line": 363
+        }
+      ],
+      "source": "#  simpleRT_plugin.py\n#\n#  Blender add-on for simpleRT render engine\n#  a minimal ray tracing engine for CS148 HW3\n#\n#  Please read the handout before proceeding!\n\n\nbl_info = {\n    \"name\": \"simple_ray_tracer\",\n    \"description\": \"Simple Ray-tracer for CS 148\",\n    \"author\": \"CS148\",\n    \"version\": (0, 0, 2025),\n    \"blender\": (4, 4, 3),\n    \"wiki_url\": \"http://web.stanford.edu/class/cs148/\",\n    \"category\": \"Render\",\n}\n\n\nimport bpy\nimport numpy as np\nfrom mathutils import Vector\nfrom math import sqrt\n\n\ndef ray_cast(scene, origin, direction):\n    \"\"\"wrapper around Blender's Scene.ray_cast() API\n    Parameters\n    ----------\n    scene ： bpy.types.Scene\n        The Blender scene we will cast a ray in\n    origin : Vector, float array of 3 items\n        Origin of the ray\n    direction : Vector, float array of 3 items\n        Direction of the ray\n    Returns\n    -------\n    has_hit : bool\n        The result of the ray cast, i.e. if the ray hits anything in the scene\n    hit_loc : Vector, float array of 3 items\n        The hit location of this ray cast\n    hit_norm : Vector, float array of 3 items\n        The face normal at the ray cast hit location\n    index : int\n        The face index of the hit face of the hit object\n        -1 when original data isn’t available\n    hit_obj : bpy_types.Object\n        The hit object\n    matrix: Matrix, float 4 * 4\n        The matrix_world of the hit object\n    \"\"\"\n    return scene.ray_cast(scene.view_layers[0].depsgraph, origin, direction)\n\n\ndef RT_trace_ray(scene, ray_orig, ray_dir, lights, depth=0):\n    \"\"\"Cast a single ray into the scene\n    Parameters\n    ----------\n    scene : bpy.types.Scene\n        The scene that will be rendered\n        It stores information about the camera, lights, objects, and material\n    ray_orig : Vector, float array of 3 items\n        Origin of the current ray\n    ray_dir : Vector, float array of 3 items\n        Direction of the current ray\n    lights : list of bpy_types.Object\n        The list of lights in the scene\n    depth: int\n        The recursion depth of raytracing\n        i.e. the number that light bounces in the scene\n    Returns\n    -------\n    color : Vector, float array of 3 items\n        Color of the pixel\n    \"\"\"\n\n    # first, we cast a ray into the scene using Blender's built-in function\n    has_hit, hit_loc, hit_norm, _, hit_obj, _ = ray_cast(scene, ray_orig, ray_dir)\n\n    # set initial color (black) for the pixel\n    color = np.zeros(3)\n\n    # if the ray hits nothing in the scene\n    # return initial color (black)\n    if not has_hit:\n        return color\n\n    # small offset to prevent self-occlusion for secondary rays\n    eps = 1e-3\n    # ray_cast returns the surface normal of the object geometry\n    # this normal may be facing the other way when the ray origin is inside the object\n    # here we flip the normal if its wrong, and populate the ray_is_inside variable\n    # which will be handy when calculating transmission direction\n    ray_inside_object = False\n    if hit_norm.dot(ray_dir) > 0:\n        hit_norm = -hit_norm\n        ray_inside_object = True\n\n    # get the ambient color of the scene\n    ambient_color = scene.simpleRT.ambient_color\n\n    # get the material of the object we hit\n    mat = hit_obj.simpleRT_material\n\n    # extract the diffuse and specular colors from the material\n    # since we only need RGB instead of RGBA,\n    # we use .xyz to extract the first three component of the color vector\n    diffuse_color = Vector(mat.diffuse_color).xyz\n    specular_color = Vector(mat.specular_color).xyz\n    # get specular hardness aka the Phong exponent\n    specular_hardness = mat.specular_hardness\n\n    # set flag for light hit. Will later be used to apply ambient light\n    no_light_hit = True\n\n    # iterate through all the lights in the scene\n    for light in lights:\n        # get light color\n        light_color = np.array(\n            light.data.simpleRT_light.color * light.data.simpleRT_light.energy\n        )\n\n        # ----------\n        # TODO 1: Shadow Ray\n        #\n        # We cast a shadow ray that begins at the intersection point between our initial ray from the camera\n        # and our object. The shadow ray goes towards the direction of the light that we are inspecting in\n        # this current iteration of the for-loop. We declared this intersection point hit_loc above, short for\n        # hit location. Finish the code below to see if this hit location is in shadow...\n        #\n        # First, calculate the direction vector from the hit location to the light and call it light_vec.\n        # The location of the light can be accessed through light.location.\n        light_vec = Vector(np.ones(3)).xyz # REPLACE WITH YOUR CODE\n        \n        # Normalize light_vec and save that as light_dir.\n        light_dir = np.ones(3) # REPLACE WITH YOUR CODE\n        \n        # Calculate the origin of the shadow ray: new_orig.\n        # Remember to account for spurious self-occlusion!\n        new_orig = np.ones(3) # REPLACE WITH YOUR CODE\n        #\n        # Cast the shadow ray from the hit location to the light using Blender's ray cast function.\n        has_light_hit, _, _, _, _, _ = ray_cast(\n            scene, new_orig, light_dir\n        )  # DO NOT CHANGE\n        #\n        # Re-run this script, and render the scene to check your result with Checkpoint 1.\n        # If you see black pixels, then you might have done your check for self-occlusion wrong.\n        # ----------\n\n        # ----------\n        # TODO 2: Blinn-Phong BRDF\n        # \n        # If our shadow ray hits something before reaching the light, then we are in the shadow of the light,\n        # and the ray_cast function above will return an appropriate boolean in has_light_hit.\n        if has_light_hit:\n            continue # We are in shadow, so this light will have no contribution to the color.\n        # Otherwise, we calculate the color at our intersection point using the Blinn-Phong BRDF model. Let\n        # I represent our color:\n        # \n        # I = I_diffuse + I_specular\n        #       I_diffuse: diffuse component\n        #       I_specular: specular component\n        #\n        # The diffuse component can be calculated as:\n        # I_diffuse = k_diffuse * I_light * (light_dir dot normal_dir)\n        #       k_diffuse: intensity of diffuse component, in our case diffuse_color\n        #       I_light: intensity of the light, light_color attenuated by inverse-square law\n        #       light_dir: direction from the surface point to the light, in our case light_dir\n        #       normal_dir: normal at the point on the surface, in our case hit_norm\n        #\n        # The specular component can be calculated as:\n        # I_specular = k_specular * I_light\n        #              * (normal_dir dot half_vector)^power\n        #       k_specular: intensity of specular component, in our case specular_color\n        #       I_light: same as above\n        #       normal_dir: same as above\n        #       half_vector: halfway vector between the view direction and light direction\n        #       power: in our case specular_hardness\n        # where:\n        #       half_vector = the normalized vector of light_dir + view_dir\n        #           light_dir: same as above\n        #           view_dir: direction from the surface point to the viewer, the negative of ray_dir\n        \n        # Calculate intensity of the light, I_light, and scale it inversely by the distance\n        I_light = light_color / light_vec.length_squared\n        \n        # Calculate diffuse component and add that to the pixel color\n        #\n        color += np.array(diffuse_color) # REPLACE WITH YOUR CODE\n        #\n        # Re-run this script, and render the scene to check your result with Checkpoint 2a.\n        # ----------\n        # Calculate specular component and add that to the pixel color\n        # FILL WITH YOUR CODE\n        #\n        # Re-run this script, and render the scene to check your result with Checkpoint 2b.\n        # ----------\n\n        # set flag for light hit\n        no_light_hit = False\n\n    # ----------\n    # TODO 3: AMBIENT\n    #\n    # If none of the lights hit the object, add the ambient component I_ambient to the pixel color\n    # else, pass here. Look at the source code above and do some pattern matching to find the variable\n    # that contains our ambient color.\n    #\n    # I_ambient = k_diffuse * k_ambient\n    if no_light_hit:\n        color += np.zeros(3) # REPLACE WITH YOUR CODE\n    #\n    # Re-run this script, and render the scene to check your result with Checkpoint 3.\n    # ----------\n\n    # ----------\n    # TODO 5: FRESNEL\n    #\n    # In case we don't use fresnel, get reflectivity k_r directly using:\n    reflectivity = mat.mirror_reflectivity\n    # Otherwise, calculate k_r using Schlick’s approximation\n    if mat.use_fresnel:\n        # calculate R_0: R_0 = ((n1 - n2) / (n1 + n2))^2\n        # Here n1 is the IOR of air, so n1 = 1\n        # n2 is the IOR of the object, you can read it from the material property using: mat.ior\n        # FILL IN YOUR CODE\n        # \n        # Calculate reflectivity k_r = R_0 + (1 - R_0) (1 - cos(theta))^5 where theta is the incident angle.\n        reflectivity = mat.mirror_reflectivity # REPLACE WITH YOUR CODE\n    #\n    # Re-run this script, and render the scene to check your result with Checkpoint 5.\n    # ----------\n\n    # ----------\n    # TODO 4: RECURSION AND REFLECTION\n    # If depth > 0, then cast a reflected ray from the current intersection point\n    # with direction D_reflect to get the color contribution of the ray L_reflect.\n    # Multiply L_reflect with reflectivity k_r, and add the result to the pixel color.\n    #\n    # Just like casting a shadow ray, we need to take care of self-occlusion here.\n    # Remember to update depth at the end!\n    if depth > 0:\n        # Get the direction for reflection ray\n        # D_reflect = D - 2 (D dot N) N\n        # FILL IN YOUR CODE\n        \n        # Recursively trace the reflected ray and store the return value as a color L_reflect\n        reflect_color = np.zeros(3) # REPLACE WITH YOUR CODE\n        \n        # Add reflection to the final color: k_r * L_reflect\n        color += reflectivity * reflect_color\n        #\n        # Re-run this script, and render the scene to check your result with Checkpoint 4.\n        # ----------\n\n        # ----------\n        # TODO 6: TRANSMISSION\n        #\n        # If depth > 0, then cast a transmitted ray from the current intersection point\n        # with direction D_transmit to get the color contribution of the ray L_transmit.\n        # Multiply that with (1 - k_r) * mat.transmission, and add the result to the pixel color.\n        #\n        # The ray goes from n1 media to n2 media so set n1 and n2 according to ray_inside_object.\n        # The IOR of the object is mat.ior, and the IOR of air is 1.\n        # Continue only when the term under the square root in the D_transmit computation is positive.\n        if mat.transmission > 0:\n            # FILL IN YOUR CODE\n                # Add transmission to the final color: (1 - k_r) * L_transmit\n                color += np.zeros(3) # REPLACE WITH YOUR CODE\n    #\n    # Re-run this script, and render the scene to check your result with Checkpoint 6.\n    # ----------\n\n    return color\n\n\ndef RT_render_scene(scene, width, height, depth, buf):\n    \"\"\"Main function for rendering the scene\n    Parameters\n    ----------\n    scene : bpy.types.Scene\n        The scene that will be rendered\n        It stores information about the camera, lights, objects, and material\n    width : int\n        Width of the rendered image\n    height : int\n        Height of the rendered image\n    depth : int\n        The recursion depth of raytracing\n        i.e. the number that light bounces in the scene\n    buf: numpy.ndarray\n        the buffer that will be populated to store the calculated color\n        for each pixel\n    \"\"\"\n\n    # get all the lights from the scene\n    scene_lights = [o for o in scene.objects if o.type == \"LIGHT\"]\n\n    # get the location and orientation of the active camera\n    cam_location = scene.camera.location\n    cam_orientation = scene.camera.rotation_euler\n\n    # get camera focal length\n    focal_length = scene.camera.data.lens / scene.camera.data.sensor_width\n    aspect_ratio = height / width\n\n    # iterate through all the pixels, cast a ray for each pixel\n    for y in range(height):\n        # get screen space coordinate for y\n        screen_y = ((y - (height / 2)) / height) * aspect_ratio\n        for x in range(width):\n            # get screen space coordinate for x\n            screen_x = (x - (width / 2)) / width\n            # calculate the ray direction\n            ray_dir = Vector((screen_x, screen_y, -focal_length))\n            ray_dir.rotate(cam_orientation)\n            ray_dir = ray_dir.normalized()\n            # populate the RGB component of the buffer with ray tracing result\n            buf[y, x, 0:3] = RT_trace_ray(\n                scene, cam_location, ray_dir, scene_lights, depth\n            )\n            # populate the alpha component of the buffer\n            # to make the pixel not transparent\n            buf[y, x, 3] = 1\n        yield y\n    return buf\n\n\n# modified from https://docs.blender.org/api/current/bpy.types.RenderEngine.html\nclass SimpleRTRenderEngine(bpy.types.RenderEngine):\n    # These three members are used by blender to set up the\n    # RenderEngine; define its internal name, visible name and capabilities.\n    bl_idname = \"simple_RT\"\n    bl_label = \"SimpleRT\"\n    bl_use_preview = False\n\n    # Init is called whenever a new render engine instance is created. Multiple\n    # instances may exist at the same time, for example for a viewport and final\n    # render.\n    def __init__(self, *args, **kwargs):\n        super().__init__(*args, **kwargs)\n        self.draw_data = None\n\n    # When the render engine instance is destroy, this is called. Clean up any\n    # render engine data here, for example stopping running render threads.\n    def __del__(self):\n        pass\n\n    # This is the method called by Blender for both final renders (F12) and\n    # small preview for materials, world and lights.\n    def render(self, depsgraph):\n        scene = depsgraph.scene\n        scale = scene.render.resolution_percentage / 100.0\n        self.size_x = int(scene.render.resolution_x * scale)\n        self.size_y = int(scene.render.resolution_y * scale)\n\n        if self.is_preview:\n            pass\n        else:\n            self.render_scene(scene)\n\n    def render_scene(self, scene):\n        # create a buffer to store the calculated intensities\n        # buffer is has four channels: Red, Green, Blue, and Alpha\n        # default is set to (0, 0, 0, 0), which means black and fully transparent\n        height, width = self.size_y, self.size_x\n        buf = np.zeros((height, width, 4))\n\n        result = self.begin_result(0, 0, self.size_x, self.size_y)\n        layer = result.layers[0].passes[\"Combined\"]\n\n        # get the maximum ray tracing recursion depth\n        depth = scene.simpleRT.recursion_depth\n\n        # time the render\n        import time\n        from datetime import timedelta\n\n        start_time = time.time()\n\n        # start ray tracing\n        update_cycle = int(10000 / width)\n        for y in RT_render_scene(scene, width, height, depth, buf):\n\n            # print render time info\n            elapsed = int(time.time() - start_time)\n            remain = int(elapsed / (y + 1) * (height - y - 1))\n            print(\n                f\"rendering... Time {timedelta(seconds=elapsed)}\"\n                + f\"| Remaining {timedelta(seconds=remain)}\",\n                end=\"\\r\",\n            )\n\n            # update Blender progress bar\n            self.update_progress(y / height)\n\n            # update render result\n            # update too frequently will significantly slow down the rendering\n            if y % update_cycle == 0 or y == height - 1:\n                self.update_result(result)\n                layer.rect = buf.reshape(-1, 4).tolist()\n\n            # catch \"ESC\" event to cancel the render\n            if self.test_break():\n                break\n\n        # tell Blender all pixels have been set and are final\n        self.end_result(result)\n\n\ndef register():\n    bpy.utils.register_class(SimpleRTRenderEngine)\n\n\ndef unregister():\n    bpy.utils.unregister_class(SimpleRTRenderEngine)\n\n\nif __name__ == \"__main__\":\n    register()"
+    },
+    {
+      "name": "simpleRT_UIpanels",
+      "line_records": 227,
+      "characters": 7096,
+      "source_sha256": "c65c03981d05933257b46a784ab428012e2033535ff482a59dc65ee925853dd0",
+      "source_encoding": "UTF-8 lines joined with LF; no extra trailing newline",
+      "markers": [],
+      "python_syntax_valid": true,
+      "functions": [
+        {
+          "name": "register",
+          "line": 195
+        },
+        {
+          "name": "unregister",
+          "line": 212
+        },
+        {
+          "name": "poll",
+          "line": 50
+        },
+        {
+          "name": "draw",
+          "line": 53
+        },
+        {
+          "name": "poll",
+          "line": 90
+        },
+        {
+          "name": "draw",
+          "line": 96
+        },
+        {
+          "name": "poll",
+          "line": 119
+        },
+        {
+          "name": "draw",
+          "line": 125
+        },
+        {
+          "name": "poll",
+          "line": 150
+        },
+        {
+          "name": "draw",
+          "line": 153
+        },
+        {
+          "name": "poll",
+          "line": 178
+        },
+        {
+          "name": "draw",
+          "line": 181
+        }
+      ],
+      "source": "#  simpleRT_panel.py\n#\n#  Support file for simpleRT render engine.\n#\n#  Create custom properties and UI panels for\n#  easy access to rendering related parameters.\n\nimport bpy\n\n# Custom Properties for SimpleRT materials\nclass ObjectSettings(bpy.types.PropertyGroup):\n    diffuse_color: bpy.props.FloatVectorProperty(\n        default=(0.78, 0.78, 0.78), subtype=\"COLOR\"\n    )\n    specular_color: bpy.props.FloatVectorProperty(\n        default=(0.2, 0.2, 0.2), subtype=\"COLOR\"\n    )\n    specular_hardness: bpy.props.FloatProperty(default=1000.0, soft_min=0.0)\n    use_fresnel: bpy.props.BoolProperty(default=False)\n    mirror_reflectivity: bpy.props.FloatProperty(\n        default=0.0, soft_min=0.0, soft_max=1.0\n    )\n    ior: bpy.props.FloatProperty(default=1.450)\n    transmission: bpy.props.FloatProperty(default=0.0, soft_min=0.0, soft_max=1.0)\n\n\n# Custom Properties for SimpleRT lights\nclass LightSettings(bpy.types.PropertyGroup):\n    color: bpy.props.FloatVectorProperty(default=(1.0, 1.0, 1.0), subtype=\"COLOR\")\n    energy: bpy.props.FloatProperty(default=10.0)\n\n\n# Custom Properties for SimpleRT renderer\nclass RenderSettings(bpy.types.PropertyGroup):\n    recursion_depth: bpy.props.IntProperty(default=2, soft_min=0)\n    ambient_color: bpy.props.FloatVectorProperty(\n        default=(0.05, 0.05, 0.05), subtype=\"COLOR\"\n    )\n\n\n# SimpleRT material panel\nclass SimpleRTMaterialPanel(bpy.types.Panel):\n    bl_label = \"SimpleRT Material\"\n    bl_idname = \"OBJECT_PT_simpleRT_material\"\n    bl_space_type = \"PROPERTIES\"\n    bl_region_type = \"WINDOW\"\n    bl_context = \"material\"\n\n    @classmethod\n    def poll(cls, context):\n        return context.scene.render.engine == \"simple_RT\"\n\n    def draw(self, context):\n        mat = context.object.simpleRT_material\n\n        split = self.layout.split(factor=0.4)\n        col_1 = split.column()\n        col_2 = split.column()\n        col_1.alignment = \"RIGHT\"\n\n        col_1.label(text=\"Diffuse Color\")\n        col_2.prop(mat, \"diffuse_color\", text=\"\")\n        col_1.label(text=\"Specular Color\")\n        col_2.prop(mat, \"specular_color\", text=\"\")\n        col_1.label(text=\"Specular Hardness\")\n        col_2.prop(mat, \"specular_hardness\", text=\"\")\n        col_1.label(text=\"Fresnel\")\n        col_2.prop(mat, \"use_fresnel\", text=\"\")\n\n        col_1.label(text=\"Reflectivity\")\n        row = col_2.row()\n        row.prop(mat, \"mirror_reflectivity\", text=\"\")\n        row.active = not mat.use_fresnel\n        col_1.label(text=\"IOR\")\n        col_2.prop(mat, \"ior\", text=\"\")\n\n        col_1.label(text=\"transmission\")\n        col_2.prop(mat, \"transmission\", text=\"\")\n\n\n# SimpleRT light panel\nclass SimpleRTLightPanel(bpy.types.Panel):\n    bl_label = \"SimpleRT Light\"\n    bl_idname = \"OBJECT_DATA_PT_simpleRT_light\"\n    bl_space_type = \"PROPERTIES\"\n    bl_region_type = \"WINDOW\"\n    bl_context = \"data\"\n\n    @classmethod\n    def poll(cls, context):\n        return (\n            context.scene.render.engine == \"simple_RT\"\n            and context.object.type == \"LIGHT\"\n        )\n\n    def draw(self, context):\n        lt = context.light.simpleRT_light\n\n        split = self.layout.split(factor=0.4)\n        col_1 = split.column()\n        col_2 = split.column()\n        col_1.alignment = \"RIGHT\"\n\n        col_1.label(text=\"Color\")\n        col_1.label(text=\"Power\")\n        col_2.prop(lt, \"color\", text=\"\")\n        col_2.prop(lt, \"energy\", text=\"\")\n\n\n# SimpleRT camera panel\nclass SimpleRTCameraPanel(bpy.types.Panel):\n    bl_label = \"SimpleRT Camera\"\n    bl_idname = \"OBJECT_DATA_PT_simpleRT_camera\"\n    bl_space_type = \"PROPERTIES\"\n    bl_region_type = \"WINDOW\"\n    bl_context = \"data\"\n\n    @classmethod\n    def poll(cls, context):\n        return (\n            context.scene.render.engine == \"simple_RT\"\n            and context.object.type == \"CAMERA\"\n        )\n\n    def draw(self, context):\n        cam = context.camera\n\n        split = self.layout.split(factor=0.4)\n        col_1 = split.column()\n        col_2 = split.column()\n        col_1.alignment = \"RIGHT\"\n\n        col_1.label(text=\"Focal Length\")\n        col_1.label(text=\"Sensor Fit\")\n        col_1.label(text=\"Size\")\n        col_2.prop(cam, \"lens\", text=\"\")\n        col_2.prop(cam, \"sensor_fit\", text=\"\")\n        col_2.prop(cam, \"sensor_width\", text=\"\")\n\n\n# SimpleRT output panel\nclass SimpleRTDimensionsPanel(bpy.types.Panel):\n    bl_label = \"SimpleRT Dimensions\"\n    bl_idname = \"OUTPUT_PT_simpleRT_dimension\"\n    bl_space_type = \"PROPERTIES\"\n    bl_region_type = \"WINDOW\"\n    bl_context = \"output\"\n\n    @classmethod\n    def poll(cls, context):\n        return context.scene.render.engine == \"simple_RT\"\n\n    def draw(self, context):\n        rd = context.scene.render\n\n        split = self.layout.split(factor=0.4)\n        col_1 = split.column()\n        col_2 = split.column(align=True)\n        col_1.alignment = \"RIGHT\"\n\n        col_1.label(text=\"Resolution X\")\n        col_1.label(text=\"Y\")\n        col_1.label(text=\"%\")\n        col_2.prop(rd, \"resolution_x\", text=\"\")\n        col_2.prop(rd, \"resolution_y\", text=\"\")\n        col_2.prop(rd, \"resolution_percentage\", text=\"\")\n\n\n# SimpleRT render settings panel\nclass SimpleRTRenderPanel(bpy.types.Panel):\n    bl_label = \"SimpleRT Render Settings\"\n    bl_idname = \"RENDER_PT_simpleRT_render\"\n    bl_space_type = \"PROPERTIES\"\n    bl_region_type = \"WINDOW\"\n    bl_context = \"render\"\n\n    @classmethod\n    def poll(cls, context):\n        return context.scene.render.engine == \"simple_RT\"\n\n    def draw(self, context):\n        sc = context.scene.simpleRT\n\n        split = self.layout.split(factor=0.4)\n        col_1 = split.column()\n        col_2 = split.column()\n        col_1.alignment = \"RIGHT\"\n\n        col_1.label(text=\"depth\")\n        col_1.label(text=\"ambient\")\n        col_2.prop(sc, \"recursion_depth\", text=\"\")\n        col_2.prop(sc, \"ambient_color\", text=\"\")\n\n\ndef register():\n    # register custom properties\n    bpy.utils.register_class(ObjectSettings)\n    bpy.utils.register_class(LightSettings)\n    bpy.utils.register_class(RenderSettings)\n    # register panels\n    bpy.utils.register_class(SimpleRTMaterialPanel)\n    bpy.utils.register_class(SimpleRTLightPanel)\n    bpy.utils.register_class(SimpleRTCameraPanel)\n    bpy.utils.register_class(SimpleRTDimensionsPanel)\n    bpy.utils.register_class(SimpleRTRenderPanel)\n    # add custom properties to existing types\n    bpy.types.Scene.simpleRT = bpy.props.PointerProperty(type=RenderSettings)\n    bpy.types.Object.simpleRT_material = bpy.props.PointerProperty(type=ObjectSettings)\n    bpy.types.PointLight.simpleRT_light = bpy.props.PointerProperty(type=LightSettings)\n\n\ndef unregister():\n    # unregister custom properties\n    bpy.utils.unregister_class(ObjectSettings)\n    bpy.utils.unregister_class(LightSettings)\n    bpy.utils.unregister_class(RenderSettings)\n    # unregister panels\n    bpy.utils.unregister_class(SimpleRTMaterialPanel)\n    bpy.utils.unregister_class(SimpleRTLightPanel)\n    bpy.utils.unregister_class(SimpleRTCameraPanel)\n    bpy.utils.unregister_class(SimpleRTDimensionsPanel)\n    bpy.utils.unregister_class(SimpleRTRenderPanel)\n\n\nif __name__ == \"__main__\":\n    register()\n"
+    }
+  ]
+}

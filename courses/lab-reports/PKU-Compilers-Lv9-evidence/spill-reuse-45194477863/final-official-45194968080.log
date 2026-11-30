@@ -1,0 +1,1041 @@
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	﻿2026-11-23T14:30:44.6716471Z ##[group]Run set -euo pipefail
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:44.6717999Z ^[[36;1mset -euo pipefail^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:44.6719309Z ^[[36;1mfor level in lv1 lv3 lv4 lv5 lv6 lv7 lv8 lv9; do^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:44.6720756Z ^[[36;1m  for mode in koopa riscv; do^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:44.6725055Z ^[[36;1m    docker run --rm -v "$PWD:/root/compiler" maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70 autotest -"$mode" -s "$level" /root/compiler 2>&1 | tee "lv9-$mode-$level.txt"^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:44.6729533Z ^[[36;1m  done^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:44.6730408Z ^[[36;1mdone^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:44.6731289Z ^[[36;1mpython3 - <<'PY'^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:44.6732306Z ^[[36;1mimport re^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:44.6733282Z ^[[36;1mfrom pathlib import Path^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:44.6734763Z ^[[36;1mfor level in ['lv1','lv3','lv4','lv5','lv6','lv7','lv8','lv9']:^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:44.6736372Z ^[[36;1m    for mode in ['koopa','riscv']:^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:44.6738383Z ^[[36;1m        text=re.sub(r'\x1b\[[0-9;]*m','',Path(f'lv9-{mode}-{level}.txt').read_text())^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:44.6740458Z ^[[36;1m        summary=re.findall(r'PASSED \((\d+)/(\d+)\)',text)^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:44.6742547Z ^[[36;1m        assert summary and int(summary[-1][0])>0 and summary[-1][0]==summary[-1][1],text^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:44.6744381Z ^[[36;1mPY^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:44.6745275Z ^[[36;1mfor mode in koopa riscv; do^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:44.6749161Z ^[[36;1m  docker run --rm -v "$PWD:/root/compiler" maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70 autotest -"$mode" /root/compiler 2>&1 | tee "lv9-$mode-full.txt"^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:44.6752967Z ^[[36;1mdone^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:44.6753901Z ^[[36;1mpython3 - <<'PY'^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:44.6754916Z ^[[36;1mimport re^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:44.6755904Z ^[[36;1mfrom pathlib import Path^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:44.6757088Z ^[[36;1mfor mode in ['koopa','riscv']:^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:44.6758827Z ^[[36;1m    text=re.sub(r'\x1b\[[0-9;]*m','',Path(f'lv9-{mode}-full.txt').read_text())^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:44.6760807Z ^[[36;1m    summaries=re.findall(r'PASSED \((\d+)/(\d+)\)',text)^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:44.6762739Z ^[[36;1m    assert summaries and all(int(a)>0 and a==b for a,b in summaries),text^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:44.6764528Z ^[[36;1m    assert 'FAILED' not in text,text^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:44.6765758Z ^[[36;1mPY^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:44.6791119Z shell: /usr/bin/bash -e {0}
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:44.6792218Z ##[endgroup]
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:44.7773606Z Unable to find image 'maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70' locally
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:44.9479779Z docker.io/maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70: Pulling from maxxing/compiler-dev
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.0232109Z 20043066d3d5: Pulling fs layer
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.0234154Z d5a36a0a9786: Pulling fs layer
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.0235755Z ef590d1fb586: Pulling fs layer
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.0237004Z 9e23fbf08d09: Pulling fs layer
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.0238632Z 4f4fb700ef54: Pulling fs layer
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.0239859Z 725eaddc026a: Pulling fs layer
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.0241099Z 0c675d0b5a94: Pulling fs layer
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.0242410Z 3d110f7b3027: Pulling fs layer
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.0243663Z 9d7a51ab2367: Pulling fs layer
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.0244894Z c862685eb309: Pulling fs layer
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.0246084Z 4de965d884b6: Pulling fs layer
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.0247370Z 1b789ab431c6: Pulling fs layer
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.0248915Z a6635fd141ce: Pulling fs layer
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.0250402Z 95a7dba18920: Pulling fs layer
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.0252024Z 627b7c412911: Pulling fs layer
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.0253623Z c862685eb309: Waiting
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.0254920Z 4de965d884b6: Waiting
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.0256238Z 1b789ab431c6: Waiting
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.0257550Z a6635fd141ce: Waiting
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.0259274Z 95a7dba18920: Waiting
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.0260574Z 627b7c412911: Waiting
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.0261884Z 725eaddc026a: Waiting
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.0263531Z 0c675d0b5a94: Waiting
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.0264724Z 3d110f7b3027: Waiting
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.0265936Z 9d7a51ab2367: Waiting
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.0267089Z 9e23fbf08d09: Waiting
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.0274306Z 4f4fb700ef54: Waiting
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.0611520Z d5a36a0a9786: Verifying Checksum
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.0622096Z d5a36a0a9786: Download complete
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.1601323Z 20043066d3d5: Verifying Checksum
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.1604430Z 20043066d3d5: Download complete
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.1942534Z 4f4fb700ef54: Verifying Checksum
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.1945925Z 4f4fb700ef54: Download complete
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.2076725Z ef590d1fb586: Verifying Checksum
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.2081820Z ef590d1fb586: Download complete
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.2361128Z 725eaddc026a: Verifying Checksum
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.2365513Z 725eaddc026a: Download complete
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.2471322Z 0c675d0b5a94: Verifying Checksum
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.2473153Z 0c675d0b5a94: Download complete
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.2777672Z 9d7a51ab2367: Verifying Checksum
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.2781342Z 9d7a51ab2367: Download complete
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.4175693Z c862685eb309: Download complete
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.4548138Z 4de965d884b6: Verifying Checksum
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.4551311Z 4de965d884b6: Download complete
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.5114073Z 1b789ab431c6: Download complete
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.5495400Z a6635fd141ce: Verifying Checksum
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.5498573Z a6635fd141ce: Download complete
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.6144145Z 95a7dba18920: Verifying Checksum
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.6146990Z 95a7dba18920: Download complete
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.8650950Z 627b7c412911: Verifying Checksum
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:45.8653602Z 627b7c412911: Download complete
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:46.5617121Z 3d110f7b3027: Verifying Checksum
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:46.5625474Z 3d110f7b3027: Download complete
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:46.8623699Z 20043066d3d5: Pull complete
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:47.0245600Z 9e23fbf08d09: Verifying Checksum
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:47.0246339Z 9e23fbf08d09: Download complete
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:48.9213868Z d5a36a0a9786: Pull complete
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:30:49.4198187Z ef590d1fb586: Pull complete
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:03.4639143Z 9e23fbf08d09: Pull complete
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:03.4759200Z 4f4fb700ef54: Pull complete
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:03.4945141Z 725eaddc026a: Pull complete
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:03.5172264Z 0c675d0b5a94: Pull complete
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:23.9036594Z 3d110f7b3027: Pull complete
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:23.9146436Z 9d7a51ab2367: Pull complete
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:24.0284184Z c862685eb309: Pull complete
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:24.0433402Z 4de965d884b6: Pull complete
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:24.0693811Z 1b789ab431c6: Pull complete
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:24.0879360Z a6635fd141ce: Pull complete
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:24.1050958Z 95a7dba18920: Pull complete
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:24.4575164Z 627b7c412911: Pull complete
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:24.4694492Z Digest: sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:24.4704212Z Status: Downloaded newer image for maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:24.7179059Z run test in "-koopa" mode
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:24.7195637Z working directory: /tmp/tmptewrdc_5
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:24.8007515Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:25.0562578Z warning: method `load` is never used
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:25.0563490Z    --> src/ir.rs:375:8
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:25.0564021Z     |
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:25.0564650Z 373 | impl Operand {
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:25.0566625Z     | ------------ method in this implementation
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:25.0573160Z 374 |     fn text(&self) -> String {match self {Self::Integer(v)=>v.to_string(),Self::Temporary(id)=>format!("%t{id}")}}
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:25.0574747Z 375 |     fn load(&self, register: &str, output: &mut String, base: usize) {
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:25.0575600Z     |        ^^^^
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:25.0575861Z     |
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:25.0576236Z     = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:25.0576615Z 
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:26.8889410Z warning: `sysy_compiler` (lib) generated 1 warning
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:27.0729448Z     Finished `release` profile [optimized] target(s) in 2.31s
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:27.1862968Z running test "0_main" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:27.2963213Z running test "1_comments" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:27.4064279Z running test "2_int_dec" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:27.5177177Z running test "3_int_oct" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:27.6273686Z running test "4_int_hex" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:27.7360406Z running test "5_compact" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:27.8441588Z running test "6_whitespaces" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:27.8442212Z ^[[0;32mPASSED^[[0m (7/7)
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:28.1231432Z run test in "-riscv" mode
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:28.1235260Z working directory: /tmp/tmpfoutpkwo
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:28.2162871Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:28.4853914Z warning: method `load` is never used
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:28.4854759Z    --> src/ir.rs:375:8
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:28.4855244Z     |
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:28.4855601Z 373 | impl Operand {
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:28.4856122Z     | ------------ method in this implementation
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:28.4857496Z 374 |     fn text(&self) -> String {match self {Self::Integer(v)=>v.to_string(),Self::Temporary(id)=>format!("%t{id}")}}
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:28.4859299Z 375 |     fn load(&self, register: &str, output: &mut String, base: usize) {
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:28.4860226Z     |        ^^^^
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:28.4860708Z     |
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:28.4861551Z     = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:28.4862265Z 
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:30.2935454Z warning: `sysy_compiler` (lib) generated 1 warning
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:30.4780142Z     Finished `release` profile [optimized] target(s) in 2.30s
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:30.6102882Z running test "0_main" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:30.7400803Z running test "1_comments" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:30.8784481Z running test "2_int_dec" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:31.0151844Z running test "3_int_oct" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:31.1525798Z running test "4_int_hex" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:31.2864481Z running test "5_compact" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:31.4242289Z running test "6_whitespaces" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:31.4243157Z ^[[0;32mPASSED^[[0m (7/7)
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:31.7068603Z run test in "-koopa" mode
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:31.7074043Z working directory: /tmp/tmplcvm7wlf
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:31.8033131Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:32.0956652Z warning: method `load` is never used
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:32.0957309Z    --> src/ir.rs:375:8
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:32.0957637Z     |
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:32.0958274Z 373 | impl Operand {
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:32.0958683Z     | ------------ method in this implementation
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:32.0959556Z 374 |     fn text(&self) -> String {match self {Self::Integer(v)=>v.to_string(),Self::Temporary(id)=>format!("%t{id}")}}
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:32.0960437Z 375 |     fn load(&self, register: &str, output: &mut String, base: usize) {
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:32.0961054Z     |        ^^^^
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:32.0961345Z     |
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:32.0961727Z     = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:32.0962136Z 
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:33.9919353Z warning: `sysy_compiler` (lib) generated 1 warning
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:34.1742729Z     Finished `release` profile [optimized] target(s) in 2.41s
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:34.2900872Z running test "00_pos" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:34.4008993Z running test "01_neg_0" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:34.5113101Z running test "02_neg_2" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:34.6215902Z running test "03_neg_max" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:34.7323158Z running test "04_not_0" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:34.8437663Z running test "05_not_10" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:34.9543581Z running test "06_complex_unary" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:35.0663744Z running test "07_add" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:35.1807541Z running test "08_add_neg" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:35.2937842Z running test "09_sub" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:35.4057526Z running test "10_sub_neg" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:35.5183717Z running test "11_mul" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:35.6293768Z running test "12_mul_neg" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:35.7400447Z running test "13_div" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:35.8535273Z running test "14_div_neg" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:35.9697022Z running test "15_mod" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:36.0856129Z running test "16_mod_neg" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:36.2035115Z running test "17_lt" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:36.3168412Z running test "18_gt" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:36.4274472Z running test "19_le" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:36.5400779Z running test "20_ge" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:36.6528872Z running test "21_eq" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:36.7659330Z running test "22_ne" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:36.8804207Z running test "23_lor" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:36.9959625Z running test "24_land" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:37.1125240Z running test "25_int_min" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:37.2274342Z running test "26_parentheses" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:37.3421150Z running test "27_complex_binary" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:37.3421691Z ^[[0;32mPASSED^[[0m (28/28)
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:37.6240291Z run test in "-riscv" mode
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:37.6245506Z working directory: /tmp/tmp74ai73oi
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:37.7207557Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:37.9977971Z warning: method `load` is never used
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:37.9978791Z    --> src/ir.rs:375:8
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:37.9979174Z     |
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:37.9979460Z 373 | impl Operand {
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:37.9979864Z     | ------------ method in this implementation
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:37.9980886Z 374 |     fn text(&self) -> String {match self {Self::Integer(v)=>v.to_string(),Self::Temporary(id)=>format!("%t{id}")}}
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:37.9981848Z 375 |     fn load(&self, register: &str, output: &mut String, base: usize) {
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:37.9982446Z     |        ^^^^
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:37.9982759Z     |
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:37.9983197Z     = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:37.9983648Z 
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:39.8480160Z warning: `sysy_compiler` (lib) generated 1 warning
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:40.0390201Z     Finished `release` profile [optimized] target(s) in 2.36s
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:40.1781241Z running test "00_pos" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:40.3180424Z running test "01_neg_0" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:40.4610641Z running test "02_neg_2" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:40.5961275Z running test "03_neg_max" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:40.7291079Z running test "04_not_0" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:40.8622759Z running test "05_not_10" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:41.0016717Z running test "06_complex_unary" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:41.1384613Z running test "07_add" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:41.2764839Z running test "08_add_neg" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:41.4135417Z running test "09_sub" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:41.5508147Z running test "10_sub_neg" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:41.6876833Z running test "11_mul" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:41.8214457Z running test "12_mul_neg" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:41.9582134Z running test "13_div" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:42.0951962Z running test "14_div_neg" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:42.2318414Z running test "15_mod" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:42.3684777Z running test "16_mod_neg" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:42.5035083Z running test "17_lt" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:42.6410019Z running test "18_gt" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:42.7743891Z running test "19_le" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:42.9120218Z running test "20_ge" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:43.0448935Z running test "21_eq" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:43.1812467Z running test "22_ne" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:43.3183772Z running test "23_lor" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:43.4536820Z running test "24_land" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:43.5959926Z running test "25_int_min" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:43.7335375Z running test "26_parentheses" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:43.8738460Z running test "27_complex_binary" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:43.8741115Z ^[[0;32mPASSED^[[0m (28/28)
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:44.1549046Z run test in "-koopa" mode
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:44.1553784Z working directory: /tmp/tmphhd3nylg
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:44.2506872Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:44.5180678Z warning: method `load` is never used
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:44.5181318Z    --> src/ir.rs:375:8
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:44.5181967Z     |
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:44.5182328Z 373 | impl Operand {
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:44.5182721Z     | ------------ method in this implementation
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:44.5183761Z 374 |     fn text(&self) -> String {match self {Self::Integer(v)=>v.to_string(),Self::Temporary(id)=>format!("%t{id}")}}
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:44.5184832Z 375 |     fn load(&self, register: &str, output: &mut String, base: usize) {
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:44.5185525Z     |        ^^^^
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:44.5185956Z     |
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:44.5186564Z     = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:44.5187160Z 
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:46.3344607Z warning: `sysy_compiler` (lib) generated 1 warning
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:46.5167303Z     Finished `release` profile [optimized] target(s) in 2.31s
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:46.6315556Z running test "00_const" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:46.7421940Z running test "01_const_expr" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:46.8531526Z running test "02_multiple_consts" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:46.9633040Z running test "03_complex_const" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:47.0769589Z running test "04_var" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:47.1935260Z running test "05_var_init" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:47.3090047Z running test "06_var_expr" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:47.4245424Z running test "07_var_main" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:47.5405823Z running test "08_multiple_vars" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:47.6550226Z running test "09_complex_vars" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:47.7680680Z running test "10_assign" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:47.8807579Z running test "11_assign_read" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:47.9932348Z running test "12_multiple_assigns" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:48.1093946Z running test "13_complex" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:48.1094646Z ^[[0;32mPASSED^[[0m (14/14)
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:48.3859071Z run test in "-riscv" mode
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:48.3864786Z working directory: /tmp/tmpaqofv558
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:48.4824071Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:48.7699948Z warning: method `load` is never used
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:48.7700584Z    --> src/ir.rs:375:8
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:48.7700925Z     |
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:48.7701207Z 373 | impl Operand {
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:48.7701625Z     | ------------ method in this implementation
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:48.7702578Z 374 |     fn text(&self) -> String {match self {Self::Integer(v)=>v.to_string(),Self::Temporary(id)=>format!("%t{id}")}}
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:48.7703533Z 375 |     fn load(&self, register: &str, output: &mut String, base: usize) {
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:48.7704102Z     |        ^^^^
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:48.7704398Z     |
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:48.7704817Z     = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:48.7705249Z 
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:50.6598731Z warning: `sysy_compiler` (lib) generated 1 warning
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:50.8449800Z     Finished `release` profile [optimized] target(s) in 2.40s
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:50.9806324Z running test "00_const" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:51.1204217Z running test "01_const_expr" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:51.2598839Z running test "02_multiple_consts" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:51.3994905Z running test "03_complex_const" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:51.5375808Z running test "04_var" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:51.6796649Z running test "05_var_init" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:51.8154464Z running test "06_var_expr" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:51.9554584Z running test "07_var_main" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:52.0946913Z running test "08_multiple_vars" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:52.2471058Z running test "09_complex_vars" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:52.3850636Z running test "10_assign" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:52.5229270Z running test "11_assign_read" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:52.6624154Z running test "12_multiple_assigns" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:52.7980691Z running test "13_complex" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:52.7981314Z ^[[0;32mPASSED^[[0m (14/14)
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:53.0760284Z run test in "-koopa" mode
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:53.0766333Z working directory: /tmp/tmpc6_gslcb
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:53.1808647Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:53.4630321Z warning: method `load` is never used
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:53.4630845Z    --> src/ir.rs:375:8
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:53.4631163Z     |
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:53.4631432Z 373 | impl Operand {
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:53.4631790Z     | ------------ method in this implementation
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:53.4632676Z 374 |     fn text(&self) -> String {match self {Self::Integer(v)=>v.to_string(),Self::Temporary(id)=>format!("%t{id}")}}
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:53.4633569Z 375 |     fn load(&self, register: &str, output: &mut String, base: usize) {
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:53.4634136Z     |        ^^^^
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:53.4634435Z     |
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:53.4634828Z     = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:53.4635236Z 
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:55.3061114Z warning: `sysy_compiler` (lib) generated 1 warning
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:55.4995613Z     Finished `release` profile [optimized] target(s) in 2.37s
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:55.6252799Z running test "0_block" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:55.7398406Z running test "1_ret_from_block" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:55.8521134Z running test "2_blocks" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:55.9658997Z running test "3_exp" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:56.0793468Z running test "4_empty_exp" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:56.1933721Z running test "5_scope" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:56.3088709Z running test "6_complex_scopes" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:56.3089290Z ^[[0;32mPASSED^[[0m (7/7)
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:56.5868425Z run test in "-riscv" mode
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:56.5873657Z working directory: /tmp/tmpz6tdaej0
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:56.6820496Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:56.9529133Z warning: method `load` is never used
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:56.9529740Z    --> src/ir.rs:375:8
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:56.9530115Z     |
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:56.9530463Z 373 | impl Operand {
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:56.9530884Z     | ------------ method in this implementation
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:56.9531905Z 374 |     fn text(&self) -> String {match self {Self::Integer(v)=>v.to_string(),Self::Temporary(id)=>format!("%t{id}")}}
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:56.9532981Z 375 |     fn load(&self, register: &str, output: &mut String, base: usize) {
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:56.9533572Z     |        ^^^^
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:56.9533837Z     |
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:56.9534215Z     = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:56.9534601Z 
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:58.7921824Z warning: `sysy_compiler` (lib) generated 1 warning
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:58.9798635Z     Finished `release` profile [optimized] target(s) in 2.34s
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:59.1198825Z running test "0_block" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:59.2579126Z running test "1_ret_from_block" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:59.3971044Z running test "2_blocks" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:59.5362691Z running test "3_exp" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:59.6715529Z running test "4_empty_exp" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:59.8112938Z running test "5_scope" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:59.9483126Z running test "6_complex_scopes" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:31:59.9483576Z ^[[0;32mPASSED^[[0m (7/7)
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:00.2261693Z run test in "-koopa" mode
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:00.2265855Z working directory: /tmp/tmpkduyx5p7
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:00.3249951Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:00.6082701Z warning: method `load` is never used
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:00.6083206Z    --> src/ir.rs:375:8
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:00.6083529Z     |
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:00.6083790Z 373 | impl Operand {
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:00.6084163Z     | ------------ method in this implementation
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:00.6085191Z 374 |     fn text(&self) -> String {match self {Self::Integer(v)=>v.to_string(),Self::Temporary(id)=>format!("%t{id}")}}
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:00.6086116Z 375 |     fn load(&self, register: &str, output: &mut String, base: usize) {
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:00.6086693Z     |        ^^^^
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:00.6087234Z     |
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:00.6088077Z     = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:00.6088646Z 
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:02.4842254Z warning: `sysy_compiler` (lib) generated 1 warning
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:02.6716421Z     Finished `release` profile [optimized] target(s) in 2.39s
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:02.7869447Z running test "0_if" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:02.8997424Z running test "1_if_else" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:03.0143348Z running test "2_multiple_if_else" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:03.1297634Z running test "3_nested_if" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:03.2458899Z running test "4_logical" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:03.3642189Z running test "5_more_logical" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:03.4784851Z running test "6_multiple_returns" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:03.5956076Z running test "7_complex" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:03.5956686Z ^[[0;32mPASSED^[[0m (8/8)
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:03.8716226Z run test in "-riscv" mode
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:03.8720619Z working directory: /tmp/tmp_jfn4yb_
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:03.9673196Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:04.2491791Z warning: method `load` is never used
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:04.2492411Z    --> src/ir.rs:375:8
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:04.2492826Z     |
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:04.2493174Z 373 | impl Operand {
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:04.2493642Z     | ------------ method in this implementation
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:04.2495088Z 374 |     fn text(&self) -> String {match self {Self::Integer(v)=>v.to_string(),Self::Temporary(id)=>format!("%t{id}")}}
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:04.2496948Z 375 |     fn load(&self, register: &str, output: &mut String, base: usize) {
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:04.2498590Z     |        ^^^^
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:04.2499138Z     |
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:04.2499915Z     = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:04.2500741Z 
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:06.0799316Z warning: `sysy_compiler` (lib) generated 1 warning
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:06.2630831Z     Finished `release` profile [optimized] target(s) in 2.34s
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:06.3983957Z running test "0_if" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:06.5316330Z running test "1_if_else" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:06.6702891Z running test "2_multiple_if_else" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:06.8077208Z running test "3_nested_if" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:06.9547736Z running test "4_logical" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:07.1085743Z running test "5_more_logical" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:07.2500055Z running test "6_multiple_returns" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:07.3906903Z running test "7_complex" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:07.3907589Z ^[[0;32mPASSED^[[0m (8/8)
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:07.6636754Z run test in "-koopa" mode
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:07.6641717Z working directory: /tmp/tmpragap8i4
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:07.7596283Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:08.0246550Z warning: method `load` is never used
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:08.0247041Z    --> src/ir.rs:375:8
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:08.0247336Z     |
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:08.0247588Z 373 | impl Operand {
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:08.0248371Z     | ------------ method in this implementation
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:08.0249693Z 374 |     fn text(&self) -> String {match self {Self::Integer(v)=>v.to_string(),Self::Temporary(id)=>format!("%t{id}")}}
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:08.0250976Z 375 |     fn load(&self, register: &str, output: &mut String, base: usize) {
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:08.0251729Z     |        ^^^^
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:08.0252179Z     |
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:08.0252909Z     = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:08.0253618Z 
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:09.8556385Z warning: `sysy_compiler` (lib) generated 1 warning
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:10.0398889Z     Finished `release` profile [optimized] target(s) in 2.32s
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:10.1560332Z running test "00_while" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:10.2685822Z running test "01_while_pow" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:10.3814735Z running test "02_while_false" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:10.4969492Z running test "03_while_true" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:10.6114969Z running test "04_while_if" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:10.7245403Z running test "05_if_while" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:10.8377321Z running test "06_nested_while" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:10.9497612Z running test "07_break" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:11.0631156Z running test "08_if_break" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:11.1778530Z running test "09_continue" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:11.2911375Z running test "10_if_continue" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:11.4049296Z running test "11_complex" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:11.4049997Z ^[[0;32mPASSED^[[0m (12/12)
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:11.6775805Z run test in "-riscv" mode
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:11.6780724Z working directory: /tmp/tmp8m_6xsv2
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:11.7759338Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:12.0422573Z warning: method `load` is never used
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:12.0423595Z    --> src/ir.rs:375:8
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:12.0424034Z     |
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:12.0425979Z 373 | impl Operand {
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:12.0426342Z     | ------------ method in this implementation
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:12.0427162Z 374 |     fn text(&self) -> String {match self {Self::Integer(v)=>v.to_string(),Self::Temporary(id)=>format!("%t{id}")}}
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:12.0428480Z 375 |     fn load(&self, register: &str, output: &mut String, base: usize) {
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:12.0429290Z     |        ^^^^
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:12.0429565Z     |
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:12.0429970Z     = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:12.0430358Z 
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:13.8846223Z warning: `sysy_compiler` (lib) generated 1 warning
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:14.0740838Z     Finished `release` profile [optimized] target(s) in 2.34s
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:14.2174642Z running test "00_while" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:14.3530817Z running test "01_while_pow" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:14.4943017Z running test "02_while_false" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:14.6300378Z running test "03_while_true" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:14.7745128Z running test "04_while_if" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:14.9141730Z running test "05_if_while" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:15.0559315Z running test "06_nested_while" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:15.1926157Z running test "07_break" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:15.3322170Z running test "08_if_break" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:15.4740332Z running test "09_continue" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:15.6095003Z running test "10_if_continue" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:15.7548892Z running test "11_complex" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:15.7549445Z ^[[0;32mPASSED^[[0m (12/12)
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:16.0270844Z run test in "-koopa" mode
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:16.0275335Z working directory: /tmp/tmptqx1scj3
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:16.1242632Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:16.3934700Z warning: method `load` is never used
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:16.3935250Z    --> src/ir.rs:375:8
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:16.3935555Z     |
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:16.3935810Z 373 | impl Operand {
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:16.3936163Z     | ------------ method in this implementation
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:16.3936976Z 374 |     fn text(&self) -> String {match self {Self::Integer(v)=>v.to_string(),Self::Temporary(id)=>format!("%t{id}")}}
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:16.3938121Z 375 |     fn load(&self, register: &str, output: &mut String, base: usize) {
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:16.3938923Z     |        ^^^^
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:16.3939351Z     |
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:16.3939872Z     = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:16.3940265Z 
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:18.1861911Z warning: `sysy_compiler` (lib) generated 1 warning
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:18.3743922Z     Finished `release` profile [optimized] target(s) in 2.29s
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:18.4889314Z running test "00_int_func" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:18.6001000Z running test "01_void_func" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:18.7123757Z running test "02_params" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:18.8258856Z running test "03_more_params" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:18.9385487Z running test "04_param_name" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:19.0509585Z running test "05_func_name" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:19.1698651Z running test "06_complex_call" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:19.2830630Z running test "07_recursion" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:19.3966229Z running test "08_lib_funcs" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:19.5112713Z running test "09_globals" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:19.6256831Z running test "10_complex" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:19.7450876Z running test "11_short_circuit" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:19.7451737Z ^[[0;32mPASSED^[[0m (12/12)
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:20.0168985Z run test in "-riscv" mode
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:20.0173226Z working directory: /tmp/tmp9y6uu44w
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:20.1132374Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:20.3774429Z warning: method `load` is never used
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:20.3775165Z    --> src/ir.rs:375:8
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:20.3775771Z     |
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:20.3776345Z 373 | impl Operand {
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:20.3777030Z     | ------------ method in this implementation
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:20.3778596Z 374 |     fn text(&self) -> String {match self {Self::Integer(v)=>v.to_string(),Self::Temporary(id)=>format!("%t{id}")}}
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:20.3779748Z 375 |     fn load(&self, register: &str, output: &mut String, base: usize) {
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:20.3780360Z     |        ^^^^
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:20.3780659Z     |
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:20.3781079Z     = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:20.3781513Z 
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:22.1984948Z warning: `sysy_compiler` (lib) generated 1 warning
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:22.3841061Z     Finished `release` profile [optimized] target(s) in 2.31s
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:22.5242253Z running test "00_int_func" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:22.6596456Z running test "01_void_func" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:22.8034022Z running test "02_params" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:22.9370110Z running test "03_more_params" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:23.0775821Z running test "04_param_name" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:23.2165639Z running test "05_func_name" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:23.3550262Z running test "06_complex_call" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:23.4946492Z running test "07_recursion" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:23.6304748Z running test "08_lib_funcs" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:23.7780022Z running test "09_globals" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:23.9145923Z running test "10_complex" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:24.0698759Z running test "11_short_circuit" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:24.0699556Z ^[[0;32mPASSED^[[0m (12/12)
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:24.3461159Z run test in "-koopa" mode
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:24.3466295Z working directory: /tmp/tmp52vsh2yv
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:24.4551518Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:24.7114641Z warning: method `load` is never used
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:24.7115175Z    --> src/ir.rs:375:8
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:24.7115510Z     |
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:24.7115791Z 373 | impl Operand {
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:24.7116176Z     | ------------ method in this implementation
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:24.7117084Z 374 |     fn text(&self) -> String {match self {Self::Integer(v)=>v.to_string(),Self::Temporary(id)=>format!("%t{id}")}}
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:24.7118524Z 375 |     fn load(&self, register: &str, output: &mut String, base: usize) {
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:24.7119547Z     |        ^^^^
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:24.7119980Z     |
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:24.7120456Z     = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:24.7120971Z 
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:26.5108816Z warning: `sysy_compiler` (lib) generated 1 warning
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:26.6917540Z     Finished `release` profile [optimized] target(s) in 2.29s
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:26.8046752Z running test "00_local_arr_1d" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:26.9172062Z running test "01_local_arr_nd" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:27.0291952Z running test "02_global_arr" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:27.1434334Z running test "03_arr_init_1d" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:27.2596860Z running test "04_arr_init_nd" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:27.3716614Z running test "05_global_arr_init" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:28.9378137Z running test "06_long_array" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:29.0529778Z running test "07_const_array" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:29.1714105Z running test "08_arr_access" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:29.2860483Z running test "09_const_arr_read" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:29.4023606Z running test "10_arr_in_loop" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:29.5174862Z running test "11_arr_params" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:29.6354637Z running test "12_more_arr_params" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:29.7567074Z running test "13_complex_arr_params" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:29.8690934Z running test "14_arr_lib_funcs" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:29.9874588Z running test "15_sort1" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:30.1048146Z running test "16_sort2" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:30.2223277Z running test "17_sort3" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:30.3390387Z running test "18_sort4" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:30.4576449Z running test "19_sort5" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:30.5778381Z running test "20_sort6" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:30.6955602Z running test "21_sort7" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:30.6956171Z ^[[0;32mPASSED^[[0m (22/22)
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:30.9637216Z run test in "-riscv" mode
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:30.9642420Z working directory: /tmp/tmps7kazvm3
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:31.0581596Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:31.3357279Z warning: method `load` is never used
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:31.3358238Z    --> src/ir.rs:375:8
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:31.3358712Z     |
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:31.3358997Z 373 | impl Operand {
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:31.3359369Z     | ------------ method in this implementation
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:31.3360226Z 374 |     fn text(&self) -> String {match self {Self::Integer(v)=>v.to_string(),Self::Temporary(id)=>format!("%t{id}")}}
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:31.3361101Z 375 |     fn load(&self, register: &str, output: &mut String, base: usize) {
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:31.3364405Z     |        ^^^^
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:31.3364714Z     |
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:31.3365147Z     = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:31.3365591Z 
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:33.1580440Z warning: `sysy_compiler` (lib) generated 1 warning
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:33.3470587Z     Finished `release` profile [optimized] target(s) in 2.33s
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:33.4899292Z running test "00_local_arr_1d" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:33.6269809Z running test "01_local_arr_nd" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:33.7681927Z running test "02_global_arr" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:33.9102794Z running test "03_arr_init_1d" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:34.0562571Z running test "04_arr_init_nd" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:34.1996564Z running test "05_global_arr_init" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:34.4297599Z running test "06_long_array" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:34.5689514Z running test "07_const_array" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:34.7043974Z running test "08_arr_access" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:34.8385862Z running test "09_const_arr_read" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:34.9732592Z running test "10_arr_in_loop" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:35.1115214Z running test "11_arr_params" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:35.2508793Z running test "12_more_arr_params" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:35.3884055Z running test "13_complex_arr_params" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:35.5279926Z running test "14_arr_lib_funcs" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:35.6708768Z running test "15_sort1" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:35.8154518Z running test "16_sort2" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:35.9582220Z running test "17_sort3" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:36.0959176Z running test "18_sort4" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:36.2371777Z running test "19_sort5" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:36.3784632Z running test "20_sort6" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:36.5268195Z running test "21_sort7" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:36.5269105Z ^[[0;32mPASSED^[[0m (22/22)
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:36.8315567Z run test in "-koopa" mode
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:36.8332666Z working directory: /tmp/tmprtiq7a1e
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:36.9301181Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:37.2167615Z warning: method `load` is never used
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:37.2168553Z    --> src/ir.rs:375:8
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:37.2168900Z     |
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:37.2169186Z 373 | impl Operand {
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:37.2169579Z     | ------------ method in this implementation
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:37.2170516Z 374 |     fn text(&self) -> String {match self {Self::Integer(v)=>v.to_string(),Self::Temporary(id)=>format!("%t{id}")}}
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:37.2171531Z 375 |     fn load(&self, register: &str, output: &mut String, base: usize) {
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:37.2172161Z     |        ^^^^
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:37.2172459Z     |
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:37.2172909Z     = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:37.2173396Z 
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:39.0903201Z warning: `sysy_compiler` (lib) generated 1 warning
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:39.2774606Z     Finished `release` profile [optimized] target(s) in 2.39s
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:39.3970752Z running test "lv1/0_main" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:39.5105944Z running test "lv1/1_comments" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:39.6244761Z running test "lv1/2_int_dec" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:39.7375061Z running test "lv1/3_int_oct" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:39.8506854Z running test "lv1/4_int_hex" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:39.9642195Z running test "lv1/5_compact" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:40.0814860Z running test "lv1/6_whitespaces" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:40.1947745Z running test "lv3/00_pos" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:40.3094895Z running test "lv3/01_neg_0" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:40.4263379Z running test "lv3/02_neg_2" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:40.5408930Z running test "lv3/03_neg_max" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:40.6582505Z running test "lv3/04_not_0" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:40.7718814Z running test "lv3/05_not_10" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:40.8845397Z running test "lv3/06_complex_unary" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:40.9962841Z running test "lv3/07_add" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:41.1104760Z running test "lv3/08_add_neg" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:41.2283014Z running test "lv3/09_sub" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:41.3464873Z running test "lv3/10_sub_neg" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:41.4632164Z running test "lv3/11_mul" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:41.5799777Z running test "lv3/12_mul_neg" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:41.6965805Z running test "lv3/13_div" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:41.8129283Z running test "lv3/14_div_neg" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:41.9286640Z running test "lv3/15_mod" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:42.0442644Z running test "lv3/16_mod_neg" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:42.1713188Z running test "lv3/17_lt" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:42.2951303Z running test "lv3/18_gt" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:42.4161212Z running test "lv3/19_le" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:42.5322732Z running test "lv3/20_ge" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:42.6461702Z running test "lv3/21_eq" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:42.7639856Z running test "lv3/22_ne" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:42.8793996Z running test "lv3/23_lor" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:42.9925043Z running test "lv3/24_land" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:43.1051177Z running test "lv3/25_int_min" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:43.2210409Z running test "lv3/26_parentheses" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:43.3384390Z running test "lv3/27_complex_binary" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:43.4531675Z running test "lv4/00_const" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:43.5666389Z running test "lv4/01_const_expr" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:43.6798805Z running test "lv4/02_multiple_consts" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:43.7939200Z running test "lv4/03_complex_const" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:43.9083857Z running test "lv4/04_var" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:44.0201816Z running test "lv4/05_var_init" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:44.1335351Z running test "lv4/06_var_expr" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:44.2455341Z running test "lv4/07_var_main" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:44.3605367Z running test "lv4/08_multiple_vars" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:44.4751297Z running test "lv4/09_complex_vars" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:44.5907393Z running test "lv4/10_assign" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:44.7038118Z running test "lv4/11_assign_read" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:44.8175377Z running test "lv4/12_multiple_assigns" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:44.9296794Z running test "lv4/13_complex" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:45.0416076Z running test "lv5/0_block" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:45.1551106Z running test "lv5/1_ret_from_block" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:45.2696964Z running test "lv5/2_blocks" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:45.3848433Z running test "lv5/3_exp" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:45.4983125Z running test "lv5/4_empty_exp" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:45.6111561Z running test "lv5/5_scope" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:45.7232829Z running test "lv5/6_complex_scopes" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:45.8361351Z running test "lv6/0_if" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:45.9502612Z running test "lv6/1_if_else" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:46.0649515Z running test "lv6/2_multiple_if_else" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:46.1821190Z running test "lv6/3_nested_if" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:46.2984831Z running test "lv6/4_logical" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:46.4167724Z running test "lv6/5_more_logical" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:46.5321265Z running test "lv6/6_multiple_returns" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:46.6483844Z running test "lv6/7_complex" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:46.7638038Z running test "lv7/00_while" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:46.8790480Z running test "lv7/01_while_pow" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:46.9955691Z running test "lv7/02_while_false" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:47.1091918Z running test "lv7/03_while_true" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:47.2270097Z running test "lv7/04_while_if" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:47.3417044Z running test "lv7/05_if_while" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:47.4563286Z running test "lv7/06_nested_while" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:47.5682426Z running test "lv7/07_break" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:47.6828718Z running test "lv7/08_if_break" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:47.7954291Z running test "lv7/09_continue" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:47.9111287Z running test "lv7/10_if_continue" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:48.0283969Z running test "lv7/11_complex" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:48.1443162Z running test "lv8/00_int_func" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:48.2549925Z running test "lv8/01_void_func" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:48.3682373Z running test "lv8/02_params" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:48.4977153Z running test "lv8/03_more_params" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:48.6102331Z running test "lv8/04_param_name" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:48.7221400Z running test "lv8/05_func_name" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:48.8351658Z running test "lv8/06_complex_call" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:48.9494563Z running test "lv8/07_recursion" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:49.0616915Z running test "lv8/08_lib_funcs" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:49.1736556Z running test "lv8/09_globals" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:49.2881112Z running test "lv8/10_complex" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:49.4061251Z running test "lv8/11_short_circuit" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:49.5196701Z running test "lv9/00_local_arr_1d" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:49.6333349Z running test "lv9/01_local_arr_nd" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:49.7429612Z running test "lv9/02_global_arr" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:49.8551900Z running test "lv9/03_arr_init_1d" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:49.9684600Z running test "lv9/04_arr_init_nd" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:50.0820238Z running test "lv9/05_global_arr_init" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:51.6394291Z running test "lv9/06_long_array" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:51.7531785Z running test "lv9/07_const_array" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:51.8642886Z running test "lv9/08_arr_access" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:51.9749334Z running test "lv9/09_const_arr_read" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:52.0881442Z running test "lv9/10_arr_in_loop" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:52.2030013Z running test "lv9/11_arr_params" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:52.3211426Z running test "lv9/12_more_arr_params" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:52.4382143Z running test "lv9/13_complex_arr_params" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:52.5540938Z running test "lv9/14_arr_lib_funcs" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:52.6676279Z running test "lv9/15_sort1" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:52.7829947Z running test "lv9/16_sort2" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:52.8963770Z running test "lv9/17_sort3" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:53.0113135Z running test "lv9/18_sort4" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:53.1258275Z running test "lv9/19_sort5" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:53.2411634Z running test "lv9/20_sort6" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:53.3569940Z running test "lv9/21_sort7" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:54.2815411Z running test "perf/00_bitset1" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:56.0162152Z running test "perf/01_bitset2" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:32:58.5361342Z running test "perf/02_bitset3" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:33:01.8052363Z running test "perf/03_mm1" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:33:04.7487050Z running test "perf/04_mm2" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:33:07.1646944Z running test "perf/05_mm3" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:33:14.2255066Z running test "perf/06_mv1" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:33:19.6109465Z running test "perf/07_mv2" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:33:25.5107374Z running test "perf/08_mv3" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:33:32.0373919Z running test "perf/09_spmv1" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:33:36.0108704Z running test "perf/10_spmv2" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:33:41.0917181Z running test "perf/11_spmv3" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:33:44.3752469Z running test "perf/12_fft0" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:33:51.3586982Z running test "perf/13_fft1" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:33:58.0477487Z running test "perf/14_fft2" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:33:59.4018104Z running test "perf/15_transpose0" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:01.3976350Z running test "perf/16_transpose1" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:03.8155992Z running test "perf/17_transpose2" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:07.2813228Z running test "perf/18_brainfuck-bootstrap" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:11.2881489Z running test "perf/19_brainfuck-calculator" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:11.2884015Z ^[[0;32mPASSED^[[0m (130/130)
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:11.5812062Z run test in "-riscv" mode
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:11.5827635Z working directory: /tmp/tmpvpg897n6
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:11.6785994Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:11.9469432Z warning: method `load` is never used
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:11.9470250Z    --> src/ir.rs:375:8
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:11.9470813Z     |
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:11.9471270Z 373 | impl Operand {
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:11.9471875Z     | ------------ method in this implementation
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:11.9473282Z 374 |     fn text(&self) -> String {match self {Self::Integer(v)=>v.to_string(),Self::Temporary(id)=>format!("%t{id}")}}
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:11.9474484Z 375 |     fn load(&self, register: &str, output: &mut String, base: usize) {
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:11.9475061Z     |        ^^^^
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:11.9475349Z     |
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:11.9475762Z     = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:11.9476205Z 
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:13.7799386Z warning: `sysy_compiler` (lib) generated 1 warning
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:13.9641846Z     Finished `release` profile [optimized] target(s) in 2.33s
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:14.1024138Z running test "lv1/0_main" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:14.2396313Z running test "lv1/1_comments" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:14.3730016Z running test "lv1/2_int_dec" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:14.5105725Z running test "lv1/3_int_oct" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:14.6466378Z running test "lv1/4_int_hex" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:14.7829585Z running test "lv1/5_compact" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:14.9149054Z running test "lv1/6_whitespaces" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:15.0482256Z running test "lv3/00_pos" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:15.1817003Z running test "lv3/01_neg_0" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:15.3140414Z running test "lv3/02_neg_2" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:15.4540054Z running test "lv3/03_neg_max" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:15.5949036Z running test "lv3/04_not_0" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:15.7330577Z running test "lv3/05_not_10" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:15.8716214Z running test "lv3/06_complex_unary" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:16.0095843Z running test "lv3/07_add" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:16.1435228Z running test "lv3/08_add_neg" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:16.2819914Z running test "lv3/09_sub" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:16.4162425Z running test "lv3/10_sub_neg" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:16.5488514Z running test "lv3/11_mul" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:16.6827894Z running test "lv3/12_mul_neg" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:16.8162075Z running test "lv3/13_div" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:16.9529685Z running test "lv3/14_div_neg" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:17.0884900Z running test "lv3/15_mod" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:17.2262054Z running test "lv3/16_mod_neg" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:17.3649870Z running test "lv3/17_lt" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:17.4998117Z running test "lv3/18_gt" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:17.6377473Z running test "lv3/19_le" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:17.7755570Z running test "lv3/20_ge" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:17.9119328Z running test "lv3/21_eq" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:18.0498117Z running test "lv3/22_ne" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:18.1841830Z running test "lv3/23_lor" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:18.3239485Z running test "lv3/24_land" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:18.4579994Z running test "lv3/25_int_min" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:18.5911890Z running test "lv3/26_parentheses" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:18.7294487Z running test "lv3/27_complex_binary" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:18.8657109Z running test "lv4/00_const" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:19.0016347Z running test "lv4/01_const_expr" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:19.1366522Z running test "lv4/02_multiple_consts" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:19.2738625Z running test "lv4/03_complex_const" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:19.4091109Z running test "lv4/04_var" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:19.5461737Z running test "lv4/05_var_init" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:19.6820972Z running test "lv4/06_var_expr" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:19.8183775Z running test "lv4/07_var_main" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:19.9587612Z running test "lv4/08_multiple_vars" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:20.0993759Z running test "lv4/09_complex_vars" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:20.2345778Z running test "lv4/10_assign" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:20.3734100Z running test "lv4/11_assign_read" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:20.5095664Z running test "lv4/12_multiple_assigns" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:20.6455027Z running test "lv4/13_complex" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:20.7793460Z running test "lv5/0_block" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:20.9161801Z running test "lv5/1_ret_from_block" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:21.0517574Z running test "lv5/2_blocks" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:21.1912481Z running test "lv5/3_exp" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:21.3279997Z running test "lv5/4_empty_exp" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:21.4703306Z running test "lv5/5_scope" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:21.6078369Z running test "lv5/6_complex_scopes" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:21.7429996Z running test "lv6/0_if" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:21.8771336Z running test "lv6/1_if_else" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:22.0125141Z running test "lv6/2_multiple_if_else" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:22.1499113Z running test "lv6/3_nested_if" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:22.2839781Z running test "lv6/4_logical" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:22.4183350Z running test "lv6/5_more_logical" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:22.5570287Z running test "lv6/6_multiple_returns" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:22.6978499Z running test "lv6/7_complex" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:22.8330001Z running test "lv7/00_while" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:22.9704038Z running test "lv7/01_while_pow" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:23.1091910Z running test "lv7/02_while_false" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:23.2516240Z running test "lv7/03_while_true" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:23.3887469Z running test "lv7/04_while_if" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:23.5265318Z running test "lv7/05_if_while" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:23.6699885Z running test "lv7/06_nested_while" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:23.8091527Z running test "lv7/07_break" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:23.9481521Z running test "lv7/08_if_break" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:24.0888800Z running test "lv7/09_continue" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:24.2302576Z running test "lv7/10_if_continue" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:24.3697522Z running test "lv7/11_complex" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:24.5121753Z running test "lv8/00_int_func" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:24.6473160Z running test "lv8/01_void_func" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:24.7838687Z running test "lv8/02_params" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:24.9219403Z running test "lv8/03_more_params" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:25.0637710Z running test "lv8/04_param_name" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:25.2060077Z running test "lv8/05_func_name" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:25.3455813Z running test "lv8/06_complex_call" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:25.4871493Z running test "lv8/07_recursion" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:25.6223595Z running test "lv8/08_lib_funcs" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:25.7661137Z running test "lv8/09_globals" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:25.9021695Z running test "lv8/10_complex" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:26.0511646Z running test "lv8/11_short_circuit" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:26.1974221Z running test "lv9/00_local_arr_1d" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:26.3353059Z running test "lv9/01_local_arr_nd" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:26.4786428Z running test "lv9/02_global_arr" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:26.6163041Z running test "lv9/03_arr_init_1d" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:26.7573366Z running test "lv9/04_arr_init_nd" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:26.8953205Z running test "lv9/05_global_arr_init" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:27.1199812Z running test "lv9/06_long_array" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:27.2610444Z running test "lv9/07_const_array" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:27.4005120Z running test "lv9/08_arr_access" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:27.5435259Z running test "lv9/09_const_arr_read" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:27.6846498Z running test "lv9/10_arr_in_loop" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:27.8280850Z running test "lv9/11_arr_params" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:27.9630196Z running test "lv9/12_more_arr_params" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:28.1080378Z running test "lv9/13_complex_arr_params" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:28.2457065Z running test "lv9/14_arr_lib_funcs" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:28.3860940Z running test "lv9/15_sort1" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:28.5270702Z running test "lv9/16_sort2" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:28.6669840Z running test "lv9/17_sort3" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:28.8029770Z running test "lv9/18_sort4" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:28.9425751Z running test "lv9/19_sort5" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:29.0845326Z running test "lv9/20_sort6" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:29.2239569Z running test "lv9/21_sort7" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:34:40.5368041Z running test "perf/00_bitset1" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:35:02.9704352Z running test "perf/01_bitset2" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:35:36.7426250Z running test "perf/02_bitset3" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:36:35.3109802Z running test "perf/03_mm1" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:37:27.4936835Z running test "perf/04_mm2" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:38:06.6695606Z running test "perf/05_mm3" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:38:46.0115325Z running test "perf/06_mv1" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:39:21.5384108Z running test "perf/07_mv2" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:39:59.6568726Z running test "perf/08_mv3" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:40:30.0737668Z running test "perf/09_spmv1" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:40:48.9980106Z running test "perf/10_spmv2" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:41:15.6624595Z running test "perf/11_spmv3" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:42:03.8450685Z running test "perf/12_fft0" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:43:45.3349147Z running test "perf/13_fft1" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:45:24.9607572Z running test "perf/14_fft2" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:45:53.2556747Z running test "perf/15_transpose0" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:46:39.9620968Z running test "perf/16_transpose1" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:47:37.0748202Z running test "perf/17_transpose2" ... ^[[0;32mPASSED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:49:37.3093358Z running test "perf/18_brainfuck-bootstrap" ... ^[[0;34mTIME LIMIT EXCEEDED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.5581590Z running test "perf/19_brainfuck-calculator" ... ^[[0;34mTIME LIMIT EXCEEDED^[[0m
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.5582381Z ^[[0;31mWRONG ANSWER^[[0m (128/130)
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7621697Z Traceback (most recent call last):
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7622311Z   File "<stdin>", line 6, in <module>
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7622750Z AssertionError: run test in "-riscv" mode
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7623222Z working directory: /tmp/tmpvpg897n6
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7623703Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7624197Z warning: method `load` is never used
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7624596Z    --> src/ir.rs:375:8
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7624915Z     |
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7625191Z 373 | impl Operand {
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7625553Z     | ------------ method in this implementation
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7626441Z 374 |     fn text(&self) -> String {match self {Self::Integer(v)=>v.to_string(),Self::Temporary(id)=>format!("%t{id}")}}
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7627403Z 375 |     fn load(&self, register: &str, output: &mut String, base: usize) {
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7628310Z     |        ^^^^
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7628596Z     |
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7628997Z     = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7629433Z 
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7629633Z warning: `sysy_compiler` (lib) generated 1 warning
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7630198Z     Finished `release` profile [optimized] target(s) in 2.33s
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7630740Z running test "lv1/0_main" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7631152Z running test "lv1/1_comments" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7631574Z running test "lv1/2_int_dec" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7631979Z running test "lv1/3_int_oct" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7632376Z running test "lv1/4_int_hex" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7632781Z running test "lv1/5_compact" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7633204Z running test "lv1/6_whitespaces" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7633635Z running test "lv3/00_pos" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7634039Z running test "lv3/01_neg_0" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7634444Z running test "lv3/02_neg_2" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7634844Z running test "lv3/03_neg_max" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7635255Z running test "lv3/04_not_0" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7635650Z running test "lv3/05_not_10" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7636070Z running test "lv3/06_complex_unary" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7636499Z running test "lv3/07_add" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7636883Z running test "lv3/08_add_neg" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7637285Z running test "lv3/09_sub" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7637675Z running test "lv3/10_sub_neg" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7638269Z running test "lv3/11_mul" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7638846Z running test "lv3/12_mul_neg" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7648830Z running test "lv3/13_div" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7649312Z running test "lv3/14_div_neg" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7652223Z running test "lv3/15_mod" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7652688Z running test "lv3/16_mod_neg" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7653153Z running test "lv3/17_lt" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7653579Z running test "lv3/18_gt" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7654262Z running test "lv3/19_le" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7654684Z running test "lv3/20_ge" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7655082Z running test "lv3/21_eq" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7655473Z running test "lv3/22_ne" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7655868Z running test "lv3/23_lor" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7656278Z running test "lv3/24_land" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7656696Z running test "lv3/25_int_min" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7657137Z running test "lv3/26_parentheses" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7657603Z running test "lv3/27_complex_binary" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7658412Z running test "lv4/00_const" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7658835Z running test "lv4/01_const_expr" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7659320Z running test "lv4/02_multiple_consts" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7659787Z running test "lv4/03_complex_const" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7660226Z running test "lv4/04_var" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7660633Z running test "lv4/05_var_init" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7661076Z running test "lv4/06_var_expr" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7661494Z running test "lv4/07_var_main" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7661936Z running test "lv4/08_multiple_vars" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7662395Z running test "lv4/09_complex_vars" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7662838Z running test "lv4/10_assign" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7663262Z running test "lv4/11_assign_read" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7663742Z running test "lv4/12_multiple_assigns" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7664249Z running test "lv4/13_complex" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7664749Z running test "lv5/0_block" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7665191Z running test "lv5/1_ret_from_block" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7665660Z running test "lv5/2_blocks" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7666084Z running test "lv5/3_exp" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7666531Z running test "lv5/4_empty_exp" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7666973Z running test "lv5/5_scope" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7667399Z running test "lv5/6_complex_scopes" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7668040Z running test "lv6/0_if" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7668430Z running test "lv6/1_if_else" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7668886Z running test "lv6/2_multiple_if_else" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7669357Z running test "lv6/3_nested_if" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7669772Z running test "lv6/4_logical" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7670198Z running test "lv6/5_more_logical" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7670669Z running test "lv6/6_multiple_returns" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7671228Z running test "lv6/7_complex" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7671656Z running test "lv7/00_while" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7672080Z running test "lv7/01_while_pow" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7672530Z running test "lv7/02_while_false" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7672979Z running test "lv7/03_while_true" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7673436Z running test "lv7/04_while_if" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7673878Z running test "lv7/05_if_while" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7674345Z running test "lv7/06_nested_while" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7674804Z running test "lv7/07_break" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7675220Z running test "lv7/08_if_break" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7675654Z running test "lv7/09_continue" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7676102Z running test "lv7/10_if_continue" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7676571Z running test "lv7/11_complex" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7677053Z running test "lv8/00_int_func" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7677518Z running test "lv8/01_void_func" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7678177Z running test "lv8/02_params" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7678636Z running test "lv8/03_more_params" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7679416Z running test "lv8/04_param_name" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7679897Z running test "lv8/05_func_name" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7680379Z running test "lv8/06_complex_call" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7680829Z running test "lv8/07_recursion" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7681440Z running test "lv8/08_lib_funcs" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7681843Z running test "lv8/09_globals" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7682239Z running test "lv8/10_complex" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7682664Z running test "lv8/11_short_circuit" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7683154Z running test "lv9/00_local_arr_1d" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7683653Z running test "lv9/01_local_arr_nd" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7684154Z running test "lv9/02_global_arr" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7684639Z running test "lv9/03_arr_init_1d" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7685125Z running test "lv9/04_arr_init_nd" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7685634Z running test "lv9/05_global_arr_init" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7686154Z running test "lv9/06_long_array" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7686636Z running test "lv9/07_const_array" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7687117Z running test "lv9/08_arr_access" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7687598Z running test "lv9/09_const_arr_read" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7688319Z running test "lv9/10_arr_in_loop" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7688782Z running test "lv9/11_arr_params" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7689268Z running test "lv9/12_more_arr_params" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7689777Z running test "lv9/13_complex_arr_params" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7690283Z running test "lv9/14_arr_lib_funcs" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7690740Z running test "lv9/15_sort1" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7691165Z running test "lv9/16_sort2" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7691594Z running test "lv9/17_sort3" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7692029Z running test "lv9/18_sort4" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7692455Z running test "lv9/19_sort5" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7692884Z running test "lv9/20_sort6" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7693300Z running test "lv9/21_sort7" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7693740Z running test "perf/00_bitset1" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7694201Z running test "perf/01_bitset2" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7694669Z running test "perf/02_bitset3" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7695146Z running test "perf/03_mm1" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7695575Z running test "perf/04_mm2" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7696003Z running test "perf/05_mm3" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7696440Z running test "perf/06_mv1" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7696867Z running test "perf/07_mv2" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7697293Z running test "perf/08_mv3" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7697739Z running test "perf/09_spmv1" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7698413Z running test "perf/10_spmv2" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7698871Z running test "perf/11_spmv3" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7699330Z running test "perf/12_fft0" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7699814Z running test "perf/13_fft1" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7700275Z running test "perf/14_fft2" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7700755Z running test "perf/15_transpose0" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7701263Z running test "perf/16_transpose1" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7701780Z running test "perf/17_transpose2" ... PASSED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7702398Z running test "perf/18_brainfuck-bootstrap" ... TIME LIMIT EXCEEDED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7703141Z running test "perf/19_brainfuck-calculator" ... TIME LIMIT EXCEEDED
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7703758Z WRONG ANSWER (128/130)
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7704001Z 
+official	Official Koopa and RISC-V Lv1 through Lv9 suites	2026-11-23T14:51:37.7824736Z ##[error]Process completed with exit code 1.

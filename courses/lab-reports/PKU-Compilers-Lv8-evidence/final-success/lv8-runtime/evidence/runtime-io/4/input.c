@@ -1,0 +1,1 @@
+int main(){starttime();putint(-2147483647-1);putch(32);putint(2147483647);putch(10);stoptime();return 0;}

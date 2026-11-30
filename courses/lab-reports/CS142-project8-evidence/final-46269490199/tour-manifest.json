@@ -1,0 +1,173 @@
+{
+  "syntheticNarration": true,
+  "storyPoints": 14,
+  "cues": [
+    {
+      "name": "intro",
+      "text": "This is a self study demonstration of the CS one forty two photo app sprint. The four selected stories total fourteen points. This recording shows the real application, with synthetic narration.",
+      "offsetMs": 380
+    },
+    {
+      "name": "profile",
+      "text": "The profile summary is computed on the server. It shows the latest uploaded photo with its date, and the photo with the most comments and its count. Both thumbnails link to the corresponding photo and all comments.",
+      "offsetMs": 14381
+    },
+    {
+      "name": "likes",
+      "text": "Each photo has a like button and a visible count. Liking changes the button to unlike immediately. A user can only have one vote, even with repeated concurrent requests. Refreshing sorts photos by vote count, then newest date.",
+      "offsetMs": 33473
+    },
+    {
+      "name": "sidebar",
+      "text": "A second session has uploaded a photo. Without reloading this page, the sidebar automatically updates the other user latest activity and shows an upload thumbnail. It polls every two seconds and also reports login, logout, registration, and comments.",
+      "offsetMs": 54383
+    },
+    {
+      "name": "feed",
+      "text": "The Activities page shows the five most recent events, newest first. Entries contain the actor, type, date, and photo thumbnail where relevant. The refresh button retrieves new events. These stories are implemented; this synthetic narrated tour is not a private grading result.",
+      "offsetMs": 73499
+    }
+  ],
+  "durationSeconds": 92.510023,
+  "maximumSeconds": 168,
+  "pageErrors": [],
+  "sourceRecording": "/home/runner/work/cs142-s23-starters/cs142-s23-starters/results/tour-raw/fcf06ebd07369f74bb29d33e03245f9e.webm",
+  "probe": {
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "width": 1100,
+        "height": 760,
+        "coded_width": 1100,
+        "coded_height": 760,
+        "closed_captions": 0,
+        "film_grain": 0,
+        "has_b_frames": 2,
+        "sample_aspect_ratio": "1:1",
+        "display_aspect_ratio": "55:38",
+        "pix_fmt": "yuv420p",
+        "level": 31,
+        "color_range": "tv",
+        "color_space": "bt470bg",
+        "chroma_location": "center",
+        "field_order": "progressive",
+        "refs": 1,
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "25/1",
+        "avg_frame_rate": "25/1",
+        "time_base": "1/12800",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 1183744,
+        "duration": "92.480000",
+        "bit_rate": "152360",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "2312",
+        "extradata_size": 51,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler",
+          "vendor_id": "[0][0][0][0]",
+          "encoder": "Lavc60.31.102 libx264"
+        }
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_long_name": "AAC (Advanced Audio Coding)",
+        "profile": "LC",
+        "codec_type": "audio",
+        "codec_tag_string": "mp4a",
+        "codec_tag": "0x6134706d",
+        "sample_fmt": "fltp",
+        "sample_rate": "22050",
+        "channels": 1,
+        "channel_layout": "mono",
+        "bits_per_sample": 0,
+        "initial_padding": 0,
+        "id": "0x2",
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/22050",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 2039846,
+        "duration": "92.510023",
+        "bit_rate": "67405",
+        "nb_frames": "1994",
+        "extradata_size": 5,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "SoundHandler",
+          "vendor_id": "[0][0][0][0]"
+        }
+      }
+    ],
+    "format": {
+      "filename": "results/project8-tour.mp4",
+      "nb_streams": 2,
+      "nb_programs": 0,
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "format_long_name": "QuickTime / MOV",
+      "start_time": "0.000000",
+      "duration": "92.510023",
+      "size": "2601755",
+      "bit_rate": "224992",
+      "probe_score": 100,
+      "tags": {
+        "major_brand": "isom",
+        "minor_version": "512",
+        "compatible_brands": "isomiso2avc1mp41",
+        "encoder": "Lavf60.16.100"
+      }
+    }
+  }
+}

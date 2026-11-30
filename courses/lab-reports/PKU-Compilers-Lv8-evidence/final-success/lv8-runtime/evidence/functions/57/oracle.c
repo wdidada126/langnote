@@ -1,0 +1,5 @@
+#include <stdio.h>
+#define main compiled_main
+int state=0;int bump(int x){state=state+1;return x;}int f(int p0,int p1,int p2,int p3,int p4,int p5,int p6,int p7,int p8,int p9,int p10,int p11,int p12,int p13,int p14,int p15,int p16,int p17,int p18,int p19,int p20,int p21,int p22,int p23,int p24,int p25,int p26,int p27,int p28,int p29,int p30,int p31,int p32,int p33,int p34,int p35,int p36,int p37,int p38,int p39){int r=p0*4+p1*5+p2*5+p3*5+p4*6+p5*4+p6*6+p7*4+p8*4+p9*5+p10*5+p11*1+p12*1+p13*1+p14*1+p15*5+p16*1+p17*1+p18*4+p19*6+p20*6+p21*3+p22*5+p23*1+p24*1+p25*3+p26*2+p27*1+p28*5+p29*2+p30*3+p31*3+p32*2+p33*5+p34*3+p35*3+p36*2+p37*3+p38*6+p39*5;return r;}int main(){int saved=state+100;int v=f(bump(-17),bump(-34),bump(-4),bump(40),bump(11),bump(-40),bump(50),bump(-33),bump(46),bump(-15),bump(-34),bump(-16),bump(48),bump(20),bump(-12),bump(-34),bump(-7),bump(-40),bump(-49),bump(31),bump(43),bump(1),bump(7),bump(24),bump(24),bump(28),bump(-48),bump(14),bump(48),bump(27),bump(-42),bump(30),bump(-20),bump(-9),bump(30),bump(21),bump(-7),bump(-18),bump(-33),bump(15));return saved+v+state;}
+#undef main
+int main(void){printf("%d\n",compiled_main());return 0;}

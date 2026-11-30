@@ -733,7 +733,7 @@
           "local_commit": "57548becb46993d5d4047041b7196ce1622a3ade",
           "verified_at": "2026-11-02",
           "checkout_status": "已导入官方发行包并建立实验分支",
-          "labs_status": "未实现；仅导入官方 starter"
+          "labs_status": "已导入官方starter；后续PS0–PS7进展见本课程labs_status及lab_results"
         }
       ],
       "status": "最新已核实完整公开OCW版为Spring2020；非2026期次",
@@ -5561,14 +5561,14 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/pku-sysy-rust",
           "local_path": "D:\\develops\\git\\github\\rust\\pku-sysy-rust",
-          "labs_status": "Lv1–Lv9 SysY核心实现；最终Koopa/RISC-V公开全套各130/130，数组/函数396双链与8真实I/O通过；非校内私有评分，性能/语言边界见报告",
+          "labs_status": "Lv1–Lv9独立分支/工作流已远程验证；Lv9实现及报告提交均成功，官方完整Koopa/RISC-V各130/130，99数组/函数双链及8真实I/O三链通过",
           "work_branch": "edidada/pku-compilers-labs",
           "checkout_status": "已克隆并建立实验分支",
           "local_commit": "17bb0febbbf83f4d15b3e6466d658bde88f223c4"
         }
       ],
       "status": "待核实最新期次",
-      "labs_status": "Lv1–Lv9 SysY核心实现；最终Koopa/RISC-V公开全套各130/130，数组/函数396双链与8真实I/O通过；非校内私有评分，性能/语言边界见报告",
+      "labs_status": "Lv1–Lv9公开自学范围已远程验证；Lv9最终f0c9818官方两模式完整各130/130，性能超时已解决，原始逐例证据与报告已归档",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/编译原理/PKU-Compilers.md",
       "csdiy_source_blob": "8d3748d029ca463a26d0df4ba8fbd931c31d0fae",
@@ -5653,13 +5653,34 @@
           "run_url": "https://github.com/edidada/pku-sysy-rust/actions/runs/45022857388"
         },
         {
+          "lab": "lv7-while",
+          "repository": "edidada/pku-sysy-rust",
+          "branch": "edidada/lv7-while",
+          "commit": "8ce1d528d93bf1a51a91f5453dc9ba597c4ae4c1",
+          "status": "官方两模式各12/12，186循环双链、6 RHS计数/双链活性负例、18单元及CLI和旧回归通过；Lv8/9未实现",
+          "report": "courses/lab-reports/PKU-Compilers-Lv7-analysis.md",
+          "evidence": "courses/lab-reports/PKU-Compilers-Lv7-results.json",
+          "run_url": "https://github.com/edidada/pku-sysy-rust/actions/runs/45077185923"
+        },
+        {
+          "lab": "lv8-func-n-global",
+          "repository": "edidada/pku-sysy-rust",
+          "branch": "edidada/lv8-func-n-global",
+          "commit": "99928b98609e7ec6c9824b9b7bd838a99e575545",
+          "status": "官方两模式各12/12，99完整i32双链、6真实I/O三链、25单元/CLI、40诊断与ABI负例及旧回归通过；Lv9数组未实现",
+          "report": "courses/lab-reports/PKU-Compilers-Lv8-analysis.md",
+          "evidence": "courses/lab-reports/PKU-Compilers-Lv8-results.json",
+          "run_url": "https://github.com/edidada/pku-sysy-rust/actions/runs/45080297422"
+        },
+        {
           "lab": "lv9-array",
-          "commit": "f0c9818e93ce48f11d44ab7fa5d0744ae5cf25d9",
+          "repository": "edidada/pku-sysy-rust",
           "branch": "edidada/lv9-array",
-          "status": "数组与公开全套两模式各130/130；同源码396双链及8 I/O验证",
-          "run_url": "https://github.com/edidada/pku-sysy-rust/actions/runs/45410379169",
-          "report": "courses/lab-reports/PKU-Compilers-Lv9-analysis.md",
-          "evidence": "courses/lab-reports/PKU-Compilers-Lv9-results.json"
+          "commit": "f0c9818e93ce48f11d44ab7fa5d0744ae5cf25d9",
+          "status": "实现e5d7089与报告HEAD均Actions成功；官方两模式全量各130/130；实现工件396条数组/函数完整i32与ABI结果、8真实I/O三链逐字节核验；私有评分不在范围内",
+          "report": "https://github.com/edidada/pku-sysy-rust/blob/f0c9818e93ce48f11d44ab7fa5d0744ae5cf25d9/reports/lv9-array.md",
+          "evidence": "courses/lab-reports/PKU-Compilers-Lv9-evidence/run-45407607709/audit.json",
+          "run_url": "https://github.com/edidada/pku-sysy-rust/actions/runs/45410379169"
         }
       ]
     },
@@ -5773,7 +5794,7 @@
           "lab_pages": []
         }
       ],
-      "repository_note": "教师组织compilers-labs-antlr的2021–2022档案只有C--/ANTLR指导文档和代码片段，非2022 SysY框架；2024 coding仍是课堂示例。[本轮来源核查](https://github.com/edidada/langnote/blob/edidada/csdiy-labs-2026/courses/lab-reports/MIT6031-source-audit.md)，未确认新版独立starter。",
+      "repository_note": "教师组织compilers-labs-antlr的2021–2022档案只有C--/ANTLR指导文档和代码片段，非2022 SysY框架；2024 coding仍是课堂示例。[本轮来源核查](https://github.com/edidada/langnote/blob/edidada/csdiy-labs-2026/courses/lab-reports/MIT6031-source-audit.md)，未确认新版独立starter。 2026-11-24复核资源库实际HEAD为2024-12-01的3c103b0fc809b11e9e1be2268deaba7b1b7a185d，updated_at不代表源码更新；完整6257项tree未截断，历史nju-cs-labs含四份Project PDF/附录/irsim.zip，不据此确认当前SysY starter。审计NJU-compiler-source-20261124.json。",
       "source_resolution": {
         "status": "identified-official-lab-specifications-and-lecture-code-not-full-starter",
         "evidence": "https://github.com/courses-at-nju-by-hfwei/compiler-tutorial",
@@ -6187,6 +6208,7 @@
       "title": "Cambridge: Semantics of Programming Languages",
       "csdiy": "https://csdiy.wiki/%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%88%86%E6%9E%90/Cambridge-Semantics/",
       "course_urls": [
+        "https://www.cl.cam.ac.uk/teaching/2627/Semantics/materials.html",
         "https://www.cl.cam.ac.uk/teaching/2324/Semantics/",
         "https://www.cl.cam.ac.uk/teaching/exams/pastpapers/t-SemanticsofProgrammingLanguages.html"
       ],
@@ -6230,11 +6252,11 @@
         }
       ],
       "version_note": "2025-26 Lent；材料页标注更新2026-02-12",
-      "repository_note": "已确认当期课程材料；公开L1 OCaml/Java/SML与L2 SML为model implementations，不是待填空Lab模板，未计为本人实现。",
+      "repository_note": "已确认当期课程材料；公开L1 OCaml/Java/SML与L2 SML为model implementations，不是待填空Lab模板，未计为本人实现。 2026-11-23复核：2026–27官方材料页已存在但明确尚无额外材料，转引上年；旧2526模型实现保留为历史示范，不算新版starter或本人完成。",
       "source_resolution": {
-        "status": "identified-official-model-implementations",
-        "evidence": "https://www.cl.cam.ac.uk/teaching/2526/Semantics/materials.html",
-        "verified_at": "2026-11-02"
+        "status": "identified-current-page-no-extra-material-previous-models-only",
+        "evidence": "https://www.cl.cam.ac.uk/teaching/2627/Semantics/materials.html",
+        "verified_at": "2026-11-23"
       }
     },
     {
@@ -6686,9 +6708,9 @@
       ],
       "candidate_repositories": [],
       "verified_repositories": [],
-      "status": "待核实最新期次",
-      "labs_status": "未开始",
-      "verified_at": null,
+      "status": "已复核Fall2026 HW2官方ZIP及HW3/HW4/HW5公开Blender工程；独立GitHub starter仍未取得",
+      "labs_status": "HW3/HW5/HW6/HW7/HW8明确自学范围已按最终HEAD运行及图像验收；HW7五图/11项哈希、HW8四图/20项哈希已复核；HW1/HW2/HW4、最终项目及现场问答未完成",
+      "verified_at": "2026-11-23",
       "csdiy_source_path": "docs/计算机图形学/CS148.md",
       "csdiy_source_blob": "3227b45e66d8f0baed1a669148e8d3ed692e3087",
       "current_document_github_links": [],
@@ -6718,6 +6740,33 @@
           "github_links": [],
           "downloadable_code": [],
           "lab_pages": []
+        },
+        {
+          "url": "https://web.stanford.edu/class/cs148/hws/hw3/cs148-hw3.pdf",
+          "resolved_url": "https://web.stanford.edu/class/cs148/hws/hw3/cs148-hw3.pdf",
+          "http_status": 200,
+          "title": "CS148 Homework 3 - Ray Tracing",
+          "github_links": [],
+          "downloadable_code": [
+            "https://web.stanford.edu/class/cs148/hws/hw3/cs148-hw3-blender4_3.blend",
+            "https://web.stanford.edu/class/cs148/hws/hw3/cs148-hw3-blender4_4.blend"
+          ],
+          "lab_pages": [],
+          "verified_at": "2026-11-23"
+        },
+        {
+          "url": "https://web.stanford.edu/class/cs148/hws/hw5/cs148-hw5.pdf",
+          "resolved_url": "https://web.stanford.edu/class/cs148/hws/hw5/cs148-hw5.pdf",
+          "http_status": 200,
+          "title": "CS148 Homework 5 - Global Illumination",
+          "github_links": [],
+          "downloadable_code": [
+            "https://web.stanford.edu/class/cs148/hws/hw5/cs148-hw5-before4_4.blend",
+            "https://web.stanford.edu/class/cs148/hws/hw5/cs148-hw5-4_4.blend"
+          ],
+          "lab_pages": [],
+          "verified_at": "2026-11-23",
+          "handout_sha256": "0cd5978812b012c429d026424a0bd34e0ed437f1c185674df971802d639baea6"
         }
       ],
       "reviewed_course_urls": [
@@ -6740,12 +6789,88 @@
           ]
         }
       ],
-      "repository_note": "已核对 Fall2026 当前课程（非旧 Summer26）：HW1～HW8 + Final Project；HW1 PDF 的示例工程 DemoStart/DemoFinished 通过要求 Stanford 邮箱登录的 Google Drive 发放，另有现场演示/问答评分。公开测试脚本不等同完整实验框架；未取得独立公开 starter。2026-11-11复核官方作业页：HW7已过11月10日计划发布日期，PDF链接可访问但文本抓取超过大小限制，附件未复核；HW8计划11月17日发布。",
+      "repository_note": "已核对 Fall2026 当前课程（非旧 Summer26）：HW1～HW8 + Final Project；HW1 PDF 的示例工程 DemoStart/DemoFinished 通过要求 Stanford 邮箱登录的 Google Drive 发放，另有现场演示/问答评分。公开测试脚本不等同完整实验框架；未取得独立公开 starter。2026-11-11复核官方作业页：HW7已过11月10日计划发布日期，PDF链接可访问但文本抓取超过大小限制，附件未复核；HW8计划11月17日发布。 2026-11-23新增复核：HW3当前PDF内提供两个Stanford直链.blend（分别面向Blender≤4.3及≥4.4），匿名完整GET均200且文件头BLENDER，已下载并记录SHA256；因此“必须登录取得工程”不能概括HW3。HW8页面已列11月17日发布，本次未完成其附件审计。仍未取得独立公开GitHub starter，未fork、未执行实验。 2026-11-23继续复核：HW5完整PDF(4104978字节/11页)内两份官方.blend直链已提取，匿名HEAD均200（1314748/1354341字节），完整工程下载核对尚在进行；HW5来源见CS148-hw5-handout-20261123.json，不表示实验完成。 HW5 Blender4.4+工程现已完整下载1354341字节、Content-Range/BLENDER头/SHA256核验通过；旧版本尚缺段。清单courses/lab-reports/CS148-hw5-assets-20261123.json，未执行实验。 HW5旧版本也已补齐1314748字节并核验SHA256；两版本Text源码已只读提取（插件260/259行，UI232行），仍保留作业待填内容。新增集中脚本py/inspect_blender_texts.py及HW5范围审计；不等同执行实验。 已自建edidada/cs148-labs（非官方fork），HW5独立分支/workflow以中央脚本固定包运行，真实Blender环境与数值/5负例通过；完整480x480渲染及最终验收待完成。 2026-11-23实测更新：HW5四组规定图像已完整运行并核图，报告最终HEAD复验中；HW3七个960x540检查点也已完整success，工件核验与最终报告尚待。不把自学实现库记为官方fork。 2026-11-24最新：HW3/HW5/HW6已按最终HEAD工件和图像登记明确自学范围；HW7独立原型首轮success但轴心孔修复后仍待复验（run45402760046），HW8/最终项目与现场问答未完成。前述未执行/待核仅为历史断点，不把自建库算官方fork。",
       "source_resolution": {
-        "status": "identified-authenticated-assets-and-live-demo-course",
-        "evidence": "https://web.stanford.edu/class/cs148/hws/cs148-hw1.pdf",
-        "verified_at": "2026-11-03"
-      }
+        "status": "identified-official-public-hw3-hw5-assets-no-github-starter",
+        "evidence": "https://web.stanford.edu/class/cs148/hws/hw3/cs148-hw3.pdf",
+        "verified_at": "2026-11-23",
+        "report": "courses/lab-reports/CS148-source-audit-20261123.md",
+        "asset_manifest": "courses/lab-reports/CS148-source-audit-20261123.json",
+        "hw5_asset_manifest": "courses/lab-reports/CS148-hw5-assets-20261123.json",
+        "hw5_scope_audit": "courses/lab-reports/CS148-HW5-scope-audit.md"
+      },
+      "self_study_implementation": {
+        "repository": "edidada/cs148-labs",
+        "official_fork": false,
+        "branch": "edidada/hw5-global-illumination",
+        "commit": "67340fb342bfca434c6f4d1c26f7fa48443debaa",
+        "run_url": "https://github.com/edidada/cs148-labs/actions/runs/45193216207",
+        "status": "accepted_self_study_scope",
+        "report": "courses/lab-reports/CS148-HW5-scope-audit.md"
+      },
+      "self_study_hw3": {
+        "repository": "edidada/cs148-labs",
+        "official_fork": false,
+        "branch": "edidada/hw3-ray-tracing",
+        "commit": "4aa840df026ceb8cea2a9e8c07766fa9c75b0cf9",
+        "run_url": "https://github.com/edidada/cs148-labs/actions/runs/45205663916",
+        "status": "accepted_self_study_scope",
+        "tools_commit": "fb00feb87839e6eec6525bd0fb8d0d182e2afccf",
+        "report": "https://github.com/edidada/cs148-labs/blob/4aa840df026ceb8cea2a9e8c07766fa9c75b0cf9/reports/hw3-ray-tracing.md"
+      },
+      "lab_results": [
+        {
+          "lab": "HW5-global-illumination",
+          "repository": "edidada/cs148-labs",
+          "branch": "edidada/hw5-global-illumination",
+          "commit": "67340fb342bfca434c6f4d1c26f7fa48443debaa",
+          "run_url": "https://github.com/edidada/cs148-labs/actions/runs/45193216207",
+          "report": "https://github.com/edidada/cs148-labs/blob/67340fb342bfca434c6f4d1c26f7fa48443debaa/reports/hw5-global-illumination.md",
+          "status": "自学实现验收：四组480x480/深度3规定渲染、数值检查与5项受控负例通过；最终HEAD图像/hash/配置已核，现场问答未评测",
+          "evidence": "courses/lab-reports/CS148-HW5-evidence/final-head-45193216207/audit.json"
+        },
+        {
+          "lab": "HW3-ray-tracing",
+          "repository": "edidada/cs148-labs",
+          "branch": "edidada/hw3-ray-tracing",
+          "commit": "4aa840df026ceb8cea2a9e8c07766fa9c75b0cf9",
+          "run_url": "https://github.com/edidada/cs148-labs/actions/runs/45205663916",
+          "report": "https://github.com/edidada/cs148-labs/blob/4aa840df026ceb8cea2a9e8c07766fa9c75b0cf9/reports/hw3-ray-tracing.md",
+          "status": "自学实现验收：七个960x540/深度3真实场景检查点与数值/6项受控负例通过；最终HEAD七图与既有人工核图一致，现场问答未评测",
+          "evidence": "courses/lab-reports/CS148-HW3-evidence/final-head-image-audit-45205663916.json"
+        },
+        {
+          "lab": "HW6-advanced-rendering",
+          "repository": "edidada/cs148-labs",
+          "branch": "edidada/hw6-advanced-rendering",
+          "commit": "b8f09a391e04cef94147413fc4cb1830233b1d69",
+          "run_url": "https://github.com/edidada/cs148-labs/actions/runs/45283401270",
+          "report": "https://github.com/edidada/cs148-labs/blob/b8f09a391e04cef94147413fc4cb1830233b1d69/reports/hw6-advanced-rendering.md",
+          "status": "自学范围验收：九通道/线性组合/两负例与三组非Cornell真实Cycles参考尝试及开关对照；最终HEAD工件hash和图像/参考已核，简化几何与噪点披露；现场问答未评估",
+          "evidence": "courses/lab-reports/CS148-HW6-evidence/final-head-45283401270/audit.json"
+        }
+      ],
+      "self_study_hw7": {
+        "repository": "edidada/cs148-labs",
+        "branch": "edidada/hw7-geometric-modeling",
+        "commit": "838a5ef6d4122ee0082313d262c4804977e2a53e",
+        "run_url": "https://github.com/edidada/cs148-labs/actions/runs/45500779136",
+        "report": "https://github.com/edidada/cs148-labs/blob/838a5ef6d4122ee0082313d262c4804977e2a53e/reports/hw7-geometric-modeling.md",
+        "status": "最终报告HEAD成功，完整11项文件哈希及五张新图已复核；自学建模/采样/分辨率/景深对照范围通过，噪点和简化背景限制保留，口头评估未完成",
+        "scope_audit": "courses/lab-reports/CS148-HW7-scope-audit.md"
+      },
+      "self_study_hw8": {
+        "repository": "edidada/cs148-labs",
+        "branch": "edidada/hw8-texturing",
+        "commit": "ed90813022c819bb362c07d98aa6635be0ce12ea",
+        "run_url": "https://github.com/edidada/cs148-labs/actions/runs/45500516307",
+        "report": "https://github.com/edidada/cs148-labs/blob/ed90813022c819bb362c07d98aa6635be0ce12ea/reports/hw8-texturing.md",
+        "status": "最终报告HEAD成功；该HEAD完整20项文件SHA核验、四幅新图与UV已审查，两项场景破坏检测通过。自学纹理原型范围通过；高光/纹理尺度/噪声限制保留，口头评估与最终项目未完成",
+        "source_tool_commit": "ff0da8c6d077c898d60572f9917c7ac5f812cae7"
+      },
+      "final_project_scope_audit": "courses/lab-reports/CS148-FinalProject-scope-audit.md",
+      "hw2_scope_audit": "courses/lab-reports/CS148-HW2-scope-audit.md",
+      "hw4_scope_audit": "courses/lab-reports/CS148-HW4-scope-audit.md"
     },
     {
       "id": "15462",
@@ -6973,11 +7098,11 @@
           "local_commit": "5599afe68cf308ac2238fcdbe06deec21f9bc7e7",
           "verified_at": "2026-11-02",
           "checkout_status": "已导入官方发行包并建立实验分支",
-          "labs_status": "未实现；仅导入官方 starter"
+          "labs_status": "Project1–7公开自学范围已验收；Project8四故事14点功能已远端验证，带讲解视频及提交链接仍未完成"
         }
       ],
       "status": "官网Spring2023公开starter已取得；未确证更新期次",
-      "labs_status": "Project2已实现并通过原npm test、原ESLint及独立补充验证；其余未实现",
+      "labs_status": "Project1–7公开自学范围已验收；Project8四故事14点功能已远端验证，带讲解视频及提交链接仍未完成",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/Web开发/CS142.md",
       "csdiy_source_blob": "1b3ba91bfb89abccbe2c0213c8c1f125dbb28072",
@@ -7035,6 +7160,69 @@
           "status": "原npm test三题SUCCESS，原ESLint零warning，独立补充验证通过",
           "report": "https://github.com/edidada/cs142-s23-starters/blob/edidada/project2/reports/project2.md",
           "run_url": "https://github.com/edidada/cs142-s23-starters/actions/runs/41469550117"
+        },
+        {
+          "lab": "project3",
+          "repository": "edidada/cs142-s23-starters",
+          "branch": "edidada/project3",
+          "commit": "a2a732b38c1dec69cc07117aadf26349ddc8d692",
+          "status": "原ESLint零警告，真实Chromium 72个月日期oracle、回调/独立导航、原3表参考及模板边界通过；2截图已实际核图，公开自学范围验收",
+          "report": "courses/lab-reports/CS142-project3-final-analysis.md",
+          "run_url": "https://github.com/edidada/cs142-s23-starters/actions/runs/45818016192"
+        },
+        {
+          "lab": "project4",
+          "repository": "edidada/cs142-s23-starters",
+          "branch": "edidada/project4",
+          "commit": "05f846e1f6103c4c92e9ac948d1cc0e0e7fe2339",
+          "status": "五项React功能实现；严格原ESLint与Webpack通过，真实Chromium 50州/55过滤、motto、4页Header、双向切换、hash深链/刷新/历史和390px无溢出通过；2截图已核图，公开自学范围验收",
+          "report": "courses/lab-reports/CS142-project4-final-analysis.md",
+          "run_url": "https://github.com/edidada/cs142-s23-starters/actions/runs/45819599611"
+        },
+        {
+          "lab": "project5",
+          "repository": "edidada/cs142-s23-starters",
+          "branch": "edidada/project5",
+          "commit": "f33cb58d956b364abe17f953fdcac9e3e0724219",
+          "status": "必做及可选Advanced Features均通过：6用户/12照片/13评论、原生XHR、12照片stepper与照片URL、默认关闭/刷新/开关回归、前后边界和历史；严格ESLint/webpack及3截图核图完成",
+          "report": "courses/lab-reports/CS142-project5-final-analysis.md",
+          "run_url": "https://github.com/edidada/cs142-s23-starters/actions/runs/45821408941"
+        },
+        {
+          "lab": "project6",
+          "repository": "edidada/cs142-s23-starters",
+          "branch": "edidada/project6",
+          "commit": "6455c0cce99a7250d1534a7348b8527ab9c0e6f8",
+          "status": "必做及可选评论气泡/评论视图验收：原11+新增2项Mocha13/13，6用户统计及13评论缩略图/文本26次跳转、默认开关、MongoDB与全部必做回归通过；前后端严格lint/webpack，桌面手机截图已核",
+          "report": "courses/lab-reports/CS142-project6-final-analysis.md",
+          "run_url": "https://github.com/edidada/cs142-s23-starters/actions/runs/45831381213"
+        },
+        {
+          "lab": "project7",
+          "repository": "edidada/cs142-s23-starters",
+          "branch": "edidada/project7",
+          "commit": "fde475583466dbfb9219f91a63d8f504a3fd879f",
+          "status": "四项必做及盐化密码/刷新会话两项可选通过：原Mocha36/36，数据库无明文/唯一salt/摘要独立重算，严格lint/webpack及完整浏览器回归通过；2最终截图已核，课程SHA1方案非生产密码存储",
+          "report": "courses/lab-reports/CS142-project7-final-analysis.md",
+          "run_url": "https://github.com/edidada/cs142-s23-starters/actions/runs/45834196929"
+        },
+        {
+          "lab": "project1",
+          "repository": "edidada/cs142-s23-starters",
+          "branch": "edidada/project1",
+          "commit": "29b3c7d768b916370456e89e192416c3d0bc085d",
+          "status": "A/B及可选C实现：W3C XHTML Strict DTD与Chromium四A/两B窗口几何/颜色/固定/不换行/悬停通过，4截图已核；尺寸按border-box，未提交在线validator或私有评分",
+          "report": "courses/lab-reports/CS142-project1-final-analysis.md",
+          "run_url": "https://github.com/edidada/cs142-s23-starters/actions/runs/45835717598"
+        },
+        {
+          "lab": "project8",
+          "repository": "edidada/cs142-s23-starters",
+          "branch": "edidada/project8",
+          "commit": "7b781a44eaaf59923c672fb603b446bb583b2070",
+          "status": "14点所选四故事及视频交付：原Mocha36与专项浏览器检查通过，92.51秒真实录屏/明确合成讲解已公开Release，五关键帧核验；非私有评分，未选故事不宣称完成",
+          "report": "courses/lab-reports/CS142-project8-final-analysis.md",
+          "run_url": "https://github.com/edidada/cs142-s23-starters/actions/runs/46269490199"
         }
       ]
     },
@@ -8055,10 +8243,10 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/dlsys-hw0",
           "local_path": "D:\\develops\\git\\github\\py\\dlsys-hw0",
-          "labs_status": "未实现；仅建立源码工作区",
-          "work_branch": "edidada/cmu10-414-labs",
+          "labs_status": "HW0六项及原测试6/6、完整MNIST三组训练验收；非私有评分",
+          "work_branch": "edidada/hw0",
           "checkout_status": "已克隆并建立实验分支",
-          "local_commit": "64862053e2d82ca465307a76b25ef0bd30dd08fb"
+          "local_commit": "d02518f42f8281e4b59cd36c8b652d4a0b278396"
         },
         {
           "course": "CMU10-414",
@@ -8073,10 +8261,10 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/dlsys-hw1",
           "local_path": "D:\\develops\\git\\github\\py\\dlsys-hw1",
-          "labs_status": "未实现；仅建立源码工作区",
-          "work_branch": "edidada/cmu10-414-labs",
+          "labs_status": "HW1六题与原29/29、独立高阶/共享图/尾批检查通过；完整MNIST十轮测试error2.74%，非私有评分",
+          "work_branch": "edidada/hw1",
           "checkout_status": "已克隆并建立实验分支",
-          "local_commit": "aef53fc0a64652fb280a392d9194ee70d14d093a"
+          "local_commit": "76995e6c15289637be1071a6661b7efbe26b0bd1"
         },
         {
           "course": "CMU10-414",
@@ -8091,10 +8279,10 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/dlsys-hw2",
           "local_path": "D:\\develops\\git\\github\\py\\dlsys-hw2",
-          "labs_status": "未实现；仅建立源码工作区",
-          "work_branch": "edidada/cmu10-414-labs",
+          "labs_status": "原93/93含memory及独立检查、完整MNIST十轮通过；最终test error3.54%，跨运行训练差异待定位；非私有评分",
+          "work_branch": "edidada/hw2",
           "checkout_status": "已克隆并建立实验分支",
-          "local_commit": "efd456b97e22fd3ce49d338bad1249a104147816"
+          "local_commit": "c01d0d77dd4afd5e9ce3da551db0a8438ce5bd40"
         },
         {
           "course": "CMU10-414",
@@ -8109,10 +8297,10 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/dlsys-hw3",
           "local_path": "D:\\develops\\git\\github\\py\\dlsys-hw3",
-          "labs_status": "未实现；仅建立源码工作区",
-          "work_branch": "edidada/cmu10-414-labs",
+          "labs_status": "九部分源码已实现；最终8b12a34原72通过68 CUDA跳过，CUDA12.6.3编译通过；GPU运行与性能待验证",
+          "work_branch": "edidada/hw3",
           "checkout_status": "已克隆并建立实验分支",
-          "local_commit": "b8e8825b983e7f0ef494d978a1e272406b482b72"
+          "local_commit": "8b12a34f47827e183526105b6bed43b6e764c8b5"
         },
         {
           "course": "CMU10-414",
@@ -8127,14 +8315,14 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/dlsys-hw4",
           "local_path": "D:\\develops\\git\\github\\py\\dlsys-hw4",
-          "labs_status": "未实现；仅建立源码工作区",
-          "work_branch": "edidada/cmu10-414-labs",
+          "labs_status": "HW4七部分源码含RNN/LSTM/Embedding/LanguageModel与训练接口已实现；run46321044476原ND/卷积/序列模型步骤通过，完整数据下载中，训练/整run/GPU尚未验收",
+          "work_branch": "edidada/hw4",
           "checkout_status": "已克隆并建立实验分支",
-          "local_commit": "f12d0b734e3663c8ceb63c4ade615bfd9e9f87af"
+          "local_commit": "2c0eac6616da73c32c1ddd4a0d2334b5a742c0ec"
         }
       ],
       "status": "公开源码已核实；期次以各仓库说明为准",
-      "labs_status": "未开始",
+      "labs_status": "HW0/HW1公开功能与完整MNIST已验收；HW2原93测/独立检查/十轮通过，最终测试error3.54%，训练复现差异待查；非私有评分。HW3九部分源码已实现，CPU原72通过、68 CUDA跳过；CUDA编译通过，GPU运行与性能待验证，HW4源码含卷积/序列模型与训练接口已实施，原ND/卷积/序列步骤通过，数据/训练/整run/GPU未验收",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/机器学习系统/CMU10-414.md",
       "csdiy_source_blob": "0a2a8877805aa9b45d8cc80f71fbb3be546e3d08",
@@ -8208,6 +8396,48 @@
         "https://dlsyscourse.org/assignments/",
         "https://dlsyscourse.org/assignments",
         "https://dlsyscourse.org/project"
+      ],
+      "lab_results": [
+        {
+          "lab": "hw0",
+          "repository": "edidada/dlsys-hw0",
+          "branch": "edidada/hw0",
+          "commit": "d02518f42f8281e4b59cd36c8b652d4a0b278396",
+          "status": "HW0六项及原测试6/6、完整MNIST三组训练验收；非私有评分",
+          "run_url": "https://github.com/edidada/dlsys-hw0/actions/runs/46271961333",
+          "report": "courses/lab-reports/CMU10414-hw0-final-analysis.md",
+          "evidence": "courses/lab-reports/CMU10414-hw0-evidence/final-46271961333/full-training/results.json"
+        },
+        {
+          "lab": "hw1",
+          "repository": "edidada/dlsys-hw1",
+          "branch": "edidada/hw1",
+          "commit": "76995e6c15289637be1071a6661b7efbe26b0bd1",
+          "status": "HW1六题与原29/29、独立高阶/共享图/尾批检查通过；完整MNIST十轮测试error2.74%，非私有评分",
+          "run_url": "https://github.com/edidada/dlsys-hw1/actions/runs/46272787906",
+          "report": "courses/lab-reports/CMU10414-hw1-final-analysis.md",
+          "evidence": "courses/lab-reports/CMU10414-hw1-evidence/final-46272787906/independent/results.json"
+        },
+        {
+          "lab": "hw2",
+          "repository": "edidada/dlsys-hw2",
+          "branch": "edidada/hw2",
+          "commit": "c01d0d77dd4afd5e9ce3da551db0a8438ce5bd40",
+          "status": "原93/93含memory及独立检查、完整MNIST十轮通过；最终test error3.54%，跨运行训练差异待定位；非私有评分",
+          "run_url": "https://github.com/edidada/dlsys-hw2/actions/runs/46318820609",
+          "report": "courses/lab-reports/CMU10414-hw2-final-analysis.md",
+          "evidence": "courses/lab-reports/CMU10414-hw2-evidence/final-46318820609/independent/results.json"
+        },
+        {
+          "lab": "hw3",
+          "repository": "edidada/dlsys-hw3",
+          "branch": "edidada/hw3",
+          "commit": "8b12a34f47827e183526105b6bed43b6e764c8b5",
+          "status": "九部分源码已实现；最终8b12a34原72通过68 CUDA跳过，CUDA12.6.3编译通过；GPU运行与性能待验证",
+          "run_url": "https://github.com/edidada/dlsys-hw3/actions/runs/46319617471",
+          "report": "courses/lab-reports/CMU10414-hw3-analysis.md",
+          "evidence": "courses/lab-reports/CMU10414-hw3-evidence/verified-46319617471/run.json"
+        }
       ]
     },
     {
@@ -8759,11 +8989,11 @@
       "source_resolution": {
         "status": "identified-authenticated-course-distribution",
         "evidence": "https://deeplearning.cs.cmu.edu/F26/pages/general_logistics.html",
-        "verified_at": "2026-11-11",
-        "audit": "courses/lab-reports/CMU11785-20261111-source-audit.json",
-        "note": "F26动态作业页混有S26/S25 Autolab标识；HW3P2 starter Canvas匿名请求重定向CMU SAML登录，未取得公开starter。"
+        "verified_at": "2026-11-29",
+        "audit": "courses/lab-reports/CMU11785-source-20261129.json",
+        "note": "2026-11-29实时F26作业页新增/列出Hohum材料入口，HW3P2 starter仍为Canvas。Hohum匿名GET仅取得JS应用外壳，页面明确不支持打印/PDF；没有确证匿名可下载starter，不将搜索缓存当源码。历史Canvas登录跳转证据保留。"
       },
-      "repository_note": "2026-11-11复核F26动态general_logistics作业区；期次混用，不能把旧Autolab材料算当期starter。HW3P2 PyTorch Starter Notebook匿名请求跳转CMU登录；实验仍未实现。",
+      "repository_note": "2026-11-11复核F26动态general_logistics作业区；期次混用，不能把旧Autolab材料算当期starter。HW3P2 PyTorch Starter Notebook匿名请求跳转CMU登录；实验仍未实现。2026-11-25再次完整GET官方页面200/37994字节，仍列S26/S25 Autolab；PyTorch starter经4次302跳到login.cmu.edu的HTML登录页，不是公开notebook。原始响应SHA及公开starter入口见CMU11785-source-20261125.json；无新增官方starter。 2026-11-29实时复核：作业区有Hohum材料入口及Canvas HW3P2 starter；Hohum匿名GET为JS应用外壳，未确证公开下载starter；搜索缓存不算源码取得。审计CMU11785-source-20261129.json，20门数量不变。",
       "source_audit_reports": [
         "courses/lab-reports/CMU11785-F26-source-audit.md"
       ]
@@ -9091,7 +9321,7 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/cs224n_gpt",
           "local_path": "D:\\develops\\git\\github\\py\\cs224n_gpt",
-          "labs_status": "已有实现；完整训练验收需逐项复核，未按初始化状态覆盖",
+          "labs_status": "Part1/2实现与最终HEAD正确性CI已成功；历史Sonnet子任务十轮完整训练和12条续写已取回复核，Quora/完整分类评估/消融及生成质量评价仍缺，不计整项目完成",
           "checkout_status": "已有 checkout；未切换或修改工作区",
           "local_commit": "625aa2261b5f364d25c1dd7afc84c0f9d136cfed",
           "baseline_note": "Fork/local HEAD differs from current upstream; inspect before implementation",
@@ -9137,11 +9367,36 @@
           "local_commit": "cf16c607e71e9b7eb159773ba951737d028e37af",
           "verified_at": "2026-11-02",
           "checkout_status": "已导入官方发行包并建立实验分支",
-          "labs_status": "未实现；仅导入官方 starter"
+          "labs_status": "A1/A2/A3公开自学必做范围已按独立分支及最终HEAD验收；A4已实现GSM8K与Alpaca评测流程，34f4e26的离线假客户端工作流45715507478通过，真实Vertex评测及红队未验收"
         }
       ],
       "status": "官方源码已获取；非 GitHub 分发明确标为镜像",
-      "labs_status": "未开始",
+      "labs_status": "Winter2026 A1/A2/A3公开自学必做范围已最终HEAD验收；A4评测流程与独立离线CI已实现，真实Vertex评测/人工审查/红队未完成；GPT2 Quora及完整分类评估/消融仍未完成",
+      "historical_training_audit": "courses/lab-reports/CS224n-GPT2-sonnet-analysis.md",
+      "w26_a2_implementation": {
+        "repository": "edidada/cs224n-w26",
+        "branch": "edidada/a2-dependency-parser",
+        "commit": "f44b5d2db30150facb2991d66e379d1acc8c74b0",
+        "run_url": "https://github.com/edidada/cs224n-w26/actions/runs/45625608582",
+        "report": "https://github.com/edidada/cs224n-w26/blob/f44b5d2db30150facb2991d66e379d1acc8c74b0/reports/a2-dependency-parser.md",
+        "status": "最终HEAD全量十轮通过：loss0.06659681，dev88.5286%，test88.5347%；2416句56684词独立核分一致，三项工件SHA及release模型digest通过",
+        "report_head_commit": "f44b5d2db30150facb2991d66e379d1acc8c74b0",
+        "report_head_run": "https://github.com/edidada/cs224n-w26/actions/runs/45625608582",
+        "tool_commit": "b81b3fcb1b01e89f1b8abd8d2f5e627989801c59",
+        "implementation_commit": "59f7b9f59394b0bc135c76177dea31b720f74601",
+        "checkpoint_release": "https://github.com/edidada/cs224n-w26/releases/tag/a2-trained-f44b5d2"
+      },
+      "w26_a3_implementation": {
+        "repository": "edidada/cs224n-w26",
+        "branch": "edidada/a3-transformer",
+        "commit": "63dc486f5140edc44a37e12f9af7cc3f8728b6d9",
+        "run_url": "https://github.com/edidada/cs224n-w26/actions/runs/45631074887",
+        "report": "https://github.com/edidada/cs224n-w26/blob/63dc486f5140edc44a37e12f9af7cc3f8728b6d9/reports/a3-transformer.md",
+        "status": "最终HEAD必做范围通过：6原始快照、因果/梯度负例、完整GPT2参考logit误差0、TinyStories原配置100步/曲线/权重哈希复核；可选bonus未完成",
+        "tool_commit": "4d99fb0a12c99d97beb0560ffa7fa19aa04b26d2",
+        "implementation_commit": "bb7230e4c3aa4edf7b4ba48dd013c41201fd048e",
+        "checkpoint_release": "https://github.com/edidada/cs224n-w26/releases/tag/a3-baseline-63dc486"
+      },
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/深度学习/CS224n.md",
       "csdiy_source_blob": "a3f915b3aeb10364ee54b5b4ed1b3b3b36feb1e7",
@@ -9228,6 +9483,47 @@
         "https://web.stanford.edu/class/cs224n/",
         "https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1194/project.html",
         "https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1204/project.html"
+      ],
+      "w26_a1_implementation": {
+        "repository": "edidada/cs224n-w26",
+        "branch": "edidada/a1-word-vectors",
+        "commit": "05c0830c8f9e526d64c8e269dbd66e6f369106bb",
+        "run_url": "https://github.com/edidada/cs224n-w26/actions/runs/45632072348",
+        "report": "https://github.com/edidada/cs224n-w26/blob/05c0830c8f9e526d64c8e269dbd66e6f369106bb/reports/a1-word-vectors.md",
+        "tool_commit": "012f0a20a525c9f621496279ea7cc5667b68f87f",
+        "status": "最终HEAD25代码单元完整执行，400000x200 GloVe、150原题语料及320独立检查通过；三图和全部书面分析已审核，实际数据版本/模型SHA固定"
+      },
+      "lab_results": [
+        {
+          "lab": "W26-A1-word-vectors",
+          "repository": "edidada/cs224n-w26",
+          "branch": "edidada/a1-word-vectors",
+          "commit": "05c0830c8f9e526d64c8e269dbd66e6f369106bb",
+          "run_url": "https://github.com/edidada/cs224n-w26/actions/runs/45632072348",
+          "report": "https://github.com/edidada/cs224n-w26/blob/05c0830c8f9e526d64c8e269dbd66e6f369106bb/reports/a1-word-vectors.md",
+          "evidence": "courses/lab-reports/CS224n-W26-A1-evidence/final-head-45632072348/download-audit.json",
+          "status": "公开自学必做范围验收：完整notebook/原始测试/320独立共现检查/三图/全部书面分析与最终HEAD工件已核"
+        },
+        {
+          "lab": "W26-A2-dependency-parser",
+          "repository": "edidada/cs224n-w26",
+          "branch": "edidada/a2-dependency-parser",
+          "commit": "f44b5d2db30150facb2991d66e379d1acc8c74b0",
+          "run_url": "https://github.com/edidada/cs224n-w26/actions/runs/45625608582",
+          "report": "courses/lab-reports/CS224n-W26-A2-final-analysis.md",
+          "evidence": "courses/lab-reports/CS224n-W26-A2-evidence/final-head-45625608582/download-audit.json",
+          "status": "公开自学必做范围验收：完整十轮、loss .06659681、dev88.5286%/test88.5347%，原始测试/独立核分/树结构/模型SHA通过"
+        },
+        {
+          "lab": "W26-A3-transformer",
+          "repository": "edidada/cs224n-w26",
+          "branch": "edidada/a3-transformer",
+          "commit": "63dc486f5140edc44a37e12f9af7cc3f8728b6d9",
+          "run_url": "https://github.com/edidada/cs224n-w26/actions/runs/45631074887",
+          "report": "https://github.com/edidada/cs224n-w26/blob/63dc486f5140edc44a37e12f9af7cc3f8728b6d9/reports/a3-transformer.md",
+          "evidence": "courses/lab-reports/CS224n-W26-A3-evidence/final-head-45631074887/download-audit.json",
+          "status": "公开自学必做范围验收：6原始快照、独立因果/梯度/生成负例、完整GPT2参考、100步基线/曲线及最终工件通过；可选bonus未完成"
+        }
       ]
     },
     {
@@ -9834,7 +10130,45 @@
           "evidence": "courses/lab-reports/ECNU-Tiger26-Lab6-results.json"
         }
       ]
+    },
+    {
+      "id": "CS148-self-study",
+      "repository": "edidada/cs148-labs",
+      "status": "自建自学库，非官方fork；HW3/HW5/HW6明确自学范围已验收，现场问答及其余未完成",
+      "report": "courses/lab-reports/CS148-HW5-scope-audit.md",
+      "results": [
+        {
+          "lab": "HW5-global-illumination",
+          "repository": "edidada/cs148-labs",
+          "branch": "edidada/hw5-global-illumination",
+          "commit": "67340fb342bfca434c6f4d1c26f7fa48443debaa",
+          "run_url": "https://github.com/edidada/cs148-labs/actions/runs/45193216207",
+          "report": "https://github.com/edidada/cs148-labs/blob/67340fb342bfca434c6f4d1c26f7fa48443debaa/reports/hw5-global-illumination.md",
+          "status": "自学实现验收：四组480x480/深度3规定渲染、数值检查与5项受控负例通过；最终HEAD图像/hash/配置已核，现场问答未评测",
+          "evidence": "courses/lab-reports/CS148-HW5-evidence/final-head-45193216207/audit.json"
+        },
+        {
+          "lab": "HW3-ray-tracing",
+          "repository": "edidada/cs148-labs",
+          "branch": "edidada/hw3-ray-tracing",
+          "commit": "4aa840df026ceb8cea2a9e8c07766fa9c75b0cf9",
+          "run_url": "https://github.com/edidada/cs148-labs/actions/runs/45205663916",
+          "report": "https://github.com/edidada/cs148-labs/blob/4aa840df026ceb8cea2a9e8c07766fa9c75b0cf9/reports/hw3-ray-tracing.md",
+          "status": "自学实现验收：七个960x540/深度3真实场景检查点与数值/6项受控负例通过；最终HEAD七图与既有人工核图一致，现场问答未评测",
+          "evidence": "courses/lab-reports/CS148-HW3-evidence/final-head-image-audit-45205663916.json"
+        },
+        {
+          "lab": "HW6-advanced-rendering",
+          "repository": "edidada/cs148-labs",
+          "branch": "edidada/hw6-advanced-rendering",
+          "commit": "b8f09a391e04cef94147413fc4cb1830233b1d69",
+          "run_url": "https://github.com/edidada/cs148-labs/actions/runs/45283401270",
+          "report": "https://github.com/edidada/cs148-labs/blob/b8f09a391e04cef94147413fc4cb1830233b1d69/reports/hw6-advanced-rendering.md",
+          "status": "自学范围验收：九通道/线性组合/两负例与三组非Cornell真实Cycles参考尝试及开关对照；最终HEAD工件hash和图像/参考已核，简化几何与噪点披露；现场问答未评估",
+          "evidence": "courses/lab-reports/CS148-HW6-evidence/final-head-45283401270/audit.json"
+        }
+      ]
     }
   ],
-  "progress_as_of": "2026-11-22"
+  "progress_as_of": "2026-11-30"
 }

@@ -1,0 +1,223 @@
+﻿2026-11-23T14:27:57.6808504Z Current runner version: '2.338.2'
+2026-11-23T14:27:57.6834708Z ##[group]Runner Image Provisioner
+2026-11-23T14:27:57.6835534Z Hosted Compute Agent
+2026-11-23T14:27:57.6836181Z Version: 20261111.635
+2026-11-23T14:27:57.6836805Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-11-23T14:27:57.6837612Z Build Date: 2026-11-11T01:49:01Z
+2026-11-23T14:27:57.6838300Z Worker ID: {105c532e-7119-49ef-a3a2-1b951acb2f8d}
+2026-11-23T14:27:57.6839005Z Region: us-east-1
+2026-11-23T14:27:57.6839590Z Cloud: AWS
+2026-11-23T14:27:57.6840326Z ##[endgroup]
+2026-11-23T14:27:57.6841793Z ##[group]Operating System
+2026-11-23T14:27:57.6842490Z Ubuntu
+2026-11-23T14:27:57.6843000Z 24.04.5
+2026-11-23T14:27:57.6843791Z LTS
+2026-11-23T14:27:57.6844312Z ##[endgroup]
+2026-11-23T14:27:57.6844866Z ##[group]Runner Image
+2026-11-23T14:27:57.6845555Z Image: ubuntu-24.04
+2026-11-23T14:27:57.6846129Z Version: 20261116.133.1
+2026-11-23T14:27:57.6847533Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261116.133/images/ubuntu/Ubuntu2404-Readme.md
+2026-11-23T14:27:57.6849234Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261116.133
+2026-11-23T14:27:57.6850468Z ##[endgroup]
+2026-11-23T14:27:57.6851555Z ##[group]GITHUB_TOKEN Permissions
+2026-11-23T14:27:57.6853790Z Contents: read
+2026-11-23T14:27:57.6854397Z Metadata: read
+2026-11-23T14:27:57.6855025Z ##[endgroup]
+2026-11-23T14:27:57.6857148Z Secret source: Actions
+2026-11-23T14:27:57.6858141Z Cache mode: write
+2026-11-23T14:27:57.6859174Z Prepare workflow directory
+2026-11-23T14:27:57.7106798Z Prepare all required actions
+2026-11-23T14:27:57.7145679Z Getting action download info
+2026-11-23T14:27:57.9115163Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-11-23T14:27:59.7754961Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-11-23T14:28:00.1211973Z Complete job name: runtime
+2026-11-23T14:28:00.2067763Z ##[group]Run actions/checkout@v4
+2026-11-23T14:28:00.2068880Z with:
+2026-11-23T14:28:00.2069691Z   repository: edidada/pku-sysy-rust
+2026-11-23T14:28:00.2076028Z   token: ***
+2026-11-23T14:28:00.2076806Z   ssh-strict: true
+2026-11-23T14:28:00.2077585Z   ssh-user: git
+2026-11-23T14:28:00.2078337Z   persist-credentials: true
+2026-11-23T14:28:00.2079168Z   clean: true
+2026-11-23T14:28:00.2080046Z   sparse-checkout-cone-mode: true
+2026-11-23T14:28:00.2080914Z   fetch-depth: 1
+2026-11-23T14:28:00.2081689Z   fetch-tags: false
+2026-11-23T14:28:00.2082420Z   show-progress: true
+2026-11-23T14:28:00.2083185Z   lfs: false
+2026-11-23T14:28:00.2083956Z   submodules: false
+2026-11-23T14:28:00.2084719Z   set-safe-directory: true
+2026-11-23T14:28:00.2085582Z   allow-unsafe-pr-checkout: false
+2026-11-23T14:28:00.2086645Z ##[endgroup]
+2026-11-23T14:28:03.9749376Z Syncing repository: edidada/pku-sysy-rust
+2026-11-23T14:28:03.9751093Z ##[group]Getting Git version info
+2026-11-23T14:28:03.9751725Z Working directory is '/home/runner/work/pku-sysy-rust/pku-sysy-rust'
+2026-11-23T14:28:03.9752344Z [command]/usr/bin/git version
+2026-11-23T14:28:04.2155695Z git version 2.56.1
+2026-11-23T14:28:04.2170611Z ##[endgroup]
+2026-11-23T14:28:04.2184358Z Temporarily overriding HOME='/home/runner/work/_temp/ede546a7-ca4a-44ce-bbc3-4a9e7481884c' before making global git config changes
+2026-11-23T14:28:04.2185384Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-23T14:28:04.2188592Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/pku-sysy-rust/pku-sysy-rust
+2026-11-23T14:28:04.2537796Z Deleting the contents of '/home/runner/work/pku-sysy-rust/pku-sysy-rust'
+2026-11-23T14:28:04.2542014Z ##[group]Initializing the repository
+2026-11-23T14:28:04.2546864Z [command]/usr/bin/git init /home/runner/work/pku-sysy-rust/pku-sysy-rust
+2026-11-23T14:28:04.3064931Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-11-23T14:28:04.3065687Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-11-23T14:28:04.3066798Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-11-23T14:28:04.3067234Z hint: call:
+2026-11-23T14:28:04.3067484Z hint:
+2026-11-23T14:28:04.3067860Z hint: 	git config --global init.defaultBranch <name>
+2026-11-23T14:28:04.3068173Z hint:
+2026-11-23T14:28:04.3068577Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-11-23T14:28:04.3069262Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-11-23T14:28:04.3069741Z hint:
+2026-11-23T14:28:04.3070240Z hint: 	git branch -m <name>
+2026-11-23T14:28:04.3070578Z hint:
+2026-11-23T14:28:04.3071064Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-11-23T14:28:04.3071799Z Initialized empty Git repository in /home/runner/work/pku-sysy-rust/pku-sysy-rust/.git/
+2026-11-23T14:28:04.3081048Z [command]/usr/bin/git remote add origin https://github.com/edidada/pku-sysy-rust
+2026-11-23T14:28:04.3137844Z ##[endgroup]
+2026-11-23T14:28:04.3138455Z ##[group]Disabling automatic garbage collection
+2026-11-23T14:28:04.3140754Z [command]/usr/bin/git config --local gc.auto 0
+2026-11-23T14:28:04.3166227Z ##[endgroup]
+2026-11-23T14:28:04.3166697Z ##[group]Setting up auth
+2026-11-23T14:28:04.3170838Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-23T14:28:04.3196832Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-23T14:28:04.5879174Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-23T14:28:04.5906656Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-23T14:28:04.6058580Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-23T14:28:04.6082808Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-23T14:28:04.6231118Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-11-23T14:28:04.6257346Z ##[endgroup]
+2026-11-23T14:28:04.6258061Z ##[group]Fetching the repository
+2026-11-23T14:28:04.6268111Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +b78e4366c78db0ec06c66dd85ecb96f714f8a221:refs/remotes/origin/edidada/lv9-array
+2026-11-23T14:28:04.9240785Z From https://github.com/edidada/pku-sysy-rust
+2026-11-23T14:28:04.9242030Z  * [new ref]         b78e4366c78db0ec06c66dd85ecb96f714f8a221 -> origin/edidada/lv9-array
+2026-11-23T14:28:04.9244535Z ##[endgroup]
+2026-11-23T14:28:04.9245109Z ##[group]Determining the checkout info
+2026-11-23T14:28:04.9252794Z ##[endgroup]
+2026-11-23T14:28:04.9253702Z [command]/usr/bin/git sparse-checkout disable
+2026-11-23T14:28:04.9331215Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-11-23T14:28:04.9332304Z ##[group]Checking out the ref
+2026-11-23T14:28:04.9350503Z [command]/usr/bin/git checkout --progress --force -B edidada/lv9-array refs/remotes/origin/edidada/lv9-array
+2026-11-23T14:28:04.9401272Z Switched to a new branch 'edidada/lv9-array'
+2026-11-23T14:28:04.9406914Z branch 'edidada/lv9-array' set up to track 'origin/edidada/lv9-array'.
+2026-11-23T14:28:04.9415887Z ##[endgroup]
+2026-11-23T14:28:04.9440959Z [command]/usr/bin/git log -1 --format=%H
+2026-11-23T14:28:04.9458174Z b78e4366c78db0ec06c66dd85ecb96f714f8a221
+2026-11-23T14:28:04.9629013Z ##[group]Run rustup update stable && rustup default stable
+2026-11-23T14:28:04.9629525Z [36;1mrustup update stable && rustup default stable[0m
+2026-11-23T14:28:05.1848621Z shell: /usr/bin/bash -e {0}
+2026-11-23T14:28:05.1849041Z ##[endgroup]
+2026-11-23T14:28:10.0021845Z info: syncing channel updates for stable-x86_64-unknown-linux-gnu
+2026-11-23T14:28:10.2340436Z 
+2026-11-23T14:28:10.2403097Z   stable-x86_64-unknown-linux-gnu unchanged - rustc 1.100.0 (0ef1bc386 2026-11-09)
+2026-11-23T14:28:10.2403611Z 
+2026-11-23T14:28:10.2452281Z info: using existing install for stable-x86_64-unknown-linux-gnu
+2026-11-23T14:28:10.2460431Z info: default toolchain set to stable-x86_64-unknown-linux-gnu
+2026-11-23T14:28:10.2460723Z 
+2026-11-23T14:28:10.2518022Z   stable-x86_64-unknown-linux-gnu unchanged - rustc 1.100.0 (0ef1bc386 2026-11-09)
+2026-11-23T14:28:10.2518434Z 
+2026-11-23T14:28:10.2557465Z ##[group]Run cargo test --locked && cargo build --release --locked
+2026-11-23T14:28:10.2557902Z [36;1mcargo test --locked && cargo build --release --locked[0m
+2026-11-23T14:28:10.2585191Z shell: /usr/bin/bash -e {0}
+2026-11-23T14:28:10.2585504Z ##[endgroup]
+2026-11-23T14:28:12.1801710Z    Compiling sysy_compiler v0.1.0 (/home/runner/work/pku-sysy-rust/pku-sysy-rust)
+2026-11-23T14:28:18.4565901Z warning: method `load` is never used
+2026-11-23T14:28:18.4567000Z    --> src/ir.rs:375:8
+2026-11-23T14:28:18.4567319Z     |
+2026-11-23T14:28:18.4567673Z 373 | impl Operand {
+2026-11-23T14:28:18.4568026Z     | ------------ method in this implementation
+2026-11-23T14:28:18.4575965Z 374 |     fn text(&self) -> String {match self {Self::Integer(v)=>v.to_string(),Self::Temporary(id)=>format!("%t{id}")}}
+2026-11-23T14:28:18.4576777Z 375 |     fn load(&self, register: &str, output: &mut String, base: usize) {
+2026-11-23T14:28:18.4577202Z     |        ^^^^
+2026-11-23T14:28:18.4577577Z     |
+2026-11-23T14:28:18.4578114Z     = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+2026-11-23T14:28:18.4578475Z 
+2026-11-23T14:28:20.2743502Z warning: `sysy_compiler` (lib) generated 1 warning
+2026-11-23T14:28:23.4353113Z     Finished `test` profile [unoptimized + debuginfo] target(s) in 12.54s
+2026-11-23T14:28:23.4369225Z      Running unittests src/lib.rs (target/debug/build/sysy_compiler/ef0df9bb985ba45a/out/sysy_compiler-ef0df9bb985ba45a)
+2026-11-23T14:28:23.4378590Z 
+2026-11-23T14:28:23.4379123Z running 35 tests
+2026-11-23T14:28:23.4381862Z test conditional_tests::dangling_else_binds_to_nearest_if ... ok
+2026-11-23T14:28:23.4382620Z test arrays::tests::zero_extent_overflow_and_expression_order ... ok
+2026-11-23T14:28:23.4383467Z test arrays::tests::misaligned_overfull_and_wrong_scalar_initializers_fail ... ok
+2026-11-23T14:28:23.4386583Z test arrays::tests::official_mixed_and_empty_subarray_examples ... ok
+2026-11-23T14:28:23.4387431Z test declaration_tests::constants_are_folded_and_variables_get_storage ... ok
+2026-11-23T14:28:23.4388161Z test conditional_tests::short_circuit_constants_still_validate_identifiers ... ok
+2026-11-23T14:28:23.4388828Z test declaration_tests::local_main_and_unreachable_statements ... ok
+2026-11-23T14:28:23.4389401Z test ir::tests::backend_uses_ir_names_and_values ... ok
+2026-11-23T14:28:23.4389864Z test function_name_tests::function_identifier_follows_the_grammar ... ok
+2026-11-23T14:28:23.4390633Z test ir::riscv_spills::tests::preserves_cross_block_values_and_overlapping_operands ... ok
+2026-11-23T14:28:23.4391269Z test declaration_tests::reject_invalid_bindings_and_constant_arithmetic ... ok
+2026-11-23T14:28:23.4391666Z test ir::tests::lower_logical_booleans ... ok
+2026-11-23T14:28:23.4401592Z test loop_tests::loop_control_is_lexically_checked_even_when_unreachable ... ok
+2026-11-23T14:28:23.4420856Z test loop_tests::nearest_loop_targets_and_condition_reentry ... ok
+2026-11-23T14:28:23.4421754Z test lv8_lowering_tests::functions_globals_recursion_and_void_lower_to_shared_ir ... ok
+2026-11-23T14:28:23.4423020Z test ir::tests::temporary_stack_displacement_boundary ... ok
+2026-11-23T14:28:23.4423774Z test lv8_lowering_tests::signatures_scope_and_return_contracts_are_checked ... ok
+2026-11-23T14:28:23.4424563Z test lv8_syntax_tests::compilation_unit_retains_declaration_order_and_calls ... ok
+2026-11-23T14:28:23.4425282Z test lv8_lowering_tests::stack_arguments_and_symbol_collisions_are_preserved ... ok
+2026-11-23T14:28:23.4426215Z test lv8_syntax_tests::arbitrary_scalar_parameter_and_argument_lists ... ok
+2026-11-23T14:28:23.4426923Z test lv8_syntax_tests::program_entry_contract_and_malformed_call_syntax ... ok
+2026-11-23T14:28:23.4427631Z test lv9_lowering_tests::subarray_decay_and_real_array_library_signatures ... ok
+2026-11-23T14:28:23.4428320Z test lv9_syntax_tests::dimensions_aggregate_lists_subscripts_and_array_formals ... ok
+2026-11-23T14:28:23.4429086Z test lv9_syntax_tests::indexed_expression_statements_and_malformed_array_syntax ... ok
+2026-11-23T14:28:23.4430294Z test runtime_symbol_tests::complete_program_does_not_export_runtime_colliding_function_names ... ok
+2026-11-23T14:28:23.4431184Z test scope_tests::expression_and_empty_statements_and_blocks ... ok
+2026-11-23T14:28:23.4431936Z test lv9_lowering_tests::global_aggregate_local_arrays_and_parameter_address_steps ... ok
+2026-11-23T14:28:23.4432740Z test lv9_lowering_tests::arrays_have_types_readonly_rules_and_constant_dimensions ... ok
+2026-11-23T14:28:23.4433430Z test ir::tests::stack_handles_large_offsets ... FAILED
+2026-11-23T14:28:23.4434293Z test scope_tests::lexical_visibility_and_nearest_binding ... ok
+2026-11-23T14:28:23.4434985Z test scope_tests::nested_return_terminates_the_entire_function ... ok
+2026-11-23T14:28:23.4441629Z test tests::comments_and_malformed_inputs ... ok
+2026-11-23T14:28:23.4450784Z test tests::modes_share_ir ... ok
+2026-11-23T14:28:23.4451373Z test tests::precedence_associativity_and_unary ... ok
+2026-11-23T14:28:23.4723695Z test tests::bases_and_boundaries ... ok
+2026-11-23T14:28:23.4724035Z 
+2026-11-23T14:28:23.4724151Z failures:
+2026-11-23T14:28:23.4724415Z 
+2026-11-23T14:28:23.4724655Z ---- ir::tests::stack_handles_large_offsets stdout ----
+2026-11-23T14:28:23.4724904Z 
+2026-11-23T14:28:23.4725091Z thread 'ir::tests::stack_handles_large_offsets' (2258) panicked at src/ir.rs:621:19:
+2026-11-23T14:28:23.4725476Z assertion failed: s.contains("li t3, 3200")
+2026-11-23T14:28:23.4725841Z note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+2026-11-23T14:28:23.4726104Z 
+2026-11-23T14:28:23.4726107Z 
+2026-11-23T14:28:23.4726189Z failures:
+2026-11-23T14:28:23.4726779Z     ir::tests::stack_handles_large_offsets
+2026-11-23T14:28:23.4726956Z 
+2026-11-23T14:28:23.4727195Z test result: FAILED. 34 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+2026-11-23T14:28:23.4727475Z 
+2026-11-23T14:28:23.4731045Z error: test failed, to rerun pass `--lib`
+2026-11-23T14:28:23.4779028Z ##[error]Process completed with exit code 101.
+2026-11-23T14:28:23.4879185Z ##[group]Run actions/upload-artifact@v4
+2026-11-23T14:28:23.4879670Z with:
+2026-11-23T14:28:23.4880113Z   name: lv9-runtime
+2026-11-23T14:28:23.4880488Z   path: evidence/
+*-runtime.log
+
+2026-11-23T14:28:23.4880765Z   if-no-files-found: warn
+2026-11-23T14:28:23.4881024Z   compression-level: 6
+2026-11-23T14:28:23.4881264Z   overwrite: false
+2026-11-23T14:28:23.4881497Z   include-hidden-files: false
+2026-11-23T14:28:23.4881768Z ##[endgroup]
+2026-11-23T14:28:23.6188277Z (node:2281) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-23T14:28:23.6188876Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-23T14:28:23.6253914Z ##[warning]No files were found with the provided path: evidence/
+*-runtime.log. No artifacts will be uploaded.
+2026-11-23T14:28:23.6435098Z Post job cleanup.
+2026-11-23T14:28:23.7122427Z [command]/usr/bin/git version
+2026-11-23T14:28:23.7152282Z git version 2.56.1
+2026-11-23T14:28:23.7177316Z Temporarily overriding HOME='/home/runner/work/_temp/83bdb238-e34a-4792-a9ba-182a6e4d63f1' before making global git config changes
+2026-11-23T14:28:23.7178231Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-23T14:28:23.7180581Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/pku-sysy-rust/pku-sysy-rust
+2026-11-23T14:28:23.7210863Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-23T14:28:23.7232152Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-23T14:28:23.7421185Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-23T14:28:23.7453383Z http.https://github.com/.extraheader
+2026-11-23T14:28:23.7460520Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-11-23T14:28:23.7485028Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-23T14:28:23.7652673Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-23T14:28:23.7673912Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-23T14:28:23.7950384Z Cleaning up orphan processes
+2026-11-23T14:28:23.8208636Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

@@ -1,0 +1,22 @@
+decl @abort()
+fun @compiled_main(): i32 {
+%entry:
+  %v0 = alloc i32
+  %v1 = alloc i32
+  %v2 = alloc i32
+  store 2, %v0
+  store 7, %v1
+  %t0 = load %v0
+  store 0, %v2
+  br %t0, %sc_rhs_1, %sc_end_2
+%sc_rhs_1:
+  call @abort()
+  %t1 = load %v1
+  %t2 = add %t1, 3
+  %t3 = ne %t2, 0
+  store %t3, %v2
+  jump %sc_end_2
+%sc_end_2:
+  %t4 = load %v2
+  ret %t4
+}

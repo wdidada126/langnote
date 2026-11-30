@@ -1,0 +1,20 @@
+{
+  "commit": "bb7230e4c3aa4edf7b4ba48dd013c41201fd048e",
+  "run": "45626368108",
+  "verified_actual_hashes": {
+    "losses_and_grad_norms.png": "22aa5015520af6d1201ce254b7a6615d417e92b2ab428aff77eeca353662dc9e",
+    "/home/runner/work/cs224n-w26/cs224n-w26/evidence/baseline.weights": "66b2dc6a63467d3f41f50f514dea4e018f10f3de1463f0e763b8401633779df4"
+  },
+  "dataset_cache_not_in_artifact": [
+    "datasets/tinystories_1pct_f54c09fd23315a6f9c86f9dc80f725de7d8f9c64_chunk_size_512.pt"
+  ],
+  "original_tests": 6,
+  "steps": 100,
+  "first_ten_mean": 10.833250713348388,
+  "last_ten_mean": 10.767542457580566,
+  "last_loss": 10.76325798034668,
+  "gradient_min": 1.1715149879455566,
+  "gradient_max": 1.7495067119598389,
+  "curve_viewed": true,
+  "visual_review": "Actual curve declines overall with short fluctuations; y-axis zoom shows a small absolute reduction, not a strong language-model quality result. Grad norms plotted are before clip, not measured after clip."
+}

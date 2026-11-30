@@ -1,0 +1,1 @@
+int main(){int i=0,r=0;while(i<5&&i<7){r=r+i;i=i+1;}return r;}

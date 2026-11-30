@@ -1,0 +1,16 @@
+decl @putint(i32)
+decl @putch(i32)
+decl @starttime()
+decl @stoptime()
+fun @main(): i32 {
+%entry:
+  call @starttime()
+  %t0 = sub 0, 2147483647
+  %t1 = sub %t0, 1
+  call @putint(%t1)
+  call @putch(32)
+  call @putint(2147483647)
+  call @putch(10)
+  call @stoptime()
+  ret 0
+}

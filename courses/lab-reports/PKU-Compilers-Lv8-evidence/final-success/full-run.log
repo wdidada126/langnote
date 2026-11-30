@@ -1,0 +1,958 @@
+official	UNKNOWN STEP	﻿2026-11-22T22:54:31.2671939Z Current runner version: '2.338.2'
+official	UNKNOWN STEP	2026-11-22T22:54:31.2690672Z ##[group]Runner Image Provisioner
+official	UNKNOWN STEP	2026-11-22T22:54:31.2691357Z Hosted Compute Agent
+official	UNKNOWN STEP	2026-11-22T22:54:31.2691818Z Version: 20261111.635
+official	UNKNOWN STEP	2026-11-22T22:54:31.2692305Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+official	UNKNOWN STEP	2026-11-22T22:54:31.2693171Z Build Date: 2026-11-11T01:49:01Z
+official	UNKNOWN STEP	2026-11-22T22:54:31.2693686Z Worker ID: {41c37fa1-72e2-4f62-91a7-f65dfd616bc8}
+official	UNKNOWN STEP	2026-11-22T22:54:31.2694212Z Region: us-west-2
+official	UNKNOWN STEP	2026-11-22T22:54:31.2694609Z Cloud: AWS
+official	UNKNOWN STEP	2026-11-22T22:54:31.2694981Z ##[endgroup]
+official	UNKNOWN STEP	2026-11-22T22:54:31.2696008Z ##[group]Operating System
+official	UNKNOWN STEP	2026-11-22T22:54:31.2696451Z Ubuntu
+official	UNKNOWN STEP	2026-11-22T22:54:31.2696826Z 24.04.5
+official	UNKNOWN STEP	2026-11-22T22:54:31.2697243Z LTS
+official	UNKNOWN STEP	2026-11-22T22:54:31.2697605Z ##[endgroup]
+official	UNKNOWN STEP	2026-11-22T22:54:31.2698002Z ##[group]Runner Image
+official	UNKNOWN STEP	2026-11-22T22:54:31.2698411Z Image: ubuntu-24.04
+official	UNKNOWN STEP	2026-11-22T22:54:31.2698816Z Version: 20261116.133.1
+official	UNKNOWN STEP	2026-11-22T22:54:31.2699770Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261116.133/images/ubuntu/Ubuntu2404-Readme.md
+official	UNKNOWN STEP	2026-11-22T22:54:31.2700868Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261116.133
+official	UNKNOWN STEP	2026-11-22T22:54:31.2701549Z ##[endgroup]
+official	UNKNOWN STEP	2026-11-22T22:54:31.2702366Z ##[group]GITHUB_TOKEN Permissions
+official	UNKNOWN STEP	2026-11-22T22:54:31.2704350Z Contents: read
+official	UNKNOWN STEP	2026-11-22T22:54:31.2704747Z Metadata: read
+official	UNKNOWN STEP	2026-11-22T22:54:31.2705172Z ##[endgroup]
+official	UNKNOWN STEP	2026-11-22T22:54:31.2706678Z Secret source: Actions
+official	UNKNOWN STEP	2026-11-22T22:54:31.2707695Z Cache mode: write
+official	UNKNOWN STEP	2026-11-22T22:54:31.2708188Z Prepare workflow directory
+official	UNKNOWN STEP	2026-11-22T22:54:31.2942460Z Prepare all required actions
+official	UNKNOWN STEP	2026-11-22T22:54:31.2979073Z Getting action download info
+official	UNKNOWN STEP	2026-11-22T22:54:31.6508522Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+official	UNKNOWN STEP	2026-11-22T22:54:32.9675802Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+official	UNKNOWN STEP	2026-11-22T22:54:33.1939694Z Complete job name: official
+official	UNKNOWN STEP	2026-11-22T22:54:33.2652006Z ##[group]Run actions/checkout@v4
+official	UNKNOWN STEP	2026-11-22T22:54:33.2653605Z with:
+official	UNKNOWN STEP	2026-11-22T22:54:33.2654380Z   repository: edidada/pku-sysy-rust
+official	UNKNOWN STEP	2026-11-22T22:54:33.2660897Z   token: ***
+official	UNKNOWN STEP	2026-11-22T22:54:33.2661677Z   ssh-strict: true
+official	UNKNOWN STEP	2026-11-22T22:54:33.2662433Z   ssh-user: git
+official	UNKNOWN STEP	2026-11-22T22:54:33.2663388Z   persist-credentials: true
+official	UNKNOWN STEP	2026-11-22T22:54:33.2664271Z   clean: true
+official	UNKNOWN STEP	2026-11-22T22:54:33.2665065Z   sparse-checkout-cone-mode: true
+official	UNKNOWN STEP	2026-11-22T22:54:33.2665970Z   fetch-depth: 1
+official	UNKNOWN STEP	2026-11-22T22:54:33.2666777Z   fetch-tags: false
+official	UNKNOWN STEP	2026-11-22T22:54:33.2667669Z   show-progress: true
+official	UNKNOWN STEP	2026-11-22T22:54:33.2668505Z   lfs: false
+official	UNKNOWN STEP	2026-11-22T22:54:33.2669265Z   submodules: false
+official	UNKNOWN STEP	2026-11-22T22:54:33.2670116Z   set-safe-directory: true
+official	UNKNOWN STEP	2026-11-22T22:54:33.2670990Z   allow-unsafe-pr-checkout: false
+official	UNKNOWN STEP	2026-11-22T22:54:33.2672126Z ##[endgroup]
+official	UNKNOWN STEP	2026-11-22T22:54:35.6170226Z Syncing repository: edidada/pku-sysy-rust
+official	UNKNOWN STEP	2026-11-22T22:54:35.6171561Z ##[group]Getting Git version info
+official	UNKNOWN STEP	2026-11-22T22:54:35.6172133Z Working directory is '/home/runner/work/pku-sysy-rust/pku-sysy-rust'
+official	UNKNOWN STEP	2026-11-22T22:54:35.6173047Z [command]/usr/bin/git version
+official	UNKNOWN STEP	2026-11-22T22:54:35.6712101Z git version 2.56.1
+official	UNKNOWN STEP	2026-11-22T22:54:35.6735346Z ##[endgroup]
+official	UNKNOWN STEP	2026-11-22T22:54:35.6747480Z Temporarily overriding HOME='/home/runner/work/_temp/791bfa07-081f-4d65-a3b2-6835fc1755dc' before making global git config changes
+official	UNKNOWN STEP	2026-11-22T22:54:35.6748605Z Adding repository directory to the temporary git global config as a safe directory
+official	UNKNOWN STEP	2026-11-22T22:54:35.6751785Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/pku-sysy-rust/pku-sysy-rust
+official	UNKNOWN STEP	2026-11-22T22:54:35.6824953Z Deleting the contents of '/home/runner/work/pku-sysy-rust/pku-sysy-rust'
+official	UNKNOWN STEP	2026-11-22T22:54:35.6828459Z ##[group]Initializing the repository
+official	UNKNOWN STEP	2026-11-22T22:54:35.6832006Z [command]/usr/bin/git init /home/runner/work/pku-sysy-rust/pku-sysy-rust
+official	UNKNOWN STEP	2026-11-22T22:54:35.7706915Z hint: Using 'master' as the name for the initial branch. This default branch name
+official	UNKNOWN STEP	2026-11-22T22:54:35.7707744Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+official	UNKNOWN STEP	2026-11-22T22:54:35.7708592Z hint: to use in all of your new repositories, which will suppress this warning,
+official	UNKNOWN STEP	2026-11-22T22:54:35.7709039Z hint: call:
+official	UNKNOWN STEP	2026-11-22T22:54:35.7709318Z hint:
+official	UNKNOWN STEP	2026-11-22T22:54:35.7709723Z hint: 	git config --global init.defaultBranch <name>
+official	UNKNOWN STEP	2026-11-22T22:54:35.7710059Z hint:
+official	UNKNOWN STEP	2026-11-22T22:54:35.7710402Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+official	UNKNOWN STEP	2026-11-22T22:54:35.7710886Z hint: 'development'. The just-created branch can be renamed via this command:
+official	UNKNOWN STEP	2026-11-22T22:54:35.7711280Z hint:
+official	UNKNOWN STEP	2026-11-22T22:54:35.7711600Z hint: 	git branch -m <name>
+official	UNKNOWN STEP	2026-11-22T22:54:35.7711948Z hint:
+official	UNKNOWN STEP	2026-11-22T22:54:35.7712318Z hint: Disable this message with "git config set advice.defaultBranchName false"
+official	UNKNOWN STEP	2026-11-22T22:54:35.7726401Z Initialized empty Git repository in /home/runner/work/pku-sysy-rust/pku-sysy-rust/.git/
+official	UNKNOWN STEP	2026-11-22T22:54:35.7735508Z [command]/usr/bin/git remote add origin https://github.com/edidada/pku-sysy-rust
+official	UNKNOWN STEP	2026-11-22T22:54:35.7800878Z ##[endgroup]
+official	UNKNOWN STEP	2026-11-22T22:54:35.7801468Z ##[group]Disabling automatic garbage collection
+official	UNKNOWN STEP	2026-11-22T22:54:35.7803590Z [command]/usr/bin/git config --local gc.auto 0
+official	UNKNOWN STEP	2026-11-22T22:54:35.7825362Z ##[endgroup]
+official	UNKNOWN STEP	2026-11-22T22:54:35.7825870Z ##[group]Setting up auth
+official	UNKNOWN STEP	2026-11-22T22:54:35.7830357Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+official	UNKNOWN STEP	2026-11-22T22:54:35.7860520Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+official	UNKNOWN STEP	2026-11-22T22:54:35.8342465Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+official	UNKNOWN STEP	2026-11-22T22:54:35.8367136Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+official	UNKNOWN STEP	2026-11-22T22:54:35.8515874Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+official	UNKNOWN STEP	2026-11-22T22:54:35.8538857Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+official	UNKNOWN STEP	2026-11-22T22:54:35.8687850Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+official	UNKNOWN STEP	2026-11-22T22:54:35.8713686Z ##[endgroup]
+official	UNKNOWN STEP	2026-11-22T22:54:35.8727146Z ##[group]Fetching the repository
+official	UNKNOWN STEP	2026-11-22T22:54:35.8728029Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +99928b98609e7ec6c9824b9b7bd838a99e575545:refs/remotes/origin/edidada/lv8-func-n-global
+official	UNKNOWN STEP	2026-11-22T22:54:36.2966966Z From https://github.com/edidada/pku-sysy-rust
+official	UNKNOWN STEP	2026-11-22T22:54:36.2968155Z  * [new ref]         99928b98609e7ec6c9824b9b7bd838a99e575545 -> origin/edidada/lv8-func-n-global
+official	UNKNOWN STEP	2026-11-22T22:54:36.2971353Z ##[endgroup]
+official	UNKNOWN STEP	2026-11-22T22:54:36.2972042Z ##[group]Determining the checkout info
+official	UNKNOWN STEP	2026-11-22T22:54:36.2973245Z ##[endgroup]
+official	UNKNOWN STEP	2026-11-22T22:54:36.2978049Z [command]/usr/bin/git sparse-checkout disable
+official	UNKNOWN STEP	2026-11-22T22:54:36.3047420Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+official	UNKNOWN STEP	2026-11-22T22:54:36.3069970Z ##[group]Checking out the ref
+official	UNKNOWN STEP	2026-11-22T22:54:36.3073847Z [command]/usr/bin/git checkout --progress --force -B edidada/lv8-func-n-global refs/remotes/origin/edidada/lv8-func-n-global
+official	UNKNOWN STEP	2026-11-22T22:54:36.3162323Z Switched to a new branch 'edidada/lv8-func-n-global'
+official	UNKNOWN STEP	2026-11-22T22:54:36.3172223Z branch 'edidada/lv8-func-n-global' set up to track 'origin/edidada/lv8-func-n-global'.
+official	UNKNOWN STEP	2026-11-22T22:54:36.3177777Z ##[endgroup]
+official	UNKNOWN STEP	2026-11-22T22:54:36.3211578Z [command]/usr/bin/git log -1 --format=%H
+official	UNKNOWN STEP	2026-11-22T22:54:36.3229658Z 99928b98609e7ec6c9824b9b7bd838a99e575545
+official	UNKNOWN STEP	2026-11-22T22:54:36.3402180Z ##[group]Run set -euo pipefail
+official	UNKNOWN STEP	2026-11-22T22:54:36.3402575Z ^[[36;1mset -euo pipefail^[[0m
+official	UNKNOWN STEP	2026-11-22T22:54:36.3403351Z ^[[36;1mfor level in lv1 lv3 lv4 lv5 lv6 lv7 lv8; do^[[0m
+official	UNKNOWN STEP	2026-11-22T22:54:36.3403708Z ^[[36;1m  for mode in koopa riscv; do^[[0m
+official	UNKNOWN STEP	2026-11-22T22:54:36.3404580Z ^[[36;1m    docker run --rm -v "$PWD:/root/compiler" maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70 autotest -"$mode" -s "$level" /root/compiler 2>&1 | tee "lv8-$mode-$level.txt"^[[0m
+official	UNKNOWN STEP	2026-11-22T22:54:36.3405239Z ^[[36;1m  done^[[0m
+official	UNKNOWN STEP	2026-11-22T22:54:36.3405485Z ^[[36;1mdone^[[0m
+official	UNKNOWN STEP	2026-11-22T22:54:36.3405701Z ^[[36;1mpython3 - <<'PY'^[[0m
+official	UNKNOWN STEP	2026-11-22T22:54:36.3405925Z ^[[36;1mimport re^[[0m
+official	UNKNOWN STEP	2026-11-22T22:54:36.3406179Z ^[[36;1mfrom pathlib import Path^[[0m
+official	UNKNOWN STEP	2026-11-22T22:54:36.3406485Z ^[[36;1mfor level in ['lv1','lv3','lv4','lv5','lv6','lv7','lv8']:^[[0m
+official	UNKNOWN STEP	2026-11-22T22:54:36.3406856Z ^[[36;1m    for mode in ['koopa','riscv']:^[[0m
+official	UNKNOWN STEP	2026-11-22T22:54:36.3407278Z ^[[36;1m        text=re.sub(r'\x1b\[[0-9;]*m','',Path(f'lv8-{mode}-{level}.txt').read_text())^[[0m
+official	UNKNOWN STEP	2026-11-22T22:54:36.3407719Z ^[[36;1m        summary=re.findall(r'PASSED \((\d+)/(\d+)\)',text)^[[0m
+official	UNKNOWN STEP	2026-11-22T22:54:36.3408108Z ^[[36;1m        assert summary and int(summary[-1][0])>0 and summary[-1][0]==summary[-1][1],text^[[0m
+official	UNKNOWN STEP	2026-11-22T22:54:36.3408481Z ^[[36;1mPY^[[0m
+official	UNKNOWN STEP	2026-11-22T22:54:36.5310767Z shell: /usr/bin/bash -e {0}
+official	UNKNOWN STEP	2026-11-22T22:54:36.5311226Z ##[endgroup]
+official	UNKNOWN STEP	2026-11-22T22:54:36.7368055Z Unable to find image 'maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70' locally
+official	UNKNOWN STEP	2026-11-22T22:54:37.3058503Z docker.io/maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70: Pulling from maxxing/compiler-dev
+official	UNKNOWN STEP	2026-11-22T22:54:37.5321218Z 20043066d3d5: Pulling fs layer
+official	UNKNOWN STEP	2026-11-22T22:54:37.5321818Z d5a36a0a9786: Pulling fs layer
+official	UNKNOWN STEP	2026-11-22T22:54:37.5322411Z ef590d1fb586: Pulling fs layer
+official	UNKNOWN STEP	2026-11-22T22:54:37.5322833Z 9e23fbf08d09: Pulling fs layer
+official	UNKNOWN STEP	2026-11-22T22:54:37.5323213Z 4f4fb700ef54: Pulling fs layer
+official	UNKNOWN STEP	2026-11-22T22:54:37.5323481Z 725eaddc026a: Pulling fs layer
+official	UNKNOWN STEP	2026-11-22T22:54:37.5323733Z 0c675d0b5a94: Pulling fs layer
+official	UNKNOWN STEP	2026-11-22T22:54:37.5324028Z 3d110f7b3027: Pulling fs layer
+official	UNKNOWN STEP	2026-11-22T22:54:37.5324353Z 9d7a51ab2367: Pulling fs layer
+official	UNKNOWN STEP	2026-11-22T22:54:37.5324630Z c862685eb309: Pulling fs layer
+official	UNKNOWN STEP	2026-11-22T22:54:37.5324888Z 4de965d884b6: Pulling fs layer
+official	UNKNOWN STEP	2026-11-22T22:54:37.5325152Z 1b789ab431c6: Pulling fs layer
+official	UNKNOWN STEP	2026-11-22T22:54:37.5325437Z a6635fd141ce: Pulling fs layer
+official	UNKNOWN STEP	2026-11-22T22:54:37.5325673Z 725eaddc026a: Waiting
+official	UNKNOWN STEP	2026-11-22T22:54:37.5325902Z 95a7dba18920: Pulling fs layer
+official	UNKNOWN STEP	2026-11-22T22:54:37.5326140Z 627b7c412911: Pulling fs layer
+official	UNKNOWN STEP	2026-11-22T22:54:37.5326372Z 0c675d0b5a94: Waiting
+official	UNKNOWN STEP	2026-11-22T22:54:37.5326601Z c862685eb309: Waiting
+official	UNKNOWN STEP	2026-11-22T22:54:37.5326913Z 3d110f7b3027: Waiting
+official	UNKNOWN STEP	2026-11-22T22:54:37.5327159Z 9d7a51ab2367: Waiting
+official	UNKNOWN STEP	2026-11-22T22:54:37.5327725Z 4de965d884b6: Waiting
+official	UNKNOWN STEP	2026-11-22T22:54:37.5328231Z 1b789ab431c6: Waiting
+official	UNKNOWN STEP	2026-11-22T22:54:37.5328543Z 9e23fbf08d09: Waiting
+official	UNKNOWN STEP	2026-11-22T22:54:37.5328767Z a6635fd141ce: Waiting
+official	UNKNOWN STEP	2026-11-22T22:54:37.5328993Z 4f4fb700ef54: Waiting
+official	UNKNOWN STEP	2026-11-22T22:54:37.5329243Z 95a7dba18920: Waiting
+official	UNKNOWN STEP	2026-11-22T22:54:37.5329459Z 627b7c412911: Waiting
+official	UNKNOWN STEP	2026-11-22T22:54:37.7420538Z d5a36a0a9786: Verifying Checksum
+official	UNKNOWN STEP	2026-11-22T22:54:37.7421004Z d5a36a0a9786: Download complete
+official	UNKNOWN STEP	2026-11-22T22:54:37.8529400Z 20043066d3d5: Verifying Checksum
+official	UNKNOWN STEP	2026-11-22T22:54:37.8530171Z 20043066d3d5: Download complete
+official	UNKNOWN STEP	2026-11-22T22:54:37.9659729Z ef590d1fb586: Verifying Checksum
+official	UNKNOWN STEP	2026-11-22T22:54:37.9660816Z ef590d1fb586: Download complete
+official	UNKNOWN STEP	2026-11-22T22:54:38.0673156Z 4f4fb700ef54: Verifying Checksum
+official	UNKNOWN STEP	2026-11-22T22:54:38.0673995Z 4f4fb700ef54: Download complete
+official	UNKNOWN STEP	2026-11-22T22:54:38.1665593Z 725eaddc026a: Verifying Checksum
+official	UNKNOWN STEP	2026-11-22T22:54:38.1666628Z 725eaddc026a: Download complete
+official	UNKNOWN STEP	2026-11-22T22:54:38.2660829Z 0c675d0b5a94: Verifying Checksum
+official	UNKNOWN STEP	2026-11-22T22:54:38.2665768Z 0c675d0b5a94: Download complete
+official	UNKNOWN STEP	2026-11-22T22:54:38.4752621Z 9d7a51ab2367: Verifying Checksum
+official	UNKNOWN STEP	2026-11-22T22:54:38.4754775Z 9d7a51ab2367: Download complete
+official	UNKNOWN STEP	2026-11-22T22:54:38.5821525Z 20043066d3d5: Pull complete
+official	UNKNOWN STEP	2026-11-22T22:54:38.5902380Z d5a36a0a9786: Pull complete
+official	UNKNOWN STEP	2026-11-22T22:54:38.7322908Z c862685eb309: Verifying Checksum
+official	UNKNOWN STEP	2026-11-22T22:54:38.7324331Z c862685eb309: Download complete
+official	UNKNOWN STEP	2026-11-22T22:54:38.9461870Z 4de965d884b6: Verifying Checksum
+official	UNKNOWN STEP	2026-11-22T22:54:38.9463339Z 4de965d884b6: Download complete
+official	UNKNOWN STEP	2026-11-22T22:54:39.0770773Z ef590d1fb586: Pull complete
+official	UNKNOWN STEP	2026-11-22T22:54:39.1682213Z 1b789ab431c6: Verifying Checksum
+official	UNKNOWN STEP	2026-11-22T22:54:39.1682910Z 1b789ab431c6: Download complete
+official	UNKNOWN STEP	2026-11-22T22:54:39.3674110Z a6635fd141ce: Download complete
+official	UNKNOWN STEP	2026-11-22T22:54:39.4209611Z 3d110f7b3027: Verifying Checksum
+official	UNKNOWN STEP	2026-11-22T22:54:39.4210539Z 3d110f7b3027: Download complete
+official	UNKNOWN STEP	2026-11-22T22:54:39.5536800Z 9e23fbf08d09: Verifying Checksum
+official	UNKNOWN STEP	2026-11-22T22:54:39.5537369Z 9e23fbf08d09: Download complete
+official	UNKNOWN STEP	2026-11-22T22:54:39.5850831Z 95a7dba18920: Download complete
+official	UNKNOWN STEP	2026-11-22T22:54:39.7025066Z 627b7c412911: Verifying Checksum
+official	UNKNOWN STEP	2026-11-22T22:54:39.7025585Z 627b7c412911: Download complete
+official	UNKNOWN STEP	2026-11-22T22:54:46.7863078Z 9e23fbf08d09: Pull complete
+official	UNKNOWN STEP	2026-11-22T22:54:46.7917892Z 4f4fb700ef54: Pull complete
+official	UNKNOWN STEP	2026-11-22T22:54:46.7958507Z 725eaddc026a: Pull complete
+official	UNKNOWN STEP	2026-11-22T22:54:46.8032805Z 0c675d0b5a94: Pull complete
+official	UNKNOWN STEP	2026-11-22T22:54:55.7440957Z 3d110f7b3027: Pull complete
+official	UNKNOWN STEP	2026-11-22T22:54:55.7495358Z 9d7a51ab2367: Pull complete
+official	UNKNOWN STEP	2026-11-22T22:54:55.8211675Z c862685eb309: Pull complete
+official	UNKNOWN STEP	2026-11-22T22:54:55.8319453Z 4de965d884b6: Pull complete
+official	UNKNOWN STEP	2026-11-22T22:54:55.8394740Z 1b789ab431c6: Pull complete
+official	UNKNOWN STEP	2026-11-22T22:54:55.8464449Z a6635fd141ce: Pull complete
+official	UNKNOWN STEP	2026-11-22T22:54:55.8543242Z 95a7dba18920: Pull complete
+official	UNKNOWN STEP	2026-11-22T22:54:56.0941598Z 627b7c412911: Pull complete
+official	UNKNOWN STEP	2026-11-22T22:54:56.0996917Z Digest: sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70
+official	UNKNOWN STEP	2026-11-22T22:54:56.1005612Z Status: Downloaded newer image for maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70
+official	UNKNOWN STEP	2026-11-22T22:55:01.6881196Z run test in "-koopa" mode
+official	UNKNOWN STEP	2026-11-22T22:55:01.6882583Z working directory: /tmp/tmpjyjh1cc7
+official	UNKNOWN STEP	2026-11-22T22:55:01.7523155Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	UNKNOWN STEP	2026-11-22T22:55:02.9627670Z     Finished `release` profile [optimized] target(s) in 1.24s
+official	UNKNOWN STEP	2026-11-22T22:55:03.0405401Z running test "0_main" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:03.1135838Z running test "1_comments" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:03.1869416Z running test "2_int_dec" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:03.2625313Z running test "3_int_oct" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:03.3386570Z running test "4_int_hex" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:03.4119301Z running test "5_compact" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:03.4855426Z running test "6_whitespaces" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:03.4856072Z ^[[0;32mPASSED^[[0m (7/7)
+official	UNKNOWN STEP	2026-11-22T22:55:03.6673668Z run test in "-riscv" mode
+official	UNKNOWN STEP	2026-11-22T22:55:03.6675639Z working directory: /tmp/tmpoje_aelt
+official	UNKNOWN STEP	2026-11-22T22:55:03.7325328Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	UNKNOWN STEP	2026-11-22T22:55:04.9335013Z     Finished `release` profile [optimized] target(s) in 1.23s
+official	UNKNOWN STEP	2026-11-22T22:55:05.0277290Z running test "0_main" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:05.1215833Z running test "1_comments" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:05.2140878Z running test "2_int_dec" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:05.3050167Z running test "3_int_oct" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:05.3962586Z running test "4_int_hex" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:05.4854805Z running test "5_compact" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:05.5725959Z running test "6_whitespaces" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:05.5726475Z ^[[0;32mPASSED^[[0m (7/7)
+official	UNKNOWN STEP	2026-11-22T22:55:05.7419483Z run test in "-koopa" mode
+official	UNKNOWN STEP	2026-11-22T22:55:05.7420996Z working directory: /tmp/tmp3qgo5bld
+official	UNKNOWN STEP	2026-11-22T22:55:05.8059288Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	UNKNOWN STEP	2026-11-22T22:55:06.9929010Z     Finished `release` profile [optimized] target(s) in 1.21s
+official	UNKNOWN STEP	2026-11-22T22:55:07.0727019Z running test "00_pos" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:07.1484243Z running test "01_neg_0" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:07.2235985Z running test "02_neg_2" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:07.2979799Z running test "03_neg_max" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:07.3723357Z running test "04_not_0" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:07.4474102Z running test "05_not_10" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:07.5220926Z running test "06_complex_unary" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:07.5975065Z running test "07_add" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:07.6725720Z running test "08_add_neg" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:07.7475565Z running test "09_sub" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:07.8223999Z running test "10_sub_neg" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:07.8978979Z running test "11_mul" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:07.9739832Z running test "12_mul_neg" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:08.0490796Z running test "13_div" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:08.1249141Z running test "14_div_neg" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:08.1999531Z running test "15_mod" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:08.2757683Z running test "16_mod_neg" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:08.3518002Z running test "17_lt" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:08.4266524Z running test "18_gt" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:08.5007284Z running test "19_le" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:08.5755792Z running test "20_ge" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:08.6500590Z running test "21_eq" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:08.7239090Z running test "22_ne" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:08.7988559Z running test "23_lor" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:08.8731583Z running test "24_land" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:08.9490117Z running test "25_int_min" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:09.0234960Z running test "26_parentheses" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:09.0986574Z running test "27_complex_binary" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:09.0987029Z ^[[0;32mPASSED^[[0m (28/28)
+official	UNKNOWN STEP	2026-11-22T22:55:09.2738336Z run test in "-riscv" mode
+official	UNKNOWN STEP	2026-11-22T22:55:09.2740371Z working directory: /tmp/tmpra20iv1m
+official	UNKNOWN STEP	2026-11-22T22:55:09.3387732Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	UNKNOWN STEP	2026-11-22T22:55:10.5516136Z     Finished `release` profile [optimized] target(s) in 1.24s
+official	UNKNOWN STEP	2026-11-22T22:55:10.6464976Z running test "00_pos" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:10.7396216Z running test "01_neg_0" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:10.8286488Z running test "02_neg_2" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:10.9194195Z running test "03_neg_max" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:11.0088306Z running test "04_not_0" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:11.0990044Z running test "05_not_10" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:11.1883802Z running test "06_complex_unary" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:11.2799241Z running test "07_add" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:11.3733098Z running test "08_add_neg" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:11.4648514Z running test "09_sub" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:11.5578622Z running test "10_sub_neg" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:11.6511046Z running test "11_mul" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:11.7425793Z running test "12_mul_neg" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:11.8342039Z running test "13_div" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:11.9276638Z running test "14_div_neg" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:12.0179344Z running test "15_mod" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:12.1064189Z running test "16_mod_neg" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:12.1941860Z running test "17_lt" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:12.2848519Z running test "18_gt" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:12.3738555Z running test "19_le" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:12.4679875Z running test "20_ge" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:12.5569031Z running test "21_eq" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:12.6485136Z running test "22_ne" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:12.7436442Z running test "23_lor" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:12.8330211Z running test "24_land" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:12.9242588Z running test "25_int_min" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:13.0167346Z running test "26_parentheses" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:13.1073850Z running test "27_complex_binary" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:13.1074851Z ^[[0;32mPASSED^[[0m (28/28)
+official	UNKNOWN STEP	2026-11-22T22:55:13.2857966Z run test in "-koopa" mode
+official	UNKNOWN STEP	2026-11-22T22:55:13.2859300Z working directory: /tmp/tmpkqqtmice
+official	UNKNOWN STEP	2026-11-22T22:55:13.3508827Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	UNKNOWN STEP	2026-11-22T22:55:14.5550307Z     Finished `release` profile [optimized] target(s) in 1.23s
+official	UNKNOWN STEP	2026-11-22T22:55:14.6347925Z running test "00_const" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:14.7095118Z running test "01_const_expr" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:14.7841814Z running test "02_multiple_consts" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:14.8581539Z running test "03_complex_const" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:14.9319886Z running test "04_var" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:15.0063262Z running test "05_var_init" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:15.0804496Z running test "06_var_expr" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:15.1553908Z running test "07_var_main" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:15.2300048Z running test "08_multiple_vars" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:15.3050396Z running test "09_complex_vars" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:15.3793558Z running test "10_assign" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:15.4518547Z running test "11_assign_read" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:15.5256290Z running test "12_multiple_assigns" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:15.5988650Z running test "13_complex" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:15.5989204Z ^[[0;32mPASSED^[[0m (14/14)
+official	UNKNOWN STEP	2026-11-22T22:55:15.7705247Z run test in "-riscv" mode
+official	UNKNOWN STEP	2026-11-22T22:55:15.7708824Z working directory: /tmp/tmp7exu6psr
+official	UNKNOWN STEP	2026-11-22T22:55:15.8343114Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	UNKNOWN STEP	2026-11-22T22:55:17.0423487Z     Finished `release` profile [optimized] target(s) in 1.23s
+official	UNKNOWN STEP	2026-11-22T22:55:17.1380629Z running test "00_const" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:17.2231120Z running test "01_const_expr" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:17.3111036Z running test "02_multiple_consts" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:17.4014113Z running test "03_complex_const" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:17.4925186Z running test "04_var" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:17.5825721Z running test "05_var_init" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:17.6733551Z running test "06_var_expr" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:17.7658325Z running test "07_var_main" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:17.8567527Z running test "08_multiple_vars" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:17.9532312Z running test "09_complex_vars" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:18.0449035Z running test "10_assign" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:18.1384551Z running test "11_assign_read" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:18.2319648Z running test "12_multiple_assigns" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:18.3232128Z running test "13_complex" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:18.3232625Z ^[[0;32mPASSED^[[0m (14/14)
+official	UNKNOWN STEP	2026-11-22T22:55:18.4981781Z run test in "-koopa" mode
+official	UNKNOWN STEP	2026-11-22T22:55:18.4982419Z working directory: /tmp/tmpvm9s4pm1
+official	UNKNOWN STEP	2026-11-22T22:55:18.5624869Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	UNKNOWN STEP	2026-11-22T22:55:19.7639514Z     Finished `release` profile [optimized] target(s) in 1.23s
+official	UNKNOWN STEP	2026-11-22T22:55:19.8406792Z running test "0_block" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:19.9141620Z running test "1_ret_from_block" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:19.9872153Z running test "2_blocks" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:20.0608921Z running test "3_exp" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:20.1335554Z running test "4_empty_exp" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:20.2059209Z running test "5_scope" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:20.2801670Z running test "6_complex_scopes" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:20.2802154Z ^[[0;32mPASSED^[[0m (7/7)
+official	UNKNOWN STEP	2026-11-22T22:55:20.4473172Z run test in "-riscv" mode
+official	UNKNOWN STEP	2026-11-22T22:55:20.4474384Z working directory: /tmp/tmpetm61z8f
+official	UNKNOWN STEP	2026-11-22T22:55:20.5109634Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	UNKNOWN STEP	2026-11-22T22:55:21.6955668Z     Finished `release` profile [optimized] target(s) in 1.21s
+official	UNKNOWN STEP	2026-11-22T22:55:21.7908657Z running test "0_block" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:21.8858603Z running test "1_ret_from_block" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:21.9761731Z running test "2_blocks" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:22.0644066Z running test "3_exp" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:22.1529357Z running test "4_empty_exp" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:22.2420853Z running test "5_scope" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:22.3393361Z running test "6_complex_scopes" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:22.3394255Z ^[[0;32mPASSED^[[0m (7/7)
+official	UNKNOWN STEP	2026-11-22T22:55:22.5246949Z run test in "-koopa" mode
+official	UNKNOWN STEP	2026-11-22T22:55:22.5247693Z working directory: /tmp/tmp32kkhqwx
+official	UNKNOWN STEP	2026-11-22T22:55:22.5908750Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	UNKNOWN STEP	2026-11-22T22:55:23.8088267Z     Finished `release` profile [optimized] target(s) in 1.24s
+official	UNKNOWN STEP	2026-11-22T22:55:23.8892056Z running test "0_if" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:23.9665199Z running test "1_if_else" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:24.0442522Z running test "2_multiple_if_else" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:24.1201660Z running test "3_nested_if" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:24.1973038Z running test "4_logical" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:24.2740237Z running test "5_more_logical" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:24.3485990Z running test "6_multiple_returns" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:24.4240826Z running test "7_complex" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:24.4241483Z ^[[0;32mPASSED^[[0m (8/8)
+official	UNKNOWN STEP	2026-11-22T22:55:24.5920419Z run test in "-riscv" mode
+official	UNKNOWN STEP	2026-11-22T22:55:24.5921825Z working directory: /tmp/tmpifa8y0a1
+official	UNKNOWN STEP	2026-11-22T22:55:24.6578228Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	UNKNOWN STEP	2026-11-22T22:55:25.8692354Z     Finished `release` profile [optimized] target(s) in 1.24s
+official	UNKNOWN STEP	2026-11-22T22:55:25.9641445Z running test "0_if" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:26.0557332Z running test "1_if_else" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:26.1487741Z running test "2_multiple_if_else" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:26.2400013Z running test "3_nested_if" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:26.3352066Z running test "4_logical" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:26.4280632Z running test "5_more_logical" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:26.5184156Z running test "6_multiple_returns" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:26.6089098Z running test "7_complex" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:26.6089573Z ^[[0;32mPASSED^[[0m (8/8)
+official	UNKNOWN STEP	2026-11-22T22:55:26.7948373Z run test in "-koopa" mode
+official	UNKNOWN STEP	2026-11-22T22:55:26.7949412Z working directory: /tmp/tmpmzq7nap0
+official	UNKNOWN STEP	2026-11-22T22:55:26.8591703Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	UNKNOWN STEP	2026-11-22T22:55:28.0548956Z     Finished `release` profile [optimized] target(s) in 1.22s
+official	UNKNOWN STEP	2026-11-22T22:55:28.1364373Z running test "00_while" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:28.2129624Z running test "01_while_pow" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:28.2876732Z running test "02_while_false" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:28.3618272Z running test "03_while_true" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:28.4362034Z running test "04_while_if" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:28.5093246Z running test "05_if_while" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:28.5826175Z running test "06_nested_while" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:28.6543222Z running test "07_break" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:28.7278651Z running test "08_if_break" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:28.8029236Z running test "09_continue" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:28.8774777Z running test "10_if_continue" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:28.9529964Z running test "11_complex" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:28.9530468Z ^[[0;32mPASSED^[[0m (12/12)
+official	UNKNOWN STEP	2026-11-22T22:55:29.1323359Z run test in "-riscv" mode
+official	UNKNOWN STEP	2026-11-22T22:55:29.1324690Z working directory: /tmp/tmp03de4hsr
+official	UNKNOWN STEP	2026-11-22T22:55:29.1969966Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	UNKNOWN STEP	2026-11-22T22:55:30.4064966Z     Finished `release` profile [optimized] target(s) in 1.24s
+official	UNKNOWN STEP	2026-11-22T22:55:30.4980194Z running test "00_while" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:30.5890735Z running test "01_while_pow" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:30.6753307Z running test "02_while_false" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:30.7623624Z running test "03_while_true" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:30.8510763Z running test "04_while_if" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:30.9374047Z running test "05_if_while" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:31.0250834Z running test "06_nested_while" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:31.1145443Z running test "07_break" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:31.1992580Z running test "08_if_break" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:31.2830198Z running test "09_continue" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:31.3718921Z running test "10_if_continue" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:31.4586481Z running test "11_complex" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:31.4587022Z ^[[0;32mPASSED^[[0m (12/12)
+official	UNKNOWN STEP	2026-11-22T22:55:31.6375931Z run test in "-koopa" mode
+official	UNKNOWN STEP	2026-11-22T22:55:31.6376617Z working directory: /tmp/tmpcba7a_m3
+official	UNKNOWN STEP	2026-11-22T22:55:31.7020196Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	UNKNOWN STEP	2026-11-22T22:55:32.8978371Z     Finished `release` profile [optimized] target(s) in 1.22s
+official	UNKNOWN STEP	2026-11-22T22:55:32.9788259Z running test "00_int_func" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:33.0540458Z running test "01_void_func" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:33.1294972Z running test "02_params" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:33.2063691Z running test "03_more_params" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:33.2811861Z running test "04_param_name" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:33.3570082Z running test "05_func_name" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:33.4345631Z running test "06_complex_call" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:33.5084913Z running test "07_recursion" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:33.5809883Z running test "08_lib_funcs" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:33.6544379Z running test "09_globals" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:33.7334894Z running test "10_complex" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:33.8114492Z running test "11_short_circuit" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:33.8114876Z ^[[0;32mPASSED^[[0m (12/12)
+official	UNKNOWN STEP	2026-11-22T22:55:33.9855470Z run test in "-riscv" mode
+official	UNKNOWN STEP	2026-11-22T22:55:33.9857132Z working directory: /tmp/tmpjxeo1rml
+official	UNKNOWN STEP	2026-11-22T22:55:34.0510874Z    Compiling sysy_compiler v0.1.0 (/root/compiler)
+official	UNKNOWN STEP	2026-11-22T22:55:35.2504194Z     Finished `release` profile [optimized] target(s) in 1.23s
+official	UNKNOWN STEP	2026-11-22T22:55:35.3459564Z running test "00_int_func" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:35.4361673Z running test "01_void_func" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:35.5261187Z running test "02_params" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:35.6166557Z running test "03_more_params" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:35.7097355Z running test "04_param_name" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:35.8027502Z running test "05_func_name" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:35.8967352Z running test "06_complex_call" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:35.9863073Z running test "07_recursion" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:36.0786966Z running test "08_lib_funcs" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:36.1661598Z running test "09_globals" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:36.2531996Z running test "10_complex" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:36.3447493Z running test "11_short_circuit" ... ^[[0;32mPASSED^[[0m
+official	UNKNOWN STEP	2026-11-22T22:55:36.3448311Z ^[[0;32mPASSED^[[0m (12/12)
+official	UNKNOWN STEP	2026-11-22T22:55:36.4288164Z ##[group]Run actions/upload-artifact@v4
+official	UNKNOWN STEP	2026-11-22T22:55:36.4288475Z with:
+official	UNKNOWN STEP	2026-11-22T22:55:36.4288718Z   name: lv8-official
+official	UNKNOWN STEP	2026-11-22T22:55:36.4288987Z   path: lv8-*.txt
+official	UNKNOWN STEP	2026-11-22T22:55:36.4289344Z   if-no-files-found: warn
+official	UNKNOWN STEP	2026-11-22T22:55:36.4289606Z   compression-level: 6
+official	UNKNOWN STEP	2026-11-22T22:55:36.4289845Z   overwrite: false
+official	UNKNOWN STEP	2026-11-22T22:55:36.4290085Z   include-hidden-files: false
+official	UNKNOWN STEP	2026-11-22T22:55:36.4290349Z ##[endgroup]
+official	UNKNOWN STEP	2026-11-22T22:55:36.5541166Z (node:6894) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+official	UNKNOWN STEP	2026-11-22T22:55:36.5542029Z (Use `node --trace-deprecation ...` to show where the warning was created)
+official	UNKNOWN STEP	2026-11-22T22:55:36.5601509Z With the provided path, there will be 14 files uploaded
+official	UNKNOWN STEP	2026-11-22T22:55:36.5606222Z Artifact name is valid!
+official	UNKNOWN STEP	2026-11-22T22:55:36.5607012Z Root directory input is valid!
+official	UNKNOWN STEP	2026-11-22T22:55:36.9635694Z Beginning upload of artifact content to blob storage
+official	UNKNOWN STEP	2026-11-22T22:55:37.0303665Z (node:6894) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+official	UNKNOWN STEP	2026-11-22T22:55:37.3610012Z Uploaded bytes 6158
+official	UNKNOWN STEP	2026-11-22T22:55:37.4535126Z Finished uploading artifact content to blob storage!
+official	UNKNOWN STEP	2026-11-22T22:55:37.4535858Z SHA256 digest of uploaded artifact zip is 4d6ba2e763f9c6a722fb768a8d2ead6e3ec86a424343eb9b55209a6f8eaaccc2
+official	UNKNOWN STEP	2026-11-22T22:55:37.4536929Z Finalizing artifact upload
+official	UNKNOWN STEP	2026-11-22T22:55:37.8494876Z Artifact lv8-official.zip successfully finalized. Artifact ID 14777181121
+official	UNKNOWN STEP	2026-11-22T22:55:37.8495443Z Artifact lv8-official has been successfully uploaded! Final size is 6158 bytes. Artifact ID is 14777181121
+official	UNKNOWN STEP	2026-11-22T22:55:37.8499561Z Artifact download URL: https://github.com/edidada/pku-sysy-rust/actions/runs/45080297422/artifacts/14777181121
+official	UNKNOWN STEP	2026-11-22T22:55:37.8674724Z Post job cleanup.
+official	UNKNOWN STEP	2026-11-22T22:55:37.9380641Z [command]/usr/bin/git version
+official	UNKNOWN STEP	2026-11-22T22:55:37.9417248Z git version 2.56.1
+official	UNKNOWN STEP	2026-11-22T22:55:37.9448929Z Temporarily overriding HOME='/home/runner/work/_temp/79f83f13-6cd7-4055-b100-6b0cd83ee517' before making global git config changes
+official	UNKNOWN STEP	2026-11-22T22:55:37.9449849Z Adding repository directory to the temporary git global config as a safe directory
+official	UNKNOWN STEP	2026-11-22T22:55:37.9454101Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/pku-sysy-rust/pku-sysy-rust
+official	UNKNOWN STEP	2026-11-22T22:55:37.9487803Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+official	UNKNOWN STEP	2026-11-22T22:55:37.9512445Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+official	UNKNOWN STEP	2026-11-22T22:55:37.9674161Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+official	UNKNOWN STEP	2026-11-22T22:55:37.9697659Z http.https://github.com/.extraheader
+official	UNKNOWN STEP	2026-11-22T22:55:37.9705590Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+official	UNKNOWN STEP	2026-11-22T22:55:37.9740762Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+official	UNKNOWN STEP	2026-11-22T22:55:37.9915337Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+official	UNKNOWN STEP	2026-11-22T22:55:37.9942362Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+official	UNKNOWN STEP	2026-11-22T22:55:38.0208185Z Cleaning up orphan processes
+official	UNKNOWN STEP	2026-11-22T22:55:38.0497428Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+runtime	UNKNOWN STEP	﻿2026-11-22T22:54:30.7964977Z Current runner version: '2.338.2'
+runtime	UNKNOWN STEP	2026-11-22T22:54:30.7999025Z ##[group]Runner Image Provisioner
+runtime	UNKNOWN STEP	2026-11-22T22:54:30.8000584Z Hosted Compute Agent
+runtime	UNKNOWN STEP	2026-11-22T22:54:30.8001619Z Version: 20261111.635
+runtime	UNKNOWN STEP	2026-11-22T22:54:30.8003056Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+runtime	UNKNOWN STEP	2026-11-22T22:54:30.8004441Z Build Date: 2026-11-11T01:49:01Z
+runtime	UNKNOWN STEP	2026-11-22T22:54:30.8005716Z Worker ID: {6121574a-462c-4a42-bcf8-e6af2e11a91b}
+runtime	UNKNOWN STEP	2026-11-22T22:54:30.8007131Z Region: centralus
+runtime	UNKNOWN STEP	2026-11-22T22:54:30.8008158Z Cloud: Azure
+runtime	UNKNOWN STEP	2026-11-22T22:54:30.8009103Z ##[endgroup]
+runtime	UNKNOWN STEP	2026-11-22T22:54:30.8011866Z ##[group]Operating System
+runtime	UNKNOWN STEP	2026-11-22T22:54:30.8013325Z Ubuntu
+runtime	UNKNOWN STEP	2026-11-22T22:54:30.8014364Z 24.04.5
+runtime	UNKNOWN STEP	2026-11-22T22:54:30.8015367Z LTS
+runtime	UNKNOWN STEP	2026-11-22T22:54:30.8016237Z ##[endgroup]
+runtime	UNKNOWN STEP	2026-11-22T22:54:30.8017243Z ##[group]Runner Image
+runtime	UNKNOWN STEP	2026-11-22T22:54:30.8018355Z Image: ubuntu-24.04
+runtime	UNKNOWN STEP	2026-11-22T22:54:30.8020021Z Version: 20261116.376.1
+runtime	UNKNOWN STEP	2026-11-22T22:54:30.8022869Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261116.376/images/ubuntu/Ubuntu2404-Readme.md
+runtime	UNKNOWN STEP	2026-11-22T22:54:30.8026109Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261116.376
+runtime	UNKNOWN STEP	2026-11-22T22:54:30.8027999Z ##[endgroup]
+runtime	UNKNOWN STEP	2026-11-22T22:54:30.8030278Z ##[group]GITHUB_TOKEN Permissions
+runtime	UNKNOWN STEP	2026-11-22T22:54:30.8033489Z Contents: read
+runtime	UNKNOWN STEP	2026-11-22T22:54:30.8034674Z Metadata: read
+runtime	UNKNOWN STEP	2026-11-22T22:54:30.8035704Z ##[endgroup]
+runtime	UNKNOWN STEP	2026-11-22T22:54:30.8038905Z Secret source: Actions
+runtime	UNKNOWN STEP	2026-11-22T22:54:30.8040551Z Cache mode: write
+runtime	UNKNOWN STEP	2026-11-22T22:54:30.8042107Z Prepare workflow directory
+runtime	UNKNOWN STEP	2026-11-22T22:54:30.8417667Z Prepare all required actions
+runtime	UNKNOWN STEP	2026-11-22T22:54:30.8490422Z Getting action download info
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.1296167Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.3045112Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.5526148Z Complete job name: runtime
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.6426840Z ##[group]Run actions/checkout@v4
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.6427736Z with:
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.6428184Z   repository: edidada/pku-sysy-rust
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.6431788Z   token: ***
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.6432211Z   ssh-strict: true
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.6432853Z   ssh-user: git
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.6433304Z   persist-credentials: true
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.6433780Z   clean: true
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.6434223Z   sparse-checkout-cone-mode: true
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.6434728Z   fetch-depth: 1
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.6435153Z   fetch-tags: false
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.6435590Z   show-progress: true
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.6436029Z   lfs: false
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.6436440Z   submodules: false
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.6436880Z   set-safe-directory: true
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.6437371Z   allow-unsafe-pr-checkout: false
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.6438157Z ##[endgroup]
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.9039399Z Syncing repository: edidada/pku-sysy-rust
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.9041917Z ##[group]Getting Git version info
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.9043533Z Working directory is '/home/runner/work/pku-sysy-rust/pku-sysy-rust'
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.9045371Z [command]/usr/bin/git version
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.9133674Z git version 2.56.1
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.9155963Z ##[endgroup]
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.9199894Z Temporarily overriding HOME='/home/runner/work/_temp/0233a55b-a85b-4e01-b008-86c60a1689ed' before making global git config changes
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.9203010Z Adding repository directory to the temporary git global config as a safe directory
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.9206260Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/pku-sysy-rust/pku-sysy-rust
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.9257635Z Deleting the contents of '/home/runner/work/pku-sysy-rust/pku-sysy-rust'
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.9262262Z ##[group]Initializing the repository
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.9266221Z [command]/usr/bin/git init /home/runner/work/pku-sysy-rust/pku-sysy-rust
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.9363463Z hint: Using 'master' as the name for the initial branch. This default branch name
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.9364839Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.9366094Z hint: to use in all of your new repositories, which will suppress this warning,
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.9366837Z hint: call:
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.9367232Z hint:
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.9367959Z hint: 	git config --global init.defaultBranch <name>
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.9368702Z hint:
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.9369282Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.9370190Z hint: 'development'. The just-created branch can be renamed via this command:
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.9371069Z hint:
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.9371811Z hint: 	git branch -m <name>
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.9373954Z hint:
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.9375094Z hint: Disable this message with "git config set advice.defaultBranchName false"
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.9376226Z Initialized empty Git repository in /home/runner/work/pku-sysy-rust/pku-sysy-rust/.git/
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.9388709Z [command]/usr/bin/git remote add origin https://github.com/edidada/pku-sysy-rust
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.9441716Z ##[endgroup]
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.9443184Z ##[group]Disabling automatic garbage collection
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.9445074Z [command]/usr/bin/git config --local gc.auto 0
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.9480320Z ##[endgroup]
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.9481584Z ##[group]Setting up auth
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.9488374Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.9538512Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.9939532Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+runtime	UNKNOWN STEP	2026-11-22T22:54:31.9989920Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+runtime	UNKNOWN STEP	2026-11-22T22:54:32.0246415Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+runtime	UNKNOWN STEP	2026-11-22T22:54:32.0291495Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+runtime	UNKNOWN STEP	2026-11-22T22:54:32.0533238Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+runtime	UNKNOWN STEP	2026-11-22T22:54:32.0580794Z ##[endgroup]
+runtime	UNKNOWN STEP	2026-11-22T22:54:32.0581575Z ##[group]Fetching the repository
+runtime	UNKNOWN STEP	2026-11-22T22:54:32.0594005Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +99928b98609e7ec6c9824b9b7bd838a99e575545:refs/remotes/origin/edidada/lv8-func-n-global
+runtime	UNKNOWN STEP	2026-11-22T22:54:32.4397117Z From https://github.com/edidada/pku-sysy-rust
+runtime	UNKNOWN STEP	2026-11-22T22:54:32.4399622Z  * [new ref]         99928b98609e7ec6c9824b9b7bd838a99e575545 -> origin/edidada/lv8-func-n-global
+runtime	UNKNOWN STEP	2026-11-22T22:54:32.4406043Z ##[endgroup]
+runtime	UNKNOWN STEP	2026-11-22T22:54:32.4408412Z ##[group]Determining the checkout info
+runtime	UNKNOWN STEP	2026-11-22T22:54:32.4410937Z ##[endgroup]
+runtime	UNKNOWN STEP	2026-11-22T22:54:32.4412671Z [command]/usr/bin/git sparse-checkout disable
+runtime	UNKNOWN STEP	2026-11-22T22:54:32.4478254Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+runtime	UNKNOWN STEP	2026-11-22T22:54:32.4518629Z ##[group]Checking out the ref
+runtime	UNKNOWN STEP	2026-11-22T22:54:32.4524721Z [command]/usr/bin/git checkout --progress --force -B edidada/lv8-func-n-global refs/remotes/origin/edidada/lv8-func-n-global
+runtime	UNKNOWN STEP	2026-11-22T22:54:32.4618322Z Switched to a new branch 'edidada/lv8-func-n-global'
+runtime	UNKNOWN STEP	2026-11-22T22:54:32.4624592Z branch 'edidada/lv8-func-n-global' set up to track 'origin/edidada/lv8-func-n-global'.
+runtime	UNKNOWN STEP	2026-11-22T22:54:32.4632176Z ##[endgroup]
+runtime	UNKNOWN STEP	2026-11-22T22:54:32.4680780Z [command]/usr/bin/git log -1 --format=%H
+runtime	UNKNOWN STEP	2026-11-22T22:54:32.4713425Z 99928b98609e7ec6c9824b9b7bd838a99e575545
+runtime	UNKNOWN STEP	2026-11-22T22:54:32.4993321Z ##[group]Run rustup update stable && rustup default stable
+runtime	UNKNOWN STEP	2026-11-22T22:54:32.4995132Z ^[[36;1mrustup update stable && rustup default stable^[[0m
+runtime	UNKNOWN STEP	2026-11-22T22:54:32.5020350Z shell: /usr/bin/bash -e {0}
+runtime	UNKNOWN STEP	2026-11-22T22:54:32.5021651Z ##[endgroup]
+runtime	UNKNOWN STEP	2026-11-22T22:54:33.9386949Z info: syncing channel updates for stable-x86_64-unknown-linux-gnu
+runtime	UNKNOWN STEP	2026-11-22T22:54:34.2174559Z 
+runtime	UNKNOWN STEP	2026-11-22T22:54:34.2263976Z   stable-x86_64-unknown-linux-gnu unchanged - rustc 1.100.0 (0ef1bc386 2026-11-09)
+runtime	UNKNOWN STEP	2026-11-22T22:54:34.2264765Z 
+runtime	UNKNOWN STEP	2026-11-22T22:54:34.2335639Z info: using existing install for stable-x86_64-unknown-linux-gnu
+runtime	UNKNOWN STEP	2026-11-22T22:54:34.2344457Z info: default toolchain set to stable-x86_64-unknown-linux-gnu
+runtime	UNKNOWN STEP	2026-11-22T22:54:34.2344874Z 
+runtime	UNKNOWN STEP	2026-11-22T22:54:34.2420488Z   stable-x86_64-unknown-linux-gnu unchanged - rustc 1.100.0 (0ef1bc386 2026-11-09)
+runtime	UNKNOWN STEP	2026-11-22T22:54:34.2421199Z 
+runtime	UNKNOWN STEP	2026-11-22T22:54:34.2558385Z ##[group]Run cargo test --locked && cargo build --release --locked
+runtime	UNKNOWN STEP	2026-11-22T22:54:34.2558976Z ^[[36;1mcargo test --locked && cargo build --release --locked^[[0m
+runtime	UNKNOWN STEP	2026-11-22T22:54:34.2580185Z shell: /usr/bin/bash -e {0}
+runtime	UNKNOWN STEP	2026-11-22T22:54:34.2580515Z ##[endgroup]
+runtime	UNKNOWN STEP	2026-11-22T22:54:36.5334875Z    Compiling sysy_compiler v0.1.0 (/home/runner/work/pku-sysy-rust/pku-sysy-rust)
+runtime	UNKNOWN STEP	2026-11-22T22:54:50.6125614Z     Finished `test` profile [unoptimized + debuginfo] target(s) in 15.84s
+runtime	UNKNOWN STEP	2026-11-22T22:54:50.6436877Z      Running unittests src/lib.rs (target/debug/build/sysy_compiler/ef0df9bb985ba45a/out/sysy_compiler-ef0df9bb985ba45a)
+runtime	UNKNOWN STEP	2026-11-22T22:54:50.6448514Z 
+runtime	UNKNOWN STEP	2026-11-22T22:54:50.6448954Z running 25 tests
+runtime	UNKNOWN STEP	2026-11-22T22:54:50.6469779Z test conditional_tests::dangling_else_binds_to_nearest_if ... ok
+runtime	UNKNOWN STEP	2026-11-22T22:54:50.6470866Z test conditional_tests::short_circuit_constants_still_validate_identifiers ... ok
+runtime	UNKNOWN STEP	2026-11-22T22:54:50.6471991Z test declaration_tests::constants_are_folded_and_variables_get_storage ... ok
+runtime	UNKNOWN STEP	2026-11-22T22:54:50.6473149Z test declaration_tests::local_main_and_unreachable_statements ... ok
+runtime	UNKNOWN STEP	2026-11-22T22:54:50.6474051Z test declaration_tests::reject_invalid_bindings_and_constant_arithmetic ... ok
+runtime	UNKNOWN STEP	2026-11-22T22:54:50.6474964Z test function_name_tests::function_identifier_follows_the_grammar ... ok
+runtime	UNKNOWN STEP	2026-11-22T22:54:50.6475722Z test ir::tests::backend_uses_ir_names_and_values ... ok
+runtime	UNKNOWN STEP	2026-11-22T22:54:50.6476338Z test ir::tests::lower_logical_booleans ... ok
+runtime	UNKNOWN STEP	2026-11-22T22:54:50.6477087Z test loop_tests::nearest_loop_targets_and_condition_reentry ... ok
+runtime	UNKNOWN STEP	2026-11-22T22:54:50.6477955Z test loop_tests::loop_control_is_lexically_checked_even_when_unreachable ... ok
+runtime	UNKNOWN STEP	2026-11-22T22:54:50.6478953Z test lv8_lowering_tests::functions_globals_recursion_and_void_lower_to_shared_ir ... ok
+runtime	UNKNOWN STEP	2026-11-22T22:54:50.6480096Z test lv8_lowering_tests::signatures_scope_and_return_contracts_are_checked ... ok
+runtime	UNKNOWN STEP	2026-11-22T22:54:50.6493814Z test lv8_syntax_tests::compilation_unit_retains_declaration_order_and_calls ... ok
+runtime	UNKNOWN STEP	2026-11-22T22:54:50.6495587Z test lv8_syntax_tests::program_entry_contract_and_malformed_call_syntax ... ok
+runtime	UNKNOWN STEP	2026-11-22T22:54:50.6496948Z test lv8_lowering_tests::stack_arguments_and_symbol_collisions_are_preserved ... ok
+runtime	UNKNOWN STEP	2026-11-22T22:54:50.6498173Z test scope_tests::expression_and_empty_statements_and_blocks ... ok
+runtime	UNKNOWN STEP	2026-11-22T22:54:50.6499357Z test lv8_syntax_tests::arbitrary_scalar_parameter_and_argument_lists ... ok
+runtime	UNKNOWN STEP	2026-11-22T22:54:50.6500968Z test runtime_symbol_tests::complete_program_does_not_export_runtime_colliding_function_names ... ok
+runtime	UNKNOWN STEP	2026-11-22T22:54:50.6502399Z test scope_tests::nested_return_terminates_the_entire_function ... ok
+runtime	UNKNOWN STEP	2026-11-22T22:54:50.6503799Z test scope_tests::lexical_visibility_and_nearest_binding ... ok
+runtime	UNKNOWN STEP	2026-11-22T22:54:50.6504776Z test tests::comments_and_malformed_inputs ... ok
+runtime	UNKNOWN STEP	2026-11-22T22:54:50.6505654Z test tests::modes_share_ir ... ok
+runtime	UNKNOWN STEP	2026-11-22T22:54:50.6506510Z test tests::precedence_associativity_and_unary ... ok
+runtime	UNKNOWN STEP	2026-11-22T22:54:50.6507432Z test ir::tests::stack_handles_large_offsets ... ok
+runtime	UNKNOWN STEP	2026-11-22T22:54:50.6944515Z test tests::bases_and_boundaries ... ok
+runtime	UNKNOWN STEP	2026-11-22T22:54:50.6944942Z 
+runtime	UNKNOWN STEP	2026-11-22T22:54:50.6945258Z test result: ok. 25 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+runtime	UNKNOWN STEP	2026-11-22T22:54:50.6945691Z 
+runtime	UNKNOWN STEP	2026-11-22T22:54:50.6948363Z      Running unittests src/main.rs (target/debug/build/sysy_compiler/4e67b33422706ad8/out/sysy_compiler-4e67b33422706ad8)
+runtime	UNKNOWN STEP	2026-11-22T22:54:50.6959334Z 
+runtime	UNKNOWN STEP	2026-11-22T22:54:50.6959521Z running 0 tests
+runtime	UNKNOWN STEP	2026-11-22T22:54:50.6959747Z 
+runtime	UNKNOWN STEP	2026-11-22T22:54:50.6960187Z test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+runtime	UNKNOWN STEP	2026-11-22T22:54:50.6960787Z 
+runtime	UNKNOWN STEP	2026-11-22T22:54:50.6961522Z    Doc-tests sysy_compiler
+runtime	UNKNOWN STEP	2026-11-22T22:54:52.0366015Z 
+runtime	UNKNOWN STEP	2026-11-22T22:54:52.0366435Z running 0 tests
+runtime	UNKNOWN STEP	2026-11-22T22:54:52.0366751Z 
+runtime	UNKNOWN STEP	2026-11-22T22:54:52.1441087Z test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+runtime	UNKNOWN STEP	2026-11-22T22:54:52.1441882Z 
+runtime	UNKNOWN STEP	2026-11-22T22:54:52.2286190Z    Compiling sysy_compiler v0.1.0 (/home/runner/work/pku-sysy-rust/pku-sysy-rust)
+runtime	UNKNOWN STEP	2026-11-22T22:54:54.1733501Z     Finished `release` profile [optimized] target(s) in 1.95s
+runtime	UNKNOWN STEP	2026-11-22T22:54:54.1794463Z ##[group]Run python3 scripts/check_cli.py
+runtime	UNKNOWN STEP	2026-11-22T22:54:54.1794833Z ^[[36;1mpython3 scripts/check_cli.py^[[0m
+runtime	UNKNOWN STEP	2026-11-22T22:54:54.1814697Z shell: /usr/bin/bash -e {0}
+runtime	UNKNOWN STEP	2026-11-22T22:54:54.1814969Z ##[endgroup]
+runtime	UNKNOWN STEP	2026-11-22T22:54:54.2162942Z invalid or out-of-range integer at byte 18
+runtime	UNKNOWN STEP	2026-11-22T22:54:54.2171700Z usage: sysy_compiler [--object] -koopa|-riscv|-perf INPUT -o OUTPUT
+runtime	UNKNOWN STEP	2026-11-22T22:54:54.2176357Z CLI input/output, diagnostics, and invalid-output preservation passed
+runtime	UNKNOWN STEP	2026-11-22T22:54:54.2254130Z ##[group]Run sudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user
+runtime	UNKNOWN STEP	2026-11-22T22:54:54.2254790Z ^[[36;1msudo apt-get update && sudo apt-get install -y binutils-riscv64-linux-gnu qemu-user^[[0m
+runtime	UNKNOWN STEP	2026-11-22T22:54:54.2273646Z shell: /usr/bin/bash -e {0}
+runtime	UNKNOWN STEP	2026-11-22T22:54:54.2273900Z ##[endgroup]
+runtime	UNKNOWN STEP	2026-11-22T22:54:54.4436775Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+runtime	UNKNOWN STEP	2026-11-22T22:54:54.4581635Z Get:6 https://packages.microsoft.com/ubuntu/24.04/prod noble InRelease [3600 B]
+runtime	UNKNOWN STEP	2026-11-22T22:54:54.4804257Z Hit:2 http://azure.archive.ubuntu.com/ubuntu noble InRelease
+runtime	UNKNOWN STEP	2026-11-22T22:54:54.4805794Z Get:3 http://azure.archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+runtime	UNKNOWN STEP	2026-11-22T22:54:54.4943942Z Get:4 http://azure.archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+runtime	UNKNOWN STEP	2026-11-22T22:54:54.5108886Z Get:5 http://azure.archive.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+runtime	UNKNOWN STEP	2026-11-22T22:54:54.6431215Z Get:7 https://packages.microsoft.com/ubuntu/24.04/prod noble/main arm64 Packages [762 kB]
+runtime	UNKNOWN STEP	2026-11-22T22:54:54.6620432Z Get:8 https://packages.microsoft.com/ubuntu/24.04/prod noble/main amd64 Packages [832 kB]
+runtime	UNKNOWN STEP	2026-11-22T22:54:54.7686225Z Get:9 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1475 kB]
+runtime	UNKNOWN STEP	2026-11-22T22:54:54.7760381Z Get:10 http://azure.archive.ubuntu.com/ubuntu noble-updates/main Translation-en [319 kB]
+runtime	UNKNOWN STEP	2026-11-22T22:54:54.7784066Z Get:11 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [1716 kB]
+runtime	UNKNOWN STEP	2026-11-22T22:54:54.7876186Z Get:12 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe Translation-en [346 kB]
+runtime	UNKNOWN STEP	2026-11-22T22:54:54.7903065Z Get:13 http://azure.archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [1922 kB]
+runtime	UNKNOWN STEP	2026-11-22T22:54:54.7999515Z Get:14 http://azure.archive.ubuntu.com/ubuntu noble-updates/restricted Translation-en [443 kB]
+runtime	UNKNOWN STEP	2026-11-22T22:54:54.9079152Z Get:15 http://azure.archive.ubuntu.com/ubuntu noble-security/main amd64 Packages [1198 kB]
+runtime	UNKNOWN STEP	2026-11-22T22:54:54.9142250Z Get:16 http://azure.archive.ubuntu.com/ubuntu noble-security/main Translation-en [239 kB]
+runtime	UNKNOWN STEP	2026-11-22T22:54:54.9161149Z Get:17 http://azure.archive.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1231 kB]
+runtime	UNKNOWN STEP	2026-11-22T22:54:54.9221856Z Get:18 http://azure.archive.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [1792 kB]
+runtime	UNKNOWN STEP	2026-11-22T22:54:54.9725325Z Get:19 http://azure.archive.ubuntu.com/ubuntu noble-security/restricted Translation-en [414 kB]
+runtime	UNKNOWN STEP	2026-11-22T22:55:01.2265729Z Fetched 13.1 MB in 1s (9225 kB/s)
+runtime	UNKNOWN STEP	2026-11-22T22:55:02.4924197Z Reading package lists...
+runtime	UNKNOWN STEP	2026-11-22T22:55:02.5427872Z Reading package lists...
+runtime	UNKNOWN STEP	2026-11-22T22:55:02.7805008Z Building dependency tree...
+runtime	UNKNOWN STEP	2026-11-22T22:55:02.7812118Z Reading state information...
+runtime	UNKNOWN STEP	2026-11-22T22:55:02.9181139Z The following additional packages will be installed:
+runtime	UNKNOWN STEP	2026-11-22T22:55:02.9181775Z   qemu-user-binfmt
+runtime	UNKNOWN STEP	2026-11-22T22:55:02.9187005Z Suggested packages:
+runtime	UNKNOWN STEP	2026-11-22T22:55:02.9187371Z   binutils-doc
+runtime	UNKNOWN STEP	2026-11-22T22:55:02.9478629Z The following NEW packages will be installed:
+runtime	UNKNOWN STEP	2026-11-22T22:55:02.9484983Z   binutils-riscv64-linux-gnu qemu-user qemu-user-binfmt
+runtime	UNKNOWN STEP	2026-11-22T22:55:02.9690409Z 0 upgraded, 3 newly installed, 0 to remove and 68 not upgraded.
+runtime	UNKNOWN STEP	2026-11-22T22:55:02.9691085Z Need to get 11.1 MB of archives.
+runtime	UNKNOWN STEP	2026-11-22T22:55:02.9691677Z After this operation, 75.2 MB of additional disk space will be used.
+runtime	UNKNOWN STEP	2026-11-22T22:55:02.9692097Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+runtime	UNKNOWN STEP	2026-11-22T22:55:03.0137034Z Get:2 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 binutils-riscv64-linux-gnu amd64 2.42-4ubuntu2.10 [1425 kB]
+runtime	UNKNOWN STEP	2026-11-22T22:55:03.0520505Z Get:3 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe amd64 qemu-user amd64 1:8.2.2+ds-0ubuntu1.18 [9635 kB]
+runtime	UNKNOWN STEP	2026-11-22T22:55:03.1635088Z Get:4 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe amd64 qemu-user-binfmt amd64 1:8.2.2+ds-0ubuntu1.18 [3638 B]
+runtime	UNKNOWN STEP	2026-11-22T22:55:03.4434782Z Fetched 11.1 MB in 0s (53.4 MB/s)
+runtime	UNKNOWN STEP	2026-11-22T22:55:03.4774532Z Selecting previously unselected package binutils-riscv64-linux-gnu.
+runtime	UNKNOWN STEP	2026-11-22T22:55:03.5337909Z (Reading database ... 
+runtime	UNKNOWN STEP	2026-11-22T22:55:03.5338385Z (Reading database ... 5%
+runtime	UNKNOWN STEP	2026-11-22T22:55:03.5338765Z (Reading database ... 10%
+runtime	UNKNOWN STEP	2026-11-22T22:55:03.5339099Z (Reading database ... 15%
+runtime	UNKNOWN STEP	2026-11-22T22:55:03.5339427Z (Reading database ... 20%
+runtime	UNKNOWN STEP	2026-11-22T22:55:03.5339791Z (Reading database ... 25%
+runtime	UNKNOWN STEP	2026-11-22T22:55:03.5340137Z (Reading database ... 30%
+runtime	UNKNOWN STEP	2026-11-22T22:55:03.5340478Z (Reading database ... 35%
+runtime	UNKNOWN STEP	2026-11-22T22:55:03.5340817Z (Reading database ... 40%
+runtime	UNKNOWN STEP	2026-11-22T22:55:03.5341154Z (Reading database ... 45%
+runtime	UNKNOWN STEP	2026-11-22T22:55:03.5341496Z (Reading database ... 50%
+runtime	UNKNOWN STEP	2026-11-22T22:55:03.5677560Z (Reading database ... 55%
+runtime	UNKNOWN STEP	2026-11-22T22:55:03.9081080Z (Reading database ... 60%
+runtime	UNKNOWN STEP	2026-11-22T22:55:04.1924026Z (Reading database ... 65%
+runtime	UNKNOWN STEP	2026-11-22T22:55:04.4305402Z (Reading database ... 70%
+runtime	UNKNOWN STEP	2026-11-22T22:55:04.6822372Z (Reading database ... 75%
+runtime	UNKNOWN STEP	2026-11-22T22:55:05.1077109Z (Reading database ... 80%
+runtime	UNKNOWN STEP	2026-11-22T22:55:05.6998653Z (Reading database ... 85%
+runtime	UNKNOWN STEP	2026-11-22T22:55:06.3120471Z (Reading database ... 90%
+runtime	UNKNOWN STEP	2026-11-22T22:55:07.1383691Z (Reading database ... 95%
+runtime	UNKNOWN STEP	2026-11-22T22:55:07.1384103Z (Reading database ... 100%
+runtime	UNKNOWN STEP	2026-11-22T22:55:07.1384565Z (Reading database ... 217092 files and directories currently installed.)
+runtime	UNKNOWN STEP	2026-11-22T22:55:07.1428140Z Preparing to unpack .../binutils-riscv64-linux-gnu_2.42-4ubuntu2.10_amd64.deb ...
+runtime	UNKNOWN STEP	2026-11-22T22:55:07.1464917Z Unpacking binutils-riscv64-linux-gnu (2.42-4ubuntu2.10) ...
+runtime	UNKNOWN STEP	2026-11-22T22:55:07.2687303Z Selecting previously unselected package qemu-user.
+runtime	UNKNOWN STEP	2026-11-22T22:55:07.2828906Z Preparing to unpack .../qemu-user_1%3a8.2.2+ds-0ubuntu1.18_amd64.deb ...
+runtime	UNKNOWN STEP	2026-11-22T22:55:07.2837198Z Unpacking qemu-user (1:8.2.2+ds-0ubuntu1.18) ...
+runtime	UNKNOWN STEP	2026-11-22T22:55:07.5177081Z Selecting previously unselected package qemu-user-binfmt.
+runtime	UNKNOWN STEP	2026-11-22T22:55:07.5322180Z Preparing to unpack .../qemu-user-binfmt_1%3a8.2.2+ds-0ubuntu1.18_amd64.deb ...
+runtime	UNKNOWN STEP	2026-11-22T22:55:07.5332280Z Unpacking qemu-user-binfmt (1:8.2.2+ds-0ubuntu1.18) ...
+runtime	UNKNOWN STEP	2026-11-22T22:55:07.5793672Z Setting up binutils-riscv64-linux-gnu (2.42-4ubuntu2.10) ...
+runtime	UNKNOWN STEP	2026-11-22T22:55:07.5814828Z Setting up qemu-user (1:8.2.2+ds-0ubuntu1.18) ...
+runtime	UNKNOWN STEP	2026-11-22T22:55:07.5835118Z Setting up qemu-user-binfmt (1:8.2.2+ds-0ubuntu1.18) ...
+runtime	UNKNOWN STEP	2026-11-22T22:55:07.5881032Z Processing triggers for systemd (255.4-1ubuntu8.18) ...
+runtime	UNKNOWN STEP	2026-11-22T22:55:07.6231386Z Processing triggers for man-db (2.12.0-4build2) ...
+runtime	UNKNOWN STEP	2026-11-22T22:55:07.6252996Z Not building database; man-db/auto-update is not 'true'.
+runtime	UNKNOWN STEP	2026-11-22T22:55:07.6265081Z Processing triggers for libc-bin (2.39-0ubuntu8.12) ...
+runtime	UNKNOWN STEP	2026-11-22T22:55:08.7153582Z 
+runtime	UNKNOWN STEP	2026-11-22T22:55:08.7154181Z Running kernel seems to be up-to-date.
+runtime	UNKNOWN STEP	2026-11-22T22:55:08.7154888Z 
+runtime	UNKNOWN STEP	2026-11-22T22:55:08.7155073Z No services need to be restarted.
+runtime	UNKNOWN STEP	2026-11-22T22:55:08.7155424Z 
+runtime	UNKNOWN STEP	2026-11-22T22:55:08.7155614Z No containers need to be restarted.
+runtime	UNKNOWN STEP	2026-11-22T22:55:08.7155997Z 
+runtime	UNKNOWN STEP	2026-11-22T22:55:08.7156242Z No user sessions are running outdated binaries.
+runtime	UNKNOWN STEP	2026-11-22T22:55:08.7156705Z 
+runtime	UNKNOWN STEP	2026-11-22T22:55:08.7157124Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+runtime	UNKNOWN STEP	2026-11-22T22:55:09.7026123Z ##[group]Run set -euo pipefail
+runtime	UNKNOWN STEP	2026-11-22T22:55:09.7026458Z ^[[36;1mset -euo pipefail^[[0m
+runtime	UNKNOWN STEP	2026-11-22T22:55:09.7026775Z ^[[36;1mbash scripts/verify-rv32.sh | tee rv32-runtime.log^[[0m
+runtime	UNKNOWN STEP	2026-11-22T22:55:09.7046639Z shell: /usr/bin/bash -e {0}
+runtime	UNKNOWN STEP	2026-11-22T22:55:09.7046893Z ##[endgroup]
+runtime	UNKNOWN STEP	2026-11-22T22:55:12.8730195Z PASS 234 RV32 runtime checks of complete 32-bit a0, three integer bases
+runtime	UNKNOWN STEP	2026-11-22T22:55:12.8822944Z ##[group]Run set -euo pipefail
+runtime	UNKNOWN STEP	2026-11-22T22:55:12.8823322Z ^[[36;1mset -euo pipefail^[[0m
+runtime	UNKNOWN STEP	2026-11-22T22:55:12.8823697Z ^[[36;1mbash scripts/verify-expressions.sh | tee expressions-runtime.log^[[0m
+runtime	UNKNOWN STEP	2026-11-22T22:55:12.8846388Z shell: /usr/bin/bash -e {0}
+runtime	UNKNOWN STEP	2026-11-22T22:55:12.8846642Z ##[endgroup]
+runtime	UNKNOWN STEP	2026-11-22T22:55:15.9710305Z PASS 185 GCC-oracle/RV32 expression cases, signed full a0, stack and callee-saved checks
+runtime	UNKNOWN STEP	2026-11-22T22:55:15.9815589Z ##[group]Run set -euo pipefail
+runtime	UNKNOWN STEP	2026-11-22T22:55:15.9815932Z ^[[36;1mset -euo pipefail^[[0m
+runtime	UNKNOWN STEP	2026-11-22T22:55:15.9816920Z ^[[36;1mdocker run --rm -v "$PWD:/root/compiler" -w /root/compiler maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70 bash scripts/verify-koopa-expressions.sh 2>&1 | tee koopa-expressions-runtime.log^[[0m
+runtime	UNKNOWN STEP	2026-11-22T22:55:15.9837160Z shell: /usr/bin/bash -e {0}
+runtime	UNKNOWN STEP	2026-11-22T22:55:15.9837412Z ##[endgroup]
+runtime	UNKNOWN STEP	2026-11-22T22:55:16.0886554Z Unable to find image 'maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70' locally
+runtime	UNKNOWN STEP	2026-11-22T22:55:16.4376218Z docker.io/maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70: Pulling from maxxing/compiler-dev
+runtime	UNKNOWN STEP	2026-11-22T22:55:16.5891802Z 20043066d3d5: Pulling fs layer
+runtime	UNKNOWN STEP	2026-11-22T22:55:16.5892282Z d5a36a0a9786: Pulling fs layer
+runtime	UNKNOWN STEP	2026-11-22T22:55:16.5892985Z ef590d1fb586: Pulling fs layer
+runtime	UNKNOWN STEP	2026-11-22T22:55:16.5893490Z 9e23fbf08d09: Pulling fs layer
+runtime	UNKNOWN STEP	2026-11-22T22:55:16.5893958Z 4f4fb700ef54: Pulling fs layer
+runtime	UNKNOWN STEP	2026-11-22T22:55:16.5894389Z 725eaddc026a: Pulling fs layer
+runtime	UNKNOWN STEP	2026-11-22T22:55:16.5894795Z 0c675d0b5a94: Pulling fs layer
+runtime	UNKNOWN STEP	2026-11-22T22:55:16.5895193Z 3d110f7b3027: Pulling fs layer
+runtime	UNKNOWN STEP	2026-11-22T22:55:16.5895585Z 9d7a51ab2367: Pulling fs layer
+runtime	UNKNOWN STEP	2026-11-22T22:55:16.5896018Z c862685eb309: Pulling fs layer
+runtime	UNKNOWN STEP	2026-11-22T22:55:16.5896442Z 4de965d884b6: Pulling fs layer
+runtime	UNKNOWN STEP	2026-11-22T22:55:16.5896864Z 1b789ab431c6: Pulling fs layer
+runtime	UNKNOWN STEP	2026-11-22T22:55:16.5897301Z a6635fd141ce: Pulling fs layer
+runtime	UNKNOWN STEP	2026-11-22T22:55:16.5897700Z 95a7dba18920: Pulling fs layer
+runtime	UNKNOWN STEP	2026-11-22T22:55:16.5898095Z 627b7c412911: Pulling fs layer
+runtime	UNKNOWN STEP	2026-11-22T22:55:16.5898485Z 725eaddc026a: Waiting
+runtime	UNKNOWN STEP	2026-11-22T22:55:16.5898865Z 0c675d0b5a94: Waiting
+runtime	UNKNOWN STEP	2026-11-22T22:55:16.5899208Z 3d110f7b3027: Waiting
+runtime	UNKNOWN STEP	2026-11-22T22:55:16.5899537Z 9d7a51ab2367: Waiting
+runtime	UNKNOWN STEP	2026-11-22T22:55:16.5899883Z c862685eb309: Waiting
+runtime	UNKNOWN STEP	2026-11-22T22:55:16.5900247Z 4de965d884b6: Waiting
+runtime	UNKNOWN STEP	2026-11-22T22:55:16.5900546Z 1b789ab431c6: Waiting
+runtime	UNKNOWN STEP	2026-11-22T22:55:16.5900877Z a6635fd141ce: Waiting
+runtime	UNKNOWN STEP	2026-11-22T22:55:16.5901112Z 95a7dba18920: Waiting
+runtime	UNKNOWN STEP	2026-11-22T22:55:16.5901301Z 627b7c412911: Waiting
+runtime	UNKNOWN STEP	2026-11-22T22:55:16.5901498Z 4f4fb700ef54: Waiting
+runtime	UNKNOWN STEP	2026-11-22T22:55:16.5901695Z 9e23fbf08d09: Waiting
+runtime	UNKNOWN STEP	2026-11-22T22:55:16.7178717Z d5a36a0a9786: Verifying Checksum
+runtime	UNKNOWN STEP	2026-11-22T22:55:16.7179499Z d5a36a0a9786: Download complete
+runtime	UNKNOWN STEP	2026-11-22T22:55:16.8857697Z 20043066d3d5: Verifying Checksum
+runtime	UNKNOWN STEP	2026-11-22T22:55:16.8858866Z 20043066d3d5: Download complete
+runtime	UNKNOWN STEP	2026-11-22T22:55:16.9582848Z ef590d1fb586: Verifying Checksum
+runtime	UNKNOWN STEP	2026-11-22T22:55:16.9584240Z ef590d1fb586: Download complete
+runtime	UNKNOWN STEP	2026-11-22T22:55:16.9988618Z 4f4fb700ef54: Download complete
+runtime	UNKNOWN STEP	2026-11-22T22:55:17.1112329Z 725eaddc026a: Verifying Checksum
+runtime	UNKNOWN STEP	2026-11-22T22:55:17.1115184Z 725eaddc026a: Download complete
+runtime	UNKNOWN STEP	2026-11-22T22:55:17.1582778Z 0c675d0b5a94: Verifying Checksum
+runtime	UNKNOWN STEP	2026-11-22T22:55:17.1583739Z 0c675d0b5a94: Download complete
+runtime	UNKNOWN STEP	2026-11-22T22:55:17.2831270Z 9d7a51ab2367: Verifying Checksum
+runtime	UNKNOWN STEP	2026-11-22T22:55:17.2831844Z 9d7a51ab2367: Download complete
+runtime	UNKNOWN STEP	2026-11-22T22:55:17.4982679Z c862685eb309: Verifying Checksum
+runtime	UNKNOWN STEP	2026-11-22T22:55:17.4984917Z c862685eb309: Download complete
+runtime	UNKNOWN STEP	2026-11-22T22:55:17.6254618Z 4de965d884b6: Verifying Checksum
+runtime	UNKNOWN STEP	2026-11-22T22:55:17.6255342Z 4de965d884b6: Download complete
+runtime	UNKNOWN STEP	2026-11-22T22:55:17.7891176Z 1b789ab431c6: Verifying Checksum
+runtime	UNKNOWN STEP	2026-11-22T22:55:17.7891963Z 1b789ab431c6: Download complete
+runtime	UNKNOWN STEP	2026-11-22T22:55:17.9444434Z a6635fd141ce: Verifying Checksum
+runtime	UNKNOWN STEP	2026-11-22T22:55:17.9445184Z a6635fd141ce: Download complete
+runtime	UNKNOWN STEP	2026-11-22T22:55:18.0779689Z 95a7dba18920: Verifying Checksum
+runtime	UNKNOWN STEP	2026-11-22T22:55:18.0780238Z 95a7dba18920: Download complete
+runtime	UNKNOWN STEP	2026-11-22T22:55:18.3218968Z 627b7c412911: Verifying Checksum
+runtime	UNKNOWN STEP	2026-11-22T22:55:18.3219753Z 627b7c412911: Download complete
+runtime	UNKNOWN STEP	2026-11-22T22:55:18.3788364Z 3d110f7b3027: Download complete
+runtime	UNKNOWN STEP	2026-11-22T22:55:18.4002181Z 20043066d3d5: Pull complete
+runtime	UNKNOWN STEP	2026-11-22T22:55:18.4366832Z d5a36a0a9786: Pull complete
+runtime	UNKNOWN STEP	2026-11-22T22:55:18.5987463Z 9e23fbf08d09: Verifying Checksum
+runtime	UNKNOWN STEP	2026-11-22T22:55:18.5987994Z 9e23fbf08d09: Download complete
+runtime	UNKNOWN STEP	2026-11-22T22:55:21.2011082Z ef590d1fb586: Pull complete
+runtime	UNKNOWN STEP	2026-11-22T22:55:35.1076583Z 9e23fbf08d09: Pull complete
+runtime	UNKNOWN STEP	2026-11-22T22:55:35.1172449Z 4f4fb700ef54: Pull complete
+runtime	UNKNOWN STEP	2026-11-22T22:55:35.1557114Z 725eaddc026a: Pull complete
+runtime	UNKNOWN STEP	2026-11-22T22:55:35.1802386Z 0c675d0b5a94: Pull complete
+runtime	UNKNOWN STEP	2026-11-22T22:55:55.2662828Z 3d110f7b3027: Pull complete
+runtime	UNKNOWN STEP	2026-11-22T22:55:55.2759293Z 9d7a51ab2367: Pull complete
+runtime	UNKNOWN STEP	2026-11-22T22:55:55.3849078Z c862685eb309: Pull complete
+runtime	UNKNOWN STEP	2026-11-22T22:55:55.3992742Z 4de965d884b6: Pull complete
+runtime	UNKNOWN STEP	2026-11-22T22:55:55.4130071Z 1b789ab431c6: Pull complete
+runtime	UNKNOWN STEP	2026-11-22T22:55:55.4281590Z a6635fd141ce: Pull complete
+runtime	UNKNOWN STEP	2026-11-22T22:55:55.4428185Z 95a7dba18920: Pull complete
+runtime	UNKNOWN STEP	2026-11-22T22:55:55.7910089Z 627b7c412911: Pull complete
+runtime	UNKNOWN STEP	2026-11-22T22:55:55.8020952Z Digest: sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70
+runtime	UNKNOWN STEP	2026-11-22T22:55:55.8028396Z Status: Downloaded newer image for maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70
+runtime	UNKNOWN STEP	2026-11-22T22:56:09.2043964Z PASS 185 official Koopa/LLVM native i32 expression cases; same-low-byte negative control rejected
+runtime	UNKNOWN STEP	2026-11-22T22:56:09.3017248Z ##[group]Run set -euo pipefail
+runtime	UNKNOWN STEP	2026-11-22T22:56:09.3017594Z ^[[36;1mset -euo pipefail^[[0m
+runtime	UNKNOWN STEP	2026-11-22T22:56:09.3017993Z ^[[36;1mbash scripts/verify-declarations.sh 2>&1 | tee declarations-runtime.log^[[0m
+runtime	UNKNOWN STEP	2026-11-22T22:56:09.3019395Z ^[[36;1mdocker run --rm -v "$PWD:/root/compiler" -w /root/compiler maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70 bash scripts/verify-koopa-expressions.sh evidence/declarations/checks.json 366 evidence/koopa-declarations 2>&1 | tee koopa-declarations-runtime.log^[[0m
+runtime	UNKNOWN STEP	2026-11-22T22:56:09.3040008Z shell: /usr/bin/bash -e {0}
+runtime	UNKNOWN STEP	2026-11-22T22:56:09.3040259Z ##[endgroup]
+runtime	UNKNOWN STEP	2026-11-22T22:56:15.4643949Z PASS 366 GCC/RV32 scalar program cases, full a0, sp and all 12 saved registers; same-low-byte negative rejected; 26 invalid diagnostics preserved outputs
+runtime	UNKNOWN STEP	2026-11-22T22:56:41.9028481Z PASS 366 official Koopa/LLVM native i32 expression cases; same-low-byte negative control rejected
+runtime	UNKNOWN STEP	2026-11-22T22:56:41.9812335Z ##[group]Run set -euo pipefail
+runtime	UNKNOWN STEP	2026-11-22T22:56:41.9812995Z ^[[36;1mset -euo pipefail^[[0m
+runtime	UNKNOWN STEP	2026-11-22T22:56:41.9813337Z ^[[36;1mbash scripts/verify-scopes.sh 2>&1 | tee scopes-runtime.log^[[0m
+runtime	UNKNOWN STEP	2026-11-22T22:56:41.9814611Z ^[[36;1mdocker run --rm -v "$PWD:/root/compiler" -w /root/compiler maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70 bash scripts/verify-koopa-expressions.sh evidence/scopes/checks.json 182 evidence/koopa-scopes 2>&1 | tee koopa-scopes-runtime.log^[[0m
+runtime	UNKNOWN STEP	2026-11-22T22:56:41.9835025Z shell: /usr/bin/bash -e {0}
+runtime	UNKNOWN STEP	2026-11-22T22:56:41.9835453Z ##[endgroup]
+runtime	UNKNOWN STEP	2026-11-22T22:56:45.8443316Z PASS 182 GCC/RV32 scalar program cases, full a0, sp and all 12 saved registers; same-low-byte negative rejected; 40 invalid diagnostics preserved outputs
+runtime	UNKNOWN STEP	2026-11-22T22:57:00.1699681Z PASS 182 official Koopa/LLVM native i32 expression cases; same-low-byte negative control rejected
+runtime	UNKNOWN STEP	2026-11-22T22:57:00.2533945Z ##[group]Run set -euo pipefail
+runtime	UNKNOWN STEP	2026-11-22T22:57:00.2534734Z ^[[36;1mset -euo pipefail^[[0m
+runtime	UNKNOWN STEP	2026-11-22T22:57:00.2535137Z ^[[36;1mbash scripts/verify-conditions.sh 2>&1 | tee conditions-runtime.log^[[0m
+runtime	UNKNOWN STEP	2026-11-22T22:57:00.2536496Z ^[[36;1mdocker run --rm -v "$PWD:/root/compiler" -w /root/compiler maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70 bash scripts/verify-koopa-expressions.sh evidence/conditions/checks.json 186 evidence/koopa-conditions 2>&1 | tee koopa-conditions-runtime.log^[[0m
+runtime	UNKNOWN STEP	2026-11-22T22:57:00.2537845Z ^[[36;1mbash scripts/verify-short-circuit.sh 2>&1 | tee short-circuit-runtime.log^[[0m
+runtime	UNKNOWN STEP	2026-11-22T22:57:00.2539047Z ^[[36;1mdocker run --rm -v "$PWD:/root/compiler" -w /root/compiler maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70 bash scripts/verify-short-circuit-koopa.sh 2>&1 | tee short-circuit-koopa-runtime.log^[[0m
+runtime	UNKNOWN STEP	2026-11-22T22:57:00.2559462Z shell: /usr/bin/bash -e {0}
+runtime	UNKNOWN STEP	2026-11-22T22:57:00.2559736Z ##[endgroup]
+runtime	UNKNOWN STEP	2026-11-22T22:57:00.3410487Z evidence/conditions/oracle.c: In function ‘case_20’:
+runtime	UNKNOWN STEP	2026-11-22T22:57:00.3411608Z evidence/conditions/oracle.c:22:39: warning: division by zero [-Wdiv-by-zero]
+runtime	UNKNOWN STEP	2026-11-22T22:57:00.3412228Z    22 | int case_20(void){int a=0;return a&&(1/0);}
+runtime	UNKNOWN STEP	2026-11-22T22:57:00.3413086Z       |                                       ^
+runtime	UNKNOWN STEP	2026-11-22T22:57:00.3414117Z evidence/conditions/oracle.c: In function ‘case_21’:
+runtime	UNKNOWN STEP	2026-11-22T22:57:00.3415034Z evidence/conditions/oracle.c:23:39: warning: division by zero [-Wdiv-by-zero]
+runtime	UNKNOWN STEP	2026-11-22T22:57:00.3415967Z    23 | int case_21(void){int a=1;return a||(1/0);}
+runtime	UNKNOWN STEP	2026-11-22T22:57:00.3416620Z       |                                       ^
+runtime	UNKNOWN STEP	2026-11-22T22:57:04.3956529Z PASS 186 GCC/RV32 scalar program cases, full a0, sp and all 12 saved registers; same-low-byte negative rejected; 40 invalid diagnostics preserved outputs
+runtime	UNKNOWN STEP	2026-11-22T22:57:22.8445312Z PASS 186 official Koopa/LLVM native i32 expression cases; same-low-byte negative control rejected
+runtime	UNKNOWN STEP	2026-11-22T22:57:28.1044513Z PASS 12 RV32 baselines and 18 RHS trap probes: 10 executed, 8 skipped
+runtime	UNKNOWN STEP	2026-11-22T22:57:34.2464740Z PASS 18 official Koopa/LLVM RHS abort probes: 10 executed, 8 skipped
+runtime	UNKNOWN STEP	2026-11-22T22:57:34.3656717Z ##[group]Run set -euo pipefail
+runtime	UNKNOWN STEP	2026-11-22T22:57:34.3657262Z ^[[36;1mset -euo pipefail^[[0m
+runtime	UNKNOWN STEP	2026-11-22T22:57:34.3657835Z ^[[36;1mbash scripts/verify-loops.sh 2>&1 | tee loops-runtime.log^[[0m
+runtime	UNKNOWN STEP	2026-11-22T22:57:34.3660091Z ^[[36;1mdocker run --rm -v "$PWD:/root/compiler" -w /root/compiler maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70 bash scripts/verify-koopa-expressions.sh evidence/loops/checks.json 186 evidence/koopa-loops 2>&1 | tee koopa-loops-runtime.log^[[0m
+runtime	UNKNOWN STEP	2026-11-22T22:57:34.3662428Z ^[[36;1mbash scripts/verify-loop-paths.sh 2>&1 | tee loop-paths-runtime.log^[[0m
+runtime	UNKNOWN STEP	2026-11-22T22:57:34.3666441Z ^[[36;1mdocker run --rm -v "$PWD:/root/compiler" -w /root/compiler maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70 bash scripts/verify-loop-paths-koopa.sh 2>&1 | tee loop-paths-koopa-runtime.log^[[0m
+runtime	UNKNOWN STEP	2026-11-22T22:57:34.3696853Z shell: /usr/bin/bash -e {0}
+runtime	UNKNOWN STEP	2026-11-22T22:57:34.3697285Z ##[endgroup]
+runtime	UNKNOWN STEP	2026-11-22T22:58:27.3359525Z PASS 186 GCC/RV32 scalar program cases, full a0, sp and all 12 saved registers; same-low-byte negative rejected; 40 invalid diagnostics preserved outputs
+runtime	UNKNOWN STEP	2026-11-22T22:58:43.9390818Z PASS 186 official Koopa/LLVM native i32 expression cases; same-low-byte negative control rejected
+runtime	UNKNOWN STEP	2026-11-22T22:58:45.2099080Z PASS 6 RV32 per-iteration RHS counters and terminating/timeout liveness controls
+runtime	UNKNOWN STEP	2026-11-22T22:58:46.3193488Z warning: basic block '%while_body_2' is unreachable, skipped
+runtime	UNKNOWN STEP	2026-11-22T22:58:46.3194661Z   at evidence/loop-paths/liveness/native-wrong/program.koopa:10:1
+runtime	UNKNOWN STEP	2026-11-22T22:58:46.3195263Z    |
+runtime	UNKNOWN STEP	2026-11-22T22:58:46.3195556Z 10 |   %while_body_2:
+runtime	UNKNOWN STEP	2026-11-22T22:58:46.3195890Z    |  _^
+runtime	UNKNOWN STEP	2026-11-22T22:58:46.3196178Z 11 | |   %t2 = load %v0
+runtime	UNKNOWN STEP	2026-11-22T22:58:46.3196531Z 12 | |   %t3 = add %t2, 1
+runtime	UNKNOWN STEP	2026-11-22T22:58:46.3196888Z 13 | |   store %t3, %v0
+runtime	UNKNOWN STEP	2026-11-22T22:58:46.3197237Z 14 | |   jump %while_cond_1
+runtime	UNKNOWN STEP	2026-11-22T22:58:46.3197505Z 15 | | %while_end_3:
+runtime	UNKNOWN STEP	2026-11-22T22:58:46.3197734Z    | |____________^
+runtime	UNKNOWN STEP	2026-11-22T22:58:46.3197868Z 
+runtime	UNKNOWN STEP	2026-11-22T22:58:46.3199512Z 1 warning emitted
+runtime	UNKNOWN STEP	2026-11-22T22:58:47.3851707Z PASS 6 official Koopa/LLVM per-iteration RHS counters and terminating/timeout liveness controls
+runtime	UNKNOWN STEP	2026-11-22T22:58:47.4661743Z ##[group]Run set -euo pipefail
+runtime	UNKNOWN STEP	2026-11-22T22:58:47.4662255Z ^[[36;1mset -euo pipefail^[[0m
+runtime	UNKNOWN STEP	2026-11-22T22:58:47.4663107Z ^[[36;1mbash scripts/verify-functions.sh 2>&1 | tee functions-runtime.log^[[0m
+runtime	UNKNOWN STEP	2026-11-22T22:58:47.4665184Z ^[[36;1mdocker run --rm -v "$PWD:/root/compiler" -w /root/compiler maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70 bash scripts/verify-koopa-expressions.sh evidence/functions/checks.json 99 evidence/koopa-functions 2>&1 | tee koopa-functions-runtime.log^[[0m
+runtime	UNKNOWN STEP	2026-11-22T22:58:47.4686068Z shell: /usr/bin/bash -e {0}
+runtime	UNKNOWN STEP	2026-11-22T22:58:47.4686323Z ##[endgroup]
+runtime	UNKNOWN STEP	2026-11-22T22:58:56.9797199Z PASS 99 GCC/RV32 multi-function programs, recursive/global/0-160 argument calls, every entry alignment, sp/12 saved registers; 2 ABI corruptions and 40 invalid/output-preservation checks detected
+runtime	UNKNOWN STEP	2026-11-22T22:59:04.6054880Z PASS 99 official Koopa/LLVM native i32 expression cases; same-low-byte negative control rejected
+runtime	UNKNOWN STEP	2026-11-22T22:59:04.6820912Z ##[group]Run set -euo pipefail
+runtime	UNKNOWN STEP	2026-11-22T22:59:04.6821237Z ^[[36;1mset -euo pipefail^[[0m
+runtime	UNKNOWN STEP	2026-11-22T22:59:04.6822148Z ^[[36;1mdocker run --rm -v "$PWD:/root/compiler" -w /root/compiler maxxing/compiler-dev@sha256:5bcecbbe34b6c0874c4fe0ec7ef9b5a77e8733644045dbee260bda20623c4e70 bash scripts/verify-runtime-io.sh 2>&1 | tee runtime-io-runtime.log^[[0m
+runtime	UNKNOWN STEP	2026-11-22T22:59:04.6843116Z shell: /usr/bin/bash -e {0}
+runtime	UNKNOWN STEP	2026-11-22T22:59:04.6843375Z ##[endgroup]
+runtime	UNKNOWN STEP	2026-11-22T22:59:05.6855440Z PASS 6 real SysY runtime I/O cases: C reference, Koopa/LLVM and RV32 byte-exact stdout; actual library hashes recorded
+runtime	UNKNOWN STEP	2026-11-22T22:59:05.7717479Z ##[group]Run actions/upload-artifact@v4
+runtime	UNKNOWN STEP	2026-11-22T22:59:05.7717776Z with:
+runtime	UNKNOWN STEP	2026-11-22T22:59:05.7717962Z   name: lv8-runtime
+runtime	UNKNOWN STEP	2026-11-22T22:59:05.7718176Z   path: evidence/
+runtime	UNKNOWN STEP	*-runtime.log
+runtime	UNKNOWN STEP	
+runtime	UNKNOWN STEP	2026-11-22T22:59:05.7718424Z   if-no-files-found: warn
+runtime	UNKNOWN STEP	2026-11-22T22:59:05.7718646Z   compression-level: 6
+runtime	UNKNOWN STEP	2026-11-22T22:59:05.7718855Z   overwrite: false
+runtime	UNKNOWN STEP	2026-11-22T22:59:05.7719061Z   include-hidden-files: false
+runtime	UNKNOWN STEP	2026-11-22T22:59:05.7719290Z ##[endgroup]
+runtime	UNKNOWN STEP	2026-11-22T22:59:05.9415875Z (node:25521) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+runtime	UNKNOWN STEP	2026-11-22T22:59:05.9416599Z (Use `node --trace-deprecation ...` to show where the warning was created)
+runtime	UNKNOWN STEP	2026-11-22T22:59:06.2426105Z With the provided path, there will be 1646 files uploaded
+runtime	UNKNOWN STEP	2026-11-22T22:59:06.2431111Z Artifact name is valid!
+runtime	UNKNOWN STEP	2026-11-22T22:59:06.2431752Z Root directory input is valid!
+runtime	UNKNOWN STEP	2026-11-22T22:59:06.5209530Z Beginning upload of artifact content to blob storage
+runtime	UNKNOWN STEP	2026-11-22T22:59:07.5112190Z (node:25521) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+runtime	UNKNOWN STEP	2026-11-22T22:59:07.9087444Z Uploaded bytes 2731240
+runtime	UNKNOWN STEP	2026-11-22T22:59:07.9529801Z Finished uploading artifact content to blob storage!
+runtime	UNKNOWN STEP	2026-11-22T22:59:07.9533303Z SHA256 digest of uploaded artifact zip is e61d73ddbc70145ee7a65f18cd77c6365783a0f17e7f58b5cb71595cae2cc6d5
+runtime	UNKNOWN STEP	2026-11-22T22:59:07.9534397Z Finalizing artifact upload
+runtime	UNKNOWN STEP	2026-11-22T22:59:08.2779100Z Artifact lv8-runtime.zip successfully finalized. Artifact ID 14776694344
+runtime	UNKNOWN STEP	2026-11-22T22:59:08.2780628Z Artifact lv8-runtime has been successfully uploaded! Final size is 2731240 bytes. Artifact ID is 14776694344
+runtime	UNKNOWN STEP	2026-11-22T22:59:08.2788476Z Artifact download URL: https://github.com/edidada/pku-sysy-rust/actions/runs/45080297422/artifacts/14776694344
+runtime	UNKNOWN STEP	2026-11-22T22:59:08.3134285Z Post job cleanup.
+runtime	UNKNOWN STEP	2026-11-22T22:59:08.4004434Z [command]/usr/bin/git version
+runtime	UNKNOWN STEP	2026-11-22T22:59:08.4051771Z git version 2.56.1
+runtime	UNKNOWN STEP	2026-11-22T22:59:08.4096656Z Temporarily overriding HOME='/home/runner/work/_temp/92158743-8f1a-4378-a03c-36b3db2af7e9' before making global git config changes
+runtime	UNKNOWN STEP	2026-11-22T22:59:08.4098286Z Adding repository directory to the temporary git global config as a safe directory
+runtime	UNKNOWN STEP	2026-11-22T22:59:08.4102673Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/pku-sysy-rust/pku-sysy-rust
+runtime	UNKNOWN STEP	2026-11-22T22:59:08.4144784Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+runtime	UNKNOWN STEP	2026-11-22T22:59:08.4183797Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+runtime	UNKNOWN STEP	2026-11-22T22:59:08.4456362Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+runtime	UNKNOWN STEP	2026-11-22T22:59:08.4493744Z http.https://github.com/.extraheader
+runtime	UNKNOWN STEP	2026-11-22T22:59:08.4506542Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+runtime	UNKNOWN STEP	2026-11-22T22:59:08.4543845Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+runtime	UNKNOWN STEP	2026-11-22T22:59:08.4858151Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+runtime	UNKNOWN STEP	2026-11-22T22:59:08.4904346Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+runtime	UNKNOWN STEP	2026-11-22T22:59:08.5350421Z Cleaning up orphan processes
+runtime	UNKNOWN STEP	2026-11-22T22:59:08.5870488Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

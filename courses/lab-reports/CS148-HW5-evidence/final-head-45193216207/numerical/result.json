@@ -1,0 +1,53 @@
+{
+  "asset_sha256": "0540023e22bc01ed98be39e005ba86b837225bd14762077be8f970f5f9da9995",
+  "completed_source_sha256": "a15a93878543b8d0df96db7e7598d601133d7efe02b4f6ba81eaeb3c663c25a3",
+  "runner_sha256": "c5dccabac9b7cee4f42d0f6a1844e59bfd5e5cfb721072090c1cf581bde4f0f9",
+  "blender_version": "4.4.0",
+  "numpy_version": "2.2.6",
+  "github_commit": "67340fb342bfca434c6f4d1c26f7fa48443debaa",
+  "github_run_id": "45193216207",
+  "numerical_checks": {
+    "disk_mean_radius_squared": 0.4948864089782842,
+    "indirect_constant_radiance": [
+      0.1011342311490377,
+      0.2022684622980754,
+      0.4045369245961508
+    ],
+    "area_front_back": [
+      1.0,
+      0.0
+    ],
+    "sample_average_constant_radiance": true,
+    "corput_distinct_sample_rays": true,
+    "fixture_scope": "analytic numerical controls; real renders are separate"
+  },
+  "accepted": false,
+  "negative_controls": [
+    {
+      "kind": "disk_without_sqrt",
+      "detected": true,
+      "reason": "disk samples must be uniform in area"
+    },
+    {
+      "kind": "hemisphere_reversed",
+      "detected": true,
+      "reason": ""
+    },
+    {
+      "kind": "indirect_without_cosine",
+      "detected": true,
+      "reason": "constant incident radiance needs the hemisphere cosine weight"
+    },
+    {
+      "kind": "sample_average_removed",
+      "detected": true,
+      "reason": "sample average must preserve constant radiance"
+    },
+    {
+      "kind": "corput_disabled",
+      "detected": true,
+      "reason": "Corput offsets must perturb sample rays"
+    }
+  ],
+  "scope": "four feature implementations and numerical/negative controls; required real renders still pending"
+}

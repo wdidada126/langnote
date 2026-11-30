@@ -1,0 +1,1 @@
+int state=0;int bump(int x){state=state+1;return x;}int f(){int r=17;return r;}int main(){int saved=state+100;int v=f();return saved+v+state;}

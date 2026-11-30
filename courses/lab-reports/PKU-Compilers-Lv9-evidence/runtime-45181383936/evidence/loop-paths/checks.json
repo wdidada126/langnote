@@ -1,0 +1,56 @@
+[
+  {
+    "source": "int main(){int i=0,r=0;while(i<6){r=r+((i%2)&&7);i=i+1;}return r;}",
+    "value": 3,
+    "expected_rhs_count": 3,
+    "rv32_observed_value": 3,
+    "rv32_observed_rhs_count": 3,
+    "rhs_label": "sc_rhs_4",
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  %v2 = alloc i32\n  store 0, %v0\n  store 0, %v1\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v0\n  %t1 = lt %t0, 6\n  br %t1, %while_body_2, %while_end_3\n%while_body_2:\n  %t2 = load %v1\n  %t3 = load %v0\n  %t4 = mod %t3, 2\n  store 0, %v2\n  br %t4, %sc_rhs_4, %sc_end_5\n%while_end_3:\n  %t10 = load %v1\n  ret %t10\n%sc_rhs_4:\n  %t5 = ne 7, 0\n  store %t5, %v2\n  jump %sc_end_5\n%sc_end_5:\n  %t6 = load %v2\n  %t7 = add %t2, %t6\n  store %t7, %v1\n  %t8 = load %v0\n  %t9 = add %t8, 1\n  store %t9, %v0\n  jump %while_cond_1\n}\n"
+  },
+  {
+    "source": "int main(){int i=0,r=0;while(i<6){r=r+((i%2)||0);i=i+1;}return r;}",
+    "value": 3,
+    "expected_rhs_count": 3,
+    "rv32_observed_value": 3,
+    "rv32_observed_rhs_count": 3,
+    "rhs_label": "sc_rhs_4",
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  %v2 = alloc i32\n  store 0, %v0\n  store 0, %v1\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v0\n  %t1 = lt %t0, 6\n  br %t1, %while_body_2, %while_end_3\n%while_body_2:\n  %t2 = load %v1\n  %t3 = load %v0\n  %t4 = mod %t3, 2\n  store 1, %v2\n  br %t4, %sc_end_5, %sc_rhs_4\n%while_end_3:\n  %t10 = load %v1\n  ret %t10\n%sc_rhs_4:\n  %t5 = ne 0, 0\n  store %t5, %v2\n  jump %sc_end_5\n%sc_end_5:\n  %t6 = load %v2\n  %t7 = add %t2, %t6\n  store %t7, %v1\n  %t8 = load %v0\n  %t9 = add %t8, 1\n  store %t9, %v0\n  jump %while_cond_1\n}\n"
+  },
+  {
+    "source": "int main(){int i=0,r=0;while(i<5&&i<7){r=r+i;i=i+1;}return r;}",
+    "value": 10,
+    "expected_rhs_count": 5,
+    "rv32_observed_value": 10,
+    "rv32_observed_rhs_count": 5,
+    "rhs_label": "sc_rhs_4",
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  %v2 = alloc i32\n  store 0, %v0\n  store 0, %v1\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v0\n  %t1 = lt %t0, 5\n  store 0, %v2\n  br %t1, %sc_rhs_4, %sc_end_5\n%while_body_2:\n  %t6 = load %v1\n  %t7 = load %v0\n  %t8 = add %t6, %t7\n  store %t8, %v1\n  %t9 = load %v0\n  %t10 = add %t9, 1\n  store %t10, %v0\n  jump %while_cond_1\n%while_end_3:\n  %t11 = load %v1\n  ret %t11\n%sc_rhs_4:\n  %t2 = load %v0\n  %t3 = lt %t2, 7\n  %t4 = ne %t3, 0\n  store %t4, %v2\n  jump %sc_end_5\n%sc_end_5:\n  %t5 = load %v2\n  br %t5, %while_body_2, %while_end_3\n}\n"
+  },
+  {
+    "source": "int main(){int i=0,r=0;while(i<3||i<5){r=r+i;i=i+1;}return r;}",
+    "value": 10,
+    "expected_rhs_count": 3,
+    "rv32_observed_value": 10,
+    "rv32_observed_rhs_count": 3,
+    "rhs_label": "sc_rhs_4",
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  %v2 = alloc i32\n  store 0, %v0\n  store 0, %v1\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v0\n  %t1 = lt %t0, 3\n  store 1, %v2\n  br %t1, %sc_end_5, %sc_rhs_4\n%while_body_2:\n  %t6 = load %v1\n  %t7 = load %v0\n  %t8 = add %t6, %t7\n  store %t8, %v1\n  %t9 = load %v0\n  %t10 = add %t9, 1\n  store %t10, %v0\n  jump %while_cond_1\n%while_end_3:\n  %t11 = load %v1\n  ret %t11\n%sc_rhs_4:\n  %t2 = load %v0\n  %t3 = lt %t2, 5\n  %t4 = ne %t3, 0\n  store %t4, %v2\n  jump %sc_end_5\n%sc_end_5:\n  %t5 = load %v2\n  br %t5, %while_body_2, %while_end_3\n}\n"
+  },
+  {
+    "source": "int main(){int i=0,r=0;while(i<6){i=i+1;if(i%2)continue;r=r+(i>2&&7);}return r;}",
+    "value": 2,
+    "expected_rhs_count": 2,
+    "rv32_observed_value": 2,
+    "rv32_observed_rhs_count": 2,
+    "rhs_label": "sc_rhs_7",
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  %v2 = alloc i32\n  store 0, %v0\n  store 0, %v1\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v0\n  %t1 = lt %t0, 6\n  br %t1, %while_body_2, %while_end_3\n%while_body_2:\n  %t2 = load %v0\n  %t3 = add %t2, 1\n  store %t3, %v0\n  %t4 = load %v0\n  %t5 = mod %t4, 2\n  br %t5, %if_then_4, %if_else_5\n%while_end_3:\n  %t12 = load %v1\n  ret %t12\n%if_then_4:\n  jump %while_cond_1\n%if_else_5:\n  jump %if_end_6\n%if_end_6:\n  %t6 = load %v1\n  %t7 = load %v0\n  %t8 = gt %t7, 2\n  store 0, %v2\n  br %t8, %sc_rhs_7, %sc_end_8\n%sc_rhs_7:\n  %t9 = ne 7, 0\n  store %t9, %v2\n  jump %sc_end_8\n%sc_end_8:\n  %t10 = load %v2\n  %t11 = add %t6, %t10\n  store %t11, %v1\n  jump %while_cond_1\n}\n"
+  },
+  {
+    "source": "int main(){int i=0,r=0;while(i<8){if(i==3)break;r=r+((i%2)||0);i=i+1;}return r;}",
+    "value": 1,
+    "expected_rhs_count": 2,
+    "rv32_observed_value": 1,
+    "rv32_observed_rhs_count": 2,
+    "rhs_label": "sc_rhs_7",
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  %v2 = alloc i32\n  store 0, %v0\n  store 0, %v1\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v0\n  %t1 = lt %t0, 8\n  br %t1, %while_body_2, %while_end_3\n%while_body_2:\n  %t2 = load %v0\n  %t3 = eq %t2, 3\n  br %t3, %if_then_4, %if_else_5\n%while_end_3:\n  %t12 = load %v1\n  ret %t12\n%if_then_4:\n  jump %while_end_3\n%if_else_5:\n  jump %if_end_6\n%if_end_6:\n  %t4 = load %v1\n  %t5 = load %v0\n  %t6 = mod %t5, 2\n  store 1, %v2\n  br %t6, %sc_end_8, %sc_rhs_7\n%sc_rhs_7:\n  %t7 = ne 0, 0\n  store %t7, %v2\n  jump %sc_end_8\n%sc_end_8:\n  %t8 = load %v2\n  %t9 = add %t4, %t8\n  store %t9, %v1\n  %t10 = load %v0\n  %t11 = add %t10, 1\n  store %t11, %v0\n  jump %while_cond_1\n}\n"
+  }
+]

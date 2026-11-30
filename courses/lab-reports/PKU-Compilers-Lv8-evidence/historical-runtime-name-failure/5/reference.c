@@ -1,0 +1,2 @@
+int getint(void);int getch(void);void putint(int);void putch(int);void starttime(void);void stoptime(void);
+int g;void read(){g=getint();}int twice(int x){return x*2;}int main(){read();putint(twice(g));putch(10);return 0;}

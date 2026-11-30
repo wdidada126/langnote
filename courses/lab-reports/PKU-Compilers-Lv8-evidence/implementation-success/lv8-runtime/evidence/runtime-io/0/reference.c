@@ -1,0 +1,2 @@
+int getint(void);int getch(void);void putint(int);void putch(int);void starttime(void);void stoptime(void);
+int main(){int a=getint(),b=getint();putint(a*17+b);putch(32);putint(a-b);putch(10);return 0;}

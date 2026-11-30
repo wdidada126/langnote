@@ -1,0 +1,1112 @@
+[
+  {
+    "expression": "1+2*-3",
+    "gcc_i32": -5,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = sub 0, 3\n  %t1 = mul 2, %t0\n  %t2 = add 1, %t1\n  ret %t2\n}\n"
+  },
+  {
+    "expression": "9-4-2",
+    "gcc_i32": 3,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = sub 9, 4\n  %t1 = sub %t0, 2\n  ret %t1\n}\n"
+  },
+  {
+    "expression": "20/3/2",
+    "gcc_i32": 3,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = div 20, 3\n  %t1 = div %t0, 2\n  ret %t1\n}\n"
+  },
+  {
+    "expression": "-7/3",
+    "gcc_i32": -2,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = sub 0, 7\n  %t1 = div %t0, 3\n  ret %t1\n}\n"
+  },
+  {
+    "expression": "-7%3",
+    "gcc_i32": -1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = sub 0, 7\n  %t1 = mod %t0, 3\n  ret %t1\n}\n"
+  },
+  {
+    "expression": "7%-3",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = sub 0, 3\n  %t1 = mod 7, %t0\n  ret %t1\n}\n"
+  },
+  {
+    "expression": "-7%-3",
+    "gcc_i32": -1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = sub 0, 7\n  %t1 = sub 0, 3\n  %t2 = mod %t0, %t1\n  ret %t2\n}\n"
+  },
+  {
+    "expression": "2&&4",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  store 0, %v0\n  br 2, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t0 = ne 4, 0\n  store %t0, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t1 = load %v0\n  ret %t1\n}\n"
+  },
+  {
+    "expression": "2||4",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  store 1, %v0\n  br 2, %sc_end_2, %sc_rhs_1\n%sc_rhs_1:\n  %t0 = ne 4, 0\n  store %t0, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t1 = load %v0\n  ret %t1\n}\n"
+  },
+  {
+    "expression": "!(-3)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = sub 0, 3\n  %t1 = eq %t0, 0\n  ret %t1\n}\n"
+  },
+  {
+    "expression": "!!42",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = eq 42, 0\n  %t1 = eq %t0, 0\n  ret %t1\n}\n"
+  },
+  {
+    "expression": "1<2<3",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = lt 1, 2\n  %t1 = lt %t0, 3\n  ret %t1\n}\n"
+  },
+  {
+    "expression": "10<2<1",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = lt 10, 2\n  %t1 = lt %t0, 1\n  ret %t1\n}\n"
+  },
+  {
+    "expression": "1==2<3",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = lt 2, 3\n  %t1 = eq 1, %t0\n  ret %t1\n}\n"
+  },
+  {
+    "expression": "1||0&&0",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  store 1, %v0\n  br 1, %sc_end_2, %sc_rhs_1\n%sc_rhs_1:\n  store 0, %v1\n  br 0, %sc_rhs_3, %sc_end_4\n%sc_end_2:\n  %t3 = load %v0\n  ret %t3\n%sc_rhs_3:\n  %t0 = ne 0, 0\n  store %t0, %v1\n  jump %sc_end_4\n%sc_end_4:\n  %t1 = load %v1\n  %t2 = ne %t1, 0\n  store %t2, %v0\n  jump %sc_end_2\n}\n"
+  },
+  {
+    "expression": "1+2*3<=7==1",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = mul 2, 3\n  %t1 = add 1, %t0\n  %t2 = le %t1, 7\n  %t3 = eq %t2, 1\n  ret %t3\n}\n"
+  },
+  {
+    "expression": "(1+2)*3",
+    "gcc_i32": 9,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = add 1, 2\n  %t1 = mul %t0, 3\n  ret %t1\n}\n"
+  },
+  {
+    "expression": "2147483647",
+    "gcc_i32": 2147483647,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  ret 2147483647\n}\n"
+  },
+  {
+    "expression": "-2147483647-1",
+    "gcc_i32": -2147483648,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = sub 0, 2147483647\n  %t1 = sub %t0, 1\n  ret %t1\n}\n"
+  },
+  {
+    "expression": "(-2147483647-1)<2147483647",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = sub 0, 2147483647\n  %t1 = sub %t0, 1\n  %t2 = lt %t1, 2147483647\n  ret %t2\n}\n"
+  },
+  {
+    "expression": "2147483647>=(-2147483647-1)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = sub 0, 2147483647\n  %t1 = sub %t0, 1\n  %t2 = ge 2147483647, %t1\n  ret %t2\n}\n"
+  },
+  {
+    "expression": "0x7fffffff%017",
+    "gcc_i32": 7,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = mod 2147483647, 15\n  ret %t0\n}\n"
+  },
+  {
+    "expression": "0x1234+0777-42",
+    "gcc_i32": 5129,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = add 4660, 511\n  %t1 = sub %t0, 42\n  ret %t1\n}\n"
+  },
+  {
+    "expression": "+(- -!6)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = eq 6, 0\n  %t1 = sub 0, %t0\n  %t2 = sub 0, %t1\n  ret %t2\n}\n"
+  },
+  {
+    "expression": "1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1",
+    "gcc_i32": 800,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = add 1, 1\n  %t1 = add %t0, 1\n  %t2 = add %t1, 1\n  %t3 = add %t2, 1\n  %t4 = add %t3, 1\n  %t5 = add %t4, 1\n  %t6 = add %t5, 1\n  %t7 = add %t6, 1\n  %t8 = add %t7, 1\n  %t9 = add %t8, 1\n  %t10 = add %t9, 1\n  %t11 = add %t10, 1\n  %t12 = add %t11, 1\n  %t13 = add %t12, 1\n  %t14 = add %t13, 1\n  %t15 = add %t14, 1\n  %t16 = add %t15, 1\n  %t17 = add %t16, 1\n  %t18 = add %t17, 1\n  %t19 = add %t18, 1\n  %t20 = add %t19, 1\n  %t21 = add %t20, 1\n  %t22 = add %t21, 1\n  %t23 = add %t22, 1\n  %t24 = add %t23, 1\n  %t25 = add %t24, 1\n  %t26 = add %t25, 1\n  %t27 = add %t26, 1\n  %t28 = add %t27, 1\n  %t29 = add %t28, 1\n  %t30 = add %t29, 1\n  %t31 = add %t30, 1\n  %t32 = add %t31, 1\n  %t33 = add %t32, 1\n  %t34 = add %t33, 1\n  %t35 = add %t34, 1\n  %t36 = add %t35, 1\n  %t37 = add %t36, 1\n  %t38 = add %t37, 1\n  %t39 = add %t38, 1\n  %t40 = add %t39, 1\n  %t41 = add %t40, 1\n  %t42 = add %t41, 1\n  %t43 = add %t42, 1\n  %t44 = add %t43, 1\n  %t45 = add %t44, 1\n  %t46 = add %t45, 1\n  %t47 = add %t46, 1\n  %t48 = add %t47, 1\n  %t49 = add %t48, 1\n  %t50 = add %t49, 1\n  %t51 = add %t50, 1\n  %t52 = add %t51, 1\n  %t53 = add %t52, 1\n  %t54 = add %t53, 1\n  %t55 = add %t54, 1\n  %t56 = add %t55, 1\n  %t57 = add %t56, 1\n  %t58 = add %t57, 1\n  %t59 = add %t58, 1\n  %t60 = add %t59, 1\n  %t61 = add %t60, 1\n  %t62 = add %t61, 1\n  %t63 = add %t62, 1\n  %t64 = add %t63, 1\n  %t65 = add %t64, 1\n  %t66 = add %t65, 1\n  %t67 = add %t66, 1\n  %t68 = add %t67, 1\n  %t69 = add %t68, 1\n  %t70 = add %t69, 1\n  %t71 = add %t70, 1\n  %t72 = add %t71, 1\n  %t73 = add %t72, 1\n  %t74 = add %t73, 1\n  %t75 = add %t74, 1\n  %t76 = add %t75, 1\n  %t77 = add %t76, 1\n  %t78 = add %t77, 1\n  %t79 = add %t78, 1\n  %t80 = add %t79, 1\n  %t81 = add %t80, 1\n  %t82 = add %t81, 1\n  %t83 = add %t82, 1\n  %t84 = add %t83, 1\n  %t85 = add %t84, 1\n  %t86 = add %t85, 1\n  %t87 = add %t86, 1\n  %t88 = add %t87, 1\n  %t89 = add %t88, 1\n  %t90 = add %t89, 1\n  %t91 = add %t90, 1\n  %t92 = add %t91, 1\n  %t93 = add %t92, 1\n  %t94 = add %t93, 1\n  %t95 = add %t94, 1\n  %t96 = add %t95, 1\n  %t97 = add %t96, 1\n  %t98 = add %t97, 1\n  %t99 = add %t98, 1\n  %t100 = add %t99, 1\n  %t101 = add %t100, 1\n  %t102 = add %t101, 1\n  %t103 = add %t102, 1\n  %t104 = add %t103, 1\n  %t105 = add %t104, 1\n  %t106 = add %t105, 1\n  %t107 = add %t106, 1\n  %t108 = add %t107, 1\n  %t109 = add %t108, 1\n  %t110 = add %t109, 1\n  %t111 = add %t110, 1\n  %t112 = add %t111, 1\n  %t113 = add %t112, 1\n  %t114 = add %t113, 1\n  %t115 = add %t114, 1\n  %t116 = add %t115, 1\n  %t117 = add %t116, 1\n  %t118 = add %t117, 1\n  %t119 = add %t118, 1\n  %t120 = add %t119, 1\n  %t121 = add %t120, 1\n  %t122 = add %t121, 1\n  %t123 = add %t122, 1\n  %t124 = add %t123, 1\n  %t125 = add %t124, 1\n  %t126 = add %t125, 1\n  %t127 = add %t126, 1\n  %t128 = add %t127, 1\n  %t129 = add %t128, 1\n  %t130 = add %t129, 1\n  %t131 = add %t130, 1\n  %t132 = add %t131, 1\n  %t133 = add %t132, 1\n  %t134 = add %t133, 1\n  %t135 = add %t134, 1\n  %t136 = add %t135, 1\n  %t137 = add %t136, 1\n  %t138 = add %t137, 1\n  %t139 = add %t138, 1\n  %t140 = add %t139, 1\n  %t141 = add %t140, 1\n  %t142 = add %t141, 1\n  %t143 = add %t142, 1\n  %t144 = add %t143, 1\n  %t145 = add %t144, 1\n  %t146 = add %t145, 1\n  %t147 = add %t146, 1\n  %t148 = add %t147, 1\n  %t149 = add %t148, 1\n  %t150 = add %t149, 1\n  %t151 = add %t150, 1\n  %t152 = add %t151, 1\n  %t153 = add %t152, 1\n  %t154 = add %t153, 1\n  %t155 = add %t154, 1\n  %t156 = add %t155, 1\n  %t157 = add %t156, 1\n  %t158 = add %t157, 1\n  %t159 = add %t158, 1\n  %t160 = add %t159, 1\n  %t161 = add %t160, 1\n  %t162 = add %t161, 1\n  %t163 = add %t162, 1\n  %t164 = add %t163, 1\n  %t165 = add %t164, 1\n  %t166 = add %t165, 1\n  %t167 = add %t166, 1\n  %t168 = add %t167, 1\n  %t169 = add %t168, 1\n  %t170 = add %t169, 1\n  %t171 = add %t170, 1\n  %t172 = add %t171, 1\n  %t173 = add %t172, 1\n  %t174 = add %t173, 1\n  %t175 = add %t174, 1\n  %t176 = add %t175, 1\n  %t177 = add %t176, 1\n  %t178 = add %t177, 1\n  %t179 = add %t178, 1\n  %t180 = add %t179, 1\n  %t181 = add %t180, 1\n  %t182 = add %t181, 1\n  %t183 = add %t182, 1\n  %t184 = add %t183, 1\n  %t185 = add %t184, 1\n  %t186 = add %t185, 1\n  %t187 = add %t186, 1\n  %t188 = add %t187, 1\n  %t189 = add %t188, 1\n  %t190 = add %t189, 1\n  %t191 = add %t190, 1\n  %t192 = add %t191, 1\n  %t193 = add %t192, 1\n  %t194 = add %t193, 1\n  %t195 = add %t194, 1\n  %t196 = add %t195, 1\n  %t197 = add %t196, 1\n  %t198 = add %t197, 1\n  %t199 = add %t198, 1\n  %t200 = add %t199, 1\n  %t201 = add %t200, 1\n  %t202 = add %t201, 1\n  %t203 = add %t202, 1\n  %t204 = add %t203, 1\n  %t205 = add %t204, 1\n  %t206 = add %t205, 1\n  %t207 = add %t206, 1\n  %t208 = add %t207, 1\n  %t209 = add %t208, 1\n  %t210 = add %t209, 1\n  %t211 = add %t210, 1\n  %t212 = add %t211, 1\n  %t213 = add %t212, 1\n  %t214 = add %t213, 1\n  %t215 = add %t214, 1\n  %t216 = add %t215, 1\n  %t217 = add %t216, 1\n  %t218 = add %t217, 1\n  %t219 = add %t218, 1\n  %t220 = add %t219, 1\n  %t221 = add %t220, 1\n  %t222 = add %t221, 1\n  %t223 = add %t222, 1\n  %t224 = add %t223, 1\n  %t225 = add %t224, 1\n  %t226 = add %t225, 1\n  %t227 = add %t226, 1\n  %t228 = add %t227, 1\n  %t229 = add %t228, 1\n  %t230 = add %t229, 1\n  %t231 = add %t230, 1\n  %t232 = add %t231, 1\n  %t233 = add %t232, 1\n  %t234 = add %t233, 1\n  %t235 = add %t234, 1\n  %t236 = add %t235, 1\n  %t237 = add %t236, 1\n  %t238 = add %t237, 1\n  %t239 = add %t238, 1\n  %t240 = add %t239, 1\n  %t241 = add %t240, 1\n  %t242 = add %t241, 1\n  %t243 = add %t242, 1\n  %t244 = add %t243, 1\n  %t245 = add %t244, 1\n  %t246 = add %t245, 1\n  %t247 = add %t246, 1\n  %t248 = add %t247, 1\n  %t249 = add %t248, 1\n  %t250 = add %t249, 1\n  %t251 = add %t250, 1\n  %t252 = add %t251, 1\n  %t253 = add %t252, 1\n  %t254 = add %t253, 1\n  %t255 = add %t254, 1\n  %t256 = add %t255, 1\n  %t257 = add %t256, 1\n  %t258 = add %t257, 1\n  %t259 = add %t258, 1\n  %t260 = add %t259, 1\n  %t261 = add %t260, 1\n  %t262 = add %t261, 1\n  %t263 = add %t262, 1\n  %t264 = add %t263, 1\n  %t265 = add %t264, 1\n  %t266 = add %t265, 1\n  %t267 = add %t266, 1\n  %t268 = add %t267, 1\n  %t269 = add %t268, 1\n  %t270 = add %t269, 1\n  %t271 = add %t270, 1\n  %t272 = add %t271, 1\n  %t273 = add %t272, 1\n  %t274 = add %t273, 1\n  %t275 = add %t274, 1\n  %t276 = add %t275, 1\n  %t277 = add %t276, 1\n  %t278 = add %t277, 1\n  %t279 = add %t278, 1\n  %t280 = add %t279, 1\n  %t281 = add %t280, 1\n  %t282 = add %t281, 1\n  %t283 = add %t282, 1\n  %t284 = add %t283, 1\n  %t285 = add %t284, 1\n  %t286 = add %t285, 1\n  %t287 = add %t286, 1\n  %t288 = add %t287, 1\n  %t289 = add %t288, 1\n  %t290 = add %t289, 1\n  %t291 = add %t290, 1\n  %t292 = add %t291, 1\n  %t293 = add %t292, 1\n  %t294 = add %t293, 1\n  %t295 = add %t294, 1\n  %t296 = add %t295, 1\n  %t297 = add %t296, 1\n  %t298 = add %t297, 1\n  %t299 = add %t298, 1\n  %t300 = add %t299, 1\n  %t301 = add %t300, 1\n  %t302 = add %t301, 1\n  %t303 = add %t302, 1\n  %t304 = add %t303, 1\n  %t305 = add %t304, 1\n  %t306 = add %t305, 1\n  %t307 = add %t306, 1\n  %t308 = add %t307, 1\n  %t309 = add %t308, 1\n  %t310 = add %t309, 1\n  %t311 = add %t310, 1\n  %t312 = add %t311, 1\n  %t313 = add %t312, 1\n  %t314 = add %t313, 1\n  %t315 = add %t314, 1\n  %t316 = add %t315, 1\n  %t317 = add %t316, 1\n  %t318 = add %t317, 1\n  %t319 = add %t318, 1\n  %t320 = add %t319, 1\n  %t321 = add %t320, 1\n  %t322 = add %t321, 1\n  %t323 = add %t322, 1\n  %t324 = add %t323, 1\n  %t325 = add %t324, 1\n  %t326 = add %t325, 1\n  %t327 = add %t326, 1\n  %t328 = add %t327, 1\n  %t329 = add %t328, 1\n  %t330 = add %t329, 1\n  %t331 = add %t330, 1\n  %t332 = add %t331, 1\n  %t333 = add %t332, 1\n  %t334 = add %t333, 1\n  %t335 = add %t334, 1\n  %t336 = add %t335, 1\n  %t337 = add %t336, 1\n  %t338 = add %t337, 1\n  %t339 = add %t338, 1\n  %t340 = add %t339, 1\n  %t341 = add %t340, 1\n  %t342 = add %t341, 1\n  %t343 = add %t342, 1\n  %t344 = add %t343, 1\n  %t345 = add %t344, 1\n  %t346 = add %t345, 1\n  %t347 = add %t346, 1\n  %t348 = add %t347, 1\n  %t349 = add %t348, 1\n  %t350 = add %t349, 1\n  %t351 = add %t350, 1\n  %t352 = add %t351, 1\n  %t353 = add %t352, 1\n  %t354 = add %t353, 1\n  %t355 = add %t354, 1\n  %t356 = add %t355, 1\n  %t357 = add %t356, 1\n  %t358 = add %t357, 1\n  %t359 = add %t358, 1\n  %t360 = add %t359, 1\n  %t361 = add %t360, 1\n  %t362 = add %t361, 1\n  %t363 = add %t362, 1\n  %t364 = add %t363, 1\n  %t365 = add %t364, 1\n  %t366 = add %t365, 1\n  %t367 = add %t366, 1\n  %t368 = add %t367, 1\n  %t369 = add %t368, 1\n  %t370 = add %t369, 1\n  %t371 = add %t370, 1\n  %t372 = add %t371, 1\n  %t373 = add %t372, 1\n  %t374 = add %t373, 1\n  %t375 = add %t374, 1\n  %t376 = add %t375, 1\n  %t377 = add %t376, 1\n  %t378 = add %t377, 1\n  %t379 = add %t378, 1\n  %t380 = add %t379, 1\n  %t381 = add %t380, 1\n  %t382 = add %t381, 1\n  %t383 = add %t382, 1\n  %t384 = add %t383, 1\n  %t385 = add %t384, 1\n  %t386 = add %t385, 1\n  %t387 = add %t386, 1\n  %t388 = add %t387, 1\n  %t389 = add %t388, 1\n  %t390 = add %t389, 1\n  %t391 = add %t390, 1\n  %t392 = add %t391, 1\n  %t393 = add %t392, 1\n  %t394 = add %t393, 1\n  %t395 = add %t394, 1\n  %t396 = add %t395, 1\n  %t397 = add %t396, 1\n  %t398 = add %t397, 1\n  %t399 = add %t398, 1\n  %t400 = add %t399, 1\n  %t401 = add %t400, 1\n  %t402 = add %t401, 1\n  %t403 = add %t402, 1\n  %t404 = add %t403, 1\n  %t405 = add %t404, 1\n  %t406 = add %t405, 1\n  %t407 = add %t406, 1\n  %t408 = add %t407, 1\n  %t409 = add %t408, 1\n  %t410 = add %t409, 1\n  %t411 = add %t410, 1\n  %t412 = add %t411, 1\n  %t413 = add %t412, 1\n  %t414 = add %t413, 1\n  %t415 = add %t414, 1\n  %t416 = add %t415, 1\n  %t417 = add %t416, 1\n  %t418 = add %t417, 1\n  %t419 = add %t418, 1\n  %t420 = add %t419, 1\n  %t421 = add %t420, 1\n  %t422 = add %t421, 1\n  %t423 = add %t422, 1\n  %t424 = add %t423, 1\n  %t425 = add %t424, 1\n  %t426 = add %t425, 1\n  %t427 = add %t426, 1\n  %t428 = add %t427, 1\n  %t429 = add %t428, 1\n  %t430 = add %t429, 1\n  %t431 = add %t430, 1\n  %t432 = add %t431, 1\n  %t433 = add %t432, 1\n  %t434 = add %t433, 1\n  %t435 = add %t434, 1\n  %t436 = add %t435, 1\n  %t437 = add %t436, 1\n  %t438 = add %t437, 1\n  %t439 = add %t438, 1\n  %t440 = add %t439, 1\n  %t441 = add %t440, 1\n  %t442 = add %t441, 1\n  %t443 = add %t442, 1\n  %t444 = add %t443, 1\n  %t445 = add %t444, 1\n  %t446 = add %t445, 1\n  %t447 = add %t446, 1\n  %t448 = add %t447, 1\n  %t449 = add %t448, 1\n  %t450 = add %t449, 1\n  %t451 = add %t450, 1\n  %t452 = add %t451, 1\n  %t453 = add %t452, 1\n  %t454 = add %t453, 1\n  %t455 = add %t454, 1\n  %t456 = add %t455, 1\n  %t457 = add %t456, 1\n  %t458 = add %t457, 1\n  %t459 = add %t458, 1\n  %t460 = add %t459, 1\n  %t461 = add %t460, 1\n  %t462 = add %t461, 1\n  %t463 = add %t462, 1\n  %t464 = add %t463, 1\n  %t465 = add %t464, 1\n  %t466 = add %t465, 1\n  %t467 = add %t466, 1\n  %t468 = add %t467, 1\n  %t469 = add %t468, 1\n  %t470 = add %t469, 1\n  %t471 = add %t470, 1\n  %t472 = add %t471, 1\n  %t473 = add %t472, 1\n  %t474 = add %t473, 1\n  %t475 = add %t474, 1\n  %t476 = add %t475, 1\n  %t477 = add %t476, 1\n  %t478 = add %t477, 1\n  %t479 = add %t478, 1\n  %t480 = add %t479, 1\n  %t481 = add %t480, 1\n  %t482 = add %t481, 1\n  %t483 = add %t482, 1\n  %t484 = add %t483, 1\n  %t485 = add %t484, 1\n  %t486 = add %t485, 1\n  %t487 = add %t486, 1\n  %t488 = add %t487, 1\n  %t489 = add %t488, 1\n  %t490 = add %t489, 1\n  %t491 = add %t490, 1\n  %t492 = add %t491, 1\n  %t493 = add %t492, 1\n  %t494 = add %t493, 1\n  %t495 = add %t494, 1\n  %t496 = add %t495, 1\n  %t497 = add %t496, 1\n  %t498 = add %t497, 1\n  %t499 = add %t498, 1\n  %t500 = add %t499, 1\n  %t501 = add %t500, 1\n  %t502 = add %t501, 1\n  %t503 = add %t502, 1\n  %t504 = add %t503, 1\n  %t505 = add %t504, 1\n  %t506 = add %t505, 1\n  %t507 = add %t506, 1\n  %t508 = add %t507, 1\n  %t509 = add %t508, 1\n  %t510 = add %t509, 1\n  %t511 = add %t510, 1\n  %t512 = add %t511, 1\n  %t513 = add %t512, 1\n  %t514 = add %t513, 1\n  %t515 = add %t514, 1\n  %t516 = add %t515, 1\n  %t517 = add %t516, 1\n  %t518 = add %t517, 1\n  %t519 = add %t518, 1\n  %t520 = add %t519, 1\n  %t521 = add %t520, 1\n  %t522 = add %t521, 1\n  %t523 = add %t522, 1\n  %t524 = add %t523, 1\n  %t525 = add %t524, 1\n  %t526 = add %t525, 1\n  %t527 = add %t526, 1\n  %t528 = add %t527, 1\n  %t529 = add %t528, 1\n  %t530 = add %t529, 1\n  %t531 = add %t530, 1\n  %t532 = add %t531, 1\n  %t533 = add %t532, 1\n  %t534 = add %t533, 1\n  %t535 = add %t534, 1\n  %t536 = add %t535, 1\n  %t537 = add %t536, 1\n  %t538 = add %t537, 1\n  %t539 = add %t538, 1\n  %t540 = add %t539, 1\n  %t541 = add %t540, 1\n  %t542 = add %t541, 1\n  %t543 = add %t542, 1\n  %t544 = add %t543, 1\n  %t545 = add %t544, 1\n  %t546 = add %t545, 1\n  %t547 = add %t546, 1\n  %t548 = add %t547, 1\n  %t549 = add %t548, 1\n  %t550 = add %t549, 1\n  %t551 = add %t550, 1\n  %t552 = add %t551, 1\n  %t553 = add %t552, 1\n  %t554 = add %t553, 1\n  %t555 = add %t554, 1\n  %t556 = add %t555, 1\n  %t557 = add %t556, 1\n  %t558 = add %t557, 1\n  %t559 = add %t558, 1\n  %t560 = add %t559, 1\n  %t561 = add %t560, 1\n  %t562 = add %t561, 1\n  %t563 = add %t562, 1\n  %t564 = add %t563, 1\n  %t565 = add %t564, 1\n  %t566 = add %t565, 1\n  %t567 = add %t566, 1\n  %t568 = add %t567, 1\n  %t569 = add %t568, 1\n  %t570 = add %t569, 1\n  %t571 = add %t570, 1\n  %t572 = add %t571, 1\n  %t573 = add %t572, 1\n  %t574 = add %t573, 1\n  %t575 = add %t574, 1\n  %t576 = add %t575, 1\n  %t577 = add %t576, 1\n  %t578 = add %t577, 1\n  %t579 = add %t578, 1\n  %t580 = add %t579, 1\n  %t581 = add %t580, 1\n  %t582 = add %t581, 1\n  %t583 = add %t582, 1\n  %t584 = add %t583, 1\n  %t585 = add %t584, 1\n  %t586 = add %t585, 1\n  %t587 = add %t586, 1\n  %t588 = add %t587, 1\n  %t589 = add %t588, 1\n  %t590 = add %t589, 1\n  %t591 = add %t590, 1\n  %t592 = add %t591, 1\n  %t593 = add %t592, 1\n  %t594 = add %t593, 1\n  %t595 = add %t594, 1\n  %t596 = add %t595, 1\n  %t597 = add %t596, 1\n  %t598 = add %t597, 1\n  %t599 = add %t598, 1\n  %t600 = add %t599, 1\n  %t601 = add %t600, 1\n  %t602 = add %t601, 1\n  %t603 = add %t602, 1\n  %t604 = add %t603, 1\n  %t605 = add %t604, 1\n  %t606 = add %t605, 1\n  %t607 = add %t606, 1\n  %t608 = add %t607, 1\n  %t609 = add %t608, 1\n  %t610 = add %t609, 1\n  %t611 = add %t610, 1\n  %t612 = add %t611, 1\n  %t613 = add %t612, 1\n  %t614 = add %t613, 1\n  %t615 = add %t614, 1\n  %t616 = add %t615, 1\n  %t617 = add %t616, 1\n  %t618 = add %t617, 1\n  %t619 = add %t618, 1\n  %t620 = add %t619, 1\n  %t621 = add %t620, 1\n  %t622 = add %t621, 1\n  %t623 = add %t622, 1\n  %t624 = add %t623, 1\n  %t625 = add %t624, 1\n  %t626 = add %t625, 1\n  %t627 = add %t626, 1\n  %t628 = add %t627, 1\n  %t629 = add %t628, 1\n  %t630 = add %t629, 1\n  %t631 = add %t630, 1\n  %t632 = add %t631, 1\n  %t633 = add %t632, 1\n  %t634 = add %t633, 1\n  %t635 = add %t634, 1\n  %t636 = add %t635, 1\n  %t637 = add %t636, 1\n  %t638 = add %t637, 1\n  %t639 = add %t638, 1\n  %t640 = add %t639, 1\n  %t641 = add %t640, 1\n  %t642 = add %t641, 1\n  %t643 = add %t642, 1\n  %t644 = add %t643, 1\n  %t645 = add %t644, 1\n  %t646 = add %t645, 1\n  %t647 = add %t646, 1\n  %t648 = add %t647, 1\n  %t649 = add %t648, 1\n  %t650 = add %t649, 1\n  %t651 = add %t650, 1\n  %t652 = add %t651, 1\n  %t653 = add %t652, 1\n  %t654 = add %t653, 1\n  %t655 = add %t654, 1\n  %t656 = add %t655, 1\n  %t657 = add %t656, 1\n  %t658 = add %t657, 1\n  %t659 = add %t658, 1\n  %t660 = add %t659, 1\n  %t661 = add %t660, 1\n  %t662 = add %t661, 1\n  %t663 = add %t662, 1\n  %t664 = add %t663, 1\n  %t665 = add %t664, 1\n  %t666 = add %t665, 1\n  %t667 = add %t666, 1\n  %t668 = add %t667, 1\n  %t669 = add %t668, 1\n  %t670 = add %t669, 1\n  %t671 = add %t670, 1\n  %t672 = add %t671, 1\n  %t673 = add %t672, 1\n  %t674 = add %t673, 1\n  %t675 = add %t674, 1\n  %t676 = add %t675, 1\n  %t677 = add %t676, 1\n  %t678 = add %t677, 1\n  %t679 = add %t678, 1\n  %t680 = add %t679, 1\n  %t681 = add %t680, 1\n  %t682 = add %t681, 1\n  %t683 = add %t682, 1\n  %t684 = add %t683, 1\n  %t685 = add %t684, 1\n  %t686 = add %t685, 1\n  %t687 = add %t686, 1\n  %t688 = add %t687, 1\n  %t689 = add %t688, 1\n  %t690 = add %t689, 1\n  %t691 = add %t690, 1\n  %t692 = add %t691, 1\n  %t693 = add %t692, 1\n  %t694 = add %t693, 1\n  %t695 = add %t694, 1\n  %t696 = add %t695, 1\n  %t697 = add %t696, 1\n  %t698 = add %t697, 1\n  %t699 = add %t698, 1\n  %t700 = add %t699, 1\n  %t701 = add %t700, 1\n  %t702 = add %t701, 1\n  %t703 = add %t702, 1\n  %t704 = add %t703, 1\n  %t705 = add %t704, 1\n  %t706 = add %t705, 1\n  %t707 = add %t706, 1\n  %t708 = add %t707, 1\n  %t709 = add %t708, 1\n  %t710 = add %t709, 1\n  %t711 = add %t710, 1\n  %t712 = add %t711, 1\n  %t713 = add %t712, 1\n  %t714 = add %t713, 1\n  %t715 = add %t714, 1\n  %t716 = add %t715, 1\n  %t717 = add %t716, 1\n  %t718 = add %t717, 1\n  %t719 = add %t718, 1\n  %t720 = add %t719, 1\n  %t721 = add %t720, 1\n  %t722 = add %t721, 1\n  %t723 = add %t722, 1\n  %t724 = add %t723, 1\n  %t725 = add %t724, 1\n  %t726 = add %t725, 1\n  %t727 = add %t726, 1\n  %t728 = add %t727, 1\n  %t729 = add %t728, 1\n  %t730 = add %t729, 1\n  %t731 = add %t730, 1\n  %t732 = add %t731, 1\n  %t733 = add %t732, 1\n  %t734 = add %t733, 1\n  %t735 = add %t734, 1\n  %t736 = add %t735, 1\n  %t737 = add %t736, 1\n  %t738 = add %t737, 1\n  %t739 = add %t738, 1\n  %t740 = add %t739, 1\n  %t741 = add %t740, 1\n  %t742 = add %t741, 1\n  %t743 = add %t742, 1\n  %t744 = add %t743, 1\n  %t745 = add %t744, 1\n  %t746 = add %t745, 1\n  %t747 = add %t746, 1\n  %t748 = add %t747, 1\n  %t749 = add %t748, 1\n  %t750 = add %t749, 1\n  %t751 = add %t750, 1\n  %t752 = add %t751, 1\n  %t753 = add %t752, 1\n  %t754 = add %t753, 1\n  %t755 = add %t754, 1\n  %t756 = add %t755, 1\n  %t757 = add %t756, 1\n  %t758 = add %t757, 1\n  %t759 = add %t758, 1\n  %t760 = add %t759, 1\n  %t761 = add %t760, 1\n  %t762 = add %t761, 1\n  %t763 = add %t762, 1\n  %t764 = add %t763, 1\n  %t765 = add %t764, 1\n  %t766 = add %t765, 1\n  %t767 = add %t766, 1\n  %t768 = add %t767, 1\n  %t769 = add %t768, 1\n  %t770 = add %t769, 1\n  %t771 = add %t770, 1\n  %t772 = add %t771, 1\n  %t773 = add %t772, 1\n  %t774 = add %t773, 1\n  %t775 = add %t774, 1\n  %t776 = add %t775, 1\n  %t777 = add %t776, 1\n  %t778 = add %t777, 1\n  %t779 = add %t778, 1\n  %t780 = add %t779, 1\n  %t781 = add %t780, 1\n  %t782 = add %t781, 1\n  %t783 = add %t782, 1\n  %t784 = add %t783, 1\n  %t785 = add %t784, 1\n  %t786 = add %t785, 1\n  %t787 = add %t786, 1\n  %t788 = add %t787, 1\n  %t789 = add %t788, 1\n  %t790 = add %t789, 1\n  %t791 = add %t790, 1\n  %t792 = add %t791, 1\n  %t793 = add %t792, 1\n  %t794 = add %t793, 1\n  %t795 = add %t794, 1\n  %t796 = add %t795, 1\n  %t797 = add %t796, 1\n  %t798 = add %t797, 1\n  ret %t798\n}\n"
+  },
+  {
+    "expression": "((((((((((((015)>(17))%997))&&((((073)/(11))%997)))%997))%(6))%997))>=(((((((-(6))%(23))%997))!=(((((((050)<(0130))%997))==((((0x63)+(75))%997)))%997)))%997)))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %t0 = gt 13, 17\n  %t1 = mod %t0, 997\n  store 0, %v0\n  br %t1, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t2 = div 59, 11\n  %t3 = mod %t2, 997\n  %t4 = ne %t3, 0\n  store %t4, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t5 = load %v0\n  %t6 = mod %t5, 997\n  %t7 = mod %t6, 6\n  %t8 = mod %t7, 997\n  %t9 = sub 0, 6\n  %t10 = mod %t9, 23\n  %t11 = mod %t10, 997\n  %t12 = lt 40, 88\n  %t13 = mod %t12, 997\n  %t14 = add 99, 75\n  %t15 = mod %t14, 997\n  %t16 = eq %t13, %t15\n  %t17 = mod %t16, 997\n  %t18 = ne %t11, %t17\n  %t19 = mod %t18, 997\n  %t20 = ge %t8, %t19\n  %t21 = mod %t20, 997\n  ret %t21\n}\n"
+  },
+  {
+    "expression": "(((((((((0x5)<(0x42))%997))+((((072)<=(061))%997)))%997))>(((((((0x5e)+(0135))%997))!=(!(0x27)))%997)))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = lt 5, 66\n  %t1 = mod %t0, 997\n  %t2 = le 58, 49\n  %t3 = mod %t2, 997\n  %t4 = add %t1, %t3\n  %t5 = mod %t4, 997\n  %t6 = add 94, 93\n  %t7 = mod %t6, 997\n  %t8 = eq 39, 0\n  %t9 = ne %t7, %t8\n  %t10 = mod %t9, 997\n  %t11 = gt %t5, %t10\n  %t12 = mod %t11, 997\n  ret %t12\n}\n"
+  },
+  {
+    "expression": "(((21)==(023))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = eq 21, 19\n  %t1 = mod %t0, 997\n  ret %t1\n}\n"
+  },
+  {
+    "expression": "((((((-(33))+((((9)&&(92))%997)))%997))>(+((((0x1e)>(0117))%997))))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %t0 = sub 0, 33\n  store 0, %v0\n  br 9, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t1 = ne 92, 0\n  store %t1, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t2 = load %v0\n  %t3 = mod %t2, 997\n  %t4 = add %t0, %t3\n  %t5 = mod %t4, 997\n  %t6 = gt 30, 79\n  %t7 = mod %t6, 997\n  %t8 = gt %t5, %t7\n  %t9 = mod %t8, 997\n  ret %t9\n}\n"
+  },
+  {
+    "expression": "(((6)>=(15))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = ge 6, 15\n  %t1 = mod %t0, 997\n  ret %t1\n}\n"
+  },
+  {
+    "expression": "+((((-(0105))>=((((0100)>=(0x47))%997)))%997))",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = sub 0, 69\n  %t1 = ge 64, 71\n  %t2 = mod %t1, 997\n  %t3 = ge %t0, %t2\n  %t4 = mod %t3, 997\n  ret %t4\n}\n"
+  },
+  {
+    "expression": "((((((!(12))+((((57)>(0124))%997)))%997))==((((!(0x62))||((((0122)<=(0x24))%997)))%997)))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %t0 = eq 12, 0\n  %t1 = gt 57, 84\n  %t2 = mod %t1, 997\n  %t3 = add %t0, %t2\n  %t4 = mod %t3, 997\n  %t5 = eq 98, 0\n  store 1, %v0\n  br %t5, %sc_end_2, %sc_rhs_1\n%sc_rhs_1:\n  %t6 = le 82, 36\n  %t7 = mod %t6, 997\n  %t8 = ne %t7, 0\n  store %t8, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t9 = load %v0\n  %t10 = mod %t9, 997\n  %t11 = eq %t4, %t10\n  %t12 = mod %t11, 997\n  ret %t12\n}\n"
+  },
+  {
+    "expression": "(((!((((0x26)>(52))%997)))<=((((!(0x2c))%(6))%997)))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = gt 38, 52\n  %t1 = mod %t0, 997\n  %t2 = eq %t1, 0\n  %t3 = eq 44, 0\n  %t4 = mod %t3, 6\n  %t5 = mod %t4, 997\n  %t6 = le %t2, %t5\n  %t7 = mod %t6, 997\n  ret %t7\n}\n"
+  },
+  {
+    "expression": "!(54)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = eq 54, 0\n  ret %t0\n}\n"
+  },
+  {
+    "expression": "((((((53)==(0132))%997))%(6))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = eq 53, 90\n  %t1 = mod %t0, 997\n  %t2 = mod %t1, 6\n  %t3 = mod %t2, 997\n  ret %t3\n}\n"
+  },
+  {
+    "expression": "((((((0xa)-(0140))%997))!=((((0x24)-(76))%997)))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = sub 10, 96\n  %t1 = mod %t0, 997\n  %t2 = sub 36, 76\n  %t3 = mod %t2, 997\n  %t4 = ne %t1, %t3\n  %t5 = mod %t4, 997\n  ret %t5\n}\n"
+  },
+  {
+    "expression": "+((((0120)%(5))%997))",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = mod 80, 5\n  %t1 = mod %t0, 997\n  ret %t1\n}\n"
+  },
+  {
+    "expression": "((((((((((((0x43)>=(81))%997))!=((((22)*(18))%997)))%997))<(((((((61)-(87))%997))-((((053)<=(0x39))%997)))%997)))%997))==(-((((-(0x4))<((((0x32)+(0x4e))%997)))%997))))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = ge 67, 81\n  %t1 = mod %t0, 997\n  %t2 = mul 22, 18\n  %t3 = mod %t2, 997\n  %t4 = ne %t1, %t3\n  %t5 = mod %t4, 997\n  %t6 = sub 61, 87\n  %t7 = mod %t6, 997\n  %t8 = le 43, 57\n  %t9 = mod %t8, 997\n  %t10 = sub %t7, %t9\n  %t11 = mod %t10, 997\n  %t12 = lt %t5, %t11\n  %t13 = mod %t12, 997\n  %t14 = sub 0, 4\n  %t15 = add 50, 78\n  %t16 = mod %t15, 997\n  %t17 = lt %t14, %t16\n  %t18 = mod %t17, 997\n  %t19 = sub 0, %t18\n  %t20 = eq %t13, %t19\n  %t21 = mod %t20, 997\n  ret %t21\n}\n"
+  },
+  {
+    "expression": "(((((((((-(071))!=((((18)/(12))%997)))%997))!=((((!(0xc))>=((((0103)<(48))%997)))%997)))%997))==(-(((((((0111)||(0x19))%997))||((((84)%(19))%997)))%997))))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  %t0 = sub 0, 57\n  %t1 = div 18, 12\n  %t2 = mod %t1, 997\n  %t3 = ne %t0, %t2\n  %t4 = mod %t3, 997\n  %t5 = eq 12, 0\n  %t6 = lt 67, 48\n  %t7 = mod %t6, 997\n  %t8 = ge %t5, %t7\n  %t9 = mod %t8, 997\n  %t10 = ne %t4, %t9\n  %t11 = mod %t10, 997\n  store 1, %v0\n  br 73, %sc_end_2, %sc_rhs_1\n%sc_rhs_1:\n  %t12 = ne 25, 0\n  store %t12, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t13 = load %v0\n  %t14 = mod %t13, 997\n  store 1, %v1\n  br %t14, %sc_end_4, %sc_rhs_3\n%sc_rhs_3:\n  %t15 = mod 84, 19\n  %t16 = mod %t15, 997\n  %t17 = ne %t16, 0\n  store %t17, %v1\n  jump %sc_end_4\n%sc_end_4:\n  %t18 = load %v1\n  %t19 = mod %t18, 997\n  %t20 = sub 0, %t19\n  %t21 = eq %t11, %t20\n  %t22 = mod %t21, 997\n  ret %t22\n}\n"
+  },
+  {
+    "expression": "!((((075)>(0x16))%997))",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = gt 61, 22\n  %t1 = mod %t0, 997\n  %t2 = eq %t1, 0\n  ret %t2\n}\n"
+  },
+  {
+    "expression": "!((((-(-(065)))&&(-((((075)!=(0132))%997))))%997))",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %t0 = sub 0, 53\n  %t1 = sub 0, %t0\n  store 0, %v0\n  br %t1, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t2 = ne 61, 90\n  %t3 = mod %t2, 997\n  %t4 = sub 0, %t3\n  %t5 = ne %t4, 0\n  store %t5, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t6 = load %v0\n  %t7 = mod %t6, 997\n  %t8 = eq %t7, 0\n  ret %t8\n}\n"
+  },
+  {
+    "expression": "(((((((((0x38)&&(055))%997))<((((053)<(033))%997)))%997))+(+((((0x15)+(064))%997))))%997)",
+    "gcc_i32": 73,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  store 0, %v0\n  br 56, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t0 = ne 45, 0\n  store %t0, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t1 = load %v0\n  %t2 = mod %t1, 997\n  %t3 = lt 43, 27\n  %t4 = mod %t3, 997\n  %t5 = lt %t2, %t4\n  %t6 = mod %t5, 997\n  %t7 = add 21, 52\n  %t8 = mod %t7, 997\n  %t9 = add %t6, %t8\n  %t10 = mod %t9, 997\n  ret %t10\n}\n"
+  },
+  {
+    "expression": "(((((((((-(0x36))>((((0142)==(062))%997)))%997))!=(((((((40)||(0x58))%997))!=((((045)!=(85))%997)))%997)))%997))&&(+((((!(012))*((((34)%(11))%997)))%997))))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  %t0 = sub 0, 54\n  %t1 = eq 98, 50\n  %t2 = mod %t1, 997\n  %t3 = gt %t0, %t2\n  %t4 = mod %t3, 997\n  store 1, %v0\n  br 40, %sc_end_2, %sc_rhs_1\n%sc_rhs_1:\n  %t5 = ne 88, 0\n  store %t5, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t6 = load %v0\n  %t7 = mod %t6, 997\n  %t8 = ne 37, 85\n  %t9 = mod %t8, 997\n  %t10 = ne %t7, %t9\n  %t11 = mod %t10, 997\n  %t12 = ne %t4, %t11\n  %t13 = mod %t12, 997\n  store 0, %v1\n  br %t13, %sc_rhs_3, %sc_end_4\n%sc_rhs_3:\n  %t14 = eq 10, 0\n  %t15 = mod 34, 11\n  %t16 = mod %t15, 997\n  %t17 = mul %t14, %t16\n  %t18 = mod %t17, 997\n  %t19 = ne %t18, 0\n  store %t19, %v1\n  jump %sc_end_4\n%sc_end_4:\n  %t20 = load %v1\n  %t21 = mod %t20, 997\n  ret %t21\n}\n"
+  },
+  {
+    "expression": "((((((((((((53)/(6))%997))+((((0x48)/(13))%997)))%997))>(+((((034)-(032))%997))))%997))<((((!(+(0x54)))+(!((((0xe)!=(59))%997))))%997)))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = div 53, 6\n  %t1 = mod %t0, 997\n  %t2 = div 72, 13\n  %t3 = mod %t2, 997\n  %t4 = add %t1, %t3\n  %t5 = mod %t4, 997\n  %t6 = sub 28, 26\n  %t7 = mod %t6, 997\n  %t8 = gt %t5, %t7\n  %t9 = mod %t8, 997\n  %t10 = eq 84, 0\n  %t11 = ne 14, 59\n  %t12 = mod %t11, 997\n  %t13 = eq %t12, 0\n  %t14 = add %t10, %t13\n  %t15 = mod %t14, 997\n  %t16 = lt %t9, %t15\n  %t17 = mod %t16, 997\n  ret %t17\n}\n"
+  },
+  {
+    "expression": "(((((((((!(25))/(8))%997))==(((((((0x51)>=(024))%997))/(14))%997)))%997))&&(!((((+(0x42))/(4))%997))))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %t0 = eq 25, 0\n  %t1 = div %t0, 8\n  %t2 = mod %t1, 997\n  %t3 = ge 81, 20\n  %t4 = mod %t3, 997\n  %t5 = div %t4, 14\n  %t6 = mod %t5, 997\n  %t7 = eq %t2, %t6\n  %t8 = mod %t7, 997\n  store 0, %v0\n  br %t8, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t9 = div 66, 4\n  %t10 = mod %t9, 997\n  %t11 = eq %t10, 0\n  %t12 = ne %t11, 0\n  store %t12, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t13 = load %v0\n  %t14 = mod %t13, 997\n  ret %t14\n}\n"
+  },
+  {
+    "expression": "(((16)>=(077))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = ge 16, 63\n  %t1 = mod %t0, 997\n  ret %t1\n}\n"
+  },
+  {
+    "expression": "(((0x52)||(66))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  store 1, %v0\n  br 82, %sc_end_2, %sc_rhs_1\n%sc_rhs_1:\n  %t0 = ne 66, 0\n  store %t0, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t1 = load %v0\n  %t2 = mod %t1, 997\n  ret %t2\n}\n"
+  },
+  {
+    "expression": "((((((30)<=(025))%997))>=((((0x3d)==(035))%997)))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = le 30, 21\n  %t1 = mod %t0, 997\n  %t2 = eq 61, 29\n  %t3 = mod %t2, 997\n  %t4 = ge %t1, %t3\n  %t5 = mod %t4, 997\n  ret %t5\n}\n"
+  },
+  {
+    "expression": "(((053)*(023))%997)",
+    "gcc_i32": 817,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = mul 43, 19\n  %t1 = mod %t0, 997\n  ret %t1\n}\n"
+  },
+  {
+    "expression": "(((((((((!(80))>((((021)<(0x62))%997)))%997))/(21))%997))==((((((((((0x37)||(0x23))%997))==(+(014)))%997))||(((((((0x5e)==(28))%997))>(+(35)))%997)))%997)))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  %t0 = eq 80, 0\n  %t1 = lt 17, 98\n  %t2 = mod %t1, 997\n  %t3 = gt %t0, %t2\n  %t4 = mod %t3, 997\n  %t5 = div %t4, 21\n  %t6 = mod %t5, 997\n  store 1, %v0\n  br 55, %sc_end_2, %sc_rhs_1\n%sc_rhs_1:\n  %t7 = ne 35, 0\n  store %t7, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t8 = load %v0\n  %t9 = mod %t8, 997\n  %t10 = eq %t9, 12\n  %t11 = mod %t10, 997\n  store 1, %v1\n  br %t11, %sc_end_4, %sc_rhs_3\n%sc_rhs_3:\n  %t12 = eq 94, 28\n  %t13 = mod %t12, 997\n  %t14 = gt %t13, 35\n  %t15 = mod %t14, 997\n  %t16 = ne %t15, 0\n  store %t16, %v1\n  jump %sc_end_4\n%sc_end_4:\n  %t17 = load %v1\n  %t18 = mod %t17, 997\n  %t19 = eq %t6, %t18\n  %t20 = mod %t19, 997\n  ret %t20\n}\n"
+  },
+  {
+    "expression": "!(0x4b)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = eq 75, 0\n  ret %t0\n}\n"
+  },
+  {
+    "expression": "((((((((((((00)+(074))%997))<((((49)+(0x30))%997)))%997))&&(((((((053)||(43))%997))==((((0x59)==(067))%997)))%997)))%997))||(((((((-(056))%(5))%997))+(((((((9)!=(016))%997))*((((053)&&(0124))%997)))%997)))%997)))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %t0 = add 0, 60\n  %t1 = mod %t0, 997\n  %t2 = add 49, 48\n  %t3 = mod %t2, 997\n  %t4 = lt %t1, %t3\n  %t5 = mod %t4, 997\n  store 0, %v0\n  br %t5, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  store 1, %v1\n  br 43, %sc_end_4, %sc_rhs_3\n%sc_end_2:\n  %t14 = load %v0\n  %t15 = mod %t14, 997\n  store 1, %v2\n  br %t15, %sc_end_6, %sc_rhs_5\n%sc_rhs_3:\n  %t6 = ne 43, 0\n  store %t6, %v1\n  jump %sc_end_4\n%sc_end_4:\n  %t7 = load %v1\n  %t8 = mod %t7, 997\n  %t9 = eq 89, 55\n  %t10 = mod %t9, 997\n  %t11 = eq %t8, %t10\n  %t12 = mod %t11, 997\n  %t13 = ne %t12, 0\n  store %t13, %v0\n  jump %sc_end_2\n%sc_rhs_5:\n  %t16 = sub 0, 46\n  %t17 = mod %t16, 5\n  %t18 = mod %t17, 997\n  %t19 = ne 9, 14\n  %t20 = mod %t19, 997\n  store 0, %v3\n  br 43, %sc_rhs_7, %sc_end_8\n%sc_end_6:\n  %t29 = load %v2\n  %t30 = mod %t29, 997\n  ret %t30\n%sc_rhs_7:\n  %t21 = ne 84, 0\n  store %t21, %v3\n  jump %sc_end_8\n%sc_end_8:\n  %t22 = load %v3\n  %t23 = mod %t22, 997\n  %t24 = mul %t20, %t23\n  %t25 = mod %t24, 997\n  %t26 = add %t18, %t25\n  %t27 = mod %t26, 997\n  %t28 = ne %t27, 0\n  store %t28, %v2\n  jump %sc_end_6\n}\n"
+  },
+  {
+    "expression": "((((((054)==(40))%997))-(+(0x55)))%997)",
+    "gcc_i32": -85,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = eq 44, 40\n  %t1 = mod %t0, 997\n  %t2 = sub %t1, 85\n  %t3 = mod %t2, 997\n  ret %t3\n}\n"
+  },
+  {
+    "expression": "+(((((((0x40)>(0x46))%997))-((((0x14)<=(031))%997)))%997))",
+    "gcc_i32": -1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = gt 64, 70\n  %t1 = mod %t0, 997\n  %t2 = le 20, 25\n  %t3 = mod %t2, 997\n  %t4 = sub %t1, %t3\n  %t5 = mod %t4, 997\n  ret %t5\n}\n"
+  },
+  {
+    "expression": "(((82)<(78))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = lt 82, 78\n  %t1 = mod %t0, 997\n  ret %t1\n}\n"
+  },
+  {
+    "expression": "(((((((((045)-(38))%997))<=((((04)%(20))%997)))%997))||(-((((0x59)<=(0x4))%997))))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %t0 = sub 37, 38\n  %t1 = mod %t0, 997\n  %t2 = mod 4, 20\n  %t3 = mod %t2, 997\n  %t4 = le %t1, %t3\n  %t5 = mod %t4, 997\n  store 1, %v0\n  br %t5, %sc_end_2, %sc_rhs_1\n%sc_rhs_1:\n  %t6 = le 89, 4\n  %t7 = mod %t6, 997\n  %t8 = sub 0, %t7\n  %t9 = ne %t8, 0\n  store %t9, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t10 = load %v0\n  %t11 = mod %t10, 997\n  ret %t11\n}\n"
+  },
+  {
+    "expression": "((((((94)<(031))%997))-(!(25)))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = lt 94, 25\n  %t1 = mod %t0, 997\n  %t2 = eq 25, 0\n  %t3 = sub %t1, %t2\n  %t4 = mod %t3, 997\n  ret %t4\n}\n"
+  },
+  {
+    "expression": "!((((-(6))<=((((0103)!=(3))%997)))%997))",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = sub 0, 6\n  %t1 = ne 67, 3\n  %t2 = mod %t1, 997\n  %t3 = le %t0, %t2\n  %t4 = mod %t3, 997\n  %t5 = eq %t4, 0\n  ret %t5\n}\n"
+  },
+  {
+    "expression": "((((((!(0x3b))*(-(0105)))%997))>(((((((0135)==(0131))%997))*((((0x2c)==(0115))%997)))%997)))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = eq 59, 0\n  %t1 = sub 0, 69\n  %t2 = mul %t0, %t1\n  %t3 = mod %t2, 997\n  %t4 = eq 93, 89\n  %t5 = mod %t4, 997\n  %t6 = eq 44, 77\n  %t7 = mod %t6, 997\n  %t8 = mul %t5, %t7\n  %t9 = mod %t8, 997\n  %t10 = gt %t3, %t9\n  %t11 = mod %t10, 997\n  ret %t11\n}\n"
+  },
+  {
+    "expression": "(((((((((66)&&(0140))%997))&&(-(0x36)))%997))-(((((((077)>=(0x5c))%997))>=((((0xb)&&(0x4d))%997)))%997)))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  %v2 = alloc i32\n  store 0, %v0\n  br 66, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t0 = ne 96, 0\n  store %t0, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t1 = load %v0\n  %t2 = mod %t1, 997\n  store 0, %v1\n  br %t2, %sc_rhs_3, %sc_end_4\n%sc_rhs_3:\n  %t3 = sub 0, 54\n  %t4 = ne %t3, 0\n  store %t4, %v1\n  jump %sc_end_4\n%sc_end_4:\n  %t5 = load %v1\n  %t6 = mod %t5, 997\n  %t7 = ge 63, 92\n  %t8 = mod %t7, 997\n  store 0, %v2\n  br 11, %sc_rhs_5, %sc_end_6\n%sc_rhs_5:\n  %t9 = ne 77, 0\n  store %t9, %v2\n  jump %sc_end_6\n%sc_end_6:\n  %t10 = load %v2\n  %t11 = mod %t10, 997\n  %t12 = ge %t8, %t11\n  %t13 = mod %t12, 997\n  %t14 = sub %t6, %t13\n  %t15 = mod %t14, 997\n  ret %t15\n}\n"
+  },
+  {
+    "expression": "(((((((((36)>=(0106))%997))&&((((50)<=(0x3a))%997)))%997))<((((-(033))<=((((022)>=(0x25))%997)))%997)))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %t0 = ge 36, 70\n  %t1 = mod %t0, 997\n  store 0, %v0\n  br %t1, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t2 = le 50, 58\n  %t3 = mod %t2, 997\n  %t4 = ne %t3, 0\n  store %t4, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t5 = load %v0\n  %t6 = mod %t5, 997\n  %t7 = sub 0, 27\n  %t8 = ge 18, 37\n  %t9 = mod %t8, 997\n  %t10 = le %t7, %t9\n  %t11 = mod %t10, 997\n  %t12 = lt %t6, %t11\n  %t13 = mod %t12, 997\n  ret %t13\n}\n"
+  },
+  {
+    "expression": "(((((((((98)*(0x38))%997))>=(!(0106)))%997))/(16))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = mul 98, 56\n  %t1 = mod %t0, 997\n  %t2 = eq 70, 0\n  %t3 = ge %t1, %t2\n  %t4 = mod %t3, 997\n  %t5 = div %t4, 16\n  %t6 = mod %t5, 997\n  ret %t6\n}\n"
+  },
+  {
+    "expression": "((((((!(1))+((((0112)>=(59))%997)))%997))!=(((((((045)%(19))%997))-((((0x55)>(15))%997)))%997)))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = eq 1, 0\n  %t1 = ge 74, 59\n  %t2 = mod %t1, 997\n  %t3 = add %t0, %t2\n  %t4 = mod %t3, 997\n  %t5 = mod 37, 19\n  %t6 = mod %t5, 997\n  %t7 = gt 85, 15\n  %t8 = mod %t7, 997\n  %t9 = sub %t6, %t8\n  %t10 = mod %t9, 997\n  %t11 = ne %t4, %t10\n  %t12 = mod %t11, 997\n  ret %t12\n}\n"
+  },
+  {
+    "expression": "((((((022)||(100))%997))&&((((0120)&&(0142))%997)))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  %v2 = alloc i32\n  store 1, %v0\n  br 18, %sc_end_2, %sc_rhs_1\n%sc_rhs_1:\n  %t0 = ne 100, 0\n  store %t0, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t1 = load %v0\n  %t2 = mod %t1, 997\n  store 0, %v1\n  br %t2, %sc_rhs_3, %sc_end_4\n%sc_rhs_3:\n  store 0, %v2\n  br 80, %sc_rhs_5, %sc_end_6\n%sc_end_4:\n  %t7 = load %v1\n  %t8 = mod %t7, 997\n  ret %t8\n%sc_rhs_5:\n  %t3 = ne 98, 0\n  store %t3, %v2\n  jump %sc_end_6\n%sc_end_6:\n  %t4 = load %v2\n  %t5 = mod %t4, 997\n  %t6 = ne %t5, 0\n  store %t6, %v1\n  jump %sc_end_4\n}\n"
+  },
+  {
+    "expression": "(((((((((-(0105))!=(-(0x22)))%997))*(((((((0x50)&&(71))%997))==(!(0x50)))%997)))%997))||(!((((-(79))<=((((02)-(12))%997)))%997))))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  %t0 = sub 0, 69\n  %t1 = sub 0, 34\n  %t2 = ne %t0, %t1\n  %t3 = mod %t2, 997\n  store 0, %v0\n  br 80, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t4 = ne 71, 0\n  store %t4, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t5 = load %v0\n  %t6 = mod %t5, 997\n  %t7 = eq 80, 0\n  %t8 = eq %t6, %t7\n  %t9 = mod %t8, 997\n  %t10 = mul %t3, %t9\n  %t11 = mod %t10, 997\n  store 1, %v1\n  br %t11, %sc_end_4, %sc_rhs_3\n%sc_rhs_3:\n  %t12 = sub 0, 79\n  %t13 = sub 2, 12\n  %t14 = mod %t13, 997\n  %t15 = le %t12, %t14\n  %t16 = mod %t15, 997\n  %t17 = eq %t16, 0\n  %t18 = ne %t17, 0\n  store %t18, %v1\n  jump %sc_end_4\n%sc_end_4:\n  %t19 = load %v1\n  %t20 = mod %t19, 997\n  ret %t20\n}\n"
+  },
+  {
+    "expression": "(((((((((93)==(045))%997))+(-(0127)))%997))||(+((((0x17)+(0))%997))))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %t0 = eq 93, 37\n  %t1 = mod %t0, 997\n  %t2 = sub 0, 87\n  %t3 = add %t1, %t2\n  %t4 = mod %t3, 997\n  store 1, %v0\n  br %t4, %sc_end_2, %sc_rhs_1\n%sc_rhs_1:\n  %t5 = add 23, 0\n  %t6 = mod %t5, 997\n  %t7 = ne %t6, 0\n  store %t7, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t8 = load %v0\n  %t9 = mod %t8, 997\n  ret %t9\n}\n"
+  },
+  {
+    "expression": "(((((((((-(0142))+((((0x27)%(23))%997)))%997))>(!(+(14))))%997))!=((((((((((071)||(0x6))%997))||((((0x44)&&(59))%997)))%997))-(((((((03)*(0x11))%997))&&((((10)<(046))%997)))%997)))%997)))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %t0 = sub 0, 98\n  %t1 = mod 39, 23\n  %t2 = mod %t1, 997\n  %t3 = add %t0, %t2\n  %t4 = mod %t3, 997\n  %t5 = eq 14, 0\n  %t6 = gt %t4, %t5\n  %t7 = mod %t6, 997\n  store 1, %v0\n  br 57, %sc_end_2, %sc_rhs_1\n%sc_rhs_1:\n  %t8 = ne 6, 0\n  store %t8, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t9 = load %v0\n  %t10 = mod %t9, 997\n  store 1, %v1\n  br %t10, %sc_end_4, %sc_rhs_3\n%sc_rhs_3:\n  store 0, %v2\n  br 68, %sc_rhs_5, %sc_end_6\n%sc_end_4:\n  %t15 = load %v1\n  %t16 = mod %t15, 997\n  %t17 = mul 3, 17\n  %t18 = mod %t17, 997\n  store 0, %v3\n  br %t18, %sc_rhs_7, %sc_end_8\n%sc_rhs_5:\n  %t11 = ne 59, 0\n  store %t11, %v2\n  jump %sc_end_6\n%sc_end_6:\n  %t12 = load %v2\n  %t13 = mod %t12, 997\n  %t14 = ne %t13, 0\n  store %t14, %v1\n  jump %sc_end_4\n%sc_rhs_7:\n  %t19 = lt 10, 38\n  %t20 = mod %t19, 997\n  %t21 = ne %t20, 0\n  store %t21, %v3\n  jump %sc_end_8\n%sc_end_8:\n  %t22 = load %v3\n  %t23 = mod %t22, 997\n  %t24 = sub %t16, %t23\n  %t25 = mod %t24, 997\n  %t26 = ne %t7, %t25\n  %t27 = mod %t26, 997\n  ret %t27\n}\n"
+  },
+  {
+    "expression": "((((((+((((056)>=(0x2b))%997)))<(((((((38)<=(0114))%997))>((((010)+(63))%997)))%997)))%997))-(-(((((((0125)+(39))%997))>=((((0x48)&&(0x1e))%997)))%997))))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %t0 = ge 46, 43\n  %t1 = mod %t0, 997\n  %t2 = le 38, 76\n  %t3 = mod %t2, 997\n  %t4 = add 8, 63\n  %t5 = mod %t4, 997\n  %t6 = gt %t3, %t5\n  %t7 = mod %t6, 997\n  %t8 = lt %t1, %t7\n  %t9 = mod %t8, 997\n  %t10 = add 85, 39\n  %t11 = mod %t10, 997\n  store 0, %v0\n  br 72, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t12 = ne 30, 0\n  store %t12, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t13 = load %v0\n  %t14 = mod %t13, 997\n  %t15 = ge %t11, %t14\n  %t16 = mod %t15, 997\n  %t17 = sub 0, %t16\n  %t18 = sub %t9, %t17\n  %t19 = mod %t18, 997\n  ret %t19\n}\n"
+  },
+  {
+    "expression": "((((((-((((0x19)/(4))%997)))>=((((!(23))<((((0x13)!=(0x3f))%997)))%997)))%997))<((((-((((0112)&&(79))%997)))&&((((!(02))>=((((60)-(33))%997)))%997)))%997)))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  %t0 = div 25, 4\n  %t1 = mod %t0, 997\n  %t2 = sub 0, %t1\n  %t3 = eq 23, 0\n  %t4 = ne 19, 63\n  %t5 = mod %t4, 997\n  %t6 = lt %t3, %t5\n  %t7 = mod %t6, 997\n  %t8 = ge %t2, %t7\n  %t9 = mod %t8, 997\n  store 0, %v0\n  br 74, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t10 = ne 79, 0\n  store %t10, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t11 = load %v0\n  %t12 = mod %t11, 997\n  %t13 = sub 0, %t12\n  store 0, %v1\n  br %t13, %sc_rhs_3, %sc_end_4\n%sc_rhs_3:\n  %t14 = eq 2, 0\n  %t15 = sub 60, 33\n  %t16 = mod %t15, 997\n  %t17 = ge %t14, %t16\n  %t18 = mod %t17, 997\n  %t19 = ne %t18, 0\n  store %t19, %v1\n  jump %sc_end_4\n%sc_end_4:\n  %t20 = load %v1\n  %t21 = mod %t20, 997\n  %t22 = lt %t9, %t21\n  %t23 = mod %t22, 997\n  ret %t23\n}\n"
+  },
+  {
+    "expression": "+(((((((23)<=(8))%997))>=(!(0x49)))%997))",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = le 23, 8\n  %t1 = mod %t0, 997\n  %t2 = eq 73, 0\n  %t3 = ge %t1, %t2\n  %t4 = mod %t3, 997\n  ret %t4\n}\n"
+  },
+  {
+    "expression": "((((((-(0124))*((((0x36)<=(016))%997)))%997))%(1))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = sub 0, 84\n  %t1 = le 54, 14\n  %t2 = mod %t1, 997\n  %t3 = mul %t0, %t2\n  %t4 = mod %t3, 997\n  %t5 = mod %t4, 1\n  %t6 = mod %t5, 997\n  ret %t6\n}\n"
+  },
+  {
+    "expression": "(((((((((0x32)!=(27))%997))/(19))%997))*(!((((55)%(7))%997))))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = ne 50, 27\n  %t1 = mod %t0, 997\n  %t2 = div %t1, 19\n  %t3 = mod %t2, 997\n  %t4 = mod 55, 7\n  %t5 = mod %t4, 997\n  %t6 = eq %t5, 0\n  %t7 = mul %t3, %t6\n  %t8 = mod %t7, 997\n  ret %t8\n}\n"
+  },
+  {
+    "expression": "((((((39)<(0x28))%997))==((((023)<(47))%997)))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = lt 39, 40\n  %t1 = mod %t0, 997\n  %t2 = lt 19, 47\n  %t3 = mod %t2, 997\n  %t4 = eq %t1, %t3\n  %t5 = mod %t4, 997\n  ret %t5\n}\n"
+  },
+  {
+    "expression": "(((((((((0x4f)>=(0x2e))%997))&&((((0x44)!=(5))%997)))%997))<=((((+(51))||((((25)||(0x5e))%997)))%997)))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %t0 = ge 79, 46\n  %t1 = mod %t0, 997\n  store 0, %v0\n  br %t1, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t2 = ne 68, 5\n  %t3 = mod %t2, 997\n  %t4 = ne %t3, 0\n  store %t4, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t5 = load %v0\n  %t6 = mod %t5, 997\n  store 1, %v1\n  br 51, %sc_end_4, %sc_rhs_3\n%sc_rhs_3:\n  store 1, %v2\n  br 25, %sc_end_6, %sc_rhs_5\n%sc_end_4:\n  %t11 = load %v1\n  %t12 = mod %t11, 997\n  %t13 = le %t6, %t12\n  %t14 = mod %t13, 997\n  ret %t14\n%sc_rhs_5:\n  %t7 = ne 94, 0\n  store %t7, %v2\n  jump %sc_end_6\n%sc_end_6:\n  %t8 = load %v2\n  %t9 = mod %t8, 997\n  %t10 = ne %t9, 0\n  store %t10, %v1\n  jump %sc_end_4\n}\n"
+  },
+  {
+    "expression": "((((((+(17))<((((15)&&(2))%997)))%997))||(((((((53)%(15))%997))/(5))%997)))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  store 0, %v0\n  br 15, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t0 = ne 2, 0\n  store %t0, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t1 = load %v0\n  %t2 = mod %t1, 997\n  %t3 = lt 17, %t2\n  %t4 = mod %t3, 997\n  store 1, %v1\n  br %t4, %sc_end_4, %sc_rhs_3\n%sc_rhs_3:\n  %t5 = mod 53, 15\n  %t6 = mod %t5, 997\n  %t7 = div %t6, 5\n  %t8 = mod %t7, 997\n  %t9 = ne %t8, 0\n  store %t9, %v1\n  jump %sc_end_4\n%sc_end_4:\n  %t10 = load %v1\n  %t11 = mod %t10, 997\n  ret %t11\n}\n"
+  },
+  {
+    "expression": "-(0105)",
+    "gcc_i32": -69,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = sub 0, 69\n  ret %t0\n}\n"
+  },
+  {
+    "expression": "(((((((((0x33)&&(0x22))%997))==((((0x14)<(97))%997)))%997))+(((((((84)+(0x2a))%997))<((((92)+(064))%997)))%997)))%997)",
+    "gcc_i32": 2,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  store 0, %v0\n  br 51, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t0 = ne 34, 0\n  store %t0, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t1 = load %v0\n  %t2 = mod %t1, 997\n  %t3 = lt 20, 97\n  %t4 = mod %t3, 997\n  %t5 = eq %t2, %t4\n  %t6 = mod %t5, 997\n  %t7 = add 84, 42\n  %t8 = mod %t7, 997\n  %t9 = add 92, 52\n  %t10 = mod %t9, 997\n  %t11 = lt %t8, %t10\n  %t12 = mod %t11, 997\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 997\n  ret %t14\n}\n"
+  },
+  {
+    "expression": "-(((((((32)<=(27))%997))>=((((0x46)==(0x3f))%997)))%997))",
+    "gcc_i32": -1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = le 32, 27\n  %t1 = mod %t0, 997\n  %t2 = eq 70, 63\n  %t3 = mod %t2, 997\n  %t4 = ge %t1, %t3\n  %t5 = mod %t4, 997\n  %t6 = sub 0, %t5\n  ret %t6\n}\n"
+  },
+  {
+    "expression": "((((((0x33)*(047))%997))<=((((067)!=(020))%997)))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = mul 51, 39\n  %t1 = mod %t0, 997\n  %t2 = ne 55, 16\n  %t3 = mod %t2, 997\n  %t4 = le %t1, %t3\n  %t5 = mod %t4, 997\n  ret %t5\n}\n"
+  },
+  {
+    "expression": "((((((0107)-(0131))%997))<=(!(0x1)))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = sub 71, 89\n  %t1 = mod %t0, 997\n  %t2 = eq 1, 0\n  %t3 = le %t1, %t2\n  %t4 = mod %t3, 997\n  ret %t4\n}\n"
+  },
+  {
+    "expression": "((((((!((((82)/(16))%997)))+(((((((93)+(51))%997))>=((((0xa)-(025))%997)))%997)))%997))+(+(!((((0x1f)<(43))%997)))))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = div 82, 16\n  %t1 = mod %t0, 997\n  %t2 = eq %t1, 0\n  %t3 = add 93, 51\n  %t4 = mod %t3, 997\n  %t5 = sub 10, 21\n  %t6 = mod %t5, 997\n  %t7 = ge %t4, %t6\n  %t8 = mod %t7, 997\n  %t9 = add %t2, %t8\n  %t10 = mod %t9, 997\n  %t11 = lt 31, 43\n  %t12 = mod %t11, 997\n  %t13 = eq %t12, 0\n  %t14 = add %t10, %t13\n  %t15 = mod %t14, 997\n  ret %t15\n}\n"
+  },
+  {
+    "expression": "((((((034)<=(0x22))%997))&&(+(07)))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %t0 = le 28, 34\n  %t1 = mod %t0, 997\n  store 0, %v0\n  br %t1, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t2 = ne 7, 0\n  store %t2, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t3 = load %v0\n  %t4 = mod %t3, 997\n  ret %t4\n}\n"
+  },
+  {
+    "expression": "(((0101)%(18))%997)",
+    "gcc_i32": 11,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = mod 65, 18\n  %t1 = mod %t0, 997\n  ret %t1\n}\n"
+  },
+  {
+    "expression": "(((032)>(0115))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = gt 26, 77\n  %t1 = mod %t0, 997\n  ret %t1\n}\n"
+  },
+  {
+    "expression": "(((0x1c)/(9))%997)",
+    "gcc_i32": 3,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = div 28, 9\n  %t1 = mod %t0, 997\n  ret %t1\n}\n"
+  },
+  {
+    "expression": "((((((((((((022)%(16))%997))||((((0x35)/(13))%997)))%997))!=(+((((42)-(23))%997))))%997))-(((((((!(062))*((((0x29)+(51))%997)))%997))<=(((((((0125)||(0x44))%997))!=((((0x35)-(043))%997)))%997)))%997)))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  %t0 = mod 18, 16\n  %t1 = mod %t0, 997\n  store 1, %v0\n  br %t1, %sc_end_2, %sc_rhs_1\n%sc_rhs_1:\n  %t2 = div 53, 13\n  %t3 = mod %t2, 997\n  %t4 = ne %t3, 0\n  store %t4, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t5 = load %v0\n  %t6 = mod %t5, 997\n  %t7 = sub 42, 23\n  %t8 = mod %t7, 997\n  %t9 = ne %t6, %t8\n  %t10 = mod %t9, 997\n  %t11 = eq 50, 0\n  %t12 = add 41, 51\n  %t13 = mod %t12, 997\n  %t14 = mul %t11, %t13\n  %t15 = mod %t14, 997\n  store 1, %v1\n  br 85, %sc_end_4, %sc_rhs_3\n%sc_rhs_3:\n  %t16 = ne 68, 0\n  store %t16, %v1\n  jump %sc_end_4\n%sc_end_4:\n  %t17 = load %v1\n  %t18 = mod %t17, 997\n  %t19 = sub 53, 35\n  %t20 = mod %t19, 997\n  %t21 = ne %t18, %t20\n  %t22 = mod %t21, 997\n  %t23 = le %t15, %t22\n  %t24 = mod %t23, 997\n  %t25 = sub %t10, %t24\n  %t26 = mod %t25, 997\n  ret %t26\n}\n"
+  },
+  {
+    "expression": "(((((((((0x38)!=(0103))%997))||((((0x4)>=(0x6))%997)))%997))&&(((((((0x8)+(0106))%997))>=((((0x15)/(6))%997)))%997)))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  %t0 = ne 56, 67\n  %t1 = mod %t0, 997\n  store 1, %v0\n  br %t1, %sc_end_2, %sc_rhs_1\n%sc_rhs_1:\n  %t2 = ge 4, 6\n  %t3 = mod %t2, 997\n  %t4 = ne %t3, 0\n  store %t4, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t5 = load %v0\n  %t6 = mod %t5, 997\n  store 0, %v1\n  br %t6, %sc_rhs_3, %sc_end_4\n%sc_rhs_3:\n  %t7 = add 8, 70\n  %t8 = mod %t7, 997\n  %t9 = div 21, 6\n  %t10 = mod %t9, 997\n  %t11 = ge %t8, %t10\n  %t12 = mod %t11, 997\n  %t13 = ne %t12, 0\n  store %t13, %v1\n  jump %sc_end_4\n%sc_end_4:\n  %t14 = load %v1\n  %t15 = mod %t14, 997\n  ret %t15\n}\n"
+  },
+  {
+    "expression": "(((((((((03)>=(88))%997))&&(!(033)))%997))<=(-(!(026))))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %t0 = ge 3, 88\n  %t1 = mod %t0, 997\n  store 0, %v0\n  br %t1, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t2 = eq 27, 0\n  %t3 = ne %t2, 0\n  store %t3, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t4 = load %v0\n  %t5 = mod %t4, 997\n  %t6 = eq 22, 0\n  %t7 = sub 0, %t6\n  %t8 = le %t5, %t7\n  %t9 = mod %t8, 997\n  ret %t9\n}\n"
+  },
+  {
+    "expression": "((((((0137)*(0107))%997))<((((0x3)%(21))%997)))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = mul 95, 71\n  %t1 = mod %t0, 997\n  %t2 = mod 3, 21\n  %t3 = mod %t2, 997\n  %t4 = lt %t1, %t3\n  %t5 = mod %t4, 997\n  ret %t5\n}\n"
+  },
+  {
+    "expression": "((((((50)+(056))%997))%(11))%997)",
+    "gcc_i32": 8,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = add 50, 46\n  %t1 = mod %t0, 997\n  %t2 = mod %t1, 11\n  %t3 = mod %t2, 997\n  ret %t3\n}\n"
+  },
+  {
+    "expression": "(((38)||(34))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  store 1, %v0\n  br 38, %sc_end_2, %sc_rhs_1\n%sc_rhs_1:\n  %t0 = ne 34, 0\n  store %t0, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t1 = load %v0\n  %t2 = mod %t1, 997\n  ret %t2\n}\n"
+  },
+  {
+    "expression": "+(046)",
+    "gcc_i32": 38,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  ret 38\n}\n"
+  },
+  {
+    "expression": "(((-(!(+(027))))==((((!((((82)*(56))%997)))/(17))%997)))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = eq 23, 0\n  %t1 = sub 0, %t0\n  %t2 = mul 82, 56\n  %t3 = mod %t2, 997\n  %t4 = eq %t3, 0\n  %t5 = div %t4, 17\n  %t6 = mod %t5, 997\n  %t7 = eq %t1, %t6\n  %t8 = mod %t7, 997\n  ret %t8\n}\n"
+  },
+  {
+    "expression": "((((((((((((0x37)||(91))%997))<=(!(016)))%997))+(((((((0x38)/(1))%997))*((((075)*(0x50))%997)))%997)))%997))==(((((((!(0x1c))>((((0x36)/(12))%997)))%997))+(+((((025)==(0x34))%997))))%997)))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  store 1, %v0\n  br 55, %sc_end_2, %sc_rhs_1\n%sc_rhs_1:\n  %t0 = ne 91, 0\n  store %t0, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t1 = load %v0\n  %t2 = mod %t1, 997\n  %t3 = eq 14, 0\n  %t4 = le %t2, %t3\n  %t5 = mod %t4, 997\n  %t6 = div 56, 1\n  %t7 = mod %t6, 997\n  %t8 = mul 61, 80\n  %t9 = mod %t8, 997\n  %t10 = mul %t7, %t9\n  %t11 = mod %t10, 997\n  %t12 = add %t5, %t11\n  %t13 = mod %t12, 997\n  %t14 = eq 28, 0\n  %t15 = div 54, 12\n  %t16 = mod %t15, 997\n  %t17 = gt %t14, %t16\n  %t18 = mod %t17, 997\n  %t19 = eq 21, 52\n  %t20 = mod %t19, 997\n  %t21 = add %t18, %t20\n  %t22 = mod %t21, 997\n  %t23 = eq %t13, %t22\n  %t24 = mod %t23, 997\n  ret %t24\n}\n"
+  },
+  {
+    "expression": "+(((((((+(0x3c))==((((072)!=(38))%997)))%997))==(((((((30)%(11))%997))!=((((013)||(91))%997)))%997)))%997))",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %t0 = ne 58, 38\n  %t1 = mod %t0, 997\n  %t2 = eq 60, %t1\n  %t3 = mod %t2, 997\n  %t4 = mod 30, 11\n  %t5 = mod %t4, 997\n  store 1, %v0\n  br 11, %sc_end_2, %sc_rhs_1\n%sc_rhs_1:\n  %t6 = ne 91, 0\n  store %t6, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t7 = load %v0\n  %t8 = mod %t7, 997\n  %t9 = ne %t5, %t8\n  %t10 = mod %t9, 997\n  %t11 = eq %t3, %t10\n  %t12 = mod %t11, 997\n  ret %t12\n}\n"
+  },
+  {
+    "expression": "(((+(((((((061)%(2))%997))>((((0x2d)<=(78))%997)))%997)))+((((((((((0111)||(0111))%997))!=(!(025)))%997))||(((((((042)!=(77))%997))-((((47)-(62))%997)))%997)))%997)))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  %t0 = mod 49, 2\n  %t1 = mod %t0, 997\n  %t2 = le 45, 78\n  %t3 = mod %t2, 997\n  %t4 = gt %t1, %t3\n  %t5 = mod %t4, 997\n  store 1, %v0\n  br 73, %sc_end_2, %sc_rhs_1\n%sc_rhs_1:\n  %t6 = ne 73, 0\n  store %t6, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t7 = load %v0\n  %t8 = mod %t7, 997\n  %t9 = eq 21, 0\n  %t10 = ne %t8, %t9\n  %t11 = mod %t10, 997\n  store 1, %v1\n  br %t11, %sc_end_4, %sc_rhs_3\n%sc_rhs_3:\n  %t12 = ne 34, 77\n  %t13 = mod %t12, 997\n  %t14 = sub 47, 62\n  %t15 = mod %t14, 997\n  %t16 = sub %t13, %t15\n  %t17 = mod %t16, 997\n  %t18 = ne %t17, 0\n  store %t18, %v1\n  jump %sc_end_4\n%sc_end_4:\n  %t19 = load %v1\n  %t20 = mod %t19, 997\n  %t21 = add %t5, %t20\n  %t22 = mod %t21, 997\n  ret %t22\n}\n"
+  },
+  {
+    "expression": "!(065)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = eq 53, 0\n  ret %t0\n}\n"
+  },
+  {
+    "expression": "(((0123)>(015))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = gt 83, 13\n  %t1 = mod %t0, 997\n  ret %t1\n}\n"
+  },
+  {
+    "expression": "((((((022)+(015))%997))!=(+(034)))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = add 18, 13\n  %t1 = mod %t0, 997\n  %t2 = ne %t1, 28\n  %t3 = mod %t2, 997\n  ret %t3\n}\n"
+  },
+  {
+    "expression": "(((32)%(19))%997)",
+    "gcc_i32": 13,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = mod 32, 19\n  %t1 = mod %t0, 997\n  ret %t1\n}\n"
+  },
+  {
+    "expression": "((((((((((((0x29)!=(0104))%997))==((((0x12)==(0104))%997)))%997))!=(((((((0x43)<(031))%997))*(-(063)))%997)))%997))-((((((((((0x2e)<=(0x14))%997))!=((((0x5b)/(6))%997)))%997))/(23))%997)))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = ne 41, 68\n  %t1 = mod %t0, 997\n  %t2 = eq 18, 68\n  %t3 = mod %t2, 997\n  %t4 = eq %t1, %t3\n  %t5 = mod %t4, 997\n  %t6 = lt 67, 25\n  %t7 = mod %t6, 997\n  %t8 = sub 0, 51\n  %t9 = mul %t7, %t8\n  %t10 = mod %t9, 997\n  %t11 = ne %t5, %t10\n  %t12 = mod %t11, 997\n  %t13 = le 46, 20\n  %t14 = mod %t13, 997\n  %t15 = div 91, 6\n  %t16 = mod %t15, 997\n  %t17 = ne %t14, %t16\n  %t18 = mod %t17, 997\n  %t19 = div %t18, 23\n  %t20 = mod %t19, 997\n  %t21 = sub %t12, %t20\n  %t22 = mod %t21, 997\n  ret %t22\n}\n"
+  },
+  {
+    "expression": "+((((((((((16)>=(0x40))%997))<=((((64)<(053))%997)))%997))+(((((((9)||(0x27))%997))!=((((52)>(0x4c))%997)))%997)))%997))",
+    "gcc_i32": 2,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %t0 = ge 16, 64\n  %t1 = mod %t0, 997\n  %t2 = lt 64, 43\n  %t3 = mod %t2, 997\n  %t4 = le %t1, %t3\n  %t5 = mod %t4, 997\n  store 1, %v0\n  br 9, %sc_end_2, %sc_rhs_1\n%sc_rhs_1:\n  %t6 = ne 39, 0\n  store %t6, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t7 = load %v0\n  %t8 = mod %t7, 997\n  %t9 = gt 52, 76\n  %t10 = mod %t9, 997\n  %t11 = ne %t8, %t10\n  %t12 = mod %t11, 997\n  %t13 = add %t5, %t12\n  %t14 = mod %t13, 997\n  ret %t14\n}\n"
+  },
+  {
+    "expression": "-((((((((((74)||(020))%997))!=(-(05)))%997))%(2))%997))",
+    "gcc_i32": -1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  store 1, %v0\n  br 74, %sc_end_2, %sc_rhs_1\n%sc_rhs_1:\n  %t0 = ne 16, 0\n  store %t0, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t1 = load %v0\n  %t2 = mod %t1, 997\n  %t3 = sub 0, 5\n  %t4 = ne %t2, %t3\n  %t5 = mod %t4, 997\n  %t6 = mod %t5, 2\n  %t7 = mod %t6, 997\n  %t8 = sub 0, %t7\n  ret %t8\n}\n"
+  },
+  {
+    "expression": "((((((+((((0x20)%(8))%997)))*((((+(0x12))>=((((0104)&&(0x46))%997)))%997)))%997))<=(-(+(-(021)))))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %t0 = mod 32, 8\n  %t1 = mod %t0, 997\n  store 0, %v0\n  br 68, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t2 = ne 70, 0\n  store %t2, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t3 = load %v0\n  %t4 = mod %t3, 997\n  %t5 = ge 18, %t4\n  %t6 = mod %t5, 997\n  %t7 = mul %t1, %t6\n  %t8 = mod %t7, 997\n  %t9 = sub 0, 17\n  %t10 = sub 0, %t9\n  %t11 = le %t8, %t10\n  %t12 = mod %t11, 997\n  ret %t12\n}\n"
+  },
+  {
+    "expression": "-((((((((((0113)>(0120))%997))>((((0x1d)*(0101))%997)))%997))>=(((((((32)/(6))%997))/(6))%997)))%997))",
+    "gcc_i32": -1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = gt 75, 80\n  %t1 = mod %t0, 997\n  %t2 = mul 29, 65\n  %t3 = mod %t2, 997\n  %t4 = gt %t1, %t3\n  %t5 = mod %t4, 997\n  %t6 = div 32, 6\n  %t7 = mod %t6, 997\n  %t8 = div %t7, 6\n  %t9 = mod %t8, 997\n  %t10 = ge %t5, %t9\n  %t11 = mod %t10, 997\n  %t12 = sub 0, %t11\n  ret %t12\n}\n"
+  },
+  {
+    "expression": "(((!(+(-(0131))))>=(+(((((((0x4f)==(78))%997))!=((((033)/(2))%997)))%997))))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = sub 0, 89\n  %t1 = eq %t0, 0\n  %t2 = eq 79, 78\n  %t3 = mod %t2, 997\n  %t4 = div 27, 2\n  %t5 = mod %t4, 997\n  %t6 = ne %t3, %t5\n  %t7 = mod %t6, 997\n  %t8 = ge %t1, %t7\n  %t9 = mod %t8, 997\n  ret %t9\n}\n"
+  },
+  {
+    "expression": "(((!(((((((0x34)/(21))%997))>=((((0x31)!=(051))%997)))%997)))<((((((((((0x25)!=(0x34))%997))>=((((0x39)&&(88))%997)))%997))+((((!(0xd))%(2))%997)))%997)))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %t0 = div 52, 21\n  %t1 = mod %t0, 997\n  %t2 = ne 49, 41\n  %t3 = mod %t2, 997\n  %t4 = ge %t1, %t3\n  %t5 = mod %t4, 997\n  %t6 = eq %t5, 0\n  %t7 = ne 37, 52\n  %t8 = mod %t7, 997\n  store 0, %v0\n  br 57, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t9 = ne 88, 0\n  store %t9, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t10 = load %v0\n  %t11 = mod %t10, 997\n  %t12 = ge %t8, %t11\n  %t13 = mod %t12, 997\n  %t14 = eq 13, 0\n  %t15 = mod %t14, 2\n  %t16 = mod %t15, 997\n  %t17 = add %t13, %t16\n  %t18 = mod %t17, 997\n  %t19 = lt %t6, %t18\n  %t20 = mod %t19, 997\n  ret %t20\n}\n"
+  },
+  {
+    "expression": "((((((!(061))&&(-(0x8)))%997))<=(((((((0x5f)<=(0x1d))%997))>((((56)==(0x44))%997)))%997)))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %t0 = eq 49, 0\n  store 0, %v0\n  br %t0, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t1 = sub 0, 8\n  %t2 = ne %t1, 0\n  store %t2, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t3 = load %v0\n  %t4 = mod %t3, 997\n  %t5 = le 95, 29\n  %t6 = mod %t5, 997\n  %t7 = eq 56, 68\n  %t8 = mod %t7, 997\n  %t9 = gt %t6, %t8\n  %t10 = mod %t9, 997\n  %t11 = le %t4, %t10\n  %t12 = mod %t11, 997\n  ret %t12\n}\n"
+  },
+  {
+    "expression": "!((((061)!=(66))%997))",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = ne 49, 66\n  %t1 = mod %t0, 997\n  %t2 = eq %t1, 0\n  ret %t2\n}\n"
+  },
+  {
+    "expression": "((((((99)/(4))%997))==((((36)!=(0131))%997)))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = div 99, 4\n  %t1 = mod %t0, 997\n  %t2 = ne 36, 89\n  %t3 = mod %t2, 997\n  %t4 = eq %t1, %t3\n  %t5 = mod %t4, 997\n  ret %t5\n}\n"
+  },
+  {
+    "expression": "(((0102)<(19))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = lt 66, 19\n  %t1 = mod %t0, 997\n  ret %t1\n}\n"
+  },
+  {
+    "expression": "(((+(!((((0105)||(045))%997))))||((((!((((072)/(6))%997)))+(((((((44)/(7))%997))<(!(69)))%997)))%997)))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  store 1, %v0\n  br 69, %sc_end_2, %sc_rhs_1\n%sc_rhs_1:\n  %t0 = ne 37, 0\n  store %t0, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t1 = load %v0\n  %t2 = mod %t1, 997\n  %t3 = eq %t2, 0\n  store 1, %v1\n  br %t3, %sc_end_4, %sc_rhs_3\n%sc_rhs_3:\n  %t4 = div 58, 6\n  %t5 = mod %t4, 997\n  %t6 = eq %t5, 0\n  %t7 = div 44, 7\n  %t8 = mod %t7, 997\n  %t9 = eq 69, 0\n  %t10 = lt %t8, %t9\n  %t11 = mod %t10, 997\n  %t12 = add %t6, %t11\n  %t13 = mod %t12, 997\n  %t14 = ne %t13, 0\n  store %t14, %v1\n  jump %sc_end_4\n%sc_end_4:\n  %t15 = load %v1\n  %t16 = mod %t15, 997\n  ret %t16\n}\n"
+  },
+  {
+    "expression": "(((0125)&&(12))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  store 0, %v0\n  br 85, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t0 = ne 12, 0\n  store %t0, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t1 = load %v0\n  %t2 = mod %t1, 997\n  ret %t2\n}\n"
+  },
+  {
+    "expression": "((((((71)!=(020))%997))>=((((47)%(2))%997)))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = ne 71, 16\n  %t1 = mod %t0, 997\n  %t2 = mod 47, 2\n  %t3 = mod %t2, 997\n  %t4 = ge %t1, %t3\n  %t5 = mod %t4, 997\n  ret %t5\n}\n"
+  },
+  {
+    "expression": "((((((0130)%(1))%997))||((((026)&&(100))%997)))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  %t0 = mod 88, 1\n  %t1 = mod %t0, 997\n  store 1, %v0\n  br %t1, %sc_end_2, %sc_rhs_1\n%sc_rhs_1:\n  store 0, %v1\n  br 22, %sc_rhs_3, %sc_end_4\n%sc_end_2:\n  %t6 = load %v0\n  %t7 = mod %t6, 997\n  ret %t7\n%sc_rhs_3:\n  %t2 = ne 100, 0\n  store %t2, %v1\n  jump %sc_end_4\n%sc_end_4:\n  %t3 = load %v1\n  %t4 = mod %t3, 997\n  %t5 = ne %t4, 0\n  store %t5, %v0\n  jump %sc_end_2\n}\n"
+  },
+  {
+    "expression": "((((((27)!=(0xb))%997))/(8))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = ne 27, 11\n  %t1 = mod %t0, 997\n  %t2 = div %t1, 8\n  %t3 = mod %t2, 997\n  ret %t3\n}\n"
+  },
+  {
+    "expression": "-((((+(077))==((((0x31)+(74))%997)))%997))",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = add 49, 74\n  %t1 = mod %t0, 997\n  %t2 = eq 63, %t1\n  %t3 = mod %t2, 997\n  %t4 = sub 0, %t3\n  ret %t4\n}\n"
+  },
+  {
+    "expression": "(((0x5b)<=(0x24))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = le 91, 36\n  %t1 = mod %t0, 997\n  ret %t1\n}\n"
+  },
+  {
+    "expression": "(((75)<=(030))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = le 75, 24\n  %t1 = mod %t0, 997\n  ret %t1\n}\n"
+  },
+  {
+    "expression": "+(88)",
+    "gcc_i32": 88,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  ret 88\n}\n"
+  },
+  {
+    "expression": "((((((((((((0x7)+(012))%997))-((((0x16)+(072))%997)))%997))!=(!((((055)>=(0xc))%997))))%997))||((((((((((0x4c)<=(0134))%997))<=(+(0142)))%997))>(-((((0x5)*(073))%997))))%997)))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %t0 = add 7, 10\n  %t1 = mod %t0, 997\n  %t2 = add 22, 58\n  %t3 = mod %t2, 997\n  %t4 = sub %t1, %t3\n  %t5 = mod %t4, 997\n  %t6 = ge 45, 12\n  %t7 = mod %t6, 997\n  %t8 = eq %t7, 0\n  %t9 = ne %t5, %t8\n  %t10 = mod %t9, 997\n  store 1, %v0\n  br %t10, %sc_end_2, %sc_rhs_1\n%sc_rhs_1:\n  %t11 = le 76, 92\n  %t12 = mod %t11, 997\n  %t13 = le %t12, 98\n  %t14 = mod %t13, 997\n  %t15 = mul 5, 59\n  %t16 = mod %t15, 997\n  %t17 = sub 0, %t16\n  %t18 = gt %t14, %t17\n  %t19 = mod %t18, 997\n  %t20 = ne %t19, 0\n  store %t20, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t21 = load %v0\n  %t22 = mod %t21, 997\n  ret %t22\n}\n"
+  },
+  {
+    "expression": "((((((031)-(0137))%997))==((((94)>(0105))%997)))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = sub 25, 95\n  %t1 = mod %t0, 997\n  %t2 = gt 94, 69\n  %t3 = mod %t2, 997\n  %t4 = eq %t1, %t3\n  %t5 = mod %t4, 997\n  ret %t5\n}\n"
+  },
+  {
+    "expression": "(((0x5b)%(19))%997)",
+    "gcc_i32": 15,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = mod 91, 19\n  %t1 = mod %t0, 997\n  ret %t1\n}\n"
+  },
+  {
+    "expression": "!((((013)&&(93))%997))",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  store 0, %v0\n  br 11, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t0 = ne 93, 0\n  store %t0, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t1 = load %v0\n  %t2 = mod %t1, 997\n  %t3 = eq %t2, 0\n  ret %t3\n}\n"
+  },
+  {
+    "expression": "(((35)>=(0x14))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = ge 35, 20\n  %t1 = mod %t0, 997\n  ret %t1\n}\n"
+  },
+  {
+    "expression": "(((-(0102))>=((((031)+(0x25))%997)))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = sub 0, 66\n  %t1 = add 25, 37\n  %t2 = mod %t1, 997\n  %t3 = ge %t0, %t2\n  %t4 = mod %t3, 997\n  ret %t4\n}\n"
+  },
+  {
+    "expression": "(((070)%(9))%997)",
+    "gcc_i32": 2,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = mod 56, 9\n  %t1 = mod %t0, 997\n  ret %t1\n}\n"
+  },
+  {
+    "expression": "(((-(0x3d))*((((071)==(0107))%997)))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = sub 0, 61\n  %t1 = eq 57, 71\n  %t2 = mod %t1, 997\n  %t3 = mul %t0, %t2\n  %t4 = mod %t3, 997\n  ret %t4\n}\n"
+  },
+  {
+    "expression": "!((((((((((036)&&(027))%997))-((((31)<=(040))%997)))%997))<=((((!(0x19))>=((((0x28)||(03))%997)))%997)))%997))",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  store 0, %v0\n  br 30, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t0 = ne 23, 0\n  store %t0, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t1 = load %v0\n  %t2 = mod %t1, 997\n  %t3 = le 31, 32\n  %t4 = mod %t3, 997\n  %t5 = sub %t2, %t4\n  %t6 = mod %t5, 997\n  %t7 = eq 25, 0\n  store 1, %v1\n  br 40, %sc_end_4, %sc_rhs_3\n%sc_rhs_3:\n  %t8 = ne 3, 0\n  store %t8, %v1\n  jump %sc_end_4\n%sc_end_4:\n  %t9 = load %v1\n  %t10 = mod %t9, 997\n  %t11 = ge %t7, %t10\n  %t12 = mod %t11, 997\n  %t13 = le %t6, %t12\n  %t14 = mod %t13, 997\n  %t15 = eq %t14, 0\n  ret %t15\n}\n"
+  },
+  {
+    "expression": "(((((((((0x45)+(0xc))%997))-((((0x33)==(51))%997)))%997))&&((((-(28))/(10))%997)))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %t0 = add 69, 12\n  %t1 = mod %t0, 997\n  %t2 = eq 51, 51\n  %t3 = mod %t2, 997\n  %t4 = sub %t1, %t3\n  %t5 = mod %t4, 997\n  store 0, %v0\n  br %t5, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t6 = sub 0, 28\n  %t7 = div %t6, 10\n  %t8 = mod %t7, 997\n  %t9 = ne %t8, 0\n  store %t9, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t10 = load %v0\n  %t11 = mod %t10, 997\n  ret %t11\n}\n"
+  },
+  {
+    "expression": "(((((((((042)||(037))%997))/(18))%997))-(-((((0x4a)<=(0x12))%997))))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  store 1, %v0\n  br 34, %sc_end_2, %sc_rhs_1\n%sc_rhs_1:\n  %t0 = ne 31, 0\n  store %t0, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t1 = load %v0\n  %t2 = mod %t1, 997\n  %t3 = div %t2, 18\n  %t4 = mod %t3, 997\n  %t5 = le 74, 18\n  %t6 = mod %t5, 997\n  %t7 = sub 0, %t6\n  %t8 = sub %t4, %t7\n  %t9 = mod %t8, 997\n  ret %t9\n}\n"
+  },
+  {
+    "expression": "(((((((((+(65))/(19))%997))!=(((((((02)||(0x64))%997))&&((((02)||(58))%997)))%997)))%997))&&((((((((((58)*(0x13))%997))>((((046)<(0x5f))%997)))%997))&&(((((((5)*(87))%997))<=((((0x1b)>(8))%997)))%997)))%997)))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  %t0 = div 65, 19\n  %t1 = mod %t0, 997\n  store 1, %v0\n  br 2, %sc_end_2, %sc_rhs_1\n%sc_rhs_1:\n  %t2 = ne 100, 0\n  store %t2, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t3 = load %v0\n  %t4 = mod %t3, 997\n  store 0, %v1\n  br %t4, %sc_rhs_3, %sc_end_4\n%sc_rhs_3:\n  store 1, %v2\n  br 2, %sc_end_6, %sc_rhs_5\n%sc_end_4:\n  %t9 = load %v1\n  %t10 = mod %t9, 997\n  %t11 = ne %t1, %t10\n  %t12 = mod %t11, 997\n  store 0, %v3\n  br %t12, %sc_rhs_7, %sc_end_8\n%sc_rhs_5:\n  %t5 = ne 58, 0\n  store %t5, %v2\n  jump %sc_end_6\n%sc_end_6:\n  %t6 = load %v2\n  %t7 = mod %t6, 997\n  %t8 = ne %t7, 0\n  store %t8, %v1\n  jump %sc_end_4\n%sc_rhs_7:\n  %t13 = mul 58, 19\n  %t14 = mod %t13, 997\n  %t15 = lt 38, 95\n  %t16 = mod %t15, 997\n  %t17 = gt %t14, %t16\n  %t18 = mod %t17, 997\n  store 0, %v4\n  br %t18, %sc_rhs_9, %sc_end_10\n%sc_end_8:\n  %t29 = load %v3\n  %t30 = mod %t29, 997\n  ret %t30\n%sc_rhs_9:\n  %t19 = mul 5, 87\n  %t20 = mod %t19, 997\n  %t21 = gt 27, 8\n  %t22 = mod %t21, 997\n  %t23 = le %t20, %t22\n  %t24 = mod %t23, 997\n  %t25 = ne %t24, 0\n  store %t25, %v4\n  jump %sc_end_10\n%sc_end_10:\n  %t26 = load %v4\n  %t27 = mod %t26, 997\n  %t28 = ne %t27, 0\n  store %t28, %v3\n  jump %sc_end_8\n}\n"
+  },
+  {
+    "expression": "-((((((((((32)-(6))%997))!=(+(7)))%997))+(-((((0105)>(0x0))%997))))%997))",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = sub 32, 6\n  %t1 = mod %t0, 997\n  %t2 = ne %t1, 7\n  %t3 = mod %t2, 997\n  %t4 = gt 69, 0\n  %t5 = mod %t4, 997\n  %t6 = sub 0, %t5\n  %t7 = add %t3, %t6\n  %t8 = mod %t7, 997\n  %t9 = sub 0, %t8\n  ret %t9\n}\n"
+  },
+  {
+    "expression": "(((3)!=(0135))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = ne 3, 93\n  %t1 = mod %t0, 997\n  ret %t1\n}\n"
+  },
+  {
+    "expression": "(((((((((033)||(30))%997))%(15))%997))<=(-(-(0))))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  store 1, %v0\n  br 27, %sc_end_2, %sc_rhs_1\n%sc_rhs_1:\n  %t0 = ne 30, 0\n  store %t0, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t1 = load %v0\n  %t2 = mod %t1, 997\n  %t3 = mod %t2, 15\n  %t4 = mod %t3, 997\n  %t5 = sub 0, 0\n  %t6 = sub 0, %t5\n  %t7 = le %t4, %t6\n  %t8 = mod %t7, 997\n  ret %t8\n}\n"
+  },
+  {
+    "expression": "(((((((((76)%(18))%997))<=((((0x4c)-(010))%997)))%997))-((((+(0x3e))<((((065)%(19))%997)))%997)))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = mod 76, 18\n  %t1 = mod %t0, 997\n  %t2 = sub 76, 8\n  %t3 = mod %t2, 997\n  %t4 = le %t1, %t3\n  %t5 = mod %t4, 997\n  %t6 = mod 53, 19\n  %t7 = mod %t6, 997\n  %t8 = lt 62, %t7\n  %t9 = mod %t8, 997\n  %t10 = sub %t5, %t9\n  %t11 = mod %t10, 997\n  ret %t11\n}\n"
+  },
+  {
+    "expression": "+(+((((61)/(11))%997)))",
+    "gcc_i32": 5,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = div 61, 11\n  %t1 = mod %t0, 997\n  ret %t1\n}\n"
+  },
+  {
+    "expression": "(((0117)!=(016))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = ne 79, 14\n  %t1 = mod %t0, 997\n  ret %t1\n}\n"
+  },
+  {
+    "expression": "(((57)*(0105))%997)",
+    "gcc_i32": 942,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = mul 57, 69\n  %t1 = mod %t0, 997\n  ret %t1\n}\n"
+  },
+  {
+    "expression": "((((((0x53)!=(0137))%997))<((((23)==(0104))%997)))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = ne 83, 95\n  %t1 = mod %t0, 997\n  %t2 = eq 23, 68\n  %t3 = mod %t2, 997\n  %t4 = lt %t1, %t3\n  %t5 = mod %t4, 997\n  ret %t5\n}\n"
+  },
+  {
+    "expression": "((((((0x4b)%(14))%997))<=((((98)<=(0127))%997)))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = mod 75, 14\n  %t1 = mod %t0, 997\n  %t2 = le 98, 87\n  %t3 = mod %t2, 997\n  %t4 = le %t1, %t3\n  %t5 = mod %t4, 997\n  ret %t5\n}\n"
+  },
+  {
+    "expression": "(((04)-(0x45))%997)",
+    "gcc_i32": -65,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = sub 4, 69\n  %t1 = mod %t0, 997\n  ret %t1\n}\n"
+  },
+  {
+    "expression": "+(056)",
+    "gcc_i32": 46,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  ret 46\n}\n"
+  },
+  {
+    "expression": "((((((+((((1)&&(0x3e))%997)))<=(((((((54)<=(0x2e))%997))==(-(100)))%997)))%997))>(((((((-(42))&&((((0x32)==(26))%997)))%997))==(((((((98)<=(0x12))%997))-((((17)/(6))%997)))%997)))%997)))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  store 0, %v0\n  br 1, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t0 = ne 62, 0\n  store %t0, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t1 = load %v0\n  %t2 = mod %t1, 997\n  %t3 = le 54, 46\n  %t4 = mod %t3, 997\n  %t5 = sub 0, 100\n  %t6 = eq %t4, %t5\n  %t7 = mod %t6, 997\n  %t8 = le %t2, %t7\n  %t9 = mod %t8, 997\n  %t10 = sub 0, 42\n  store 0, %v1\n  br %t10, %sc_rhs_3, %sc_end_4\n%sc_rhs_3:\n  %t11 = eq 50, 26\n  %t12 = mod %t11, 997\n  %t13 = ne %t12, 0\n  store %t13, %v1\n  jump %sc_end_4\n%sc_end_4:\n  %t14 = load %v1\n  %t15 = mod %t14, 997\n  %t16 = le 98, 18\n  %t17 = mod %t16, 997\n  %t18 = div 17, 6\n  %t19 = mod %t18, 997\n  %t20 = sub %t17, %t19\n  %t21 = mod %t20, 997\n  %t22 = eq %t15, %t21\n  %t23 = mod %t22, 997\n  %t24 = gt %t9, %t23\n  %t25 = mod %t24, 997\n  ret %t25\n}\n"
+  },
+  {
+    "expression": "(((037)==(0132))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = eq 31, 90\n  %t1 = mod %t0, 997\n  ret %t1\n}\n"
+  },
+  {
+    "expression": "(((((((((052)!=(035))%997))<=((((0110)!=(050))%997)))%997))+((((+(15))||((((0106)>=(63))%997)))%997)))%997)",
+    "gcc_i32": 2,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %t0 = ne 42, 29\n  %t1 = mod %t0, 997\n  %t2 = ne 72, 40\n  %t3 = mod %t2, 997\n  %t4 = le %t1, %t3\n  %t5 = mod %t4, 997\n  store 1, %v0\n  br 15, %sc_end_2, %sc_rhs_1\n%sc_rhs_1:\n  %t6 = ge 70, 63\n  %t7 = mod %t6, 997\n  %t8 = ne %t7, 0\n  store %t8, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t9 = load %v0\n  %t10 = mod %t9, 997\n  %t11 = add %t5, %t10\n  %t12 = mod %t11, 997\n  ret %t12\n}\n"
+  },
+  {
+    "expression": "(((60)&&(0x48))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  store 0, %v0\n  br 60, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t0 = ne 72, 0\n  store %t0, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t1 = load %v0\n  %t2 = mod %t1, 997\n  ret %t2\n}\n"
+  },
+  {
+    "expression": "((((((0x60)<(90))%997))%(3))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = lt 96, 90\n  %t1 = mod %t0, 997\n  %t2 = mod %t1, 3\n  %t3 = mod %t2, 997\n  ret %t3\n}\n"
+  },
+  {
+    "expression": "((((((((((((0x51)>=(72))%997))-((((29)!=(0140))%997)))%997))==(!((((0x13)<(28))%997))))%997))>=((((((((((03)!=(67))%997))%(3))%997))/(6))%997)))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = ge 81, 72\n  %t1 = mod %t0, 997\n  %t2 = ne 29, 96\n  %t3 = mod %t2, 997\n  %t4 = sub %t1, %t3\n  %t5 = mod %t4, 997\n  %t6 = lt 19, 28\n  %t7 = mod %t6, 997\n  %t8 = eq %t7, 0\n  %t9 = eq %t5, %t8\n  %t10 = mod %t9, 997\n  %t11 = ne 3, 67\n  %t12 = mod %t11, 997\n  %t13 = mod %t12, 3\n  %t14 = mod %t13, 997\n  %t15 = div %t14, 6\n  %t16 = mod %t15, 997\n  %t17 = ge %t10, %t16\n  %t18 = mod %t17, 997\n  ret %t18\n}\n"
+  },
+  {
+    "expression": "(((065)==(24))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = eq 53, 24\n  %t1 = mod %t0, 997\n  ret %t1\n}\n"
+  },
+  {
+    "expression": "(((-(+(012)))==(((((((0x50)-(043))%997))>=((((78)||(0100))%997)))%997)))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %t0 = sub 0, 10\n  %t1 = sub 80, 35\n  %t2 = mod %t1, 997\n  store 1, %v0\n  br 78, %sc_end_2, %sc_rhs_1\n%sc_rhs_1:\n  %t3 = ne 64, 0\n  store %t3, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t4 = load %v0\n  %t5 = mod %t4, 997\n  %t6 = ge %t2, %t5\n  %t7 = mod %t6, 997\n  %t8 = eq %t0, %t7\n  %t9 = mod %t8, 997\n  ret %t9\n}\n"
+  },
+  {
+    "expression": "(((52)%(22))%997)",
+    "gcc_i32": 8,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = mod 52, 22\n  %t1 = mod %t0, 997\n  ret %t1\n}\n"
+  },
+  {
+    "expression": "(((((((((0x13)>(0x50))%997))!=((((50)!=(0x14))%997)))%997))>(((((((0112)>=(0x2f))%997))==((((0117)||(99))%997)))%997)))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %t0 = gt 19, 80\n  %t1 = mod %t0, 997\n  %t2 = ne 50, 20\n  %t3 = mod %t2, 997\n  %t4 = ne %t1, %t3\n  %t5 = mod %t4, 997\n  %t6 = ge 74, 47\n  %t7 = mod %t6, 997\n  store 1, %v0\n  br 79, %sc_end_2, %sc_rhs_1\n%sc_rhs_1:\n  %t8 = ne 99, 0\n  store %t8, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t9 = load %v0\n  %t10 = mod %t9, 997\n  %t11 = eq %t7, %t10\n  %t12 = mod %t11, 997\n  %t13 = gt %t5, %t12\n  %t14 = mod %t13, 997\n  ret %t14\n}\n"
+  },
+  {
+    "expression": "((((((0120)&&(0x39))%997))!=((((47)/(23))%997)))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  store 0, %v0\n  br 80, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t0 = ne 57, 0\n  store %t0, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t1 = load %v0\n  %t2 = mod %t1, 997\n  %t3 = div 47, 23\n  %t4 = mod %t3, 997\n  %t5 = ne %t2, %t4\n  %t6 = mod %t5, 997\n  ret %t6\n}\n"
+  },
+  {
+    "expression": "(((+(((((((33)%(21))%997))<=((((03)%(21))%997)))%997)))&&((((((((((037)>=(0x35))%997))/(9))%997))&&(((((((0x3d)*(92))%997))*((((50)!=(94))%997)))%997)))%997)))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  %t0 = mod 33, 21\n  %t1 = mod %t0, 997\n  %t2 = mod 3, 21\n  %t3 = mod %t2, 997\n  %t4 = le %t1, %t3\n  %t5 = mod %t4, 997\n  store 0, %v0\n  br %t5, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t6 = ge 31, 53\n  %t7 = mod %t6, 997\n  %t8 = div %t7, 9\n  %t9 = mod %t8, 997\n  store 0, %v1\n  br %t9, %sc_rhs_3, %sc_end_4\n%sc_end_2:\n  %t20 = load %v0\n  %t21 = mod %t20, 997\n  ret %t21\n%sc_rhs_3:\n  %t10 = mul 61, 92\n  %t11 = mod %t10, 997\n  %t12 = ne 50, 94\n  %t13 = mod %t12, 997\n  %t14 = mul %t11, %t13\n  %t15 = mod %t14, 997\n  %t16 = ne %t15, 0\n  store %t16, %v1\n  jump %sc_end_4\n%sc_end_4:\n  %t17 = load %v1\n  %t18 = mod %t17, 997\n  %t19 = ne %t18, 0\n  store %t19, %v0\n  jump %sc_end_2\n}\n"
+  },
+  {
+    "expression": "(((!(((((((0x62)/(1))%997))-(-(037)))%997)))==(-(((((((0x2)%(18))%997))!=((((066)==(0125))%997)))%997))))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = div 98, 1\n  %t1 = mod %t0, 997\n  %t2 = sub 0, 31\n  %t3 = sub %t1, %t2\n  %t4 = mod %t3, 997\n  %t5 = eq %t4, 0\n  %t6 = mod 2, 18\n  %t7 = mod %t6, 997\n  %t8 = eq 54, 85\n  %t9 = mod %t8, 997\n  %t10 = ne %t7, %t9\n  %t11 = mod %t10, 997\n  %t12 = sub 0, %t11\n  %t13 = eq %t5, %t12\n  %t14 = mod %t13, 997\n  ret %t14\n}\n"
+  },
+  {
+    "expression": "(((+(53))==((((0x11)<(71))%997)))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = lt 17, 71\n  %t1 = mod %t0, 997\n  %t2 = eq 53, %t1\n  %t3 = mod %t2, 997\n  ret %t3\n}\n"
+  },
+  {
+    "expression": "((((((-((((0x22)!=(0x43))%997)))<=(((((((0x4a)+(21))%997))+((((065)+(97))%997)))%997)))%997))/(13))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = ne 34, 67\n  %t1 = mod %t0, 997\n  %t2 = sub 0, %t1\n  %t3 = add 74, 21\n  %t4 = mod %t3, 997\n  %t5 = add 53, 97\n  %t6 = mod %t5, 997\n  %t7 = add %t4, %t6\n  %t8 = mod %t7, 997\n  %t9 = le %t2, %t8\n  %t10 = mod %t9, 997\n  %t11 = div %t10, 13\n  %t12 = mod %t11, 997\n  ret %t12\n}\n"
+  },
+  {
+    "expression": "(((((((((76)>=(0x15))%997))%(10))%997))>=(((((((0x3f)!=(0x21))%997))>=((((4)*(0x13))%997)))%997)))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = ge 76, 21\n  %t1 = mod %t0, 997\n  %t2 = mod %t1, 10\n  %t3 = mod %t2, 997\n  %t4 = ne 63, 33\n  %t5 = mod %t4, 997\n  %t6 = mul 4, 19\n  %t7 = mod %t6, 997\n  %t8 = ge %t5, %t7\n  %t9 = mod %t8, 997\n  %t10 = ge %t3, %t9\n  %t11 = mod %t10, 997\n  ret %t11\n}\n"
+  },
+  {
+    "expression": "+((((036)&&(76))%997))",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  store 0, %v0\n  br 30, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t0 = ne 76, 0\n  store %t0, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t1 = load %v0\n  %t2 = mod %t1, 997\n  ret %t2\n}\n"
+  },
+  {
+    "expression": "(((((((((0101)<=(0x46))%997))/(21))%997))/(22))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = le 65, 70\n  %t1 = mod %t0, 997\n  %t2 = div %t1, 21\n  %t3 = mod %t2, 997\n  %t4 = div %t3, 22\n  %t5 = mod %t4, 997\n  ret %t5\n}\n"
+  },
+  {
+    "expression": "((((((040)<(0140))%997))>((((0x15)<=(031))%997)))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = lt 32, 96\n  %t1 = mod %t0, 997\n  %t2 = le 21, 25\n  %t3 = mod %t2, 997\n  %t4 = gt %t1, %t3\n  %t5 = mod %t4, 997\n  ret %t5\n}\n"
+  },
+  {
+    "expression": "(((0xa)-(063))%997)",
+    "gcc_i32": -41,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = sub 10, 51\n  %t1 = mod %t0, 997\n  ret %t1\n}\n"
+  },
+  {
+    "expression": "+(-(((((((0111)>=(80))%997))==((((1)%(22))%997)))%997)))",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = ge 73, 80\n  %t1 = mod %t0, 997\n  %t2 = mod 1, 22\n  %t3 = mod %t2, 997\n  %t4 = eq %t1, %t3\n  %t5 = mod %t4, 997\n  %t6 = sub 0, %t5\n  ret %t6\n}\n"
+  },
+  {
+    "expression": "(((037)!=(0x2d))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = ne 31, 45\n  %t1 = mod %t0, 997\n  ret %t1\n}\n"
+  },
+  {
+    "expression": "((((((076)&&(0xc))%997))/(22))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  store 0, %v0\n  br 62, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t0 = ne 12, 0\n  store %t0, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t1 = load %v0\n  %t2 = mod %t1, 997\n  %t3 = div %t2, 22\n  %t4 = mod %t3, 997\n  ret %t4\n}\n"
+  },
+  {
+    "expression": "((((((((((((071)>=(33))%997))/(7))%997))==((((+(0x29))<((((0x42)+(0102))%997)))%997)))%997))>((((-((((035)>(63))%997)))<(((((((0120)>=(04))%997))&&((((50)!=(33))%997)))%997)))%997)))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %t0 = ge 57, 33\n  %t1 = mod %t0, 997\n  %t2 = div %t1, 7\n  %t3 = mod %t2, 997\n  %t4 = add 66, 66\n  %t5 = mod %t4, 997\n  %t6 = lt 41, %t5\n  %t7 = mod %t6, 997\n  %t8 = eq %t3, %t7\n  %t9 = mod %t8, 997\n  %t10 = gt 29, 63\n  %t11 = mod %t10, 997\n  %t12 = sub 0, %t11\n  %t13 = ge 80, 4\n  %t14 = mod %t13, 997\n  store 0, %v0\n  br %t14, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t15 = ne 50, 33\n  %t16 = mod %t15, 997\n  %t17 = ne %t16, 0\n  store %t17, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t18 = load %v0\n  %t19 = mod %t18, 997\n  %t20 = lt %t12, %t19\n  %t21 = mod %t20, 997\n  %t22 = gt %t9, %t21\n  %t23 = mod %t22, 997\n  ret %t23\n}\n"
+  },
+  {
+    "expression": "(((+(!((((0143)&&(061))%997))))>=(((((((!(0x3a))==((((03)<(0x11))%997)))%997))+((((!(0137))>=((((2)<=(87))%997)))%997)))%997)))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  store 0, %v0\n  br 99, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t0 = ne 49, 0\n  store %t0, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t1 = load %v0\n  %t2 = mod %t1, 997\n  %t3 = eq %t2, 0\n  %t4 = eq 58, 0\n  %t5 = lt 3, 17\n  %t6 = mod %t5, 997\n  %t7 = eq %t4, %t6\n  %t8 = mod %t7, 997\n  %t9 = eq 95, 0\n  %t10 = le 2, 87\n  %t11 = mod %t10, 997\n  %t12 = ge %t9, %t11\n  %t13 = mod %t12, 997\n  %t14 = add %t8, %t13\n  %t15 = mod %t14, 997\n  %t16 = ge %t3, %t15\n  %t17 = mod %t16, 997\n  ret %t17\n}\n"
+  },
+  {
+    "expression": "(((!(((((((0xb)==(0117))%997))||((((0103)==(0x3b))%997)))%997)))||(+(((((((0xb)/(10))%997))>((((0x41)&&(00))%997)))%997))))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %t0 = eq 11, 79\n  %t1 = mod %t0, 997\n  store 1, %v0\n  br %t1, %sc_end_2, %sc_rhs_1\n%sc_rhs_1:\n  %t2 = eq 67, 59\n  %t3 = mod %t2, 997\n  %t4 = ne %t3, 0\n  store %t4, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t5 = load %v0\n  %t6 = mod %t5, 997\n  %t7 = eq %t6, 0\n  store 1, %v1\n  br %t7, %sc_end_4, %sc_rhs_3\n%sc_rhs_3:\n  %t8 = div 11, 10\n  %t9 = mod %t8, 997\n  store 0, %v2\n  br 65, %sc_rhs_5, %sc_end_6\n%sc_end_4:\n  %t16 = load %v1\n  %t17 = mod %t16, 997\n  ret %t17\n%sc_rhs_5:\n  %t10 = ne 0, 0\n  store %t10, %v2\n  jump %sc_end_6\n%sc_end_6:\n  %t11 = load %v2\n  %t12 = mod %t11, 997\n  %t13 = gt %t9, %t12\n  %t14 = mod %t13, 997\n  %t15 = ne %t14, 0\n  store %t15, %v1\n  jump %sc_end_4\n}\n"
+  },
+  {
+    "expression": "!((((((((((073)>=(036))%997))<((((0x23)-(0x0))%997)))%997))+(((((((0x60)-(65))%997))<((((063)+(21))%997)))%997)))%997))",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = ge 59, 30\n  %t1 = mod %t0, 997\n  %t2 = sub 35, 0\n  %t3 = mod %t2, 997\n  %t4 = lt %t1, %t3\n  %t5 = mod %t4, 997\n  %t6 = sub 96, 65\n  %t7 = mod %t6, 997\n  %t8 = add 51, 21\n  %t9 = mod %t8, 997\n  %t10 = lt %t7, %t9\n  %t11 = mod %t10, 997\n  %t12 = add %t5, %t11\n  %t13 = mod %t12, 997\n  %t14 = eq %t13, 0\n  ret %t14\n}\n"
+  },
+  {
+    "expression": "(((!(0102))!=(!(040)))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = eq 66, 0\n  %t1 = eq 32, 0\n  %t2 = ne %t0, %t1\n  %t3 = mod %t2, 997\n  ret %t3\n}\n"
+  },
+  {
+    "expression": "+(!(((((((0x53)+(75))%997))<((((0x56)*(0133))%997)))%997)))",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = add 83, 75\n  %t1 = mod %t0, 997\n  %t2 = mul 86, 91\n  %t3 = mod %t2, 997\n  %t4 = lt %t1, %t3\n  %t5 = mod %t4, 997\n  %t6 = eq %t5, 0\n  ret %t6\n}\n"
+  },
+  {
+    "expression": "!((((0xb)&&(17))%997))",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  store 0, %v0\n  br 11, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t0 = ne 17, 0\n  store %t0, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t1 = load %v0\n  %t2 = mod %t1, 997\n  %t3 = eq %t2, 0\n  ret %t3\n}\n"
+  },
+  {
+    "expression": "(((((((((037)!=(48))%997))-((((0x27)||(0x8))%997)))%997))<(((((((0x54)>(027))%997))>((((0115)<=(0141))%997)))%997)))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %t0 = ne 31, 48\n  %t1 = mod %t0, 997\n  store 1, %v0\n  br 39, %sc_end_2, %sc_rhs_1\n%sc_rhs_1:\n  %t2 = ne 8, 0\n  store %t2, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t3 = load %v0\n  %t4 = mod %t3, 997\n  %t5 = sub %t1, %t4\n  %t6 = mod %t5, 997\n  %t7 = gt 84, 23\n  %t8 = mod %t7, 997\n  %t9 = le 77, 97\n  %t10 = mod %t9, 997\n  %t11 = gt %t8, %t10\n  %t12 = mod %t11, 997\n  %t13 = lt %t6, %t12\n  %t14 = mod %t13, 997\n  ret %t14\n}\n"
+  },
+  {
+    "expression": "((((((0x43)+(0x4e))%997))&&((((4)-(35))%997)))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %t0 = add 67, 78\n  %t1 = mod %t0, 997\n  store 0, %v0\n  br %t1, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t2 = sub 4, 35\n  %t3 = mod %t2, 997\n  %t4 = ne %t3, 0\n  store %t4, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t5 = load %v0\n  %t6 = mod %t5, 997\n  ret %t6\n}\n"
+  },
+  {
+    "expression": "(((!((((0x34)%(11))%997)))>=(((((((94)-(073))%997))||((((0130)<=(38))%997)))%997)))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %t0 = mod 52, 11\n  %t1 = mod %t0, 997\n  %t2 = eq %t1, 0\n  %t3 = sub 94, 59\n  %t4 = mod %t3, 997\n  store 1, %v0\n  br %t4, %sc_end_2, %sc_rhs_1\n%sc_rhs_1:\n  %t5 = le 88, 38\n  %t6 = mod %t5, 997\n  %t7 = ne %t6, 0\n  store %t7, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t8 = load %v0\n  %t9 = mod %t8, 997\n  %t10 = ge %t2, %t9\n  %t11 = mod %t10, 997\n  ret %t11\n}\n"
+  },
+  {
+    "expression": "((((((100)%(2))%997))||((((53)==(65))%997)))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %t0 = mod 100, 2\n  %t1 = mod %t0, 997\n  store 1, %v0\n  br %t1, %sc_end_2, %sc_rhs_1\n%sc_rhs_1:\n  %t2 = eq 53, 65\n  %t3 = mod %t2, 997\n  %t4 = ne %t3, 0\n  store %t4, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t5 = load %v0\n  %t6 = mod %t5, 997\n  ret %t6\n}\n"
+  },
+  {
+    "expression": "-(23)",
+    "gcc_i32": -23,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = sub 0, 23\n  ret %t0\n}\n"
+  },
+  {
+    "expression": "(((((((((076)+(12))%997))||((((0136)+(0x51))%997)))%997))%(1))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %t0 = add 62, 12\n  %t1 = mod %t0, 997\n  store 1, %v0\n  br %t1, %sc_end_2, %sc_rhs_1\n%sc_rhs_1:\n  %t2 = add 94, 81\n  %t3 = mod %t2, 997\n  %t4 = ne %t3, 0\n  store %t4, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t5 = load %v0\n  %t6 = mod %t5, 997\n  %t7 = mod %t6, 1\n  %t8 = mod %t7, 997\n  ret %t8\n}\n"
+  },
+  {
+    "expression": "(((0x1c)||(56))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  store 1, %v0\n  br 28, %sc_end_2, %sc_rhs_1\n%sc_rhs_1:\n  %t0 = ne 56, 0\n  store %t0, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t1 = load %v0\n  %t2 = mod %t1, 997\n  ret %t2\n}\n"
+  },
+  {
+    "expression": "(((075)>(021))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = gt 61, 17\n  %t1 = mod %t0, 997\n  ret %t1\n}\n"
+  },
+  {
+    "expression": "((((((02)&&(0x4a))%997))*((((0144)||(0xf))%997)))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  store 0, %v0\n  br 2, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t0 = ne 74, 0\n  store %t0, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t1 = load %v0\n  %t2 = mod %t1, 997\n  store 1, %v1\n  br 100, %sc_end_4, %sc_rhs_3\n%sc_rhs_3:\n  %t3 = ne 15, 0\n  store %t3, %v1\n  jump %sc_end_4\n%sc_end_4:\n  %t4 = load %v1\n  %t5 = mod %t4, 997\n  %t6 = mul %t2, %t5\n  %t7 = mod %t6, 997\n  ret %t7\n}\n"
+  },
+  {
+    "expression": "!(39)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = eq 39, 0\n  ret %t0\n}\n"
+  },
+  {
+    "expression": "(((0x37)||(06))%997)",
+    "gcc_i32": 1,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  store 1, %v0\n  br 55, %sc_end_2, %sc_rhs_1\n%sc_rhs_1:\n  %t0 = ne 6, 0\n  store %t0, %v0\n  jump %sc_end_2\n%sc_end_2:\n  %t1 = load %v0\n  %t2 = mod %t1, 997\n  ret %t2\n}\n"
+  },
+  {
+    "expression": "(((((((((0x1d)==(041))%997))*((((0x49)*(17))%997)))%997))>(((((((0x44)+(23))%997))*(+(64)))%997)))%997)",
+    "gcc_i32": 0,
+    "full_a0_and_sp_match": true,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %t0 = eq 29, 33\n  %t1 = mod %t0, 997\n  %t2 = mul 73, 17\n  %t3 = mod %t2, 997\n  %t4 = mul %t1, %t3\n  %t5 = mod %t4, 997\n  %t6 = add 68, 23\n  %t7 = mod %t6, 997\n  %t8 = mul %t7, 64\n  %t9 = mod %t8, 997\n  %t10 = gt %t5, %t9\n  %t11 = mod %t10, 997\n  ret %t11\n}\n"
+  }
+]

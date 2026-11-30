@@ -1,0 +1,1118 @@
+[
+  {
+    "source": "int answer_0(){int i=0,pow=1;while(i<7){pow=pow*2;i=i+1;}return pow;}",
+    "expression": null,
+    "gcc_i32": 128,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=9;while(i<0){r=1;}return r;}",
+    "expression": null,
+    "gcc_i32": 9,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0;while(i<1)i=i+1;return i;}",
+    "expression": null,
+    "gcc_i32": 1,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=0;while(i<10){r=r+i;i=i+1;}return r;}",
+    "expression": null,
+    "gcc_i32": 45,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=0;while(1){i=i+1;if(i==4)break;r=r+i;}return r;}",
+    "expression": null,
+    "gcc_i32": 6,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=0;while(i<8){i=i+1;if(i%2)continue;r=r+i;}return r;}",
+    "expression": null,
+    "gcc_i32": 20,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=0;while(i<3){int j=0;i=i+1;while(j<4){j=j+1;if(j==2)break;r=r+i+j;}}return r;}",
+    "expression": null,
+    "gcc_i32": 9,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_7(){int i=0,r=0;while(i<3){int j=0;i=i+1;while(j<4){j=j+1;if(j%2)continue;r=r+i+j;}}return r;}",
+    "expression": null,
+    "gcc_i32": 30,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=0;while(i<4){i=i+1;while(1){r=r+1;break;}if(i%2)continue;r=r+10;}return r;}",
+    "expression": null,
+    "gcc_i32": 24,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=0;while(i<4){int x=0;i=i+1;x=x+1;r=r+x;}return r;}",
+    "expression": null,
+    "gcc_i32": 4,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=0;while(i<4){const int x=3;i=i+1;r=r+x;}return r;}",
+    "expression": null,
+    "gcc_i32": 12,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=0;while(i<3){i=i+1;{int i=7;r=r+i;}r=r+i;}return r;}",
+    "expression": null,
+    "gcc_i32": 27,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=0;while(i<8){r=r*2+((i%2)||0);i=i+1;}return r;}",
+    "expression": null,
+    "gcc_i32": 85,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=0;while(i<8){r=r*2+((i%2)&&7);i=i+1;}return r;}",
+    "expression": null,
+    "gcc_i32": 85,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_14(){int i=0,r=0;while(i<5&&i<7){r=r+i;i=i+1;}return r;}",
+    "expression": null,
+    "gcc_i32": 10,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=0;while(i<3||i<5){r=r+i;i=i+1;}return r;}",
+    "expression": null,
+    "gcc_i32": 10,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0;while(i<3){i=i+1;if(i==2)return 42;}return i;}",
+    "expression": null,
+    "gcc_i32": 42,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){while(1){{return 7;}}return 9;}",
+    "expression": null,
+    "gcc_i32": 7,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=3;while(i){i=i-1;}return i;}",
+    "expression": null,
+    "gcc_i32": 0,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=-3,r=0;while(i){r=r+1;i=i+1;}return r;}",
+    "expression": null,
+    "gcc_i32": 3,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0;while(0){continue;break;}return i;}",
+    "expression": null,
+    "gcc_i32": 0,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_21(){int i=0;while(i<2){i=i+1;continue;i=99;}return i;}",
+    "expression": null,
+    "gcc_i32": 2,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0;while(1){i=7;break;i=99;}return i;}",
+    "expression": null,
+    "gcc_i32": 7,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=0;while(i<3){i=i+1;{int x=2;while(x){x=x-1;if(x)continue;r=r+i;}}}return r;}",
+    "expression": null,
+    "gcc_i32": 6,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=4;while(i<5){int j=0;i=i+1;if(i%2==0)continue;while(j<5){j=j+1;if(j==7)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 7488,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=20;while(i<6){int j=0;i=i+1;if(i%2==0)continue;while(j<5){j=j+1;if(j==2)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 605,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=7;while(i<4){int j=0;i=i+1;if(i%2==0)continue;while(j<7){j=j+1;if(j==3)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 83,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=20;while(i<4){int j=0;i=i+1;if(i%3==0)continue;while(j<6){j=j+1;if(j==3)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 595,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_28(){int i=0,r=-4;while(i<3){int j=0;i=i+1;if(i%3==0)continue;while(j<3){j=j+1;if(j==6)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -206,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-2;while(i<6){int j=0;i=i+1;if(i%4==0)continue;while(j<6){j=j+1;if(j==5)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -2220,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=3;while(i<3){int j=0;i=i+1;if(i%3==0)continue;while(j<2){j=j+1;if(j==6)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 44,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-6;while(i<5){int j=0;i=i+1;if(i%3==0)continue;while(j<6){j=j+1;if(j==6)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -9278,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=17;while(i<7){int j=0;i=i+1;if(i%4==0)continue;while(j<6){j=j+1;if(j==4)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 344,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=5;while(i<2){int j=0;i=i+1;if(i%2==0)continue;while(j<4){j=j+1;if(j==6)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 58,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=8;while(i<3){int j=0;i=i+1;if(i%2==0)continue;while(j<6){j=j+1;if(j==2)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 91,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_35(){int i=0,r=-9;while(i<7){int j=0;i=i+1;if(i%3==0)continue;while(j<3){j=j+1;if(j==3)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -1673,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-4;while(i<5){int j=0;i=i+1;if(i%4==0)continue;while(j<3){j=j+1;if(j==5)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -6697,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=7;while(i<2){int j=0;i=i+1;if(i%4==0)continue;while(j<5){j=j+1;if(j==3)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 79,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=16;while(i<5){int j=0;i=i+1;if(i%3==0)continue;while(j<2){j=j+1;if(j==2)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 1465,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-12;while(i<7){int j=0;i=i+1;if(i%3==0)continue;while(j<3){j=j+1;if(j==5)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -1886,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=3;while(i<6){int j=0;i=i+1;if(i%4==0)continue;while(j<4){j=j+1;if(j==6)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 2822,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-19;while(i<6){int j=0;i=i+1;if(i%3==0)continue;while(j<7){j=j+1;if(j==5)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -4996,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_42(){int i=0,r=-10;while(i<4){int j=0;i=i+1;if(i%3==0)continue;while(j<2){j=j+1;if(j==7)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -215,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-2;while(i<2){int j=0;i=i+1;if(i%3==0)continue;while(j<3){j=j+1;if(j==2)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -2,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-9;while(i<7){int j=0;i=i+1;if(i%2==0)continue;while(j<6){j=j+1;if(j==5)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -8974,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-5;while(i<4){int j=0;i=i+1;if(i%2==0)continue;while(j<3){j=j+1;if(j==5)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -281,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-9;while(i<2){int j=0;i=i+1;if(i%3==0)continue;while(j<6){j=j+1;if(j==3)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -65,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=0;while(i<2){int j=0;i=i+1;if(i%3==0)continue;while(j<5){j=j+1;if(j==7)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 1052,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=7;while(i<1){int j=0;i=i+1;if(i%4==0)continue;while(j<1){j=j+1;if(j==6)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 25,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_49(){int i=0,r=-15;while(i<3){int j=0;i=i+1;if(i%2==0)continue;while(j<1){j=j+1;if(j==4)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -116,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=17;while(i<1){int j=0;i=i+1;if(i%2==0)continue;while(j<4){j=j+1;if(j==3)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 55,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=19;while(i<4){int j=0;i=i+1;if(i%4==0)continue;while(j<2){j=j+1;if(j==4)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 566,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=6;while(i<7){int j=0;i=i+1;if(i%4==0)continue;while(j<2){j=j+1;if(j==6)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 5857,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=10;while(i<6){int j=0;i=i+1;if(i%2==0)continue;while(j<6){j=j+1;if(j==3)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 335,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=19;while(i<7){int j=0;i=i+1;if(i%4==0)continue;while(j<3){j=j+1;if(j==2)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 5327,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-3;while(i<4){int j=0;i=i+1;if(i%3==0)continue;while(j<6){j=j+1;if(j==7)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -595,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_56(){int i=0,r=-5;while(i<1){int j=0;i=i+1;if(i%2==0)continue;while(j<4){j=j+1;if(j==4)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -33,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=14;while(i<4){int j=0;i=i+1;if(i%2==0)continue;while(j<1){j=j+1;if(j==6)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 146,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=17;while(i<4){int j=0;i=i+1;if(i%3==0)continue;while(j<2){j=j+1;if(j==6)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 514,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=13;while(i<5){int j=0;i=i+1;if(i%3==0)continue;while(j<1){j=j+1;if(j==6)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 1222,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-19;while(i<5){int j=0;i=i+1;if(i%4==0)continue;while(j<2){j=j+1;if(j==7)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -1376,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-17;while(i<1){int j=0;i=i+1;if(i%3==0)continue;while(j<6){j=j+1;if(j==2)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -47,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-2;while(i<4){int j=0;i=i+1;if(i%2==0)continue;while(j<1){j=j+1;if(j==3)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 2,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_63(){int i=0,r=10;while(i<1){int j=0;i=i+1;if(i%3==0)continue;while(j<3){j=j+1;if(j==5)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 102,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=9;while(i<2){int j=0;i=i+1;if(i%2==0)continue;while(j<1){j=j+1;if(j==6)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 32,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=9;while(i<5){int j=0;i=i+1;if(i%4==0)continue;while(j<3){j=j+1;if(j==2)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 892,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=3;while(i<4){int j=0;i=i+1;if(i%4==0)continue;while(j<4){j=j+1;if(j==2)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 134,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=10;while(i<7){int j=0;i=i+1;if(i%3==0)continue;while(j<4){j=j+1;if(j==7)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 6289,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=10;while(i<2){int j=0;i=i+1;if(i%3==0)continue;while(j<1){j=j+1;if(j==3)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 106,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=18;while(i<5){int j=0;i=i+1;if(i%2==0)continue;while(j<5){j=j+1;if(j==5)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 4231,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_70(){int i=0,r=-14;while(i<1){int j=0;i=i+1;if(i%3==0)continue;while(j<4){j=j+1;if(j==3)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -38,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=20;while(i<1){int j=0;i=i+1;if(i%2==0)continue;while(j<6){j=j+1;if(j==7)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 578,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=0;while(i<1){int j=0;i=i+1;if(i%4==0)continue;while(j<3){j=j+1;if(j==4)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 12,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=0;while(i<7){int j=0;i=i+1;if(i%3==0)continue;while(j<4){j=j+1;if(j==4)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 6212,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=12;while(i<5){int j=0;i=i+1;if(i%3==0)continue;while(j<4){j=j+1;if(j==6)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 8261,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=3;while(i<3){int j=0;i=i+1;if(i%3==0)continue;while(j<6){j=j+1;if(j==2)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 44,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-6;while(i<1){int j=0;i=i+1;if(i%3==0)continue;while(j<1){j=j+1;if(j==5)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -14,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_77(){int i=0,r=15;while(i<6){int j=0;i=i+1;if(i%4==0)continue;while(j<2){j=j+1;if(j==2)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 4138,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=12;while(i<5){int j=0;i=i+1;if(i%4==0)continue;while(j<1){j=j+1;if(j==3)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 1135,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-6;while(i<4){int j=0;i=i+1;if(i%2==0)continue;while(j<7){j=j+1;if(j==6)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -3306,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-4;while(i<4){int j=0;i=i+1;if(i%4==0)continue;while(j<7){j=j+1;if(j==6)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -278,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=9;while(i<1){int j=0;i=i+1;if(i%4==0)continue;while(j<6){j=j+1;if(j==2)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 31,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-13;while(i<6){int j=0;i=i+1;if(i%4==0)continue;while(j<1){j=j+1;if(j==2)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -2666,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-17;while(i<1){int j=0;i=i+1;if(i%2==0)continue;while(j<1){j=j+1;if(j==4)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -47,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_84(){int i=0,r=10;while(i<2){int j=0;i=i+1;if(i%3==0)continue;while(j<2){j=j+1;if(j==6)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 106,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-2;while(i<3){int j=0;i=i+1;if(i%4==0)continue;while(j<4){j=j+1;if(j==3)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -2,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-19;while(i<2){int j=0;i=i+1;if(i%4==0)continue;while(j<6){j=j+1;if(j==3)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -155,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=9;while(i<7){int j=0;i=i+1;if(i%2==0)continue;while(j<4){j=j+1;if(j==4)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 9054,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-20;while(i<1){int j=0;i=i+1;if(i%4==0)continue;while(j<5){j=j+1;if(j==3)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -56,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=14;while(i<4){int j=0;i=i+1;if(i%2==0)continue;while(j<7){j=j+1;if(j==3)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 146,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=15;while(i<6){int j=0;i=i+1;if(i%4==0)continue;while(j<6){j=j+1;if(j==6)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 5718,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_91(){int i=0,r=-1;while(i<5){int j=0;i=i+1;if(i%4==0)continue;while(j<4){j=j+1;if(j==6)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 2979,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-19;while(i<4){int j=0;i=i+1;if(i%4==0)continue;while(j<3){j=j+1;if(j==7)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -2784,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-13;while(i<4){int j=0;i=i+1;if(i%2==0)continue;while(j<1){j=j+1;if(j==3)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -97,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=17;while(i<4){int j=0;i=i+1;if(i%3==0)continue;while(j<7){j=j+1;if(j==4)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 3451,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-7;while(i<3){int j=0;i=i+1;if(i%2==0)continue;while(j<5){j=j+1;if(j==6)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -4036,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-17;while(i<4){int j=0;i=i+1;if(i%4==0)continue;while(j<4){j=j+1;if(j==3)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -406,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=2;while(i<5){int j=0;i=i+1;if(i%2==0)continue;while(j<3){j=j+1;if(j==4)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 2574,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_98(){int i=0,r=-10;while(i<5){int j=0;i=i+1;if(i%3==0)continue;while(j<3){j=j+1;if(j==3)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -641,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-6;while(i<2){int j=0;i=i+1;if(i%4==0)continue;while(j<2){j=j+1;if(j==3)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -38,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=12;while(i<7){int j=0;i=i+1;if(i%3==0)continue;while(j<4){j=j+1;if(j==4)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 4303,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-3;while(i<3){int j=0;i=i+1;if(i%4==0)continue;while(j<4){j=j+1;if(j==6)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -1128,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=5;while(i<1){int j=0;i=i+1;if(i%4==0)continue;while(j<2){j=j+1;if(j==4)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 19,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-3;while(i<5){int j=0;i=i+1;if(i%2==0)continue;while(j<6){j=j+1;if(j==2)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -17,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=11;while(i<6){int j=0;i=i+1;if(i%4==0)continue;while(j<2){j=j+1;if(j==2)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 3166,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_105(){int i=0,r=14;while(i<3){int j=0;i=i+1;if(i%3==0)continue;while(j<4){j=j+1;if(j==7)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 1252,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-15;while(i<7){int j=0;i=i+1;if(i%2==0)continue;while(j<4){j=j+1;if(j==2)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -1016,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=9;while(i<2){int j=0;i=i+1;if(i%3==0)continue;while(j<5){j=j+1;if(j==3)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 97,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-16;while(i<6){int j=0;i=i+1;if(i%4==0)continue;while(j<3){j=j+1;if(j==5)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -8332,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=2;while(i<2){int j=0;i=i+1;if(i%2==0)continue;while(j<3){j=j+1;if(j==7)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 31,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=10;while(i<2){int j=0;i=i+1;if(i%3==0)continue;while(j<7){j=j+1;if(j==6)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 8342,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=14;while(i<3){int j=0;i=i+1;if(i%3==0)continue;while(j<1){j=j+1;if(j==4)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 143,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_112(){int i=0,r=-4;while(i<3){int j=0;i=i+1;if(i%4==0)continue;while(j<2){j=j+1;if(j==7)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -56,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-14;while(i<5){int j=0;i=i+1;if(i%2==0)continue;while(j<2){j=j+1;if(j==2)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -314,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=10;while(i<4){int j=0;i=i+1;if(i%2==0)continue;while(j<5){j=j+1;if(j==2)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 110,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-18;while(i<1){int j=0;i=i+1;if(i%3==0)continue;while(j<7){j=j+1;if(j==2)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -50,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=13;while(i<6){int j=0;i=i+1;if(i%4==0)continue;while(j<4){j=j+1;if(j==4)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 2899,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-19;while(i<2){int j=0;i=i+1;if(i%3==0)continue;while(j<5){j=j+1;if(j==5)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -1422,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=8;while(i<2){int j=0;i=i+1;if(i%3==0)continue;while(j<7){j=j+1;if(j==6)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 6884,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_119(){int i=0,r=-13;while(i<7){int j=0;i=i+1;if(i%4==0)continue;while(j<1){j=j+1;if(j==5)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -7994,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=14;while(i<1){int j=0;i=i+1;if(i%3==0)continue;while(j<4){j=j+1;if(j==5)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 138,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-1;while(i<2){int j=0;i=i+1;if(i%4==0)continue;while(j<5){j=j+1;if(j==2)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 7,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-8;while(i<1){int j=0;i=i+1;if(i%3==0)continue;while(j<1){j=j+1;if(j==4)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -20,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-16;while(i<4){int j=0;i=i+1;if(i%3==0)continue;while(j<7){j=j+1;if(j==6)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -6299,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-9;while(i<6){int j=0;i=i+1;if(i%3==0)continue;while(j<2){j=j+1;if(j==2)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -559,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=8;while(i<1){int j=0;i=i+1;if(i%2==0)continue;while(j<1){j=j+1;if(j==4)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 28,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_126(){int i=0,r=19;while(i<7){int j=0;i=i+1;if(i%2==0)continue;while(j<2){j=j+1;if(j==6)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 1738,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=18;while(i<2){int j=0;i=i+1;if(i%2==0)continue;while(j<7){j=j+1;if(j==3)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 59,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-10;while(i<2){int j=0;i=i+1;if(i%2==0)continue;while(j<1){j=j+1;if(j==3)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -25,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-3;while(i<6){int j=0;i=i+1;if(i%2==0)continue;while(j<4){j=j+1;if(j==4)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -1070,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-16;while(i<4){int j=0;i=i+1;if(i%2==0)continue;while(j<7){j=j+1;if(j==2)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -124,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-8;while(i<4){int j=0;i=i+1;if(i%4==0)continue;while(j<6){j=j+1;if(j==7)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -8961,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-7;while(i<5){int j=0;i=i+1;if(i%3==0)continue;while(j<1){j=j+1;if(j==6)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -398,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_133(){int i=0,r=7;while(i<5){int j=0;i=i+1;if(i%2==0)continue;while(j<5){j=j+1;if(j==6)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 6495,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=9;while(i<7){int j=0;i=i+1;if(i%4==0)continue;while(j<2){j=j+1;if(j==4)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 8044,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=15;while(i<2){int j=0;i=i+1;if(i%4==0)continue;while(j<6){j=j+1;if(j==6)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 1980,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=16;while(i<1){int j=0;i=i+1;if(i%2==0)continue;while(j<7){j=j+1;if(j==4)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 156,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-11;while(i<7){int j=0;i=i+1;if(i%3==0)continue;while(j<4){j=j+1;if(j==6)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -2879,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-18;while(i<3){int j=0;i=i+1;if(i%2==0)continue;while(j<1){j=j+1;if(j==2)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -143,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-17;while(i<3){int j=0;i=i+1;if(i%3==0)continue;while(j<3){j=j+1;if(j==2)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -136,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_140(){int i=0,r=-10;while(i<5){int j=0;i=i+1;if(i%3==0)continue;while(j<4){j=j+1;if(j==4)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -5990,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=20;while(i<4){int j=0;i=i+1;if(i%3==0)continue;while(j<7){j=j+1;if(j==3)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 595,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-9;while(i<1){int j=0;i=i+1;if(i%3==0)continue;while(j<1){j=j+1;if(j==7)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -23,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=1;while(i<5){int j=0;i=i+1;if(i%4==0)continue;while(j<5){j=j+1;if(j==5)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 6094,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=10;while(i<3){int j=0;i=i+1;if(i%3==0)continue;while(j<6){j=j+1;if(j==4)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 928,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-13;while(i<5){int j=0;i=i+1;if(i%4==0)continue;while(j<1){j=j+1;if(j==5)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -890,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=3;while(i<2){int j=0;i=i+1;if(i%2==0)continue;while(j<7){j=j+1;if(j==7)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 120,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_147(){int i=0,r=12;while(i<7){int j=0;i=i+1;if(i%4==0)continue;while(j<3){j=j+1;if(j==3)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 224,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=17;while(i<2){int j=0;i=i+1;if(i%4==0)continue;while(j<3){j=j+1;if(j==3)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 169,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=9;while(i<7){int j=0;i=i+1;if(i%2==0)continue;while(j<7){j=j+1;if(j==4)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 9054,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=8;while(i<3){int j=0;i=i+1;if(i%2==0)continue;while(j<6){j=j+1;if(j==3)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 91,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=9;while(i<2){int j=0;i=i+1;if(i%3==0)continue;while(j<6){j=j+1;if(j==3)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 97,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-6;while(i<3){int j=0;i=i+1;if(i%2==0)continue;while(j<6){j=j+1;if(j==6)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -3307,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=3;while(i<4){int j=0;i=i+1;if(i%3==0)continue;while(j<4){j=j+1;if(j==5)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 3252,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_154(){int i=0,r=-18;while(i<1){int j=0;i=i+1;if(i%3==0)continue;while(j<1){j=j+1;if(j==5)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -50,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=0;while(i<1){int j=0;i=i+1;if(i%4==0)continue;while(j<3){j=j+1;if(j==5)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 12,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=5;while(i<5){int j=0;i=i+1;if(i%2==0)continue;while(j<2){j=j+1;if(j==4)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 199,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-12;while(i<7){int j=0;i=i+1;if(i%3==0)continue;while(j<3){j=j+1;if(j==6)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -1886,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-10;while(i<7){int j=0;i=i+1;if(i%2==0)continue;while(j<3){j=j+1;if(j==3)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -611,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=13;while(i<4){int j=0;i=i+1;if(i%2==0)continue;while(j<2){j=j+1;if(j==4)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 137,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-7;while(i<6){int j=0;i=i+1;if(i%4==0)continue;while(j<7){j=j+1;if(j==7)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -9428,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_161(){int i=0,r=16;while(i<1){int j=0;i=i+1;if(i%2==0)continue;while(j<5){j=j+1;if(j==2)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 52,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=10;while(i<6){int j=0;i=i+1;if(i%2==0)continue;while(j<5){j=j+1;if(j==3)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 335,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-16;while(i<6){int j=0;i=i+1;if(i%3==0)continue;while(j<1){j=j+1;if(j==6)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -1126,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-1;while(i<1){int j=0;i=i+1;if(i%2==0)continue;while(j<6){j=j+1;if(j==3)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 1,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=1;while(i<1){int j=0;i=i+1;if(i%4==0)continue;while(j<1){j=j+1;if(j==2)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 7,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-18;while(i<5){int j=0;i=i+1;if(i%2==0)continue;while(j<2){j=j+1;if(j==2)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -422,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=19;while(i<4){int j=0;i=i+1;if(i%3==0)continue;while(j<3){j=j+1;if(j==2)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 568,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_168(){int i=0,r=11;while(i<5){int j=0;i=i+1;if(i%4==0)continue;while(j<7){j=j+1;if(j==3)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 1054,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=14;while(i<1){int j=0;i=i+1;if(i%3==0)continue;while(j<3){j=j+1;if(j==3)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 46,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=18;while(i<1){int j=0;i=i+1;if(i%2==0)continue;while(j<2){j=j+1;if(j==4)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 58,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=10;while(i<6){int j=0;i=i+1;if(i%4==0)continue;while(j<3){j=j+1;if(j==7)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 5878,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=10;while(i<5){int j=0;i=i+1;if(i%2==0)continue;while(j<3){j=j+1;if(j==4)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 8406,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=3;while(i<4){int j=0;i=i+1;if(i%2==0)continue;while(j<6){j=j+1;if(j==7)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 3255,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=18;while(i<5){int j=0;i=i+1;if(i%4==0)continue;while(j<5){j=j+1;if(j==3)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 1621,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_175(){int i=0,r=13;while(i<2){int j=0;i=i+1;if(i%3==0)continue;while(j<6){j=j+1;if(j==7)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 522,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=20;while(i<1){int j=0;i=i+1;if(i%4==0)continue;while(j<5){j=j+1;if(j==6)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 578,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-8;while(i<5){int j=0;i=i+1;if(i%3==0)continue;while(j<1){j=j+1;if(j==2)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -479,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=11;while(i<4){int j=0;i=i+1;if(i%4==0)continue;while(j<6){j=j+1;if(j==7)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 4764,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-14;while(i<3){int j=0;i=i+1;if(i%4==0)continue;while(j<7){j=j+1;if(j==6)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -6976,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=-10;while(i<3){int j=0;i=i+1;if(i%2==0)continue;while(j<2){j=j+1;if(j==3)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": -71,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=14;while(i<2){int j=0;i=i+1;if(i%2==0)continue;while(j<6){j=j+1;if(j==3)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 47,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int answer_182(){int i=0,r=0;while(i<5){int j=0;i=i+1;if(i%2==0)continue;while(j<4){j=j+1;if(j==2)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 64,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=12;while(i<7){int j=0;i=i+1;if(i%4==0)continue;while(j<2){j=j+1;if(j==3)break;if(j%2==0)continue;{int x=i+j;r=(r*3+x)%10007;}}r=(r+i)%10007;}return r+i;}",
+    "expression": null,
+    "gcc_i32": 224,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=0;while(i<3){i=i+1;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;}return r;}",
+    "expression": null,
+    "gcc_i32": 18,
+    "official_koopa_llvm_i32_match": true
+  },
+  {
+    "source": "int main(){int i=0,r=0;while(i<3){i=i+1;if(i<3)continue;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;r=(r+1)%997;break;}return r;}",
+    "expression": null,
+    "gcc_i32": 6,
+    "official_koopa_llvm_i32_match": true
+  }
+]

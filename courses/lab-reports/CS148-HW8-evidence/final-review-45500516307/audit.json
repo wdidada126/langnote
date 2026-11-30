@@ -1,0 +1,63 @@
+{
+  "scope": "Final report HEAD CI success; 9 review files hash checked and compared to previously viewed implementation outputs. Full previous complete artifact audit remains separate.",
+  "verified_review_files": [
+    {
+      "sha256": "98dc7ecbe58fd5fdaaeefafa20623e3974f1ccddf0675fd157562718a4cec3d9",
+      "same_as_reviewed_implementation": false,
+      "file": "uv-checker.png"
+    },
+    {
+      "sha256": "481f163e58ae162970c2163f87c49fd8b9175aa63c231f95fe27768fba3d35e3",
+      "same_as_reviewed_implementation": true,
+      "file": "book cover 0.063-uv.json"
+    },
+    {
+      "sha256": "45f05416e9a04b21761e2199140b17b4739ffed95727c94fbc852e998d3cd067",
+      "same_as_reviewed_implementation": false,
+      "file": "wood-closeup.png"
+    },
+    {
+      "sha256": "6fa12648630f9abcfc0bc004e7856301da31ac3db746226ca0d4ef1488690bd8",
+      "same_as_reviewed_implementation": true,
+      "file": "book cover 0.063-uv.svg"
+    },
+    {
+      "sha256": "e59fe217d5ce04d61439589a090b83145f2895ac502d40bad68705198f8c5b78",
+      "same_as_reviewed_implementation": false,
+      "file": "prototype.png"
+    },
+    {
+      "sha256": "3341d1f8aef6084fe3bdf3cb867ddc7f8eb4762d55726926d03ab1895ae84e5c",
+      "same_as_reviewed_implementation": false,
+      "file": "fabric-closeup.png"
+    },
+    {
+      "sha256": "9ba7ee1129f535c216435741e7838310645a0523e7255a0ec8f5efa2f6aa58be",
+      "same_as_reviewed_implementation": true,
+      "file": "tabletop-uv.json"
+    },
+    {
+      "sha256": "639d328f6f431482a723543ed959682cc2918cebf615beaf97f88de1d7f47cb4",
+      "same_as_reviewed_implementation": true,
+      "file": "negative-controls.json"
+    },
+    {
+      "sha256": "00e5ab3e5af8e84872ebb609826572e21b9cdcc81b97a3e0ed61ea42b3975962",
+      "same_as_reviewed_implementation": true,
+      "file": "tabletop-uv.svg"
+    }
+  ],
+  "commit": "ed90813022c819bb362c07d98aa6635be0ce12ea",
+  "controls": [
+    {
+      "control": "missing UV layer",
+      "detected": true
+    },
+    {
+      "control": "disconnected base color",
+      "detected": true
+    }
+  ],
+  "run": "45500516307",
+  "visual_review": "All four final-HEAD PNGs actually viewed. UV checker grids and texture mapping remain visible; wood bright reflections, coarse weave, noise and wood-camera framing limitations persist. PNG hashes differ from previous run, so no byte-identical reuse claim."
+}

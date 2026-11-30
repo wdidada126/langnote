@@ -1,0 +1,15 @@
+fun @f(%arg0: i32): i32 {
+%entry:
+  %v0 = alloc i32
+  store %arg0, %v0
+  %t0 = load %v0
+  %t1 = add %t0, 1
+  ret %t1
+}
+fun @main(): i32 {
+%entry:
+  %t0 = call @f(4)
+  %t1 = call @f(6)
+  %t2 = add %t0, %t1
+  ret %t2
+}

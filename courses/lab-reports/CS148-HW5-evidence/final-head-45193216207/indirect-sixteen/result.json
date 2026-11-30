@@ -1,0 +1,54 @@
+{
+  "asset_sha256": "0540023e22bc01ed98be39e005ba86b837225bd14762077be8f970f5f9da9995",
+  "completed_source_sha256": "a15a93878543b8d0df96db7e7598d601133d7efe02b4f6ba81eaeb3c663c25a3",
+  "runner_sha256": "c5dccabac9b7cee4f42d0f6a1844e59bfd5e5cfb721072090c1cf581bde4f0f9",
+  "blender_version": "4.4.0",
+  "numpy_version": "2.2.6",
+  "github_commit": "67340fb342bfca434c6f4d1c26f7fa48443debaa",
+  "github_run_id": "45193216207",
+  "numerical_checks": {
+    "disk_mean_radius_squared": 0.4948864089782842,
+    "indirect_constant_radiance": [
+      0.1011342311490377,
+      0.2022684622980754,
+      0.4045369245961508
+    ],
+    "area_front_back": [
+      1.0,
+      0.0
+    ],
+    "sample_average_constant_radiance": true,
+    "corput_distinct_sample_rays": true,
+    "fixture_scope": "analytic numerical controls; real renders are separate"
+  },
+  "accepted": false,
+  "stage": "indirect-sixteen",
+  "samples": 16,
+  "depth": 3,
+  "resolution": [
+    480,
+    480
+  ],
+  "resolution_percentage": 100,
+  "seed": 20261123,
+  "indirect": true,
+  "low_discrepancy": true,
+  "elapsed_seconds": 902.94254417,
+  "mean_linear_rgb": [
+    0.11331440149988524,
+    0.11754783415915816,
+    0.0683300866820179
+  ],
+  "indirect_observations": {
+    "calls": 20248873,
+    "positive_calls": 11239594,
+    "sum_rgb": [
+      284161.9862787355,
+      303969.8391863951,
+      141887.85148532002
+    ]
+  },
+  "png_sha256": "f31df4eef2900030c73f7479f30006109cfced07eb6a336bb5c30620c48d56ce",
+  "view_transform": "Standard",
+  "scope": "one required full-resolution render; complete lab acceptance requires all stages, artifacts and review"
+}

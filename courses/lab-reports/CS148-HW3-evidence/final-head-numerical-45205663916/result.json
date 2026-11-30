@@ -1,0 +1,64 @@
+{
+  "accepted": false,
+  "asset_sha256": "68edaa67bc3e50acfe83a4781f2e751ea34264b383b84da969cfcc4358835da7",
+  "numerical_checks": {
+    "reflection": true,
+    "schlick_normal_grazing_oblique": [
+      0.04,
+      1,
+      0.07
+    ],
+    "normal_refraction_and_TIR": true,
+    "finite_shadow_segment_direct_rgb": [
+      1.4000000059604645,
+      4.200000017881393,
+      8.400000095367432
+    ],
+    "ambient_shadow_rgb": [
+      0.025,
+      0.05,
+      0.07500000000000001
+    ],
+    "recursion_depth_and_offset_sides": true,
+    "scope": "analytic ray fixtures; separate real-scene renders remain required"
+  },
+  "blender_version": "4.4.0",
+  "numpy_version": "2.2.6",
+  "github_commit": "4aa840df026ceb8cea2a9e8c07766fa9c75b0cf9",
+  "github_run_id": "45205663916",
+  "runner_sha256": "ca40d95d8d3ef03b907c38c9cc4945f845f3949c8774415cc4ef81e49d049325",
+  "negative_controls": [
+    {
+      "kind": "unbounded_shadow",
+      "detected": true,
+      "reason": "inverse-square diffuse/specular and finite light segment"
+    },
+    {
+      "kind": "inverse_square_removed",
+      "detected": true,
+      "reason": "inverse-square diffuse/specular and finite light segment"
+    },
+    {
+      "kind": "ambient_removed",
+      "detected": true,
+      "reason": "ambient in shadow"
+    },
+    {
+      "kind": "reflection_sign",
+      "detected": true,
+      "reason": "reflection direction"
+    },
+    {
+      "kind": "schlick_exponent",
+      "detected": true,
+      "reason": "Schlick angular dependence"
+    },
+    {
+      "kind": "TIR_guard_inverted",
+      "detected": true,
+      "reason": "normal incidence must transmit, not trigger total internal reflection"
+    }
+  ],
+  "scope": "six implemented TODOs with numerical controls; all required real images remain necessary",
+  "completed_source_sha256": "0e0a59bb1e4bedffa59a433d13007a2a2d1fc94ad84fd2d3e9d4950392edd1ea"
+}

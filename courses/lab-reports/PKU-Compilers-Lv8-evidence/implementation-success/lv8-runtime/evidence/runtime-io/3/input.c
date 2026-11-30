@@ -1,0 +1,1 @@
+void emit(int n){if(n){putint(n);putch(32);emit(n-1);}}int main(){emit(4);putch(10);return 0;}

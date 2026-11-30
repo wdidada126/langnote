@@ -1,0 +1,182 @@
+[
+  {
+    "case": 0,
+    "source": "int main(){int a=0,b=7;return a&&(b+3);}",
+    "expected_i32": 0,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  %v2 = alloc i32\n  store 0, %v0\n  store 7, %v1\n  %t0 = load %v0\n  store 0, %v2\n  br %t0, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t1 = load %v1\n  %t2 = add %t1, 3\n  %t3 = ne %t2, 0\n  store %t3, %v2\n  jump %sc_end_2\n%sc_end_2:\n  %t4 = load %v2\n  ret %t4\n}\n",
+    "rhs_label": "sc_rhs_1",
+    "rhs_executed": false,
+    "rv32_status": 0,
+    "rv32_stderr": ""
+  },
+  {
+    "case": 1,
+    "source": "int main(){int a=2,b=7;return a&&(b+3);}",
+    "expected_i32": 1,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  %v2 = alloc i32\n  store 2, %v0\n  store 7, %v1\n  %t0 = load %v0\n  store 0, %v2\n  br %t0, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t1 = load %v1\n  %t2 = add %t1, 3\n  %t3 = ne %t2, 0\n  store %t3, %v2\n  jump %sc_end_2\n%sc_end_2:\n  %t4 = load %v2\n  ret %t4\n}\n",
+    "rhs_label": "sc_rhs_1",
+    "rhs_executed": true,
+    "rv32_status": -5,
+    "rv32_stderr": ""
+  },
+  {
+    "case": 2,
+    "source": "int main(){int a=-3,b=7;return a&&(b+3);}",
+    "expected_i32": 1,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %t0 = sub 0, 3\n  store %t0, %v0\n  store 7, %v1\n  %t1 = load %v0\n  store 0, %v2\n  br %t1, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t2 = load %v1\n  %t3 = add %t2, 3\n  %t4 = ne %t3, 0\n  store %t4, %v2\n  jump %sc_end_2\n%sc_end_2:\n  %t5 = load %v2\n  ret %t5\n}\n",
+    "rhs_label": "sc_rhs_1",
+    "rhs_executed": true,
+    "rv32_status": -5,
+    "rv32_stderr": ""
+  },
+  {
+    "case": 3,
+    "source": "int main(){int a=0,b=7;return a||(b+3);}",
+    "expected_i32": 1,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  %v2 = alloc i32\n  store 0, %v0\n  store 7, %v1\n  %t0 = load %v0\n  store 1, %v2\n  br %t0, %sc_end_2, %sc_rhs_1\n%sc_rhs_1:\n  %t1 = load %v1\n  %t2 = add %t1, 3\n  %t3 = ne %t2, 0\n  store %t3, %v2\n  jump %sc_end_2\n%sc_end_2:\n  %t4 = load %v2\n  ret %t4\n}\n",
+    "rhs_label": "sc_rhs_1",
+    "rhs_executed": true,
+    "rv32_status": -5,
+    "rv32_stderr": ""
+  },
+  {
+    "case": 4,
+    "source": "int main(){int a=2,b=7;return a||(b+3);}",
+    "expected_i32": 1,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  %v2 = alloc i32\n  store 2, %v0\n  store 7, %v1\n  %t0 = load %v0\n  store 1, %v2\n  br %t0, %sc_end_2, %sc_rhs_1\n%sc_rhs_1:\n  %t1 = load %v1\n  %t2 = add %t1, 3\n  %t3 = ne %t2, 0\n  store %t3, %v2\n  jump %sc_end_2\n%sc_end_2:\n  %t4 = load %v2\n  ret %t4\n}\n",
+    "rhs_label": "sc_rhs_1",
+    "rhs_executed": false,
+    "rv32_status": 0,
+    "rv32_stderr": ""
+  },
+  {
+    "case": 5,
+    "source": "int main(){int a=-3,b=7;return a||(b+3);}",
+    "expected_i32": 1,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %t0 = sub 0, 3\n  store %t0, %v0\n  store 7, %v1\n  %t1 = load %v0\n  store 1, %v2\n  br %t1, %sc_end_2, %sc_rhs_1\n%sc_rhs_1:\n  %t2 = load %v1\n  %t3 = add %t2, 3\n  %t4 = ne %t3, 0\n  store %t4, %v2\n  jump %sc_end_2\n%sc_end_2:\n  %t5 = load %v2\n  ret %t5\n}\n",
+    "rhs_label": "sc_rhs_1",
+    "rhs_executed": false,
+    "rv32_status": 0,
+    "rv32_stderr": ""
+  },
+  {
+    "case": 6,
+    "source": "int main(){int a=0,b=0,c=7;return a&&(b||c);}",
+    "expected_i32": 0,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store 0, %v0\n  store 0, %v1\n  store 7, %v2\n  %t0 = load %v0\n  store 0, %v3\n  br %t0, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t1 = load %v1\n  store 1, %v4\n  br %t1, %sc_end_4, %sc_rhs_3\n%sc_end_2:\n  %t6 = load %v3\n  ret %t6\n%sc_rhs_3:\n  %t2 = load %v2\n  %t3 = ne %t2, 0\n  store %t3, %v4\n  jump %sc_end_4\n%sc_end_4:\n  %t4 = load %v4\n  %t5 = ne %t4, 0\n  store %t5, %v3\n  jump %sc_end_2\n}\n",
+    "rhs_label": "sc_rhs_1",
+    "rhs_executed": false,
+    "rv32_status": 0,
+    "rv32_stderr": ""
+  },
+  {
+    "case": 6,
+    "source": "int main(){int a=0,b=0,c=7;return a&&(b||c);}",
+    "expected_i32": 0,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store 0, %v0\n  store 0, %v1\n  store 7, %v2\n  %t0 = load %v0\n  store 0, %v3\n  br %t0, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t1 = load %v1\n  store 1, %v4\n  br %t1, %sc_end_4, %sc_rhs_3\n%sc_end_2:\n  %t6 = load %v3\n  ret %t6\n%sc_rhs_3:\n  %t2 = load %v2\n  %t3 = ne %t2, 0\n  store %t3, %v4\n  jump %sc_end_4\n%sc_end_4:\n  %t4 = load %v4\n  %t5 = ne %t4, 0\n  store %t5, %v3\n  jump %sc_end_2\n}\n",
+    "rhs_label": "sc_rhs_3",
+    "rhs_executed": false,
+    "rv32_status": 0,
+    "rv32_stderr": ""
+  },
+  {
+    "case": 7,
+    "source": "int main(){int a=0,b=0,c=7;return (a&&b)||c;}",
+    "expected_i32": 1,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store 0, %v0\n  store 0, %v1\n  store 7, %v2\n  %t0 = load %v0\n  store 0, %v3\n  br %t0, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t1 = load %v1\n  %t2 = ne %t1, 0\n  store %t2, %v3\n  jump %sc_end_2\n%sc_end_2:\n  %t3 = load %v3\n  store 1, %v4\n  br %t3, %sc_end_4, %sc_rhs_3\n%sc_rhs_3:\n  %t4 = load %v2\n  %t5 = ne %t4, 0\n  store %t5, %v4\n  jump %sc_end_4\n%sc_end_4:\n  %t6 = load %v4\n  ret %t6\n}\n",
+    "rhs_label": "sc_rhs_1",
+    "rhs_executed": false,
+    "rv32_status": 0,
+    "rv32_stderr": ""
+  },
+  {
+    "case": 7,
+    "source": "int main(){int a=0,b=0,c=7;return (a&&b)||c;}",
+    "expected_i32": 1,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store 0, %v0\n  store 0, %v1\n  store 7, %v2\n  %t0 = load %v0\n  store 0, %v3\n  br %t0, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t1 = load %v1\n  %t2 = ne %t1, 0\n  store %t2, %v3\n  jump %sc_end_2\n%sc_end_2:\n  %t3 = load %v3\n  store 1, %v4\n  br %t3, %sc_end_4, %sc_rhs_3\n%sc_rhs_3:\n  %t4 = load %v2\n  %t5 = ne %t4, 0\n  store %t5, %v4\n  jump %sc_end_4\n%sc_end_4:\n  %t6 = load %v4\n  ret %t6\n}\n",
+    "rhs_label": "sc_rhs_3",
+    "rhs_executed": true,
+    "rv32_status": -5,
+    "rv32_stderr": ""
+  },
+  {
+    "case": 8,
+    "source": "int main(){int a=1,b=0,c=7;return a&&(b||c);}",
+    "expected_i32": 1,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store 1, %v0\n  store 0, %v1\n  store 7, %v2\n  %t0 = load %v0\n  store 0, %v3\n  br %t0, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t1 = load %v1\n  store 1, %v4\n  br %t1, %sc_end_4, %sc_rhs_3\n%sc_end_2:\n  %t6 = load %v3\n  ret %t6\n%sc_rhs_3:\n  %t2 = load %v2\n  %t3 = ne %t2, 0\n  store %t3, %v4\n  jump %sc_end_4\n%sc_end_4:\n  %t4 = load %v4\n  %t5 = ne %t4, 0\n  store %t5, %v3\n  jump %sc_end_2\n}\n",
+    "rhs_label": "sc_rhs_1",
+    "rhs_executed": true,
+    "rv32_status": -5,
+    "rv32_stderr": ""
+  },
+  {
+    "case": 8,
+    "source": "int main(){int a=1,b=0,c=7;return a&&(b||c);}",
+    "expected_i32": 1,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store 1, %v0\n  store 0, %v1\n  store 7, %v2\n  %t0 = load %v0\n  store 0, %v3\n  br %t0, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t1 = load %v1\n  store 1, %v4\n  br %t1, %sc_end_4, %sc_rhs_3\n%sc_end_2:\n  %t6 = load %v3\n  ret %t6\n%sc_rhs_3:\n  %t2 = load %v2\n  %t3 = ne %t2, 0\n  store %t3, %v4\n  jump %sc_end_4\n%sc_end_4:\n  %t4 = load %v4\n  %t5 = ne %t4, 0\n  store %t5, %v3\n  jump %sc_end_2\n}\n",
+    "rhs_label": "sc_rhs_3",
+    "rhs_executed": true,
+    "rv32_status": -5,
+    "rv32_stderr": ""
+  },
+  {
+    "case": 9,
+    "source": "int main(){int a=1,b=0,c=7;return (a&&b)||c;}",
+    "expected_i32": 1,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store 1, %v0\n  store 0, %v1\n  store 7, %v2\n  %t0 = load %v0\n  store 0, %v3\n  br %t0, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t1 = load %v1\n  %t2 = ne %t1, 0\n  store %t2, %v3\n  jump %sc_end_2\n%sc_end_2:\n  %t3 = load %v3\n  store 1, %v4\n  br %t3, %sc_end_4, %sc_rhs_3\n%sc_rhs_3:\n  %t4 = load %v2\n  %t5 = ne %t4, 0\n  store %t5, %v4\n  jump %sc_end_4\n%sc_end_4:\n  %t6 = load %v4\n  ret %t6\n}\n",
+    "rhs_label": "sc_rhs_1",
+    "rhs_executed": true,
+    "rv32_status": -5,
+    "rv32_stderr": ""
+  },
+  {
+    "case": 9,
+    "source": "int main(){int a=1,b=0,c=7;return (a&&b)||c;}",
+    "expected_i32": 1,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store 1, %v0\n  store 0, %v1\n  store 7, %v2\n  %t0 = load %v0\n  store 0, %v3\n  br %t0, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t1 = load %v1\n  %t2 = ne %t1, 0\n  store %t2, %v3\n  jump %sc_end_2\n%sc_end_2:\n  %t3 = load %v3\n  store 1, %v4\n  br %t3, %sc_end_4, %sc_rhs_3\n%sc_rhs_3:\n  %t4 = load %v2\n  %t5 = ne %t4, 0\n  store %t5, %v4\n  jump %sc_end_4\n%sc_end_4:\n  %t6 = load %v4\n  ret %t6\n}\n",
+    "rhs_label": "sc_rhs_3",
+    "rhs_executed": true,
+    "rv32_status": -5,
+    "rv32_stderr": ""
+  },
+  {
+    "case": 10,
+    "source": "int main(){int a=1,b=2,c=7;return a&&(b||c);}",
+    "expected_i32": 1,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store 1, %v0\n  store 2, %v1\n  store 7, %v2\n  %t0 = load %v0\n  store 0, %v3\n  br %t0, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t1 = load %v1\n  store 1, %v4\n  br %t1, %sc_end_4, %sc_rhs_3\n%sc_end_2:\n  %t6 = load %v3\n  ret %t6\n%sc_rhs_3:\n  %t2 = load %v2\n  %t3 = ne %t2, 0\n  store %t3, %v4\n  jump %sc_end_4\n%sc_end_4:\n  %t4 = load %v4\n  %t5 = ne %t4, 0\n  store %t5, %v3\n  jump %sc_end_2\n}\n",
+    "rhs_label": "sc_rhs_1",
+    "rhs_executed": true,
+    "rv32_status": -5,
+    "rv32_stderr": ""
+  },
+  {
+    "case": 10,
+    "source": "int main(){int a=1,b=2,c=7;return a&&(b||c);}",
+    "expected_i32": 1,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store 1, %v0\n  store 2, %v1\n  store 7, %v2\n  %t0 = load %v0\n  store 0, %v3\n  br %t0, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t1 = load %v1\n  store 1, %v4\n  br %t1, %sc_end_4, %sc_rhs_3\n%sc_end_2:\n  %t6 = load %v3\n  ret %t6\n%sc_rhs_3:\n  %t2 = load %v2\n  %t3 = ne %t2, 0\n  store %t3, %v4\n  jump %sc_end_4\n%sc_end_4:\n  %t4 = load %v4\n  %t5 = ne %t4, 0\n  store %t5, %v3\n  jump %sc_end_2\n}\n",
+    "rhs_label": "sc_rhs_3",
+    "rhs_executed": false,
+    "rv32_status": 0,
+    "rv32_stderr": ""
+  },
+  {
+    "case": 11,
+    "source": "int main(){int a=1,b=2,c=7;return (a&&b)||c;}",
+    "expected_i32": 1,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store 1, %v0\n  store 2, %v1\n  store 7, %v2\n  %t0 = load %v0\n  store 0, %v3\n  br %t0, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t1 = load %v1\n  %t2 = ne %t1, 0\n  store %t2, %v3\n  jump %sc_end_2\n%sc_end_2:\n  %t3 = load %v3\n  store 1, %v4\n  br %t3, %sc_end_4, %sc_rhs_3\n%sc_rhs_3:\n  %t4 = load %v2\n  %t5 = ne %t4, 0\n  store %t5, %v4\n  jump %sc_end_4\n%sc_end_4:\n  %t6 = load %v4\n  ret %t6\n}\n",
+    "rhs_label": "sc_rhs_1",
+    "rhs_executed": true,
+    "rv32_status": -5,
+    "rv32_stderr": ""
+  },
+  {
+    "case": 11,
+    "source": "int main(){int a=1,b=2,c=7;return (a&&b)||c;}",
+    "expected_i32": 1,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store 1, %v0\n  store 2, %v1\n  store 7, %v2\n  %t0 = load %v0\n  store 0, %v3\n  br %t0, %sc_rhs_1, %sc_end_2\n%sc_rhs_1:\n  %t1 = load %v1\n  %t2 = ne %t1, 0\n  store %t2, %v3\n  jump %sc_end_2\n%sc_end_2:\n  %t3 = load %v3\n  store 1, %v4\n  br %t3, %sc_end_4, %sc_rhs_3\n%sc_rhs_3:\n  %t4 = load %v2\n  %t5 = ne %t4, 0\n  store %t5, %v4\n  jump %sc_end_4\n%sc_end_4:\n  %t6 = load %v4\n  ret %t6\n}\n",
+    "rhs_label": "sc_rhs_3",
+    "rhs_executed": false,
+    "rv32_status": 0,
+    "rv32_stderr": ""
+  }
+]

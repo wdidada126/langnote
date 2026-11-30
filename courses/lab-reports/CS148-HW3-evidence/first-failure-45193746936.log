@@ -1,0 +1,62 @@
+hw3	Verify numerical contracts and six controlled corruptions	﻿2026-11-23T14:24:24.6973805Z ##[group]Run set -euo pipefail
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:24.6974313Z ^[[36;1mset -euo pipefail^[[0m
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:24.6974782Z ^[[36;1mpython .scripts/py/run_cs148_hw3.py assets/hw3-4_4.blend --output evidence/numerical --mode verify 2>&1 | tee evidence/numerical.log^[[0m
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:24.7001982Z shell: /usr/bin/bash -e {0}
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:24.7002295Z env:
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:24.7002565Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:24.7002992Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:24.7003363Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:24.7003700Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:24.7004196Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:24.7004536Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:24.7004812Z ##[endgroup]
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.1494086Z 
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.1494467Z A module that was compiled using NumPy 1.x cannot be run in
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.1554145Z NumPy 2.2.6 as it may crash. To support both 1.x and 2.x
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.1554651Z versions of NumPy, modules must be compiled with NumPy 2.0.
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.1614144Z Some module may need to rebuild instead e.g. with 'pybind11>=2.12'.
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.1614442Z 
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.1654226Z If you are a user of the module, the easiest solution will be to
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.1684541Z downgrade to 'numpy<2' or try to upgrade the affected module.
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.1704533Z We expect that some modules will need time to support NumPy 2.
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.1704800Z 
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.1705179Z Traceback (most recent call last):  File "/home/runner/work/cs148-labs/cs148-labs/.scripts/py/run_cs148_hw3.py", line 259, in <module>
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.1705682Z     main()
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.1709987Z   File "/home/runner/work/cs148-labs/cs148-labs/.scripts/py/run_cs148_hw3.py", line 180, in main
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.1734476Z     import bpy
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.1734902Z Traceback (most recent call last):
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.1735595Z   File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/numpy/core/_multiarray_umath.py", line 44, in __getattr__
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.1736138Z     raise ImportError(msg)
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.1736438Z ImportError: 
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.1736771Z A module that was compiled using NumPy 1.x cannot be run in
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.1737197Z NumPy 2.2.6 as it may crash. To support both 1.x and 2.x
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.1737573Z versions of NumPy, modules must be compiled with NumPy 2.0.
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.1737988Z Some module may need to rebuild instead e.g. with 'pybind11>=2.12'.
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.1738271Z 
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.1738426Z If you are a user of the module, the easiest solution will be to
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.1738826Z downgrade to 'numpy<2' or try to upgrade the affected module.
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.1739227Z We expect that some modules will need time to support NumPy 2.
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.1739504Z 
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.1739512Z 
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.1739642Z Unable to initialise audio
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.1740111Z ImportError: numpy.core.multiarray failed to import
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.4137489Z Read blend: "/home/runner/work/cs148-labs/cs148-labs/assets/hw3-4_4.blend"
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.4138197Z Error: Engine 'simple_RT' not available for scene 'Scene' (an add-on may need to be installed or enabled)
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.4270793Z Warning: File written by newer Blender binary (405.90), expect loss of data!
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.4271309Z Traceback (most recent call last):
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.4272088Z   File "/home/runner/work/cs148-labs/cs148-labs/.scripts/py/run_cs148_hw3.py", line 259, in <module>
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.4272597Z     main()
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.4273082Z   File "/home/runner/work/cs148-labs/cs148-labs/.scripts/py/run_cs148_hw3.py", line 213, in main
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.4273757Z     numerical_checks(namespace(source.replace(before, after, 1)))
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.4274625Z   File "/home/runner/work/cs148-labs/cs148-labs/.scripts/py/run_cs148_hw3.py", line 119, in numerical_checks
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.4275535Z     assert np.allclose(refract(Vector((0, 0, -1)), n, 1 / 1.5), [0, 0, -1], atol=1e-6), "normal-incidence refraction"
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.4276071Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.4276762Z   File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/numpy/_core/numeric.py", line 2329, in allclose
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.4277420Z     res = all(isclose(a, b, rtol=rtol, atol=atol, equal_nan=equal_nan))
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.4277860Z               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.4278364Z   File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/numpy/_core/numeric.py", line 2447, in isclose
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.4284769Z     result = (less_equal(abs(x-y), atol + rtol * abs(y))
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.4285137Z                              ~^~
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.4285503Z TypeError: unsupported operand type(s) for -: 'NoneType' and 'float'
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.4640681Z Error: Not freed memory blocks: 31991, total unfreed memory 15.782143 MB
+hw3	Verify numerical contracts and six controlled corruptions	2026-11-23T14:24:25.4717085Z ##[error]Process completed with exit code 1.

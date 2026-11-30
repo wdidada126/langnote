@@ -1,0 +1,992 @@
+[
+  {
+    "source": "int sum(int a[],int n){int i=0,r=0;while(i<n){r=r+a[i];i=i+1;}return r;}int main(){int a[3]={2,3,5};return sum(a,3);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 10,
+    "koopa": "fun @__sysy_function_0(%arg0: *i32, %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *i32\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  %t3 = load %v3\n  %t4 = load %v0\n  %t5 = load %v2\n  %t6 = getptr %t4, %t5\n  %t7 = load %t6\n  %t8 = add %t3, %t7\n  store %t8, %v3\n  %t9 = load %v2\n  %t10 = add %t9, 1\n  store %t10, %v2\n  jump %while_cond_1\n%while_end_3:\n  %t11 = load %v3\n  ret %t11\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [i32, 3]\n  %t0 = getelemptr %v0, 0\n  store 2, %t0\n  %t1 = getelemptr %v0, 1\n  store 3, %t1\n  %t2 = getelemptr %v0, 2\n  store 5, %t2\n  %t3 = getelemptr %v0, 0\n  %t4 = call @__sysy_function_0(%t3, 3)\n  ret %t4\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int f(int a,int b,int c,int d,int e,int f,int g,int h,int p[],int j){return p[1]+a+b+c+d+e+f+g+h+j;}int main(){int a[3]={11,22,33};return f(1,2,3,4,5,6,7,8,a,10);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 68,
+    "koopa": "fun @__sysy_function_0(%arg0: i32, %arg1: i32, %arg2: i32, %arg3: i32, %arg4: i32, %arg5: i32, %arg6: i32, %arg7: i32, %arg8: *i32, %arg9: i32): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  %v5 = alloc i32\n  %v6 = alloc i32\n  %v7 = alloc i32\n  %v8 = alloc *i32\n  %v9 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store %arg2, %v2\n  store %arg3, %v3\n  store %arg4, %v4\n  store %arg5, %v5\n  store %arg6, %v6\n  store %arg7, %v7\n  store %arg8, %v8\n  store %arg9, %v9\n  %t0 = load %v8\n  %t1 = getptr %t0, 1\n  %t2 = load %t1\n  %t3 = load %v0\n  %t4 = add %t2, %t3\n  %t5 = load %v1\n  %t6 = add %t4, %t5\n  %t7 = load %v2\n  %t8 = add %t6, %t7\n  %t9 = load %v3\n  %t10 = add %t8, %t9\n  %t11 = load %v4\n  %t12 = add %t10, %t11\n  %t13 = load %v5\n  %t14 = add %t12, %t13\n  %t15 = load %v6\n  %t16 = add %t14, %t15\n  %t17 = load %v7\n  %t18 = add %t16, %t17\n  %t19 = load %v9\n  %t20 = add %t18, %t19\n  ret %t20\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [i32, 3]\n  %t0 = getelemptr %v0, 0\n  store 11, %t0\n  %t1 = getelemptr %v0, 1\n  store 22, %t1\n  %t2 = getelemptr %v0, 2\n  store 33, %t2\n  %t3 = getelemptr %v0, 0\n  %t4 = call @__sysy_function_0(1, 2, 3, 4, 5, 6, 7, 8, %t3, 10)\n  ret %t4\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int g[2][3]={{11,12,13},{21,22,23}};int main(){int i=1,j=1;return g[i][j];}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 22,
+    "koopa": "global @__sysy_global_0 = alloc [[i32, 3], 2], {{11, 12, 13}, {21, 22, 23}}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  store 1, %v0\n  store 1, %v1\n  %t0 = load %v0\n  %t1 = getelemptr @__sysy_global_0, %t0\n  %t2 = load %v1\n  %t3 = getelemptr %t1, %t2\n  %t4 = load %t3\n  ret %t4\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int main(){int a[2][3]={{1},{2,3}};return a[0][1]+a[1][2];}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 0,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc [[i32, 3], 2]\n  %t0 = getelemptr %v0, 0\n  %t1 = getelemptr %t0, 0\n  store 1, %t1\n  %t2 = getelemptr %v0, 0\n  %t3 = getelemptr %t2, 1\n  store 0, %t3\n  %t4 = getelemptr %v0, 0\n  %t5 = getelemptr %t4, 2\n  store 0, %t5\n  %t6 = getelemptr %v0, 1\n  %t7 = getelemptr %t6, 0\n  store 2, %t7\n  %t8 = getelemptr %v0, 1\n  %t9 = getelemptr %t8, 1\n  store 3, %t9\n  %t10 = getelemptr %v0, 1\n  %t11 = getelemptr %t10, 2\n  store 0, %t11\n  %t12 = getelemptr %v0, 0\n  %t13 = getelemptr %t12, 1\n  %t14 = load %t13\n  %t15 = getelemptr %v0, 1\n  %t16 = getelemptr %t15, 2\n  %t17 = load %t16\n  %t18 = add %t14, %t17\n  ret %t18\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "const int a[3]={2,4,6};int main(){return a[1]+a[2];}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 10,
+    "koopa": "global @__sysy_global_0 = alloc [i32, 3], {2, 4, 6}\nfun @main(): i32 {\n%entry:\n  %t0 = getelemptr @__sysy_global_0, 1\n  %t1 = load %t0\n  %t2 = getelemptr @__sysy_global_0, 2\n  %t3 = load %t2\n  %t4 = add %t1, %t3\n  ret %t4\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int main(){const int n=3;const int a[n]={1,2};return a[0]*100+a[1]*10+a[2];}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 120,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc [i32, 3]\n  %t0 = getelemptr %v0, 0\n  store 1, %t0\n  %t1 = getelemptr %v0, 1\n  store 2, %t1\n  %t2 = getelemptr %v0, 2\n  store 0, %t2\n  %t3 = getelemptr %v0, 0\n  %t4 = load %t3\n  %t5 = mul %t4, 100\n  %t6 = getelemptr %v0, 1\n  %t7 = load %t6\n  %t8 = mul %t7, 10\n  %t9 = add %t5, %t8\n  %t10 = getelemptr %v0, 2\n  %t11 = load %t10\n  %t12 = add %t9, %t11\n  ret %t12\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int main(){int a[3][2]={1,2,{3},5};return a[0][0]+a[0][1]*2+a[1][0]*3+a[1][1]*4+a[2][0]*5+a[2][1]*6;}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 39,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc [[i32, 2], 3]\n  %t0 = getelemptr %v0, 0\n  %t1 = getelemptr %t0, 0\n  store 1, %t1\n  %t2 = getelemptr %v0, 0\n  %t3 = getelemptr %t2, 1\n  store 2, %t3\n  %t4 = getelemptr %v0, 1\n  %t5 = getelemptr %t4, 0\n  store 3, %t5\n  %t6 = getelemptr %v0, 1\n  %t7 = getelemptr %t6, 1\n  store 0, %t7\n  %t8 = getelemptr %v0, 2\n  %t9 = getelemptr %t8, 0\n  store 5, %t9\n  %t10 = getelemptr %v0, 2\n  %t11 = getelemptr %t10, 1\n  store 0, %t11\n  %t12 = getelemptr %v0, 0\n  %t13 = getelemptr %t12, 0\n  %t14 = load %t13\n  %t15 = getelemptr %v0, 0\n  %t16 = getelemptr %t15, 1\n  %t17 = load %t16\n  %t18 = mul %t17, 2\n  %t19 = add %t14, %t18\n  %t20 = getelemptr %v0, 1\n  %t21 = getelemptr %t20, 0\n  %t22 = load %t21\n  %t23 = mul %t22, 3\n  %t24 = add %t19, %t23\n  %t25 = getelemptr %v0, 1\n  %t26 = getelemptr %t25, 1\n  %t27 = load %t26\n  %t28 = mul %t27, 4\n  %t29 = add %t24, %t28\n  %t30 = getelemptr %v0, 2\n  %t31 = getelemptr %t30, 0\n  %t32 = load %t31\n  %t33 = mul %t32, 5\n  %t34 = add %t29, %t33\n  %t35 = getelemptr %v0, 2\n  %t36 = getelemptr %t35, 1\n  %t37 = load %t36\n  %t38 = mul %t37, 6\n  %t39 = add %t34, %t38\n  ret %t39\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int a[2][3][4]={1,2,3,4,{5},{6},{7,8}};int main(){int i=0,j=0,k=0,r=0;while(i<2){j=0;while(j<3){k=0;while(k<4){r=(r*3+a[i][j][k])%10007;k=k+1;}j=j+1;}i=i+1;}return r;}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 7549,
+    "koopa": "global @__sysy_global_0 = alloc [[[i32, 4], 3], 2], {{{1, 2, 3, 4}, {5, 0, 0, 0}, {6, 0, 0, 0}}, {{7, 8, 0, 0}, zeroinit, zeroinit}}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  store 0, %v0\n  store 0, %v1\n  store 0, %v2\n  store 0, %v3\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v0\n  %t1 = lt %t0, 2\n  br %t1, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v1\n  jump %while_cond_4\n%while_end_3:\n  %t23 = load %v3\n  ret %t23\n%while_cond_4:\n  %t2 = load %v1\n  %t3 = lt %t2, 3\n  br %t3, %while_body_5, %while_end_6\n%while_body_5:\n  store 0, %v2\n  jump %while_cond_7\n%while_end_6:\n  %t21 = load %v0\n  %t22 = add %t21, 1\n  store %t22, %v0\n  jump %while_cond_1\n%while_cond_7:\n  %t4 = load %v2\n  %t5 = lt %t4, 4\n  br %t5, %while_body_8, %while_end_9\n%while_body_8:\n  %t6 = load %v3\n  %t7 = mul %t6, 3\n  %t8 = load %v0\n  %t9 = getelemptr @__sysy_global_0, %t8\n  %t10 = load %v1\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %v2\n  %t13 = getelemptr %t11, %t12\n  %t14 = load %t13\n  %t15 = add %t7, %t14\n  %t16 = mod %t15, 10007\n  store %t16, %v3\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_7\n%while_end_9:\n  %t19 = load %v1\n  %t20 = add %t19, 1\n  store %t20, %v1\n  jump %while_cond_4\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int main(){int x=7;int a[2][2]={{x},{x+1,x+2}};return a[0][0]+a[0][1]*2+a[1][0]*3+a[1][1]*4;}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 67,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc [[i32, 2], 2]\n  store 7, %v0\n  %t0 = load %v0\n  %t1 = getelemptr %v1, 0\n  %t2 = getelemptr %t1, 0\n  store %t0, %t2\n  %t3 = getelemptr %v1, 0\n  %t4 = getelemptr %t3, 1\n  store 0, %t4\n  %t5 = load %v0\n  %t6 = add %t5, 1\n  %t7 = getelemptr %v1, 1\n  %t8 = getelemptr %t7, 0\n  store %t6, %t8\n  %t9 = load %v0\n  %t10 = add %t9, 2\n  %t11 = getelemptr %v1, 1\n  %t12 = getelemptr %t11, 1\n  store %t10, %t12\n  %t13 = getelemptr %v1, 0\n  %t14 = getelemptr %t13, 0\n  %t15 = load %t14\n  %t16 = getelemptr %v1, 0\n  %t17 = getelemptr %t16, 1\n  %t18 = load %t17\n  %t19 = mul %t18, 2\n  %t20 = add %t15, %t19\n  %t21 = getelemptr %v1, 1\n  %t22 = getelemptr %t21, 0\n  %t23 = load %t22\n  %t24 = mul %t23, 3\n  %t25 = add %t20, %t24\n  %t26 = getelemptr %v1, 1\n  %t27 = getelemptr %t26, 1\n  %t28 = load %t27\n  %t29 = mul %t28, 4\n  %t30 = add %t25, %t29\n  ret %t30\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "void set(int a[]){a[1]=a[0]+7;}int main(){int a[2][3]={{1,2},{3}};set(a[1]);return a[0][1]+a[1][1];}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 12,
+    "koopa": "fun @__sysy_function_0(%arg0: *i32) {\n%entry:\n  %v0 = alloc *i32\n  store %arg0, %v0\n  %t0 = load %v0\n  %t1 = getptr %t0, 1\n  %t2 = load %v0\n  %t3 = getptr %t2, 0\n  %t4 = load %t3\n  %t5 = add %t4, 7\n  store %t5, %t1\n  ret\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [[i32, 3], 2]\n  %t0 = getelemptr %v0, 0\n  %t1 = getelemptr %t0, 0\n  store 1, %t1\n  %t2 = getelemptr %v0, 0\n  %t3 = getelemptr %t2, 1\n  store 2, %t3\n  %t4 = getelemptr %v0, 0\n  %t5 = getelemptr %t4, 2\n  store 0, %t5\n  %t6 = getelemptr %v0, 1\n  %t7 = getelemptr %t6, 0\n  store 3, %t7\n  %t8 = getelemptr %v0, 1\n  %t9 = getelemptr %t8, 1\n  store 0, %t9\n  %t10 = getelemptr %v0, 1\n  %t11 = getelemptr %t10, 2\n  store 0, %t11\n  %t12 = getelemptr %v0, 1\n  %t13 = getelemptr %t12, 0\n  call @__sysy_function_0(%t13)\n  %t14 = getelemptr %v0, 0\n  %t15 = getelemptr %t14, 1\n  %t16 = load %t15\n  %t17 = getelemptr %v0, 1\n  %t18 = getelemptr %t17, 1\n  %t19 = load %t18\n  %t20 = add %t16, %t19\n  ret %t20\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int sum(int a[],int n){if(n==0)return 0;return a[n-1]+sum(a,n-1);}int main(){int a[5]={2,3,5,7,11};return sum(a,5);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 28,
+    "koopa": "fun @__sysy_function_0(%arg0: *i32, %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *i32\n  %v1 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  %t0 = load %v1\n  %t1 = eq %t0, 0\n  br %t1, %if_then_1, %if_else_2\n%if_then_1:\n  ret 0\n%if_else_2:\n  jump %if_end_3\n%if_end_3:\n  %t2 = load %v0\n  %t3 = load %v1\n  %t4 = sub %t3, 1\n  %t5 = getptr %t2, %t4\n  %t6 = load %t5\n  %t7 = load %v0\n  %t8 = load %v1\n  %t9 = sub %t8, 1\n  %t10 = call @__sysy_function_0(%t7, %t9)\n  %t11 = add %t6, %t10\n  ret %t11\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [i32, 5]\n  %t0 = getelemptr %v0, 0\n  store 2, %t0\n  %t1 = getelemptr %v0, 1\n  store 3, %t1\n  %t2 = getelemptr %v0, 2\n  store 5, %t2\n  %t3 = getelemptr %v0, 3\n  store 7, %t3\n  %t4 = getelemptr %v0, 4\n  store 11, %t4\n  %t5 = getelemptr %v0, 0\n  %t6 = call @__sysy_function_0(%t5, 5)\n  ret %t6\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int row(int a[]){return a[0]+a[1]+a[2];}int sum(int a[][3]){return row(a[1])+a[0][0];}int main(){int a[2][3]={{1},{2,3,4}};return sum(a);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 10,
+    "koopa": "fun @__sysy_function_0(%arg0: *i32): i32 {\n%entry:\n  %v0 = alloc *i32\n  store %arg0, %v0\n  %t0 = load %v0\n  %t1 = getptr %t0, 0\n  %t2 = load %t1\n  %t3 = load %v0\n  %t4 = getptr %t3, 1\n  %t5 = load %t4\n  %t6 = add %t2, %t5\n  %t7 = load %v0\n  %t8 = getptr %t7, 2\n  %t9 = load %t8\n  %t10 = add %t6, %t9\n  ret %t10\n}\nfun @__sysy_function_1(%arg0: *[i32, 3]): i32 {\n%entry:\n  %v0 = alloc *[i32, 3]\n  store %arg0, %v0\n  %t0 = load %v0\n  %t1 = getptr %t0, 1\n  %t2 = getelemptr %t1, 0\n  %t3 = call @__sysy_function_0(%t2)\n  %t4 = load %v0\n  %t5 = getptr %t4, 0\n  %t6 = getelemptr %t5, 0\n  %t7 = load %t6\n  %t8 = add %t3, %t7\n  ret %t8\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [[i32, 3], 2]\n  %t0 = getelemptr %v0, 0\n  %t1 = getelemptr %t0, 0\n  store 1, %t1\n  %t2 = getelemptr %v0, 0\n  %t3 = getelemptr %t2, 1\n  store 0, %t3\n  %t4 = getelemptr %v0, 0\n  %t5 = getelemptr %t4, 2\n  store 0, %t5\n  %t6 = getelemptr %v0, 1\n  %t7 = getelemptr %t6, 0\n  store 2, %t7\n  %t8 = getelemptr %v0, 1\n  %t9 = getelemptr %t8, 1\n  store 3, %t9\n  %t10 = getelemptr %v0, 1\n  %t11 = getelemptr %t10, 2\n  store 4, %t11\n  %t12 = getelemptr %v0, 0\n  %t13 = call @__sysy_function_1(%t12)\n  ret %t13\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int f(int a[],int b[]){a[0]=9;return b[0];}int main(){int a[3]={1,2,3};return f(a,a);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 9,
+    "koopa": "fun @__sysy_function_0(%arg0: *i32, %arg1: *i32): i32 {\n%entry:\n  %v0 = alloc *i32\n  %v1 = alloc *i32\n  store %arg0, %v0\n  store %arg1, %v1\n  %t0 = load %v0\n  %t1 = getptr %t0, 0\n  store 9, %t1\n  %t2 = load %v1\n  %t3 = getptr %t2, 0\n  %t4 = load %t3\n  ret %t4\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [i32, 3]\n  %t0 = getelemptr %v0, 0\n  store 1, %t0\n  %t1 = getelemptr %v0, 1\n  store 2, %t1\n  %t2 = getelemptr %v0, 2\n  store 3, %t2\n  %t3 = getelemptr %v0, 0\n  %t4 = getelemptr %v0, 0\n  %t5 = call @__sysy_function_0(%t3, %t4)\n  ret %t5\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "const int n=3;int f(int a[][n]){return a[1][2];}int main(){int a[2][n]={{},{3,4,5}};return f(a);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 5,
+    "koopa": "fun @__sysy_function_0(%arg0: *[i32, 3]): i32 {\n%entry:\n  %v0 = alloc *[i32, 3]\n  store %arg0, %v0\n  %t0 = load %v0\n  %t1 = getptr %t0, 1\n  %t2 = getelemptr %t1, 2\n  %t3 = load %t2\n  ret %t3\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [[i32, 3], 2]\n  %t0 = getelemptr %v0, 0\n  %t1 = getelemptr %t0, 0\n  store 0, %t1\n  %t2 = getelemptr %v0, 0\n  %t3 = getelemptr %t2, 1\n  store 0, %t3\n  %t4 = getelemptr %v0, 0\n  %t5 = getelemptr %t4, 2\n  store 0, %t5\n  %t6 = getelemptr %v0, 1\n  %t7 = getelemptr %t6, 0\n  store 3, %t7\n  %t8 = getelemptr %v0, 1\n  %t9 = getelemptr %t8, 1\n  store 4, %t9\n  %t10 = getelemptr %v0, 1\n  %t11 = getelemptr %t10, 2\n  store 5, %t11\n  %t12 = getelemptr %v0, 0\n  %t13 = call @__sysy_function_0(%t12)\n  ret %t13\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int main(){int i=0,r=0;while(i<4){int a[8][9]={};a[0][0]=a[0][0]+1;r=r+a[0][0]+a[7][8];a[7][8]=99;i=i+1;}return r;}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 4,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  %v2 = alloc [[i32, 9], 8]\n  %v3 = alloc i32\n  store 0, %v0\n  store 0, %v1\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v0\n  %t1 = lt %t0, 4\n  br %t1, %while_body_2, %while_end_3\n%while_body_2:\n  %t2 = getelemptr %v2, 0\n  %t3 = getelemptr %t2, 0\n  store 0, %v3\n  jump %array_zero_cond_4\n%while_end_3:\n  %t27 = load %v1\n  ret %t27\n%array_zero_cond_4:\n  %t4 = load %v3\n  %t5 = lt %t4, 72\n  br %t5, %array_zero_body_5, %array_zero_end_6\n%array_zero_body_5:\n  %t6 = getptr %t3, %t4\n  store 0, %t6\n  %t7 = add %t4, 1\n  store %t7, %v3\n  jump %array_zero_cond_4\n%array_zero_end_6:\n  %t8 = getelemptr %v2, 0\n  %t9 = getelemptr %t8, 0\n  %t10 = getelemptr %v2, 0\n  %t11 = getelemptr %t10, 0\n  %t12 = load %t11\n  %t13 = add %t12, 1\n  store %t13, %t9\n  %t14 = load %v1\n  %t15 = getelemptr %v2, 0\n  %t16 = getelemptr %t15, 0\n  %t17 = load %t16\n  %t18 = add %t14, %t17\n  %t19 = getelemptr %v2, 7\n  %t20 = getelemptr %t19, 8\n  %t21 = load %t20\n  %t22 = add %t18, %t21\n  store %t22, %v1\n  %t23 = getelemptr %v2, 7\n  %t24 = getelemptr %t23, 8\n  store 99, %t24\n  %t25 = load %v0\n  %t26 = add %t25, 1\n  store %t26, %v0\n  jump %while_cond_1\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int v0(int a[]){int t0=a[0];return t0+a[1];}int main(){int entry[2]={7,9};return v0(entry);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 16,
+    "koopa": "fun @__sysy_function_0(%arg0: *i32): i32 {\n%entry:\n  %v0 = alloc *i32\n  %v1 = alloc i32\n  store %arg0, %v0\n  %t0 = load %v0\n  %t1 = getptr %t0, 0\n  %t2 = load %t1\n  store %t2, %v1\n  %t3 = load %v1\n  %t4 = load %v0\n  %t5 = getptr %t4, 1\n  %t6 = load %t5\n  %t7 = add %t3, %t6\n  ret %t7\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [i32, 2]\n  %t0 = getelemptr %v0, 0\n  store 7, %t0\n  %t1 = getelemptr %v0, 1\n  store 9, %t1\n  %t2 = getelemptr %v0, 0\n  %t3 = call @__sysy_function_0(%t2)\n  ret %t3\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int fold(int a[][4],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<4){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){int a[5][4]={-28,21,-39,19,-2};return fold(a,5);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": -2975,
+    "koopa": "fun @__sysy_function_0(%arg0: *[i32, 4], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 4]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 4\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [[i32, 4], 5]\n  %t0 = sub 0, 28\n  %t1 = getelemptr %v0, 0\n  %t2 = getelemptr %t1, 0\n  store %t0, %t2\n  %t3 = getelemptr %v0, 0\n  %t4 = getelemptr %t3, 1\n  store 21, %t4\n  %t5 = sub 0, 39\n  %t6 = getelemptr %v0, 0\n  %t7 = getelemptr %t6, 2\n  store %t5, %t7\n  %t8 = getelemptr %v0, 0\n  %t9 = getelemptr %t8, 3\n  store 19, %t9\n  %t10 = sub 0, 2\n  %t11 = getelemptr %v0, 1\n  %t12 = getelemptr %t11, 0\n  store %t10, %t12\n  %t13 = getelemptr %v0, 1\n  %t14 = getelemptr %t13, 1\n  store 0, %t14\n  %t15 = getelemptr %v0, 1\n  %t16 = getelemptr %t15, 2\n  store 0, %t16\n  %t17 = getelemptr %v0, 1\n  %t18 = getelemptr %t17, 3\n  store 0, %t18\n  %t19 = getelemptr %v0, 2\n  %t20 = getelemptr %t19, 0\n  store 0, %t20\n  %t21 = getelemptr %v0, 2\n  %t22 = getelemptr %t21, 1\n  store 0, %t22\n  %t23 = getelemptr %v0, 2\n  %t24 = getelemptr %t23, 2\n  store 0, %t24\n  %t25 = getelemptr %v0, 2\n  %t26 = getelemptr %t25, 3\n  store 0, %t26\n  %t27 = getelemptr %v0, 3\n  %t28 = getelemptr %t27, 0\n  store 0, %t28\n  %t29 = getelemptr %v0, 3\n  %t30 = getelemptr %t29, 1\n  store 0, %t30\n  %t31 = getelemptr %v0, 3\n  %t32 = getelemptr %t31, 2\n  store 0, %t32\n  %t33 = getelemptr %v0, 3\n  %t34 = getelemptr %t33, 3\n  store 0, %t34\n  %t35 = getelemptr %v0, 4\n  %t36 = getelemptr %t35, 0\n  store 0, %t36\n  %t37 = getelemptr %v0, 4\n  %t38 = getelemptr %t37, 1\n  store 0, %t38\n  %t39 = getelemptr %v0, 4\n  %t40 = getelemptr %t39, 2\n  store 0, %t40\n  %t41 = getelemptr %v0, 4\n  %t42 = getelemptr %t41, 3\n  store 0, %t42\n  %t43 = getelemptr %v0, 0\n  %t44 = call @__sysy_function_0(%t43, 5)\n  ret %t44\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int a[4][2]={};int fold(int a[][2],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<2){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){return fold(a,4);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 0,
+    "koopa": "global @__sysy_global_0 = alloc [[i32, 2], 4], zeroinit\nfun @__sysy_function_0(%arg0: *[i32, 2], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 2]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 2\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %t0 = getelemptr @__sysy_global_0, 0\n  %t1 = call @__sysy_function_0(%t0, 4)\n  ret %t1\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int fold(int a[][1],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<1){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){int a[1][1]={33};return fold(a,1);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 33,
+    "koopa": "fun @__sysy_function_0(%arg0: *[i32, 1], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 1]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 1\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [[i32, 1], 1]\n  %t0 = getelemptr %v0, 0\n  %t1 = getelemptr %t0, 0\n  store 33, %t1\n  %t2 = getelemptr %v0, 0\n  %t3 = call @__sysy_function_0(%t2, 1)\n  ret %t3\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int a[3][1]={};int fold(int a[][1],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<1){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){return fold(a,3);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 0,
+    "koopa": "global @__sysy_global_0 = alloc [[i32, 1], 3], zeroinit\nfun @__sysy_function_0(%arg0: *[i32, 1], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 1]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 1\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %t0 = getelemptr @__sysy_global_0, 0\n  %t1 = call @__sysy_function_0(%t0, 3)\n  ret %t1\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int fold(int a[][3],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<3){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){int a[3][3]={34,-9,-45,-43,47,-16,-44};return fold(a,3);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 3004,
+    "koopa": "fun @__sysy_function_0(%arg0: *[i32, 3], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 3]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 3\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [[i32, 3], 3]\n  %t0 = getelemptr %v0, 0\n  %t1 = getelemptr %t0, 0\n  store 34, %t1\n  %t2 = sub 0, 9\n  %t3 = getelemptr %v0, 0\n  %t4 = getelemptr %t3, 1\n  store %t2, %t4\n  %t5 = sub 0, 45\n  %t6 = getelemptr %v0, 0\n  %t7 = getelemptr %t6, 2\n  store %t5, %t7\n  %t8 = sub 0, 43\n  %t9 = getelemptr %v0, 1\n  %t10 = getelemptr %t9, 0\n  store %t8, %t10\n  %t11 = getelemptr %v0, 1\n  %t12 = getelemptr %t11, 1\n  store 47, %t12\n  %t13 = sub 0, 16\n  %t14 = getelemptr %v0, 1\n  %t15 = getelemptr %t14, 2\n  store %t13, %t15\n  %t16 = sub 0, 44\n  %t17 = getelemptr %v0, 2\n  %t18 = getelemptr %t17, 0\n  store %t16, %t18\n  %t19 = getelemptr %v0, 2\n  %t20 = getelemptr %t19, 1\n  store 0, %t20\n  %t21 = getelemptr %v0, 2\n  %t22 = getelemptr %t21, 2\n  store 0, %t22\n  %t23 = getelemptr %v0, 0\n  %t24 = call @__sysy_function_0(%t23, 3)\n  ret %t24\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int a[4][5]={-25,42,11,25,-36,43,31};int fold(int a[][5],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<5){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){return fold(a,4);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": -5716,
+    "koopa": "global @__sysy_global_0 = alloc [[i32, 5], 4], {{-25, 42, 11, 25, -36}, {43, 31, 0, 0, 0}, zeroinit, zeroinit}\nfun @__sysy_function_0(%arg0: *[i32, 5], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 5]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 5\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %t0 = getelemptr @__sysy_global_0, 0\n  %t1 = call @__sysy_function_0(%t0, 4)\n  ret %t1\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int fold(int a[][4],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<4){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){int a[3][4]={16,-3,24,33,3,0};return fold(a,3);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 326,
+    "koopa": "fun @__sysy_function_0(%arg0: *[i32, 4], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 4]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 4\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [[i32, 4], 3]\n  %t0 = getelemptr %v0, 0\n  %t1 = getelemptr %t0, 0\n  store 16, %t1\n  %t2 = sub 0, 3\n  %t3 = getelemptr %v0, 0\n  %t4 = getelemptr %t3, 1\n  store %t2, %t4\n  %t5 = getelemptr %v0, 0\n  %t6 = getelemptr %t5, 2\n  store 24, %t6\n  %t7 = getelemptr %v0, 0\n  %t8 = getelemptr %t7, 3\n  store 33, %t8\n  %t9 = getelemptr %v0, 1\n  %t10 = getelemptr %t9, 0\n  store 3, %t10\n  %t11 = getelemptr %v0, 1\n  %t12 = getelemptr %t11, 1\n  store 0, %t12\n  %t13 = getelemptr %v0, 1\n  %t14 = getelemptr %t13, 2\n  store 0, %t14\n  %t15 = getelemptr %v0, 1\n  %t16 = getelemptr %t15, 3\n  store 0, %t16\n  %t17 = getelemptr %v0, 2\n  %t18 = getelemptr %t17, 0\n  store 0, %t18\n  %t19 = getelemptr %v0, 2\n  %t20 = getelemptr %t19, 1\n  store 0, %t20\n  %t21 = getelemptr %v0, 2\n  %t22 = getelemptr %t21, 2\n  store 0, %t22\n  %t23 = getelemptr %v0, 2\n  %t24 = getelemptr %t23, 3\n  store 0, %t24\n  %t25 = getelemptr %v0, 0\n  %t26 = call @__sysy_function_0(%t25, 3)\n  ret %t26\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int a[1][5]={31,16,-17,-11};int fold(int a[][5],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<5){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){return fold(a,1);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 2757,
+    "koopa": "global @__sysy_global_0 = alloc [[i32, 5], 1], {{31, 16, -17, -11, 0}}\nfun @__sysy_function_0(%arg0: *[i32, 5], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 5]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 5\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %t0 = getelemptr @__sysy_global_0, 0\n  %t1 = call @__sysy_function_0(%t0, 1)\n  ret %t1\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int fold(int a[][2],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<2){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){int a[3][2]={};return fold(a,3);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 0,
+    "koopa": "fun @__sysy_function_0(%arg0: *[i32, 2], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 2]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 2\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [[i32, 2], 3]\n  %t0 = getelemptr %v0, 0\n  %t1 = getelemptr %t0, 0\n  store 0, %t1\n  %t2 = getelemptr %v0, 0\n  %t3 = getelemptr %t2, 1\n  store 0, %t3\n  %t4 = getelemptr %v0, 1\n  %t5 = getelemptr %t4, 0\n  store 0, %t5\n  %t6 = getelemptr %v0, 1\n  %t7 = getelemptr %t6, 1\n  store 0, %t7\n  %t8 = getelemptr %v0, 2\n  %t9 = getelemptr %t8, 0\n  store 0, %t9\n  %t10 = getelemptr %v0, 2\n  %t11 = getelemptr %t10, 1\n  store 0, %t11\n  %t12 = getelemptr %v0, 0\n  %t13 = call @__sysy_function_0(%t12, 3)\n  ret %t13\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int a[3][4]={36,40,-22,-16,-49,4,9};int fold(int a[][4],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<4){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){return fold(a,3);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 3527,
+    "koopa": "global @__sysy_global_0 = alloc [[i32, 4], 3], {{36, 40, -22, -16}, {-49, 4, 9, 0}, zeroinit}\nfun @__sysy_function_0(%arg0: *[i32, 4], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 4]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 4\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %t0 = getelemptr @__sysy_global_0, 0\n  %t1 = call @__sysy_function_0(%t0, 3)\n  ret %t1\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int fold(int a[][5],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<5){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){int a[5][5]={-12,43,-27,-26,30,38,10,7,21,39,36,31,-29,2,42,-46,-34,-17,36,-35,39};return fold(a,5);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": -3803,
+    "koopa": "fun @__sysy_function_0(%arg0: *[i32, 5], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 5]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 5\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [[i32, 5], 5]\n  %t0 = sub 0, 12\n  %t1 = getelemptr %v0, 0\n  %t2 = getelemptr %t1, 0\n  store %t0, %t2\n  %t3 = getelemptr %v0, 0\n  %t4 = getelemptr %t3, 1\n  store 43, %t4\n  %t5 = sub 0, 27\n  %t6 = getelemptr %v0, 0\n  %t7 = getelemptr %t6, 2\n  store %t5, %t7\n  %t8 = sub 0, 26\n  %t9 = getelemptr %v0, 0\n  %t10 = getelemptr %t9, 3\n  store %t8, %t10\n  %t11 = getelemptr %v0, 0\n  %t12 = getelemptr %t11, 4\n  store 30, %t12\n  %t13 = getelemptr %v0, 1\n  %t14 = getelemptr %t13, 0\n  store 38, %t14\n  %t15 = getelemptr %v0, 1\n  %t16 = getelemptr %t15, 1\n  store 10, %t16\n  %t17 = getelemptr %v0, 1\n  %t18 = getelemptr %t17, 2\n  store 7, %t18\n  %t19 = getelemptr %v0, 1\n  %t20 = getelemptr %t19, 3\n  store 21, %t20\n  %t21 = getelemptr %v0, 1\n  %t22 = getelemptr %t21, 4\n  store 39, %t22\n  %t23 = getelemptr %v0, 2\n  %t24 = getelemptr %t23, 0\n  store 36, %t24\n  %t25 = getelemptr %v0, 2\n  %t26 = getelemptr %t25, 1\n  store 31, %t26\n  %t27 = sub 0, 29\n  %t28 = getelemptr %v0, 2\n  %t29 = getelemptr %t28, 2\n  store %t27, %t29\n  %t30 = getelemptr %v0, 2\n  %t31 = getelemptr %t30, 3\n  store 2, %t31\n  %t32 = getelemptr %v0, 2\n  %t33 = getelemptr %t32, 4\n  store 42, %t33\n  %t34 = sub 0, 46\n  %t35 = getelemptr %v0, 3\n  %t36 = getelemptr %t35, 0\n  store %t34, %t36\n  %t37 = sub 0, 34\n  %t38 = getelemptr %v0, 3\n  %t39 = getelemptr %t38, 1\n  store %t37, %t39\n  %t40 = sub 0, 17\n  %t41 = getelemptr %v0, 3\n  %t42 = getelemptr %t41, 2\n  store %t40, %t42\n  %t43 = getelemptr %v0, 3\n  %t44 = getelemptr %t43, 3\n  store 36, %t44\n  %t45 = sub 0, 35\n  %t46 = getelemptr %v0, 3\n  %t47 = getelemptr %t46, 4\n  store %t45, %t47\n  %t48 = getelemptr %v0, 4\n  %t49 = getelemptr %t48, 0\n  store 39, %t49\n  %t50 = getelemptr %v0, 4\n  %t51 = getelemptr %t50, 1\n  store 0, %t51\n  %t52 = getelemptr %v0, 4\n  %t53 = getelemptr %t52, 2\n  store 0, %t53\n  %t54 = getelemptr %v0, 4\n  %t55 = getelemptr %t54, 3\n  store 0, %t55\n  %t56 = getelemptr %v0, 4\n  %t57 = getelemptr %t56, 4\n  store 0, %t57\n  %t58 = getelemptr %v0, 0\n  %t59 = call @__sysy_function_0(%t58, 5)\n  ret %t59\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int a[4][5]={-7,-30,41,39,31,-13,-18};int fold(int a[][5],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<5){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){return fold(a,4);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": -863,
+    "koopa": "global @__sysy_global_0 = alloc [[i32, 5], 4], {{-7, -30, 41, 39, 31}, {-13, -18, 0, 0, 0}, zeroinit, zeroinit}\nfun @__sysy_function_0(%arg0: *[i32, 5], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 5]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 5\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %t0 = getelemptr @__sysy_global_0, 0\n  %t1 = call @__sysy_function_0(%t0, 4)\n  ret %t1\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int fold(int a[][3],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<3){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){int a[5][3]={-27,19,5,-11,33,-24,36,28,-48,1,-22,-45};return fold(a,5);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": -6096,
+    "koopa": "fun @__sysy_function_0(%arg0: *[i32, 3], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 3]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 3\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [[i32, 3], 5]\n  %t0 = sub 0, 27\n  %t1 = getelemptr %v0, 0\n  %t2 = getelemptr %t1, 0\n  store %t0, %t2\n  %t3 = getelemptr %v0, 0\n  %t4 = getelemptr %t3, 1\n  store 19, %t4\n  %t5 = getelemptr %v0, 0\n  %t6 = getelemptr %t5, 2\n  store 5, %t6\n  %t7 = sub 0, 11\n  %t8 = getelemptr %v0, 1\n  %t9 = getelemptr %t8, 0\n  store %t7, %t9\n  %t10 = getelemptr %v0, 1\n  %t11 = getelemptr %t10, 1\n  store 33, %t11\n  %t12 = sub 0, 24\n  %t13 = getelemptr %v0, 1\n  %t14 = getelemptr %t13, 2\n  store %t12, %t14\n  %t15 = getelemptr %v0, 2\n  %t16 = getelemptr %t15, 0\n  store 36, %t16\n  %t17 = getelemptr %v0, 2\n  %t18 = getelemptr %t17, 1\n  store 28, %t18\n  %t19 = sub 0, 48\n  %t20 = getelemptr %v0, 2\n  %t21 = getelemptr %t20, 2\n  store %t19, %t21\n  %t22 = getelemptr %v0, 3\n  %t23 = getelemptr %t22, 0\n  store 1, %t23\n  %t24 = sub 0, 22\n  %t25 = getelemptr %v0, 3\n  %t26 = getelemptr %t25, 1\n  store %t24, %t26\n  %t27 = sub 0, 45\n  %t28 = getelemptr %v0, 3\n  %t29 = getelemptr %t28, 2\n  store %t27, %t29\n  %t30 = getelemptr %v0, 4\n  %t31 = getelemptr %t30, 0\n  store 0, %t31\n  %t32 = getelemptr %v0, 4\n  %t33 = getelemptr %t32, 1\n  store 0, %t33\n  %t34 = getelemptr %v0, 4\n  %t35 = getelemptr %t34, 2\n  store 0, %t35\n  %t36 = getelemptr %v0, 0\n  %t37 = call @__sysy_function_0(%t36, 5)\n  ret %t37\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int a[4][1]={-38};int fold(int a[][1],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<1){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){return fold(a,4);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": -1026,
+    "koopa": "global @__sysy_global_0 = alloc [[i32, 1], 4], {{-38}, zeroinit, zeroinit, zeroinit}\nfun @__sysy_function_0(%arg0: *[i32, 1], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 1]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 1\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %t0 = getelemptr @__sysy_global_0, 0\n  %t1 = call @__sysy_function_0(%t0, 4)\n  ret %t1\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int fold(int a[][3],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<3){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){int a[1][3]={};return fold(a,1);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 0,
+    "koopa": "fun @__sysy_function_0(%arg0: *[i32, 3], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 3]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 3\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [[i32, 3], 1]\n  %t0 = getelemptr %v0, 0\n  %t1 = getelemptr %t0, 0\n  store 0, %t1\n  %t2 = getelemptr %v0, 0\n  %t3 = getelemptr %t2, 1\n  store 0, %t3\n  %t4 = getelemptr %v0, 0\n  %t5 = getelemptr %t4, 2\n  store 0, %t5\n  %t6 = getelemptr %v0, 0\n  %t7 = call @__sysy_function_0(%t6, 1)\n  ret %t7\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int a[4][4]={-25,12,-25,34,-19,1,-8};int fold(int a[][4],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<4){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){return fold(a,4);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": -1891,
+    "koopa": "global @__sysy_global_0 = alloc [[i32, 4], 4], {{-25, 12, -25, 34}, {-19, 1, -8, 0}, zeroinit, zeroinit}\nfun @__sysy_function_0(%arg0: *[i32, 4], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 4]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 4\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %t0 = getelemptr @__sysy_global_0, 0\n  %t1 = call @__sysy_function_0(%t0, 4)\n  ret %t1\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int fold(int a[][5],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<5){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){int a[3][5]={-16,-48,-10,-8,-5,-23,-9,8,26};return fold(a,3);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": -4839,
+    "koopa": "fun @__sysy_function_0(%arg0: *[i32, 5], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 5]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 5\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [[i32, 5], 3]\n  %t0 = sub 0, 16\n  %t1 = getelemptr %v0, 0\n  %t2 = getelemptr %t1, 0\n  store %t0, %t2\n  %t3 = sub 0, 48\n  %t4 = getelemptr %v0, 0\n  %t5 = getelemptr %t4, 1\n  store %t3, %t5\n  %t6 = sub 0, 10\n  %t7 = getelemptr %v0, 0\n  %t8 = getelemptr %t7, 2\n  store %t6, %t8\n  %t9 = sub 0, 8\n  %t10 = getelemptr %v0, 0\n  %t11 = getelemptr %t10, 3\n  store %t9, %t11\n  %t12 = sub 0, 5\n  %t13 = getelemptr %v0, 0\n  %t14 = getelemptr %t13, 4\n  store %t12, %t14\n  %t15 = sub 0, 23\n  %t16 = getelemptr %v0, 1\n  %t17 = getelemptr %t16, 0\n  store %t15, %t17\n  %t18 = sub 0, 9\n  %t19 = getelemptr %v0, 1\n  %t20 = getelemptr %t19, 1\n  store %t18, %t20\n  %t21 = getelemptr %v0, 1\n  %t22 = getelemptr %t21, 2\n  store 8, %t22\n  %t23 = getelemptr %v0, 1\n  %t24 = getelemptr %t23, 3\n  store 26, %t24\n  %t25 = getelemptr %v0, 1\n  %t26 = getelemptr %t25, 4\n  store 0, %t26\n  %t27 = getelemptr %v0, 2\n  %t28 = getelemptr %t27, 0\n  store 0, %t28\n  %t29 = getelemptr %v0, 2\n  %t30 = getelemptr %t29, 1\n  store 0, %t30\n  %t31 = getelemptr %v0, 2\n  %t32 = getelemptr %t31, 2\n  store 0, %t32\n  %t33 = getelemptr %v0, 2\n  %t34 = getelemptr %t33, 3\n  store 0, %t34\n  %t35 = getelemptr %v0, 2\n  %t36 = getelemptr %t35, 4\n  store 0, %t36\n  %t37 = getelemptr %v0, 0\n  %t38 = call @__sysy_function_0(%t37, 3)\n  ret %t38\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int a[2][5]={-2,24,24,22,-45};int fold(int a[][5],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<5){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){return fold(a,2);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 5570,
+    "koopa": "global @__sysy_global_0 = alloc [[i32, 5], 2], {{-2, 24, 24, 22, -45}, zeroinit}\nfun @__sysy_function_0(%arg0: *[i32, 5], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 5]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 5\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %t0 = getelemptr @__sysy_global_0, 0\n  %t1 = call @__sysy_function_0(%t0, 2)\n  ret %t1\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int fold(int a[][4],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<4){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){int a[1][4]={38,-40,-10,-34};return fold(a,1);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 602,
+    "koopa": "fun @__sysy_function_0(%arg0: *[i32, 4], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 4]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 4\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [[i32, 4], 1]\n  %t0 = getelemptr %v0, 0\n  %t1 = getelemptr %t0, 0\n  store 38, %t1\n  %t2 = sub 0, 40\n  %t3 = getelemptr %v0, 0\n  %t4 = getelemptr %t3, 1\n  store %t2, %t4\n  %t5 = sub 0, 10\n  %t6 = getelemptr %v0, 0\n  %t7 = getelemptr %t6, 2\n  store %t5, %t7\n  %t8 = sub 0, 34\n  %t9 = getelemptr %v0, 0\n  %t10 = getelemptr %t9, 3\n  store %t8, %t10\n  %t11 = getelemptr %v0, 0\n  %t12 = call @__sysy_function_0(%t11, 1)\n  ret %t12\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int a[1][3]={-9};int fold(int a[][3],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<3){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){return fold(a,1);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": -81,
+    "koopa": "global @__sysy_global_0 = alloc [[i32, 3], 1], {{-9, 0, 0}}\nfun @__sysy_function_0(%arg0: *[i32, 3], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 3]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 3\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %t0 = getelemptr @__sysy_global_0, 0\n  %t1 = call @__sysy_function_0(%t0, 1)\n  ret %t1\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int fold(int a[][5],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<5){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){int a[5][5]={22,3,-10,46,-39,-19,40,-47,-26,36,-14,17,-43,36,49,-39};return fold(a,5);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 7768,
+    "koopa": "fun @__sysy_function_0(%arg0: *[i32, 5], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 5]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 5\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [[i32, 5], 5]\n  %t0 = getelemptr %v0, 0\n  %t1 = getelemptr %t0, 0\n  store 22, %t1\n  %t2 = getelemptr %v0, 0\n  %t3 = getelemptr %t2, 1\n  store 3, %t3\n  %t4 = sub 0, 10\n  %t5 = getelemptr %v0, 0\n  %t6 = getelemptr %t5, 2\n  store %t4, %t6\n  %t7 = getelemptr %v0, 0\n  %t8 = getelemptr %t7, 3\n  store 46, %t8\n  %t9 = sub 0, 39\n  %t10 = getelemptr %v0, 0\n  %t11 = getelemptr %t10, 4\n  store %t9, %t11\n  %t12 = sub 0, 19\n  %t13 = getelemptr %v0, 1\n  %t14 = getelemptr %t13, 0\n  store %t12, %t14\n  %t15 = getelemptr %v0, 1\n  %t16 = getelemptr %t15, 1\n  store 40, %t16\n  %t17 = sub 0, 47\n  %t18 = getelemptr %v0, 1\n  %t19 = getelemptr %t18, 2\n  store %t17, %t19\n  %t20 = sub 0, 26\n  %t21 = getelemptr %v0, 1\n  %t22 = getelemptr %t21, 3\n  store %t20, %t22\n  %t23 = getelemptr %v0, 1\n  %t24 = getelemptr %t23, 4\n  store 36, %t24\n  %t25 = sub 0, 14\n  %t26 = getelemptr %v0, 2\n  %t27 = getelemptr %t26, 0\n  store %t25, %t27\n  %t28 = getelemptr %v0, 2\n  %t29 = getelemptr %t28, 1\n  store 17, %t29\n  %t30 = sub 0, 43\n  %t31 = getelemptr %v0, 2\n  %t32 = getelemptr %t31, 2\n  store %t30, %t32\n  %t33 = getelemptr %v0, 2\n  %t34 = getelemptr %t33, 3\n  store 36, %t34\n  %t35 = getelemptr %v0, 2\n  %t36 = getelemptr %t35, 4\n  store 49, %t36\n  %t37 = sub 0, 39\n  %t38 = getelemptr %v0, 3\n  %t39 = getelemptr %t38, 0\n  store %t37, %t39\n  %t40 = getelemptr %v0, 3\n  %t41 = getelemptr %t40, 1\n  store 0, %t41\n  %t42 = getelemptr %v0, 3\n  %t43 = getelemptr %t42, 2\n  store 0, %t43\n  %t44 = getelemptr %v0, 3\n  %t45 = getelemptr %t44, 3\n  store 0, %t45\n  %t46 = getelemptr %v0, 3\n  %t47 = getelemptr %t46, 4\n  store 0, %t47\n  %t48 = getelemptr %v0, 4\n  %t49 = getelemptr %t48, 0\n  store 0, %t49\n  %t50 = getelemptr %v0, 4\n  %t51 = getelemptr %t50, 1\n  store 0, %t51\n  %t52 = getelemptr %v0, 4\n  %t53 = getelemptr %t52, 2\n  store 0, %t53\n  %t54 = getelemptr %v0, 4\n  %t55 = getelemptr %t54, 3\n  store 0, %t55\n  %t56 = getelemptr %v0, 4\n  %t57 = getelemptr %t56, 4\n  store 0, %t57\n  %t58 = getelemptr %v0, 0\n  %t59 = call @__sysy_function_0(%t58, 5)\n  ret %t59\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int a[3][2]={28,48,50};int fold(int a[][2],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<2){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){return fold(a,3);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 2035,
+    "koopa": "global @__sysy_global_0 = alloc [[i32, 2], 3], {{28, 48}, {50, 0}, zeroinit}\nfun @__sysy_function_0(%arg0: *[i32, 2], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 2]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 2\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %t0 = getelemptr @__sysy_global_0, 0\n  %t1 = call @__sysy_function_0(%t0, 3)\n  ret %t1\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int fold(int a[][5],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<5){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){int a[5][5]={35,-35,-1};return fold(a,5);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 747,
+    "koopa": "fun @__sysy_function_0(%arg0: *[i32, 5], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 5]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 5\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [[i32, 5], 5]\n  %t0 = getelemptr %v0, 0\n  %t1 = getelemptr %t0, 0\n  store 35, %t1\n  %t2 = sub 0, 35\n  %t3 = getelemptr %v0, 0\n  %t4 = getelemptr %t3, 1\n  store %t2, %t4\n  %t5 = sub 0, 1\n  %t6 = getelemptr %v0, 0\n  %t7 = getelemptr %t6, 2\n  store %t5, %t7\n  %t8 = getelemptr %v0, 0\n  %t9 = getelemptr %t8, 3\n  store 0, %t9\n  %t10 = getelemptr %v0, 0\n  %t11 = getelemptr %t10, 4\n  store 0, %t11\n  %t12 = getelemptr %v0, 1\n  %t13 = getelemptr %t12, 0\n  store 0, %t13\n  %t14 = getelemptr %v0, 1\n  %t15 = getelemptr %t14, 1\n  store 0, %t15\n  %t16 = getelemptr %v0, 1\n  %t17 = getelemptr %t16, 2\n  store 0, %t17\n  %t18 = getelemptr %v0, 1\n  %t19 = getelemptr %t18, 3\n  store 0, %t19\n  %t20 = getelemptr %v0, 1\n  %t21 = getelemptr %t20, 4\n  store 0, %t21\n  %t22 = getelemptr %v0, 2\n  %t23 = getelemptr %t22, 0\n  store 0, %t23\n  %t24 = getelemptr %v0, 2\n  %t25 = getelemptr %t24, 1\n  store 0, %t25\n  %t26 = getelemptr %v0, 2\n  %t27 = getelemptr %t26, 2\n  store 0, %t27\n  %t28 = getelemptr %v0, 2\n  %t29 = getelemptr %t28, 3\n  store 0, %t29\n  %t30 = getelemptr %v0, 2\n  %t31 = getelemptr %t30, 4\n  store 0, %t31\n  %t32 = getelemptr %v0, 3\n  %t33 = getelemptr %t32, 0\n  store 0, %t33\n  %t34 = getelemptr %v0, 3\n  %t35 = getelemptr %t34, 1\n  store 0, %t35\n  %t36 = getelemptr %v0, 3\n  %t37 = getelemptr %t36, 2\n  store 0, %t37\n  %t38 = getelemptr %v0, 3\n  %t39 = getelemptr %t38, 3\n  store 0, %t39\n  %t40 = getelemptr %v0, 3\n  %t41 = getelemptr %t40, 4\n  store 0, %t41\n  %t42 = getelemptr %v0, 4\n  %t43 = getelemptr %t42, 0\n  store 0, %t43\n  %t44 = getelemptr %v0, 4\n  %t45 = getelemptr %t44, 1\n  store 0, %t45\n  %t46 = getelemptr %v0, 4\n  %t47 = getelemptr %t46, 2\n  store 0, %t47\n  %t48 = getelemptr %v0, 4\n  %t49 = getelemptr %t48, 3\n  store 0, %t49\n  %t50 = getelemptr %v0, 4\n  %t51 = getelemptr %t50, 4\n  store 0, %t51\n  %t52 = getelemptr %v0, 0\n  %t53 = call @__sysy_function_0(%t52, 5)\n  ret %t53\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int a[4][2]={-48,46,-13,49};int fold(int a[][2],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<2){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){return fold(a,4);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": -583,
+    "koopa": "global @__sysy_global_0 = alloc [[i32, 2], 4], {{-48, 46}, {-13, 49}, zeroinit, zeroinit}\nfun @__sysy_function_0(%arg0: *[i32, 2], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 2]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 2\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %t0 = getelemptr @__sysy_global_0, 0\n  %t1 = call @__sysy_function_0(%t0, 4)\n  ret %t1\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int fold(int a[][5],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<5){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){int a[4][5]={-33,-27,23,-16,-30,34,6,19,-32,30,-17,-6,25,-22,45,12,-18,-4};return fold(a,4);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": -2311,
+    "koopa": "fun @__sysy_function_0(%arg0: *[i32, 5], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 5]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 5\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [[i32, 5], 4]\n  %t0 = sub 0, 33\n  %t1 = getelemptr %v0, 0\n  %t2 = getelemptr %t1, 0\n  store %t0, %t2\n  %t3 = sub 0, 27\n  %t4 = getelemptr %v0, 0\n  %t5 = getelemptr %t4, 1\n  store %t3, %t5\n  %t6 = getelemptr %v0, 0\n  %t7 = getelemptr %t6, 2\n  store 23, %t7\n  %t8 = sub 0, 16\n  %t9 = getelemptr %v0, 0\n  %t10 = getelemptr %t9, 3\n  store %t8, %t10\n  %t11 = sub 0, 30\n  %t12 = getelemptr %v0, 0\n  %t13 = getelemptr %t12, 4\n  store %t11, %t13\n  %t14 = getelemptr %v0, 1\n  %t15 = getelemptr %t14, 0\n  store 34, %t15\n  %t16 = getelemptr %v0, 1\n  %t17 = getelemptr %t16, 1\n  store 6, %t17\n  %t18 = getelemptr %v0, 1\n  %t19 = getelemptr %t18, 2\n  store 19, %t19\n  %t20 = sub 0, 32\n  %t21 = getelemptr %v0, 1\n  %t22 = getelemptr %t21, 3\n  store %t20, %t22\n  %t23 = getelemptr %v0, 1\n  %t24 = getelemptr %t23, 4\n  store 30, %t24\n  %t25 = sub 0, 17\n  %t26 = getelemptr %v0, 2\n  %t27 = getelemptr %t26, 0\n  store %t25, %t27\n  %t28 = sub 0, 6\n  %t29 = getelemptr %v0, 2\n  %t30 = getelemptr %t29, 1\n  store %t28, %t30\n  %t31 = getelemptr %v0, 2\n  %t32 = getelemptr %t31, 2\n  store 25, %t32\n  %t33 = sub 0, 22\n  %t34 = getelemptr %v0, 2\n  %t35 = getelemptr %t34, 3\n  store %t33, %t35\n  %t36 = getelemptr %v0, 2\n  %t37 = getelemptr %t36, 4\n  store 45, %t37\n  %t38 = getelemptr %v0, 3\n  %t39 = getelemptr %t38, 0\n  store 12, %t39\n  %t40 = sub 0, 18\n  %t41 = getelemptr %v0, 3\n  %t42 = getelemptr %t41, 1\n  store %t40, %t42\n  %t43 = sub 0, 4\n  %t44 = getelemptr %v0, 3\n  %t45 = getelemptr %t44, 2\n  store %t43, %t45\n  %t46 = getelemptr %v0, 3\n  %t47 = getelemptr %t46, 3\n  store 0, %t47\n  %t48 = getelemptr %v0, 3\n  %t49 = getelemptr %t48, 4\n  store 0, %t49\n  %t50 = getelemptr %v0, 0\n  %t51 = call @__sysy_function_0(%t50, 4)\n  ret %t51\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int a[3][2]={33,0};int fold(int a[][2],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<2){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){return fold(a,3);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 8019,
+    "koopa": "global @__sysy_global_0 = alloc [[i32, 2], 3], {{33, 0}, zeroinit, zeroinit}\nfun @__sysy_function_0(%arg0: *[i32, 2], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 2]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 2\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %t0 = getelemptr @__sysy_global_0, 0\n  %t1 = call @__sysy_function_0(%t0, 3)\n  ret %t1\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int fold(int a[][5],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<5){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){int a[5][5]={40,-11,-19,-46,-17,-19,-1,29,-39,43,-28,-21};return fold(a,5);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 6902,
+    "koopa": "fun @__sysy_function_0(%arg0: *[i32, 5], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 5]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 5\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [[i32, 5], 5]\n  %t0 = getelemptr %v0, 0\n  %t1 = getelemptr %t0, 0\n  store 40, %t1\n  %t2 = sub 0, 11\n  %t3 = getelemptr %v0, 0\n  %t4 = getelemptr %t3, 1\n  store %t2, %t4\n  %t5 = sub 0, 19\n  %t6 = getelemptr %v0, 0\n  %t7 = getelemptr %t6, 2\n  store %t5, %t7\n  %t8 = sub 0, 46\n  %t9 = getelemptr %v0, 0\n  %t10 = getelemptr %t9, 3\n  store %t8, %t10\n  %t11 = sub 0, 17\n  %t12 = getelemptr %v0, 0\n  %t13 = getelemptr %t12, 4\n  store %t11, %t13\n  %t14 = sub 0, 19\n  %t15 = getelemptr %v0, 1\n  %t16 = getelemptr %t15, 0\n  store %t14, %t16\n  %t17 = sub 0, 1\n  %t18 = getelemptr %v0, 1\n  %t19 = getelemptr %t18, 1\n  store %t17, %t19\n  %t20 = getelemptr %v0, 1\n  %t21 = getelemptr %t20, 2\n  store 29, %t21\n  %t22 = sub 0, 39\n  %t23 = getelemptr %v0, 1\n  %t24 = getelemptr %t23, 3\n  store %t22, %t24\n  %t25 = getelemptr %v0, 1\n  %t26 = getelemptr %t25, 4\n  store 43, %t26\n  %t27 = sub 0, 28\n  %t28 = getelemptr %v0, 2\n  %t29 = getelemptr %t28, 0\n  store %t27, %t29\n  %t30 = sub 0, 21\n  %t31 = getelemptr %v0, 2\n  %t32 = getelemptr %t31, 1\n  store %t30, %t32\n  %t33 = getelemptr %v0, 2\n  %t34 = getelemptr %t33, 2\n  store 0, %t34\n  %t35 = getelemptr %v0, 2\n  %t36 = getelemptr %t35, 3\n  store 0, %t36\n  %t37 = getelemptr %v0, 2\n  %t38 = getelemptr %t37, 4\n  store 0, %t38\n  %t39 = getelemptr %v0, 3\n  %t40 = getelemptr %t39, 0\n  store 0, %t40\n  %t41 = getelemptr %v0, 3\n  %t42 = getelemptr %t41, 1\n  store 0, %t42\n  %t43 = getelemptr %v0, 3\n  %t44 = getelemptr %t43, 2\n  store 0, %t44\n  %t45 = getelemptr %v0, 3\n  %t46 = getelemptr %t45, 3\n  store 0, %t46\n  %t47 = getelemptr %v0, 3\n  %t48 = getelemptr %t47, 4\n  store 0, %t48\n  %t49 = getelemptr %v0, 4\n  %t50 = getelemptr %t49, 0\n  store 0, %t50\n  %t51 = getelemptr %v0, 4\n  %t52 = getelemptr %t51, 1\n  store 0, %t52\n  %t53 = getelemptr %v0, 4\n  %t54 = getelemptr %t53, 2\n  store 0, %t54\n  %t55 = getelemptr %v0, 4\n  %t56 = getelemptr %t55, 3\n  store 0, %t56\n  %t57 = getelemptr %v0, 4\n  %t58 = getelemptr %t57, 4\n  store 0, %t58\n  %t59 = getelemptr %v0, 0\n  %t60 = call @__sysy_function_0(%t59, 5)\n  ret %t60\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int a[1][2]={};int fold(int a[][2],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<2){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){return fold(a,1);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 0,
+    "koopa": "global @__sysy_global_0 = alloc [[i32, 2], 1], zeroinit\nfun @__sysy_function_0(%arg0: *[i32, 2], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 2]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 2\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %t0 = getelemptr @__sysy_global_0, 0\n  %t1 = call @__sysy_function_0(%t0, 1)\n  ret %t1\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int fold(int a[][1],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<1){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){int a[4][1]={-38,42,30};return fold(a,4);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": -558,
+    "koopa": "fun @__sysy_function_0(%arg0: *[i32, 1], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 1]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 1\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [[i32, 1], 4]\n  %t0 = sub 0, 38\n  %t1 = getelemptr %v0, 0\n  %t2 = getelemptr %t1, 0\n  store %t0, %t2\n  %t3 = getelemptr %v0, 1\n  %t4 = getelemptr %t3, 0\n  store 42, %t4\n  %t5 = getelemptr %v0, 2\n  %t6 = getelemptr %t5, 0\n  store 30, %t6\n  %t7 = getelemptr %v0, 3\n  %t8 = getelemptr %t7, 0\n  store 0, %t8\n  %t9 = getelemptr %v0, 0\n  %t10 = call @__sysy_function_0(%t9, 4)\n  ret %t10\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int a[2][5]={7,30,44};int fold(int a[][5],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<5){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){return fold(a,2);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 538,
+    "koopa": "global @__sysy_global_0 = alloc [[i32, 5], 2], {{7, 30, 44, 0, 0}, zeroinit}\nfun @__sysy_function_0(%arg0: *[i32, 5], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 5]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 5\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %t0 = getelemptr @__sysy_global_0, 0\n  %t1 = call @__sysy_function_0(%t0, 2)\n  ret %t1\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int fold(int a[][2],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<2){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){int a[3][2]={};return fold(a,3);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 0,
+    "koopa": "fun @__sysy_function_0(%arg0: *[i32, 2], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 2]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 2\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [[i32, 2], 3]\n  %t0 = getelemptr %v0, 0\n  %t1 = getelemptr %t0, 0\n  store 0, %t1\n  %t2 = getelemptr %v0, 0\n  %t3 = getelemptr %t2, 1\n  store 0, %t3\n  %t4 = getelemptr %v0, 1\n  %t5 = getelemptr %t4, 0\n  store 0, %t5\n  %t6 = getelemptr %v0, 1\n  %t7 = getelemptr %t6, 1\n  store 0, %t7\n  %t8 = getelemptr %v0, 2\n  %t9 = getelemptr %t8, 0\n  store 0, %t9\n  %t10 = getelemptr %v0, 2\n  %t11 = getelemptr %t10, 1\n  store 0, %t11\n  %t12 = getelemptr %v0, 0\n  %t13 = call @__sysy_function_0(%t12, 3)\n  ret %t13\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int a[1][1]={12};int fold(int a[][1],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<1){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){return fold(a,1);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 12,
+    "koopa": "global @__sysy_global_0 = alloc [[i32, 1], 1], {{12}}\nfun @__sysy_function_0(%arg0: *[i32, 1], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 1]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 1\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %t0 = getelemptr @__sysy_global_0, 0\n  %t1 = call @__sysy_function_0(%t0, 1)\n  ret %t1\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int fold(int a[][2],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<2){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){int a[5][2]={-8,20,-12,-46,-44,26,-21};return fold(a,5);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": -5112,
+    "koopa": "fun @__sysy_function_0(%arg0: *[i32, 2], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 2]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 2\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [[i32, 2], 5]\n  %t0 = sub 0, 8\n  %t1 = getelemptr %v0, 0\n  %t2 = getelemptr %t1, 0\n  store %t0, %t2\n  %t3 = getelemptr %v0, 0\n  %t4 = getelemptr %t3, 1\n  store 20, %t4\n  %t5 = sub 0, 12\n  %t6 = getelemptr %v0, 1\n  %t7 = getelemptr %t6, 0\n  store %t5, %t7\n  %t8 = sub 0, 46\n  %t9 = getelemptr %v0, 1\n  %t10 = getelemptr %t9, 1\n  store %t8, %t10\n  %t11 = sub 0, 44\n  %t12 = getelemptr %v0, 2\n  %t13 = getelemptr %t12, 0\n  store %t11, %t13\n  %t14 = getelemptr %v0, 2\n  %t15 = getelemptr %t14, 1\n  store 26, %t15\n  %t16 = sub 0, 21\n  %t17 = getelemptr %v0, 3\n  %t18 = getelemptr %t17, 0\n  store %t16, %t18\n  %t19 = getelemptr %v0, 3\n  %t20 = getelemptr %t19, 1\n  store 0, %t20\n  %t21 = getelemptr %v0, 4\n  %t22 = getelemptr %t21, 0\n  store 0, %t22\n  %t23 = getelemptr %v0, 4\n  %t24 = getelemptr %t23, 1\n  store 0, %t24\n  %t25 = getelemptr %v0, 0\n  %t26 = call @__sysy_function_0(%t25, 5)\n  ret %t26\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int a[4][2]={};int fold(int a[][2],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<2){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){return fold(a,4);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 0,
+    "koopa": "global @__sysy_global_0 = alloc [[i32, 2], 4], zeroinit\nfun @__sysy_function_0(%arg0: *[i32, 2], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 2]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 2\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %t0 = getelemptr @__sysy_global_0, 0\n  %t1 = call @__sysy_function_0(%t0, 4)\n  ret %t1\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int fold(int a[][4],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<4){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){int a[4][4]={3,49,-17,-21};return fold(a,4);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 1164,
+    "koopa": "fun @__sysy_function_0(%arg0: *[i32, 4], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 4]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 4\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [[i32, 4], 4]\n  %t0 = getelemptr %v0, 0\n  %t1 = getelemptr %t0, 0\n  store 3, %t1\n  %t2 = getelemptr %v0, 0\n  %t3 = getelemptr %t2, 1\n  store 49, %t3\n  %t4 = sub 0, 17\n  %t5 = getelemptr %v0, 0\n  %t6 = getelemptr %t5, 2\n  store %t4, %t6\n  %t7 = sub 0, 21\n  %t8 = getelemptr %v0, 0\n  %t9 = getelemptr %t8, 3\n  store %t7, %t9\n  %t10 = getelemptr %v0, 1\n  %t11 = getelemptr %t10, 0\n  store 0, %t11\n  %t12 = getelemptr %v0, 1\n  %t13 = getelemptr %t12, 1\n  store 0, %t13\n  %t14 = getelemptr %v0, 1\n  %t15 = getelemptr %t14, 2\n  store 0, %t15\n  %t16 = getelemptr %v0, 1\n  %t17 = getelemptr %t16, 3\n  store 0, %t17\n  %t18 = getelemptr %v0, 2\n  %t19 = getelemptr %t18, 0\n  store 0, %t19\n  %t20 = getelemptr %v0, 2\n  %t21 = getelemptr %t20, 1\n  store 0, %t21\n  %t22 = getelemptr %v0, 2\n  %t23 = getelemptr %t22, 2\n  store 0, %t23\n  %t24 = getelemptr %v0, 2\n  %t25 = getelemptr %t24, 3\n  store 0, %t25\n  %t26 = getelemptr %v0, 3\n  %t27 = getelemptr %t26, 0\n  store 0, %t27\n  %t28 = getelemptr %v0, 3\n  %t29 = getelemptr %t28, 1\n  store 0, %t29\n  %t30 = getelemptr %v0, 3\n  %t31 = getelemptr %t30, 2\n  store 0, %t31\n  %t32 = getelemptr %v0, 3\n  %t33 = getelemptr %t32, 3\n  store 0, %t33\n  %t34 = getelemptr %v0, 0\n  %t35 = call @__sysy_function_0(%t34, 4)\n  ret %t35\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int a[4][4]={-2};int fold(int a[][4],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<4){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){return fold(a,4);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": -7745,
+    "koopa": "global @__sysy_global_0 = alloc [[i32, 4], 4], {{-2, 0, 0, 0}, zeroinit, zeroinit, zeroinit}\nfun @__sysy_function_0(%arg0: *[i32, 4], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 4]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 4\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %t0 = getelemptr @__sysy_global_0, 0\n  %t1 = call @__sysy_function_0(%t0, 4)\n  ret %t1\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int fold(int a[][5],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<5){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){int a[1][5]={};return fold(a,1);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 0,
+    "koopa": "fun @__sysy_function_0(%arg0: *[i32, 5], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 5]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 5\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [[i32, 5], 1]\n  %t0 = getelemptr %v0, 0\n  %t1 = getelemptr %t0, 0\n  store 0, %t1\n  %t2 = getelemptr %v0, 0\n  %t3 = getelemptr %t2, 1\n  store 0, %t3\n  %t4 = getelemptr %v0, 0\n  %t5 = getelemptr %t4, 2\n  store 0, %t5\n  %t6 = getelemptr %v0, 0\n  %t7 = getelemptr %t6, 3\n  store 0, %t7\n  %t8 = getelemptr %v0, 0\n  %t9 = getelemptr %t8, 4\n  store 0, %t9\n  %t10 = getelemptr %v0, 0\n  %t11 = call @__sysy_function_0(%t10, 1)\n  ret %t11\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int a[3][5]={-1,-31,32};int fold(int a[][5],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<5){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){return fold(a,3);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": -4851,
+    "koopa": "global @__sysy_global_0 = alloc [[i32, 5], 3], {{-1, -31, 32, 0, 0}, zeroinit, zeroinit}\nfun @__sysy_function_0(%arg0: *[i32, 5], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 5]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 5\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %t0 = getelemptr @__sysy_global_0, 0\n  %t1 = call @__sysy_function_0(%t0, 3)\n  ret %t1\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int fold(int a[][5],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<5){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){int a[4][5]={-30,23,19,-7,18,23,-5,13,35,-13,44};return fold(a,4);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": -1978,
+    "koopa": "fun @__sysy_function_0(%arg0: *[i32, 5], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 5]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 5\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [[i32, 5], 4]\n  %t0 = sub 0, 30\n  %t1 = getelemptr %v0, 0\n  %t2 = getelemptr %t1, 0\n  store %t0, %t2\n  %t3 = getelemptr %v0, 0\n  %t4 = getelemptr %t3, 1\n  store 23, %t4\n  %t5 = getelemptr %v0, 0\n  %t6 = getelemptr %t5, 2\n  store 19, %t6\n  %t7 = sub 0, 7\n  %t8 = getelemptr %v0, 0\n  %t9 = getelemptr %t8, 3\n  store %t7, %t9\n  %t10 = getelemptr %v0, 0\n  %t11 = getelemptr %t10, 4\n  store 18, %t11\n  %t12 = getelemptr %v0, 1\n  %t13 = getelemptr %t12, 0\n  store 23, %t13\n  %t14 = sub 0, 5\n  %t15 = getelemptr %v0, 1\n  %t16 = getelemptr %t15, 1\n  store %t14, %t16\n  %t17 = getelemptr %v0, 1\n  %t18 = getelemptr %t17, 2\n  store 13, %t18\n  %t19 = getelemptr %v0, 1\n  %t20 = getelemptr %t19, 3\n  store 35, %t20\n  %t21 = sub 0, 13\n  %t22 = getelemptr %v0, 1\n  %t23 = getelemptr %t22, 4\n  store %t21, %t23\n  %t24 = getelemptr %v0, 2\n  %t25 = getelemptr %t24, 0\n  store 44, %t25\n  %t26 = getelemptr %v0, 2\n  %t27 = getelemptr %t26, 1\n  store 0, %t27\n  %t28 = getelemptr %v0, 2\n  %t29 = getelemptr %t28, 2\n  store 0, %t29\n  %t30 = getelemptr %v0, 2\n  %t31 = getelemptr %t30, 3\n  store 0, %t31\n  %t32 = getelemptr %v0, 2\n  %t33 = getelemptr %t32, 4\n  store 0, %t33\n  %t34 = getelemptr %v0, 3\n  %t35 = getelemptr %t34, 0\n  store 0, %t35\n  %t36 = getelemptr %v0, 3\n  %t37 = getelemptr %t36, 1\n  store 0, %t37\n  %t38 = getelemptr %v0, 3\n  %t39 = getelemptr %t38, 2\n  store 0, %t39\n  %t40 = getelemptr %v0, 3\n  %t41 = getelemptr %t40, 3\n  store 0, %t41\n  %t42 = getelemptr %v0, 3\n  %t43 = getelemptr %t42, 4\n  store 0, %t43\n  %t44 = getelemptr %v0, 0\n  %t45 = call @__sysy_function_0(%t44, 4)\n  ret %t45\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int a[4][3]={-40,-27,-46,-44,-38,9,-13};int fold(int a[][3],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<3){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){return fold(a,4);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": -7051,
+    "koopa": "global @__sysy_global_0 = alloc [[i32, 3], 4], {{-40, -27, -46}, {-44, -38, 9}, {-13, 0, 0}, zeroinit}\nfun @__sysy_function_0(%arg0: *[i32, 3], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 3]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 3\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %t0 = getelemptr @__sysy_global_0, 0\n  %t1 = call @__sysy_function_0(%t0, 4)\n  ret %t1\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int fold(int a[][1],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<1){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){int a[3][1]={};return fold(a,3);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 0,
+    "koopa": "fun @__sysy_function_0(%arg0: *[i32, 1], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 1]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 1\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [[i32, 1], 3]\n  %t0 = getelemptr %v0, 0\n  %t1 = getelemptr %t0, 0\n  store 0, %t1\n  %t2 = getelemptr %v0, 1\n  %t3 = getelemptr %t2, 0\n  store 0, %t3\n  %t4 = getelemptr %v0, 2\n  %t5 = getelemptr %t4, 0\n  store 0, %t5\n  %t6 = getelemptr %v0, 0\n  %t7 = call @__sysy_function_0(%t6, 3)\n  ret %t7\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int a[1][4]={-2,-37,-43,-42};int fold(int a[][4],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<4){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){return fold(a,1);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": -558,
+    "koopa": "global @__sysy_global_0 = alloc [[i32, 4], 1], {{-2, -37, -43, -42}}\nfun @__sysy_function_0(%arg0: *[i32, 4], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 4]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 4\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %t0 = getelemptr @__sysy_global_0, 0\n  %t1 = call @__sysy_function_0(%t0, 1)\n  ret %t1\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int fold(int a[][1],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<1){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){int a[3][1]={46,-23,-15};return fold(a,3);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 330,
+    "koopa": "fun @__sysy_function_0(%arg0: *[i32, 1], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 1]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 1\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [[i32, 1], 3]\n  %t0 = getelemptr %v0, 0\n  %t1 = getelemptr %t0, 0\n  store 46, %t1\n  %t2 = sub 0, 23\n  %t3 = getelemptr %v0, 1\n  %t4 = getelemptr %t3, 0\n  store %t2, %t4\n  %t5 = sub 0, 15\n  %t6 = getelemptr %v0, 2\n  %t7 = getelemptr %t6, 0\n  store %t5, %t7\n  %t8 = getelemptr %v0, 0\n  %t9 = call @__sysy_function_0(%t8, 3)\n  ret %t9\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int a[5][3]={-10,28,10,-11,-34,49,37,-10,-38};int fold(int a[][3],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<3){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){return fold(a,5);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": -2398,
+    "koopa": "global @__sysy_global_0 = alloc [[i32, 3], 5], {{-10, 28, 10}, {-11, -34, 49}, {37, -10, -38}, zeroinit, zeroinit}\nfun @__sysy_function_0(%arg0: *[i32, 3], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 3]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 3\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %t0 = getelemptr @__sysy_global_0, 0\n  %t1 = call @__sysy_function_0(%t0, 5)\n  ret %t1\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int fold(int a[][2],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<2){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){int a[4][2]={26};return fold(a,4);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 6827,
+    "koopa": "fun @__sysy_function_0(%arg0: *[i32, 2], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 2]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 2\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [[i32, 2], 4]\n  %t0 = getelemptr %v0, 0\n  %t1 = getelemptr %t0, 0\n  store 26, %t1\n  %t2 = getelemptr %v0, 0\n  %t3 = getelemptr %t2, 1\n  store 0, %t3\n  %t4 = getelemptr %v0, 1\n  %t5 = getelemptr %t4, 0\n  store 0, %t5\n  %t6 = getelemptr %v0, 1\n  %t7 = getelemptr %t6, 1\n  store 0, %t7\n  %t8 = getelemptr %v0, 2\n  %t9 = getelemptr %t8, 0\n  store 0, %t9\n  %t10 = getelemptr %v0, 2\n  %t11 = getelemptr %t10, 1\n  store 0, %t11\n  %t12 = getelemptr %v0, 3\n  %t13 = getelemptr %t12, 0\n  store 0, %t13\n  %t14 = getelemptr %v0, 3\n  %t15 = getelemptr %t14, 1\n  store 0, %t15\n  %t16 = getelemptr %v0, 0\n  %t17 = call @__sysy_function_0(%t16, 4)\n  ret %t17\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int a[1][5]={46};int fold(int a[][5],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<5){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){return fold(a,1);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 3726,
+    "koopa": "global @__sysy_global_0 = alloc [[i32, 5], 1], {{46, 0, 0, 0, 0}}\nfun @__sysy_function_0(%arg0: *[i32, 5], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 5]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 5\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %t0 = getelemptr @__sysy_global_0, 0\n  %t1 = call @__sysy_function_0(%t0, 1)\n  ret %t1\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int fold(int a[][3],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<3){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){int a[5][3]={47,-40,-12,23,-33};return fold(a,5);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 5433,
+    "koopa": "fun @__sysy_function_0(%arg0: *[i32, 3], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 3]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 3\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [[i32, 3], 5]\n  %t0 = getelemptr %v0, 0\n  %t1 = getelemptr %t0, 0\n  store 47, %t1\n  %t2 = sub 0, 40\n  %t3 = getelemptr %v0, 0\n  %t4 = getelemptr %t3, 1\n  store %t2, %t4\n  %t5 = sub 0, 12\n  %t6 = getelemptr %v0, 0\n  %t7 = getelemptr %t6, 2\n  store %t5, %t7\n  %t8 = getelemptr %v0, 1\n  %t9 = getelemptr %t8, 0\n  store 23, %t9\n  %t10 = sub 0, 33\n  %t11 = getelemptr %v0, 1\n  %t12 = getelemptr %t11, 1\n  store %t10, %t12\n  %t13 = getelemptr %v0, 1\n  %t14 = getelemptr %t13, 2\n  store 0, %t14\n  %t15 = getelemptr %v0, 2\n  %t16 = getelemptr %t15, 0\n  store 0, %t16\n  %t17 = getelemptr %v0, 2\n  %t18 = getelemptr %t17, 1\n  store 0, %t18\n  %t19 = getelemptr %v0, 2\n  %t20 = getelemptr %t19, 2\n  store 0, %t20\n  %t21 = getelemptr %v0, 3\n  %t22 = getelemptr %t21, 0\n  store 0, %t22\n  %t23 = getelemptr %v0, 3\n  %t24 = getelemptr %t23, 1\n  store 0, %t24\n  %t25 = getelemptr %v0, 3\n  %t26 = getelemptr %t25, 2\n  store 0, %t26\n  %t27 = getelemptr %v0, 4\n  %t28 = getelemptr %t27, 0\n  store 0, %t28\n  %t29 = getelemptr %v0, 4\n  %t30 = getelemptr %t29, 1\n  store 0, %t30\n  %t31 = getelemptr %v0, 4\n  %t32 = getelemptr %t31, 2\n  store 0, %t32\n  %t33 = getelemptr %v0, 0\n  %t34 = call @__sysy_function_0(%t33, 5)\n  ret %t34\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int a[5][3]={-29,-48,-45,-46,-12,27,12,-2,46,9,-37};int fold(int a[][3],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<3){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){return fold(a,5);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": -4244,
+    "koopa": "global @__sysy_global_0 = alloc [[i32, 3], 5], {{-29, -48, -45}, {-46, -12, 27}, {12, -2, 46}, {9, -37, 0}, zeroinit}\nfun @__sysy_function_0(%arg0: *[i32, 3], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 3]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 3\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %t0 = getelemptr @__sysy_global_0, 0\n  %t1 = call @__sysy_function_0(%t0, 5)\n  ret %t1\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int fold(int a[][1],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<1){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){int a[5][1]={};return fold(a,5);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 0,
+    "koopa": "fun @__sysy_function_0(%arg0: *[i32, 1], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 1]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 1\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [[i32, 1], 5]\n  %t0 = getelemptr %v0, 0\n  %t1 = getelemptr %t0, 0\n  store 0, %t1\n  %t2 = getelemptr %v0, 1\n  %t3 = getelemptr %t2, 0\n  store 0, %t3\n  %t4 = getelemptr %v0, 2\n  %t5 = getelemptr %t4, 0\n  store 0, %t5\n  %t6 = getelemptr %v0, 3\n  %t7 = getelemptr %t6, 0\n  store 0, %t7\n  %t8 = getelemptr %v0, 4\n  %t9 = getelemptr %t8, 0\n  store 0, %t9\n  %t10 = getelemptr %v0, 0\n  %t11 = call @__sysy_function_0(%t10, 5)\n  ret %t11\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int a[2][1]={5};int fold(int a[][1],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<1){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){return fold(a,2);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 15,
+    "koopa": "global @__sysy_global_0 = alloc [[i32, 1], 2], {{5}, zeroinit}\nfun @__sysy_function_0(%arg0: *[i32, 1], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 1]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 1\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %t0 = getelemptr @__sysy_global_0, 0\n  %t1 = call @__sysy_function_0(%t0, 2)\n  ret %t1\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int fold(int a[][4],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<4){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){int a[1][4]={-34};return fold(a,1);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": -918,
+    "koopa": "fun @__sysy_function_0(%arg0: *[i32, 4], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 4]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 4\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [[i32, 4], 1]\n  %t0 = sub 0, 34\n  %t1 = getelemptr %v0, 0\n  %t2 = getelemptr %t1, 0\n  store %t0, %t2\n  %t3 = getelemptr %v0, 0\n  %t4 = getelemptr %t3, 1\n  store 0, %t4\n  %t5 = getelemptr %v0, 0\n  %t6 = getelemptr %t5, 2\n  store 0, %t6\n  %t7 = getelemptr %v0, 0\n  %t8 = getelemptr %t7, 3\n  store 0, %t8\n  %t9 = getelemptr %v0, 0\n  %t10 = call @__sysy_function_0(%t9, 1)\n  ret %t10\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int a[4][1]={-3,-9,47};int fold(int a[][1],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<1){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){return fold(a,4);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": -21,
+    "koopa": "global @__sysy_global_0 = alloc [[i32, 1], 4], {{-3}, {-9}, {47}, zeroinit}\nfun @__sysy_function_0(%arg0: *[i32, 1], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 1]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 1\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %t0 = getelemptr @__sysy_global_0, 0\n  %t1 = call @__sysy_function_0(%t0, 4)\n  ret %t1\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int fold(int a[][3],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<3){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){int a[5][3]={-4,17,-38,23,-29,-38};return fold(a,5);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": -1717,
+    "koopa": "fun @__sysy_function_0(%arg0: *[i32, 3], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 3]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 3\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [[i32, 3], 5]\n  %t0 = sub 0, 4\n  %t1 = getelemptr %v0, 0\n  %t2 = getelemptr %t1, 0\n  store %t0, %t2\n  %t3 = getelemptr %v0, 0\n  %t4 = getelemptr %t3, 1\n  store 17, %t4\n  %t5 = sub 0, 38\n  %t6 = getelemptr %v0, 0\n  %t7 = getelemptr %t6, 2\n  store %t5, %t7\n  %t8 = getelemptr %v0, 1\n  %t9 = getelemptr %t8, 0\n  store 23, %t9\n  %t10 = sub 0, 29\n  %t11 = getelemptr %v0, 1\n  %t12 = getelemptr %t11, 1\n  store %t10, %t12\n  %t13 = sub 0, 38\n  %t14 = getelemptr %v0, 1\n  %t15 = getelemptr %t14, 2\n  store %t13, %t15\n  %t16 = getelemptr %v0, 2\n  %t17 = getelemptr %t16, 0\n  store 0, %t17\n  %t18 = getelemptr %v0, 2\n  %t19 = getelemptr %t18, 1\n  store 0, %t19\n  %t20 = getelemptr %v0, 2\n  %t21 = getelemptr %t20, 2\n  store 0, %t21\n  %t22 = getelemptr %v0, 3\n  %t23 = getelemptr %t22, 0\n  store 0, %t23\n  %t24 = getelemptr %v0, 3\n  %t25 = getelemptr %t24, 1\n  store 0, %t25\n  %t26 = getelemptr %v0, 3\n  %t27 = getelemptr %t26, 2\n  store 0, %t27\n  %t28 = getelemptr %v0, 4\n  %t29 = getelemptr %t28, 0\n  store 0, %t29\n  %t30 = getelemptr %v0, 4\n  %t31 = getelemptr %t30, 1\n  store 0, %t31\n  %t32 = getelemptr %v0, 4\n  %t33 = getelemptr %t32, 2\n  store 0, %t33\n  %t34 = getelemptr %v0, 0\n  %t35 = call @__sysy_function_0(%t34, 5)\n  ret %t35\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int a[3][3]={-48,-29,20,-19,37,24,-14,34};int fold(int a[][3],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<3){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){return fold(a,3);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": -4515,
+    "koopa": "global @__sysy_global_0 = alloc [[i32, 3], 3], {{-48, -29, 20}, {-19, 37, 24}, {-14, 34, 0}}\nfun @__sysy_function_0(%arg0: *[i32, 3], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 3]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 3\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %t0 = getelemptr @__sysy_global_0, 0\n  %t1 = call @__sysy_function_0(%t0, 3)\n  ret %t1\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int fold(int a[][5],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<5){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){int a[4][5]={32,-43,-49,-25,-39,44,42,-20,-47};return fold(a,4);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 6621,
+    "koopa": "fun @__sysy_function_0(%arg0: *[i32, 5], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 5]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 5\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [[i32, 5], 4]\n  %t0 = getelemptr %v0, 0\n  %t1 = getelemptr %t0, 0\n  store 32, %t1\n  %t2 = sub 0, 43\n  %t3 = getelemptr %v0, 0\n  %t4 = getelemptr %t3, 1\n  store %t2, %t4\n  %t5 = sub 0, 49\n  %t6 = getelemptr %v0, 0\n  %t7 = getelemptr %t6, 2\n  store %t5, %t7\n  %t8 = sub 0, 25\n  %t9 = getelemptr %v0, 0\n  %t10 = getelemptr %t9, 3\n  store %t8, %t10\n  %t11 = sub 0, 39\n  %t12 = getelemptr %v0, 0\n  %t13 = getelemptr %t12, 4\n  store %t11, %t13\n  %t14 = getelemptr %v0, 1\n  %t15 = getelemptr %t14, 0\n  store 44, %t15\n  %t16 = getelemptr %v0, 1\n  %t17 = getelemptr %t16, 1\n  store 42, %t17\n  %t18 = sub 0, 20\n  %t19 = getelemptr %v0, 1\n  %t20 = getelemptr %t19, 2\n  store %t18, %t20\n  %t21 = sub 0, 47\n  %t22 = getelemptr %v0, 1\n  %t23 = getelemptr %t22, 3\n  store %t21, %t23\n  %t24 = getelemptr %v0, 1\n  %t25 = getelemptr %t24, 4\n  store 0, %t25\n  %t26 = getelemptr %v0, 2\n  %t27 = getelemptr %t26, 0\n  store 0, %t27\n  %t28 = getelemptr %v0, 2\n  %t29 = getelemptr %t28, 1\n  store 0, %t29\n  %t30 = getelemptr %v0, 2\n  %t31 = getelemptr %t30, 2\n  store 0, %t31\n  %t32 = getelemptr %v0, 2\n  %t33 = getelemptr %t32, 3\n  store 0, %t33\n  %t34 = getelemptr %v0, 2\n  %t35 = getelemptr %t34, 4\n  store 0, %t35\n  %t36 = getelemptr %v0, 3\n  %t37 = getelemptr %t36, 0\n  store 0, %t37\n  %t38 = getelemptr %v0, 3\n  %t39 = getelemptr %t38, 1\n  store 0, %t39\n  %t40 = getelemptr %v0, 3\n  %t41 = getelemptr %t40, 2\n  store 0, %t41\n  %t42 = getelemptr %v0, 3\n  %t43 = getelemptr %t42, 3\n  store 0, %t43\n  %t44 = getelemptr %v0, 3\n  %t45 = getelemptr %t44, 4\n  store 0, %t45\n  %t46 = getelemptr %v0, 0\n  %t47 = call @__sysy_function_0(%t46, 4)\n  ret %t47\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int a[4][5]={33,-29,-10,-25,19,-30,0,24,-19,-39,46};int fold(int a[][5],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<5){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){return fold(a,4);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 5930,
+    "koopa": "global @__sysy_global_0 = alloc [[i32, 5], 4], {{33, -29, -10, -25, 19}, {-30, 0, 24, -19, -39}, {46, 0, 0, 0, 0}, zeroinit}\nfun @__sysy_function_0(%arg0: *[i32, 5], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 5]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 5\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %t0 = getelemptr @__sysy_global_0, 0\n  %t1 = call @__sysy_function_0(%t0, 4)\n  ret %t1\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int fold(int a[][1],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<1){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){int a[4][1]={-14,-22,-26,1};return fold(a,4);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": -653,
+    "koopa": "fun @__sysy_function_0(%arg0: *[i32, 1], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 1]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 1\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [[i32, 1], 4]\n  %t0 = sub 0, 14\n  %t1 = getelemptr %v0, 0\n  %t2 = getelemptr %t1, 0\n  store %t0, %t2\n  %t3 = sub 0, 22\n  %t4 = getelemptr %v0, 1\n  %t5 = getelemptr %t4, 0\n  store %t3, %t5\n  %t6 = sub 0, 26\n  %t7 = getelemptr %v0, 2\n  %t8 = getelemptr %t7, 0\n  store %t6, %t8\n  %t9 = getelemptr %v0, 3\n  %t10 = getelemptr %t9, 0\n  store 1, %t10\n  %t11 = getelemptr %v0, 0\n  %t12 = call @__sysy_function_0(%t11, 4)\n  ret %t12\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int a[3][5]={-18};int fold(int a[][5],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<5){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){return fold(a,3);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": -3221,
+    "koopa": "global @__sysy_global_0 = alloc [[i32, 5], 3], {{-18, 0, 0, 0, 0}, zeroinit, zeroinit}\nfun @__sysy_function_0(%arg0: *[i32, 5], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 5]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 5\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %t0 = getelemptr @__sysy_global_0, 0\n  %t1 = call @__sysy_function_0(%t0, 3)\n  ret %t1\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int fold(int a[][3],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<3){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){int a[4][3]={46,-2,-27};return fold(a,4);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 3980,
+    "koopa": "fun @__sysy_function_0(%arg0: *[i32, 3], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 3]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 3\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [[i32, 3], 4]\n  %t0 = getelemptr %v0, 0\n  %t1 = getelemptr %t0, 0\n  store 46, %t1\n  %t2 = sub 0, 2\n  %t3 = getelemptr %v0, 0\n  %t4 = getelemptr %t3, 1\n  store %t2, %t4\n  %t5 = sub 0, 27\n  %t6 = getelemptr %v0, 0\n  %t7 = getelemptr %t6, 2\n  store %t5, %t7\n  %t8 = getelemptr %v0, 1\n  %t9 = getelemptr %t8, 0\n  store 0, %t9\n  %t10 = getelemptr %v0, 1\n  %t11 = getelemptr %t10, 1\n  store 0, %t11\n  %t12 = getelemptr %v0, 1\n  %t13 = getelemptr %t12, 2\n  store 0, %t13\n  %t14 = getelemptr %v0, 2\n  %t15 = getelemptr %t14, 0\n  store 0, %t15\n  %t16 = getelemptr %v0, 2\n  %t17 = getelemptr %t16, 1\n  store 0, %t17\n  %t18 = getelemptr %v0, 2\n  %t19 = getelemptr %t18, 2\n  store 0, %t19\n  %t20 = getelemptr %v0, 3\n  %t21 = getelemptr %t20, 0\n  store 0, %t21\n  %t22 = getelemptr %v0, 3\n  %t23 = getelemptr %t22, 1\n  store 0, %t23\n  %t24 = getelemptr %v0, 3\n  %t25 = getelemptr %t24, 2\n  store 0, %t25\n  %t26 = getelemptr %v0, 0\n  %t27 = call @__sysy_function_0(%t26, 4)\n  ret %t27\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int a[5][2]={-8,4,47,21,44};int fold(int a[][2],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<2){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){return fold(a,5);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": -2430,
+    "koopa": "global @__sysy_global_0 = alloc [[i32, 2], 5], {{-8, 4}, {47, 21}, {44, 0}, zeroinit, zeroinit}\nfun @__sysy_function_0(%arg0: *[i32, 2], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 2]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 2\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %t0 = getelemptr @__sysy_global_0, 0\n  %t1 = call @__sysy_function_0(%t0, 5)\n  ret %t1\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int fold(int a[][1],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<1){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){int a[1][1]={};return fold(a,1);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 0,
+    "koopa": "fun @__sysy_function_0(%arg0: *[i32, 1], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 1]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 1\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [[i32, 1], 1]\n  %t0 = getelemptr %v0, 0\n  %t1 = getelemptr %t0, 0\n  store 0, %t1\n  %t2 = getelemptr %v0, 0\n  %t3 = call @__sysy_function_0(%t2, 1)\n  ret %t3\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int a[1][1]={34};int fold(int a[][1],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<1){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){return fold(a,1);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 34,
+    "koopa": "global @__sysy_global_0 = alloc [[i32, 1], 1], {{34}}\nfun @__sysy_function_0(%arg0: *[i32, 1], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 1]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 1\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %t0 = getelemptr @__sysy_global_0, 0\n  %t1 = call @__sysy_function_0(%t0, 1)\n  ret %t1\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int fold(int a[][2],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<2){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){int a[3][2]={-47,-45,-34};return fold(a,3);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": -5977,
+    "koopa": "fun @__sysy_function_0(%arg0: *[i32, 2], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 2]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 2\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [[i32, 2], 3]\n  %t0 = sub 0, 47\n  %t1 = getelemptr %v0, 0\n  %t2 = getelemptr %t1, 0\n  store %t0, %t2\n  %t3 = sub 0, 45\n  %t4 = getelemptr %v0, 0\n  %t5 = getelemptr %t4, 1\n  store %t3, %t5\n  %t6 = sub 0, 34\n  %t7 = getelemptr %v0, 1\n  %t8 = getelemptr %t7, 0\n  store %t6, %t8\n  %t9 = getelemptr %v0, 1\n  %t10 = getelemptr %t9, 1\n  store 0, %t10\n  %t11 = getelemptr %v0, 2\n  %t12 = getelemptr %t11, 0\n  store 0, %t12\n  %t13 = getelemptr %v0, 2\n  %t14 = getelemptr %t13, 1\n  store 0, %t14\n  %t15 = getelemptr %v0, 0\n  %t16 = call @__sysy_function_0(%t15, 3)\n  ret %t16\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int a[3][5]={-24,33,23,-20,-27};int fold(int a[][5],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<5){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){return fold(a,3);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": -4182,
+    "koopa": "global @__sysy_global_0 = alloc [[i32, 5], 3], {{-24, 33, 23, -20, -27}, zeroinit, zeroinit}\nfun @__sysy_function_0(%arg0: *[i32, 5], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 5]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 5\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %t0 = getelemptr @__sysy_global_0, 0\n  %t1 = call @__sysy_function_0(%t0, 3)\n  ret %t1\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int fold(int a[][2],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<2){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){int a[2][2]={19,-37,-13};return fold(a,2);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 141,
+    "koopa": "fun @__sysy_function_0(%arg0: *[i32, 2], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 2]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 2\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [[i32, 2], 2]\n  %t0 = getelemptr %v0, 0\n  %t1 = getelemptr %t0, 0\n  store 19, %t1\n  %t2 = sub 0, 37\n  %t3 = getelemptr %v0, 0\n  %t4 = getelemptr %t3, 1\n  store %t2, %t4\n  %t5 = sub 0, 13\n  %t6 = getelemptr %v0, 1\n  %t7 = getelemptr %t6, 0\n  store %t5, %t7\n  %t8 = getelemptr %v0, 1\n  %t9 = getelemptr %t8, 1\n  store 0, %t9\n  %t10 = getelemptr %v0, 0\n  %t11 = call @__sysy_function_0(%t10, 2)\n  ret %t11\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int a[1][5]={-38,-19,11};int fold(int a[][5],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<5){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){return fold(a,1);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": -3492,
+    "koopa": "global @__sysy_global_0 = alloc [[i32, 5], 1], {{-38, -19, 11, 0, 0}}\nfun @__sysy_function_0(%arg0: *[i32, 5], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 5]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 5\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %t0 = getelemptr @__sysy_global_0, 0\n  %t1 = call @__sysy_function_0(%t0, 1)\n  ret %t1\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int fold(int a[][1],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<1){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){int a[5][1]={44};return fold(a,5);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 3564,
+    "koopa": "fun @__sysy_function_0(%arg0: *[i32, 1], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 1]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 1\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [[i32, 1], 5]\n  %t0 = getelemptr %v0, 0\n  %t1 = getelemptr %t0, 0\n  store 44, %t1\n  %t2 = getelemptr %v0, 1\n  %t3 = getelemptr %t2, 0\n  store 0, %t3\n  %t4 = getelemptr %v0, 2\n  %t5 = getelemptr %t4, 0\n  store 0, %t5\n  %t6 = getelemptr %v0, 3\n  %t7 = getelemptr %t6, 0\n  store 0, %t7\n  %t8 = getelemptr %v0, 4\n  %t9 = getelemptr %t8, 0\n  store 0, %t9\n  %t10 = getelemptr %v0, 0\n  %t11 = call @__sysy_function_0(%t10, 5)\n  ret %t11\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int a[5][5]={-46,-41,46,5,-8,-33,1,-9,30,3,-16,-2,-49,16};int fold(int a[][5],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<5){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){return fold(a,5);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": -8452,
+    "koopa": "global @__sysy_global_0 = alloc [[i32, 5], 5], {{-46, -41, 46, 5, -8}, {-33, 1, -9, 30, 3}, {-16, -2, -49, 16, 0}, zeroinit, zeroinit}\nfun @__sysy_function_0(%arg0: *[i32, 5], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 5]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 5\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %t0 = getelemptr @__sysy_global_0, 0\n  %t1 = call @__sysy_function_0(%t0, 5)\n  ret %t1\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int fold(int a[][5],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<5){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){int a[2][5]={33,19,-47,-49,18,31};return fold(a,2);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 2125,
+    "koopa": "fun @__sysy_function_0(%arg0: *[i32, 5], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 5]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 5\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [[i32, 5], 2]\n  %t0 = getelemptr %v0, 0\n  %t1 = getelemptr %t0, 0\n  store 33, %t1\n  %t2 = getelemptr %v0, 0\n  %t3 = getelemptr %t2, 1\n  store 19, %t3\n  %t4 = sub 0, 47\n  %t5 = getelemptr %v0, 0\n  %t6 = getelemptr %t5, 2\n  store %t4, %t6\n  %t7 = sub 0, 49\n  %t8 = getelemptr %v0, 0\n  %t9 = getelemptr %t8, 3\n  store %t7, %t9\n  %t10 = getelemptr %v0, 0\n  %t11 = getelemptr %t10, 4\n  store 18, %t11\n  %t12 = getelemptr %v0, 1\n  %t13 = getelemptr %t12, 0\n  store 31, %t13\n  %t14 = getelemptr %v0, 1\n  %t15 = getelemptr %t14, 1\n  store 0, %t15\n  %t16 = getelemptr %v0, 1\n  %t17 = getelemptr %t16, 2\n  store 0, %t17\n  %t18 = getelemptr %v0, 1\n  %t19 = getelemptr %t18, 3\n  store 0, %t19\n  %t20 = getelemptr %v0, 1\n  %t21 = getelemptr %t20, 4\n  store 0, %t21\n  %t22 = getelemptr %v0, 0\n  %t23 = call @__sysy_function_0(%t22, 2)\n  ret %t23\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int a[4][4]={7,37,2,43,-49,12,-23,44};int fold(int a[][4],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<4){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){return fold(a,4);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 594,
+    "koopa": "global @__sysy_global_0 = alloc [[i32, 4], 4], {{7, 37, 2, 43}, {-49, 12, -23, 44}, zeroinit, zeroinit}\nfun @__sysy_function_0(%arg0: *[i32, 4], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 4]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 4\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %t0 = getelemptr @__sysy_global_0, 0\n  %t1 = call @__sysy_function_0(%t0, 4)\n  ret %t1\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int fold(int a[][3],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<3){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){int a[5][3]={-19,24,42,6,-50,-44,40,-15,18,-36,11,-36};return fold(a,5);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": -876,
+    "koopa": "fun @__sysy_function_0(%arg0: *[i32, 3], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 3]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 3\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [[i32, 3], 5]\n  %t0 = sub 0, 19\n  %t1 = getelemptr %v0, 0\n  %t2 = getelemptr %t1, 0\n  store %t0, %t2\n  %t3 = getelemptr %v0, 0\n  %t4 = getelemptr %t3, 1\n  store 24, %t4\n  %t5 = getelemptr %v0, 0\n  %t6 = getelemptr %t5, 2\n  store 42, %t6\n  %t7 = getelemptr %v0, 1\n  %t8 = getelemptr %t7, 0\n  store 6, %t8\n  %t9 = sub 0, 50\n  %t10 = getelemptr %v0, 1\n  %t11 = getelemptr %t10, 1\n  store %t9, %t11\n  %t12 = sub 0, 44\n  %t13 = getelemptr %v0, 1\n  %t14 = getelemptr %t13, 2\n  store %t12, %t14\n  %t15 = getelemptr %v0, 2\n  %t16 = getelemptr %t15, 0\n  store 40, %t16\n  %t17 = sub 0, 15\n  %t18 = getelemptr %v0, 2\n  %t19 = getelemptr %t18, 1\n  store %t17, %t19\n  %t20 = getelemptr %v0, 2\n  %t21 = getelemptr %t20, 2\n  store 18, %t21\n  %t22 = sub 0, 36\n  %t23 = getelemptr %v0, 3\n  %t24 = getelemptr %t23, 0\n  store %t22, %t24\n  %t25 = getelemptr %v0, 3\n  %t26 = getelemptr %t25, 1\n  store 11, %t26\n  %t27 = sub 0, 36\n  %t28 = getelemptr %v0, 3\n  %t29 = getelemptr %t28, 2\n  store %t27, %t29\n  %t30 = getelemptr %v0, 4\n  %t31 = getelemptr %t30, 0\n  store 0, %t31\n  %t32 = getelemptr %v0, 4\n  %t33 = getelemptr %t32, 1\n  store 0, %t33\n  %t34 = getelemptr %v0, 4\n  %t35 = getelemptr %t34, 2\n  store 0, %t35\n  %t36 = getelemptr %v0, 0\n  %t37 = call @__sysy_function_0(%t36, 5)\n  ret %t37\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int a[3][5]={-47,30,-23,-47,-24};int fold(int a[][5],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<5){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){return fold(a,3);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": -6928,
+    "koopa": "global @__sysy_global_0 = alloc [[i32, 5], 3], {{-47, 30, -23, -47, -24}, zeroinit, zeroinit}\nfun @__sysy_function_0(%arg0: *[i32, 5], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 5]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 5\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %t0 = getelemptr @__sysy_global_0, 0\n  %t1 = call @__sysy_function_0(%t0, 3)\n  ret %t1\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int fold(int a[][5],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<5){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){int a[1][5]={17,44};return fold(a,1);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 2565,
+    "koopa": "fun @__sysy_function_0(%arg0: *[i32, 5], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 5]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 5\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [[i32, 5], 1]\n  %t0 = getelemptr %v0, 0\n  %t1 = getelemptr %t0, 0\n  store 17, %t1\n  %t2 = getelemptr %v0, 0\n  %t3 = getelemptr %t2, 1\n  store 44, %t3\n  %t4 = getelemptr %v0, 0\n  %t5 = getelemptr %t4, 2\n  store 0, %t5\n  %t6 = getelemptr %v0, 0\n  %t7 = getelemptr %t6, 3\n  store 0, %t7\n  %t8 = getelemptr %v0, 0\n  %t9 = getelemptr %t8, 4\n  store 0, %t9\n  %t10 = getelemptr %v0, 0\n  %t11 = call @__sysy_function_0(%t10, 1)\n  ret %t11\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int a[1][2]={34,-36};int fold(int a[][2],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<2){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){return fold(a,1);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 66,
+    "koopa": "global @__sysy_global_0 = alloc [[i32, 2], 1], {{34, -36}}\nfun @__sysy_function_0(%arg0: *[i32, 2], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 2]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 2\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %t0 = getelemptr @__sysy_global_0, 0\n  %t1 = call @__sysy_function_0(%t0, 1)\n  ret %t1\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int fold(int a[][1],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<1){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){int a[3][1]={-39,-17,-39};return fold(a,3);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": -441,
+    "koopa": "fun @__sysy_function_0(%arg0: *[i32, 1], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 1]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 1\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [[i32, 1], 3]\n  %t0 = sub 0, 39\n  %t1 = getelemptr %v0, 0\n  %t2 = getelemptr %t1, 0\n  store %t0, %t2\n  %t3 = sub 0, 17\n  %t4 = getelemptr %v0, 1\n  %t5 = getelemptr %t4, 0\n  store %t3, %t5\n  %t6 = sub 0, 39\n  %t7 = getelemptr %v0, 2\n  %t8 = getelemptr %t7, 0\n  store %t6, %t8\n  %t9 = getelemptr %v0, 0\n  %t10 = call @__sysy_function_0(%t9, 3)\n  ret %t10\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int a[4][2]={-40,34,38,-41,-11,-39,39};int fold(int a[][2],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<2){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){return fold(a,4);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": -7277,
+    "koopa": "global @__sysy_global_0 = alloc [[i32, 2], 4], {{-40, 34}, {38, -41}, {-11, -39}, {39, 0}}\nfun @__sysy_function_0(%arg0: *[i32, 2], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 2]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 2\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %t0 = getelemptr @__sysy_global_0, 0\n  %t1 = call @__sysy_function_0(%t0, 4)\n  ret %t1\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int fold(int a[][4],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<4){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){int a[1][4]={2,-14};return fold(a,1);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": -72,
+    "koopa": "fun @__sysy_function_0(%arg0: *[i32, 4], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 4]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 4\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [[i32, 4], 1]\n  %t0 = getelemptr %v0, 0\n  %t1 = getelemptr %t0, 0\n  store 2, %t1\n  %t2 = sub 0, 14\n  %t3 = getelemptr %v0, 0\n  %t4 = getelemptr %t3, 1\n  store %t2, %t4\n  %t5 = getelemptr %v0, 0\n  %t6 = getelemptr %t5, 2\n  store 0, %t6\n  %t7 = getelemptr %v0, 0\n  %t8 = getelemptr %t7, 3\n  store 0, %t8\n  %t9 = getelemptr %v0, 0\n  %t10 = call @__sysy_function_0(%t9, 1)\n  ret %t10\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int a[5][3]={-40,-15,7,-14,39,-34,34,-43,32,-5,44,-36,6,1};int fold(int a[][3],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<3){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){return fold(a,5);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": -7657,
+    "koopa": "global @__sysy_global_0 = alloc [[i32, 3], 5], {{-40, -15, 7}, {-14, 39, -34}, {34, -43, 32}, {-5, 44, -36}, {6, 1, 0}}\nfun @__sysy_function_0(%arg0: *[i32, 3], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 3]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 3\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %t0 = getelemptr @__sysy_global_0, 0\n  %t1 = call @__sysy_function_0(%t0, 5)\n  ret %t1\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int fold(int a[][2],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<2){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){int a[2][2]={};return fold(a,2);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 0,
+    "koopa": "fun @__sysy_function_0(%arg0: *[i32, 2], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 2]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 2\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [[i32, 2], 2]\n  %t0 = getelemptr %v0, 0\n  %t1 = getelemptr %t0, 0\n  store 0, %t1\n  %t2 = getelemptr %v0, 0\n  %t3 = getelemptr %t2, 1\n  store 0, %t3\n  %t4 = getelemptr %v0, 1\n  %t5 = getelemptr %t4, 0\n  store 0, %t5\n  %t6 = getelemptr %v0, 1\n  %t7 = getelemptr %t6, 1\n  store 0, %t7\n  %t8 = getelemptr %v0, 0\n  %t9 = call @__sysy_function_0(%t8, 2)\n  ret %t9\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int a[2][3]={34,-5,-17};int fold(int a[][3],int rows){int i=0,j=0,r=0;while(i<rows){j=0;while(j<3){r=(r*3+a[i][j])%10007;j=j+1;}i=i+1;}return r;}int main(){return fold(a,2);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 7398,
+    "koopa": "global @__sysy_global_0 = alloc [[i32, 3], 2], {{34, -5, -17}, zeroinit}\nfun @__sysy_function_0(%arg0: *[i32, 3], %arg1: i32): i32 {\n%entry:\n  %v0 = alloc *[i32, 3]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store 0, %v2\n  store 0, %v3\n  store 0, %v4\n  jump %while_cond_1\n%while_cond_1:\n  %t0 = load %v2\n  %t1 = load %v1\n  %t2 = lt %t0, %t1\n  br %t2, %while_body_2, %while_end_3\n%while_body_2:\n  store 0, %v3\n  jump %while_cond_4\n%while_end_3:\n  %t19 = load %v4\n  ret %t19\n%while_cond_4:\n  %t3 = load %v3\n  %t4 = lt %t3, 3\n  br %t4, %while_body_5, %while_end_6\n%while_body_5:\n  %t5 = load %v4\n  %t6 = mul %t5, 3\n  %t7 = load %v0\n  %t8 = load %v2\n  %t9 = getptr %t7, %t8\n  %t10 = load %v3\n  %t11 = getelemptr %t9, %t10\n  %t12 = load %t11\n  %t13 = add %t6, %t12\n  %t14 = mod %t13, 10007\n  store %t14, %v4\n  %t15 = load %v3\n  %t16 = add %t15, 1\n  store %t16, %v3\n  jump %while_cond_4\n%while_end_6:\n  %t17 = load %v2\n  %t18 = add %t17, 1\n  store %t18, %v2\n  jump %while_cond_1\n}\nfun @main(): i32 {\n%entry:\n  %t0 = getelemptr @__sysy_global_0, 0\n  %t1 = call @__sysy_function_0(%t0, 2)\n  ret %t1\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int main(){int a[2048]={};int i=0,r=0;while(i<2048){r=r+a[i];i=i+1;}i=0;while(i<2048){a[i]=i%31;r=r+a[i];i=i+1;}return r+a[2047];}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 30692,
+    "koopa": "fun @main(): i32 {\n%entry:\n  %v0 = alloc [i32, 2048]\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %t0 = getelemptr %v0, 0\n  store 0, %v1\n  jump %array_zero_cond_1\n%array_zero_cond_1:\n  %t1 = load %v1\n  %t2 = lt %t1, 2048\n  br %t2, %array_zero_body_2, %array_zero_end_3\n%array_zero_body_2:\n  %t3 = getptr %t0, %t1\n  store 0, %t3\n  %t4 = add %t1, 1\n  store %t4, %v1\n  jump %array_zero_cond_1\n%array_zero_end_3:\n  store 0, %v2\n  store 0, %v3\n  jump %while_cond_4\n%while_cond_4:\n  %t5 = load %v2\n  %t6 = lt %t5, 2048\n  br %t6, %while_body_5, %while_end_6\n%while_body_5:\n  %t7 = load %v3\n  %t8 = load %v2\n  %t9 = getelemptr %v0, %t8\n  %t10 = load %t9\n  %t11 = add %t7, %t10\n  store %t11, %v3\n  %t12 = load %v2\n  %t13 = add %t12, 1\n  store %t13, %v2\n  jump %while_cond_4\n%while_end_6:\n  store 0, %v2\n  jump %while_cond_7\n%while_cond_7:\n  %t14 = load %v2\n  %t15 = lt %t14, 2048\n  br %t15, %while_body_8, %while_end_9\n%while_body_8:\n  %t16 = load %v2\n  %t17 = getelemptr %v0, %t16\n  %t18 = load %v2\n  %t19 = mod %t18, 31\n  store %t19, %t17\n  %t20 = load %v3\n  %t21 = load %v2\n  %t22 = getelemptr %v0, %t21\n  %t23 = load %t22\n  %t24 = add %t20, %t23\n  store %t24, %v3\n  %t25 = load %v2\n  %t26 = add %t25, 1\n  store %t26, %v2\n  jump %while_cond_7\n%while_end_9:\n  %t27 = load %v3\n  %t28 = getelemptr %v0, 2047\n  %t29 = load %t28\n  %t30 = add %t27, %t29\n  ret %t30\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int a[4096];int main(){a[0]=7;a[2047]=11;a[4095]=13;return a[0]+a[99]+a[2047]+a[4095];}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 31,
+    "koopa": "global @__sysy_global_0 = alloc [i32, 4096], zeroinit\nfun @main(): i32 {\n%entry:\n  %t0 = getelemptr @__sysy_global_0, 0\n  store 7, %t0\n  %t1 = getelemptr @__sysy_global_0, 2047\n  store 11, %t1\n  %t2 = getelemptr @__sysy_global_0, 4095\n  store 13, %t2\n  %t3 = getelemptr @__sysy_global_0, 0\n  %t4 = load %t3\n  %t5 = getelemptr @__sysy_global_0, 99\n  %t6 = load %t5\n  %t7 = add %t4, %t6\n  %t8 = getelemptr @__sysy_global_0, 2047\n  %t9 = load %t8\n  %t10 = add %t7, %t9\n  %t11 = getelemptr @__sysy_global_0, 4095\n  %t12 = load %t11\n  %t13 = add %t10, %t12\n  ret %t13\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  },
+  {
+    "source": "int f(int p0,int p1,int p2,int p3,int p4,int p5,int p6,int p7,int p8[],int p9,int p10,int p11,int p12,int p13,int p14,int p15,int p16,int p17,int p18,int p19,int p20,int p21,int p22,int p23,int p24,int p25,int p26,int p27,int p28,int p29,int p30,int p31,int p32,int p33,int p34,int p35,int p36,int p37,int p38,int p39[]){return p8[2]+p39[1]+p0+p7+p9+p38;}int main(){int a[3]={1,2,3},b[2]={4,5};return f(1,2,3,4,5,6,7,8,a,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,b);}",
+    "oracle_language": "GCC C++17",
+    "function_name": "main",
+    "gcc_i32": 66,
+    "koopa": "fun @__sysy_function_0(%arg0: i32, %arg1: i32, %arg2: i32, %arg3: i32, %arg4: i32, %arg5: i32, %arg6: i32, %arg7: i32, %arg8: *i32, %arg9: i32, %arg10: i32, %arg11: i32, %arg12: i32, %arg13: i32, %arg14: i32, %arg15: i32, %arg16: i32, %arg17: i32, %arg18: i32, %arg19: i32, %arg20: i32, %arg21: i32, %arg22: i32, %arg23: i32, %arg24: i32, %arg25: i32, %arg26: i32, %arg27: i32, %arg28: i32, %arg29: i32, %arg30: i32, %arg31: i32, %arg32: i32, %arg33: i32, %arg34: i32, %arg35: i32, %arg36: i32, %arg37: i32, %arg38: i32, %arg39: *i32): i32 {\n%entry:\n  %v0 = alloc i32\n  %v1 = alloc i32\n  %v2 = alloc i32\n  %v3 = alloc i32\n  %v4 = alloc i32\n  %v5 = alloc i32\n  %v6 = alloc i32\n  %v7 = alloc i32\n  %v8 = alloc *i32\n  %v9 = alloc i32\n  %v10 = alloc i32\n  %v11 = alloc i32\n  %v12 = alloc i32\n  %v13 = alloc i32\n  %v14 = alloc i32\n  %v15 = alloc i32\n  %v16 = alloc i32\n  %v17 = alloc i32\n  %v18 = alloc i32\n  %v19 = alloc i32\n  %v20 = alloc i32\n  %v21 = alloc i32\n  %v22 = alloc i32\n  %v23 = alloc i32\n  %v24 = alloc i32\n  %v25 = alloc i32\n  %v26 = alloc i32\n  %v27 = alloc i32\n  %v28 = alloc i32\n  %v29 = alloc i32\n  %v30 = alloc i32\n  %v31 = alloc i32\n  %v32 = alloc i32\n  %v33 = alloc i32\n  %v34 = alloc i32\n  %v35 = alloc i32\n  %v36 = alloc i32\n  %v37 = alloc i32\n  %v38 = alloc i32\n  %v39 = alloc *i32\n  store %arg0, %v0\n  store %arg1, %v1\n  store %arg2, %v2\n  store %arg3, %v3\n  store %arg4, %v4\n  store %arg5, %v5\n  store %arg6, %v6\n  store %arg7, %v7\n  store %arg8, %v8\n  store %arg9, %v9\n  store %arg10, %v10\n  store %arg11, %v11\n  store %arg12, %v12\n  store %arg13, %v13\n  store %arg14, %v14\n  store %arg15, %v15\n  store %arg16, %v16\n  store %arg17, %v17\n  store %arg18, %v18\n  store %arg19, %v19\n  store %arg20, %v20\n  store %arg21, %v21\n  store %arg22, %v22\n  store %arg23, %v23\n  store %arg24, %v24\n  store %arg25, %v25\n  store %arg26, %v26\n  store %arg27, %v27\n  store %arg28, %v28\n  store %arg29, %v29\n  store %arg30, %v30\n  store %arg31, %v31\n  store %arg32, %v32\n  store %arg33, %v33\n  store %arg34, %v34\n  store %arg35, %v35\n  store %arg36, %v36\n  store %arg37, %v37\n  store %arg38, %v38\n  store %arg39, %v39\n  %t0 = load %v8\n  %t1 = getptr %t0, 2\n  %t2 = load %t1\n  %t3 = load %v39\n  %t4 = getptr %t3, 1\n  %t5 = load %t4\n  %t6 = add %t2, %t5\n  %t7 = load %v0\n  %t8 = add %t6, %t7\n  %t9 = load %v7\n  %t10 = add %t8, %t9\n  %t11 = load %v9\n  %t12 = add %t10, %t11\n  %t13 = load %v38\n  %t14 = add %t12, %t13\n  ret %t14\n}\nfun @main(): i32 {\n%entry:\n  %v0 = alloc [i32, 3]\n  %v1 = alloc [i32, 2]\n  %t0 = getelemptr %v0, 0\n  store 1, %t0\n  %t1 = getelemptr %v0, 1\n  store 2, %t1\n  %t2 = getelemptr %v0, 2\n  store 3, %t2\n  %t3 = getelemptr %v1, 0\n  store 4, %t3\n  %t4 = getelemptr %v1, 1\n  store 5, %t4\n  %t5 = getelemptr %v0, 0\n  %t6 = getelemptr %v1, 0\n  %t7 = call @__sysy_function_0(1, 2, 3, 4, 5, 6, 7, 8, %t5, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, %t6)\n  ret %t7\n}\n",
+    "rv32_full_i32_match": true,
+    "entry_stack_alignment_checked": true,
+    "sp_and_12_saved_registers_checked": true
+  }
+]

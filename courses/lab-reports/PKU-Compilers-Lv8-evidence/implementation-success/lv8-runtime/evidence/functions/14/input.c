@@ -1,0 +1,1 @@
+int g=1;void f(){if(g)return;g=4;}int main(){f();return g;}

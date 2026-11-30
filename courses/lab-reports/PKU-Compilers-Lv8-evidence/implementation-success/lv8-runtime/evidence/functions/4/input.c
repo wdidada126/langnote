@@ -1,0 +1,1 @@
+int g;void bump(int n){g=g+n;return;}int main(){bump(4);bump(7);return g;}

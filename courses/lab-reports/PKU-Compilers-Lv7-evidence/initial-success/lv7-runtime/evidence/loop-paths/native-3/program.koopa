@@ -1,0 +1,37 @@
+decl @rhs_tick()
+fun @compiled_main(): i32 {
+%entry:
+  %v0 = alloc i32
+  %v1 = alloc i32
+  %v2 = alloc i32
+  store 0, %v0
+  store 0, %v1
+  jump %while_cond_1
+%while_cond_1:
+  %t0 = load %v0
+  %t1 = lt %t0, 3
+  store 1, %v2
+  br %t1, %sc_end_5, %sc_rhs_4
+%while_body_2:
+  %t6 = load %v1
+  %t7 = load %v0
+  %t8 = add %t6, %t7
+  store %t8, %v1
+  %t9 = load %v0
+  %t10 = add %t9, 1
+  store %t10, %v0
+  jump %while_cond_1
+%while_end_3:
+  %t11 = load %v1
+  ret %t11
+%sc_rhs_4:
+  call @rhs_tick()
+  %t2 = load %v0
+  %t3 = lt %t2, 5
+  %t4 = ne %t3, 0
+  store %t4, %v2
+  jump %sc_end_5
+%sc_end_5:
+  %t5 = load %v2
+  br %t5, %while_body_2, %while_end_3
+}
