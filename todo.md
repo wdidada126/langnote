@@ -1,3 +1,9 @@
+## 2026-11-30 HW4完整数据下载失败诊断与续传修复
+
+- 已查run46321044476最终failure真实日志：官方CIFAR170498071字节，每次240秒仅取53–58MB，三次重试从头下载后curl28退出；不是模型断言失败。工件XML确认ND59、卷积93、序列736通过，CUDA分别59/90/736跳过；数据及训练步骤未执行。日志/XML/终态审计归档sequence-46321044476，取代下方in_progress旧状态。
+- 06660d6改官方源断点续传、每次900秒、3次有界尝试和MD5验收、缓存完整数据；job60分钟，完整数据/原测试不减少。最终3381cf0额外独立job，固定ai_agent_scripts90dd3a8运行随机VJP/高阶导数对照，不受数据下载阻塞；新Python工具仅ai_agent_scripts/py，原有README修改保留。
+- 最新run46423805973当前in_progress；前版run46423662707也仍活跃，不因观察超时判停。继续核同一最新run终态与数据/训练/独立工件；尚未证明完整CIFAR/PTB训练或GPU。Ruby/Java及cs61b-fa26跳过，本地仅静态检查，全目标保持。
+
 ## 2026-11-30 HW4序列模型与训练接口已实施，原模型步骤通过
 
 - 当前edidada/dlsys-hw4/edidada/hw4已推2c0eac6616da73c32c1ddd4a0d2334b5a742c0ec（本机D:/develops/git/github/py/dlsys-hw4）。新增RNNCell/RNN、LSTMCell/LSTM、Embedding、LanguageModel、稳定Sigmoid；隐藏状态默认零、多层与显式初值、bias/非线性选项依课程接口。Embedding按手册one-hot投影，不能宣称大词表内存优化。

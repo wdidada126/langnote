@@ -1,0 +1,62 @@
+{
+  "run": 46321044476,
+  "commit": "2c0eac6616da73c32c1ddd4a0d2334b5a742c0ec",
+  "conclusion": "failure",
+  "failure": "official CIFAR curl timeout: each 240 seconds received 53-58MB of 170498071 bytes; three attempts restarted",
+  "original_cpu_passed": {
+    "nd": 59,
+    "conv": 93,
+    "sequence": 736
+  },
+  "cuda_skipped": {
+    "nd": 59,
+    "conv": 90,
+    "sequence": 736
+  },
+  "dataset_and_training_executed": false,
+  "fix_commit": "3381cf0ccc8a940cbf17328cf017d1ee1243fc09",
+  "fix_run": 46423805973,
+  "fix_status": "in_progress",
+  "files": [
+    {
+      "path": "final-results/build.log",
+      "sha256": "46aa035d0d70f1ccf6aa59ff7754fa00cb03c7007e6602efde47fc6cea44cb4a"
+    },
+    {
+      "path": "final-results/configure.log",
+      "sha256": "4d1cb30895080a673b3a2d178ac1b3c2ce7fb6ec1404f9e73110961fb3aea211"
+    },
+    {
+      "path": "final-results/conv-tests.log",
+      "sha256": "ad834234b287a9a2fe518b93e68e58291d746ed78b4af70b436eceacd85dacda"
+    },
+    {
+      "path": "final-results/conv-tests.xml",
+      "sha256": "4aab9e27c43c75e9958a28cffe80b6f2d443d6d0ae2360ad82a89d90e5214935"
+    },
+    {
+      "path": "final-results/nd-tests.log",
+      "sha256": "7ee6f4ae3576072d85cedadd68c6870fe769caaebda4466c55f10ae30a3813d2"
+    },
+    {
+      "path": "final-results/nd-tests.xml",
+      "sha256": "a3b0acbc29f02f7effd1e51e56e238ee49cbb6b1ea57a03683224d136af599ad"
+    },
+    {
+      "path": "final-results/sequence-tests.log",
+      "sha256": "39dd05de73b240580f8eb1250da6ed342349ecedf4a8f1049ee5f35be3e7fe8b"
+    },
+    {
+      "path": "final-results/sequence-tests.xml",
+      "sha256": "8d14e89186b3a34cc9cd383ce69f5d33ec4fae3ccb477bccff660991abd1146b"
+    },
+    {
+      "path": "full-run.log",
+      "sha256": "44fcb8b85498ae65033b7ef450e043538017ceee748b94c0ede99ae5d0af5ff4"
+    },
+    {
+      "path": "run-in-progress.json",
+      "sha256": "a30c516d20cae9261468be7b62e1bda31252d0fd1144ef66834971fbbaf2b791"
+    }
+  ]
+}
