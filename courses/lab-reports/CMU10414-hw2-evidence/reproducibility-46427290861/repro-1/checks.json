@@ -1,0 +1,12 @@
+{
+  "stableLogSoftmaxForwardBackward": true,
+  "logSumExpSecondDerivative": true,
+  "optimizerOraclesAndUnmodifiedGradients": [
+    "SGD",
+    "Adam"
+  ],
+  "batchNormDetachedRunningStatsAndEval": true,
+  "recursiveModeSwitch": true,
+  "loaderTailEmptyResetShuffle": true,
+  "sampleWeightedTailEvaluation": true
+}
