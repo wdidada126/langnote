@@ -1,3 +1,8 @@
+## 2026-11-30 HW4最终HEAD独立数值检查复验
+
+- run46426259202的independent job已success，下载原日志/JSON确认commit f82fde4eca304c8902eb9e6f9ed221eef5cd18f7；三个非方形卷积随机VJP/混合二阶、稳定Sigmoid、序列续接、PTB尾批与全局裁剪通过。工件及哈希已归档independent-final-46426259202。
+- 同run cpu仍在完整数据下载，原模型三组步骤success；完整训练46424459740三job仍in_progress，CIFAR下载、RNN/LSTM训练。保留现有run，不重启；官方10轮路径尚未启动，不将独立检查当作完整训练验收。
+
 ## 2026-11-30 HW4官方示例训练路径已准备
 
 - ai_agent_scripts工具cd95bc18fcaa3ea6ae2b1cbeac4e47b49cfc463c新增--profile notebook：CIFAR默认10轮；PTB embedding30/hidden10/两层/batch16/seq_len1/无额外clip一轮。逐轮记录完整样本更新步数/训练测试指标，优化器实例跨epoch保持；另标notebookTrainEvaluation，不将训练集评估冒充测试。
