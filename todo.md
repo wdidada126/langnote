@@ -1,3 +1,9 @@
+## 2026-11-30 HW4官方示例训练路径已准备
+
+- ai_agent_scripts工具cd95bc18fcaa3ea6ae2b1cbeac4e47b49cfc463c新增--profile notebook：CIFAR默认10轮；PTB embedding30/hidden10/两层/batch16/seq_len1/无额外clip一轮。逐轮记录完整样本更新步数/训练测试指标，优化器实例跨epoch保持；另标notebookTrainEvaluation，不将训练集评估冒充测试。
+- dlsys-hw4最终f82fde4新增hw4-notebook-training.yml，固定上述工具/字节SHA，只workflow_dispatch，尚未启动；新workflow默认分支发现限制仍需在实际启动时处理。先完成既有46424459740诊断，再触发官方配置，不能将准备代码当训练通过。
+- 已复查46424459740三个job仍活跃，CIFAR下载/RNN与LSTM训练；不重启。新工具仅AST语法静态检查，实际训练和数值验收均待远端；本地不编译运行，过滤及全目标保持。
+
 ## 2026-11-30 HW4官方训练示例范围核对
 
 - 原notebook第78格CIFAR实际为10轮Adam，93格PTB为embedding30/hidden10/两层RNN/batch16/seq_len1一轮，评估seq_len40；不是当前诊断配置。原cell/整notebookSHA256已保存notebook-training-scope/scope.json，范围报告CMU10414-hw4-training-scope.md。
