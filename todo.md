@@ -1,3 +1,8 @@
+## 2026-12-01 A4红队CLI终态通过与原始工件归档
+
+- cs224n-w26/edidada/a4-llm-evals最终d228ff4d1cb255c0c50904c0ae5f6350e6d6baf3，run46682478608 completed/success。redteam.py已替换不完整示例入口，支持G/H/I、重复--prompt、必填新--output、可选--candidate、显式--allow-paid-calls；没有标志时拒绝且不创建文件，完整交互/候选验证由假客户端检查。
+- 原始12份工件已完整下载归档CS224n-W26-A4-evidence/run-46682478608，含哈希清单、CLI两行响应/候选验证记录及OFFLINE_FIXTURES_ONLY声明。fixture-secret是合成值，不是实际模型秘密；真实Vertex分数/攻防及人工复核仍待项目、身份和预算。
+- HW4新回归46681593804和完整一轮46681593771已再次确认in_progress，不重启；后续notebook验证工具逐轮/最终参数有限性检查已推6728213，工作流固定91265db，仅静态验证，尚未运行该配置。Ruby/Java/cs61b-fa26过滤及全目标active保持。
 ## 2026-12-01 HW4序列诊断成功，CIFAR续传时限修复
 
 - 旧run46424459740终态failure：RNN/LSTM完整一轮及完整测试各success；CIFAR下载三段累计148632000/170498071字节后超时，训练未执行。run46426259202主回归同样下载失败、独立数值job成功。详细指标与边界见CMU10414-hw4-analysis.md，工件下载句柄23704仍活跃。
