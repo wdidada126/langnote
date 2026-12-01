@@ -1,3 +1,8 @@
+## 2026-12-01 CS162重复实施纠正：Memory已有完整成功证据
+
+- 复核catalog与CS162-memory-public-suite-analysis.md发现：Memory并非未实现。原cs162-homework/edidada/hw-memory ec4f97fcb03c5895501943105b4306b642d3fd3e，run43662354240已实时确认completed/success、远端分支仍相同SHA；26原Memory+1边界及用户态分配器回归已有完整证据。旧allocator报告的下一步是历史阶段，现加醒目更正。
+- 本轮在cs162-pintos新增的edidada/hw-memory-sbrk属于误读旧状态后的重复实现，不计新课程完成、不替代原官方作业证据。分支825ce1e保留不删除，run46684142193已申请主动取消以停止重复工作，非模型/堆断言失败；首轮46683852012编译失败归档仍保留。前几节“Pintos sbrk仍缺失”由本条纠正。
+- 后续选项以catalog.lab_results和最新最终报告交叉核对，不从旧报告孤立挑选待办；HW4现有运行继续，全目标active、过滤及本地不编译约束保持。
 ## 2026-12-01 CS162 Memory Pintos sbrk实现及首轮修复
 
 - 新独立工作树D:/develops/git/github/c/cs162-hw-memory-sbrk，仓库edidada/cs162-pintos，分支edidada/hw-memory-sbrk，基于已完成userprog c6e7e8e。be16eb4实现每进程PCB堆起点/break、ELF段后初始化、跨页增减、零页、失败回滚和fork继承；用户态分配器分支保持独立。工作流hw-memory-sbrk.yml远端真实QEMU与原回归，新增heap-contract覆盖缩堆/清零/fork隔离/实际OOM回滚。

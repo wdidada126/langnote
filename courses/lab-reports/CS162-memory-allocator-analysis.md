@@ -1,5 +1,8 @@
 # CS162 Memory 用户态分配器公开验证
 
+> 2026-12-01状态校正：本文是用户态阶段的历史报告。后续Pintos sbrk及完整26项Memory原测试、1项边界测试已经完成，见[完整公开测试报告](CS162-memory-public-suite-analysis.md)。最终ec4f97f/run43662354240已实时复核success且远端HEAD一致。下文未实现/下一步措辞不代表当前状态。
+
+
 最终提交 `1afb15c09d79c463f234a7970c2143b7fe7289cf`，分支 `edidada/hw-memory`，[最终 Actions](https://github.com/edidada/cs162-homework/actions/runs/43661255801) completed/success，远端 HEAD 一致。官方起点29e02c39bd3ee6a11db4e5c1bf57e20b2d096194，工作区 D:/develops/git/github/c/cs162-hw-memory。
 
 [官方 Memory](https://cs162.org/static/hw/hw-memory/)现编号HW4；原模板库名仍为hw3lib.so，因此此前todo称HW3仅是模板命名，后续按Memory范围跟踪。作业包含用户态分配器及Pintos sbrk，当前只完成用户态部分，不能宣称整个作业完成。
