@@ -17,3 +17,18 @@ RNN/LSTM/Embedding/LanguageModel及完整CIFAR/PTB训练仍待完成，以上实
 ## 序列模型实施与当前证据（2026-11-30）
 
 当前2c0eac6616da73c32c1ddd4a0d2334b5a742c0ec已实现RNN/LSTM多层模型、Embedding、LanguageModel和PTB训练/评估（隐藏状态脱图、尾批、全局范数裁剪），稳定Sigmoid通过LogSumExp表达。run46321044476原ND/卷积/序列步骤均success，完整数据下载中；API快照保留，不当作终态成功。覆盖前文“序列未实现”；完整训练和GPU运行仍未验收。旧HW1遗留apps parse_mnist/softmax_loss/nn_epoch及非本次七部分必做的EWisePow仍为模板占位，不扩大为模板所有函数已完成。下一步核验原训练回归，再补独立检查与完整数据训练。
+
+## 2026-12-01 训练终态与下载修复
+
+[完整一轮诊断 run46424459740](https://github.com/edidada/dlsys-hw4/actions/runs/46424459740) 已终态 failure；其中 RNN、LSTM 两个 job success，CIFAR 在数据下载失败，未进入训练。两个序列模型均覆盖929536训练目标、82368测试目标；这是诊断配置的一轮，不等于 notebook 配置或多轮收敛。
+
+| 模型 | 训练准确率 | 训练 loss | 测试准确率 | 测试 loss |
+|---|---:|---:|---:|---:|
+| RNN | 0.0952529004 | 6.5077550290 | 0.1087315462 | 6.1906672643 |
+| LSTM | 0.1100161801 | 6.4186846038 | 0.1294313326 | 6.0935983121 |
+
+RNN工件JSON已读取；LSTM指标已从对应job原日志核验，整组工件下载仍在进行，不把部分下载视作完整归档。
+
+CIFAR日志三段分别取得52416000、51728000、44488000字节，断点续传有效，但累计148632000字节仍少于170498071字节，三次900秒耗尽并curl28退出。原回归run46426259202也在数据下载失败；独立数值job成功，不代表整个run成功。
+
+已推送a7b8adeb079e17004776792f61144b999e942856，将三份工作流的续传次数从3增至5，主回归超时60改100分钟；官方源、完整归档MD5、原测试保持。新回归[46681593804](https://github.com/edidada/dlsys-hw4/actions/runs/46681593804)及完整一轮[46681593771](https://github.com/edidada/dlsys-hw4/actions/runs/46681593771)已实时核验in_progress，尚无成功结论。官方CIFAR十轮、notebook PTB配置及真实GPU仍待验收。本地未编译或训练。
