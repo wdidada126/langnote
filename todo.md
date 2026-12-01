@@ -1,3 +1,8 @@
+## 2026-12-02 CS50AI Degrees官方starter实施与远程验证
+
+- 交叉核对catalog/仓库发现ai50/projects的2024/x实际包含官方check50检查器（degrees/__init__.py等），不是完整starter；保留原检查器不改。官方页面指向https://cdn.cs50.net/ai/2023/x/projects/0/degrees.zip，完整包下载句柄34802仍活跃；已通过ETag固定HTTP Range及ZIP CRC取得degrees.py，3925字节、SHA256 a5df83f0bd87da0b2a1da7fadfb01930bba6e7b0ba180891380efb9d4d821430。没有取得整包就不声称完整包SHA。
+- 独立worktree D:/develops/git/github/py/cs50ai-degrees，edidada/cs50ai-projects的edidada/degrees，已推d94daca。只改官方starter的shortest_path（AST排除该函数后完全一致），deque BFS首次入队去重、父边重建、同源空路径/无路径None；没有新增自制Python工具文件。
+- 首轮8fa095b/run46686153716 failure是Actions临时Python脚本sys.path不含工作目录，导入util失败，BFS未执行。d94daca修正导入并增加官方check50本地模式（仅远端Actions执行、不提交），保留独立Floyd全演员对最短距离/边合法性检查；最新run需核终态，尚未验收。HW4原有run继续，Ruby/Java/cs61b-fa26过滤，全目标active。
 ## 2026-12-01 CS162重复实施纠正：Memory已有完整成功证据
 
 - 复核catalog与CS162-memory-public-suite-analysis.md发现：Memory并非未实现。原cs162-homework/edidada/hw-memory ec4f97fcb03c5895501943105b4306b642d3fd3e，run43662354240已实时确认completed/success、远端分支仍相同SHA；26原Memory+1边界及用户态分配器回归已有完整证据。旧allocator报告的下一步是历史阶段，现加醒目更正。
