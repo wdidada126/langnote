@@ -1,0 +1,838 @@
+软件工程师底层知识笔记：汇编、机器码、ISA 与 ABI
+
+1. 学习汇编的目的
+
+对于软件工程师，学习汇编的主要目的不是成为“汇编程序员”，而是建立完整的软件执行模型：
+
+源代码 → 编译器 → 汇编 → 机器码 → ABI → 内存 → 操作系统 → CPU
+
+最终目标是提高软件故障定位能力，尤其是：
+
+-   Segmentation Fault / SIGSEGV
+-   Illegal Instruction
+-   Stack Overflow
+-   Heap Corruption
+-   Use After Free
+-   ABI mismatch
+-   Release 版本才出现的问题
+-   Core Dump 分析
+-   调用栈损坏
+-   无完整源码时的故障分析
+
+建议优先学习 x86-64 + Linux。
+
+------------------------------------------------------------------------
+
+2. 汇编、机器码、ISA、ABI 的关系
+
+2.1 汇编语言
+
+汇编是机器指令的人类可读表示。
+
+例如：
+
+    mov edi, 10
+    add eax, esi
+    call foo
+    ret
+
+它让程序员能够比较容易地理解 CPU 将执行什么操作。
+
+2.2 机器码
+
+机器码是 CPU 真正执行的二进制字节。
+
+例如汇编：
+
+    mov edi, 10
+
+可能编码成类似：
+
+    BF 0A 00 00 00
+
+因此：
+
+    汇编指令
+       ↓ 编码
+    机器码
+       ↓
+      CPU
+
+汇编和机器码本质上是在描述同一层东西，只是表示形式不同。
+
+2.3 ISA
+
+ISA = Instruction Set Architecture（指令集架构）。
+
+它规定 CPU 与软件之间最基本的接口，例如：
+
+-   有哪些寄存器
+-   有哪些指令
+-   指令的语义
+-   指令如何编码
+-   地址计算方式
+
+x86-64 ISA 中会有：
+
+    MOV
+    ADD
+    SUB
+    CALL
+    RET
+    JMP
+
+可以简单理解：
+
+ISA 解决的是：
+
+“软件如何通过机器指令命令 CPU？”
+
+2.4 ABI
+
+ABI = Application Binary Interface（应用二进制接口）。
+
+ABI 不是机器码，也不是汇编语言。
+
+它是一套“已经编译成机器码的软件模块之间如何协作”的规则。
+
+例如函数：
+
+    int add(int a, int b);
+
+在 Linux x86-64 常见 System V AMD64 ABI 下，整数/指针参数通常按照：
+
+    参数1 → RDI
+    参数2 → RSI
+    参数3 → RDX
+    参数4 → RCX
+    参数5 → R8
+    参数6 → R9
+
+    返回值 → RAX
+
+因此：
+
+    int add(int a, int b)
+
+可能对应类似：
+
+    add:
+        mov eax, edi
+        add eax, esi
+        ret
+
+CPU 本身并没有规定“第一个 C 函数参数必须放 RDI”。
+
+这是 ABI 的约定。
+
+2.5 一句话区分
+
+可以记住：
+
+ISA： 机器码如何和 CPU 对话。
+
+ABI： 机器码如何和其他机器码对话。
+
+汇编： 机器指令的人类可读形式。
+
+机器码： CPU 真正执行的指令编码。
+
+------------------------------------------------------------------------
+
+3. ABI 管理哪些东西？
+
+ABI 不只是规定参数使用哪个寄存器。
+
+通常还涉及：
+
+-   函数参数如何传递
+-   返回值如何传递
+-   caller-saved registers
+-   callee-saved registers
+-   stack alignment
+-   struct/class 的二进制布局相关规则
+-   浮点参数传递
+-   C++ name mangling
+-   C++ vtable
+-   RTTI
+-   exception handling
+-   object file / executable 相关约定
+-   symbol / linking 相关规则
+
+所以 ABI 可以理解成：
+
+“二进制软件之间签订的一份协议。”
+
+------------------------------------------------------------------------
+
+4. API、ABI、ISA 的层次
+
+可以形成：
+
+    API
+     │
+     │ 程序员怎么调用软件
+     ▼
+    foo(a, b)
+
+    ----------------
+
+    ABI
+     │
+     │ 编译后的模块怎么调用
+     ▼
+    RDI / RSI / RAX / Stack
+
+    ----------------
+
+    ISA
+     │
+     │ 软件怎么控制 CPU
+     ▼
+    MOV / ADD / CALL / RET
+
+    ----------------
+
+    Machine Code
+     │
+     ▼
+    CPU
+
+例如：
+
+API：
+
+    printf("hello");
+
+告诉程序员如何调用 printf。
+
+ABI：
+
+规定 format string 地址放在哪个寄存器、函数返回值放在哪里等。
+
+ISA：
+
+规定 CALL、MOV 等 CPU 指令。
+
+机器码：
+
+这些指令最终对应的二进制字节。
+
+------------------------------------------------------------------------
+
+5. 为什么 Debug 需要懂 ABI？
+
+假设：
+
+    void foo(User *user);
+
+对应的汇编某处：
+
+    mov eax, DWORD PTR [rdi+8]
+
+程序在这里 SIGSEGV。
+
+如果知道 ABI，就知道在典型 Linux x86-64 System V 调用约定下：
+
+    foo 的第一个参数 → RDI
+
+因此：
+
+    RDI ≈ user
+
+而：
+
+    [rdi + 8]
+
+很可能是在访问：
+
+    user->某个成员
+
+如果 GDB 显示：
+
+    RDI = 0
+
+那么 CPU 实际访问：
+
+    [0 + 8]
+    =
+    [0x8]
+
+于是发生 SIGSEGV。
+
+分析链：
+
+    SIGSEGV
+       ↓
+    当前 instruction
+       ↓
+    instruction 使用 RDI
+       ↓
+    ABI 告诉我们 RDI 是第一个参数
+       ↓
+    RDI = NULL
+       ↓
+    找到错误对象/参数
+       ↓
+    继续向 caller 追踪来源
+
+所以：
+
+“汇编告诉你 CPU 正在做什么； ABI
+帮助你理解这些汇编在软件工程语义上意味着什么。”
+
+------------------------------------------------------------------------
+
+6. 同一种语言，不同编译器 ABI 一定兼容吗？
+
+不一定。
+
+核心原则：
+
+同一种语言 + 不同编译器 ≠ 天然 ABI 兼容。
+
+是否兼容取决于：
+
+-   平台
+-   ABI 规范
+-   编译器
+-   编译器版本
+-   标准库
+-   编译选项
+-   数据结构定义
+-   宏
+-   runtime
+
+------------------------------------------------------------------------
+
+7. C 的 ABI
+
+C 通常是跨编译器、跨语言二进制接口中最容易控制的一种。
+
+例如 Linux x86-64：
+
+    GCC 编译 libfoo.so
+            │
+            │ System V ABI
+            ▼
+    Clang 编译 main
+
+如果双方遵循相同平台 ABI，那么：
+
+    参数1 → RDI
+    参数2 → RSI
+    ...
+    返回值 → RAX
+
+因此 GCC 和 Clang 编译出来的 C 模块通常能够很好地互操作。
+
+这也是大量跨语言 FFI 使用 C ABI 的重要原因。
+
+------------------------------------------------------------------------
+
+8. C++ ABI 为什么更复杂？
+
+C++ 除了普通函数调用，还有：
+
+-   function overloading
+-   name mangling
+-   class layout
+-   inheritance
+-   multiple inheritance
+-   virtual function
+-   vtable
+-   RTTI
+-   exceptions
+-   templates
+-   std::string
+-   std::vector
+-   标准库实现
+
+例如：
+
+    void foo(int);
+
+二进制 symbol 可能被编码成类似：
+
+    _Z3fooi
+
+这就是 name mangling。
+
+因此 C++ ABI 比 C ABI 复杂得多。
+
+------------------------------------------------------------------------
+
+9. GCC 和 Clang 的 C++ 能否互相调用？
+
+在 Linux x86-64 上，很多情况下可以。
+
+因为它们通常遵循共同的平台 ABI，以及兼容的 C++ ABI 规范。
+
+但这并不意味着：
+
+“任何 GCC 编译的 C++ 库都可以和任何 Clang 程序任意混用。”
+
+还需要考虑：
+
+-   C++ ABI
+-   libstdc++ / libc++
+-   标准库版本
+-   compiler flags
+-   RTTI
+-   exception
+-   class layout
+-   compiler extensions
+-   STL 类型的二进制布局
+
+尤其当动态库接口直接暴露：
+
+    std::string
+    std::vector
+    std::map
+    C++ class
+
+时，需要特别注意 ABI 兼容问题。
+
+------------------------------------------------------------------------
+
+10. Rust ABI
+
+Rust 普通函数使用 Rust 自己的 ABI。
+
+例如：
+
+    fn add(a: i32, b: i32) -> i32 {
+        a + b
+    }
+
+Rust 自身 ABI 不承诺长期稳定。
+
+因此不能简单依赖：
+
+    Rust compiler/version A
+            │
+            │ Rust ABI
+            ▼
+    Rust compiler/version B
+
+长期保持二进制兼容。
+
+------------------------------------------------------------------------
+
+11. Rust 如何与 C/C++ 交互？
+
+通常使用 C ABI。
+
+例如：
+
+    #[unsafe(no_mangle)]
+    pub extern "C" fn add(a: i32, b: i32) -> i32 {
+        a + b
+    }
+
+关键是：
+
+    extern "C"
+
+意思是让函数使用 C ABI，而不是普通 Rust ABI。
+
+于是：
+
+        Rust
+          │
+          ▼
+        C ABI
+          ▲
+          │
+      C / C++
+
+C ABI 因此成为很多语言之间的重要“二进制通用语”。
+
+------------------------------------------------------------------------
+
+12. 为什么 CPU ISA 一样，ABI 仍可能不一样？
+
+假设两边都是：
+
+    x86-64
+
+CPU 都支持：
+
+    MOV
+    ADD
+    CALL
+    RET
+
+但程序 A 规定：
+
+    arg1 → RDI
+    arg2 → RSI
+
+程序 B 却认为：
+
+    arg1 → RCX
+    arg2 → RDX
+
+CPU 对两种代码都可以正常执行。
+
+但 A 调用 B 时：
+
+    A：第一个参数已经放 RDI。
+    B：我从 RCX 读取第一个参数。
+
+结果就可能发生错误。
+
+因此：
+
+“CPU 能执行机器码”不代表“两个机器码模块能够正确合作”。
+
+------------------------------------------------------------------------
+
+13. Linux 上 GCC 编译同一套 C++，ABI 一定一样吗？
+
+不一定。
+
+但 Linux/GCC 生态会尽量保持 ABI 兼容。
+
+不同 GCC 版本通常不会完全重新设计 ABI。
+
+例如 Linux x86-64 下，通常有：
+
+    System V AMD64 ABI
+             +
+    C++ ABI 相关规范
+
+因此比较基础的东西通常保持稳定，例如：
+
+-   参数传递
+-   返回值
+-   register usage
+-   stack alignment
+-   name mangling
+-   class layout 基本规则
+-   vtable 基本规则
+
+否则每升级一次 GCC，大量动态库都会失去兼容性。
+
+------------------------------------------------------------------------
+
+14. 同一个 GCC 版本，也不代表 ABI 一定兼容
+
+即使：
+
+    GCC 14
+    Linux
+    x86-64
+
+完全相同，也仍然可能制造 ABI mismatch。
+
+因为 ABI 还受到：
+
+-   编译参数
+-   宏
+-   标准库配置
+-   头文件版本
+-   struct/class 定义
+-   packing
+-   build configuration
+
+影响。
+
+------------------------------------------------------------------------
+
+15. libstdc++ Dual ABI
+
+一个经典问题是：
+
+    _GLIBCXX_USE_CXX11_ABI
+
+不同模块如果分别使用：
+
+    _GLIBCXX_USE_CXX11_ABI=0
+
+和：
+
+    _GLIBCXX_USE_CXX11_ABI=1
+
+而接口中又直接交换某些 C++ 标准库类型，就可能发生 ABI 兼容问题。
+
+因此看到：
+
+    std::string
+    std::list
+    其他 STL/C++ runtime 类型
+
+跨 .so 边界时，需要关注标准库 ABI。
+
+------------------------------------------------------------------------
+
+16. 编译选项也可能影响 ABI
+
+需要警惕的因素包括：
+
+    -fpack-struct
+    -fshort-enums
+    -fno-rtti
+    -fno-exceptions
+    某些 -m... 参数
+    #pragma pack
+    _GLIBCXX_USE_CXX11_ABI
+
+以及项目自己的条件编译宏。
+
+不能仅仅因为：
+
+    都是 g++
+
+就认为 ABI 必然一致。
+
+------------------------------------------------------------------------
+
+17. 头文件不一致造成的 ABI mismatch
+
+例如旧动态库编译时：
+
+    struct User {
+        int id;
+        int age;
+    };
+
+内存可能是：
+
+    offset 0 → id
+    offset 4 → age
+
+后来头文件变成：
+
+    struct User {
+        int id;
+        int flags;
+        int age;
+    };
+
+新的应用认为：
+
+    offset 0 → id
+    offset 4 → flags
+    offset 8 → age
+
+但是旧 libfoo.so 仍然认为：
+
+    offset 4 → age
+
+于是双方对同一块内存的解释完全不同。
+
+这种程序甚至可能：
+
+    编译成功
+    链接成功
+    启动成功
+    运行一段时间
+
+最后才在某个路径中崩溃。
+
+这类问题是复杂 C++ crash 分析中非常值得注意的一类。
+
+------------------------------------------------------------------------
+
+18. Linux C++ 可以建立“三层 ABI 模型”
+
+第一层：Platform ABI
+
+例如 Linux x86-64 System V AMD64 ABI。
+
+负责：
+
+-   参数寄存器
+-   返回值
+-   stack
+-   register preservation
+-   alignment
+
+这一层通常非常稳定。
+
+第二层：C++ ABI
+
+涉及：
+
+-   name mangling
+-   class layout
+-   vtable
+-   RTTI
+-   exception handling
+-   inheritance
+
+GCC/Clang 在 Linux 生态中通常会努力遵循兼容规则。
+
+第三层：Library / Application ABI
+
+涉及：
+
+-   std::string
+-   std::vector
+-   自定义 struct/class
+-   项目头文件
+-   编译宏
+-   packing
+-   library version
+-   build configuration
+
+实际工程中，这一层非常容易出现问题。
+
+------------------------------------------------------------------------
+
+19. Crash Debug 时如何考虑 ABI mismatch？
+
+假设：
+
+    main
+      ↓
+    libA.so
+      ↓
+    libB.so
+      ↓
+    SIGSEGV
+
+Crash 指令：
+
+    mov rax, [rdi+0x18]
+
+发现：
+
+    rdi != NULL
+
+但是：
+
+    [rdi+0x18]
+
+得到的数据非常异常。
+
+通常首先想到：
+
+-   wild pointer
+-   use-after-free
+-   memory corruption
+
+但还应该增加一条：
+
+    ABI mismatch？
+
+然后检查：
+
+    object layout 是否一致？
+            ↓
+    头文件版本是否一致？
+            ↓
+    #pragma pack 是否一致？
+            ↓
+    编译宏是否一致？
+            ↓
+    libstdc++ ABI 是否一致？
+            ↓
+    compiler flags 是否一致？
+            ↓
+    编译器/标准库版本是否存在兼容问题？
+
+这是一条非常重要的工程排错路径。
+
+------------------------------------------------------------------------
+
+20. 软件工程师学习汇编的推荐知识体系
+
+建议形成：
+
+    Source Code
+        ↓
+    Compiler
+        ↓
+    Assembly
+        ↓
+    Machine Code
+        ↓
+    ISA
+        ↓
+       CPU
+
+同时另一条线：
+
+    Application / Library
+        ↓
+       ABI
+        ↓
+    Calling Convention
+        ↓
+    Register / Stack
+        ↓
+    ELF / Dynamic Linking
+        ↓
+    Virtual Memory
+        ↓
+       OS
+
+最终把两条线连接起来。
+
+------------------------------------------------------------------------
+
+21. 推荐学习顺序
+
+1.  二进制、十六进制、补码
+2.  内存、地址、指针
+3.  x86-64 registers
+4.  MOV / LEA / ADD / SUB
+5.  CMP / TEST / JMP
+6.  CALL / RET
+7.  Stack / RSP / RBP
+8.  Calling Convention
+9.  System V AMD64 ABI
+10. C/C++ → Assembly 映射
+11. GDB 汇编级调试
+12. ELF / symbol / linker
+13. Dynamic Linking
+14. Virtual Memory
+15. Compiler Optimization
+16. Undefined Behavior
+17. Core Dump
+18. Memory Corruption
+19. ABI mismatch
+
+------------------------------------------------------------------------
+
+22. 最值得记住的几句话
+
+1.  
+
+汇编让你看懂 CPU 正在干什么； ABI
+让你看懂这些汇编在软件工程语义上是什么意思。
+
+2.  
+
+ISA 解决“机器码怎么和 CPU 对话”； ABI 解决“机器码怎么和其他机器码对话”。
+
+3.  
+
+同一种语言 + 不同编译器，不代表天然 ABI 兼容。
+
+4.  
+
+同一个 GCC + 同一个 Linux + 同一个 x86-64，也不能证明两个 C++
+二进制模块一定 ABI 兼容。
+
+5.  
+
+C ABI 因为简单、稳定、生态成熟，经常被用作跨语言和跨模块的二进制边界。
+
+6.  
+
+遇到 C++ 动态库
+crash，除了考虑空指针、野指针、UAF、内存破坏，还应该考虑：
+
+ABI mismatch、对象布局、头文件版本、编译宏、packing、标准库
+ABI、编译选项。
+
+7.  
+
+软件工程师学习汇编的最终目的不是背指令，而是建立：
+
+源代码 → 编译器 → 汇编 → 机器码 → ABI → 内存 → OS → CPU
+
+这一整套可用于 Debug 的执行模型。
