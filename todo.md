@@ -1,3 +1,8 @@
+## 2026-12-01 HW4原notebook配置正式远程启动
+
+- 已推149c4ac3ffa03a3e1ab4d02d97e50527ed787b41，新增分支限定且仅notebook工作流路径触发的push入口，解决默认分支未注册时dispatch不可发现。实际run46683007036已确认in_progress：完整CIFAR十轮Adam及原notebook PTB RNN一轮配置，另保留真实测试集评估；工具固定6728213并逐轮检查指标/最终参数有限性。尚无训练通过证据。
+- 同最终HEAD原回归run46683006370已in_progress；a7b8ade原回归46681593804与一轮诊断46681593771仍活跃，不因等待重启。旧92d903b的RNN/LSTM诊断已完成，所以推进官方配置，无需把诊断当作官方配置结果；CIFAR下载依然完整归档+MD5，单job360分钟时限不保证十轮能在CPU内完成。
+- 后续核上述明确run终态/完整epoch历史/数据与参数哈希，不将准备/启动当验收。其余课程全目标active，Ruby/Java/cs61b-fa26过滤，本地未执行课程训练或编译。
 ## 2026-12-01 A4红队CLI终态通过与原始工件归档
 
 - cs224n-w26/edidada/a4-llm-evals最终d228ff4d1cb255c0c50904c0ae5f6350e6d6baf3，run46682478608 completed/success。redteam.py已替换不完整示例入口，支持G/H/I、重复--prompt、必填新--output、可选--candidate、显式--allow-paid-calls；没有标志时拒绝且不创建文件，完整交互/候选验证由假客户端检查。
