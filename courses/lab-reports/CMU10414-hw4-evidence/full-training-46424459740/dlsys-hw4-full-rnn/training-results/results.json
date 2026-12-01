@@ -1,0 +1,33 @@
+{
+  "commit": "92d903bdc65c3139ce9bec1c73fa5c310d057bd6",
+  "mode": "rnn",
+  "device": "cpu()",
+  "epochs": 1,
+  "privateGraderSubmitted": false,
+  "status": "completed",
+  "configuration": {
+    "batchSize": 32,
+    "seqLen": 40,
+    "embeddingSize": 32,
+    "hiddenSize": 32,
+    "layers": 1,
+    "optimizer": "SGD",
+    "lr": 4,
+    "clip": 0.25
+  },
+  "samples": {
+    "rawTrainTokens": 929589,
+    "rawTestTokens": 82430,
+    "trainTargets": 929536,
+    "testTargets": 82368
+  },
+  "train": {
+    "accuracy": 0.0952529003717984,
+    "loss": 6.507755028974974
+  },
+  "test": {
+    "accuracy": 0.10873154623154623,
+    "loss": 6.190667264296644
+  },
+  "parameterSha256": "839a05adf1326ff1de7ea5a8705fc0d7e7a8257d96afcec56aeed847c639c8d0"
+}

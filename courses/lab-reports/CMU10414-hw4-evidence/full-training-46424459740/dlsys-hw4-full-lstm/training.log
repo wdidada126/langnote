@@ -1,0 +1,35 @@
+Using needle backend
+epoch=0 accuracy=0.11001618 loss=6.41868460
+{
+  "commit": "92d903bdc65c3139ce9bec1c73fa5c310d057bd6",
+  "mode": "lstm",
+  "device": "cpu()",
+  "epochs": 1,
+  "privateGraderSubmitted": false,
+  "status": "completed",
+  "configuration": {
+    "batchSize": 32,
+    "seqLen": 40,
+    "embeddingSize": 32,
+    "hiddenSize": 32,
+    "layers": 1,
+    "optimizer": "SGD",
+    "lr": 4,
+    "clip": 0.25
+  },
+  "samples": {
+    "rawTrainTokens": 929589,
+    "rawTestTokens": 82430,
+    "trainTargets": 929536,
+    "testTargets": 82368
+  },
+  "train": {
+    "accuracy": 0.11001618011567062,
+    "loss": 6.418684603786442
+  },
+  "test": {
+    "accuracy": 0.12943133255633255,
+    "loss": 6.093598312060779
+  },
+  "parameterSha256": "6f9722c9bcb463c91729c9ed32718e4e32fd9743fdea986f0f5e3cc20d2f58cb"
+}
