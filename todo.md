@@ -1,3 +1,8 @@
+## 2026-12-01 CS162 Memory Pintos sbrk实现及首轮修复
+
+- 新独立工作树D:/develops/git/github/c/cs162-hw-memory-sbrk，仓库edidada/cs162-pintos，分支edidada/hw-memory-sbrk，基于已完成userprog c6e7e8e。be16eb4实现每进程PCB堆起点/break、ELF段后初始化、跨页增减、零页、失败回滚和fork继承；用户态分配器分支保持独立。工作流hw-memory-sbrk.yml远端真实QEMU与原回归，新增heap-contract覆盖缩堆/清零/fork隔离/实际OOM回滚。
+- 首轮run46683852012已failure：工件build.txt核内核链接成功，用户do-nothing编译因syscall.h缺stdint.h导致intptr_t未知；不是堆运行失败，QEMU未执行。原工件完整下载D:/develops/git/github/c/cs162-memory-sbrk-evidence-46683852012。825ce1e已补公共头依赖并推送，待新HEAD原验证终态，不减少测试。不声称sbrk已验收或整个Memory完成。
+- HW4 run46683007036官方RNN训练/CIFAR下载仍活跃，一轮诊断46681593771仍活跃；不重复触发。本地未编译执行，Ruby/Java/cs61b-fa26过滤，全目标继续。
 ## 2026-12-01 HW4原notebook配置正式远程启动
 
 - 已推149c4ac3ffa03a3e1ab4d02d97e50527ed787b41，新增分支限定且仅notebook工作流路径触发的push入口，解决默认分支未注册时dispatch不可发现。实际run46683007036已确认in_progress：完整CIFAR十轮Adam及原notebook PTB RNN一轮配置，另保留真实测试集评估；工具固定6728213并逐轮检查指标/最终参数有限性。尚无训练通过证据。
