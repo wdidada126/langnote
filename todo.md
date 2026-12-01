@@ -1,3 +1,7 @@
+## 2026-12-02 Degrees最终CI公开验证通过
+
+- fba1b45/run46686858861 completed/success，原check50七项与独立256演员对全部通过；工件及来源/范围见CS50AI-degrees-analysis.md。大数据/CLI及其他项目未验，不称整课完成。完整ZIP下载34802仍活跃；HW4现有运行保持。
+
 ## 2026-12-02 CS50AI Degrees官方starter实施与远程验证
 
 - 交叉核对catalog/仓库发现ai50/projects的2024/x实际包含官方check50检查器（degrees/__init__.py等），不是完整starter；保留原检查器不改。官方页面指向https://cdn.cs50.net/ai/2023/x/projects/0/degrees.zip，完整包下载句柄34802仍活跃；已通过ETag固定HTTP Range及ZIP CRC取得degrees.py，3925字节、SHA256 a5df83f0bd87da0b2a1da7fadfb01930bba6e7b0ba180891380efb9d4d821430。没有取得整包就不声称完整包SHA。

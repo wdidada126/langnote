@@ -1,0 +1,89 @@
+{
+    "slug": ".",
+    "results": [
+        {
+            "name": "exists",
+            "description": "degrees.py exists",
+            "passed": true,
+            "log": [
+                "checking that degrees.py exists..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": null
+        },
+        {
+            "name": "imports",
+            "description": "degrees.py imports",
+            "passed": true,
+            "log": [
+                "checking that degrees.py exists...",
+                "importing degrees.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "exists"
+        },
+        {
+            "name": "path1",
+            "description": "degrees.py finds a path of length 1",
+            "passed": true,
+            "log": [
+                "checking that degrees.py exists...",
+                "importing degrees.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "path_none",
+            "description": "degrees.py identifies when path does not exist",
+            "passed": true,
+            "log": [
+                "checking that degrees.py exists...",
+                "importing degrees.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "path2",
+            "description": "degrees.py finds a path of length 2",
+            "passed": true,
+            "log": [
+                "checking that degrees.py exists...",
+                "importing degrees.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "path4",
+            "description": "degrees.py finds a path of length 4",
+            "passed": true,
+            "log": [
+                "checking that degrees.py exists...",
+                "importing degrees.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "path0",
+            "description": "degrees.py finds a path of length 0",
+            "passed": true,
+            "log": [
+                "checking that degrees.py exists...",
+                "importing degrees.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        }
+    ],
+    "version": "3.5.1"
+}
