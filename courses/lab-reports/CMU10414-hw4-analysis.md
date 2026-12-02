@@ -1,5 +1,8 @@
 # HW4 实施恢复点
 
+> 当前状态（2026-12-03）：CPU原回归904通过/899 CUDA跳过、独立检查、三组完整单轮及原notebook CIFAR十轮/RNN一轮均已有成功证据；下文旧阶段状态为历史。真实GPU及私有评分仍缺。十轮最终工件见文末及notebook-attempt2-46683007036目录。
+
+
 当前只实施数据与后端基础：CIFAR10读取五个训练批/测试批、归一化float32 NCHW、逐图HWC变换；PTB顺序词表与每行eos、max_lines、列式batchify与截断尾段next-token配对。DataLoader/图像变换复用已验证HW2，原生CPU/CUDA源码与解释器选择复用HW3提交8b12a34。
 
 独立edidada/hw4与hw4.yml，当前CI只运行原数据测试，使用完整公开数据；CIFAR来自[作者页面](https://www.cs.toronto.edu/~kriz/cifar.html)，归档MD5校验；PTB固定wojzaremba/lstm提交76870253cfca069477f06b7056af87f98490b6eb，记录下载SHA256。不代表整个HW4测试或训练通过。
@@ -48,3 +51,12 @@ CIFAR日志三段分别取得52416000、51728000、44488000字节，断点续传
 原notebook attempt1七份原工件现已完整归档notebook-46683007036/，audit明确attempt1。RNN原配置batch16/seq1/embedding30/hidden10/两层/SGD4/无clip，929568训练目标、82400测试目标、58098步；train accuracy0.0383640573/loss7.2266296637，true test accuracy0.0462257282/loss7.0552269973；原notebook训练集评估另列0.0438031430/7.1247906510。参数NPZ哈希与结果JSON一致。CIFAR仅started状态与10轮历史，无最终参数，不视为成功；attempt2继续。
 
 最终回归46683006370的CPU原工件现已下载读取，6份XML均0failure/0error：ND59过/59 CUDA跳过、卷积93过/90跳过、序列736过/736跳过、原数据14过/12跳过、CIFAR原训练1过/1跳过、PTB原训练1过/1跳过，合计904过/899跳过。原训练各为课程规定的小回归，不代表完整数据训练；完整训练证据另列上述独立run。工件及原字节SHA256归档final-regression-46683006370/；这些CUDA跳过不是GPU成功。
+## 2026-12-03 官方配置CIFAR十轮完整成功
+
+[run46683007036 attempt2](https://github.com/edidada/dlsys-hw4/actions/runs/46683007036/attempts/2) completed/success，源码149c4ac3ffa03a3e1ab4d02d97e50527ed787b41。仅重跑先前因六小时取消的CIFAR job；数据缓存避免重新下载，保持完整训练/测试/额外评估。RNN成功证据来自同run attempt1，不能冒称RNN重跑两次。
+
+最终JSON status=completed，10项连续epoch历史，CIFAR50000训练/10000测试，batch128/Adam.001/weightDecay.001。每轮记录391个更新步，共3910；此数字由样本数和batch大小计算，不是额外仪器逐次计数。原epoch实现遍历完整DataLoader，未截子集。全部逐轮指标有限，参数NPZ SHA256 4a55299b6eda63ab34e71493f49b4f79bc895177e1373d37ea73e6ae5963d98c，与结果JSON一致；10轮历史与attempt1逐项完全相同。
+
+最终在线训练accuracy0.69974/loss0.8508585133171082；未参与更新的测试accuracy0.4921/loss1.6103060853958129。原notebook训练集额外评估另为accuracy0.59212/loss1.2283620275878906，不与训练在线指标或测试混用。测试最高准确率第6轮0.5375，随后训练继续改善而测试损失升高；保留第10轮结果，不挑较优测试轮替代最终模型，不宣称优良泛化或课程评分通过。
+
+四份原工件、JSON派生的两面板逐轮曲线及哈希归档notebook-attempt2-46683007036/；曲线已实际查看。至此CPU完整数据训练、原notebook配置及原回归已有明确证据；CUDA跳过仍需真实GPU验收，私有grader未执行。全课程目标继续。

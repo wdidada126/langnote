@@ -8377,14 +8377,14 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/dlsys-hw4",
           "local_path": "D:\\develops\\git\\github\\py\\dlsys-hw4",
-          "labs_status": "HW4七部分源码含RNN/LSTM/Embedding/LanguageModel与训练接口已实现；run46321044476原ND/卷积/序列模型步骤通过，完整数据下载中，训练/整run/GPU尚未验收",
+          "labs_status": "CPU原904项、独立数值检查、三模型完整数据单轮及原notebook配置CIFAR十轮/RNN一轮成功；真实GPU未验",
           "work_branch": "edidada/hw4",
           "checkout_status": "已克隆并建立实验分支",
           "local_commit": "2c0eac6616da73c32c1ddd4a0d2334b5a742c0ec"
         }
       ],
       "status": "公开源码已核实；期次以各仓库说明为准",
-      "labs_status": "HW0/HW1公开功能与完整MNIST已验收；HW2原93测/独立检查/十轮通过，最终测试error3.54%，训练复现差异待查；非私有评分。HW3九部分源码已实现，CPU原72通过、68 CUDA跳过；CUDA编译通过，GPU运行与性能待验证，HW4源码含卷积/序列模型与训练接口已实施，原ND/卷积/序列步骤通过，数据/训练/整run/GPU未验收",
+      "labs_status": "HW0/HW1公开功能与MNIST通过；HW2原93项/独立检查/完整十轮及新三次复现2.77%通过，历史3.54%差异仍未解释；HW3 CPU72项/CUDA编译通过，GPU运行待；HW4 CPU原904通过899 CUDA跳过、独立检查、完整CIFAR/RNN/LSTM单轮及原notebook CIFAR十轮/RNN一轮通过；GPU/私有评分未验",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/机器学习系统/CMU10-414.md",
       "csdiy_source_blob": "0a2a8877805aa9b45d8cc80f71fbb3be546e3d08",
@@ -8499,6 +8499,16 @@
           "run_url": "https://github.com/edidada/dlsys-hw3/actions/runs/46319617471",
           "report": "courses/lab-reports/CMU10414-hw3-analysis.md",
           "evidence": "courses/lab-reports/CMU10414-hw3-evidence/verified-46319617471/run.json"
+        },
+        {
+          "lab": "hw4-cpu-notebook-public",
+          "repository": "edidada/dlsys-hw4",
+          "branch": "edidada/hw4",
+          "commit": "149c4ac3ffa03a3e1ab4d02d97e50527ed787b41",
+          "run_url": "https://github.com/edidada/dlsys-hw4/actions/runs/46683007036/attempts/2",
+          "status": "CIFAR完整十轮/真实测试/训练集额外评估及参数哈希通过；RNN成功见同run attempt1；CPU限定",
+          "report": "courses/lab-reports/CMU10414-hw4-analysis.md",
+          "evidence": "courses/lab-reports/CMU10414-hw4-evidence/notebook-attempt2-46683007036/audit.json"
         }
       ]
     },
