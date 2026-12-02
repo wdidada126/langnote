@@ -9,3 +9,6 @@
 GUI在独立后续workflow以Xvfb/openbox真实运行原runner并通过鼠标选择X/O、落子，要求可见菜单及棋子、保存截图。808b3fc/run46688313609截图全黑；f807e3d/run46901908963按PID定位窗口失败；468e431/run46903055543诊断命令缺xwininfo失败，均不计GUI成功。0a077d1现补x11-utils，等待同范围CI，不能用失败截图冒充验收。原runner保持；没有本地游戏执行或课程提交。其他CS50AI项目及全目标尚未完成。
 
 GUI run46903532689虽然CI success，但人工看图确认只画到Computer thinking，计数器把边框算成九个棋子，故拒绝该次GUI验收。原工件保留gui-46903532689/，audit明确REJECTED，gui.json中的passed不作为结论。4d894d6改用xwininfo绝对client坐标、内缩棋子区域及精确2/3棋子数量，run46904197776正在验证，尚未通过。
+
+
+后续GUI诊断纠正：46904197776/46904856827/46905552462失败时，scrot为同名截图自动添加_000等后缀，检查器却反复读取最早图片。已实际打开gui-X-moves_010.png，AI的O和玩家中心X均存在，标题已恢复Play as X；因此之前根据旧截图及采样栈推断display.flip阻塞不成立。aa48a4c修正为每帧唯一文件名并记录最终截图，run46906375175实时in_progress；仍需最终双方角色核图，不用旧误判绿灯替代。

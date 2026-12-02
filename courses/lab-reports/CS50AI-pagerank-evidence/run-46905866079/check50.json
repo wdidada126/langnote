@@ -1,0 +1,146 @@
+{
+    "slug": ".",
+    "results": [
+        {
+            "name": "exists",
+            "description": "pagerank.py exists",
+            "passed": true,
+            "log": [
+                "checking that pagerank.py exists..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": null
+        },
+        {
+            "name": "imports",
+            "description": "pagerank.py imports",
+            "passed": true,
+            "log": [
+                "checking that pagerank.py exists...",
+                "importing pagerank.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "exists"
+        },
+        {
+            "name": "test_sample0",
+            "description": "sample_pagerank returns correct results for simple corpus",
+            "passed": true,
+            "log": [
+                "checking that pagerank.py exists...",
+                "importing pagerank.py...",
+                "testing on corpus {'1': {'2'}, '2': {'1', '3'}, '3': {'2', '4'}, '4': {'2'}} with damping factor 0.85..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_sample1",
+            "description": "sample_pagerank returns correct results for complex corpus",
+            "passed": true,
+            "log": [
+                "checking that pagerank.py exists...",
+                "importing pagerank.py...",
+                "testing on corpus {'1': {'3', '2'}, '2': {'1', '3', '4'}, '3': {'4', '5'}, '4': {'1', '3', '2', '6'}, '5': {'3'}, '6': {'1', '3', '2'}} with damping factor 0.85..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_sample2",
+            "description": "sample_pagerank returns correct results for corpus with disjoint sets of pages",
+            "passed": true,
+            "log": [
+                "checking that pagerank.py exists...",
+                "importing pagerank.py...",
+                "testing on corpus {'1': {'2'}, '2': {'1', '3'}, '3': {'2', '4'}, '4': {'2'}, '5': {'6'}, '6': {'7', '5'}, '7': {'8', '6'}, '8': {'6'}} with damping factor 0.85..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_sample3",
+            "description": "sample_pagerank returns correct results for corpus with pages without links",
+            "passed": true,
+            "log": [
+                "checking that pagerank.py exists...",
+                "importing pagerank.py...",
+                "testing on corpus {'1': {'2'}, '2': {'1', '3'}, '3': {'2', '4', '5'}, '4': {'1', '2'}, '5': set()} with damping factor 0.85..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_iterate0",
+            "description": "iterate_pagerank returns correct results for simple corpus",
+            "passed": true,
+            "log": [
+                "checking that pagerank.py exists...",
+                "importing pagerank.py...",
+                "testing on corpus {'1': {'2'}, '2': {'1', '3'}, '3': {'2', '4'}, '4': {'2'}} with damping factor 0.85..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_iterate1",
+            "description": "iterate_pagerank returns correct results for complex corpus",
+            "passed": true,
+            "log": [
+                "checking that pagerank.py exists...",
+                "importing pagerank.py...",
+                "testing on corpus {'1': {'3', '2'}, '2': {'1', '3', '4'}, '3': {'4', '5'}, '4': {'1', '3', '2', '6'}, '5': {'3'}, '6': {'1', '3', '2'}} with damping factor 0.85..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_iterate2",
+            "description": "iterate_pagerank returns correct results for corpus with disjoint sets of pages",
+            "passed": true,
+            "log": [
+                "checking that pagerank.py exists...",
+                "importing pagerank.py...",
+                "testing on corpus {'1': {'2'}, '2': {'1', '3'}, '3': {'2', '4'}, '4': {'2'}, '5': {'6'}, '6': {'7', '5'}, '7': {'8', '6'}, '8': {'6'}} with damping factor 0.85..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_iterate3",
+            "description": "iterate_pagerank returns correct results for corpus with pages without links",
+            "passed": true,
+            "log": [
+                "checking that pagerank.py exists...",
+                "importing pagerank.py...",
+                "testing on corpus {'1': {'2'}, '2': {'1', '3'}, '3': {'2', '4', '5'}, '4': {'1', '2'}, '5': set()} with damping factor 0.85..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_iterate4",
+            "description": "iterate_pagerank returns correct results for different values for damping factor",
+            "passed": true,
+            "log": [
+                "checking that pagerank.py exists...",
+                "importing pagerank.py...",
+                "testing on corpus {'1': {'2'}, '2': {'1', '3'}, '3': {'2', '4'}, '4': {'2'}} with damping factor 0.6..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        }
+    ],
+    "version": "3.5.1"
+}

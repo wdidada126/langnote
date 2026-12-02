@@ -1,3 +1,9 @@
+## 2026-12-02 PageRank公开范围成功与GUI旧图误判纠正
+
+- PageRank cd04345/run46905866079 success，原11项/三组CLI/96图独立线性系统通过，最大误差5.281e-11；AST确认仅改三必做函数。报告/原工件/哈希已归档，未课程提交。
+- Tic Tac Toe aa48a4c/run46906375175仍in_progress：根因是scrot遇同名输出自动另存，检查器一直读第一张旧图。实际新图已有AI O、玩家X及Play as X；之前display.flip阻塞判断已撤回，报告已纠正。仍需最终双方角色核图，不登记GUI完成。
+- HW4 run46683007036 attempt2继续训练，单轮/原回归/原配置RNN成功证据保留。Ruby/Java/cs61b-fa26过滤及本地不运行课程约束保持，整体active。
+
 ## 2026-12-02 Tic Tac Toe实施、GUI复验与HW4十轮终态边界
 
 - CS50AI独立工作树D:/develops/git/github/py/cs50ai-tictactoe、分支edidada/tictactoe。官方2023/x/tictactoe.zip完整下载SHA256 70b42d7a0ccc0ee49c43abdac72289d02c70f08eec5b46de245e7867501a2512，导入原runner/font/requirements及starter；只实现七函数与缓存minimax。9c37984/run46688125011已success，原检查器及独立5478可达棋局最优值/合法落子/不变性检查通过；仍需读取最终工件后登记。
