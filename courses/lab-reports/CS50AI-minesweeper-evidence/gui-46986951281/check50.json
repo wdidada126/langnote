@@ -1,0 +1,305 @@
+{
+    "slug": ".",
+    "results": [
+        {
+            "name": "exists",
+            "description": "minesweeper.py exists",
+            "passed": true,
+            "log": [
+                "checking that minesweeper.py exists..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": null
+        },
+        {
+            "name": "imports",
+            "description": "minesweeper.py imports",
+            "passed": true,
+            "log": [
+                "checking that minesweeper.py exists...",
+                "importing minesweeper.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "exists"
+        },
+        {
+            "name": "test_sentence_knownmines0",
+            "description": "Sentence.known_mines returns mines when conclusions possible",
+            "passed": true,
+            "log": [
+                "checking that minesweeper.py exists...",
+                "importing minesweeper.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_sentence_knownmines1",
+            "description": "Sentence.known_mines returns no mines when no conclusion possible",
+            "passed": true,
+            "log": [
+                "checking that minesweeper.py exists...",
+                "importing minesweeper.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_sentence_knownsafes0",
+            "description": "Sentence.known_safes returns mines when conclusion possible",
+            "passed": true,
+            "log": [
+                "checking that minesweeper.py exists...",
+                "importing minesweeper.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_sentence_knownsafes1",
+            "description": "Sentence.known_safes returns no mines when no conclusion possible",
+            "passed": true,
+            "log": [
+                "checking that minesweeper.py exists...",
+                "importing minesweeper.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_markmine0",
+            "description": "Sentence.mark_mine marks mine when cell in sentence",
+            "passed": true,
+            "log": [
+                "checking that minesweeper.py exists...",
+                "importing minesweeper.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_markmine1",
+            "description": "Sentence.mark_mine does not mark mine when cell not in sentence",
+            "passed": true,
+            "log": [
+                "checking that minesweeper.py exists...",
+                "importing minesweeper.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_marksafe0",
+            "description": "Sentence.mark_safe marks safe when cell in sentence",
+            "passed": true,
+            "log": [
+                "checking that minesweeper.py exists...",
+                "importing minesweeper.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_marksafe1",
+            "description": "Sentence.mark_safe does not mark safe when cell not in sentence",
+            "passed": true,
+            "log": [
+                "checking that minesweeper.py exists...",
+                "importing minesweeper.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_addknowledge0",
+            "description": "MinesweeperAI.add_knowledge marks cell as a move made",
+            "passed": true,
+            "log": [
+                "checking that minesweeper.py exists...",
+                "importing minesweeper.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_addknowledge1",
+            "description": "MinesweeperAI.add_knowledge marks cell as safe",
+            "passed": true,
+            "log": [
+                "checking that minesweeper.py exists...",
+                "importing minesweeper.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_addknowledge2",
+            "description": "MinesweeperAI.add_knowledge adds sentence in middle of board",
+            "passed": true,
+            "log": [
+                "checking that minesweeper.py exists...",
+                "importing minesweeper.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_addknowledge3",
+            "description": "MinesweeperAI.add_knowledge adds sentence in corner of board",
+            "passed": true,
+            "log": [
+                "checking that minesweeper.py exists...",
+                "importing minesweeper.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_addknowledge4",
+            "description": "MinesweeperAI.add_knowledge ignores known mines when adding new sentence",
+            "passed": true,
+            "log": [
+                "checking that minesweeper.py exists...",
+                "importing minesweeper.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_addknowledge5",
+            "description": "MinesweeperAI.add_knowledge ignores known safes when adding new sentence",
+            "passed": true,
+            "log": [
+                "checking that minesweeper.py exists...",
+                "importing minesweeper.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_addknowledge6",
+            "description": "MinesweeperAI.add_knowledge infers additional safe cells",
+            "passed": true,
+            "log": [
+                "checking that minesweeper.py exists...",
+                "importing minesweeper.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_addknowledge7",
+            "description": "MinesweeperAI.add_knowledge can infer mine when given new information",
+            "passed": true,
+            "log": [
+                "checking that minesweeper.py exists...",
+                "importing minesweeper.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_addknowledge8",
+            "description": "MinesweeperAI.add_knowledge can infer multiple mines when given new information",
+            "passed": true,
+            "log": [
+                "checking that minesweeper.py exists...",
+                "importing minesweeper.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_addknowledge9",
+            "description": "MinesweeperAI.add_knowledge can infer safe cells when given new information",
+            "passed": true,
+            "log": [
+                "checking that minesweeper.py exists...",
+                "importing minesweeper.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_addknowledge10",
+            "description": "MinesweeperAI.add_knowledge combines multiple sentences to draw conclusions",
+            "passed": true,
+            "log": [
+                "checking that minesweeper.py exists...",
+                "importing minesweeper.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_safemove0",
+            "description": "MinesweeperAI.make_safe_move makes safe move when possible",
+            "passed": true,
+            "log": [
+                "checking that minesweeper.py exists...",
+                "importing minesweeper.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_safemove1",
+            "description": "MinesweeperAI.make_safe_move avoids cells already chosen",
+            "passed": true,
+            "log": [
+                "checking that minesweeper.py exists...",
+                "importing minesweeper.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_safemove2",
+            "description": "MinesweeperAI.make_safe_move returns None when no safe moves available",
+            "passed": true,
+            "log": [
+                "checking that minesweeper.py exists...",
+                "importing minesweeper.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_randommove0",
+            "description": "MinesweeperAI.make_random_move avoids cells that are already chosen or mines",
+            "passed": true,
+            "log": [
+                "checking that minesweeper.py exists...",
+                "importing minesweeper.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        }
+    ],
+    "version": "3.5.1"
+}

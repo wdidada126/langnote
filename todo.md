@@ -1,3 +1,8 @@
+## 2026-12-03 Minesweeper原GUI交互通过，128正常对局复验中
+
+- 43290c9/run46986951281 success：原25项/46布局333观察重跑、原GUI玩家揭格→AI安全揭格→Reset通过，实际核两图；工件/哈希已归档，未测试全部GUI终局/旗标。
+- c1b71c5/run46987274830新增128个8x8正常游戏可靠性检查，已到GUI依赖阶段，仍未终态；后续下载full-games.json读真实统计，不预填胜率或宣称全胜。来源和边界见CS50AI-minesweeper-analysis.md。本地不运行课程、Ruby/Java/cs61b-fa26过滤保持，整体目标active。
+
 ## 2026-12-03 Minesweeper逻辑实现通过，GUI及正常棋盘待核
 
 - 独立edidada/minesweeper，163e69b/run46986774027 success；原25项和46个3x3布局333观察/链式子集推理通过。报告CS50AI-minesweeper-analysis.md与两份原工件/哈希已归档。原游戏类AST、runner/requirements官方字节保持，不把预设安全观察测试当随机游戏全胜。
