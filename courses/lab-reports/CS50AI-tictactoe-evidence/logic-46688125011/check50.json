@@ -1,0 +1,377 @@
+{
+    "slug": ".",
+    "results": [
+        {
+            "name": "exists",
+            "description": "tictactoe.py exists",
+            "passed": true,
+            "log": [
+                "checking that tictactoe.py exists..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": null
+        },
+        {
+            "name": "imports",
+            "description": "tictactoe.py imports",
+            "passed": true,
+            "log": [
+                "checking that tictactoe.py exists...",
+                "importing tictactoe.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "exists"
+        },
+        {
+            "name": "test_initial",
+            "description": "initial_state returns empty board",
+            "passed": true,
+            "log": [
+                "checking that tictactoe.py exists...",
+                "importing tictactoe.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_player0",
+            "description": "player returns X for initial position",
+            "passed": true,
+            "log": [
+                "checking that tictactoe.py exists...",
+                "importing tictactoe.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_player1",
+            "description": "player returns O after one move",
+            "passed": true,
+            "log": [
+                "checking that tictactoe.py exists...",
+                "importing tictactoe.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_player2",
+            "description": "player returns X after four moves",
+            "passed": true,
+            "log": [
+                "checking that tictactoe.py exists...",
+                "importing tictactoe.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_player3",
+            "description": "player returns O after five moves",
+            "passed": true,
+            "log": [
+                "checking that tictactoe.py exists...",
+                "importing tictactoe.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_actions0",
+            "description": "actions returns all actions on first move",
+            "passed": true,
+            "log": [
+                "checking that tictactoe.py exists...",
+                "importing tictactoe.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_actions1",
+            "description": "actions returns valid actions for second move",
+            "passed": true,
+            "log": [
+                "checking that tictactoe.py exists...",
+                "importing tictactoe.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_actions2",
+            "description": "actions returns valid actions for fifth move",
+            "passed": true,
+            "log": [
+                "checking that tictactoe.py exists...",
+                "importing tictactoe.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_result0",
+            "description": "result returns correct result on X's first move",
+            "passed": true,
+            "log": [
+                "checking that tictactoe.py exists...",
+                "importing tictactoe.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_result1",
+            "description": "result returns correct result on O's first move",
+            "passed": true,
+            "log": [
+                "checking that tictactoe.py exists...",
+                "importing tictactoe.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_result2",
+            "description": "result returns correct result on third move",
+            "passed": true,
+            "log": [
+                "checking that tictactoe.py exists...",
+                "importing tictactoe.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_result_exception0",
+            "description": "result raises exception on taken move",
+            "passed": true,
+            "log": [
+                "checking that tictactoe.py exists...",
+                "importing tictactoe.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_result_exception1",
+            "description": "result raises exception on negative out-of-bounds move",
+            "passed": true,
+            "log": [
+                "checking that tictactoe.py exists...",
+                "importing tictactoe.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_result_unchanged",
+            "description": "result does not change the original board",
+            "passed": true,
+            "log": [
+                "checking that tictactoe.py exists...",
+                "importing tictactoe.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_winner0",
+            "description": "winner finds no winner on initial board",
+            "passed": true,
+            "log": [
+                "checking that tictactoe.py exists...",
+                "importing tictactoe.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_winner1",
+            "description": "winner finds winner when X wins horizontally",
+            "passed": true,
+            "log": [
+                "checking that tictactoe.py exists...",
+                "importing tictactoe.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_winner2",
+            "description": "winner finds winner when O wins vertically",
+            "passed": true,
+            "log": [
+                "checking that tictactoe.py exists...",
+                "importing tictactoe.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_winner3",
+            "description": "winner finds winner when X wins diagonally",
+            "passed": true,
+            "log": [
+                "checking that tictactoe.py exists...",
+                "importing tictactoe.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_winner4",
+            "description": "winner finds no winner in tied game",
+            "passed": true,
+            "log": [
+                "checking that tictactoe.py exists...",
+                "importing tictactoe.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_terminal0",
+            "description": "terminal returns True in tied game",
+            "passed": true,
+            "log": [
+                "checking that tictactoe.py exists...",
+                "importing tictactoe.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_terminal1",
+            "description": "terminal returns False in initial state",
+            "passed": true,
+            "log": [
+                "checking that tictactoe.py exists...",
+                "importing tictactoe.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_terminal2",
+            "description": "terminal returns True if X has won the game",
+            "passed": true,
+            "log": [
+                "checking that tictactoe.py exists...",
+                "importing tictactoe.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_terminal3",
+            "description": "terminal returns False in middle of game",
+            "passed": true,
+            "log": [
+                "checking that tictactoe.py exists...",
+                "importing tictactoe.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_utility0",
+            "description": "utility returns 0 in tied game",
+            "passed": true,
+            "log": [
+                "checking that tictactoe.py exists...",
+                "importing tictactoe.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_utility1",
+            "description": "utility returns 1 when X wins",
+            "passed": true,
+            "log": [
+                "checking that tictactoe.py exists...",
+                "importing tictactoe.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_minimax0",
+            "description": "minimax blocks immediate three-in-a-row threat",
+            "passed": true,
+            "log": [
+                "checking that tictactoe.py exists...",
+                "importing tictactoe.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_minimax1",
+            "description": "minimax finds only winning move",
+            "passed": true,
+            "log": [
+                "checking that tictactoe.py exists...",
+                "importing tictactoe.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_minimax2",
+            "description": "minimax finds best move near end of game",
+            "passed": true,
+            "log": [
+                "checking that tictactoe.py exists...",
+                "importing tictactoe.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "test_minimax_none0",
+            "description": "minimax returns None after X wins",
+            "passed": true,
+            "log": [
+                "checking that tictactoe.py exists...",
+                "importing tictactoe.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        }
+    ],
+    "version": "3.5.1"
+}
