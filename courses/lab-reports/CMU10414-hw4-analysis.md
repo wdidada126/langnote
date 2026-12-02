@@ -34,3 +34,13 @@ CIFAR日志三段分别取得52416000、51728000、44488000字节，断点续传
 已推送a7b8adeb079e17004776792f61144b999e942856，将三份工作流的续传次数从3增至5，主回归超时60改100分钟；官方源、完整归档MD5、原测试保持。新回归[46681593804](https://github.com/edidada/dlsys-hw4/actions/runs/46681593804)及完整一轮[46681593771](https://github.com/edidada/dlsys-hw4/actions/runs/46681593771)已实时核验in_progress，尚无成功结论。官方CIFAR十轮、notebook PTB配置及真实GPU仍待验收。本地未编译或训练。
 
 训练工件下载现已完成：full-training-46424459740/ 保存两模型全部8份原始文件（含参数NPZ）、字节哈希清单与保留原字节的属性。两份JSON均为completed；参数文件SHA256与结果JSON一致。
+
+## 2026-12-02 完整单轮诊断与最新回归终态
+
+[run46681593771](https://github.com/edidada/dlsys-hw4/actions/runs/46681593771)三个job均completed/success，head a7b8adeb079e17004776792f61144b999e942856。12份原工件（日志、数据SHA、结果JSON、参数NPZ）已完整取得，三组参数SHA256逐一与JSON一致；归档full-training-46681593771/。CIFAR50000训练/10000测试单轮train accuracy0.38266/loss1.7102195850372315，test accuracy0.4444/loss1.52363920211792。RNN与LSTM完整PTB目标计数、指标和参数哈希复现此前92d903b的诊断；源差异是下载/CI，不声称跨配置一致。
+
+最新源码149c4ac3ffa03a3e1ab4d02d97e50527ed787b41的原回归[46683006370](https://github.com/edidada/dlsys-hw4/actions/runs/46683006370)已实时确认completed/success，覆盖原模型、数据及训练回归和独立检查；仍需另取最终回归工件以记录逐项计数，不能用API单独填测试数。
+
+官方配置run46683007036 attempt1：RNN job success；CIFAR十轮历史已经写出，epoch10 train accuracy0.69974/loss0.8508585133171082，test accuracy0.4921/loss1.6103060853958129。在额外训练集评估过程中达到360分钟上限被cancel，未完成最终参数/评估输出，故整个CIFAR job未验收。确认完整数据缓存存在后，仅重跑该取消job；attempt2实时in_progress，尚无终态。这是带缓存的完整十轮重跑，不是从缺失的优化器检查点续训，不削减训练或评估。
+
+以上单轮诊断不代替notebook配置或GPU验证；全课程仍未完成。本地无课程编译/训练。
