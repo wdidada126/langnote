@@ -1,0 +1,305 @@
+{
+    "slug": ".",
+    "results": [
+        {
+            "name": "exists",
+            "description": "generate.py exists",
+            "passed": true,
+            "log": [
+                "checking that generate.py exists..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": null
+        },
+        {
+            "name": "imports",
+            "description": "generate.py imports",
+            "passed": true,
+            "log": [
+                "checking that generate.py exists...",
+                "importing generate.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "exists"
+        },
+        {
+            "name": "enforce_node_consistency",
+            "description": "enforce_node_consistency removes node inconsistent domain values",
+            "passed": true,
+            "log": [
+                "checking that generate.py exists...",
+                "importing generate.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "enforce_node_consistency2",
+            "description": "enforce_node_consistency removes multiple node inconsistent domain values",
+            "passed": true,
+            "log": [
+                "checking that generate.py exists...",
+                "importing generate.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "revise0",
+            "description": "revise does nothing when no revisions possible",
+            "passed": true,
+            "log": [
+                "checking that generate.py exists...",
+                "importing generate.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "revise1",
+            "description": "revise removes value from domain when revision is possible",
+            "passed": true,
+            "log": [
+                "checking that generate.py exists...",
+                "importing generate.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "revise2",
+            "description": "revise removes multiple values from domain when revision is possible",
+            "passed": true,
+            "log": [
+                "checking that generate.py exists...",
+                "importing generate.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "ac3_0",
+            "description": "ac3 updates domains when only one possible solution",
+            "passed": true,
+            "log": [
+                "checking that generate.py exists...",
+                "importing generate.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "ac3_1",
+            "description": "ac3 updates domains when multiple possible domain values exist",
+            "passed": true,
+            "log": [
+                "checking that generate.py exists...",
+                "importing generate.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "ac3_2",
+            "description": "ac3 does nothing when given an emtpy starting list of arcs",
+            "passed": true,
+            "log": [
+                "checking that generate.py exists...",
+                "importing generate.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "ac3_3",
+            "description": "ac3 handles processing arcs when an initial list of arcs is provided",
+            "passed": true,
+            "log": [
+                "checking that generate.py exists...",
+                "importing generate.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "ac3_4",
+            "description": "ac3 handles multiple rounds of updates",
+            "passed": true,
+            "log": [
+                "checking that generate.py exists...",
+                "importing generate.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "ac_5",
+            "description": "ac3 returns False if no solution possible",
+            "passed": true,
+            "log": [
+                "checking that generate.py exists...",
+                "importing generate.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "assignment_complete0",
+            "description": "assignment_complete identifies complete assignment",
+            "passed": true,
+            "log": [
+                "checking that generate.py exists...",
+                "importing generate.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "assignment_complete1",
+            "description": "assignment_complete identifies incomplete assignment",
+            "passed": true,
+            "log": [
+                "checking that generate.py exists...",
+                "importing generate.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "consistent0",
+            "description": "consistent identifies consistent assignment",
+            "passed": true,
+            "log": [
+                "checking that generate.py exists...",
+                "importing generate.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "consistent1",
+            "description": "consistent identifies when assignment doesn't meet unary constraints",
+            "passed": true,
+            "log": [
+                "checking that generate.py exists...",
+                "importing generate.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "consistent2",
+            "description": "consistent identifies when assignment doesn't meet binary constraints",
+            "passed": true,
+            "log": [
+                "checking that generate.py exists...",
+                "importing generate.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "consistent3",
+            "description": "consistent identifies consistent incomplete assignments",
+            "passed": true,
+            "log": [
+                "checking that generate.py exists...",
+                "importing generate.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "order_domain_values0",
+            "description": "order_domain_values returns all available domain values",
+            "passed": true,
+            "log": [
+                "checking that generate.py exists...",
+                "importing generate.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "order_domain_values1",
+            "description": "order_domain_values returns all available domain values in correct order",
+            "passed": true,
+            "log": [
+                "checking that generate.py exists...",
+                "importing generate.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "select_unassigned_variable0",
+            "description": "select_unassigned_variable returns variable with minimum remaining values",
+            "passed": true,
+            "log": [
+                "checking that generate.py exists...",
+                "importing generate.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "select_unassigned_variable1",
+            "description": "select_unassigned_variable doesn't choose a variable if already assigned",
+            "passed": true,
+            "log": [
+                "checking that generate.py exists...",
+                "importing generate.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "backtrack0",
+            "description": "backtrack returns assignment if possible to calculate",
+            "passed": true,
+            "log": [
+                "checking that generate.py exists...",
+                "importing generate.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "backtrack1",
+            "description": "backtrack returns no assignment if not possible to calculate",
+            "passed": true,
+            "log": [
+                "checking that generate.py exists...",
+                "importing generate.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        }
+    ],
+    "version": "3.5.1"
+}
