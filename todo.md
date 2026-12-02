@@ -1,3 +1,8 @@
+## 2026-12-03 Minesweeper逻辑实现通过，GUI及正常棋盘待核
+
+- 独立edidada/minesweeper，163e69b/run46986774027 success；原25项和46个3x3布局333观察/链式子集推理通过。报告CS50AI-minesweeper-analysis.md与两份原工件/哈希已归档。原游戏类AST、runner/requirements官方字节保持，不把预设安全观察测试当随机游戏全胜。
+- 43290c9/run46986951281真实GUI验证运行中：开始、固定seed玩家揭格、AI安全落子、重置；尚未核图/验收，完整8x8真实对局统计仍待。Ruby/Java/cs61b-fa26过滤、本地不执行课程保持，全目标active。
+
 ## 2026-12-03 HW4官方CIFAR十轮最终完整成功
 
 - 149c4ac/run46683007036 attempt2 completed/success，JSON completed/十轮连续历史/50000训练10000测试/参数NPZ哈希一致；最终train0.69974/loss0.850858513、test0.4921/loss1.610306085，原notebook额外train评估0.59212/1.228362028。四原工件+派生曲线/哈希已归档，曲线实际查看；不选第6轮0.5375测试准确率替代第10轮。
