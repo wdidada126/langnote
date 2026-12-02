@@ -7,3 +7,5 @@
 实现9c37984f013b361e5565fa8231f73edfa27cb915的[run46688125011](https://github.com/edidada/cs50ai-projects/actions/runs/46688125011)已success。原check50 JSON共31项全部passed；独立平面字符串状态与八胜利线oracle穷举5478合法可达棋局，逐一核终局/收益、回合、合法动作、minimax最优后继、输入不变与结果棋盘不共享外层。初始最优收益0。原工件归档logic-46688125011并记录SHA256；这证明逻辑范围，不证明GUI。
 
 GUI在独立后续workflow以Xvfb/openbox真实运行原runner并通过鼠标选择X/O、落子，要求可见菜单及棋子、保存截图。808b3fc/run46688313609截图全黑；f807e3d/run46901908963按PID定位窗口失败；468e431/run46903055543诊断命令缺xwininfo失败，均不计GUI成功。0a077d1现补x11-utils，等待同范围CI，不能用失败截图冒充验收。原runner保持；没有本地游戏执行或课程提交。其他CS50AI项目及全目标尚未完成。
+
+GUI run46903532689虽然CI success，但人工看图确认只画到Computer thinking，计数器把边框算成九个棋子，故拒绝该次GUI验收。原工件保留gui-46903532689/，audit明确REJECTED，gui.json中的passed不作为结论。4d894d6改用xwininfo绝对client坐标、内缩棋子区域及精确2/3棋子数量，run46904197776正在验证，尚未通过。
