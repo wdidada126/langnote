@@ -1,0 +1,13 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.18, pytest-8.3.5, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.11.18/x64/bin/python
+cachedir: .pytest_cache
+rootdir: /home/runner/work/dlsys-hw4/dlsys-hw4
+collecting ... collected 185 items / 183 deselected / 2 selected
+
+tests/hw4/test_conv.py::test_train_cifar10[needle.backend_ndarray.ndarray_backend_cpu] PASSED [ 50%]
+tests/hw4/test_conv.py::test_train_cifar10[device1] SKIPPED (No GPU)     [100%]
+
+- generated xml file: /home/runner/work/dlsys-hw4/dlsys-hw4/results/cifar-training.xml -
+=========================== short test summary info ============================
+SKIPPED [1] tests/hw4/test_conv.py:451: No GPU
+================= 1 passed, 1 skipped, 183 deselected in 5.55s =================

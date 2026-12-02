@@ -1,0 +1,38 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.18, pytest-8.3.5, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.11.18/x64/bin/python
+cachedir: .pytest_cache
+rootdir: /home/runner/work/dlsys-hw4/dlsys-hw4
+collecting ... collected 26 items
+
+tests/hw4/test_cifar_ptb_data.py::test_cifar10_dataset[True] PASSED      [  3%]
+tests/hw4/test_cifar_ptb_data.py::test_cifar10_dataset[False] PASSED     [  7%]
+tests/hw4/test_cifar_ptb_data.py::test_cifar10_loader[cpu-True-1] PASSED [ 11%]
+tests/hw4/test_cifar_ptb_data.py::test_cifar10_loader[cpu-True-15] PASSED [ 15%]
+tests/hw4/test_cifar_ptb_data.py::test_cifar10_loader[cpu-False-1] PASSED [ 19%]
+tests/hw4/test_cifar_ptb_data.py::test_cifar10_loader[cpu-False-15] PASSED [ 23%]
+tests/hw4/test_cifar_ptb_data.py::test_cifar10_loader[cuda-True-1] SKIPPED [ 26%]
+tests/hw4/test_cifar_ptb_data.py::test_cifar10_loader[cuda-True-15] SKIPPED [ 30%]
+tests/hw4/test_cifar_ptb_data.py::test_cifar10_loader[cuda-False-1] SKIPPED [ 34%]
+tests/hw4/test_cifar_ptb_data.py::test_cifar10_loader[cuda-False-15] SKIPPED [ 38%]
+tests/hw4/test_cifar_ptb_data.py::test_ptb_dataset[cpu-True-3-1] PASSED  [ 42%]
+tests/hw4/test_cifar_ptb_data.py::test_ptb_dataset[cpu-True-3-15] PASSED [ 46%]
+tests/hw4/test_cifar_ptb_data.py::test_ptb_dataset[cpu-True-32-1] PASSED [ 50%]
+tests/hw4/test_cifar_ptb_data.py::test_ptb_dataset[cpu-True-32-15] PASSED [ 53%]
+tests/hw4/test_cifar_ptb_data.py::test_ptb_dataset[cpu-False-3-1] PASSED [ 57%]
+tests/hw4/test_cifar_ptb_data.py::test_ptb_dataset[cpu-False-3-15] PASSED [ 61%]
+tests/hw4/test_cifar_ptb_data.py::test_ptb_dataset[cpu-False-32-1] PASSED [ 65%]
+tests/hw4/test_cifar_ptb_data.py::test_ptb_dataset[cpu-False-32-15] PASSED [ 69%]
+tests/hw4/test_cifar_ptb_data.py::test_ptb_dataset[cuda-True-3-1] SKIPPED [ 73%]
+tests/hw4/test_cifar_ptb_data.py::test_ptb_dataset[cuda-True-3-15] SKIPPED [ 76%]
+tests/hw4/test_cifar_ptb_data.py::test_ptb_dataset[cuda-True-32-1] SKIPPED [ 80%]
+tests/hw4/test_cifar_ptb_data.py::test_ptb_dataset[cuda-True-32-15] SKIPPED [ 84%]
+tests/hw4/test_cifar_ptb_data.py::test_ptb_dataset[cuda-False-3-1] SKIPPED [ 88%]
+tests/hw4/test_cifar_ptb_data.py::test_ptb_dataset[cuda-False-3-15] SKIPPED [ 92%]
+tests/hw4/test_cifar_ptb_data.py::test_ptb_dataset[cuda-False-32-1] SKIPPED [ 96%]
+tests/hw4/test_cifar_ptb_data.py::test_ptb_dataset[cuda-False-32-15] SKIPPED [100%]
+
+- generated xml file: /home/runner/work/dlsys-hw4/dlsys-hw4/results/original-tests.xml -
+=========================== short test summary info ============================
+SKIPPED [4] tests/hw4/test_cifar_ptb_data.py:35: No GPU
+SKIPPED [8] tests/hw4/test_cifar_ptb_data.py:50: No GPU
+======================== 14 passed, 12 skipped in 3.18s ========================

@@ -46,3 +46,5 @@ CIFAR日志三段分别取得52416000、51728000、44488000字节，断点续传
 以上单轮诊断不代替notebook配置或GPU验证；全课程仍未完成。本地无课程编译/训练。
 
 原notebook attempt1七份原工件现已完整归档notebook-46683007036/，audit明确attempt1。RNN原配置batch16/seq1/embedding30/hidden10/两层/SGD4/无clip，929568训练目标、82400测试目标、58098步；train accuracy0.0383640573/loss7.2266296637，true test accuracy0.0462257282/loss7.0552269973；原notebook训练集评估另列0.0438031430/7.1247906510。参数NPZ哈希与结果JSON一致。CIFAR仅started状态与10轮历史，无最终参数，不视为成功；attempt2继续。
+
+最终回归46683006370的CPU原工件现已下载读取，6份XML均0failure/0error：ND59过/59 CUDA跳过、卷积93过/90跳过、序列736过/736跳过、原数据14过/12跳过、CIFAR原训练1过/1跳过、PTB原训练1过/1跳过，合计904过/899跳过。原训练各为课程规定的小回归，不代表完整数据训练；完整训练证据另列上述独立run。工件及原字节SHA256归档final-regression-46683006370/；这些CUDA跳过不是GPU成功。
