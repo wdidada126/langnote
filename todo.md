@@ -1,3 +1,10 @@
+## 2026-12-02 Tic Tac Toe实施、GUI复验与HW4十轮终态边界
+
+- CS50AI独立工作树D:/develops/git/github/py/cs50ai-tictactoe、分支edidada/tictactoe。官方2023/x/tictactoe.zip完整下载SHA256 70b42d7a0ccc0ee49c43abdac72289d02c70f08eec5b46de245e7867501a2512，导入原runner/font/requirements及starter；只实现七函数与缓存minimax。9c37984/run46688125011已success，原检查器及独立5478可达棋局最优值/合法落子/不变性检查通过；仍需读取最终工件后登记。
+- 808b3fc/run46688313609 GUI失败，下载截图实际全黑，不能声称GUI成功。f807e3deb264477329f60caddceb5d81e623d242强制X11、openbox、按xdotool实际窗口位置点击；run46901908963实时in_progress，当前安装GUI依赖。没有修改官方runner，也未本地启动游戏。
+- HW4 run46681593771三job已实时确认completed/success，CIFAR完整50000/10000单轮train accuracy0.38266/loss1.710219585、test accuracy0.4444/loss1.523639202；整组工件下载句柄88332仍活跃（当前已取CIFAR/RNN），不登记完整归档。
+- 原notebook run46683007036 attempt1 RNN success；CIFAR日志十轮均完成，epoch10 train0.69974/0.850858513、test0.4921/1.610306085；额外训练集评估阶段六小时上限cancelled，不能称整job成功。已确认完整数据缓存170503916字节存在，仅重跑取消的CIFAR job；同run attempt2现in_progress并进入构建，非因观察超时重启。配置/十轮/评估保持，后续核缓存命中及最终工件。
+- 整体目标active；其余课程/真实GPU仍未完成，Ruby/Java/cs61b-fa26继续过滤。本地仅源码/AST/下载/核图，未运行课程代码。
 ## 2026-12-02 Degrees完整数据及CLI最终成功
 
 - aa79518/run46687501382 completed/success，原7项+256小图对+真实CLI及完整large两组独立最短路通过；1044499演员/344276电影。官方完整ZIP远程CRC通过、SHA256与7份工件归档，见CS50AI-degrees-analysis.md。仅Degrees公开自学范围，不算整课完成。HW4原有训练继续。
