@@ -1,0 +1,52 @@
+{
+  "commit": "149c4ac3ffa03a3e1ab4d02d97e50527ed787b41",
+  "mode": "rnn",
+  "device": "cpu()",
+  "epochs": 1,
+  "profile": "notebook",
+  "privateGraderSubmitted": false,
+  "status": "completed",
+  "configuration": {
+    "batchSize": 16,
+    "seqLen": 1,
+    "embeddingSize": 30,
+    "hiddenSize": 10,
+    "layers": 2,
+    "optimizer": "SGD",
+    "lr": 4,
+    "clip": null
+  },
+  "samples": {
+    "rawTrainTokens": 929589,
+    "rawTestTokens": 82430,
+    "trainTargets": 929568,
+    "testTargets": 82400
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train": [
+        0.03836405728252264,
+        7.22662966367673
+      ],
+      "test": [
+        0.046225728155339804,
+        7.055226997264381
+      ],
+      "updateSteps": 58098
+    }
+  ],
+  "notebookTrainEvaluation": [
+    0.043803142965334434,
+    7.124790651022068
+  ],
+  "train": {
+    "accuracy": 0.03836405728252264,
+    "loss": 7.22662966367673
+  },
+  "test": {
+    "accuracy": 0.046225728155339804,
+    "loss": 7.055226997264381
+  },
+  "parameterSha256": "68795b2d9bffd2461a6e653fb61c1758d7296c2373f465e44192d06c1a807d05"
+}

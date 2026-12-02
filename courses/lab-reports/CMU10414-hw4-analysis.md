@@ -44,3 +44,5 @@ CIFAR日志三段分别取得52416000、51728000、44488000字节，断点续传
 官方配置run46683007036 attempt1：RNN job success；CIFAR十轮历史已经写出，epoch10 train accuracy0.69974/loss0.8508585133171082，test accuracy0.4921/loss1.6103060853958129。在额外训练集评估过程中达到360分钟上限被cancel，未完成最终参数/评估输出，故整个CIFAR job未验收。确认完整数据缓存存在后，仅重跑该取消job；attempt2实时in_progress，尚无终态。这是带缓存的完整十轮重跑，不是从缺失的优化器检查点续训，不削减训练或评估。
 
 以上单轮诊断不代替notebook配置或GPU验证；全课程仍未完成。本地无课程编译/训练。
+
+原notebook attempt1七份原工件现已完整归档notebook-46683007036/，audit明确attempt1。RNN原配置batch16/seq1/embedding30/hidden10/两层/SGD4/无clip，929568训练目标、82400测试目标、58098步；train accuracy0.0383640573/loss7.2266296637，true test accuracy0.0462257282/loss7.0552269973；原notebook训练集评估另列0.0438031430/7.1247906510。参数NPZ哈希与结果JSON一致。CIFAR仅started状态与10轮历史，无最终参数，不视为成功；attempt2继续。
