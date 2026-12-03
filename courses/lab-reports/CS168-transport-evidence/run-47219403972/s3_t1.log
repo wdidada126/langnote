@@ -1,0 +1,29 @@
+[[1m[1;36mcs168p2                [0m] [1m[00:00:00] Using student socket for: c1[22m
+[[1m[1;36mboot                   [0m] [1m[00:00:00] Not launching of_01[22m
+[[1m[1;36mcore                   [0m] [1m[00:00:00] POX 0.8.0 (halosaur) going up...[22m
+[[1m[1;36mcore                   [0m] [1m[00:00:00] Running on CPython (3.8.18/Dec 12 2024 19:15:02)[22m
+[[1m[1;36mcore                   [0m] [1m[00:00:00] Platform is Linux-6.8.0-1073-azure-x86_64-with-glibc2.34[22m
+[[1m[1;36mtcpip.sim_core         [0m] [1m[00:00:00] Routing completed in 3 rounds[22m
+[[1m[1;32mcore                   [0m] [1m[00:00:00] POX 0.8.0 (halosaur) is up.[22m
+[[1m[1;32mtcpip.sim_core         [0m] [1m[00:00:00] Starting simulation[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.500] State CLOSED -> SYN_SENT by connect:552[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.500] tx seqno=2443466819[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:00.521] pop up to seq=2443466820, pkts=[][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.521] acked SYN of pkt=[][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.521] State SYN_SENT -> ESTABLISHED by handle_synsent:679 rx:605[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.521] tx seqno=2443466820[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.521] RXApp connected to 10.255.255.1:1000[22m
+[[1m[1;32mnetcat.10.255.255.1:1000<->10.0.0.1:58292[0m] [1m[00:00:00.531] NetCat connected.  Sending 17 bytes of data.[22m
+[[1m[1;32ms3_t1                  [0m] [1m[00:00:00.542] dropped packet seq=8097, ack=2443466820[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.641] tx seqno=2443466820[22m
+[[1m[1;31mtcpip.tcp_sockets.10.255.255.1:1000<->10.0.0.1:58292[0m] [1m[00:00:01.713] cwnd:1380 flt:18[22m
+[[1m[1;31mtcpip.tcp_sockets.10.255.255.1:1000<->10.0.0.1:58292[0m] [1m[00:00:01.713] cwnd:1380 flt:18[22m
+[[1m[1;32ms3_t1                  [0m] [1m[00:00:01.724] let packet through seq=8097, ack=2443466820[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:01.724] tx seqno=2443466820[22m
+[[1m[1;32mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:01.724] Got FIN![22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:01.724] State ESTABLISHED -> CLOSE_WAIT by handle_accepted_fin:785 handle_accepted_seg:884 rx:622[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:01.724] tx seqno=2443466820[22m
+[[1m[1;32ms3_t1                  [0m] [1m[00:00:03] check 0: payload correctly received: OK[22m
+[[1m[1;32ms3_t1                  [0m] [1m[00:00:03] All checks passed, test PASSED[22m
+[[1m[1;32mcore                   [0m] [1m[00:00:03] Going down...[22m
+[[1m[1;32mcore                   [0m] [1m[00:00:53.164] Down.[22m

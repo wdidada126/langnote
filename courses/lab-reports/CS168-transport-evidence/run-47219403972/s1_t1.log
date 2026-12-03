@@ -1,0 +1,29 @@
+[[1m[1;36mcs168p2                [0m] [1m[00:00:00] Using student socket for: c1[22m
+[[1m[1;36mboot                   [0m] [1m[00:00:00] Not launching of_01[22m
+[[1m[1;36mcore                   [0m] [1m[00:00:00] POX 0.8.0 (halosaur) going up...[22m
+[[1m[1;36mcore                   [0m] [1m[00:00:00] Running on CPython (3.8.18/Dec 12 2024 19:15:02)[22m
+[[1m[1;36mcore                   [0m] [1m[00:00:00] Platform is Linux-6.8.0-1073-azure-x86_64-with-glibc2.34[22m
+[[1m[1;36mtcpip.sim_core         [0m] [1m[00:00:00] Routing completed in 3 rounds[22m
+[[1m[1;32mcore                   [0m] [1m[00:00:00] POX 0.8.0 (halosaur) is up.[22m
+[[1m[1;32mtcpip.sim_core         [0m] [1m[00:00:00] Starting simulation[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.100] State CLOSED -> SYN_SENT by connect:552[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.100] tx seqno=1353696449[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:00.121] pop up to seq=1353696450, pkts=[][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.121] acked SYN of pkt=[][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.121] State SYN_SENT -> ESTABLISHED by handle_synsent:679 rx:605[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.121] tx seqno=1353696450[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.121] Echo connected to 10.255.255.1:1000[22m
+[[1m[1;32ms1_t1                  [0m] [1m[00:00:02] check 0: first pkt comes from client: OK[22m
+[[1m[1;32ms1_t1                  [0m] [1m[00:00:02] check 1: first pkt is SYN not ACK: OK[22m
+[[1m[1;32ms1_t1                  [0m] [1m[00:00:02] check 2: second pkt comes from server: OK[22m
+[[1m[1;32ms1_t1                  [0m] [1m[00:00:02] check 3: second pkt is SYN+ACK: OK[22m
+[[1m[1;32ms1_t1                  [0m] [1m[00:00:02] check 4: second pkt ack seq num is correct: OK[22m
+[[1m[1;32ms1_t1                  [0m] [1m[00:00:02] check 5: state is SYN_SENT when r1 receives SYN+ACK: OK[22m
+[[1m[1;32ms1_t1                  [0m] [1m[00:00:02] check 6: third pkt comes from client: OK[22m
+[[1m[1;32ms1_t1                  [0m] [1m[00:00:02] check 7: third pkt is ACK: OK[22m
+[[1m[1;32ms1_t1                  [0m] [1m[00:00:02] check 8: third pkt ack seq num is correct: OK[22m
+[[1m[1;32ms1_t1                  [0m] [1m[00:00:02] check 9: state is ESTABLISHED when r1 receives ACK: OK[22m
+[[1m[1;32ms1_t1                  [0m] [1m[00:00:02] check 10: 3 packets total: OK[22m
+[[1m[1;32ms1_t1                  [0m] [1m[00:00:02] All checks passed, test PASSED[22m
+[[1m[1;32mcore                   [0m] [1m[00:00:02] Going down...[22m
+[[1m[1;32mcore                   [0m] [1m[00:01:50.622] Down.[22m

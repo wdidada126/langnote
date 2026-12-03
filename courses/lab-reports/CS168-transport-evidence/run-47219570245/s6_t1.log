@@ -1,0 +1,45 @@
+[[1m[1;36mcs168p2                [0m] [1m[00:00:00] Using student socket for: c1[22m
+[[1m[1;36mboot                   [0m] [1m[00:00:00] Not launching of_01[22m
+[[1m[1;36mcore                   [0m] [1m[00:00:00] POX 0.8.0 (halosaur) going up...[22m
+[[1m[1;36mcore                   [0m] [1m[00:00:00] Running on CPython (3.8.18/Dec 12 2024 19:15:02)[22m
+[[1m[1;36mcore                   [0m] [1m[00:00:00] Platform is Linux-6.8.0-1073-azure-x86_64-with-glibc2.34[22m
+[[1m[1;36mtcpip.sim_core         [0m] [1m[00:00:00] Routing completed in 3 rounds[22m
+[[1m[1;32mcore                   [0m] [1m[00:00:00] POX 0.8.0 (halosaur) is up.[22m
+[[1m[1;32mtcpip.sim_core         [0m] [1m[00:00:00] Starting simulation[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.100] State CLOSED -> SYN_SENT by connect:552[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.100] tx seqno=2637077921[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:00.121] pop up to seq=2637077922, pkts=[(2637077921, <tcpip.ip_stack.Packet object at 0x7f8ec3227e50>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.121] acked SYN of pkt=[(2637077921, <tcpip.ip_stack.Packet object at 0x7f8ec3227e50>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.121] State SYN_SENT -> ESTABLISHED by handle_synsent:673 rx:599[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.121] tx seqno=2637077922[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.121] DelayedCloseApp connected to 10.255.255.1:1000[22m
+[[1m[1;32mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.121] DELAYED will shutdown socket at 1 sec[22m
+[[1m[1;32mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.141] Got FIN![22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.141] State ESTABLISHED -> CLOSE_WAIT by handle_accepted_fin:789 handle_accepted_seg:888 rx:616[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.141] tx seqno=2637077922[22m
+[[1m[1;32mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:01.121] DELAYED will shutdown socket now[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:01.121] tx seqno=2637077922[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:01.121] State CLOSE_WAIT -> LAST_ACK[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:01.141] State LAST_ACK -> CLOSED by _delete_tcb:126 check_ack:849 handle_accepted_seg:875 rx:616[22m
+[[1m[1;36mtcpip.tcp_socket_manager[0m] [1m[00:00:01.141] Removed socket <cs168p2.student_socket.StudentUSocket object at 0x7f8ec3227130>[22m
+[[1m[1;32mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:01.141] Deleting TCB[22m
+[[1m[1;36mtcpip.tcp_socket_manager[0m] [1m[00:00:31.142] Removed socket <tcpip.tcp_sockets.Socket object at 0x7f8ec32036a0>[22m
+[[1m[1;32ms6_t1                  [0m] [1m[00:00:35] check 0: 1st SYN from client: OK[22m
+[[1m[1;32ms6_t1                  [0m] [1m[00:00:35] check 1: 2nd pkt comes from server: OK[22m
+[[1m[1;32ms6_t1                  [0m] [1m[00:00:35] check 2: state is SYN_SENT when r2 receives SYN+ACK: OK[22m
+[[1m[1;32ms6_t1                  [0m] [1m[00:00:35] check 3: 3rd pkt comes from client: OK[22m
+[[1m[1;32ms6_t1                  [0m] [1m[00:00:35] check 4: state is ESTABLISHED when r2 receives ACK: OK[22m
+[[1m[1;32ms6_t1                  [0m] [1m[00:00:35] check 5: 4th pkt comes from server: OK[22m
+[[1m[1;32ms6_t1                  [0m] [1m[00:00:35] check 6: state is ESTABLISHED when r2 receives FINACK: OK[22m
+[[1m[1;32ms6_t1                  [0m] [1m[00:00:35] check 7: 4th pkt is FIN+ACK: OK[22m
+[[1m[1;32ms6_t1                  [0m] [1m[00:00:35] check 8: 5th pkt comes from client: OK[22m
+[[1m[1;32ms6_t1                  [0m] [1m[00:00:35] check 9: 5th pkt is ACK: OK[22m
+[[1m[1;32ms6_t1                  [0m] [1m[00:00:35] check 10: 6th pkt comes from client: OK[22m
+[[1m[1;32ms6_t1                  [0m] [1m[00:00:35] check 11: 6th pkt is FIN+ACK: OK[22m
+[[1m[1;32ms6_t1                  [0m] [1m[00:00:35] check 12: 7th pkt comes from server: OK[22m
+[[1m[1;32ms6_t1                  [0m] [1m[00:00:35] check 13: state is LAST_ACK when r2 receives ACK: OK[22m
+[[1m[1;32ms6_t1                  [0m] [1m[00:00:35] check 14: 7th pkt is ACK: OK[22m
+[[1m[1;32ms6_t1                  [0m] [1m[00:00:35] check 15: At end, client state is CLOSED: OK[22m
+[[1m[1;32ms6_t1                  [0m] [1m[00:00:35] All checks passed, test PASSED[22m
+[[1m[1;32mcore                   [0m] [1m[00:00:35] Going down...[22m
+[[1m[1;32mcore                   [0m] [1m[00:02:15.281] Down.[22m

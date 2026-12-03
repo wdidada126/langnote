@@ -1,0 +1,73 @@
+[[1m[1;36mcs168p2                [0m] [1m[00:00:00] Using student socket for: c1[22m
+[[1m[1;36mboot                   [0m] [1m[00:00:00] Not launching of_01[22m
+[[1m[1;36mcore                   [0m] [1m[00:00:00] POX 0.8.0 (halosaur) going up...[22m
+[[1m[1;36mcore                   [0m] [1m[00:00:00] Running on CPython (3.8.18/Dec 12 2024 19:15:02)[22m
+[[1m[1;36mcore                   [0m] [1m[00:00:00] Platform is Linux-6.8.0-1073-azure-x86_64-with-glibc2.34[22m
+[[1m[1;36mtcpip.sim_core         [0m] [1m[00:00:00] Routing completed in 3 rounds[22m
+[[1m[1;32mcore                   [0m] [1m[00:00:00] POX 0.8.0 (halosaur) is up.[22m
+[[1m[1;32mtcpip.sim_core         [0m] [1m[00:00:00] Starting simulation[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.500] State CLOSED -> SYN_SENT by connect:552[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.500] tx seqno=2349366071[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:00.521] pop up to seq=2349366072, pkts=[(2349366071, <tcpip.ip_stack.Packet object at 0x7fa813d39f70>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.521] acked SYN of pkt=[(2349366071, <tcpip.ip_stack.Packet object at 0x7fa813d39f70>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.521] State SYN_SENT -> ESTABLISHED by handle_synsent:673 rx:599[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.521] tx seqno=2349366072[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.521] FastSender connected to 10.255.255.1:1000[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.521] tx seqno=2349366072[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.521] tx seqno=2349367452[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.521] tx seqno=2349368832[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.521] tx seqno=2349370212[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.521] tx seqno=2349371592[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.521] tx seqno=2349372972[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.521] tx seqno=2349374352[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.521] tx seqno=2349375732[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.521] tx seqno=2349377112[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.521] tx seqno=2349378492[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.521] sent 10 packets with 13800 bytes total[22m
+[[1m[1;32mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.521] Sent 13800 of 13800 bytes in 00:00:00 (InfiniteGbps)[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.521] tx seqno=2349379872[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.521] State ESTABLISHED -> FIN_WAIT_1[22m
+[[1m[1;32mr1.stack.<SimNetDev <Node r1><-><Node r2>>[0m] [1m[00:00:00.521] Max queue occupancy: 10[22m
+[[1m[1;32ms8_t3                  [0m] [1m[00:00:00.532] dropped packet seq=2349366072, ack=15953[22m
+[[1m[1;32ms8_t3                  [0m] [1m[00:00:00.544] let packet through seq=2349367452, ack=15953[22m
+[[1m[1;32ms8_t3                  [0m] [1m[00:00:00.555] dropped packet seq=2349368832, ack=15953[22m
+[[1m[1;32ms8_t3                  [0m] [1m[00:00:00.566] let packet through seq=2349370212, ack=15953[22m
+[[1m[1;32ms8_t3                  [0m] [1m[00:00:00.578] dropped packet seq=2349371592, ack=15953[22m
+[[1m[1;32ms8_t3                  [0m] [1m[00:00:00.589] let packet through seq=2349372972, ack=15953[22m
+[[1m[1;32ms8_t3                  [0m] [1m[00:00:00.601] dropped packet seq=2349374352, ack=15953[22m
+[[1m[1;32ms8_t3                  [0m] [1m[00:00:00.612] let packet through seq=2349375732, ack=15953[22m
+[[1m[1;32ms8_t3                  [0m] [1m[00:00:00.623] dropped packet seq=2349377112, ack=15953[22m
+[[1m[1;32ms8_t3                  [0m] [1m[00:00:00.635] let packet through seq=2349378492, ack=15953[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:01.548] earliest packet seqno=2349366072 rto=1 being rtxed[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:01.548] tx seqno=2349366072[22m
+[[1m[1;32ms8_t3                  [0m] [1m[00:00:01.559] let packet through seq=2349366072, ack=15953[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:01.579] pop up to seq=2349368832, pkts=[(2349366072, <tcpip.ip_stack.Packet object at 0x7fa813d39d60>), (2349367452, <tcpip.ip_stack.Packet object at 0x7fa813ca4550>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:03.750] earliest packet seqno=2349368832 rto=3.1760834838027554 being rtxed[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:03.750] tx seqno=2349368832[22m
+[[1m[1;32ms8_t3                  [0m] [1m[00:00:03.761] let packet through seq=2349368832, ack=15953[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:03.782] pop up to seq=2349371592, pkts=[(2349368832, <tcpip.ip_stack.Packet object at 0x7fa813ca4820>), (2349370212, <tcpip.ip_stack.Packet object at 0x7fa813ca4af0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:05.652] earliest packet seqno=2349371592 rto=5.124211236502293 being rtxed[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:05.652] tx seqno=2349371592[22m
+[[1m[1;32ms8_t3                  [0m] [1m[00:00:05.663] let packet through seq=2349371592, ack=15953[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:05.684] pop up to seq=2349374352, pkts=[(2349371592, <tcpip.ip_stack.Packet object at 0x7fa813ca4dc0>), (2349372972, <tcpip.ip_stack.Packet object at 0x7fa813ca90d0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:09.055] earliest packet seqno=2349374352 rto=8.484078926026951 being rtxed[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:09.055] tx seqno=2349374352[22m
+[[1m[1;32ms8_t3                  [0m] [1m[00:00:09.067] let packet through seq=2349374352, ack=15953[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:09.087] pop up to seq=2349377112, pkts=[(2349374352, <tcpip.ip_stack.Packet object at 0x7fa813ca93a0>), (2349375732, <tcpip.ip_stack.Packet object at 0x7fa813ca9670>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:14.961] earliest packet seqno=2349377112 rto=14.414026958795446 being rtxed[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:14.961] tx seqno=2349377112[22m
+[[1m[1;32ms8_t3                  [0m] [1m[00:00:14.972] let packet through seq=2349377112, ack=15953[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:14.993] pop up to seq=2349379873, pkts=[(2349377112, <tcpip.ip_stack.Packet object at 0x7fa813ca9940>), (2349378492, <tcpip.ip_stack.Packet object at 0x7fa813ca9c10>), (2349379872, <tcpip.ip_stack.Packet object at 0x7fa813ca43a0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:14.993] State FIN_WAIT_1 -> FIN_WAIT_2 by check_ack:840 handle_accepted_seg:875 rx:616[22m
+[[1m[1;32mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:14.993] Got FIN![22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:14.993] State FIN_WAIT_2 -> TIME_WAIT by start_timer_timewait:924 handle_accepted_fin:803 handle_accepted_seg:888 rx:616[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:14.993] tx seqno=2349379873[22m
+[[1m[1;36mtcpip.tcp_socket_manager[0m] [1m[00:00:15.004] Removed socket <tcpip.tcp_sockets.Socket object at 0x7fa813d127f0>[22m
+[[1m[1;32ms8_t3                  [0m] [1m[00:00:30] check 0: payload correctly sent: OK[22m
+[[1m[1;32ms8_t3                  [0m] [1m[00:00:30] check 1: 14 <= total payload pkts <= 17: OK[22m
+[[1m[1;32ms8_t3                  [0m] [1m[00:00:30] All checks passed, test PASSED[22m
+[[1m[1;32mcore                   [0m] [1m[00:00:30] Going down...[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:45.091] State TIME_WAIT -> CLOSED by _delete_tcb:126 check_timer_timewait:933 _do_timers:443[22m
+[[1m[1;36mtcpip.tcp_socket_manager[0m] [1m[00:00:45.091] Removed socket <cs168p2.student_socket.StudentUSocket object at 0x7fa813d18e20>[22m
+[[1m[1;32mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:45.091] Deleting TCB[22m
+[[1m[1;32mcore                   [0m] [1m[00:00:45.091] Down.[22m

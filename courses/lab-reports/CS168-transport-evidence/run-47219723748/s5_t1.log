@@ -1,0 +1,931 @@
+[[1m[1;36mcs168p2                [0m] [1m[00:00:00] Using student socket for: c1[22m
+[[1m[1;36mboot                   [0m] [1m[00:00:00] Not launching of_01[22m
+[[1m[1;36mcore                   [0m] [1m[00:00:00] POX 0.8.0 (halosaur) going up...[22m
+[[1m[1;36mcore                   [0m] [1m[00:00:00] Running on CPython (3.8.18/Dec 12 2024 19:15:02)[22m
+[[1m[1;36mcore                   [0m] [1m[00:00:00] Platform is Linux-6.8.0-1073-azure-x86_64-with-glibc2.34[22m
+[[1m[1;36mtcpip.sim_core         [0m] [1m[00:00:00] Routing completed in 3 rounds[22m
+[[1m[1;32mcore                   [0m] [1m[00:00:00] POX 0.8.0 (halosaur) is up.[22m
+[[1m[1;32mtcpip.sim_core         [0m] [1m[00:00:00] Starting simulation[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.500] State CLOSED -> SYN_SENT by connect:552[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.500] tx seqno=89017519[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:00.521] pop up to seq=89017520, pkts=[(89017519, <tcpip.ip_stack.Packet object at 0x7fce5e67ff10>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.521] acked SYN of pkt=[(89017519, <tcpip.ip_stack.Packet object at 0x7fce5e67ff10>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.521] State SYN_SENT -> ESTABLISHED by handle_synsent:673 rx:599[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.521] tx seqno=89017520[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.521] FastSender connected to 10.255.255.1:1000[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.521] tx seqno=89017520[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.521] sent 1 packets with 1 bytes total[22m
+[[1m[1;32mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.521] Sent 300 of 300 bytes in 00:00:00 (InfiniteGbps)[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:00.622] pop up to seq=89017521, pkts=[(89017520, <tcpip.ip_stack.Packet object at 0x7fce5e65d580>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.622] tx seqno=89017521[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.622] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:00.723] pop up to seq=89017522, pkts=[(89017521, <tcpip.ip_stack.Packet object at 0x7fce5e65d580>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.723] tx seqno=89017522[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.723] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:00.823] pop up to seq=89017523, pkts=[(89017522, <tcpip.ip_stack.Packet object at 0x7fce5e65d580>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.823] tx seqno=89017523[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.823] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:00.923] pop up to seq=89017524, pkts=[(89017523, <tcpip.ip_stack.Packet object at 0x7fce5e65d580>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.923] tx seqno=89017524[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.923] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:01.023] pop up to seq=89017525, pkts=[(89017524, <tcpip.ip_stack.Packet object at 0x7fce5e65d580>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:01.023] tx seqno=89017525[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:01.023] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:01.123] pop up to seq=89017526, pkts=[(89017525, <tcpip.ip_stack.Packet object at 0x7fce5e65d580>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:01.123] tx seqno=89017526[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:01.123] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:01.223] pop up to seq=89017527, pkts=[(89017526, <tcpip.ip_stack.Packet object at 0x7fce5e5ff730>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:01.223] tx seqno=89017527[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:01.223] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:01.323] pop up to seq=89017528, pkts=[(89017527, <tcpip.ip_stack.Packet object at 0x7fce5e5ff730>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:01.323] tx seqno=89017528[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:01.323] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:01.423] pop up to seq=89017529, pkts=[(89017528, <tcpip.ip_stack.Packet object at 0x7fce5e5ff730>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:01.423] tx seqno=89017529[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:01.423] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:01.523] pop up to seq=89017530, pkts=[(89017529, <tcpip.ip_stack.Packet object at 0x7fce5e5ff730>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:01.523] tx seqno=89017530[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:01.523] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:01.623] pop up to seq=89017531, pkts=[(89017530, <tcpip.ip_stack.Packet object at 0x7fce5e5ff730>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:01.623] tx seqno=89017531[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:01.623] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:01.724] pop up to seq=89017532, pkts=[(89017531, <tcpip.ip_stack.Packet object at 0x7fce5e5ff730>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:01.724] tx seqno=89017532[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:01.724] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:01.824] pop up to seq=89017533, pkts=[(89017532, <tcpip.ip_stack.Packet object at 0x7fce5e5ff730>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:01.824] tx seqno=89017533[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:01.824] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:01.924] pop up to seq=89017534, pkts=[(89017533, <tcpip.ip_stack.Packet object at 0x7fce5e5ff730>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:01.924] tx seqno=89017534[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:01.924] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:02.024] pop up to seq=89017535, pkts=[(89017534, <tcpip.ip_stack.Packet object at 0x7fce5e5ff730>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:02.024] tx seqno=89017535[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:02.024] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:02.124] pop up to seq=89017536, pkts=[(89017535, <tcpip.ip_stack.Packet object at 0x7fce5e5ff730>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:02.124] tx seqno=89017536[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:02.124] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:02.224] pop up to seq=89017537, pkts=[(89017536, <tcpip.ip_stack.Packet object at 0x7fce5e60c160>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:02.224] tx seqno=89017537[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:02.224] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:02.324] pop up to seq=89017538, pkts=[(89017537, <tcpip.ip_stack.Packet object at 0x7fce5e60c160>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:02.324] tx seqno=89017538[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:02.324] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:02.424] pop up to seq=89017539, pkts=[(89017538, <tcpip.ip_stack.Packet object at 0x7fce5e60c160>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:02.424] tx seqno=89017539[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:02.424] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:02.524] pop up to seq=89017540, pkts=[(89017539, <tcpip.ip_stack.Packet object at 0x7fce5e60c160>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:02.524] tx seqno=89017540[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:02.524] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:02.624] pop up to seq=89017541, pkts=[(89017540, <tcpip.ip_stack.Packet object at 0x7fce5e60c160>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:02.624] tx seqno=89017541[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:02.624] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:02.725] pop up to seq=89017542, pkts=[(89017541, <tcpip.ip_stack.Packet object at 0x7fce5e60c160>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:02.725] tx seqno=89017542[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:02.725] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:02.825] pop up to seq=89017543, pkts=[(89017542, <tcpip.ip_stack.Packet object at 0x7fce5e60c160>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:02.825] tx seqno=89017543[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:02.825] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:02.925] pop up to seq=89017544, pkts=[(89017543, <tcpip.ip_stack.Packet object at 0x7fce5e60c160>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:02.925] tx seqno=89017544[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:02.925] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:03.025] pop up to seq=89017545, pkts=[(89017544, <tcpip.ip_stack.Packet object at 0x7fce5e60c160>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:03.025] tx seqno=89017545[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:03.025] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:03.125] pop up to seq=89017546, pkts=[(89017545, <tcpip.ip_stack.Packet object at 0x7fce5e613f10>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:03.125] tx seqno=89017546[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:03.125] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:03.225] pop up to seq=89017547, pkts=[(89017546, <tcpip.ip_stack.Packet object at 0x7fce5e613f10>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:03.225] tx seqno=89017547[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:03.225] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:03.325] pop up to seq=89017548, pkts=[(89017547, <tcpip.ip_stack.Packet object at 0x7fce5e613f10>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:03.325] tx seqno=89017548[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:03.325] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:03.425] pop up to seq=89017549, pkts=[(89017548, <tcpip.ip_stack.Packet object at 0x7fce5e613f10>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:03.425] tx seqno=89017549[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:03.425] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:03.525] pop up to seq=89017550, pkts=[(89017549, <tcpip.ip_stack.Packet object at 0x7fce5e613f10>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:03.525] tx seqno=89017550[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:03.525] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:03.625] pop up to seq=89017551, pkts=[(89017550, <tcpip.ip_stack.Packet object at 0x7fce5e613f10>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:03.625] tx seqno=89017551[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:03.625] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:03.726] pop up to seq=89017552, pkts=[(89017551, <tcpip.ip_stack.Packet object at 0x7fce5e613f10>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:03.726] tx seqno=89017552[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:03.726] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:03.826] pop up to seq=89017553, pkts=[(89017552, <tcpip.ip_stack.Packet object at 0x7fce5e613f10>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:03.826] tx seqno=89017553[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:03.826] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:03.926] pop up to seq=89017554, pkts=[(89017553, <tcpip.ip_stack.Packet object at 0x7fce5e613f10>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:03.926] tx seqno=89017554[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:03.926] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:04.026] pop up to seq=89017555, pkts=[(89017554, <tcpip.ip_stack.Packet object at 0x7fce5e613f10>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:04.026] tx seqno=89017555[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:04.026] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:04.126] pop up to seq=89017556, pkts=[(89017555, <tcpip.ip_stack.Packet object at 0x7fce5e617be0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:04.126] tx seqno=89017556[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:04.126] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:04.226] pop up to seq=89017557, pkts=[(89017556, <tcpip.ip_stack.Packet object at 0x7fce5e65df10>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:04.226] tx seqno=89017557[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:04.226] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:04.326] pop up to seq=89017558, pkts=[(89017557, <tcpip.ip_stack.Packet object at 0x7fce5e65df10>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:04.326] tx seqno=89017558[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:04.326] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:04.426] pop up to seq=89017559, pkts=[(89017558, <tcpip.ip_stack.Packet object at 0x7fce5e65df10>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:04.426] tx seqno=89017559[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:04.426] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:04.526] pop up to seq=89017560, pkts=[(89017559, <tcpip.ip_stack.Packet object at 0x7fce5e65df10>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:04.526] tx seqno=89017560[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:04.526] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:04.626] pop up to seq=89017561, pkts=[(89017560, <tcpip.ip_stack.Packet object at 0x7fce5e65df10>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:04.626] tx seqno=89017561[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:04.626] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:04.727] pop up to seq=89017562, pkts=[(89017561, <tcpip.ip_stack.Packet object at 0x7fce5e65df10>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:04.727] tx seqno=89017562[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:04.727] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:04.827] pop up to seq=89017563, pkts=[(89017562, <tcpip.ip_stack.Packet object at 0x7fce5e65df10>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:04.827] tx seqno=89017563[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:04.827] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:04.927] pop up to seq=89017564, pkts=[(89017563, <tcpip.ip_stack.Packet object at 0x7fce5e65df10>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:04.927] tx seqno=89017564[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:04.927] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:05.027] pop up to seq=89017565, pkts=[(89017564, <tcpip.ip_stack.Packet object at 0x7fce5e65df10>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:05.027] tx seqno=89017565[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:05.027] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:05.127] pop up to seq=89017566, pkts=[(89017565, <tcpip.ip_stack.Packet object at 0x7fce5e61c7f0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:05.127] tx seqno=89017566[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:05.127] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:05.227] pop up to seq=89017567, pkts=[(89017566, <tcpip.ip_stack.Packet object at 0x7fce5e61c7f0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:05.227] tx seqno=89017567[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:05.227] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:05.327] pop up to seq=89017568, pkts=[(89017567, <tcpip.ip_stack.Packet object at 0x7fce5e61c7f0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:05.327] tx seqno=89017568[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:05.327] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:05.427] pop up to seq=89017569, pkts=[(89017568, <tcpip.ip_stack.Packet object at 0x7fce5e61c7f0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:05.427] tx seqno=89017569[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:05.427] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:05.527] pop up to seq=89017570, pkts=[(89017569, <tcpip.ip_stack.Packet object at 0x7fce5e61c7f0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:05.527] tx seqno=89017570[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:05.527] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:05.627] pop up to seq=89017571, pkts=[(89017570, <tcpip.ip_stack.Packet object at 0x7fce5e61c7f0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:05.627] tx seqno=89017571[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:05.627] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:05.728] pop up to seq=89017572, pkts=[(89017571, <tcpip.ip_stack.Packet object at 0x7fce5e61c7f0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:05.728] tx seqno=89017572[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:05.728] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:05.828] pop up to seq=89017573, pkts=[(89017572, <tcpip.ip_stack.Packet object at 0x7fce5e61c7f0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:05.828] tx seqno=89017573[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:05.828] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:05.928] pop up to seq=89017574, pkts=[(89017573, <tcpip.ip_stack.Packet object at 0x7fce5e61c7f0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:05.928] tx seqno=89017574[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:05.928] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:06.028] pop up to seq=89017575, pkts=[(89017574, <tcpip.ip_stack.Packet object at 0x7fce5e61c7f0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:06.028] tx seqno=89017575[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:06.028] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:06.128] pop up to seq=89017576, pkts=[(89017575, <tcpip.ip_stack.Packet object at 0x7fce5e5a82b0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:06.128] tx seqno=89017576[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:06.128] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:06.228] pop up to seq=89017577, pkts=[(89017576, <tcpip.ip_stack.Packet object at 0x7fce5e5a82b0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:06.228] tx seqno=89017577[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:06.228] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:06.328] pop up to seq=89017578, pkts=[(89017577, <tcpip.ip_stack.Packet object at 0x7fce5e5a82b0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:06.328] tx seqno=89017578[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:06.328] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:06.428] pop up to seq=89017579, pkts=[(89017578, <tcpip.ip_stack.Packet object at 0x7fce5e5a82b0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:06.428] tx seqno=89017579[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:06.428] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:06.528] pop up to seq=89017580, pkts=[(89017579, <tcpip.ip_stack.Packet object at 0x7fce5e5a82b0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:06.528] tx seqno=89017580[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:06.528] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:06.628] pop up to seq=89017581, pkts=[(89017580, <tcpip.ip_stack.Packet object at 0x7fce5e5a82b0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:06.628] tx seqno=89017581[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:06.628] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:06.729] pop up to seq=89017582, pkts=[(89017581, <tcpip.ip_stack.Packet object at 0x7fce5e5a82b0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:06.729] tx seqno=89017582[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:06.729] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:06.829] pop up to seq=89017583, pkts=[(89017582, <tcpip.ip_stack.Packet object at 0x7fce5e5a82b0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:06.829] tx seqno=89017583[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:06.829] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:06.929] pop up to seq=89017584, pkts=[(89017583, <tcpip.ip_stack.Packet object at 0x7fce5e5a82b0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:06.929] tx seqno=89017584[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:06.929] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:07.029] pop up to seq=89017585, pkts=[(89017584, <tcpip.ip_stack.Packet object at 0x7fce5e5b1f70>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:07.029] tx seqno=89017585[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:07.029] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:07.129] pop up to seq=89017586, pkts=[(89017585, <tcpip.ip_stack.Packet object at 0x7fce5e5b1f70>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:07.129] tx seqno=89017586[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:07.129] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:07.229] pop up to seq=89017587, pkts=[(89017586, <tcpip.ip_stack.Packet object at 0x7fce5e5b1f70>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:07.229] tx seqno=89017587[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:07.229] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:07.329] pop up to seq=89017588, pkts=[(89017587, <tcpip.ip_stack.Packet object at 0x7fce5e5b1f70>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:07.329] tx seqno=89017588[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:07.329] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:07.429] pop up to seq=89017589, pkts=[(89017588, <tcpip.ip_stack.Packet object at 0x7fce5e5b1f70>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:07.429] tx seqno=89017589[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:07.429] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:07.529] pop up to seq=89017590, pkts=[(89017589, <tcpip.ip_stack.Packet object at 0x7fce5e5b1f70>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:07.529] tx seqno=89017590[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:07.529] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:07.629] pop up to seq=89017591, pkts=[(89017590, <tcpip.ip_stack.Packet object at 0x7fce5e5b1f70>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:07.629] tx seqno=89017591[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:07.629] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:07.730] pop up to seq=89017592, pkts=[(89017591, <tcpip.ip_stack.Packet object at 0x7fce5e5b1f70>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:07.730] tx seqno=89017592[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:07.730] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:07.830] pop up to seq=89017593, pkts=[(89017592, <tcpip.ip_stack.Packet object at 0x7fce5e5b1f70>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:07.830] tx seqno=89017593[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:07.830] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:07.930] pop up to seq=89017594, pkts=[(89017593, <tcpip.ip_stack.Packet object at 0x7fce5e5b1f70>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:07.930] tx seqno=89017594[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:07.930] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:08.030] pop up to seq=89017595, pkts=[(89017594, <tcpip.ip_stack.Packet object at 0x7fce5e5ba790>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:08.030] tx seqno=89017595[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:08.030] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:08.130] pop up to seq=89017596, pkts=[(89017595, <tcpip.ip_stack.Packet object at 0x7fce5e5ba790>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:08.130] tx seqno=89017596[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:08.130] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:08.230] pop up to seq=89017597, pkts=[(89017596, <tcpip.ip_stack.Packet object at 0x7fce5e5ba790>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:08.230] tx seqno=89017597[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:08.230] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:08.330] pop up to seq=89017598, pkts=[(89017597, <tcpip.ip_stack.Packet object at 0x7fce5e5ba790>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:08.330] tx seqno=89017598[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:08.330] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:08.430] pop up to seq=89017599, pkts=[(89017598, <tcpip.ip_stack.Packet object at 0x7fce5e5ba790>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:08.430] tx seqno=89017599[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:08.430] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:08.530] pop up to seq=89017600, pkts=[(89017599, <tcpip.ip_stack.Packet object at 0x7fce5e5ba790>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:08.530] tx seqno=89017600[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:08.530] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:08.630] pop up to seq=89017601, pkts=[(89017600, <tcpip.ip_stack.Packet object at 0x7fce5e5ba790>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:08.630] tx seqno=89017601[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:08.630] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:08.731] pop up to seq=89017602, pkts=[(89017601, <tcpip.ip_stack.Packet object at 0x7fce5e5ba790>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:08.731] tx seqno=89017602[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:08.731] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:08.831] pop up to seq=89017603, pkts=[(89017602, <tcpip.ip_stack.Packet object at 0x7fce5e5ba790>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:08.831] tx seqno=89017603[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:08.831] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:08.931] pop up to seq=89017604, pkts=[(89017603, <tcpip.ip_stack.Packet object at 0x7fce5e5ba790>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:08.931] tx seqno=89017604[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:08.931] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:09.031] pop up to seq=89017605, pkts=[(89017604, <tcpip.ip_stack.Packet object at 0x7fce5e5be6d0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:09.031] tx seqno=89017605[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:09.031] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:09.131] pop up to seq=89017606, pkts=[(89017605, <tcpip.ip_stack.Packet object at 0x7fce5e5be6d0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:09.131] tx seqno=89017606[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:09.131] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:09.231] pop up to seq=89017607, pkts=[(89017606, <tcpip.ip_stack.Packet object at 0x7fce5e5be6d0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:09.231] tx seqno=89017607[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:09.231] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:09.331] pop up to seq=89017608, pkts=[(89017607, <tcpip.ip_stack.Packet object at 0x7fce5e5be6d0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:09.331] tx seqno=89017608[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:09.331] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:09.431] pop up to seq=89017609, pkts=[(89017608, <tcpip.ip_stack.Packet object at 0x7fce5e5be6d0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:09.431] tx seqno=89017609[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:09.431] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:09.531] pop up to seq=89017610, pkts=[(89017609, <tcpip.ip_stack.Packet object at 0x7fce5e5be6d0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:09.531] tx seqno=89017610[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:09.531] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:09.631] pop up to seq=89017611, pkts=[(89017610, <tcpip.ip_stack.Packet object at 0x7fce5e5be6d0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:09.631] tx seqno=89017611[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:09.631] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:09.732] pop up to seq=89017612, pkts=[(89017611, <tcpip.ip_stack.Packet object at 0x7fce5e5be6d0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:09.732] tx seqno=89017612[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:09.732] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:09.832] pop up to seq=89017613, pkts=[(89017612, <tcpip.ip_stack.Packet object at 0x7fce5e5be6d0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:09.832] tx seqno=89017613[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:09.832] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:09.932] pop up to seq=89017614, pkts=[(89017613, <tcpip.ip_stack.Packet object at 0x7fce5e5be6d0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:09.932] tx seqno=89017614[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:09.932] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:10.032] pop up to seq=89017615, pkts=[(89017614, <tcpip.ip_stack.Packet object at 0x7fce5e5c6610>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:10.032] tx seqno=89017615[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:10.032] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:10.132] pop up to seq=89017616, pkts=[(89017615, <tcpip.ip_stack.Packet object at 0x7fce5e5c6610>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:10.132] tx seqno=89017616[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:10.132] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:10.232] pop up to seq=89017617, pkts=[(89017616, <tcpip.ip_stack.Packet object at 0x7fce5e5c6610>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:10.232] tx seqno=89017617[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:10.232] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:10.332] pop up to seq=89017618, pkts=[(89017617, <tcpip.ip_stack.Packet object at 0x7fce5e5c6610>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:10.332] tx seqno=89017618[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:10.332] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:10.432] pop up to seq=89017619, pkts=[(89017618, <tcpip.ip_stack.Packet object at 0x7fce5e5c6610>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:10.432] tx seqno=89017619[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:10.432] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:10.532] pop up to seq=89017620, pkts=[(89017619, <tcpip.ip_stack.Packet object at 0x7fce5e5c6610>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:10.532] tx seqno=89017620[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:10.532] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:10.632] pop up to seq=89017621, pkts=[(89017620, <tcpip.ip_stack.Packet object at 0x7fce5e5c6610>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:10.632] tx seqno=89017621[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:10.632] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:10.733] pop up to seq=89017622, pkts=[(89017621, <tcpip.ip_stack.Packet object at 0x7fce5e5c6610>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:10.733] tx seqno=89017622[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:10.733] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:10.833] pop up to seq=89017623, pkts=[(89017622, <tcpip.ip_stack.Packet object at 0x7fce5e5c6610>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:10.833] tx seqno=89017623[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:10.833] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:10.933] pop up to seq=89017624, pkts=[(89017623, <tcpip.ip_stack.Packet object at 0x7fce5e5ce940>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:10.933] tx seqno=89017624[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:10.933] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:11.033] pop up to seq=89017625, pkts=[(89017624, <tcpip.ip_stack.Packet object at 0x7fce5e5ce940>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:11.033] tx seqno=89017625[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:11.033] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:11.133] pop up to seq=89017626, pkts=[(89017625, <tcpip.ip_stack.Packet object at 0x7fce5e5ce940>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:11.133] tx seqno=89017626[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:11.133] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:11.233] pop up to seq=89017627, pkts=[(89017626, <tcpip.ip_stack.Packet object at 0x7fce5e5ce940>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:11.233] tx seqno=89017627[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:11.233] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:11.333] pop up to seq=89017628, pkts=[(89017627, <tcpip.ip_stack.Packet object at 0x7fce5e5ce940>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:11.333] tx seqno=89017628[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:11.333] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:11.433] pop up to seq=89017629, pkts=[(89017628, <tcpip.ip_stack.Packet object at 0x7fce5e5ce940>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:11.433] tx seqno=89017629[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:11.433] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:11.533] pop up to seq=89017630, pkts=[(89017629, <tcpip.ip_stack.Packet object at 0x7fce5e5ce940>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:11.533] tx seqno=89017630[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:11.533] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:11.633] pop up to seq=89017631, pkts=[(89017630, <tcpip.ip_stack.Packet object at 0x7fce5e5ce940>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:11.633] tx seqno=89017631[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:11.633] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:11.734] pop up to seq=89017632, pkts=[(89017631, <tcpip.ip_stack.Packet object at 0x7fce5e5ce940>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:11.734] tx seqno=89017632[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:11.734] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:11.834] pop up to seq=89017633, pkts=[(89017632, <tcpip.ip_stack.Packet object at 0x7fce5e5ce940>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:11.834] tx seqno=89017633[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:11.834] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:11.934] pop up to seq=89017634, pkts=[(89017633, <tcpip.ip_stack.Packet object at 0x7fce5e5d72b0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:11.934] tx seqno=89017634[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:11.934] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:12.034] pop up to seq=89017635, pkts=[(89017634, <tcpip.ip_stack.Packet object at 0x7fce5e5d72b0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:12.034] tx seqno=89017635[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:12.034] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:12.134] pop up to seq=89017636, pkts=[(89017635, <tcpip.ip_stack.Packet object at 0x7fce5e5d72b0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:12.134] tx seqno=89017636[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:12.134] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:12.234] pop up to seq=89017637, pkts=[(89017636, <tcpip.ip_stack.Packet object at 0x7fce5e5d72b0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:12.234] tx seqno=89017637[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:12.234] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:12.334] pop up to seq=89017638, pkts=[(89017637, <tcpip.ip_stack.Packet object at 0x7fce5e5d72b0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:12.334] tx seqno=89017638[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:12.334] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:12.434] pop up to seq=89017639, pkts=[(89017638, <tcpip.ip_stack.Packet object at 0x7fce5e5d72b0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:12.434] tx seqno=89017639[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:12.434] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:12.534] pop up to seq=89017640, pkts=[(89017639, <tcpip.ip_stack.Packet object at 0x7fce5e5d72b0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:12.534] tx seqno=89017640[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:12.534] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:12.634] pop up to seq=89017641, pkts=[(89017640, <tcpip.ip_stack.Packet object at 0x7fce5e5d72b0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:12.634] tx seqno=89017641[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:12.634] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:12.735] pop up to seq=89017642, pkts=[(89017641, <tcpip.ip_stack.Packet object at 0x7fce5e5d72b0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:12.735] tx seqno=89017642[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:12.735] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:12.835] pop up to seq=89017643, pkts=[(89017642, <tcpip.ip_stack.Packet object at 0x7fce5e5d72b0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:12.835] tx seqno=89017643[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:12.835] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:12.935] pop up to seq=89017644, pkts=[(89017643, <tcpip.ip_stack.Packet object at 0x7fce5e561310>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:12.935] tx seqno=89017644[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:12.935] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:13.035] pop up to seq=89017645, pkts=[(89017644, <tcpip.ip_stack.Packet object at 0x7fce5e561310>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:13.035] tx seqno=89017645[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:13.035] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:13.135] pop up to seq=89017646, pkts=[(89017645, <tcpip.ip_stack.Packet object at 0x7fce5e561310>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:13.135] tx seqno=89017646[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:13.135] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:13.235] pop up to seq=89017647, pkts=[(89017646, <tcpip.ip_stack.Packet object at 0x7fce5e561310>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:13.235] tx seqno=89017647[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:13.235] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:13.335] pop up to seq=89017648, pkts=[(89017647, <tcpip.ip_stack.Packet object at 0x7fce5e561310>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:13.335] tx seqno=89017648[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:13.335] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:13.435] pop up to seq=89017649, pkts=[(89017648, <tcpip.ip_stack.Packet object at 0x7fce5e561310>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:13.435] tx seqno=89017649[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:13.435] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:13.535] pop up to seq=89017650, pkts=[(89017649, <tcpip.ip_stack.Packet object at 0x7fce5e561310>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:13.535] tx seqno=89017650[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:13.535] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:13.635] pop up to seq=89017651, pkts=[(89017650, <tcpip.ip_stack.Packet object at 0x7fce5e561310>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:13.635] tx seqno=89017651[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:13.635] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:13.736] pop up to seq=89017652, pkts=[(89017651, <tcpip.ip_stack.Packet object at 0x7fce5e561310>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:13.736] tx seqno=89017652[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:13.736] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:13.836] pop up to seq=89017653, pkts=[(89017652, <tcpip.ip_stack.Packet object at 0x7fce5e564f40>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:13.836] tx seqno=89017653[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:13.836] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:13.936] pop up to seq=89017654, pkts=[(89017653, <tcpip.ip_stack.Packet object at 0x7fce5e564f40>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:13.936] tx seqno=89017654[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:13.936] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:14.036] pop up to seq=89017655, pkts=[(89017654, <tcpip.ip_stack.Packet object at 0x7fce5e564f40>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:14.036] tx seqno=89017655[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:14.036] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:14.136] pop up to seq=89017656, pkts=[(89017655, <tcpip.ip_stack.Packet object at 0x7fce5e564f40>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:14.136] tx seqno=89017656[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:14.136] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:14.236] pop up to seq=89017657, pkts=[(89017656, <tcpip.ip_stack.Packet object at 0x7fce5e564f40>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:14.236] tx seqno=89017657[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:14.236] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:14.336] pop up to seq=89017658, pkts=[(89017657, <tcpip.ip_stack.Packet object at 0x7fce5e564f40>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:14.336] tx seqno=89017658[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:14.336] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:14.436] pop up to seq=89017659, pkts=[(89017658, <tcpip.ip_stack.Packet object at 0x7fce5e564f40>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:14.436] tx seqno=89017659[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:14.436] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:14.536] pop up to seq=89017660, pkts=[(89017659, <tcpip.ip_stack.Packet object at 0x7fce5e564f40>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:14.536] tx seqno=89017660[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:14.536] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:14.636] pop up to seq=89017661, pkts=[(89017660, <tcpip.ip_stack.Packet object at 0x7fce5e564f40>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:14.636] tx seqno=89017661[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:14.636] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:14.737] pop up to seq=89017662, pkts=[(89017661, <tcpip.ip_stack.Packet object at 0x7fce5e564f40>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:14.737] tx seqno=89017662[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:14.737] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:14.837] pop up to seq=89017663, pkts=[(89017662, <tcpip.ip_stack.Packet object at 0x7fce5e56cdf0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:14.837] tx seqno=89017663[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:14.837] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:14.937] pop up to seq=89017664, pkts=[(89017663, <tcpip.ip_stack.Packet object at 0x7fce5e56cdf0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:14.937] tx seqno=89017664[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:14.937] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:15.037] pop up to seq=89017665, pkts=[(89017664, <tcpip.ip_stack.Packet object at 0x7fce5e56cdf0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:15.037] tx seqno=89017665[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:15.037] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:15.137] pop up to seq=89017666, pkts=[(89017665, <tcpip.ip_stack.Packet object at 0x7fce5e56cdf0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:15.137] tx seqno=89017666[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:15.137] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:15.237] pop up to seq=89017667, pkts=[(89017666, <tcpip.ip_stack.Packet object at 0x7fce5e56cdf0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:15.237] tx seqno=89017667[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:15.237] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:15.337] pop up to seq=89017668, pkts=[(89017667, <tcpip.ip_stack.Packet object at 0x7fce5e56cdf0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:15.337] tx seqno=89017668[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:15.337] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:15.437] pop up to seq=89017669, pkts=[(89017668, <tcpip.ip_stack.Packet object at 0x7fce5e56cdf0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:15.437] tx seqno=89017669[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:15.437] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:15.537] pop up to seq=89017670, pkts=[(89017669, <tcpip.ip_stack.Packet object at 0x7fce5e56cdf0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:15.537] tx seqno=89017670[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:15.537] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:15.637] pop up to seq=89017671, pkts=[(89017670, <tcpip.ip_stack.Packet object at 0x7fce5e56cdf0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:15.637] tx seqno=89017671[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:15.637] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:15.738] pop up to seq=89017672, pkts=[(89017671, <tcpip.ip_stack.Packet object at 0x7fce5e56cdf0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:15.738] tx seqno=89017672[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:15.738] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:15.838] pop up to seq=89017673, pkts=[(89017672, <tcpip.ip_stack.Packet object at 0x7fce5e5a6280>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:15.838] tx seqno=89017673[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:15.838] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:15.938] pop up to seq=89017674, pkts=[(89017673, <tcpip.ip_stack.Packet object at 0x7fce5e5a6280>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:15.938] tx seqno=89017674[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:15.938] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:16.038] pop up to seq=89017675, pkts=[(89017674, <tcpip.ip_stack.Packet object at 0x7fce5e5a6280>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:16.038] tx seqno=89017675[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:16.038] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:16.138] pop up to seq=89017676, pkts=[(89017675, <tcpip.ip_stack.Packet object at 0x7fce5e5a6280>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:16.138] tx seqno=89017676[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:16.138] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:16.238] pop up to seq=89017677, pkts=[(89017676, <tcpip.ip_stack.Packet object at 0x7fce5e5a6280>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:16.238] tx seqno=89017677[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:16.238] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:16.338] pop up to seq=89017678, pkts=[(89017677, <tcpip.ip_stack.Packet object at 0x7fce5e5a6280>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:16.338] tx seqno=89017678[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:16.338] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:16.438] pop up to seq=89017679, pkts=[(89017678, <tcpip.ip_stack.Packet object at 0x7fce5e5a6280>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:16.438] tx seqno=89017679[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:16.438] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:16.538] pop up to seq=89017680, pkts=[(89017679, <tcpip.ip_stack.Packet object at 0x7fce5e5a6280>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:16.538] tx seqno=89017680[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:16.538] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:16.638] pop up to seq=89017681, pkts=[(89017680, <tcpip.ip_stack.Packet object at 0x7fce5e5a6280>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:16.638] tx seqno=89017681[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:16.638] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:16.739] pop up to seq=89017682, pkts=[(89017681, <tcpip.ip_stack.Packet object at 0x7fce5e5a6280>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:16.739] tx seqno=89017682[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:16.739] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:16.839] pop up to seq=89017683, pkts=[(89017682, <tcpip.ip_stack.Packet object at 0x7fce5e577640>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:16.839] tx seqno=89017683[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:16.839] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:16.939] pop up to seq=89017684, pkts=[(89017683, <tcpip.ip_stack.Packet object at 0x7fce5e577640>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:16.939] tx seqno=89017684[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:16.939] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:17.039] pop up to seq=89017685, pkts=[(89017684, <tcpip.ip_stack.Packet object at 0x7fce5e577640>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:17.039] tx seqno=89017685[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:17.039] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:17.139] pop up to seq=89017686, pkts=[(89017685, <tcpip.ip_stack.Packet object at 0x7fce5e577640>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:17.139] tx seqno=89017686[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:17.139] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:17.239] pop up to seq=89017687, pkts=[(89017686, <tcpip.ip_stack.Packet object at 0x7fce5e577640>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:17.239] tx seqno=89017687[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:17.239] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:17.339] pop up to seq=89017688, pkts=[(89017687, <tcpip.ip_stack.Packet object at 0x7fce5e577640>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:17.339] tx seqno=89017688[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:17.339] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:17.439] pop up to seq=89017689, pkts=[(89017688, <tcpip.ip_stack.Packet object at 0x7fce5e577640>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:17.439] tx seqno=89017689[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:17.439] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:17.539] pop up to seq=89017690, pkts=[(89017689, <tcpip.ip_stack.Packet object at 0x7fce5e577640>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:17.539] tx seqno=89017690[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:17.539] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:17.639] pop up to seq=89017691, pkts=[(89017690, <tcpip.ip_stack.Packet object at 0x7fce5e577640>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:17.639] tx seqno=89017691[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:17.639] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:17.740] pop up to seq=89017692, pkts=[(89017691, <tcpip.ip_stack.Packet object at 0x7fce5e577640>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:17.740] tx seqno=89017692[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:17.740] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:17.840] pop up to seq=89017693, pkts=[(89017692, <tcpip.ip_stack.Packet object at 0x7fce5e57e2b0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:17.840] tx seqno=89017693[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:17.840] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:17.940] pop up to seq=89017694, pkts=[(89017693, <tcpip.ip_stack.Packet object at 0x7fce5e57e2b0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:17.940] tx seqno=89017694[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:17.940] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:18.040] pop up to seq=89017695, pkts=[(89017694, <tcpip.ip_stack.Packet object at 0x7fce5e57e2b0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:18.040] tx seqno=89017695[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:18.040] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:18.140] pop up to seq=89017696, pkts=[(89017695, <tcpip.ip_stack.Packet object at 0x7fce5e57e2b0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:18.140] tx seqno=89017696[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:18.140] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:18.240] pop up to seq=89017697, pkts=[(89017696, <tcpip.ip_stack.Packet object at 0x7fce5e57e2b0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:18.240] tx seqno=89017697[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:18.240] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:18.340] pop up to seq=89017698, pkts=[(89017697, <tcpip.ip_stack.Packet object at 0x7fce5e57e2b0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:18.340] tx seqno=89017698[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:18.340] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:18.440] pop up to seq=89017699, pkts=[(89017698, <tcpip.ip_stack.Packet object at 0x7fce5e57e2b0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:18.440] tx seqno=89017699[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:18.440] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:18.540] pop up to seq=89017700, pkts=[(89017699, <tcpip.ip_stack.Packet object at 0x7fce5e57e2b0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:18.540] tx seqno=89017700[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:18.540] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:18.640] pop up to seq=89017701, pkts=[(89017700, <tcpip.ip_stack.Packet object at 0x7fce5e57e2b0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:18.640] tx seqno=89017701[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:18.640] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:18.741] pop up to seq=89017702, pkts=[(89017701, <tcpip.ip_stack.Packet object at 0x7fce5e586a00>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:18.741] tx seqno=89017702[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:18.741] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:18.841] pop up to seq=89017703, pkts=[(89017702, <tcpip.ip_stack.Packet object at 0x7fce5e586a00>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:18.841] tx seqno=89017703[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:18.841] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:18.941] pop up to seq=89017704, pkts=[(89017703, <tcpip.ip_stack.Packet object at 0x7fce5e586a00>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:18.941] tx seqno=89017704[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:18.941] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:19.041] pop up to seq=89017705, pkts=[(89017704, <tcpip.ip_stack.Packet object at 0x7fce5e586a00>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:19.041] tx seqno=89017705[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:19.041] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:19.141] pop up to seq=89017706, pkts=[(89017705, <tcpip.ip_stack.Packet object at 0x7fce5e586a00>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:19.141] tx seqno=89017706[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:19.141] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:19.241] pop up to seq=89017707, pkts=[(89017706, <tcpip.ip_stack.Packet object at 0x7fce5e586a00>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:19.241] tx seqno=89017707[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:19.241] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:19.341] pop up to seq=89017708, pkts=[(89017707, <tcpip.ip_stack.Packet object at 0x7fce5e586a00>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:19.341] tx seqno=89017708[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:19.341] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:19.441] pop up to seq=89017709, pkts=[(89017708, <tcpip.ip_stack.Packet object at 0x7fce5e586a00>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:19.441] tx seqno=89017709[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:19.441] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:19.541] pop up to seq=89017710, pkts=[(89017709, <tcpip.ip_stack.Packet object at 0x7fce5e586a00>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:19.541] tx seqno=89017710[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:19.541] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:19.641] pop up to seq=89017711, pkts=[(89017710, <tcpip.ip_stack.Packet object at 0x7fce5e586a00>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:19.641] tx seqno=89017711[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:19.641] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:19.742] pop up to seq=89017712, pkts=[(89017711, <tcpip.ip_stack.Packet object at 0x7fce5e58cd30>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:19.742] tx seqno=89017712[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:19.742] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:19.842] pop up to seq=89017713, pkts=[(89017712, <tcpip.ip_stack.Packet object at 0x7fce5e58cd30>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:19.842] tx seqno=89017713[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:19.842] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:19.942] pop up to seq=89017714, pkts=[(89017713, <tcpip.ip_stack.Packet object at 0x7fce5e58cd30>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:19.942] tx seqno=89017714[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:19.942] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:20.042] pop up to seq=89017715, pkts=[(89017714, <tcpip.ip_stack.Packet object at 0x7fce5e58cd30>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:20.042] tx seqno=89017715[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:20.042] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:20.142] pop up to seq=89017716, pkts=[(89017715, <tcpip.ip_stack.Packet object at 0x7fce5e58cd30>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:20.142] tx seqno=89017716[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:20.142] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:20.242] pop up to seq=89017717, pkts=[(89017716, <tcpip.ip_stack.Packet object at 0x7fce5e58cd30>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:20.242] tx seqno=89017717[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:20.242] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:20.342] pop up to seq=89017718, pkts=[(89017717, <tcpip.ip_stack.Packet object at 0x7fce5e58cd30>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:20.342] tx seqno=89017718[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:20.342] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:20.442] pop up to seq=89017719, pkts=[(89017718, <tcpip.ip_stack.Packet object at 0x7fce5e58cd30>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:20.442] tx seqno=89017719[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:20.442] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:20.542] pop up to seq=89017720, pkts=[(89017719, <tcpip.ip_stack.Packet object at 0x7fce5e58cd30>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:20.542] tx seqno=89017720[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:20.542] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:20.642] pop up to seq=89017721, pkts=[(89017720, <tcpip.ip_stack.Packet object at 0x7fce5e58cd30>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:20.642] tx seqno=89017721[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:20.642] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:20.743] pop up to seq=89017722, pkts=[(89017721, <tcpip.ip_stack.Packet object at 0x7fce5e593610>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:20.743] tx seqno=89017722[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:20.743] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:20.843] pop up to seq=89017723, pkts=[(89017722, <tcpip.ip_stack.Packet object at 0x7fce5e593610>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:20.843] tx seqno=89017723[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:20.843] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:20.943] pop up to seq=89017724, pkts=[(89017723, <tcpip.ip_stack.Packet object at 0x7fce5e593610>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:20.943] tx seqno=89017724[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:20.943] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:21.043] pop up to seq=89017725, pkts=[(89017724, <tcpip.ip_stack.Packet object at 0x7fce5e593610>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:21.043] tx seqno=89017725[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:21.043] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:21.143] pop up to seq=89017726, pkts=[(89017725, <tcpip.ip_stack.Packet object at 0x7fce5e593610>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:21.143] tx seqno=89017726[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:21.143] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:21.243] pop up to seq=89017727, pkts=[(89017726, <tcpip.ip_stack.Packet object at 0x7fce5e593610>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:21.243] tx seqno=89017727[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:21.243] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:21.343] pop up to seq=89017728, pkts=[(89017727, <tcpip.ip_stack.Packet object at 0x7fce5e593610>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:21.343] tx seqno=89017728[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:21.343] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:21.443] pop up to seq=89017729, pkts=[(89017728, <tcpip.ip_stack.Packet object at 0x7fce5e593610>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:21.443] tx seqno=89017729[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:21.443] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:21.543] pop up to seq=89017730, pkts=[(89017729, <tcpip.ip_stack.Packet object at 0x7fce5e593610>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:21.543] tx seqno=89017730[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:21.543] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:21.643] pop up to seq=89017731, pkts=[(89017730, <tcpip.ip_stack.Packet object at 0x7fce5e59cfd0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:21.643] tx seqno=89017731[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:21.643] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:21.744] pop up to seq=89017732, pkts=[(89017731, <tcpip.ip_stack.Packet object at 0x7fce5e59cfd0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:21.744] tx seqno=89017732[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:21.744] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:21.844] pop up to seq=89017733, pkts=[(89017732, <tcpip.ip_stack.Packet object at 0x7fce5e59cfd0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:21.844] tx seqno=89017733[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:21.844] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:21.944] pop up to seq=89017734, pkts=[(89017733, <tcpip.ip_stack.Packet object at 0x7fce5e59cfd0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:21.944] tx seqno=89017734[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:21.944] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:22.044] pop up to seq=89017735, pkts=[(89017734, <tcpip.ip_stack.Packet object at 0x7fce5e59cfd0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:22.044] tx seqno=89017735[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:22.044] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:22.144] pop up to seq=89017736, pkts=[(89017735, <tcpip.ip_stack.Packet object at 0x7fce5e59cfd0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:22.144] tx seqno=89017736[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:22.144] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:22.244] pop up to seq=89017737, pkts=[(89017736, <tcpip.ip_stack.Packet object at 0x7fce5e59cfd0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:22.244] tx seqno=89017737[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:22.244] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:22.344] pop up to seq=89017738, pkts=[(89017737, <tcpip.ip_stack.Packet object at 0x7fce5e59cfd0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:22.344] tx seqno=89017738[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:22.344] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:22.444] pop up to seq=89017739, pkts=[(89017738, <tcpip.ip_stack.Packet object at 0x7fce5e59cfd0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:22.444] tx seqno=89017739[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:22.444] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:22.544] pop up to seq=89017740, pkts=[(89017739, <tcpip.ip_stack.Packet object at 0x7fce5e59cfd0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:22.544] tx seqno=89017740[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:22.544] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:22.644] pop up to seq=89017741, pkts=[(89017740, <tcpip.ip_stack.Packet object at 0x7fce5e523ac0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:22.644] tx seqno=89017741[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:22.644] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:22.745] pop up to seq=89017742, pkts=[(89017741, <tcpip.ip_stack.Packet object at 0x7fce5e523ac0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:22.745] tx seqno=89017742[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:22.745] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:22.845] pop up to seq=89017743, pkts=[(89017742, <tcpip.ip_stack.Packet object at 0x7fce5e523ac0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:22.845] tx seqno=89017743[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:22.845] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:22.945] pop up to seq=89017744, pkts=[(89017743, <tcpip.ip_stack.Packet object at 0x7fce5e523ac0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:22.945] tx seqno=89017744[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:22.945] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:23.045] pop up to seq=89017745, pkts=[(89017744, <tcpip.ip_stack.Packet object at 0x7fce5e523ac0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:23.045] tx seqno=89017745[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:23.045] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:23.145] pop up to seq=89017746, pkts=[(89017745, <tcpip.ip_stack.Packet object at 0x7fce5e523ac0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:23.145] tx seqno=89017746[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:23.145] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:23.245] pop up to seq=89017747, pkts=[(89017746, <tcpip.ip_stack.Packet object at 0x7fce5e523ac0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:23.245] tx seqno=89017747[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:23.245] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:23.345] pop up to seq=89017748, pkts=[(89017747, <tcpip.ip_stack.Packet object at 0x7fce5e523ac0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:23.345] tx seqno=89017748[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:23.345] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:23.445] pop up to seq=89017749, pkts=[(89017748, <tcpip.ip_stack.Packet object at 0x7fce5e523ac0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:23.445] tx seqno=89017749[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:23.445] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:23.545] pop up to seq=89017750, pkts=[(89017749, <tcpip.ip_stack.Packet object at 0x7fce5e523ac0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:23.545] tx seqno=89017750[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:23.545] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:23.645] pop up to seq=89017751, pkts=[(89017750, <tcpip.ip_stack.Packet object at 0x7fce5e52d670>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:23.645] tx seqno=89017751[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:23.645] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:23.746] pop up to seq=89017752, pkts=[(89017751, <tcpip.ip_stack.Packet object at 0x7fce5e52d670>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:23.746] tx seqno=89017752[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:23.746] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:23.846] pop up to seq=89017753, pkts=[(89017752, <tcpip.ip_stack.Packet object at 0x7fce5e52d670>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:23.846] tx seqno=89017753[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:23.846] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:23.946] pop up to seq=89017754, pkts=[(89017753, <tcpip.ip_stack.Packet object at 0x7fce5e52d670>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:23.946] tx seqno=89017754[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:23.946] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:24.046] pop up to seq=89017755, pkts=[(89017754, <tcpip.ip_stack.Packet object at 0x7fce5e52d670>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:24.046] tx seqno=89017755[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:24.046] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:24.146] pop up to seq=89017756, pkts=[(89017755, <tcpip.ip_stack.Packet object at 0x7fce5e52d670>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:24.146] tx seqno=89017756[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:24.146] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:24.246] pop up to seq=89017757, pkts=[(89017756, <tcpip.ip_stack.Packet object at 0x7fce5e52d670>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:24.246] tx seqno=89017757[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:24.246] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:24.346] pop up to seq=89017758, pkts=[(89017757, <tcpip.ip_stack.Packet object at 0x7fce5e52d670>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:24.346] tx seqno=89017758[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:24.346] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:24.446] pop up to seq=89017759, pkts=[(89017758, <tcpip.ip_stack.Packet object at 0x7fce5e52d670>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:24.446] tx seqno=89017759[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:24.446] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:24.546] pop up to seq=89017760, pkts=[(89017759, <tcpip.ip_stack.Packet object at 0x7fce5e52d670>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:24.546] tx seqno=89017760[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:24.546] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:24.646] pop up to seq=89017761, pkts=[(89017760, <tcpip.ip_stack.Packet object at 0x7fce5e5315e0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:24.646] tx seqno=89017761[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:24.646] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:24.747] pop up to seq=89017762, pkts=[(89017761, <tcpip.ip_stack.Packet object at 0x7fce5e5315e0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:24.747] tx seqno=89017762[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:24.747] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:24.847] pop up to seq=89017763, pkts=[(89017762, <tcpip.ip_stack.Packet object at 0x7fce5e5315e0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:24.847] tx seqno=89017763[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:24.847] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:24.947] pop up to seq=89017764, pkts=[(89017763, <tcpip.ip_stack.Packet object at 0x7fce5e5315e0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:24.947] tx seqno=89017764[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:24.947] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:25.047] pop up to seq=89017765, pkts=[(89017764, <tcpip.ip_stack.Packet object at 0x7fce5e5315e0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:25.047] tx seqno=89017765[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:25.047] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:25.147] pop up to seq=89017766, pkts=[(89017765, <tcpip.ip_stack.Packet object at 0x7fce5e5315e0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:25.147] tx seqno=89017766[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:25.147] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:25.247] pop up to seq=89017767, pkts=[(89017766, <tcpip.ip_stack.Packet object at 0x7fce5e5315e0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:25.247] tx seqno=89017767[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:25.247] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:25.347] pop up to seq=89017768, pkts=[(89017767, <tcpip.ip_stack.Packet object at 0x7fce5e5315e0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:25.347] tx seqno=89017768[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:25.347] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:25.447] pop up to seq=89017769, pkts=[(89017768, <tcpip.ip_stack.Packet object at 0x7fce5e5315e0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:25.447] tx seqno=89017769[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:25.447] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:25.547] pop up to seq=89017770, pkts=[(89017769, <tcpip.ip_stack.Packet object at 0x7fce5e57a640>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:25.547] tx seqno=89017770[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:25.547] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:25.647] pop up to seq=89017771, pkts=[(89017770, <tcpip.ip_stack.Packet object at 0x7fce5e57a640>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:25.647] tx seqno=89017771[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:25.647] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:25.748] pop up to seq=89017772, pkts=[(89017771, <tcpip.ip_stack.Packet object at 0x7fce5e57a640>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:25.748] tx seqno=89017772[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:25.748] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:25.848] pop up to seq=89017773, pkts=[(89017772, <tcpip.ip_stack.Packet object at 0x7fce5e57a640>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:25.848] tx seqno=89017773[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:25.848] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:25.948] pop up to seq=89017774, pkts=[(89017773, <tcpip.ip_stack.Packet object at 0x7fce5e57a640>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:25.948] tx seqno=89017774[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:25.948] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:26.048] pop up to seq=89017775, pkts=[(89017774, <tcpip.ip_stack.Packet object at 0x7fce5e57a640>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:26.048] tx seqno=89017775[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:26.048] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:26.148] pop up to seq=89017776, pkts=[(89017775, <tcpip.ip_stack.Packet object at 0x7fce5e57a640>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:26.148] tx seqno=89017776[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:26.148] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:26.248] pop up to seq=89017777, pkts=[(89017776, <tcpip.ip_stack.Packet object at 0x7fce5e57a640>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:26.248] tx seqno=89017777[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:26.248] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:26.348] pop up to seq=89017778, pkts=[(89017777, <tcpip.ip_stack.Packet object at 0x7fce5e57a640>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:26.348] tx seqno=89017778[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:26.348] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:26.448] pop up to seq=89017779, pkts=[(89017778, <tcpip.ip_stack.Packet object at 0x7fce5e57a640>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:26.448] tx seqno=89017779[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:26.448] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:26.548] pop up to seq=89017780, pkts=[(89017779, <tcpip.ip_stack.Packet object at 0x7fce5e5408b0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:26.548] tx seqno=89017780[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:26.548] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:26.648] pop up to seq=89017781, pkts=[(89017780, <tcpip.ip_stack.Packet object at 0x7fce5e5408b0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:26.648] tx seqno=89017781[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:26.648] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:26.749] pop up to seq=89017782, pkts=[(89017781, <tcpip.ip_stack.Packet object at 0x7fce5e5408b0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:26.749] tx seqno=89017782[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:26.749] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:26.849] pop up to seq=89017783, pkts=[(89017782, <tcpip.ip_stack.Packet object at 0x7fce5e5408b0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:26.849] tx seqno=89017783[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:26.849] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:26.949] pop up to seq=89017784, pkts=[(89017783, <tcpip.ip_stack.Packet object at 0x7fce5e5408b0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:26.949] tx seqno=89017784[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:26.949] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:27.049] pop up to seq=89017785, pkts=[(89017784, <tcpip.ip_stack.Packet object at 0x7fce5e5408b0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:27.049] tx seqno=89017785[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:27.049] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:27.149] pop up to seq=89017786, pkts=[(89017785, <tcpip.ip_stack.Packet object at 0x7fce5e5408b0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:27.149] tx seqno=89017786[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:27.149] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:27.249] pop up to seq=89017787, pkts=[(89017786, <tcpip.ip_stack.Packet object at 0x7fce5e5408b0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:27.249] tx seqno=89017787[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:27.249] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:27.349] pop up to seq=89017788, pkts=[(89017787, <tcpip.ip_stack.Packet object at 0x7fce5e5408b0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:27.349] tx seqno=89017788[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:27.349] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:27.449] pop up to seq=89017789, pkts=[(89017788, <tcpip.ip_stack.Packet object at 0x7fce5e5408b0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:27.449] tx seqno=89017789[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:27.449] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:27.549] pop up to seq=89017790, pkts=[(89017789, <tcpip.ip_stack.Packet object at 0x7fce5e57eee0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:27.549] tx seqno=89017790[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:27.549] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:27.649] pop up to seq=89017791, pkts=[(89017790, <tcpip.ip_stack.Packet object at 0x7fce5e57eee0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:27.649] tx seqno=89017791[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:27.649] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:27.750] pop up to seq=89017792, pkts=[(89017791, <tcpip.ip_stack.Packet object at 0x7fce5e57eee0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:27.750] tx seqno=89017792[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:27.750] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:27.850] pop up to seq=89017793, pkts=[(89017792, <tcpip.ip_stack.Packet object at 0x7fce5e57eee0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:27.850] tx seqno=89017793[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:27.850] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:27.950] pop up to seq=89017794, pkts=[(89017793, <tcpip.ip_stack.Packet object at 0x7fce5e57eee0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:27.950] tx seqno=89017794[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:27.950] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:28.050] pop up to seq=89017795, pkts=[(89017794, <tcpip.ip_stack.Packet object at 0x7fce5e57eee0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:28.050] tx seqno=89017795[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:28.050] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:28.150] pop up to seq=89017796, pkts=[(89017795, <tcpip.ip_stack.Packet object at 0x7fce5e57eee0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:28.150] tx seqno=89017796[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:28.150] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:28.250] pop up to seq=89017797, pkts=[(89017796, <tcpip.ip_stack.Packet object at 0x7fce5e57eee0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:28.250] tx seqno=89017797[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:28.250] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:28.350] pop up to seq=89017798, pkts=[(89017797, <tcpip.ip_stack.Packet object at 0x7fce5e57eee0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:28.350] tx seqno=89017798[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:28.350] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:28.450] pop up to seq=89017799, pkts=[(89017798, <tcpip.ip_stack.Packet object at 0x7fce5e57eee0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:28.450] tx seqno=89017799[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:28.450] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:28.550] pop up to seq=89017800, pkts=[(89017799, <tcpip.ip_stack.Packet object at 0x7fce5e54b5e0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:28.550] tx seqno=89017800[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:28.550] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:28.650] pop up to seq=89017801, pkts=[(89017800, <tcpip.ip_stack.Packet object at 0x7fce5e54b5e0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:28.650] tx seqno=89017801[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:28.650] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:28.751] pop up to seq=89017802, pkts=[(89017801, <tcpip.ip_stack.Packet object at 0x7fce5e54b5e0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:28.751] tx seqno=89017802[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:28.751] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:28.851] pop up to seq=89017803, pkts=[(89017802, <tcpip.ip_stack.Packet object at 0x7fce5e54b5e0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:28.851] tx seqno=89017803[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:28.851] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:28.951] pop up to seq=89017804, pkts=[(89017803, <tcpip.ip_stack.Packet object at 0x7fce5e54b5e0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:28.951] tx seqno=89017804[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:28.951] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:29.051] pop up to seq=89017805, pkts=[(89017804, <tcpip.ip_stack.Packet object at 0x7fce5e5ff730>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:29.051] tx seqno=89017805[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:29.051] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:29.151] pop up to seq=89017806, pkts=[(89017805, <tcpip.ip_stack.Packet object at 0x7fce5e54b5e0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:29.151] tx seqno=89017806[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:29.151] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:29.251] pop up to seq=89017807, pkts=[(89017806, <tcpip.ip_stack.Packet object at 0x7fce5e5ff730>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:29.251] tx seqno=89017807[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:29.251] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:29.351] pop up to seq=89017808, pkts=[(89017807, <tcpip.ip_stack.Packet object at 0x7fce5e54b5e0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:29.351] tx seqno=89017808[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:29.351] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:29.451] pop up to seq=89017809, pkts=[(89017808, <tcpip.ip_stack.Packet object at 0x7fce5e5ff730>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:29.451] tx seqno=89017809[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:29.451] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:29.551] pop up to seq=89017810, pkts=[(89017809, <tcpip.ip_stack.Packet object at 0x7fce5e54f2b0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:29.551] tx seqno=89017810[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:29.551] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:29.651] pop up to seq=89017811, pkts=[(89017810, <tcpip.ip_stack.Packet object at 0x7fce5e5ff730>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:29.651] tx seqno=89017811[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:29.651] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:29.752] pop up to seq=89017812, pkts=[(89017811, <tcpip.ip_stack.Packet object at 0x7fce5e54f2b0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:29.752] tx seqno=89017812[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:29.752] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:29.852] pop up to seq=89017813, pkts=[(89017812, <tcpip.ip_stack.Packet object at 0x7fce5e5ff730>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:29.852] tx seqno=89017813[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:29.852] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:29.952] pop up to seq=89017814, pkts=[(89017813, <tcpip.ip_stack.Packet object at 0x7fce5e54f2b0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:29.952] tx seqno=89017814[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:29.952] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:30.052] pop up to seq=89017815, pkts=[(89017814, <tcpip.ip_stack.Packet object at 0x7fce5e5ff730>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:30.052] tx seqno=89017815[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:30.052] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:30.152] pop up to seq=89017816, pkts=[(89017815, <tcpip.ip_stack.Packet object at 0x7fce5e54f2b0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:30.152] tx seqno=89017816[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:30.152] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:30.252] pop up to seq=89017817, pkts=[(89017816, <tcpip.ip_stack.Packet object at 0x7fce5e5ff730>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:30.252] tx seqno=89017817[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:30.252] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:30.352] pop up to seq=89017818, pkts=[(89017817, <tcpip.ip_stack.Packet object at 0x7fce5e54f2b0>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:30.352] tx seqno=89017818[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:30.352] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:30.452] pop up to seq=89017819, pkts=[(89017818, <tcpip.ip_stack.Packet object at 0x7fce5e5ff730>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:30.452] tx seqno=89017819[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:30.452] sent 1 packets with 1 bytes total[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:30.452] tx seqno=89017820[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:30.452] State ESTABLISHED -> FIN_WAIT_1[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:30.473] pop up to seq=89017821, pkts=[(89017819, <tcpip.ip_stack.Packet object at 0x7fce5e5ff730>), (89017820, <tcpip.ip_stack.Packet object at 0x7fce5e553370>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:30.473] State FIN_WAIT_1 -> FIN_WAIT_2 by check_ack:840 handle_accepted_seg:875 rx:616[22m
+[[1m[1;32mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:30.474] Got FIN![22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:30.474] State FIN_WAIT_2 -> TIME_WAIT by start_timer_timewait:924 handle_accepted_fin:803 handle_accepted_seg:888 rx:616[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:30.474] tx seqno=89017821[22m
+[[1m[1;36mtcpip.tcp_socket_manager[0m] [1m[00:00:30.484] Removed socket <tcpip.tcp_sockets.Socket object at 0x7fce5e65d760>[22m
+[[1m[1;32ms5_t1                  [0m] [1m[00:01:00] check 0: payload correctly sent: OK[22m
+[[1m[1;32ms5_t1                  [0m] [1m[00:01:00] check 1: 300 packets with payload: OK[22m
+[[1m[1;32ms5_t1                  [0m] [1m[00:01:00] All checks passed, test PASSED[22m
+[[1m[1;32mcore                   [0m] [1m[00:01:00] Going down...[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:01:00.507] State TIME_WAIT -> CLOSED by _delete_tcb:126 check_timer_timewait:933 _do_timers:443[22m
+[[1m[1;36mtcpip.tcp_socket_manager[0m] [1m[00:01:00.507] Removed socket <cs168p2.student_socket.StudentUSocket object at 0x7fce5e6611c0>[22m
+[[1m[1;32mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:01:00.507] Deleting TCB[22m
+[[1m[1;32mcore                   [0m] [1m[00:01:00.507] Down.[22m

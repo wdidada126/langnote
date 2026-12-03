@@ -4651,7 +4651,7 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/cs168-routing",
           "local_path": "D:\\develops\\git\\github\\py\\cs168-routing",
-          "labs_status": "未实现；仅建立源码工作区",
+          "labs_status": "阶段实现/原62项通过，但原动态综合测试第五轮缺失ping，未验收",
           "work_branch": "edidada/cs168-labs",
           "checkout_status": "已克隆并建立实验分支",
           "local_commit": "805f5ff89e349f7e87719698feb1e23860ba41c8"
@@ -4669,14 +4669,14 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/cs168-transport",
           "local_path": "D:\\develops\\git\\github\\py\\cs168-transport",
-          "labs_status": "未实现；仅建立源码工作区",
+          "labs_status": "九阶段实现，原30配置及独立部分ACK/回绕2例通过；仅POX模拟网络，非完整socket API或私有验收",
           "work_branch": "edidada/cs168-labs",
           "checkout_status": "已克隆并建立实验分支",
           "local_commit": "c8ee8c3c5975492e8e40350c446d8d1bca01c46f"
         }
       ],
       "status": "公开源码已核实；期次以各仓库说明为准",
-      "labs_status": "2024 Traceroute实现并通过独立1000头字段/94拓扑、真实loopback和三跳Linux网络；无官方私有评分；Routing/Transport未实现；2026来源状态以原核实日期为准",
+      "labs_status": "2024 Traceroute独立/真实Linux三跳通过；Transport九阶段原30配置及部分ACK/序号回绕独立2例通过；Routing原62项通过但动态第五轮丢ping未修复；非私有验收，课程未完成",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/计算机网络/CS168.md",
       "csdiy_source_blob": "0a8e456dd096266e0d82adb39561c0959618475e",
@@ -4715,6 +4715,16 @@
           "status": "completed/success",
           "report": "courses/lab-reports/CS168-traceroute-analysis.md",
           "evidence": "courses/lab-reports/CS168-traceroute-evidence/run-47217077323/audit.json"
+        },
+        {
+          "lab": "Transport nine stages (2024 public starter)",
+          "repository": "edidada/cs168-transport",
+          "branch": "edidada/cs168-labs",
+          "commit": "465c336728c0a353d53ee501a9795ba1f1e8532b",
+          "run_url": "https://github.com/edidada/cs168-transport/actions/runs/47219983793",
+          "status": "completed/success",
+          "report": "courses/lab-reports/CS168-transport-analysis.md",
+          "evidence": "courses/lab-reports/CS168-transport-evidence/final-47219983793/audit.json"
         }
       ]
     },

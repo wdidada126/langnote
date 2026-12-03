@@ -1,0 +1,36 @@
+[[1m[1;36mcs168p2                [0m] [1m[00:00:00] Using student socket for: c1[22m
+[[1m[1;36mboot                   [0m] [1m[00:00:00] Not launching of_01[22m
+[[1m[1;36mcore                   [0m] [1m[00:00:00] POX 0.8.0 (halosaur) going up...[22m
+[[1m[1;36mcore                   [0m] [1m[00:00:00] Running on CPython (3.8.18/Dec 12 2024 19:15:02)[22m
+[[1m[1;36mcore                   [0m] [1m[00:00:00] Platform is Linux-6.8.0-1073-azure-x86_64-with-glibc2.34[22m
+[[1m[1;36mtcpip.sim_core         [0m] [1m[00:00:00] Routing completed in 3 rounds[22m
+[[1m[1;32mcore                   [0m] [1m[00:00:00] POX 0.8.0 (halosaur) is up.[22m
+[[1m[1;32mtcpip.sim_core         [0m] [1m[00:00:00] Starting simulation[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.500] State CLOSED -> SYN_SENT by connect:552[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.500] tx seqno=1036375013[22m
+[[1m[1;36mcs168p2.student_socket [0m] [1m[00:00:00.521] pop up to seq=1036375014, pkts=[(1036375013, <tcpip.ip_stack.Packet object at 0x7f439188ff70>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.521] acked SYN of pkt=[(1036375013, <tcpip.ip_stack.Packet object at 0x7f439188ff70>)][22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.521] State SYN_SENT -> ESTABLISHED by handle_synsent:673 rx:599[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.521] tx seqno=1036375014[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.521] FastSender connected to 10.255.255.1:1000[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.521] tx seqno=1036375014[22m
+[[1m[1;32ms8_t2                  [0m] [1m[00:00:00.521] dropped packet seq=1036375014, ack=89823[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.521] sent 1 packets with 1000 bytes total[22m
+[[1m[1;32mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.521] Sent 1000 of 1000 bytes in 00:00:00 (InfiniteGbps)[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.521] tx seqno=1036376014[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:00.521] State ESTABLISHED -> FIN_WAIT_1[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:01.548] earliest packet seqno=1036375014 rto=1 being rtxed[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:01.548] tx seqno=1036375014[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:01.576] State FIN_WAIT_1 -> FIN_WAIT_2 by check_ack:858 handle_accepted_seg:893 rx:616[22m
+[[1m[1;32mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:01.577] Got FIN![22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:01.577] State FIN_WAIT_2 -> TIME_WAIT by start_timer_timewait:942 handle_accepted_fin:821 handle_accepted_seg:906 rx:616[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:01.577] tx seqno=1036376015[22m
+[[1m[1;36mtcpip.tcp_socket_manager[0m] [1m[00:00:01.587] Removed socket <tcpip.tcp_sockets.Socket object at 0x7f439186a7f0>[22m
+[[1m[1;32ms8_t2                  [0m] [1m[00:00:05] check 0: payload correctly sent: OK[22m
+[[1m[1;32ms8_t2                  [0m] [1m[00:00:05] check 1: 1 retransmission: OK[22m
+[[1m[1;32ms8_t2                  [0m] [1m[00:00:05] All checks passed, test PASSED[22m
+[[1m[1;32mcore                   [0m] [1m[00:00:05] Going down...[22m
+[[1m[1;36mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:31.578] State TIME_WAIT -> CLOSED by _delete_tcb:126 check_timer_timewait:951 _do_timers:443[22m
+[[1m[1;36mtcpip.tcp_socket_manager[0m] [1m[00:00:31.578] Removed socket <cs168p2.student_socket.StudentUSocket object at 0x7f439186fd90>[22m
+[[1m[1;32mcs168p2.student_socket.10.0.0.1:58292<->10.255.255.1:1000[0m] [1m[00:00:31.578] Deleting TCB[22m
+[[1m[1;32mcore                   [0m] [1m[00:00:31.578] Down.[22m
