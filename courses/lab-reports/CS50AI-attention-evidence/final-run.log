@@ -1,0 +1,777 @@
+bert	Set up job	﻿2026-12-03T14:29:55.9981667Z Current runner version: '2.338.2'
+bert	Set up job	2026-12-03T14:29:56.0003351Z ##[group]Runner Image Provisioner
+bert	Set up job	2026-12-03T14:29:56.0003945Z Hosted Compute Agent
+bert	Set up job	2026-12-03T14:29:56.0004410Z Version: 20261111.635
+bert	Set up job	2026-12-03T14:29:56.0004900Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+bert	Set up job	2026-12-03T14:29:56.0005399Z Build Date: 2026-11-11T01:49:01Z
+bert	Set up job	2026-12-03T14:29:56.0005873Z Worker ID: {009b9d86-7036-4231-9049-c2bc3405f00d}
+bert	Set up job	2026-12-03T14:29:56.0006323Z Region: northcentralus
+bert	Set up job	2026-12-03T14:29:56.0006685Z Cloud: Azure
+bert	Set up job	2026-12-03T14:29:56.0007085Z ##[endgroup]
+bert	Set up job	2026-12-03T14:29:56.0007976Z ##[group]Operating System
+bert	Set up job	2026-12-03T14:29:56.0008607Z Ubuntu
+bert	Set up job	2026-12-03T14:29:56.0008974Z 24.04.5
+bert	Set up job	2026-12-03T14:29:56.0009325Z LTS
+bert	Set up job	2026-12-03T14:29:56.0009728Z ##[endgroup]
+bert	Set up job	2026-12-03T14:29:56.0010117Z ##[group]Runner Image
+bert	Set up job	2026-12-03T14:29:56.0010536Z Image: ubuntu-24.04
+bert	Set up job	2026-12-03T14:29:56.0010923Z Version: 20261129.29.1
+bert	Set up job	2026-12-03T14:29:56.0011576Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+bert	Set up job	2026-12-03T14:29:56.0012741Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+bert	Set up job	2026-12-03T14:29:56.0013734Z ##[endgroup]
+bert	Set up job	2026-12-03T14:29:56.0014530Z ##[group]GITHUB_TOKEN Permissions
+bert	Set up job	2026-12-03T14:29:56.0015901Z Contents: read
+bert	Set up job	2026-12-03T14:29:56.0016328Z Metadata: read
+bert	Set up job	2026-12-03T14:29:56.0016693Z Packages: read
+bert	Set up job	2026-12-03T14:29:56.0017098Z ##[endgroup]
+bert	Set up job	2026-12-03T14:29:56.0019071Z Secret source: Actions
+bert	Set up job	2026-12-03T14:29:56.0019739Z Cache mode: write
+bert	Set up job	2026-12-03T14:29:56.0020337Z Prepare workflow directory
+bert	Set up job	2026-12-03T14:29:56.0283476Z Prepare all required actions
+bert	Set up job	2026-12-03T14:29:56.0348280Z Getting action download info
+bert	Set up job	2026-12-03T14:29:56.3790268Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+bert	Set up job	2026-12-03T14:29:56.4935117Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+bert	Set up job	2026-12-03T14:29:56.6787563Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+bert	Set up job	2026-12-03T14:29:56.8917673Z Complete job name: bert
+bert	Run actions/checkout@v4	﻿2026-12-03T14:29:56.9513063Z ##[group]Run actions/checkout@v4
+bert	Run actions/checkout@v4	2026-12-03T14:29:56.9513562Z with:
+bert	Run actions/checkout@v4	2026-12-03T14:29:56.9513828Z   repository: edidada/cs50ai-projects
+bert	Run actions/checkout@v4	2026-12-03T14:29:56.9515978Z   token: ***
+bert	Run actions/checkout@v4	2026-12-03T14:29:56.9516221Z   ssh-strict: true
+bert	Run actions/checkout@v4	2026-12-03T14:29:56.9516470Z   ssh-user: git
+bert	Run actions/checkout@v4	2026-12-03T14:29:56.9516719Z   persist-credentials: true
+bert	Run actions/checkout@v4	2026-12-03T14:29:56.9516992Z   clean: true
+bert	Run actions/checkout@v4	2026-12-03T14:29:56.9517246Z   sparse-checkout-cone-mode: true
+bert	Run actions/checkout@v4	2026-12-03T14:29:56.9517545Z   fetch-depth: 1
+bert	Run actions/checkout@v4	2026-12-03T14:29:56.9517788Z   fetch-tags: false
+bert	Run actions/checkout@v4	2026-12-03T14:29:56.9518042Z   show-progress: true
+bert	Run actions/checkout@v4	2026-12-03T14:29:56.9518421Z   lfs: false
+bert	Run actions/checkout@v4	2026-12-03T14:29:56.9518658Z   submodules: false
+bert	Run actions/checkout@v4	2026-12-03T14:29:56.9518942Z   set-safe-directory: true
+bert	Run actions/checkout@v4	2026-12-03T14:29:56.9519233Z   allow-unsafe-pr-checkout: false
+bert	Run actions/checkout@v4	2026-12-03T14:29:56.9519604Z env:
+bert	Run actions/checkout@v4	2026-12-03T14:29:56.9519845Z   TF_USE_LEGACY_KERAS: 1
+bert	Run actions/checkout@v4	2026-12-03T14:29:56.9520146Z   TF_CPP_MIN_LOG_LEVEL: 2
+bert	Run actions/checkout@v4	2026-12-03T14:29:56.9520411Z   OMP_NUM_THREADS: 2
+bert	Run actions/checkout@v4	2026-12-03T14:29:56.9520670Z ##[endgroup]
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.1486761Z Syncing repository: edidada/cs50ai-projects
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.1488782Z ##[group]Getting Git version info
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.1489458Z Working directory is '/home/runner/work/cs50ai-projects/cs50ai-projects'
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.1490400Z [command]/usr/bin/git version
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.1564554Z git version 2.56.1
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.1579121Z ##[endgroup]
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.1591710Z Temporarily overriding HOME='/home/runner/work/_temp/ff448f7a-dbbf-435c-b3bb-dafb35ce5690' before making global git config changes
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.1593516Z Adding repository directory to the temporary git global config as a safe directory
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.1595705Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/cs50ai-projects/cs50ai-projects
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.1645822Z Deleting the contents of '/home/runner/work/cs50ai-projects/cs50ai-projects'
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.1649099Z ##[group]Initializing the repository
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.1653005Z [command]/usr/bin/git init /home/runner/work/cs50ai-projects/cs50ai-projects
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.1762096Z hint: Using 'master' as the name for the initial branch. This default branch name
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.1763306Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.1764277Z hint: to use in all of your new repositories, which will suppress this warning,
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.1765060Z hint: call:
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.1765506Z hint:
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.1765998Z hint: 	git config --global init.defaultBranch <name>
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.1766468Z hint:
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.1766797Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.1767319Z hint: 'development'. The just-created branch can be renamed via this command:
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.1767733Z hint:
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.1767999Z hint: 	git branch -m <name>
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.1768523Z hint:
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.1768876Z hint: Disable this message with "git config set advice.defaultBranchName false"
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.1770163Z Initialized empty Git repository in /home/runner/work/cs50ai-projects/cs50ai-projects/.git/
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.1780890Z [command]/usr/bin/git remote add origin https://github.com/edidada/cs50ai-projects
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.1841297Z ##[endgroup]
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.1842310Z ##[group]Disabling automatic garbage collection
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.1844315Z [command]/usr/bin/git config --local gc.auto 0
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.1884533Z ##[endgroup]
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.1885397Z ##[group]Setting up auth
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.1893262Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.1936100Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.2276787Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.2315814Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.2521667Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.2564363Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.2766839Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.2814178Z ##[endgroup]
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.2815020Z ##[group]Fetching the repository
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.2824326Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +b5564d0d10e9e0f483e7e4128cfb9004b403a1c5:refs/remotes/origin/edidada/attention
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.8349335Z From https://github.com/edidada/cs50ai-projects
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.8351372Z  * [new ref]         b5564d0d10e9e0f483e7e4128cfb9004b403a1c5 -> origin/edidada/attention
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.8355215Z ##[endgroup]
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.8356472Z ##[group]Determining the checkout info
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.8359956Z ##[endgroup]
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.8360667Z [command]/usr/bin/git sparse-checkout disable
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.8421399Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.8464067Z ##[group]Checking out the ref
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.8465686Z [command]/usr/bin/git checkout --progress --force -B edidada/attention refs/remotes/origin/edidada/attention
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.8674683Z Switched to a new branch 'edidada/attention'
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.8676456Z branch 'edidada/attention' set up to track 'origin/edidada/attention'.
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.8684830Z ##[endgroup]
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.8731603Z [command]/usr/bin/git log -1 --format=%H
+bert	Run actions/checkout@v4	2026-12-03T14:29:57.8764093Z b5564d0d10e9e0f483e7e4128cfb9004b403a1c5
+bert	Run actions/setup-python@v5	﻿2026-12-03T14:29:57.9051084Z ##[group]Run actions/setup-python@v5
+bert	Run actions/setup-python@v5	2026-12-03T14:29:57.9051866Z with:
+bert	Run actions/setup-python@v5	2026-12-03T14:29:57.9052407Z   python-version: 3.12
+bert	Run actions/setup-python@v5	2026-12-03T14:29:57.9053027Z   check-latest: false
+bert	Run actions/setup-python@v5	2026-12-03T14:29:57.9127492Z   token: ***
+bert	Run actions/setup-python@v5	2026-12-03T14:29:57.9128680Z   update-environment: true
+bert	Run actions/setup-python@v5	2026-12-03T14:29:57.9129680Z   allow-prereleases: false
+bert	Run actions/setup-python@v5	2026-12-03T14:29:57.9130642Z   freethreaded: false
+bert	Run actions/setup-python@v5	2026-12-03T14:29:57.9131496Z env:
+bert	Run actions/setup-python@v5	2026-12-03T14:29:57.9132267Z   TF_USE_LEGACY_KERAS: 1
+bert	Run actions/setup-python@v5	2026-12-03T14:29:57.9133190Z   TF_CPP_MIN_LOG_LEVEL: 2
+bert	Run actions/setup-python@v5	2026-12-03T14:29:57.9133873Z   OMP_NUM_THREADS: 2
+bert	Run actions/setup-python@v5	2026-12-03T14:29:57.9134437Z ##[endgroup]
+bert	Run actions/setup-python@v5	2026-12-03T14:29:58.0130159Z ##[group]Installed versions
+bert	Run actions/setup-python@v5	2026-12-03T14:29:58.0743714Z (node:2099) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+bert	Run actions/setup-python@v5	2026-12-03T14:29:58.0746290Z (Use `node --trace-deprecation ...` to show where the warning was created)
+bert	Run actions/setup-python@v5	2026-12-03T14:29:58.0747868Z Successfully set up CPython (3.12.16)
+bert	Run actions/setup-python@v5	2026-12-03T14:29:58.0749574Z ##[endgroup]
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	﻿2026-12-03T14:29:58.0951900Z ##[group]Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:29:58.0954154Z ^[[36;1mpython -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3^[[0m
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:29:58.1089218Z shell: /usr/bin/bash -e {0}
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:29:58.1089976Z env:
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:29:58.1090499Z   TF_USE_LEGACY_KERAS: 1
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:29:58.1091115Z   TF_CPP_MIN_LOG_LEVEL: 2
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:29:58.1091713Z   OMP_NUM_THREADS: 2
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:29:58.1092417Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:29:58.1093494Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:29:58.1094596Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:29:58.1095593Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:29:58.1096624Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:29:58.1097668Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:29:58.1098606Z ##[endgroup]
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:03.1232437Z Collecting tensorflow-cpu==2.16.2
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:03.1929558Z   Downloading tensorflow_cpu-2.16.2-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.2 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:03.2064092Z Collecting tf-keras==2.16.0
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:03.2102479Z   Downloading tf_keras-2.16.0-py3-none-any.whl.metadata (1.6 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:03.2335726Z Collecting transformers==4.44.2
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:03.2370646Z   Downloading transformers-4.44.2-py3-none-any.whl.metadata (43 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:03.5218555Z Collecting pillow==11.1.0
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:03.5250186Z   Downloading pillow-11.1.0-cp312-cp312-manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:03.7534547Z Collecting check50==3.5.1
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:03.7569418Z   Downloading check50-3.5.1-py3-none-any.whl.metadata (1.8 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:04.0829302Z Collecting lib50==3.2.3
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:04.0865712Z   Downloading lib50-3.2.3-py3-none-any.whl.metadata (1.2 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:04.0963906Z Collecting absl-py>=1.0.0 (from tensorflow-cpu==2.16.2)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:04.0991444Z   Downloading absl_py-2.5.1-py3-none-any.whl.metadata (3.3 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:04.1081460Z Collecting astunparse>=1.6.0 (from tensorflow-cpu==2.16.2)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:04.1109072Z   Downloading astunparse-1.6.3-py2.py3-none-any.whl.metadata (4.4 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:04.1195154Z Collecting flatbuffers>=23.5.26 (from tensorflow-cpu==2.16.2)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:04.1221130Z   Downloading flatbuffers-25.12.19-py2.py3-none-any.whl.metadata (1.0 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:04.1313670Z Collecting gast!=0.5.0,!=0.5.1,!=0.5.2,>=0.2.1 (from tensorflow-cpu==2.16.2)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:04.1340718Z   Downloading gast-0.7.0-py3-none-any.whl.metadata (1.5 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:04.1440437Z Collecting google-pasta>=0.1.1 (from tensorflow-cpu==2.16.2)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:04.1469256Z   Downloading google_pasta-0.2.0-py3-none-any.whl.metadata (814 bytes)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:04.1694032Z Collecting h5py>=3.10.0 (from tensorflow-cpu==2.16.2)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:04.1732354Z   Downloading h5py-3.16.0-cp312-cp312-manylinux_2_28_x86_64.whl.metadata (3.0 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:04.1838592Z Collecting libclang>=13.0.0 (from tensorflow-cpu==2.16.2)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:04.1868888Z   Downloading libclang-18.1.1-py2.py3-none-manylinux2010_x86_64.whl.metadata (5.2 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:04.2048966Z Collecting ml-dtypes~=0.3.1 (from tensorflow-cpu==2.16.2)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:04.2092330Z   Downloading ml_dtypes-0.3.2-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (20 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:04.2206150Z Collecting opt-einsum>=2.3.2 (from tensorflow-cpu==2.16.2)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:04.2234136Z   Downloading opt_einsum-3.4.0-py3-none-any.whl.metadata (6.3 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:04.2347918Z Collecting packaging (from tensorflow-cpu==2.16.2)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:04.2378456Z   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:04.3166738Z Collecting protobuf!=4.21.0,!=4.21.1,!=4.21.2,!=4.21.3,!=4.21.4,!=4.21.5,<5.0.0dev,>=3.20.3 (from tensorflow-cpu==2.16.2)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:04.3196929Z   Downloading protobuf-4.25.9-cp37-abi3-manylinux2014_x86_64.whl.metadata (541 bytes)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:04.3329859Z Collecting requests<3,>=2.21.0 (from tensorflow-cpu==2.16.2)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:04.3357045Z   Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:04.3871846Z Collecting setuptools (from tensorflow-cpu==2.16.2)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:04.3950421Z   Downloading setuptools-84.2.1-py3-none-any.whl.metadata (6.6 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:04.4059187Z Collecting six>=1.12.0 (from tensorflow-cpu==2.16.2)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:04.4086343Z   Downloading six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:04.4162210Z Collecting termcolor>=1.1.0 (from tensorflow-cpu==2.16.2)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:04.4187774Z   Downloading termcolor-3.3.0-py3-none-any.whl.metadata (6.5 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:04.4295180Z Collecting typing-extensions>=3.6.6 (from tensorflow-cpu==2.16.2)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:04.4321190Z   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:04.6460152Z Collecting wrapt>=1.11.0 (from tensorflow-cpu==2.16.2)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:04.6494334Z   Downloading wrapt-2.5.2-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (7.6 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:04.9718767Z Collecting grpcio<2.0,>=1.24.3 (from tensorflow-cpu==2.16.2)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:04.9752507Z   Downloading grpcio-1.86.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (3.8 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:04.9913076Z Collecting tensorboard<2.17,>=2.16 (from tensorflow-cpu==2.16.2)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:05.0017193Z   Downloading tensorboard-2.16.2-py3-none-any.whl.metadata (1.6 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:05.0157701Z Collecting keras>=3.0.0 (from tensorflow-cpu==2.16.2)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:05.0197235Z   Downloading keras-3.15.1-py3-none-any.whl.metadata (6.4 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:05.1276814Z Collecting numpy<2.0.0,>=1.26.0 (from tensorflow-cpu==2.16.2)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:05.1348962Z   Downloading numpy-1.26.4-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (61 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:05.1945886Z Collecting tensorflow<2.17,>=2.16 (from tf-keras==2.16.0)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:05.2000742Z   Downloading tensorflow-2.16.2-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.2 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:05.2167177Z Collecting filelock (from transformers==4.44.2)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:05.2196132Z   Downloading filelock-4.3.2-py3-none-any.whl.metadata (2.3 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:05.2443690Z Collecting huggingface-hub<1.0,>=0.23.2 (from transformers==4.44.2)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:05.2475550Z   Downloading huggingface_hub-0.36.2-py3-none-any.whl.metadata (15 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:05.2795651Z Collecting pyyaml>=5.1 (from transformers==4.44.2)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:05.2828433Z   Downloading pyyaml-6.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:05.5799126Z Collecting regex!=2019.12.17 (from transformers==4.44.2)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:05.5829032Z   Downloading regex-2026.12.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (40 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:05.6502588Z Collecting safetensors>=0.4.1 (from transformers==4.44.2)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:05.6532374Z   Downloading safetensors-0.8.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.2 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:05.7327118Z Collecting tokenizers<0.20,>=0.19 (from transformers==4.44.2)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:05.7362222Z   Downloading tokenizers-0.19.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (6.7 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:05.7557851Z Collecting tqdm>=4.27 (from transformers==4.44.2)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:05.7588325Z   Downloading tqdm-4.70.1-py3-none-any.whl.metadata (57 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:05.7729638Z Collecting attrs>=18 (from check50==3.5.1)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:05.7756717Z   Downloading attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:05.7870165Z Collecting beautifulsoup4>=0 (from check50==3.5.1)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:05.7898855Z   Downloading beautifulsoup4-4.15.0-py3-none-any.whl.metadata (3.8 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:05.7988507Z Collecting pexpect>=4.6 (from check50==3.5.1)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:05.8015602Z   Downloading pexpect-4.9.0-py2.py3-none-any.whl.metadata (2.5 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:05.8131769Z Collecting jinja2>=2.10 (from check50==3.5.1)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:05.8158576Z   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:05.8208784Z Collecting termcolor>=1.1.0 (from tensorflow-cpu==2.16.2)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:05.8239338Z   Downloading termcolor-1.1.0.tar.gz (3.9 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:05.8378987Z   Installing build dependencies: started
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:07.0720822Z   Installing build dependencies: finished with status 'done'
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:07.0725504Z   Getting requirements to build wheel: started
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:07.4610828Z   Getting requirements to build wheel: finished with status 'done'
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:07.4620656Z   Preparing metadata (pyproject.toml): started
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:07.6193240Z   Preparing metadata (pyproject.toml): finished with status 'done'
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:07.7345601Z Collecting jellyfish<2,>=1 (from lib50==3.2.3)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:07.7383402Z   Downloading jellyfish-1.3.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (661 bytes)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:07.8491420Z Collecting cryptography>=2.7 (from lib50==3.2.3)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:07.8521795Z   Downloading cryptography-51.0.0-cp311-abi3-manylinux_2_34_x86_64.whl.metadata (4.5 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:07.8711866Z Collecting fsspec>=2023.5.0 (from huggingface-hub<1.0,>=0.23.2->transformers==4.44.2)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:07.8741481Z   Downloading fsspec-2026.9.0-py3-none-any.whl.metadata (10 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:07.9090805Z Collecting hf-xet<2.0.0,>=1.1.3 (from huggingface-hub<1.0,>=0.23.2->transformers==4.44.2)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:07.9120499Z   Downloading hf_xet-1.8.0-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (4.9 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:07.9281134Z Collecting ptyprocess>=0.5 (from pexpect>=4.6->check50==3.5.1)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:07.9308050Z   Downloading ptyprocess-0.7.0-py2.py3-none-any.whl.metadata (1.3 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:08.0103004Z Collecting charset_normalizer<4,>=2 (from requests<3,>=2.21.0->tensorflow-cpu==2.16.2)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:08.0133740Z   Downloading charset_normalizer-3.5.3-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:08.0247304Z Collecting idna<4,>=2.5 (from requests<3,>=2.21.0->tensorflow-cpu==2.16.2)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:08.0276773Z   Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:08.0415094Z Collecting urllib3<3,>=1.26 (from requests<3,>=2.21.0->tensorflow-cpu==2.16.2)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:08.0443668Z   Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:08.0667376Z Collecting certifi>=2023.5.7 (from requests<3,>=2.21.0->tensorflow-cpu==2.16.2)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:08.0696084Z   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:08.0849900Z Collecting markdown>=2.6.8 (from tensorboard<2.17,>=2.16->tensorflow-cpu==2.16.2)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:08.0876025Z   Downloading markdown-3.11.4-py3-none-any.whl.metadata (5.1 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:08.1109111Z Collecting tensorboard-data-server<0.8.0,>=0.7.0 (from tensorboard<2.17,>=2.16->tensorflow-cpu==2.16.2)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:08.1136068Z   Downloading tensorboard_data_server-0.7.2-py3-none-manylinux_2_31_x86_64.whl.metadata (1.1 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:08.1257764Z Collecting werkzeug>=1.0.1 (from tensorboard<2.17,>=2.16->tensorflow-cpu==2.16.2)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:08.1304470Z   Downloading werkzeug-3.1.9-py3-none-any.whl.metadata (4.1 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:08.1516993Z Collecting wheel<1.0,>=0.23.0 (from astunparse>=1.6.0->tensorflow-cpu==2.16.2)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:08.1546565Z   Downloading wheel-0.48.0-py3-none-any.whl.metadata (2.3 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:08.1692539Z Collecting soupsieve>=1.6.1 (from beautifulsoup4>=0->check50==3.5.1)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:08.1720901Z   Downloading soupsieve-4.1.4-py3-none-any.whl.metadata (4.4 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:08.2355524Z Collecting cffi>=2.0.0 (from cryptography>=2.7->lib50==3.2.3)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:08.2387173Z   Downloading cffi-2.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.5 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:08.2480971Z Collecting pycparser (from cffi>=2.0.0->cryptography>=2.7->lib50==3.2.3)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:08.2508745Z   Downloading pycparser-3.12-py3-none-any.whl.metadata (9.7 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:08.3047939Z Collecting MarkupSafe>=2.0 (from jinja2>=2.10->check50==3.5.1)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:08.3077992Z   Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:08.4131022Z Collecting rich (from keras>=3.0.0->tensorflow-cpu==2.16.2)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:08.4163611Z   Downloading rich-15.0.0-py3-none-any.whl.metadata (18 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:08.4274167Z Collecting namex (from keras>=3.0.0->tensorflow-cpu==2.16.2)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:08.4302622Z   Downloading namex-0.1.0-py3-none-any.whl.metadata (322 bytes)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:08.4842332Z Collecting optree (from keras>=3.0.0->tensorflow-cpu==2.16.2)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:08.4874575Z   Downloading optree-0.20.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (32 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:08.5088526Z Collecting markdown-it-py>=2.2.0 (from rich->keras>=3.0.0->tensorflow-cpu==2.16.2)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:08.5119021Z   Downloading markdown_it_py-4.3.0-py3-none-any.whl.metadata (7.9 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:08.5251300Z Collecting pygments<3.0.0,>=2.13.0 (from rich->keras>=3.0.0->tensorflow-cpu==2.16.2)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:08.5284132Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:08.5373588Z Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich->keras>=3.0.0->tensorflow-cpu==2.16.2)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:08.5400571Z   Downloading mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:08.5482669Z Downloading tensorflow_cpu-2.16.2-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (214.2 MB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:10.3880365Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 214.2/214.2 MB 116.7 MB/s  0:00:01
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:10.3928293Z Downloading tf_keras-2.16.0-py3-none-any.whl (1.7 MB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:10.4005255Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.7/1.7 MB 262.0 MB/s  0:00:00
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:10.4052117Z Downloading transformers-4.44.2-py3-none-any.whl (9.5 MB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:10.4753845Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.5/9.5 MB 135.6 MB/s  0:00:00
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:10.4788592Z Downloading pillow-11.1.0-cp312-cp312-manylinux_2_28_x86_64.whl (4.5 MB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:10.5097760Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.5/4.5 MB 147.1 MB/s  0:00:00
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:10.5133844Z Downloading check50-3.5.1-py3-none-any.whl (43 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:10.5183665Z Downloading lib50-3.2.3-py3-none-any.whl (48 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:10.5228767Z Downloading grpcio-1.86.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (7.4 MB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:10.5912244Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.4/7.4 MB 107.9 MB/s  0:00:00
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:10.5945117Z Downloading huggingface_hub-0.36.2-py3-none-any.whl (566 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:10.5989300Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 566.4/566.4 kB 110.5 MB/s  0:00:00
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:10.6021172Z Downloading hf_xet-1.8.0-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (4.3 MB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:10.6332631Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.3/4.3 MB 138.9 MB/s  0:00:00
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:10.6368896Z Downloading jellyfish-1.3.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (356 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:10.6432950Z Downloading ml_dtypes-0.3.2-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (2.2 MB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:10.6596862Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.2/2.2 MB 132.8 MB/s  0:00:00
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:10.6627568Z Downloading numpy-1.26.4-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (18.0 MB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:10.8057024Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 18.0/18.0 MB 125.4 MB/s  0:00:00
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:10.8087983Z Downloading pexpect-4.9.0-py2.py3-none-any.whl (63 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:10.8133423Z Downloading protobuf-4.25.9-cp37-abi3-manylinux2014_x86_64.whl (295 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:10.8182560Z Downloading pyyaml-6.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (849 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:10.8224556Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 849.2/849.2 kB 215.6 MB/s  0:00:00
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:10.8252928Z Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:10.8296089Z Downloading charset_normalizer-3.5.3-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (257 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:10.8339897Z Downloading idna-3.20-py3-none-any.whl (69 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:10.8394515Z Downloading tensorboard-2.16.2-py3-none-any.whl (5.5 MB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:10.8739013Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.5/5.5 MB 165.7 MB/s  0:00:00
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:10.8771205Z Downloading tensorboard_data_server-0.7.2-py3-none-manylinux_2_31_x86_64.whl (6.6 MB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:10.9141697Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.6/6.6 MB 180.2 MB/s  0:00:00
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:10.9182622Z Downloading tensorflow-2.16.2-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (590.8 MB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.3807317Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 590.8/590.8 MB 47.8 MB/s  0:00:06
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.3843267Z Downloading tokenizers-0.19.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.6 MB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.4093705Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.6/3.6 MB 154.2 MB/s  0:00:00
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.4127522Z Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.4204493Z Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.4253841Z Downloading absl_py-2.5.1-py3-none-any.whl (137 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.4300689Z Downloading astunparse-1.6.3-py2.py3-none-any.whl (12 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.4343101Z Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.4383026Z Downloading wheel-0.48.0-py3-none-any.whl (33 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.4422533Z Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.4463883Z Downloading beautifulsoup4-4.15.0-py3-none-any.whl (109 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.4511715Z Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.4553266Z Downloading cryptography-51.0.0-cp311-abi3-manylinux_2_34_x86_64.whl (4.9 MB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.4863177Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.9/4.9 MB 159.9 MB/s  0:00:00
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.4894521Z Downloading cffi-2.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (221 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.4974364Z Downloading flatbuffers-25.12.19-py2.py3-none-any.whl (26 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.5019535Z Downloading fsspec-2026.9.0-py3-none-any.whl (221 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.5070349Z Downloading gast-0.7.0-py3-none-any.whl (22 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.5110573Z Downloading google_pasta-0.2.0-py3-none-any.whl (57 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.5190310Z Downloading h5py-3.16.0-cp312-cp312-manylinux_2_28_x86_64.whl (5.4 MB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.5869344Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.4/5.4 MB 78.5 MB/s  0:00:00
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.5901364Z Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.5944746Z Downloading keras-3.15.1-py3-none-any.whl (2.4 MB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.6151504Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.4/2.4 MB 112.8 MB/s  0:00:00
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.6187595Z Downloading libclang-18.1.1-py2.py3-none-manylinux2010_x86_64.whl (24.5 MB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.8259271Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 24.5/24.5 MB 118.1 MB/s  0:00:00
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.8287776Z Downloading markdown-3.11.4-py3-none-any.whl (119 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.8333792Z Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.8376885Z Downloading opt_einsum-3.4.0-py3-none-any.whl (71 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.8421603Z Downloading packaging-26.4-py3-none-any.whl (140 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.8466400Z Downloading ptyprocess-0.7.0-py2.py3-none-any.whl (13 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.8507005Z Downloading regex-2026.12.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (821 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.8554886Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 821.9/821.9 kB 185.4 MB/s  0:00:00
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.8581798Z Downloading safetensors-0.8.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (516 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.8615166Z Using cached setuptools-84.2.1-py3-none-any.whl (876 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.8647814Z Downloading soupsieve-4.1.4-py3-none-any.whl (62 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.8689056Z Downloading tqdm-4.70.1-py3-none-any.whl (80 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.8735155Z Downloading werkzeug-3.1.9-py3-none-any.whl (228 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.8779763Z Downloading wrapt-2.5.2-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (250 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.8824380Z Downloading filelock-4.3.2-py3-none-any.whl (244 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.8872253Z Downloading namex-0.1.0-py3-none-any.whl (5.9 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.8909669Z Downloading optree-0.20.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (488 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.8978610Z Downloading pycparser-3.12-py3-none-any.whl (62 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.9027246Z Downloading rich-15.0.0-py3-none-any.whl (310 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.9082053Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.9135332Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 282.5 MB/s  0:00:00
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.9165176Z Downloading markdown_it_py-4.3.0-py3-none-any.whl (96 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:17.9207487Z Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:18.6984927Z Building wheels for collected packages: termcolor
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:18.6991781Z   Building wheel for termcolor (pyproject.toml): started
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:18.8528844Z   Building wheel for termcolor (pyproject.toml): finished with status 'done'
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:18.8534054Z   Created wheel for termcolor: filename=termcolor-1.1.0-py3-none-any.whl size=4902 sha256=e22b76ec7d53aedfb5e89894be2ce533cecb84fba2b2f6b5a6ddca0ef3e30a35
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:18.8535268Z   Stored in directory: /home/runner/.cache/pip/wheels/98/c1/20/700ac571eff732b51b81f9274796d96652d71fa5d7e8b32473
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:18.8548408Z Successfully built termcolor
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:19.0613144Z Installing collected packages: termcolor, ptyprocess, namex, libclang, flatbuffers, wrapt, urllib3, typing-extensions, tqdm, tensorboard-data-server, soupsieve, six, setuptools, safetensors, regex, pyyaml, pygments, pycparser, protobuf, pillow, pexpect, packaging, opt-einsum, numpy, mdurl, MarkupSafe, markdown, jellyfish, idna, hf-xet, gast, fsspec, filelock, charset_normalizer, certifi, attrs, absl-py, wheel, werkzeug, requests, optree, ml-dtypes, markdown-it-py, jinja2, h5py, grpcio, google-pasta, cffi, beautifulsoup4, tensorboard, rich, huggingface-hub, cryptography, astunparse, tokenizers, lib50, keras, transformers, tensorflow-cpu, tensorflow, check50, tf-keras
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:48.9382435Z 
+bert	Run python -m pip install tensorflow-cpu==2.16.2 tf-keras==2.16.0 transformers==4.44.2 pillow==11.1.0 check50==3.5.1 lib50==3.2.3	2026-12-03T14:30:48.9411660Z Successfully installed MarkupSafe-3.0.4 absl-py-2.5.1 astunparse-1.6.3 attrs-26.1.0 beautifulsoup4-4.15.0 certifi-2026.11.20 cffi-2.1.1 charset_normalizer-3.5.3 check50-3.5.1 cryptography-51.0.0 filelock-4.3.2 flatbuffers-25.12.19 fsspec-2026.9.0 gast-0.7.0 google-pasta-0.2.0 grpcio-1.86.0 h5py-3.16.0 hf-xet-1.8.0 huggingface-hub-0.36.2 idna-3.20 jellyfish-1.3.0 jinja2-3.1.6 keras-3.15.1 lib50-3.2.3 libclang-18.1.1 markdown-3.11.4 markdown-it-py-4.3.0 mdurl-0.1.2 ml-dtypes-0.3.2 namex-0.1.0 numpy-1.26.4 opt-einsum-3.4.0 optree-0.20.0 packaging-26.4 pexpect-4.9.0 pillow-11.1.0 protobuf-4.25.9 ptyprocess-0.7.0 pycparser-3.12 pygments-2.21.0 pyyaml-6.0.4 regex-2026.12.2 requests-2.34.2 rich-15.0.0 safetensors-0.8.0 setuptools-84.2.1 six-1.17.0 soupsieve-4.1.4 tensorboard-2.16.2 tensorboard-data-server-0.7.2 tensorflow-2.16.2 tensorflow-cpu-2.16.2 termcolor-1.1.0 tf-keras-2.16.0 tokenizers-0.19.1 tqdm-4.70.1 transformers-4.44.2 typing-extensions-4.16.0 urllib3-2.8.0 werkzeug-3.1.9 wheel-0.48.0 wrapt-2.5.2
+bert	Original checks	﻿2026-12-03T14:30:49.4735220Z ##[group]Run set -o pipefail
+bert	Original checks	2026-12-03T14:30:49.4735483Z ^[[36;1mset -o pipefail^[[0m
+bert	Original checks	2026-12-03T14:30:49.4735624Z ^[[36;1mmkdir ../results^[[0m
+bert	Original checks	2026-12-03T14:30:49.4735822Z ^[[36;1mcheck50 --dev . --output json 2>&1 | tee ../results/check50.json^[[0m
+bert	Original checks	2026-12-03T14:30:49.4736073Z ^[[36;1mpython -m pip freeze > ../results/environment.txt^[[0m
+bert	Original checks	2026-12-03T14:30:49.4773099Z shell: /usr/bin/bash -e {0}
+bert	Original checks	2026-12-03T14:30:49.4773265Z env:
+bert	Original checks	2026-12-03T14:30:49.4773393Z   TF_USE_LEGACY_KERAS: 1
+bert	Original checks	2026-12-03T14:30:49.4773533Z   TF_CPP_MIN_LOG_LEVEL: 2
+bert	Original checks	2026-12-03T14:30:49.4773667Z   OMP_NUM_THREADS: 2
+bert	Original checks	2026-12-03T14:30:49.4773832Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+bert	Original checks	2026-12-03T14:30:49.4774081Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+bert	Original checks	2026-12-03T14:30:49.4774348Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+bert	Original checks	2026-12-03T14:30:49.4774566Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+bert	Original checks	2026-12-03T14:30:49.4774785Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+bert	Original checks	2026-12-03T14:30:49.4775052Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+bert	Original checks	2026-12-03T14:30:49.4775236Z ##[endgroup]
+bert	Original checks	2026-12-03T14:30:50.3481793Z 2026-12-03 14:30:50.347879: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:479] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+bert	Original checks	2026-12-03T14:30:50.3625501Z 2026-12-03 14:30:50.362300: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:10575] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+bert	Original checks	2026-12-03T14:30:50.3627303Z 2026-12-03 14:30:50.362340: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1442] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+bert	Original checks	2026-12-03T14:30:53.0701779Z {
+bert	Original checks	2026-12-03T14:30:53.0702148Z     "slug": ".",
+bert	Original checks	2026-12-03T14:30:53.0702385Z     "results": [
+bert	Original checks	2026-12-03T14:30:53.0702599Z         {
+bert	Original checks	2026-12-03T14:30:53.0702797Z             "name": "exists",
+bert	Original checks	2026-12-03T14:30:53.0703063Z             "description": "mask.py exists",
+bert	Original checks	2026-12-03T14:30:53.0703330Z             "passed": true,
+bert	Original checks	2026-12-03T14:30:53.0703536Z             "log": [
+bert	Original checks	2026-12-03T14:30:53.0703747Z                 "checking that mask.py exists..."
+bert	Original checks	2026-12-03T14:30:53.0704002Z             ],
+bert	Original checks	2026-12-03T14:30:53.0704180Z             "cause": null,
+bert	Original checks	2026-12-03T14:30:53.0704378Z             "data": {},
+bert	Original checks	2026-12-03T14:30:53.0704585Z             "dependency": null
+bert	Original checks	2026-12-03T14:30:53.0704794Z         },
+bert	Original checks	2026-12-03T14:30:53.0704958Z         {
+bert	Original checks	2026-12-03T14:30:53.0705124Z             "name": "imports",
+bert	Original checks	2026-12-03T14:30:53.0705364Z             "description": "mask.py imports",
+bert	Original checks	2026-12-03T14:30:53.0705646Z             "passed": true,
+bert	Original checks	2026-12-03T14:30:53.0705854Z             "log": [
+bert	Original checks	2026-12-03T14:30:53.0706071Z                 "checking that mask.py exists...",
+bert	Original checks	2026-12-03T14:30:53.0706354Z                 "importing mask.py..."
+bert	Original checks	2026-12-03T14:30:53.0706590Z             ],
+bert	Original checks	2026-12-03T14:30:53.0706772Z             "cause": null,
+bert	Original checks	2026-12-03T14:30:53.0706970Z             "data": {},
+bert	Original checks	2026-12-03T14:30:53.0707179Z             "dependency": "exists"
+bert	Original checks	2026-12-03T14:30:53.0707393Z         },
+bert	Original checks	2026-12-03T14:30:53.0707555Z         {
+bert	Original checks	2026-12-03T14:30:53.0707741Z             "name": "get_mask_token_index_0",
+bert	Original checks	2026-12-03T14:30:53.0708243Z             "description": "get_mask_token_index returns index in middle of sentence",
+bert	Original checks	2026-12-03T14:30:53.0708623Z             "passed": true,
+bert	Original checks	2026-12-03T14:30:53.0708824Z             "log": [
+bert	Original checks	2026-12-03T14:30:53.0709034Z                 "checking that mask.py exists...",
+bert	Original checks	2026-12-03T14:30:53.0709306Z                 "importing mask.py..."
+bert	Original checks	2026-12-03T14:30:53.0709542Z             ],
+bert	Original checks	2026-12-03T14:30:53.0709714Z             "cause": null,
+bert	Original checks	2026-12-03T14:30:53.0709915Z             "data": {},
+bert	Original checks	2026-12-03T14:30:53.0710125Z             "dependency": "imports"
+bert	Original checks	2026-12-03T14:30:53.0710348Z         },
+bert	Original checks	2026-12-03T14:30:53.0710506Z         {
+bert	Original checks	2026-12-03T14:30:53.0711085Z             "name": "get_mask_token_index_1",
+bert	Original checks	2026-12-03T14:30:53.0711449Z             "description": "get_mask_token_index returns index at start of sentence",
+bert	Original checks	2026-12-03T14:30:53.0711863Z             "passed": true,
+bert	Original checks	2026-12-03T14:30:53.0712065Z             "log": [
+bert	Original checks	2026-12-03T14:30:53.0712269Z                 "checking that mask.py exists...",
+bert	Original checks	2026-12-03T14:30:53.0712535Z                 "importing mask.py..."
+bert	Original checks	2026-12-03T14:30:53.0712762Z             ],
+bert	Original checks	2026-12-03T14:30:53.0712940Z             "cause": null,
+bert	Original checks	2026-12-03T14:30:53.0713138Z             "data": {},
+bert	Original checks	2026-12-03T14:30:53.0713345Z             "dependency": "imports"
+bert	Original checks	2026-12-03T14:30:53.0713562Z         },
+bert	Original checks	2026-12-03T14:30:53.0713731Z         {
+bert	Original checks	2026-12-03T14:30:53.0713913Z             "name": "get_mask_token_index_2",
+bert	Original checks	2026-12-03T14:30:53.0714283Z             "description": "get_mask_token_index returns None when mask token not present",
+bert	Original checks	2026-12-03T14:30:53.0714656Z             "passed": true,
+bert	Original checks	2026-12-03T14:30:53.0714858Z             "log": [
+bert	Original checks	2026-12-03T14:30:53.0715067Z                 "checking that mask.py exists...",
+bert	Original checks	2026-12-03T14:30:53.0715334Z                 "importing mask.py..."
+bert	Original checks	2026-12-03T14:30:53.0715562Z             ],
+bert	Original checks	2026-12-03T14:30:53.0715735Z             "cause": null,
+bert	Original checks	2026-12-03T14:30:53.0715930Z             "data": {},
+bert	Original checks	2026-12-03T14:30:53.0716132Z             "dependency": "imports"
+bert	Original checks	2026-12-03T14:30:53.0716346Z         },
+bert	Original checks	2026-12-03T14:30:53.0716510Z         {
+bert	Original checks	2026-12-03T14:30:53.0716695Z             "name": "get_mask_token_index_3",
+bert	Original checks	2026-12-03T14:30:53.0717041Z             "description": "get_mask_token_index handles different mask token ID",
+bert	Original checks	2026-12-03T14:30:53.0717432Z             "passed": true,
+bert	Original checks	2026-12-03T14:30:53.0718170Z             "log": [
+bert	Original checks	2026-12-03T14:30:53.0718377Z                 "checking that mask.py exists...",
+bert	Original checks	2026-12-03T14:30:53.0718637Z                 "importing mask.py..."
+bert	Original checks	2026-12-03T14:30:53.0718858Z             ],
+bert	Original checks	2026-12-03T14:30:53.0719028Z             "cause": null,
+bert	Original checks	2026-12-03T14:30:53.0719224Z             "data": {},
+bert	Original checks	2026-12-03T14:30:53.0719415Z             "dependency": "imports"
+bert	Original checks	2026-12-03T14:30:53.0719624Z         },
+bert	Original checks	2026-12-03T14:30:53.0719784Z         {
+bert	Original checks	2026-12-03T14:30:53.0719986Z             "name": "get_color_for_attention_score_0",
+bert	Original checks	2026-12-03T14:30:53.0720344Z             "description": "get_color_for_attention_score handles score of 0",
+bert	Original checks	2026-12-03T14:30:53.0720679Z             "passed": true,
+bert	Original checks	2026-12-03T14:30:53.0720878Z             "log": [
+bert	Original checks	2026-12-03T14:30:53.0721087Z                 "checking that mask.py exists...",
+bert	Original checks	2026-12-03T14:30:53.0721371Z                 "importing mask.py..."
+bert	Original checks	2026-12-03T14:30:53.0721594Z             ],
+bert	Original checks	2026-12-03T14:30:53.0721769Z             "cause": null,
+bert	Original checks	2026-12-03T14:30:53.0721982Z             "data": {},
+bert	Original checks	2026-12-03T14:30:53.0722183Z             "dependency": "imports"
+bert	Original checks	2026-12-03T14:30:53.0722410Z         },
+bert	Original checks	2026-12-03T14:30:53.0722575Z         {
+bert	Original checks	2026-12-03T14:30:53.0722780Z             "name": "get_color_for_attention_score_1",
+bert	Original checks	2026-12-03T14:30:53.0723146Z             "description": "get_color_for_attention_score handles score of 0.3",
+bert	Original checks	2026-12-03T14:30:53.0723501Z             "passed": true,
+bert	Original checks	2026-12-03T14:30:53.0723705Z             "log": [
+bert	Original checks	2026-12-03T14:30:53.0723916Z                 "checking that mask.py exists...",
+bert	Original checks	2026-12-03T14:30:53.0724193Z                 "importing mask.py..."
+bert	Original checks	2026-12-03T14:30:53.0724435Z             ],
+bert	Original checks	2026-12-03T14:30:53.0724622Z             "cause": null,
+bert	Original checks	2026-12-03T14:30:53.0724856Z             "data": {},
+bert	Original checks	2026-12-03T14:30:53.0725081Z             "dependency": "imports"
+bert	Original checks	2026-12-03T14:30:53.0725315Z         },
+bert	Original checks	2026-12-03T14:30:53.0725478Z         {
+bert	Original checks	2026-12-03T14:30:53.0725677Z             "name": "get_color_for_attention_score_2",
+bert	Original checks	2026-12-03T14:30:53.0726056Z             "description": "get_color_for_attention_score handles score of 0.8",
+bert	Original checks	2026-12-03T14:30:53.0726401Z             "passed": true,
+bert	Original checks	2026-12-03T14:30:53.0726602Z             "log": [
+bert	Original checks	2026-12-03T14:30:53.0726809Z                 "checking that mask.py exists...",
+bert	Original checks	2026-12-03T14:30:53.0727214Z                 "importing mask.py..."
+bert	Original checks	2026-12-03T14:30:53.0727439Z             ],
+bert	Original checks	2026-12-03T14:30:53.0727619Z             "cause": null,
+bert	Original checks	2026-12-03T14:30:53.0727823Z             "data": {},
+bert	Original checks	2026-12-03T14:30:53.0728026Z             "dependency": "imports"
+bert	Original checks	2026-12-03T14:30:53.0738309Z         },
+bert	Original checks	2026-12-03T14:30:53.0738497Z         {
+bert	Original checks	2026-12-03T14:30:53.0738707Z             "name": "get_color_for_attention_score_3",
+bert	Original checks	2026-12-03T14:30:53.0739071Z             "description": "get_color_for_attention_score handles score of 1",
+bert	Original checks	2026-12-03T14:30:53.0739412Z             "passed": true,
+bert	Original checks	2026-12-03T14:30:53.0739614Z             "log": [
+bert	Original checks	2026-12-03T14:30:53.0739823Z                 "checking that mask.py exists...",
+bert	Original checks	2026-12-03T14:30:53.0740105Z                 "importing mask.py..."
+bert	Original checks	2026-12-03T14:30:53.0740325Z             ],
+bert	Original checks	2026-12-03T14:30:53.0740499Z             "cause": null,
+bert	Original checks	2026-12-03T14:30:53.0740696Z             "data": {},
+bert	Original checks	2026-12-03T14:30:53.0740900Z             "dependency": "imports"
+bert	Original checks	2026-12-03T14:30:53.0741126Z         }
+bert	Original checks	2026-12-03T14:30:53.0741289Z     ],
+bert	Original checks	2026-12-03T14:30:53.0741456Z     "version": "3.5.1"
+bert	Original checks	2026-12-03T14:30:53.0741641Z }
+bert	Actual BERT predictions and all attention heads	﻿2026-12-03T14:30:53.9671851Z ##[group]Run import sys, os, json, hashlib
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9672124Z ^[[36;1mimport sys, os, json, hashlib^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9672294Z ^[[36;1mfrom pathlib import Path^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9672459Z ^[[36;1mimport numpy as np^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9672621Z ^[[36;1msys.path.insert(0,str(Path.cwd()))^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9672788Z ^[[36;1mimport mask^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9672979Z ^[[36;1mfrom transformers import AutoTokenizer, TFBertForMaskedLM^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9673205Z ^[[36;1mfrom PIL import Image^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9673537Z ^[[36;1mroot=Path.cwd()^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9673716Z ^[[36;1mtokenizer=AutoTokenizer.from_pretrained(mask.MODEL)^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9673963Z ^[[36;1mmodel=TFBertForMaskedLM.from_pretrained(mask.MODEL)^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9674164Z ^[[36;1msentences=[^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9674312Z ^[[36;1m    'The cat sat on the [MASK].',^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9674493Z ^[[36;1m    'The dog slept beside the [MASK].',^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9674692Z ^[[36;1m    'Alice said that she loved her [MASK].',^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9674914Z ^[[36;1m    'John told Mary that he lost his [MASK].'^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9675087Z ^[[36;1m]^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9675203Z ^[[36;1mrecords=[]^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9675355Z ^[[36;1mfor number,text in enumerate(sentences):^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9675551Z ^[[36;1m    inputs=tokenizer(text,return_tensors='tf')^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9675735Z ^[[36;1m    tokens=inputs.tokens()^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9675952Z ^[[36;1m    index=mask.get_mask_token_index(tokenizer.mask_token_id,inputs)^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9676204Z ^[[36;1m    assert index==tokens.index('[MASK]')^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9676427Z ^[[36;1m    result=model(**inputs,output_attentions=True,training=False)^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9676686Z ^[[36;1m    weights=np.stack([x.numpy()[0] for x in result.attentions])^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9676927Z ^[[36;1m    assert weights.shape==(12,12,len(tokens),len(tokens))^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9677132Z ^[[36;1m    assert np.isfinite(weights).all()^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9677334Z ^[[36;1m    assert np.allclose(weights.sum(axis=-1),1,atol=1e-5)^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9677547Z ^[[36;1m    output=root.parent/'results'/str(number)^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9677716Z ^[[36;1m    output.mkdir()^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9677858Z ^[[36;1m    os.chdir(output)^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9678036Z ^[[36;1m    mask.visualize_attentions(tokens,result.attentions)^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9678481Z ^[[36;1m    images=list(output.glob('Attention_*.png'))^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9678663Z ^[[36;1m    assert len(images)==144^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9678820Z ^[[36;1m    for path in images:^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9678985Z ^[[36;1m        with Image.open(path) as image:^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9679180Z ^[[36;1m            assert image.size==(len(tokens)*40+200,)*2^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9679367Z ^[[36;1m            image.verify()^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9679571Z ^[[36;1m    np.savez_compressed(output/'attentions.npz',weights=weights)^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9679856Z ^[[36;1m    top=mask.tf.math.top_k(result.logits[0,index],3).indices.numpy().tolist()^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9680397Z ^[[36;1m    records.append({'text':text,'tokens':tokens,'predictions':[tokenizer.decode([x]) for x in top],'images':len(images),'attentionShape':list(weights.shape),'modelCommit':model.config._commit_hash})^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9680845Z ^[[36;1m    os.chdir(root)^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9681054Z ^[[36;1massert mask.get_mask_token_index(103,{'input_ids':[[101,102]]}) is None^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9681276Z ^[[36;1mfor i in range(1001):^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9681425Z ^[[36;1m    score=i/1000^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9681589Z ^[[36;1m    rgb=mask.get_color_for_attention_score(score)^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9681777Z ^[[36;1m    assert rgb==(round(score*255),)*3^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9682012Z ^[[36;1mPath('../results/inference.json').write_text(json.dumps(records,indent=2))^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9682267Z ^[[36;1mprint(json.dumps(records,indent=2))^[[0m
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9686039Z shell: /opt/hostedtoolcache/Python/3.12.16/x64/bin/python {0}
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9686439Z env:
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9686562Z   TF_USE_LEGACY_KERAS: 1
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9686705Z   TF_CPP_MIN_LOG_LEVEL: 2
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9686837Z   OMP_NUM_THREADS: 2
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9687003Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9687256Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9687510Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9687722Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9688027Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9688587Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:53.9688777Z ##[endgroup]
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:54.2377497Z 2026-12-03 14:30:54.237539: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:479] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:54.2513698Z 2026-12-03 14:30:54.251102: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:10575] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:54.2515145Z 2026-12-03 14:30:54.251152: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1442] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:56.0933639Z /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/transformers/tokenization_utils_base.py:1601: FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: https://github.com/huggingface/transformers/issues/31884
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:30:56.0934638Z   warnings.warn(
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:01.0567513Z All PyTorch model weights were used when initializing TFBertForMaskedLM.
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:01.0567985Z 
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:01.0568347Z All the weights of TFBertForMaskedLM were initialized from the PyTorch model.
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:01.0569032Z If your task is similar to the task the model of the checkpoint was trained on, you can already use TFBertForMaskedLM for predictions without further training.
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0738936Z [
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0739299Z   {
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0739500Z     "text": "The cat sat on the [MASK].",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0739856Z     "tokens": [
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0740029Z       "[CLS]",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0740191Z       "the",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0740349Z       "cat",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0740505Z       "sat",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0740664Z       "on",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0740824Z       "the",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0740985Z       "[MASK]",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0741157Z       ".",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0741268Z       "[SEP]"
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0741375Z     ],
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0741497Z     "predictions": [
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0741637Z       "floor",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0741745Z       "bed",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0741849Z       "couch"
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0741952Z     ],
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0742056Z     "images": 144,
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0742178Z     "attentionShape": [
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0742300Z       12,
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0742400Z       12,
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0742504Z       9,
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0742604Z       9
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0742704Z     ],
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0742847Z     "modelCommit": "86b5e0934494bd15c9632b12f734a8a67f723594"
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0743035Z   },
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0743134Z   {
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0743257Z     "text": "The dog slept beside the [MASK].",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0743415Z     "tokens": [
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0743523Z       "[CLS]",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0743629Z       "the",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0743733Z       "dog",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0743838Z       "slept",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0743949Z       "beside",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0744056Z       "the",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0744158Z       "[MASK]",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0744518Z       ".",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0744618Z       "[SEP]"
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0744722Z     ],
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0744825Z     "predictions": [
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0744941Z       "bed",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0745043Z       "fire",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0745147Z       "window"
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0745250Z     ],
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0745350Z     "images": 144,
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0745473Z     "attentionShape": [
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0745591Z       12,
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0745690Z       12,
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0745913Z       9,
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0746013Z       9
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0746113Z     ],
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0746249Z     "modelCommit": "86b5e0934494bd15c9632b12f734a8a67f723594"
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0746420Z   },
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0746515Z   {
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0746638Z     "text": "Alice said that she loved her [MASK].",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0746799Z     "tokens": [
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0746908Z       "[CLS]",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0747015Z       "alice",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0747123Z       "said",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0747226Z       "that",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0747329Z       "she",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0747433Z       "loved",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0747539Z       "her",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0747641Z       "[MASK]",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0747745Z       ".",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0747846Z       "[SEP]"
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0747947Z     ],
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0748049Z     "predictions": [
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0748362Z       "son",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0748468Z       "mother",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0748579Z       "husband"
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0748682Z     ],
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0748782Z     "images": 144,
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0748901Z     "attentionShape": [
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0749020Z       12,
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0749119Z       12,
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0749219Z       10,
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0749315Z       10
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0749411Z     ],
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0749544Z     "modelCommit": "86b5e0934494bd15c9632b12f734a8a67f723594"
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0749712Z   },
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0749810Z   {
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0749940Z     "text": "John told Mary that he lost his [MASK].",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0750104Z     "tokens": [
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0750212Z       "[CLS]",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0750317Z       "john",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0750420Z       "told",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0750523Z       "mary",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0750625Z       "that",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0750728Z       "he",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0750828Z       "lost",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0750950Z       "his",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0751054Z       "[MASK]",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0751167Z       ".",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0751269Z       "[SEP]"
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0751370Z     ],
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0751474Z     "predictions": [
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0751589Z       "wife",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0751691Z       "mind",
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0751791Z       "father"
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0751895Z     ],
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0751996Z     "images": 144,
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0752115Z     "attentionShape": [
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0752233Z       12,
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0752332Z       12,
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0752436Z       11,
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0752534Z       11
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0752631Z     ],
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0752763Z     "modelCommit": "86b5e0934494bd15c9632b12f734a8a67f723594"
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0752930Z   }
+bert	Actual BERT predictions and all attention heads	2026-12-03T14:31:18.0753028Z ]
+bert	Original CLI using actual cached BERT	﻿2026-12-03T14:31:18.8583234Z ##[group]Run set -o pipefail
+bert	Original CLI using actual cached BERT	2026-12-03T14:31:18.8583470Z ^[[36;1mset -o pipefail^[[0m
+bert	Original CLI using actual cached BERT	2026-12-03T14:31:18.8583773Z ^[[36;1mprintf '%s\n' 'Then I picked up a [MASK] from the table.' | python mask.py | tee ../results/cli.txt^[[0m
+bert	Original CLI using actual cached BERT	2026-12-03T14:31:18.8584108Z ^[[36;1mmkdir ../results/cli-images^[[0m
+bert	Original CLI using actual cached BERT	2026-12-03T14:31:18.8584297Z ^[[36;1mmv Attention_*.png ../results/cli-images/^[[0m
+bert	Original CLI using actual cached BERT	2026-12-03T14:31:18.8620648Z shell: /usr/bin/bash -e {0}
+bert	Original CLI using actual cached BERT	2026-12-03T14:31:18.8620808Z env:
+bert	Original CLI using actual cached BERT	2026-12-03T14:31:18.8620926Z   TF_USE_LEGACY_KERAS: 1
+bert	Original CLI using actual cached BERT	2026-12-03T14:31:18.8621068Z   TF_CPP_MIN_LOG_LEVEL: 2
+bert	Original CLI using actual cached BERT	2026-12-03T14:31:18.8621224Z   OMP_NUM_THREADS: 2
+bert	Original CLI using actual cached BERT	2026-12-03T14:31:18.8621393Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+bert	Original CLI using actual cached BERT	2026-12-03T14:31:18.8621645Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+bert	Original CLI using actual cached BERT	2026-12-03T14:31:18.8621893Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+bert	Original CLI using actual cached BERT	2026-12-03T14:31:18.8622111Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+bert	Original CLI using actual cached BERT	2026-12-03T14:31:18.8622329Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+bert	Original CLI using actual cached BERT	2026-12-03T14:31:18.8622591Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+bert	Original CLI using actual cached BERT	2026-12-03T14:31:18.8622779Z ##[endgroup]
+bert	Original CLI using actual cached BERT	2026-12-03T14:31:19.1659445Z 2026-12-03 14:31:19.165718: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:479] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+bert	Original CLI using actual cached BERT	2026-12-03T14:31:19.1804699Z 2026-12-03 14:31:19.180353: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:10575] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+bert	Original CLI using actual cached BERT	2026-12-03T14:31:19.1805522Z 2026-12-03 14:31:19.180402: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1442] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+bert	Original CLI using actual cached BERT	2026-12-03T14:31:20.6419119Z /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/transformers/tokenization_utils_base.py:1601: FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: https://github.com/huggingface/transformers/issues/31884
+bert	Original CLI using actual cached BERT	2026-12-03T14:31:20.6420167Z   warnings.warn(
+bert	Original CLI using actual cached BERT	2026-12-03T14:31:22.2346396Z All PyTorch model weights were used when initializing TFBertForMaskedLM.
+bert	Original CLI using actual cached BERT	2026-12-03T14:31:22.2346821Z 
+bert	Original CLI using actual cached BERT	2026-12-03T14:31:22.2346961Z All the weights of TFBertForMaskedLM were initialized from the PyTorch model.
+bert	Original CLI using actual cached BERT	2026-12-03T14:31:22.2347413Z If your task is similar to the task the model of the checkpoint was trained on, you can already use TFBertForMaskedLM for predictions without further training.
+bert	Original CLI using actual cached BERT	2026-12-03T14:31:28.2103541Z Text: Then I picked up a book from the table.
+bert	Original CLI using actual cached BERT	2026-12-03T14:31:28.2103869Z Then I picked up a bottle from the table.
+bert	Original CLI using actual cached BERT	2026-12-03T14:31:28.2104054Z Then I picked up a plate from the table.
+bert	Run actions/upload-artifact@v4	﻿2026-12-03T14:31:28.8866090Z ##[group]Run actions/upload-artifact@v4
+bert	Run actions/upload-artifact@v4	2026-12-03T14:31:28.8866273Z with:
+bert	Run actions/upload-artifact@v4	2026-12-03T14:31:28.8866395Z   name: attention-results
+bert	Run actions/upload-artifact@v4	2026-12-03T14:31:28.8866527Z   path: results/
+bert	Run actions/upload-artifact@v4	2026-12-03T14:31:28.8866664Z   if-no-files-found: warn
+bert	Run actions/upload-artifact@v4	2026-12-03T14:31:28.8866799Z   compression-level: 6
+bert	Run actions/upload-artifact@v4	2026-12-03T14:31:28.8866922Z   overwrite: false
+bert	Run actions/upload-artifact@v4	2026-12-03T14:31:28.8867046Z   include-hidden-files: false
+bert	Run actions/upload-artifact@v4	2026-12-03T14:31:28.8867180Z env:
+bert	Run actions/upload-artifact@v4	2026-12-03T14:31:28.8867289Z   TF_USE_LEGACY_KERAS: 1
+bert	Run actions/upload-artifact@v4	2026-12-03T14:31:28.8867418Z   TF_CPP_MIN_LOG_LEVEL: 2
+bert	Run actions/upload-artifact@v4	2026-12-03T14:31:28.8867544Z   OMP_NUM_THREADS: 2
+bert	Run actions/upload-artifact@v4	2026-12-03T14:31:28.8867700Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+bert	Run actions/upload-artifact@v4	2026-12-03T14:31:28.8867942Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+bert	Run actions/upload-artifact@v4	2026-12-03T14:31:28.8868387Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+bert	Run actions/upload-artifact@v4	2026-12-03T14:31:28.8868615Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+bert	Run actions/upload-artifact@v4	2026-12-03T14:31:28.8868828Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+bert	Run actions/upload-artifact@v4	2026-12-03T14:31:28.8869057Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+bert	Run actions/upload-artifact@v4	2026-12-03T14:31:28.8869240Z ##[endgroup]
+bert	Run actions/upload-artifact@v4	2026-12-03T14:31:29.0078716Z (node:2315) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+bert	Run actions/upload-artifact@v4	2026-12-03T14:31:29.0079303Z (Use `node --trace-deprecation ...` to show where the warning was created)
+bert	Run actions/upload-artifact@v4	2026-12-03T14:31:29.0767214Z With the provided path, there will be 728 files uploaded
+bert	Run actions/upload-artifact@v4	2026-12-03T14:31:29.0772059Z Artifact name is valid!
+bert	Run actions/upload-artifact@v4	2026-12-03T14:31:29.0772566Z Root directory input is valid!
+bert	Run actions/upload-artifact@v4	2026-12-03T14:31:29.3465534Z Beginning upload of artifact content to blob storage
+bert	Run actions/upload-artifact@v4	2026-12-03T14:31:29.6605973Z (node:2315) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+bert	Run actions/upload-artifact@v4	2026-12-03T14:31:30.0362946Z Uploaded bytes 8388608
+bert	Run actions/upload-artifact@v4	2026-12-03T14:31:30.3365770Z Uploaded bytes 16777216
+bert	Run actions/upload-artifact@v4	2026-12-03T14:31:30.3924017Z Uploaded bytes 17984084
+bert	Run actions/upload-artifact@v4	2026-12-03T14:31:30.4277036Z Finished uploading artifact content to blob storage!
+bert	Run actions/upload-artifact@v4	2026-12-03T14:31:30.4277716Z SHA256 digest of uploaded artifact zip is 9c318d61193e9eb83883e186476eb061cdbf44eefdd3d9115ba389ce4aa208a2
+bert	Run actions/upload-artifact@v4	2026-12-03T14:31:30.4278997Z Finalizing artifact upload
+bert	Run actions/upload-artifact@v4	2026-12-03T14:31:30.7822040Z Artifact attention-results.zip successfully finalized. Artifact ID 15733031495
+bert	Run actions/upload-artifact@v4	2026-12-03T14:31:30.7822519Z Artifact attention-results has been successfully uploaded! Final size is 17984084 bytes. Artifact ID is 15733031495
+bert	Run actions/upload-artifact@v4	2026-12-03T14:31:30.7827472Z Artifact download URL: https://github.com/edidada/cs50ai-projects/actions/runs/47127322931/artifacts/15733031495
+bert	Post Run actions/setup-python@v5	﻿2026-12-03T14:31:30.8083569Z Post job cleanup.
+bert	Post Run actions/setup-python@v5	2026-12-03T14:31:30.8938365Z (node:2333) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+bert	Post Run actions/setup-python@v5	2026-12-03T14:31:30.8939403Z (Use `node --trace-deprecation ...` to show where the warning was created)
+bert	Post Run actions/checkout@v4	﻿2026-12-03T14:31:30.9097646Z Post job cleanup.
+bert	Post Run actions/checkout@v4	2026-12-03T14:31:30.9754443Z [command]/usr/bin/git version
+bert	Post Run actions/checkout@v4	2026-12-03T14:31:30.9791721Z git version 2.56.1
+bert	Post Run actions/checkout@v4	2026-12-03T14:31:30.9816622Z Temporarily overriding HOME='/home/runner/work/_temp/19f607e1-eef5-4137-adc7-45d3787edb9f' before making global git config changes
+bert	Post Run actions/checkout@v4	2026-12-03T14:31:30.9817448Z Adding repository directory to the temporary git global config as a safe directory
+bert	Post Run actions/checkout@v4	2026-12-03T14:31:30.9820335Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/cs50ai-projects/cs50ai-projects
+bert	Post Run actions/checkout@v4	2026-12-03T14:31:30.9859003Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+bert	Post Run actions/checkout@v4	2026-12-03T14:31:30.9917662Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+bert	Post Run actions/checkout@v4	2026-12-03T14:31:31.0201569Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+bert	Post Run actions/checkout@v4	2026-12-03T14:31:31.0233418Z http.https://github.com/.extraheader
+bert	Post Run actions/checkout@v4	2026-12-03T14:31:31.0246588Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+bert	Post Run actions/checkout@v4	2026-12-03T14:31:31.0286399Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+bert	Post Run actions/checkout@v4	2026-12-03T14:31:31.0527211Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+bert	Post Run actions/checkout@v4	2026-12-03T14:31:31.0570633Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+bert	Complete job	﻿2026-12-03T14:31:31.0915803Z Cleaning up orphan processes
+bert	Complete job	2026-12-03T14:31:31.1203738Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
