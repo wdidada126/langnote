@@ -1,0 +1,240 @@
+CS-168 Network Simulator
+You can get help on a lot of things.
+For example, if you loaded a module called foo, try help(foo).
+If you have a host named h1a, try help(h1a).
+If you want to inspect a method of that host, try help(h1a.ping).
+For help about the simulator and its API, try help(sim) and help(api).
+Type start() to start the simulator (or pass --start).
+Ctrl-D or exit() exits.
+Good luck!
+INFO:simulator:Launching module 'dv_comprehensive_test_utils'
+INFO:simulator:Launching module 'topos.linear'
+INFO:simulator:s1 up!
+INFO:simulator:h1 up!
+INFO:simulator:s2 up!
+INFO:simulator:h2 up!
+INFO:simulator:s3 up!
+INFO:simulator:h3 up!
+INFO:simulator:s4 up!
+INFO:simulator:h4 up!
+INFO:simulator:s5 up!
+INFO:simulator:h5 up!
+INFO:simulator:Launching module 'dv_comprehensive_test'
+/home/runner/work/cs168-routing/cs168-routing/simulator/lib/networkx/convert_matrix.py:611: SyntaxWarning: "is" with a literal. Did you mean "=="?
+  if python_type is "void":
+/home/runner/work/cs168-routing/cs168-routing/simulator/lib/networkx/drawing/nx_pydot.py:216: SyntaxWarning: "is" with a literal. Did you mean "=="?
+  if name is "":
+INFO:simulator:Starting simulation.
+INFO:simulator:Waiting for at least 11 seconds for initial routes to converge...
+TRACE 1796337325.6187546 s2 ad 1 1 before None after TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337340.6186147)
+TRACE 1796337326.6190362 s1 ad 1 100 before TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf) after TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf)
+TRACE 1796337326.6193306 s3 ad 1 2 before None after TableEntry(dst=<TestHost h1>, port=1, latency=3, expire_time=1796337341.6192753)
+TRACE 1796337327.6196434 s2 ad 2 100 before TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337340.6186147) after TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337340.6186147)
+TRACE 1796337327.619911 s4 ad 1 3 before None after TableEntry(dst=<TestHost h1>, port=1, latency=4, expire_time=1796337342.619803)
+TRACE 1796337328.6201937 s3 ad 2 100 before TableEntry(dst=<TestHost h1>, port=1, latency=3, expire_time=1796337341.6192753) after TableEntry(dst=<TestHost h1>, port=1, latency=3, expire_time=1796337341.6192753)
+TRACE 1796337328.6204314 s5 ad 1 4 before None after TableEntry(dst=<TestHost h1>, port=1, latency=5, expire_time=1796337343.6203303)
+TRACE 1796337329.6206706 s4 ad 2 100 before TableEntry(dst=<TestHost h1>, port=1, latency=4, expire_time=1796337342.619803) after TableEntry(dst=<TestHost h1>, port=1, latency=4, expire_time=1796337342.619803)
+TRACE 1796337330.6190794 s2 ad 1 1 before TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337340.6186147) after TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337345.6190395)
+TRACE 1796337330.6193433 s1 ad 1 100 before TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf) after TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf)
+TRACE 1796337330.6195252 s3 ad 1 2 before TableEntry(dst=<TestHost h1>, port=1, latency=3, expire_time=1796337341.6192753) after TableEntry(dst=<TestHost h1>, port=1, latency=3, expire_time=1796337345.619518)
+TRACE 1796337330.6196837 s2 ad 2 100 before TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337345.6190395) after TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337345.6190395)
+TRACE 1796337330.6197896 s4 ad 1 3 before TableEntry(dst=<TestHost h1>, port=1, latency=4, expire_time=1796337342.619803) after TableEntry(dst=<TestHost h1>, port=1, latency=4, expire_time=1796337345.6197827)
+TRACE 1796337330.6199238 s3 ad 2 100 before TableEntry(dst=<TestHost h1>, port=1, latency=3, expire_time=1796337345.619518) after TableEntry(dst=<TestHost h1>, port=1, latency=3, expire_time=1796337345.619518)
+TRACE 1796337330.6200204 s5 ad 1 4 before TableEntry(dst=<TestHost h1>, port=1, latency=5, expire_time=1796337343.6203303) after TableEntry(dst=<TestHost h1>, port=1, latency=5, expire_time=1796337345.620015)
+TRACE 1796337330.6201792 s4 ad 2 100 before TableEntry(dst=<TestHost h1>, port=1, latency=4, expire_time=1796337345.6197827) after TableEntry(dst=<TestHost h1>, port=1, latency=4, expire_time=1796337345.6197827)
+INFO:simulator:=== Round 1 ===
+INFO:simulator:	Action 1/3: add link s3 -- s1
+INFO:simulator:	Action 2/3: add link s4 -- s2
+TRACE 1796337332.95026 s1 ad 2 3 before TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf) after TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf)
+TRACE 1796337332.950492 s3 ad 3 1 before TableEntry(dst=<TestHost h1>, port=1, latency=3, expire_time=1796337345.619518) after TableEntry(dst=<TestHost h1>, port=3, latency=2, expire_time=1796337347.9504309)
+TRACE 1796337333.7104614 s2 ad 3 4 before TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337345.6190395) after TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337345.6190395)
+TRACE 1796337333.7107306 s4 ad 3 2 before TableEntry(dst=<TestHost h1>, port=1, latency=4, expire_time=1796337345.6197827) after TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337348.71067)
+INFO:simulator:	Action 3/3: add link s5 -- s2
+TRACE 1796337333.9505742 s2 ad 2 2 before TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337345.6190395) after TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337345.6190395)
+TRACE 1796337333.95067 s4 ad 1 2 before TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337348.71067) after TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337348.71067)
+TRACE 1796337333.9506989 s1 ad 2 100 before TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf) after TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf)
+TRACE 1796337334.7112935 s3 ad 2 3 before TableEntry(dst=<TestHost h1>, port=3, latency=2, expire_time=1796337347.9504309) after TableEntry(dst=<TestHost h1>, port=3, latency=2, expire_time=1796337347.9504309)
+TRACE 1796337334.7115774 s5 ad 1 3 before TableEntry(dst=<TestHost h1>, port=1, latency=5, expire_time=1796337345.620015) after TableEntry(dst=<TestHost h1>, port=1, latency=4, expire_time=1796337349.71154)
+TRACE 1796337334.7117076 s2 ad 3 100 before TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337345.6190395) after TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337345.6190395)
+TRACE 1796337334.7761035 s2 ad 4 5 before TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337345.6190395) after TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337345.6190395)
+TRACE 1796337334.7764192 s5 ad 2 2 before TableEntry(dst=<TestHost h1>, port=1, latency=4, expire_time=1796337349.71154) after TableEntry(dst=<TestHost h1>, port=2, latency=3, expire_time=1796337349.7763608)
+TRACE 1796337335.6194997 s2 ad 1 1 before TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337345.6190395) after TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337350.6194575)
+TRACE 1796337335.6197653 s3 ad 3 1 before TableEntry(dst=<TestHost h1>, port=3, latency=2, expire_time=1796337347.9504309) after TableEntry(dst=<TestHost h1>, port=3, latency=2, expire_time=1796337350.6197507)
+TRACE 1796337335.6200514 s1 ad 1 100 before TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf) after TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf)
+TRACE 1796337335.6202283 s3 ad 1 2 before TableEntry(dst=<TestHost h1>, port=3, latency=2, expire_time=1796337350.6197507) after TableEntry(dst=<TestHost h1>, port=3, latency=2, expire_time=1796337350.6197507)
+TRACE 1796337335.6204524 s4 ad 3 2 before TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337348.71067) after TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337350.6204433)
+TRACE 1796337335.6206584 s5 ad 2 2 before TableEntry(dst=<TestHost h1>, port=2, latency=3, expire_time=1796337349.7763608) after TableEntry(dst=<TestHost h1>, port=2, latency=3, expire_time=1796337350.620651)
+TRACE 1796337335.6208718 s2 ad 2 2 before TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337350.6194575) after TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337350.6194575)
+TRACE 1796337335.620956 s4 ad 1 2 before TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337350.6204433) after TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337350.6204433)
+TRACE 1796337335.6210446 s1 ad 2 100 before TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf) after TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf)
+TRACE 1796337335.621202 s3 ad 2 3 before TableEntry(dst=<TestHost h1>, port=3, latency=2, expire_time=1796337350.6197507) after TableEntry(dst=<TestHost h1>, port=3, latency=2, expire_time=1796337350.6197507)
+TRACE 1796337335.621305 s5 ad 1 3 before TableEntry(dst=<TestHost h1>, port=2, latency=3, expire_time=1796337350.620651) after TableEntry(dst=<TestHost h1>, port=2, latency=3, expire_time=1796337350.620651)
+TRACE 1796337335.6214063 s2 ad 3 100 before TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337350.6194575) after TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337350.6194575)
+TRACE 1796337335.6216183 s4 ad 2 100 before TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337350.6204433) after TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337350.6204433)
+TRACE 1796337335.621742 s2 ad 4 5 before TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337350.6194575) after TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337350.6194575)
+TRACE 1796337335.7118955 s2 ad 4 4 before TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337350.6194575) after TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337350.6194575)
+TRACE 1796337335.7769694 s4 ad 2 3 before TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337350.6204433) after TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337350.6204433)
+TRACE 1796337335.7770727 s2 ad 4 100 before TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337350.6194575) after TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337350.6194575)
+TRACE 1796337340.6201394 s2 ad 1 1 before TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337350.6194575) after TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337355.6201012)
+TRACE 1796337340.6203852 s3 ad 3 1 before TableEntry(dst=<TestHost h1>, port=3, latency=2, expire_time=1796337350.6197507) after TableEntry(dst=<TestHost h1>, port=3, latency=2, expire_time=1796337355.6203709)
+TRACE 1796337340.6207216 s1 ad 1 100 before TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf) after TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf)
+TRACE 1796337340.620905 s3 ad 1 2 before TableEntry(dst=<TestHost h1>, port=3, latency=2, expire_time=1796337355.6203709) after TableEntry(dst=<TestHost h1>, port=3, latency=2, expire_time=1796337355.6203709)
+TRACE 1796337340.6210124 s4 ad 3 2 before TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337350.6204433) after TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337355.6210032)
+TRACE 1796337340.6211147 s5 ad 2 2 before TableEntry(dst=<TestHost h1>, port=2, latency=3, expire_time=1796337350.620651) after TableEntry(dst=<TestHost h1>, port=2, latency=3, expire_time=1796337355.621107)
+TRACE 1796337340.621338 s2 ad 2 2 before TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337355.6201012) after TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337355.6201012)
+TRACE 1796337340.621433 s4 ad 1 2 before TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337355.6210032) after TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337355.6210032)
+TRACE 1796337340.6215682 s1 ad 2 100 before TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf) after TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf)
+TRACE 1796337340.6217701 s3 ad 2 3 before TableEntry(dst=<TestHost h1>, port=3, latency=2, expire_time=1796337355.6203709) after TableEntry(dst=<TestHost h1>, port=3, latency=2, expire_time=1796337355.6203709)
+TRACE 1796337340.6218996 s5 ad 1 3 before TableEntry(dst=<TestHost h1>, port=2, latency=3, expire_time=1796337355.621107) after TableEntry(dst=<TestHost h1>, port=2, latency=3, expire_time=1796337355.621107)
+TRACE 1796337340.6220214 s2 ad 3 100 before TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337355.6201012) after TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337355.6201012)
+TRACE 1796337340.622202 s4 ad 2 3 before TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337355.6210032) after TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337355.6210032)
+TRACE 1796337340.6223023 s2 ad 4 100 before TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337355.6201012) after TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337355.6201012)
+INFO:simulator:	SUCCESS!
+INFO:simulator:=== Round 2 ===
+INFO:simulator:	Action 1/3: remove link s2 -- s5
+TRACE 1796337342.8826504 s5 linkdown 2 table {<TestHost h5>: TableEntry(dst=<TestHost h5>, port=0, latency=1, expire_time=inf), <TestHost h4>: TableEntry(dst=<TestHost h4>, port=1, latency=2, expire_time=1796337355.6218705), <TestHost h3>: TableEntry(dst=<TestHost h3>, port=1, latency=3, expire_time=1796337355.6218834), <TestHost h2>: TableEntry(dst=<TestHost h2>, port=2, latency=2, expire_time=1796337355.6210945), <TestHost h1>: TableEntry(dst=<TestHost h1>, port=2, latency=3, expire_time=1796337355.621107)}
+TRACE 1796337342.8828306 s2 linkdown 4 table {<TestHost h2>: TableEntry(dst=<TestHost h2>, port=0, latency=1, expire_time=inf), <TestHost h1>: TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337355.6201012), <TestHost h3>: TableEntry(dst=<TestHost h3>, port=2, latency=2, expire_time=1796337355.6213164), <TestHost h4>: TableEntry(dst=<TestHost h4>, port=3, latency=2, expire_time=1796337355.6219976), <TestHost h5>: TableEntry(dst=<TestHost h5>, port=4, latency=2, expire_time=1796337355.622279)}
+TRACE 1796337343.8830516 s4 ad 2 100 before TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337355.6210032) after TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337355.6210032)
+INFO:simulator:	Action 2/3: remove link s2 -- s3
+TRACE 1796337344.1019707 s3 linkdown 1 table {<TestHost h3>: TableEntry(dst=<TestHost h3>, port=0, latency=1, expire_time=inf), <TestHost h2>: TableEntry(dst=<TestHost h2>, port=1, latency=2, expire_time=1796337355.6208909), <TestHost h4>: TableEntry(dst=<TestHost h4>, port=2, latency=2, expire_time=1796337355.6217384), <TestHost h1>: TableEntry(dst=<TestHost h1>, port=3, latency=2, expire_time=1796337355.6203709), <TestHost h5>: TableEntry(dst=<TestHost h5>, port=2, latency=3, expire_time=1796337355.6217551)}
+TRACE 1796337344.1021333 s2 linkdown 2 table {<TestHost h2>: TableEntry(dst=<TestHost h2>, port=0, latency=1, expire_time=inf), <TestHost h1>: TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337355.6201012), <TestHost h3>: TableEntry(dst=<TestHost h3>, port=2, latency=2, expire_time=1796337355.6213164), <TestHost h4>: TableEntry(dst=<TestHost h4>, port=3, latency=2, expire_time=1796337355.6219976), <TestHost h5>: TableEntry(dst=<TestHost h5>, port=4, latency=100, expire_time=1796337357.8828657)}
+INFO:simulator:	Action 3/3: add link s1 -- s5
+TRACE 1796337345.3307889 s5 ad 2 1 before TableEntry(dst=<TestHost h1>, port=2, latency=100, expire_time=1796337357.8827312) after TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337360.3306675)
+TRACE 1796337345.3311121 s1 ad 3 100 before TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf) after TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf)
+TRACE 1796337345.6206117 s2 ad 1 1 before TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337355.6201012) after TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337360.6205583)
+TRACE 1796337345.6208963 s3 ad 3 1 before TableEntry(dst=<TestHost h1>, port=3, latency=2, expire_time=1796337355.6203709) after TableEntry(dst=<TestHost h1>, port=3, latency=2, expire_time=1796337360.6208844)
+TRACE 1796337345.6211445 s5 ad 2 1 before TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337360.3306675) after TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337360.6211336)
+TRACE 1796337345.621404 s1 ad 1 100 before TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf) after TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf)
+TRACE 1796337345.6215098 s4 ad 3 2 before TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337355.6210032) after TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337360.6215007)
+TRACE 1796337345.6217222 s4 ad 1 2 before TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337360.6215007) after TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337360.6215007)
+TRACE 1796337345.6218567 s1 ad 2 100 before TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf) after TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf)
+TRACE 1796337345.6220024 s3 ad 2 3 before TableEntry(dst=<TestHost h1>, port=3, latency=2, expire_time=1796337360.6208844) after TableEntry(dst=<TestHost h1>, port=3, latency=2, expire_time=1796337360.6208844)
+TRACE 1796337345.6220927 s5 ad 1 3 before TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337360.6211336) after TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337360.6211336)
+TRACE 1796337345.6222157 s2 ad 3 100 before TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337360.6205583) after TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337360.6205583)
+TRACE 1796337345.6223853 s4 ad 2 100 before TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337360.6215007) after TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337360.6215007)
+TRACE 1796337345.6225085 s1 ad 3 100 before TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf) after TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf)
+TRACE 1796337346.3310497 s4 ad 2 2 before TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337360.6215007) after TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337360.6215007)
+TRACE 1796337350.6211855 s2 ad 1 1 before TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337360.6205583) after TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337365.6211514)
+TRACE 1796337350.6215258 s3 ad 3 1 before TableEntry(dst=<TestHost h1>, port=3, latency=2, expire_time=1796337360.6208844) after TableEntry(dst=<TestHost h1>, port=3, latency=2, expire_time=1796337365.621515)
+TRACE 1796337350.6217518 s5 ad 2 1 before TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337360.6211336) after TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337365.6217403)
+TRACE 1796337350.6219444 s1 ad 1 100 before TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf) after TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf)
+TRACE 1796337350.6220908 s4 ad 3 2 before TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337360.6215007) after TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337365.622082)
+TRACE 1796337350.6222792 s4 ad 1 2 before TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337365.622082) after TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337365.622082)
+TRACE 1796337350.6224241 s1 ad 2 100 before TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf) after TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf)
+TRACE 1796337350.6226346 s3 ad 2 3 before TableEntry(dst=<TestHost h1>, port=3, latency=2, expire_time=1796337365.621515) after TableEntry(dst=<TestHost h1>, port=3, latency=2, expire_time=1796337365.621515)
+TRACE 1796337350.6227636 s5 ad 1 3 before TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337365.6217403) after TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337365.6217403)
+TRACE 1796337350.6229036 s2 ad 3 100 before TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337365.6211514) after TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337365.6211514)
+TRACE 1796337350.6230838 s4 ad 2 2 before TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337365.622082) after TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337365.622082)
+TRACE 1796337350.6231823 s1 ad 3 100 before TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf) after TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf)
+INFO:simulator:	SUCCESS!
+INFO:simulator:=== Round 3 ===
+INFO:simulator:	Action 1/2: remove link s1 -- s3
+TRACE 1796337353.4738626 s3 linkdown 3 table {<TestHost h3>: TableEntry(dst=<TestHost h3>, port=0, latency=1, expire_time=inf), <TestHost h2>: TableEntry(dst=<TestHost h2>, port=3, latency=3, expire_time=1796337365.6215527), <TestHost h4>: TableEntry(dst=<TestHost h4>, port=2, latency=2, expire_time=1796337365.622606), <TestHost h1>: TableEntry(dst=<TestHost h1>, port=3, latency=2, expire_time=1796337365.621515), <TestHost h5>: TableEntry(dst=<TestHost h5>, port=2, latency=3, expire_time=1796337365.6226215)}
+TRACE 1796337353.4740381 s1 linkdown 2 table {<TestHost h1>: TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf), <TestHost h2>: TableEntry(dst=<TestHost h2>, port=1, latency=2, expire_time=1796337365.6219287), <TestHost h3>: TableEntry(dst=<TestHost h3>, port=2, latency=2, expire_time=1796337365.6223907), <TestHost h4>: TableEntry(dst=<TestHost h4>, port=2, latency=3, expire_time=1796337365.622407), <TestHost h5>: TableEntry(dst=<TestHost h5>, port=3, latency=2, expire_time=1796337365.6231608)}
+INFO:simulator:	Action 2/2: add link s3 -- s2
+TRACE 1796337354.474266 s4 ad 1 100 before TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337365.622082) after TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337365.622082)
+TRACE 1796337355.1241992 s2 ad 2 100 before TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337365.6211514) after TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337365.6211514)
+TRACE 1796337355.1244752 s3 ad 1 2 before TableEntry(dst=<TestHost h1>, port=3, latency=100, expire_time=1796337368.4739394) after TableEntry(dst=<TestHost h1>, port=1, latency=3, expire_time=1796337370.1244395)
+TRACE 1796337355.621657 s2 ad 1 1 before TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337365.6211514) after TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337370.6216152)
+TRACE 1796337355.6219063 s5 ad 2 1 before TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337365.6217403) after TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337370.6218934)
+TRACE 1796337355.6221554 s1 ad 1 100 before TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf) after TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf)
+TRACE 1796337355.6223917 s4 ad 3 2 before TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337365.622082) after TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337370.6223829)
+TRACE 1796337355.622523 s3 ad 1 2 before TableEntry(dst=<TestHost h1>, port=1, latency=3, expire_time=1796337370.1244395) after TableEntry(dst=<TestHost h1>, port=1, latency=3, expire_time=1796337370.6225157)
+TRACE 1796337355.6227586 s4 ad 1 100 before TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337370.6223829) after TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337370.6223829)
+TRACE 1796337355.6228812 s2 ad 2 100 before TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337370.6216152) after TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337370.6216152)
+TRACE 1796337355.6230521 s3 ad 2 3 before TableEntry(dst=<TestHost h1>, port=1, latency=3, expire_time=1796337370.6225157) after TableEntry(dst=<TestHost h1>, port=1, latency=3, expire_time=1796337370.6225157)
+TRACE 1796337355.6231406 s5 ad 1 3 before TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337370.6218934) after TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337370.6218934)
+TRACE 1796337355.623232 s2 ad 3 100 before TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337370.6216152) after TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337370.6216152)
+TRACE 1796337355.623356 s4 ad 2 2 before TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337370.6223829) after TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337370.6223829)
+TRACE 1796337355.6234818 s1 ad 3 100 before TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf) after TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf)
+TRACE 1796337356.1249 s4 ad 1 3 before TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337370.6223829) after TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337370.6223829)
+TRACE 1796337360.6222343 s2 ad 1 1 before TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337370.6216152) after TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337375.6221957)
+TRACE 1796337360.6225457 s5 ad 2 1 before TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337370.6218934) after TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337375.6225328)
+TRACE 1796337360.622845 s1 ad 1 100 before TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf) after TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf)
+TRACE 1796337360.623013 s4 ad 3 2 before TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337370.6223829) after TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337375.6230042)
+TRACE 1796337360.6231556 s3 ad 1 2 before TableEntry(dst=<TestHost h1>, port=1, latency=3, expire_time=1796337370.6225157) after TableEntry(dst=<TestHost h1>, port=1, latency=3, expire_time=1796337375.6231484)
+TRACE 1796337360.6233642 s4 ad 1 3 before TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337375.6230042) after TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337375.6230042)
+TRACE 1796337360.6234643 s2 ad 2 100 before TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337375.6221957) after TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337375.6221957)
+TRACE 1796337360.6236727 s3 ad 2 3 before TableEntry(dst=<TestHost h1>, port=1, latency=3, expire_time=1796337375.6231484) after TableEntry(dst=<TestHost h1>, port=1, latency=3, expire_time=1796337375.6231484)
+TRACE 1796337360.6238017 s5 ad 1 3 before TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337375.6225328) after TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337375.6225328)
+TRACE 1796337360.6239464 s2 ad 3 100 before TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337375.6221957) after TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337375.6221957)
+TRACE 1796337360.6241286 s4 ad 2 2 before TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337375.6230042) after TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337375.6230042)
+TRACE 1796337360.6242263 s1 ad 3 100 before TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf) after TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf)
+INFO:simulator:	SUCCESS!
+INFO:simulator:=== Round 4 ===
+INFO:simulator:	Action 1/2: remove link s3 -- s4
+TRACE 1796337363.938484 s4 linkdown 1 table {<TestHost h4>: TableEntry(dst=<TestHost h4>, port=0, latency=1, expire_time=inf), <TestHost h3>: TableEntry(dst=<TestHost h3>, port=1, latency=2, expire_time=1796337375.6233447), <TestHost h5>: TableEntry(dst=<TestHost h5>, port=2, latency=2, expire_time=1796337375.6241055), <TestHost h2>: TableEntry(dst=<TestHost h2>, port=3, latency=2, expire_time=1796337375.622989), <TestHost h1>: TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337375.6230042)}
+TRACE 1796337363.938668 s3 linkdown 2 table {<TestHost h3>: TableEntry(dst=<TestHost h3>, port=0, latency=1, expire_time=inf), <TestHost h2>: TableEntry(dst=<TestHost h2>, port=1, latency=2, expire_time=1796337375.6231344), <TestHost h4>: TableEntry(dst=<TestHost h4>, port=2, latency=2, expire_time=1796337375.6236444), <TestHost h1>: TableEntry(dst=<TestHost h1>, port=1, latency=3, expire_time=1796337375.6231484), <TestHost h5>: TableEntry(dst=<TestHost h5>, port=2, latency=3, expire_time=1796337375.62366)}
+TRACE 1796337365.6227987 s2 ad 1 1 before TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337375.6221957) after TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337380.622758)
+TRACE 1796337365.6230133 s5 ad 2 1 before TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337375.6225328) after TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337380.6230001)
+TRACE 1796337365.6233265 s1 ad 1 100 before TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf) after TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf)
+TRACE 1796337365.6234415 s4 ad 3 2 before TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337375.6230042) after TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337380.6234338)
+TRACE 1796337365.6235766 s3 ad 1 2 before TableEntry(dst=<TestHost h1>, port=1, latency=3, expire_time=1796337375.6231484) after TableEntry(dst=<TestHost h1>, port=1, latency=3, expire_time=1796337380.6235702)
+TRACE 1796337365.6238372 s2 ad 2 100 before TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337380.622758) after TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337380.622758)
+TRACE 1796337365.6240165 s5 ad 1 3 before TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337380.6230001) after TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337380.6230001)
+TRACE 1796337365.6241477 s2 ad 3 100 before TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337380.622758) after TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337380.622758)
+TRACE 1796337365.6243184 s4 ad 2 2 before TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337380.6234338) after TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337380.6234338)
+TRACE 1796337365.6244278 s1 ad 3 100 before TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf) after TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf)
+INFO:simulator:	Action 2/2: add link s5 -- s2
+TRACE 1796337366.9334867 s2 ad 4 2 before TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337380.622758) after TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337380.622758)
+TRACE 1796337366.9337075 s5 ad 3 2 before TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337380.6230001) after TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337380.6230001)
+TRACE 1796337370.6232436 s2 ad 1 1 before TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337380.622758) after TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337385.6232002)
+TRACE 1796337370.6234457 s5 ad 2 1 before TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337380.6230001) after TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337385.6234298)
+TRACE 1796337370.6236455 s1 ad 1 100 before TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf) after TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf)
+TRACE 1796337370.6238055 s4 ad 3 2 before TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337380.6234338) after TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337385.6237974)
+TRACE 1796337370.623932 s3 ad 1 2 before TableEntry(dst=<TestHost h1>, port=1, latency=3, expire_time=1796337380.6235702) after TableEntry(dst=<TestHost h1>, port=1, latency=3, expire_time=1796337385.6239257)
+TRACE 1796337370.6240296 s5 ad 3 2 before TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337385.6234298) after TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337385.6234298)
+TRACE 1796337370.624175 s2 ad 2 100 before TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337385.6232002) after TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337385.6232002)
+TRACE 1796337370.6243067 s5 ad 1 3 before TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337385.6234298) after TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337385.6234298)
+TRACE 1796337370.624395 s2 ad 3 100 before TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337385.6232002) after TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337385.6232002)
+TRACE 1796337370.6245208 s4 ad 2 2 before TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337385.6237974) after TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337385.6237974)
+TRACE 1796337370.6246214 s1 ad 3 100 before TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf) after TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf)
+TRACE 1796337370.6247072 s2 ad 4 2 before TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337385.6232002) after TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337385.6232002)
+INFO:simulator:	SUCCESS!
+INFO:simulator:=== Round 5 ===
+INFO:simulator:	Action 1/2: add link s3 -- s5
+INFO:simulator:	Action 2/2: remove link s1 -- s2
+TRACE 1796337374.7145083 s2 linkdown 1 table {<TestHost h2>: TableEntry(dst=<TestHost h2>, port=0, latency=1, expire_time=inf), <TestHost h1>: TableEntry(dst=<TestHost h1>, port=1, latency=2, expire_time=1796337385.6232002), <TestHost h3>: TableEntry(dst=<TestHost h3>, port=2, latency=2, expire_time=1796337385.6241562), <TestHost h4>: TableEntry(dst=<TestHost h4>, port=3, latency=2, expire_time=1796337385.624372), <TestHost h5>: TableEntry(dst=<TestHost h5>, port=4, latency=2, expire_time=1796337385.6246843)}
+TRACE 1796337374.7147048 s1 linkdown 1 table {<TestHost h1>: TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf), <TestHost h2>: TableEntry(dst=<TestHost h2>, port=1, latency=2, expire_time=1796337385.6236293), <TestHost h3>: TableEntry(dst=<TestHost h3>, port=1, latency=3, expire_time=1796337385.62367), <TestHost h4>: TableEntry(dst=<TestHost h4>, port=1, latency=3, expire_time=1796337385.6236827), <TestHost h5>: TableEntry(dst=<TestHost h5>, port=3, latency=2, expire_time=1796337385.6245859)}
+TRACE 1796337375.0717533 s5 ad 4 3 before TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337385.6234298) after TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337385.6234298)
+TRACE 1796337375.0720098 s3 ad 2 2 before TableEntry(dst=<TestHost h1>, port=1, latency=3, expire_time=1796337385.6239257) after TableEntry(dst=<TestHost h1>, port=1, latency=3, expire_time=1796337385.6239257)
+TRACE 1796337375.623922 s5 ad 2 1 before TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337385.6234298) after TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337390.6238844)
+TRACE 1796337375.6243718 s4 ad 3 2 before TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337385.6237974) after TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337390.6243632)
+TRACE 1796337375.6245615 s3 ad 1 2 before TableEntry(dst=<TestHost h1>, port=1, latency=3, expire_time=1796337385.6239257) after TableEntry(dst=<TestHost h1>, port=1, latency=3, expire_time=1796337390.6245537)
+TRACE 1796337375.6246955 s5 ad 3 2 before TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337390.6238844) after TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337390.6238844)
+TRACE 1796337375.624886 s2 ad 2 100 before TableEntry(dst=<TestHost h1>, port=1, latency=100, expire_time=1796337389.714568) after TableEntry(dst=<TestHost h1>, port=1, latency=100, expire_time=1796337389.714568)
+TRACE 1796337375.6249979 s5 ad 4 3 before TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337390.6238844) after TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337390.6238844)
+TRACE 1796337375.6252027 s5 ad 1 3 before TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337390.6238844) after TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337390.6238844)
+TRACE 1796337375.6252868 s2 ad 3 100 before TableEntry(dst=<TestHost h1>, port=1, latency=100, expire_time=1796337389.714568) after TableEntry(dst=<TestHost h1>, port=1, latency=100, expire_time=1796337389.714568)
+TRACE 1796337375.6254346 s4 ad 2 2 before TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337390.6243632) after TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337390.6243632)
+TRACE 1796337375.6256468 s1 ad 3 100 before TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf) after TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf)
+TRACE 1796337375.6258094 s2 ad 4 2 before TableEntry(dst=<TestHost h1>, port=1, latency=100, expire_time=1796337389.714568) after TableEntry(dst=<TestHost h1>, port=4, latency=3, expire_time=1796337390.6257603)
+TRACE 1796337375.6259196 s3 ad 2 2 before TableEntry(dst=<TestHost h1>, port=1, latency=3, expire_time=1796337390.6245537) after TableEntry(dst=<TestHost h1>, port=1, latency=3, expire_time=1796337390.6245537)
+TRACE 1796337375.7151716 s4 ad 3 100 before TableEntry(dst=<TestHost h1>, port=3, latency=3, expire_time=1796337390.6243632) after TableEntry(dst=<TestHost h1>, port=3, latency=101, expire_time=1796337390.7150798)
+TRACE 1796337375.7153623 s3 ad 1 100 before TableEntry(dst=<TestHost h1>, port=1, latency=3, expire_time=1796337390.6245537) after TableEntry(dst=<TestHost h1>, port=1, latency=101, expire_time=1796337390.715316)
+TRACE 1796337375.71547 s5 ad 3 100 before TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337390.6238844) after TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337390.6238844)
+TRACE 1796337376.6262019 s4 ad 3 3 before TableEntry(dst=<TestHost h1>, port=3, latency=101, expire_time=1796337390.7150798) after TableEntry(dst=<TestHost h1>, port=3, latency=4, expire_time=1796337391.626105)
+TRACE 1796337376.6263685 s3 ad 1 3 before TableEntry(dst=<TestHost h1>, port=1, latency=101, expire_time=1796337390.715316) after TableEntry(dst=<TestHost h1>, port=1, latency=4, expire_time=1796337391.626324)
+TRACE 1796337376.7155275 s5 ad 1 100 before TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337390.6238844) after TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337390.6238844)
+TRACE 1796337376.7157319 s5 ad 4 100 before TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337390.6238844) after TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337390.6238844)
+TRACE 1796337377.6264741 s5 ad 1 4 before TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337390.6238844) after TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337390.6238844)
+TRACE 1796337377.6266406 s5 ad 4 4 before TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337390.6238844) after TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337390.6238844)
+TRACE 1796337380.6242416 s5 ad 2 1 before TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337390.6238844) after TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337395.6241975)
+TRACE 1796337380.6246746 s4 ad 3 3 before TableEntry(dst=<TestHost h1>, port=3, latency=4, expire_time=1796337391.626105) after TableEntry(dst=<TestHost h1>, port=3, latency=4, expire_time=1796337395.624667)
+TRACE 1796337380.624877 s3 ad 1 3 before TableEntry(dst=<TestHost h1>, port=1, latency=4, expire_time=1796337391.626324) after TableEntry(dst=<TestHost h1>, port=1, latency=4, expire_time=1796337395.6248696)
+TRACE 1796337380.6249988 s5 ad 3 100 before TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337395.6241975) after TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337395.6241975)
+TRACE 1796337380.6251748 s2 ad 2 100 before TableEntry(dst=<TestHost h1>, port=4, latency=3, expire_time=1796337390.6257603) after TableEntry(dst=<TestHost h1>, port=4, latency=3, expire_time=1796337390.6257603)
+TRACE 1796337380.6253126 s5 ad 4 4 before TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337395.6241975) after TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337395.6241975)
+TRACE 1796337380.625472 s5 ad 1 4 before TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337395.6241975) after TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337395.6241975)
+TRACE 1796337380.6255848 s2 ad 3 100 before TableEntry(dst=<TestHost h1>, port=4, latency=3, expire_time=1796337390.6257603) after TableEntry(dst=<TestHost h1>, port=4, latency=3, expire_time=1796337390.6257603)
+TRACE 1796337380.6258423 s4 ad 2 2 before TableEntry(dst=<TestHost h1>, port=3, latency=4, expire_time=1796337395.624667) after TableEntry(dst=<TestHost h1>, port=2, latency=3, expire_time=1796337395.6257687)
+TRACE 1796337380.6259751 s1 ad 3 100 before TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf) after TableEntry(dst=<TestHost h1>, port=0, latency=1, expire_time=inf)
+TRACE 1796337380.626096 s2 ad 4 2 before TableEntry(dst=<TestHost h1>, port=4, latency=3, expire_time=1796337390.6257603) after TableEntry(dst=<TestHost h1>, port=4, latency=3, expire_time=1796337395.6260874)
+TRACE 1796337380.6262538 s3 ad 2 2 before TableEntry(dst=<TestHost h1>, port=1, latency=4, expire_time=1796337395.6248696) after TableEntry(dst=<TestHost h1>, port=2, latency=3, expire_time=1796337395.6262054)
+TRACE 1796337381.626154 s5 ad 1 100 before TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337395.6241975) after TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337395.6241975)
+TRACE 1796337381.6263363 s2 ad 3 3 before TableEntry(dst=<TestHost h1>, port=4, latency=3, expire_time=1796337395.6260874) after TableEntry(dst=<TestHost h1>, port=4, latency=3, expire_time=1796337395.6260874)
+TRACE 1796337381.6264644 s2 ad 2 3 before TableEntry(dst=<TestHost h1>, port=4, latency=3, expire_time=1796337395.6260874) after TableEntry(dst=<TestHost h1>, port=4, latency=3, expire_time=1796337395.6260874)
+TRACE 1796337381.6265607 s5 ad 4 100 before TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337395.6241975) after TableEntry(dst=<TestHost h1>, port=2, latency=2, expire_time=1796337395.6241975)
+ERROR:simulator:	FAILED: Missing ping: <TestHost h3> -> <TestHost h1>
+DEBUG:simulator:Simulation stopped
+DEBUG:simulator:Simulation ended
