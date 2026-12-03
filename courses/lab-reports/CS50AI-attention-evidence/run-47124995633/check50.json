@@ -1,0 +1,128 @@
+2026-12-03 14:18:27.669055: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:479] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-12-03 14:18:27.681180: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:10575] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-12-03 14:18:27.681201: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1442] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+{
+    "slug": ".",
+    "results": [
+        {
+            "name": "exists",
+            "description": "mask.py exists",
+            "passed": true,
+            "log": [
+                "checking that mask.py exists..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": null
+        },
+        {
+            "name": "imports",
+            "description": "mask.py imports",
+            "passed": true,
+            "log": [
+                "checking that mask.py exists...",
+                "importing mask.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "exists"
+        },
+        {
+            "name": "get_mask_token_index_0",
+            "description": "get_mask_token_index returns index in middle of sentence",
+            "passed": true,
+            "log": [
+                "checking that mask.py exists...",
+                "importing mask.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "get_mask_token_index_1",
+            "description": "get_mask_token_index returns index at start of sentence",
+            "passed": true,
+            "log": [
+                "checking that mask.py exists...",
+                "importing mask.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "get_mask_token_index_2",
+            "description": "get_mask_token_index returns None when mask token not present",
+            "passed": true,
+            "log": [
+                "checking that mask.py exists...",
+                "importing mask.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "get_mask_token_index_3",
+            "description": "get_mask_token_index handles different mask token ID",
+            "passed": true,
+            "log": [
+                "checking that mask.py exists...",
+                "importing mask.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "get_color_for_attention_score_0",
+            "description": "get_color_for_attention_score handles score of 0",
+            "passed": true,
+            "log": [
+                "checking that mask.py exists...",
+                "importing mask.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "get_color_for_attention_score_1",
+            "description": "get_color_for_attention_score handles score of 0.3",
+            "passed": true,
+            "log": [
+                "checking that mask.py exists...",
+                "importing mask.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "get_color_for_attention_score_2",
+            "description": "get_color_for_attention_score handles score of 0.8",
+            "passed": true,
+            "log": [
+                "checking that mask.py exists...",
+                "importing mask.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "get_color_for_attention_score_3",
+            "description": "get_color_for_attention_score handles score of 1",
+            "passed": true,
+            "log": [
+                "checking that mask.py exists...",
+                "importing mask.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        }
+    ],
+    "version": "3.5.1"
+}
