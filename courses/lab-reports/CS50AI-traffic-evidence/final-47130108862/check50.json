@@ -1,0 +1,89 @@
+{
+    "slug": ".",
+    "results": [
+        {
+            "name": "exists",
+            "description": "traffic.py exists",
+            "passed": true,
+            "log": [
+                "checking that traffic.py exists..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": null
+        },
+        {
+            "name": "imports",
+            "description": "traffic.py imports",
+            "passed": true,
+            "log": [
+                "checking that traffic.py exists...",
+                "importing traffic.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "exists"
+        },
+        {
+            "name": "load_data_lines",
+            "description": "load_data returns correct number of images and labels",
+            "passed": true,
+            "log": [
+                "checking that traffic.py exists...",
+                "importing traffic.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "load_data_dimensions",
+            "description": "load_data returns images with correct dimensions",
+            "passed": true,
+            "log": [
+                "checking that traffic.py exists...",
+                "importing traffic.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "load_data_labels",
+            "description": "load_data returns correct labels",
+            "passed": true,
+            "log": [
+                "checking that traffic.py exists...",
+                "importing traffic.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "get_model_is_model",
+            "description": "get_model returns a Keras model",
+            "passed": true,
+            "log": [
+                "checking that traffic.py exists...",
+                "importing traffic.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "get_model_layers",
+            "description": "model has multiple layers",
+            "passed": true,
+            "log": [
+                "checking that traffic.py exists...",
+                "importing traffic.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        }
+    ],
+    "version": "3.5.1"
+}
