@@ -1,0 +1,125 @@
+{
+    "slug": ".",
+    "results": [
+        {
+            "name": "exists",
+            "description": "parser.py exists",
+            "passed": true,
+            "log": [
+                "checking that parser.py exists..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": null
+        },
+        {
+            "name": "imports",
+            "description": "parser.py imports",
+            "passed": true,
+            "log": [
+                "checking that parser.py exists...",
+                "importing parser.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "exists"
+        },
+        {
+            "name": "preprocess0",
+            "description": "preprocess tokenizes words",
+            "passed": true,
+            "log": [
+                "checking that parser.py exists...",
+                "importing parser.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "preprocess1",
+            "description": "preprocess converts words to lowercase",
+            "passed": true,
+            "log": [
+                "checking that parser.py exists...",
+                "importing parser.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "preprocess2",
+            "description": "preprocess removes tokens without alphabetic characters",
+            "passed": true,
+            "log": [
+                "checking that parser.py exists...",
+                "importing parser.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "parse0",
+            "description": "parser can parse simple sentence",
+            "passed": true,
+            "log": [
+                "checking that parser.py exists...",
+                "importing parser.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "parse1",
+            "description": "parser can parse more complex sentences",
+            "passed": true,
+            "log": [
+                "checking that parser.py exists...",
+                "importing parser.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "parse2",
+            "description": "parser avoids over-generalizing to syntactically incorrect sentences",
+            "passed": true,
+            "log": [
+                "checking that parser.py exists...",
+                "importing parser.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "np_chunk0",
+            "description": "np_chunk identifies noun phrase",
+            "passed": true,
+            "log": [
+                "checking that parser.py exists...",
+                "importing parser.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "np_chunk1",
+            "description": "np_chunk finds noun phrases that don't contain other noun phrases",
+            "passed": true,
+            "log": [
+                "checking that parser.py exists...",
+                "importing parser.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        }
+    ],
+    "version": "3.5.1"
+}
