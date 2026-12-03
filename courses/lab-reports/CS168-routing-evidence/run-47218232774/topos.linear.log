@@ -1,0 +1,19 @@
+CS-168 Network Simulator
+You can get help on a lot of things.
+For example, if you loaded a module called foo, try help(foo).
+If you have a host named h1a, try help(h1a).
+If you want to inspect a method of that host, try help(h1a.ping).
+For help about the simulator and its API, try help(sim) and help(api).
+Type start() to start the simulator (or pass --start).
+Ctrl-D or exit() exits.
+Good luck!
+Traceback (most recent call last):
+  File "<string>", line 8, in <module>
+  File "/home/runner/work/cs168-routing/cs168-routing/simulator/sim/boot.py", line 80, in main
+    remaining = pre_options(**general_args)
+  File "/home/runner/work/cs168-routing/cs168-routing/simulator/sim/boot.py", line 178, in pre_options
+    w = core.World()
+  File "<string>", line 5, in init
+  File "/home/runner/work/cs168-routing/cs168-routing/simulator/sim/core.py", line 258, in virtual_time
+    setattr(self, attr, getattr(self, prefix + attr + extra))
+AttributeError: 'World' object has no attribute '_get_time_virtual'

@@ -1,0 +1,179 @@
+test_handle_link_down (dv_unit_tests.TestStarterCode)
+Tests handler for link down. ... ok
+test_handle_link_up (dv_unit_tests.TestStarterCode)
+Tests handler for link up. ... ok
+test_init (dv_unit_tests.TestStarterCode)
+Tests DVRouter initialization. ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.002s
+
+OK
+test_add_static_route (dv_unit_tests.TestStaticRoutes)
+Tests adding static routes. ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.002s
+
+OK
+test_bigger_than_infinity (dv_unit_tests.TestForwarding)
+Ensures packets for destinations of latency larger than infinity are dropped. ... ok
+test_drop (dv_unit_tests.TestForwarding)
+Ensures that router drops packet if no route is known. ... ok
+test_forward (dv_unit_tests.TestForwarding)
+Ensures that packets are forwarded according to forwarding table. ... ok
+test_infinity (dv_unit_tests.TestForwarding)
+Ensures packets for destinations of latency infinity are dropped. ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.003s
+
+OK
+test_send_routes (dv_unit_tests.TestAdvertise)
+Ensures that send_routes(force=True) advertises correctly. ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+OK
+test_multiple_neighbors (dv_unit_tests.TestHandleAdvertisement)
+Merging multiple peer updates. ... ok
+test_single_neighbor (dv_unit_tests.TestHandleAdvertisement)
+Merging updates -- when your router only has one neighbor. ... ok
+test_ties (dv_unit_tests.TestHandleAdvertisement)
+Ensures implementation can break ties (choosing the current route). ... ok
+test_update_alternate_port_longer (dv_unit_tests.TestHandleAdvertisement)
+Ensures forwarding table is not updated after a route change (another port, longer route). ... ok
+test_update_alternate_port_longer_same_port (dv_unit_tests.TestHandleAdvertisement)
+Ensures forwarding table is updated after a route change (same port, longer route). ... ok
+test_update_alternate_port_shorter (dv_unit_tests.TestHandleAdvertisement)
+Ensures forwarding table is updated after a route change (another port, shorter route). ... ok
+test_update_same_port_longer (dv_unit_tests.TestHandleAdvertisement)
+Ensures forwarding table is updated after route change (same port, longer route). ... ok
+test_update_same_port_shorter (dv_unit_tests.TestHandleAdvertisement)
+Ensures forwarding table is updated after route change (same port, shorter route). ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.006s
+
+OK
+test_expire_routes_forever (dv_unit_tests.TestRemoveRoutes)
+Routes with expire_time=FOREVER shouldn't expire. ... ok
+test_expire_routes_more (dv_unit_tests.TestRemoveRoutes)
+Expire all routes for a destination. ... ok
+test_expire_routes_none (dv_unit_tests.TestRemoveRoutes)
+No routes expire. ... ok
+test_expire_routes_some (dv_unit_tests.TestRemoveRoutes)
+Some of the routes for a destination expire. ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.003s
+
+OK
+test_single_neighbor_update (dv_unit_tests.TestSplitHorizon)
+Ensure neighbor isn't advertised its route for a destination. ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+OK
+test_poison_reverse (dv_unit_tests.TestPoisonReverse)
+Ensures that poison reverse advertisements are sent. ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+OK
+test_handle_poison_no_route (dv_unit_tests.TestInfiniteLoops)
+If the only route is poisoned, treat destination as unreachable. ... ok
+test_handle_poison_no_route_unpoison (dv_unit_tests.TestInfiniteLoops)
+An "unpoisoned" route should be used again. ... ok
+test_propagate_poison (dv_unit_tests.TestInfiniteLoops)
+Propagate a poisoned forwarding entry. ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.006s
+
+OK
+test_expire_routes_multiple (dv_unit_tests.TestRoutePoisoning)
+Poison expired routes (multiple routes). ... ok
+test_expire_routes_multiple_periodic_poison (dv_unit_tests.TestRoutePoisoning)
+Poison expired routes (multiple routes) periodically. ... ok
+test_expire_routes_multiple_periodic_poison_unpoison (dv_unit_tests.TestRoutePoisoning)
+No longer advertise poison for expired routes after they come back. ... ok
+test_expire_routes_single (dv_unit_tests.TestRoutePoisoning)
+Poison expired routes (single route). ... ok
+test_expire_routes_single_periodic_poison (dv_unit_tests.TestRoutePoisoning)
+Poison expired routes (single route) periodically. ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.007s
+
+OK
+test_consecutive (dv_unit_tests.TestTriggeredIncrementalUpdates)
+Tests triggered updates with consecutive route advertisements. ... ok
+test_consecutive_poison (dv_unit_tests.TestTriggeredIncrementalUpdates)
+Triggered updates, consecutive route ads (with poison). ... ok
+test_expire_advertise_poison_incremental (dv_unit_tests.TestTriggeredIncrementalUpdates)
+Ensures that poison ads are sent incrementally (from expiry). ... ok
+test_expire_no_duplicate (dv_unit_tests.TestTriggeredIncrementalUpdates)
+Ensures no duplicate advertisement in case of route timeout. ... ok
+test_expire_no_duplicate_with_poison (dv_unit_tests.TestTriggeredIncrementalUpdates)
+Ensures no duplicate advertisement in case of route timeout (with poison). ... ok
+test_handle_link_down_no_update (dv_unit_tests.TestTriggeredIncrementalUpdates)
+Shouldn't advertise when downed link affects no advertised route. ... ok
+test_handle_link_down_no_update_poison (dv_unit_tests.TestTriggeredIncrementalUpdates)
+Down link, no advertise (with poison). ... ok
+test_handle_link_down_update (dv_unit_tests.TestTriggeredIncrementalUpdates)
+Advertise updated routes on link down. ... ok
+test_handle_link_down_update_multiple (dv_unit_tests.TestTriggeredIncrementalUpdates)
+Advertise multiple updated routes on link down. ... ok
+test_handle_link_down_update_multiple_poison (dv_unit_tests.TestTriggeredIncrementalUpdates)
+Advertise multiple updated routes on link down (with poison). ... ok
+test_handle_link_down_update_poison (dv_unit_tests.TestTriggeredIncrementalUpdates)
+Advertise updated routes on link down (with poison) (forced update). ... ok
+test_link_down_advertise_poison_incremental (dv_unit_tests.TestTriggeredIncrementalUpdates)
+Ensures that poison ads are sent incrementally (from link down). ... ok
+test_link_down_advertise_poison_incremental_multiple (dv_unit_tests.TestTriggeredIncrementalUpdates)
+Ensures that poison ads are sent incrementally (multiple rounds). ... ok
+test_new_host (dv_unit_tests.TestTriggeredIncrementalUpdates)
+Route to new host. ... ok
+test_new_host_poison (dv_unit_tests.TestTriggeredIncrementalUpdates)
+Route to new host (with poisoning). ... ok
+test_new_route (dv_unit_tests.TestTriggeredIncrementalUpdates)
+Triggered update when new route is shortest. ... ok
+test_new_route_poison (dv_unit_tests.TestTriggeredIncrementalUpdates)
+Triggered update when new route is shortest (with poison). ... ok
+test_non_shortest_route_longer (dv_unit_tests.TestTriggeredIncrementalUpdates)
+No triggered update advertisements should be sent if no updates. ... ok
+test_non_shortest_route_longer_poison (dv_unit_tests.TestTriggeredIncrementalUpdates)
+No triggered update advertisements should be sent if no updates. ... ok
+test_non_shortest_route_shorter (dv_unit_tests.TestTriggeredIncrementalUpdates)
+Make non-shortest route shortest. ... ok
+test_non_shortest_route_shorter_poison (dv_unit_tests.TestTriggeredIncrementalUpdates)
+Make non-shortest route shortest (with poison). ... ok
+test_non_shortest_route_slightly_shorter (dv_unit_tests.TestTriggeredIncrementalUpdates)
+Make non-shortest route shorter (but still not shortest). ... ok
+test_non_shortest_route_slightly_shorter_poison (dv_unit_tests.TestTriggeredIncrementalUpdates)
+Make non-shortest route shorter (still not shortest) (w/ poison). ... ok
+test_poison_alternate_route (dv_unit_tests.TestTriggeredIncrementalUpdates)
+Advertise alternate route chosen due to poisoning. ... ok
+test_poison_no_update (dv_unit_tests.TestTriggeredIncrementalUpdates)
+Don't advertise if poisoning doesn't change forwarding table. ... ok
+test_shortest_route_longer (dv_unit_tests.TestTriggeredIncrementalUpdates)
+Make shortest route longer (no longer shortest). ... ok
+test_shortest_route_longer_poison (dv_unit_tests.TestTriggeredIncrementalUpdates)
+Make shortest route longer (no longer the shortest) (with poison). ... ok
+test_shortest_route_shorter (dv_unit_tests.TestTriggeredIncrementalUpdates)
+Make shortest route shorter. ... ok
+test_shortest_route_shorter_poison (dv_unit_tests.TestTriggeredIncrementalUpdates)
+Make shortest route shorter (with poison). ... ok
+test_shortest_route_slightly_longer (dv_unit_tests.TestTriggeredIncrementalUpdates)
+Make shortest route slightly longer (still shortest). ... ok
+test_shortest_route_slightly_longer_poison (dv_unit_tests.TestTriggeredIncrementalUpdates)
+Make shortest route longer (still shortest) (with poison). ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 0.037s
+
+OK

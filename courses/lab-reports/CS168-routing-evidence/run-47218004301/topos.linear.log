@@ -1,0 +1,34 @@
+CS-168 Network Simulator
+You can get help on a lot of things.
+For example, if you loaded a module called foo, try help(foo).
+If you have a host named h1a, try help(h1a).
+If you want to inspect a method of that host, try help(h1a.ping).
+For help about the simulator and its API, try help(sim) and help(api).
+Type start() to start the simulator (or pass --start).
+Ctrl-D or exit() exits.
+Good luck!
+INFO:simulator:Launching module 'dv_comprehensive_test_utils'
+INFO:simulator:Launching module 'topos.linear'
+INFO:simulator:s1 up!
+INFO:simulator:h1 up!
+INFO:simulator:s2 up!
+INFO:simulator:h2 up!
+INFO:simulator:Launching module 'dv_comprehensive_test'
+/home/runner/work/cs168-routing/cs168-routing/simulator/lib/networkx/convert_matrix.py:611: SyntaxWarning: "is" with a literal. Did you mean "=="?
+  if python_type is "void":
+/home/runner/work/cs168-routing/cs168-routing/simulator/lib/networkx/drawing/nx_pydot.py:216: SyntaxWarning: "is" with a literal. Did you mean "=="?
+  if name is "":
+INFO:simulator:Starting simulation.
+INFO:simulator:Waiting for at least 8 seconds for initial routes to converge...
+INFO:simulator:=== Round 1 ===
+ERROR:simulator:Exception occurred: Cannot choose from an empty sequence
+Traceback (most recent call last):
+  File "/home/runner/work/cs168-routing/cs168-routing/simulator/dv_comprehensive_test.py", line 91, in comprehensive_test_tasklet
+    action, u, v = pick_action(g, rand)
+  File "/home/runner/work/cs168-routing/cs168-routing/simulator/dv_comprehensive_test.py", line 39, in pick_action
+    return rand.choice(actions)
+  File "/opt/hostedtoolcache/Python/3.8.18/x64/lib/python3.8/random.py", line 290, in choice
+    raise IndexError('Cannot choose from an empty sequence') from None
+IndexError: Cannot choose from an empty sequence
+DEBUG:simulator:Simulation stopped
+DEBUG:simulator:Simulation ended
