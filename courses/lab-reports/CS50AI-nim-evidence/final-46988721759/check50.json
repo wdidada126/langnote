@@ -1,0 +1,173 @@
+{
+    "slug": ".",
+    "results": [
+        {
+            "name": "exists",
+            "description": "nim.py exists",
+            "passed": true,
+            "log": [
+                "checking that nim.py exists..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": null
+        },
+        {
+            "name": "imports",
+            "description": "nim.py imports",
+            "passed": true,
+            "log": [
+                "checking that nim.py exists...",
+                "importing nim.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "exists"
+        },
+        {
+            "name": "get_q_value0",
+            "description": "get_q_value returns correct value when Q-value exists",
+            "passed": true,
+            "log": [
+                "checking that nim.py exists...",
+                "importing nim.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "get_q_value1",
+            "description": "get_q_value returns correct value when Q-value does not exist",
+            "passed": true,
+            "log": [
+                "checking that nim.py exists...",
+                "importing nim.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "update_q_value0",
+            "description": "update_q_value increases Q-value when new estimated value is higher",
+            "passed": true,
+            "log": [
+                "checking that nim.py exists...",
+                "importing nim.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "update_q_value1",
+            "description": "update_q_value decreases Q-value when new estimated value is lower",
+            "passed": true,
+            "log": [
+                "checking that nim.py exists...",
+                "importing nim.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "update_q_value2",
+            "description": "update_q_value adds Q-value when it didn't exist before",
+            "passed": true,
+            "log": [
+                "checking that nim.py exists...",
+                "importing nim.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "update_q_value3",
+            "description": "update_q_value handles different values for alpha",
+            "passed": true,
+            "log": [
+                "checking that nim.py exists...",
+                "importing nim.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "best_future_reward0",
+            "description": "best_future_reward finds best action with limited Q data",
+            "passed": true,
+            "log": [
+                "checking that nim.py exists...",
+                "importing nim.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "best_future_reward1",
+            "description": "best_future_reward finds best action with more Q data",
+            "passed": true,
+            "log": [
+                "checking that nim.py exists...",
+                "importing nim.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "best_future_reward2",
+            "description": "best_future_reward finds best action when only aware of bad actions",
+            "passed": true,
+            "log": [
+                "checking that nim.py exists...",
+                "importing nim.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "best_future_reward3",
+            "description": "best_future_reward handles case where game is over",
+            "passed": true,
+            "log": [
+                "checking that nim.py exists...",
+                "importing nim.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "choose_action0",
+            "description": "choose_action is able to greedily choose action",
+            "passed": true,
+            "log": [
+                "checking that nim.py exists...",
+                "importing nim.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "choose_action1",
+            "description": "choose_action is able to choose actions with epsilon-greedy",
+            "passed": true,
+            "log": [
+                "checking that nim.py exists...",
+                "importing nim.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        }
+    ],
+    "version": "3.5.1"
+}
