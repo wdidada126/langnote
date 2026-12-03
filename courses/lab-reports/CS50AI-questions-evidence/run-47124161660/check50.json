@@ -1,0 +1,236 @@
+<frozen runpy>:128: RuntimeWarning: 'nltk.downloader' found in sys.modules after import of package 'nltk', but prior to execution of 'nltk.downloader'; this may result in unpredictable behaviour
+[nltk_data] Downloading package stopwords to /home/runner/nltk_data...
+[nltk_data]   Package stopwords is already up-to-date!
+{
+    "slug": ".",
+    "results": [
+        {
+            "name": "exists",
+            "description": "questions.py exists",
+            "passed": true,
+            "log": [
+                "checking that questions.py exists..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": null
+        },
+        {
+            "name": "imports",
+            "description": "questions.py imports",
+            "passed": true,
+            "log": [
+                "checking that questions.py exists...",
+                "importing questions.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "exists"
+        },
+        {
+            "name": "load_files",
+            "description": "load_files loads text files into memory",
+            "passed": true,
+            "log": [
+                "checking that questions.py exists...",
+                "importing questions.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "tokenize0",
+            "description": "tokenize splits document into words",
+            "passed": true,
+            "log": [
+                "checking that questions.py exists...",
+                "importing questions.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "tokenize1",
+            "description": "tokenize converts words to lowercase",
+            "passed": true,
+            "log": [
+                "checking that questions.py exists...",
+                "importing questions.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "tokenize2",
+            "description": "tokenize filters out punctuation",
+            "passed": true,
+            "log": [
+                "checking that questions.py exists...",
+                "importing questions.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "tokenize3",
+            "description": "tokenize filters out stopwords",
+            "passed": true,
+            "log": [
+                "checking that questions.py exists...",
+                "importing questions.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "tokenize4",
+            "description": "tokenize handles stopwords, punctuation, and capitalization together",
+            "passed": true,
+            "log": [
+                "checking that questions.py exists...",
+                "importing questions.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "compute_idfs0",
+            "description": "compute_idfs calculates IDFs for simple set of documents",
+            "passed": true,
+            "log": [
+                "checking that questions.py exists...",
+                "importing questions.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "compute_idfs1",
+            "description": "compute_idfs calculates IDFs for more complex set of documents",
+            "passed": true,
+            "log": [
+                "checking that questions.py exists...",
+                "importing questions.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "compute_idfs2",
+            "description": "compute_idfs handles documents that contain repeated words",
+            "passed": true,
+            "log": [
+                "checking that questions.py exists...",
+                "importing questions.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "top_files0",
+            "description": "top_files finds file that matches query",
+            "passed": true,
+            "log": [
+                "checking that questions.py exists...",
+                "importing questions.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "top_files1",
+            "description": "top_files correctly accounts for IDF",
+            "passed": true,
+            "log": [
+                "checking that questions.py exists...",
+                "importing questions.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "top_files2",
+            "description": "top_files correctly accounts for term frequency",
+            "passed": true,
+            "log": [
+                "checking that questions.py exists...",
+                "importing questions.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "top_files3",
+            "description": "top_files handles returning multiple files",
+            "passed": true,
+            "log": [
+                "checking that questions.py exists...",
+                "importing questions.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "top_sentences0",
+            "description": "top_sentences correctly accounts for matching word measure",
+            "passed": true,
+            "log": [
+                "checking that questions.py exists...",
+                "importing questions.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "top_sentences1",
+            "description": "top_sentences correctly weights words by IDF",
+            "passed": true,
+            "log": [
+                "checking that questions.py exists...",
+                "importing questions.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "top_sentences2",
+            "description": "top_sentences correctly considers query term density",
+            "passed": true,
+            "log": [
+                "checking that questions.py exists...",
+                "importing questions.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        },
+        {
+            "name": "top_sentences3",
+            "description": "top_sentences handles returning multiple sentences",
+            "passed": true,
+            "log": [
+                "checking that questions.py exists...",
+                "importing questions.py..."
+            ],
+            "cause": null,
+            "data": {},
+            "dependency": "imports"
+        }
+    ],
+    "version": "3.5.1"
+}
