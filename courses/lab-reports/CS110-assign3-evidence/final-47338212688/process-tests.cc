@@ -1,0 +1,50 @@
+#include "subprocess.h"
+extern "C" {
+#include "pipeline.h"
+}
+#include <cassert>
+#include <chrono>
+#include <thread>
+#include <string>
+#include <fstream>
+#include <iostream>
+#include <dirent.h>
+#include <cerrno>
+#include <sys/wait.h>
+static void waitok(pid_t p) { int status; assert(waitpid(p,&status,0)==p); assert(WIFEXITED(status)&&WEXITSTATUS(status)==0); }
+static int descriptors() { DIR *d=opendir("/proc/self/fd"); assert(d); int n=0; while(readdir(d))n++;closedir(d);return n; }
+int main() {
+  int before=descriptors();
+  char sh[]="/bin/sh",option[]="-c",sleep[]="sleep .5";
+  char *sleeper[]={sh,option,sleep,NULL};pid_t pids[2];
+  auto start=std::chrono::steady_clock::now();
+  pipeline(sleeper,sleeper,pids);
+  double launch=std::chrono::duration<double>(std::chrono::steady_clock::now()-start).count();
+  assert(launch<.3);waitok(pids[0]);waitok(pids[1]);
+  double elapsed=std::chrono::duration<double>(std::chrono::steady_clock::now()-start).count();
+  assert(elapsed<.9);
+  char producer[]="head -c 1048576 /dev/zero";
+  char consumer[]="wc -c > ../assign3-results/pipeline-bytes.txt";
+  char *a[]={sh,option,producer,NULL},*b[]={sh,option,consumer,NULL};
+  pipeline(a,b,pids);waitok(pids[0]);waitok(pids[1]);
+  std::ifstream bytes("../assign3-results/pipeline-bytes.txt");int count;bytes>>count;assert(count==1048576);bytes.close();
+  char yes[]="true";
+  for(int input=0;input<2;input++)for(int output=0;output<2;output++) {
+    char sink[]="cat >/dev/null",print[]="printf child",pass[]="cat";
+    char *command[]={sh,option,input?(output?pass:sink):(output?print:yes),NULL};
+    subprocess_t child=subprocess(command,input,output);
+    assert((child.supplyfd>=0)==bool(input));assert((child.ingestfd>=0)==bool(output));
+    if(input) { assert(write(child.supplyfd,"payload",7)==7);close(child.supplyfd); }
+    if(output) { std::string received;char buffer[128];ssize_t n;while((n=read(child.ingestfd,buffer,sizeof(buffer)))>0)received.append(buffer,n);assert(n==0);close(child.ingestfd);assert(received==(input?"payload":"child")); }
+    waitok(child.pid);
+  }
+  char cat[]="/bin/cat";char *command[]={cat,NULL};
+  subprocess_t child=subprocess(command,true,true);
+  std::string payload(1048576,'x');
+  std::thread writer([&]{size_t offset=0;while(offset<payload.size()){ssize_t n=write(child.supplyfd,payload.data()+offset,payload.size()-offset);assert(n>0);offset+=n;}close(child.supplyfd);});
+  std::string received;char buffer[4096];ssize_t n;while((n=read(child.ingestfd,buffer,sizeof(buffer)))>0)received.append(buffer,n);assert(n==0);close(child.ingestfd);writer.join();waitok(child.pid);assert(received==payload);
+  bool caught=false;char missing[]="/__cs110_missing_executable__";char *bad[]={missing,NULL};try{subprocess(bad,false,false);}catch(const SubprocessException&){caught=true;}assert(caught);
+  for(int i=0;i<100;i++){char *argv[]={sh,option,yes,NULL};waitok(subprocess(argv,false,false).pid);}
+  assert(descriptors()==before);assert(waitpid(-1,NULL,WNOHANG)==-1&&errno==ECHILD);
+  std::ofstream result("../assign3-results/independent.json");result<<"{\"pipelineBytes\":1048576,\"roundTripBytes\":1048576,\"modes\":4,\"repeatedChildren\":100,\"launchSeconds\":"<<launch<<",\"parallelSeconds\":"<<elapsed<<",\"status\":\"passed\"}";
+}

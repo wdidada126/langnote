@@ -1,3 +1,8 @@
+## 2026-12-04 CS110历史Assignment3四部分远程验证成功
+
+- 3b5cf1e/run47338212688 success：pipeline/subprocess原例、1MiB双向管道/100次回收；trace原五例、Linux3.13签名重建/缓存、信号与跨页字符串边界；双核farm空输入/64任务、实际affinity和退出回收通过。原工件SHA256及报告/目录归档。
+- 保留历史2017社区镜像来源与现代syscall签名边界；非Stanford私有评分或完整课程验收。其余作业/课程继续，Ruby/Java/cs61b-fa26过滤、本地不运行课程保持，全目标active。
+
 ## 2026-12-04 CS110历史Assignment2完整公开验证成功
 
 - 80752c5/run47335280451 success：原Makefile/三原镜像六组gold共1268行匹配、三Valgrind零错误无泄漏；独立7456 inode槽/16268块/679目录项/634路径通过，direct/single/double映射齐。原框架/磁盘/gold保持，工件哈希/报告/索引归档。

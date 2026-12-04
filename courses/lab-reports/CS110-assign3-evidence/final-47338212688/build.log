@@ -1,0 +1,135 @@
+gcc -g -Wall -pedantic -MMD -MF pipeline-test.d -std=gnu99    -c -o pipeline-test.o pipeline-test.c
+gcc -g -Wall -pedantic -MMD -MF pipeline.d -std=gnu99    -c -o pipeline.o pipeline.c
+rm -f libpipeline.a
+ar r libpipeline.a pipeline.o
+ar: creating libpipeline.a
+ranlib libpipeline.a
+gcc pipeline-test.o libpipeline.a  -o pipeline-test
+In file included from subprocess-test.cc:7:
+subprocess.h:92:86: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   92 | subprocess_t subprocess(char *argv[], bool supplyChildInput, bool ingestChildOutput) throw (SubprocessException);
+      |                                                                                      ^~~~~
+subprocess-test.cc: In function ‘int main(int, char**)’:
+subprocess-test.cc:67:14: warning: unused parameter ‘argc’ [-Wunused-parameter]
+   67 | int main(int argc, char *argv[]) {
+      |          ~~~~^~~~
+subprocess-test.cc:67:26: warning: unused parameter ‘argv’ [-Wunused-parameter]
+   67 | int main(int argc, char *argv[]) {
+      |                    ~~~~~~^~~~~~
+In file included from subprocess.cc:1:
+subprocess.h:92:86: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   92 | subprocess_t subprocess(char *argv[], bool supplyChildInput, bool ingestChildOutput) throw (SubprocessException);
+      |                                                                                      ^~~~~
+subprocess.cc:27:86: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   27 | subprocess_t subprocess(char *argv[], bool supplyChildInput, bool ingestChildOutput) throw (SubprocessException) {
+      |                                                                                      ^~~~~
+In file included from ../assign3-results/process-tests.cc:1:
+./subprocess.h:92:86: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   92 | subprocess_t subprocess(char *argv[], bool supplyChildInput, bool ingestChildOutput) throw (SubprocessException);
+      |                                                                                      ^~~~~
+In file included from subprocess.cc:1:
+subprocess.h:92:86: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   92 | subprocess_t subprocess(char *argv[], bool supplyChildInput, bool ingestChildOutput) throw (SubprocessException);
+      |                                                                                      ^~~~~
+subprocess.cc:27:86: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   27 | subprocess_t subprocess(char *argv[], bool supplyChildInput, bool ingestChildOutput) throw (SubprocessException) {
+      |                                                                                      ^~~~~
+In file included from farm.cc:11:
+subprocess.h:92:86: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   92 | subprocess_t subprocess(char *argv[], bool supplyChildInput, bool ingestChildOutput) throw (SubprocessException);
+      |                                                                                      ^~~~~
+In file included from subprocess.cc:1:
+subprocess.h:92:86: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   92 | subprocess_t subprocess(char *argv[], bool supplyChildInput, bool ingestChildOutput) throw (SubprocessException);
+      |                                                                                      ^~~~~
+subprocess.cc:27:86: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   27 | subprocess_t subprocess(char *argv[], bool supplyChildInput, bool ingestChildOutput) throw (SubprocessException) {
+      |                                                                                      ^~~~~
+In file included from trace.cc:13:
+trace-options.h:18:75: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   18 | size_t processCommandLineFlags(bool& simple, bool& rebuild, char *argv[]) throw (TraceException);
+      |                                                                           ^~~~~
+In file included from trace.cc:14:
+trace-error-constants.h:13:80: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   13 | void compileSystemCallErrorStrings(std::map<int, std::string>& errorConstants) throw (MissingFileException);
+      |                                                                                ^~~~~
+In file included from trace-options.cc:7:
+trace-options.h:18:75: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   18 | size_t processCommandLineFlags(bool& simple, bool& rebuild, char *argv[]) throw (TraceException);
+      |                                                                           ^~~~~
+In file included from trace-options.cc:9:
+../extra/include/string-utils.h: In function ‘std::string& ltrim(std::string&)’:
+../extra/include/string-utils.h:23:87: warning: ‘std::pointer_to_unary_function<_Arg, _Result> std::ptr_fun(_Result (*)(_Arg)) [with _Arg = int; _Result = int]’ is deprecated: use 'std::function' instead [-Wdeprecated-declarations]
+   23 |   s.erase(s.begin(), std::find_if(s.begin(), s.end(), std::not1(std::ptr_fun<int, int>(std::isspace))));
+      |                                                                 ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+In file included from /usr/include/c++/13/string:49,
+                 from trace-exception.h:10,
+                 from trace-options.h:16:
+/usr/include/c++/13/bits/stl_function.h:1126:5: note: declared here
+ 1126 |     ptr_fun(_Result (*__x)(_Arg))
+      |     ^~~~~~~
+../extra/include/string-utils.h: In function ‘std::string& rtrim(std::string&)’:
+../extra/include/string-utils.h:28:78: warning: ‘std::pointer_to_unary_function<_Arg, _Result> std::ptr_fun(_Result (*)(_Arg)) [with _Arg = int; _Result = int]’ is deprecated: use 'std::function' instead [-Wdeprecated-declarations]
+   28 |   s.erase(std::find_if(s.rbegin(), s.rend(), std::not1(std::ptr_fun<int, int>(std::isspace))).base(), s.end());
+      |                                                        ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+/usr/include/c++/13/bits/stl_function.h:1126:5: note: declared here
+ 1126 |     ptr_fun(_Result (*__x)(_Arg))
+      |     ^~~~~~~
+trace-options.cc: At global scope:
+trace-options.cc:14:75: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   14 | size_t processCommandLineFlags(bool& simple, bool& rebuild, char *argv[]) throw (TraceException) {
+      |                                                                           ^~~~~
+In file included from trace-error-constants.cc:35:
+trace-error-constants.h:13:80: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   13 | void compileSystemCallErrorStrings(std::map<int, std::string>& errorConstants) throw (MissingFileException);
+      |                                                                                ^~~~~
+trace-error-constants.cc:80:70: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   80 | void compileSystemCallErrorStrings(map<int, string>& errorConstants) throw (MissingFileException) {
+      |                                                                      ^~~~~
+In file included from trace-system-calls.cc:16:
+subprocess.h:92:86: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   92 | subprocess_t subprocess(char *argv[], bool supplyChildInput, bool ingestChildOutput) throw (SubprocessException);
+      |                                                                                      ^~~~~
+In file included from trace-system-calls.cc:17:
+../extra/include/string-utils.h: In function ‘std::string& ltrim(std::string&)’:
+../extra/include/string-utils.h:23:87: warning: ‘std::pointer_to_unary_function<_Arg, _Result> std::ptr_fun(_Result (*)(_Arg)) [with _Arg = int; _Result = int]’ is deprecated: use 'std::function' instead [-Wdeprecated-declarations]
+   23 |   s.erase(s.begin(), std::find_if(s.begin(), s.end(), std::not1(std::ptr_fun<int, int>(std::isspace))));
+      |                                                                 ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+In file included from /usr/include/c++/13/bits/stl_tree.h:65,
+                 from /usr/include/c++/13/map:62,
+                 from trace-system-calls.h:9,
+                 from trace-system-calls.cc:8:
+/usr/include/c++/13/bits/stl_function.h:1126:5: note: declared here
+ 1126 |     ptr_fun(_Result (*__x)(_Arg))
+      |     ^~~~~~~
+../extra/include/string-utils.h: In function ‘std::string& rtrim(std::string&)’:
+../extra/include/string-utils.h:28:78: warning: ‘std::pointer_to_unary_function<_Arg, _Result> std::ptr_fun(_Result (*)(_Arg)) [with _Arg = int; _Result = int]’ is deprecated: use 'std::function' instead [-Wdeprecated-declarations]
+   28 |   s.erase(std::find_if(s.rbegin(), s.rend(), std::not1(std::ptr_fun<int, int>(std::isspace))).base(), s.end());
+      |                                                        ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+/usr/include/c++/13/bits/stl_function.h:1126:5: note: declared here
+ 1126 |     ptr_fun(_Result (*__x)(_Arg))
+      |     ^~~~~~~
+trace-system-calls.cc: In function ‘std::pair<std::__cxx11::basic_string<char>, int> processNameAndArgumentCount(const std::string&, std::map<std::__cxx11::basic_string<char>, std::vector<scParamType> >&)’:
+trace-system-calls.cc:158:109: warning: unused parameter ‘systemCallSignatures’ [-Wunused-parameter]
+  158 | static pair<string, int> processNameAndArgumentCount(const string& macro, map<string, systemCallSignature>& systemCallSignatures) {
+      |                                                                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~
+trace-system-calls.cc: In function ‘void cacheSignatures(const std::map<std::__cxx11::basic_string<char>, std::vector<scParamType> >&)’:
+trace-system-calls.cc:321:49: warning: loop variable ‘p’ of type ‘const std::pair<std::__cxx11::basic_string<char>, std::vector<scParamType> >&’ binds to a temporary constructed from type ‘const std::pair<const std::__cxx11::basic_string<char>, std::vector<scParamType> >’ [-Wrange-loop-construct]
+  321 |   for (const pair<string, systemCallSignature>& p: systemCallSignatures) {
+      |                                                 ^
+trace-system-calls.cc:321:49: note: use non-reference type ‘const std::pair<std::__cxx11::basic_string<char>, std::vector<scParamType> >’ to make the copy explicit or ‘const std::pair<const std::__cxx11::basic_string<char>, std::vector<scParamType> >&’ to prevent copying
+In file included from subprocess.cc:1:
+subprocess.h:92:86: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   92 | subprocess_t subprocess(char *argv[], bool supplyChildInput, bool ingestChildOutput) throw (SubprocessException);
+      |                                                                                      ^~~~~
+subprocess.cc:27:86: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   27 | subprocess_t subprocess(char *argv[], bool supplyChildInput, bool ingestChildOutput) throw (SubprocessException) {
+      |                                                                                      ^~~~~
+simple-test5.cc: In function ‘int main(int, char**)’:
+simple-test5.cc:23:7: warning: argument 2 is null but the corresponding size argument 3 value is 64 [-Wnonnull]
+   23 |   read(fd, NULL, 64);
+      |   ~~~~^~~~~~~~~~~~~~
+In file included from simple-test5.cc:15:
+/usr/include/unistd.h:371:16: note: in a call to function ‘ssize_t read(int, void*, size_t)’ declared with attribute ‘access (write_only, 2, 3)’
+  371 | extern ssize_t read (int __fd, void *__buf, size_t __nbytes) __wur
+      |                ^~~~

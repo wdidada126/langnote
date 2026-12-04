@@ -1,0 +1,42 @@
+Extracting system call signature information from /home/runner/work/_temp/linux-3.13...
+Expect to wait about a minute..... done!
+execve("./simple-test5", 0x7ffd88551048, 0x7ffd88551058) = 0
+brk(NULL) = 0x55d5b2711000
+mmap(NULL, 0x2000, 0x3, 0x22, 0xffffffff, NULL) = 0x7ff0be78b000
+access("/etc/ld.so.preload", 4) = -1 ENOENT (No such file or directory)
+openat(-100, "/etc/ld.so.cache", 524288, 0) = 3
+fstat(3, 0x7fff2b6ddad0) = 0
+mmap(NULL, 0x95fc, 0x1, 0x2, 0x3, NULL) = 0x7ff0be781000
+close(3) = 0
+openat(-100, "/lib/x86_64-linux-gnu/libc.so.6", 524288, 0) = 3
+read(3, 0x7fff2b6ddd08, 832) = 832
+pread64(3, 0x7fff2b6dd920, 784, 64) = 784
+fstat(3, 0x7fff2b6ddba0) = 0
+pread64(3, 0x7fff2b6dd7f0, 784, 64) = 784
+mmap(NULL, 0x212d90, 0x1, 0x802, 0x3, NULL) = 0x7ff0be400000
+mmap(0x7ff0be428000, 0x189000, 0x5, 0x812, 0x3, 0x28000) = 0x7ff0be428000
+mmap(0x7ff0be5b1000, 0x4f000, 0x1, 0x812, 0x3, 0x1b1000) = 0x7ff0be5b1000
+mmap(0x7ff0be600000, 0x6000, 0x3, 0x812, 0x3, 0x1ff000) = 0x7ff0be600000
+mmap(0x7ff0be606000, 0xcd90, 0x3, 0x32, 0xffffffff, NULL) = 0x7ff0be606000
+close(3) = 0
+mmap(NULL, 0x3000, 0x3, 0x22, 0xffffffff, NULL) = 0x7ff0be77e000
+arch_prctl(0x1002, 0x7ff0be77e740, 0xffff800f41880f30, 0x22, 0xffffffff, NULL) = 0
+set_tid_address(0x7ff0be77ea10) = 2642
+set_robust_list(0x7ff0be77ea20, 24) = 0
+rseq(0x7ff0be77f060, 0x20, NULL, 0x53053053, NULL, 0x7ff0be7cb440) = 0
+mprotect(0x7ff0be600000, 16384, 0x1) = 0
+mprotect(0x55d5743f9000, 4096, 0x1) = 0
+mprotect(0x7ff0be7cb000, 8192, 0x1) = 0
+prlimit64(0, 3, NULL, 0x7fff2b6de6f0) = 0
+munmap(0x7ff0be781000, 38396) = 0
+write(1, "12345
+", 6) = 12345
+6
+openat(-100, "simple-test5.cc", 0, 0) = 3
+write(3, "12345
+", 5) = -1 EBADF (Bad file descriptor)
+close(3) = 0
+read(3, NULL, 64) = -1 EBADF (Bad file descriptor)
+close(1000) = -1 EBADF (Bad file descriptor)
+exit_group(0) = <no return>
+Program exited normally with status 0

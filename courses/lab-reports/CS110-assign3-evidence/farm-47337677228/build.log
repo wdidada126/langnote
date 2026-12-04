@@ -1,0 +1,47 @@
+gcc -g -Wall -pedantic -MMD -MF pipeline-test.d -std=gnu99    -c -o pipeline-test.o pipeline-test.c
+gcc -g -Wall -pedantic -MMD -MF pipeline.d -std=gnu99    -c -o pipeline.o pipeline.c
+rm -f libpipeline.a
+ar r libpipeline.a pipeline.o
+ar: creating libpipeline.a
+ranlib libpipeline.a
+gcc pipeline-test.o libpipeline.a  -o pipeline-test
+In file included from subprocess-test.cc:7:
+subprocess.h:92:86: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   92 | subprocess_t subprocess(char *argv[], bool supplyChildInput, bool ingestChildOutput) throw (SubprocessException);
+      |                                                                                      ^~~~~
+subprocess-test.cc: In function ‘int main(int, char**)’:
+subprocess-test.cc:67:14: warning: unused parameter ‘argc’ [-Wunused-parameter]
+   67 | int main(int argc, char *argv[]) {
+      |          ~~~~^~~~
+subprocess-test.cc:67:26: warning: unused parameter ‘argv’ [-Wunused-parameter]
+   67 | int main(int argc, char *argv[]) {
+      |                    ~~~~~~^~~~~~
+In file included from subprocess.cc:1:
+subprocess.h:92:86: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   92 | subprocess_t subprocess(char *argv[], bool supplyChildInput, bool ingestChildOutput) throw (SubprocessException);
+      |                                                                                      ^~~~~
+subprocess.cc:27:86: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   27 | subprocess_t subprocess(char *argv[], bool supplyChildInput, bool ingestChildOutput) throw (SubprocessException) {
+      |                                                                                      ^~~~~
+In file included from ../assign3-results/process-tests.cc:1:
+./subprocess.h:92:86: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   92 | subprocess_t subprocess(char *argv[], bool supplyChildInput, bool ingestChildOutput) throw (SubprocessException);
+      |                                                                                      ^~~~~
+In file included from subprocess.cc:1:
+subprocess.h:92:86: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   92 | subprocess_t subprocess(char *argv[], bool supplyChildInput, bool ingestChildOutput) throw (SubprocessException);
+      |                                                                                      ^~~~~
+subprocess.cc:27:86: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   27 | subprocess_t subprocess(char *argv[], bool supplyChildInput, bool ingestChildOutput) throw (SubprocessException) {
+      |                                                                                      ^~~~~
+In file included from farm.cc:11:
+subprocess.h:92:86: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   92 | subprocess_t subprocess(char *argv[], bool supplyChildInput, bool ingestChildOutput) throw (SubprocessException);
+      |                                                                                      ^~~~~
+In file included from subprocess.cc:1:
+subprocess.h:92:86: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   92 | subprocess_t subprocess(char *argv[], bool supplyChildInput, bool ingestChildOutput) throw (SubprocessException);
+      |                                                                                      ^~~~~
+subprocess.cc:27:86: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   27 | subprocess_t subprocess(char *argv[], bool supplyChildInput, bool ingestChildOutput) throw (SubprocessException) {
+      |                                                                                      ^~~~~
