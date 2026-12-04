@@ -1,0 +1,63 @@
+{
+  "status": "passed",
+  "timerInterval": 1,
+  "rounds": [
+    {
+      "change": "initial",
+      "convergenceBoundSeconds": 44.0,
+      "routerHostRoutes": 8,
+      "deliveries": [
+        {
+          "source": "h2",
+          "destination": "h1",
+          "expectedLatency": 7.0,
+          "actualLatency": 7.00266432762146
+        },
+        {
+          "source": "h1",
+          "destination": "h2",
+          "expectedLatency": 7.0,
+          "actualLatency": 7.001719236373901
+        }
+      ]
+    },
+    {
+      "change": "remove-A-B",
+      "convergenceBoundSeconds": 46.0,
+      "routerHostRoutes": 8,
+      "deliveries": [
+        {
+          "source": "h2",
+          "destination": "h1",
+          "expectedLatency": 7.0,
+          "actualLatency": 7.0042243003845215
+        },
+        {
+          "source": "h1",
+          "destination": "h2",
+          "expectedLatency": 7.0,
+          "actualLatency": 7.002504348754883
+        }
+      ]
+    },
+    {
+      "change": "add-A-D",
+      "convergenceBoundSeconds": 40.0,
+      "routerHostRoutes": 8,
+      "deliveries": [
+        {
+          "source": "h2",
+          "destination": "h1",
+          "expectedLatency": 3.0,
+          "actualLatency": 3.0009994506835938
+        },
+        {
+          "source": "h1",
+          "destination": "h2",
+          "expectedLatency": 3.0,
+          "actualLatency": 3.0009186267852783
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+CS-168 Network Simulator
+You can get help on a lot of things.
+For example, if you loaded a module called foo, try help(foo).
+If you have a host named h1a, try help(h1a).
+If you want to inspect a method of that host, try help(h1a.ping).
+For help about the simulator and its API, try help(sim) and help(api).
+Type start() to start the simulator (or pass --start).
+Ctrl-D or exit() exits.
+Good luck!
+INFO:simulator:Launching module 'dv_comprehensive_test_utils'
+INFO:simulator:Launching module 'topos.loader'
+INFO:simulator:H1 up!
+INFO:simulator:H2 up!
+INFO:simulator:A up!
+INFO:simulator:B up!
+INFO:simulator:C up!
+INFO:simulator:D up!
+INFO:simulator:Launching module 'dv_comprehensive_test'
+INFO:simulator:Starting simulation.
+INFO:simulator:Waiting for at least 9 seconds for initial routes to converge...
+INFO:simulator:=== Round 1 ===
+INFO:simulator:	Action 1/3: remove link A -- B
+INFO:simulator:	Action 2/3: add link A -- B
+INFO:simulator:	Action 3/3: add link B -- C
+INFO:simulator:	SUCCESS!
+INFO:simulator:=== Round 2 ===
+INFO:simulator:	Action 1/3: remove link B -- C
+INFO:simulator:	Action 2/3: remove link B -- D
+INFO:simulator:	Action 3/3: add link A -- D
+INFO:simulator:	SUCCESS!
+INFO:simulator:=== Round 3 ===
+INFO:simulator:	Action 1/1: remove link A -- C
+INFO:simulator:	SUCCESS!
+INFO:simulator:=== Round 4 ===
+INFO:simulator:	Action 1/2: add link A -- C
+INFO:simulator:	Action 2/2: remove link C -- D
+INFO:simulator:	SUCCESS!
+INFO:simulator:=== Round 5 ===
+INFO:simulator:	Action 1/2: add link B -- C
+INFO:simulator:	Action 2/2: add link D -- C
+INFO:simulator:	SUCCESS!
+INFO:simulator:=== Round 6 ===
+INFO:simulator:	Action 1/1: remove link A -- D
+INFO:simulator:	SUCCESS!
+INFO:simulator:=== Round 7 ===
+INFO:simulator:	Action 1/3: remove link A -- C
+INFO:simulator:	Action 2/3: add link A -- D
+INFO:simulator:	Action 3/3: remove link A -- D
+INFO:simulator:	SUCCESS!
+INFO:simulator:=== Round 8 ===
+INFO:simulator:	Action 1/3: add link D -- B
+INFO:simulator:	Action 2/3: add link A -- D
+INFO:simulator:	Action 3/3: add link A -- C
+INFO:simulator:	SUCCESS!
+INFO:simulator:=== Round 9 ===
+INFO:simulator:	Action 1/1: remove link B -- C
+INFO:simulator:	SUCCESS!
+INFO:simulator:=== Round 10 ===
+INFO:simulator:	Action 1/1: remove link A -- D
+INFO:simulator:	SUCCESS!
+INFO:simulator:=== Round 11 ===

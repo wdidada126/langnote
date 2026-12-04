@@ -1,0 +1,282 @@
+weighted	Set up job	﻿2026-12-04T12:20:48.0075475Z Current runner version: '2.338.2'
+weighted	Set up job	2026-12-04T12:20:48.0101923Z ##[group]Runner Image Provisioner
+weighted	Set up job	2026-12-04T12:20:48.0102963Z Hosted Compute Agent
+weighted	Set up job	2026-12-04T12:20:48.0103703Z Version: 20261111.635
+weighted	Set up job	2026-12-04T12:20:48.0104461Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+weighted	Set up job	2026-12-04T12:20:48.0105300Z Build Date: 2026-11-11T01:49:01Z
+weighted	Set up job	2026-12-04T12:20:48.0106412Z Worker ID: {b509ed72-e5c7-4d3c-823e-ab40cf397aa7}
+weighted	Set up job	2026-12-04T12:20:48.0107283Z Region: westus2
+weighted	Set up job	2026-12-04T12:20:48.0107905Z Cloud: Azure
+weighted	Set up job	2026-12-04T12:20:48.0108474Z ##[endgroup]
+weighted	Set up job	2026-12-04T12:20:48.0110125Z ##[group]Operating System
+weighted	Set up job	2026-12-04T12:20:48.0110868Z Ubuntu
+weighted	Set up job	2026-12-04T12:20:48.0111517Z 22.04.5
+weighted	Set up job	2026-12-04T12:20:48.0112187Z LTS
+weighted	Set up job	2026-12-04T12:20:48.0112752Z ##[endgroup]
+weighted	Set up job	2026-12-04T12:20:48.0113465Z ##[group]Runner Image
+weighted	Set up job	2026-12-04T12:20:48.0114132Z Image: ubuntu-22.04
+weighted	Set up job	2026-12-04T12:20:48.0114796Z Version: 20261129.378.1
+weighted	Set up job	2026-12-04T12:20:48.0116155Z Included Software: https://github.com/actions/runner-images/blob/ubuntu22/20261129.378/images/ubuntu/Ubuntu2204-Readme.md
+weighted	Set up job	2026-12-04T12:20:48.0118080Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu22%2F20261129.378
+weighted	Set up job	2026-12-04T12:20:48.0119119Z ##[endgroup]
+weighted	Set up job	2026-12-04T12:20:48.0120481Z ##[group]GITHUB_TOKEN Permissions
+weighted	Set up job	2026-12-04T12:20:48.0122394Z Contents: read
+weighted	Set up job	2026-12-04T12:20:48.0123525Z Metadata: read
+weighted	Set up job	2026-12-04T12:20:48.0124203Z Packages: read
+weighted	Set up job	2026-12-04T12:20:48.0124832Z ##[endgroup]
+weighted	Set up job	2026-12-04T12:20:48.0127489Z Secret source: Actions
+weighted	Set up job	2026-12-04T12:20:48.0128565Z Cache mode: write
+weighted	Set up job	2026-12-04T12:20:48.0129468Z Prepare workflow directory
+weighted	Set up job	2026-12-04T12:20:48.0530172Z Prepare all required actions
+weighted	Set up job	2026-12-04T12:20:48.0610708Z Getting action download info
+weighted	Set up job	2026-12-04T12:20:48.3890623Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+weighted	Set up job	2026-12-04T12:20:48.5559153Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+weighted	Set up job	2026-12-04T12:20:48.6709049Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+weighted	Set up job	2026-12-04T12:20:48.9356886Z Complete job name: weighted
+weighted	Run actions/checkout@v4	﻿2026-12-04T12:20:49.0242406Z ##[group]Run actions/checkout@v4
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.0243367Z with:
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.0243872Z   repository: edidada/cs168-routing
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.0247791Z   token: ***
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.0248295Z   ssh-strict: true
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.0248797Z   ssh-user: git
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.0249306Z   persist-credentials: true
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.0249849Z   clean: true
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.0250330Z   sparse-checkout-cone-mode: true
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.0250911Z   fetch-depth: 1
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.0251401Z   fetch-tags: false
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.0251893Z   show-progress: true
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.0252378Z   lfs: false
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.0252835Z   submodules: false
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.0253324Z   set-safe-directory: true
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.0253871Z   allow-unsafe-pr-checkout: false
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.0254663Z ##[endgroup]
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.2948689Z Syncing repository: edidada/cs168-routing
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.2951689Z ##[group]Getting Git version info
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.2952729Z Working directory is '/home/runner/work/cs168-routing/cs168-routing'
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.2954029Z [command]/usr/bin/git version
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.3034464Z git version 2.56.1
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.3071631Z ##[endgroup]
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.3093159Z Temporarily overriding HOME='/home/runner/work/_temp/7ff60609-6404-4479-8768-d5f83d4ccf8a' before making global git config changes
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.3095533Z Adding repository directory to the temporary git global config as a safe directory
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.3099844Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/cs168-routing/cs168-routing
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.3149613Z Deleting the contents of '/home/runner/work/cs168-routing/cs168-routing'
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.3154111Z ##[group]Initializing the repository
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.3159076Z [command]/usr/bin/git init /home/runner/work/cs168-routing/cs168-routing
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.3310984Z hint: Using 'master' as the name for the initial branch. This default branch name
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.3313090Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.3322294Z hint: to use in all of your new repositories, which will suppress this warning,
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.3324125Z hint: call:
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.3325067Z hint:
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.3326367Z hint: 	git config --global init.defaultBranch <name>
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.3327858Z hint:
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.3329159Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.3331119Z hint: 'development'. The just-created branch can be renamed via this command:
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.3332768Z hint:
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.3333710Z hint: 	git branch -m <name>
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.3334846Z hint:
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.3336443Z hint: Disable this message with "git config set advice.defaultBranchName false"
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.3338816Z Initialized empty Git repository in /home/runner/work/cs168-routing/cs168-routing/.git/
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.3341458Z [command]/usr/bin/git remote add origin https://github.com/edidada/cs168-routing
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.3386424Z ##[endgroup]
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.3387909Z ##[group]Disabling automatic garbage collection
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.3389129Z [command]/usr/bin/git config --local gc.auto 0
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.3427057Z ##[endgroup]
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.3428442Z ##[group]Setting up auth
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.3434428Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.3474275Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.3933599Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.3977869Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.4240250Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.4281716Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.4542697Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.4588363Z ##[endgroup]
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.4590018Z ##[group]Fetching the repository
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.4599913Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +db2ebb097bc95aeb66e6c15024eda748aa22ea15:refs/remotes/origin/edidada/cs168-labs
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.7970199Z From https://github.com/edidada/cs168-routing
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.7972162Z  * [new ref]         db2ebb097bc95aeb66e6c15024eda748aa22ea15 -> origin/edidada/cs168-labs
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.7980619Z ##[endgroup]
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.7983227Z ##[group]Determining the checkout info
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.7986164Z ##[endgroup]
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.7988931Z [command]/usr/bin/git sparse-checkout disable
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.8048477Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.8083600Z ##[group]Checking out the ref
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.8088221Z [command]/usr/bin/git checkout --progress --force -B edidada/cs168-labs refs/remotes/origin/edidada/cs168-labs
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.8631783Z Switched to a new branch 'edidada/cs168-labs'
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.8634383Z branch 'edidada/cs168-labs' set up to track 'origin/edidada/cs168-labs'.
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.8643186Z ##[endgroup]
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.8690159Z [command]/usr/bin/git log -1 --format=%H
+weighted	Run actions/checkout@v4	2026-12-04T12:20:49.8720923Z db2ebb097bc95aeb66e6c15024eda748aa22ea15
+weighted	Run actions/setup-python@v5	﻿2026-12-04T12:20:49.9144060Z ##[group]Run actions/setup-python@v5
+weighted	Run actions/setup-python@v5	2026-12-04T12:20:49.9145378Z with:
+weighted	Run actions/setup-python@v5	2026-12-04T12:20:49.9146687Z   python-version: 3.8
+weighted	Run actions/setup-python@v5	2026-12-04T12:20:49.9147763Z   check-latest: false
+weighted	Run actions/setup-python@v5	2026-12-04T12:20:49.9157692Z   token: ***
+weighted	Run actions/setup-python@v5	2026-12-04T12:20:49.9158711Z   update-environment: true
+weighted	Run actions/setup-python@v5	2026-12-04T12:20:49.9159878Z   allow-prereleases: false
+weighted	Run actions/setup-python@v5	2026-12-04T12:20:49.9161000Z   freethreaded: false
+weighted	Run actions/setup-python@v5	2026-12-04T12:20:49.9162014Z ##[endgroup]
+weighted	Run actions/setup-python@v5	2026-12-04T12:20:50.0625992Z ##[group]Installed versions
+weighted	Run actions/setup-python@v5	2026-12-04T12:20:50.0710865Z Version 3.8 was not found in the local cache
+weighted	Run actions/setup-python@v5	2026-12-04T12:20:50.0927434Z (node:2629) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+weighted	Run actions/setup-python@v5	2026-12-04T12:20:50.0931861Z (Use `node --trace-deprecation ...` to show where the warning was created)
+weighted	Run actions/setup-python@v5	2026-12-04T12:20:50.6709426Z Version 3.8 is available for downloading
+weighted	Run actions/setup-python@v5	2026-12-04T12:20:50.6712563Z Download from "https://github.com/actions/python-versions/releases/download/3.8.18-12303122501/python-3.8.18-linux-22.04-x64.tar.gz"
+weighted	Run actions/setup-python@v5	2026-12-04T12:20:51.2721632Z Extract downloaded archive
+weighted	Run actions/setup-python@v5	2026-12-04T12:20:51.2881490Z [command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/f911ebbf-8770-4cbb-863e-07a373713402 -f /home/runner/work/_temp/8ab430ef-7e9b-43b1-a8b2-87b6b2ebb5b5
+weighted	Run actions/setup-python@v5	2026-12-04T12:20:52.6196364Z Execute installation script
+weighted	Run actions/setup-python@v5	2026-12-04T12:20:52.6304238Z Check if Python hostedtoolcache folder exist...
+weighted	Run actions/setup-python@v5	2026-12-04T12:20:52.6310685Z Create Python 3.8.18 folder
+weighted	Run actions/setup-python@v5	2026-12-04T12:20:52.6323532Z Copy Python binaries to hostedtoolcache folder
+weighted	Run actions/setup-python@v5	2026-12-04T12:20:53.1519215Z Create additional symlinks (Required for the UsePythonVersion Azure Pipelines task and the setup-python GitHub Action)
+weighted	Run actions/setup-python@v5	2026-12-04T12:20:53.1568584Z Upgrading pip...
+weighted	Run actions/setup-python@v5	2026-12-04T12:20:55.3136855Z Looking in links: /tmp/tmpyj1r5csa
+weighted	Run actions/setup-python@v5	2026-12-04T12:20:55.3143170Z Requirement already satisfied: setuptools in /opt/hostedtoolcache/Python/3.8.18/x64/lib/python3.8/site-packages (56.0.0)
+weighted	Run actions/setup-python@v5	2026-12-04T12:20:55.3147572Z Requirement already satisfied: pip in /opt/hostedtoolcache/Python/3.8.18/x64/lib/python3.8/site-packages (23.0.1)
+weighted	Run actions/setup-python@v5	2026-12-04T12:20:56.9014493Z Collecting pip
+weighted	Run actions/setup-python@v5	2026-12-04T12:20:56.9569034Z Downloading pip-25.0.1-py3-none-any.whl (1.8 MB)
+weighted	Run actions/setup-python@v5	2026-12-04T12:20:57.0426134Z ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.8/1.8 MB 22.3 MB/s eta 0:00:00
+weighted	Run actions/setup-python@v5	2026-12-04T12:20:57.0427230Z 
+weighted	Run actions/setup-python@v5	2026-12-04T12:20:57.0802930Z Installing collected packages: pip
+weighted	Run actions/setup-python@v5	2026-12-04T12:20:57.0808383Z Attempting uninstall: pip
+weighted	Run actions/setup-python@v5	2026-12-04T12:20:57.0813251Z Found existing installation: pip 23.0.1
+weighted	Run actions/setup-python@v5	2026-12-04T12:20:57.2748452Z Uninstalling pip-23.0.1:
+weighted	Run actions/setup-python@v5	2026-12-04T12:20:57.2825994Z Successfully uninstalled pip-23.0.1
+weighted	Run actions/setup-python@v5	2026-12-04T12:20:58.0350551Z Successfully installed pip-25.0.1
+weighted	Run actions/setup-python@v5	2026-12-04T12:20:58.0825085Z Create complete file
+weighted	Run actions/setup-python@v5	2026-12-04T12:20:58.0877355Z Successfully set up CPython (3.8.18)
+weighted	Run actions/setup-python@v5	2026-12-04T12:20:58.0878289Z ##[endgroup]
+weighted	Independent weighted oracle and actual simulator pings	﻿2026-12-04T12:20:58.1075639Z ##[group]Run import sys,json,math,traceback
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1076412Z ^[[36;1mimport sys,json,math,traceback^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1076723Z ^[[36;1mfrom pathlib import Path^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1077064Z ^[[36;1msys.path.insert(0,str(Path.cwd()/'lib'))^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1077432Z ^[[36;1mimport networkx as nx^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1077718Z ^[[36;1mimport sim.boot as boot^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1077987Z ^[[36;1mimport sim.core as core^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1078240Z ^[[36;1mimport sim.api as api^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1078496Z ^[[36;1mfrom dv_router import DVRouter^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1078782Z ^[[36;1mDVRouter.POISON_REVERSE=True^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1079059Z ^[[36;1mDVRouter.POISON_EXPIRED=True^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1079340Z ^[[36;1mDVRouter.POISON_ON_LINK_DOWN=True^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1079628Z ^[[36;1mDVRouter.SEND_ON_LINK_UP=True^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1080324Z ^[[36;1mboot.pre_options(default_switch_type='dv_router.DVRouter',default_host_type='dv_comprehensive_test_utils.TestHost',interactive=False,remote_interface='none')^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1081136Z ^[[36;1mboot.launch_module('dv_comprehensive_test_utils',{})^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1081503Z ^[[36;1mboot.launch_module('topos.square',{})^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1082150Z ^[[36;1mfrom dv_comprehensive_test_utils import all_hosts,all_cables^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1082515Z ^[[36;1mgraph=nx.Graph()^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1082748Z ^[[36;1mentities={}^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1082971Z ^[[36;1mfor cable in all_cables:^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1083275Z ^[[36;1m    a,b=cable.src.entity,cable.dst.entity^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1083582Z ^[[36;1m    entities[a.name]=a^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1083828Z ^[[36;1m    entities[b.name]=b^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1084138Z ^[[36;1m    graph.add_edge(a.name,b.name,latency=cable.latency)^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1084516Z ^[[36;1mhosts=sorted(all_hosts,key=lambda h:h.name)^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1084819Z ^[[36;1massert len(hosts)==2^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1085054Z ^[[36;1mrecords=[]^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1085449Z ^[[36;1mreport={'status':'running','timerInterval':DVRouter.TIMER_INTERVAL,'rounds':records}^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1086147Z ^[[36;1moutput=Path('../weighted-results')^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1086437Z ^[[36;1moutput.mkdir()^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1086669Z ^[[36;1mdef task():^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1086869Z ^[[36;1m    try:^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1087070Z ^[[36;1m        yield 0^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1087404Z ^[[36;1m        for number,change in enumerate(['initial','remove-A-B','add-A-D']):^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1087831Z ^[[36;1m            if change=='remove-A-B':^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1088161Z ^[[36;1m                entities['A'].unlinkTo(entities['B'])^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1088503Z ^[[36;1m                graph.remove_edge('A','B')^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1088816Z ^[[36;1m            elif change=='add-A-D':^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1089149Z ^[[36;1m                entities['A'].linkTo(entities['D'],latency=1)^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1089513Z ^[[36;1m                graph.add_edge('A','D',latency=1)^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1089962Z ^[[36;1m            distances=dict(nx.all_pairs_dijkstra_path_length(graph,weight='latency'))^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1090487Z ^[[36;1m            diameter=max(max(row.values()) for row in distances.values())^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1090937Z ^[[36;1m            convergenceBound=2*DVRouter.ROUTE_TTL+2*diameter^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1091290Z ^[[36;1m            yield convergenceBound^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1091565Z ^[[36;1m            checked=0^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1091851Z ^[[36;1m            for name,entity in entities.items():^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1092219Z ^[[36;1m                if not isinstance(entity,DVRouter):continue^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1092549Z ^[[36;1m                for host in hosts:^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1092853Z ^[[36;1m                    route=entity.table.get(host)^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1093268Z ^[[36;1m                    assert route is not None,(change,name,host.name,'missing route')^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1094056Z ^[[36;1m                    assert math.isclose(route.latency,distances[name][host.name],abs_tol=1e-9),(change,name,host.name,route.latency,distances[name][host.name])^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1094919Z ^[[36;1m                    checked+=1^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1095220Z ^[[36;1m            for host in hosts:host.reset()^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1095528Z ^[[36;1m            sent=api.current_time()^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1096051Z ^[[36;1m            for source in hosts:^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1096368Z ^[[36;1m                for destination in hosts:^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1096782Z ^[[36;1m                    if source is not destination:source.ping(destination,data=number)^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1097191Z ^[[36;1m            yield diameter*1.1+.2^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1097464Z ^[[36;1m            deliveries=[]^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1097731Z ^[[36;1m            for destination in hosts:^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1098031Z ^[[36;1m                for source in hosts:^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1098356Z ^[[36;1m                    if source is destination:continue^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1098772Z ^[[36;1m                    packets=destination.rxed_pings.get(source,[])^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1099282Z ^[[36;1m                    assert len(packets)==1,(change,source.name,destination.name,len(packets))^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1099926Z ^[[36;1m                    packet,arrival=packets[0]^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1100306Z ^[[36;1m                    expected=distances[source.name][destination.name]^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1100695Z ^[[36;1m                    assert packet.data==number^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1101132Z ^[[36;1m                    assert arrival-sent<=expected*1.05+.1,(change,arrival-sent,expected)^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1101912Z ^[[36;1m                    deliveries.append({'source':source.name,'destination':destination.name,'expectedLatency':expected,'actualLatency':arrival-sent})^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1102882Z ^[[36;1m            records.append({'change':change,'convergenceBoundSeconds':convergenceBound,'routerHostRoutes':checked,'deliveries':deliveries})^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1103618Z ^[[36;1m            (output/'weighted.json').write_text(json.dumps(report,indent=2))^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1104047Z ^[[36;1m        report['status']='passed'^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1104335Z ^[[36;1m    except Exception:^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1104597Z ^[[36;1m        report['status']='failed'^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1104916Z ^[[36;1m        report['error']=traceback.format_exc()^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1105226Z ^[[36;1m    finally:^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1105567Z ^[[36;1m        (output/'weighted.json').write_text(json.dumps(report,indent=2))^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1106236Z ^[[36;1m        core.world.stop()^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1106515Z ^[[36;1mapi.run_tasklet(task)^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1106787Z ^[[36;1mcore.world.start(threaded=False)^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1107104Z ^[[36;1mprint(json.dumps(report,indent=2))^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1107465Z ^[[36;1massert report['status']=='passed' and len(records)==3^[[0m
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1114937Z shell: /opt/hostedtoolcache/Python/3.8.18/x64/bin/python {0}
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1115348Z env:
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1115621Z   pythonLocation: /opt/hostedtoolcache/Python/3.8.18/x64
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1116366Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.8.18/x64/lib/pkgconfig
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1116814Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.8.18/x64
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1117204Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.8.18/x64
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1117583Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.8.18/x64
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1117966Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.8.18/x64/lib
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.1118292Z ##[endgroup]
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.5367602Z /home/runner/work/cs168-routing/cs168-routing/simulator/lib/networkx/convert_matrix.py:611: SyntaxWarning: "is" with a literal. Did you mean "=="?
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.5369209Z   if python_type is "void":
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.5370612Z /home/runner/work/cs168-routing/cs168-routing/simulator/lib/networkx/drawing/nx_pydot.py:216: SyntaxWarning: "is" with a literal. Did you mean "=="?
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.5372245Z   if name is "":
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.5372558Z Traceback (most recent call last):
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.5379366Z   File "/home/runner/work/_temp/bbe318e5-4a04-4065-854d-4650cd75be6b.py", line 5, in <module>
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.5380020Z     import sim.boot as boot
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.5380334Z ModuleNotFoundError: No module named 'sim'
+weighted	Independent weighted oracle and actual simulator pings	2026-12-04T12:20:58.5528162Z ##[error]Process completed with exit code 1.
+weighted	Run actions/upload-artifact@v4	﻿2026-12-04T12:20:58.5615886Z ##[group]Run actions/upload-artifact@v4
+weighted	Run actions/upload-artifact@v4	2026-12-04T12:20:58.5616197Z with:
+weighted	Run actions/upload-artifact@v4	2026-12-04T12:20:58.5616408Z   name: weighted-routing-results
+weighted	Run actions/upload-artifact@v4	2026-12-04T12:20:58.5616674Z   path: weighted-results/
+weighted	Run actions/upload-artifact@v4	2026-12-04T12:20:58.5616913Z   if-no-files-found: warn
+weighted	Run actions/upload-artifact@v4	2026-12-04T12:20:58.5617141Z   compression-level: 6
+weighted	Run actions/upload-artifact@v4	2026-12-04T12:20:58.5617378Z   overwrite: false
+weighted	Run actions/upload-artifact@v4	2026-12-04T12:20:58.5617592Z   include-hidden-files: false
+weighted	Run actions/upload-artifact@v4	2026-12-04T12:20:58.5617827Z env:
+weighted	Run actions/upload-artifact@v4	2026-12-04T12:20:58.5618080Z   pythonLocation: /opt/hostedtoolcache/Python/3.8.18/x64
+weighted	Run actions/upload-artifact@v4	2026-12-04T12:20:58.5618501Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.8.18/x64/lib/pkgconfig
+weighted	Run actions/upload-artifact@v4	2026-12-04T12:20:58.5618920Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.8.18/x64
+weighted	Run actions/upload-artifact@v4	2026-12-04T12:20:58.5619300Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.8.18/x64
+weighted	Run actions/upload-artifact@v4	2026-12-04T12:20:58.5619937Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.8.18/x64
+weighted	Run actions/upload-artifact@v4	2026-12-04T12:20:58.5620318Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.8.18/x64/lib
+weighted	Run actions/upload-artifact@v4	2026-12-04T12:20:58.5620643Z ##[endgroup]
+weighted	Run actions/upload-artifact@v4	2026-12-04T12:20:58.7367128Z (node:2685) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+weighted	Run actions/upload-artifact@v4	2026-12-04T12:20:58.7368653Z (Use `node --trace-deprecation ...` to show where the warning was created)
+weighted	Run actions/upload-artifact@v4	2026-12-04T12:20:58.7394381Z ##[warning]No files were found with the provided path: weighted-results/. No artifacts will be uploaded.
+weighted	Post Run actions/checkout@v4	﻿2026-12-04T12:20:58.7617627Z Post job cleanup.
+weighted	Post Run actions/checkout@v4	2026-12-04T12:20:58.8619736Z [command]/usr/bin/git version
+weighted	Post Run actions/checkout@v4	2026-12-04T12:20:58.8665609Z git version 2.56.1
+weighted	Post Run actions/checkout@v4	2026-12-04T12:20:58.8705100Z Temporarily overriding HOME='/home/runner/work/_temp/5df67428-0929-457c-9f78-ce7bc8cf676a' before making global git config changes
+weighted	Post Run actions/checkout@v4	2026-12-04T12:20:58.8706767Z Adding repository directory to the temporary git global config as a safe directory
+weighted	Post Run actions/checkout@v4	2026-12-04T12:20:58.8710522Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/cs168-routing/cs168-routing
+weighted	Post Run actions/checkout@v4	2026-12-04T12:20:58.8755195Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+weighted	Post Run actions/checkout@v4	2026-12-04T12:20:58.8794730Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+weighted	Post Run actions/checkout@v4	2026-12-04T12:20:58.9121683Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+weighted	Post Run actions/checkout@v4	2026-12-04T12:20:58.9164369Z http.https://github.com/.extraheader
+weighted	Post Run actions/checkout@v4	2026-12-04T12:20:58.9171307Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+weighted	Post Run actions/checkout@v4	2026-12-04T12:20:58.9209089Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+weighted	Post Run actions/checkout@v4	2026-12-04T12:20:58.9568260Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+weighted	Post Run actions/checkout@v4	2026-12-04T12:20:58.9615032Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+weighted	Complete job	﻿2026-12-04T12:20:59.0106084Z Cleaning up orphan processes
+weighted	Complete job	2026-12-04T12:20:59.0512918Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

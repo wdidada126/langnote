@@ -4651,7 +4651,7 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/cs168-routing",
           "local_path": "D:\\develops\\git\\github\\py\\cs168-routing",
-          "labs_status": "阶段实现/原62项通过，但原动态综合测试第五轮缺失ping，未验收",
+          "labs_status": "原62项、三单位延迟多主机拓扑各10轮及独立加权三状态通过；1秒通告周期，非原加权拓扑无权截止检查通过",
           "work_branch": "edidada/cs168-labs",
           "checkout_status": "已克隆并建立实验分支",
           "local_commit": "805f5ff89e349f7e87719698feb1e23860ba41c8"
@@ -4676,7 +4676,7 @@
         }
       ],
       "status": "公开源码已核实；期次以各仓库说明为准",
-      "labs_status": "2024 Traceroute独立/真实Linux三跳通过；Transport九阶段原30配置及部分ACK/序号回绕独立2例通过；Routing原62项通过但动态第五轮丢ping未修复；非私有验收，课程未完成",
+      "labs_status": "2024 Traceroute独立/真实Linux三跳通过；Transport原30配置/部分ACK回绕2例通过；Routing原62项/三单位延迟拓扑各10轮340投递/独立加权三状态通过；1秒周期增加控制流量，加权有界等待，非私有验收或全课程提交",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/计算机网络/CS168.md",
       "csdiy_source_blob": "0a8e456dd096266e0d82adb39561c0959618475e",
@@ -4725,6 +4725,26 @@
           "status": "completed/success",
           "report": "courses/lab-reports/CS168-transport-analysis.md",
           "evidence": "courses/lab-reports/CS168-transport-evidence/final-47219983793/audit.json"
+        },
+        {
+          "lab": "Routing original stages and dynamic topologies (2024 starter)",
+          "repository": "edidada/cs168-routing",
+          "branch": "edidada/cs168-labs",
+          "commit": "ccca3de20f57d9dbf1a4d2bd3e1e65d631e4f7fa",
+          "run_url": "https://github.com/edidada/cs168-routing/actions/runs/47333520584",
+          "status": "completed/success",
+          "report": "courses/lab-reports/CS168-routing-analysis.md",
+          "evidence": "courses/lab-reports/CS168-routing-evidence/final-47333520584/audit.json"
+        },
+        {
+          "lab": "Routing independent weighted route and ping verification",
+          "repository": "edidada/cs168-routing",
+          "branch": "edidada/cs168-labs",
+          "commit": "ccca3de20f57d9dbf1a4d2bd3e1e65d631e4f7fa",
+          "run_url": "https://github.com/edidada/cs168-routing/actions/runs/47333520460",
+          "status": "completed/success",
+          "report": "courses/lab-reports/CS168-routing-analysis.md",
+          "evidence": "courses/lab-reports/CS168-routing-evidence/weighted-47333520460/audit.json"
         }
       ]
     },
