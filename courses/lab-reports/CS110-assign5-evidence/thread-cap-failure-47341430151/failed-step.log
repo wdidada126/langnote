@@ -1,0 +1,89 @@
+rss	Deterministic HTTP corpus, exact index and concurrency limits	﻿2026-12-04T13:12:29.3295399Z ##[group]Run set -euo pipefail
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3295742Z ^[[36;1mset -euo pipefail^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3295946Z ^[[36;1mpython3 - <<'PY'^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3296269Z ^[[36;1mimport collections, http.server, json, os, pathlib, re, subprocess, threading, time^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3296635Z ^[[36;1mfrom xml.sax.saxutils import escape^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3296874Z ^[[36;1mfor key in list(os.environ):^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3297145Z ^[[36;1m    if key.lower().endswith('_proxy'): os.environ.pop(key)^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3297417Z ^[[36;1mlock=threading.Lock()^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3297611Z ^[[36;1mstate={}^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3297785Z ^[[36;1mport=0^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3298130Z ^[[36;1mdef url(host,path): return 'http://127.0.0.'+str(host)+':'+str(port)+path^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3298569Z ^[[36;1mdef rss(items):^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3299022Z ^[[36;1m    return '<rss><channel>'+''.join('<item><title>'+escape(title)+'</title><link>'+escape(link)+'</link></item>' for title,link in items)+'</channel></rss>'^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3299675Z ^[[36;1mdef body(path):^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3299922Z ^[[36;1m    if path.startswith('/feed/') and path!='/feed/bad':^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3300199Z ^[[36;1m        feed=int(path.rsplit('/',1)[1])^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3300548Z ^[[36;1m        items=[('Doc'+str(i),url(i%3+1,'/article/doc-'+str(i))) for i in range(feed*15,(feed+1)*15)]^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3300980Z ^[[36;1m        items += [('Grouped',url(1,'/article/g-'+suffix)) for suffix in ['a','b','c']]^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3301449Z ^[[36;1m        items += [('Grouped',url(2,'/article/g-d')),('Doc0',url(1,'/article/doc-0')),('Failure',url(1,'/article/fail'))]*2^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3301870Z ^[[36;1m        return 200,rss(items),'application/xml'^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3302186Z ^[[36;1m    if path=='/feed/bad': return 200,'not xml at all','application/xml'^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3302526Z ^[[36;1m    if path=='/article/fail': return 404,'missing','text/plain'^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3303025Z ^[[36;1m    words={'/article/g-a':'a a a a b c','/article/g-b':'a a a b b','/article/g-c':'a a a a b b c d','/article/g-d':'a a a a a d'}.get(path,'common common filler')^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3303531Z ^[[36;1m    return 200,'<html><body>'+words+'</body></html>','text/html'^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3303860Z ^[[36;1mclass Handler(http.server.BaseHTTPRequestHandler):^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3304159Z ^[[36;1m    def log_message(self,*args): pass^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3304393Z ^[[36;1m    def do_GET(self):^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3304666Z ^[[36;1m        kind='feed' if self.path.startswith('/feed/') else 'article'^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3304965Z ^[[36;1m        host=self.headers['Host']^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3305356Z ^[[36;1m        with lock:^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3305579Z ^[[36;1m            state['requests'][host+self.path]+=1^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3305833Z ^[[36;1m            state['active'][kind]+=1^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3306126Z ^[[36;1m            state['peaks'][kind]=max(state['peaks'][kind],state['active'][kind])^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3306440Z ^[[36;1m            if kind=='article':^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3306675Z ^[[36;1m                state['servers'][host]+=1^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3307024Z ^[[36;1m                state['serverPeaks'][host]=max(state['serverPeaks'][host],state['servers'][host])^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3307360Z ^[[36;1m        try:^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3307651Z ^[[36;1m            time.sleep(.12 if kind=='feed' else (.25 if self.path=='/article/g-a' else .06))^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3308025Z ^[[36;1m            code,text,content=body(self.path); data=text.encode()^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3308604Z ^[[36;1m            self.send_response(code); self.send_header('Content-Type',content); self.send_header('Content-Length',str(len(data))); self.end_headers(); self.wfile.write(data)^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3309126Z ^[[36;1m        finally:^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3309313Z ^[[36;1m            with lock:^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3309667Z ^[[36;1m                state['active'][kind]-=1^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3310107Z ^[[36;1m                if kind=='article': state['servers'][host]-=1^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3310437Z ^[[36;1mserver=http.server.ThreadingHTTPServer(('0.0.0.0',0),Handler)^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3310728Z ^[[36;1mport=server.server_address[1]^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3311017Z ^[[36;1mthreading.Thread(target=server.serve_forever,daemon=True).start()^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3311602Z ^[[36;1mpathlib.Path('fixture-feed.xml').write_text(rss([('Feed'+str(i),url(1,'/feed/'+str(i))) for i in range(8)]+[('Bad feed',url(1,'/feed/bad')),('Duplicate',url(1,'/feed/0'))]))^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3312089Z ^[[36;1mrounds=[]^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3378095Z ^[[36;1mfor iteration in range(3):^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3378421Z ^[[36;1m    with lock:^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3379019Z ^[[36;1m        state.clear(); state.update(requests=collections.Counter(),active=collections.Counter(),peaks=collections.Counter(),servers=collections.Counter(),serverPeaks=collections.Counter())^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3380185Z ^[[36;1m    p=subprocess.Popen(['./aggregate','--url','fixture-feed.xml'],stdin=subprocess.PIPE,stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True)^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3380700Z ^[[36;1m    maximum=[0]^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3380893Z ^[[36;1m    def monitor():^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3381107Z ^[[36;1m        while p.poll() is None:^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3381478Z ^[[36;1m            try: maximum[0]=max(maximum[0],len(list(pathlib.Path('/proc/'+str(p.pid)+'/task').iterdir())))^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3381863Z ^[[36;1m            except FileNotFoundError: pass^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3382097Z ^[[36;1m            time.sleep(.002)^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3382401Z ^[[36;1m    monitor_thread=threading.Thread(target=monitor); monitor_thread.start()^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3382896Z ^[[36;1m    stdout,stderr=p.communicate('a\nb\nc\ncommon\nmissingterm\n\n',timeout=60); monitor_thread.join()^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3383394Z ^[[36;1m    pathlib.Path('../assign5-results/round-'+str(iteration)+'.stdout').write_text(stdout)^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3383863Z ^[[36;1m    pathlib.Path('../assign5-results/round-'+str(iteration)+'.stderr').write_text(stderr)^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3384232Z ^[[36;1m    assert p.returncode==0,(p.returncode,stderr)^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3384591Z ^[[36;1m    sections=stdout.split('Enter a search term [or just hit <enter> to quit]: ')[1:]^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3385014Z ^[[36;1m    assert 'That term appears in 2 articles.' in sections[0],stdout^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3385465Z ^[[36;1m    assert '[appears 5 times]' in sections[0] and '[appears 3 times]' in sections[0],stdout^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3385939Z ^[[36;1m    assert sections[0].index(url(2,'/article/g-d')) < sections[0].index(url(1,'/article/g-a')),stdout^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3386740Z ^[[36;1m    assert 'That term appears in 1 article.' in sections[1] and '[appears 1 time]' in sections[1] and url(1,'/article/g-a') in sections[1],stdout^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3387237Z ^[[36;1m    assert 'didn\'t find the term "c"' in sections[2],stdout^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3387674Z ^[[36;1m    assert 'That term appears in 120 articles.' in sections[3] and sections[3].count('appears 2 times')==15,stdout^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3388125Z ^[[36;1m    assert 'didn\'t find the term "missingterm"' in sections[4],stdout^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3388415Z ^[[36;1m    with lock:^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3388757Z ^[[36;1m        counts=dict(state['requests']); peaks=dict(state['peaks']); server_peaks=dict(state['serverPeaks'])^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3389185Z ^[[36;1m    assert len(counts)==134 and set(counts.values())=={1},counts^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3389718Z ^[[36;1m    assert 1<peaks['feed']<=5 and 1<peaks['article']<=18,peaks^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3390133Z ^[[36;1m    assert all(1<v<=8 for v in server_peaks.values()),server_peaks^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3390422Z ^[[36;1m    assert maximum[0]<=24,maximum^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3390704Z ^[[36;1m    assert 'RSS feed' in stderr and '/article/fail' in stderr,stderr^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3391415Z ^[[36;1m    rounds.append({'round':iteration,'uniqueRequests':len(counts),'requests':counts,'connectionPeaks':peaks,'perServerPeaks':server_peaks,'sampledMaxThreads':maximum[0],'status':'passed'})^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3392194Z ^[[36;1mserver.shutdown(); server.server_close()^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3392565Z ^[[36;1mjson.dump(rounds,open('../assign5-results/http-index-concurrency.json','w'),indent=2)^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3392903Z ^[[36;1mPY^[[0m
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3430671Z shell: /usr/bin/bash -e {0}
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:29.3430895Z ##[endgroup]
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:32.3634581Z Traceback (most recent call last):
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:32.3635037Z   File "<stdin>", line 75, in <module>
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:32.3635344Z AssertionError: [25]
+rss	Deterministic HTTP corpus, exact index and concurrency limits	2026-12-04T13:12:32.3804935Z ##[error]Process completed with exit code 1.
