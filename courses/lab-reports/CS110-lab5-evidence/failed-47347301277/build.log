@@ -1,0 +1,14 @@
+ebtest.cc: In function ‘int main(int, char**)’:
+ebtest.cc:37:14: warning: unused parameter ‘argc’ [-Wunused-parameter]
+   37 | int main(int argc, char *argv[]) {
+      |          ~~~~^~~~
+ebtest.cc:37:26: warning: unused parameter ‘argv’ [-Wunused-parameter]
+   37 | int main(int argc, char *argv[]) {
+      |                    ~~~~~~^~~~~~
+../lab5-results/barrier-test.cc: In function ‘int main()’:
+../lab5-results/barrier-test.cc:44:3: warning: this ‘for’ clause does not guard... [-Wmisleading-indentation]
+   44 |   for(auto& t:consumers)t.join();producer.join();
+      |   ^~~
+../lab5-results/barrier-test.cc:44:34: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘for’
+   44 |   for(auto& t:consumers)t.join();producer.join();
+      |                                  ^~~~~~~~

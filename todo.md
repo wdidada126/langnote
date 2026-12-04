@@ -1,3 +1,8 @@
+## 2026-12-04 CS110历史Lab5 EventBarrier远程验证成功
+
+- 453ca9f/run47349303573 success：原6人过桥、late arrival、6个past及lift等待第7人、1000轮8000通过/5000空事件与并发producer通过；Helgrind在唯一libc内部栈规则下零错误，故意竞态对照确认检测生效；未过滤告警/五轮失败及原工件哈希归档。
+- Lab5 Problem1–3讨论解答也已归档，含读写锁状态访问的同步问题分析；其他lab编码及讨论题继续，未扩大成全课程验收。其余课程继续，Ruby/Java/cs61b-fa26过滤，本地不运行课程保持，全目标active。
+
 ## 2026-12-04 CS110历史Assignment1 IMDB与六度搜索远程验证成功
 
 - 5aaadd0/run47346039430 success：原Makefile、6个IMDB参考逐字节比对/4个最短长度与7条真实边、原数据库2057项/生成库711项独立查询、107组路径及两Valgrind零错误无泄漏通过；原工件哈希/报告/目录归档。
