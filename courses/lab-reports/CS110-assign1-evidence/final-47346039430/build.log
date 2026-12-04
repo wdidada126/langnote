@@ -1,0 +1,12 @@
+rm -f search imdbtest search.o imdbtest.o search.d imdbtest.d
+rm -f libsearch.a imdb.o path.o imdb.d path.d
+/usr/bin/g++ -g -Wall -pedantic -Wno-vla -O0 -std=c++0x -MMD -MF search.d  -I../extra/include   -c -o search.o search.cc
+/usr/bin/g++ -g -Wall -pedantic -Wno-vla -O0 -std=c++0x -MMD -MF imdb.d  -I../extra/include   -c -o imdb.o imdb.cc
+/usr/bin/g++ -g -Wall -pedantic -Wno-vla -O0 -std=c++0x -MMD -MF path.d  -I../extra/include   -c -o path.o path.cc
+/usr/bin/g++ -g -Wall -pedantic -Wno-vla -O0 -std=c++0x -MMD -MF imdbtest.d  -I../extra/include   -c -o imdbtest.o imdbtest.cc
+rm -f libsearch.a
+ar r libsearch.a imdb.o path.o
+ar: creating libsearch.a
+ranlib libsearch.a
+/usr/bin/g++ search.o libsearch.a  -o search
+/usr/bin/g++ imdbtest.o libsearch.a  -o imdbtest

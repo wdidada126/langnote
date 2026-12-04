@@ -1,3 +1,8 @@
+## 2026-12-04 CS110历史Assignment1 IMDB与六度搜索远程验证成功
+
+- 5aaadd0/run47346039430 success：原Makefile、6个IMDB参考逐字节比对/4个最短长度与7条真实边、原数据库2057项/生成库711项独立查询、107组路径及两Valgrind零错误无泄漏通过；原工件哈希/报告/目录归档。
+- 历史Assignment1–7都有远程证据，lab讨论题及其他材料继续检查；非当期官方或私有评分。其余课程继续，Ruby/Java/cs61b-fa26过滤，本地不运行课程保持，全目标active。
+
 ## 2026-12-04 CS110历史Assignment7 HTTP代理远程验证成功
 
 - 5c292dd/run47345029130 success：64worker/997缓存锁，二进制/POST/HEAD/chunked、80相同请求仅一次源站获取、8个private请求串行、100不同URL并发峰值63、66线程及FD不增长，TTL/禁用缓存/代理链/循环504通过；工件哈希/报告/目录归档。
