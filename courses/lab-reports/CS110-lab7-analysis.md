@@ -1,3 +1,5 @@
+> 2026-12-05更新：框架已恢复并完成本机TCP/Odyssey/map-only/真实葡萄酒与重试/Makefile验证，见[最终报告](CS110-assign8-analysis.md)。下文保留此前阶段记录，不作为当前缺口状态。
+
 # CS110 Lab7：wine mapper/reducer部分验收
 
 提交 `3e655120c4c9f3c815fc023fe954df7f367b994a`，分支 `edidada/cs110-labs`，[Actions 47362593222](https://github.com/edidada/cs110-legacy-starters/actions/runs/47362593222) completed/success，范围仅为两个业务程序及显式分组测试。**Lab7完整框架和真实数据验收未完成。** [讨论题](CS110-lab7-discussion.md)包含Problem1八问及Problem2算法和缺口。

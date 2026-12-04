@@ -1,3 +1,5 @@
+> 2026-12-05更新：框架已恢复并完成本机TCP/Odyssey/map-only/真实葡萄酒与重试/Makefile验证，见[最终报告](CS110-assign8-analysis.md)。下文保留此前阶段记录，不作为当前缺口状态。
+
 # CS110 Assignment8 材料恢复记录
 
 2026-12-04通过GitHub代码搜索找到[公开历史镜像pengwubj/CS110](https://github.com/pengwubj/CS110/tree/336017592c1413a4be2e58f1f548a8ddd3d906dd/assign/assign8%20-%20MapReduce)，固定提交 `336017592c1413a4be2e58f1f548a8ddd3d906dd`。这是额外的社区来源，与此前xuzheng465历史镜像分开，不宣称官方原始发行或题目答案的独立实现。
