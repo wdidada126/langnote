@@ -1,0 +1,46 @@
+#define main original_main
+#ifdef BUBBLE
+#include "bubblesort.cc"
+#else
+#include "mergesort.cc"
+#endif
+#undef main
+#include <cerrno>
+#include <climits>
+#include <random>
+#include <vector>
+#include <fstream>
+#include <string>
+static void check(const std::vector<int>& input) {
+  int *shared=createSharedArray(input.size());
+  std::copy(input.begin(),input.end(),shared);
+  auto expected=input;std::sort(expected.begin(),expected.end());
+#ifdef BUBBLE
+  bubblesort(shared,input.size());
+#else
+  mergesort(shared,input.size());
+#endif
+  assert(std::equal(expected.begin(),expected.end(),shared));
+  freeSharedArray(shared,input.size());
+  int status;errno=0;assert(waitpid(-1,&status,WNOHANG)==-1 && errno==ECHILD);
+  std::ifstream children("/proc/self/task/"+std::to_string(getpid())+"/children");
+  std::string child;assert(!(children>>child));
+}
+int main() {
+  std::mt19937 random(110);int checks=0;
+  for(int length:{1,2,4,8,16,32,64,128}) {
+    std::vector<int> input(length);
+    for(int i=0;i<length;++i)input[i]=i;
+    check(input);++checks;std::reverse(input.begin(),input.end());check(input);++checks;
+    std::fill(input.begin(),input.end(),7);check(input);++checks;
+    for(int i=0;i<length;++i)input[i]=i%2?INT_MIN:INT_MAX;
+    check(input);++checks;
+    for(int trial=0;trial<5;++trial){for(int& x:input)x=int(random()%201)-100;check(input);++checks;}
+  }
+  // The original merge schedule assumes power-of-two lengths. Bubble
+  // also supports odd lengths; do not claim this for the merge version.
+#ifdef BUBBLE
+  for(int length:{3,5,7,17,31,127}){std::vector<int> input(length);for(int& x:input)x=int(random()%201)-100;check(input);++checks;}
+#endif
+  std::cout<<"{\"status\":\"passed\",\"sortChecks\":"<<checks<<",\"maxLength\":128,\"noChildrenAfterEverySort\":true}"<<std::endl;
+}
