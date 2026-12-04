@@ -1,0 +1,22 @@
+openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+close(3)                                = 0
+openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+close(3)                                = 0
+openat(AT_FDCWD, "nonsense.cc", O_RDONLY) = 3
+dup(3)                                  = 4
+close(3)                                = 0
+dup(4)                                  = 3
+dup(3)                                  = 5
+dup(5)                                  = 6
+dup2(2, 5)                              = 5
+dup2(2, 1)                              = 1
+close(0)                                = 0
+openat(AT_FDCWD, "nonsense.cc", O_RDONLY) = 0
+close(2)                                = 0
+close(5)                                = 0
+close(6)                                = 0
+close(3)                                = 0
+close(4)                                = 0
+close(1)                                = 0
+close(0)                                = 0
++++ exited with 0 +++

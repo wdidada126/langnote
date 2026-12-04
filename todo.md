@@ -1,3 +1,8 @@
+## 2026-12-04 CS110历史Lab1描述符与文件系统讨论归档
+
+- 2c98c3f/run47360798259 success：原有修正版0 fd、原泄漏对照6 fd、Memcheck零错误、strace/stat证据通过；两次失败及最终工件哈希、Problem1–4讨论归档。myth/AFS环境观察未实测。
+- Lab6/7及其他课程继续，Ruby/Java/cs61b-fa26过滤，本地不运行课程保持，全目标active。
+
 ## 2026-12-04 CS110历史Lab2 exargs与调试远程验证归档
 
 - ad412e0/run47359552729 success：13项参数/状态/factor检查、正常版Memcheck零错误无泄漏、故障样本非法写对照、strace及argc=2的GDB子进程断点通过；两轮原工件哈希与Problem1–5讨论归档。

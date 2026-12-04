@@ -1,0 +1,44 @@
+==2644== Memcheck, a memory error detector
+==2644== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==2644== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
+==2644== Command: ../lab1-results/leak-control
+==2644== Parent PID: 2642
+==2644== 
+==2644== 
+==2644== FILE DESCRIPTORS: 7 open (2 std) at exit.
+==2644== Open file descriptor 0: nonsense.cc
+==2644==    at 0x497F405: open (open64.c:41)
+==2644==    by 0x109253: main (leak-control.cc:13)
+==2644== 
+==2644== Open file descriptor 7: /home/runner/work/cs110-legacy-starters/cs110-legacy-starters/lab1/nonsense.cc
+==2644==    at 0x497ABCB: dup (syscall-template.S:120)
+==2644==    by 0x109212: main (leak-control.cc:9)
+==2644== 
+==2644== Open file descriptor 6:
+==2644==    at 0x497ABFB: dup2 (dup2.c:29)
+==2644==    by 0x109221: main (leak-control.cc:10)
+==2644== 
+==2644== Open file descriptor 4: /home/runner/work/cs110-legacy-starters/cs110-legacy-starters/lab1/nonsense.cc
+==2644==    at 0x497ABCB: dup (syscall-template.S:120)
+==2644==    by 0x1091F8: main (leak-control.cc:7)
+==2644== 
+==2644== Open file descriptor 5: /home/runner/work/cs110-legacy-starters/cs110-legacy-starters/lab1/nonsense.cc
+==2644==    at 0x497ABCB: dup (syscall-template.S:120)
+==2644==    by 0x1091E1: main (leak-control.cc:5)
+==2644== 
+==2644== Open file descriptor 3: /home/runner/work/cs110-legacy-starters/cs110-legacy-starters/lab1-results/leak-control.log
+==2644==    <inherited from parent>
+==2644== 
+==2644== Open file descriptor 1:
+==2644==    at 0x497ABFB: dup2 (dup2.c:29)
+==2644==    by 0x109230: main (leak-control.cc:11)
+==2644== 
+==2644== 
+==2644== HEAP SUMMARY:
+==2644==     in use at exit: 0 bytes in 0 blocks
+==2644==   total heap usage: 0 allocs, 0 frees, 0 bytes allocated
+==2644== 
+==2644== All heap blocks were freed -- no leaks are possible
+==2644== 
+==2644== For lists of detected and suppressed errors, rerun with: -s
+==2644== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
