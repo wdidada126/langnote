@@ -1,0 +1,20 @@
+2686  execve("./exargs", ["./exargs", "factor"], 0x7ffe07b44b90 /* 113 vars */) = 0
+2686  clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x7f0d2293ea10) = 2687
+2686  wait4(2687,  <unfinished ...>
+2687  execve("/snap/bin/factor", ["factor", "4", "6", "8"], 0x7ffe23390250 /* 113 vars */) = -1 ENOENT (No such file or directory)
+2687  execve("/home/runner/.local/bin/factor", ["factor", "4", "6", "8"], 0x7ffe23390250 /* 113 vars */) = -1 ENOENT (No such file or directory)
+2687  execve("/opt/pipx_bin/factor", ["factor", "4", "6", "8"], 0x7ffe23390250 /* 113 vars */) = -1 ENOENT (No such file or directory)
+2687  execve("/home/runner/.cargo/bin/factor", ["factor", "4", "6", "8"], 0x7ffe23390250 /* 113 vars */) = -1 ENOENT (No such file or directory)
+2687  execve("/home/runner/.config/composer/vendor/bin/factor", ["factor", "4", "6", "8"], 0x7ffe23390250 /* 113 vars */) = -1 ENOENT (No such file or directory)
+2687  execve("/usr/local/.ghcup/bin/factor", ["factor", "4", "6", "8"], 0x7ffe23390250 /* 113 vars */) = -1 ENOENT (No such file or directory)
+2687  execve("/home/runner/.dotnet/tools/factor", ["factor", "4", "6", "8"], 0x7ffe23390250 /* 113 vars */) = -1 ENOENT (No such file or directory)
+2687  execve("/usr/local/sbin/factor", ["factor", "4", "6", "8"], 0x7ffe23390250 /* 113 vars */) = -1 ENOENT (No such file or directory)
+2687  execve("/usr/local/bin/factor", ["factor", "4", "6", "8"], 0x7ffe23390250 /* 113 vars */) = -1 ENOENT (No such file or directory)
+2687  execve("/usr/sbin/factor", ["factor", "4", "6", "8"], 0x7ffe23390250 /* 113 vars */) = -1 ENOENT (No such file or directory)
+2687  execve("/usr/bin/factor", ["factor", "4", "6", "8"], 0x7ffe23390250 /* 113 vars */) = 0
+2687  exit_group(0)                     = ?
+2687  +++ exited with 0 +++
+2686  <... wait4 resumed>[{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 2687
+2686  --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=2687, si_uid=1001, si_status=0, si_utime=0, si_stime=0} ---
+2686  exit_group(0)                     = ?
+2686  +++ exited with 0 +++

@@ -1,0 +1,15 @@
+Breakpoint 1 at 0x26d3: file buggy-exargs.cc, line 48.
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+[Attaching after Thread 0x7ffff7e95740 (LWP 2691) fork to child process 2694]
+[New inferior 2 (process 2694)]
+[Detaching after fork from parent process 2691]
+[Inferior 1 (process 2691) detached]
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+[Switching to Thread 0x7ffff7e95740 (LWP 2694)]
+
+Thread 2.1 "buggy-exargs" hit Breakpoint 1, main (argc=1, argv=0x7fffffffd608) at buggy-exargs.cc:48
+48	    memcpy(exargsv, argv + 1, (argc - 1) * sizeof(char *));
+$1 = (char **) 0x0
+#0  main (argc=1, argv=0x7fffffffd608) at buggy-exargs.cc:48
