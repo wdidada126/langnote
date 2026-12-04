@@ -1,0 +1,78 @@
+In file included from news-aggregator.cc:22:
+rss-feed.h:35:16: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   35 |   void parse() throw (RSSFeedException);
+      |                ^~~~~
+In file included from news-aggregator.cc:23:
+rss-feed-list.h:53:16: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   53 |   void parse() throw (RSSFeedListException);
+      |                ^~~~~
+In file included from news-aggregator.cc:24:
+html-document.h:36:16: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   36 |   void parse() throw (HTMLDocumentException);
+      |                ^~~~~
+In file included from news-aggregator.cc:30:
+../extra/include/string-utils.h: In function ‘std::string& ltrim(std::string&)’:
+../extra/include/string-utils.h:23:87: warning: ‘std::pointer_to_unary_function<_Arg, _Result> std::ptr_fun(_Result (*)(_Arg)) [with _Arg = int; _Result = int]’ is deprecated: use 'std::function' instead [-Wdeprecated-declarations]
+   23 |   s.erase(s.begin(), std::find_if(s.begin(), s.end(), std::not1(std::ptr_fun<int, int>(std::isspace))));
+      |                                                                 ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+In file included from /usr/include/c++/13/string:49,
+                 from news-aggregator.h:10,
+                 from news-aggregator.cc:7:
+/usr/include/c++/13/bits/stl_function.h:1126:5: note: declared here
+ 1126 |     ptr_fun(_Result (*__x)(_Arg))
+      |     ^~~~~~~
+../extra/include/string-utils.h: In function ‘std::string& rtrim(std::string&)’:
+../extra/include/string-utils.h:28:78: warning: ‘std::pointer_to_unary_function<_Arg, _Result> std::ptr_fun(_Result (*)(_Arg)) [with _Arg = int; _Result = int]’ is deprecated: use 'std::function' instead [-Wdeprecated-declarations]
+   28 |   s.erase(std::find_if(s.rbegin(), s.rend(), std::not1(std::ptr_fun<int, int>(std::isspace))).base(), s.end());
+      |                                                        ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+/usr/include/c++/13/bits/stl_function.h:1126:5: note: declared here
+ 1126 |     ptr_fun(_Result (*__x)(_Arg))
+      |     ^~~~~~~
+In file included from rss-feed.cc:7:
+rss-feed.h:35:16: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   35 |   void parse() throw (RSSFeedException);
+      |                ^~~~~
+In file included from rss-feed.cc:20:
+../extra/include/string-utils.h: In function ‘std::string& ltrim(std::string&)’:
+../extra/include/string-utils.h:23:87: warning: ‘std::pointer_to_unary_function<_Arg, _Result> std::ptr_fun(_Result (*)(_Arg)) [with _Arg = int; _Result = int]’ is deprecated: use 'std::function' instead [-Wdeprecated-declarations]
+   23 |   s.erase(s.begin(), std::find_if(s.begin(), s.end(), std::not1(std::ptr_fun<int, int>(std::isspace))));
+      |                                                                 ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+In file included from /usr/include/c++/13/string:49,
+                 from rss-feed.h:10:
+/usr/include/c++/13/bits/stl_function.h:1126:5: note: declared here
+ 1126 |     ptr_fun(_Result (*__x)(_Arg))
+      |     ^~~~~~~
+../extra/include/string-utils.h: In function ‘std::string& rtrim(std::string&)’:
+../extra/include/string-utils.h:28:78: warning: ‘std::pointer_to_unary_function<_Arg, _Result> std::ptr_fun(_Result (*)(_Arg)) [with _Arg = int; _Result = int]’ is deprecated: use 'std::function' instead [-Wdeprecated-declarations]
+   28 |   s.erase(std::find_if(s.rbegin(), s.rend(), std::not1(std::ptr_fun<int, int>(std::isspace))).base(), s.end());
+      |                                                        ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+/usr/include/c++/13/bits/stl_function.h:1126:5: note: declared here
+ 1126 |     ptr_fun(_Result (*__x)(_Arg))
+      |     ^~~~~~~
+rss-feed.cc: At global scope:
+rss-feed.cc:26:23: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   26 | void RSSFeed::parse() throw (RSSFeedException) {
+      |                       ^~~~~
+In file included from rss-feed-list.cc:9:
+rss-feed-list.h:53:16: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   53 |   void parse() throw (RSSFeedListException);
+      |                ^~~~~
+rss-feed-list.cc:25:27: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   25 | void RSSFeedList::parse() throw (RSSFeedListException) {
+      |                           ^~~~~
+In file included from html-document.cc:19:
+html-document.h:36:16: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   36 |   void parse() throw (HTMLDocumentException);
+      |                ^~~~~
+html-document.cc:29:28: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   29 | void HTMLDocument::parse() throw (HTMLDocumentException) {
+      |                            ^~~~~
+rss-index.cc: In member function ‘std::vector<std::pair<Article, int> > RSSIndex::getMatchingArticles(const std::string&) const’:
+rss-index.cc:26:34: warning: loop variable ‘match’ of type ‘const std::pair<Article, int>&’ binds to a temporary constructed from type ‘const std::pair<const Article, int>’ [-Wrange-loop-construct]
+   26 |   for (const pair<Article, int>& match: matches) v.push_back(match);
+      |                                  ^~~~~
+rss-index.cc:26:34: note: use non-reference type ‘const std::pair<Article, int>’ to make the copy explicit or ‘const std::pair<const Article, int>&’ to prevent copying
+../extra/src/threads/semaphore.cc: In member function ‘void semaphore::signal(on_thread_exit_t)’:
+../extra/src/threads/semaphore.cc:37:41: warning: unused parameter ‘ote’ [-Wunused-parameter]
+   37 | void semaphore::signal(on_thread_exit_t ote) {
+      |                        ~~~~~~~~~~~~~~~~~^~~
