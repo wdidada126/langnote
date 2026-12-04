@@ -1,0 +1,33 @@
+gcc -g -fstack-protector -Wall -W -Wcast-qual -Wwrite-strings -Wextra -Wno-unused -Wno-unused-parameter -MMD -MF diskimageaccess.d -std=gnu99   -c -o diskimageaccess.o diskimageaccess.c
+gcc -g -fstack-protector -Wall -W -Wcast-qual -Wwrite-strings -Wextra -Wno-unused -Wno-unused-parameter -MMD -MF diskimg.d -std=gnu99   -c -o diskimg.o diskimg.c
+gcc -g -fstack-protector -Wall -W -Wcast-qual -Wwrite-strings -Wextra -Wno-unused -Wno-unused-parameter -MMD -MF inode.d -std=gnu99   -c -o inode.o inode.c
+gcc -g -fstack-protector -Wall -W -Wcast-qual -Wwrite-strings -Wextra -Wno-unused -Wno-unused-parameter -MMD -MF unixfilesystem.d -std=gnu99   -c -o unixfilesystem.o unixfilesystem.c
+gcc -g -fstack-protector -Wall -W -Wcast-qual -Wwrite-strings -Wextra -Wno-unused -Wno-unused-parameter -MMD -MF directory.d -std=gnu99   -c -o directory.o directory.c
+gcc -g -fstack-protector -Wall -W -Wcast-qual -Wwrite-strings -Wextra -Wno-unused -Wno-unused-parameter -MMD -MF pathname.d -std=gnu99   -c -o pathname.o pathname.c
+gcc -g -fstack-protector -Wall -W -Wcast-qual -Wwrite-strings -Wextra -Wno-unused -Wno-unused-parameter -MMD -MF chksumfile.d -std=gnu99   -c -o chksumfile.o chksumfile.c
+chksumfile.c: In function ‘chksumfile_byinumber’:
+chksumfile.c:18:3: warning: ‘SHA1_Init’ is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+   18 |   if (!SHA1_Init(&shactx)) {
+      |   ^~
+In file included from chksumfile.c:14:
+/usr/include/openssl/sha.h:49:27: note: declared here
+   49 | OSSL_DEPRECATEDIN_3_0 int SHA1_Init(SHA_CTX *c);
+      |                           ^~~~~~~~~
+chksumfile.c:43:5: warning: ‘SHA1_Update’ is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+   43 |     if (!SHA1_Update(&shactx, buf, bytesMoved))
+      |     ^~
+/usr/include/openssl/sha.h:50:27: note: declared here
+   50 | OSSL_DEPRECATEDIN_3_0 int SHA1_Update(SHA_CTX *c, const void *data, size_t len);
+      |                           ^~~~~~~~~~~
+chksumfile.c:47:3: warning: ‘SHA1_Final’ is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+   47 |   if (!SHA1_Final(chksum, &shactx))
+      |   ^~
+/usr/include/openssl/sha.h:51:27: note: declared here
+   51 | OSSL_DEPRECATEDIN_3_0 int SHA1_Final(unsigned char *md, SHA_CTX *c);
+      |                           ^~~~~~~~~~
+gcc -g -fstack-protector -Wall -W -Wcast-qual -Wwrite-strings -Wextra -Wno-unused -Wno-unused-parameter -MMD -MF file.d -std=gnu99   -c -o file.o file.c
+rm -f v6fslib.a
+ar r v6fslib.a diskimg.o inode.o unixfilesystem.o directory.o pathname.o chksumfile.o file.o
+ar: creating v6fslib.a
+ranlib v6fslib.a
+gcc  diskimageaccess.o v6fslib.a  -lssl -lcrypto -o diskimageaccess
