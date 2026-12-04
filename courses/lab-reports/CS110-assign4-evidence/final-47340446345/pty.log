@@ -1,0 +1,143 @@
+stsh> cat > terminal-reader.txt
+terminal_payload
+cat > terminal-reader.txt
+terminal_payload
+stsh> sleep 30 | sleep 30 | sleep 30 &
+sleep 30 | sleep 30 | sleep 30 &
+[2] 2835 2836 2837
+stsh> jobs
+jobs
+[2]  2835 Running      sleep 30 |
+     2836 Running      sleep 30 |
+     2837 Running      sleep 30
+stsh> halt 2 1
+halt 2 1
+stsh> jobs
+jobs
+[2]  2835 Running      sleep 30 |
+     2836 Stopped      sleep 30 |
+     2837 Running      sleep 30
+stsh> cont 2836
+cont 2836
+stsh> fg 2
+fg 2
+^Zstsh> bg 2
+bg 2
+stsh> fg 2
+fg 2
+^Cstsh> jobs
+jobs
+stsh> sleep 30 &
+sleep 30 &
+[3] 2838
+stsh> slay 3 0
+slay 3 0
+stsh> sleep 30 &
+sleep 30 &
+[4] 2839
+stsh> halt 2839
+halt 2839
+stsh> halt 2839
+halt 2839
+stsh> cont 4 0
+cont 4 0
+stsh> cont 4 0
+cont 4 0
+stsh> slay 2839
+slay 2839
+stsh> sleep 30
+sleep 30
+stsh> jobs
+jobs
+[5]  2840 Stopped      sleep 30
+stsh> fg 5
+fg 5
+stsh> jobs
+jobs
+stsh> jobs
+jobs
+stsh> true | true | true
+true | true | true
+stsh> true | true | true
+true | true | true
+stsh> true | true | true
+true | true | true
+stsh> true | true | true
+true | true | true
+stsh> true | true | true
+true | true | true
+stsh> true | true | true
+true | true | true
+stsh> true | true | true
+true | true | true
+stsh> true | true | true
+true | true | true
+stsh> true | true | true
+true | true | true
+stsh> true | true | true
+true | true | true
+stsh> true | true | true
+true | true | true
+stsh> true | true | true
+true | true | true
+stsh> true | true | true
+true | true | true
+stsh> true | true | true
+true | true | true
+stsh> true | true | true
+true | true | true
+stsh> true | true | true
+true | true | true
+stsh> true | true | true
+true | true | true
+stsh> true | true | true
+true | true | true
+stsh> true | true | true
+true | true | true
+stsh> true | true | true
+true | true | true
+stsh> true | true | true
+true | true | true
+stsh> true | true | true
+true | true | true
+stsh> true | true | true
+true | true | true
+stsh> true | true | true
+true | true | true
+stsh> true | true | true
+true | true | true
+stsh> true | true | true
+true | true | true
+stsh> true | true | true
+true | true | true
+stsh> true | true | true
+true | true | true
+stsh> true | true | true
+true | true | true
+stsh> true | true | true
+true | true | true
+stsh> true | true | true
+true | true | true
+stsh> true | true | true
+true | true | true
+stsh> true | true | true
+true | true | true
+stsh> true | true | true
+true | true | true
+stsh> true | true | true
+true | true | true
+stsh> true | true | true
+true | true | true
+stsh> true | true | true
+true | true | true
+stsh> true | true | true
+true | true | true
+stsh> true | true | true
+true | true | true
+stsh> true | true | true
+true | true | true
+stsh> echo survived
+echo survived
+survived
+stsh> quit
+quit

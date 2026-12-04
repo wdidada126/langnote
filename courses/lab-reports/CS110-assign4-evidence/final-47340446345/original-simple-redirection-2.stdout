@@ -1,0 +1,312 @@
+# Trace: simple-direction-2
+# -------------------------
+# Ensures that input redirection into a single process works properly.
+stsh> ./conduit --count 4 < /usr/include/stdint.h
+////****    CCCCooooppppyyyyrrrriiiigggghhhhtttt    ((((CCCC))))    1111999999997777----2222000022224444    FFFFrrrreeeeeeee    SSSSooooffffttttwwwwaaaarrrreeee    FFFFoooouuuunnnnddddaaaattttiiiioooonnnn,,,,    IIIInnnncccc....
+            TTTThhhhiiiissss    ffffiiiilllleeee    iiiissss    ppppaaaarrrrtttt    ooooffff    tttthhhheeee    GGGGNNNNUUUU    CCCC    LLLLiiiibbbbrrrraaaarrrryyyy....
+
+            TTTThhhheeee    GGGGNNNNUUUU    CCCC    LLLLiiiibbbbrrrraaaarrrryyyy    iiiissss    ffffrrrreeeeeeee    ssssooooffffttttwwwwaaaarrrreeee;;;;    yyyyoooouuuu    ccccaaaannnn    rrrreeeeddddiiiissssttttrrrriiiibbbbuuuutttteeee    iiiitttt    aaaannnndddd////oooorrrr
+            mmmmooooddddiiiiffffyyyy    iiiitttt    uuuunnnnddddeeeerrrr    tttthhhheeee    tttteeeerrrrmmmmssss    ooooffff    tttthhhheeee    GGGGNNNNUUUU    LLLLeeeesssssssseeeerrrr    GGGGeeeennnneeeerrrraaaallll    PPPPuuuubbbblllliiiicccc
+            LLLLiiiicccceeeennnnsssseeee    aaaassss    ppppuuuubbbblllliiiisssshhhheeeedddd    bbbbyyyy    tttthhhheeee    FFFFrrrreeeeeeee    SSSSooooffffttttwwwwaaaarrrreeee    FFFFoooouuuunnnnddddaaaattttiiiioooonnnn;;;;    eeeeiiiitttthhhheeeerrrr
+            vvvveeeerrrrssssiiiioooonnnn    2222....1111    ooooffff    tttthhhheeee    LLLLiiiicccceeeennnnsssseeee,,,,    oooorrrr    ((((aaaatttt    yyyyoooouuuurrrr    ooooppppttttiiiioooonnnn))))    aaaannnnyyyy    llllaaaatttteeeerrrr    vvvveeeerrrrssssiiiioooonnnn....
+
+            TTTThhhheeee    GGGGNNNNUUUU    CCCC    LLLLiiiibbbbrrrraaaarrrryyyy    iiiissss    ddddiiiissssttttrrrriiiibbbbuuuutttteeeedddd    iiiinnnn    tttthhhheeee    hhhhooooppppeeee    tttthhhhaaaatttt    iiiitttt    wwwwiiiillllllll    bbbbeeee    uuuusssseeeeffffuuuullll,,,,
+            bbbbuuuutttt    WWWWIIIITTTTHHHHOOOOUUUUTTTT    AAAANNNNYYYY    WWWWAAAARRRRRRRRAAAANNNNTTTTYYYY;;;;    wwwwiiiitttthhhhoooouuuutttt    eeeevvvveeeennnn    tttthhhheeee    iiiimmmmpppplllliiiieeeedddd    wwwwaaaarrrrrrrraaaannnnttttyyyy    ooooffff
+            MMMMEEEERRRRCCCCHHHHAAAANNNNTTTTAAAABBBBIIIILLLLIIIITTTTYYYY    oooorrrr    FFFFIIIITTTTNNNNEEEESSSSSSSS    FFFFOOOORRRR    AAAA    PPPPAAAARRRRTTTTIIIICCCCUUUULLLLAAAARRRR    PPPPUUUURRRRPPPPOOOOSSSSEEEE....        SSSSeeeeeeee    tttthhhheeee    GGGGNNNNUUUU
+            LLLLeeeesssssssseeeerrrr    GGGGeeeennnneeeerrrraaaallll    PPPPuuuubbbblllliiiicccc    LLLLiiiicccceeeennnnsssseeee    ffffoooorrrr    mmmmoooorrrreeee    ddddeeeettttaaaaiiiillllssss....
+
+            YYYYoooouuuu    sssshhhhoooouuuulllldddd    hhhhaaaavvvveeee    rrrreeeecccceeeeiiiivvvveeeedddd    aaaa    ccccooooppppyyyy    ooooffff    tttthhhheeee    GGGGNNNNUUUU    LLLLeeeesssssssseeeerrrr    GGGGeeeennnneeeerrrraaaallll    PPPPuuuubbbblllliiiicccc
+            LLLLiiiicccceeeennnnsssseeee    aaaalllloooonnnngggg    wwwwiiiitttthhhh    tttthhhheeee    GGGGNNNNUUUU    CCCC    LLLLiiiibbbbrrrraaaarrrryyyy;;;;    iiiiffff    nnnnooootttt,,,,    sssseeeeeeee
+            <<<<hhhhttttttttppppssss::::////////wwwwwwwwwwww....ggggnnnnuuuu....oooorrrrgggg////lllliiiicccceeeennnnsssseeeessss////>>>>....        ****////
+
+////****
+    ****				IIIISSSSOOOO    CCCC99999999::::    7777....11118888    IIIInnnntttteeeeggggeeeerrrr    ttttyyyyppppeeeessss    <<<<ssssttttddddiiiinnnntttt....hhhh>>>>
+    ****////
+
+####iiiiffffnnnnddddeeeeffff    ____SSSSTTTTDDDDIIIINNNNTTTT____HHHH
+####ddddeeeeffffiiiinnnneeee    ____SSSSTTTTDDDDIIIINNNNTTTT____HHHH				1111
+
+####ddddeeeeffffiiiinnnneeee    ________GGGGLLLLIIIIBBBBCCCC____IIIINNNNTTTTEEEERRRRNNNNAAAALLLL____SSSSTTTTAAAARRRRTTTTIIIINNNNGGGG____HHHHEEEEAAAADDDDEEEERRRR____IIIIMMMMPPPPLLLLEEEEMMMMEEEENNNNTTTTAAAATTTTIIIIOOOONNNN
+####iiiinnnncccclllluuuuddddeeee    <<<<bbbbiiiittttssss////lllliiiibbbbcccc----hhhheeeeaaaaddddeeeerrrr----ssssttttaaaarrrrtttt....hhhh>>>>
+####iiiinnnncccclllluuuuddddeeee    <<<<bbbbiiiittttssss////ttttyyyyppppeeeessss....hhhh>>>>
+####iiiinnnncccclllluuuuddddeeee    <<<<bbbbiiiittttssss////wwwwcccchhhhaaaarrrr....hhhh>>>>
+####iiiinnnncccclllluuuuddddeeee    <<<<bbbbiiiittttssss////wwwwoooorrrrddddssssiiiizzzzeeee....hhhh>>>>
+
+////****    EEEExxxxaaaacccctttt    iiiinnnntttteeeeggggrrrraaaallll    ttttyyyyppppeeeessss....        ****////
+
+////****    SSSSiiiiggggnnnneeeedddd....        ****////
+####iiiinnnncccclllluuuuddddeeee    <<<<bbbbiiiittttssss////ssssttttddddiiiinnnntttt----iiiinnnnttttnnnn....hhhh>>>>
+
+////****    UUUUnnnnssssiiiiggggnnnneeeedddd....        ****////
+####iiiinnnncccclllluuuuddddeeee    <<<<bbbbiiiittttssss////ssssttttddddiiiinnnntttt----uuuuiiiinnnnttttnnnn....hhhh>>>>
+
+
+////****    SSSSmmmmaaaallllllll    ttttyyyyppppeeeessss....        ****////
+####iiiinnnncccclllluuuuddddeeee    <<<<bbbbiiiittttssss////ssssttttddddiiiinnnntttt----lllleeeeaaaasssstttt....hhhh>>>>
+
+
+////****    FFFFaaaasssstttt    ttttyyyyppppeeeessss....        ****////
+
+////****    SSSSiiiiggggnnnneeeedddd....        ****////
+ttttyyyyppppeeeeddddeeeeffff    ssssiiiiggggnnnneeeedddd    cccchhhhaaaarrrr								iiiinnnntttt____ffffaaaasssstttt8888____tttt;;;;
+####iiiiffff    ________WWWWOOOORRRRDDDDSSSSIIIIZZZZEEEE    ========    66664444
+ttttyyyyppppeeeeddddeeeeffff    lllloooonnnngggg    iiiinnnntttt								iiiinnnntttt____ffffaaaasssstttt11116666____tttt;;;;
+ttttyyyyppppeeeeddddeeeeffff    lllloooonnnngggg    iiiinnnntttt								iiiinnnntttt____ffffaaaasssstttt33332222____tttt;;;;
+ttttyyyyppppeeeeddddeeeeffff    lllloooonnnngggg    iiiinnnntttt								iiiinnnntttt____ffffaaaasssstttt66664444____tttt;;;;
+####eeeellllsssseeee
+ttttyyyyppppeeeeddddeeeeffff    iiiinnnntttt												iiiinnnntttt____ffffaaaasssstttt11116666____tttt;;;;
+ttttyyyyppppeeeeddddeeeeffff    iiiinnnntttt												iiiinnnntttt____ffffaaaasssstttt33332222____tttt;;;;
+________eeeexxxxtttteeeennnnssssiiiioooonnnn________
+ttttyyyyppppeeeeddddeeeeffff    lllloooonnnngggg    lllloooonnnngggg    iiiinnnntttt								iiiinnnntttt____ffffaaaasssstttt66664444____tttt;;;;
+####eeeennnnddddiiiiffff
+
+////****    UUUUnnnnssssiiiiggggnnnneeeedddd....        ****////
+ttttyyyyppppeeeeddddeeeeffff    uuuunnnnssssiiiiggggnnnneeeedddd    cccchhhhaaaarrrr								uuuuiiiinnnntttt____ffffaaaasssstttt8888____tttt;;;;
+####iiiiffff    ________WWWWOOOORRRRDDDDSSSSIIIIZZZZEEEE    ========    66664444
+ttttyyyyppppeeeeddddeeeeffff    uuuunnnnssssiiiiggggnnnneeeedddd    lllloooonnnngggg    iiiinnnntttt				uuuuiiiinnnntttt____ffffaaaasssstttt11116666____tttt;;;;
+ttttyyyyppppeeeeddddeeeeffff    uuuunnnnssssiiiiggggnnnneeeedddd    lllloooonnnngggg    iiiinnnntttt				uuuuiiiinnnntttt____ffffaaaasssstttt33332222____tttt;;;;
+ttttyyyyppppeeeeddddeeeeffff    uuuunnnnssssiiiiggggnnnneeeedddd    lllloooonnnngggg    iiiinnnntttt				uuuuiiiinnnntttt____ffffaaaasssstttt66664444____tttt;;;;
+####eeeellllsssseeee
+ttttyyyyppppeeeeddddeeeeffff    uuuunnnnssssiiiiggggnnnneeeedddd    iiiinnnntttt								uuuuiiiinnnntttt____ffffaaaasssstttt11116666____tttt;;;;
+ttttyyyyppppeeeeddddeeeeffff    uuuunnnnssssiiiiggggnnnneeeedddd    iiiinnnntttt								uuuuiiiinnnntttt____ffffaaaasssstttt33332222____tttt;;;;
+________eeeexxxxtttteeeennnnssssiiiioooonnnn________
+ttttyyyyppppeeeeddddeeeeffff    uuuunnnnssssiiiiggggnnnneeeedddd    lllloooonnnngggg    lllloooonnnngggg    iiiinnnntttt				uuuuiiiinnnntttt____ffffaaaasssstttt66664444____tttt;;;;
+####eeeennnnddddiiiiffff
+
+
+////****    TTTTyyyyppppeeeessss    ffffoooorrrr    ````vvvvooooiiiidddd    ****''''    ppppooooiiiinnnntttteeeerrrrssss....        ****////
+####iiiiffff    ________WWWWOOOORRRRDDDDSSSSIIIIZZZZEEEE    ========    66664444
+####    iiiiffffnnnnddddeeeeffff    ________iiiinnnnttttppppttttrrrr____tttt____ddddeeeeffffiiiinnnneeeedddd
+ttttyyyyppppeeeeddddeeeeffff    lllloooonnnngggg    iiiinnnntttt								iiiinnnnttttppppttttrrrr____tttt;;;;
+####        ddddeeeeffffiiiinnnneeee    ________iiiinnnnttttppppttttrrrr____tttt____ddddeeeeffffiiiinnnneeeedddd
+####    eeeennnnddddiiiiffff
+ttttyyyyppppeeeeddddeeeeffff    uuuunnnnssssiiiiggggnnnneeeedddd    lllloooonnnngggg    iiiinnnntttt				uuuuiiiinnnnttttppppttttrrrr____tttt;;;;
+####eeeellllsssseeee
+####    iiiiffffnnnnddddeeeeffff    ________iiiinnnnttttppppttttrrrr____tttt____ddddeeeeffffiiiinnnneeeedddd
+ttttyyyyppppeeeeddddeeeeffff    iiiinnnntttt												iiiinnnnttttppppttttrrrr____tttt;;;;
+####        ddddeeeeffffiiiinnnneeee    ________iiiinnnnttttppppttttrrrr____tttt____ddddeeeeffffiiiinnnneeeedddd
+####    eeeennnnddddiiiiffff
+ttttyyyyppppeeeeddddeeeeffff    uuuunnnnssssiiiiggggnnnneeeedddd    iiiinnnntttt								uuuuiiiinnnnttttppppttttrrrr____tttt;;;;
+####eeeennnnddddiiiiffff
+
+
+////****    LLLLaaaarrrrggggeeeesssstttt    iiiinnnntttteeeeggggrrrraaaallll    ttttyyyyppppeeeessss....        ****////
+ttttyyyyppppeeeeddddeeeeffff    ________iiiinnnnttttmmmmaaaaxxxx____tttt								iiiinnnnttttmmmmaaaaxxxx____tttt;;;;
+ttttyyyyppppeeeeddddeeeeffff    ________uuuuiiiinnnnttttmmmmaaaaxxxx____tttt								uuuuiiiinnnnttttmmmmaaaaxxxx____tttt;;;;
+
+
+####    iiiiffff    ________WWWWOOOORRRRDDDDSSSSIIIIZZZZEEEE    ========    66664444
+####        ddddeeeeffffiiiinnnneeee    ________IIIINNNNTTTT66664444____CCCC((((cccc))))				cccc    ########    LLLL
+####        ddddeeeeffffiiiinnnneeee    ________UUUUIIIINNNNTTTT66664444____CCCC((((cccc))))				cccc    ########    UUUULLLL
+####    eeeellllsssseeee
+####        ddddeeeeffffiiiinnnneeee    ________IIIINNNNTTTT66664444____CCCC((((cccc))))				cccc    ########    LLLLLLLL
+####        ddddeeeeffffiiiinnnneeee    ________UUUUIIIINNNNTTTT66664444____CCCC((((cccc))))				cccc    ########    UUUULLLLLLLL
+####    eeeennnnddddiiiiffff
+
+////****    LLLLiiiimmmmiiiittttssss    ooooffff    iiiinnnntttteeeeggggrrrraaaallll    ttttyyyyppppeeeessss....        ****////
+
+////****    MMMMiiiinnnniiiimmmmuuuummmm    ooooffff    ssssiiiiggggnnnneeeedddd    iiiinnnntttteeeeggggrrrraaaallll    ttttyyyyppppeeeessss....        ****////
+####    ddddeeeeffffiiiinnnneeee    IIIINNNNTTTT8888____MMMMIIIINNNN								((((----111122228888))))
+####    ddddeeeeffffiiiinnnneeee    IIIINNNNTTTT11116666____MMMMIIIINNNN								((((----33332222777766667777----1111))))
+####    ddddeeeeffffiiiinnnneeee    IIIINNNNTTTT33332222____MMMMIIIINNNN								((((----2222111144447777444488883333666644447777----1111))))
+####    ddddeeeeffffiiiinnnneeee    IIIINNNNTTTT66664444____MMMMIIIINNNN								((((----________IIIINNNNTTTT66664444____CCCC((((9999222222223333333377772222000033336666888855554444777777775555888800007777))))----1111))))
+////****    MMMMaaaaxxxxiiiimmmmuuuummmm    ooooffff    ssssiiiiggggnnnneeeedddd    iiiinnnntttteeeeggggrrrraaaallll    ttttyyyyppppeeeessss....        ****////
+####    ddddeeeeffffiiiinnnneeee    IIIINNNNTTTT8888____MMMMAAAAXXXX								((((111122227777))))
+####    ddddeeeeffffiiiinnnneeee    IIIINNNNTTTT11116666____MMMMAAAAXXXX								((((33332222777766667777))))
+####    ddddeeeeffffiiiinnnneeee    IIIINNNNTTTT33332222____MMMMAAAAXXXX								((((2222111144447777444488883333666644447777))))
+####    ddddeeeeffffiiiinnnneeee    IIIINNNNTTTT66664444____MMMMAAAAXXXX								((((________IIIINNNNTTTT66664444____CCCC((((9999222222223333333377772222000033336666888855554444777777775555888800007777))))))))
+
+////****    MMMMaaaaxxxxiiiimmmmuuuummmm    ooooffff    uuuunnnnssssiiiiggggnnnneeeedddd    iiiinnnntttteeeeggggrrrraaaallll    ttttyyyyppppeeeessss....        ****////
+####    ddddeeeeffffiiiinnnneeee    UUUUIIIINNNNTTTT8888____MMMMAAAAXXXX								((((222255555555))))
+####    ddddeeeeffffiiiinnnneeee    UUUUIIIINNNNTTTT11116666____MMMMAAAAXXXX								((((66665555555533335555))))
+####    ddddeeeeffffiiiinnnneeee    UUUUIIIINNNNTTTT33332222____MMMMAAAAXXXX								((((4444222299994444999966667777222299995555UUUU))))
+####    ddddeeeeffffiiiinnnneeee    UUUUIIIINNNNTTTT66664444____MMMMAAAAXXXX								((((________UUUUIIIINNNNTTTT66664444____CCCC((((11118888444444446666777744444444000077773333777700009999555555551111666611115555))))))))
+
+
+////****    MMMMiiiinnnniiiimmmmuuuummmm    ooooffff    ssssiiiiggggnnnneeeedddd    iiiinnnntttteeeeggggrrrraaaallll    ttttyyyyppppeeeessss    hhhhaaaavvvviiiinnnngggg    aaaa    mmmmiiiinnnniiiimmmmuuuummmm    ssssiiiizzzzeeee....        ****////
+####    ddddeeeeffffiiiinnnneeee    IIIINNNNTTTT____LLLLEEEEAAAASSSSTTTT8888____MMMMIIIINNNN								((((----111122228888))))
+####    ddddeeeeffffiiiinnnneeee    IIIINNNNTTTT____LLLLEEEEAAAASSSSTTTT11116666____MMMMIIIINNNN				((((----33332222777766667777----1111))))
+####    ddddeeeeffffiiiinnnneeee    IIIINNNNTTTT____LLLLEEEEAAAASSSSTTTT33332222____MMMMIIIINNNN				((((----2222111144447777444488883333666644447777----1111))))
+####    ddddeeeeffffiiiinnnneeee    IIIINNNNTTTT____LLLLEEEEAAAASSSSTTTT66664444____MMMMIIIINNNN				((((----________IIIINNNNTTTT66664444____CCCC((((9999222222223333333377772222000033336666888855554444777777775555888800007777))))----1111))))
+////****    MMMMaaaaxxxxiiiimmmmuuuummmm    ooooffff    ssssiiiiggggnnnneeeedddd    iiiinnnntttteeeeggggrrrraaaallll    ttttyyyyppppeeeessss    hhhhaaaavvvviiiinnnngggg    aaaa    mmmmiiiinnnniiiimmmmuuuummmm    ssssiiiizzzzeeee....        ****////
+####    ddddeeeeffffiiiinnnneeee    IIIINNNNTTTT____LLLLEEEEAAAASSSSTTTT8888____MMMMAAAAXXXX								((((111122227777))))
+####    ddddeeeeffffiiiinnnneeee    IIIINNNNTTTT____LLLLEEEEAAAASSSSTTTT11116666____MMMMAAAAXXXX				((((33332222777766667777))))
+####    ddddeeeeffffiiiinnnneeee    IIIINNNNTTTT____LLLLEEEEAAAASSSSTTTT33332222____MMMMAAAAXXXX				((((2222111144447777444488883333666644447777))))
+####    ddddeeeeffffiiiinnnneeee    IIIINNNNTTTT____LLLLEEEEAAAASSSSTTTT66664444____MMMMAAAAXXXX				((((________IIIINNNNTTTT66664444____CCCC((((9999222222223333333377772222000033336666888855554444777777775555888800007777))))))))
+
+////****    MMMMaaaaxxxxiiiimmmmuuuummmm    ooooffff    uuuunnnnssssiiiiggggnnnneeeedddd    iiiinnnntttteeeeggggrrrraaaallll    ttttyyyyppppeeeessss    hhhhaaaavvvviiiinnnngggg    aaaa    mmmmiiiinnnniiiimmmmuuuummmm    ssssiiiizzzzeeee....        ****////
+####    ddddeeeeffffiiiinnnneeee    UUUUIIIINNNNTTTT____LLLLEEEEAAAASSSSTTTT8888____MMMMAAAAXXXX				((((222255555555))))
+####    ddddeeeeffffiiiinnnneeee    UUUUIIIINNNNTTTT____LLLLEEEEAAAASSSSTTTT11116666____MMMMAAAAXXXX				((((66665555555533335555))))
+####    ddddeeeeffffiiiinnnneeee    UUUUIIIINNNNTTTT____LLLLEEEEAAAASSSSTTTT33332222____MMMMAAAAXXXX				((((4444222299994444999966667777222299995555UUUU))))
+####    ddddeeeeffffiiiinnnneeee    UUUUIIIINNNNTTTT____LLLLEEEEAAAASSSSTTTT66664444____MMMMAAAAXXXX				((((________UUUUIIIINNNNTTTT66664444____CCCC((((11118888444444446666777744444444000077773333777700009999555555551111666611115555))))))))
+
+
+////****    MMMMiiiinnnniiiimmmmuuuummmm    ooooffff    ffffaaaasssstttt    ssssiiiiggggnnnneeeedddd    iiiinnnntttteeeeggggrrrraaaallll    ttttyyyyppppeeeessss    hhhhaaaavvvviiiinnnngggg    aaaa    mmmmiiiinnnniiiimmmmuuuummmm    ssssiiiizzzzeeee....        ****////
+####    ddddeeeeffffiiiinnnneeee    IIIINNNNTTTT____FFFFAAAASSSSTTTT8888____MMMMIIIINNNN								((((----111122228888))))
+####    iiiiffff    ________WWWWOOOORRRRDDDDSSSSIIIIZZZZEEEE    ========    66664444
+####        ddddeeeeffffiiiinnnneeee    IIIINNNNTTTT____FFFFAAAASSSSTTTT11116666____MMMMIIIINNNN				((((----9999222222223333333377772222000033336666888855554444777777775555888800007777LLLL----1111))))
+####        ddddeeeeffffiiiinnnneeee    IIIINNNNTTTT____FFFFAAAASSSSTTTT33332222____MMMMIIIINNNN				((((----9999222222223333333377772222000033336666888855554444777777775555888800007777LLLL----1111))))
+####    eeeellllsssseeee
+####        ddddeeeeffffiiiinnnneeee    IIIINNNNTTTT____FFFFAAAASSSSTTTT11116666____MMMMIIIINNNN				((((----2222111144447777444488883333666644447777----1111))))
+####        ddddeeeeffffiiiinnnneeee    IIIINNNNTTTT____FFFFAAAASSSSTTTT33332222____MMMMIIIINNNN				((((----2222111144447777444488883333666644447777----1111))))
+####    eeeennnnddddiiiiffff
+####    ddddeeeeffffiiiinnnneeee    IIIINNNNTTTT____FFFFAAAASSSSTTTT66664444____MMMMIIIINNNN								((((----________IIIINNNNTTTT66664444____CCCC((((9999222222223333333377772222000033336666888855554444777777775555888800007777))))----1111))))
+////****    MMMMaaaaxxxxiiiimmmmuuuummmm    ooooffff    ffffaaaasssstttt    ssssiiiiggggnnnneeeedddd    iiiinnnntttteeeeggggrrrraaaallll    ttttyyyyppppeeeessss    hhhhaaaavvvviiiinnnngggg    aaaa    mmmmiiiinnnniiiimmmmuuuummmm    ssssiiiizzzzeeee....        ****////
+####    ddddeeeeffffiiiinnnneeee    IIIINNNNTTTT____FFFFAAAASSSSTTTT8888____MMMMAAAAXXXX								((((111122227777))))
+####    iiiiffff    ________WWWWOOOORRRRDDDDSSSSIIIIZZZZEEEE    ========    66664444
+####        ddddeeeeffffiiiinnnneeee    IIIINNNNTTTT____FFFFAAAASSSSTTTT11116666____MMMMAAAAXXXX				((((9999222222223333333377772222000033336666888855554444777777775555888800007777LLLL))))
+####        ddddeeeeffffiiiinnnneeee    IIIINNNNTTTT____FFFFAAAASSSSTTTT33332222____MMMMAAAAXXXX				((((9999222222223333333377772222000033336666888855554444777777775555888800007777LLLL))))
+####    eeeellllsssseeee
+####        ddddeeeeffffiiiinnnneeee    IIIINNNNTTTT____FFFFAAAASSSSTTTT11116666____MMMMAAAAXXXX				((((2222111144447777444488883333666644447777))))
+####        ddddeeeeffffiiiinnnneeee    IIIINNNNTTTT____FFFFAAAASSSSTTTT33332222____MMMMAAAAXXXX				((((2222111144447777444488883333666644447777))))
+####    eeeennnnddddiiiiffff
+####    ddddeeeeffffiiiinnnneeee    IIIINNNNTTTT____FFFFAAAASSSSTTTT66664444____MMMMAAAAXXXX								((((________IIIINNNNTTTT66664444____CCCC((((9999222222223333333377772222000033336666888855554444777777775555888800007777))))))))
+
+////****    MMMMaaaaxxxxiiiimmmmuuuummmm    ooooffff    ffffaaaasssstttt    uuuunnnnssssiiiiggggnnnneeeedddd    iiiinnnntttteeeeggggrrrraaaallll    ttttyyyyppppeeeessss    hhhhaaaavvvviiiinnnngggg    aaaa    mmmmiiiinnnniiiimmmmuuuummmm    ssssiiiizzzzeeee....        ****////
+####    ddddeeeeffffiiiinnnneeee    UUUUIIIINNNNTTTT____FFFFAAAASSSSTTTT8888____MMMMAAAAXXXX								((((222255555555))))
+####    iiiiffff    ________WWWWOOOORRRRDDDDSSSSIIIIZZZZEEEE    ========    66664444
+####        ddddeeeeffffiiiinnnneeee    UUUUIIIINNNNTTTT____FFFFAAAASSSSTTTT11116666____MMMMAAAAXXXX				((((11118888444444446666777744444444000077773333777700009999555555551111666611115555UUUULLLL))))
+####        ddddeeeeffffiiiinnnneeee    UUUUIIIINNNNTTTT____FFFFAAAASSSSTTTT33332222____MMMMAAAAXXXX				((((11118888444444446666777744444444000077773333777700009999555555551111666611115555UUUULLLL))))
+####    eeeellllsssseeee
+####        ddddeeeeffffiiiinnnneeee    UUUUIIIINNNNTTTT____FFFFAAAASSSSTTTT11116666____MMMMAAAAXXXX				((((4444222299994444999966667777222299995555UUUU))))
+####        ddddeeeeffffiiiinnnneeee    UUUUIIIINNNNTTTT____FFFFAAAASSSSTTTT33332222____MMMMAAAAXXXX				((((4444222299994444999966667777222299995555UUUU))))
+####    eeeennnnddddiiiiffff
+####    ddddeeeeffffiiiinnnneeee    UUUUIIIINNNNTTTT____FFFFAAAASSSSTTTT66664444____MMMMAAAAXXXX				((((________UUUUIIIINNNNTTTT66664444____CCCC((((11118888444444446666777744444444000077773333777700009999555555551111666611115555))))))))
+
+
+////****    VVVVaaaalllluuuueeeessss    ttttoooo    tttteeeesssstttt    ffffoooorrrr    iiiinnnntttteeeeggggrrrraaaallll    ttttyyyyppppeeeessss    hhhhoooollllddddiiiinnnngggg    ````vvvvooooiiiidddd    ****''''    ppppooooiiiinnnntttteeeerrrr....        ****////
+####    iiiiffff    ________WWWWOOOORRRRDDDDSSSSIIIIZZZZEEEE    ========    66664444
+####        ddddeeeeffffiiiinnnneeee    IIIINNNNTTTTPPPPTTTTRRRR____MMMMIIIINNNN								((((----9999222222223333333377772222000033336666888855554444777777775555888800007777LLLL----1111))))
+####        ddddeeeeffffiiiinnnneeee    IIIINNNNTTTTPPPPTTTTRRRR____MMMMAAAAXXXX								((((9999222222223333333377772222000033336666888855554444777777775555888800007777LLLL))))
+####        ddddeeeeffffiiiinnnneeee    UUUUIIIINNNNTTTTPPPPTTTTRRRR____MMMMAAAAXXXX								((((11118888444444446666777744444444000077773333777700009999555555551111666611115555UUUULLLL))))
+####    eeeellllsssseeee
+####        ddddeeeeffffiiiinnnneeee    IIIINNNNTTTTPPPPTTTTRRRR____MMMMIIIINNNN								((((----2222111144447777444488883333666644447777----1111))))
+####        ddddeeeeffffiiiinnnneeee    IIIINNNNTTTTPPPPTTTTRRRR____MMMMAAAAXXXX								((((2222111144447777444488883333666644447777))))
+####        ddddeeeeffffiiiinnnneeee    UUUUIIIINNNNTTTTPPPPTTTTRRRR____MMMMAAAAXXXX								((((4444222299994444999966667777222299995555UUUU))))
+####    eeeennnnddddiiiiffff
+
+
+////****    MMMMiiiinnnniiiimmmmuuuummmm    ffffoooorrrr    llllaaaarrrrggggeeeesssstttt    ssssiiiiggggnnnneeeedddd    iiiinnnntttteeeeggggrrrraaaallll    ttttyyyyppppeeee....        ****////
+####    ddddeeeeffffiiiinnnneeee    IIIINNNNTTTTMMMMAAAAXXXX____MMMMIIIINNNN								((((----________IIIINNNNTTTT66664444____CCCC((((9999222222223333333377772222000033336666888855554444777777775555888800007777))))----1111))))
+////****    MMMMaaaaxxxxiiiimmmmuuuummmm    ffffoooorrrr    llllaaaarrrrggggeeeesssstttt    ssssiiiiggggnnnneeeedddd    iiiinnnntttteeeeggggrrrraaaallll    ttttyyyyppppeeee....        ****////
+####    ddddeeeeffffiiiinnnneeee    IIIINNNNTTTTMMMMAAAAXXXX____MMMMAAAAXXXX								((((________IIIINNNNTTTT66664444____CCCC((((9999222222223333333377772222000033336666888855554444777777775555888800007777))))))))
+
+////****    MMMMaaaaxxxxiiiimmmmuuuummmm    ffffoooorrrr    llllaaaarrrrggggeeeesssstttt    uuuunnnnssssiiiiggggnnnneeeedddd    iiiinnnntttteeeeggggrrrraaaallll    ttttyyyyppppeeee....        ****////
+####    ddddeeeeffffiiiinnnneeee    UUUUIIIINNNNTTTTMMMMAAAAXXXX____MMMMAAAAXXXX								((((________UUUUIIIINNNNTTTT66664444____CCCC((((11118888444444446666777744444444000077773333777700009999555555551111666611115555))))))))
+
+
+////****    LLLLiiiimmmmiiiittttssss    ooooffff    ooootttthhhheeeerrrr    iiiinnnntttteeeeggggeeeerrrr    ttttyyyyppppeeeessss....        ****////
+
+////****    LLLLiiiimmmmiiiittttssss    ooooffff    ````ppppttttrrrrddddiiiiffffffff____tttt''''    ttttyyyyppppeeee....        ****////
+####    iiiiffff    ________WWWWOOOORRRRDDDDSSSSIIIIZZZZEEEE    ========    66664444
+####        ddddeeeeffffiiiinnnneeee    PPPPTTTTRRRRDDDDIIIIFFFFFFFF____MMMMIIIINNNN								((((----9999222222223333333377772222000033336666888855554444777777775555888800007777LLLL----1111))))
+####        ddddeeeeffffiiiinnnneeee    PPPPTTTTRRRRDDDDIIIIFFFFFFFF____MMMMAAAAXXXX								((((9999222222223333333377772222000033336666888855554444777777775555888800007777LLLL))))
+####    eeeellllsssseeee
+####        iiiiffff    ________WWWWOOOORRRRDDDDSSSSIIIIZZZZEEEE33332222____PPPPTTTTRRRRDDDDIIIIFFFFFFFF____LLLLOOOONNNNGGGG
+####            ddddeeeeffffiiiinnnneeee    PPPPTTTTRRRRDDDDIIIIFFFFFFFF____MMMMIIIINNNN								((((----2222111144447777444488883333666644447777LLLL----1111))))
+####            ddddeeeeffffiiiinnnneeee    PPPPTTTTRRRRDDDDIIIIFFFFFFFF____MMMMAAAAXXXX								((((2222111144447777444488883333666644447777LLLL))))
+####        eeeellllsssseeee
+####            ddddeeeeffffiiiinnnneeee    PPPPTTTTRRRRDDDDIIIIFFFFFFFF____MMMMIIIINNNN								((((----2222111144447777444488883333666644447777----1111))))
+####            ddddeeeeffffiiiinnnneeee    PPPPTTTTRRRRDDDDIIIIFFFFFFFF____MMMMAAAAXXXX								((((2222111144447777444488883333666644447777))))
+####        eeeennnnddddiiiiffff
+####    eeeennnnddddiiiiffff
+
+////****    LLLLiiiimmmmiiiittttssss    ooooffff    ````ssssiiiigggg____aaaattttoooommmmiiiicccc____tttt''''....        ****////
+####    ddddeeeeffffiiiinnnneeee    SSSSIIIIGGGG____AAAATTTTOOOOMMMMIIIICCCC____MMMMIIIINNNN								((((----2222111144447777444488883333666644447777----1111))))
+####    ddddeeeeffffiiiinnnneeee    SSSSIIIIGGGG____AAAATTTTOOOOMMMMIIIICCCC____MMMMAAAAXXXX								((((2222111144447777444488883333666644447777))))
+
+////****    LLLLiiiimmmmiiiitttt    ooooffff    ````ssssiiiizzzzeeee____tttt''''    ttttyyyyppppeeee....        ****////
+####    iiiiffff    ________WWWWOOOORRRRDDDDSSSSIIIIZZZZEEEE    ========    66664444
+####        ddddeeeeffffiiiinnnneeee    SSSSIIIIZZZZEEEE____MMMMAAAAXXXX								((((11118888444444446666777744444444000077773333777700009999555555551111666611115555UUUULLLL))))
+####    eeeellllsssseeee
+####        iiiiffff    ________WWWWOOOORRRRDDDDSSSSIIIIZZZZEEEE33332222____SSSSIIIIZZZZEEEE____UUUULLLLOOOONNNNGGGG
+####            ddddeeeeffffiiiinnnneeee    SSSSIIIIZZZZEEEE____MMMMAAAAXXXX								((((4444222299994444999966667777222299995555UUUULLLL))))
+####        eeeellllsssseeee
+####            ddddeeeeffffiiiinnnneeee    SSSSIIIIZZZZEEEE____MMMMAAAAXXXX								((((4444222299994444999966667777222299995555UUUU))))
+####        eeeennnnddddiiiiffff
+####    eeeennnnddddiiiiffff
+
+////****    LLLLiiiimmmmiiiittttssss    ooooffff    ````wwwwcccchhhhaaaarrrr____tttt''''....        ****////
+####    iiiiffffnnnnddddeeeeffff    WWWWCCCCHHHHAAAARRRR____MMMMIIIINNNN
+////****    TTTThhhheeeesssseeee    ccccoooonnnnssssttttaaaannnnttttssss    mmmmiiiigggghhhhtttt    aaaallllssssoooo    bbbbeeee    ddddeeeeffffiiiinnnneeeedddd    iiiinnnn    <<<<wwwwcccchhhhaaaarrrr....hhhh>>>>....        ****////
+####        ddddeeeeffffiiiinnnneeee    WWWWCCCCHHHHAAAARRRR____MMMMIIIINNNN								________WWWWCCCCHHHHAAAARRRR____MMMMIIIINNNN
+####        ddddeeeeffffiiiinnnneeee    WWWWCCCCHHHHAAAARRRR____MMMMAAAAXXXX								________WWWWCCCCHHHHAAAARRRR____MMMMAAAAXXXX
+####    eeeennnnddddiiiiffff
+
+////****    LLLLiiiimmmmiiiittttssss    ooooffff    ````wwwwiiiinnnntttt____tttt''''....        ****////
+####    ddddeeeeffffiiiinnnneeee    WWWWIIIINNNNTTTT____MMMMIIIINNNN								((((0000uuuu))))
+####    ddddeeeeffffiiiinnnneeee    WWWWIIIINNNNTTTT____MMMMAAAAXXXX								((((4444222299994444999966667777222299995555uuuu))))
+
+////****    SSSSiiiiggggnnnneeeedddd....        ****////
+####    ddddeeeeffffiiiinnnneeee    IIIINNNNTTTT8888____CCCC((((cccc))))				cccc
+####    ddddeeeeffffiiiinnnneeee    IIIINNNNTTTT11116666____CCCC((((cccc))))				cccc
+####    ddddeeeeffffiiiinnnneeee    IIIINNNNTTTT33332222____CCCC((((cccc))))				cccc
+####    iiiiffff    ________WWWWOOOORRRRDDDDSSSSIIIIZZZZEEEE    ========    66664444
+####        ddddeeeeffffiiiinnnneeee    IIIINNNNTTTT66664444____CCCC((((cccc))))				cccc    ########    LLLL
+####    eeeellllsssseeee
+####        ddddeeeeffffiiiinnnneeee    IIIINNNNTTTT66664444____CCCC((((cccc))))				cccc    ########    LLLLLLLL
+####    eeeennnnddddiiiiffff
+
+////****    UUUUnnnnssssiiiiggggnnnneeeedddd....        ****////
+####    ddddeeeeffffiiiinnnneeee    UUUUIIIINNNNTTTT8888____CCCC((((cccc))))				cccc
+####    ddddeeeeffffiiiinnnneeee    UUUUIIIINNNNTTTT11116666____CCCC((((cccc))))				cccc
+####    ddddeeeeffffiiiinnnneeee    UUUUIIIINNNNTTTT33332222____CCCC((((cccc))))				cccc    ########    UUUU
+####    iiiiffff    ________WWWWOOOORRRRDDDDSSSSIIIIZZZZEEEE    ========    66664444
+####        ddddeeeeffffiiiinnnneeee    UUUUIIIINNNNTTTT66664444____CCCC((((cccc))))				cccc    ########    UUUULLLL
+####    eeeellllsssseeee
+####        ddddeeeeffffiiiinnnneeee    UUUUIIIINNNNTTTT66664444____CCCC((((cccc))))				cccc    ########    UUUULLLLLLLL
+####    eeeennnnddddiiiiffff
+
+////****    MMMMaaaaxxxxiiiimmmmaaaallll    ttttyyyyppppeeee....        ****////
+####    iiiiffff    ________WWWWOOOORRRRDDDDSSSSIIIIZZZZEEEE    ========    66664444
+####        ddddeeeeffffiiiinnnneeee    IIIINNNNTTTTMMMMAAAAXXXX____CCCC((((cccc))))				cccc    ########    LLLL
+####        ddddeeeeffffiiiinnnneeee    UUUUIIIINNNNTTTTMMMMAAAAXXXX____CCCC((((cccc))))				cccc    ########    UUUULLLL
+####    eeeellllsssseeee
+####        ddddeeeeffffiiiinnnneeee    IIIINNNNTTTTMMMMAAAAXXXX____CCCC((((cccc))))				cccc    ########    LLLLLLLL
+####        ddddeeeeffffiiiinnnneeee    UUUUIIIINNNNTTTTMMMMAAAAXXXX____CCCC((((cccc))))				cccc    ########    UUUULLLLLLLL
+####    eeeennnnddddiiiiffff
+
+####iiiiffff    ________GGGGLLLLIIIIBBBBCCCC____UUUUSSSSEEEE    ((((IIIIEEEECCCC____66660000555555559999____BBBBFFFFPPPP____EEEEXXXXTTTT____CCCC2222XXXX))))
+
+####    ddddeeeeffffiiiinnnneeee    IIIINNNNTTTT8888____WWWWIIIIDDDDTTTTHHHH    8888
+####    ddddeeeeffffiiiinnnneeee    UUUUIIIINNNNTTTT8888____WWWWIIIIDDDDTTTTHHHH    8888
+####    ddddeeeeffffiiiinnnneeee    IIIINNNNTTTT11116666____WWWWIIIIDDDDTTTTHHHH    11116666
+####    ddddeeeeffffiiiinnnneeee    UUUUIIIINNNNTTTT11116666____WWWWIIIIDDDDTTTTHHHH    11116666
+####    ddddeeeeffffiiiinnnneeee    IIIINNNNTTTT33332222____WWWWIIIIDDDDTTTTHHHH    33332222
+####    ddddeeeeffffiiiinnnneeee    UUUUIIIINNNNTTTT33332222____WWWWIIIIDDDDTTTTHHHH    33332222
+####    ddddeeeeffffiiiinnnneeee    IIIINNNNTTTT66664444____WWWWIIIIDDDDTTTTHHHH    66664444
+####    ddddeeeeffffiiiinnnneeee    UUUUIIIINNNNTTTT66664444____WWWWIIIIDDDDTTTTHHHH    66664444
+
+####    ddddeeeeffffiiiinnnneeee    IIIINNNNTTTT____LLLLEEEEAAAASSSSTTTT8888____WWWWIIIIDDDDTTTTHHHH    8888
+####    ddddeeeeffffiiiinnnneeee    UUUUIIIINNNNTTTT____LLLLEEEEAAAASSSSTTTT8888____WWWWIIIIDDDDTTTTHHHH    8888
+####    ddddeeeeffffiiiinnnneeee    IIIINNNNTTTT____LLLLEEEEAAAASSSSTTTT11116666____WWWWIIIIDDDDTTTTHHHH    11116666
+####    ddddeeeeffffiiiinnnneeee    UUUUIIIINNNNTTTT____LLLLEEEEAAAASSSSTTTT11116666____WWWWIIIIDDDDTTTTHHHH    11116666
+####    ddddeeeeffffiiiinnnneeee    IIIINNNNTTTT____LLLLEEEEAAAASSSSTTTT33332222____WWWWIIIIDDDDTTTTHHHH    33332222
+####    ddddeeeeffffiiiinnnneeee    UUUUIIIINNNNTTTT____LLLLEEEEAAAASSSSTTTT33332222____WWWWIIIIDDDDTTTTHHHH    33332222
+####    ddddeeeeffffiiiinnnneeee    IIIINNNNTTTT____LLLLEEEEAAAASSSSTTTT66664444____WWWWIIIIDDDDTTTTHHHH    66664444
+####    ddddeeeeffffiiiinnnneeee    UUUUIIIINNNNTTTT____LLLLEEEEAAAASSSSTTTT66664444____WWWWIIIIDDDDTTTTHHHH    66664444
+
+####    ddddeeeeffffiiiinnnneeee    IIIINNNNTTTT____FFFFAAAASSSSTTTT8888____WWWWIIIIDDDDTTTTHHHH    8888
+####    ddddeeeeffffiiiinnnneeee    UUUUIIIINNNNTTTT____FFFFAAAASSSSTTTT8888____WWWWIIIIDDDDTTTTHHHH    8888
+####    ddddeeeeffffiiiinnnneeee    IIIINNNNTTTT____FFFFAAAASSSSTTTT11116666____WWWWIIIIDDDDTTTTHHHH    ________WWWWOOOORRRRDDDDSSSSIIIIZZZZEEEE
+####    ddddeeeeffffiiiinnnneeee    UUUUIIIINNNNTTTT____FFFFAAAASSSSTTTT11116666____WWWWIIIIDDDDTTTTHHHH    ________WWWWOOOORRRRDDDDSSSSIIIIZZZZEEEE
+####    ddddeeeeffffiiiinnnneeee    IIIINNNNTTTT____FFFFAAAASSSSTTTT33332222____WWWWIIIIDDDDTTTTHHHH    ________WWWWOOOORRRRDDDDSSSSIIIIZZZZEEEE
+####    ddddeeeeffffiiiinnnneeee    UUUUIIIINNNNTTTT____FFFFAAAASSSSTTTT33332222____WWWWIIIIDDDDTTTTHHHH    ________WWWWOOOORRRRDDDDSSSSIIIIZZZZEEEE
+####    ddddeeeeffffiiiinnnneeee    IIIINNNNTTTT____FFFFAAAASSSSTTTT66664444____WWWWIIIIDDDDTTTTHHHH    66664444
+####    ddddeeeeffffiiiinnnneeee    UUUUIIIINNNNTTTT____FFFFAAAASSSSTTTT66664444____WWWWIIIIDDDDTTTTHHHH    66664444
+
+####    ddddeeeeffffiiiinnnneeee    IIIINNNNTTTTPPPPTTTTRRRR____WWWWIIIIDDDDTTTTHHHH    ________WWWWOOOORRRRDDDDSSSSIIIIZZZZEEEE
+####    ddddeeeeffffiiiinnnneeee    UUUUIIIINNNNTTTTPPPPTTTTRRRR____WWWWIIIIDDDDTTTTHHHH    ________WWWWOOOORRRRDDDDSSSSIIIIZZZZEEEE
+
+####    ddddeeeeffffiiiinnnneeee    IIIINNNNTTTTMMMMAAAAXXXX____WWWWIIIIDDDDTTTTHHHH    66664444
+####    ddddeeeeffffiiiinnnneeee    UUUUIIIINNNNTTTTMMMMAAAAXXXX____WWWWIIIIDDDDTTTTHHHH    66664444
+
+####    ddddeeeeffffiiiinnnneeee    PPPPTTTTRRRRDDDDIIIIFFFFFFFF____WWWWIIIIDDDDTTTTHHHH    ________WWWWOOOORRRRDDDDSSSSIIIIZZZZEEEE
+####    ddddeeeeffffiiiinnnneeee    SSSSIIIIGGGG____AAAATTTTOOOOMMMMIIIICCCC____WWWWIIIIDDDDTTTTHHHH    33332222
+####    ddddeeeeffffiiiinnnneeee    SSSSIIIIZZZZEEEE____WWWWIIIIDDDDTTTTHHHH    ________WWWWOOOORRRRDDDDSSSSIIIIZZZZEEEE
+####    ddddeeeeffffiiiinnnneeee    WWWWCCCCHHHHAAAARRRR____WWWWIIIIDDDDTTTTHHHH    33332222
+####    ddddeeeeffffiiiinnnneeee    WWWWIIIINNNNTTTT____WWWWIIIIDDDDTTTTHHHH    33332222
+
+####eeeennnnddddiiiiffff
+
+####eeeennnnddddiiiiffff    ////****    ssssttttddddiiiinnnntttt....hhhh    ****////

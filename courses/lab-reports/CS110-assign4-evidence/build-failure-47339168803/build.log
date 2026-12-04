@@ -1,0 +1,41 @@
+g++ -g -Wall -pedantic -Wno-unused-function -Wno-vla -O0 -std=c++0x  -I../extra/include   -c -o stsh.o stsh.cc
+g++ -g -Wall -pedantic -Wno-unused-function -Wno-vla -O0 -std=c++0x  -I../extra/include   -c -o stsh-signal.o stsh-signal.cc
+g++ -g -Wall -pedantic -Wno-unused-function -Wno-vla -O0 -std=c++0x  -I../extra/include   -c -o stsh-job-list.o stsh-job-list.cc
+stsh-job-list.cc: In function ‘std::ostream& operator<<(std::ostream&, const STSHJobList&)’:
+stsh-job-list.cc:98:37: warning: loop variable ‘p’ of type ‘const std::pair<long unsigned int, STSHJob>&’ binds to a temporary constructed from type ‘const std::pair<const long unsigned int, STSHJob>’ [-Wrange-loop-construct]
+   98 |   for (const pair<size_t, STSHJob>& p: joblist.jobs)
+      |                                     ^
+stsh-job-list.cc:98:37: note: use non-reference type ‘const std::pair<long unsigned int, STSHJob>’ to make the copy explicit or ‘const std::pair<const long unsigned int, STSHJob>&’ to prevent copying
+g++ -g -Wall -pedantic -Wno-unused-function -Wno-vla -O0 -std=c++0x  -I../extra/include   -c -o stsh-job.o stsh-job.cc
+g++ -g -Wall -pedantic -Wno-unused-function -Wno-vla -O0 -std=c++0x  -I../extra/include   -c -o stsh-process.o stsh-process.cc
+g++ -g -Wall -pedantic -Wno-unused-function -Wno-vla -O0 -std=c++0x  -I../extra/include   -c -o stsh-parse-utils.o stsh-parse-utils.cc
+g++ -g -Wall -pedantic -Wno-unused-function -Wno-vla -O0 -std=c++0x  -I../extra/include   -c -o stsh-parser/scanner.o stsh-parser/scanner.cc
+g++ -g -Wall -pedantic -Wno-unused-function -Wno-vla -O0 -std=c++0x  -I../extra/include   -c -o stsh-parser/parser.o stsh-parser/parser.cc
+g++ -g -Wall -pedantic -Wno-unused-function -Wno-vla -O0 -std=c++0x  -I../extra/include   -c -o stsh-parser/stsh-parse.o stsh-parser/stsh-parse.cc
+g++ -g -Wall -pedantic -Wno-unused-function -Wno-vla -O0 -std=c++0x  -I../extra/include   -c -o stsh-parser/stsh-readline.o stsh-parser/stsh-readline.cc
+In file included from stsh-parser/stsh-readline.cc:18:
+../extra/include/string-utils.h: In function ‘std::string& ltrim(std::string&)’:
+../extra/include/string-utils.h:23:87: warning: ‘std::pointer_to_unary_function<_Arg, _Result> std::ptr_fun(_Result (*)(_Arg)) [with _Arg = int; _Result = int]’ is deprecated: use 'std::function' instead [-Wdeprecated-declarations]
+   23 |   s.erase(s.begin(), std::find_if(s.begin(), s.end(), std::not1(std::ptr_fun<int, int>(std::isspace))));
+      |                                                                 ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+In file included from /usr/include/c++/13/string:49,
+                 from stsh-parser/stsh-readline.h:12,
+                 from stsh-parser/stsh-readline.cc:8:
+/usr/include/c++/13/bits/stl_function.h:1126:5: note: declared here
+ 1126 |     ptr_fun(_Result (*__x)(_Arg))
+      |     ^~~~~~~
+../extra/include/string-utils.h: In function ‘std::string& rtrim(std::string&)’:
+../extra/include/string-utils.h:28:78: warning: ‘std::pointer_to_unary_function<_Arg, _Result> std::ptr_fun(_Result (*)(_Arg)) [with _Arg = int; _Result = int]’ is deprecated: use 'std::function' instead [-Wdeprecated-declarations]
+   28 |   s.erase(std::find_if(s.rbegin(), s.rend(), std::not1(std::ptr_fun<int, int>(std::isspace))).base(), s.end());
+      |                                                        ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+/usr/include/c++/13/bits/stl_function.h:1126:5: note: declared here
+ 1126 |     ptr_fun(_Result (*__x)(_Arg))
+      |     ^~~~~~~
+rm -f stsh.a
+ar r stsh.a stsh-signal.o stsh-job-list.o stsh-job.o stsh-process.o stsh-parse-utils.o stsh-parser/scanner.o stsh-parser/parser.o stsh-parser/stsh-parse.o stsh-parser/stsh-readline.o
+ar: creating stsh.a
+ranlib stsh.a
+g++ stsh.o stsh.a -lreadline -lfl -o stsh
+/usr/bin/ld: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/libfl.so: undefined reference to `yylex'
+collect2: error: ld returned 1 exit status
+make: *** [Makefile:38: stsh] Error 1

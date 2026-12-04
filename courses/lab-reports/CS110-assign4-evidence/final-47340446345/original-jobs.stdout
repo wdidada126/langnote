@@ -1,0 +1,12 @@
+# Trace: jobs
+# -----------
+# Exercises the jobs builtin.
+stsh> ./spin 2 &
+[2] 2805
+stsh> ./spin 10 &
+[4] 2807
+stsh> jobs
+[2]  2805 Running      ./spin 2
+[4]  2807 Running      ./spin 10
+stsh> jobs
+[4]  2807 Running      ./spin 10

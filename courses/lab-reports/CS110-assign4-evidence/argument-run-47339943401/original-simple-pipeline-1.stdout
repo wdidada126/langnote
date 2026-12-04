@@ -1,0 +1,6 @@
+# Trace: simple-pipeline-1
+# ------------------------
+# Exercises support for pipes via a foreground pipeline with
+# just two processes.
+stsh> /bin/echo abc | ./conduit --count 3
+aaabbbcccdddeeefffggghhhiiijjj

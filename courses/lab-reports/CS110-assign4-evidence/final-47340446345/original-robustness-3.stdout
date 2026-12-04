@@ -1,0 +1,9 @@
+# Trace: robustness-3
+# -------------------
+# Ensures a reasonable amount of error checking at the command line.
+stsh> ./spin 5 &
+[2] 2786
+stsh> fg 1
+stsh> bg 1
+stsh> fg 2
+stsh> bg 1400

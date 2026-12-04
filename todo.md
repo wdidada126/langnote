@@ -1,3 +1,8 @@
+## 2026-12-04 CS110历史Assignment4 shell远程验证成功
+
+- 8a56c7d/run47340446345 success：原11 trace实际driver完成，原echo/conduit/重定向输出核对；独立1MiB三进程管道、错误恢复、PTY真实Ctrl-C/Z、fg/bg、进程内建两种寻址、终端归还及40轮管道fd/子进程清理通过。失败与最终工件SHA256/报告/目录归档。
+- 保留2017社区镜像与公开验证边界，不称私有评分或完整POSIX shell；其余作业/课程继续，Ruby/Java/cs61b-fa26过滤、本地不运行课程保持，全目标active。
+
 ## 2026-12-04 CS110历史Assignment3四部分远程验证成功
 
 - 3b5cf1e/run47338212688 success：pipeline/subprocess原例、1MiB双向管道/100次回收；trace原五例、Linux3.13签名重建/缓存、信号与跨页字符串边界；双核farm空输入/64任务、实际affinity和退出回收通过。原工件SHA256及报告/目录归档。
