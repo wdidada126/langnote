@@ -1,0 +1,259 @@
+In file included from request-handler.h:14,
+                 from scheduler.h:12,
+                 from proxy.h:13,
+                 from main.cc:11:
+blacklist.h:37:52: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   37 |   void addToBlacklist(const std::string& filename) throw (HTTPProxyException);
+      |                                                    ^~~~~
+In file included from cache.h:15,
+                 from request-handler.h:15:
+request.h:43:50: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   43 |   void ingestRequestLine(std::istream& instream) throw (HTTPBadRequestException);
+      |                                                  ^~~~~
+proxy.h:26:37: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   26 |   HTTPProxy(int argc, char *argv[]) throw (HTTPProxyException);
+      |                                     ^~~~~
+proxy.h:65:32: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   65 |   void acceptAndProxyRequest() throw(HTTPProxyException);
+      |                                ^~~~~
+proxy.h:77:58: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   77 |   void configureFromArgumentList(int argc, char *argv[]) throw (HTTPProxyException);
+      |                                                          ^~~~~
+main.cc: In function ‘void alertOfBrokenPipe(int)’:
+main.cc:24:35: warning: unused parameter ‘unused’ [-Wunused-parameter]
+   24 | static void alertOfBrokenPipe(int unused) {
+      |                               ~~~~^~~~~~
+main.cc: In function ‘void killProxyServer(int)’:
+main.cc:34:33: warning: unused parameter ‘unused’ [-Wunused-parameter]
+   34 | static void killProxyServer(int unused) {
+      |                             ~~~~^~~~~~
+In file included from request-handler.h:14,
+                 from scheduler.h:12,
+                 from proxy.h:13,
+                 from proxy.cc:8:
+blacklist.h:37:52: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   37 |   void addToBlacklist(const std::string& filename) throw (HTTPProxyException);
+      |                                                    ^~~~~
+In file included from cache.h:15,
+                 from request-handler.h:15:
+request.h:43:50: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   43 |   void ingestRequestLine(std::istream& instream) throw (HTTPBadRequestException);
+      |                                                  ^~~~~
+proxy.h:26:37: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   26 |   HTTPProxy(int argc, char *argv[]) throw (HTTPProxyException);
+      |                                     ^~~~~
+proxy.h:65:32: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   65 |   void acceptAndProxyRequest() throw(HTTPProxyException);
+      |                                ^~~~~
+proxy.h:77:58: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   77 |   void configureFromArgumentList(int argc, char *argv[]) throw (HTTPProxyException);
+      |                                                          ^~~~~
+In file included from proxy.cc:21:
+proxy-options.h:48:79: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   48 | unsigned short extractPortNumber(const char *portArgument, const char *flags) throw (HTTPProxyException);
+      |                                                                               ^~~~~
+proxy-options.h:57:59: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   57 | std::string extractProxyServer(const char *proxyArgument) throw (HTTPProxyException);
+      |                                                           ^~~~~
+proxy-options.h:66:81: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   66 | long extractLongInRange(const char *str, long min, long max, const char *flags) throw (HTTPProxyException);
+      |                                                                                 ^~~~~
+proxy.cc:36:46: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   36 | HTTPProxy::HTTPProxy(int argc, char *argv[]) throw (HTTPProxyException) :
+      |                                              ^~~~~
+proxy.cc:60:41: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   60 | void HTTPProxy::acceptAndProxyRequest() throw (HTTPProxyException) {
+      |                                         ^~~~~
+proxy.cc:83:67: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   83 | void HTTPProxy::configureFromArgumentList(int argc, char *argv[]) throw (HTTPProxyException) {
+      |                                                                   ^~~~~
+In file included from proxy-options.cc:8:
+proxy-options.h:48:79: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   48 | unsigned short extractPortNumber(const char *portArgument, const char *flags) throw (HTTPProxyException);
+      |                                                                               ^~~~~
+proxy-options.h:57:59: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   57 | std::string extractProxyServer(const char *proxyArgument) throw (HTTPProxyException);
+      |                                                           ^~~~~
+proxy-options.h:66:81: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   66 | long extractLongInRange(const char *str, long min, long max, const char *flags) throw (HTTPProxyException);
+      |                                                                                 ^~~~~
+proxy-options.cc:49:79: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   49 | unsigned short extractPortNumber(const char *portArgument, const char *flags) throw (HTTPProxyException) {
+      |                                                                               ^~~~~
+proxy-options.cc:73:54: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   73 | string extractProxyServer(const char *proxyArgument) throw (HTTPProxyException) {
+      |                                                      ^~~~~
+proxy-options.cc:83:81: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   83 | long extractLongInRange(const char *str, long min, long max, const char *flags) throw (HTTPProxyException) {
+      |                                                                                 ^~~~~
+In file included from request-handler.h:14,
+                 from scheduler.h:12,
+                 from scheduler.cc:7:
+blacklist.h:37:52: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   37 |   void addToBlacklist(const std::string& filename) throw (HTTPProxyException);
+      |                                                    ^~~~~
+In file included from cache.h:15,
+                 from request-handler.h:15:
+request.h:43:50: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   43 |   void ingestRequestLine(std::istream& instream) throw (HTTPBadRequestException);
+      |                                                  ^~~~~
+In file included from request-handler.h:14,
+                 from request-handler.cc:7:
+blacklist.h:37:52: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   37 |   void addToBlacklist(const std::string& filename) throw (HTTPProxyException);
+      |                                                    ^~~~~
+In file included from cache.h:15,
+                 from request-handler.h:15:
+request.h:43:50: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   43 |   void ingestRequestLine(std::istream& instream) throw (HTTPBadRequestException);
+      |                                                  ^~~~~
+In file included from request.cc:10:
+request.h:43:50: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   43 |   void ingestRequestLine(std::istream& instream) throw (HTTPBadRequestException);
+      |                                                  ^~~~~
+In file included from request.cc:11:
+../extra/include/string-utils.h: In function ‘std::string& ltrim(std::string&)’:
+../extra/include/string-utils.h:23:87: warning: ‘std::pointer_to_unary_function<_Arg, _Result> std::ptr_fun(_Result (*)(_Arg)) [with _Arg = int; _Result = int]’ is deprecated: use 'std::function' instead [-Wdeprecated-declarations]
+   23 |   s.erase(s.begin(), std::find_if(s.begin(), s.end(), std::not1(std::ptr_fun<int, int>(std::isspace))));
+      |                                                                 ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+In file included from /usr/include/c++/13/string:49,
+                 from /usr/include/c++/13/bits/locale_classes.h:40,
+                 from /usr/include/c++/13/bits/ios_base.h:41,
+                 from /usr/include/c++/13/ios:44,
+                 from /usr/include/c++/13/istream:40,
+                 from /usr/include/c++/13/sstream:40,
+                 from request.cc:8:
+/usr/include/c++/13/bits/stl_function.h:1126:5: note: declared here
+ 1126 |     ptr_fun(_Result (*__x)(_Arg))
+      |     ^~~~~~~
+../extra/include/string-utils.h: In function ‘std::string& rtrim(std::string&)’:
+../extra/include/string-utils.h:28:78: warning: ‘std::pointer_to_unary_function<_Arg, _Result> std::ptr_fun(_Result (*)(_Arg)) [with _Arg = int; _Result = int]’ is deprecated: use 'std::function' instead [-Wdeprecated-declarations]
+   28 |   s.erase(std::find_if(s.rbegin(), s.rend(), std::not1(std::ptr_fun<int, int>(std::isspace))).base(), s.end());
+      |                                                        ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+/usr/include/c++/13/bits/stl_function.h:1126:5: note: declared here
+ 1126 |     ptr_fun(_Result (*__x)(_Arg))
+      |     ^~~~~~~
+request.cc: At global scope:
+request.cc:17:56: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   17 | void HTTPRequest::ingestRequestLine(istream& instream) throw (HTTPBadRequestException) {
+      |                                                        ^~~~~
+In file included from response.cc:11:
+../extra/include/string-utils.h: In function ‘std::string& ltrim(std::string&)’:
+../extra/include/string-utils.h:23:87: warning: ‘std::pointer_to_unary_function<_Arg, _Result> std::ptr_fun(_Result (*)(_Arg)) [with _Arg = int; _Result = int]’ is deprecated: use 'std::function' instead [-Wdeprecated-declarations]
+   23 |   s.erase(s.begin(), std::find_if(s.begin(), s.end(), std::not1(std::ptr_fun<int, int>(std::isspace))));
+      |                                                                 ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+In file included from /usr/include/c++/13/string:49,
+                 from /usr/include/c++/13/bits/locale_classes.h:40,
+                 from /usr/include/c++/13/bits/ios_base.h:41,
+                 from /usr/include/c++/13/ios:44,
+                 from /usr/include/c++/13/istream:40,
+                 from response.h:12,
+                 from response.cc:7:
+/usr/include/c++/13/bits/stl_function.h:1126:5: note: declared here
+ 1126 |     ptr_fun(_Result (*__x)(_Arg))
+      |     ^~~~~~~
+../extra/include/string-utils.h: In function ‘std::string& rtrim(std::string&)’:
+../extra/include/string-utils.h:28:78: warning: ‘std::pointer_to_unary_function<_Arg, _Result> std::ptr_fun(_Result (*)(_Arg)) [with _Arg = int; _Result = int]’ is deprecated: use 'std::function' instead [-Wdeprecated-declarations]
+   28 |   s.erase(std::find_if(s.rbegin(), s.rend(), std::not1(std::ptr_fun<int, int>(std::isspace))).base(), s.end());
+      |                                                        ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+/usr/include/c++/13/bits/stl_function.h:1126:5: note: declared here
+ 1126 |     ptr_fun(_Result (*__x)(_Arg))
+      |     ^~~~~~~
+In file included from header.cc:11:
+../extra/include/string-utils.h: In function ‘std::string& ltrim(std::string&)’:
+../extra/include/string-utils.h:23:87: warning: ‘std::pointer_to_unary_function<_Arg, _Result> std::ptr_fun(_Result (*)(_Arg)) [with _Arg = int; _Result = int]’ is deprecated: use 'std::function' instead [-Wdeprecated-declarations]
+   23 |   s.erase(s.begin(), std::find_if(s.begin(), s.end(), std::not1(std::ptr_fun<int, int>(std::isspace))));
+      |                                                                 ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+In file included from /usr/include/c++/13/string:49,
+                 from header.h:12,
+                 from header.cc:8:
+/usr/include/c++/13/bits/stl_function.h:1126:5: note: declared here
+ 1126 |     ptr_fun(_Result (*__x)(_Arg))
+      |     ^~~~~~~
+../extra/include/string-utils.h: In function ‘std::string& rtrim(std::string&)’:
+../extra/include/string-utils.h:28:78: warning: ‘std::pointer_to_unary_function<_Arg, _Result> std::ptr_fun(_Result (*)(_Arg)) [with _Arg = int; _Result = int]’ is deprecated: use 'std::function' instead [-Wdeprecated-declarations]
+   28 |   s.erase(std::find_if(s.rbegin(), s.rend(), std::not1(std::ptr_fun<int, int>(std::isspace))).base(), s.end());
+      |                                                        ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+/usr/include/c++/13/bits/stl_function.h:1126:5: note: declared here
+ 1126 |     ptr_fun(_Result (*__x)(_Arg))
+      |     ^~~~~~~
+header.cc: In function ‘std::ostream& operator<<(std::ostream&, const HTTPHeader&)’:
+header.cc:75:36: warning: loop variable ‘p’ of type ‘const std::pair<std::__cxx11::basic_string<char>, std::__cxx11::basic_string<char> >&’ binds to a temporary constructed from type ‘const std::pair<const std::__cxx11::basic_string<char>, std::__cxx11::basic_string<char> >’ [-Wrange-loop-construct]
+   75 |   for (const pair<string, string>& p: hh.headers) {
+      |                                    ^
+header.cc:75:36: note: use non-reference type ‘const std::pair<std::__cxx11::basic_string<char>, std::__cxx11::basic_string<char> >’ to make the copy explicit or ‘const std::pair<const std::__cxx11::basic_string<char>, std::__cxx11::basic_string<char> >&’ to prevent copying
+In file included from payload.cc:14:
+../extra/include/string-utils.h: In function ‘std::string& ltrim(std::string&)’:
+../extra/include/string-utils.h:23:87: warning: ‘std::pointer_to_unary_function<_Arg, _Result> std::ptr_fun(_Result (*)(_Arg)) [with _Arg = int; _Result = int]’ is deprecated: use 'std::function' instead [-Wdeprecated-declarations]
+   23 |   s.erase(s.begin(), std::find_if(s.begin(), s.end(), std::not1(std::ptr_fun<int, int>(std::isspace))));
+      |                                                                 ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+In file included from /usr/include/c++/13/string:49,
+                 from header.h:12,
+                 from payload.h:11,
+                 from payload.cc:8:
+/usr/include/c++/13/bits/stl_function.h:1126:5: note: declared here
+ 1126 |     ptr_fun(_Result (*__x)(_Arg))
+      |     ^~~~~~~
+../extra/include/string-utils.h: In function ‘std::string& rtrim(std::string&)’:
+../extra/include/string-utils.h:28:78: warning: ‘std::pointer_to_unary_function<_Arg, _Result> std::ptr_fun(_Result (*)(_Arg)) [with _Arg = int; _Result = int]’ is deprecated: use 'std::function' instead [-Wdeprecated-declarations]
+   28 |   s.erase(std::find_if(s.rbegin(), s.rend(), std::not1(std::ptr_fun<int, int>(std::isspace))).base(), s.end());
+      |                                                        ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+/usr/include/c++/13/bits/stl_function.h:1126:5: note: declared here
+ 1126 |     ptr_fun(_Result (*__x)(_Arg))
+      |     ^~~~~~~
+In file included from cache.h:15,
+                 from cache.cc:32:
+request.h:43:50: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   43 |   void ingestRequestLine(std::istream& instream) throw (HTTPBadRequestException);
+      |                                                  ^~~~~
+In file included from cache.cc:37:
+../extra/include/string-utils.h: In function ‘std::string& ltrim(std::string&)’:
+../extra/include/string-utils.h:23:87: warning: ‘std::pointer_to_unary_function<_Arg, _Result> std::ptr_fun(_Result (*)(_Arg)) [with _Arg = int; _Result = int]’ is deprecated: use 'std::function' instead [-Wdeprecated-declarations]
+   23 |   s.erase(s.begin(), std::find_if(s.begin(), s.end(), std::not1(std::ptr_fun<int, int>(std::isspace))));
+      |                                                                 ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+In file included from /usr/include/c++/13/string:49,
+                 from /usr/include/c++/13/bits/locale_classes.h:40,
+                 from /usr/include/c++/13/bits/ios_base.h:41,
+                 from /usr/include/c++/13/ios:44,
+                 from /usr/include/c++/13/istream:40,
+                 from /usr/include/c++/13/fstream:40,
+                 from cache.cc:21:
+/usr/include/c++/13/bits/stl_function.h:1126:5: note: declared here
+ 1126 |     ptr_fun(_Result (*__x)(_Arg))
+      |     ^~~~~~~
+../extra/include/string-utils.h: In function ‘std::string& rtrim(std::string&)’:
+../extra/include/string-utils.h:28:78: warning: ‘std::pointer_to_unary_function<_Arg, _Result> std::ptr_fun(_Result (*)(_Arg)) [with _Arg = int; _Result = int]’ is deprecated: use 'std::function' instead [-Wdeprecated-declarations]
+   28 |   s.erase(std::find_if(s.rbegin(), s.rend(), std::not1(std::ptr_fun<int, int>(std::isspace))).base(), s.end());
+      |                                                        ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+/usr/include/c++/13/bits/stl_function.h:1126:5: note: declared here
+ 1126 |     ptr_fun(_Result (*__x)(_Arg))
+      |     ^~~~~~~
+cache.cc: In member function ‘bool HTTPCache::cacheEntryExists(const std::string&) const’:
+cache.cc:163:18: warning: ‘int readdir_r(DIR*, dirent*, dirent**)’ is deprecated [-Wdeprecated-declarations]
+  163 |     if (readdir_r(dir, &entry, &result) != 0)
+      |         ~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~
+In file included from cache.cc:28:
+/usr/include/dirent.h:185:12: note: declared here
+  185 | extern int readdir_r (DIR *__restrict __dirp,
+      |            ^~~~~~~~~
+cache.cc: In member function ‘std::string HTTPCache::getRequestHashCacheEntryName(const std::string&) const’:
+cache.cc:183:18: warning: ‘int readdir_r(DIR*, dirent*, dirent**)’ is deprecated [-Wdeprecated-declarations]
+  183 |     if (readdir_r(dir, &entry, &result) != 0)
+      |         ~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~
+/usr/include/dirent.h:185:12: note: declared here
+  185 | extern int readdir_r (DIR *__restrict __dirp,
+      |            ^~~~~~~~~
+cache.cc: In member function ‘void HTTPCache::ensureDirectoryExists(const std::string&, bool) const’:
+cache.cc:220:18: warning: ‘int readdir_r(DIR*, dirent*, dirent**)’ is deprecated [-Wdeprecated-declarations]
+  220 |     if (readdir_r(dir, &entry, &result) != 0)
+      |         ~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~
+/usr/include/dirent.h:185:12: note: declared here
+  185 | extern int readdir_r (DIR *__restrict __dirp,
+      |            ^~~~~~~~~
+In file included from blacklist.cc:9:
+blacklist.h:37:52: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   37 |   void addToBlacklist(const std::string& filename) throw (HTTPProxyException);
+      |                                                    ^~~~~
+blacklist.cc:15:65: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   15 | void HTTPBlacklist::addToBlacklist(const std::string& filename) throw (HTTPProxyException) {
+      |                                                                 ^~~~~

@@ -1,0 +1,10 @@
+Listening for all incoming traffic on port 33125.
+     [Okay to cache response, so caching response under hash of 17124725516258028672 for 1 second.]
+GET http://127.0.0.1:45255/capped -> 200
+     [Cache entry created at 1796391275, expires at 1796391276.]
+     [Using cached copy of previous request for http://127.0.0.1:45255/capped.]
+GET http://127.0.0.1:45255/capped -> 200
+     [Cache entry created at 1796391275, expires at 1796391276.]
+     [Cache entry with hash of 17124725516258028672 has expired... removing...]
+     [Okay to cache response, so caching response under hash of 17124725516258028672 for 1 second.]
+GET http://127.0.0.1:45255/capped -> 200

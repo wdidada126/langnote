@@ -1,3 +1,8 @@
+## 2026-12-04 CS110历史Assignment7 HTTP代理远程验证成功
+
+- 5c292dd/run47345029130 success：64worker/997缓存锁，二进制/POST/HEAD/chunked、80相同请求仅一次源站获取、8个private请求串行、100不同URL并发峰值63、66线程及FD不增长，TTL/禁用缓存/代理链/循环504通过；工件哈希/报告/目录归档。
+- 沿用历史HTTP解析/磁盘缓存边界，未证明跨进程共享缓存安全或HTTPS/私有评分。Assignment1及其他课程继续，Ruby/Java/cs61b-fa26过滤，本地不运行课程保持，全目标active。
+
 ## 2026-12-04 CS110历史Assignment6线程池与RSS远程验证成功
 
 - 9bbefc0/run47343173370 success：原1000任务/四个custom测试、独立FIFO1000/并发生产5000/嵌套100/析构100/30次空池及Valgrind零错误无泄漏通过。双私有池3/20 worker，三轮HTTP各134URL仅请求一次，精确索引/峰值3和20/仅26个TID验证；工件哈希/报告/目录归档。
