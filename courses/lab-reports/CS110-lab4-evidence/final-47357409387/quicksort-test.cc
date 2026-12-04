@@ -1,0 +1,90 @@
+#define main original_quicksort_main
+#include "quicksort.cc"
+#undef main
+#include <atomic>
+#include <climits>
+#include <dirent.h>
+#include <dlfcn.h>
+#include <memory>
+#include <new>
+#include <pthread.h>
+#include <random>
+#include <cerrno>
+#include <chrono>
+static std::atomic<int> attempts{0},created{0},active{0},peak{0},failAfter{-1};
+struct Context {void *(*start)(void*);void *arg;};
+static void *enter(void *raw) {
+  std::unique_ptr<Context> context(static_cast<Context*>(raw));
+  int now=++active,observed=peak.load();
+  while(now>observed && !peak.compare_exchange_weak(observed,now)){}
+  void *result=context->start(context->arg);--active;return result;
+}
+extern "C" int pthread_create(pthread_t *thread,const pthread_attr_t *attr,void *(*start)(void*),void *arg) noexcept {
+  using Create=int(*)(pthread_t*,const pthread_attr_t*,void *(*)(void*),void*);
+  static Create real=reinterpret_cast<Create>(dlsym(RTLD_NEXT,"pthread_create"));
+  int call=attempts++;
+  if(failAfter>=0 && call>=failAfter)return EAGAIN;
+  Context *context=new(std::nothrow) Context{start,arg};if(!context)return ENOMEM;
+  int code=real(thread,attr,enter,context);
+  if(code!=0)delete context;else ++created;
+  return code;
+}
+static int tasks() {
+  DIR *directory=opendir("/proc/self/task");assert(directory);int count=0;
+  while(auto *entry=readdir(directory))if(entry->d_name[0]!='.')++count;
+  closedir(directory);return count;
+}
+static int postJoinTaskPeak=1,delayedTaskSnapshots=0;
+static void drained(){
+  assert(active==0);
+  int count=tasks();postJoinTaskPeak=std::max(postJoinTaskPeak,count);
+  if(count!=1)++delayedTaskSnapshots;
+  for(int i=0;count!=1 && i<1000;++i){std::this_thread::sleep_for(std::chrono::microseconds(100));count=tasks();}
+  assert(count==1);
+}
+static void reset(int failure=-1){drained();attempts=0;created=0;peak=0;failAfter=failure;}
+using Sort=void(*)(std::vector<int>&);
+static Sort sorts[]={static_cast<Sort>(quicksort),static_cast<Sort>(aggressiveQuicksort),static_cast<Sort>(conservativeQuicksort)};
+int main(int argc,char **argv) {
+  if(argc==3 && std::string(argv[1])=="--limit") {
+    reset();std::vector<int> input(1024);for(int i=0;i<1024;++i)input[i]=1024-i;
+    bool caught=false;try{sorts[std::string(argv[2])=="aggressive"?1:2](input);}catch(const std::system_error&){caught=true;}
+    drained();
+    std::cout<<"{\"caught\":"<<(caught?"true":"false")<<",\"created\":"<<created<<",\"peak\":"<<peak<<",\"attempts\":"<<attempts<<",\"tasksAfter\":"<<tasks()<<"}"<<std::endl;
+    return caught?77:0;
+  }
+  bool small=argc==2 && std::string(argv[1])=="--small";
+  // A joined pthread can briefly remain visible in /proc even after its
+  // user callback has returned. Measure the same observation on a plain join.
+  for(int i=0;i<100;++i){std::thread control([]{});control.join();drained();}
+  int checks=0,maxPeak=0;
+  auto check=[&](const std::vector<int>& input){
+    auto expected=input;std::sort(expected.begin(),expected.end());
+    for(Sort sort:sorts){reset();auto actual=input;sort(actual);assert(actual==expected);drained();maxPeak=std::max(maxPeak,peak.load());++checks;}
+  };
+  // All ternary vectors up through length five, including duplicate pivots.
+  for(int length=0;length<=(small?3:5);++length){
+    int combinations=1;for(int i=0;i<length;++i)combinations*=3;
+    for(int code=0;code<combinations;++code){std::vector<int> v(length);int digits=code;for(int& x:v){x=digits%3-1;digits/=3;}check(v);}
+  }
+  for(int length:{0,1,2,3,4,5,8,16,31,32,64,127,128}){
+    if(small && length>16)continue;
+    std::vector<int> v(length);for(int i=0;i<length;++i)v[i]=i;check(v);
+    std::reverse(v.begin(),v.end());check(v);
+    std::fill(v.begin(),v.end(),7);check(v);
+    for(int i=0;i<length;++i)v[i]=i%2?INT_MIN:INT_MAX;
+    check(v);
+  }
+  std::mt19937 generator(110);
+  for(int trial=0;trial<(small?10:100);++trial){std::vector<int> v(generator()%(small?17:129));for(int& x:v)x=static_cast<int>(generator()%201)-100;check(v);}
+  int threadCounts[3];
+  for(int mode=0;mode<3;++mode){reset();std::vector<int> v{2,1,3};sorts[mode](v);assert((v==std::vector<int>{1,2,3}));threadCounts[mode]=created;drained();}
+  assert(threadCounts[0]==0 && threadCounts[1]==2 && threadCounts[2]==1);
+  int failures=0;
+  for(int mode=1;mode<3;++mode)for(int after:{0,1,3}){
+    reset(after);std::vector<int> v{8,4,2,1,3,6,5,7,12,10,9,11,14,13,15};bool caught=false;
+    try{sorts[mode](v);}catch(const std::system_error&){caught=true;}
+    assert(caught);drained();++failures;
+  }
+  std::cout<<"{\"status\":\"passed\",\"sortChecks\":"<<checks<<",\"maxActiveChildFunctions\":"<<maxPeak<<",\"threeElementThreadCounts\":["<<threadCounts[0]<<","<<threadCounts[1]<<","<<threadCounts[2]<<"],\"injectedFailures\":"<<failures<<",\"tasksAfter\":"<<tasks()<<",\"postJoinTaskPeak\":"<<postJoinTaskPeak<<",\"delayedTaskSnapshots\":"<<delayedTaskSnapshots<<"}"<<std::endl;
+}

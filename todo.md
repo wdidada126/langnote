@@ -1,3 +1,8 @@
+## 2026-12-04 CS110历史Lab4并行quicksort远程验证成功
+
+- 2352839/run47357409387 success：三模式各1000原轮次、1548次精确排序、真实pthread次数0/2/1、六次创建失败回收、较小集Valgrind零错误无泄漏及RLIMIT_NPROC=128下两种策略耗尽/回收通过；失败与最终工件哈希归档。
+- Lab4 Problem1讨论题/报告已归档。其他lab及课程继续，Ruby/Java/cs61b-fa26过滤，本地不运行课程保持，全目标active。
+
 ## 2026-12-04 CS110历史Lab5 EventBarrier远程验证成功
 
 - 453ca9f/run47349303573 success：原6人过桥、late arrival、6个past及lift等待第7人、1000轮8000通过/5000空事件与并发producer通过；Helgrind在唯一libc内部栈规则下零错误，故意竞态对照确认检测生效；未过滤告警/五轮失败及原工件哈希归档。
