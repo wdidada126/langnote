@@ -1,0 +1,684 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+
+-- Running command `read_verilog /home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/top.v /home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/MIPS.v /home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/ALU.v /home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/ControlUnit.v /home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/RegisterFile.v /home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/DataMemory.v /home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/InstructionMemory.v /home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/clockdiv.v /home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v; hierarchy -top top; proc; opt; check -assert; stat; select -assert-none t:$dlatch' --
+
+1. Executing Verilog-2005 frontend: /home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/top.v
+Parsing Verilog input from `/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/top.v' to AST representation.
+Generating RTLIL representation for module `\top'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: /home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/MIPS.v
+Parsing Verilog input from `/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/MIPS.v' to AST representation.
+Generating RTLIL representation for module `\MIPS'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: /home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/ALU.v
+Parsing Verilog input from `/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/ALU.v' to AST representation.
+Generating RTLIL representation for module `\ALU'.
+Successfully finished Verilog frontend.
+
+4. Executing Verilog-2005 frontend: /home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/ControlUnit.v
+Parsing Verilog input from `/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/ControlUnit.v' to AST representation.
+Generating RTLIL representation for module `\ControlUnit'.
+Successfully finished Verilog frontend.
+
+5. Executing Verilog-2005 frontend: /home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/RegisterFile.v
+Parsing Verilog input from `/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/RegisterFile.v' to AST representation.
+Generating RTLIL representation for module `\RegisterFile'.
+Successfully finished Verilog frontend.
+
+6. Executing Verilog-2005 frontend: /home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/DataMemory.v
+Parsing Verilog input from `/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/DataMemory.v' to AST representation.
+Generating RTLIL representation for module `\DataMemory'.
+Successfully finished Verilog frontend.
+
+7. Executing Verilog-2005 frontend: /home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/InstructionMemory.v
+Parsing Verilog input from `/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/InstructionMemory.v' to AST representation.
+Generating RTLIL representation for module `\InstructionMemory'.
+Successfully finished Verilog frontend.
+
+8. Executing Verilog-2005 frontend: /home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/clockdiv.v
+Parsing Verilog input from `/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/clockdiv.v' to AST representation.
+Generating RTLIL representation for module `\clockdiv'.
+Successfully finished Verilog frontend.
+
+9. Executing Verilog-2005 frontend: /home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v
+Parsing Verilog input from `/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v' to AST representation.
+Generating RTLIL representation for module `\reg_half'.
+Successfully finished Verilog frontend.
+
+10. Executing HIERARCHY pass (managing design hierarchy).
+
+10.1. Analyzing design hierarchy..
+Top module:  \top
+Used module:     \MIPS
+Used module:         \ControlUnit
+Used module:         \DataMemory
+Used module:         \ALU
+Used module:         \RegisterFile
+Used module:             \reg_half
+Used module:         \InstructionMemory
+Used module:     \clockdiv
+
+10.2. Analyzing design hierarchy..
+Top module:  \top
+Used module:     \MIPS
+Used module:         \ControlUnit
+Used module:         \DataMemory
+Used module:         \ALU
+Used module:         \RegisterFile
+Used module:             \reg_half
+Used module:         \InstructionMemory
+Used module:     \clockdiv
+Removed 0 unused modules.
+
+11. Executing PROC pass (convert processes to netlists).
+
+11.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `InstructionMemory.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/InstructionMemory.v:0$87'.
+Removing empty process `DataMemory.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/DataMemory.v:0$84'.
+Cleaned up 0 empty switches.
+
+11.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:8$125 in module reg_half.
+Marked 1 switch rules as full_case in process $proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/clockdiv.v:3$88 in module clockdiv.
+Marked 1 switch rules as full_case in process $proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/DataMemory.v:37$76 in module DataMemory.
+Marked 1 switch rules as full_case in process $proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/MIPS.v:85$11 in module MIPS.
+Marked 2 switch rules as full_case in process $proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/top.v:94$8 in module top.
+Marked 1 switch rules as full_case in process $proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/top.v:87$5 in module top.
+Removed 1 dead cases from process $proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/top.v:66$3 in module top.
+Marked 1 switch rules as full_case in process $proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/top.v:66$3 in module top.
+Marked 1 switch rules as full_case in process $proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/top.v:59$1 in module top.
+Removed a total of 1 dead cases.
+
+11.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 4 redundant assignments.
+Promoted 43 assignments to connections.
+
+11.4. Executing PROC_INIT pass (extract init attributes).
+
+11.5. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \rst in `\clockdiv.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/clockdiv.v:3$88'.
+Found async reset \RESET in `\MIPS.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/MIPS.v:85$11'.
+Found async reset \RESET in `\top.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/top.v:94$8'.
+Found async reset \RESET in `\top.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/top.v:87$5'.
+Found async reset \RESET in `\top.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/top.v:59$1'.
+
+11.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~4 debug messages>
+
+11.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\reg_half.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:0$166'.
+Creating decoders for process `\reg_half.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:8$125'.
+     1/3: $1$memwr$\mem$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:8$124_EN[31:0]$131
+     2/3: $1$memwr$\mem$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:8$124_DATA[31:0]$130
+     3/3: $1$memwr$\mem$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:8$124_ADDR[4:0]$129
+Creating decoders for process `\clockdiv.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/clockdiv.v:3$88'.
+     1/1: $0\clk_count[1:0]
+Creating decoders for process `\DataMemory.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/DataMemory.v:37$76'.
+     1/3: $1$memwr$\DataArr$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/DataMemory.v:40$74_EN[31:0]$82
+     2/3: $1$memwr$\DataArr$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/DataMemory.v:40$74_DATA[31:0]$81
+     3/3: $1$memwr$\DataArr$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/DataMemory.v:40$74_ADDR[5:0]$80
+Creating decoders for process `\MIPS.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/MIPS.v:85$11'.
+     1/1: $0\PC[31:0]
+Creating decoders for process `\top.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/top.v:94$8'.
+     1/2: $2\DispReg[27:0]
+     2/2: $1\DispReg[27:0]
+Creating decoders for process `\top.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/top.v:87$5'.
+     1/2: $0\speed_sync[1:0]
+     2/2: $0\speed_meta[1:0]
+Creating decoders for process `\top.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/top.v:66$3'.
+     1/2: $1\DispDigit[6:0]
+     2/2: $1\AN[3:0]
+Creating decoders for process `\top.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/top.v:59$1'.
+     1/1: $1\DispCount[15:0]
+
+11.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\reg_half.\i' from process `\reg_half.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:0$166'.
+No latch inferred for signal `\reg_half.$memwr$\mem$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:7$92_EN' from process `\reg_half.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:0$166'.
+No latch inferred for signal `\reg_half.$memwr$\mem$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:7$93_EN' from process `\reg_half.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:0$166'.
+No latch inferred for signal `\reg_half.$memwr$\mem$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:7$94_EN' from process `\reg_half.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:0$166'.
+No latch inferred for signal `\reg_half.$memwr$\mem$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:7$95_EN' from process `\reg_half.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:0$166'.
+No latch inferred for signal `\reg_half.$memwr$\mem$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:7$96_EN' from process `\reg_half.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:0$166'.
+No latch inferred for signal `\reg_half.$memwr$\mem$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:7$97_EN' from process `\reg_half.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:0$166'.
+No latch inferred for signal `\reg_half.$memwr$\mem$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:7$98_EN' from process `\reg_half.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:0$166'.
+No latch inferred for signal `\reg_half.$memwr$\mem$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:7$99_EN' from process `\reg_half.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:0$166'.
+No latch inferred for signal `\reg_half.$memwr$\mem$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:7$100_EN' from process `\reg_half.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:0$166'.
+No latch inferred for signal `\reg_half.$memwr$\mem$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:7$101_EN' from process `\reg_half.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:0$166'.
+No latch inferred for signal `\reg_half.$memwr$\mem$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:7$102_EN' from process `\reg_half.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:0$166'.
+No latch inferred for signal `\reg_half.$memwr$\mem$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:7$103_EN' from process `\reg_half.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:0$166'.
+No latch inferred for signal `\reg_half.$memwr$\mem$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:7$104_EN' from process `\reg_half.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:0$166'.
+No latch inferred for signal `\reg_half.$memwr$\mem$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:7$105_EN' from process `\reg_half.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:0$166'.
+No latch inferred for signal `\reg_half.$memwr$\mem$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:7$106_EN' from process `\reg_half.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:0$166'.
+No latch inferred for signal `\reg_half.$memwr$\mem$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:7$107_EN' from process `\reg_half.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:0$166'.
+No latch inferred for signal `\reg_half.$memwr$\mem$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:7$108_EN' from process `\reg_half.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:0$166'.
+No latch inferred for signal `\reg_half.$memwr$\mem$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:7$109_EN' from process `\reg_half.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:0$166'.
+No latch inferred for signal `\reg_half.$memwr$\mem$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:7$110_EN' from process `\reg_half.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:0$166'.
+No latch inferred for signal `\reg_half.$memwr$\mem$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:7$111_EN' from process `\reg_half.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:0$166'.
+No latch inferred for signal `\reg_half.$memwr$\mem$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:7$112_EN' from process `\reg_half.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:0$166'.
+No latch inferred for signal `\reg_half.$memwr$\mem$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:7$113_EN' from process `\reg_half.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:0$166'.
+No latch inferred for signal `\reg_half.$memwr$\mem$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:7$114_EN' from process `\reg_half.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:0$166'.
+No latch inferred for signal `\reg_half.$memwr$\mem$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:7$115_EN' from process `\reg_half.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:0$166'.
+No latch inferred for signal `\reg_half.$memwr$\mem$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:7$116_EN' from process `\reg_half.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:0$166'.
+No latch inferred for signal `\reg_half.$memwr$\mem$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:7$117_EN' from process `\reg_half.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:0$166'.
+No latch inferred for signal `\reg_half.$memwr$\mem$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:7$118_EN' from process `\reg_half.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:0$166'.
+No latch inferred for signal `\reg_half.$memwr$\mem$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:7$119_EN' from process `\reg_half.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:0$166'.
+No latch inferred for signal `\reg_half.$memwr$\mem$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:7$120_EN' from process `\reg_half.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:0$166'.
+No latch inferred for signal `\reg_half.$memwr$\mem$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:7$121_EN' from process `\reg_half.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:0$166'.
+No latch inferred for signal `\reg_half.$memwr$\mem$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:7$122_EN' from process `\reg_half.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:0$166'.
+No latch inferred for signal `\reg_half.$memwr$\mem$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:7$123_EN' from process `\reg_half.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:0$166'.
+No latch inferred for signal `\top.\AN' from process `\top.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/top.v:66$3'.
+No latch inferred for signal `\top.\DispDigit' from process `\top.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/top.v:66$3'.
+
+11.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\reg_half.$memwr$\mem$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:8$124_ADDR' using process `\reg_half.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:8$125'.
+  created $dff cell `$procdff$230' with positive edge clock.
+Creating register for signal `\reg_half.$memwr$\mem$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:8$124_DATA' using process `\reg_half.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:8$125'.
+  created $dff cell `$procdff$231' with positive edge clock.
+Creating register for signal `\reg_half.$memwr$\mem$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:8$124_EN' using process `\reg_half.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:8$125'.
+  created $dff cell `$procdff$232' with positive edge clock.
+Creating register for signal `\clockdiv.\clk_count' using process `\clockdiv.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/clockdiv.v:3$88'.
+  created $adff cell `$procdff$235' with positive edge clock and positive level reset.
+Creating register for signal `\DataMemory.$memwr$\DataArr$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/DataMemory.v:40$74_ADDR' using process `\DataMemory.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/DataMemory.v:37$76'.
+  created $dff cell `$procdff$236' with positive edge clock.
+Creating register for signal `\DataMemory.$memwr$\DataArr$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/DataMemory.v:40$74_DATA' using process `\DataMemory.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/DataMemory.v:37$76'.
+  created $dff cell `$procdff$237' with positive edge clock.
+Creating register for signal `\DataMemory.$memwr$\DataArr$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/DataMemory.v:40$74_EN' using process `\DataMemory.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/DataMemory.v:37$76'.
+  created $dff cell `$procdff$238' with positive edge clock.
+Creating register for signal `\MIPS.\PC' using process `\MIPS.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/MIPS.v:85$11'.
+  created $adff cell `$procdff$241' with positive edge clock and positive level reset.
+Creating register for signal `\top.\DispReg' using process `\top.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/top.v:94$8'.
+  created $adff cell `$procdff$244' with positive edge clock and positive level reset.
+Creating register for signal `\top.\speed_meta' using process `\top.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/top.v:87$5'.
+  created $adff cell `$procdff$247' with positive edge clock and positive level reset.
+Creating register for signal `\top.\speed_sync' using process `\top.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/top.v:87$5'.
+  created $adff cell `$procdff$250' with positive edge clock and positive level reset.
+Creating register for signal `\top.\DispCount' using process `\top.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/top.v:59$1'.
+  created $adff cell `$procdff$253' with positive edge clock and positive level reset.
+
+11.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+11.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `reg_half.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:0$166'.
+Found and cleaned up 1 empty switch in `\reg_half.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:8$125'.
+Removing empty process `reg_half.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/validation/lab8/reg_half.v:8$125'.
+Removing empty process `clockdiv.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/clockdiv.v:3$88'.
+Found and cleaned up 1 empty switch in `\DataMemory.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/DataMemory.v:37$76'.
+Removing empty process `DataMemory.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/DataMemory.v:37$76'.
+Removing empty process `MIPS.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/MIPS.v:85$11'.
+Found and cleaned up 1 empty switch in `\top.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/top.v:94$8'.
+Removing empty process `top.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/top.v:94$8'.
+Removing empty process `top.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/top.v:87$5'.
+Found and cleaned up 1 empty switch in `\top.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/top.v:66$3'.
+Removing empty process `top.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/top.v:66$3'.
+Removing empty process `top.$proc$/home/runner/work/eth-ddca-s26/eth-ddca-s26/lab8/top.v:59$1'.
+Cleaned up 4 empty switches.
+
+11.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module reg_half.
+Optimizing module clockdiv.
+<suppressed ~1 debug messages>
+Optimizing module InstructionMemory.
+Optimizing module DataMemory.
+Optimizing module RegisterFile.
+<suppressed ~2 debug messages>
+Optimizing module ControlUnit.
+<suppressed ~2 debug messages>
+Optimizing module ALU.
+<suppressed ~2 debug messages>
+Optimizing module MIPS.
+<suppressed ~2 debug messages>
+Optimizing module top.
+<suppressed ~7 debug messages>
+
+12. Executing OPT pass (performing simple optimizations).
+
+12.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module reg_half.
+Optimizing module clockdiv.
+Optimizing module InstructionMemory.
+Optimizing module DataMemory.
+Optimizing module RegisterFile.
+Optimizing module ControlUnit.
+Optimizing module ALU.
+Optimizing module MIPS.
+Optimizing module top.
+
+12.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\reg_half'.
+Finding identical cells in module `\clockdiv'.
+Finding identical cells in module `\InstructionMemory'.
+Finding identical cells in module `\DataMemory'.
+Finding identical cells in module `\RegisterFile'.
+Finding identical cells in module `\ControlUnit'.
+<suppressed ~15 debug messages>
+Finding identical cells in module `\ALU'.
+<suppressed ~3 debug messages>
+Finding identical cells in module `\MIPS'.
+<suppressed ~6 debug messages>
+Finding identical cells in module `\top'.
+<suppressed ~12 debug messages>
+Removed a total of 12 cells.
+
+12.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \reg_half..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \clockdiv..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \InstructionMemory..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \DataMemory..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \RegisterFile..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \ControlUnit..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \ALU..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \MIPS..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~21 debug messages>
+
+12.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \reg_half.
+    Consolidated identical input bits for $mux cell $procmux$200:
+      Old ports: A=0, B=32'11111111111111111111111111111111, Y=$procmux$200_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$200_Y [0]
+      New connections: $procmux$200_Y [31:1] = { $procmux$200_Y [0] $procmux$200_Y [0] $procmux$200_Y [0] $procmux$200_Y [0] $procmux$200_Y [0] $procmux$200_Y [0] $procmux$200_Y [0] $procmux$200_Y [0] $procmux$200_Y [0] $procmux$200_Y [0] $procmux$200_Y [0] $procmux$200_Y [0] $procmux$200_Y [0] $procmux$200_Y [0] $procmux$200_Y [0] $procmux$200_Y [0] $procmux$200_Y [0] $procmux$200_Y [0] $procmux$200_Y [0] $procmux$200_Y [0] $procmux$200_Y [0] $procmux$200_Y [0] $procmux$200_Y [0] $procmux$200_Y [0] $procmux$200_Y [0] $procmux$200_Y [0] $procmux$200_Y [0] $procmux$200_Y [0] $procmux$200_Y [0] $procmux$200_Y [0] $procmux$200_Y [0] }
+  Optimizing cells in module \reg_half.
+  Optimizing cells in module \clockdiv.
+  Optimizing cells in module \InstructionMemory.
+  Optimizing cells in module \DataMemory.
+    Consolidated identical input bits for $mux cell $procmux$209:
+      Old ports: A=0, B=32'11111111111111111111111111111111, Y=$procmux$209_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$209_Y [0]
+      New connections: $procmux$209_Y [31:1] = { $procmux$209_Y [0] $procmux$209_Y [0] $procmux$209_Y [0] $procmux$209_Y [0] $procmux$209_Y [0] $procmux$209_Y [0] $procmux$209_Y [0] $procmux$209_Y [0] $procmux$209_Y [0] $procmux$209_Y [0] $procmux$209_Y [0] $procmux$209_Y [0] $procmux$209_Y [0] $procmux$209_Y [0] $procmux$209_Y [0] $procmux$209_Y [0] $procmux$209_Y [0] $procmux$209_Y [0] $procmux$209_Y [0] $procmux$209_Y [0] $procmux$209_Y [0] $procmux$209_Y [0] $procmux$209_Y [0] $procmux$209_Y [0] $procmux$209_Y [0] $procmux$209_Y [0] $procmux$209_Y [0] $procmux$209_Y [0] $procmux$209_Y [0] $procmux$209_Y [0] $procmux$209_Y [0] }
+  Optimizing cells in module \DataMemory.
+  Optimizing cells in module \RegisterFile.
+  Optimizing cells in module \ControlUnit.
+  Optimizing cells in module \ALU.
+  Optimizing cells in module \MIPS.
+  Optimizing cells in module \top.
+Performed a total of 2 changes.
+
+12.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\reg_half'.
+Finding identical cells in module `\clockdiv'.
+Finding identical cells in module `\InstructionMemory'.
+Finding identical cells in module `\DataMemory'.
+Finding identical cells in module `\RegisterFile'.
+Finding identical cells in module `\ControlUnit'.
+Finding identical cells in module `\ALU'.
+Finding identical cells in module `\MIPS'.
+Finding identical cells in module `\top'.
+Removed a total of 0 cells.
+
+12.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $procdff$244 ($adff) from module top (D = \IOWriteData [27:0], Q = \DispReg).
+
+12.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \reg_half..
+Finding unused cells or wires in module \clockdiv..
+Finding unused cells or wires in module \InstructionMemory..
+Finding unused cells or wires in module \DataMemory..
+Finding unused cells or wires in module \RegisterFile..
+Finding unused cells or wires in module \ControlUnit..
+Finding unused cells or wires in module \ALU..
+Finding unused cells or wires in module \MIPS..
+Finding unused cells or wires in module \top..
+Removed 7 unused cells and 160 unused wires.
+<suppressed ~17 debug messages>
+
+12.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ALU.
+Optimizing module ControlUnit.
+Optimizing module DataMemory.
+Optimizing module InstructionMemory.
+Optimizing module MIPS.
+Optimizing module RegisterFile.
+Optimizing module clockdiv.
+Optimizing module reg_half.
+Optimizing module top.
+
+12.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+12.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ALU..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \ControlUnit..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \DataMemory..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \InstructionMemory..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \MIPS..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \RegisterFile..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \clockdiv..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \reg_half..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~20 debug messages>
+
+12.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ALU.
+  Optimizing cells in module \ControlUnit.
+  Optimizing cells in module \DataMemory.
+  Optimizing cells in module \InstructionMemory.
+  Optimizing cells in module \MIPS.
+  Optimizing cells in module \RegisterFile.
+  Optimizing cells in module \clockdiv.
+  Optimizing cells in module \reg_half.
+  Optimizing cells in module \top.
+Performed a total of 0 changes.
+
+12.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ALU'.
+Finding identical cells in module `\ControlUnit'.
+Finding identical cells in module `\DataMemory'.
+Finding identical cells in module `\InstructionMemory'.
+Finding identical cells in module `\MIPS'.
+Finding identical cells in module `\RegisterFile'.
+Finding identical cells in module `\clockdiv'.
+Finding identical cells in module `\reg_half'.
+Finding identical cells in module `\top'.
+Removed a total of 0 cells.
+
+12.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+12.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ALU..
+Finding unused cells or wires in module \ControlUnit..
+Finding unused cells or wires in module \DataMemory..
+Finding unused cells or wires in module \InstructionMemory..
+Finding unused cells or wires in module \MIPS..
+Finding unused cells or wires in module \RegisterFile..
+Finding unused cells or wires in module \clockdiv..
+Finding unused cells or wires in module \reg_half..
+Finding unused cells or wires in module \top..
+
+12.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ALU.
+Optimizing module ControlUnit.
+Optimizing module DataMemory.
+Optimizing module InstructionMemory.
+Optimizing module MIPS.
+Optimizing module RegisterFile.
+Optimizing module clockdiv.
+Optimizing module reg_half.
+Optimizing module top.
+
+12.16. Finished OPT passes. (There is nothing left to do.)
+
+13. Executing CHECK pass (checking for obvious problems).
+Checking module ALU...
+Checking module ControlUnit...
+Checking module DataMemory...
+Checking module InstructionMemory...
+Checking module MIPS...
+Checking module RegisterFile...
+Checking module clockdiv...
+Checking module reg_half...
+Checking module top...
+Found and reported 0 problems.
+
+14. Printing statistics.
+
+=== ALU ===
+
+   Number of wires:                 24
+   Number of wire bits:            555
+   Number of public wires:          12
+   Number of public wire bits:     295
+   Number of ports:                  5
+   Number of port bits:            101
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 19
+     $add                            2
+     $and                            1
+     $eq                             2
+     $logic_not                      2
+     $lt                             1
+     $mux                            7
+     $not                            2
+     $or                             1
+     $xor                            1
+
+=== ControlUnit ===
+
+   Number of wires:                 14
+   Number of wire bits:             34
+   Number of public wires:          10
+   Number of public wire bits:      25
+   Number of ports:                 10
+   Number of port bits:             25
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 12
+     $eq                             5
+     $logic_not                      1
+     $mux                            2
+     $or                             4
+
+=== DataMemory ===
+
+   Number of wires:                  8
+   Number of wire bits:            142
+   Number of public wires:           5
+   Number of public wire bits:      72
+   Number of ports:                  5
+   Number of port bits:             72
+   Number of memories:               1
+   Number of memory bits:         2048
+   Number of processes:              0
+   Number of cells:                  6
+     $meminit_v2                     1
+     $memrd                          1
+     $memwr_v2                       1
+     $mux                            3
+
+=== InstructionMemory ===
+
+   Number of wires:                  2
+   Number of wire bits:             38
+   Number of public wires:           2
+   Number of public wire bits:      38
+   Number of ports:                  2
+   Number of port bits:             38
+   Number of memories:               1
+   Number of memory bits:         2048
+   Number of processes:              0
+   Number of cells:                  2
+     $meminit_v2                     1
+     $memrd                          1
+
+=== MIPS ===
+
+   Number of wires:                 41
+   Number of wire bits:            611
+   Number of public wires:          34
+   Number of public wire bits:     573
+   Number of ports:                  6
+   Number of port bits:             71
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 24
+     $add                            2
+     $adff                           1
+     $and                            6
+     $eq                             1
+     $mux                            7
+     $not                            2
+     ALU                             1
+     ControlUnit                     1
+     DataMemory                      1
+     InstructionMemory               1
+     RegisterFile                    1
+
+=== RegisterFile ===
+
+   Number of wires:                 12
+   Number of wire bits:            179
+   Number of public wires:          10
+   Number of public wire bits:     177
+   Number of ports:                  8
+   Number of port bits:            113
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  6
+     $mux                            2
+     $reduce_bool                    2
+     reg_half                        2
+
+=== clockdiv ===
+
+   Number of wires:                  5
+   Number of wire bits:              7
+   Number of public wires:           4
+   Number of public wire bits:       5
+   Number of ports:                  3
+   Number of port bits:              3
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  3
+     $add                            1
+     $adff                           1
+     $reduce_and                     1
+
+=== reg_half ===
+
+   Number of wires:                 11
+   Number of wire bits:            209
+   Number of public wires:           8
+   Number of public wire bits:     140
+   Number of ports:                  7
+   Number of port bits:            108
+   Number of memories:               1
+   Number of memory bits:         1024
+   Number of processes:              0
+   Number of cells:                 38
+     $meminit_v2                    32
+     $memrd                          2
+     $memwr_v2                       1
+     $mux                            3
+
+=== top ===
+
+   Number of wires:                 24
+   Number of wire bits:            195
+   Number of public wires:          15
+   Number of public wire bits:     140
+   Number of ports:                  5
+   Number of port bits:             15
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 18
+     $add                            1
+     $adff                           3
+     $adffe                          1
+     $eq                             4
+     $logic_and                      1
+     $logic_not                      2
+     $mux                            1
+     $not                            1
+     $pmux                           2
+     MIPS                            1
+     clockdiv                        1
+
+=== design hierarchy ===
+
+   top                               1
+     MIPS                            1
+       ALU                           1
+       ControlUnit                   1
+       DataMemory                    1
+       InstructionMemory             1
+       RegisterFile                  1
+         reg_half                    2
+     clockdiv                        1
+
+   Number of wires:                152
+   Number of wire bits:           2179
+   Number of public wires:         108
+   Number of public wire bits:    1605
+   Number of ports:                 58
+   Number of port bits:            654
+   Number of memories:               4
+   Number of memory bits:         6144
+   Number of processes:              0
+   Number of cells:                157
+     $add                            6
+     $adff                           5
+     $adffe                          1
+     $and                            7
+     $eq                            12
+     $logic_and                      1
+     $logic_not                      5
+     $lt                             1
+     $meminit_v2                    66
+     $memrd                          6
+     $memwr_v2                       3
+     $mux                           28
+     $not                            5
+     $or                             5
+     $pmux                           2
+     $reduce_and                     1
+     $reduce_bool                    2
+     $xor                            1
+
+End of script. Logfile hash: 46fd9d0359, CPU: user 0.04s system 0.00s, MEM: 17.24 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 26% 4x opt_expr (0 sec), 16% 10x read_verilog (0 sec), ...

@@ -2787,7 +2787,7 @@
         }
       ],
       "status": "官方公开starter已导入；期次以来源说明为准",
-      "labs_status": "Lab6功能模拟、Lab7汇编及报告附加题验证通过；其余未实现，Vivado/FPGA和现场TA/Moodle未验收",
+      "labs_status": "Lab6–9公开软件范围已有远程证据；Vivado/FPGA/TA未验收",
       "verified_at": "2026-11-03",
       "csdiy_source_path": "docs/体系结构/DDCA.md",
       "csdiy_source_blob": "ce23d0360eefbd9ae7d6f1c6e015ee61adfd74e8",
@@ -2849,6 +2849,16 @@
           "report": "courses/lab-reports/DDCA-lab9-analysis.md",
           "evidence": "courses/lab-reports/DDCA-lab9-evidence/47521295117/audit.json",
           "status": "4096 ALU向量、195 CPU程序、97区间周期比较、MARS原helper及Yosys通过；Vivado/FPGA/TA未验收"
+        },
+        {
+          "lab": "lab8-integration",
+          "repository": "edidada/eth-ddca-s26",
+          "branch": "edidada/lab8-integration",
+          "commit": "cbaaa0394e93efcd78ec3c5889246424e92416cf",
+          "run_url": "https://github.com/edidada/eth-ddca-s26/actions/runs/47533384853",
+          "report": "courses/lab-reports/DDCA-lab8-analysis.md",
+          "evidence": "courses/lab-reports/DDCA-lab8-evidence/47533384853/audit.json",
+          "status": "MARS内存对照、四档96次显示写入/8次循环、精确间隔、MMIO隔离、扫描及Yosys成功；Vivado/FPGA/TA未验收"
         }
       ]
     },

@@ -1,0 +1,28 @@
+{
+  "speed_cases": 4,
+  "display_writes": 96,
+  "pattern_wraps": 8,
+  "checks": [
+    "MARS exact text/data dumps",
+    "all switch speeds",
+    "exact display intervals",
+    "MMIO/RAM isolation",
+    "four display multiplex positions",
+    "signed SLT overflow",
+    "Yosys structure/no latch"
+  ],
+  "mars_sha256": "b1536bbe41fe5b71d2b5790dadc6d9fe01b234970d4ec35a5b48085c95ef8502",
+  "delay_fixture": [
+    8,
+    4,
+    2,
+    1
+  ],
+  "hardware_delay_table": [
+    2000000,
+    1000000,
+    500000,
+    250000
+  ],
+  "fpga_or_vivado_verified": false
+}

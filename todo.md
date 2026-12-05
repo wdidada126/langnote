@@ -2143,3 +2143,5 @@ Lab6：官方 origin/lab6 起点合并到 c753956 分支 edidada/lab6。远端 C
 - 2026-12-05 CA Lab2：独立分支edidada/ca-lab2，6fde50b实现传输/AXPY/四运算/四归约；真实SDK小矩阵通过。47519890746已通过63传输、60归约和CHAR/SHORT/INT32各24个8MiB用例，其他AXPY job仍运行，尚无最终PDF/整体验收。失败SDK链接日志与部分工件已归档。
 
 - 2026-12-05：CA Lab2 `6fde50b` / Actions `47519890746` 九job成功；63传输、144大容量AXPY、24运算、60归约，六页PDF逐页检查并归档SHA256。物理UPMEM/私有grader/bonus未验收。DDCA Lab9 `8cc520f` / `47521295117` 成功，4096向量、195程序和周期比较；Vivado/FPGA/TA未验收。
+
+- 2026-12-05：DDCA Lab8 `cbaaa03` / Actions `47533384853` 最终成功，四档96次显示写入、8循环、MMIO/扫描/周期断言及MARS/Yosys；Vivado/FPGA/TA未验收。CA与DDCA公开软件范围勾选，继续CS242，安全课程跳过。

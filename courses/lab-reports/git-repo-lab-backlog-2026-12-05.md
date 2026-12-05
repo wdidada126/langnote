@@ -2,7 +2,7 @@
 
 生成日期：2026-12-05
 
-执行更新（2026-12-05）：按用户要求跳过安全相关 Lab（MIT6.1600、MIT6.858、CSE365、CSE466、SEEDLabs）。CA Lab1/Lab2 公开自学范围已实现并完成远程验收，详见 `CA-lab1-analysis.md`、`CA-lab2-analysis.md`；物理 UPMEM、私有 grader、bonus 未验收。DDCA Lab9 软件验证完成，Lab8 正在远程验证，FPGA/Vivado 另算。
+执行更新（2026-12-05）：按用户要求跳过安全相关 Lab（MIT6.1600、MIT6.858、CSE365、CSE466、SEEDLabs）。CA Lab1/Lab2 公开自学范围已实现并完成远程验收，详见 `CA-lab1-analysis.md`、`CA-lab2-analysis.md`；物理 UPMEM、私有 grader、bonus 未验收。DDCA Lab8/9 软件验证完成，FPGA/Vivado 另算。
 
 后续进展：CA Lab1 `06b9193` 已集成 L2/DRAM/写回/刷新，Actions `47518401274` 完成成功：四种宏组合各 95 个原输入架构回归，以及缓存/周期/刷新/MSHR 断言。对照数据已归档；独立时序终审和 PDF 报告尚未完成，继续保留未完成状态。
 审计范围：`langnote` 仓库 Git 提交记录 + `courses/csdiy-lab-catalog.json` 机器台账 + 本机课程实验仓库目录
@@ -15,7 +15,7 @@
 - **已有远程验收证据**：**28 门课 / 52 个仓库**有 `lab_results`；其中 CS61B、Algo、6.006、CS110、N2T、CS61C、CS162、MIT6.824、CS50AI、PKU-Compilers 等已形成较完整证据链。
 - **完全未做**：**35 门课 / 55 个仓库**已克隆或已导入 starter，但 `lab_results` 为 0。
 - **无公开 starter / 身份受限**：**20 门课**，不应算作“有 Git 仓库但没做”，需要先解决获取渠道。
-- **局部未做**：部分已完成课程仍有未覆盖仓库或 Lab（CS169 两个 Ruby 作业、DDCA Lab8、CS149 asst5、CS168 2026 transport 等）。
+- **局部未做**：部分已完成课程仍有未覆盖仓库或 Lab（CS169 两个 Ruby 作业、DDCA 实体硬件、CS149 asst5、CS168 2026 transport 等）。
 - **现行过滤**：`todo.md` 连续记录 `Ruby/Java/cs61b-fa26 过滤`。本清单仍完整列出，但执行顺序中把 Ruby/Java 标为“顺延”，不删除目标。
 
 > 根目录下 132 个 `*.git` 目录是个人仓库镜像，与本清单统计的课程 Lab 仓库不是同一集合；本清单按台账中的 107 个课程仓库判定。
@@ -136,7 +136,7 @@ CS161、CS170、CS110、CS168、CS50AI、CS162、CMU 10-414、CS142、CS148、CS
 | 课程 | 已有结果 | 剩余代码 Lab / 验收点 |
 |---|---|---|
 | CS169 | 7 项 Ruby 作业 | `cs169-hw-http-intro`、`cs169-hw-agile-iterations`（Ruby，现行过滤，顺延） |
-| DDCA | Lab6、Lab7、Lab9软件范围 | `eth-ddca-s26` 的 Lab8；Vivado/FPGA 环境另算 |
+| DDCA | Lab6–9 软件范围 | Vivado/FPGA 环境另算 |
 | MIT6.S081 | util/syscall/pgtbl/traps/cow | `net` 首版待 CI/独立验证；之后 `lock`/`fs`/`mmap` 等 2026 其余实验；仓库注明 AGENTS 禁止 AI 解答，需先确认规则 |
 | CS149 | asst1–asst4 公开范围 | asst1 prog6 官方数据/PCA/myth；asst2 ARM 性能；asst3 GPU 运行；asst4 Trainium；asst5 需 H100/Trainium，**硬件阻塞** |
 | CS168 | Traceroute、Transport、Routing | `cs168-fa26-transport` 台账无本地路径；2026 transport 需确认仓库/分支 |
@@ -168,8 +168,8 @@ CS161、CS170、CS110、CS168、CS50AI、CS162、CMU 10-414、CS142、CS148、CS
 
 ### P0：本地已就绪、单 Lab 成本低，先做“能最快形成证据”的仓库
 
-- [ ] CA `eth-ca-f26`：Lab1 已公开验收（`7bc7a60` / `47518934637`）；Lab2 Task1–4 已实现（`6fde50b`），`47519890746` 大容量矩阵运行中，PDF/终审待完成
-- [ ] DDCA `eth-ddca-s26`：Lab8 → Lab9（补齐已开工课程）
+- [x] CA `eth-ca-f26`：Lab1 `7bc7a60` / `47518934637`；Lab2 `6fde50b` / `47519890746`，完整矩阵和PDF验收；限公开模拟器范围
+- [x] DDCA `eth-ddca-s26`：Lab8 `cbaaa03` / `47533384853`；Lab9 `8cc520f` / `47521295117`，公开软件范围；Vivado/FPGA未验收
 - [ ] CS169：`hw-http-intro`、`hw-agile-iterations`（Ruby，过滤生效则顺延）
 - [ ] CS242：`lab1` → `lab2` → `assign1`
 - [ ] MIT6.1600：`bad-random` → `escape` → `fuzz` → `hash`

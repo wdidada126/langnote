@@ -1,0 +1,398 @@
+hdl	Set up job	﻿2026-12-05T14:57:15.6701157Z Current runner version: '2.338.2'
+hdl	Set up job	2026-12-05T14:57:15.6723660Z ##[group]Runner Image Provisioner
+hdl	Set up job	2026-12-05T14:57:15.6724426Z Hosted Compute Agent
+hdl	Set up job	2026-12-05T14:57:15.6724979Z Version: 20261111.635
+hdl	Set up job	2026-12-05T14:57:15.6725505Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+hdl	Set up job	2026-12-05T14:57:15.6726092Z Build Date: 2026-11-11T01:49:01Z
+hdl	Set up job	2026-12-05T14:57:15.6726736Z Worker ID: {aa31b725-e1fb-4257-974f-d699da577679}
+hdl	Set up job	2026-12-05T14:57:15.6727360Z Region: westus3
+hdl	Set up job	2026-12-05T14:57:15.6727853Z Cloud: Azure
+hdl	Set up job	2026-12-05T14:57:15.6728467Z ##[endgroup]
+hdl	Set up job	2026-12-05T14:57:15.6729760Z ##[group]Operating System
+hdl	Set up job	2026-12-05T14:57:15.6730367Z Ubuntu
+hdl	Set up job	2026-12-05T14:57:15.6730856Z 26.04.1
+hdl	Set up job	2026-12-05T14:57:15.6731316Z LTS
+hdl	Set up job	2026-12-05T14:57:15.6731774Z ##[endgroup]
+hdl	Set up job	2026-12-05T14:57:15.6732232Z ##[group]Runner Image
+hdl	Set up job	2026-12-05T14:57:15.6732771Z Image: ubuntu-26.04
+hdl	Set up job	2026-12-05T14:57:15.6733277Z Version: 20261129.15.1
+hdl	Set up job	2026-12-05T14:57:15.6734121Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+hdl	Set up job	2026-12-05T14:57:15.6735587Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+hdl	Set up job	2026-12-05T14:57:15.6736388Z ##[endgroup]
+hdl	Set up job	2026-12-05T14:57:15.6737348Z ##[group]GITHUB_TOKEN Permissions
+hdl	Set up job	2026-12-05T14:57:15.6739315Z Contents: read
+hdl	Set up job	2026-12-05T14:57:15.6739837Z Metadata: read
+hdl	Set up job	2026-12-05T14:57:15.6740679Z ##[endgroup]
+hdl	Set up job	2026-12-05T14:57:15.6742529Z Secret source: Actions
+hdl	Set up job	2026-12-05T14:57:15.6743345Z Cache mode: write
+hdl	Set up job	2026-12-05T14:57:15.6743918Z Prepare workflow directory
+hdl	Set up job	2026-12-05T14:57:15.7024879Z Prepare all required actions
+hdl	Set up job	2026-12-05T14:57:15.7104840Z Getting action download info
+hdl	Set up job	2026-12-05T14:57:16.0065350Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+hdl	Set up job	2026-12-05T14:57:16.0793465Z Download action repository 'actions/setup-java@v5' (SHA:b6effb05e454b25005698d916606bdc6ffcbf961)
+hdl	Set up job	2026-12-05T14:57:16.7893126Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+hdl	Set up job	2026-12-05T14:57:17.0197880Z Complete job name: hdl
+hdl	Run actions/checkout@v4	﻿2026-12-05T14:57:17.0909881Z ##[group]Run actions/checkout@v4
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.0910588Z with:
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.0911000Z   repository: edidada/eth-ddca-s26
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.0914035Z   token: ***
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.0914606Z   ssh-strict: true
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.0915074Z   ssh-user: git
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.0915531Z   persist-credentials: true
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.0916070Z   clean: true
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.0916525Z   sparse-checkout-cone-mode: true
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.0917065Z   fetch-depth: 1
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.0917540Z   fetch-tags: false
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.0918004Z   show-progress: true
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.0918502Z   lfs: false
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.0919142Z   submodules: false
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.0919520Z   set-safe-directory: true
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.0919929Z   allow-unsafe-pr-checkout: false
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.0920711Z ##[endgroup]
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.3694572Z Syncing repository: edidada/eth-ddca-s26
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.3696130Z ##[group]Getting Git version info
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.3696801Z Working directory is '/home/runner/work/eth-ddca-s26/eth-ddca-s26'
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.3697990Z [command]/usr/bin/git version
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.3713278Z git version 2.56.1
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.3733221Z ##[endgroup]
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.3746355Z Temporarily overriding HOME='/home/runner/work/_temp/da4e2b85-226d-4697-928d-a7053a4f073a' before making global git config changes
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.3748725Z Adding repository directory to the temporary git global config as a safe directory
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.3750319Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/eth-ddca-s26/eth-ddca-s26
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.3881683Z Deleting the contents of '/home/runner/work/eth-ddca-s26/eth-ddca-s26'
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.3884889Z ##[group]Initializing the repository
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.3889379Z [command]/usr/bin/git init /home/runner/work/eth-ddca-s26/eth-ddca-s26
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.4003103Z hint: Using 'master' as the name for the initial branch. This default branch name
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.4004707Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.4005521Z hint: to use in all of your new repositories, which will suppress this warning,
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.4006163Z hint: call:
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.4006532Z hint:
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.4007002Z hint: 	git config --global init.defaultBranch <name>
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.4007547Z hint:
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.4008055Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.4009033Z hint: 'development'. The just-created branch can be renamed via this command:
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.4009668Z hint:
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.4010058Z hint: 	git branch -m <name>
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.4010485Z hint:
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.4011022Z hint: Disable this message with "git config set advice.defaultBranchName false"
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.4026603Z Initialized empty Git repository in /home/runner/work/eth-ddca-s26/eth-ddca-s26/.git/
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.4035720Z [command]/usr/bin/git remote add origin https://github.com/edidada/eth-ddca-s26
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.4097121Z ##[endgroup]
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.4098115Z ##[group]Disabling automatic garbage collection
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.4101021Z [command]/usr/bin/git config --local gc.auto 0
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.4140448Z ##[endgroup]
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.4141340Z ##[group]Setting up auth
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.4146489Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.4184996Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.4579864Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.4610500Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.4849965Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.4881622Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.5117564Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.5153987Z ##[endgroup]
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.5154669Z ##[group]Fetching the repository
+hdl	Run actions/checkout@v4	2026-12-05T14:57:17.5162317Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +cbaaa0394e93efcd78ec3c5889246424e92416cf:refs/remotes/origin/edidada/lab8-integration
+hdl	Run actions/checkout@v4	2026-12-05T14:57:18.3086161Z From https://github.com/edidada/eth-ddca-s26
+hdl	Run actions/checkout@v4	2026-12-05T14:57:18.3088268Z  * [new ref]         cbaaa0394e93efcd78ec3c5889246424e92416cf -> origin/edidada/lab8-integration
+hdl	Run actions/checkout@v4	2026-12-05T14:57:18.3091829Z ##[endgroup]
+hdl	Run actions/checkout@v4	2026-12-05T14:57:18.3093348Z ##[group]Determining the checkout info
+hdl	Run actions/checkout@v4	2026-12-05T14:57:18.3094966Z ##[endgroup]
+hdl	Run actions/checkout@v4	2026-12-05T14:57:18.3099070Z [command]/usr/bin/git sparse-checkout disable
+hdl	Run actions/checkout@v4	2026-12-05T14:57:18.3148952Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+hdl	Run actions/checkout@v4	2026-12-05T14:57:18.3178696Z ##[group]Checking out the ref
+hdl	Run actions/checkout@v4	2026-12-05T14:57:18.3183027Z [command]/usr/bin/git checkout --progress --force -B edidada/lab8-integration refs/remotes/origin/edidada/lab8-integration
+hdl	Run actions/checkout@v4	2026-12-05T14:57:18.3790752Z Switched to a new branch 'edidada/lab8-integration'
+hdl	Run actions/checkout@v4	2026-12-05T14:57:18.3796352Z branch 'edidada/lab8-integration' set up to track 'origin/edidada/lab8-integration'.
+hdl	Run actions/checkout@v4	2026-12-05T14:57:18.3803132Z ##[endgroup]
+hdl	Run actions/checkout@v4	2026-12-05T14:57:18.3849847Z [command]/usr/bin/git log -1 --format=%H
+hdl	Run actions/checkout@v4	2026-12-05T14:57:18.3872709Z cbaaa0394e93efcd78ec3c5889246424e92416cf
+hdl	Run actions/setup-java@v5	﻿2026-12-05T14:57:18.4523822Z ##[group]Run actions/setup-java@v5
+hdl	Run actions/setup-java@v5	2026-12-05T14:57:18.4524833Z with:
+hdl	Run actions/setup-java@v5	2026-12-05T14:57:18.4525547Z   distribution: temurin
+hdl	Run actions/setup-java@v5	2026-12-05T14:57:18.4526561Z   java-version: 17
+hdl	Run actions/setup-java@v5	2026-12-05T14:57:18.4527327Z   java-package: jdk
+hdl	Run actions/setup-java@v5	2026-12-05T14:57:18.4528104Z   check-latest: false
+hdl	Run actions/setup-java@v5	2026-12-05T14:57:18.4529046Z   set-default: true
+hdl	Run actions/setup-java@v5	2026-12-05T14:57:18.4529835Z   verify-signature: false
+hdl	Run actions/setup-java@v5	2026-12-05T14:57:18.4530674Z   server-id: github
+hdl	Run actions/setup-java@v5	2026-12-05T14:57:18.4531478Z   server-username: GITHUB_ACTOR
+hdl	Run actions/setup-java@v5	2026-12-05T14:57:18.4532402Z   server-password: GITHUB_TOKEN
+hdl	Run actions/setup-java@v5	2026-12-05T14:57:18.4533313Z   overwrite-settings: true
+hdl	Run actions/setup-java@v5	2026-12-05T14:57:18.4534165Z   job-status: success
+hdl	Run actions/setup-java@v5	2026-12-05T14:57:18.4541424Z   token: ***
+hdl	Run actions/setup-java@v5	2026-12-05T14:57:18.4542190Z   show-download-progress: false
+hdl	Run actions/setup-java@v5	2026-12-05T14:57:18.4543085Z ##[endgroup]
+hdl	Run actions/setup-java@v5	2026-12-05T14:57:18.5968959Z ##[group]Installed distributions
+hdl	Run actions/setup-java@v5	2026-12-05T14:57:18.6093746Z Resolved Java 17.0.21+2 from tool-cache
+hdl	Run actions/setup-java@v5	2026-12-05T14:57:18.6095019Z Setting Java 17.0.21+2 as the default
+hdl	Run actions/setup-java@v5	2026-12-05T14:57:18.6102466Z Creating toolchains.xml for JDK version 17 from temurin
+hdl	Run actions/setup-java@v5	2026-12-05T14:57:18.6162129Z Writing to /home/runner/.m2/toolchains.xml
+hdl	Run actions/setup-java@v5	2026-12-05T14:57:18.6163554Z 
+hdl	Run actions/setup-java@v5	2026-12-05T14:57:18.6164321Z Java configuration:
+hdl	Run actions/setup-java@v5	2026-12-05T14:57:18.6165563Z   Distribution: temurin
+hdl	Run actions/setup-java@v5	2026-12-05T14:57:18.6166821Z   Version: 17.0.21+2
+hdl	Run actions/setup-java@v5	2026-12-05T14:57:18.6168502Z   Path: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+hdl	Run actions/setup-java@v5	2026-12-05T14:57:18.6170131Z 
+hdl	Run actions/setup-java@v5	2026-12-05T14:57:18.6171469Z ##[endgroup]
+hdl	Run actions/setup-java@v5	2026-12-05T14:57:18.6203703Z Creating settings.xml with server-id: github
+hdl	Run actions/setup-java@v5	2026-12-05T14:57:18.6205357Z Writing to /home/runner/.m2/settings.xml
+hdl	Run actions/setup-java@v5	2026-12-05T14:57:18.6208525Z Configured MAVEN_ARGS to include -ntp to suppress Maven transfer progress logs. Set 'show-download-progress: true' to keep the download progress output.
+hdl	Install HDL tools	﻿2026-12-05T14:57:18.6408939Z ##[group]Run sudo apt-get update -qq && sudo apt-get install -y iverilog yosys
+hdl	Install HDL tools	2026-12-05T14:57:18.6411316Z ^[[36;1msudo apt-get update -qq && sudo apt-get install -y iverilog yosys^[[0m
+hdl	Install HDL tools	2026-12-05T14:57:18.6459288Z shell: /usr/bin/bash -e {0}
+hdl	Install HDL tools	2026-12-05T14:57:18.6460562Z env:
+hdl	Install HDL tools	2026-12-05T14:57:18.6462044Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+hdl	Install HDL tools	2026-12-05T14:57:18.6463867Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+hdl	Install HDL tools	2026-12-05T14:57:18.6465394Z   MAVEN_ARGS: -ntp
+hdl	Install HDL tools	2026-12-05T14:57:18.6466454Z ##[endgroup]
+hdl	Install HDL tools	2026-12-05T14:57:22.7228459Z Reading package lists...
+hdl	Install HDL tools	2026-12-05T14:57:22.8962337Z Building dependency tree...
+hdl	Install HDL tools	2026-12-05T14:57:22.8968065Z Reading state information...
+hdl	Install HDL tools	2026-12-05T14:57:22.9950619Z Solving dependencies...
+hdl	Install HDL tools	2026-12-05T14:57:23.0831990Z The following additional packages will be installed:
+hdl	Install HDL tools	2026-12-05T14:57:23.0832566Z   gir1.2-atk-1.0 gir1.2-freedesktop gir1.2-gdkpixbuf-2.0 gir1.2-gtk-3.0
+hdl	Install HDL tools	2026-12-05T14:57:23.0833324Z   gir1.2-harfbuzz-0.0 gir1.2-pango-1.0 graphviz libblas3 libcdt6 libcgraph8
+hdl	Install HDL tools	2026-12-05T14:57:23.0834559Z   libgvc7 libgvplugin-gd8 libgvplugin-pango8 libgvpr2 libharfbuzz-gobject0
+hdl	Install HDL tools	2026-12-05T14:57:23.0839395Z   liblapack3 libpangoxft-1.0-0 libpathplan4 libxdot4 python3-cairo
+hdl	Install HDL tools	2026-12-05T14:57:23.0840874Z   python3-gi-cairo python3-numpy python3-numpy-dev xdot yosys-abc
+hdl	Install HDL tools	2026-12-05T14:57:23.0848980Z Suggested packages:
+hdl	Install HDL tools	2026-12-05T14:57:23.0849492Z   gsfonts graphviz-doc gtkwave python-numpy-doc python3-pytest
+hdl	Install HDL tools	2026-12-05T14:57:23.1105129Z The following NEW packages will be installed:
+hdl	Install HDL tools	2026-12-05T14:57:23.1105738Z   gir1.2-atk-1.0 gir1.2-freedesktop gir1.2-gdkpixbuf-2.0 gir1.2-gtk-3.0
+hdl	Install HDL tools	2026-12-05T14:57:23.1106441Z   gir1.2-harfbuzz-0.0 gir1.2-pango-1.0 graphviz iverilog libblas3 libcdt6
+hdl	Install HDL tools	2026-12-05T14:57:23.1107052Z   libcgraph8 libgvc7 libgvplugin-gd8 libgvplugin-pango8 libgvpr2
+hdl	Install HDL tools	2026-12-05T14:57:23.1119383Z   libharfbuzz-gobject0 liblapack3 libpangoxft-1.0-0 libpathplan4 libxdot4
+hdl	Install HDL tools	2026-12-05T14:57:23.1120211Z   python3-cairo python3-gi-cairo python3-numpy python3-numpy-dev xdot yosys
+hdl	Install HDL tools	2026-12-05T14:57:23.1120756Z   yosys-abc
+hdl	Install HDL tools	2026-12-05T14:57:23.1340876Z 0 upgraded, 27 newly installed, 0 to remove and 63 not upgraded.
+hdl	Install HDL tools	2026-12-05T14:57:23.1341472Z Need to get 23.7 MB of archives.
+hdl	Install HDL tools	2026-12-05T14:57:23.1341923Z After this operation, 86.0 MB of additional disk space will be used.
+hdl	Install HDL tools	2026-12-05T14:57:23.1342879Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+hdl	Install HDL tools	2026-12-05T14:57:23.2893300Z Get:2 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 python3-numpy-dev amd64 1:2.3.5+ds-3ubuntu1 [143 kB]
+hdl	Install HDL tools	2026-12-05T14:57:23.2916557Z Get:3 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libblas3 amd64 3.12.1-7ubuntu1 [258 kB]
+hdl	Install HDL tools	2026-12-05T14:57:23.2985555Z Get:4 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 liblapack3 amd64 3.12.1-7ubuntu1 [2763 kB]
+hdl	Install HDL tools	2026-12-05T14:57:23.3570046Z Get:5 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 python3-numpy amd64 1:2.3.5+ds-3ubuntu1 [5086 kB]
+hdl	Install HDL tools	2026-12-05T14:57:23.4444958Z Get:6 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 gir1.2-atk-1.0 amd64 2.60.4-0ubuntu0.1 [23.2 kB]
+hdl	Install HDL tools	2026-12-05T14:57:23.4461634Z Get:7 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 gir1.2-freedesktop amd64 1.86.0-6build1 [66.0 kB]
+hdl	Install HDL tools	2026-12-05T14:57:23.4485425Z Get:8 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 gir1.2-gdkpixbuf-2.0 amd64 2.44.5+dfsg-4ubuntu1 [9326 B]
+hdl	Install HDL tools	2026-12-05T14:57:23.4496863Z Get:9 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libharfbuzz-gobject0 amd64 12.3.2-2 [33.3 kB]
+hdl	Install HDL tools	2026-12-05T14:57:23.4509446Z Get:10 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 gir1.2-harfbuzz-0.0 amd64 12.3.2-2 [44.6 kB]
+hdl	Install HDL tools	2026-12-05T14:57:23.4525341Z Get:11 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libpangoxft-1.0-0 amd64 1.57.0-1 [20.6 kB]
+hdl	Install HDL tools	2026-12-05T14:57:23.4538845Z Get:12 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 gir1.2-pango-1.0 amd64 1.57.0-1 [34.9 kB]
+hdl	Install HDL tools	2026-12-05T14:57:23.4557214Z Get:13 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 gir1.2-gtk-3.0 amd64 3.24.52-0ubuntu1 [241 kB]
+hdl	Install HDL tools	2026-12-05T14:57:23.4593443Z Get:14 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libcdt6 amd64 14.1.2-1ubuntu1 [20.2 kB]
+hdl	Install HDL tools	2026-12-05T14:57:23.4603866Z Get:15 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libcgraph8 amd64 14.1.2-1ubuntu1 [55.7 kB]
+hdl	Install HDL tools	2026-12-05T14:57:23.4616740Z Get:16 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libpathplan4 amd64 14.1.2-1ubuntu1 [26.6 kB]
+hdl	Install HDL tools	2026-12-05T14:57:23.4636576Z Get:17 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libxdot4 amd64 14.1.2-1ubuntu1 [23.6 kB]
+hdl	Install HDL tools	2026-12-05T14:57:23.4670011Z Get:18 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libgvc7 amd64 14.1.2-1ubuntu1 [403 kB]
+hdl	Install HDL tools	2026-12-05T14:57:23.4746321Z Get:19 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libgvpr2 amd64 14.1.2-1ubuntu1 [128 kB]
+hdl	Install HDL tools	2026-12-05T14:57:23.5221076Z Get:20 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libgvplugin-gd8 amd64 14.1.2-1ubuntu1 [26.8 kB]
+hdl	Install HDL tools	2026-12-05T14:57:23.5234680Z Get:21 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libgvplugin-pango8 amd64 14.1.2-1ubuntu1 [24.6 kB]
+hdl	Install HDL tools	2026-12-05T14:57:23.5247061Z Get:22 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 graphviz amd64 14.1.2-1ubuntu1 [58.6 kB]
+hdl	Install HDL tools	2026-12-05T14:57:23.5271802Z Get:23 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 iverilog amd64 12.0-3 [2204 kB]
+hdl	Install HDL tools	2026-12-05T14:57:23.5730868Z Get:24 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 python3-cairo amd64 1.27.0-2build2 [119 kB]
+hdl	Install HDL tools	2026-12-05T14:57:23.5789521Z Get:25 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 python3-gi-cairo amd64 3.56.2-1 [8548 B]
+hdl	Install HDL tools	2026-12-05T14:57:23.5802450Z Get:26 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 xdot all 1.6-1 [31.5 kB]
+hdl	Install HDL tools	2026-12-05T14:57:23.5827184Z Get:27 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 yosys-abc amd64 0.52-2 [5297 kB]
+hdl	Install HDL tools	2026-12-05T14:57:23.7066784Z Get:28 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 yosys amd64 0.52-2 [6601 kB]
+hdl	Install HDL tools	2026-12-05T14:57:24.2516336Z Fetched 23.7 MB in 1s (32.8 MB/s)
+hdl	Install HDL tools	2026-12-05T14:57:24.2723921Z Selecting previously unselected package python3-numpy-dev:amd64.
+hdl	Install HDL tools	2026-12-05T14:57:24.2936313Z (Reading database ... 
+hdl	Install HDL tools	2026-12-05T14:57:24.2936868Z (Reading database ... 5%
+hdl	Install HDL tools	2026-12-05T14:57:24.2937669Z (Reading database ... 10%
+hdl	Install HDL tools	2026-12-05T14:57:24.2937965Z (Reading database ... 15%
+hdl	Install HDL tools	2026-12-05T14:57:24.2938309Z (Reading database ... 20%
+hdl	Install HDL tools	2026-12-05T14:57:24.2938705Z (Reading database ... 25%
+hdl	Install HDL tools	2026-12-05T14:57:24.2939026Z (Reading database ... 30%
+hdl	Install HDL tools	2026-12-05T14:57:24.2939304Z (Reading database ... 35%
+hdl	Install HDL tools	2026-12-05T14:57:24.2939581Z (Reading database ... 40%
+hdl	Install HDL tools	2026-12-05T14:57:24.2939864Z (Reading database ... 45%
+hdl	Install HDL tools	2026-12-05T14:57:24.2940156Z (Reading database ... 50%
+hdl	Install HDL tools	2026-12-05T14:57:24.3181933Z (Reading database ... 55%
+hdl	Install HDL tools	2026-12-05T14:57:24.3802184Z (Reading database ... 60%
+hdl	Install HDL tools	2026-12-05T14:57:24.3985485Z (Reading database ... 65%
+hdl	Install HDL tools	2026-12-05T14:57:24.4254146Z (Reading database ... 70%
+hdl	Install HDL tools	2026-12-05T14:57:24.4592408Z (Reading database ... 75%
+hdl	Install HDL tools	2026-12-05T14:57:24.6097869Z (Reading database ... 80%
+hdl	Install HDL tools	2026-12-05T14:57:24.7585498Z (Reading database ... 85%
+hdl	Install HDL tools	2026-12-05T14:57:24.9870646Z (Reading database ... 90%
+hdl	Install HDL tools	2026-12-05T14:57:25.1985177Z (Reading database ... 95%
+hdl	Install HDL tools	2026-12-05T14:57:25.1985566Z (Reading database ... 100%
+hdl	Install HDL tools	2026-12-05T14:57:25.1985917Z (Reading database ... 214387 files and directories currently installed.)
+hdl	Install HDL tools	2026-12-05T14:57:25.2029917Z Preparing to unpack .../00-python3-numpy-dev_1%3a2.3.5+ds-3ubuntu1_amd64v3.deb ...
+hdl	Install HDL tools	2026-12-05T14:57:25.2095602Z Unpacking python3-numpy-dev:amd64 (1:2.3.5+ds-3ubuntu1) ...
+hdl	Install HDL tools	2026-12-05T14:57:25.2396349Z Selecting previously unselected package libblas3:amd64.
+hdl	Install HDL tools	2026-12-05T14:57:25.2519042Z Preparing to unpack .../01-libblas3_3.12.1-7ubuntu1_amd64v3.deb ...
+hdl	Install HDL tools	2026-12-05T14:57:25.2574459Z Unpacking libblas3:amd64 (3.12.1-7ubuntu1) ...
+hdl	Install HDL tools	2026-12-05T14:57:25.2830864Z Selecting previously unselected package liblapack3:amd64.
+hdl	Install HDL tools	2026-12-05T14:57:25.2953140Z Preparing to unpack .../02-liblapack3_3.12.1-7ubuntu1_amd64v3.deb ...
+hdl	Install HDL tools	2026-12-05T14:57:25.3057940Z Unpacking liblapack3:amd64 (3.12.1-7ubuntu1) ...
+hdl	Install HDL tools	2026-12-05T14:57:25.4014640Z Selecting previously unselected package python3-numpy.
+hdl	Install HDL tools	2026-12-05T14:57:25.4140481Z Preparing to unpack .../03-python3-numpy_1%3a2.3.5+ds-3ubuntu1_amd64v3.deb ...
+hdl	Install HDL tools	2026-12-05T14:57:25.4274575Z Unpacking python3-numpy (1:2.3.5+ds-3ubuntu1) ...
+hdl	Install HDL tools	2026-12-05T14:57:25.8711994Z Selecting previously unselected package gir1.2-atk-1.0:amd64.
+hdl	Install HDL tools	2026-12-05T14:57:25.8840308Z Preparing to unpack .../04-gir1.2-atk-1.0_2.60.4-0ubuntu0.1_amd64v3.deb ...
+hdl	Install HDL tools	2026-12-05T14:57:25.8847604Z Unpacking gir1.2-atk-1.0:amd64 (2.60.4-0ubuntu0.1) ...
+hdl	Install HDL tools	2026-12-05T14:57:25.9036970Z Selecting previously unselected package gir1.2-freedesktop:amd64.
+hdl	Install HDL tools	2026-12-05T14:57:25.9159981Z Preparing to unpack .../05-gir1.2-freedesktop_1.86.0-6build1_amd64v3.deb ...
+hdl	Install HDL tools	2026-12-05T14:57:25.9166047Z Unpacking gir1.2-freedesktop:amd64 (1.86.0-6build1) ...
+hdl	Install HDL tools	2026-12-05T14:57:25.9722439Z Selecting previously unselected package gir1.2-gdkpixbuf-2.0:amd64.
+hdl	Install HDL tools	2026-12-05T14:57:25.9847665Z Preparing to unpack .../06-gir1.2-gdkpixbuf-2.0_2.44.5+dfsg-4ubuntu1_amd64v3.deb ...
+hdl	Install HDL tools	2026-12-05T14:57:25.9853734Z Unpacking gir1.2-gdkpixbuf-2.0:amd64 (2.44.5+dfsg-4ubuntu1) ...
+hdl	Install HDL tools	2026-12-05T14:57:26.0091303Z Selecting previously unselected package libharfbuzz-gobject0:amd64.
+hdl	Install HDL tools	2026-12-05T14:57:26.0214615Z Preparing to unpack .../07-libharfbuzz-gobject0_12.3.2-2_amd64v3.deb ...
+hdl	Install HDL tools	2026-12-05T14:57:26.0221138Z Unpacking libharfbuzz-gobject0:amd64 (12.3.2-2) ...
+hdl	Install HDL tools	2026-12-05T14:57:26.0414123Z Selecting previously unselected package gir1.2-harfbuzz-0.0:amd64.
+hdl	Install HDL tools	2026-12-05T14:57:26.0537017Z Preparing to unpack .../08-gir1.2-harfbuzz-0.0_12.3.2-2_amd64v3.deb ...
+hdl	Install HDL tools	2026-12-05T14:57:26.0542568Z Unpacking gir1.2-harfbuzz-0.0:amd64 (12.3.2-2) ...
+hdl	Install HDL tools	2026-12-05T14:57:26.0883206Z Selecting previously unselected package libpangoxft-1.0-0:amd64.
+hdl	Install HDL tools	2026-12-05T14:57:26.1008027Z Preparing to unpack .../09-libpangoxft-1.0-0_1.57.0-1_amd64v3.deb ...
+hdl	Install HDL tools	2026-12-05T14:57:26.1021638Z Unpacking libpangoxft-1.0-0:amd64 (1.57.0-1) ...
+hdl	Install HDL tools	2026-12-05T14:57:26.1241143Z Selecting previously unselected package gir1.2-pango-1.0:amd64.
+hdl	Install HDL tools	2026-12-05T14:57:26.1363310Z Preparing to unpack .../10-gir1.2-pango-1.0_1.57.0-1_amd64v3.deb ...
+hdl	Install HDL tools	2026-12-05T14:57:26.1690381Z Unpacking gir1.2-pango-1.0:amd64 (1.57.0-1) ...
+hdl	Install HDL tools	2026-12-05T14:57:26.1936361Z Selecting previously unselected package gir1.2-gtk-3.0:amd64.
+hdl	Install HDL tools	2026-12-05T14:57:26.2062135Z Preparing to unpack .../11-gir1.2-gtk-3.0_3.24.52-0ubuntu1_amd64v3.deb ...
+hdl	Install HDL tools	2026-12-05T14:57:26.2069475Z Unpacking gir1.2-gtk-3.0:amd64 (3.24.52-0ubuntu1) ...
+hdl	Install HDL tools	2026-12-05T14:57:26.2306558Z Selecting previously unselected package libcdt6:amd64.
+hdl	Install HDL tools	2026-12-05T14:57:26.2429119Z Preparing to unpack .../12-libcdt6_14.1.2-1ubuntu1_amd64v3.deb ...
+hdl	Install HDL tools	2026-12-05T14:57:26.2435218Z Unpacking libcdt6:amd64 (14.1.2-1ubuntu1) ...
+hdl	Install HDL tools	2026-12-05T14:57:26.2639267Z Selecting previously unselected package libcgraph8:amd64.
+hdl	Install HDL tools	2026-12-05T14:57:26.2762713Z Preparing to unpack .../13-libcgraph8_14.1.2-1ubuntu1_amd64v3.deb ...
+hdl	Install HDL tools	2026-12-05T14:57:26.2769750Z Unpacking libcgraph8:amd64 (14.1.2-1ubuntu1) ...
+hdl	Install HDL tools	2026-12-05T14:57:26.3261110Z Selecting previously unselected package libpathplan4:amd64.
+hdl	Install HDL tools	2026-12-05T14:57:26.3386101Z Preparing to unpack .../14-libpathplan4_14.1.2-1ubuntu1_amd64v3.deb ...
+hdl	Install HDL tools	2026-12-05T14:57:26.3393895Z Unpacking libpathplan4:amd64 (14.1.2-1ubuntu1) ...
+hdl	Install HDL tools	2026-12-05T14:57:26.3944878Z Selecting previously unselected package libxdot4:amd64.
+hdl	Install HDL tools	2026-12-05T14:57:26.4070596Z Preparing to unpack .../15-libxdot4_14.1.2-1ubuntu1_amd64v3.deb ...
+hdl	Install HDL tools	2026-12-05T14:57:26.4078687Z Unpacking libxdot4:amd64 (14.1.2-1ubuntu1) ...
+hdl	Install HDL tools	2026-12-05T14:57:26.4291568Z Selecting previously unselected package libgvc7:amd64.
+hdl	Install HDL tools	2026-12-05T14:57:26.4445926Z Preparing to unpack .../16-libgvc7_14.1.2-1ubuntu1_amd64v3.deb ...
+hdl	Install HDL tools	2026-12-05T14:57:26.4453457Z Unpacking libgvc7:amd64 (14.1.2-1ubuntu1) ...
+hdl	Install HDL tools	2026-12-05T14:57:26.4725045Z Selecting previously unselected package libgvpr2:amd64.
+hdl	Install HDL tools	2026-12-05T14:57:26.4849204Z Preparing to unpack .../17-libgvpr2_14.1.2-1ubuntu1_amd64v3.deb ...
+hdl	Install HDL tools	2026-12-05T14:57:26.4855416Z Unpacking libgvpr2:amd64 (14.1.2-1ubuntu1) ...
+hdl	Install HDL tools	2026-12-05T14:57:26.5067532Z Selecting previously unselected package libgvplugin-gd8:amd64.
+hdl	Install HDL tools	2026-12-05T14:57:26.5192157Z Preparing to unpack .../18-libgvplugin-gd8_14.1.2-1ubuntu1_amd64v3.deb ...
+hdl	Install HDL tools	2026-12-05T14:57:26.5199926Z Unpacking libgvplugin-gd8:amd64 (14.1.2-1ubuntu1) ...
+hdl	Install HDL tools	2026-12-05T14:57:26.5395033Z Selecting previously unselected package libgvplugin-pango8:amd64.
+hdl	Install HDL tools	2026-12-05T14:57:26.5518090Z Preparing to unpack .../19-libgvplugin-pango8_14.1.2-1ubuntu1_amd64v3.deb ...
+hdl	Install HDL tools	2026-12-05T14:57:26.5524749Z Unpacking libgvplugin-pango8:amd64 (14.1.2-1ubuntu1) ...
+hdl	Install HDL tools	2026-12-05T14:57:26.5716266Z Selecting previously unselected package graphviz.
+hdl	Install HDL tools	2026-12-05T14:57:26.5838430Z Preparing to unpack .../20-graphviz_14.1.2-1ubuntu1_amd64v3.deb ...
+hdl	Install HDL tools	2026-12-05T14:57:26.5845204Z Unpacking graphviz (14.1.2-1ubuntu1) ...
+hdl	Install HDL tools	2026-12-05T14:57:26.6288046Z Selecting previously unselected package iverilog.
+hdl	Install HDL tools	2026-12-05T14:57:26.6411434Z Preparing to unpack .../21-iverilog_12.0-3_amd64v3.deb ...
+hdl	Install HDL tools	2026-12-05T14:57:26.6418209Z Unpacking iverilog (12.0-3) ...
+hdl	Install HDL tools	2026-12-05T14:57:26.7293053Z Selecting previously unselected package python3-cairo.
+hdl	Install HDL tools	2026-12-05T14:57:26.7417285Z Preparing to unpack .../22-python3-cairo_1.27.0-2build2_amd64v3.deb ...
+hdl	Install HDL tools	2026-12-05T14:57:26.7423241Z Unpacking python3-cairo (1.27.0-2build2) ...
+hdl	Install HDL tools	2026-12-05T14:57:26.7638221Z Selecting previously unselected package python3-gi-cairo.
+hdl	Install HDL tools	2026-12-05T14:57:26.7761965Z Preparing to unpack .../23-python3-gi-cairo_3.56.2-1_amd64v3.deb ...
+hdl	Install HDL tools	2026-12-05T14:57:26.7768344Z Unpacking python3-gi-cairo (3.56.2-1) ...
+hdl	Install HDL tools	2026-12-05T14:57:26.7961475Z Selecting previously unselected package xdot.
+hdl	Install HDL tools	2026-12-05T14:57:26.8084657Z Preparing to unpack .../24-xdot_1.6-1_all.deb ...
+hdl	Install HDL tools	2026-12-05T14:57:26.8275707Z Unpacking xdot (1.6-1) ...
+hdl	Install HDL tools	2026-12-05T14:57:26.8499421Z Selecting previously unselected package yosys-abc.
+hdl	Install HDL tools	2026-12-05T14:57:26.8624419Z Preparing to unpack .../25-yosys-abc_0.52-2_amd64.deb ...
+hdl	Install HDL tools	2026-12-05T14:57:26.8631586Z Unpacking yosys-abc (0.52-2) ...
+hdl	Install HDL tools	2026-12-05T14:57:26.9916840Z Selecting previously unselected package yosys.
+hdl	Install HDL tools	2026-12-05T14:57:27.0041276Z Preparing to unpack .../26-yosys_0.52-2_amd64.deb ...
+hdl	Install HDL tools	2026-12-05T14:57:27.0047174Z Unpacking yosys (0.52-2) ...
+hdl	Install HDL tools	2026-12-05T14:57:27.2970958Z Setting up libxdot4:amd64 (14.1.2-1ubuntu1) ...
+hdl	Install HDL tools	2026-12-05T14:57:27.2990365Z Setting up libcdt6:amd64 (14.1.2-1ubuntu1) ...
+hdl	Install HDL tools	2026-12-05T14:57:27.3007403Z Setting up gir1.2-freedesktop:amd64 (1.86.0-6build1) ...
+hdl	Install HDL tools	2026-12-05T14:57:27.3023819Z Setting up python3-cairo (1.27.0-2build2) ...
+hdl	Install HDL tools	2026-12-05T14:57:27.4163325Z Setting up libpangoxft-1.0-0:amd64 (1.57.0-1) ...
+hdl	Install HDL tools	2026-12-05T14:57:27.4290855Z Setting up gir1.2-gdkpixbuf-2.0:amd64 (2.44.5+dfsg-4ubuntu1) ...
+hdl	Install HDL tools	2026-12-05T14:57:27.4308742Z Setting up gir1.2-atk-1.0:amd64 (2.60.4-0ubuntu0.1) ...
+hdl	Install HDL tools	2026-12-05T14:57:27.4324635Z Setting up yosys-abc (0.52-2) ...
+hdl	Install HDL tools	2026-12-05T14:57:27.4427481Z Setting up libharfbuzz-gobject0:amd64 (12.3.2-2) ...
+hdl	Install HDL tools	2026-12-05T14:57:27.4444619Z Setting up gir1.2-harfbuzz-0.0:amd64 (12.3.2-2) ...
+hdl	Install HDL tools	2026-12-05T14:57:27.4460769Z Setting up iverilog (12.0-3) ...
+hdl	Install HDL tools	2026-12-05T14:57:27.4475970Z Setting up gir1.2-pango-1.0:amd64 (1.57.0-1) ...
+hdl	Install HDL tools	2026-12-05T14:57:27.4492103Z Setting up libblas3:amd64 (3.12.1-7ubuntu1) ...
+hdl	Install HDL tools	2026-12-05T14:57:27.4551333Z update-alternatives: using /usr/lib/x86_64-linux-gnu/blas/libblas.so.3 to provide /usr/lib/x86_64-linux-gnu/libblas.so.3 (libblas.so.3-x86_64-linux-gnu) in auto mode
+hdl	Install HDL tools	2026-12-05T14:57:27.4566606Z Setting up libpathplan4:amd64 (14.1.2-1ubuntu1) ...
+hdl	Install HDL tools	2026-12-05T14:57:27.4583983Z Setting up python3-numpy-dev:amd64 (1:2.3.5+ds-3ubuntu1) ...
+hdl	Install HDL tools	2026-12-05T14:57:27.4604634Z Setting up libcgraph8:amd64 (14.1.2-1ubuntu1) ...
+hdl	Install HDL tools	2026-12-05T14:57:27.4621482Z Setting up libgvpr2:amd64 (14.1.2-1ubuntu1) ...
+hdl	Install HDL tools	2026-12-05T14:57:27.4636937Z Setting up python3-gi-cairo (3.56.2-1) ...
+hdl	Install HDL tools	2026-12-05T14:57:27.4835479Z Setting up liblapack3:amd64 (3.12.1-7ubuntu1) ...
+hdl	Install HDL tools	2026-12-05T14:57:27.4898796Z update-alternatives: using /usr/lib/x86_64-linux-gnu/lapack/liblapack.so.3 to provide /usr/lib/x86_64-linux-gnu/liblapack.so.3 (liblapack.so.3-x86_64-linux-gnu) in auto mode
+hdl	Install HDL tools	2026-12-05T14:57:27.4912570Z Setting up yosys (0.52-2) ...
+hdl	Install HDL tools	2026-12-05T14:57:27.6001449Z Setting up gir1.2-gtk-3.0:amd64 (3.24.52-0ubuntu1) ...
+hdl	Install HDL tools	2026-12-05T14:57:27.6134200Z Setting up python3-numpy (1:2.3.5+ds-3ubuntu1) ...
+hdl	Install HDL tools	2026-12-05T14:57:29.0135185Z Setting up libgvc7:amd64 (14.1.2-1ubuntu1) ...
+hdl	Install HDL tools	2026-12-05T14:57:29.2740936Z Setting up libgvplugin-pango8:amd64 (14.1.2-1ubuntu1) ...
+hdl	Install HDL tools	2026-12-05T14:57:29.5164622Z Setting up libgvplugin-gd8:amd64 (14.1.2-1ubuntu1) ...
+hdl	Install HDL tools	2026-12-05T14:57:29.5182213Z Setting up graphviz (14.1.2-1ubuntu1) ...
+hdl	Install HDL tools	2026-12-05T14:57:29.5379556Z Setting up xdot (1.6-1) ...
+hdl	Install HDL tools	2026-12-05T14:57:29.6496787Z Processing triggers for man-db (2.13.1-1build1) ...
+hdl	Install HDL tools	2026-12-05T14:57:29.6517542Z Not building database; man-db/auto-update is not 'true'.
+hdl	Install HDL tools	2026-12-05T14:57:29.6536005Z Processing triggers for libc-bin (2.43-2ubuntu2.7) ...
+hdl	Install HDL tools	2026-12-05T14:57:30.7362779Z 
+hdl	Install HDL tools	2026-12-05T14:57:30.7363223Z Running kernel seems to be up-to-date.
+hdl	Install HDL tools	2026-12-05T14:57:30.7363441Z 
+hdl	Install HDL tools	2026-12-05T14:57:30.7363524Z Restarting services...
+hdl	Install HDL tools	2026-12-05T14:57:30.7451858Z 
+hdl	Install HDL tools	2026-12-05T14:57:30.7452341Z Service restarts being deferred:
+hdl	Install HDL tools	2026-12-05T14:57:30.7454338Z  systemctl restart hosted-compute-agent.service
+hdl	Install HDL tools	2026-12-05T14:57:30.7454621Z 
+hdl	Install HDL tools	2026-12-05T14:57:30.7455303Z No containers need to be restarted.
+hdl	Install HDL tools	2026-12-05T14:57:30.7455626Z 
+hdl	Install HDL tools	2026-12-05T14:57:30.7455914Z No user sessions are running outdated binaries.
+hdl	Install HDL tools	2026-12-05T14:57:30.7456211Z 
+hdl	Install HDL tools	2026-12-05T14:57:30.7456382Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+hdl	MARS dumps and end-to-end snake assertions	﻿2026-12-05T14:57:31.6385395Z ##[group]Run python3 scripts/check_lab8.py
+hdl	MARS dumps and end-to-end snake assertions	2026-12-05T14:57:31.6385708Z ^[[36;1mpython3 scripts/check_lab8.py^[[0m
+hdl	MARS dumps and end-to-end snake assertions	2026-12-05T14:57:31.6416071Z shell: /usr/bin/bash -e {0}
+hdl	MARS dumps and end-to-end snake assertions	2026-12-05T14:57:31.6416289Z env:
+hdl	MARS dumps and end-to-end snake assertions	2026-12-05T14:57:31.6416542Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+hdl	MARS dumps and end-to-end snake assertions	2026-12-05T14:57:31.6416964Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+hdl	MARS dumps and end-to-end snake assertions	2026-12-05T14:57:31.6417279Z   MAVEN_ARGS: -ntp
+hdl	MARS dumps and end-to-end snake assertions	2026-12-05T14:57:31.6417455Z ##[endgroup]
+hdl	MARS dumps and end-to-end snake assertions	2026-12-05T14:57:32.9178914Z {"speed_cases": 4, "display_writes": 96, "pattern_wraps": 8, "checks": ["MARS exact text/data dumps", "all switch speeds", "exact display intervals", "MMIO/RAM isolation", "four display multiplex positions", "signed SLT overflow", "Yosys structure/no latch"], "mars_sha256": "b1536bbe41fe5b71d2b5790dadc6d9fe01b234970d4ec35a5b48085c95ef8502", "delay_fixture": [8, 4, 2, 1], "hardware_delay_table": [2000000, 1000000, 500000, 250000], "fpga_or_vivado_verified": false}
+hdl	Run actions/upload-artifact@v4	﻿2026-12-05T14:57:32.9289525Z ##[group]Run actions/upload-artifact@v4
+hdl	Run actions/upload-artifact@v4	2026-12-05T14:57:32.9289782Z with:
+hdl	Run actions/upload-artifact@v4	2026-12-05T14:57:32.9289945Z   name: lab8-results
+hdl	Run actions/upload-artifact@v4	2026-12-05T14:57:32.9290138Z   path: lab8/results/
+hdl	Run actions/upload-artifact@v4	2026-12-05T14:57:32.9290323Z   if-no-files-found: warn
+hdl	Run actions/upload-artifact@v4	2026-12-05T14:57:32.9290520Z   compression-level: 6
+hdl	Run actions/upload-artifact@v4	2026-12-05T14:57:32.9290706Z   overwrite: false
+hdl	Run actions/upload-artifact@v4	2026-12-05T14:57:32.9290892Z   include-hidden-files: false
+hdl	Run actions/upload-artifact@v4	2026-12-05T14:57:32.9291087Z env:
+hdl	Run actions/upload-artifact@v4	2026-12-05T14:57:32.9291330Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+hdl	Run actions/upload-artifact@v4	2026-12-05T14:57:32.9291735Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+hdl	Run actions/upload-artifact@v4	2026-12-05T14:57:32.9292047Z   MAVEN_ARGS: -ntp
+hdl	Run actions/upload-artifact@v4	2026-12-05T14:57:32.9292221Z ##[endgroup]
+hdl	Run actions/upload-artifact@v4	2026-12-05T14:57:33.0666585Z (node:2762) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+hdl	Run actions/upload-artifact@v4	2026-12-05T14:57:33.0667549Z (Use `node --trace-deprecation ...` to show where the warning was created)
+hdl	Run actions/upload-artifact@v4	2026-12-05T14:57:33.0738819Z With the provided path, there will be 14 files uploaded
+hdl	Run actions/upload-artifact@v4	2026-12-05T14:57:33.0743470Z Artifact name is valid!
+hdl	Run actions/upload-artifact@v4	2026-12-05T14:57:33.0743874Z Root directory input is valid!
+hdl	Run actions/upload-artifact@v4	2026-12-05T14:57:33.4003259Z Beginning upload of artifact content to blob storage
+hdl	Run actions/upload-artifact@v4	2026-12-05T14:57:33.4855865Z (node:2762) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+hdl	Run actions/upload-artifact@v4	2026-12-05T14:57:33.7521901Z Uploaded bytes 17107
+hdl	Run actions/upload-artifact@v4	2026-12-05T14:57:33.8099604Z Finished uploading artifact content to blob storage!
+hdl	Run actions/upload-artifact@v4	2026-12-05T14:57:33.8100437Z SHA256 digest of uploaded artifact zip is 14388f630ef146c6208123c438d1219945c6a8893e90b057aa513cc43e4e3e6f
+hdl	Run actions/upload-artifact@v4	2026-12-05T14:57:33.8101595Z Finalizing artifact upload
+hdl	Run actions/upload-artifact@v4	2026-12-05T14:57:34.1747655Z Artifact lab8-results.zip successfully finalized. Artifact ID 15937708357
+hdl	Run actions/upload-artifact@v4	2026-12-05T14:57:34.1748673Z Artifact lab8-results has been successfully uploaded! Final size is 17107 bytes. Artifact ID is 15937708357
+hdl	Run actions/upload-artifact@v4	2026-12-05T14:57:34.1754044Z Artifact download URL: https://github.com/edidada/eth-ddca-s26/actions/runs/47533384853/artifacts/15937708357
+hdl	Post Run actions/setup-java@v5	﻿2026-12-05T14:57:34.1951015Z Post job cleanup.
+hdl	Post Run actions/checkout@v4	﻿2026-12-05T14:57:34.3122461Z Post job cleanup.
+hdl	Post Run actions/checkout@v4	2026-12-05T14:57:34.3934432Z [command]/usr/bin/git version
+hdl	Post Run actions/checkout@v4	2026-12-05T14:57:34.3989352Z git version 2.56.1
+hdl	Post Run actions/checkout@v4	2026-12-05T14:57:34.4029663Z Temporarily overriding HOME='/home/runner/work/_temp/b4da9269-425c-43d0-9605-45cb704eeda4' before making global git config changes
+hdl	Post Run actions/checkout@v4	2026-12-05T14:57:34.4030995Z Adding repository directory to the temporary git global config as a safe directory
+hdl	Post Run actions/checkout@v4	2026-12-05T14:57:34.4033565Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/eth-ddca-s26/eth-ddca-s26
+hdl	Post Run actions/checkout@v4	2026-12-05T14:57:34.4083515Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+hdl	Post Run actions/checkout@v4	2026-12-05T14:57:34.4126713Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+hdl	Post Run actions/checkout@v4	2026-12-05T14:57:34.4463572Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+hdl	Post Run actions/checkout@v4	2026-12-05T14:57:34.4499869Z http.https://github.com/.extraheader
+hdl	Post Run actions/checkout@v4	2026-12-05T14:57:34.4515872Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+hdl	Post Run actions/checkout@v4	2026-12-05T14:57:34.4603779Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+hdl	Post Run actions/checkout@v4	2026-12-05T14:57:34.4998110Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+hdl	Post Run actions/checkout@v4	2026-12-05T14:57:34.5041254Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+hdl	Complete job	﻿2026-12-05T14:57:34.5419403Z Cleaning up orphan processes
+hdl	Complete job	2026-12-05T14:57:34.5758371Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
