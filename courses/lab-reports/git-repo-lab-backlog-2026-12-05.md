@@ -179,7 +179,7 @@ CS161、CS170、CS110、CS168、CS50AI、CS162、CMU 10-414、CS142、CS148、CS
 ### P1：系统/数据库/编译主线，形成第二组完整证据链
 
 - [ ] CS186：SQL Proj1 `7e8b5a1` / `47553080429` 原17项输出+18独立断言已归档；Java Proj0与RookieDB按过滤规则延后
-- [ ] 15445：Bustub Project0 → Project1
+- [ ] 15445：Fall2026 P0 Robin Hood `4981210` / `47554227178` 双配置原16+独立2/ASan/格式lint-tidy已归档；P1 ARC实现/CI中；P2–4未验收
 - [ ] CS346：RedBase 存储 → 索引
 - [ ] CS420：KECC 编译实验
 - [ ] NJU-SoftwareAnalysis：Tai-e 前两项

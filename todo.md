@@ -2155,3 +2155,5 @@ Lab6：官方 origin/lab6 起点合并到 c753956 分支 edidada/lab6。远端 C
 - 2026-12-06：CS242 Lean final必做 `ba5ea7c` / `47552226230` 内核验收，五关键定理no axioms；未用sorry/admit，原语言/签名保留。变量extra credit及其他可选项目未做；Assignment4继续修复，整个清单未完成。
 
 - 2026-12-06：CS186 SQL Proj1 `7e8b5a1` / `47553080429` 最终成功，16视图/17原始输出/18独立边界断言；数据镜像固定提交与SHA256强制校验，官方Drive未可访问。报告和完整证据归档，Java部分延后，总清单未完成。
+
+- 2026-12-06：BusTub Fall2026 P0 Robin Hood `4981210` / `47554227178` 最终双配置成功，原16+独立2（3万步对照），ASan/格式/课程lint-tidy；速度Debug 2.05848x、Release 1.39785x。P1独立分支继续，P2–4和总清单未完成。

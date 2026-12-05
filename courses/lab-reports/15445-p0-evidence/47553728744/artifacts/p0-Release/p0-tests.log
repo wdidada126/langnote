@@ -1,0 +1,47 @@
+Running main() from gmock_main.cc
+[==========] Running 16 tests from 2 test suites.
+[----------] Global test environment set-up.
+[----------] 15 tests from RobinHoodHashingTest
+[ RUN      ] RobinHoodHashingTest.BasicTest1
+[       OK ] RobinHoodHashingTest.BasicTest1 (0 ms)
+[ RUN      ] RobinHoodHashingTest.BasicTest2
+[       OK ] RobinHoodHashingTest.BasicTest2 (0 ms)
+[ RUN      ] RobinHoodHashingTest.EdgeTest1
+[       OK ] RobinHoodHashingTest.EdgeTest1 (0 ms)
+[ RUN      ] RobinHoodHashingTest.CollisionAndRobinHoodDisplacementTest
+[       OK ] RobinHoodHashingTest.CollisionAndRobinHoodDisplacementTest (0 ms)
+[ RUN      ] RobinHoodHashingTest.FullTableTest
+[       OK ] RobinHoodHashingTest.FullTableTest (0 ms)
+[ RUN      ] RobinHoodHashingTest.WraparoundTest
+[       OK ] RobinHoodHashingTest.WraparoundTest (0 ms)
+[ RUN      ] RobinHoodHashingTest.TombstoneDeletionTest
+[       OK ] RobinHoodHashingTest.TombstoneDeletionTest (0 ms)
+[ RUN      ] RobinHoodHashingTest.TombstoneReuseTest
+[       OK ] RobinHoodHashingTest.TombstoneReuseTest (0 ms)
+[ RUN      ] RobinHoodHashingTest.MoveTest
+[       OK ] RobinHoodHashingTest.MoveTest (0 ms)
+[ RUN      ] RobinHoodHashingTest.ClearTest
+[       OK ] RobinHoodHashingTest.ClearTest (0 ms)
+[ RUN      ] RobinHoodHashingTest.ConcurrentDuplicateInsertTest
+[       OK ] RobinHoodHashingTest.ConcurrentDuplicateInsertTest (0 ms)
+[ RUN      ] RobinHoodHashingTest.ConcurrentInsertAndLookupTest
+[       OK ] RobinHoodHashingTest.ConcurrentInsertAndLookupTest (0 ms)
+[ RUN      ] RobinHoodHashingTest.ConcurrentRemoveTest
+[       OK ] RobinHoodHashingTest.ConcurrentRemoveTest (0 ms)
+[ RUN      ] RobinHoodHashingTest.ConcurrentOverlappingOperationsStressTest
+[       OK ] RobinHoodHashingTest.ConcurrentOverlappingOperationsStressTest (44 ms)
+[ RUN      ] RobinHoodHashingTest.ParallelSpeedupTest
+Sequential insertion time: 28030 us
+Parallel insertion time: 21074 us
+Speedup: 1.33007x
+[       OK ] RobinHoodHashingTest.ParallelSpeedupTest (113 ms)
+[----------] 15 tests from RobinHoodHashingTest (159 ms total)
+
+[----------] 1 test from RobinHoodHashSetTest
+[ RUN      ] RobinHoodHashSetTest.MaxProbeDistanceTest
+[       OK ] RobinHoodHashSetTest.MaxProbeDistanceTest (0 ms)
+[----------] 1 test from RobinHoodHashSetTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 16 tests from 2 test suites ran. (159 ms total)
+[  PASSED  ] 16 tests.
