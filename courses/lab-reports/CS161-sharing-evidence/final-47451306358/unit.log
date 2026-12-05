@@ -1,0 +1,25 @@
+=== RUN   TestAdversarialObjectBinding
+--- PASS: TestAdversarialObjectBinding (0.88s)
+=== RUN   TestAdversarialRevokedKnownLocations
+    adversarial_test.go:123: future append/overwrite left 5 revoked-known UUIDs unchanged
+--- PASS: TestAdversarialRevokedKnownLocations (0.77s)
+=== RUN   TestAdversarialUsernameAndNamespaceBandwidth
+    adversarial_test.go:162: append bandwidth: base=1294 after200Files=1294 username200000Bytes=1294
+--- PASS: TestAdversarialUsernameAndNamespaceBandwidth (0.57s)
+=== RUN   TestAccountAuthentication
+--- PASS: TestAccountAuthentication (0.88s)
+=== RUN   TestAccountTamperingAndBinding
+--- PASS: TestAccountTamperingAndBinding (0.36s)
+=== RUN   TestFileStageSessionsAndBytes
+--- PASS: TestFileStageSessionsAndBytes (0.36s)
+=== RUN   TestFileStageTamperingAndSecrecy
+--- PASS: TestFileStageTamperingAndSecrecy (0.24s)
+=== RUN   TestFileStageAppendBandwidth
+    files_test.go:144: one-byte append bandwidth: small=1294 large=1294 after1000=1294 longFilename=1294
+--- PASS: TestFileStageAppendBandwidth (0.23s)
+=== RUN   TestSharingBranchesAndPendingRevocation
+--- PASS: TestSharingBranchesAndPendingRevocation (1.52s)
+=== RUN   TestSharingInvitationAuthenticity
+--- PASS: TestSharingInvitationAuthenticity (1.02s)
+PASS
+ok  	github.com/cs161-staff/project2-starter-code/client	6.860s

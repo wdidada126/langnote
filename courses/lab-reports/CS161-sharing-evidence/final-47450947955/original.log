@@ -1,0 +1,45 @@
+=== RUN   TestSetupAndExecution
+Running Suite: Client Tests - /home/runner/work/cs161-project2/cs161-project2/client_test
+=========================================================================================
+Random Seed: [1m1796428761[0m
+
+Will run [1m5[0m of [1m5[0m specs
+2026/12/04 23:59:21 23:59:21.68739 Initializing user Alice.
+2026/12/04 23:59:21 23:59:21.91638 Getting user Alice.
+[38;5;10m•[0m2026/12/04 23:59:21 23:59:21.95883 Initializing user Alice.
+2026/12/04 23:59:22 23:59:22.14281 Storing file data: Bitcoin is Nick's favorite 
+2026/12/04 23:59:22 23:59:22.14292 Appending file data: digital 
+2026/12/04 23:59:22 23:59:22.14298 Appending file data: cryptocurrency!
+2026/12/04 23:59:22 23:59:22.14305 Loading file...
+[38;5;10m•[0m2026/12/04 23:59:22 23:59:22.14319 Initializing users Alice (aliceDesktop) and Bob.
+2026/12/04 23:59:22 23:59:22.48152 Getting second instance of Alice - aliceLaptop
+2026/12/04 23:59:22 23:59:22.50100 aliceDesktop storing file aliceFile.txt with content: Bitcoin is Nick's favorite 
+2026/12/04 23:59:22 23:59:22.50110 aliceLaptop creating invite for Bob.
+2026/12/04 23:59:22 23:59:22.50361 Bob accepting invite from Alice under filename bobFile.txt.
+2026/12/04 23:59:22 23:59:22.50452 Bob appending to file bobFile.txt, content: digital 
+2026/12/04 23:59:22 23:59:22.50457 aliceDesktop appending to file aliceFile.txt, content: cryptocurrency!
+2026/12/04 23:59:22 23:59:22.50461 Checking that aliceDesktop sees expected file data.
+2026/12/04 23:59:22 23:59:22.50467 Checking that aliceLaptop sees expected file data.
+2026/12/04 23:59:22 23:59:22.50472 Checking that Bob sees expected file data.
+2026/12/04 23:59:22 23:59:22.50475 Getting third instance of Alice - alicePhone.
+2026/12/04 23:59:22 23:59:22.52398 Checking that alicePhone sees Alice's changes.
+[38;5;10m•[0m2026/12/04 23:59:22 23:59:22.52415 Initializing users Alice, Bob, and Charlie.
+2026/12/04 23:59:23 23:59:23.18347 Alice storing file aliceFile.txt with content: Bitcoin is Nick's favorite 
+2026/12/04 23:59:23 23:59:23.18355 Alice creating invite for Bob for file aliceFile.txt, and Bob accepting invite under name bobFile.txt.
+2026/12/04 23:59:23 23:59:23.18539 Checking that Alice can still load the file.
+2026/12/04 23:59:23 23:59:23.18543 Checking that Bob can load the file.
+2026/12/04 23:59:23 23:59:23.18546 Bob creating invite for Charles for file bobFile.txt, and Charlie accepting invite under name charlesFile.txt.
+2026/12/04 23:59:23 23:59:23.18719 Checking that Bob can load the file.
+2026/12/04 23:59:23 23:59:23.18722 Checking that Charles can load the file.
+2026/12/04 23:59:23 23:59:23.18726 Alice revoking Bob's access from aliceFile.txt.
+2026/12/04 23:59:23 23:59:23.18738 Checking that Alice can still load the file.
+2026/12/04 23:59:23 23:59:23.18742 Checking that Bob/Charles lost access to the file.
+2026/12/04 23:59:23 23:59:23.18744 Checking that the revoked users cannot append to the file.
+[38;5;10m•[0m2026/12/04 23:59:23 23:59:23.18754 Initializing user Alice.
+[38;5;10m•[0m
+
+[38;5;10m[1mRan 5 of 5 Specs in 1.657 seconds[0m
+[38;5;10m[1mSUCCESS![0m -- [38;5;10m[1m5 Passed[0m | [38;5;9m[1m0 Failed[0m | [38;5;11m[1m0 Pending[0m | [38;5;14m[1m0 Skipped[0m
+--- PASS: TestSetupAndExecution (1.66s)
+PASS
+ok  	github.com/cs161-staff/project2-starter-code/client_test	1.666s
