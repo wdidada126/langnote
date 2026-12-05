@@ -1,0 +1,74 @@
+File "interpreter.ml", lines 20-27, characters 4-30:
+20 | ....let (Expr.Num n1, Expr.Num n2) = (left, right) in
+21 |     let f = match binop with
+22 |       | Expr.Add -> (+)
+23 |       | Expr.Sub -> (-)
+24 |       | Expr.Mul -> ( * )
+25 |       | Expr.Div -> (/)
+26 |     in
+27 |     Step (Expr.Num (f n1 n2) )
+Warning 8 [partial-match]: this pattern-matching is not exhaustive.
+Here is an example of a case that is not matched:
+(Num _,
+(True|False|Unit|Binop _|If _|Relop _|And _|Or _|Var _|Lam _|App _|Pair _|
+Project _|Inject _|Case _|Fix _|TyLam _|TyApp _|Fold_ _|Unfold _|Export _|
+Import _))
+File "interpreter.ml", lines 35-37, characters 6-53:
+35 | ......let Expr.Num a,Expr.Num b=left,right in
+36 |       let result=match relop with Expr.Lt -> a<b | Expr.Gt -> a>b | Expr.Eq -> a=b in
+37 |       Step (if result then Expr.True else Expr.False)
+Warning 8 [partial-match]: this pattern-matching is not exhaustive.
+Here is an example of a case that is not matched:
+(Num _,
+(True|False|Unit|Binop _|If _|Relop _|And _|Or _|Var _|Lam _|App _|Pair _|
+Project _|Inject _|Case _|Fix _|TyLam _|TyApp _|Fold_ _|Unfold _|Export _|
+Import _))
+File "interpreter.ml", line 48, characters 6-73:
+48 |       let Expr.Lam {x;e;_}=lam in Step (Ast_util.Expr.substitute x arg e)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Warning 8 [partial-match]: this pattern-matching is not exhaustive.
+Here is an example of a case that is not matched:
+(True|False|Unit|Num _|Binop _|If _|Relop _|And _|Or _|Var _|App _|Pair _|
+Project _|Inject _|Case _|Fix _|TyLam _|TyApp _|Fold_ _|Unfold _|Export _|
+Import _)
+File "interpreter.ml", line 51, characters 6-97:
+51 |       let Expr.Pair {left;right}=e in Step (match d with Expr.Left -> left | Expr.Right -> right)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Warning 8 [partial-match]: this pattern-matching is not exhaustive.
+Here is an example of a case that is not matched:
+(True|False|Unit|Num _|Binop _|If _|Relop _|And _|Or _|Var _|Lam _|App _|
+Project _|Inject _|Case _|Fix _|TyLam _|TyApp _|Fold_ _|Unfold _|Export _|
+Import _)
+File "interpreter.ml", lines 54-56, characters 6-72:
+54 | ......let Expr.Inject {e=argument;d;_}=e in
+55 |       Step (match d with Expr.Left -> Ast_util.Expr.substitute xleft argument eleft
+56 |         | Expr.Right -> Ast_util.Expr.substitute xright argument eright)
+Warning 8 [partial-match]: this pattern-matching is not exhaustive.
+Here is an example of a case that is not matched:
+(True|False|Unit|Num _|Binop _|If _|Relop _|And _|Or _|Var _|Lam _|App _|
+Pair _|Project _|Case _|Fix _|TyLam _|TyApp _|Fold_ _|Unfold _|Export _|
+Import _)
+File "interpreter.ml", line 60, characters 6-46:
+60 |       let Expr.TyLam {e=body;_}=e in Step body
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Warning 8 [partial-match]: this pattern-matching is not exhaustive.
+Here is an example of a case that is not matched:
+(True|False|Unit|Num _|Binop _|If _|Relop _|And _|Or _|Var _|Lam _|App _|
+Pair _|Project _|Inject _|Case _|Fix _|TyApp _|Fold_ _|Unfold _|Export _|
+Import _)
+File "interpreter.ml", line 63, characters 6-46:
+63 |       let Expr.Fold_ {e=body;_}=e in Step body
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Warning 8 [partial-match]: this pattern-matching is not exhaustive.
+Here is an example of a case that is not matched:
+(True|False|Unit|Num _|Binop _|If _|Relop _|And _|Or _|Var _|Lam _|App _|
+Pair _|Project _|Inject _|Case _|Fix _|TyLam _|TyApp _|Unfold _|Export _|
+Import _)
+File "interpreter.ml", line 66, characters 6-87:
+66 |       let Expr.Export {e=body;_}=e_mod in Step (Ast_util.Expr.substitute x body e_body)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Warning 8 [partial-match]: this pattern-matching is not exhaustive.
+Here is an example of a case that is not matched:
+(True|False|Unit|Num _|Binop _|If _|Relop _|And _|Or _|Var _|Lam _|App _|
+Pair _|Project _|Inject _|Case _|Fix _|TyLam _|TyApp _|Fold_ _|Unfold _|
+Import _)
