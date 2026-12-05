@@ -1,0 +1,439 @@
+futures	Set up job	﻿2026-12-05T17:55:57.7212691Z Current runner version: '2.338.2'
+futures	Set up job	2026-12-05T17:55:57.7237783Z ##[group]Runner Image Provisioner
+futures	Set up job	2026-12-05T17:55:57.7238787Z Hosted Compute Agent
+futures	Set up job	2026-12-05T17:55:57.7239481Z Version: 20261111.635
+futures	Set up job	2026-12-05T17:55:57.7240215Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+futures	Set up job	2026-12-05T17:55:57.7241008Z Build Date: 2026-11-11T01:49:01Z
+futures	Set up job	2026-12-05T17:55:57.7241797Z Worker ID: {34020df4-e2e2-40bb-9a09-8065cd95e917}
+futures	Set up job	2026-12-05T17:55:57.7242564Z Region: eastus
+futures	Set up job	2026-12-05T17:55:57.7243153Z Cloud: Azure
+futures	Set up job	2026-12-05T17:55:57.7243794Z ##[endgroup]
+futures	Set up job	2026-12-05T17:55:57.7245850Z ##[group]Operating System
+futures	Set up job	2026-12-05T17:55:57.7246551Z Ubuntu
+futures	Set up job	2026-12-05T17:55:57.7247228Z 22.04.5
+futures	Set up job	2026-12-05T17:55:57.7247842Z LTS
+futures	Set up job	2026-12-05T17:55:57.7248440Z ##[endgroup]
+futures	Set up job	2026-12-05T17:55:57.7249042Z ##[group]Runner Image
+futures	Set up job	2026-12-05T17:55:57.7249651Z Image: ubuntu-22.04
+futures	Set up job	2026-12-05T17:55:57.7250330Z Version: 20261129.378.1
+futures	Set up job	2026-12-05T17:55:57.7251454Z Included Software: https://github.com/actions/runner-images/blob/ubuntu22/20261129.378/images/ubuntu/Ubuntu2204-Readme.md
+futures	Set up job	2026-12-05T17:55:57.7253341Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu22%2F20261129.378
+futures	Set up job	2026-12-05T17:55:57.7254328Z ##[endgroup]
+futures	Set up job	2026-12-05T17:55:57.7256066Z ##[group]GITHUB_TOKEN Permissions
+futures	Set up job	2026-12-05T17:55:57.7258449Z Contents: read
+futures	Set up job	2026-12-05T17:55:57.7259157Z Metadata: read
+futures	Set up job	2026-12-05T17:55:57.7259800Z Packages: read
+futures	Set up job	2026-12-05T17:55:57.7260803Z ##[endgroup]
+futures	Set up job	2026-12-05T17:55:57.7262862Z Secret source: Actions
+futures	Set up job	2026-12-05T17:55:57.7264054Z Cache mode: write
+futures	Set up job	2026-12-05T17:55:57.7265348Z Prepare workflow directory
+futures	Set up job	2026-12-05T17:55:57.7590338Z Prepare all required actions
+futures	Set up job	2026-12-05T17:55:57.7658794Z Getting action download info
+futures	Set up job	2026-12-05T17:55:57.9891369Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+futures	Set up job	2026-12-05T17:55:58.0869666Z Download action repository 'dtolnay/rust-toolchain@1.85.1' (SHA:33280e014b87ec2afd73c872fdd38a9ebebf4df9)
+futures	Set up job	2026-12-05T17:55:58.1701061Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+futures	Set up job	2026-12-05T17:55:58.4376375Z Complete job name: futures
+futures	Run actions/checkout@v4	﻿2026-12-05T17:55:58.5279676Z ##[group]Run actions/checkout@v4
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.5280559Z with:
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.5281038Z   repository: edidada/cs242-f19-assignments
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.5285215Z   token: ***
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.5285678Z   ssh-strict: true
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.5286116Z   ssh-user: git
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.5286568Z   persist-credentials: true
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.5287060Z   clean: true
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.5287521Z   sparse-checkout-cone-mode: true
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.5288058Z   fetch-depth: 1
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.5288497Z   fetch-tags: false
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.5288945Z   show-progress: true
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.5289395Z   lfs: false
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.5289811Z   submodules: false
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.5290268Z   set-safe-directory: true
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.5290779Z   allow-unsafe-pr-checkout: false
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.5291544Z ##[endgroup]
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.7927012Z Syncing repository: edidada/cs242-f19-assignments
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.7929686Z ##[group]Getting Git version info
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.7931243Z Working directory is '/home/runner/work/cs242-f19-assignments/cs242-f19-assignments'
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.7933182Z [command]/usr/bin/git version
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.8022179Z git version 2.56.1
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.8053868Z ##[endgroup]
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.8066850Z Temporarily overriding HOME='/home/runner/work/_temp/052cf65d-d8f6-4b86-b897-aed875b32e08' before making global git config changes
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.8069710Z Adding repository directory to the temporary git global config as a safe directory
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.8074699Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/cs242-f19-assignments/cs242-f19-assignments
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.8128730Z Deleting the contents of '/home/runner/work/cs242-f19-assignments/cs242-f19-assignments'
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.8133724Z ##[group]Initializing the repository
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.8140155Z [command]/usr/bin/git init /home/runner/work/cs242-f19-assignments/cs242-f19-assignments
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.8267562Z hint: Using 'master' as the name for the initial branch. This default branch name
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.8269301Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.8270913Z hint: to use in all of your new repositories, which will suppress this warning,
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.8272155Z hint: call:
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.8272799Z hint:
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.8273590Z hint: 	git config --global init.defaultBranch <name>
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.8274610Z hint:
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.8275788Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.8277319Z hint: 'development'. The just-created branch can be renamed via this command:
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.8278510Z hint:
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.8279217Z hint: 	git branch -m <name>
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.8280038Z hint:
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.8281059Z hint: Disable this message with "git config set advice.defaultBranchName false"
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.8282983Z Initialized empty Git repository in /home/runner/work/cs242-f19-assignments/cs242-f19-assignments/.git/
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.8286819Z [command]/usr/bin/git remote add origin https://github.com/edidada/cs242-f19-assignments
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.8333561Z ##[endgroup]
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.8334485Z ##[group]Disabling automatic garbage collection
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.8356087Z [command]/usr/bin/git config --local gc.auto 0
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.8403905Z ##[endgroup]
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.8405831Z ##[group]Setting up auth
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.8406640Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.8447052Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.8931360Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.8988407Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.9240512Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.9280401Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.9539432Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.9584710Z ##[endgroup]
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.9586411Z ##[group]Fetching the repository
+futures	Run actions/checkout@v4	2026-12-05T17:55:58.9596102Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +3d6411f75e133e6e071b1dc802f5960f2bf8e7ac:refs/remotes/origin/edidada/cs242-assign7
+futures	Run actions/checkout@v4	2026-12-05T17:56:02.5467203Z From https://github.com/edidada/cs242-f19-assignments
+futures	Run actions/checkout@v4	2026-12-05T17:56:02.5470130Z  * [new ref]         3d6411f75e133e6e071b1dc802f5960f2bf8e7ac -> origin/edidada/cs242-assign7
+futures	Run actions/checkout@v4	2026-12-05T17:56:02.5480370Z ##[endgroup]
+futures	Run actions/checkout@v4	2026-12-05T17:56:02.5481584Z ##[group]Determining the checkout info
+futures	Run actions/checkout@v4	2026-12-05T17:56:02.5483311Z ##[endgroup]
+futures	Run actions/checkout@v4	2026-12-05T17:56:02.5489585Z [command]/usr/bin/git sparse-checkout disable
+futures	Run actions/checkout@v4	2026-12-05T17:56:02.5542145Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+futures	Run actions/checkout@v4	2026-12-05T17:56:02.5577650Z ##[group]Checking out the ref
+futures	Run actions/checkout@v4	2026-12-05T17:56:02.5581849Z [command]/usr/bin/git checkout --progress --force -B edidada/cs242-assign7 refs/remotes/origin/edidada/cs242-assign7
+futures	Run actions/checkout@v4	2026-12-05T17:56:02.8950501Z Switched to a new branch 'edidada/cs242-assign7'
+futures	Run actions/checkout@v4	2026-12-05T17:56:02.8952444Z branch 'edidada/cs242-assign7' set up to track 'origin/edidada/cs242-assign7'.
+futures	Run actions/checkout@v4	2026-12-05T17:56:02.8969277Z ##[endgroup]
+futures	Run actions/checkout@v4	2026-12-05T17:56:02.9016572Z [command]/usr/bin/git log -1 --format=%H
+futures	Run actions/checkout@v4	2026-12-05T17:56:02.9047914Z 3d6411f75e133e6e071b1dc802f5960f2bf8e7ac
+futures	Run dtolnay/rust-toolchain@1.85.1	﻿2026-12-05T17:56:02.9419748Z ##[group]Run dtolnay/rust-toolchain@1.85.1
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:02.9420226Z with:
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:02.9420509Z ##[endgroup]
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:02.9586487Z ##[start-action display=Parse toolchain version;id=__dtolnay_rust-toolchain.parse]
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:02.9650886Z ##[group]Run if [[ -z $toolchain ]]; then
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:02.9651420Z ^[[36;1mif [[ -z $toolchain ]]; then^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:02.9652090Z ^[[36;1m  # GitHub does not enforce `required: true` inputs itself. https://github.com/actions/runner/issues/1070^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:02.9652787Z ^[[36;1m  echo "'toolchain' is a required input" >&2^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:02.9653196Z ^[[36;1m  exit 1^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:02.9653635Z ^[[36;1melif [[ $toolchain =~ ^stable' '[0-9]+' '(year|month|week|day)s?' 'ago$ ]]; then^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:02.9654177Z ^[[36;1m  if [[ Linux == macOS ]]; then^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:02.9654853Z ^[[36;1m    echo "toolchain=1.$((($(date -v-$(sed 's/stable \([0-9]*\) \(.\).*/\1\2/' <<< $toolchain) +%s)/60/60/24-16569)/7/6))" >> $GITHUB_OUTPUT^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:02.9655892Z ^[[36;1m  else^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:02.9656409Z ^[[36;1m    echo "toolchain=1.$((($(date --date "${toolchain#stable }" +%s)/60/60/24-16569)/7/6))" >> $GITHUB_OUTPUT^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:02.9656985Z ^[[36;1m  fi^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:02.9657390Z ^[[36;1melif [[ $toolchain =~ ^stable' 'minus' '[0-9]+' 'releases?$ ]]; then^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:02.9658077Z ^[[36;1m  echo "toolchain=1.$((($(date +%s)/60/60/24-16569)/7/6-${toolchain//[^0-9]/}))" >> $GITHUB_OUTPUT^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:02.9658649Z ^[[36;1melif [[ $toolchain =~ ^1\.[0-9]+$ ]]; then^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:02.9659294Z ^[[36;1m  echo "toolchain=1.$((i=${toolchain#1.}, c=($(date +%s)/60/60/24-16569)/7/6, i+9*i*(10*i<=c)+90*i*(100*i<=c)))" >> $GITHUB_OUTPUT^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:02.9659937Z ^[[36;1melse^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:02.9660236Z ^[[36;1m  delimiter=EOF^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:02.9660648Z ^[[36;1m  while [[ $toolchain == *$delimiter* ]]; do delimiter+=_; done^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:02.9661287Z ^[[36;1m  printf 'toolchain<<%s\n%s\n%s\n' "$delimiter" "$toolchain" "$delimiter" >> $GITHUB_OUTPUT^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:02.9661825Z ^[[36;1mfi^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:02.9898040Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:02.9898630Z env:
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:02.9898971Z   toolchain: 1.85.1
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:02.9899329Z ##[endgroup]
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0031219Z ##[end-action id=__dtolnay_rust-toolchain.parse;outcome=success;conclusion=success;duration_ms=44]
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0036251Z ##[start-action display=Set $CARGO_HOME;id=__dtolnay_rust-toolchain.__run]
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0072580Z ##[group]Run echo CARGO_HOME=${CARGO_HOME:-"$HOME/.cargo"} >> $GITHUB_ENV
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0073245Z ^[[36;1mecho CARGO_HOME=${CARGO_HOME:-"$HOME/.cargo"} >> $GITHUB_ENV^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0128815Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0129316Z ##[endgroup]
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0217822Z ##[end-action id=__dtolnay_rust-toolchain.__run;outcome=success;conclusion=success;duration_ms=18]
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0220671Z ##[start-action display=Install rustup if needed;id=__dtolnay_rust-toolchain.__run_2]
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0252303Z ##[group]Run if ! command -v rustup &>/dev/null; then
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0252829Z ^[[36;1mif ! command -v rustup &>/dev/null; then^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0253784Z ^[[36;1m  curl --proto '=https' --tlsv1.2 --retry 10 --retry-connrefused --location --silent --show-error --fail https://sh.rustup.rs | sh -s -- --default-toolchain none -y^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0254734Z ^[[36;1m  echo "$CARGO_HOME/bin" >> $GITHUB_PATH^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0255438Z ^[[36;1mfi^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0310291Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0310776Z env:
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0311105Z   CARGO_HOME: /home/runner/.cargo
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0311485Z ##[endgroup]
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0397060Z ##[end-action id=__dtolnay_rust-toolchain.__run_2;outcome=success;conclusion=success;duration_ms=17]
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0400168Z ##[start-action display=Install rustup if needed on windows;id=__dtolnay_rust-toolchain.__run_3]
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0408362Z ##[end-action id=__dtolnay_rust-toolchain.__run_3;outcome=skipped;conclusion=skipped;duration_ms=0]
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0423319Z ##[start-action display=rustup toolchain install 1.85.1;id=__dtolnay_rust-toolchain.__run_4]
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0447055Z ##[group]Run set -f  # split targets and components on commas and whitespace, without glob expansion
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0447918Z ^[[36;1mset -f  # split targets and components on commas and whitespace, without glob expansion^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0448499Z ^[[36;1mflags=()^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0448906Z ^[[36;1mfor t in ${targets//,/ }; do flags+=(--target "$t"); done^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0449461Z ^[[36;1mfor c in ${components//,/ }; do flags+=(--component "$c"); done^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0450121Z ^[[36;1mif [[ $toolchain == nightly && -n $components ]]; then flags+=(--allow-downgrade); fi^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0450696Z ^[[36;1mlog=$(mktemp)^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0451072Z ^[[36;1mtrap 'rm -f "$log"' EXIT^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0451465Z ^[[36;1mfor attempt in 1 2 3 4 5; do^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0452192Z ^[[36;1m  if rustup toolchain install "$toolchain" "${flags[@]}" --profile minimal --no-self-update --force-non-host 2>&1 | tee "$log"; then^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0452913Z ^[[36;1m    break^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0453233Z ^[[36;1m  else^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0453555Z ^[[36;1m    status=$?^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0453903Z ^[[36;1m  fi^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0454337Z ^[[36;1m  if [[ $attempt == 5 ]] || ! grep -Fq 'checksum failed for ' "$log" \^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0455282Z ^[[36;1m      || ! grep -Fq 'this is likely due to an ongoing update of the official release server' "$log"; then^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0455941Z ^[[36;1m    exit "$status"^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0456296Z ^[[36;1m  fi^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0456782Z ^[[36;1m  echo "Retrying rustup toolchain install in 30 seconds (retry $attempt of 4)" >&2^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0457433Z ^[[36;1m  sleep 30^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0457767Z ^[[36;1mdone^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0512731Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0513226Z env:
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0513564Z   CARGO_HOME: /home/runner/.cargo
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0513957Z   toolchain: 1.85.1
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0514278Z   targets: 
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0514579Z   components: 
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0514917Z   RUSTUP_PERMIT_COPY_RENAME: 1
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0515616Z ##[endgroup]
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.0988945Z info: syncing channel updates for 1.85.1-x86_64-unknown-linux-gnu
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.2043252Z info: latest update on 2025-03-18 for version 1.85.1 (4eb161250 2025-03-15)
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:03.2044090Z info: downloading 3 components
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.2458798Z 
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.2562354Z   1.85.1-x86_64-unknown-linux-gnu installed - rustc 1.85.1 (4eb161250 2025-03-15)
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.2563042Z 
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.2779121Z ##[end-action id=__dtolnay_rust-toolchain.__run_4;outcome=success;conclusion=success;duration_ms=7235]
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.2787997Z ##[start-action display=rustup default 1.85.1;id=__dtolnay_rust-toolchain.__run_5]
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.2811937Z ##[group]Run rustup default "$toolchain" --force-non-host
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.2812357Z ^[[36;1mrustup default "$toolchain" --force-non-host^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.2874693Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.2875227Z env:
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.2875448Z   CARGO_HOME: /home/runner/.cargo
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.2875723Z   toolchain: 1.85.1
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.2875942Z ##[endgroup]
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.3004239Z info: using existing install for 1.85.1-x86_64-unknown-linux-gnu
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.3011497Z info: default toolchain set to 1.85.1-x86_64-unknown-linux-gnu
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.3011826Z 
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.3112448Z   1.85.1-x86_64-unknown-linux-gnu unchanged - rustc 1.85.1 (4eb161250 2025-03-15)
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.3113044Z 
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.3131133Z ##[end-action id=__dtolnay_rust-toolchain.__run_5;outcome=success;conclusion=success;duration_ms=34]
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.3135977Z ##[start-action display=Create cachekey;id=__dtolnay_rust-toolchain.rustc-version]
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.3158374Z ##[group]Run DATE=$(rustc +"$toolchain" --version --verbose | sed -ne 's/^commit-date: \(20[0-9][0-9]\)-\([01][0-9]\)-\([0-3][0-9]\)$/\1\2\3/p')
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.3159269Z ^[[36;1mDATE=$(rustc +"$toolchain" --version --verbose | sed -ne 's/^commit-date: \(20[0-9][0-9]\)-\([01][0-9]\)-\([0-3][0-9]\)$/\1\2\3/p')^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.3159980Z ^[[36;1mHASH=$(rustc +"$toolchain" --version --verbose | sed -ne 's/^commit-hash: //p')^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.3160524Z ^[[36;1mecho "cachekey=$(echo $DATE$HASH | head -c12)" >> $GITHUB_OUTPUT^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.3219790Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.3220154Z env:
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.3220358Z   CARGO_HOME: /home/runner/.cargo
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.3220635Z   toolchain: 1.85.1
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.3220852Z ##[endgroup]
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.3646957Z ##[end-action id=__dtolnay_rust-toolchain.rustc-version;outcome=success;conclusion=success;duration_ms=51]
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.3649908Z ##[start-action display=Disable incremental compilation;id=__dtolnay_rust-toolchain.__run_6]
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.3673481Z ##[group]Run if [ -z "${CARGO_INCREMENTAL+set}" ]; then
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.3673888Z ^[[36;1mif [ -z "${CARGO_INCREMENTAL+set}" ]; then^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.3674230Z ^[[36;1m  echo CARGO_INCREMENTAL=0 >> $GITHUB_ENV^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.3674530Z ^[[36;1mfi^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.3743654Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.3744033Z env:
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.3744248Z   CARGO_HOME: /home/runner/.cargo
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.3744512Z ##[endgroup]
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.3832901Z ##[end-action id=__dtolnay_rust-toolchain.__run_6;outcome=success;conclusion=success;duration_ms=18]
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.3835372Z ##[start-action display=Enable colors in Cargo output;id=__dtolnay_rust-toolchain.__run_7]
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.3856561Z ##[group]Run if [ -z "${CARGO_TERM_COLOR+set}" ]; then
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.3856974Z ^[[36;1mif [ -z "${CARGO_TERM_COLOR+set}" ]; then^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.3857323Z ^[[36;1m  echo CARGO_TERM_COLOR=always >> $GITHUB_ENV^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.3857627Z ^[[36;1mfi^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.3916112Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.3916483Z env:
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.3916688Z   CARGO_HOME: /home/runner/.cargo
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.3916956Z   CARGO_INCREMENTAL: 0
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.3917174Z ##[endgroup]
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.4003021Z ##[end-action id=__dtolnay_rust-toolchain.__run_7;outcome=success;conclusion=success;duration_ms=16]
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.4006732Z ##[start-action display=Enable Cargo sparse registry;id=__dtolnay_rust-toolchain.__run_8]
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.4049324Z ##[group]Run # implemented in 1.66, stabilized in 1.68, made default in 1.70
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.4049864Z ^[[36;1m# implemented in 1.66, stabilized in 1.68, made default in 1.70^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.4050607Z ^[[36;1mif [ -z "${CARGO_REGISTRIES_CRATES_IO_PROTOCOL+set}" -o -f "/home/runner/work/_temp"/.implicit_cargo_registries_crates_io_protocol ]; then^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.4051393Z ^[[36;1m  if rustc +"$toolchain" --version --verbose | grep -q '^release: 1\.6[89]\.'; then^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.4051997Z ^[[36;1m    touch "/home/runner/work/_temp"/.implicit_cargo_registries_crates_io_protocol || true^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.4052555Z ^[[36;1m    echo CARGO_REGISTRIES_CRATES_IO_PROTOCOL=sparse >> $GITHUB_ENV^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.4053085Z ^[[36;1m  elif rustc +"$toolchain" --version --verbose | grep -q '^release: 1\.6[67]\.'; then^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.4053678Z ^[[36;1m    touch "/home/runner/work/_temp"/.implicit_cargo_registries_crates_io_protocol || true^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.4054203Z ^[[36;1m    echo CARGO_REGISTRIES_CRATES_IO_PROTOCOL=git >> $GITHUB_ENV^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.4054560Z ^[[36;1m  fi^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.4054757Z ^[[36;1mfi^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.4111879Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.4112536Z env:
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.4112741Z   CARGO_HOME: /home/runner/.cargo
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.4113012Z   CARGO_INCREMENTAL: 0
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.4113237Z   CARGO_TERM_COLOR: always
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.4113467Z   toolchain: 1.85.1
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.4113671Z ##[endgroup]
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.4503710Z ##[end-action id=__dtolnay_rust-toolchain.__run_8;outcome=success;conclusion=success;duration_ms=49]
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.4508377Z ##[start-action display=Work around spurious network errors in curl 8.0;id=__dtolnay_rust-toolchain.__run_9]
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.4530818Z ##[group]Run # https://rust-lang.zulipchat.com/#narrow/stream/246057-t-cargo/topic/timeout.20investigation
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.4531622Z ^[[36;1m# https://rust-lang.zulipchat.com/#narrow/stream/246057-t-cargo/topic/timeout.20investigation^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.4532287Z ^[[36;1mif rustc +"$toolchain" --version --verbose | grep -q '^release: 1\.7[01]\.'; then^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.4532802Z ^[[36;1m  echo CARGO_HTTP_MULTIPLEXING=false >> $GITHUB_ENV^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.4533133Z ^[[36;1mfi^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.4597425Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.4598001Z env:
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.4598226Z   CARGO_HOME: /home/runner/.cargo
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.4598495Z   CARGO_INCREMENTAL: 0
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.4598718Z   CARGO_TERM_COLOR: always
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.4598947Z   toolchain: 1.85.1
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.4599152Z ##[endgroup]
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.4840414Z ##[end-action id=__dtolnay_rust-toolchain.__run_9;outcome=success;conclusion=success;duration_ms=33]
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.4845591Z ##[start-action display=rustc +1.85.1 --version --verbose;id=__dtolnay_rust-toolchain.__run_10]
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.4866563Z ##[group]Run rustc +"$toolchain" --version --verbose
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.4866948Z ^[[36;1mrustc +"$toolchain" --version --verbose^[[0m
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.4928980Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.4929365Z env:
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.4929580Z   CARGO_HOME: /home/runner/.cargo
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.4929847Z   CARGO_INCREMENTAL: 0
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.4930076Z   CARGO_TERM_COLOR: always
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.4930306Z   toolchain: 1.85.1
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.4930510Z ##[endgroup]
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.5137070Z rustc 1.85.1 (4eb161250 2025-03-15)
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.5137478Z binary: rustc
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.5137775Z commit-hash: 4eb161250e340c8f48f66e2b929ef4a5bed7c181
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.5138131Z commit-date: 2025-03-15
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.5138394Z host: x86_64-unknown-linux-gnu
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.5138792Z release: 1.85.1
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.5139217Z LLVM version: 19.1.7
+futures	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T17:56:10.5162124Z ##[end-action id=__dtolnay_rust-toolchain.__run_10;outcome=success;conclusion=success;duration_ms=31]
+futures	Run mkdir -p results/assign7	﻿2026-12-05T17:56:10.5222167Z ##[group]Run mkdir -p results/assign7
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:10.5222536Z ^[[36;1mmkdir -p results/assign7^[[0m
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:10.5222948Z ^[[36;1mcp validation/assign7/independent.rs assign7/tests/independent.rs^[[0m
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:10.5223663Z ^[[36;1mtimeout 180 cargo test --locked --manifest-path assign7/Cargo.toml -- --nocapture 2>&1 | tee results/assign7/test.log^[[0m
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:10.5283225Z shell: /usr/bin/bash -e {0}
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:10.5283501Z env:
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:10.5283709Z   CARGO_HOME: /home/runner/.cargo
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:10.5283977Z   CARGO_INCREMENTAL: 0
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:10.5284213Z   CARGO_TERM_COLOR: always
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:10.5284447Z ##[endgroup]
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:10.5569487Z ^[[1m^[[33mwarning^[[0m^[[1m:^[[0m no edition set: defaulting to the 2015 edition while the latest is 2024
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:10.5804166Z ^[[1m^[[32m    Updating^[[0m crates.io index
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:10.8865624Z ^[[1m^[[32m Downloading^[[0m crates ...
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:11.0255437Z ^[[1m^[[32m  Downloaded^[[0m take_mut v0.2.2
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:11.0298421Z ^[[1m^[[32m  Downloaded^[[0m remove_dir_all v0.5.1
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:11.0310520Z ^[[1m^[[32m  Downloaded^[[0m cfg-if v0.1.5
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:11.0324707Z ^[[1m^[[32m  Downloaded^[[0m rand_core v0.3.0
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:11.0341838Z ^[[1m^[[32m  Downloaded^[[0m rand_core v0.2.2
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:11.0358747Z ^[[1m^[[32m  Downloaded^[[0m tempfile v3.0.4
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:11.0381635Z ^[[1m^[[32m  Downloaded^[[0m rand v0.5.5
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:11.0462137Z ^[[1m^[[32m  Downloaded^[[0m libc v0.2.43
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:11.0829305Z ^[[1m^[[32m   Compiling^[[0m rand_core v0.3.0
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:11.0830219Z ^[[1m^[[32m   Compiling^[[0m libc v0.2.43
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:11.0831144Z ^[[1m^[[32m   Compiling^[[0m cfg-if v0.1.5
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:11.0832067Z ^[[1m^[[32m   Compiling^[[0m remove_dir_all v0.5.1
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:11.1099685Z ^[[1m^[[32m   Compiling^[[0m take_mut v0.2.2
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:11.1819844Z ^[[1m^[[32m   Compiling^[[0m rand_core v0.2.2
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:11.3133022Z ^[[1m^[[32m   Compiling^[[0m rand v0.5.5
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:11.7976897Z ^[[1m^[[32m   Compiling^[[0m tempfile v3.0.4
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:11.9166928Z ^[[1m^[[32m   Compiling^[[0m assign7 v0.1.0 (/home/runner/work/cs242-f19-assignments/cs242-f19-assignments/assign7)
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.8868455Z ^[[1m^[[32m    Finished^[[0m `test` profile [unoptimized + debuginfo] target(s) in 2.33s
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.8910890Z ^[[1m^[[32m     Running^[[0m unittests src/lib.rs (assign7/target/debug/deps/lib-f083651cfd193cf2)
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.8925532Z 
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.8925730Z running 0 tests
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.8926079Z 
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.8926764Z test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.8927641Z 
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.8929284Z ^[[1m^[[32m     Running^[[0m tests/asyncio_test.rs (assign7/target/debug/deps/asyncio_test-b20bd80b4c5f1b2b)
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.8942444Z 
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.8942682Z running 4 tests
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.8964719Z test test_asyncio ... ok
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.8965742Z test test_asyncio2 ... ok
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.8966044Z test test_poll_asyncio ... ok
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.8972233Z test test_asyncio3 ... ok
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.8972518Z 
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.8972948Z test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.8973459Z 
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.8975549Z ^[[1m^[[32m     Running^[[0m tests/executors_test.rs (assign7/target/debug/deps/executors_test-d5f2c8b8c632cdd4)
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.8988689Z 
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.8988824Z running 14 tests
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9001357Z test arc_multithread_test ... ok
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9001899Z test arc_multithread_test4 ... ok
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9002351Z test arc_multithread_test2 ... ok
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9002994Z test arc_singlethread_test ... ok
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9004187Z test arc_singlethread_test2 ... ok
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9005188Z test arc_singlethread_test3 ... ok
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9006038Z test arc_multithread_test3 ... ok
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9006844Z test arc_singlethread_test4 ... ok
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9008182Z test blocking ... ok
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9009120Z test multithread2a ... ok
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9009521Z test singlethread ... ok
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9009938Z test singlethread2 ... ok
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9011924Z test multithread2b ... ok
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9016210Z test multithread ... ok
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9016487Z 
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9016912Z test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9017520Z 
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9018200Z ^[[1m^[[32m     Running^[[0m tests/futures_test.rs (assign7/target/debug/deps/futures_test-9d5cf1184c90c3c5)
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9028605Z 
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9028802Z running 7 tests
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9032992Z test test_and_then ... ok
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9034120Z test test_and_then_2 ... ok
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9034400Z test test_both ... ok
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9034622Z test test_join ... ok
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9034836Z test test_both_2 ... ok
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9035600Z test test_join2 ... ok
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9038335Z test test_join3 ... ok
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9038501Z 
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9038792Z test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9039669Z 
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9040366Z ^[[1m^[[32m     Running^[[0m tests/independent.rs (assign7/target/debug/deps/independent-8c7aa5ced80b51db)
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9051719Z 
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9051875Z running 5 tests
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9059148Z test chained_closure_once ... ok
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9066975Z test all_join_completion_orders ... ok
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9073540Z test worker_pool_parallelism ... ok
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9074388Z test file_error_and_counter_threads ... ok
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9078819Z test cooperative_fairness_and_spawn_poll ... ok
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9079209Z 
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9079690Z test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9080297Z 
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9080893Z ^[[1m^[[32m     Running^[[0m tests/usecount_tests.rs (assign7/target/debug/deps/usecount_tests-4387d10d98463185)
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9092181Z 
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9092323Z running 2 tests
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9095485Z test usecount_basic ... ok
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9095942Z test usecount_future ... ok
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9096214Z 
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9096634Z test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9097233Z 
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9098139Z ^[[1m^[[32m   Doc-tests^[[0m lib
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9330880Z 
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9331171Z running 0 tests
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9333015Z 
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9333492Z test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+futures	Run mkdir -p results/assign7	2026-12-05T17:56:12.9334102Z 
+futures	Run actions/upload-artifact@v4	﻿2026-12-05T17:56:12.9447253Z ##[group]Run actions/upload-artifact@v4
+futures	Run actions/upload-artifact@v4	2026-12-05T17:56:12.9447570Z with:
+futures	Run actions/upload-artifact@v4	2026-12-05T17:56:12.9447777Z   name: assign7-results
+futures	Run actions/upload-artifact@v4	2026-12-05T17:56:12.9448016Z   path: results/assign7/
+futures	Run actions/upload-artifact@v4	2026-12-05T17:56:12.9448252Z   if-no-files-found: warn
+futures	Run actions/upload-artifact@v4	2026-12-05T17:56:12.9448487Z   compression-level: 6
+futures	Run actions/upload-artifact@v4	2026-12-05T17:56:12.9448713Z   overwrite: false
+futures	Run actions/upload-artifact@v4	2026-12-05T17:56:12.9448928Z   include-hidden-files: false
+futures	Run actions/upload-artifact@v4	2026-12-05T17:56:12.9449157Z env:
+futures	Run actions/upload-artifact@v4	2026-12-05T17:56:12.9449360Z   CARGO_HOME: /home/runner/.cargo
+futures	Run actions/upload-artifact@v4	2026-12-05T17:56:12.9449610Z   CARGO_INCREMENTAL: 0
+futures	Run actions/upload-artifact@v4	2026-12-05T17:56:12.9449825Z   CARGO_TERM_COLOR: always
+futures	Run actions/upload-artifact@v4	2026-12-05T17:56:12.9450042Z ##[endgroup]
+futures	Run actions/upload-artifact@v4	2026-12-05T17:56:13.1196607Z (node:2489) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+futures	Run actions/upload-artifact@v4	2026-12-05T17:56:13.1198039Z (Use `node --trace-deprecation ...` to show where the warning was created)
+futures	Run actions/upload-artifact@v4	2026-12-05T17:56:13.1316077Z With the provided path, there will be 1 file uploaded
+futures	Run actions/upload-artifact@v4	2026-12-05T17:56:13.1323195Z Artifact name is valid!
+futures	Run actions/upload-artifact@v4	2026-12-05T17:56:13.1323744Z Root directory input is valid!
+futures	Run actions/upload-artifact@v4	2026-12-05T17:56:13.3398684Z Beginning upload of artifact content to blob storage
+futures	Run actions/upload-artifact@v4	2026-12-05T17:56:13.3609531Z (node:2489) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+futures	Run actions/upload-artifact@v4	2026-12-05T17:56:13.3900025Z Uploaded bytes 994
+futures	Run actions/upload-artifact@v4	2026-12-05T17:56:13.4079552Z Finished uploading artifact content to blob storage!
+futures	Run actions/upload-artifact@v4	2026-12-05T17:56:13.4080729Z SHA256 digest of uploaded artifact zip is 5880bc8f6f00cebf12a2e4f9de8d3b36fce50d5486cdea9e040f777ace938186
+futures	Run actions/upload-artifact@v4	2026-12-05T17:56:13.4082828Z Finalizing artifact upload
+futures	Run actions/upload-artifact@v4	2026-12-05T17:56:13.7154507Z Artifact assign7-results.zip successfully finalized. Artifact ID 15945701883
+futures	Run actions/upload-artifact@v4	2026-12-05T17:56:13.7156000Z Artifact assign7-results has been successfully uploaded! Final size is 994 bytes. Artifact ID is 15945701883
+futures	Run actions/upload-artifact@v4	2026-12-05T17:56:13.7157593Z Artifact download URL: https://github.com/edidada/cs242-f19-assignments/actions/runs/47550680496/artifacts/15945701883
+futures	Post Run actions/checkout@v4	﻿2026-12-05T17:56:13.7354438Z Post job cleanup.
+futures	Post Run actions/checkout@v4	2026-12-05T17:56:13.8314217Z [command]/usr/bin/git version
+futures	Post Run actions/checkout@v4	2026-12-05T17:56:13.8360403Z git version 2.56.1
+futures	Post Run actions/checkout@v4	2026-12-05T17:56:13.8404536Z Temporarily overriding HOME='/home/runner/work/_temp/d8e1d2df-eacf-447b-9541-207171399e05' before making global git config changes
+futures	Post Run actions/checkout@v4	2026-12-05T17:56:13.8406534Z Adding repository directory to the temporary git global config as a safe directory
+futures	Post Run actions/checkout@v4	2026-12-05T17:56:13.8410466Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/cs242-f19-assignments/cs242-f19-assignments
+futures	Post Run actions/checkout@v4	2026-12-05T17:56:13.8452823Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+futures	Post Run actions/checkout@v4	2026-12-05T17:56:13.8490887Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+futures	Post Run actions/checkout@v4	2026-12-05T17:56:13.8803419Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+futures	Post Run actions/checkout@v4	2026-12-05T17:56:13.8831108Z http.https://github.com/.extraheader
+futures	Post Run actions/checkout@v4	2026-12-05T17:56:13.8857603Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+futures	Post Run actions/checkout@v4	2026-12-05T17:56:13.8897300Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+futures	Post Run actions/checkout@v4	2026-12-05T17:56:13.9207064Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+futures	Post Run actions/checkout@v4	2026-12-05T17:56:13.9279495Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+futures	Complete job	﻿2026-12-05T17:56:13.9746815Z Cleaning up orphan processes
+futures	Complete job	2026-12-05T17:56:14.0128654Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

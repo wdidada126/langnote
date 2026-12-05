@@ -1,0 +1,616 @@
+wasm	Set up job	﻿2026-12-05T17:53:40.3841302Z Current runner version: '2.338.2'
+wasm	Set up job	2026-12-05T17:53:40.3866321Z ##[group]Runner Image Provisioner
+wasm	Set up job	2026-12-05T17:53:40.3867306Z Hosted Compute Agent
+wasm	Set up job	2026-12-05T17:53:40.3867881Z Version: 20261111.635
+wasm	Set up job	2026-12-05T17:53:40.3868833Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+wasm	Set up job	2026-12-05T17:53:40.3869572Z Build Date: 2026-11-11T01:49:01Z
+wasm	Set up job	2026-12-05T17:53:40.3870280Z Worker ID: {76cfdaa4-8f76-4fb0-999d-7bcc9475c8ea}
+wasm	Set up job	2026-12-05T17:53:40.3870990Z Region: westus2
+wasm	Set up job	2026-12-05T17:53:40.3871544Z Cloud: Azure
+wasm	Set up job	2026-12-05T17:53:40.3872096Z ##[endgroup]
+wasm	Set up job	2026-12-05T17:53:40.3873432Z ##[group]Operating System
+wasm	Set up job	2026-12-05T17:53:40.3874096Z Ubuntu
+wasm	Set up job	2026-12-05T17:53:40.3874611Z 22.04.5
+wasm	Set up job	2026-12-05T17:53:40.3875125Z LTS
+wasm	Set up job	2026-12-05T17:53:40.3875651Z ##[endgroup]
+wasm	Set up job	2026-12-05T17:53:40.3876202Z ##[group]Runner Image
+wasm	Set up job	2026-12-05T17:53:40.3876768Z Image: ubuntu-22.04
+wasm	Set up job	2026-12-05T17:53:40.3877353Z Version: 20261129.378.1
+wasm	Set up job	2026-12-05T17:53:40.3878523Z Included Software: https://github.com/actions/runner-images/blob/ubuntu22/20261129.378/images/ubuntu/Ubuntu2204-Readme.md
+wasm	Set up job	2026-12-05T17:53:40.3880259Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu22%2F20261129.378
+wasm	Set up job	2026-12-05T17:53:40.3881182Z ##[endgroup]
+wasm	Set up job	2026-12-05T17:53:40.3882412Z ##[group]GITHUB_TOKEN Permissions
+wasm	Set up job	2026-12-05T17:53:40.3884997Z Contents: read
+wasm	Set up job	2026-12-05T17:53:40.3885688Z Metadata: read
+wasm	Set up job	2026-12-05T17:53:40.3886247Z Packages: read
+wasm	Set up job	2026-12-05T17:53:40.3886849Z ##[endgroup]
+wasm	Set up job	2026-12-05T17:53:40.3889118Z Secret source: Actions
+wasm	Set up job	2026-12-05T17:53:40.3890039Z Cache mode: write
+wasm	Set up job	2026-12-05T17:53:40.3890736Z Prepare workflow directory
+wasm	Set up job	2026-12-05T17:53:40.4197365Z Prepare all required actions
+wasm	Set up job	2026-12-05T17:53:40.4265215Z Getting action download info
+wasm	Set up job	2026-12-05T17:53:42.8293511Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+wasm	Set up job	2026-12-05T17:53:42.9047452Z Download action repository 'actions/setup-node@v4' (SHA:49933ea5288caeca8642d1e84afbd3f7d6820020)
+wasm	Set up job	2026-12-05T17:53:43.0245431Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+wasm	Set up job	2026-12-05T17:53:43.2991675Z Complete job name: wasm
+wasm	Run actions/checkout@v4	﻿2026-12-05T17:53:43.4033937Z ##[group]Run actions/checkout@v4
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.4035604Z with:
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.4036729Z   repository: edidada/cs242-f19-assignments
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.4047350Z   token: ***
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.4048590Z   ssh-strict: true
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.4049685Z   ssh-user: git
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.4050847Z   persist-credentials: true
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.4052021Z   clean: true
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.4053113Z   sparse-checkout-cone-mode: true
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.4054406Z   fetch-depth: 1
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.4055438Z   fetch-tags: false
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.4056579Z   show-progress: true
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.4057660Z   lfs: false
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.4058752Z   submodules: false
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.4059942Z   set-safe-directory: true
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.4061171Z   allow-unsafe-pr-checkout: false
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.4062700Z ##[endgroup]
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.6441616Z Syncing repository: edidada/cs242-f19-assignments
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.6446664Z ##[group]Getting Git version info
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.6449507Z Working directory is '/home/runner/work/cs242-f19-assignments/cs242-f19-assignments'
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.6453746Z [command]/usr/bin/git version
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.6456931Z git version 2.56.1
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.6479283Z ##[endgroup]
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.6490517Z Temporarily overriding HOME='/home/runner/work/_temp/c08c043a-1901-4168-b557-6555d958fd02' before making global git config changes
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.6495023Z Adding repository directory to the temporary git global config as a safe directory
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.6499201Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/cs242-f19-assignments/cs242-f19-assignments
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.6546328Z Deleting the contents of '/home/runner/work/cs242-f19-assignments/cs242-f19-assignments'
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.6550679Z ##[group]Initializing the repository
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.6553420Z [command]/usr/bin/git init /home/runner/work/cs242-f19-assignments/cs242-f19-assignments
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.6639303Z hint: Using 'master' as the name for the initial branch. This default branch name
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.6644719Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.6648544Z hint: to use in all of your new repositories, which will suppress this warning,
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.6651424Z hint: call:
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.6654079Z hint:
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.6655762Z hint: 	git config --global init.defaultBranch <name>
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.6657197Z hint:
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.6658806Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.6661211Z hint: 'development'. The just-created branch can be renamed via this command:
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.6663171Z hint:
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.6664223Z hint: 	git branch -m <name>
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.6665395Z hint:
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.6666861Z hint: Disable this message with "git config set advice.defaultBranchName false"
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.6670173Z Initialized empty Git repository in /home/runner/work/cs242-f19-assignments/cs242-f19-assignments/.git/
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.6675747Z [command]/usr/bin/git remote add origin https://github.com/edidada/cs242-f19-assignments
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.6710900Z ##[endgroup]
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.6713004Z ##[group]Disabling automatic garbage collection
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.6715175Z [command]/usr/bin/git config --local gc.auto 0
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.6753978Z ##[endgroup]
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.6756266Z ##[group]Setting up auth
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.6761729Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.6829045Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.7391891Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.7429777Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.7634534Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.7669526Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.7864423Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.7934486Z ##[endgroup]
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.7937178Z ##[group]Fetching the repository
+wasm	Run actions/checkout@v4	2026-12-05T17:53:43.7946776Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +5ee8c2166ab389a788845625c80219b58ab0bb8c:refs/remotes/origin/edidada/cs242-assign5
+wasm	Run actions/checkout@v4	2026-12-05T17:53:47.8093707Z From https://github.com/edidada/cs242-f19-assignments
+wasm	Run actions/checkout@v4	2026-12-05T17:53:47.8094853Z  * [new ref]         5ee8c2166ab389a788845625c80219b58ab0bb8c -> origin/edidada/cs242-assign5
+wasm	Run actions/checkout@v4	2026-12-05T17:53:47.8103771Z ##[endgroup]
+wasm	Run actions/checkout@v4	2026-12-05T17:53:47.8104517Z ##[group]Determining the checkout info
+wasm	Run actions/checkout@v4	2026-12-05T17:53:47.8106443Z ##[endgroup]
+wasm	Run actions/checkout@v4	2026-12-05T17:53:47.8112211Z [command]/usr/bin/git sparse-checkout disable
+wasm	Run actions/checkout@v4	2026-12-05T17:53:47.8163457Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+wasm	Run actions/checkout@v4	2026-12-05T17:53:47.8195328Z ##[group]Checking out the ref
+wasm	Run actions/checkout@v4	2026-12-05T17:53:47.8200773Z [command]/usr/bin/git checkout --progress --force -B edidada/cs242-assign5 refs/remotes/origin/edidada/cs242-assign5
+wasm	Run actions/checkout@v4	2026-12-05T17:53:48.2028870Z Switched to a new branch 'edidada/cs242-assign5'
+wasm	Run actions/checkout@v4	2026-12-05T17:53:48.2029977Z branch 'edidada/cs242-assign5' set up to track 'origin/edidada/cs242-assign5'.
+wasm	Run actions/checkout@v4	2026-12-05T17:53:48.2039341Z ##[endgroup]
+wasm	Run actions/checkout@v4	2026-12-05T17:53:48.2078570Z [command]/usr/bin/git log -1 --format=%H
+wasm	Run actions/checkout@v4	2026-12-05T17:53:48.2102161Z 5ee8c2166ab389a788845625c80219b58ab0bb8c
+wasm	Run actions/setup-node@v4	﻿2026-12-05T17:53:48.2379737Z ##[group]Run actions/setup-node@v4
+wasm	Run actions/setup-node@v4	2026-12-05T17:53:48.2380254Z with:
+wasm	Run actions/setup-node@v4	2026-12-05T17:53:48.2380617Z   node-version: 20
+wasm	Run actions/setup-node@v4	2026-12-05T17:53:48.2381031Z   always-auth: false
+wasm	Run actions/setup-node@v4	2026-12-05T17:53:48.2381403Z   check-latest: false
+wasm	Run actions/setup-node@v4	2026-12-05T17:53:48.2384228Z   token: ***
+wasm	Run actions/setup-node@v4	2026-12-05T17:53:48.2384593Z ##[endgroup]
+wasm	Run actions/setup-node@v4	2026-12-05T17:53:48.4044606Z Attempting to download 20...
+wasm	Run actions/setup-node@v4	2026-12-05T17:53:48.4237040Z (node:2101) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+wasm	Run actions/setup-node@v4	2026-12-05T17:53:48.4238021Z (Use `node --trace-deprecation ...` to show where the warning was created)
+wasm	Run actions/setup-node@v4	2026-12-05T17:53:48.8809957Z Acquiring 20.20.2 - x64 from https://github.com/actions/node-versions/releases/download/20.20.2-23521894959/node-20.20.2-linux-x64.tar.gz
+wasm	Run actions/setup-node@v4	2026-12-05T17:53:49.2290055Z Extracting ...
+wasm	Run actions/setup-node@v4	2026-12-05T17:53:49.2393874Z [command]/usr/bin/tar xz --strip 1 --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/b3953c43-b22e-453b-b35b-7fc737b78b76 -f /home/runner/work/_temp/bc1c8571-5be0-477c-a3b0-62b375f38679
+wasm	Run actions/setup-node@v4	2026-12-05T17:53:50.3096389Z Adding to the cache ...
+wasm	Run actions/setup-node@v4	2026-12-05T17:53:52.1446338Z ##[group]Environment details
+wasm	Run actions/setup-node@v4	2026-12-05T17:53:52.3788913Z node: v20.20.2
+wasm	Run actions/setup-node@v4	2026-12-05T17:53:52.3789734Z npm: 10.8.2
+wasm	Run actions/setup-node@v4	2026-12-05T17:53:52.3790193Z yarn: 1.22.22
+wasm	Run actions/setup-node@v4	2026-12-05T17:53:52.3790920Z ##[endgroup]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	﻿2026-12-05T17:53:52.3938984Z ##[group]Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:53:52.3939889Z ^[[36;1msudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science^[[0m
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:53:52.4185160Z shell: /usr/bin/bash -e {0}
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:53:52.4185657Z ##[endgroup]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:53:52.5214880Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:53:52.5699004Z Get:6 https://packages.microsoft.com/ubuntu/22.04/prod jammy InRelease [3632 B]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:53:52.5808525Z Hit:2 http://azure.archive.ubuntu.com/ubuntu jammy InRelease
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:53:52.5823151Z Get:3 http://azure.archive.ubuntu.com/ubuntu jammy-updates InRelease [128 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:53:52.5868707Z Get:4 http://azure.archive.ubuntu.com/ubuntu jammy-backports InRelease [127 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:53:52.5907379Z Get:5 http://azure.archive.ubuntu.com/ubuntu jammy-security InRelease [129 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:53:52.6299919Z Get:7 https://packages.microsoft.com/ubuntu/22.04/prod jammy/main arm64 Packages [909 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:53:52.6651563Z Get:8 https://packages.microsoft.com/ubuntu/22.04/prod jammy/main amd64 Packages [1199 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:53:52.7985840Z Get:9 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 Packages [4071 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:53:52.8300334Z Get:10 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main Translation-en [594 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:53:52.8316200Z Get:11 http://azure.archive.ubuntu.com/ubuntu jammy-updates/restricted amd64 Packages [7025 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:53:52.8667998Z Get:12 http://azure.archive.ubuntu.com/ubuntu jammy-updates/restricted Translation-en [1345 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:53:52.8760540Z Get:13 http://azure.archive.ubuntu.com/ubuntu jammy-updates/universe amd64 Packages [1307 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:53:52.8815847Z Get:14 http://azure.archive.ubuntu.com/ubuntu jammy-updates/universe Translation-en [329 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:53:52.8849868Z Get:15 http://azure.archive.ubuntu.com/ubuntu jammy-updates/multiverse amd64 Packages [95.0 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:53:52.8859604Z Get:16 http://azure.archive.ubuntu.com/ubuntu jammy-updates/multiverse Translation-en [16.8 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:53:52.9642716Z Get:17 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 Packages [3784 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:53:52.9836181Z Get:18 http://azure.archive.ubuntu.com/ubuntu jammy-security/main Translation-en [526 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:53:53.0262168Z Get:19 http://azure.archive.ubuntu.com/ubuntu jammy-security/restricted amd64 Packages [6739 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:53:53.0563251Z Get:20 http://azure.archive.ubuntu.com/ubuntu jammy-security/restricted Translation-en [1289 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:53:53.0624335Z Get:21 http://azure.archive.ubuntu.com/ubuntu jammy-security/universe amd64 Packages [1075 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:53:53.0679769Z Get:22 http://azure.archive.ubuntu.com/ubuntu jammy-security/universe Translation-en [242 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:53:53.0694704Z Get:23 http://azure.archive.ubuntu.com/ubuntu jammy-security/multiverse amd64 Packages [88.5 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:53:53.0709926Z Get:24 http://azure.archive.ubuntu.com/ubuntu jammy-security/multiverse Translation-en [13.9 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:00.1036413Z Fetched 31.0 MB in 4s (8421 kB/s)
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:01.9967478Z Reading package lists...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.0648632Z Reading package lists...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.4580543Z Building dependency tree...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.4590544Z Reading state information...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.6824607Z The following additional packages will be installed:
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.6826121Z   dvisvgm fonts-droid-fallback fonts-gfs-baskerville fonts-gfs-porson
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.6827209Z   fonts-lmodern fonts-noto-mono fonts-texgyre fonts-urw-base35
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.6828425Z   libapache-pom-java libcommons-logging-java libcommons-parent-java
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.6829750Z   libfontbox-java libgs9 libgs9-common libidn12 libijs-0.35 libjbig2dec0
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.6831143Z   libkpathsea6 libpdfbox-java libptexenc1 libsynctex2 libteckit0 libtexlua53
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.6835515Z   libtexluajit2 libwoff1 libzzip-0-13 lmodern poppler-data preview-latex-style
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.6837638Z   t1utils tex-gyre texlive-base texlive-binaries texlive-fonts-recommended
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.6839498Z   texlive-lang-greek texlive-latex-base texlive-latex-recommended
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.6841024Z   texlive-pictures texlive-plain-generic tipa xfonts-encodings xfonts-utils
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.6845979Z Suggested packages:
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.6846851Z   fonts-noto fonts-freefont-otf | fonts-freefont-ttf libavalon-framework-java
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.6847610Z   libcommons-logging-java-doc libexcalibur-logkit-java liblog4j1.2-java
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.6848531Z   poppler-utils ghostscript fonts-japanese-mincho | fonts-ipafont-mincho
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.6849172Z   fonts-japanese-gothic | fonts-ipafont-gothic fonts-arphic-ukai
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.6849800Z   fonts-arphic-uming fonts-nanum gv | postscript-viewer perl-tk xpdf
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.6850615Z   | pdf-viewer xzdec texlive-fonts-recommended-doc texlive-latex-base-doc
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.6851252Z   icc-profiles libfile-which-perl libspreadsheet-parseexcel-perl
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.6851921Z   texlive-latex-extra-doc texlive-latex-recommended-doc texlive-luatex
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.6852546Z   texlive-pstricks dot2tex prerex texlive-pictures-doc vprerex
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.6853182Z   default-jre-headless texlive-science-doc tipa-doc
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.7140882Z The following NEW packages will be installed:
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.7142055Z   dvisvgm fonts-droid-fallback fonts-gfs-baskerville fonts-gfs-porson
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.7143302Z   fonts-lmodern fonts-noto-mono fonts-texgyre fonts-urw-base35
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.7144322Z   libapache-pom-java libcommons-logging-java libcommons-parent-java
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.7145416Z   libfontbox-java libgs9 libgs9-common libidn12 libijs-0.35 libjbig2dec0
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.7146575Z   libkpathsea6 libpdfbox-java libptexenc1 libsynctex2 libteckit0 libtexlua53
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.7155232Z   libtexluajit2 libwoff1 libzzip-0-13 lmodern poppler-data preview-latex-style
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.7156373Z   t1utils tex-gyre texlive-base texlive-binaries texlive-fonts-recommended
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.7157216Z   texlive-lang-greek texlive-latex-base texlive-latex-extra
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.7158045Z   texlive-latex-recommended texlive-pictures texlive-plain-generic
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.7159450Z   texlive-science tipa wabt xfonts-encodings xfonts-utils
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.7342448Z 0 upgraded, 45 newly installed, 0 to remove and 49 not upgraded.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.7343380Z Need to get 243 MB of archives.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.7344104Z After this operation, 642 MB of additional disk space will be used.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.7344916Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.7827235Z Get:2 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 fonts-droid-fallback all 1:6.0.1r16-1.1build1 [1805 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.7991622Z Get:3 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 poppler-data all 0.4.11-1 [2171 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.8164863Z Get:4 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 fonts-urw-base35 all 20200910-1 [6367 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.8603862Z Get:5 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 libgs9-common all 9.55.0~dfsg1-0ubuntu5.15 [753 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.8681451Z Get:6 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 libidn12 amd64 1.38-4ubuntu1.1 [60.5 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.8697977Z Get:7 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libijs-0.35 amd64 0.35-15build2 [16.5 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.8712037Z Get:8 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 libjbig2dec0 amd64 0.19-3ubuntu0.1 [64.8 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.8731300Z Get:9 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 libgs9 amd64 9.55.0~dfsg1-0ubuntu5.15 [5031 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.9086170Z Get:10 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 libkpathsea6 amd64 2021.20210626.59705-1ubuntu0.3 [60.6 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.9101344Z Get:11 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libwoff1 amd64 1.0.2-1build4 [45.2 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.9116386Z Get:12 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 dvisvgm amd64 2.13.1-1 [1221 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.9216757Z Get:13 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 fonts-gfs-baskerville all 1.1-6 [43.7 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.9230934Z Get:14 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 fonts-gfs-porson all 1.1-7 [33.9 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.9245554Z Get:15 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 fonts-lmodern all 2.004.5-6.1 [4532 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.9557951Z Get:16 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 fonts-noto-mono all 20201225-1build1 [397 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:02.9602269Z Get:17 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 fonts-texgyre all 20180621-3.1 [10.2 MB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:03.1214910Z Get:18 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libapache-pom-java all 18-1 [4720 B]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:03.1225720Z Get:19 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libcommons-parent-java all 43-1 [10.8 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:03.1680473Z Get:20 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libcommons-logging-java all 1.2-2 [60.3 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:03.1696599Z Get:21 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 libptexenc1 amd64 2021.20210626.59705-1ubuntu0.3 [39.1 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:03.1710657Z Get:22 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 libsynctex2 amd64 2021.20210626.59705-1ubuntu0.3 [55.8 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:03.1726545Z Get:23 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libteckit0 amd64 2.5.11+ds1-1 [421 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:03.1765874Z Get:24 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 libtexlua53 amd64 2021.20210626.59705-1ubuntu0.3 [120 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:03.1784979Z Get:25 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 libtexluajit2 amd64 2021.20210626.59705-1ubuntu0.3 [267 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:03.1812207Z Get:26 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libzzip-0-13 amd64 0.13.72+dfsg.1-1.1 [27.0 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:03.1825770Z Get:27 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 xfonts-encodings all 1:1.0.5-0ubuntu2 [578 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:03.1872018Z Get:28 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 xfonts-utils amd64 1:7.7+6build2 [94.6 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:03.1892585Z Get:29 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 lmodern all 2.004.5-6.1 [9471 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:03.2440205Z Get:30 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 preview-latex-style all 12.2-1ubuntu1 [185 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:03.2461557Z Get:31 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 t1utils amd64 1.41-4build2 [61.3 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:03.2478707Z Get:32 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 tex-gyre all 20180621-3.1 [6209 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:03.2864939Z Get:33 http://azure.archive.ubuntu.com/ubuntu jammy-updates/universe amd64 texlive-binaries amd64 2021.20210626.59705-1ubuntu0.3 [9861 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:03.4840360Z Get:34 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 texlive-base all 2021.20220204-1 [21.0 MB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:03.8308125Z Get:35 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 texlive-fonts-recommended all 2021.20220204-1 [4972 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:03.8607308Z Get:36 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 texlive-lang-greek all 2021.20220204-1 [77.8 MB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:05.6198949Z Get:37 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 texlive-latex-base all 2021.20220204-1 [1128 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:05.6761319Z Get:38 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libfontbox-java all 1:1.8.16-2 [207 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:05.6786113Z Get:39 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libpdfbox-java all 1:1.8.16-2 [5199 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:05.7099790Z Get:40 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 texlive-latex-recommended all 2021.20220204-1 [14.4 MB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:05.7934757Z Get:41 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 texlive-pictures all 2021.20220204-1 [8720 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:05.8446632Z Get:42 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 texlive-latex-extra all 2021.20220204-1 [13.9 MB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:05.9244610Z Get:43 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 texlive-plain-generic all 2021.20220204-1 [27.5 MB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:06.3245792Z Get:44 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 texlive-science all 2021.20220204-1 [3619 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:06.3465469Z Get:45 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 tipa all 2:1.3-21 [2967 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:06.3657653Z Get:46 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 wabt amd64 1.0.27-1 [1331 kB]
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:06.8208699Z Preconfiguring packages ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:06.9173096Z Fetched 243 MB in 4s (66.2 MB/s)
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:06.9429488Z Selecting previously unselected package fonts-droid-fallback.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:06.9656344Z (Reading database ... 
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:06.9657257Z (Reading database ... 5%
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:06.9657640Z (Reading database ... 10%
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:06.9658013Z (Reading database ... 15%
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:06.9658744Z (Reading database ... 20%
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:06.9659201Z (Reading database ... 25%
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:06.9659649Z (Reading database ... 30%
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:06.9659997Z (Reading database ... 35%
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:06.9660852Z (Reading database ... 40%
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:06.9661247Z (Reading database ... 45%
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:06.9661662Z (Reading database ... 50%
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:07.0971212Z (Reading database ... 55%
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:07.2603752Z (Reading database ... 60%
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:07.4000001Z (Reading database ... 65%
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:07.5526782Z (Reading database ... 70%
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:07.6699360Z (Reading database ... 75%
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:07.7567319Z (Reading database ... 80%
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:07.9532730Z (Reading database ... 85%
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:08.0706722Z (Reading database ... 90%
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:08.2257920Z (Reading database ... 95%
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:08.2259121Z (Reading database ... 100%
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:08.2259968Z (Reading database ... 263453 files and directories currently installed.)
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:08.2325763Z Preparing to unpack .../00-fonts-droid-fallback_1%3a6.0.1r16-1.1build1_all.deb ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:08.2615790Z Unpacking fonts-droid-fallback (1:6.0.1r16-1.1build1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:08.4513234Z Selecting previously unselected package poppler-data.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:08.4685261Z Preparing to unpack .../01-poppler-data_0.4.11-1_all.deb ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:08.4702655Z Unpacking poppler-data (0.4.11-1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:08.5998115Z Selecting previously unselected package fonts-urw-base35.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:08.6175802Z Preparing to unpack .../02-fonts-urw-base35_20200910-1_all.deb ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:08.6620382Z Unpacking fonts-urw-base35 (20200910-1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:09.0119925Z Selecting previously unselected package libgs9-common.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:09.0300139Z Preparing to unpack .../03-libgs9-common_9.55.0~dfsg1-0ubuntu5.15_all.deb ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:09.0316021Z Unpacking libgs9-common (9.55.0~dfsg1-0ubuntu5.15) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:09.1152358Z Selecting previously unselected package libidn12:amd64.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:09.1326517Z Preparing to unpack .../04-libidn12_1.38-4ubuntu1.1_amd64.deb ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:09.1354258Z Unpacking libidn12:amd64 (1.38-4ubuntu1.1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:09.1572556Z Selecting previously unselected package libijs-0.35:amd64.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:09.1745609Z Preparing to unpack .../05-libijs-0.35_0.35-15build2_amd64.deb ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:09.1760052Z Unpacking libijs-0.35:amd64 (0.35-15build2) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:09.1967896Z Selecting previously unselected package libjbig2dec0:amd64.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:09.2142726Z Preparing to unpack .../06-libjbig2dec0_0.19-3ubuntu0.1_amd64.deb ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:09.2155532Z Unpacking libjbig2dec0:amd64 (0.19-3ubuntu0.1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:09.2404798Z Selecting previously unselected package libgs9:amd64.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:09.2582760Z Preparing to unpack .../07-libgs9_9.55.0~dfsg1-0ubuntu5.15_amd64.deb ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:09.2595545Z Unpacking libgs9:amd64 (9.55.0~dfsg1-0ubuntu5.15) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:09.4829415Z Selecting previously unselected package libkpathsea6:amd64.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:09.5007942Z Preparing to unpack .../08-libkpathsea6_2021.20210626.59705-1ubuntu0.3_amd64.deb ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:09.5020568Z Unpacking libkpathsea6:amd64 (2021.20210626.59705-1ubuntu0.3) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:09.5226196Z Selecting previously unselected package libwoff1:amd64.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:09.5396720Z Preparing to unpack .../09-libwoff1_1.0.2-1build4_amd64.deb ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:09.5411810Z Unpacking libwoff1:amd64 (1.0.2-1build4) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:09.5627752Z Selecting previously unselected package dvisvgm.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:09.5804862Z Preparing to unpack .../10-dvisvgm_2.13.1-1_amd64.deb ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:09.5903733Z Unpacking dvisvgm (2.13.1-1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:09.6460169Z Selecting previously unselected package fonts-gfs-baskerville.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:09.6633534Z Preparing to unpack .../11-fonts-gfs-baskerville_1.1-6_all.deb ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:09.6644416Z Unpacking fonts-gfs-baskerville (1.1-6) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:09.6863680Z Selecting previously unselected package fonts-gfs-porson.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:09.7032618Z Preparing to unpack .../12-fonts-gfs-porson_1.1-7_all.deb ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:09.7042432Z Unpacking fonts-gfs-porson (1.1-7) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:09.7275590Z Selecting previously unselected package fonts-lmodern.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:09.7451173Z Preparing to unpack .../13-fonts-lmodern_2.004.5-6.1_all.deb ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:09.7464819Z Unpacking fonts-lmodern (2.004.5-6.1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:10.1161630Z Selecting previously unselected package fonts-noto-mono.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:10.1336384Z Preparing to unpack .../14-fonts-noto-mono_20201225-1build1_all.deb ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:10.1347631Z Unpacking fonts-noto-mono (20201225-1build1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:10.1880715Z Selecting previously unselected package fonts-texgyre.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:10.2053717Z Preparing to unpack .../15-fonts-texgyre_20180621-3.1_all.deb ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:10.2118141Z Unpacking fonts-texgyre (20180621-3.1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:10.9219656Z Selecting previously unselected package libapache-pom-java.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:10.9395326Z Preparing to unpack .../16-libapache-pom-java_18-1_all.deb ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:10.9409597Z Unpacking libapache-pom-java (18-1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:10.9618825Z Selecting previously unselected package libcommons-parent-java.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:10.9792019Z Preparing to unpack .../17-libcommons-parent-java_43-1_all.deb ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:10.9804826Z Unpacking libcommons-parent-java (43-1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:11.0047046Z Selecting previously unselected package libcommons-logging-java.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:11.0221530Z Preparing to unpack .../18-libcommons-logging-java_1.2-2_all.deb ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:11.0232086Z Unpacking libcommons-logging-java (1.2-2) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:11.0486410Z Selecting previously unselected package libptexenc1:amd64.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:11.0659673Z Preparing to unpack .../19-libptexenc1_2021.20210626.59705-1ubuntu0.3_amd64.deb ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:11.0881846Z Unpacking libptexenc1:amd64 (2021.20210626.59705-1ubuntu0.3) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:11.1092866Z Selecting previously unselected package libsynctex2:amd64.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:11.1263584Z Preparing to unpack .../20-libsynctex2_2021.20210626.59705-1ubuntu0.3_amd64.deb ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:11.1277130Z Unpacking libsynctex2:amd64 (2021.20210626.59705-1ubuntu0.3) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:11.1486020Z Selecting previously unselected package libteckit0:amd64.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:11.1660197Z Preparing to unpack .../21-libteckit0_2.5.11+ds1-1_amd64.deb ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:11.1671720Z Unpacking libteckit0:amd64 (2.5.11+ds1-1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:11.2087442Z Selecting previously unselected package libtexlua53:amd64.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:11.2262994Z Preparing to unpack .../22-libtexlua53_2021.20210626.59705-1ubuntu0.3_amd64.deb ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:11.2274625Z Unpacking libtexlua53:amd64 (2021.20210626.59705-1ubuntu0.3) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:11.2493930Z Selecting previously unselected package libtexluajit2:amd64.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:11.2664879Z Preparing to unpack .../23-libtexluajit2_2021.20210626.59705-1ubuntu0.3_amd64.deb ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:11.2675849Z Unpacking libtexluajit2:amd64 (2021.20210626.59705-1ubuntu0.3) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:11.2922749Z Selecting previously unselected package libzzip-0-13:amd64.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:11.3091912Z Preparing to unpack .../24-libzzip-0-13_0.13.72+dfsg.1-1.1_amd64.deb ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:11.3105864Z Unpacking libzzip-0-13:amd64 (0.13.72+dfsg.1-1.1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:11.3538081Z Selecting previously unselected package xfonts-encodings.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:11.3706253Z Preparing to unpack .../25-xfonts-encodings_1%3a1.0.5-0ubuntu2_all.deb ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:11.3719159Z Unpacking xfonts-encodings (1:1.0.5-0ubuntu2) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:11.3996867Z Selecting previously unselected package xfonts-utils.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:11.4166179Z Preparing to unpack .../26-xfonts-utils_1%3a7.7+6build2_amd64.deb ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:11.4177944Z Unpacking xfonts-utils (1:7.7+6build2) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:11.4502234Z Selecting previously unselected package lmodern.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:11.4670573Z Preparing to unpack .../27-lmodern_2.004.5-6.1_all.deb ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:11.4770616Z Unpacking lmodern (2.004.5-6.1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:12.3778368Z Selecting previously unselected package preview-latex-style.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:12.3958424Z Preparing to unpack .../28-preview-latex-style_12.2-1ubuntu1_all.deb ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:12.3970954Z Unpacking preview-latex-style (12.2-1ubuntu1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:12.4266786Z Selecting previously unselected package t1utils.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:12.4437820Z Preparing to unpack .../29-t1utils_1.41-4build2_amd64.deb ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:12.4451015Z Unpacking t1utils (1.41-4build2) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:12.4700501Z Selecting previously unselected package tex-gyre.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:12.4873655Z Preparing to unpack .../30-tex-gyre_20180621-3.1_all.deb ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:12.4973813Z Unpacking tex-gyre (20180621-3.1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:12.9399754Z Selecting previously unselected package texlive-binaries.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:12.9577031Z Preparing to unpack .../31-texlive-binaries_2021.20210626.59705-1ubuntu0.3_amd64.deb ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:12.9641996Z Unpacking texlive-binaries (2021.20210626.59705-1ubuntu0.3) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:13.2903591Z Selecting previously unselected package texlive-base.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:13.3086170Z Preparing to unpack .../32-texlive-base_2021.20220204-1_all.deb ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:13.3269550Z Unpacking texlive-base (2021.20220204-1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:14.8908633Z Selecting previously unselected package texlive-fonts-recommended.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:14.9107314Z Preparing to unpack .../33-texlive-fonts-recommended_2021.20220204-1_all.deb ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:14.9119364Z Unpacking texlive-fonts-recommended (2021.20220204-1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:15.5000416Z Selecting previously unselected package texlive-lang-greek.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:15.5197729Z Preparing to unpack .../34-texlive-lang-greek_2021.20220204-1_all.deb ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:15.5262127Z Unpacking texlive-lang-greek (2021.20220204-1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:20.2821230Z Selecting previously unselected package texlive-latex-base.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:20.3029426Z Preparing to unpack .../35-texlive-latex-base_2021.20220204-1_all.deb ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:20.3096168Z Unpacking texlive-latex-base (2021.20220204-1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:20.5498496Z Selecting previously unselected package libfontbox-java.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:20.5684548Z Preparing to unpack .../36-libfontbox-java_1%3a1.8.16-2_all.deb ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:20.5693872Z Unpacking libfontbox-java (1:1.8.16-2) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:20.6045926Z Selecting previously unselected package libpdfbox-java.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:20.6223614Z Preparing to unpack .../37-libpdfbox-java_1%3a1.8.16-2_all.deb ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:20.6234101Z Unpacking libpdfbox-java (1:1.8.16-2) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:20.9912782Z Selecting previously unselected package texlive-latex-recommended.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:21.0095126Z Preparing to unpack .../38-texlive-latex-recommended_2021.20220204-1_all.deb ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:21.0109665Z Unpacking texlive-latex-recommended (2021.20220204-1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:23.5632090Z Selecting previously unselected package texlive-pictures.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:23.5830665Z Preparing to unpack .../39-texlive-pictures_2021.20220204-1_all.deb ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:23.5843389Z Unpacking texlive-pictures (2021.20220204-1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:24.5456208Z Selecting previously unselected package texlive-latex-extra.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:24.5672067Z Preparing to unpack .../40-texlive-latex-extra_2021.20220204-1_all.deb ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:24.5683060Z Unpacking texlive-latex-extra (2021.20220204-1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:25.8374168Z Selecting previously unselected package texlive-plain-generic.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:25.8609284Z Preparing to unpack .../41-texlive-plain-generic_2021.20220204-1_all.deb ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:25.8621436Z Unpacking texlive-plain-generic (2021.20220204-1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:28.4165166Z Selecting previously unselected package texlive-science.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:28.4409098Z Preparing to unpack .../42-texlive-science_2021.20220204-1_all.deb ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:28.5764984Z Unpacking texlive-science (2021.20220204-1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.0114313Z Selecting previously unselected package tipa.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.0316516Z Preparing to unpack .../43-tipa_2%3a1.3-21_all.deb ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.0380511Z Unpacking tipa (2:1.3-21) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.2947476Z Selecting previously unselected package wabt.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.3147498Z Preparing to unpack .../44-wabt_1.0.27-1_amd64.deb ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.3159324Z Unpacking wabt (1.0.27-1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.4562730Z Setting up fonts-noto-mono (20201225-1build1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.4599351Z Setting up fonts-gfs-porson (1.1-7) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.4619295Z Setting up libwoff1:amd64 (1.0.2-1build4) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.4640804Z Setting up libtexlua53:amd64 (2021.20210626.59705-1ubuntu0.3) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.4835326Z Setting up libijs-0.35:amd64 (0.35-15build2) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.4856132Z Setting up preview-latex-style (12.2-1ubuntu1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.4899629Z Setting up libtexluajit2:amd64 (2021.20210626.59705-1ubuntu0.3) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.4920315Z Setting up libfontbox-java (1:1.8.16-2) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.4940597Z Setting up libzzip-0-13:amd64 (0.13.72+dfsg.1-1.1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.4962287Z Setting up fonts-urw-base35 (20200910-1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.5399737Z Setting up poppler-data (0.4.11-1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.5471241Z Setting up libjbig2dec0:amd64 (0.19-3ubuntu0.1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.5492855Z Setting up libteckit0:amd64 (2.5.11+ds1-1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.5513687Z Setting up libapache-pom-java (18-1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.5533021Z Setting up xfonts-encodings (1:1.0.5-0ubuntu2) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.5554993Z Setting up t1utils (1.41-4build2) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.5575380Z Setting up libidn12:amd64 (1.38-4ubuntu1.1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.5595884Z Setting up wabt (1.0.27-1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.5616408Z Setting up fonts-texgyre (20180621-3.1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.5689405Z Setting up libkpathsea6:amd64 (2021.20210626.59705-1ubuntu0.3) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.5714563Z Setting up fonts-gfs-baskerville (1.1-6) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.5737954Z Setting up fonts-lmodern (2.004.5-6.1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.5769478Z Setting up fonts-droid-fallback (1:6.0.1r16-1.1build1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.5953842Z Setting up libsynctex2:amd64 (2021.20210626.59705-1ubuntu0.3) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.5978773Z Setting up libgs9-common (9.55.0~dfsg1-0ubuntu5.15) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.5999297Z Setting up libpdfbox-java (1:1.8.16-2) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.6023306Z Setting up libgs9:amd64 (9.55.0~dfsg1-0ubuntu5.15) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.6045453Z Setting up libcommons-parent-java (43-1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.6068513Z Setting up dvisvgm (2.13.1-1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.6089024Z Setting up libcommons-logging-java (1.2-2) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.6110493Z Setting up xfonts-utils (1:7.7+6build2) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.6157767Z Setting up libptexenc1:amd64 (2021.20210626.59705-1ubuntu0.3) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.6180818Z Setting up texlive-binaries (2021.20210626.59705-1ubuntu0.3) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.6244750Z update-alternatives: using /usr/bin/xdvi-xaw to provide /usr/bin/xdvi.bin (xdvi.bin) in auto mode
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.6292546Z update-alternatives: using /usr/bin/bibtex.original to provide /usr/bin/bibtex (bibtex) in auto mode
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.6344875Z Setting up lmodern (2.004.5-6.1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.7589694Z Setting up texlive-base (2021.20220204-1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.8081825Z /usr/bin/ucfr
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.8584452Z /usr/bin/ucfr
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.9090463Z /usr/bin/ucfr
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:30.9751256Z /usr/bin/ucfr
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:31.2895834Z tl-paper: setting paper size for dvips to a4: /var/lib/texmf/dvips/config/config-paper.ps
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:31.4885044Z tl-paper: setting paper size for dvipdfmx to a4: /var/lib/texmf/dvipdfmx/dvipdfmx-paper.cfg
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:31.6849187Z tl-paper: setting paper size for xdvi to a4: /var/lib/texmf/xdvi/XDvi-paper
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:31.8817431Z tl-paper: setting paper size for pdftex to a4: /var/lib/texmf/tex/generic/tex-ini-files/pdftexconfig.tex
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:32.3742612Z Setting up tex-gyre (20180621-3.1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:32.4985680Z Setting up texlive-plain-generic (2021.20220204-1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:32.5026615Z Setting up texlive-lang-greek (2021.20220204-1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:32.5136593Z Setting up texlive-latex-base (2021.20220204-1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:32.5234366Z Setting up texlive-latex-recommended (2021.20220204-1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:32.5272898Z Setting up texlive-pictures (2021.20220204-1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:32.5325962Z Setting up texlive-fonts-recommended (2021.20220204-1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:32.5377454Z Setting up tipa (2:1.3-21) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:32.5460052Z Setting up texlive-science (2021.20220204-1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:32.5526367Z Setting up texlive-latex-extra (2021.20220204-1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:32.5603244Z Processing triggers for tex-common (6.17) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:32.7359402Z Running mktexlsr. This may take some time... done.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:33.2340883Z Running updmap-sys. This may take some time... done.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:33.2548067Z Running mktexlsr /var/lib/texmf ... done.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:33.3382498Z Building format(s) --all.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:40.0372940Z 	This may take some time... done.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:40.0446020Z Processing triggers for install-info (6.8-4build1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:40.1747108Z Processing triggers for mailcap (3.70+nmu1ubuntu1.22.04.1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:40.1992361Z Processing triggers for fontconfig (2.13.1-4.2ubuntu5) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:40.5046672Z Processing triggers for libc-bin (2.35-0ubuntu3.18) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:40.5388362Z Processing triggers for man-db (2.10.2-1) ...
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:40.5411061Z Not building database; man-db/auto-update is not 'true'.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:41.0892169Z 
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:41.0893623Z Running kernel seems to be up-to-date.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:41.0894563Z 
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:41.0894869Z No services need to be restarted.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:41.0895206Z 
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:41.0895500Z No containers need to be restarted.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:41.0895881Z 
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:41.0896232Z No user sessions are running outdated binaries.
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:41.0896637Z 
+wasm	Run sudo apt-get update && sudo apt-get install -y wabt texlive-latex-extra texlive-science	2026-12-05T17:54:41.0897067Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+wasm	Run mkdir -p results/assign5	﻿2026-12-05T17:54:42.8629320Z ##[group]Run mkdir -p results/assign5
+wasm	Run mkdir -p results/assign5	2026-12-05T17:54:42.8629914Z ^[[36;1mmkdir -p results/assign5^[[0m
+wasm	Run mkdir -p results/assign5	2026-12-05T17:54:42.8630436Z ^[[36;1mnpm install --prefix validation/assign5 --no-package-lock chai@4.2.0^[[0m
+wasm	Run mkdir -p results/assign5	2026-12-05T17:54:42.8631158Z ^[[36;1mwat2wasm assign5/program/wasm/src/mystery.wat -o results/assign5/mystery.wasm^[[0m
+wasm	Run mkdir -p results/assign5	2026-12-05T17:54:42.8631735Z ^[[36;1mwasm-validate results/assign5/mystery.wasm^[[0m
+wasm	Run mkdir -p results/assign5	2026-12-05T17:54:42.8632321Z ^[[36;1mgcc validation/assign5/oracle.c assign5/program/asm/mystery.s -o results/assign5/oracle^[[0m
+wasm	Run mkdir -p results/assign5	2026-12-05T17:54:42.8633114Z ^[[36;1mNODE_PATH="$PWD/validation/assign5/node_modules" node validation/assign5/check.js | tee results/assign5/check.log^[[0m
+wasm	Run mkdir -p results/assign5	2026-12-05T17:54:42.8673355Z shell: /usr/bin/bash -e {0}
+wasm	Run mkdir -p results/assign5	2026-12-05T17:54:42.8673772Z ##[endgroup]
+wasm	Run mkdir -p results/assign5	2026-12-05T17:54:43.4709151Z 
+wasm	Run mkdir -p results/assign5	2026-12-05T17:54:43.4709912Z added 7 packages in 536ms
+wasm	Run mkdir -p results/assign5	2026-12-05T17:54:43.6278743Z PASS {"originals":5,"assembly_differential":10000,"domain":"positive 1..10000; terminating signed-i32 trajectories","private_grader":false}
+wasm	Run cd assign5/written	﻿2026-12-05T17:54:43.6364229Z ##[group]Run cd assign5/written
+wasm	Run cd assign5/written	2026-12-05T17:54:43.6364785Z ^[[36;1mcd assign5/written^[[0m
+wasm	Run cd assign5/written	2026-12-05T17:54:43.6365303Z ^[[36;1mpdflatex -halt-on-error -interaction=nonstopmode solution.tex^[[0m
+wasm	Run cd assign5/written	2026-12-05T17:54:43.6365860Z ^[[36;1mpdflatex -halt-on-error -interaction=nonstopmode solution.tex^[[0m
+wasm	Run cd assign5/written	2026-12-05T17:54:43.6366356Z ^[[36;1mcp solution.pdf solution.log ../../results/assign5/^[[0m
+wasm	Run cd assign5/written	2026-12-05T17:54:43.6404560Z shell: /usr/bin/bash -e {0}
+wasm	Run cd assign5/written	2026-12-05T17:54:43.6405090Z ##[endgroup]
+wasm	Run cd assign5/written	2026-12-05T17:54:43.6575147Z This is pdfTeX, Version 3.141592653-2.6-1.40.22 (TeX Live 2022/dev/Debian) (preloaded format=pdflatex)
+wasm	Run cd assign5/written	2026-12-05T17:54:43.6575921Z  restricted \write18 enabled.
+wasm	Run cd assign5/written	2026-12-05T17:54:43.6923260Z entering extended mode
+wasm	Run cd assign5/written	2026-12-05T17:54:43.6923742Z (./solution.tex
+wasm	Run cd assign5/written	2026-12-05T17:54:43.6924275Z LaTeX2e <2021-11-15> patch level 1
+wasm	Run cd assign5/written	2026-12-05T17:54:43.6935728Z L3 programming layer <2022-01-21>
+wasm	Run cd assign5/written	2026-12-05T17:54:43.6942902Z (/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
+wasm	Run cd assign5/written	2026-12-05T17:54:43.6943802Z Document Class: article 2021/10/04 v1.4n Standard LaTeX document class
+wasm	Run cd assign5/written	2026-12-05T17:54:43.6971895Z (/usr/share/texlive/texmf-dist/tex/latex/base/size10.clo))
+wasm	Run cd assign5/written	2026-12-05T17:54:43.6981909Z (/usr/share/texlive/texmf-dist/tex/latex/geometry/geometry.sty
+wasm	Run cd assign5/written	2026-12-05T17:54:43.6995295Z (/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty)
+wasm	Run cd assign5/written	2026-12-05T17:54:43.7006138Z (/usr/share/texlive/texmf-dist/tex/generic/iftex/ifvtex.sty
+wasm	Run cd assign5/written	2026-12-05T17:54:43.7043761Z (/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty)))
+wasm	Run cd assign5/written	2026-12-05T17:54:43.7058707Z (/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+wasm	Run cd assign5/written	2026-12-05T17:54:43.7059562Z For additional information on amsmath, use the `?' option.
+wasm	Run cd assign5/written	2026-12-05T17:54:43.7068011Z (/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+wasm	Run cd assign5/written	2026-12-05T17:54:43.7082116Z (/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty))
+wasm	Run cd assign5/written	2026-12-05T17:54:43.7096747Z (/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+wasm	Run cd assign5/written	2026-12-05T17:54:43.7147080Z (/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty))
+wasm	Run cd assign5/written	2026-12-05T17:54:43.7157909Z (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amssymb.sty
+wasm	Run cd assign5/written	2026-12-05T17:54:43.7195678Z (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+wasm	Run cd assign5/written	2026-12-05T17:54:43.7237499Z (/usr/share/texlive/texmf-dist/tex/latex/mathpartir/mathpartir.sty)
+wasm	Run cd assign5/written	2026-12-05T17:54:43.7273288Z (/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
+wasm	Run cd assign5/written	2026-12-05T17:54:43.7274132Z No file solution.aux.
+wasm	Run cd assign5/written	2026-12-05T17:54:43.7274618Z *geometry* driver: auto-detecting
+wasm	Run cd assign5/written	2026-12-05T17:54:43.7275056Z *geometry* detected driver: pdftex
+wasm	Run cd assign5/written	2026-12-05T17:54:43.7277916Z (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd)
+wasm	Run cd assign5/written	2026-12-05T17:54:43.7297227Z (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd) [1{/var/lib/texmf/fo
+wasm	Run cd assign5/written	2026-12-05T17:54:43.7366349Z nts/map/pdftex/updmap/pdftex.map}] [2] (./solution.aux) )</usr/share/texlive/te
+wasm	Run cd assign5/written	2026-12-05T17:54:43.7374776Z xmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></usr/share/texlive/texmf-di
+wasm	Run cd assign5/written	2026-12-05T17:54:43.7382628Z st/fonts/type1/public/amsfonts/cm/cmbx12.pfb></usr/share/texlive/texmf-dist/fon
+wasm	Run cd assign5/written	2026-12-05T17:54:43.7390522Z ts/type1/public/amsfonts/cm/cmmi10.pfb></usr/share/texlive/texmf-dist/fonts/typ
+wasm	Run cd assign5/written	2026-12-05T17:54:43.7403115Z e1/public/amsfonts/cm/cmr10.pfb></usr/share/texlive/texmf-dist/fonts/type1/publ
+wasm	Run cd assign5/written	2026-12-05T17:54:43.7410820Z ic/amsfonts/cm/cmr12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsf
+wasm	Run cd assign5/written	2026-12-05T17:54:43.7417041Z onts/cm/cmr7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/
+wasm	Run cd assign5/written	2026-12-05T17:54:43.7423602Z cmss10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10
+wasm	Run cd assign5/written	2026-12-05T17:54:43.7450099Z .pfb>
+wasm	Run cd assign5/written	2026-12-05T17:54:43.7450679Z Output written on solution.pdf (2 pages, 106116 bytes).
+wasm	Run cd assign5/written	2026-12-05T17:54:43.7451417Z Transcript written on solution.log.
+wasm	Run cd assign5/written	2026-12-05T17:54:43.7571471Z This is pdfTeX, Version 3.141592653-2.6-1.40.22 (TeX Live 2022/dev/Debian) (preloaded format=pdflatex)
+wasm	Run cd assign5/written	2026-12-05T17:54:43.7572499Z  restricted \write18 enabled.
+wasm	Run cd assign5/written	2026-12-05T17:54:43.7917831Z entering extended mode
+wasm	Run cd assign5/written	2026-12-05T17:54:43.7918462Z (./solution.tex
+wasm	Run cd assign5/written	2026-12-05T17:54:43.7919090Z LaTeX2e <2021-11-15> patch level 1
+wasm	Run cd assign5/written	2026-12-05T17:54:43.7930229Z L3 programming layer <2022-01-21>
+wasm	Run cd assign5/written	2026-12-05T17:54:43.7937061Z (/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
+wasm	Run cd assign5/written	2026-12-05T17:54:43.7937778Z Document Class: article 2021/10/04 v1.4n Standard LaTeX document class
+wasm	Run cd assign5/written	2026-12-05T17:54:43.7965811Z (/usr/share/texlive/texmf-dist/tex/latex/base/size10.clo))
+wasm	Run cd assign5/written	2026-12-05T17:54:43.7977385Z (/usr/share/texlive/texmf-dist/tex/latex/geometry/geometry.sty
+wasm	Run cd assign5/written	2026-12-05T17:54:43.7989417Z (/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty)
+wasm	Run cd assign5/written	2026-12-05T17:54:43.7999550Z (/usr/share/texlive/texmf-dist/tex/generic/iftex/ifvtex.sty
+wasm	Run cd assign5/written	2026-12-05T17:54:43.8036653Z (/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty)))
+wasm	Run cd assign5/written	2026-12-05T17:54:43.8051066Z (/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+wasm	Run cd assign5/written	2026-12-05T17:54:43.8051830Z For additional information on amsmath, use the `?' option.
+wasm	Run cd assign5/written	2026-12-05T17:54:43.8060855Z (/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+wasm	Run cd assign5/written	2026-12-05T17:54:43.8074901Z (/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty))
+wasm	Run cd assign5/written	2026-12-05T17:54:43.8088761Z (/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+wasm	Run cd assign5/written	2026-12-05T17:54:43.8139477Z (/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty))
+wasm	Run cd assign5/written	2026-12-05T17:54:43.8149954Z (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amssymb.sty
+wasm	Run cd assign5/written	2026-12-05T17:54:43.8187647Z (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+wasm	Run cd assign5/written	2026-12-05T17:54:43.8229857Z (/usr/share/texlive/texmf-dist/tex/latex/mathpartir/mathpartir.sty)
+wasm	Run cd assign5/written	2026-12-05T17:54:43.8240579Z (/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
+wasm	Run cd assign5/written	2026-12-05T17:54:43.8264104Z (./solution.aux)
+wasm	Run cd assign5/written	2026-12-05T17:54:43.8264659Z *geometry* driver: auto-detecting
+wasm	Run cd assign5/written	2026-12-05T17:54:43.8265100Z *geometry* detected driver: pdftex
+wasm	Run cd assign5/written	2026-12-05T17:54:43.8268631Z (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd)
+wasm	Run cd assign5/written	2026-12-05T17:54:43.8287736Z (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd) [1{/var/lib/texmf/fo
+wasm	Run cd assign5/written	2026-12-05T17:54:43.8359298Z nts/map/pdftex/updmap/pdftex.map}] [2] (./solution.aux) )</usr/share/texlive/te
+wasm	Run cd assign5/written	2026-12-05T17:54:43.8367063Z xmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></usr/share/texlive/texmf-di
+wasm	Run cd assign5/written	2026-12-05T17:54:43.8375472Z st/fonts/type1/public/amsfonts/cm/cmbx12.pfb></usr/share/texlive/texmf-dist/fon
+wasm	Run cd assign5/written	2026-12-05T17:54:43.8383224Z ts/type1/public/amsfonts/cm/cmmi10.pfb></usr/share/texlive/texmf-dist/fonts/typ
+wasm	Run cd assign5/written	2026-12-05T17:54:43.8396030Z e1/public/amsfonts/cm/cmr10.pfb></usr/share/texlive/texmf-dist/fonts/type1/publ
+wasm	Run cd assign5/written	2026-12-05T17:54:43.8404163Z ic/amsfonts/cm/cmr12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsf
+wasm	Run cd assign5/written	2026-12-05T17:54:43.8410976Z onts/cm/cmr7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/
+wasm	Run cd assign5/written	2026-12-05T17:54:43.8417332Z cmss10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10
+wasm	Run cd assign5/written	2026-12-05T17:54:43.8446139Z .pfb>
+wasm	Run cd assign5/written	2026-12-05T17:54:43.8446934Z Output written on solution.pdf (2 pages, 106116 bytes).
+wasm	Run cd assign5/written	2026-12-05T17:54:43.8447767Z Transcript written on solution.log.
+wasm	Run actions/upload-artifact@v4	﻿2026-12-05T17:54:43.8549346Z ##[group]Run actions/upload-artifact@v4
+wasm	Run actions/upload-artifact@v4	2026-12-05T17:54:43.8549780Z with:
+wasm	Run actions/upload-artifact@v4	2026-12-05T17:54:43.8550173Z   name: assign5-results
+wasm	Run actions/upload-artifact@v4	2026-12-05T17:54:43.8550526Z   path: results/assign5/
+wasm	Run actions/upload-artifact@v4	2026-12-05T17:54:43.8550870Z   if-no-files-found: warn
+wasm	Run actions/upload-artifact@v4	2026-12-05T17:54:43.8551282Z   compression-level: 6
+wasm	Run actions/upload-artifact@v4	2026-12-05T17:54:43.8551617Z   overwrite: false
+wasm	Run actions/upload-artifact@v4	2026-12-05T17:54:43.8551954Z   include-hidden-files: false
+wasm	Run actions/upload-artifact@v4	2026-12-05T17:54:43.8552330Z ##[endgroup]
+wasm	Run actions/upload-artifact@v4	2026-12-05T17:54:44.0230563Z (node:4208) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+wasm	Run actions/upload-artifact@v4	2026-12-05T17:54:44.0231989Z (Use `node --trace-deprecation ...` to show where the warning was created)
+wasm	Run actions/upload-artifact@v4	2026-12-05T17:54:44.0302429Z With the provided path, there will be 6 files uploaded
+wasm	Run actions/upload-artifact@v4	2026-12-05T17:54:44.0303436Z Artifact name is valid!
+wasm	Run actions/upload-artifact@v4	2026-12-05T17:54:44.0304155Z Root directory input is valid!
+wasm	Run actions/upload-artifact@v4	2026-12-05T17:54:44.3968898Z Beginning upload of artifact content to blob storage
+wasm	Run actions/upload-artifact@v4	2026-12-05T17:54:44.4286262Z (node:4208) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+wasm	Run actions/upload-artifact@v4	2026-12-05T17:54:44.9256793Z Uploaded bytes 109256
+wasm	Run actions/upload-artifact@v4	2026-12-05T17:54:45.0064248Z Finished uploading artifact content to blob storage!
+wasm	Run actions/upload-artifact@v4	2026-12-05T17:54:45.0065504Z SHA256 digest of uploaded artifact zip is 9100b15ee3d99474c8984995ca139b503de0216694c5c3de1202ea1f355d576b
+wasm	Run actions/upload-artifact@v4	2026-12-05T17:54:45.0066780Z Finalizing artifact upload
+wasm	Run actions/upload-artifact@v4	2026-12-05T17:54:45.4100698Z Artifact assign5-results.zip successfully finalized. Artifact ID 15945591906
+wasm	Run actions/upload-artifact@v4	2026-12-05T17:54:45.4101636Z Artifact assign5-results has been successfully uploaded! Final size is 109256 bytes. Artifact ID is 15945591906
+wasm	Run actions/upload-artifact@v4	2026-12-05T17:54:45.4106602Z Artifact download URL: https://github.com/edidada/cs242-f19-assignments/actions/runs/47550460501/artifacts/15945591906
+wasm	Post Run actions/setup-node@v4	﻿2026-12-05T17:54:45.4285702Z Post job cleanup.
+wasm	Post Run actions/setup-node@v4	2026-12-05T17:54:45.5563338Z (node:4220) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+wasm	Post Run actions/setup-node@v4	2026-12-05T17:54:45.5564256Z (Use `node --trace-deprecation ...` to show where the warning was created)
+wasm	Post Run actions/checkout@v4	﻿2026-12-05T17:54:45.5780894Z Post job cleanup.
+wasm	Post Run actions/checkout@v4	2026-12-05T17:54:45.6714672Z [command]/usr/bin/git version
+wasm	Post Run actions/checkout@v4	2026-12-05T17:54:45.6761394Z git version 2.56.1
+wasm	Post Run actions/checkout@v4	2026-12-05T17:54:45.6802823Z Temporarily overriding HOME='/home/runner/work/_temp/eb0f3cba-ee81-48ad-9340-393b8664c856' before making global git config changes
+wasm	Post Run actions/checkout@v4	2026-12-05T17:54:45.6806864Z Adding repository directory to the temporary git global config as a safe directory
+wasm	Post Run actions/checkout@v4	2026-12-05T17:54:45.6810219Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/cs242-f19-assignments/cs242-f19-assignments
+wasm	Post Run actions/checkout@v4	2026-12-05T17:54:45.6856575Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+wasm	Post Run actions/checkout@v4	2026-12-05T17:54:45.6894894Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+wasm	Post Run actions/checkout@v4	2026-12-05T17:54:45.7135552Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+wasm	Post Run actions/checkout@v4	2026-12-05T17:54:45.7160021Z http.https://github.com/.extraheader
+wasm	Post Run actions/checkout@v4	2026-12-05T17:54:45.7171484Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+wasm	Post Run actions/checkout@v4	2026-12-05T17:54:45.7208661Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+wasm	Post Run actions/checkout@v4	2026-12-05T17:54:45.7519029Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+wasm	Post Run actions/checkout@v4	2026-12-05T17:54:45.7529558Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+wasm	Complete job	﻿2026-12-05T17:54:45.7991897Z Cleaning up orphan processes
+wasm	Complete job	2026-12-05T17:54:45.8355100Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-node@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

@@ -1,0 +1,95 @@
+[1m[33mwarning[0m[1m:[0m no edition set: defaulting to the 2015 edition while the latest is 2024
+[1m[32m    Updating[0m crates.io index
+[1m[32m Downloading[0m crates ...
+[1m[32m  Downloaded[0m take_mut v0.2.2
+[1m[32m  Downloaded[0m remove_dir_all v0.5.1
+[1m[32m  Downloaded[0m cfg-if v0.1.5
+[1m[32m  Downloaded[0m rand_core v0.3.0
+[1m[32m  Downloaded[0m rand_core v0.2.2
+[1m[32m  Downloaded[0m tempfile v3.0.4
+[1m[32m  Downloaded[0m rand v0.5.5
+[1m[32m  Downloaded[0m libc v0.2.43
+[1m[32m   Compiling[0m rand_core v0.3.0
+[1m[32m   Compiling[0m libc v0.2.43
+[1m[32m   Compiling[0m cfg-if v0.1.5
+[1m[32m   Compiling[0m remove_dir_all v0.5.1
+[1m[32m   Compiling[0m take_mut v0.2.2
+[1m[32m   Compiling[0m rand_core v0.2.2
+[1m[32m   Compiling[0m rand v0.5.5
+[1m[32m   Compiling[0m tempfile v3.0.4
+[1m[32m   Compiling[0m assign7 v0.1.0 (/home/runner/work/cs242-f19-assignments/cs242-f19-assignments/assign7)
+[1m[32m    Finished[0m `test` profile [unoptimized + debuginfo] target(s) in 2.33s
+[1m[32m     Running[0m unittests src/lib.rs (assign7/target/debug/deps/lib-f083651cfd193cf2)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+[1m[32m     Running[0m tests/asyncio_test.rs (assign7/target/debug/deps/asyncio_test-b20bd80b4c5f1b2b)
+
+running 4 tests
+test test_asyncio ... ok
+test test_asyncio2 ... ok
+test test_poll_asyncio ... ok
+test test_asyncio3 ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+[1m[32m     Running[0m tests/executors_test.rs (assign7/target/debug/deps/executors_test-d5f2c8b8c632cdd4)
+
+running 14 tests
+test arc_multithread_test ... ok
+test arc_multithread_test4 ... ok
+test arc_multithread_test2 ... ok
+test arc_singlethread_test ... ok
+test arc_singlethread_test2 ... ok
+test arc_singlethread_test3 ... ok
+test arc_multithread_test3 ... ok
+test arc_singlethread_test4 ... ok
+test blocking ... ok
+test multithread2a ... ok
+test singlethread ... ok
+test singlethread2 ... ok
+test multithread2b ... ok
+test multithread ... ok
+
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+[1m[32m     Running[0m tests/futures_test.rs (assign7/target/debug/deps/futures_test-9d5cf1184c90c3c5)
+
+running 7 tests
+test test_and_then ... ok
+test test_and_then_2 ... ok
+test test_both ... ok
+test test_join ... ok
+test test_both_2 ... ok
+test test_join2 ... ok
+test test_join3 ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+[1m[32m     Running[0m tests/independent.rs (assign7/target/debug/deps/independent-8c7aa5ced80b51db)
+
+running 5 tests
+test chained_closure_once ... ok
+test all_join_completion_orders ... ok
+test worker_pool_parallelism ... ok
+test file_error_and_counter_threads ... ok
+test cooperative_fairness_and_spawn_poll ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+[1m[32m     Running[0m tests/usecount_tests.rs (assign7/target/debug/deps/usecount_tests-4387d10d98463185)
+
+running 2 tests
+test usecount_basic ... ok
+test usecount_future ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+[1m[32m   Doc-tests[0m lib
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
