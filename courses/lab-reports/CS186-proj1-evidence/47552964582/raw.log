@@ -1,0 +1,320 @@
+sql	Set up job	﻿2026-12-05T18:19:04.3761677Z Current runner version: '2.338.2'
+sql	Set up job	2026-12-05T18:19:04.3785077Z ##[group]Runner Image Provisioner
+sql	Set up job	2026-12-05T18:19:04.3785951Z Hosted Compute Agent
+sql	Set up job	2026-12-05T18:19:04.3786608Z Version: 20261111.635
+sql	Set up job	2026-12-05T18:19:04.3787230Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+sql	Set up job	2026-12-05T18:19:04.3787922Z Build Date: 2026-11-11T01:49:01Z
+sql	Set up job	2026-12-05T18:19:04.3788639Z Worker ID: {9b62dc43-4508-4b86-800b-c67c6b4f17cd}
+sql	Set up job	2026-12-05T18:19:04.3789319Z Region: northcentralus
+sql	Set up job	2026-12-05T18:19:04.3789892Z Cloud: Azure
+sql	Set up job	2026-12-05T18:19:04.3790490Z ##[endgroup]
+sql	Set up job	2026-12-05T18:19:04.3791716Z ##[group]Operating System
+sql	Set up job	2026-12-05T18:19:04.3792373Z Ubuntu
+sql	Set up job	2026-12-05T18:19:04.3792882Z 22.04.5
+sql	Set up job	2026-12-05T18:19:04.3793395Z LTS
+sql	Set up job	2026-12-05T18:19:04.3793927Z ##[endgroup]
+sql	Set up job	2026-12-05T18:19:04.3794676Z ##[group]Runner Image
+sql	Set up job	2026-12-05T18:19:04.3795503Z Image: ubuntu-22.04
+sql	Set up job	2026-12-05T18:19:04.3796069Z Version: 20261129.378.1
+sql	Set up job	2026-12-05T18:19:04.3797096Z Included Software: https://github.com/actions/runner-images/blob/ubuntu22/20261129.378/images/ubuntu/Ubuntu2204-Readme.md
+sql	Set up job	2026-12-05T18:19:04.3798830Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu22%2F20261129.378
+sql	Set up job	2026-12-05T18:19:04.3799812Z ##[endgroup]
+sql	Set up job	2026-12-05T18:19:04.3800980Z ##[group]GITHUB_TOKEN Permissions
+sql	Set up job	2026-12-05T18:19:04.3803369Z Contents: read
+sql	Set up job	2026-12-05T18:19:04.3803942Z Metadata: read
+sql	Set up job	2026-12-05T18:19:04.3804985Z Packages: read
+sql	Set up job	2026-12-05T18:19:04.3805564Z ##[endgroup]
+sql	Set up job	2026-12-05T18:19:04.3807547Z Secret source: Actions
+sql	Set up job	2026-12-05T18:19:04.3808445Z Cache mode: write
+sql	Set up job	2026-12-05T18:19:04.3809095Z Prepare workflow directory
+sql	Set up job	2026-12-05T18:19:04.4191345Z Prepare all required actions
+sql	Set up job	2026-12-05T18:19:04.4259447Z Getting action download info
+sql	Set up job	2026-12-05T18:19:04.7191262Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+sql	Set up job	2026-12-05T18:19:04.8094653Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+sql	Set up job	2026-12-05T18:19:05.0390448Z Complete job name: sql
+sql	Run actions/checkout@v4	﻿2026-12-05T18:19:05.1132431Z ##[group]Run actions/checkout@v4
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.1133345Z with:
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.1133887Z   repository: edidada/cs186-fa26-proj1
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.1138577Z   token: ***
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.1139168Z   ssh-strict: true
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.1139668Z   ssh-user: git
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.1140178Z   persist-credentials: true
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.1140786Z   clean: true
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.1141280Z   sparse-checkout-cone-mode: true
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.1141920Z   fetch-depth: 1
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.1142408Z   fetch-tags: false
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.1142918Z   show-progress: true
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.1143448Z   lfs: false
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.1143921Z   submodules: false
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.1144813Z   set-safe-directory: true
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.1145427Z   allow-unsafe-pr-checkout: false
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.1146349Z ##[endgroup]
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.3471834Z Syncing repository: edidada/cs186-fa26-proj1
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.3475577Z ##[group]Getting Git version info
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.3476827Z Working directory is '/home/runner/work/cs186-fa26-proj1/cs186-fa26-proj1'
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.3516709Z [command]/usr/bin/git version
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.3652485Z git version 2.56.1
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.3676815Z ##[endgroup]
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.3691307Z Temporarily overriding HOME='/home/runner/work/_temp/7f8b5b90-87ed-4743-8ced-67bbef213dea' before making global git config changes
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.3693424Z Adding repository directory to the temporary git global config as a safe directory
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.3697029Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/cs186-fa26-proj1/cs186-fa26-proj1
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.3741355Z Deleting the contents of '/home/runner/work/cs186-fa26-proj1/cs186-fa26-proj1'
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.3752046Z ##[group]Initializing the repository
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.3756826Z [command]/usr/bin/git init /home/runner/work/cs186-fa26-proj1/cs186-fa26-proj1
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.3876226Z hint: Using 'master' as the name for the initial branch. This default branch name
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.3877987Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.3879522Z hint: to use in all of your new repositories, which will suppress this warning,
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.3880688Z hint: call:
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.3881501Z hint:
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.3882350Z hint: 	git config --global init.defaultBranch <name>
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.3883333Z hint:
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.3884253Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.3885820Z hint: 'development'. The just-created branch can be renamed via this command:
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.3887128Z hint:
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.3887877Z hint: 	git branch -m <name>
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.3888808Z hint:
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.3889736Z hint: Disable this message with "git config set advice.defaultBranchName false"
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.3894892Z Initialized empty Git repository in /home/runner/work/cs186-fa26-proj1/cs186-fa26-proj1/.git/
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.3904912Z [command]/usr/bin/git remote add origin https://github.com/edidada/cs186-fa26-proj1
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.3948381Z ##[endgroup]
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.3950005Z ##[group]Disabling automatic garbage collection
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.3952135Z [command]/usr/bin/git config --local gc.auto 0
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.4002862Z ##[endgroup]
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.4004248Z ##[group]Setting up auth
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.4005759Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.4036334Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.4387414Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.4419776Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.4672413Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.4703810Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.4894173Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.4934200Z ##[endgroup]
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.4935717Z ##[group]Fetching the repository
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.4943667Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +69bdc6ae096b130865667563003ea97919e2495e:refs/remotes/origin/edidada/cs186-proj1
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.8061212Z From https://github.com/edidada/cs186-fa26-proj1
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.8062964Z  * [new ref]         69bdc6ae096b130865667563003ea97919e2495e -> origin/edidada/cs186-proj1
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.8068904Z ##[endgroup]
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.8070023Z ##[group]Determining the checkout info
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.8071601Z ##[endgroup]
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.8077253Z [command]/usr/bin/git sparse-checkout disable
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.8127803Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.8157138Z ##[group]Checking out the ref
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.8161536Z [command]/usr/bin/git checkout --progress --force -B edidada/cs186-proj1 refs/remotes/origin/edidada/cs186-proj1
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.8225608Z Switched to a new branch 'edidada/cs186-proj1'
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.8226958Z branch 'edidada/cs186-proj1' set up to track 'origin/edidada/cs186-proj1'.
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.8231952Z ##[endgroup]
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.8264674Z [command]/usr/bin/git log -1 --format=%H
+sql	Run actions/checkout@v4	2026-12-05T18:19:05.8286276Z 69bdc6ae096b130865667563003ea97919e2495e
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	﻿2026-12-05T18:19:05.8502967Z ##[group]Run sudo apt-get update && sudo apt-get install -y sqlite3
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:05.8504152Z ^[[36;1msudo apt-get update && sudo apt-get install -y sqlite3^[[0m
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:05.8677802Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:05.8678628Z ##[endgroup]
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:05.9612811Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:06.0196468Z Hit:2 http://azure.archive.ubuntu.com/ubuntu jammy InRelease
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:06.0212647Z Get:6 https://packages.microsoft.com/ubuntu/22.04/prod jammy InRelease [3632 B]
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:06.0226479Z Get:3 http://azure.archive.ubuntu.com/ubuntu jammy-updates InRelease [128 kB]
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:06.0268338Z Get:4 http://azure.archive.ubuntu.com/ubuntu jammy-backports InRelease [127 kB]
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:06.0309120Z Get:5 http://azure.archive.ubuntu.com/ubuntu jammy-security InRelease [129 kB]
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:06.1471192Z Get:7 https://packages.microsoft.com/ubuntu/22.04/prod jammy/main arm64 Packages [909 kB]
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:06.1636680Z Get:8 https://packages.microsoft.com/ubuntu/22.04/prod jammy/main amd64 Packages [1199 kB]
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:06.2118493Z Get:9 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 Packages [4071 kB]
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:06.2305994Z Get:10 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main Translation-en [594 kB]
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:06.2339906Z Get:11 http://azure.archive.ubuntu.com/ubuntu jammy-updates/restricted amd64 Packages [7025 kB]
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:06.2653697Z Get:12 http://azure.archive.ubuntu.com/ubuntu jammy-updates/restricted Translation-en [1345 kB]
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:06.2746452Z Get:13 http://azure.archive.ubuntu.com/ubuntu jammy-updates/universe amd64 Packages [1307 kB]
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:06.2796350Z Get:14 http://azure.archive.ubuntu.com/ubuntu jammy-updates/universe Translation-en [329 kB]
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:06.2825225Z Get:15 http://azure.archive.ubuntu.com/ubuntu jammy-updates/multiverse amd64 Packages [95.0 kB]
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:06.2843779Z Get:16 http://azure.archive.ubuntu.com/ubuntu jammy-updates/multiverse Translation-en [16.8 kB]
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:06.3730623Z Get:17 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 Packages [3784 kB]
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:06.3906543Z Get:18 http://azure.archive.ubuntu.com/ubuntu jammy-security/main Translation-en [526 kB]
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:06.4410540Z Get:19 http://azure.archive.ubuntu.com/ubuntu jammy-security/restricted amd64 Packages [6739 kB]
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:06.4703616Z Get:20 http://azure.archive.ubuntu.com/ubuntu jammy-security/restricted Translation-en [1289 kB]
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:06.4773771Z Get:21 http://azure.archive.ubuntu.com/ubuntu jammy-security/universe amd64 Packages [1075 kB]
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:06.4823240Z Get:22 http://azure.archive.ubuntu.com/ubuntu jammy-security/universe Translation-en [242 kB]
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:06.4840230Z Get:23 http://azure.archive.ubuntu.com/ubuntu jammy-security/multiverse amd64 Packages [88.5 kB]
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:06.4851305Z Get:24 http://azure.archive.ubuntu.com/ubuntu jammy-security/multiverse Translation-en [13.9 kB]
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:13.1734643Z Fetched 31.0 MB in 4s (8601 kB/s)
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:14.9495872Z Reading package lists...
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:15.0155617Z Reading package lists...
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:15.3838494Z Building dependency tree...
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:15.3849593Z Reading state information...
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:15.5807131Z The following additional packages will be installed:
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:15.5810678Z   libsqlite3-0 libsqlite3-dev
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:15.5818728Z Suggested packages:
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:15.6007738Z   sqlite3-doc
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:15.6008541Z The following packages will be upgraded:
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:15.6012419Z   libsqlite3-0 libsqlite3-dev sqlite3
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:15.6172564Z 3 upgraded, 0 newly installed, 0 to remove and 46 not upgraded.
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:15.6173355Z Need to get 2262 kB of archives.
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:15.6174004Z After this operation, 8192 B of additional disk space will be used.
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:15.6175227Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:15.6535052Z Get:2 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 libsqlite3-dev amd64 3.37.2-2ubuntu0.10 [847 kB]
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:15.6627652Z Get:3 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 sqlite3 amd64 3.37.2-2ubuntu0.10 [769 kB]
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:15.6686456Z Get:4 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 libsqlite3-0 amd64 3.37.2-2ubuntu0.10 [645 kB]
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:15.9900800Z Fetched 2262 kB in 0s (34.3 MB/s)
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:16.0465492Z (Reading database ... 
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:16.0466257Z (Reading database ... 5%
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:16.0466630Z (Reading database ... 10%
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:16.0467076Z (Reading database ... 15%
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:16.0467449Z (Reading database ... 20%
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:16.0467771Z (Reading database ... 25%
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:16.0468143Z (Reading database ... 30%
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:16.0468479Z (Reading database ... 35%
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:16.0468813Z (Reading database ... 40%
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:16.0469149Z (Reading database ... 45%
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:16.0469585Z (Reading database ... 50%
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:16.1931966Z (Reading database ... 55%
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:16.4001216Z (Reading database ... 60%
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:16.5555741Z (Reading database ... 65%
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:16.7489885Z (Reading database ... 70%
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:16.9803205Z (Reading database ... 75%
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:17.1898910Z (Reading database ... 80%
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:17.4410942Z (Reading database ... 85%
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:17.6890521Z (Reading database ... 90%
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:17.9100972Z (Reading database ... 95%
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:17.9101783Z (Reading database ... 100%
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:17.9168311Z (Reading database ... 263453 files and directories currently installed.)
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:17.9169025Z Preparing to unpack .../libsqlite3-dev_3.37.2-2ubuntu0.10_amd64.deb ...
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:17.9291514Z Unpacking libsqlite3-dev:amd64 (3.37.2-2ubuntu0.10) over (3.37.2-2ubuntu0.8) ...
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:18.0000050Z Preparing to unpack .../sqlite3_3.37.2-2ubuntu0.10_amd64.deb ...
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:18.0029922Z Unpacking sqlite3 (3.37.2-2ubuntu0.10) over (3.37.2-2ubuntu0.8) ...
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:18.0610935Z Preparing to unpack .../libsqlite3-0_3.37.2-2ubuntu0.10_amd64.deb ...
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:18.0657299Z Unpacking libsqlite3-0:amd64 (3.37.2-2ubuntu0.10) over (3.37.2-2ubuntu0.8) ...
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:18.1177342Z Setting up libsqlite3-0:amd64 (3.37.2-2ubuntu0.10) ...
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:18.1209546Z Setting up libsqlite3-dev:amd64 (3.37.2-2ubuntu0.10) ...
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:18.1234928Z Setting up sqlite3 (3.37.2-2ubuntu0.10) ...
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:18.1262924Z Processing triggers for man-db (2.10.2-1) ...
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:18.1285016Z Not building database; man-db/auto-update is not 'true'.
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:18.1302897Z Processing triggers for libc-bin (2.35-0ubuntu3.18) ...
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:18.6926816Z 
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:18.6946242Z Running kernel seems to be up-to-date.
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:18.6946873Z 
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:18.6947097Z Services to be restarted:
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:18.6972450Z  systemctl restart packagekit.service
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:18.7013067Z  systemctl restart php8.1-fpm.service
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:18.7013523Z 
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:18.7014388Z No containers need to be restarted.
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:18.7014892Z 
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:18.7015199Z No user sessions are running outdated binaries.
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:18.7015608Z 
+sql	Run sudo apt-get update && sudo apt-get install -y sqlite3	2026-12-05T18:19:18.7015864Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+sql	Run python3 -m pip install gdown==5.2.0	﻿2026-12-05T18:19:20.3510961Z ##[group]Run python3 -m pip install gdown==5.2.0
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:20.3511493Z ^[[36;1mpython3 -m pip install gdown==5.2.0^[[0m
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:20.3512106Z ^[[36;1mif gdown 1fY-XKzt1sqiwEzUgQelmu7yw-1ZEpAU3 -O lahman.db.zip && unzip -t lahman.db.zip; then^[[0m
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:20.3512656Z ^[[36;1m  unzip lahman.db.zip^[[0m
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:20.3513054Z ^[[36;1m  echo 'course Drive dataset' > dataset-source.txt^[[0m
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:20.3513448Z ^[[36;1melse^[[0m
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:20.3514123Z ^[[36;1m  curl -L --fail --retry 3 https://raw.githubusercontent.com/songsi1111/CS186-proj1/834855c8a2e07e19e0f08330009cdd473767549f/lahman.db -o lahman.db^[[0m
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:20.3515320Z ^[[36;1m  echo 'public dataset mirror, pinned 834855c8a2e07e19e0f08330009cdd473767549f; official Drive unavailable' > dataset-source.txt^[[0m
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:20.3516071Z ^[[36;1mfi^[[0m
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:20.3516422Z ^[[36;1msha256sum lahman.db | tee dataset-sha256.txt^[[0m
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:20.3555152Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:20.3555742Z ##[endgroup]
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:21.8458522Z Defaulting to user installation because normal site-packages is not writeable
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:22.4322510Z Collecting gdown==5.2.0
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:22.4875794Z   Downloading gdown-5.2.0-py3-none-any.whl (18 kB)
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:22.5029760Z Requirement already satisfied: filelock in /usr/local/lib/python3.10/dist-packages (from gdown==5.2.0) (4.1.0)
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:22.5037109Z Requirement already satisfied: requests[socks] in /usr/lib/python3/dist-packages (from gdown==5.2.0) (2.25.1)
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:22.5737069Z Collecting tqdm
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:22.5768567Z   Downloading tqdm-4.70.1-py3-none-any.whl (80 kB)
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:22.5945036Z      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 80.2/80.2 KB 4.6 MB/s eta 0:00:00
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:22.6221662Z Collecting beautifulsoup4
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:22.6251892Z   Downloading beautifulsoup4-4.15.0-py3-none-any.whl (109 kB)
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:22.6312431Z      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 109.9/109.9 KB 24.4 MB/s eta 0:00:00
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:22.6670401Z Collecting soupsieve>=1.6.1
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:22.6702086Z   Downloading soupsieve-2.10-py3-none-any.whl (38 kB)
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:22.6985999Z Collecting typing-extensions>=4.0.0
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:22.7019315Z   Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:22.7057390Z      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 45.6/45.6 KB 18.8 MB/s eta 0:00:00
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:22.7272547Z Collecting PySocks!=1.5.7,>=1.5.6
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:22.7310058Z   Downloading PySocks-1.7.1-py3-none-any.whl (16 kB)
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:22.9631858Z Installing collected packages: typing-extensions, tqdm, soupsieve, PySocks, beautifulsoup4, gdown
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:23.1789345Z Successfully installed PySocks-1.7.1 beautifulsoup4-4.15.0 gdown-5.2.0 soupsieve-2.10 tqdm-4.70.1 typing-extensions-4.16.0
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:23.8698141Z Failed to retrieve file url:
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:23.8698791Z 
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:23.8699249Z 	Cannot retrieve the public link of the file. You may need to change
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:23.8700144Z 	the permission to 'Anyone with the link', or have had many accesses.
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:23.8701004Z 	Check FAQ in https://github.com/wkentaro/gdown?tab=readme-ov-file#faq.
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:23.8701447Z 
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:23.8701847Z You may still be able to access the file from the browser:
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:23.8702371Z 
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:23.8702856Z 	https://drive.google.com/uc?id=1fY-XKzt1sqiwEzUgQelmu7yw-1ZEpAU3
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:23.8703541Z 
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:23.8703877Z but Gdown can't. Please check connections and permissions.
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:23.9047648Z   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:23.9048626Z                                  Dload  Upload   Total   Spent    Left  Speed
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:23.9049036Z 
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:24.2096835Z   0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:24.2098034Z 100 62.9M  100 62.9M    0     0   206M      0 --:--:-- --:--:-- --:--:--  207M
+sql	Run python3 -m pip install gdown==5.2.0	2026-12-05T18:19:24.4477981Z 1d2e68389c132ca3c9c3fefbd20537af4a3f53ccb7485b642adcb1fcd4498a74  lahman.db
+sql	Run python3 test.py | tee official-tests.log	﻿2026-12-05T18:19:24.4523846Z ##[group]Run python3 test.py | tee official-tests.log
+sql	Run python3 test.py | tee official-tests.log	2026-12-05T18:19:24.4524371Z ^[[36;1mpython3 test.py | tee official-tests.log^[[0m
+sql	Run python3 test.py | tee official-tests.log	2026-12-05T18:19:24.4559752Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+sql	Run python3 test.py | tee official-tests.log	2026-12-05T18:19:24.4560220Z ##[endgroup]
+sql	Run python3 test.py | tee official-tests.log	2026-12-05T18:19:25.4823033Z PASS q0
+sql	Run python3 test.py | tee official-tests.log	2026-12-05T18:19:25.4823526Z PASS q1i
+sql	Run python3 test.py | tee official-tests.log	2026-12-05T18:19:25.4823845Z PASS q1ii
+sql	Run python3 test.py | tee official-tests.log	2026-12-05T18:19:25.4824118Z PASS q1iii
+sql	Run python3 test.py | tee official-tests.log	2026-12-05T18:19:25.4824390Z PASS q1iv
+sql	Run python3 test.py | tee official-tests.log	2026-12-05T18:19:25.4824850Z PASS q2i
+sql	Run python3 test.py | tee official-tests.log	2026-12-05T18:19:25.4825134Z PASS q2ii
+sql	Run python3 test.py | tee official-tests.log	2026-12-05T18:19:25.4825431Z PASS q2iii-alt
+sql	Run python3 test.py | tee official-tests.log	2026-12-05T18:19:25.4825921Z PASS q3i
+sql	Run python3 test.py | tee official-tests.log	2026-12-05T18:19:25.4826216Z PASS q3ii
+sql	Run python3 test.py | tee official-tests.log	2026-12-05T18:19:25.4826462Z PASS q3iii
+sql	Run python3 test.py | tee official-tests.log	2026-12-05T18:19:25.4826725Z PASS q4i
+sql	Run python3 test.py | tee official-tests.log	2026-12-05T18:19:25.4827006Z PASS q4ii_bins_0_to_8
+sql	Run python3 test.py | tee official-tests.log	2026-12-05T18:19:25.4827320Z PASS q4ii_bin_9
+sql	Run python3 test.py | tee official-tests.log	2026-12-05T18:19:25.4827625Z PASS q4iii
+sql	Run python3 test.py | tee official-tests.log	2026-12-05T18:19:25.4827869Z PASS q4iv
+sql	Run python3 test.py | tee official-tests.log	2026-12-05T18:19:25.4828121Z PASS q4v
+sql	Run python3 test.py | tee official-tests.log	2026-12-05T18:19:25.4828437Z SUCCESS: Your queries passed tests on this dataset
+sql	Run python3 scripts/check_edges.py | tee edge-tests.log	﻿2026-12-05T18:19:25.4908182Z ##[group]Run python3 scripts/check_edges.py | tee edge-tests.log
+sql	Run python3 scripts/check_edges.py | tee edge-tests.log	2026-12-05T18:19:25.4908716Z ^[[36;1mpython3 scripts/check_edges.py | tee edge-tests.log^[[0m
+sql	Run python3 scripts/check_edges.py | tee edge-tests.log	2026-12-05T18:19:25.4944300Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+sql	Run python3 scripts/check_edges.py | tee edge-tests.log	2026-12-05T18:19:25.4944929Z ##[endgroup]
+sql	Run python3 scripts/check_edges.py | tee edge-tests.log	2026-12-05T18:19:25.5217534Z PASS 18 independent SQL boundary assertions
+sql	Run actions/upload-artifact@v4	﻿2026-12-05T18:19:25.5312918Z ##[group]Run actions/upload-artifact@v4
+sql	Run actions/upload-artifact@v4	2026-12-05T18:19:25.5313290Z with:
+sql	Run actions/upload-artifact@v4	2026-12-05T18:19:25.5313577Z   name: cs186-proj1-evidence
+sql	Run actions/upload-artifact@v4	2026-12-05T18:19:25.5314043Z   path: *-tests.log
+sql	Run actions/upload-artifact@v4	dataset-sha256.txt
+sql	Run actions/upload-artifact@v4	dataset-source.txt
+sql	Run actions/upload-artifact@v4	your_output/
+sql	Run actions/upload-artifact@v4	diffs/
+sql	Run actions/upload-artifact@v4	
+sql	Run actions/upload-artifact@v4	2026-12-05T18:19:25.5314635Z   if-no-files-found: warn
+sql	Run actions/upload-artifact@v4	2026-12-05T18:19:25.5314963Z   compression-level: 6
+sql	Run actions/upload-artifact@v4	2026-12-05T18:19:25.5315257Z   overwrite: false
+sql	Run actions/upload-artifact@v4	2026-12-05T18:19:25.5315579Z   include-hidden-files: false
+sql	Run actions/upload-artifact@v4	2026-12-05T18:19:25.5315918Z ##[endgroup]
+sql	Run actions/upload-artifact@v4	2026-12-05T18:19:25.6995600Z (node:2726) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+sql	Run actions/upload-artifact@v4	2026-12-05T18:19:25.6996428Z (Use `node --trace-deprecation ...` to show where the warning was created)
+sql	Run actions/upload-artifact@v4	2026-12-05T18:19:25.7181997Z With the provided path, there will be 40 files uploaded
+sql	Run actions/upload-artifact@v4	2026-12-05T18:19:25.7182930Z Artifact name is valid!
+sql	Run actions/upload-artifact@v4	2026-12-05T18:19:25.7183391Z Root directory input is valid!
+sql	Run actions/upload-artifact@v4	2026-12-05T18:19:25.9842656Z Beginning upload of artifact content to blob storage
+sql	Run actions/upload-artifact@v4	2026-12-05T18:19:26.0452759Z (node:2726) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+sql	Run actions/upload-artifact@v4	2026-12-05T18:19:26.2134932Z Uploaded bytes 42168
+sql	Run actions/upload-artifact@v4	2026-12-05T18:19:26.2456890Z Finished uploading artifact content to blob storage!
+sql	Run actions/upload-artifact@v4	2026-12-05T18:19:26.2457786Z SHA256 digest of uploaded artifact zip is bbc1861e42c6272546ff0c94e5a77ba7a4ca048525513c258f7fbf300ce90328
+sql	Run actions/upload-artifact@v4	2026-12-05T18:19:26.2458722Z Finalizing artifact upload
+sql	Run actions/upload-artifact@v4	2026-12-05T18:19:26.5802733Z Artifact cs186-proj1-evidence.zip successfully finalized. Artifact ID 15947020367
+sql	Run actions/upload-artifact@v4	2026-12-05T18:19:26.5804193Z Artifact cs186-proj1-evidence has been successfully uploaded! Final size is 42168 bytes. Artifact ID is 15947020367
+sql	Run actions/upload-artifact@v4	2026-12-05T18:19:26.5809818Z Artifact download URL: https://github.com/edidada/cs186-fa26-proj1/actions/runs/47552964582/artifacts/15947020367
+sql	Post Run actions/checkout@v4	﻿2026-12-05T18:19:26.6015964Z Post job cleanup.
+sql	Post Run actions/checkout@v4	2026-12-05T18:19:26.6872517Z [command]/usr/bin/git version
+sql	Post Run actions/checkout@v4	2026-12-05T18:19:26.6910910Z git version 2.56.1
+sql	Post Run actions/checkout@v4	2026-12-05T18:19:26.6945503Z Temporarily overriding HOME='/home/runner/work/_temp/6f1462cf-aa7f-436c-8088-4963cdb53c02' before making global git config changes
+sql	Post Run actions/checkout@v4	2026-12-05T18:19:26.6953172Z Adding repository directory to the temporary git global config as a safe directory
+sql	Post Run actions/checkout@v4	2026-12-05T18:19:26.6954940Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/cs186-fa26-proj1/cs186-fa26-proj1
+sql	Post Run actions/checkout@v4	2026-12-05T18:19:26.6987635Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+sql	Post Run actions/checkout@v4	2026-12-05T18:19:26.7019081Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+sql	Post Run actions/checkout@v4	2026-12-05T18:19:26.7248438Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+sql	Post Run actions/checkout@v4	2026-12-05T18:19:26.7269770Z http.https://github.com/.extraheader
+sql	Post Run actions/checkout@v4	2026-12-05T18:19:26.7280548Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+sql	Post Run actions/checkout@v4	2026-12-05T18:19:26.7315856Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+sql	Post Run actions/checkout@v4	2026-12-05T18:19:26.7551892Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+sql	Post Run actions/checkout@v4	2026-12-05T18:19:26.7582174Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+sql	Complete job	﻿2026-12-05T18:19:26.7954987Z Cleaning up orphan processes
+sql	Complete job	2026-12-05T18:19:26.8325445Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

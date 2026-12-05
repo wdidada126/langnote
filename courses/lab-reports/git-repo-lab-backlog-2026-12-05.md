@@ -74,8 +74,8 @@ CS161、CS170、CS110、CS168、CS50AI、CS162、CMU 10-414、CS142、CS148、CS
 
 | 课程 | 仓库 | 下一批 Lab |
 |---|---|---|
-| CS186 | `java\cs186-fa26-proj0` | Proj0 SQL |
-| CS186 | `java\cs186-fa26-proj1` | Proj1 B+Tree / 索引 |
+| CS186 | `java\cs186-fa26-proj0` | Proj0 Java（按过滤规则延后） |
+| CS186 | `py\cs186-fa26-proj1` | Proj1 SQL（16视图已验收） |
 | CS186 | `java\cs186-fa26-rookiedb` | RookieDB 底座与后续 query/join/concurrency/recovery |
 | 15445 | `cpp\csdiy-bustub` | Bustub Project0 → Project1 → Project2 → Project3/4（以当前学期页为准） |
 | CS346 | `cpp\cs346-redbase` | RedBase 分阶段：存储 → 索引 → 查询 → 事务 |
@@ -178,7 +178,7 @@ CS161、CS170、CS110、CS168、CS50AI、CS162、CMU 10-414、CS142、CS148、CS
 
 ### P1：系统/数据库/编译主线，形成第二组完整证据链
 
-- [ ] CS186：Proj0 → Proj1 → RookieDB 后续
+- [ ] CS186：SQL Proj1 `7e8b5a1` / `47553080429` 原17项输出+18独立断言已归档；Java Proj0与RookieDB按过滤规则延后
 - [ ] 15445：Bustub Project0 → Project1
 - [ ] CS346：RedBase 存储 → 索引
 - [ ] CS420：KECC 编译实验
