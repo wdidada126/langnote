@@ -2877,15 +2877,15 @@
           "fork": "https://github.com/edidada/eth-ca-f26",
           "local_path": "D:\\develops\\git\\github\\c\\eth-ca-f26",
           "work_branch": "edidada/eth-ca-f26-labs",
-          "local_commit": "5d1ecc2fee2fc723fd2cda53390654cfeb6da9b8",
-          "verified_at": "2026-11-03",
+          "local_commit": "7bc7a60f7b36b95504bac2ce23512ab9d5fb55b2",
+          "verified_at": "2026-12-05",
           "checkout_status": "已导入官方发行包并建立实验分支",
-          "labs_status": "未实现；仅导入官方 starter"
+          "labs_status": "Lab1公开自学范围实现与远程验收；Lab2待实现，额外学分和私有grader未验收"
         }
       ],
       "status": "官方公开starter已导入；期次以来源说明为准",
-      "labs_status": "仅导入starter；未验收实验",
-      "verified_at": "2026-11-03",
+      "labs_status": "Lab1公开自学范围实现与远程验收；Lab2待实现，额外学分和私有grader未验收",
+      "verified_at": "2026-12-05",
       "csdiy_source_path": "docs/体系结构/CA.md",
       "csdiy_source_blob": "f82a274149bcc4e28e75e4d4a8dd5ee7f0e34cf6",
       "current_document_github_links": [],
@@ -2919,6 +2919,18 @@
           "github_links": [],
           "downloadable_code": [],
           "lab_pages": []
+        }
+      ],
+      "lab_results": [
+        {
+          "lab": "lab1-memory-hierarchy-public",
+          "repository": "edidada/eth-ca-f26",
+          "branch": "edidada/eth-ca-f26-labs",
+          "commit": "7bc7a60f7b36b95504bac2ce23512ab9d5fb55b2",
+          "run_url": "https://github.com/edidada/eth-ca-f26/actions/runs/47518934637",
+          "report": "courses/lab-reports/CA-lab1-analysis.md",
+          "evidence": "courses/lab-reports/CA-lab1-evidence/47518934637/audit.json",
+          "status": "四种配置各95原始输入架构回归；缓存/DRAM/仲裁/MSHR/分支取消sanitizer断言；实测PDF已逐页检查。公开自学范围，非私有grader或正式提交，未做可选extra credit"
         }
       ]
     },

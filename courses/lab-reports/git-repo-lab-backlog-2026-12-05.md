@@ -1,0 +1,246 @@
+# Git 仓库代码 Lab 后续清单（Codex 提交审计）
+
+生成日期：2026-12-05
+
+执行更新（2026-12-05）：按用户要求跳过安全相关 Lab（MIT6.1600、MIT6.858、CSE365、CSE466、SEEDLabs）。CA Lab1 已开工：`3f6f7a5` 的缓存 dirty/LRU 基础实现及远程检查通过，完整内存层次仍待实现；详见 `CA-lab1-analysis.md`，不勾选完成。
+
+后续进展：CA Lab1 `06b9193` 已集成 L2/DRAM/写回/刷新，Actions `47518401274` 完成成功：四种宏组合各 95 个原输入架构回归，以及缓存/周期/刷新/MSHR 断言。对照数据已归档；独立时序终审和 PDF 报告尚未完成，继续保留未完成状态。
+审计范围：`langnote` 仓库 Git 提交记录 + `courses/csdiy-lab-catalog.json` 机器台账 + 本机课程实验仓库目录
+本次操作：只读审计并新增本文件；未运行、未修改任何课程代码。
+
+## 1. 结论摘要
+
+- **Codex 归档阶段提交**：作者 `aaabbbcc`，`2026-11-06` 至 `2026-12-05` 共 **444** 个提交；最新提交 `561bd29a Correct CS161 archived run count to include internal suite rerun`。
+- **课程台账规模**：83 门课程，**107 个已验证 Git 仓库/实验起点**，**241 条课程 Lab 结果**，另有 4 个附加项目（rCore、cs224n_gpt、ECNU-Tiger26、CS148 自学库）。
+- **已有远程验收证据**：**28 门课 / 52 个仓库**有 `lab_results`；其中 CS61B、Algo、6.006、CS110、N2T、CS61C、CS162、MIT6.824、CS50AI、PKU-Compilers 等已形成较完整证据链。
+- **完全未做**：**35 门课 / 55 个仓库**已克隆或已导入 starter，但 `lab_results` 为 0。
+- **无公开 starter / 身份受限**：**20 门课**，不应算作“有 Git 仓库但没做”，需要先解决获取渠道。
+- **局部未做**：部分已完成课程仍有未覆盖仓库或 Lab（CS169 两个 Ruby 作业、DDCA Lab8/9、CS149 asst5、CS168 2026 transport 等）。
+- **现行过滤**：`todo.md` 连续记录 `Ruby/Java/cs61b-fa26 过滤`。本清单仍完整列出，但执行顺序中把 Ruby/Java 标为“顺延”，不删除目标。
+
+> 根目录下 132 个 `*.git` 目录是个人仓库镜像，与本清单统计的课程 Lab 仓库不是同一集合；本清单按台账中的 107 个课程仓库判定。
+
+## 2. 判定口径
+
+| 状态 | 判定 |
+|---|---|
+| 已完成/有证据 | 台账有 `lab_results`，且包含远端 CI/Actions、报告或原工件哈希 |
+| 未做 | 仓库已 clone/fork/导入 starter，但课程 `lab_results` 为空 |
+| 部分完成 | 课程有结果，但 `labs_status` 明确仍有“待/未/其余”项，或同课程存在零结果仓库 |
+| 不可做/受限 | 无公开 starter、需校内身份、需专用硬件或课程平台发放 |
+| 完成边界 | 只代表公开源码与公开测试范围；不代表私有 grader、校内提交、正式 DUE 或课程学分 |
+
+## 3. Codex 提交记录审计
+
+### 3.1 最近 10 条归档提交
+
+| 日期 | 提交 | 内容 |
+|---|---|---|
+| 2026-12-05 | `561bd29a` | 修正 CS161 归档运行计数 |
+| 2026-12-05 | `a85f4548` | CS161 加密共享设计、最终测试与内部规范修正 |
+| 2026-12-05 | `d86d955a` | CS170 最近点对原测试与独立 oracle |
+| 2026-12-05 | `89233821` | CS170 HW04 DFS 原测试与独立验收 |
+| 2026-12-05 | `667d3add` | CS110 Assignment8 TCP MapReduce / 葡萄酒数据 / Makefile |
+| 2026-12-04 | `9eddcb81` | CS110 Assignment8 框架与 Odyssey 源清单 |
+| 2026-12-04 | `f278d3cb` | CS110 Lab7 mapper/reducer 部分验收 |
+| 2026-12-04 | `c3f6e067` | CS110 Lab6 脚本服务器 |
+| 2026-12-04 | `4189eec0` | CS110 Lab1 描述符实验 |
+| 2026-12-04 | `7fcb8534` | CS110 Lab2 exargs 与调试 |
+
+### 3.2 最近阶段覆盖的课程
+
+CS161、CS170、CS110、CS168、CS50AI、CS162、CMU 10-414、CS142、CS148、CS224n、PKU 编译、GAMES101/202、NJUOS、CS61C、CS61B、N2T、CS144、MIT 6.824、CS149、CS122、CMU 11-785 等。
+
+结论：Codex 近期主要在做 **已有 starter 的收尾与证据归档**，而不是新仓库开工；因此下一阶段的主要增量在“完全未做”的 55 个仓库，以及部分完成课程的剩余 Lab。
+
+## 4. 完全未做的 Git 仓库（35 门课 / 55 个仓库）
+
+路径基准：`D:\develops\git\github\`。表中只写相对路径。
+
+### 4.1 系统与安全（7 门 / 8 仓库）
+
+| 课程 | 仓库 | 下一批 Lab（按仓库目录/官方结构） |
+|---|---|---|
+| CA | `c\eth-ca-f26` | Lab1 Memory Hierarchy → Lab2 Processing-in-Memory |
+| HITOS | `c\hit-oslab-starter` | 历史 OS Lab；仓库仅 Linux0.11 基线，先核对官方 oslab 实验 1–4 |
+| MIT6.1600 | `py\mit-61600-labs` | `bad-random` → `escape` → `fuzz` → `hash` → `merkle` → `ssh` → `timing` → `wasm` |
+| MIT6.858 | `py\mit-6566-lab-2026` | 官方 Lab1–5，代码在 `zoobar` |
+| CSE365 | `c\cse365-dojo` | `access-control`、`binary-exploitation`、`cryptography`、`intercepting-communication`、`reverse-engineering`、`web-security`、`integrated-security` |
+| CSE466 | `c\cse466-system-security` | `kernel-security`、`race-conditions`、`sandboxing`、`speculative-execution`、`system-exploitation` |
+| CSE466 | `c\cse466-program-security` | `program-exploitation`、`return-oriented-programming`、`dynamic-allocator-misuse`、`reverse-engineering` |
+| SEEDLabs | `py\seed-labs` | 先选一条线：`category-software` / `category-network` / `category-web` / `category-crypto` |
+
+### 4.2 数据库（4 门 / 6 仓库）
+
+| 课程 | 仓库 | 下一批 Lab |
+|---|---|---|
+| CS186 | `java\cs186-fa26-proj0` | Proj0 SQL |
+| CS186 | `java\cs186-fa26-proj1` | Proj1 B+Tree / 索引 |
+| CS186 | `java\cs186-fa26-rookiedb` | RookieDB 底座与后续 query/join/concurrency/recovery |
+| 15445 | `cpp\csdiy-bustub` | Bustub Project0 → Project1 → Project2 → Project3/4（以当前学期页为准） |
+| CS346 | `cpp\cs346-redbase` | RedBase 分阶段：存储 → 索引 → 查询 → 事务 |
+| 15799 | `py\csdiy-noisepage-pilot` | Noisepage pilot 实验，先跑通构建与 smoke |
+
+### 4.3 编译与程序语言（3 门 / 4 仓库）
+
+| 课程 | 仓库 | 下一批 Lab |
+|---|---|---|
+| CS420 | `rust\kaist-cs420` | KAIST CS420 框架实验 |
+| CS420 | `rust\kaist-kecc` | KECC 编译器实验（`src`/`tests`/`examples`） |
+| USTC-Compilers | `cpp\ustc-compiler-warmup` | 仅 Git warm-up；主体编译 starter 尚未取得，**阻塞** |
+| CS242 | `py\cs242-f19-assignments` | `lab1`、`lab2` → `assign1`–`assign8` → `final` |
+
+### 4.4 软件工程与程序分析（2 门 / 2 仓库）
+
+| 课程 | 仓库 | 下一批 Lab |
+|---|---|---|
+| NJU-SoftwareAnalysis | `java\csdiy-tai-e` | Tai-e Assignments，按 `src`/`java-benchmarks` 进度逐项 |
+| PKU-SoftwareAnalysis | `java\pku-sa-2020` | `project1` → `project2` |
+
+### 4.5 图形、Web 与前端（6 门 / 18 仓库）
+
+| 课程 | 仓库 | 下一批 Lab |
+|---|---|---|
+| GAMES103 | `csharp\games103-official` | Unity `HW1` → `HW2` → `HW3` → `HW4` |
+| 15462 | `cpp\csdiy-scotty3d` | Scotty3D `assignments` 顺序推进 |
+| USTC-CG | `cpp\ustc-cg-2026` | `Homeworks` + Framework2D/3D/DDPM/Renderformer，先核对当期要求 |
+| mitweb | `js\mit-weblab-catbook` | Catbook 系列 Lab |
+| mitweb | `js\mit-weblab-skeleton` | 课程 skeleton 基线，配合 Catbook |
+| fullstackopen | `js\fullstack-routed-anecdotes` | 从 routed anecdotes 继续后续 part |
+| CS571 | `js\cs571-s26-hw0` … `hw11` | HW0 → HW11；外部 API 身份需逐题核实 |
+
+### 4.6 数据科学与机器学习（13 门 / 17 仓库）
+
+| 课程 | 仓库 | 下一批 Lab |
+|---|---|---|
+| Data100 | `py\data100-fa26` | `hw` → `proj` → `disc`/`lec` 配套 |
+| NeuralNets-ZeroToHero | `py\nn-zero-to-hero` | `lectures` 视频跟做；无正式 grader，按 notebook/脚本自测 |
+| CS189 | `py\cs189-fa26` | 仓库仅 `lecture`；需先从课程页取得 HW |
+| CMU15-442 | `py\mlsys-assignment1` | Assignment1 |
+| CMU15-442 | `py\mlsys-assignment2` | Assignment2 |
+| CMU15-442 | `py\mlsys-tirx-gemm` | TIRx GEMM |
+| CMU15-442 | `py\mlsys-distributed-training` | 分布式训练实验 |
+| EML | `py\mit-65940-f26-lab1` | Lab1 GPU Basics → Lab0/2/3/4 notebooks；Lab5 未公开 |
+| EML | `py\mit-65940-f26-notebooks` | Lab0、Lab2、Lab3、Lab4 notebook |
+| MLC | `py\mlc-notebooks` | `assignment` → `tutorial`；`mlc-llm` 为依赖 |
+| CSE234 | `py\cse234-w25-pa` | PA1 → PA2 → PA3 |
+| LHY | `py\ntu-ml-2026` | HW1–HW10 官方 Colab |
+| NYU-DLSP21 | `py\nyu-dlsp21` | 仓库仅 `docs`/`res`；需从课程页补 notebook |
+| CS231 | `py\cs231n-2026` | Assignment1 → Assignment2 → Assignment3 |
+| CS224w | `py\cs224w-f26-templates` | HW1–HW3 书面模板；Colab 编程实验待核实 |
+| CS285 | `py\cs285-spring2026` | HW1 → HW5；`final_project_*` 后置 |
+| MIT6.S184 | `py\mit-6s184-diffusion-labs` | `labs` 顺序推进；`solutions` 仅参考 |
+
+## 5. 部分完成：还剩代码 Lab 的课程/仓库
+
+| 课程 | 已有结果 | 剩余代码 Lab / 验收点 |
+|---|---|---|
+| CS169 | 7 项 Ruby 作业 | `cs169-hw-http-intro`、`cs169-hw-agile-iterations`（Ruby，现行过滤，顺延） |
+| DDCA | Lab6、Lab7 | `eth-ddca-s26` 的 Lab8、Lab9；Vivado/FPGA 环境另算 |
+| MIT6.S081 | util/syscall/pgtbl/traps/cow | `net` 首版待 CI/独立验证；之后 `lock`/`fs`/`mmap` 等 2026 其余实验；仓库注明 AGENTS 禁止 AI 解答，需先确认规则 |
+| CS149 | asst1–asst4 公开范围 | asst1 prog6 官方数据/PCA/myth；asst2 ARM 性能；asst3 GPU 运行；asst4 Trainium；asst5 需 H100/Trainium，**硬件阻塞** |
+| CS168 | Traceroute、Transport、Routing | `cs168-fa26-transport` 台账无本地路径；2026 transport 需确认仓库/分支 |
+| CS144 | check0–3、5–7 单机 | Checkpoint4 完整测量；Check7 真实多人/大拓扑/PDF；Check0 最终 SHA 独立 HTTP 验证 |
+| topdown | RDT 模拟器 | 其余网络实验尚未导入；先补官方 lab 包 |
+| CS122 | HW1–7、Challenge1/2 SF0.01 | 更大 SF；私有评分/TPC 认证不冒充 |
+| CS142 | Project1–8 功能 | Project8 讲解视频、提交链接；其余为课程形式/校内提交 |
+| CS148 | HW3/5/6/7/8 自学范围 | HW1/HW2/HW4、最终项目、现场问答；无官方 fork，使用自建 `cs148-labs` |
+| CMU10-414 | HW0–HW4 CPU/notebook | HW3 GPU 运行与性能；HW4 真实 GPU；私有评分 |
+| CS224n | W26 A1/A2/A3 | A4 真实 Vertex 评测/人工审查/红队；GPT2 Quora、完整分类评估与消融 |
+| CS162 | HW0–HW2、Memory/HTTP/RPC/Rust、Pintos Project1–3 | Project2 交付终审、Project3 正式课程形式；其余 HW/私有 grader |
+| CS110 | Assignment1–8、Lab1–7 | 公开代码基本收口；剩余是 myth/AFS/私有评分等环境验收 |
+| CS61B | 19 项（lab02/03/05/06/07/09/10、proj1–4、HW） | GUI/私有 grader/其他项目；当前过滤，低优先级 |
+| CSAPP | 7 个 Lab | Malloc 11 条官方评分 trace；Arch CPE 8.30 未达 9；校内评分边界 |
+| CS61C | lab00–06、proj1–3 | 个人机器/账号配置、Hive、AutoRemind、Gradescope 等课程形式 |
+| NJUOS | M1–M4、M5–M9 公开范围 | M5 稀疏空间比例；M8 仍 24 图未恢复；M9 未实测断电 |
+
+## 6. 无公开 Starter / 受限课程（20 门，不计入“仓库未做”）
+
+| 类型 | 课程 |
+|---|---|
+| 需校内/课程平台身份 | 6.031、CS143、SJTU-Compilers、CS229、CMU11-785、MIT6-7960、CMU10-708、STA4273、CS229M、17803、AICS、ML（Coursera Labs）、CS230（Coursera Labs）、EECS498-007 |
+| 无独立公开 starter / 期次待核实 | 6.046、topdown_ustc、NJU-Compilers、Cambridge-Semantics、STAT8201 |
+| 特殊：无官方 fork 但有自学结果 | CS148（自建 `edidada/cs148-labs`，非官方 fork） |
+
+处理原则：先补来源审计，不把社区答案、课程讲义、LaTeX 模板或旧期次材料冒充当期 starter。
+
+## 7. 后续执行顺序（可勾选清单）
+
+### P0：本地已就绪、单 Lab 成本低，先做“能最快形成证据”的仓库
+
+- [ ] CA `eth-ca-f26`：Lab1 已完成公开自学范围验收（`7bc7a60` / Actions `47518934637`，含 PDF）；Lab2 待实现
+- [ ] DDCA `eth-ddca-s26`：Lab8 → Lab9（补齐已开工课程）
+- [ ] CS169：`hw-http-intro`、`hw-agile-iterations`（Ruby，过滤生效则顺延）
+- [ ] CS242：`lab1` → `lab2` → `assign1`
+- [ ] MIT6.1600：`bad-random` → `escape` → `fuzz` → `hash`
+- [ ] MIT6.858：Lab1 → Lab2（`zoobar`）
+- [ ] CSE365：`access-control` → `web-security` → `cryptography`
+
+### P1：系统/数据库/编译主线，形成第二组完整证据链
+
+- [ ] CS186：Proj0 → Proj1 → RookieDB 后续
+- [ ] 15445：Bustub Project0 → Project1
+- [ ] CS346：RedBase 存储 → 索引
+- [ ] CS420：KECC 编译实验
+- [ ] NJU-SoftwareAnalysis：Tai-e 前两项
+- [ ] PKU-SoftwareAnalysis：`project1`
+- [ ] CS149：先补 asst1 prog6 官方数据；asst5 等硬件
+- [ ] MIT6.S081：确认 AGENTS 规则后处理 `net` 收尾
+
+### P2：Web/图形/ML 大批量仓库，按课程批量推进
+
+- [ ] CS571：HW0 → HW1 → HW2（先做无外部 API 的题）
+- [ ] CMU15-442：assignment1 → assignment2
+- [ ] Data100：hw01 → hw02
+- [ ] CS231：assignment1
+- [ ] CS285：hw1
+- [ ] EML：Lab1 → Lab0 → Lab2
+- [ ] CSE234：PA1
+- [ ] GAMES103：HW1
+- [ ] 15462：Scotty3D 第一个 assignment
+- [ ] USTC-CG：先核对 Homeworks 与框架对应关系
+
+### P3：先补来源或环境，暂不作为代码 Lab
+
+- [ ] HITOS：确认 Linux0.11 实验环境与官方实验编号
+- [ ] USTC-Compilers：取得主体 starter 后再开工
+- [ ] CS168 2026 transport：确认仓库/分支
+- [ ] NYU-DLSP21：补 notebook
+- [ ] CS189：补 HW
+- [ ] NeuralNets-ZeroToHero：按视频自学，不设正式 lab
+- [ ] CS148：HW1/HW2/HW4 与最终项目
+- [ ] 其余身份受限课程：只做来源复核，不冒充 starter
+
+## 8. 每个 Lab 的归档规范（沿用现有证据链）
+
+1. 在对应仓库建独立分支：`edidada/<course>-<lab>`，不覆盖原 starter。
+2. 原测试必须保留；新增独立 oracle/边界测试放在单独目录，不修改课程测试。
+3. 所有构建和运行在 GitHub Actions 远程执行；按现行约定本地不运行课程。
+4. 归档三件套：
+   - `courses/lab-reports/<COURSE>-<lab>-analysis.md`
+   - `courses/lab-reports/<COURSE>-<lab>-evidence/<run-id>/`（run.json、audit.json、原始日志/哈希）
+   - 更新 `courses/csdiy-lab-catalog.json` 的 `verified_repositories` / `lab_results`
+5. 同步在 `todo.md` 追加一条中文摘要，写明：commit、run id、通过项、未覆盖边界。
+6. 不声称私有 grader、校内提交、正式 DUE、课程学分或生产级安全；失败和未完成项保留原始证据。
+
+## 9. 复现审计命令
+
+```powershell
+# Codex 阶段提交范围
+git log --author='aaabbbcc' --format='%ad' --date=short | Sort-Object | Select-Object -First 1
+git log --author='aaabbbcc' --format='%ad' --date=short | Sort-Object | Select-Object -Last 1
+git rev-list --count --author='aaabbbcc' HEAD
+
+# 课程/仓库/结果统计：PowerShell here-string 写入临时脚本后执行
+@'
+import json
+d = json.load(open(r'courses/csdiy-lab-catalog.json', encoding='utf-8'))
+g0 = [c for c in d['courses'] if c.get('verified_repositories') and not c.get('lab_results')]
+g1 = [c for c in d['courses'] if c.get('verified_repositories') and c.get('lab_results')]
+g2 = [c for c in d['courses'] if not c.get('verified_repositories')]
+print('courses/g0/g1/g2:', len(d['courses']), len(g0), len(g1), len(g2))
+print('repos:', sum(len(c.get('verified_repositories', [])) for c in d['courses']))
+'@ | Set-Content "$env:TEMP\catalog-stats.py"
+python "$env:TEMP\catalog-stats.py"
+```
+

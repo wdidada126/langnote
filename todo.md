@@ -2135,3 +2135,7 @@ Lab6：官方 origin/lab6 起点合并到 c753956 分支 edidada/lab6。远端 C
 2026-11-10 八：hw-bdd-new-feature (cs169) 官方 3 scenario + 补充边缘 1 scenario，cucumber 4/4（22/22 steps）全过（branch edidada/cs169-labs，验收 HEAD 1b4e831 run 42822152038，docs HEAD 348f25d run 42822513550 均 success）。CI 修复史：rails 4.2 的 db:* 命令要走 rake；官方 starter movie.rb 继承 ApplicationRecord 但 Rails 4.2 无此类，补 application_record.rb shim 而不改官方模型行。老栈不改 Gemfile/lock（ruby 2.6.6 + bundler 1.17.3 + nokogiri 1.8.4 系统库编译）。报告 src/reports/bdd-new-feature.md；langnote 台账含 bdd-new-feature，证据 courses/lab-reports/bdd-new-feature-4sc.json。
 
 下一断点：6.5840 Lab5 shardkv；CS61B proj2/proj3/proj4 系（大工程）；N2T project09/12；csapp bomb/attack；MIT6.1600。
+
+- 2026-12-05 CA Lab1：eth-ca-f26 分支 edidada/eth-ca-f26-labs 提交 06b9193；Actions 47518401274 成功，四种写回/刷新组合各95原输入架构回归及缓存/周期/MSHR断言通过。日志与测量归档 CA-lab1-evidence；独立时序终审与PDF尚待，不计完整验收。安全类Lab按用户要求跳过。
+
+- 2026-12-05 CA Lab1终审归档：最终提交7bc7a60，Actions 47518934637成功；同周期MSHR复用、DRAM完成done位已修复，仲裁/分支返回周期断言和四组各95原输入通过。两页实测PDF已逐页检查，catalog记录公开自学验收；Lab2仍待实现，未做私有grader/可选extra credit。

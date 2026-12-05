@@ -1,0 +1,857 @@
+[
+  {
+    "input": "lab1/inputs/branch/test1.x",
+    "L2Hits": 0,
+    "L2Misses": 4,
+    "DRAMReads": 3,
+    "DRAMWrites": 0,
+    "Refreshes": 12,
+    "Cycles": 12168
+  },
+  {
+    "input": "lab1/inputs/cache/test1.x",
+    "L2Hits": 65535,
+    "L2Misses": 8195,
+    "DRAMReads": 8195,
+    "DRAMWrites": 2,
+    "Refreshes": 2160,
+    "Cycles": 2160057
+  },
+  {
+    "input": "lab1/inputs/inst/add.x",
+    "L2Hits": 0,
+    "L2Misses": 2,
+    "DRAMReads": 1,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 270
+  },
+  {
+    "input": "lab1/inputs/inst/addi.x",
+    "L2Hits": 0,
+    "L2Misses": 2,
+    "DRAMReads": 1,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 270
+  },
+  {
+    "input": "lab1/inputs/inst/addiu.x",
+    "L2Hits": 0,
+    "L2Misses": 2,
+    "DRAMReads": 1,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 270
+  },
+  {
+    "input": "lab1/inputs/inst/addu.x",
+    "L2Hits": 0,
+    "L2Misses": 2,
+    "DRAMReads": 1,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 270
+  },
+  {
+    "input": "lab1/inputs/inst/and.x",
+    "L2Hits": 0,
+    "L2Misses": 2,
+    "DRAMReads": 1,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 272
+  },
+  {
+    "input": "lab1/inputs/inst/andi.x",
+    "L2Hits": 0,
+    "L2Misses": 2,
+    "DRAMReads": 2,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 534
+  },
+  {
+    "input": "lab1/inputs/inst/beq.x",
+    "L2Hits": 0,
+    "L2Misses": 2,
+    "DRAMReads": 2,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 532
+  },
+  {
+    "input": "lab1/inputs/inst/bgez.x",
+    "L2Hits": 0,
+    "L2Misses": 2,
+    "DRAMReads": 2,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 532
+  },
+  {
+    "input": "lab1/inputs/inst/bgezal0.x",
+    "L2Hits": 0,
+    "L2Misses": 1,
+    "DRAMReads": 1,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 267
+  },
+  {
+    "input": "lab1/inputs/inst/bgezal1.x",
+    "L2Hits": 0,
+    "L2Misses": 2,
+    "DRAMReads": 2,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 532
+  },
+  {
+    "input": "lab1/inputs/inst/bgtz.x",
+    "L2Hits": 0,
+    "L2Misses": 2,
+    "DRAMReads": 2,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 531
+  },
+  {
+    "input": "lab1/inputs/inst/blez.x",
+    "L2Hits": 0,
+    "L2Misses": 2,
+    "DRAMReads": 2,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 532
+  },
+  {
+    "input": "lab1/inputs/inst/bltz.x",
+    "L2Hits": 0,
+    "L2Misses": 2,
+    "DRAMReads": 2,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 531
+  },
+  {
+    "input": "lab1/inputs/inst/bltzal0.x",
+    "L2Hits": 0,
+    "L2Misses": 1,
+    "DRAMReads": 1,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 267
+  },
+  {
+    "input": "lab1/inputs/inst/bltzal1.x",
+    "L2Hits": 0,
+    "L2Misses": 2,
+    "DRAMReads": 1,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 271
+  },
+  {
+    "input": "lab1/inputs/inst/bne.x",
+    "L2Hits": 0,
+    "L2Misses": 2,
+    "DRAMReads": 2,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 531
+  },
+  {
+    "input": "lab1/inputs/inst/div_neg_neg.x",
+    "L2Hits": 0,
+    "L2Misses": 1,
+    "DRAMReads": 1,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 267
+  },
+  {
+    "input": "lab1/inputs/inst/div_pos_neg.x",
+    "L2Hits": 0,
+    "L2Misses": 1,
+    "DRAMReads": 1,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 267
+  },
+  {
+    "input": "lab1/inputs/inst/div_pos_pos.x",
+    "L2Hits": 0,
+    "L2Misses": 1,
+    "DRAMReads": 1,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 267
+  },
+  {
+    "input": "lab1/inputs/inst/divu_neg_neg.x",
+    "L2Hits": 0,
+    "L2Misses": 1,
+    "DRAMReads": 1,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 267
+  },
+  {
+    "input": "lab1/inputs/inst/divu_pos_neg.x",
+    "L2Hits": 0,
+    "L2Misses": 1,
+    "DRAMReads": 1,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 267
+  },
+  {
+    "input": "lab1/inputs/inst/divu_pos_pos.x",
+    "L2Hits": 0,
+    "L2Misses": 1,
+    "DRAMReads": 1,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 267
+  },
+  {
+    "input": "lab1/inputs/inst/j.x",
+    "L2Hits": 0,
+    "L2Misses": 2,
+    "DRAMReads": 1,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 272
+  },
+  {
+    "input": "lab1/inputs/inst/jal.x",
+    "L2Hits": 0,
+    "L2Misses": 2,
+    "DRAMReads": 1,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 272
+  },
+  {
+    "input": "lab1/inputs/inst/jalr.x",
+    "L2Hits": 0,
+    "L2Misses": 2,
+    "DRAMReads": 1,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 272
+  },
+  {
+    "input": "lab1/inputs/inst/jr.x",
+    "L2Hits": 0,
+    "L2Misses": 1,
+    "DRAMReads": 1,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 269
+  },
+  {
+    "input": "lab1/inputs/inst/lb.x",
+    "L2Hits": 0,
+    "L2Misses": 3,
+    "DRAMReads": 2,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 631
+  },
+  {
+    "input": "lab1/inputs/inst/lbu.x",
+    "L2Hits": 0,
+    "L2Misses": 3,
+    "DRAMReads": 2,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 631
+  },
+  {
+    "input": "lab1/inputs/inst/lh.x",
+    "L2Hits": 0,
+    "L2Misses": 3,
+    "DRAMReads": 2,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 631
+  },
+  {
+    "input": "lab1/inputs/inst/lhu.x",
+    "L2Hits": 0,
+    "L2Misses": 3,
+    "DRAMReads": 2,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 631
+  },
+  {
+    "input": "lab1/inputs/inst/lui.x",
+    "L2Hits": 0,
+    "L2Misses": 2,
+    "DRAMReads": 2,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 534
+  },
+  {
+    "input": "lab1/inputs/inst/lw.x",
+    "L2Hits": 0,
+    "L2Misses": 3,
+    "DRAMReads": 2,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 630
+  },
+  {
+    "input": "lab1/inputs/inst/mfhi.x",
+    "L2Hits": 0,
+    "L2Misses": 1,
+    "DRAMReads": 1,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 268
+  },
+  {
+    "input": "lab1/inputs/inst/mflo.x",
+    "L2Hits": 0,
+    "L2Misses": 1,
+    "DRAMReads": 1,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 268
+  },
+  {
+    "input": "lab1/inputs/inst/mthi.x",
+    "L2Hits": 0,
+    "L2Misses": 1,
+    "DRAMReads": 1,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 267
+  },
+  {
+    "input": "lab1/inputs/inst/mtlo.x",
+    "L2Hits": 0,
+    "L2Misses": 1,
+    "DRAMReads": 1,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 267
+  },
+  {
+    "input": "lab1/inputs/inst/mult_neg_neg.x",
+    "L2Hits": 0,
+    "L2Misses": 1,
+    "DRAMReads": 1,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 267
+  },
+  {
+    "input": "lab1/inputs/inst/mult_pos_neg.x",
+    "L2Hits": 0,
+    "L2Misses": 1,
+    "DRAMReads": 1,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 267
+  },
+  {
+    "input": "lab1/inputs/inst/mult_pos_pos.x",
+    "L2Hits": 0,
+    "L2Misses": 1,
+    "DRAMReads": 1,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 267
+  },
+  {
+    "input": "lab1/inputs/inst/multu_neg_neg.x",
+    "L2Hits": 0,
+    "L2Misses": 1,
+    "DRAMReads": 1,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 267
+  },
+  {
+    "input": "lab1/inputs/inst/multu_pos_neg.x",
+    "L2Hits": 0,
+    "L2Misses": 1,
+    "DRAMReads": 1,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 267
+  },
+  {
+    "input": "lab1/inputs/inst/multu_pos_pos.x",
+    "L2Hits": 0,
+    "L2Misses": 1,
+    "DRAMReads": 1,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 267
+  },
+  {
+    "input": "lab1/inputs/inst/nor.x",
+    "L2Hits": 0,
+    "L2Misses": 2,
+    "DRAMReads": 1,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 272
+  },
+  {
+    "input": "lab1/inputs/inst/or.x",
+    "L2Hits": 0,
+    "L2Misses": 2,
+    "DRAMReads": 1,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 270
+  },
+  {
+    "input": "lab1/inputs/inst/ori.x",
+    "L2Hits": 0,
+    "L2Misses": 2,
+    "DRAMReads": 2,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 534
+  },
+  {
+    "input": "lab1/inputs/inst/sb.x",
+    "L2Hits": 0,
+    "L2Misses": 3,
+    "DRAMReads": 2,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 631
+  },
+  {
+    "input": "lab1/inputs/inst/sh.x",
+    "L2Hits": 0,
+    "L2Misses": 3,
+    "DRAMReads": 2,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 632
+  },
+  {
+    "input": "lab1/inputs/inst/sll.x",
+    "L2Hits": 0,
+    "L2Misses": 2,
+    "DRAMReads": 1,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 270
+  },
+  {
+    "input": "lab1/inputs/inst/sllv.x",
+    "L2Hits": 0,
+    "L2Misses": 2,
+    "DRAMReads": 1,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 270
+  },
+  {
+    "input": "lab1/inputs/inst/slt.x",
+    "L2Hits": 0,
+    "L2Misses": 2,
+    "DRAMReads": 1,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 272
+  },
+  {
+    "input": "lab1/inputs/inst/slti.x",
+    "L2Hits": 0,
+    "L2Misses": 2,
+    "DRAMReads": 2,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 535
+  },
+  {
+    "input": "lab1/inputs/inst/sltiu.x",
+    "L2Hits": 0,
+    "L2Misses": 2,
+    "DRAMReads": 2,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 535
+  },
+  {
+    "input": "lab1/inputs/inst/sltu.x",
+    "L2Hits": 0,
+    "L2Misses": 2,
+    "DRAMReads": 1,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 272
+  },
+  {
+    "input": "lab1/inputs/inst/sra.x",
+    "L2Hits": 0,
+    "L2Misses": 2,
+    "DRAMReads": 1,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 271
+  },
+  {
+    "input": "lab1/inputs/inst/srav.x",
+    "L2Hits": 0,
+    "L2Misses": 2,
+    "DRAMReads": 1,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 270
+  },
+  {
+    "input": "lab1/inputs/inst/srl.x",
+    "L2Hits": 0,
+    "L2Misses": 2,
+    "DRAMReads": 1,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 271
+  },
+  {
+    "input": "lab1/inputs/inst/srlv.x",
+    "L2Hits": 0,
+    "L2Misses": 2,
+    "DRAMReads": 1,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 270
+  },
+  {
+    "input": "lab1/inputs/inst/sub.x",
+    "L2Hits": 0,
+    "L2Misses": 2,
+    "DRAMReads": 1,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 270
+  },
+  {
+    "input": "lab1/inputs/inst/subu.x",
+    "L2Hits": 0,
+    "L2Misses": 2,
+    "DRAMReads": 1,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 270
+  },
+  {
+    "input": "lab1/inputs/inst/sw.x",
+    "L2Hits": 0,
+    "L2Misses": 3,
+    "DRAMReads": 2,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 631
+  },
+  {
+    "input": "lab1/inputs/inst/trial.x",
+    "L2Hits": 0,
+    "L2Misses": 2,
+    "DRAMReads": 1,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 271
+  },
+  {
+    "input": "lab1/inputs/inst/xor.x",
+    "L2Hits": 0,
+    "L2Misses": 2,
+    "DRAMReads": 1,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 272
+  },
+  {
+    "input": "lab1/inputs/inst/xori.x",
+    "L2Hits": 0,
+    "L2Misses": 2,
+    "DRAMReads": 2,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 534
+  },
+  {
+    "input": "lab1/inputs/long/fibonacci.x",
+    "L2Hits": 1048539,
+    "L2Misses": 17,
+    "DRAMReads": 17,
+    "DRAMWrites": 0,
+    "Refreshes": 7340,
+    "Cycles": 7340314
+  },
+  {
+    "input": "lab1/inputs/long/primes.x",
+    "L2Hits": 65504,
+    "L2Misses": 2067,
+    "DRAMReads": 2067,
+    "DRAMWrites": 0,
+    "Refreshes": 3417,
+    "Cycles": 3417285
+  },
+  {
+    "input": "lab1/inputs/long/repmovs.x",
+    "L2Hits": 92,
+    "L2Misses": 38,
+    "DRAMReads": 38,
+    "DRAMWrites": 0,
+    "Refreshes": 13,
+    "Cycles": 13560
+  },
+  {
+    "input": "lab1/inputs/medium/additest.x",
+    "L2Hits": 0,
+    "L2Misses": 2,
+    "DRAMReads": 2,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 538
+  },
+  {
+    "input": "lab1/inputs/medium/addiu.x",
+    "L2Hits": 0,
+    "L2Misses": 2,
+    "DRAMReads": 1,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 271
+  },
+  {
+    "input": "lab1/inputs/medium/andor.x",
+    "L2Hits": 0,
+    "L2Misses": 5,
+    "DRAMReads": 4,
+    "DRAMWrites": 0,
+    "Refreshes": 1,
+    "Cycles": 1076
+  },
+  {
+    "input": "lab1/inputs/medium/arithtest.x",
+    "L2Hits": 0,
+    "L2Misses": 3,
+    "DRAMReads": 3,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 801
+  },
+  {
+    "input": "lab1/inputs/medium/beqtest.x",
+    "L2Hits": 0,
+    "L2Misses": 2,
+    "DRAMReads": 2,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 534
+  },
+  {
+    "input": "lab1/inputs/medium/bgtztest.x",
+    "L2Hits": 0,
+    "L2Misses": 2,
+    "DRAMReads": 2,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 536
+  },
+  {
+    "input": "lab1/inputs/medium/bleztest.x",
+    "L2Hits": 0,
+    "L2Misses": 2,
+    "DRAMReads": 2,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 536
+  },
+  {
+    "input": "lab1/inputs/medium/bltztest.x",
+    "L2Hits": 0,
+    "L2Misses": 5,
+    "DRAMReads": 5,
+    "DRAMWrites": 0,
+    "Refreshes": 1,
+    "Cycles": 1174
+  },
+  {
+    "input": "lab1/inputs/medium/brtest0.x",
+    "L2Hits": 0,
+    "L2Misses": 4,
+    "DRAMReads": 3,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 799
+  },
+  {
+    "input": "lab1/inputs/medium/brtest1.x",
+    "L2Hits": 0,
+    "L2Misses": 7,
+    "DRAMReads": 7,
+    "DRAMWrites": 0,
+    "Refreshes": 1,
+    "Cycles": 1887
+  },
+  {
+    "input": "lab1/inputs/medium/brtest2.x",
+    "L2Hits": 0,
+    "L2Misses": 2,
+    "DRAMReads": 2,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 535
+  },
+  {
+    "input": "lab1/inputs/medium/jaltest.x",
+    "L2Hits": 0,
+    "L2Misses": 1,
+    "DRAMReads": 1,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 269
+  },
+  {
+    "input": "lab1/inputs/medium/jtest.x",
+    "L2Hits": 0,
+    "L2Misses": 1,
+    "DRAMReads": 1,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 270
+  },
+  {
+    "input": "lab1/inputs/medium/mem.x",
+    "L2Hits": 0,
+    "L2Misses": 10,
+    "DRAMReads": 10,
+    "DRAMWrites": 0,
+    "Refreshes": 2,
+    "Cycles": 2773
+  },
+  {
+    "input": "lab1/inputs/medium/memtest0.x",
+    "L2Hits": 0,
+    "L2Misses": 6,
+    "DRAMReads": 5,
+    "DRAMWrites": 0,
+    "Refreshes": 1,
+    "Cycles": 1436
+  },
+  {
+    "input": "lab1/inputs/medium/memtest1.x",
+    "L2Hits": 0,
+    "L2Misses": 6,
+    "DRAMReads": 6,
+    "DRAMWrites": 0,
+    "Refreshes": 1,
+    "Cycles": 1700
+  },
+  {
+    "input": "lab1/inputs/medium/multtest.x",
+    "L2Hits": 0,
+    "L2Misses": 9,
+    "DRAMReads": 8,
+    "DRAMWrites": 0,
+    "Refreshes": 2,
+    "Cycles": 2181
+  },
+  {
+    "input": "lab1/inputs/medium/setcondtest.x",
+    "L2Hits": 0,
+    "L2Misses": 4,
+    "DRAMReads": 4,
+    "DRAMWrites": 0,
+    "Refreshes": 1,
+    "Cycles": 1074
+  },
+  {
+    "input": "lab1/inputs/medium/sllvtest.x",
+    "L2Hits": 0,
+    "L2Misses": 3,
+    "DRAMReads": 3,
+    "DRAMWrites": 0,
+    "Refreshes": 0,
+    "Cycles": 802
+  },
+  {
+    "input": "lab1/inputs/random/random1.x",
+    "L2Hits": 0,
+    "L2Misses": 264,
+    "DRAMReads": 264,
+    "DRAMWrites": 0,
+    "Refreshes": 53,
+    "Cycles": 53902
+  },
+  {
+    "input": "lab1/inputs/random/random2.x",
+    "L2Hits": 0,
+    "L2Misses": 258,
+    "DRAMReads": 258,
+    "DRAMWrites": 0,
+    "Refreshes": 52,
+    "Cycles": 52578
+  },
+  {
+    "input": "lab1/inputs/random/random3.x",
+    "L2Hits": 0,
+    "L2Misses": 265,
+    "DRAMReads": 264,
+    "DRAMWrites": 0,
+    "Refreshes": 53,
+    "Cycles": 53907
+  },
+  {
+    "input": "lab1/inputs/random/random4.x",
+    "L2Hits": 0,
+    "L2Misses": 258,
+    "DRAMReads": 257,
+    "DRAMWrites": 0,
+    "Refreshes": 52,
+    "Cycles": 52416
+  },
+  {
+    "input": "lab1/inputs/random/random5.x",
+    "L2Hits": 0,
+    "L2Misses": 259,
+    "DRAMReads": 259,
+    "DRAMWrites": 0,
+    "Refreshes": 52,
+    "Cycles": 52750
+  },
+  {
+    "input": "lab1/inputs/refresh/load_stream.x",
+    "L2Hits": 32767,
+    "L2Misses": 65538,
+    "DRAMReads": 65538,
+    "DRAMWrites": 0,
+    "Refreshes": 13139,
+    "Cycles": 13139995
+  },
+  {
+    "input": "lab1/inputs/writeback/rmw.x",
+    "L2Hits": 0,
+    "L2Misses": 65538,
+    "DRAMReads": 65538,
+    "DRAMWrites": 57344,
+    "Refreshes": 22769,
+    "Cycles": 22769648
+  },
+  {
+    "input": "lab1/inputs/writeback/store_stream.x",
+    "L2Hits": 0,
+    "L2Misses": 32770,
+    "DRAMReads": 32769,
+    "DRAMWrites": 24575,
+    "Refreshes": 10695,
+    "Cycles": 10695719
+  }
+]

@@ -1,0 +1,211 @@
+cache	Set up job	﻿2026-12-05T12:18:29.9664714Z Current runner version: '2.338.2'
+cache	Set up job	2026-12-05T12:18:29.9698831Z ##[group]Runner Image Provisioner
+cache	Set up job	2026-12-05T12:18:29.9700623Z Hosted Compute Agent
+cache	Set up job	2026-12-05T12:18:29.9701652Z Version: 20261111.635
+cache	Set up job	2026-12-05T12:18:29.9702922Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+cache	Set up job	2026-12-05T12:18:29.9704223Z Build Date: 2026-11-11T01:49:01Z
+cache	Set up job	2026-12-05T12:18:29.9705579Z Worker ID: {82e91696-d0f8-42d2-9bb8-1637b25a9c88}
+cache	Set up job	2026-12-05T12:18:29.9706937Z Region: centralus
+cache	Set up job	2026-12-05T12:18:29.9707919Z Cloud: Azure
+cache	Set up job	2026-12-05T12:18:29.9709127Z ##[endgroup]
+cache	Set up job	2026-12-05T12:18:29.9712475Z ##[group]Operating System
+cache	Set up job	2026-12-05T12:18:29.9713615Z Ubuntu
+cache	Set up job	2026-12-05T12:18:29.9714694Z 26.04.1
+cache	Set up job	2026-12-05T12:18:29.9715570Z LTS
+cache	Set up job	2026-12-05T12:18:29.9716494Z ##[endgroup]
+cache	Set up job	2026-12-05T12:18:29.9717503Z ##[group]Runner Image
+cache	Set up job	2026-12-05T12:18:29.9718831Z Image: ubuntu-26.04
+cache	Set up job	2026-12-05T12:18:29.9719855Z Version: 20261129.15.1
+cache	Set up job	2026-12-05T12:18:29.9722084Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+cache	Set up job	2026-12-05T12:18:29.9725245Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+cache	Set up job	2026-12-05T12:18:29.9727301Z ##[endgroup]
+cache	Set up job	2026-12-05T12:18:29.9729468Z ##[group]GITHUB_TOKEN Permissions
+cache	Set up job	2026-12-05T12:18:29.9733146Z Contents: read
+cache	Set up job	2026-12-05T12:18:29.9734150Z Metadata: read
+cache	Set up job	2026-12-05T12:18:29.9735177Z Packages: read
+cache	Set up job	2026-12-05T12:18:29.9736529Z ##[endgroup]
+cache	Set up job	2026-12-05T12:18:29.9739416Z Secret source: Actions
+cache	Set up job	2026-12-05T12:18:29.9741402Z Cache mode: write
+cache	Set up job	2026-12-05T12:18:29.9743095Z Prepare workflow directory
+cache	Set up job	2026-12-05T12:18:30.0188129Z Prepare all required actions
+cache	Set up job	2026-12-05T12:18:30.0293165Z Getting action download info
+cache	Set up job	2026-12-05T12:18:30.2730282Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+cache	Set up job	2026-12-05T12:18:30.3560766Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+cache	Set up job	2026-12-05T12:18:30.5320574Z Complete job name: cache
+cache	Run actions/checkout@v4	﻿2026-12-05T12:18:30.6291148Z ##[group]Run actions/checkout@v4
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.6292129Z with:
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.6292596Z   repository: edidada/eth-ca-f26
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.6296426Z   token: ***
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.6296869Z   ssh-strict: true
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.6297307Z   ssh-user: git
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.6297760Z   persist-credentials: true
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.6298249Z   clean: true
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.6298698Z   sparse-checkout-cone-mode: true
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.6299245Z   fetch-depth: 1
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.6299828Z   fetch-tags: false
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.6300474Z   show-progress: true
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.6300934Z   lfs: false
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.6301362Z   submodules: false
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.6301821Z   set-safe-directory: true
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.6302345Z   allow-unsafe-pr-checkout: false
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.6303173Z ##[endgroup]
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.8757168Z Syncing repository: edidada/eth-ca-f26
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.8759793Z ##[group]Getting Git version info
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.8761097Z Working directory is '/home/runner/work/eth-ca-f26/eth-ca-f26'
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.8762683Z [command]/usr/bin/git version
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.8800444Z git version 2.56.1
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.8825528Z ##[endgroup]
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.8840770Z Temporarily overriding HOME='/home/runner/work/_temp/09b86440-3607-4f2a-b08f-d68134ab1e81' before making global git config changes
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.8842391Z Adding repository directory to the temporary git global config as a safe directory
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.8845960Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/eth-ca-f26/eth-ca-f26
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.8910339Z Deleting the contents of '/home/runner/work/eth-ca-f26/eth-ca-f26'
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.8913102Z ##[group]Initializing the repository
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.8918402Z [command]/usr/bin/git init /home/runner/work/eth-ca-f26/eth-ca-f26
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.9003313Z hint: Using 'master' as the name for the initial branch. This default branch name
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.9005450Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.9006882Z hint: to use in all of your new repositories, which will suppress this warning,
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.9007718Z hint: call:
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.9008152Z hint:
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.9008760Z hint: 	git config --global init.defaultBranch <name>
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.9009441Z hint:
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.9010071Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.9011848Z hint: 'development'. The just-created branch can be renamed via this command:
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.9012664Z hint:
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.9013119Z hint: 	git branch -m <name>
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.9013632Z hint:
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.9014310Z hint: Disable this message with "git config set advice.defaultBranchName false"
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.9025455Z Initialized empty Git repository in /home/runner/work/eth-ca-f26/eth-ca-f26/.git/
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.9037743Z [command]/usr/bin/git remote add origin https://github.com/edidada/eth-ca-f26
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.9091245Z ##[endgroup]
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.9092185Z ##[group]Disabling automatic garbage collection
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.9095486Z [command]/usr/bin/git config --local gc.auto 0
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.9131033Z ##[endgroup]
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.9132445Z ##[group]Setting up auth
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.9138085Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.9184012Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.9711317Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+cache	Run actions/checkout@v4	2026-12-05T12:18:30.9755147Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+cache	Run actions/checkout@v4	2026-12-05T12:18:31.0039082Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+cache	Run actions/checkout@v4	2026-12-05T12:18:31.0077809Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+cache	Run actions/checkout@v4	2026-12-05T12:18:31.0365555Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+cache	Run actions/checkout@v4	2026-12-05T12:18:31.0407014Z ##[endgroup]
+cache	Run actions/checkout@v4	2026-12-05T12:18:31.0409120Z ##[group]Fetching the repository
+cache	Run actions/checkout@v4	2026-12-05T12:18:31.0420712Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +7bc7a60f7b36b95504bac2ce23512ab9d5fb55b2:refs/remotes/origin/edidada/eth-ca-f26-labs
+cache	Run actions/checkout@v4	2026-12-05T12:18:31.4215654Z From https://github.com/edidada/eth-ca-f26
+cache	Run actions/checkout@v4	2026-12-05T12:18:31.4217724Z  * [new ref]         7bc7a60f7b36b95504bac2ce23512ab9d5fb55b2 -> origin/edidada/eth-ca-f26-labs
+cache	Run actions/checkout@v4	2026-12-05T12:18:31.4222834Z ##[endgroup]
+cache	Run actions/checkout@v4	2026-12-05T12:18:31.4224407Z ##[group]Determining the checkout info
+cache	Run actions/checkout@v4	2026-12-05T12:18:31.4226409Z ##[endgroup]
+cache	Run actions/checkout@v4	2026-12-05T12:18:31.4231876Z [command]/usr/bin/git sparse-checkout disable
+cache	Run actions/checkout@v4	2026-12-05T12:18:31.4283643Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+cache	Run actions/checkout@v4	2026-12-05T12:18:31.4313594Z ##[group]Checking out the ref
+cache	Run actions/checkout@v4	2026-12-05T12:18:31.4325111Z [command]/usr/bin/git checkout --progress --force -B edidada/eth-ca-f26-labs refs/remotes/origin/edidada/eth-ca-f26-labs
+cache	Run actions/checkout@v4	2026-12-05T12:18:31.4500337Z Switched to a new branch 'edidada/eth-ca-f26-labs'
+cache	Run actions/checkout@v4	2026-12-05T12:18:31.4505804Z branch 'edidada/eth-ca-f26-labs' set up to track 'origin/edidada/eth-ca-f26-labs'.
+cache	Run actions/checkout@v4	2026-12-05T12:18:31.4511179Z ##[endgroup]
+cache	Run actions/checkout@v4	2026-12-05T12:18:31.4553764Z [command]/usr/bin/git log -1 --format=%H
+cache	Run actions/checkout@v4	2026-12-05T12:18:31.4578018Z 7bc7a60f7b36b95504bac2ce23512ab9d5fb55b2
+cache	Cache invariant tests with sanitizers	﻿2026-12-05T12:18:31.4809915Z ##[group]Run mkdir -p results
+cache	Cache invariant tests with sanitizers	2026-12-05T12:18:31.4810902Z ^[[36;1mmkdir -p results^[[0m
+cache	Cache invariant tests with sanitizers	2026-12-05T12:18:31.4812075Z ^[[36;1mgcc -std=c11 -g -Wall -Wextra -fsanitize=address,undefined -Ilab1/src validation/cache_test.c lab1/src/cache.c -o /tmp/cache-test^[[0m
+cache	Cache invariant tests with sanitizers	2026-12-05T12:18:31.4813563Z ^[[36;1m/tmp/cache-test | tee results/cache.log^[[0m
+cache	Cache invariant tests with sanitizers	2026-12-05T12:18:31.4851602Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+cache	Cache invariant tests with sanitizers	2026-12-05T12:18:31.4852382Z ##[endgroup]
+cache	Cache invariant tests with sanitizers	2026-12-05T12:18:31.9597436Z cache: LRU, dirty promotion, victim address, independent sets PASS
+cache	Memory timing assertions	﻿2026-12-05T12:18:31.9745227Z ##[group]Run gcc -std=c11 -g -Wall -Wextra -fsanitize=address,undefined -DREFRESH_INTERVAL=0 -Ilab1/src validation/memory_test.c lab1/src/memory.c lab1/src/cache.c -o /tmp/memory-test
+cache	Memory timing assertions	2026-12-05T12:18:31.9751614Z ^[[36;1mgcc -std=c11 -g -Wall -Wextra -fsanitize=address,undefined -DREFRESH_INTERVAL=0 -Ilab1/src validation/memory_test.c lab1/src/memory.c lab1/src/cache.c -o /tmp/memory-test^[[0m
+cache	Memory timing assertions	2026-12-05T12:18:31.9755487Z ^[[36;1m/tmp/memory-test | tee results/memory.log^[[0m
+cache	Memory timing assertions	2026-12-05T12:18:31.9758972Z ^[[36;1mgcc -std=c11 -g -Wall -Wextra -fsanitize=address,undefined -Ilab1/src validation/memory_test.c lab1/src/memory.c lab1/src/cache.c -o /tmp/refresh-test^[[0m
+cache	Memory timing assertions	2026-12-05T12:18:31.9762670Z ^[[36;1m/tmp/refresh-test | tee results/refresh.log^[[0m
+cache	Memory timing assertions	2026-12-05T12:18:31.9798143Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+cache	Memory timing assertions	2026-12-05T12:18:31.9800309Z ##[endgroup]
+cache	Memory timing assertions	2026-12-05T12:18:32.2188251Z memory: closed/hit/conflict and concurrent-bank requests PASS
+cache	Memory timing assertions	2026-12-05T12:18:32.4500310Z memory: closed/hit/conflict and concurrent-bank requests PASS
+cache	Pipeline cancellation boundary	﻿2026-12-05T12:18:32.4626862Z ##[group]Run gcc -std=c11 -g -fsanitize=address,undefined -Ilab1/src validation/pipeline_test.c lab1/src/memory.c lab1/src/cache.c -o /tmp/pipeline-test
+cache	Pipeline cancellation boundary	2026-12-05T12:18:32.4631831Z ^[[36;1mgcc -std=c11 -g -fsanitize=address,undefined -Ilab1/src validation/pipeline_test.c lab1/src/memory.c lab1/src/cache.c -o /tmp/pipeline-test^[[0m
+cache	Pipeline cancellation boundary	2026-12-05T12:18:32.4634913Z ^[[36;1m/tmp/pipeline-test | tee results/pipeline.log^[[0m
+cache	Pipeline cancellation boundary	2026-12-05T12:18:32.4671535Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+cache	Pipeline cancellation boundary	2026-12-05T12:18:32.4673034Z ##[endgroup]
+cache	Pipeline cancellation boundary	2026-12-05T12:18:32.8214160Z pipeline: same-cycle redirect cancels cross-block fill, preserves same-block fill PASS
+cache	Original architectural regression	﻿2026-12-05T12:18:32.8321718Z ##[group]Run mkdir /tmp/starter
+cache	Original architectural regression	2026-12-05T12:18:32.8323551Z ^[[36;1mmkdir /tmp/starter^[[0m
+cache	Original architectural regression	2026-12-05T12:18:32.8326118Z ^[[36;1mgit fetch --depth=1 origin 5d1ecc2fee2fc723fd2cda53390654cfeb6da9b8^[[0m
+cache	Original architectural regression	2026-12-05T12:18:32.8329430Z ^[[36;1mgit archive FETCH_HEAD lab1 | tar -x -C /tmp/starter^[[0m
+cache	Original architectural regression	2026-12-05T12:18:32.8332158Z ^[[36;1mmake -C /tmp/starter/lab1 basesim^[[0m
+cache	Original architectural regression	2026-12-05T12:18:32.8334376Z ^[[36;1mcp /tmp/starter/lab1/basesim lab1/basesim^[[0m
+cache	Original architectural regression	2026-12-05T12:18:32.8336556Z ^[[36;1mfor writeback in 0 1; do^[[0m
+cache	Original architectural regression	2026-12-05T12:18:32.8337903Z ^[[36;1m  for refresh in 0 1000; do^[[0m
+cache	Original architectural regression	2026-12-05T12:18:32.8339934Z ^[[36;1m    gcc -g -O2 -DMODEL_WRITEBACKS=$writeback -DREFRESH_INTERVAL=$refresh lab1/src/*.c -o lab1/sim^[[0m
+cache	Original architectural regression	2026-12-05T12:18:32.8345119Z ^[[36;1m    METRICS=results/metrics-$writeback-$refresh.json python3 validation/regression.py | tee results/regression-$writeback-$refresh.log^[[0m
+cache	Original architectural regression	2026-12-05T12:18:32.8349566Z ^[[36;1m  done^[[0m
+cache	Original architectural regression	2026-12-05T12:18:32.8351152Z ^[[36;1mdone^[[0m
+cache	Original architectural regression	2026-12-05T12:18:32.8394582Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+cache	Original architectural regression	2026-12-05T12:18:32.8396098Z ##[endgroup]
+cache	Original architectural regression	2026-12-05T12:18:33.1979848Z From https://github.com/edidada/eth-ca-f26
+cache	Original architectural regression	2026-12-05T12:18:33.1980700Z  * branch            5d1ecc2fee2fc723fd2cda53390654cfeb6da9b8 -> FETCH_HEAD
+cache	Original architectural regression	2026-12-05T12:18:33.2111557Z make: Entering directory '/tmp/starter/lab1'
+cache	Original architectural regression	2026-12-05T12:18:33.2112106Z gcc -g -O2 src/cache.c src/pipe.c src/shell.c -o basesim
+cache	Original architectural regression	2026-12-05T12:18:33.5251173Z make: Leaving directory '/tmp/starter/lab1'
+cache	Original architectural regression	2026-12-05T12:18:36.7062971Z {"architectural_inputs_passed": 95}
+cache	Original architectural regression	2026-12-05T12:18:40.0944378Z {"architectural_inputs_passed": 95}
+cache	Original architectural regression	2026-12-05T12:18:44.0583468Z {"architectural_inputs_passed": 95}
+cache	Original architectural regression	2026-12-05T12:18:48.0887490Z {"architectural_inputs_passed": 95}
+cache	Generate measured writeback refresh report	﻿2026-12-05T12:18:48.0982303Z ##[group]Run python3 -m pip install reportlab==4.4.3
+cache	Generate measured writeback refresh report	2026-12-05T12:18:48.0982741Z ^[[36;1mpython3 -m pip install reportlab==4.4.3^[[0m
+cache	Generate measured writeback refresh report	2026-12-05T12:18:48.0983256Z ^[[36;1mpython3 validation/report.py^[[0m
+cache	Generate measured writeback refresh report	2026-12-05T12:18:48.1016622Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+cache	Generate measured writeback refresh report	2026-12-05T12:18:48.1016967Z ##[endgroup]
+cache	Generate measured writeback refresh report	2026-12-05T12:18:48.9482605Z Defaulting to user installation because normal site-packages is not writeable
+cache	Generate measured writeback refresh report	2026-12-05T12:18:49.3558063Z Collecting reportlab==4.4.3
+cache	Generate measured writeback refresh report	2026-12-05T12:18:49.3940920Z   Downloading reportlab-4.4.3-py3-none-any.whl.metadata (1.7 kB)
+cache	Generate measured writeback refresh report	2026-12-05T12:18:49.5592566Z Collecting pillow>=9.0.0 (from reportlab==4.4.3)
+cache	Generate measured writeback refresh report	2026-12-05T12:18:49.5696741Z   Downloading pillow-13.0.0-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+cache	Generate measured writeback refresh report	2026-12-05T12:18:49.7075445Z Collecting charset-normalizer (from reportlab==4.4.3)
+cache	Generate measured writeback refresh report	2026-12-05T12:18:49.7179242Z   Downloading charset_normalizer-3.5.3-cp314-cp314-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+cache	Generate measured writeback refresh report	2026-12-05T12:18:49.7428983Z Downloading reportlab-4.4.3-py3-none-any.whl (2.0 MB)
+cache	Generate measured writeback refresh report	2026-12-05T12:18:49.7849474Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 72.5 MB/s eta 0:00:00
+cache	Generate measured writeback refresh report	2026-12-05T12:18:49.7943353Z Downloading pillow-13.0.0-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+cache	Generate measured writeback refresh report	2026-12-05T12:18:49.8230937Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.1/7.1 MB 258.8 MB/s eta 0:00:00
+cache	Generate measured writeback refresh report	2026-12-05T12:18:49.8331683Z Downloading charset_normalizer-3.5.3-cp314-cp314-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (257 kB)
+cache	Generate measured writeback refresh report	2026-12-05T12:18:50.3461573Z Installing collected packages: pillow, charset-normalizer, reportlab
+cache	Generate measured writeback refresh report	2026-12-05T12:18:51.1521744Z 
+cache	Generate measured writeback refresh report	2026-12-05T12:18:51.1531537Z Successfully installed charset-normalizer-3.5.3 pillow-13.0.0 reportlab-4.4.3
+cache	Run actions/upload-artifact@v4	﻿2026-12-05T12:18:51.4177917Z ##[group]Run actions/upload-artifact@v4
+cache	Run actions/upload-artifact@v4	2026-12-05T12:18:51.4178258Z with:
+cache	Run actions/upload-artifact@v4	2026-12-05T12:18:51.4178487Z   name: lab1-results
+cache	Run actions/upload-artifact@v4	2026-12-05T12:18:51.4178705Z   path: results/
+cache	Run actions/upload-artifact@v4	2026-12-05T12:18:51.4178915Z   if-no-files-found: warn
+cache	Run actions/upload-artifact@v4	2026-12-05T12:18:51.4179152Z   compression-level: 6
+cache	Run actions/upload-artifact@v4	2026-12-05T12:18:51.4179389Z   overwrite: false
+cache	Run actions/upload-artifact@v4	2026-12-05T12:18:51.4179598Z   include-hidden-files: false
+cache	Run actions/upload-artifact@v4	2026-12-05T12:18:51.4179836Z ##[endgroup]
+cache	Run actions/upload-artifact@v4	2026-12-05T12:18:51.5814008Z (node:3344) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+cache	Run actions/upload-artifact@v4	2026-12-05T12:18:51.5814889Z (Use `node --trace-deprecation ...` to show where the warning was created)
+cache	Run actions/upload-artifact@v4	2026-12-05T12:18:51.5931837Z With the provided path, there will be 13 files uploaded
+cache	Run actions/upload-artifact@v4	2026-12-05T12:18:51.5933326Z Artifact name is valid!
+cache	Run actions/upload-artifact@v4	2026-12-05T12:18:51.5933778Z Root directory input is valid!
+cache	Run actions/upload-artifact@v4	2026-12-05T12:18:51.8770020Z Beginning upload of artifact content to blob storage
+cache	Run actions/upload-artifact@v4	2026-12-05T12:18:51.9174092Z (node:3344) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+cache	Run actions/upload-artifact@v4	2026-12-05T12:18:52.0704915Z Uploaded bytes 9844
+cache	Run actions/upload-artifact@v4	2026-12-05T12:18:52.1152063Z Finished uploading artifact content to blob storage!
+cache	Run actions/upload-artifact@v4	2026-12-05T12:18:52.1153407Z SHA256 digest of uploaded artifact zip is 4e8395ce7c359a65b9bac7ceb1c21afc3394efde70ed1a966673f78eeedfaa25
+cache	Run actions/upload-artifact@v4	2026-12-05T12:18:52.1155007Z Finalizing artifact upload
+cache	Run actions/upload-artifact@v4	2026-12-05T12:18:52.4569190Z Artifact lab1-results.zip successfully finalized. Artifact ID 15932621107
+cache	Run actions/upload-artifact@v4	2026-12-05T12:18:52.4571073Z Artifact lab1-results has been successfully uploaded! Final size is 9844 bytes. Artifact ID is 15932621107
+cache	Run actions/upload-artifact@v4	2026-12-05T12:18:52.4578961Z Artifact download URL: https://github.com/edidada/eth-ca-f26/actions/runs/47518934637/artifacts/15932621107
+cache	Post Run actions/checkout@v4	﻿2026-12-05T12:18:52.4802841Z Post job cleanup.
+cache	Post Run actions/checkout@v4	2026-12-05T12:18:52.5687092Z [command]/usr/bin/git version
+cache	Post Run actions/checkout@v4	2026-12-05T12:18:52.5731020Z git version 2.56.1
+cache	Post Run actions/checkout@v4	2026-12-05T12:18:52.5769395Z Temporarily overriding HOME='/home/runner/work/_temp/b94863eb-c8b2-4efd-b8e1-f615f5e6987e' before making global git config changes
+cache	Post Run actions/checkout@v4	2026-12-05T12:18:52.5771058Z Adding repository directory to the temporary git global config as a safe directory
+cache	Post Run actions/checkout@v4	2026-12-05T12:18:52.5774452Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/eth-ca-f26/eth-ca-f26
+cache	Post Run actions/checkout@v4	2026-12-05T12:18:52.5813896Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+cache	Post Run actions/checkout@v4	2026-12-05T12:18:52.5849941Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+cache	Post Run actions/checkout@v4	2026-12-05T12:18:52.6183201Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+cache	Post Run actions/checkout@v4	2026-12-05T12:18:52.6209558Z http.https://github.com/.extraheader
+cache	Post Run actions/checkout@v4	2026-12-05T12:18:52.6222590Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+cache	Post Run actions/checkout@v4	2026-12-05T12:18:52.6265553Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+cache	Post Run actions/checkout@v4	2026-12-05T12:18:52.6607379Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+cache	Post Run actions/checkout@v4	2026-12-05T12:18:52.6659016Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+cache	Complete job	﻿2026-12-05T12:18:52.7117851Z Cleaning up orphan processes
+cache	Complete job	2026-12-05T12:18:52.7545520Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

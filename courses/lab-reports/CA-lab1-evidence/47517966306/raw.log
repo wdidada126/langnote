@@ -1,0 +1,177 @@
+cache	Set up job	﻿2026-12-05T12:07:33.3679250Z Current runner version: '2.338.2'
+cache	Set up job	2026-12-05T12:07:33.3705857Z ##[group]Runner Image Provisioner
+cache	Set up job	2026-12-05T12:07:33.3706830Z Hosted Compute Agent
+cache	Set up job	2026-12-05T12:07:33.3707424Z Version: 20261111.635
+cache	Set up job	2026-12-05T12:07:33.3708053Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+cache	Set up job	2026-12-05T12:07:33.3708876Z Build Date: 2026-11-11T01:49:01Z
+cache	Set up job	2026-12-05T12:07:33.3709627Z Worker ID: {9242f4fd-0f64-48cc-b615-8f583bab48e4}
+cache	Set up job	2026-12-05T12:07:33.3710452Z Region: northcentralus
+cache	Set up job	2026-12-05T12:07:33.3711042Z Cloud: Azure
+cache	Set up job	2026-12-05T12:07:33.3711581Z ##[endgroup]
+cache	Set up job	2026-12-05T12:07:33.3713091Z ##[group]Operating System
+cache	Set up job	2026-12-05T12:07:33.3713786Z Ubuntu
+cache	Set up job	2026-12-05T12:07:33.3714583Z 26.04.1
+cache	Set up job	2026-12-05T12:07:33.3715124Z LTS
+cache	Set up job	2026-12-05T12:07:33.3715630Z ##[endgroup]
+cache	Set up job	2026-12-05T12:07:33.3716230Z ##[group]Runner Image
+cache	Set up job	2026-12-05T12:07:33.3716879Z Image: ubuntu-26.04
+cache	Set up job	2026-12-05T12:07:33.3717516Z Version: 20261129.15.1
+cache	Set up job	2026-12-05T12:07:33.3718667Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+cache	Set up job	2026-12-05T12:07:33.3720493Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+cache	Set up job	2026-12-05T12:07:33.3721610Z ##[endgroup]
+cache	Set up job	2026-12-05T12:07:33.3722805Z ##[group]GITHUB_TOKEN Permissions
+cache	Set up job	2026-12-05T12:07:33.3725157Z Contents: read
+cache	Set up job	2026-12-05T12:07:33.3725859Z Metadata: read
+cache	Set up job	2026-12-05T12:07:33.3726520Z Packages: read
+cache	Set up job	2026-12-05T12:07:33.3727430Z ##[endgroup]
+cache	Set up job	2026-12-05T12:07:33.3729557Z Secret source: Actions
+cache	Set up job	2026-12-05T12:07:33.3730580Z Cache mode: write
+cache	Set up job	2026-12-05T12:07:33.3731668Z Prepare workflow directory
+cache	Set up job	2026-12-05T12:07:33.4144901Z Prepare all required actions
+cache	Set up job	2026-12-05T12:07:33.4252151Z Getting action download info
+cache	Set up job	2026-12-05T12:07:33.6746991Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+cache	Set up job	2026-12-05T12:07:33.7579450Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+cache	Set up job	2026-12-05T12:07:33.9419919Z Complete job name: cache
+cache	Run actions/checkout@v4	﻿2026-12-05T12:07:34.0291568Z ##[group]Run actions/checkout@v4
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.0292477Z with:
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.0292952Z   repository: edidada/eth-ca-f26
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.0297265Z   token: ***
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.0297723Z   ssh-strict: true
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.0298173Z   ssh-user: git
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.0298633Z   persist-credentials: true
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.0299126Z   clean: true
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.0299586Z   sparse-checkout-cone-mode: true
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.0300108Z   fetch-depth: 1
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.0300546Z   fetch-tags: false
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.0300998Z   show-progress: true
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.0301455Z   lfs: false
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.0301868Z   submodules: false
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.0302320Z   set-safe-directory: true
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.0302827Z   allow-unsafe-pr-checkout: false
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.0303639Z ##[endgroup]
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.2675735Z Syncing repository: edidada/eth-ca-f26
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.2678876Z ##[group]Getting Git version info
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.2679892Z Working directory is '/home/runner/work/eth-ca-f26/eth-ca-f26'
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.2681830Z [command]/usr/bin/git version
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.2682887Z git version 2.56.1
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.2693440Z ##[endgroup]
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.2716158Z Temporarily overriding HOME='/home/runner/work/_temp/c8f86328-c670-4daf-a20e-b87ee48f37d7' before making global git config changes
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.2719030Z Adding repository directory to the temporary git global config as a safe directory
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.2722031Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/eth-ca-f26/eth-ca-f26
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.2780420Z Deleting the contents of '/home/runner/work/eth-ca-f26/eth-ca-f26'
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.2785371Z ##[group]Initializing the repository
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.2790809Z [command]/usr/bin/git init /home/runner/work/eth-ca-f26/eth-ca-f26
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.2894606Z hint: Using 'master' as the name for the initial branch. This default branch name
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.2896007Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.2897415Z hint: to use in all of your new repositories, which will suppress this warning,
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.2898283Z hint: call:
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.2898726Z hint:
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.2899307Z hint: 	git config --global init.defaultBranch <name>
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.2899985Z hint:
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.2900785Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.2902782Z hint: 'development'. The just-created branch can be renamed via this command:
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.2903924Z hint:
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.2904838Z hint: 	git branch -m <name>
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.2905394Z hint:
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.2906168Z hint: Disable this message with "git config set advice.defaultBranchName false"
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.2908029Z Initialized empty Git repository in /home/runner/work/eth-ca-f26/eth-ca-f26/.git/
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.2919617Z [command]/usr/bin/git remote add origin https://github.com/edidada/eth-ca-f26
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.2975460Z ##[endgroup]
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.2977307Z ##[group]Disabling automatic garbage collection
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.2981226Z [command]/usr/bin/git config --local gc.auto 0
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.3027819Z ##[endgroup]
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.3028775Z ##[group]Setting up auth
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.3038530Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.3082218Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.3614866Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.3655203Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.3961292Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.4002582Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.4295148Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.4338050Z ##[endgroup]
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.4339656Z ##[group]Fetching the repository
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.4350131Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +3f6f7a5496eb3c3a013c5daeb6e9f93d9aa67171:refs/remotes/origin/edidada/eth-ca-f26-labs
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.7154679Z From https://github.com/edidada/eth-ca-f26
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.7156070Z  * [new ref]         3f6f7a5496eb3c3a013c5daeb6e9f93d9aa67171 -> origin/edidada/eth-ca-f26-labs
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.7160732Z ##[endgroup]
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.7162603Z ##[group]Determining the checkout info
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.7165008Z ##[endgroup]
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.7171872Z [command]/usr/bin/git sparse-checkout disable
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.7226243Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.7261981Z ##[group]Checking out the ref
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.7268136Z [command]/usr/bin/git checkout --progress --force -B edidada/eth-ca-f26-labs refs/remotes/origin/edidada/eth-ca-f26-labs
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.7451692Z Switched to a new branch 'edidada/eth-ca-f26-labs'
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.7455915Z branch 'edidada/eth-ca-f26-labs' set up to track 'origin/edidada/eth-ca-f26-labs'.
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.7463067Z ##[endgroup]
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.7511482Z [command]/usr/bin/git log -1 --format=%H
+cache	Run actions/checkout@v4	2026-12-05T12:07:34.7537348Z 3f6f7a5496eb3c3a013c5daeb6e9f93d9aa67171
+cache	Cache invariant tests with sanitizers	﻿2026-12-05T12:07:34.7787092Z ##[group]Run mkdir -p results
+cache	Cache invariant tests with sanitizers	2026-12-05T12:07:34.7787866Z ^[[36;1mmkdir -p results^[[0m
+cache	Cache invariant tests with sanitizers	2026-12-05T12:07:34.7789129Z ^[[36;1mgcc -std=c11 -g -Wall -Wextra -fsanitize=address,undefined -Ilab1/src validation/cache_test.c lab1/src/cache.c -o /tmp/cache-test^[[0m
+cache	Cache invariant tests with sanitizers	2026-12-05T12:07:34.7790719Z ^[[36;1m/tmp/cache-test | tee results/cache.log^[[0m
+cache	Cache invariant tests with sanitizers	2026-12-05T12:07:34.7828026Z shell: /usr/bin/bash -e {0}
+cache	Cache invariant tests with sanitizers	2026-12-05T12:07:34.7828661Z ##[endgroup]
+cache	Cache invariant tests with sanitizers	2026-12-05T12:07:34.9013393Z lab1/src/cache.c: In function ‘cache_new’:
+cache	Cache invariant tests with sanitizers	2026-12-05T12:07:34.9016904Z lab1/src/cache.c:20:32: warning: ‘calloc’ sizes specified with ‘sizeof’ in the earlier argument and not in the later argument [-Wcalloc-transposed-args]
+cache	Cache invariant tests with sanitizers	2026-12-05T12:07:34.9018920Z    20 |     cache_t *c = calloc(sizeof(cache_t), 1);
+cache	Cache invariant tests with sanitizers	2026-12-05T12:07:34.9019865Z       |                                ^~~~~~~
+cache	Cache invariant tests with sanitizers	2026-12-05T12:07:34.9021187Z lab1/src/cache.c:20:32: note: earlier argument should specify number of elements, later size of each element
+cache	Cache invariant tests with sanitizers	2026-12-05T12:07:34.9023518Z lab1/src/cache.c:27:32: warning: ‘calloc’ sizes specified with ‘sizeof’ in the earlier argument and not in the later argument [-Wcalloc-transposed-args]
+cache	Cache invariant tests with sanitizers	2026-12-05T12:07:34.9025602Z    27 |     c->present = calloc(sizeof(uint8_t), sets * ways);
+cache	Cache invariant tests with sanitizers	2026-12-05T12:07:34.9026625Z       |                                ^~~~~~~
+cache	Cache invariant tests with sanitizers	2026-12-05T12:07:34.9027904Z lab1/src/cache.c:27:32: note: earlier argument should specify number of elements, later size of each element
+cache	Cache invariant tests with sanitizers	2026-12-05T12:07:34.9030032Z lab1/src/cache.c:28:28: warning: ‘calloc’ sizes specified with ‘sizeof’ in the earlier argument and not in the later argument [-Wcalloc-transposed-args]
+cache	Cache invariant tests with sanitizers	2026-12-05T12:07:34.9031679Z    28 |     c->tag = calloc(sizeof(uint32_t), sets * ways);
+cache	Cache invariant tests with sanitizers	2026-12-05T12:07:34.9032622Z       |                            ^~~~~~~~
+cache	Cache invariant tests with sanitizers	2026-12-05T12:07:34.9034433Z lab1/src/cache.c:28:28: note: earlier argument should specify number of elements, later size of each element
+cache	Cache invariant tests with sanitizers	2026-12-05T12:07:34.9036657Z lab1/src/cache.c:29:30: warning: ‘calloc’ sizes specified with ‘sizeof’ in the earlier argument and not in the later argument [-Wcalloc-transposed-args]
+cache	Cache invariant tests with sanitizers	2026-12-05T12:07:34.9038507Z    29 |     c->dirty = calloc(sizeof(uint8_t), sets * ways);
+cache	Cache invariant tests with sanitizers	2026-12-05T12:07:34.9039458Z       |                              ^~~~~~~
+cache	Cache invariant tests with sanitizers	2026-12-05T12:07:34.9040728Z lab1/src/cache.c:29:30: note: earlier argument should specify number of elements, later size of each element
+cache	Cache invariant tests with sanitizers	2026-12-05T12:07:35.8981190Z cache: LRU, dirty promotion, victim address, independent sets PASS
+cache	Compile simulator (integration only)	﻿2026-12-05T12:07:35.9095352Z ##[group]Run make -C lab1
+cache	Compile simulator (integration only)	2026-12-05T12:07:35.9096730Z ^[[36;1mmake -C lab1^[[0m
+cache	Compile simulator (integration only)	2026-12-05T12:07:35.9133242Z shell: /usr/bin/bash -e {0}
+cache	Compile simulator (integration only)	2026-12-05T12:07:35.9134689Z ##[endgroup]
+cache	Compile simulator (integration only)	2026-12-05T12:07:35.9225154Z make: Entering directory '/home/runner/work/eth-ca-f26/eth-ca-f26/lab1'
+cache	Compile simulator (integration only)	2026-12-05T12:07:35.9227457Z gcc -g -O2 src/cache.c src/pipe.c src/shell.c -o sim
+cache	Compile simulator (integration only)	2026-12-05T12:07:36.2396082Z make: Leaving directory '/home/runner/work/eth-ca-f26/eth-ca-f26/lab1'
+cache	Run actions/upload-artifact@v4	﻿2026-12-05T12:07:36.2556219Z ##[group]Run actions/upload-artifact@v4
+cache	Run actions/upload-artifact@v4	2026-12-05T12:07:36.2556709Z with:
+cache	Run actions/upload-artifact@v4	2026-12-05T12:07:36.2557073Z   name: lab1-results
+cache	Run actions/upload-artifact@v4	2026-12-05T12:07:36.2557431Z   path: results/
+cache	Run actions/upload-artifact@v4	2026-12-05T12:07:36.2557796Z   if-no-files-found: warn
+cache	Run actions/upload-artifact@v4	2026-12-05T12:07:36.2558211Z   compression-level: 6
+cache	Run actions/upload-artifact@v4	2026-12-05T12:07:36.2558576Z   overwrite: false
+cache	Run actions/upload-artifact@v4	2026-12-05T12:07:36.2558962Z   include-hidden-files: false
+cache	Run actions/upload-artifact@v4	2026-12-05T12:07:36.2559350Z ##[endgroup]
+cache	Run actions/upload-artifact@v4	2026-12-05T12:07:36.4255419Z (node:2449) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+cache	Run actions/upload-artifact@v4	2026-12-05T12:07:36.4256495Z (Use `node --trace-deprecation ...` to show where the warning was created)
+cache	Run actions/upload-artifact@v4	2026-12-05T12:07:36.4307468Z With the provided path, there will be 1 file uploaded
+cache	Run actions/upload-artifact@v4	2026-12-05T12:07:36.4335318Z Artifact name is valid!
+cache	Run actions/upload-artifact@v4	2026-12-05T12:07:36.4354750Z Root directory input is valid!
+cache	Run actions/upload-artifact@v4	2026-12-05T12:07:36.6951718Z Beginning upload of artifact content to blob storage
+cache	Run actions/upload-artifact@v4	2026-12-05T12:07:36.7175238Z (node:2449) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+cache	Run actions/upload-artifact@v4	2026-12-05T12:07:36.8325516Z Uploaded bytes 201
+cache	Run actions/upload-artifact@v4	2026-12-05T12:07:36.8666389Z Finished uploading artifact content to blob storage!
+cache	Run actions/upload-artifact@v4	2026-12-05T12:07:36.8667568Z SHA256 digest of uploaded artifact zip is f1673ddf93cf74b27278ad75e171d975fd3b7ac8ffabbc03250d27501c36f8e3
+cache	Run actions/upload-artifact@v4	2026-12-05T12:07:36.8669229Z Finalizing artifact upload
+cache	Run actions/upload-artifact@v4	2026-12-05T12:07:37.1886278Z Artifact lab1-results.zip successfully finalized. Artifact ID 15931579160
+cache	Run actions/upload-artifact@v4	2026-12-05T12:07:37.1887145Z Artifact lab1-results has been successfully uploaded! Final size is 201 bytes. Artifact ID is 15931579160
+cache	Run actions/upload-artifact@v4	2026-12-05T12:07:37.1895203Z Artifact download URL: https://github.com/edidada/eth-ca-f26/actions/runs/47517966306/artifacts/15931579160
+cache	Post Run actions/checkout@v4	﻿2026-12-05T12:07:37.2164310Z Post job cleanup.
+cache	Post Run actions/checkout@v4	2026-12-05T12:07:37.3049177Z [command]/usr/bin/git version
+cache	Post Run actions/checkout@v4	2026-12-05T12:07:37.3093613Z git version 2.56.1
+cache	Post Run actions/checkout@v4	2026-12-05T12:07:37.3133226Z Temporarily overriding HOME='/home/runner/work/_temp/7d1cda6e-7a52-46a3-8e5a-f01f0ed339b3' before making global git config changes
+cache	Post Run actions/checkout@v4	2026-12-05T12:07:37.3134866Z Adding repository directory to the temporary git global config as a safe directory
+cache	Post Run actions/checkout@v4	2026-12-05T12:07:37.3139230Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/eth-ca-f26/eth-ca-f26
+cache	Post Run actions/checkout@v4	2026-12-05T12:07:37.3182829Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+cache	Post Run actions/checkout@v4	2026-12-05T12:07:37.3221533Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+cache	Post Run actions/checkout@v4	2026-12-05T12:07:37.3542049Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+cache	Post Run actions/checkout@v4	2026-12-05T12:07:37.3566776Z http.https://github.com/.extraheader
+cache	Post Run actions/checkout@v4	2026-12-05T12:07:37.3579635Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+cache	Post Run actions/checkout@v4	2026-12-05T12:07:37.3626122Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+cache	Post Run actions/checkout@v4	2026-12-05T12:07:37.3950828Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+cache	Post Run actions/checkout@v4	2026-12-05T12:07:37.3994837Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+cache	Complete job	﻿2026-12-05T12:07:37.4540251Z Cleaning up orphan processes
+cache	Complete job	2026-12-05T12:07:37.4940144Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
