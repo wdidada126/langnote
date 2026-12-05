@@ -168,7 +168,7 @@ CS161、CS170、CS110、CS168、CS50AI、CS162、CMU 10-414、CS142、CS148、CS
 
 ### P0：本地已就绪、单 Lab 成本低，先做“能最快形成证据”的仓库
 
-- [ ] CA `eth-ca-f26`：Lab1 已完成公开自学范围验收（`7bc7a60` / Actions `47518934637`，含 PDF）；Lab2 待实现
+- [ ] CA `eth-ca-f26`：Lab1 已公开验收（`7bc7a60` / `47518934637`）；Lab2 Task1–4 已实现（`6fde50b`），`47519890746` 大容量矩阵运行中，PDF/终审待完成
 - [ ] DDCA `eth-ddca-s26`：Lab8 → Lab9（补齐已开工课程）
 - [ ] CS169：`hw-http-intro`、`hw-agile-iterations`（Ruby，过滤生效则顺延）
 - [ ] CS242：`lab1` → `lab2` → `assign1`
