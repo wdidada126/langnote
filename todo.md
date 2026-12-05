@@ -2159,3 +2159,5 @@ Lab6：官方 origin/lab6 起点合并到 c753956 分支 edidada/lab6。远端 C
 - 2026-12-06：BusTub Fall2026 P0 Robin Hood `4981210` / `47554227178` 最终双配置成功，原16+独立2（3万步对照），ASan/格式/课程lint-tidy；速度Debug 2.05848x、Release 1.39785x。P1独立分支继续，P2–4和总清单未完成。
 
 - 2026-12-06：CS242 Assignment4 `7a43a53` / `47553696054` 最终成功；原inline和harness、12参考解释器对照、169算术和12类型拒绝。OCaml4.06/Core0.11完整参考运行环境已验证，Lab1–2及Assignment1–8非安全必做范围归档；可选final/extra credit未做，总清单未完成。
+
+- 2026-12-06：BusTub Fall2026 P1 ARC `5174234` / `47554526943` 最终双配置成功，原14+独立2、ASan、ARC性能、格式/课程lint-tidy及1秒延迟基准；修复safe flush锁序和dirty状态并发。设计文档与完整证据归档；私有grader/内存预算/正式leaderboard未验收，继续P2–4。

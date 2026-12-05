@@ -1,0 +1,19 @@
+Running main() from gmock_main.cc
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArcReplacerPerformanceTest
+[ RUN      ] ArcReplacerPerformanceTest.RecordAccessPerformanceTest
+BEGIN
+This test will see how your RecordAccess performs when the list is large. 
+If this takes above 3s on average, you might get into trouble trying to get full score in some following projects... 
+if you care, you may want to think of what could be very slow when the list is very large, and how to make that faster
+END
+Average time used: 0.0894s.
+If this takes above 3s on average, you might get into trouble trying to get full score in some following projects... 
+If you care, try optimizing RecordAccess for a bit
+[       OK ] ArcReplacerPerformanceTest.RecordAccessPerformanceTest (1438 ms)
+[----------] 1 test from ArcReplacerPerformanceTest (1438 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1438 ms total)
+[  PASSED  ] 1 test.
