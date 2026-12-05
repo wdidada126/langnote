@@ -2147,3 +2147,5 @@ Lab6：官方 origin/lab6 起点合并到 c753956 分支 edidada/lab6。远端 C
 - 2026-12-05：DDCA Lab8 `cbaaa03` / Actions `47533384853` 最终成功，四档96次显示写入、8循环、MMIO/扫描/周期断言及MARS/Yosys；Vivado/FPGA/TA未验收。CA与DDCA公开软件范围勾选，继续CS242，安全课程跳过。
 
 - 2026-12-06：CS242 Lab2 `cfe415a` / `47533945118` 完整远程验证归档；Assignment2 `afa88a1` / `47547900579` 18原例+167新增Church案例、动态作用域、三页证明PDF已检查。Lab1 CI成功待工件，Assignment1排版终审，Assignment3继续远程验证；课程其余作业未完成。
+
+- 2026-12-06：CS242 Assignment1 `f577c5f` / `47548404154` 最终成功；完整规则与安全性归纳、1725生成求值及728越界拒绝，最终四页PDF逐页检查且无Overfull；索引不越界为显式假设，非私有grader或证明助手。
