@@ -1,0 +1,581 @@
+typestate	Set up job	﻿2026-12-05T18:08:18.4200841Z Current runner version: '2.338.2'
+typestate	Set up job	2026-12-05T18:08:18.4224470Z ##[group]Runner Image Provisioner
+typestate	Set up job	2026-12-05T18:08:18.4225250Z Hosted Compute Agent
+typestate	Set up job	2026-12-05T18:08:18.4225846Z Version: 20261111.635
+typestate	Set up job	2026-12-05T18:08:18.4226402Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+typestate	Set up job	2026-12-05T18:08:18.4227017Z Build Date: 2026-11-11T01:49:01Z
+typestate	Set up job	2026-12-05T18:08:18.4227689Z Worker ID: {eb94d3fb-4db7-45c1-9101-f1e1bfe89df8}
+typestate	Set up job	2026-12-05T18:08:18.4228319Z Region: westus3
+typestate	Set up job	2026-12-05T18:08:18.4228838Z Cloud: Azure
+typestate	Set up job	2026-12-05T18:08:18.4229351Z ##[endgroup]
+typestate	Set up job	2026-12-05T18:08:18.4230499Z ##[group]Operating System
+typestate	Set up job	2026-12-05T18:08:18.4231152Z Ubuntu
+typestate	Set up job	2026-12-05T18:08:18.4231617Z 22.04.5
+typestate	Set up job	2026-12-05T18:08:18.4232104Z LTS
+typestate	Set up job	2026-12-05T18:08:18.4232601Z ##[endgroup]
+typestate	Set up job	2026-12-05T18:08:18.4233330Z ##[group]Runner Image
+typestate	Set up job	2026-12-05T18:08:18.4233926Z Image: ubuntu-22.04
+typestate	Set up job	2026-12-05T18:08:18.4234426Z Version: 20261129.378.1
+typestate	Set up job	2026-12-05T18:08:18.4235310Z Included Software: https://github.com/actions/runner-images/blob/ubuntu22/20261129.378/images/ubuntu/Ubuntu2204-Readme.md
+typestate	Set up job	2026-12-05T18:08:18.4236896Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu22%2F20261129.378
+typestate	Set up job	2026-12-05T18:08:18.4237767Z ##[endgroup]
+typestate	Set up job	2026-12-05T18:08:18.4238832Z ##[group]GITHUB_TOKEN Permissions
+typestate	Set up job	2026-12-05T18:08:18.4240507Z Contents: read
+typestate	Set up job	2026-12-05T18:08:18.4241049Z Metadata: read
+typestate	Set up job	2026-12-05T18:08:18.4242008Z Packages: read
+typestate	Set up job	2026-12-05T18:08:18.4242525Z ##[endgroup]
+typestate	Set up job	2026-12-05T18:08:18.4244562Z Secret source: Actions
+typestate	Set up job	2026-12-05T18:08:18.4245495Z Cache mode: write
+typestate	Set up job	2026-12-05T18:08:18.4246114Z Prepare workflow directory
+typestate	Set up job	2026-12-05T18:08:18.4614267Z Prepare all required actions
+typestate	Set up job	2026-12-05T18:08:18.4672193Z Getting action download info
+typestate	Set up job	2026-12-05T18:08:18.7497649Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+typestate	Set up job	2026-12-05T18:08:18.8814378Z Download action repository 'dtolnay/rust-toolchain@1.85.1' (SHA:33280e014b87ec2afd73c872fdd38a9ebebf4df9)
+typestate	Set up job	2026-12-05T18:08:19.1203321Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+typestate	Set up job	2026-12-05T18:08:19.3877751Z Complete job name: typestate
+typestate	Run actions/checkout@v4	﻿2026-12-05T18:08:19.4640551Z ##[group]Run actions/checkout@v4
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.4641297Z with:
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.4641707Z   repository: edidada/cs242-f19-assignments
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.4645444Z   token: ***
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.4645821Z   ssh-strict: true
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.4646182Z   ssh-user: git
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.4646555Z   persist-credentials: true
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.4646968Z   clean: true
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.4647336Z   sparse-checkout-cone-mode: true
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.4647751Z   fetch-depth: 1
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.4648098Z   fetch-tags: false
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.4648461Z   show-progress: true
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.4648822Z   lfs: false
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.4649157Z   submodules: false
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.4649544Z   set-safe-directory: true
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.4649960Z   allow-unsafe-pr-checkout: false
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.4650585Z ##[endgroup]
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.6274002Z Syncing repository: edidada/cs242-f19-assignments
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.6276275Z ##[group]Getting Git version info
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.6277069Z Working directory is '/home/runner/work/cs242-f19-assignments/cs242-f19-assignments'
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.6278179Z [command]/usr/bin/git version
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.6335612Z git version 2.56.1
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.6353205Z ##[endgroup]
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.6370116Z Temporarily overriding HOME='/home/runner/work/_temp/f24b784c-7116-4416-a327-f2c71b7b25eb' before making global git config changes
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.6371935Z Adding repository directory to the temporary git global config as a safe directory
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.6373628Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/cs242-f19-assignments/cs242-f19-assignments
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.6413648Z Deleting the contents of '/home/runner/work/cs242-f19-assignments/cs242-f19-assignments'
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.6426803Z ##[group]Initializing the repository
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.6427923Z [command]/usr/bin/git init /home/runner/work/cs242-f19-assignments/cs242-f19-assignments
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.6799676Z hint: Using 'master' as the name for the initial branch. This default branch name
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.6801043Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.6802035Z hint: to use in all of your new repositories, which will suppress this warning,
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.6802778Z hint: call:
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.6804029Z hint:
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.6804760Z hint: 	git config --global init.defaultBranch <name>
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.6805494Z hint:
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.6806060Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.6806798Z hint: 'development'. The just-created branch can be renamed via this command:
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.6807393Z hint:
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.6807737Z hint: 	git branch -m <name>
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.6808121Z hint:
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.6808618Z hint: Disable this message with "git config set advice.defaultBranchName false"
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.6809551Z Initialized empty Git repository in /home/runner/work/cs242-f19-assignments/cs242-f19-assignments/.git/
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.6813217Z [command]/usr/bin/git remote add origin https://github.com/edidada/cs242-f19-assignments
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.6864631Z ##[endgroup]
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.6865634Z ##[group]Disabling automatic garbage collection
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.6867718Z [command]/usr/bin/git config --local gc.auto 0
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.6903726Z ##[endgroup]
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.6904680Z ##[group]Setting up auth
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.6910074Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.6951477Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.7391467Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.7425677Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.7651045Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.7685325Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.7908279Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.7948688Z ##[endgroup]
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.7949413Z ##[group]Fetching the repository
+typestate	Run actions/checkout@v4	2026-12-05T18:08:19.7956181Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +e8cee374e551be32f6e20e5a584466e67b716203:refs/remotes/origin/edidada/cs242-assign8
+typestate	Run actions/checkout@v4	2026-12-05T18:08:23.6729801Z From https://github.com/edidada/cs242-f19-assignments
+typestate	Run actions/checkout@v4	2026-12-05T18:08:23.6730837Z  * [new ref]         e8cee374e551be32f6e20e5a584466e67b716203 -> origin/edidada/cs242-assign8
+typestate	Run actions/checkout@v4	2026-12-05T18:08:23.6732644Z ##[endgroup]
+typestate	Run actions/checkout@v4	2026-12-05T18:08:23.6733375Z ##[group]Determining the checkout info
+typestate	Run actions/checkout@v4	2026-12-05T18:08:23.6733976Z ##[endgroup]
+typestate	Run actions/checkout@v4	2026-12-05T18:08:23.6734378Z [command]/usr/bin/git sparse-checkout disable
+typestate	Run actions/checkout@v4	2026-12-05T18:08:23.6775823Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+typestate	Run actions/checkout@v4	2026-12-05T18:08:23.6809000Z ##[group]Checking out the ref
+typestate	Run actions/checkout@v4	2026-12-05T18:08:23.6813397Z [command]/usr/bin/git checkout --progress --force -B edidada/cs242-assign8 refs/remotes/origin/edidada/cs242-assign8
+typestate	Run actions/checkout@v4	2026-12-05T18:08:23.9739156Z Switched to a new branch 'edidada/cs242-assign8'
+typestate	Run actions/checkout@v4	2026-12-05T18:08:23.9740101Z branch 'edidada/cs242-assign8' set up to track 'origin/edidada/cs242-assign8'.
+typestate	Run actions/checkout@v4	2026-12-05T18:08:23.9755804Z ##[endgroup]
+typestate	Run actions/checkout@v4	2026-12-05T18:08:23.9797183Z [command]/usr/bin/git log -1 --format=%H
+typestate	Run actions/checkout@v4	2026-12-05T18:08:23.9826048Z e8cee374e551be32f6e20e5a584466e67b716203
+typestate	Run dtolnay/rust-toolchain@1.85.1	﻿2026-12-05T18:08:24.0189371Z ##[group]Run dtolnay/rust-toolchain@1.85.1
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0189714Z with:
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0189886Z ##[endgroup]
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0247165Z ##[start-action display=Parse toolchain version;id=__dtolnay_rust-toolchain.parse]
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0299914Z ##[group]Run if [[ -z $toolchain ]]; then
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0300273Z ^[[36;1mif [[ -z $toolchain ]]; then^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0300738Z ^[[36;1m  # GitHub does not enforce `required: true` inputs itself. https://github.com/actions/runner/issues/1070^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0301198Z ^[[36;1m  echo "'toolchain' is a required input" >&2^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0301452Z ^[[36;1m  exit 1^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0301729Z ^[[36;1melif [[ $toolchain =~ ^stable' '[0-9]+' '(year|month|week|day)s?' 'ago$ ]]; then^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0302056Z ^[[36;1m  if [[ Linux == macOS ]]; then^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0302476Z ^[[36;1m    echo "toolchain=1.$((($(date -v-$(sed 's/stable \([0-9]*\) \(.\).*/\1\2/' <<< $toolchain) +%s)/60/60/24-16569)/7/6))" >> $GITHUB_OUTPUT^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0303148Z ^[[36;1m  else^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0303467Z ^[[36;1m    echo "toolchain=1.$((($(date --date "${toolchain#stable }" +%s)/60/60/24-16569)/7/6))" >> $GITHUB_OUTPUT^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0303847Z ^[[36;1m  fi^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0304114Z ^[[36;1melif [[ $toolchain =~ ^stable' 'minus' '[0-9]+' 'releases?$ ]]; then^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0304558Z ^[[36;1m  echo "toolchain=1.$((($(date +%s)/60/60/24-16569)/7/6-${toolchain//[^0-9]/}))" >> $GITHUB_OUTPUT^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0304921Z ^[[36;1melif [[ $toolchain =~ ^1\.[0-9]+$ ]]; then^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0305327Z ^[[36;1m  echo "toolchain=1.$((i=${toolchain#1.}, c=($(date +%s)/60/60/24-16569)/7/6, i+9*i*(10*i<=c)+90*i*(100*i<=c)))" >> $GITHUB_OUTPUT^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0305698Z ^[[36;1melse^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0305870Z ^[[36;1m  delimiter=EOF^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0306116Z ^[[36;1m  while [[ $toolchain == *$delimiter* ]]; do delimiter+=_; done^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0306525Z ^[[36;1m  printf 'toolchain<<%s\n%s\n%s\n' "$delimiter" "$toolchain" "$delimiter" >> $GITHUB_OUTPUT^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0306848Z ^[[36;1mfi^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0504943Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0505286Z env:
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0505467Z   toolchain: 1.85.1
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0505644Z ##[endgroup]
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0625673Z ##[end-action id=__dtolnay_rust-toolchain.parse;outcome=success;conclusion=success;duration_ms=37]
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0629867Z ##[start-action display=Set $CARGO_HOME;id=__dtolnay_rust-toolchain.__run]
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0659086Z ##[group]Run echo CARGO_HOME=${CARGO_HOME:-"$HOME/.cargo"} >> $GITHUB_ENV
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0659519Z ^[[36;1mecho CARGO_HOME=${CARGO_HOME:-"$HOME/.cargo"} >> $GITHUB_ENV^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0711790Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0712088Z ##[endgroup]
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0790231Z ##[end-action id=__dtolnay_rust-toolchain.__run;outcome=success;conclusion=success;duration_ms=15]
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0792238Z ##[start-action display=Install rustup if needed;id=__dtolnay_rust-toolchain.__run_2]
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0815350Z ##[group]Run if ! command -v rustup &>/dev/null; then
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0815659Z ^[[36;1mif ! command -v rustup &>/dev/null; then^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0816264Z ^[[36;1m  curl --proto '=https' --tlsv1.2 --retry 10 --retry-connrefused --location --silent --show-error --fail https://sh.rustup.rs | sh -s -- --default-toolchain none -y^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0816818Z ^[[36;1m  echo "$CARGO_HOME/bin" >> $GITHUB_PATH^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0817051Z ^[[36;1mfi^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0868500Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0868796Z env:
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0868976Z   CARGO_HOME: /home/runner/.cargo
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0869194Z ##[endgroup]
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0944844Z ##[end-action id=__dtolnay_rust-toolchain.__run_2;outcome=success;conclusion=success;duration_ms=15]
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0946867Z ##[start-action display=Install rustup if needed on windows;id=__dtolnay_rust-toolchain.__run_3]
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0952743Z ##[end-action id=__dtolnay_rust-toolchain.__run_3;outcome=skipped;conclusion=skipped;duration_ms=0]
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0964191Z ##[start-action display=rustup toolchain install 1.85.1;id=__dtolnay_rust-toolchain.__run_4]
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0980783Z ##[group]Run set -f  # split targets and components on commas and whitespace, without glob expansion
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0981318Z ^[[36;1mset -f  # split targets and components on commas and whitespace, without glob expansion^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0981660Z ^[[36;1mflags=()^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0981889Z ^[[36;1mfor t in ${targets//,/ }; do flags+=(--target "$t"); done^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0982206Z ^[[36;1mfor c in ${components//,/ }; do flags+=(--component "$c"); done^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0982601Z ^[[36;1mif [[ $toolchain == nightly && -n $components ]]; then flags+=(--allow-downgrade); fi^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0983146Z ^[[36;1mlog=$(mktemp)^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0983362Z ^[[36;1mtrap 'rm -f "$log"' EXIT^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0983591Z ^[[36;1mfor attempt in 1 2 3 4 5; do^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0984040Z ^[[36;1m  if rustup toolchain install "$toolchain" "${flags[@]}" --profile minimal --no-self-update --force-non-host 2>&1 | tee "$log"; then^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0984466Z ^[[36;1m    break^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0984649Z ^[[36;1m  else^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0984856Z ^[[36;1m    status=$?^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0985070Z ^[[36;1m  fi^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0985312Z ^[[36;1m  if [[ $attempt == 5 ]] || ! grep -Fq 'checksum failed for ' "$log" \^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0985752Z ^[[36;1m      || ! grep -Fq 'this is likely due to an ongoing update of the official release server' "$log"; then^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0986111Z ^[[36;1m    exit "$status"^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0986301Z ^[[36;1m  fi^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0986581Z ^[[36;1m  echo "Retrying rustup toolchain install in 30 seconds (retry $attempt of 4)" >&2^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0986931Z ^[[36;1m  sleep 30^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.0987107Z ^[[36;1mdone^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.1039512Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.1039790Z env:
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.1039974Z   CARGO_HOME: /home/runner/.cargo
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.1040186Z   toolchain: 1.85.1
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.1040357Z   targets: 
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.1040527Z   components: 
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.1040702Z   RUSTUP_PERMIT_COPY_RENAME: 1
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.1040899Z ##[endgroup]
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.1311416Z info: syncing channel updates for 1.85.1-x86_64-unknown-linux-gnu
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.2129915Z info: latest update on 2025-03-18 for version 1.85.1 (4eb161250 2025-03-15)
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:24.2130437Z info: downloading 3 components
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.5642290Z 
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.5738054Z   1.85.1-x86_64-unknown-linux-gnu installed - rustc 1.85.1 (4eb161250 2025-03-15)
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.5738549Z 
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.5921464Z ##[end-action id=__dtolnay_rust-toolchain.__run_4;outcome=success;conclusion=success;duration_ms=6495]
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.5928075Z ##[start-action display=rustup default 1.85.1;id=__dtolnay_rust-toolchain.__run_5]
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.5944212Z ##[group]Run rustup default "$toolchain" --force-non-host
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.5944549Z ^[[36;1mrustup default "$toolchain" --force-non-host^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.5996865Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.5997137Z env:
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.5997308Z   CARGO_HOME: /home/runner/.cargo
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.5997519Z   toolchain: 1.85.1
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.5997696Z ##[endgroup]
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6109122Z info: using existing install for 1.85.1-x86_64-unknown-linux-gnu
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6116203Z info: default toolchain set to 1.85.1-x86_64-unknown-linux-gnu
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6116558Z 
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6205690Z   1.85.1-x86_64-unknown-linux-gnu unchanged - rustc 1.85.1 (4eb161250 2025-03-15)
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6206097Z 
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6221842Z ##[end-action id=__dtolnay_rust-toolchain.__run_5;outcome=success;conclusion=success;duration_ms=29]
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6225831Z ##[start-action display=Create cachekey;id=__dtolnay_rust-toolchain.rustc-version]
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6241987Z ##[group]Run DATE=$(rustc +"$toolchain" --version --verbose | sed -ne 's/^commit-date: \(20[0-9][0-9]\)-\([01][0-9]\)-\([0-3][0-9]\)$/\1\2\3/p')
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6242658Z ^[[36;1mDATE=$(rustc +"$toolchain" --version --verbose | sed -ne 's/^commit-date: \(20[0-9][0-9]\)-\([01][0-9]\)-\([0-3][0-9]\)$/\1\2\3/p')^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6243435Z ^[[36;1mHASH=$(rustc +"$toolchain" --version --verbose | sed -ne 's/^commit-hash: //p')^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6243843Z ^[[36;1mecho "cachekey=$(echo $DATE$HASH | head -c12)" >> $GITHUB_OUTPUT^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6294594Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6294874Z env:
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6295042Z   CARGO_HOME: /home/runner/.cargo
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6295249Z   toolchain: 1.85.1
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6295414Z ##[endgroup]
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6668195Z ##[end-action id=__dtolnay_rust-toolchain.rustc-version;outcome=success;conclusion=success;duration_ms=44]
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6670585Z ##[start-action display=Disable incremental compilation;id=__dtolnay_rust-toolchain.__run_6]
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6687389Z ##[group]Run if [ -z "${CARGO_INCREMENTAL+set}" ]; then
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6687695Z ^[[36;1mif [ -z "${CARGO_INCREMENTAL+set}" ]; then^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6687952Z ^[[36;1m  echo CARGO_INCREMENTAL=0 >> $GITHUB_ENV^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6688184Z ^[[36;1mfi^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6738960Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6739243Z env:
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6739413Z   CARGO_HOME: /home/runner/.cargo
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6739619Z ##[endgroup]
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6813534Z ##[end-action id=__dtolnay_rust-toolchain.__run_6;outcome=success;conclusion=success;duration_ms=14]
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6815598Z ##[start-action display=Enable colors in Cargo output;id=__dtolnay_rust-toolchain.__run_7]
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6831124Z ##[group]Run if [ -z "${CARGO_TERM_COLOR+set}" ]; then
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6831433Z ^[[36;1mif [ -z "${CARGO_TERM_COLOR+set}" ]; then^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6831695Z ^[[36;1m  echo CARGO_TERM_COLOR=always >> $GITHUB_ENV^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6831928Z ^[[36;1mfi^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6879253Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6879529Z env:
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6879695Z   CARGO_HOME: /home/runner/.cargo
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6879906Z   CARGO_INCREMENTAL: 0
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6880081Z ##[endgroup]
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6969321Z ##[end-action id=__dtolnay_rust-toolchain.__run_7;outcome=success;conclusion=success;duration_ms=15]
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6972647Z ##[start-action display=Enable Cargo sparse registry;id=__dtolnay_rust-toolchain.__run_8]
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6990441Z ##[group]Run # implemented in 1.66, stabilized in 1.68, made default in 1.70
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6990854Z ^[[36;1m# implemented in 1.66, stabilized in 1.68, made default in 1.70^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6991416Z ^[[36;1mif [ -z "${CARGO_REGISTRIES_CRATES_IO_PROTOCOL+set}" -o -f "/home/runner/work/_temp"/.implicit_cargo_registries_crates_io_protocol ]; then^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6991994Z ^[[36;1m  if rustc +"$toolchain" --version --verbose | grep -q '^release: 1\.6[89]\.'; then^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6992442Z ^[[36;1m    touch "/home/runner/work/_temp"/.implicit_cargo_registries_crates_io_protocol || true^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6992851Z ^[[36;1m    echo CARGO_REGISTRIES_CRATES_IO_PROTOCOL=sparse >> $GITHUB_ENV^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6993532Z ^[[36;1m  elif rustc +"$toolchain" --version --verbose | grep -q '^release: 1\.6[67]\.'; then^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6993977Z ^[[36;1m    touch "/home/runner/work/_temp"/.implicit_cargo_registries_crates_io_protocol || true^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6994369Z ^[[36;1m    echo CARGO_REGISTRIES_CRATES_IO_PROTOCOL=git >> $GITHUB_ENV^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6994636Z ^[[36;1m  fi^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.6994802Z ^[[36;1mfi^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.7042743Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.7043306Z env:
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.7043478Z   CARGO_HOME: /home/runner/.cargo
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.7043689Z   CARGO_INCREMENTAL: 0
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.7043870Z   CARGO_TERM_COLOR: always
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.7044054Z   toolchain: 1.85.1
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.7044221Z ##[endgroup]
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.7392471Z ##[end-action id=__dtolnay_rust-toolchain.__run_8;outcome=success;conclusion=success;duration_ms=41]
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.7396329Z ##[start-action display=Work around spurious network errors in curl 8.0;id=__dtolnay_rust-toolchain.__run_9]
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.7412333Z ##[group]Run # https://rust-lang.zulipchat.com/#narrow/stream/246057-t-cargo/topic/timeout.20investigation
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.7413110Z ^[[36;1m# https://rust-lang.zulipchat.com/#narrow/stream/246057-t-cargo/topic/timeout.20investigation^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.7413637Z ^[[36;1mif rustc +"$toolchain" --version --verbose | grep -q '^release: 1\.7[01]\.'; then^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.7414025Z ^[[36;1m  echo CARGO_HTTP_MULTIPLEXING=false >> $GITHUB_ENV^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.7414285Z ^[[36;1mfi^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.7465196Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.7465471Z env:
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.7465641Z   CARGO_HOME: /home/runner/.cargo
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.7465847Z   CARGO_INCREMENTAL: 0
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.7466030Z   CARGO_TERM_COLOR: always
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.7466208Z   toolchain: 1.85.1
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.7466369Z ##[endgroup]
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.7674326Z ##[end-action id=__dtolnay_rust-toolchain.__run_9;outcome=success;conclusion=success;duration_ms=27]
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.7678473Z ##[start-action display=rustc +1.85.1 --version --verbose;id=__dtolnay_rust-toolchain.__run_10]
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.7694086Z ##[group]Run rustc +"$toolchain" --version --verbose
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.7694391Z ^[[36;1mrustc +"$toolchain" --version --verbose^[[0m
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.7745365Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.7745665Z env:
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.7745842Z   CARGO_HOME: /home/runner/.cargo
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.7746055Z   CARGO_INCREMENTAL: 0
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.7746244Z   CARGO_TERM_COLOR: always
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.7746422Z   toolchain: 1.85.1
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.7746587Z ##[endgroup]
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.7930784Z rustc 1.85.1 (4eb161250 2025-03-15)
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.7931210Z binary: rustc
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.7931553Z commit-hash: 4eb161250e340c8f48f66e2b929ef4a5bed7c181
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.7931949Z commit-date: 2025-03-15
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.7932241Z host: x86_64-unknown-linux-gnu
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.7932538Z release: 1.85.1
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.7933111Z LLVM version: 19.1.7
+typestate	Run dtolnay/rust-toolchain@1.85.1	2026-12-05T18:08:30.7958042Z ##[end-action id=__dtolnay_rust-toolchain.__run_10;outcome=success;conclusion=success;duration_ms=27]
+typestate	Run mkdir -p results/assign8	﻿2026-12-05T18:08:30.7998778Z ##[group]Run mkdir -p results/assign8
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:30.7999070Z ^[[36;1mmkdir -p results/assign8^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:30.7999398Z ^[[36;1mcp validation/assign8/independent.rs assign8/program/tests/independent.rs^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:30.7999975Z ^[[36;1mtimeout 180 cargo test --locked --manifest-path assign8/program/Cargo.toml -- --nocapture 2>&1 | tee results/assign8/test.log^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:30.8000486Z ^[[36;1mcp assign8/program/tests/cart-fail/*.stderr results/assign8/^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:30.8000814Z ^[[36;1mcp assign8/program/Cargo.lock results/assign8/^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:30.8052360Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:30.8052638Z env:
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:30.8052804Z   CARGO_HOME: /home/runner/.cargo
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:30.8053103Z   CARGO_INCREMENTAL: 0
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:30.8053282Z   CARGO_TERM_COLOR: always
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:30.8053465Z ##[endgroup]
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:30.8325951Z ^[[1m^[[33mwarning^[[0m^[[1m:^[[0m no edition set: defaulting to the 2015 edition while the latest is 2024
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:30.8541270Z ^[[1m^[[32m    Updating^[[0m crates.io index
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.0372063Z ^[[1m^[[32m Downloading^[[0m crates ...
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.0815631Z ^[[1m^[[32m  Downloaded^[[0m autocfg v0.1.8
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.0831322Z ^[[1m^[[32m  Downloaded^[[0m autocfg v1.5.1
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.0858639Z ^[[1m^[[32m  Downloaded^[[0m equivalent v1.0.3
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.0904318Z ^[[1m^[[32m  Downloaded^[[0m memchr v2.8.3
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.0993592Z ^[[1m^[[32m  Downloaded^[[0m toml_datetime v0.6.11
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.1022838Z ^[[1m^[[32m  Downloaded^[[0m zmij v1.0.23
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.1055491Z ^[[1m^[[32m  Downloaded^[[0m unicode-ident v1.0.27
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.1100598Z ^[[1m^[[32m  Downloaded^[[0m toml v0.8.23
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.1128546Z ^[[1m^[[32m  Downloaded^[[0m serde_core v1.0.229
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.1160752Z ^[[1m^[[32m  Downloaded^[[0m toml_edit v0.22.27
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.1208046Z ^[[1m^[[32m  Downloaded^[[0m serde v1.0.229
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.1247113Z ^[[1m^[[32m  Downloaded^[[0m indexmap v2.14.2
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.1292379Z ^[[1m^[[32m  Downloaded^[[0m serde_json v1.0.154
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.1368548Z ^[[1m^[[32m  Downloaded^[[0m serde_derive v1.0.229
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.1400772Z ^[[1m^[[32m  Downloaded^[[0m hashbrown v0.17.2
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.1458737Z ^[[1m^[[32m  Downloaded^[[0m winnow v0.7.15
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.1561540Z ^[[1m^[[32m  Downloaded^[[0m rand v0.6.5
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.1609975Z ^[[1m^[[32m  Downloaded^[[0m proc-macro2 v1.0.107
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.1639616Z ^[[1m^[[32m  Downloaded^[[0m rand_jitter v0.1.4
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.1653898Z ^[[1m^[[32m  Downloaded^[[0m glob v0.3.4
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.1668837Z ^[[1m^[[32m  Downloaded^[[0m termcolor v1.4.1
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.1681006Z ^[[1m^[[32m  Downloaded^[[0m target-triple v0.1.4
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.1691188Z ^[[1m^[[32m  Downloaded^[[0m syn v3.0.10
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.1805388Z ^[[1m^[[32m  Downloaded^[[0m rand_pcg v0.1.2
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.1816933Z ^[[1m^[[32m  Downloaded^[[0m rand_core v0.3.2
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.1828484Z ^[[1m^[[32m  Downloaded^[[0m itoa v1.0.19
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.1844521Z ^[[1m^[[32m  Downloaded^[[0m trybuild v1.0.103
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.1887316Z ^[[1m^[[32m  Downloaded^[[0m toml_write v0.1.2
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.1899631Z ^[[1m^[[32m  Downloaded^[[0m serde_spanned v0.6.9
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.1909833Z ^[[1m^[[32m  Downloaded^[[0m rand_xorshift v0.1.1
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.1919610Z ^[[1m^[[32m  Downloaded^[[0m rand_os v0.1.3
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.1938033Z ^[[1m^[[32m  Downloaded^[[0m rand_isaac v0.1.1
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.1949085Z ^[[1m^[[32m  Downloaded^[[0m rand_hc v0.1.0
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.1958371Z ^[[1m^[[32m  Downloaded^[[0m rand_core v0.4.3
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.1970774Z ^[[1m^[[32m  Downloaded^[[0m rand_chacha v0.1.1
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.1980461Z ^[[1m^[[32m  Downloaded^[[0m quote v1.0.47
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.2009855Z ^[[1m^[[32m  Downloaded^[[0m libc v0.2.191
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.2778910Z ^[[1m^[[32m   Compiling^[[0m autocfg v1.5.1
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.2779440Z ^[[1m^[[32m   Compiling^[[0m rand_core v0.4.3
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.2779970Z ^[[1m^[[32m   Compiling^[[0m serde_core v1.0.229
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.2780565Z ^[[1m^[[32m   Compiling^[[0m serde v1.0.229
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.4001574Z ^[[1m^[[32m   Compiling^[[0m rand_core v0.3.2
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.4317464Z ^[[1m^[[32m   Compiling^[[0m autocfg v0.1.8
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.4644383Z ^[[1m^[[32m   Compiling^[[0m proc-macro2 v1.0.107
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.5664352Z ^[[1m^[[32m   Compiling^[[0m quote v1.0.47
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.5885250Z ^[[1m^[[32m   Compiling^[[0m unicode-ident v1.0.27
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.6581520Z ^[[1m^[[32m   Compiling^[[0m libc v0.2.191
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:31.8234399Z ^[[1m^[[32m   Compiling^[[0m rand_chacha v0.1.1
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:32.0264258Z ^[[1m^[[32m   Compiling^[[0m rand_pcg v0.1.2
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:32.0694558Z ^[[1m^[[32m   Compiling^[[0m equivalent v1.0.3
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:32.1084363Z ^[[1m^[[32m   Compiling^[[0m zmij v1.0.23
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:32.2274439Z ^[[1m^[[32m   Compiling^[[0m hashbrown v0.17.2
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:32.5854376Z ^[[1m^[[32m   Compiling^[[0m rand v0.6.5
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:32.7668459Z ^[[1m^[[32m   Compiling^[[0m indexmap v2.14.2
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:32.7692418Z ^[[1m^[[32m   Compiling^[[0m winnow v0.7.15
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:33.3394207Z ^[[1m^[[32m   Compiling^[[0m serde_json v1.0.154
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:33.4300018Z ^[[1m^[[32m   Compiling^[[0m target-triple v0.1.4
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:33.5169020Z ^[[1m^[[32m   Compiling^[[0m toml_write v0.1.2
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:33.6490505Z ^[[1m^[[32m   Compiling^[[0m rand_os v0.1.3
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:33.7877234Z ^[[1m^[[32m   Compiling^[[0m syn v3.0.10
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:34.1305680Z ^[[1m^[[32m   Compiling^[[0m toml_datetime v0.6.11
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:34.1531320Z ^[[1m^[[32m   Compiling^[[0m serde_spanned v0.6.9
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:34.2254647Z ^[[1m^[[32m   Compiling^[[0m rand_hc v0.1.0
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:34.3368521Z ^[[1m^[[32m   Compiling^[[0m toml_edit v0.22.27
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:34.3926636Z ^[[1m^[[32m   Compiling^[[0m rand_xorshift v0.1.1
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:34.4100077Z ^[[1m^[[32m   Compiling^[[0m rand_isaac v0.1.1
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:34.4647013Z ^[[1m^[[32m   Compiling^[[0m rand_jitter v0.1.4
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:34.5784573Z ^[[1m^[[32m   Compiling^[[0m itoa v1.0.19
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:34.5814373Z ^[[1m^[[32m   Compiling^[[0m memchr v2.8.3
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:35.4194223Z ^[[1m^[[32m   Compiling^[[0m glob v0.3.4
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:35.8040420Z ^[[1m^[[32m   Compiling^[[0m termcolor v1.4.1
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:36.0829216Z ^[[1m^[[32m   Compiling^[[0m serde_derive v1.0.229
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:36.1156392Z ^[[1m^[[32m   Compiling^[[0m toml v0.8.23
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:36.4504835Z ^[[1m^[[32m   Compiling^[[0m assign8 v0.1.0 (/home/runner/work/cs242-f19-assignments/cs242-f19-assignments/assign8/program)
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:36.5234427Z ^[[0m^[[1m^[[33mwarning^[[0m^[[0m^[[1m: unnecessary `unsafe` block^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:36.5294162Z ^[[0m   ^[[0m^[[0m^[[1m^[[38;5;12m--> ^[[0m^[[0msrc/session.rs:200:5^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:36.5323839Z ^[[0m    ^[[0m^[[0m^[[1m^[[38;5;12m|^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:36.5353884Z ^[[0m^[[1m^[[38;5;12m200^[[0m^[[0m ^[[0m^[[0m^[[1m^[[38;5;12m|^[[0m^[[0m ^[[0m^[[0m    unsafe { self.cast() }^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:36.5354745Z ^[[0m    ^[[0m^[[0m^[[1m^[[38;5;12m|^[[0m^[[0m     ^[[0m^[[0m^[[1m^[[33m^^^^^^^[[0m^[[0m ^[[0m^[[0m^[[1m^[[33munnecessary `unsafe` block^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:36.5355343Z ^[[0m    ^[[0m^[[0m^[[1m^[[38;5;12m|^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:36.5355961Z ^[[0m    ^[[0m^[[0m^[[1m^[[38;5;12m= ^[[0m^[[0m^[[1mnote^[[0m^[[0m: `#[warn(unused_unsafe)]` on by default^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:36.5356350Z 
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:36.5356666Z ^[[0m^[[1m^[[33mwarning^[[0m^[[0m^[[1m: unnecessary `unsafe` block^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:36.5383835Z ^[[0m   ^[[0m^[[0m^[[1m^[[38;5;12m--> ^[[0m^[[0msrc/session.rs:206:5^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:36.5443770Z ^[[0m    ^[[0m^[[0m^[[1m^[[38;5;12m|^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:36.5444459Z ^[[0m^[[1m^[[38;5;12m206^[[0m^[[0m ^[[0m^[[0m^[[1m^[[38;5;12m|^[[0m^[[0m ^[[0m^[[0m    unsafe { self.cast() }^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:36.5445253Z ^[[0m    ^[[0m^[[0m^[[1m^[[38;5;12m|^[[0m^[[0m     ^[[0m^[[0m^[[1m^[[33m^^^^^^^[[0m^[[0m ^[[0m^[[0m^[[1m^[[33munnecessary `unsafe` block^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:36.5445649Z 
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:36.5445917Z ^[[0m^[[1m^[[33mwarning^[[0m^[[0m^[[1m: unnecessary `unsafe` block^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:36.5446463Z ^[[0m   ^[[0m^[[0m^[[1m^[[38;5;12m--> ^[[0m^[[0msrc/session.rs:212:5^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:36.5446868Z ^[[0m    ^[[0m^[[0m^[[1m^[[38;5;12m|^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:36.5447383Z ^[[0m^[[1m^[[38;5;12m212^[[0m^[[0m ^[[0m^[[0m^[[1m^[[38;5;12m|^[[0m^[[0m ^[[0m^[[0m    unsafe { self.cast() }^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:36.5448675Z ^[[0m    ^[[0m^[[0m^[[1m^[[38;5;12m|^[[0m^[[0m     ^[[0m^[[0m^[[1m^[[33m^^^^^^^[[0m^[[0m ^[[0m^[[0m^[[1m^[[33munnecessary `unsafe` block^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:36.5449086Z 
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:37.1835671Z ^[[1m^[[33mwarning^[[0m^[[1m:^[[0m `assign8` (lib) generated 3 warnings
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:38.1707214Z ^[[1m^[[32m   Compiling^[[0m trybuild v1.0.103
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4847448Z ^[[0m^[[1m^[[33mwarning^[[0m^[[0m^[[1m: unnecessary parentheses around type^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4848354Z ^[[0m  ^[[0m^[[0m^[[1m^[[38;5;12m--> ^[[0m^[[0msrc/tcp.rs:85:18^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4848898Z ^[[0m   ^[[0m^[[0m^[[1m^[[38;5;12m|^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4855888Z ^[[0m^[[1m^[[38;5;12m85^[[0m^[[0m ^[[0m^[[0m^[[1m^[[38;5;12m|^[[0m^[[0m ^[[0m^[[0m    let (s, c): ((Chan<(), TCPServer>), (Chan<(), TCPClient>)) = Chan::new();^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4857078Z ^[[0m   ^[[0m^[[0m^[[1m^[[38;5;12m|^[[0m^[[0m                  ^[[0m^[[0m^[[1m^[[33m^^[[0m^[[0m                   ^[[0m^[[0m^[[1m^[[33m^^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4857771Z ^[[0m   ^[[0m^[[0m^[[1m^[[38;5;12m|^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4858422Z ^[[0m   ^[[0m^[[0m^[[1m^[[38;5;12m= ^[[0m^[[0m^[[1mnote^[[0m^[[0m: `#[warn(unused_parens)]` on by default^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4859451Z ^[[0m^[[1m^[[38;5;14mhelp^[[0m^[[0m: remove these parentheses^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4859985Z ^[[0m   ^[[0m^[[0m^[[1m^[[38;5;12m|^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4861121Z ^[[0m^[[1m^[[38;5;12m85^[[0m^[[0m ^[[0m^[[0m^[[38;5;9m- ^[[0m^[[0m    let (s, c): (^[[0m^[[0m^[[38;5;9m(^[[0m^[[0mChan<(), TCPServer>^[[0m^[[0m^[[38;5;9m)^[[0m^[[0m, (Chan<(), TCPClient>)) = Chan::new();^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4862365Z ^[[0m^[[1m^[[38;5;12m85^[[0m^[[0m ^[[0m^[[0m^[[38;5;10m+ ^[[0m^[[0m    let (s, c): (Chan<(), TCPServer>, (Chan<(), TCPClient>)) = Chan::new();^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4863249Z ^[[0m   ^[[0m^[[0m^[[1m^[[38;5;12m|^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4863607Z 
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4863994Z ^[[0m^[[1m^[[33mwarning^[[0m^[[0m^[[1m: unnecessary parentheses around type^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4864637Z ^[[0m  ^[[0m^[[0m^[[1m^[[38;5;12m--> ^[[0m^[[0msrc/tcp.rs:85:41^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4865137Z ^[[0m   ^[[0m^[[0m^[[1m^[[38;5;12m|^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4866026Z ^[[0m^[[1m^[[38;5;12m85^[[0m^[[0m ^[[0m^[[0m^[[1m^[[38;5;12m|^[[0m^[[0m ^[[0m^[[0m    let (s, c): ((Chan<(), TCPServer>), (Chan<(), TCPClient>)) = Chan::new();^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4867073Z ^[[0m   ^[[0m^[[0m^[[1m^[[38;5;12m|^[[0m^[[0m                                         ^[[0m^[[0m^[[1m^[[33m^^[[0m^[[0m                   ^[[0m^[[0m^[[1m^[[33m^^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4867733Z ^[[0m   ^[[0m^[[0m^[[1m^[[38;5;12m|^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4868257Z ^[[0m^[[1m^[[38;5;14mhelp^[[0m^[[0m: remove these parentheses^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4868770Z ^[[0m   ^[[0m^[[0m^[[1m^[[38;5;12m|^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4869801Z ^[[0m^[[1m^[[38;5;12m85^[[0m^[[0m ^[[0m^[[0m^[[38;5;9m- ^[[0m^[[0m    let (s, c): ((Chan<(), TCPServer>), ^[[0m^[[0m^[[38;5;9m(^[[0m^[[0mChan<(), TCPClient>^[[0m^[[0m^[[38;5;9m)^[[0m^[[0m) = Chan::new();^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4871066Z ^[[0m^[[1m^[[38;5;12m85^[[0m^[[0m ^[[0m^[[0m^[[38;5;10m+ ^[[0m^[[0m    let (s, c): ((Chan<(), TCPServer>), Chan<(), TCPClient>) = Chan::new();^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4871792Z ^[[0m   ^[[0m^[[0m^[[1m^[[38;5;12m|^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4872106Z 
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4872508Z ^[[0m^[[1m^[[33mwarning^[[0m^[[0m^[[1m: unnecessary parentheses around type^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4873418Z ^[[0m   ^[[0m^[[0m^[[1m^[[38;5;12m--> ^[[0m^[[0msrc/tcp.rs:103:18^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4874020Z ^[[0m    ^[[0m^[[0m^[[1m^[[38;5;12m|^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4874735Z ^[[0m^[[1m^[[38;5;12m103^[[0m^[[0m ^[[0m^[[0m^[[1m^[[38;5;12m|^[[0m^[[0m ^[[0m^[[0m    let (s, c): ((Chan<(), TCPServer>), (Chan<(), TCPClient>)) = Chan::new();^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4875338Z ^[[0m    ^[[0m^[[0m^[[1m^[[38;5;12m|^[[0m^[[0m                  ^[[0m^[[0m^[[1m^[[33m^^[[0m^[[0m                   ^[[0m^[[0m^[[1m^[[33m^^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4875715Z ^[[0m    ^[[0m^[[0m^[[1m^[[38;5;12m|^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4876013Z ^[[0m^[[1m^[[38;5;14mhelp^[[0m^[[0m: remove these parentheses^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4876301Z ^[[0m    ^[[0m^[[0m^[[1m^[[38;5;12m|^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4876929Z ^[[0m^[[1m^[[38;5;12m103^[[0m^[[0m ^[[0m^[[0m^[[38;5;9m- ^[[0m^[[0m    let (s, c): (^[[0m^[[0m^[[38;5;9m(^[[0m^[[0mChan<(), TCPServer>^[[0m^[[0m^[[38;5;9m)^[[0m^[[0m, (Chan<(), TCPClient>)) = Chan::new();^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4877917Z ^[[0m^[[1m^[[38;5;12m103^[[0m^[[0m ^[[0m^[[0m^[[38;5;10m+ ^[[0m^[[0m    let (s, c): (Chan<(), TCPServer>, (Chan<(), TCPClient>)) = Chan::new();^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4878358Z ^[[0m    ^[[0m^[[0m^[[1m^[[38;5;12m|^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4878505Z 
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4878697Z ^[[0m^[[1m^[[33mwarning^[[0m^[[0m^[[1m: unnecessary parentheses around type^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4879071Z ^[[0m   ^[[0m^[[0m^[[1m^[[38;5;12m--> ^[[0m^[[0msrc/tcp.rs:103:41^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4879358Z ^[[0m    ^[[0m^[[0m^[[1m^[[38;5;12m|^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4879868Z ^[[0m^[[1m^[[38;5;12m103^[[0m^[[0m ^[[0m^[[0m^[[1m^[[38;5;12m|^[[0m^[[0m ^[[0m^[[0m    let (s, c): ((Chan<(), TCPServer>), (Chan<(), TCPClient>)) = Chan::new();^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4880471Z ^[[0m    ^[[0m^[[0m^[[1m^[[38;5;12m|^[[0m^[[0m                                         ^[[0m^[[0m^[[1m^[[33m^^[[0m^[[0m                   ^[[0m^[[0m^[[1m^[[33m^^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4880845Z ^[[0m    ^[[0m^[[0m^[[1m^[[38;5;12m|^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4881126Z ^[[0m^[[1m^[[38;5;14mhelp^[[0m^[[0m: remove these parentheses^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4881430Z ^[[0m    ^[[0m^[[0m^[[1m^[[38;5;12m|^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4882165Z ^[[0m^[[1m^[[38;5;12m103^[[0m^[[0m ^[[0m^[[0m^[[38;5;9m- ^[[0m^[[0m    let (s, c): ((Chan<(), TCPServer>), ^[[0m^[[0m^[[38;5;9m(^[[0m^[[0mChan<(), TCPClient>^[[0m^[[0m^[[38;5;9m)^[[0m^[[0m) = Chan::new();^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4883060Z ^[[0m^[[1m^[[38;5;12m103^[[0m^[[0m ^[[0m^[[0m^[[38;5;10m+ ^[[0m^[[0m    let (s, c): ((Chan<(), TCPServer>), Chan<(), TCPClient>) = Chan::new();^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4883703Z ^[[0m    ^[[0m^[[0m^[[1m^[[38;5;12m|^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:39.4883917Z 
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:40.1595244Z ^[[1m^[[33mwarning^[[0m^[[1m:^[[0m `assign8` (lib test) generated 7 warnings (3 duplicates) (run `cargo fix --lib -p assign8 --tests` to apply 4 suggestions)
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:40.3086393Z ^[[1m^[[32m    Finished^[[0m `test` profile [unoptimized + debuginfo] target(s) in 9.48s
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:40.3215553Z ^[[1m^[[32m     Running^[[0m unittests src/lib.rs (assign8/program/target/debug/deps/assign8-5bbe2363b17af33b)
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:40.3230433Z 
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:40.3230651Z running 2 tests
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:40.3238432Z test tcp::test::test_basic ... ok
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:40.3238975Z test tcp::test::test_lossy ... ok
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:40.3239197Z 
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:40.3239504Z test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:40.3239920Z 
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:40.3241410Z ^[[1m^[[32m     Running^[[0m tests/cart.rs (assign8/program/target/debug/deps/cart-3a3e7aebe0ecec72)
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:40.3254172Z 
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:40.3254344Z running 8 tests
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:40.3258643Z test additem_test ... ok
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:40.3260909Z test additem_twice_test ... ok
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:40.3261145Z test auth_test ... ok
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:40.3261331Z test cancel_test ... ok
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:40.3261516Z test checkout_test ... ok
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:40.3261704Z test order_err_test ... ok
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:40.3261888Z test order_ok_test ... ok
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:40.3428764Z ^[[1m^[[33mwarning^[[0m^[[1m:^[[0m /home/runner/work/cs242-f19-assignments/cs242-f19-assignments/assign8/program/Cargo.toml: no edition set: defaulting to the 2015 edition while the latest is 2024
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:40.3931156Z ^[[1m^[[32m   Compiling^[[0m autocfg v1.5.1
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:40.3931702Z ^[[1m^[[32m    Checking^[[0m rand_core v0.4.3
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:40.3932538Z ^[[1m^[[32m   Compiling^[[0m libc v0.2.191
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:40.4564840Z ^[[1m^[[32m    Checking^[[0m rand_core v0.3.2
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:40.4594297Z ^[[1m^[[32m    Checking^[[0m rand_jitter v0.1.4
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:40.4844922Z ^[[1m^[[32m    Checking^[[0m rand_hc v0.1.0
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:40.5231282Z ^[[1m^[[32m    Checking^[[0m rand_isaac v0.1.1
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:40.5633031Z ^[[1m^[[32m   Compiling^[[0m autocfg v0.1.8
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:40.5954981Z ^[[1m^[[32m    Checking^[[0m rand_xorshift v0.1.1
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:40.7226107Z ^[[1m^[[32m   Compiling^[[0m rand_chacha v0.1.1
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:40.7226947Z ^[[1m^[[32m   Compiling^[[0m rand_pcg v0.1.2
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:40.7227988Z ^[[1m^[[32m   Compiling^[[0m rand v0.6.5
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:41.5056468Z ^[[1m^[[32m    Checking^[[0m rand_os v0.1.3
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:41.9156090Z ^[[1m^[[32m    Checking^[[0m assign8 v0.1.0 (/home/runner/work/cs242-f19-assignments/cs242-f19-assignments/assign8/program)
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:41.9665497Z ^[[0m^[[1m^[[33mwarning^[[0m^[[0m^[[1m: unnecessary `unsafe` block^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:41.9666237Z ^[[0m   ^[[0m^[[0m^[[1m^[[38;5;12m--> ^[[0m^[[0m/home/runner/work/cs242-f19-assignments/cs242-f19-assignments/assign8/program/src/session.rs:200:5^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:41.9666744Z ^[[0m    ^[[0m^[[0m^[[1m^[[38;5;12m|^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:41.9667113Z ^[[0m^[[1m^[[38;5;12m200^[[0m^[[0m ^[[0m^[[0m^[[1m^[[38;5;12m|^[[0m^[[0m ^[[0m^[[0m    unsafe { self.cast() }^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:41.9667602Z ^[[0m    ^[[0m^[[0m^[[1m^[[38;5;12m|^[[0m^[[0m     ^[[0m^[[0m^[[1m^[[33m^^^^^^^[[0m^[[0m ^[[0m^[[0m^[[1m^[[33munnecessary `unsafe` block^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:41.9667965Z ^[[0m    ^[[0m^[[0m^[[1m^[[38;5;12m|^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:41.9668315Z ^[[0m    ^[[0m^[[0m^[[1m^[[38;5;12m= ^[[0m^[[0m^[[1mnote^[[0m^[[0m: `#[warn(unused_unsafe)]` on by default^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:41.9668586Z 
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:41.9668774Z ^[[0m^[[1m^[[33mwarning^[[0m^[[0m^[[1m: unnecessary `unsafe` block^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:41.9669572Z ^[[0m   ^[[0m^[[0m^[[1m^[[38;5;12m--> ^[[0m^[[0m/home/runner/work/cs242-f19-assignments/cs242-f19-assignments/assign8/program/src/session.rs:206:5^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:41.9670035Z ^[[0m    ^[[0m^[[0m^[[1m^[[38;5;12m|^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:41.9670375Z ^[[0m^[[1m^[[38;5;12m206^[[0m^[[0m ^[[0m^[[0m^[[1m^[[38;5;12m|^[[0m^[[0m ^[[0m^[[0m    unsafe { self.cast() }^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:41.9670845Z ^[[0m    ^[[0m^[[0m^[[1m^[[38;5;12m|^[[0m^[[0m     ^[[0m^[[0m^[[1m^[[33m^^^^^^^[[0m^[[0m ^[[0m^[[0m^[[1m^[[33munnecessary `unsafe` block^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:41.9671097Z 
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:41.9671253Z ^[[0m^[[1m^[[33mwarning^[[0m^[[0m^[[1m: unnecessary `unsafe` block^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:41.9671796Z ^[[0m   ^[[0m^[[0m^[[1m^[[38;5;12m--> ^[[0m^[[0m/home/runner/work/cs242-f19-assignments/cs242-f19-assignments/assign8/program/src/session.rs:212:5^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:41.9672263Z ^[[0m    ^[[0m^[[0m^[[1m^[[38;5;12m|^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:41.9672593Z ^[[0m^[[1m^[[38;5;12m212^[[0m^[[0m ^[[0m^[[0m^[[1m^[[38;5;12m|^[[0m^[[0m ^[[0m^[[0m    unsafe { self.cast() }^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:41.9673292Z ^[[0m    ^[[0m^[[0m^[[1m^[[38;5;12m|^[[0m^[[0m     ^[[0m^[[0m^[[1m^[[33m^^^^^^^[[0m^[[0m ^[[0m^[[0m^[[1m^[[33munnecessary `unsafe` block^[[0m
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:41.9673539Z 
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:41.9774692Z ^[[1m^[[33mwarning^[[0m^[[1m:^[[0m `assign8` (lib) generated 3 warnings
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:41.9775849Z ^[[1m^[[32m    Checking^[[0m assign8-tests v0.0.0 (/home/runner/work/cs242-f19-assignments/cs242-f19-assignments/assign8/program/target/tests/trybuild/assign8)
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:41.9967384Z ^[[1m^[[32m    Finished^[[0m `dev` profile [unoptimized + debuginfo] target(s) in 1.65s
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:42.0167130Z 
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:42.0167175Z 
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:42.1668268Z test tests/cart-fail/checkout_add.rs ... ok
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:42.1668948Z test tests/cart-fail/checkout_twice.rs ... ok
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:42.1669411Z test tests/cart-fail/empty_cancel.rs ... ok
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:42.1670077Z test tests/cart-fail/empty_order.rs ... ok
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:42.1670453Z test tests/cart-fail/fail1.rs ... ok
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:42.1670840Z test tests/cart-fail/forge_empty.rs ... ok
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:42.1671254Z test tests/cart-fail/nonempty_order.rs ... ok
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:42.1671682Z test tests/cart-fail/reuse_moved.rs ... ok
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:42.1671931Z 
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:42.1671937Z 
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:42.1678090Z test cart_fail ... ok
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:42.1680927Z 
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:42.1681288Z test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.84s
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:42.1681734Z 
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:42.1682485Z ^[[1m^[[32m     Running^[[0m tests/independent.rs (assign8/program/target/debug/deps/independent-8b5fe686838050a8)
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:42.1693964Z 
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:42.1694202Z running 1 test
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:42.2025566Z test many_payloads ... ok
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:42.2025862Z 
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:42.2026184Z test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:42.2026930Z 
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:42.2028343Z ^[[1m^[[32m   Doc-tests^[[0m assign8
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:42.2257156Z 
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:42.2257750Z running 0 tests
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:42.2257979Z 
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:42.2258261Z test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+typestate	Run mkdir -p results/assign8	2026-12-05T18:08:42.2258548Z 
+typestate	Run actions/upload-artifact@v4	﻿2026-12-05T18:08:42.2404004Z ##[group]Run actions/upload-artifact@v4
+typestate	Run actions/upload-artifact@v4	2026-12-05T18:08:42.2404249Z with:
+typestate	Run actions/upload-artifact@v4	2026-12-05T18:08:42.2404414Z   name: assign8-results
+typestate	Run actions/upload-artifact@v4	2026-12-05T18:08:42.2404599Z   path: results/assign8/
+typestate	Run actions/upload-artifact@v4	2026-12-05T18:08:42.2404790Z   if-no-files-found: warn
+typestate	Run actions/upload-artifact@v4	2026-12-05T18:08:42.2404979Z   compression-level: 6
+typestate	Run actions/upload-artifact@v4	2026-12-05T18:08:42.2405164Z   overwrite: false
+typestate	Run actions/upload-artifact@v4	2026-12-05T18:08:42.2405339Z   include-hidden-files: false
+typestate	Run actions/upload-artifact@v4	2026-12-05T18:08:42.2405533Z env:
+typestate	Run actions/upload-artifact@v4	2026-12-05T18:08:42.2405697Z   CARGO_HOME: /home/runner/.cargo
+typestate	Run actions/upload-artifact@v4	2026-12-05T18:08:42.2405898Z   CARGO_INCREMENTAL: 0
+typestate	Run actions/upload-artifact@v4	2026-12-05T18:08:42.2406077Z   CARGO_TERM_COLOR: always
+typestate	Run actions/upload-artifact@v4	2026-12-05T18:08:42.2406262Z ##[endgroup]
+typestate	Run actions/upload-artifact@v4	2026-12-05T18:08:42.3906353Z (node:3090) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+typestate	Run actions/upload-artifact@v4	2026-12-05T18:08:42.3907462Z (Use `node --trace-deprecation ...` to show where the warning was created)
+typestate	Run actions/upload-artifact@v4	2026-12-05T18:08:42.3986737Z With the provided path, there will be 10 files uploaded
+typestate	Run actions/upload-artifact@v4	2026-12-05T18:08:42.3992285Z Artifact name is valid!
+typestate	Run actions/upload-artifact@v4	2026-12-05T18:08:42.3993084Z Root directory input is valid!
+typestate	Run actions/upload-artifact@v4	2026-12-05T18:08:42.7284903Z Beginning upload of artifact content to blob storage
+typestate	Run actions/upload-artifact@v4	2026-12-05T18:08:42.7531912Z (node:3090) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+typestate	Run actions/upload-artifact@v4	2026-12-05T18:08:42.9931103Z Uploaded bytes 7938
+typestate	Run actions/upload-artifact@v4	2026-12-05T18:08:43.0625701Z Finished uploading artifact content to blob storage!
+typestate	Run actions/upload-artifact@v4	2026-12-05T18:08:43.0626378Z SHA256 digest of uploaded artifact zip is 2d36b5dbaf7caecd64741ffc78a0463903803b8cdfb6d97b9caac2ccfacd1979
+typestate	Run actions/upload-artifact@v4	2026-12-05T18:08:43.0627160Z Finalizing artifact upload
+typestate	Run actions/upload-artifact@v4	2026-12-05T18:08:43.4141854Z Artifact assign8-results.zip successfully finalized. Artifact ID 15946175879
+typestate	Run actions/upload-artifact@v4	2026-12-05T18:08:43.4142736Z Artifact assign8-results has been successfully uploaded! Final size is 7938 bytes. Artifact ID is 15946175879
+typestate	Run actions/upload-artifact@v4	2026-12-05T18:08:43.4148288Z Artifact download URL: https://github.com/edidada/cs242-f19-assignments/actions/runs/47551887707/artifacts/15946175879
+typestate	Post Run actions/checkout@v4	﻿2026-12-05T18:08:43.4330238Z Post job cleanup.
+typestate	Post Run actions/checkout@v4	2026-12-05T18:08:43.5054137Z [command]/usr/bin/git version
+typestate	Post Run actions/checkout@v4	2026-12-05T18:08:43.5091093Z git version 2.56.1
+typestate	Post Run actions/checkout@v4	2026-12-05T18:08:43.5124668Z Temporarily overriding HOME='/home/runner/work/_temp/e51fdbfd-1267-4bcc-8957-277a4bd7711f' before making global git config changes
+typestate	Post Run actions/checkout@v4	2026-12-05T18:08:43.5125684Z Adding repository directory to the temporary git global config as a safe directory
+typestate	Post Run actions/checkout@v4	2026-12-05T18:08:43.5130080Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/cs242-f19-assignments/cs242-f19-assignments
+typestate	Post Run actions/checkout@v4	2026-12-05T18:08:43.5172807Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+typestate	Post Run actions/checkout@v4	2026-12-05T18:08:43.5210064Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+typestate	Post Run actions/checkout@v4	2026-12-05T18:08:43.5469687Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+typestate	Post Run actions/checkout@v4	2026-12-05T18:08:43.5511556Z http.https://github.com/.extraheader
+typestate	Post Run actions/checkout@v4	2026-12-05T18:08:43.5522781Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+typestate	Post Run actions/checkout@v4	2026-12-05T18:08:43.5557298Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+typestate	Post Run actions/checkout@v4	2026-12-05T18:08:43.5815299Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+typestate	Post Run actions/checkout@v4	2026-12-05T18:08:43.5857602Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+typestate	Complete job	﻿2026-12-05T18:08:43.6237545Z Cleaning up orphan processes
+typestate	Complete job	2026-12-05T18:08:43.6568918Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
