@@ -6301,14 +6301,14 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/cs242-f19-assignments",
           "local_path": "D:\\develops\\git\\github\\py\\cs242-f19-assignments",
-          "labs_status": "Lab1–2/Assignment1–2、5非安全部分、7已验收归档；Assignment3/6最终CI成功待归档；Assignment4修复CI中；Assignment8/final未做",
+          "labs_status": "Lab1–2/Assignment1–3、5非安全部分、7已验收归档；Assignment6修复CI成功待工件审核；Assignment4/8修复CI中；final未做",
           "work_branch": "edidada/cs242-labs",
           "checkout_status": "已克隆并建立实验分支",
           "local_commit": "97ac450ca8a171b25d4c47cfc54457155e287416"
         }
       ],
       "status": "公开源码已核实；期次以各仓库说明为准",
-      "labs_status": "Lab1–2/Assignment1–2、5非安全部分、7已验收归档；Assignment3/6最终CI成功待归档；Assignment4修复CI中；Assignment8/final未做",
+      "labs_status": "Lab1–2/Assignment1–3、5非安全部分、7已验收归档；Assignment6修复CI成功待工件审核；Assignment4/8修复CI中；final未做",
       "verified_at": "2026-12-06",
       "csdiy_source_path": "docs/编程语言设计与分析/CS242.md",
       "csdiy_source_blob": "41215cc5ec52d638901e39972fceb5ff757bd07f",
@@ -6380,24 +6380,34 @@
           "status": "原始断言；10201组GCD、225子串、6FizzBuzz和密码交互；公开自学范围"
         },
         {
+          "lab": "assign3",
+          "repository": "edidada/cs242-f19-assignments",
+          "branch": "edidada/cs242-assign3",
+          "commit": "cc1179c5b1ae5d9922b6b4851b407df6383ed3ae",
+          "run_url": "https://github.com/edidada/cs242-f19-assignments/actions/runs/47549419534",
+          "report": "courses/lab-reports/CS242-assign3-analysis.md",
+          "evidence": "courses/lab-reports/CS242-assign3-evidence/47549419534/audit.json",
+          "status": "465滚动窗口、20000种子抽样、576矩形棋盘及原CLI通过"
+        },
+        {
           "lab": "assign5",
           "repository": "edidada/cs242-f19-assignments",
           "branch": "edidada/cs242-assign5",
-          "commit": "5ee8c2166ab389a788845625c80219b58ab0bb8c",
-          "run_url": "https://github.com/edidada/cs242-f19-assignments/actions/runs/47550460501",
+          "commit": "e8d49c933ecc96a89281545a37f36177704dd532",
+          "run_url": "https://github.com/edidada/cs242-f19-assignments/actions/runs/47551020581",
           "report": "courses/lab-reports/CS242-assign5-analysis.md",
-          "evidence": "courses/lab-reports/CS242-assign5-evidence/47550460501/audit.json",
-          "status": "非安全部分：原始5案例；原汇编对照10000输入；if/for/try语义；最终两页PDF逐页检查；安全第3部分按要求跳过"
+          "evidence": "courses/lab-reports/CS242-assign5-evidence/47551020581/audit.json",
+          "status": "原始5例和10000输入原汇编对照；两页书面PDF；安全第3部分跳过"
         },
         {
           "lab": "assign7",
           "repository": "edidada/cs242-f19-assignments",
           "branch": "edidada/cs242-assign7",
-          "commit": "3d6411f75e133e6e071b1dc802f5960f2bf8e7ac",
-          "run_url": "https://github.com/edidada/cs242-f19-assignments/actions/runs/47550680496",
+          "commit": "6dca8040a5646dd8f75fd955cdd67e9441a175eb",
+          "run_url": "https://github.com/edidada/cs242-f19-assignments/actions/runs/47551006321",
           "report": "courses/lab-reports/CS242-assign7-analysis.md",
-          "evidence": "courses/lab-reports/CS242-assign7-evidence/47550680496/audit.json",
-          "status": "原始Future/executor/asyncio测试及启用UseCounter；256join顺序、64链式顺序、合作公平性、4worker屏障并行、8000跨线程指针访问"
+          "evidence": "courses/lab-reports/CS242-assign7-evidence/47551006321/audit.json",
+          "status": "原始及独立32测试通过；显式pipefail；256join与64链式顺序、并行/公平性/指针计数"
         }
       ]
     },
