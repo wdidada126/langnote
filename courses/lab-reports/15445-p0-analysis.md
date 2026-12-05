@@ -1,5 +1,7 @@
 # BusTub Fall2026 Project0：Robin Hood集合
 
+静态检查更正（2026-12-06）：该run的clang-format和cpplint有效，但tidy日志出现AnalyzeTemporaryDtors配置解析错误，原“完整tidy通过”结论撤回；功能/ASan测试证据仍有效。已安排兼容配置与固定工具版本的严格补验，完成前不把tidy记为已验收。
+
 独立分支 `edidada/15445-p0-robin-hood`，基于原始starter `c0a5431985287e258a6f25f53d822f0d0d2e63e8`。本地目录csdiy-bustub的GitHub仓库已重定向为edidada/bustub-lab，保留现有remote避免影响其他工作分支。
 
 按[官方Fall2026 P0要求](https://15445.courses.cs.cmu.edu/fall2026/project0/)实现固定容量、三态桶、Robin Hood换位、墓碑删除、环回探测、重复键替换、移动后零容量、GetBucket和统计方法。模板定义保留在头文件，支持自定义Hash/KeyEqual；未替换官方默认哈希。其他学期遗留primer占位不是本次Fall2026 P0的要求，未声称已实现。

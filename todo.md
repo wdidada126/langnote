@@ -2163,3 +2163,5 @@ Lab6：官方 origin/lab6 起点合并到 c753956 分支 edidada/lab6。远端 C
 - 2026-12-06：BusTub Fall2026 P1 ARC `5174234` / `47554526943` 最终双配置成功，原14+独立2、ASan、ARC性能、格式/课程lint-tidy及1秒延迟基准；修复safe flush锁序和dirty状态并发。设计文档与完整证据归档；私有grader/内存预算/正式leaderboard未验收，继续P2–4。
 
 - 2026-12-06：BusTub Fall2026 P2 B+树 `2c55434` / `47555732869` 最终双配置成功，原18+独立5（4种墓碑各12000步对照、扫描与合并并发）、ASan/格式/课程lint-tidy及1秒原基准；修复墓碑队列和乐观锁耦合、叶页锁序。报告和完整证据已归档；P3–4及总清单继续。
+
+- 2026-12-06：审查P3失败日志发现P0–2旧tidy步骤也有AnalyzeTemporaryDtors配置解析错误，撤回完整tidy通过结论，功能/ASan与格式cpplint证据保留；P3已移除失效配置项、固定clang-tidy-18并verify-config，P0–2补验继续。

@@ -1,5 +1,7 @@
 # BusTub Fall2026 Project2：B+树验收
 
+静态检查更正（2026-12-06）：该run的clang-format和cpplint有效，但tidy日志出现AnalyzeTemporaryDtors配置解析错误，原“完整tidy通过”结论撤回；功能/ASan测试证据仍有效。已安排兼容配置与固定工具版本的严格补验，完成前不把tidy记为已验收。
+
 独立分支 `edidada/15445-p2-btree`，starter `c0a5431985287e258a6f25f53d822f0d0d2e63e8`，最终提交 `2c554348f132c730fa87c3dc7f34fb05b9ed64b1`。[Actions 47555732869](https://github.com/edidada/bustub-lab/actions/runs/47555732869) completed/success，headSha与本地分支和远程一致。仅GitHub Actions编译运行，本地只做格式、lint及Git静态核验。
 
 按[官方Fall2026 P2](https://15445.courses.cs.cmu.edu/fall2026/project2/)完成三类页面、唯一键查找/插入/删除、递归分裂与合并、根更新、跳过墓碑的有序迭代器及乐观页面锁耦合。P1依赖使用已验收分支的ARC、缓冲池、磁盘调度与guard。P2从已有本地edidada/master提取实现并审查修复，不复用旧CI结论。

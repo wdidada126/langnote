@@ -1,5 +1,7 @@
 # BusTub Fall2026 Project1：ARC缓冲池验收
 
+静态检查更正（2026-12-06）：该run的clang-format和cpplint有效，但tidy日志出现AnalyzeTemporaryDtors配置解析错误，原“完整tidy通过”结论撤回；功能/ASan测试证据仍有效。已安排兼容配置与固定工具版本的严格补验，完成前不把tidy记为已验收。
+
 独立分支 `edidada/15445-p1-arc`，starter `c0a5431985287e258a6f25f53d822f0d0d2e63e8`，最终提交 `5174234a498c16507236f67552f03d1ea77a3b1d`。[Actions 47554526943](https://github.com/edidada/bustub-lab/actions/runs/47554526943) completed/success且headSha与分支/远程一致。仅远程编译和运行；本地只检查格式、lint和Git。
 
 按[官方Fall2026 P1要求](https://15445.courses.cs.cmu.edu/fall2026/project1/)实现ARC四列表及ghost自适应、磁盘请求队列、缓冲页映射/固定/替换/脏页落盘、页面guard RAII与移动、删除和flush。ARC缓存命中用iterator map做常数时间移动；ghost命中按移除前大小调整target，最小步幅1且夹在容量范围内。原始样例把capacity=7时的frame7当合法标识符，因此ARC接受非负frame标签，不把标签误用为数组下标。
