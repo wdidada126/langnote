@@ -2151,3 +2151,5 @@ Lab6：官方 origin/lab6 起点合并到 c753956 分支 edidada/lab6。远端 C
 - 2026-12-06：CS242 Assignment1 `f577c5f` / `47548404154` 最终成功；完整规则与安全性归纳、1725生成求值及728越界拒绝，最终四页PDF逐页检查且无Overfull；索引不越界为显式假设，非私有grader或证明助手。
 
 - 2026-12-06：CS242 Lab1 `cece0e4` / `47547627905` 原断言、10201GCD/225子串已归档；Assignment3 `cc1179c` / `47549419534` 465窗口/576棋盘/20000抽样通过。Assignment5 `e8d49c9` / `47551020581` 10000原汇编对照及两页PDF通过，安全第3部分跳过；Assignment6 `8c2d598` / `47550999345` 修复tee假绿后原3JS/65嵌套模块及Rust8+2测试实际通过；Assignment7 `6dca804` / `47551006321` 32测试通过；Assignment8 `e8cee37` / `47551887707` locked最终原测试/8编译拒绝/128传输组合通过。均仅2019公开自学范围，私有grader/正式提交未验收；Assignment4及final仍进行中。
+
+- 2026-12-06：CS242 Lean final必做 `ba5ea7c` / `47552226230` 内核验收，五关键定理no axioms；未用sorry/admit，原语言/签名保留。变量extra credit及其他可选项目未做；Assignment4继续修复，整个清单未完成。
