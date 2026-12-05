@@ -1,0 +1,59 @@
+[
+  {
+    module: Module [WebAssembly.Module] {},
+    instance: Instance [WebAssembly.Instance] {}
+  },
+  {
+    module: Module [WebAssembly.Module] {},
+    instance: Instance [WebAssembly.Instance] {}
+  },
+  {
+    module: Module [WebAssembly.Module] {},
+    instance: Instance [WebAssembly.Instance] {}
+  }
+]
+Allocated: 0
+[
+  {
+    module: Module [WebAssembly.Module] {},
+    instance: Instance [WebAssembly.Instance] {}
+  },
+  {
+    module: Module [WebAssembly.Module] {},
+    instance: Instance [WebAssembly.Instance] {}
+  },
+  {
+    module: Module [WebAssembly.Module] {},
+    instance: Instance [WebAssembly.Instance] {}
+  }
+]
+Allocated: 0
+Allocated: 5
+Allocated: 11
+Deallocated: 0
+Deallocated: 5
+[
+  {
+    module: Module [WebAssembly.Module] {},
+    instance: Instance [WebAssembly.Instance] {}
+  },
+  {
+    module: Module [WebAssembly.Module] {},
+    instance: Instance [WebAssembly.Instance] {}
+  },
+  {
+    module: Module [WebAssembly.Module] {},
+    instance: Instance [WebAssembly.Instance] {}
+  }
+]
+Allocated: 0
+Allocated: 5
+Allocated: 11
+Deallocated: 0
+Deallocated: 5
+PASS {
+  originals: 3,
+  nested_modules: 65,
+  allocators: 'original wasm and independent checked allocator',
+  private_grader: false
+}
