@@ -1,0 +1,804 @@
+ocaml	Set up job	﻿2026-12-05T17:24:09.3953976Z Current runner version: '2.338.2'
+ocaml	Set up job	2026-12-05T17:24:09.3976589Z ##[group]Runner Image Provisioner
+ocaml	Set up job	2026-12-05T17:24:09.3977615Z Hosted Compute Agent
+ocaml	Set up job	2026-12-05T17:24:09.3978301Z Version: 20261111.635
+ocaml	Set up job	2026-12-05T17:24:09.3979021Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+ocaml	Set up job	2026-12-05T17:24:09.3979951Z Build Date: 2026-11-11T01:49:01Z
+ocaml	Set up job	2026-12-05T17:24:09.3980708Z Worker ID: {a1cf5b2e-c667-4b01-a023-a06e680c2ced}
+ocaml	Set up job	2026-12-05T17:24:09.3981336Z Region: eastus2
+ocaml	Set up job	2026-12-05T17:24:09.3981806Z Cloud: Azure
+ocaml	Set up job	2026-12-05T17:24:09.3982251Z ##[endgroup]
+ocaml	Set up job	2026-12-05T17:24:09.3983454Z ##[group]Operating System
+ocaml	Set up job	2026-12-05T17:24:09.3983995Z Ubuntu
+ocaml	Set up job	2026-12-05T17:24:09.3984620Z 26.04.1
+ocaml	Set up job	2026-12-05T17:24:09.3985152Z LTS
+ocaml	Set up job	2026-12-05T17:24:09.3985580Z ##[endgroup]
+ocaml	Set up job	2026-12-05T17:24:09.3986113Z ##[group]Runner Image
+ocaml	Set up job	2026-12-05T17:24:09.3986638Z Image: ubuntu-26.04
+ocaml	Set up job	2026-12-05T17:24:09.3987104Z Version: 20261129.15.1
+ocaml	Set up job	2026-12-05T17:24:09.3988016Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+ocaml	Set up job	2026-12-05T17:24:09.3989496Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+ocaml	Set up job	2026-12-05T17:24:09.3990273Z ##[endgroup]
+ocaml	Set up job	2026-12-05T17:24:09.3991265Z ##[group]GITHUB_TOKEN Permissions
+ocaml	Set up job	2026-12-05T17:24:09.3993092Z Contents: read
+ocaml	Set up job	2026-12-05T17:24:09.3993566Z Metadata: read
+ocaml	Set up job	2026-12-05T17:24:09.3994864Z Packages: read
+ocaml	Set up job	2026-12-05T17:24:09.3995317Z ##[endgroup]
+ocaml	Set up job	2026-12-05T17:24:09.3997480Z Secret source: Actions
+ocaml	Set up job	2026-12-05T17:24:09.3998300Z Cache mode: write
+ocaml	Set up job	2026-12-05T17:24:09.3999101Z Prepare workflow directory
+ocaml	Set up job	2026-12-05T17:24:09.4266979Z Prepare all required actions
+ocaml	Set up job	2026-12-05T17:24:09.4322681Z Getting action download info
+ocaml	Set up job	2026-12-05T17:24:09.6146157Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+ocaml	Set up job	2026-12-05T17:24:09.6882445Z Download action repository 'ocaml/setup-ocaml@v3' (SHA:ff66428f72b64472e749b22e0ad4dded4b2ddca6)
+ocaml	Set up job	2026-12-05T17:24:09.8833223Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+ocaml	Set up job	2026-12-05T17:24:10.0832252Z Complete job name: ocaml
+ocaml	Run actions/checkout@v4	﻿2026-12-05T17:24:10.1572218Z ##[group]Run actions/checkout@v4
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.1572893Z with:
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.1573270Z   repository: edidada/cs242-f19-assignments
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.1576487Z   token: ***
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.1576844Z   ssh-strict: true
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.1577201Z   ssh-user: git
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.1577561Z   persist-credentials: true
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.1577961Z   clean: true
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.1578318Z   sparse-checkout-cone-mode: true
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.1578730Z   fetch-depth: 1
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.1579091Z   fetch-tags: false
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.1579447Z   show-progress: true
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.1579801Z   lfs: false
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.1580130Z   submodules: false
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.1580485Z   set-safe-directory: true
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.1580885Z   allow-unsafe-pr-checkout: false
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.1581437Z ##[endgroup]
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.3998657Z Syncing repository: edidada/cs242-f19-assignments
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.4001155Z ##[group]Getting Git version info
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.4002346Z Working directory is '/home/runner/work/cs242-f19-assignments/cs242-f19-assignments'
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.4004093Z [command]/usr/bin/git version
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.4008937Z git version 2.56.1
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.4024605Z ##[endgroup]
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.4038883Z Temporarily overriding HOME='/home/runner/work/_temp/c37600d0-7ba9-4613-8f9f-3bb38ceaf852' before making global git config changes
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.4041401Z Adding repository directory to the temporary git global config as a safe directory
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.4047780Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/cs242-f19-assignments/cs242-f19-assignments
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.4123602Z Deleting the contents of '/home/runner/work/cs242-f19-assignments/cs242-f19-assignments'
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.4132202Z ##[group]Initializing the repository
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.4148775Z [command]/usr/bin/git init /home/runner/work/cs242-f19-assignments/cs242-f19-assignments
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.4250810Z hint: Using 'master' as the name for the initial branch. This default branch name
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.4252968Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.4254841Z hint: to use in all of your new repositories, which will suppress this warning,
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.4256278Z hint: call:
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.4257111Z hint:
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.4258113Z hint: 	git config --global init.defaultBranch <name>
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.4259313Z hint:
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.4262411Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.4264273Z hint: 'development'. The just-created branch can be renamed via this command:
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.4265984Z hint:
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.4267252Z hint: 	git branch -m <name>
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.4268570Z hint:
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.4269889Z hint: Disable this message with "git config set advice.defaultBranchName false"
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.4272254Z Initialized empty Git repository in /home/runner/work/cs242-f19-assignments/cs242-f19-assignments/.git/
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.4276656Z [command]/usr/bin/git remote add origin https://github.com/edidada/cs242-f19-assignments
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.4339673Z ##[endgroup]
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.4341204Z ##[group]Disabling automatic garbage collection
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.4342822Z [command]/usr/bin/git config --local gc.auto 0
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.4389168Z ##[endgroup]
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.4390493Z ##[group]Setting up auth
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.4396361Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.4458323Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.4897614Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.4928458Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.5177431Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.5207520Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.5447992Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.5484500Z ##[endgroup]
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.5485305Z ##[group]Fetching the repository
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:10.5491970Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +cece0e4ba6a0733f21766e5a6270fd675b5a0313:refs/remotes/origin/edidada/cs242-lab1
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:14.3645902Z From https://github.com/edidada/cs242-f19-assignments
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:14.3651831Z  * [new ref]         cece0e4ba6a0733f21766e5a6270fd675b5a0313 -> origin/edidada/cs242-lab1
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:14.3657655Z ##[endgroup]
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:14.3659720Z ##[group]Determining the checkout info
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:14.3662653Z ##[endgroup]
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:14.3680495Z [command]/usr/bin/git sparse-checkout disable
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:14.3795190Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:14.3839353Z ##[group]Checking out the ref
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:14.3843282Z [command]/usr/bin/git checkout --progress --force -B edidada/cs242-lab1 refs/remotes/origin/edidada/cs242-lab1
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:14.6491710Z Switched to a new branch 'edidada/cs242-lab1'
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:14.6494050Z branch 'edidada/cs242-lab1' set up to track 'origin/edidada/cs242-lab1'.
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:14.6507456Z ##[endgroup]
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:14.6551908Z [command]/usr/bin/git log -1 --format=%H
+ocaml	Run actions/checkout@v4	2026-12-05T17:24:14.6574935Z cece0e4ba6a0733f21766e5a6270fd675b5a0313
+ocaml	Run ocaml/setup-ocaml@v3	﻿2026-12-05T17:24:14.6912463Z ##[group]Run ocaml/setup-ocaml@v3
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:14.6913493Z with:
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:14.6914236Z   ocaml-compiler: 4.14.x
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:14.6915397Z   opam-repositories: default: https://opam.ocaml.org
+ocaml	Run ocaml/setup-ocaml@v3	
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:14.6916559Z   opam-pin: true
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:14.6917384Z   opam-local-packages: *.opam
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:14.6918342Z   opam-disable-sandboxing: false
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:14.6919245Z   cache: true
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:14.6919974Z   dune-cache: false
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:14.6920745Z   cache-prefix: v3
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:14.6921533Z   windows-compiler: mingw
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:14.6922430Z   windows-environment: cygwin
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:14.6923369Z   allow-prerelease-opam: false
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:14.6931216Z   github-token: ***
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:14.6931990Z ##[endgroup]
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:15.8134005Z ##[group]Restoring opam cache
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:15.9162830Z Cache hit for: v3-setup-ocaml-opam-0f5cdd8bed794054b6cfa2ce90d428a33a56fe452c431dfc25ea5c2f80917df3
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:16.9661441Z Received 134217728 of 191868881 (70.0%), 127.9 MBs/sec
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:17.2997257Z Received 191868881 of 191868881 (100.0%), 137.1 MBs/sec
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:17.3000093Z Cache Size: ~183 MB (191868881 B)
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:17.3106312Z [command]/usr/bin/tar -xf /home/runner/work/_temp/343d7a2b-0f08-444c-ad9e-3d8e351e305d/cache.tzst -P -C /home/runner/work/cs242-f19-assignments/cs242-f19-assignments --use-compress-program unzstd
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:18.0383674Z Cache restored successfully
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:18.0461849Z Cache restored from key: v3-setup-ocaml-opam-0f5cdd8bed794054b6cfa2ce90d428a33a56fe452c431dfc25ea5c2f80917df3
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:18.0462923Z ##[endgroup]
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:18.0467584Z ##[group]Installing opam
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:18.6696812Z Downloaded opam 2.6.1 from https://github.com/ocaml/opam/releases/download/2.6.1/opam-2.6.1-x86_64-linux
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:18.6712304Z [command]/usr/bin/gpg --batch --homedir /tmp/setup-ocaml-gpg-sH5U5J --import /home/runner/work/_temp/73025052-350a-44f2-bc59-3126d4ff064e
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:18.7861468Z gpg: keybox '/tmp/setup-ocaml-gpg-sH5U5J/pubring.kbx' created
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:18.8185789Z gpg: /tmp/setup-ocaml-gpg-sH5U5J/trustdb.gpg: trustdb created
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:18.8186738Z gpg: key ED4CF1CA67CBAA92: public key "opam dev team <opam@ocaml.org>" imported
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:18.8231383Z gpg: Total number processed: 1
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:18.8231777Z gpg:               imported: 1
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:18.8379245Z Verified opam signature with key 92C526AE50DF39470EB2911BED4CF1CA67CBAA92
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:18.8869545Z Successfully cached opam to /opt/hostedtoolcache/opam/2.6.1/x86_64
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:18.8872499Z Added opam to the path
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:18.8873036Z ##[endgroup]
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:18.8873667Z ##[group]Initialising opam state
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:18.8886499Z [command]/usr/bin/sudo debconf-communicate
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:19.0171247Z 0 value set
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:19.0624229Z [command]/usr/bin/sudo dpkg-reconfigure man-db
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:19.3841212Z Not building database; man-db/auto-update is not 'true'.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:19.8664758Z man-db.service is a disabled or a static unit not running, not starting it.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:19.9032185Z [command]/usr/bin/apt-cache show --no-all-versions darcs g++-multilib gcc-multilib mercurial
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9668627Z Package: darcs
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9668900Z Priority: optional
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9669103Z Section: universe/vcs
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9669302Z Installed-Size: 38754
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9669785Z Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9670199Z Architecture: amd64
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9670430Z Version: 2.18.5-1
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9670925Z Depends: libc6 (>= 2.42), libffi8 (>= 3.4), libgmp10 (>= 2:6.3.0+dfsg), libnuma1 (>= 2.0.11), libtinfo6 (>= 6), zlib1g (>= 1:1.1.4)
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9671579Z Filename: pool/universe/d/darcs/darcs_2.18.5-1_amd64v3.deb
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9671971Z Size: 6485966
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9672240Z MD5sum: cff26ecaf60ab037eaf2435489ad0aa5
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9672586Z SHA1: 44a6c99770bb32d396bc2edbfa44d066a294f6ce
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9673720Z SHA256: f8c7477088fb144becbd9a5ab5e0145f6e54fbcd3a00c31a56734dd93d01ccbb
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9674909Z SHA512: f6fee97e9386a1c58747cbaafbbf751d79c3a852f3deffdcdd45fb104bc60f1ade52f933e59d249e0ad56680a092b2e42e72e85da70254d76f304b27a24047ae
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9675773Z Homepage: https://darcs.net/
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9676235Z Description-en: distributed, interactive, smart revision control system
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9676902Z  Darcs is a free, open source revision control system.  It is:
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9677320Z  .
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9677655Z  * Distributed: Every user has access to the full command set,
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9678202Z  removing boundaries between server and client or committer and
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9678771Z  non-committers.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9679239Z  * Interactive: Darcs is easy to learn and efficient to use because
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9679857Z  it asks you questions in response to simple commands, giving you
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9680464Z  choices in your work flow. You can choose to record one change in
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9681103Z  a file, while ignoring another. As you update from upstream, you
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9681683Z  can review each patch name, even the full "diff" for interesting
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9682156Z  patches.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9682520Z  * Smart: Originally developed by physicist David Roundy, darcs is
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9683169Z  based on a unique algebra of patches. This smartness lets you
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9683760Z  respond to changing demands in ways that would otherwise not be
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9684242Z  possible.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9684757Z Description-md5: 2d71dc942e5cc02ba50d233fbbe034cb
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9685220Z Architecture-Variant: amd64v3
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9685874Z Original-Maintainer: Debian Haskell Group <pkg-haskell-maintainers@lists.alioth.debian.org>
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9686563Z Multi-Arch: foreign
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9686888Z Origin: Ubuntu
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9687264Z Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9687639Z 
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9687937Z Package: g++-multilib
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9688276Z Source: gcc-defaults (1.230ubuntu1)
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9688621Z Priority: optional
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9688887Z Section: devel
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9689147Z Installed-Size: 6
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9689552Z Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9690054Z Architecture: amd64
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9690332Z Version: 4:15.2.0-5ubuntu1
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9691090Z Depends: cpp (= 4:15.2.0-5ubuntu1), cpp-x86-64-linux-gnu (= 4:15.2.0-5ubuntu1), gcc-multilib (= 4:15.2.0-5ubuntu1), g++ (= 4:15.2.0-5ubuntu1), g++-15-multilib (>= 15.2.0-2~)
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9692044Z Filename: pool/main/g/gcc-defaults/g++-multilib_15.2.0-5ubuntu1_amd64v3.deb
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9692501Z Size: 894
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9692761Z MD5sum: e02161dfe862da8468c0b6871f8791e3
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9693152Z SHA1: f7e678ecaaf518194790e7daa93994322caa2aa5
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9693674Z SHA256: b6d74e6ab720e34cb356b5856d9c101569446d41004528d0928245856e109c88
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9694793Z SHA512: 839646727c413948b316fc147da373a9bb34e6a6e951bacbb19b7bcbb54cebc697e6cdc8acc659201fe6c95cdf16be11bb7dbd537fdc05368c670298f9a74a7b
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9695775Z Description-en: GNU C++ compiler (multilib files)
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9696317Z  This is the GNU C++ compiler, a fairly portable optimizing compiler for C++.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9696800Z  .
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9697203Z  A dependency package on architectures with multilib support; the package
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9697852Z  contains dependencies for the non-default multilib architecture(s).
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9698401Z Description-md5: 13fdd3cac1ee1ffe86b871f781067316
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9698817Z Architecture-Variant: amd64v3
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9699317Z Original-Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9699827Z Origin: Ubuntu
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9700152Z Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9700862Z 
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9700977Z Package: gcc-multilib
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9701269Z Source: gcc-defaults (1.230ubuntu1)
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9701607Z Priority: optional
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9701889Z Section: devel
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9702223Z Installed-Size: 8
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9702641Z Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9703187Z Architecture: amd64
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9703469Z Version: 4:15.2.0-5ubuntu1
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9704190Z Depends: cpp (= 4:15.2.0-5ubuntu1), cpp-x86-64-linux-gnu (= 4:15.2.0-5ubuntu1), gcc (= 4:15.2.0-5ubuntu1), gcc-15-multilib (>= 15.2.0-2~), linux-libc-dev
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9740653Z Conflicts: gcc-10-aarch64-linux-gnu, gcc-10-alpha-linux-gnu, gcc-10-arm-linux-gnueabi, gcc-10-arm-linux-gnueabihf, gcc-10-hppa-linux-gnu, gcc-10-i686-linux-gnu, gcc-10-m68k-linux-gnu, gcc-10-mips-linux-gnu, gcc-10-mips64-linux-gnuabi64, gcc-10-mips64el-linux-gnuabi64, gcc-10-mipsel-linux-gnu, gcc-10-powerpc-linux-gnu, gcc-10-powerpc-linux-gnuspe, gcc-10-powerpc64-linux-gnu, gcc-10-powerpc64le-linux-gnu, gcc-10-riscv64-linux-gnu, gcc-10-s390x-linux-gnu, gcc-10-sh4-linux-gnu, gcc-10-sparc-linux-gnu, gcc-10-sparc64-linux-gnu, gcc-10-x86-64-linux-gnu, gcc-10-x86-64-linux-gnux32, gcc-11-aarch64-linux-gnu, gcc-11-alpha-linux-gnu, gcc-11-arm-linux-gnueabi, gcc-11-arm-linux-gnueabihf, gcc-11-hppa-linux-gnu, gcc-11-i686-linux-gnu, gcc-11-m68k-linux-gnu, gcc-11-mips-linux-gnu, gcc-11-mips64-linux-gnuabi64, gcc-11-mips64el-linux-gnuabi64, gcc-11-mipsel-linux-gnu, gcc-11-powerpc-linux-gnu, gcc-11-powerpc-linux-gnuspe, gcc-11-powerpc64-linux-gnu, gcc-11-powerpc64le-linux-gnu, gcc-11-riscv64-linux-gnu, gcc-11-s390x-linux-gnu, gcc-11-sh4-linux-gnu, gcc-11-sparc-linux-gnu, gcc-11-sparc64-linux-gnu, gcc-11-x86-64-linux-gnu, gcc-11-x86-64-linux-gnux32, gcc-12-aarch64-linux-gnu, gcc-12-alpha-linux-gnu, gcc-12-arm-linux-gnueabi, gcc-12-arm-linux-gnueabihf, gcc-12-hppa-linux-gnu, gcc-12-i686-linux-gnu, gcc-12-m68k-linux-gnu, gcc-12-mips-linux-gnu, gcc-12-mips64-linux-gnuabi64, gcc-12-mips64el-linux-gnuabi64, gcc-12-mipsel-linux-gnu, gcc-12-powerpc-linux-gnu, gcc-12-powerpc-linux-gnuspe, gcc-12-powerpc64-linux-gnu, gcc-12-powerpc64le-linux-gnu, gcc-12-riscv64-linux-gnu, gcc-12-s390x-linux-gnu, gcc-12-sh4-linux-gnu, gcc-12-sparc-linux-gnu, gcc-12-sparc64-linux-gnu, gcc-12-x86-64-linux-gnu, gcc-12-x86-64-linux-gnux32, gcc-13-aarch64-linux-gnu, gcc-13-alpha-linux-gnu, gcc-13-arm-linux-gnueabi, gcc-13-arm-linux-gnueabihf, gcc-13-hppa-linux-gnu, gcc-13-i686-linux-gnu, gcc-13-m68k-linux-gnu, gcc-13-mips-linux-gnu, gcc-13-mips64-linux-gnuabi64, gcc-13-mips64el-linux-gnuabi64, gcc-13-mipsel-linux-gnu, gcc-13-powerpc-linux-gnu, gcc-13-powerpc64-linux-gnu, gcc-13-powerpc64le-linux-gnu, gcc-13-riscv64-linux-gnu, gcc-13-s390x-linux-gnu, gcc-13-sh4-linux-gnu, gcc-13-sparc64-linux-gnu, gcc-13-x86-64-linux-gnux32, gcc-14-aarch64-linux-gnu, gcc-14-alpha-linux-gnu, gcc-14-arm-linux-gnueabi, gcc-14-arm-linux-gnueabihf, gcc-14-hppa-linux-gnu, gcc-14-i686-linux-gnu, gcc-14-loongarch64-linux-gnu, gcc-14-m68k-linux-gnu, gcc-14-mips-linux-gnu, gcc-14-mips64-linux-gnuabi64, gcc-14-mips64el-linux-gnuabi64, gcc-14-mipsel-linux-gnu, gcc-14-powerpc-linux-gnu, gcc-14-powerpc64-linux-gnu, gcc-14-powerpc64le-linux-gnu, gcc-14-riscv64-linux-gnu, gcc-14-s390x-linux-gnu, gcc-14-sh4-linux-gnu, gcc-14-sparc64-linux-gnu, gcc-14-x86-64-linux-gnux32, gcc-15-aarch64-linux-gnu, gcc-15-alpha-linux-gnu, gcc-15-arm-linux-gnueabi, gcc-15-arm-linux-gnueabihf, gcc-15-hppa-linux-gnu, gcc-15-i686-linux-gnu, gcc-15-loongarch64-linux-gnu, gcc-15-m68k-linux-gnu, gcc-15-mips-linux-gnu, gcc-15-mips64-linux-gnuabi64, gcc-15-mips64el-linux-gnuabi64, gcc-15-mipsel-linux-gnu, gcc-15-powerpc-linux-gnu, gcc-15-powerpc64-linux-gnu, gcc-15-powerpc64le-linux-gnu, gcc-15-riscv64-linux-gnu, gcc-15-s390x-linux-gnu, gcc-15-sh4-linux-gnu, gcc-15-sparc64-linux-gnu, gcc-15-x86-64-linux-gnux32, gcc-16-aarch64-linux-gnu, gcc-16-alpha-linux-gnu, gcc-16-arm-linux-gnueabi, gcc-16-arm-linux-gnueabihf, gcc-16-hppa-linux-gnu, gcc-16-i686-linux-gnu, gcc-16-loongarch64-linux-gnu, gcc-16-m68k-linux-gnu, gcc-16-mips-linux-gnu, gcc-16-mips64-linux-gnuabi64, gcc-16-mips64el-linux-gnuabi64, gcc-16-mipsel-linux-gnu, gcc-16-powerpc-linux-gnu, gcc-16-powerpc64-linux-gnu, gcc-16-powerpc64le-linux-gnu, gcc-16-riscv64-linux-gnu, gcc-16-s390x-linux-gnu, gcc-16-sh4-linux-gnu, gcc-16-sparc64-linux-gnu, gcc-16-x86-64-linux-gnux32, gcc-17-aarch64-linux-gnu, gcc-17-alpha-linux-gnu, gcc-17-arm-linux-gnueabi, gcc-17-arm-linux-gnueabihf, gcc-17-hppa-linux-gnu, gcc-17-i686-linux-gnu, gcc-17-loongarch64-linux-gnu, gcc-17-m68k-linux-gnu, gcc-17-mips-linux-gnu, gcc-17-mips64-linux-gnuabi64, gcc-17-mips64el-linux-gnuabi64, gcc-17-mipsel-linux-gnu, gcc-17-powerpc-linux-gnu, gcc-17-powerpc64-linux-gnu, gcc-17-powerpc64le-linux-gnu, gcc-17-riscv64-linux-gnu, gcc-17-s390x-linux-gnu, gcc-17-sh4-linux-gnu, gcc-17-sparc64-linux-gnu, gcc-17-x86-64-linux-gnux32, gcc-4.9-aarch64-linux-gnu, gcc-4.9-alpha-linux-gnu, gcc-4.9-arm-linux-gnueabi, gcc-4.9-arm-linux-gnueabihf, gcc-4.9-hppa-linux-gnu, gcc-4.9-m68k-linux-gnu, gcc-4.9-mips-linux-gnu, gcc-4.9-mips64-linux-gnuabi64, gcc-4.9-mips64el-linux-gnuabi64, gcc-4.9-mipsel-linux-gnu, gcc-4.9-powerpc-linux-gnu, gcc-4.9-powerpc-linux-gnuspe, gcc-4.9-powerpc64-linux-gnu, gcc-4.9-powerpc64le-linux-gnu, gcc-4.9-s390x-linux-gnu, gcc-4.9-sh4-linux-gnu, gcc-4.9-sparc-linux-gnu, gcc-4.9-sparc64-linux-gnu, gcc-5-aarch64-linux-gnu, gcc-5-alpha-linux-gnu, gcc-5-arm-linux-gnueabi, gcc-5-arm-linux-gnueabihf, gcc-5-hppa-linux-gnu, gcc-5-m68k-linux-gnu, gcc-5-mips-linux-gnu, gcc-5-mips64-linux-gnuabi64, gcc-5-mips64el-linux-gnuabi64, gcc-5-mipsel-linux-gnu, gcc-5-powerpc-linux-gnu, gcc-5-powerpc-linux-gnuspe, gcc-5-powerpc64-linux-gnu, gcc-5-powerpc64le-linux-gnu, gcc-5-s390x-linux-gnu, gcc-5-sh4-linux-gnu, gcc-5-sparc-linux-gnu, gcc-5-sparc64-linux-gnu, gcc-6-aarch64-linux-gnu, gcc-6-alpha-linux-gnu, gcc-6-arm-linux-gnueabi, gcc-6-arm-linux-gnueabihf, gcc-6-hppa-linux-gnu, gcc-6-m68k-linux-gnu, gcc-6-mips-linux-gnu, gcc-6-mips64-linux-gnuabi64, gcc-6-mips64el-linux-gnuabi64, gcc-6-mipsel-linux-gnu, gcc-6-powerpc-linux-gnu, gcc-6-powerpc-linux-gnuspe, gcc-6-powerpc64-linux-gnu, gcc-6-powerpc64le-linux-gnu, gcc-6-s390x-linux-gnu, gcc-6-sh4-linux-gnu, gcc-6-sparc-linux-gnu, gcc-6-sparc64-linux-gnu, gcc-7-aarch64-linux-gnu, gcc-7-alpha-linux-gnu, gcc-7-arm-linux-gnueabi, gcc-7-arm-linux-gnueabihf, gcc-7-hppa-linux-gnu, gcc-7-i686-linux-gnu, gcc-7-m68k-linux-gnu, gcc-7-mips-linux-gnu, gcc-7-mips64-linux-gnuabi64, gcc-7-mips64el-linux-gnuabi64, gcc-7-mipsel-linux-gnu, gcc-7-powerpc-linux-gnu, gcc-7-powerpc-linux-gnuspe, gcc-7-powerpc64-linux-gnu, gcc-7-powerpc64le-linux-gnu, gcc-7-riscv64-linux-gnu, gcc-7-s390x-linux-gnu, gcc-7-sh4-linux-gnu, gcc-7-sparc-linux-gnu, gcc-7-x86-64-linux-gnu, gcc-7-x86-64-linux-gnux32, gcc-8-aarch64-linux-gnu, gcc-8-alpha-linux-gnu, gcc-8-arm-linux-gnueabi, gcc-8-arm-linux-gnueabihf, gcc-8-hppa-linux-gnu, gcc-8-i686-linux-gnu, gcc-8-m68k-linux-gnu, gcc-8-mips-linux-gnu, gcc-8-mips64-linux-gnuabi64, gcc-8-mips64el-linux-gnuabi64, gcc-8-mipsel-linux-gnu, gcc-8-powerpc-linux-gnu, gcc-8-powerpc-linux-gnuspe, gcc-8-powerpc64-linux-gnu, gcc-8-powerpc64le-linux-gnu, gcc-8-riscv64-linux-gnu, gcc-8-s390x-linux-gnu, gcc-8-sh4-linux-gnu, gcc-8-sparc-linux-gnu, gcc-8-sparc64-linux-gnu, gcc-8-x86-64-linux-gnu, gcc-8-x86-64-linux-gnux32, gcc-9-aarch64-linux-gnu, gcc-9-alpha-linux-gnu, gcc-9-arm-linux-gnueabi, gcc-9-arm-linux-gnueabihf, gcc-9-hppa-linux-gnu, gcc-9-i686-linux-gnu, gcc-9-m68k-linux-gnu, gcc-9-mips-linux-gnu, gcc-9-mips64-linux-gnuabi64, gcc-9-mips64el-linux-gnuabi64, gcc-9-mipsel-linux-gnu, gcc-9-powerpc-linux-gnu, gcc-9-powerpc-linux-gnuspe, gcc-9-powerpc64-linux-gnu, gcc-9-powerpc64le-linux-gnu, gcc-9-riscv64-linux-gnu, gcc-9-s390x-linux-gnu, gcc-9-sh4-linux-gnu, gcc-9-sparc-linux-gnu, gcc-9-sparc64-linux-gnu, gcc-9-x86-64-linux-gnu, gcc-9-x86-64-linux-gnux32
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9763392Z Filename: pool/main/g/gcc-defaults/gcc-multilib_15.2.0-5ubuntu1_amd64v3.deb
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9763730Z Size: 1564
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9764198Z MD5sum: 9f0fe4abcc3b6e903b783065ceabe0ef
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9764604Z SHA1: d01a04e164491dc3f5961f8efed5976c1860e0e9
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9764932Z SHA256: 09e6ef0d0c6a9745327a1280850d2269854871849076d2b69ac0872bed5a22f0
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9765500Z SHA512: 2f613f2204f43b34a1039a55825db74c24baabb6281333605c929b481f103b0914ae1d9580049c9e776639cb426bccc3b806c4c37dd4cb1ab3df0364feca6ac6
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9766017Z Description-en: GNU C compiler (multilib files)
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9766348Z  This is the GNU C compiler, a fairly portable optimizing compiler for C.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9766894Z  .
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9767276Z  A dependency package on architectures with multilib support; the package
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9767952Z  contains dependencies for the non-default multilib architecture(s).
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9768572Z Description-md5: 2d7198d97e45eb764af5065748ccb88f
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9768886Z Architecture-Variant: amd64v3
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9769183Z Original-Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9769497Z Origin: Ubuntu
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9769707Z Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9769881Z 
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9769964Z Package: mercurial
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9770144Z Priority: optional
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9770319Z Section: universe/devel
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9770505Z Installed-Size: 1180
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9770778Z Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9771073Z Architecture: amd64
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9771244Z Version: 7.2-3build1
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9771425Z Recommends: openssh-client
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9771696Z Suggests: kdiff3 | kdiff3-qt | kompare | meld | tkcvs | mgdiff, qct
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9771979Z Provides: python3-mercurial
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9772372Z Depends: mercurial-common (= 7.2-3build1), ucf (>= 2.0020), python3 (<< 3.15), python3 (>= 3.14~), python3:any, libc6 (>= 2.38)
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9773224Z Breaks: hgsubversion (<= 1.9.3+git20190419+6a6ce-3), hgview-common, mercurial-crecord (<< 0.20151121-2~), mercurial-git (<= 0.8.12-1.2), mercurial-keyring (<= 1.3.0-1), mercurial-server, python-sphinx-patchqueue, qct, trac-mercurial
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9774003Z Filename: pool/universe/m/mercurial/mercurial_7.2-3build1_amd64v3.deb
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9774291Z Size: 405504
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9774649Z MD5sum: d30fe5ddf18ba6eaedc1058096a2b295
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9774893Z SHA1: 86cd8f25bd9ff7b846afec55c7cd2521795d64e0
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9775216Z SHA256: 5c74d1a2d63e1191df4aff27a727473cc1a3166ee7dbfa172672bc7e2f15e18d
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9775793Z SHA512: f99e9e13f3e7a8678b9f7791a5de582bd182f92e58ba176a7800185e916aafe470a3f69bc995e0f3d920cff11fb0e3c0a61b110fa535fb91a615ca03fc054a67
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9776307Z Homepage: https://www.mercurial-scm.org/
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9776615Z Description-en: easy-to-use, scalable distributed version control system
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9776993Z  Mercurial is a fast, lightweight Source Control Management system designed
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9777354Z  for efficient handling of very large distributed projects.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9777607Z  .
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9777772Z  Its features include:
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9777996Z  * O(1) delta-compressed file storage and retrieval scheme
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9778344Z  * Complete cross-indexing of files and changesets for efficient exploration
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9778647Z  of project history
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9778894Z  * Robust SHA1-based integrity checking and append-only storage model
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9779261Z  * Decentralized development model with arbitrary merging between trees
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9779578Z  * High-speed HTTP-based network merge protocol
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9779825Z  * Easy-to-use command-line interface
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9780048Z  * Integrated stand-alone web interface
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9780269Z  * Small Python codebase
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9780445Z  .
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9780636Z  This package contains the architecture dependent files.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9781090Z Description-md5: 38ac13fa6a7ad04c606b1cafc17306d9
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9781442Z Architecture-Variant: amd64v3
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9781735Z Original-Maintainer: Debian Python Team <team+python@tracker.debian.org>
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9782022Z Origin: Ubuntu
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9782223Z Bugs: https://bugs.launchpad.net/ubuntu/+filebug
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9782393Z 
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:20.9782668Z [command]/usr/bin/sudo apt-get --yes install bubblewrap musl-tools rsync darcs g++-multilib gcc-multilib mercurial
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:21.5512400Z Reading package lists...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:21.7128983Z Building dependency tree...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:21.7133820Z Reading state information...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:21.7461620Z bubblewrap is already the newest version (0.11.1-1ubuntu0.3).
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:21.7462192Z bubblewrap set to manually installed.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:21.7462627Z rsync is already the newest version (3.4.1+ds1-7ubuntu0.3).
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:21.8177891Z Solving dependencies...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:21.9071869Z The following additional packages will be installed:
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:21.9072958Z   g++-15-multilib gcc-15-multilib lib32asan8 lib32atomic1 lib32gcc-15-dev
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:21.9073987Z   lib32gomp1 lib32itm1 lib32quadmath0 lib32stdc++-15-dev lib32ubsan1
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:21.9078322Z   libc6-dev-i386 libc6-dev-x32 libc6-x32 libx32asan8 libx32atomic1
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:21.9078982Z   libx32gcc-15-dev libx32gcc-s1 libx32gomp1 libx32itm1 libx32quadmath0
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:21.9079761Z   libx32stdc++-15-dev libx32stdc++6 libx32ubsan1 mercurial-common musl
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:21.9082877Z   musl-dev
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:21.9092240Z Suggested packages:
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:21.9092886Z   lib32stdc++6-15-dbg libx32stdc++6-15-dbg kdiff3 | kdiff3-qt | kompare | meld
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:21.9093458Z   | tkcvs | mgdiff qct python3-mysqldb
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:21.9389335Z The following NEW packages will be installed:
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:21.9390011Z   darcs g++-15-multilib g++-multilib gcc-15-multilib gcc-multilib lib32asan8
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:21.9390648Z   lib32atomic1 lib32gcc-15-dev lib32gomp1 lib32itm1 lib32quadmath0
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:21.9398058Z   lib32stdc++-15-dev lib32ubsan1 libc6-dev-i386 libc6-dev-x32 libc6-x32
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:21.9398638Z   libx32asan8 libx32atomic1 libx32gcc-15-dev libx32gcc-s1 libx32gomp1
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:21.9399211Z   libx32itm1 libx32quadmath0 libx32stdc++-15-dev libx32stdc++6 libx32ubsan1
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:21.9404299Z   mercurial mercurial-common musl musl-dev musl-tools
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:21.9693876Z 0 upgraded, 31 newly installed, 0 to remove and 6 not upgraded.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:21.9694352Z Need to get 35.1 MB of archives.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:21.9694778Z After this operation, 159 MB of additional disk space will be used.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:21.9695109Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:22.0202364Z Get:2 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 darcs amd64 2.18.5-1 [6486 kB]
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:22.2051643Z Get:3 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libc6-dev-i386 amd64 2.43-2ubuntu2.7 [1605 kB]
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:22.2384124Z Get:4 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libc6-x32 amd64 2.43-2ubuntu2.7 [3000 kB]
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:22.4013246Z Get:5 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libc6-dev-x32 amd64 2.43-2ubuntu2.7 [1720 kB]
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:22.4548621Z Get:6 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libx32gcc-s1 amd64 16-20260322-1ubuntu1 [79.9 kB]
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:22.4586495Z Get:7 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 lib32gomp1 amd64 16-20260322-1ubuntu1 [155 kB]
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:22.4645267Z Get:8 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libx32gomp1 amd64 16-20260322-1ubuntu1 [161 kB]
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:22.4699402Z Get:9 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 lib32itm1 amd64 16-20260322-1ubuntu1 [30.2 kB]
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:22.4717629Z Get:10 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libx32itm1 amd64 16-20260322-1ubuntu1 [30.4 kB]
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:22.4733504Z Get:11 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 lib32atomic1 amd64 16-20260322-1ubuntu1 [8486 B]
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:22.4744996Z Get:12 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libx32atomic1 amd64 16-20260322-1ubuntu1 [11.3 kB]
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:22.4759322Z Get:13 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 lib32asan8 amd64 16-20260322-1ubuntu1 [2979 kB]
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:22.6170564Z Get:14 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libx32asan8 amd64 16-20260322-1ubuntu1 [3016 kB]
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:22.7880056Z Get:15 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 lib32ubsan1 amd64 16-20260322-1ubuntu1 [1197 kB]
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:22.8339917Z Get:16 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libx32stdc++6 amd64 16-20260322-1ubuntu1 [836 kB]
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:22.8576418Z Get:17 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libx32ubsan1 amd64 16-20260322-1ubuntu1 [1232 kB]
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:22.9018881Z Get:18 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 lib32quadmath0 amd64 16-20260322-1ubuntu1 [226 kB]
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:22.9118884Z Get:19 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libx32quadmath0 amd64 16-20260322-1ubuntu1 [160 kB]
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:22.9672475Z Get:20 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 lib32gcc-15-dev amd64 15.2.0-16ubuntu1 [2493 kB]
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:23.1222019Z Get:21 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libx32gcc-15-dev amd64 15.2.0-16ubuntu1 [2313 kB]
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:23.2577625Z Get:22 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 gcc-15-multilib amd64 15.2.0-16ubuntu1 [884 B]
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:23.2589460Z Get:23 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 lib32stdc++-15-dev amd64 15.2.0-16ubuntu1 [1541 kB]
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:23.3191147Z Get:24 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libx32stdc++-15-dev amd64 15.2.0-16ubuntu1 [1472 kB]
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:23.3735224Z Get:25 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 g++-15-multilib amd64 15.2.0-16ubuntu1 [894 B]
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:23.3745819Z Get:26 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 gcc-multilib amd64 4:15.2.0-5ubuntu1 [1564 B]
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:23.3756732Z Get:27 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 g++-multilib amd64 4:15.2.0-5ubuntu1 [894 B]
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:23.3769375Z Get:28 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 mercurial-common all 7.2-3build1 [2849 kB]
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:23.5184096Z Get:29 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 mercurial amd64 7.2-3build1 [406 kB]
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:23.5297580Z Get:30 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 musl amd64 1.2.5-3build1 [423 kB]
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:23.5427518Z Get:31 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 musl-dev amd64 1.2.5-3build1 [624 kB]
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:23.5615762Z Get:32 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 musl-tools amd64 1.2.5-3build1 [5550 B]
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:23.8206518Z Fetched 35.1 MB in 2s (21.8 MB/s)
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:23.8406820Z Selecting previously unselected package darcs.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:23.8538425Z (Reading database ... 
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:23.8538692Z (Reading database ... 5%
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:23.8538904Z (Reading database ... 10%
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:23.8539357Z (Reading database ... 15%
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:23.8539564Z (Reading database ... 20%
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:23.8539751Z (Reading database ... 25%
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:23.8539933Z (Reading database ... 30%
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:23.8540780Z (Reading database ... 35%
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:23.8540992Z (Reading database ... 40%
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:23.8541244Z (Reading database ... 45%
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:23.8541441Z (Reading database ... 50%
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:23.8860254Z (Reading database ... 55%
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:23.9385148Z (Reading database ... 60%
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:23.9750208Z (Reading database ... 65%
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:24.0336858Z (Reading database ... 70%
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:24.0877726Z (Reading database ... 75%
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:24.2319672Z (Reading database ... 80%
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:24.3953726Z (Reading database ... 85%
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:24.5767922Z (Reading database ... 90%
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:24.7664525Z (Reading database ... 95%
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:24.7664970Z (Reading database ... 100%
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:24.7665410Z (Reading database ... 214387 files and directories currently installed.)
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:24.7707309Z Preparing to unpack .../00-darcs_2.18.5-1_amd64v3.deb ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:24.7724715Z Unpacking darcs (2.18.5-1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:25.0809369Z Selecting previously unselected package libc6-dev-i386.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:25.0931561Z Preparing to unpack .../01-libc6-dev-i386_2.43-2ubuntu2.7_amd64v3.deb ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:25.0937755Z Unpacking libc6-dev-i386 (2.43-2ubuntu2.7) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:25.1767265Z Selecting previously unselected package libc6-x32.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:25.1891210Z Preparing to unpack .../02-libc6-x32_2.43-2ubuntu2.7_amd64v3.deb ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:25.1956576Z Unpacking libc6-x32 (2.43-2ubuntu2.7) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:25.3447281Z Selecting previously unselected package libc6-dev-x32.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:25.3571048Z Preparing to unpack .../03-libc6-dev-x32_2.43-2ubuntu2.7_amd64v3.deb ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:25.3577299Z Unpacking libc6-dev-x32 (2.43-2ubuntu2.7) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:25.4231016Z Selecting previously unselected package libx32gcc-s1.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:25.4355108Z Preparing to unpack .../04-libx32gcc-s1_16-20260322-1ubuntu1_amd64v3.deb ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:25.4361447Z Unpacking libx32gcc-s1 (16-20260322-1ubuntu1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:25.4558841Z Selecting previously unselected package lib32gomp1.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:25.4682214Z Preparing to unpack .../05-lib32gomp1_16-20260322-1ubuntu1_amd64v3.deb ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:25.4688791Z Unpacking lib32gomp1 (16-20260322-1ubuntu1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:25.5034669Z Selecting previously unselected package libx32gomp1.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:25.5157847Z Preparing to unpack .../06-libx32gomp1_16-20260322-1ubuntu1_amd64v3.deb ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:25.5164010Z Unpacking libx32gomp1 (16-20260322-1ubuntu1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:25.6453657Z Selecting previously unselected package lib32itm1.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:25.6592241Z Preparing to unpack .../07-lib32itm1_16-20260322-1ubuntu1_amd64v3.deb ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:25.7827639Z Unpacking lib32itm1 (16-20260322-1ubuntu1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:26.2220053Z Selecting previously unselected package libx32itm1.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:26.2349245Z Preparing to unpack .../08-libx32itm1_16-20260322-1ubuntu1_amd64v3.deb ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:26.4239128Z Unpacking libx32itm1 (16-20260322-1ubuntu1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:27.3745668Z Selecting previously unselected package lib32atomic1.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:27.3873283Z Preparing to unpack .../09-lib32atomic1_16-20260322-1ubuntu1_amd64v3.deb ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:27.4038233Z Unpacking lib32atomic1 (16-20260322-1ubuntu1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:27.5850636Z Selecting previously unselected package libx32atomic1.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:27.5979428Z Preparing to unpack .../10-libx32atomic1_16-20260322-1ubuntu1_amd64v3.deb ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:27.6248138Z Unpacking libx32atomic1 (16-20260322-1ubuntu1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:28.0260988Z Selecting previously unselected package lib32asan8.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:28.0395130Z Preparing to unpack .../11-lib32asan8_16-20260322-1ubuntu1_amd64v3.deb ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:28.0863252Z Unpacking lib32asan8 (16-20260322-1ubuntu1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:28.2994157Z Selecting previously unselected package libx32asan8.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:28.3105678Z Preparing to unpack .../12-libx32asan8_16-20260322-1ubuntu1_amd64v3.deb ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:28.4985543Z Unpacking libx32asan8 (16-20260322-1ubuntu1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:28.8683585Z Selecting previously unselected package lib32ubsan1.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:28.8811296Z Preparing to unpack .../13-lib32ubsan1_16-20260322-1ubuntu1_amd64v3.deb ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:28.8818504Z Unpacking lib32ubsan1 (16-20260322-1ubuntu1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:28.9234854Z Selecting previously unselected package libx32stdc++6.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:28.9357965Z Preparing to unpack .../14-libx32stdc++6_16-20260322-1ubuntu1_amd64v3.deb ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:28.9364337Z Unpacking libx32stdc++6 (16-20260322-1ubuntu1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:28.9824938Z Selecting previously unselected package libx32ubsan1.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:28.9948009Z Preparing to unpack .../15-libx32ubsan1_16-20260322-1ubuntu1_amd64v3.deb ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:28.9954763Z Unpacking libx32ubsan1 (16-20260322-1ubuntu1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:29.0331058Z Selecting previously unselected package lib32quadmath0.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:29.0456158Z Preparing to unpack .../16-lib32quadmath0_16-20260322-1ubuntu1_amd64v3.deb ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:29.0462986Z Unpacking lib32quadmath0 (16-20260322-1ubuntu1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:29.0725329Z Selecting previously unselected package libx32quadmath0.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:29.0849412Z Preparing to unpack .../17-libx32quadmath0_16-20260322-1ubuntu1_amd64v3.deb ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:29.0857169Z Unpacking libx32quadmath0 (16-20260322-1ubuntu1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:29.1052241Z Selecting previously unselected package lib32gcc-15-dev.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:29.1177616Z Preparing to unpack .../18-lib32gcc-15-dev_15.2.0-16ubuntu1_amd64v3.deb ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:29.1185242Z Unpacking lib32gcc-15-dev (15.2.0-16ubuntu1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:29.2030750Z Selecting previously unselected package libx32gcc-15-dev.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:29.2154922Z Preparing to unpack .../19-libx32gcc-15-dev_15.2.0-16ubuntu1_amd64v3.deb ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:29.2161494Z Unpacking libx32gcc-15-dev (15.2.0-16ubuntu1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:29.2823667Z Selecting previously unselected package gcc-15-multilib.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:29.2952631Z Preparing to unpack .../20-gcc-15-multilib_15.2.0-16ubuntu1_amd64v3.deb ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:29.2960944Z Unpacking gcc-15-multilib (15.2.0-16ubuntu1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:29.3232669Z Selecting previously unselected package lib32stdc++-15-dev.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:29.3358727Z Preparing to unpack .../21-lib32stdc++-15-dev_15.2.0-16ubuntu1_amd64v3.deb ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:29.3365052Z Unpacking lib32stdc++-15-dev (15.2.0-16ubuntu1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:29.4549620Z Selecting previously unselected package libx32stdc++-15-dev.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:29.4674008Z Preparing to unpack .../22-libx32stdc++-15-dev_15.2.0-16ubuntu1_amd64v3.deb ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:29.5093074Z Unpacking libx32stdc++-15-dev (15.2.0-16ubuntu1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:29.5841010Z Selecting previously unselected package g++-15-multilib.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:29.5964315Z Preparing to unpack .../23-g++-15-multilib_15.2.0-16ubuntu1_amd64v3.deb ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:29.5971078Z Unpacking g++-15-multilib (15.2.0-16ubuntu1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:29.6156758Z Selecting previously unselected package gcc-multilib.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:29.6282524Z Preparing to unpack .../24-gcc-multilib_4%3a15.2.0-5ubuntu1_amd64v3.deb ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:29.6388604Z Unpacking gcc-multilib (4:15.2.0-5ubuntu1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:29.6573340Z Selecting previously unselected package g++-multilib.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:29.6698869Z Preparing to unpack .../25-g++-multilib_4%3a15.2.0-5ubuntu1_amd64v3.deb ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:29.6705708Z Unpacking g++-multilib (4:15.2.0-5ubuntu1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:29.6905142Z Selecting previously unselected package mercurial-common.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:29.7032167Z Preparing to unpack .../26-mercurial-common_7.2-3build1_all.deb ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:29.7162109Z Unpacking mercurial-common (7.2-3build1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:29.9572125Z Selecting previously unselected package mercurial.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:29.9702158Z Preparing to unpack .../27-mercurial_7.2-3build1_amd64v3.deb ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:29.9709020Z Unpacking mercurial (7.2-3build1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:29.9947572Z Selecting previously unselected package musl:amd64.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:30.0071967Z Preparing to unpack .../28-musl_1.2.5-3build1_amd64v3.deb ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:30.0078448Z Unpacking musl:amd64 (1.2.5-3build1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:30.0320633Z Selecting previously unselected package musl-dev:amd64.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:30.0442111Z Preparing to unpack .../29-musl-dev_1.2.5-3build1_amd64v3.deb ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:30.0449268Z Unpacking musl-dev:amd64 (1.2.5-3build1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:30.1121549Z Selecting previously unselected package musl-tools.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:30.1248747Z Preparing to unpack .../30-musl-tools_1.2.5-3build1_amd64v3.deb ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:30.1256503Z Unpacking musl-tools (1.2.5-3build1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:30.1762563Z Setting up libc6-dev-i386 (2.43-2ubuntu2.7) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:30.1793590Z Setting up lib32itm1 (16-20260322-1ubuntu1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:30.1810807Z Setting up mercurial-common (7.2-3build1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:31.2790860Z Setting up lib32ubsan1 (16-20260322-1ubuntu1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:31.2817759Z Setting up libc6-x32 (2.43-2ubuntu2.7) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:31.2850983Z Setting up libc6-dev-x32 (2.43-2ubuntu2.7) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:31.2867784Z Setting up darcs (2.18.5-1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:31.2888310Z Setting up lib32gomp1 (16-20260322-1ubuntu1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:31.2906863Z Setting up lib32asan8 (16-20260322-1ubuntu1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:31.2925692Z Setting up libx32gomp1 (16-20260322-1ubuntu1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:31.2943192Z Setting up musl:amd64 (1.2.5-3build1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:31.2977360Z Setting up lib32quadmath0 (16-20260322-1ubuntu1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:31.2993582Z Setting up libx32quadmath0 (16-20260322-1ubuntu1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:31.3011487Z Setting up lib32atomic1 (16-20260322-1ubuntu1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:31.3028135Z Setting up libx32atomic1 (16-20260322-1ubuntu1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:31.3045264Z Setting up mercurial (7.2-3build1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:31.5825784Z Creating config file /etc/mercurial/hgrc.d/hgext.rc with new version
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:31.6696644Z Setting up libx32gcc-s1 (16-20260322-1ubuntu1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:31.6717668Z Setting up libx32itm1 (16-20260322-1ubuntu1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:31.6756797Z Setting up libx32asan8 (16-20260322-1ubuntu1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:31.6784737Z Setting up musl-dev:amd64 (1.2.5-3build1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:31.6812965Z Setting up libx32stdc++6 (16-20260322-1ubuntu1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:31.6829835Z Setting up libx32ubsan1 (16-20260322-1ubuntu1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:31.6847544Z Setting up lib32gcc-15-dev (15.2.0-16ubuntu1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:31.6863242Z Setting up musl-tools (1.2.5-3build1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:31.6880553Z Setting up libx32gcc-15-dev (15.2.0-16ubuntu1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:31.6898065Z Setting up libx32stdc++-15-dev (15.2.0-16ubuntu1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:31.6916297Z Setting up lib32stdc++-15-dev (15.2.0-16ubuntu1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:31.6933043Z Setting up gcc-15-multilib (15.2.0-16ubuntu1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:31.6949707Z Setting up g++-15-multilib (15.2.0-16ubuntu1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:31.6966269Z Setting up gcc-multilib (4:15.2.0-5ubuntu1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:31.6983601Z Setting up g++-multilib (4:15.2.0-5ubuntu1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:31.7008996Z Processing triggers for base-files (14ubuntu6.3) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:31.7544820Z Processing triggers for libc-bin (2.43-2ubuntu2.7) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:31.9591601Z Processing triggers for man-db (2.13.1-1build1) ...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:31.9607692Z Not building database; man-db/auto-update is not 'true'.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:32.5804101Z 
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:32.5804819Z Running kernel seems to be up-to-date.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:32.5805142Z 
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:32.5805240Z Restarting services...
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:32.5889610Z 
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:32.5890093Z Service restarts being deferred:
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:32.5892342Z  systemctl restart hosted-compute-agent.service
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:32.5895236Z 
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:32.5895399Z No containers need to be restarted.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:32.5895645Z 
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:32.5895806Z No user sessions are running outdated binaries.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:32.5896066Z 
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:32.5896318Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:33.6790979Z [command]/opt/hostedtoolcache/opam/2.6.1/x86_64/opam init --auto-setup --bare --enable-shell-hook
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:33.6954727Z 
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:33.6955216Z User configuration:
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:33.6963211Z   Updating ~/.bashrc.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:33.6964007Z ^[[1;34m[NOTE]^[[0m Make sure that ~/.bashrc is well ^[[04msourced^[[0m in your ~/.bash_profile.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:33.6964546Z 
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:33.6973756Z   Added 9 lines after line 118 in ~/.bashrc.
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:33.7003908Z ##[endgroup]
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:33.7005722Z ##[group]Updating opam repositories
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:33.7014333Z [command]/opt/hostedtoolcache/opam/2.6.1/x86_64/opam update
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:49.8946294Z 
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:49.8949142Z ^[[36m<><>^[[0m ^[[01mUpdating package repositories^[[0m ^[[36m><><><><><><><><><><><><><><><><><><><><><><>^[[0m
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:51.7202397Z [^[[32mdefault^[[0m] no changes from https://opam.ocaml.org
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:51.8007050Z ##[endgroup]
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:51.8071288Z [command]/opt/hostedtoolcache/opam/2.6.1/x86_64/opam config report
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:51.8250016Z # opam config report
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:51.8250429Z # opam-version         2.6.1
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:51.8250658Z # self-upgrade         no
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:51.8389324Z # system               arch=x86_64 os=linux os-distribution=ubuntu os-version=26.04
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:51.8389849Z # solver               builtin-0install
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:51.8390296Z # install-criteria     -changed,-count[avoid-version,solution]
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:51.8390727Z # upgrade-criteria     -count[avoid-version,solution]
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:51.8391069Z # jobs                 3
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:51.9131291Z # repositories         1 (http) (default repo at 203928edd43b28ecefe0b9006bae3ca5c628fcfb)
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:51.9854526Z # pinned               0
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:51.9855133Z # current-switch       /home/runner/work/cs242-f19-assignments/cs242-f19-assignments
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:51.9855527Z # invariant            ["ocaml-base-compiler" {= "4.14.5"}]
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:51.9855913Z # compiler-packages    ocaml-base-compiler.4.14.5, ocaml-options-vanilla.1
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:51.9856234Z # ocaml:native         true
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:51.9856445Z # ocaml:native-tools   true
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:51.9856688Z # ocaml:native-dynlink true
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:51.9857256Z # ocaml:stubsdir       /home/runner/work/cs242-f19-assignments/cs242-f19-assignments/_opam/lib/ocaml/stublibs:/home/runner/work/cs242-f19-assignments/cs242-f19-assignments/_opam/lib/ocaml
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:51.9857829Z # ocaml:preinstalled   false
+ocaml	Run ocaml/setup-ocaml@v3	2026-12-05T17:24:51.9858037Z # ocaml:compiler       4.14.5
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	﻿2026-12-05T17:24:52.0096769Z ##[group]Run opam install -y core.v0.15.1 ocamlfind
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:52.0097135Z ^[[36;1mopam install -y core.v0.15.1 ocamlfind^[[0m
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:52.0132942Z shell: /usr/bin/bash -e {0}
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:52.0133175Z env:
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:52.0133357Z   OPAMCOLOR: always
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:52.0133555Z   OPAMCONFIRMLEVEL: unsafe-yes
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:52.0133763Z   OPAMDOWNLOADJOBS: 4
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:52.0133954Z   OPAMERRLOGLEN: 0
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:52.0134139Z   OPAMEXTERNALSOLVER: builtin-0install
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:52.0134594Z   OPAMPRECISETRACKING: 1
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:52.0134848Z   OPAMRETRIES: 10
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:52.0135056Z   OPAMROOT: /home/runner/.opam
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:52.0135275Z   OPAMSOLVERTIMEOUT: 600
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:52.0135465Z   OPAMYES: 1
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:52.0135629Z   CLICOLOR_FORCE: 1
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:52.0135815Z ##[endgroup]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7309799Z The following actions will be performed:
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7316335Z ^[[32m===^[[0m install ^[[01m57^[[0m packages
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7317409Z   ^[[32m∗^[[0m ^[[01mbase^[[0m                        v0.15.2   [required by core]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7318212Z   ^[[32m∗^[[0m ^[[01mbase_bigstring^[[0m              v0.15.0   [required by core]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7318891Z   ^[[32m∗^[[0m ^[[01mbase_quickcheck^[[0m             v0.15.0   [required by core]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7319505Z   ^[[32m∗^[[0m ^[[01mbin_prot^[[0m                    v0.15.0   [required by core]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7320026Z   ^[[32m∗^[[0m ^[[01mcore^[[0m                        v0.15.1
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7320606Z   ^[[32m∗^[[0m ^[[01mcsexp^[[0m                       1.5.2     [required by dune-configurator]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7321866Z   ^[[32m∗^[[0m ^[[01mdune^[[0m                        3.25.0    [required by core]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7322501Z   ^[[32m∗^[[0m ^[[01mdune-configurator^[[0m           3.25.0    [required by base]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7323142Z   ^[[32m∗^[[0m ^[[01mfieldslib^[[0m                   v0.15.0   [required by core]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7323806Z   ^[[32m∗^[[0m ^[[01mint_repr^[[0m                    v0.15.0   [required by base_bigstring]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7324649Z   ^[[32m∗^[[0m ^[[01mjane-street-headers^[[0m         v0.15.0   [required by core]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7325342Z   ^[[32m∗^[[0m ^[[01mjst-config^[[0m                  v0.15.1-1 [required by core]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7325958Z   ^[[32m∗^[[0m ^[[01mnum^[[0m                         1.6       [required by sexplib]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7326629Z   ^[[32m∗^[[0m ^[[01mocaml-compiler-libs^[[0m         v0.12.4   [required by ppxlib]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7327229Z   ^[[32m∗^[[0m ^[[01mocamlfind^[[0m                   1.9.8
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7327798Z   ^[[32m∗^[[0m ^[[01mparsexp^[[0m                     v0.15.0   [required by sexplib]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7328443Z   ^[[32m∗^[[0m ^[[01mppx_assert^[[0m                  v0.15.0   [required by core]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7329059Z   ^[[32m∗^[[0m ^[[01mppx_base^[[0m                    v0.15.0   [required by core]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7329715Z   ^[[32m∗^[[0m ^[[01mppx_bench^[[0m                   v0.15.1   [required by ppx_jane]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7330383Z   ^[[32m∗^[[0m ^[[01mppx_bin_prot^[[0m                v0.15.0   [required by ppx_jane]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7331053Z   ^[[32m∗^[[0m ^[[01mppx_cold^[[0m                    v0.15.0   [required by ppx_base]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7331746Z   ^[[32m∗^[[0m ^[[01mppx_compare^[[0m                 v0.15.0   [required by ppx_base, bin_prot]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7332460Z   ^[[32m∗^[[0m ^[[01mppx_custom_printf^[[0m           v0.15.0   [required by ppx_jane]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7333151Z   ^[[32m∗^[[0m ^[[01mppx_derivers^[[0m                1.2.1     [required by ppxlib]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7333858Z   ^[[32m∗^[[0m ^[[01mppx_disable_unused_warnings^[[0m v0.15.0   [required by ppx_jane]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7334730Z   ^[[32m∗^[[0m ^[[01mppx_enumerate^[[0m               v0.15.0   [required by ppx_base]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7335410Z   ^[[32m∗^[[0m ^[[01mppx_expect^[[0m                  v0.15.1   [required by ppx_jane]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7336083Z   ^[[32m∗^[[0m ^[[01mppx_fields_conv^[[0m             v0.15.0   [required by ppx_jane]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7336773Z   ^[[32m∗^[[0m ^[[01mppx_fixed_literal^[[0m           v0.15.0   [required by ppx_jane]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7337736Z   ^[[32m∗^[[0m ^[[01mppx_hash^[[0m                    v0.15.0   [required by core]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7338388Z   ^[[32m∗^[[0m ^[[01mppx_here^[[0m                    v0.15.0   [required by ppx_jane]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7339077Z   ^[[32m∗^[[0m ^[[01mppx_ignore_instrumentation^[[0m  v0.15.0   [required by ppx_jane]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7339773Z   ^[[32m∗^[[0m ^[[01mppx_inline_test^[[0m             v0.15.1   [required by core]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7340435Z   ^[[32m∗^[[0m ^[[01mppx_jane^[[0m                    v0.15.0   [required by core]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7341088Z   ^[[32m∗^[[0m ^[[01mppx_let^[[0m                     v0.15.0   [required by ppx_jane]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7341728Z   ^[[32m∗^[[0m ^[[01mppx_log^[[0m                     v0.15.0   [required by ppx_jane]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7342401Z   ^[[32m∗^[[0m ^[[01mppx_module_timer^[[0m            v0.15.0   [required by ppx_jane]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7343082Z   ^[[32m∗^[[0m ^[[01mppx_optcomp^[[0m                 v0.15.0   [required by ppx_jane]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7343776Z   ^[[32m∗^[[0m ^[[01mppx_optional^[[0m                v0.15.0   [required by ppx_jane]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7344715Z   ^[[32m∗^[[0m ^[[01mppx_pipebang^[[0m                v0.15.0   [required by ppx_jane]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7345390Z   ^[[32m∗^[[0m ^[[01mppx_sexp_conv^[[0m               v0.15.1   [required by core]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7346042Z   ^[[32m∗^[[0m ^[[01mppx_sexp_message^[[0m            v0.15.0   [required by core]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7346715Z   ^[[32m∗^[[0m ^[[01mppx_sexp_value^[[0m              v0.15.0   [required by ppx_jane]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7347544Z   ^[[32m∗^[[0m ^[[01mppx_stable^[[0m                  v0.15.0   [required by ppx_jane]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7348212Z   ^[[32m∗^[[0m ^[[01mppx_string^[[0m                  v0.15.0   [required by ppx_jane]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7348886Z   ^[[32m∗^[[0m ^[[01mppx_typerep_conv^[[0m            v0.15.0   [required by ppx_jane]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7349577Z   ^[[32m∗^[[0m ^[[01mppx_variants_conv^[[0m           v0.15.0   [required by ppx_jane]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7350280Z   ^[[32m∗^[[0m ^[[01mppxlib^[[0m                      0.35.0    [required by ppx_jane]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7350918Z   ^[[32m∗^[[0m ^[[01mre^[[0m                          1.14.0    [required by ppx_expect]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7351557Z   ^[[32m∗^[[0m ^[[01msexplib^[[0m                     v0.15.1   [required by core]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7352199Z   ^[[32m∗^[[0m ^[[01msexplib0^[[0m                    v0.15.1   [required by base]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7352867Z   ^[[32m∗^[[0m ^[[01msplittable_random^[[0m           v0.15.0   [required by core]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7353511Z   ^[[32m∗^[[0m ^[[01mstdio^[[0m                       v0.15.0   [required by core]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7354179Z   ^[[32m∗^[[0m ^[[01mstdlib-shims^[[0m                0.3.0     [required by ppxlib]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7354925Z   ^[[32m∗^[[0m ^[[01mtime_now^[[0m                    v0.15.0   [required by core]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7355510Z   ^[[32m∗^[[0m ^[[01mtyperep^[[0m                     v0.15.0   [required by core]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7356069Z   ^[[32m∗^[[0m ^[[01mvariantslib^[[0m                 v0.15.0   [required by core]
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7383549Z 
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:53.7384095Z ^[[36m<><>^[[0m ^[[01mProcessing actions^[[0m ^[[36m<><><><><><><><><><><><><><><><><><><><><><><><><><><><>^[[0m
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:54.2091915Z ^[[36m⬇^[[0m retrieved ^[[01mbase_bigstring^[[0m.v0.15.0  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:54.3698796Z ^[[36m⬇^[[0m retrieved ^[[01mbase_quickcheck^[[0m.v0.15.0  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:54.5614549Z ^[[36m⬇^[[0m retrieved ^[[01mbase^[[0m.v0.15.2  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:54.6014288Z ^[[36m⬇^[[0m retrieved ^[[01mbin_prot^[[0m.v0.15.0  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:54.7014661Z ^[[36m⬇^[[0m retrieved ^[[01mcsexp^[[0m.1.5.2  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:54.8879741Z ^[[36m⬇^[[0m retrieved ^[[01mfieldslib^[[0m.v0.15.0  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:55.0382558Z ^[[36m⬇^[[0m retrieved ^[[01mcore^[[0m.v0.15.1  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:55.0450928Z ^[[36m⬇^[[0m retrieved ^[[01mint_repr^[[0m.v0.15.0  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:55.2400944Z ^[[36m⬇^[[0m retrieved ^[[01mjane-street-headers^[[0m.v0.15.0  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:55.5366278Z ^[[36m⬇^[[0m retrieved ^[[01mocaml-compiler-libs^[[0m.v0.12.4  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:55.5513894Z ^[[36m⬇^[[0m retrieved ^[[01mnum^[[0m.1.6  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:55.6740923Z ^[[36m⬇^[[0m retrieved ^[[01mjst-config^[[0m.v0.15.1-1  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:56.0393659Z ^[[36m⬇^[[0m retrieved ^[[01mparsexp^[[0m.v0.15.0  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:56.0605981Z ^[[36m⬇^[[0m retrieved ^[[01mppx_assert^[[0m.v0.15.0  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:56.1479323Z ^[[36m⬇^[[0m retrieved ^[[01mocamlfind^[[0m.1.9.8  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:59.3430333Z ^[[36m⬇^[[0m retrieved ^[[01mdune^[[0m.3.25.0, ^[[01mdune-configurator^[[0m.3.25.0  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:59.3637981Z ^[[32m∗^[[0m installed ^[[01mnum^[[0m.1.6
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:59.3754943Z ^[[36m⬇^[[0m retrieved ^[[01mppx_base^[[0m.v0.15.0  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:59.3802486Z ^[[36m⬇^[[0m retrieved ^[[01mppx_bench^[[0m.v0.15.1  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:59.3865788Z ^[[36m⬇^[[0m retrieved ^[[01mppx_bin_prot^[[0m.v0.15.0  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:59.6837760Z ^[[36m⬇^[[0m retrieved ^[[01mppx_custom_printf^[[0m.v0.15.0  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:59.6995382Z ^[[36m⬇^[[0m retrieved ^[[01mppx_cold^[[0m.v0.15.0  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:59.7435779Z ^[[36m⬇^[[0m retrieved ^[[01mppx_derivers^[[0m.1.2.1  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:59.7553743Z ^[[36m⬇^[[0m retrieved ^[[01mppx_compare^[[0m.v0.15.0  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:24:59.9847945Z ^[[36m⬇^[[0m retrieved ^[[01mppx_disable_unused_warnings^[[0m.v0.15.0  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:00.0641338Z ^[[36m⬇^[[0m retrieved ^[[01mppx_enumerate^[[0m.v0.15.0  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:00.1337368Z ^[[36m⬇^[[0m retrieved ^[[01mppx_fields_conv^[[0m.v0.15.0  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:00.2039594Z ^[[36m⬇^[[0m retrieved ^[[01mppx_expect^[[0m.v0.15.1  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:00.3504260Z ^[[36m⬇^[[0m retrieved ^[[01mppx_fixed_literal^[[0m.v0.15.0  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:00.4335880Z ^[[36m⬇^[[0m retrieved ^[[01mppx_here^[[0m.v0.15.0  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:00.5126807Z ^[[36m⬇^[[0m retrieved ^[[01mppx_hash^[[0m.v0.15.0  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:00.5728788Z ^[[36m⬇^[[0m retrieved ^[[01mppx_ignore_instrumentation^[[0m.v0.15.0  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:00.7525670Z ^[[36m⬇^[[0m retrieved ^[[01mppx_inline_test^[[0m.v0.15.1  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:00.8676103Z ^[[36m⬇^[[0m retrieved ^[[01mppx_jane^[[0m.v0.15.0  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:00.8787054Z ^[[36m⬇^[[0m retrieved ^[[01mppx_log^[[0m.v0.15.0  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:00.8953623Z ^[[36m⬇^[[0m retrieved ^[[01mppx_let^[[0m.v0.15.0  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:01.9851071Z ^[[36m⬇^[[0m retrieved ^[[01mppx_module_timer^[[0m.v0.15.0  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:01.9905929Z ^[[36m⬇^[[0m retrieved ^[[01mppx_optcomp^[[0m.v0.15.0  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:01.9932676Z ^[[36m⬇^[[0m retrieved ^[[01mppx_optional^[[0m.v0.15.0  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:01.9996006Z ^[[36m⬇^[[0m retrieved ^[[01mppx_pipebang^[[0m.v0.15.0  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:02.1787459Z ^[[32m∗^[[0m installed ^[[01mocamlfind^[[0m.1.9.8
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:02.3564339Z ^[[36m⬇^[[0m retrieved ^[[01mppx_sexp_message^[[0m.v0.15.0  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:02.3604253Z ^[[36m⬇^[[0m retrieved ^[[01mppx_sexp_value^[[0m.v0.15.0  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:02.4651256Z ^[[36m⬇^[[0m retrieved ^[[01mppx_stable^[[0m.v0.15.0  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:02.5946050Z ^[[36m⬇^[[0m retrieved ^[[01mppx_sexp_conv^[[0m.v0.15.1  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:02.7211267Z ^[[36m⬇^[[0m retrieved ^[[01mppx_string^[[0m.v0.15.0  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:02.7285526Z ^[[36m⬇^[[0m retrieved ^[[01mppx_typerep_conv^[[0m.v0.15.0  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:02.7825488Z ^[[36m⬇^[[0m retrieved ^[[01mppx_variants_conv^[[0m.v0.15.0  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:03.1588708Z ^[[36m⬇^[[0m retrieved ^[[01msexplib0^[[0m.v0.15.1  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:03.3666089Z ^[[36m⬇^[[0m retrieved ^[[01msexplib^[[0m.v0.15.1  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:03.4413077Z ^[[36m⬇^[[0m retrieved ^[[01mre^[[0m.1.14.0  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:03.5097412Z ^[[36m⬇^[[0m retrieved ^[[01mppxlib^[[0m.0.35.0  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:03.5346117Z ^[[36m⬇^[[0m retrieved ^[[01msplittable_random^[[0m.v0.15.0  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:03.7456197Z ^[[36m⬇^[[0m retrieved ^[[01mstdio^[[0m.v0.15.0  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:03.7590185Z ^[[36m⬇^[[0m retrieved ^[[01mstdlib-shims^[[0m.0.3.0  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:03.8046475Z ^[[36m⬇^[[0m retrieved ^[[01mtime_now^[[0m.v0.15.0  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:03.9323407Z ^[[36m⬇^[[0m retrieved ^[[01mtyperep^[[0m.v0.15.0  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:04.1051955Z ^[[36m⬇^[[0m retrieved ^[[01mvariantslib^[[0m.v0.15.0  (https://opam.ocaml.org/cache)
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:32.2671844Z ^[[32m∗^[[0m installed ^[[01mdune^[[0m.3.25.0
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:34.0066014Z ^[[32m∗^[[0m installed ^[[01mjane-street-headers^[[0m.v0.15.0
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:34.0821960Z ^[[32m∗^[[0m installed ^[[01mcsexp^[[0m.1.5.2
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:34.2410081Z ^[[32m∗^[[0m installed ^[[01mppx_derivers^[[0m.1.2.1
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:35.3395963Z ^[[32m∗^[[0m installed ^[[01mocaml-compiler-libs^[[0m.v0.12.4
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:35.9536180Z ^[[32m∗^[[0m installed ^[[01mdune-configurator^[[0m.3.25.0
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:37.1744283Z ^[[32m∗^[[0m installed ^[[01mre^[[0m.1.14.0
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:37.2304020Z ^[[32m∗^[[0m installed ^[[01msexplib0^[[0m.v0.15.1
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:37.2451085Z ^[[32m∗^[[0m installed ^[[01mstdlib-shims^[[0m.0.3.0
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:47.5115778Z ^[[32m∗^[[0m installed ^[[01mbase^[[0m.v0.15.2
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:47.9025976Z ^[[32m∗^[[0m installed ^[[01mfieldslib^[[0m.v0.15.0
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:48.6985936Z ^[[32m∗^[[0m installed ^[[01mstdio^[[0m.v0.15.0
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:49.9102623Z ^[[32m∗^[[0m installed ^[[01mparsexp^[[0m.v0.15.0
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:50.1995822Z ^[[32m∗^[[0m installed ^[[01mtyperep^[[0m.v0.15.0
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:50.2525884Z ^[[32m∗^[[0m installed ^[[01mvariantslib^[[0m.v0.15.0
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:51.3565119Z ^[[32m∗^[[0m installed ^[[01msexplib^[[0m.v0.15.1
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:54.3979115Z ^[[32m∗^[[0m installed ^[[01mppxlib^[[0m.0.35.0
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:55.8275154Z ^[[32m∗^[[0m installed ^[[01mppx_cold^[[0m.v0.15.0
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:55.8887910Z ^[[32m∗^[[0m installed ^[[01mppx_disable_unused_warnings^[[0m.v0.15.0
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:56.1919869Z ^[[32m∗^[[0m installed ^[[01mppx_compare^[[0m.v0.15.0
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:57.2412190Z ^[[32m∗^[[0m installed ^[[01mppx_enumerate^[[0m.v0.15.0
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:57.4355349Z ^[[32m∗^[[0m installed ^[[01mppx_fields_conv^[[0m.v0.15.0
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:58.0328162Z ^[[32m∗^[[0m installed ^[[01mppx_fixed_literal^[[0m.v0.15.0
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:58.6356090Z ^[[32m∗^[[0m installed ^[[01mppx_here^[[0m.v0.15.0
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:59.1405890Z ^[[32m∗^[[0m installed ^[[01mppx_optcomp^[[0m.v0.15.0
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:25:59.3055919Z ^[[32m∗^[[0m installed ^[[01mppx_ignore_instrumentation^[[0m.v0.15.0
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:26:00.5369951Z ^[[32m∗^[[0m installed ^[[01mppx_let^[[0m.v0.15.0
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:26:00.6400282Z ^[[32m∗^[[0m installed ^[[01mppx_optional^[[0m.v0.15.0
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:26:01.1602747Z ^[[32m∗^[[0m installed ^[[01mppx_pipebang^[[0m.v0.15.0
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:26:02.4533611Z ^[[32m∗^[[0m installed ^[[01mppx_stable^[[0m.v0.15.0
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:26:02.6406384Z ^[[32m∗^[[0m installed ^[[01mppx_typerep_conv^[[0m.v0.15.0
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:26:03.9042570Z ^[[32m∗^[[0m installed ^[[01mppx_variants_conv^[[0m.v0.15.0
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:26:04.0109634Z ^[[32m∗^[[0m installed ^[[01mppx_sexp_conv^[[0m.v0.15.1
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:26:06.0896241Z ^[[32m∗^[[0m installed ^[[01mppx_hash^[[0m.v0.15.0
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:26:06.8752673Z ^[[32m∗^[[0m installed ^[[01mppx_assert^[[0m.v0.15.0
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:26:07.2655311Z ^[[32m∗^[[0m installed ^[[01mppx_custom_printf^[[0m.v0.15.0
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:26:08.2200352Z ^[[32m∗^[[0m installed ^[[01mppx_base^[[0m.v0.15.0
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:26:08.6298018Z ^[[32m∗^[[0m installed ^[[01mppx_sexp_message^[[0m.v0.15.0
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:26:09.4706085Z ^[[32m∗^[[0m installed ^[[01mjst-config^[[0m.v0.15.1-1
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:26:10.9889934Z ^[[32m∗^[[0m installed ^[[01mppx_sexp_value^[[0m.v0.15.0
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:26:11.2075834Z ^[[32m∗^[[0m installed ^[[01mbin_prot^[[0m.v0.15.0
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:26:11.9969957Z ^[[32m∗^[[0m installed ^[[01mppx_log^[[0m.v0.15.0
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:26:12.4673509Z ^[[32m∗^[[0m installed ^[[01mtime_now^[[0m.v0.15.0
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:26:13.3474262Z ^[[32m∗^[[0m installed ^[[01mppx_string^[[0m.v0.15.0
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:26:13.9555705Z ^[[32m∗^[[0m installed ^[[01mppx_bin_prot^[[0m.v0.15.0
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:26:15.3894581Z ^[[32m∗^[[0m installed ^[[01mppx_inline_test^[[0m.v0.15.1
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:26:15.5179709Z ^[[32m∗^[[0m installed ^[[01mppx_module_timer^[[0m.v0.15.0
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:26:17.5354206Z ^[[32m∗^[[0m installed ^[[01mppx_bench^[[0m.v0.15.1
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:26:18.0150436Z ^[[32m∗^[[0m installed ^[[01mppx_expect^[[0m.v0.15.1
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:26:18.4880507Z ^[[32m∗^[[0m installed ^[[01msplittable_random^[[0m.v0.15.0
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:26:21.2178483Z ^[[32m∗^[[0m installed ^[[01mbase_quickcheck^[[0m.v0.15.0
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:26:22.5589698Z ^[[32m∗^[[0m installed ^[[01mppx_jane^[[0m.v0.15.0
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:26:23.8022779Z ^[[32m∗^[[0m installed ^[[01mint_repr^[[0m.v0.15.0
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:26:24.8828581Z ^[[32m∗^[[0m installed ^[[01mbase_bigstring^[[0m.v0.15.0
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:26:53.3704723Z ^[[32m∗^[[0m installed ^[[01mcore^[[0m.v0.15.1
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:26:53.5405508Z Done.
+ocaml	Run opam install -y core.v0.15.1 ocamlfind	2026-12-05T17:26:53.5410657Z # To update the current shell environment, run: ^[[01meval $(opam env)^[[0m
+ocaml	Run opam exec -- python3 scripts/check_lab1.py	﻿2026-12-05T17:26:53.5727749Z ##[group]Run opam exec -- python3 scripts/check_lab1.py
+ocaml	Run opam exec -- python3 scripts/check_lab1.py	2026-12-05T17:26:53.5728121Z ^[[36;1mopam exec -- python3 scripts/check_lab1.py^[[0m
+ocaml	Run opam exec -- python3 scripts/check_lab1.py	2026-12-05T17:26:53.5758550Z shell: /usr/bin/bash -e {0}
+ocaml	Run opam exec -- python3 scripts/check_lab1.py	2026-12-05T17:26:53.5758768Z env:
+ocaml	Run opam exec -- python3 scripts/check_lab1.py	2026-12-05T17:26:53.5758934Z   OPAMCOLOR: always
+ocaml	Run opam exec -- python3 scripts/check_lab1.py	2026-12-05T17:26:53.5759127Z   OPAMCONFIRMLEVEL: unsafe-yes
+ocaml	Run opam exec -- python3 scripts/check_lab1.py	2026-12-05T17:26:53.5759333Z   OPAMDOWNLOADJOBS: 4
+ocaml	Run opam exec -- python3 scripts/check_lab1.py	2026-12-05T17:26:53.5759511Z   OPAMERRLOGLEN: 0
+ocaml	Run opam exec -- python3 scripts/check_lab1.py	2026-12-05T17:26:53.5759704Z   OPAMEXTERNALSOLVER: builtin-0install
+ocaml	Run opam exec -- python3 scripts/check_lab1.py	2026-12-05T17:26:53.5759931Z   OPAMPRECISETRACKING: 1
+ocaml	Run opam exec -- python3 scripts/check_lab1.py	2026-12-05T17:26:53.5760125Z   OPAMRETRIES: 10
+ocaml	Run opam exec -- python3 scripts/check_lab1.py	2026-12-05T17:26:53.5760304Z   OPAMROOT: /home/runner/.opam
+ocaml	Run opam exec -- python3 scripts/check_lab1.py	2026-12-05T17:26:53.5760516Z   OPAMSOLVERTIMEOUT: 600
+ocaml	Run opam exec -- python3 scripts/check_lab1.py	2026-12-05T17:26:53.5760710Z   OPAMYES: 1
+ocaml	Run opam exec -- python3 scripts/check_lab1.py	2026-12-05T17:26:53.5760872Z   CLICOLOR_FORCE: 1
+ocaml	Run opam exec -- python3 scripts/check_lab1.py	2026-12-05T17:26:53.5761039Z ##[endgroup]
+ocaml	Run actions/upload-artifact@v4	﻿2026-12-05T17:26:55.3167877Z ##[group]Run actions/upload-artifact@v4
+ocaml	Run actions/upload-artifact@v4	2026-12-05T17:26:55.3168144Z with:
+ocaml	Run actions/upload-artifact@v4	2026-12-05T17:26:55.3168311Z   name: lab1-results
+ocaml	Run actions/upload-artifact@v4	2026-12-05T17:26:55.3168489Z   path: results/lab1/
+ocaml	Run actions/upload-artifact@v4	2026-12-05T17:26:55.3168674Z   if-no-files-found: warn
+ocaml	Run actions/upload-artifact@v4	2026-12-05T17:26:55.3168872Z   compression-level: 6
+ocaml	Run actions/upload-artifact@v4	2026-12-05T17:26:55.3169054Z   overwrite: false
+ocaml	Run actions/upload-artifact@v4	2026-12-05T17:26:55.3169232Z   include-hidden-files: false
+ocaml	Run actions/upload-artifact@v4	2026-12-05T17:26:55.3169425Z env:
+ocaml	Run actions/upload-artifact@v4	2026-12-05T17:26:55.3169588Z   OPAMCOLOR: always
+ocaml	Run actions/upload-artifact@v4	2026-12-05T17:26:55.3169769Z   OPAMCONFIRMLEVEL: unsafe-yes
+ocaml	Run actions/upload-artifact@v4	2026-12-05T17:26:55.3169969Z   OPAMDOWNLOADJOBS: 4
+ocaml	Run actions/upload-artifact@v4	2026-12-05T17:26:55.3170144Z   OPAMERRLOGLEN: 0
+ocaml	Run actions/upload-artifact@v4	2026-12-05T17:26:55.3170328Z   OPAMEXTERNALSOLVER: builtin-0install
+ocaml	Run actions/upload-artifact@v4	2026-12-05T17:26:55.3170558Z   OPAMPRECISETRACKING: 1
+ocaml	Run actions/upload-artifact@v4	2026-12-05T17:26:55.3170747Z   OPAMRETRIES: 10
+ocaml	Run actions/upload-artifact@v4	2026-12-05T17:26:55.3170934Z   OPAMROOT: /home/runner/.opam
+ocaml	Run actions/upload-artifact@v4	2026-12-05T17:26:55.3171153Z   OPAMSOLVERTIMEOUT: 600
+ocaml	Run actions/upload-artifact@v4	2026-12-05T17:26:55.3171342Z   OPAMYES: 1
+ocaml	Run actions/upload-artifact@v4	2026-12-05T17:26:55.3171506Z   CLICOLOR_FORCE: 1
+ocaml	Run actions/upload-artifact@v4	2026-12-05T17:26:55.3171715Z ##[endgroup]
+ocaml	Run actions/upload-artifact@v4	2026-12-05T17:26:55.4551042Z (node:16127) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+ocaml	Run actions/upload-artifact@v4	2026-12-05T17:26:55.4551708Z (Use `node --trace-deprecation ...` to show where the warning was created)
+ocaml	Run actions/upload-artifact@v4	2026-12-05T17:26:55.4630650Z With the provided path, there will be 19 files uploaded
+ocaml	Run actions/upload-artifact@v4	2026-12-05T17:26:55.4644982Z Artifact name is valid!
+ocaml	Run actions/upload-artifact@v4	2026-12-05T17:26:55.4645807Z Root directory input is valid!
+ocaml	Run actions/upload-artifact@v4	2026-12-05T17:26:55.6729263Z Beginning upload of artifact content to blob storage
+ocaml	Run actions/upload-artifact@v4	2026-12-05T17:26:56.4556617Z (node:16127) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+ocaml	Run actions/upload-artifact@v4	2026-12-05T17:26:56.6732888Z Uploaded bytes 8388608
+ocaml	Run actions/upload-artifact@v4	2026-12-05T17:26:57.1654286Z Uploaded bytes 14888907
+ocaml	Run actions/upload-artifact@v4	2026-12-05T17:26:57.1843538Z Finished uploading artifact content to blob storage!
+ocaml	Run actions/upload-artifact@v4	2026-12-05T17:26:57.1844596Z SHA256 digest of uploaded artifact zip is 6d2ced5f95a3089d53368d4e1c455f69feb072bfb8b15cb7ba56a9439adedc4f
+ocaml	Run actions/upload-artifact@v4	2026-12-05T17:26:57.1845647Z Finalizing artifact upload
+ocaml	Run actions/upload-artifact@v4	2026-12-05T17:26:57.4885787Z Artifact lab1-results.zip successfully finalized. Artifact ID 15944143258
+ocaml	Run actions/upload-artifact@v4	2026-12-05T17:26:57.4886534Z Artifact lab1-results has been successfully uploaded! Final size is 14888907 bytes. Artifact ID is 15944143258
+ocaml	Run actions/upload-artifact@v4	2026-12-05T17:26:57.4892267Z Artifact download URL: https://github.com/edidada/cs242-f19-assignments/actions/runs/47547627905/artifacts/15944143258
+ocaml	Post Run ocaml/setup-ocaml@v3	﻿2026-12-05T17:26:57.5109213Z Post job cleanup.
+ocaml	Post Run actions/checkout@v4	﻿2026-12-05T17:26:57.6451212Z Post job cleanup.
+ocaml	Post Run actions/checkout@v4	2026-12-05T17:26:57.7265225Z [command]/usr/bin/git version
+ocaml	Post Run actions/checkout@v4	2026-12-05T17:26:57.7307764Z git version 2.56.1
+ocaml	Post Run actions/checkout@v4	2026-12-05T17:26:57.7349753Z Temporarily overriding HOME='/home/runner/work/_temp/d15a04e1-5264-4909-8a74-62ab21082540' before making global git config changes
+ocaml	Post Run actions/checkout@v4	2026-12-05T17:26:57.7351269Z Adding repository directory to the temporary git global config as a safe directory
+ocaml	Post Run actions/checkout@v4	2026-12-05T17:26:57.7356112Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/cs242-f19-assignments/cs242-f19-assignments
+ocaml	Post Run actions/checkout@v4	2026-12-05T17:26:57.7511686Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+ocaml	Post Run actions/checkout@v4	2026-12-05T17:26:57.7581968Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+ocaml	Post Run actions/checkout@v4	2026-12-05T17:26:57.8035822Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+ocaml	Post Run actions/checkout@v4	2026-12-05T17:26:57.8053405Z http.https://github.com/.extraheader
+ocaml	Post Run actions/checkout@v4	2026-12-05T17:26:57.8085570Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+ocaml	Post Run actions/checkout@v4	2026-12-05T17:26:57.8294032Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+ocaml	Post Run actions/checkout@v4	2026-12-05T17:26:57.8546738Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+ocaml	Post Run actions/checkout@v4	2026-12-05T17:26:57.8578816Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+ocaml	Complete job	﻿2026-12-05T17:26:57.8953725Z Cleaning up orphan processes
+ocaml	Complete job	2026-12-05T17:26:57.9267921Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
