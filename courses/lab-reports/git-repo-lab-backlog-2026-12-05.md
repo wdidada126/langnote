@@ -171,7 +171,7 @@ CS161、CS170、CS110、CS168、CS50AI、CS162、CMU 10-414、CS142、CS148、CS
 - [x] CA `eth-ca-f26`：Lab1 `7bc7a60` / `47518934637`；Lab2 `6fde50b` / `47519890746`，完整矩阵和PDF验收；限公开模拟器范围
 - [x] DDCA `eth-ddca-s26`：Lab8 `cbaaa03` / `47533384853`；Lab9 `8cc520f` / `47521295117`，公开软件范围；Vivado/FPGA未验收
 - [ ] CS169：`hw-http-intro`、`hw-agile-iterations`（Ruby，过滤生效则顺延）
-- [ ] CS242：`lab1` → `lab2` → `assign1`
+- [ ] CS242：Lab2、Assignment2 已远程验收归档；Lab1 CI成功待下载、Assignment1排版终审、Assignment3 CI中；其余作业继续
 - [ ] MIT6.1600：`bad-random` → `escape` → `fuzz` → `hash`
 - [ ] MIT6.858：Lab1 → Lab2（`zoobar`）
 - [ ] CSE365：`access-control` → `web-security` → `cryptography`

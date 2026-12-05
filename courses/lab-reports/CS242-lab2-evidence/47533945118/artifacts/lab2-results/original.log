@@ -1,0 +1,32 @@
+[1m[33mwarning[0m[1m:[0m no edition set: defaulting to the 2015 edition while the latest is 2024
+[1m[32m   Compiling[0m rustlab v0.1.0 (/home/runner/work/cs242-f19-assignments/cs242-f19-assignments/lab2/starter)
+[0m[1m[33mwarning[0m[0m[1m: function `password_checker` is never used[0m
+[0m [0m[0m[1m[38;5;12m--> [0m[0msrc/part1.rs:4:4[0m
+[0m  [0m[0m[1m[38;5;12m|[0m
+[0m[1m[38;5;12m4[0m[0m [0m[0m[1m[38;5;12m|[0m[0m [0m[0mfn password_checker(s: String) {[0m
+[0m  [0m[0m[1m[38;5;12m|[0m[0m    [0m[0m[1m[33m^^^^^^^^^^^^^^^^[0m
+[0m  [0m[0m[1m[38;5;12m|[0m
+[0m  [0m[0m[1m[38;5;12m= [0m[0m[1mnote[0m[0m: `#[warn(dead_code)]` on by default[0m
+
+[0m[1m[33mwarning[0m[0m[1m: field `name` is never read[0m
+[0m [0m[0m[1m[38;5;12m--> [0m[0msrc/part2.rs:4:7[0m
+[0m  [0m[0m[1m[38;5;12m|[0m
+[0m[1m[38;5;12m3[0m[0m [0m[0m[1m[38;5;12m|[0m[0m [0m[0mstruct Event {[0m
+[0m  [0m[0m[1m[38;5;12m|[0m[0m        [0m[0m[1m[38;5;12m-----[0m[0m [0m[0m[1m[38;5;12mfield in this struct[0m
+[0m[1m[38;5;12m4[0m[0m [0m[0m[1m[38;5;12m|[0m[0m [0m[0m  pub name: String,[0m
+[0m  [0m[0m[1m[38;5;12m|[0m[0m       [0m[0m[1m[33m^^^^[0m
+
+[1m[33mwarning[0m[1m:[0m `rustlab` (bin "rustlab" test) generated 2 warnings
+[1m[32m    Finished[0m `test` profile [unoptimized + debuginfo] target(s) in 0.23s
+[1m[32m     Running[0m unittests src/main.rs (lab2/starter/target/debug/deps/rustlab-2a74c32ed705f095)
+
+running 6 tests
+test part1::test::test_add_n ... ok
+test part1::test::test_add_n_inplace ... ok
+test part1::test::test_dedup ... ok
+test part1::test::test_password_checker ... ok
+test part2::test::test_event ... ok
+test part2::test::test_trie ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

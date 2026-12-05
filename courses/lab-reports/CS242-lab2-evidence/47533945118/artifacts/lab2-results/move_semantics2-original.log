@@ -1,0 +1,27 @@
+error[E0382]: borrow of moved value: `vec0`
+  --> /home/runner/work/cs242-f19-assignments/cs242-f19-assignments/validation/lab2/rustlings-original/move_semantics2.rs:10:57
+   |
+5  |     let vec0 = Vec::new();
+   |         ---- move occurs because `vec0` has type `Vec<i32>`, which does not implement the `Copy` trait
+6  |
+7  |     let mut vec1 = fill_vec(vec0);
+   |                             ---- value moved here
+...
+10 |     println!("{} has length {} content `{:?}`", "vec0", vec0.len(), vec0);
+   |                                                         ^^^^ value borrowed here after move
+   |
+note: consider changing this parameter type in function `fill_vec` to borrow instead if owning the value isn't necessary
+  --> /home/runner/work/cs242-f19-assignments/cs242-f19-assignments/validation/lab2/rustlings-original/move_semantics2.rs:18:18
+   |
+18 | fn fill_vec(vec: Vec<i32>) -> Vec<i32> {
+   |    --------      ^^^^^^^^ this parameter takes ownership of the value
+   |    |
+   |    in this function
+help: consider cloning the value if the performance cost is acceptable
+   |
+7  |     let mut vec1 = fill_vec(vec0.clone());
+   |                                 ++++++++
+
+error: aborting due to 1 previous error
+
+For more information about this error, try `rustc --explain E0382`.

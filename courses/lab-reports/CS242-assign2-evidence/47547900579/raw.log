@@ -1,0 +1,930 @@
+lambda	Set up job	﻿2026-12-05T17:27:02.7257630Z Current runner version: '2.338.2'
+lambda	Set up job	2026-12-05T17:27:02.7280041Z ##[group]Runner Image Provisioner
+lambda	Set up job	2026-12-05T17:27:02.7280785Z Hosted Compute Agent
+lambda	Set up job	2026-12-05T17:27:02.7281353Z Version: 20261111.635
+lambda	Set up job	2026-12-05T17:27:02.7281938Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+lambda	Set up job	2026-12-05T17:27:02.7282538Z Build Date: 2026-11-11T01:49:01Z
+lambda	Set up job	2026-12-05T17:27:02.7283184Z Worker ID: {5ea3a4a2-5838-4eba-9322-e35162ff3023}
+lambda	Set up job	2026-12-05T17:27:02.7283791Z Region: westus3
+lambda	Set up job	2026-12-05T17:27:02.7284316Z Cloud: Azure
+lambda	Set up job	2026-12-05T17:27:02.7284827Z ##[endgroup]
+lambda	Set up job	2026-12-05T17:27:02.7285992Z ##[group]Operating System
+lambda	Set up job	2026-12-05T17:27:02.7286649Z Ubuntu
+lambda	Set up job	2026-12-05T17:27:02.7287099Z 24.04.5
+lambda	Set up job	2026-12-05T17:27:02.7287572Z LTS
+lambda	Set up job	2026-12-05T17:27:02.7288071Z ##[endgroup]
+lambda	Set up job	2026-12-05T17:27:02.7288743Z ##[group]Runner Image
+lambda	Set up job	2026-12-05T17:27:02.7289293Z Image: ubuntu-24.04
+lambda	Set up job	2026-12-05T17:27:02.7289777Z Version: 20261129.29.1
+lambda	Set up job	2026-12-05T17:27:02.7290636Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+lambda	Set up job	2026-12-05T17:27:02.7292171Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+lambda	Set up job	2026-12-05T17:27:02.7292994Z ##[endgroup]
+lambda	Set up job	2026-12-05T17:27:02.7294010Z ##[group]GITHUB_TOKEN Permissions
+lambda	Set up job	2026-12-05T17:27:02.7295826Z Contents: read
+lambda	Set up job	2026-12-05T17:27:02.7296361Z Metadata: read
+lambda	Set up job	2026-12-05T17:27:02.7297206Z Packages: read
+lambda	Set up job	2026-12-05T17:27:02.7297699Z ##[endgroup]
+lambda	Set up job	2026-12-05T17:27:02.7299803Z Secret source: Actions
+lambda	Set up job	2026-12-05T17:27:02.7300689Z Cache mode: write
+lambda	Set up job	2026-12-05T17:27:02.7301285Z Prepare workflow directory
+lambda	Set up job	2026-12-05T17:27:02.7568094Z Prepare all required actions
+lambda	Set up job	2026-12-05T17:27:02.7625241Z Getting action download info
+lambda	Set up job	2026-12-05T17:27:03.0831236Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+lambda	Set up job	2026-12-05T17:27:03.2574197Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+lambda	Set up job	2026-12-05T17:27:03.5211054Z Complete job name: lambda
+lambda	Run actions/checkout@v4	﻿2026-12-05T17:27:03.5952107Z ##[group]Run actions/checkout@v4
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.5952845Z with:
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.5953227Z   repository: edidada/cs242-f19-assignments
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.5956234Z   token: ***
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.5956593Z   ssh-strict: true
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.5956960Z   ssh-user: git
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.5957324Z   persist-credentials: true
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.5957722Z   clean: true
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.5958085Z   sparse-checkout-cone-mode: true
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.5958647Z   fetch-depth: 1
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.5959005Z   fetch-tags: false
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.5959377Z   show-progress: true
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.5959742Z   lfs: false
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.5960079Z   submodules: false
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.5960455Z   set-safe-directory: true
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.5960864Z   allow-unsafe-pr-checkout: false
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.5961449Z ##[endgroup]
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.7929090Z Syncing repository: edidada/cs242-f19-assignments
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.7930992Z ##[group]Getting Git version info
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.7931704Z Working directory is '/home/runner/work/cs242-f19-assignments/cs242-f19-assignments'
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.7932745Z [command]/usr/bin/git version
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.8128104Z git version 2.56.1
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.8180721Z ##[endgroup]
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.8186841Z Temporarily overriding HOME='/home/runner/work/_temp/fe01f295-554a-4cdc-96bb-6b2442ca1a82' before making global git config changes
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.8189032Z Adding repository directory to the temporary git global config as a safe directory
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.8190880Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/cs242-f19-assignments/cs242-f19-assignments
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.8233572Z Deleting the contents of '/home/runner/work/cs242-f19-assignments/cs242-f19-assignments'
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.8240524Z ##[group]Initializing the repository
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.8241890Z [command]/usr/bin/git init /home/runner/work/cs242-f19-assignments/cs242-f19-assignments
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.8338358Z hint: Using 'master' as the name for the initial branch. This default branch name
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.8340783Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.8342160Z hint: to use in all of your new repositories, which will suppress this warning,
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.8343534Z hint: call:
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.8344536Z hint:
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.8345347Z hint: 	git config --global init.defaultBranch <name>
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.8346225Z hint:
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.8346934Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.8348302Z hint: 'development'. The just-created branch can be renamed via this command:
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.8349722Z hint:
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.8350276Z hint: 	git branch -m <name>
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.8350850Z hint:
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.8351587Z hint: Disable this message with "git config set advice.defaultBranchName false"
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.8352968Z Initialized empty Git repository in /home/runner/work/cs242-f19-assignments/cs242-f19-assignments/.git/
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.8355450Z [command]/usr/bin/git remote add origin https://github.com/edidada/cs242-f19-assignments
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.8435467Z ##[endgroup]
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.8436272Z ##[group]Disabling automatic garbage collection
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.8440257Z [command]/usr/bin/git config --local gc.auto 0
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.8477061Z ##[endgroup]
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.8478020Z ##[group]Setting up auth
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.8483378Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.8532528Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.9009076Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.9051290Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.9264598Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.9302803Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.9510623Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.9555908Z ##[endgroup]
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.9556647Z ##[group]Fetching the repository
+lambda	Run actions/checkout@v4	2026-12-05T17:27:03.9565954Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +afa88a1618b73e717a5ce16b5512a638964ea52a:refs/remotes/origin/edidada/cs242-assign2
+lambda	Run actions/checkout@v4	2026-12-05T17:27:08.2491497Z From https://github.com/edidada/cs242-f19-assignments
+lambda	Run actions/checkout@v4	2026-12-05T17:27:08.2494367Z  * [new ref]         afa88a1618b73e717a5ce16b5512a638964ea52a -> origin/edidada/cs242-assign2
+lambda	Run actions/checkout@v4	2026-12-05T17:27:08.2499138Z ##[endgroup]
+lambda	Run actions/checkout@v4	2026-12-05T17:27:08.2500643Z ##[group]Determining the checkout info
+lambda	Run actions/checkout@v4	2026-12-05T17:27:08.2502334Z ##[endgroup]
+lambda	Run actions/checkout@v4	2026-12-05T17:27:08.2503651Z [command]/usr/bin/git sparse-checkout disable
+lambda	Run actions/checkout@v4	2026-12-05T17:27:08.2713953Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+lambda	Run actions/checkout@v4	2026-12-05T17:27:08.3270805Z ##[group]Checking out the ref
+lambda	Run actions/checkout@v4	2026-12-05T17:27:08.3282563Z [command]/usr/bin/git checkout --progress --force -B edidada/cs242-assign2 refs/remotes/origin/edidada/cs242-assign2
+lambda	Run actions/checkout@v4	2026-12-05T17:27:08.5930832Z Switched to a new branch 'edidada/cs242-assign2'
+lambda	Run actions/checkout@v4	2026-12-05T17:27:08.5933153Z branch 'edidada/cs242-assign2' set up to track 'origin/edidada/cs242-assign2'.
+lambda	Run actions/checkout@v4	2026-12-05T17:27:08.5946319Z ##[endgroup]
+lambda	Run actions/checkout@v4	2026-12-05T17:27:08.5994188Z [command]/usr/bin/git log -1 --format=%H
+lambda	Run actions/checkout@v4	2026-12-05T17:27:08.6025603Z afa88a1618b73e717a5ce16b5512a638964ea52a
+lambda	Original interpreter and independent arithmetic oracle	﻿2026-12-05T17:27:08.6229026Z ##[group]Run python3 scripts/check_assign2.py
+lambda	Original interpreter and independent arithmetic oracle	2026-12-05T17:27:08.6229446Z ^[[36;1mpython3 scripts/check_assign2.py^[[0m
+lambda	Original interpreter and independent arithmetic oracle	2026-12-05T17:27:08.6273012Z shell: /usr/bin/bash -e {0}
+lambda	Original interpreter and independent arithmetic oracle	2026-12-05T17:27:08.6273266Z ##[endgroup]
+lambda	Original interpreter and independent arithmetic oracle	2026-12-05T17:27:14.2588123Z {"church_generated_cases": {"mult": 121, "even": 33, "sum": 13}, "original_cases": 18, "dynamic": {"dynamic_application_steps": 4, "dynamic_let_steps": 4}, "lci_sha256": "77e54b30fa0e0d28b53d85bab3b0c145d31390ad644406d5ea49a8ad102918af", "private_grader": false, "proof_assistant": false}
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	﻿2026-12-05T17:27:14.2671871Z ##[group]Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:14.2672447Z ^[[36;1msudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science^[[0m
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:14.2710448Z shell: /usr/bin/bash -e {0}
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:14.2710692Z ##[endgroup]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:14.3369615Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:14.3623554Z Hit:2 http://azure.archive.ubuntu.com/ubuntu noble InRelease
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:14.3638287Z Get:6 https://packages.microsoft.com/ubuntu/24.04/prod noble InRelease [3600 B]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:14.3662196Z Get:3 http://azure.archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:14.3671759Z Get:4 http://azure.archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:14.3679917Z Get:5 http://azure.archive.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:14.4711576Z Get:7 https://packages.microsoft.com/ubuntu/24.04/prod noble/main arm64 Packages [825 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:14.4903918Z Get:8 https://packages.microsoft.com/ubuntu/24.04/prod noble/main amd64 Packages [903 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:14.5173939Z Get:9 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1540 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:14.5249723Z Get:10 http://azure.archive.ubuntu.com/ubuntu noble-updates/main Translation-en [326 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:14.5279447Z Get:11 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [1730 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:14.5334400Z Get:12 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe Translation-en [348 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:14.5359373Z Get:13 http://azure.archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [2069 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:14.5439786Z Get:14 http://azure.archive.ubuntu.com/ubuntu noble-updates/restricted Translation-en [470 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:14.5566826Z Get:15 http://azure.archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Packages [59.6 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:14.5568247Z Get:16 http://azure.archive.ubuntu.com/ubuntu noble-updates/multiverse Translation-en [15.1 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:14.5738718Z Get:17 http://azure.archive.ubuntu.com/ubuntu noble-backports/universe amd64 Packages [31.2 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:14.6213112Z Get:18 http://azure.archive.ubuntu.com/ubuntu noble-security/main amd64 Packages [1264 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:14.6684519Z Get:19 http://azure.archive.ubuntu.com/ubuntu noble-security/main Translation-en [250 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:14.6700655Z Get:20 http://azure.archive.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1258 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:14.6751621Z Get:21 http://azure.archive.ubuntu.com/ubuntu noble-security/universe Translation-en [257 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:14.6767787Z Get:22 http://azure.archive.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [1916 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:14.6847276Z Get:23 http://azure.archive.ubuntu.com/ubuntu noble-security/restricted Translation-en [435 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:14.6869463Z Get:24 http://azure.archive.ubuntu.com/ubuntu noble-security/multiverse amd64 Packages [54.3 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:14.6883437Z Get:25 http://azure.archive.ubuntu.com/ubuntu noble-security/multiverse Translation-en [13.2 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:18.8821201Z Fetched 14.1 MB in 1s (12.1 MB/s)
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.0623290Z Reading package lists...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.0967894Z Reading package lists...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.3898368Z Building dependency tree...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.3906444Z Reading state information...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.5699131Z The following additional packages will be installed:
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.5700194Z   ca-certificates-java default-jre default-jre-headless dvisvgm
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.5700773Z   fonts-droid-fallback fonts-gfs-baskerville fonts-gfs-porson fonts-lmodern
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.5701366Z   fonts-noto-mono fonts-texgyre fonts-texgyre-math fonts-urw-base35
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.5701967Z   libapache-pom-java libatk-wrapper-java libatk-wrapper-java-jni
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.5702479Z   libbit-vector-perl libcarp-clan-perl libcommons-logging-java
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.5703387Z   libcommons-parent-java libcrypt-rc4-perl libdate-calc-perl
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.5704000Z   libdate-calc-xs-perl libdate-manip-perl libdigest-perl-md5-perl
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.5704656Z   libfontbox-java libgif7 libgs-common libgs10 libgs10-common libgumbo2
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.5705263Z   libidn12 libijs-0.35 libio-stringy-perl libjbig2dec0 libjcode-pm-perl
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.5709476Z   libkpathsea6 libmujs3 libole-storage-lite-perl libpaper-utils libpaper1
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.5710331Z   libparse-recdescent-perl libpcsclite1 libpdfbox-java libpotrace0 libptexenc1
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.5711178Z   libspreadsheet-parseexcel-perl libspreadsheet-writeexcel-perl libsynctex2
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.5711937Z   libteckit0 libtexlua53-5 libunicode-map-perl libwoff1 libxcb-shape0 libxv1
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.5712606Z   libxxf86dga1 libzzip-0-13t64 lmodern mupdf-tools openjdk-21-jre
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.5713212Z   openjdk-21-jre-headless poppler-data preview-latex-style t1utils tex-gyre
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.5714008Z   texlive-base texlive-binaries texlive-fonts-recommended texlive-lang-greek
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.5714687Z   texlive-latex-base texlive-latex-recommended texlive-pictures
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.5715293Z   texlive-plain-generic tipa x11-utils xfonts-encodings xfonts-utils
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.5720124Z Suggested packages:
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.5720648Z   fonts-noto fonts-freefont-otf | fonts-freefont-ttf libavalon-framework-java
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.5721303Z   libexcalibur-logkit-java liblog4j1.2-java pcscd libwww-perl libnss-mdns
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.5721868Z   fonts-ipafont-gothic fonts-ipafont-mincho fonts-wqy-microhei
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.5722365Z   | fonts-wqy-zenhei fonts-indic poppler-utils ghostscript
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.5722879Z   fonts-japanese-mincho | fonts-ipafont-mincho fonts-japanese-gothic
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.5723471Z   | fonts-ipafont-gothic fonts-arphic-ukai fonts-arphic-uming fonts-nanum gv
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.5724094Z   | postscript-viewer perl-tk xpdf | pdf-viewer xzdec texlive-binaries-sse2
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.5724746Z   hintview texlive-fonts-recommended-doc texlive-latex-base-doc wp2latex
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.5725312Z   icc-profiles libfile-which-perl texlive-latex-extra-doc
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.5725878Z   texlive-latex-recommended-doc texlive-luatex texlive-pstricks dot2tex prerex
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.5726550Z   texlive-pictures-doc vprerex texlive-science-doc tipa-doc mesa-utils
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.5727038Z Recommended packages:
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.5727315Z   luit
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.6064001Z The following NEW packages will be installed:
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.6064583Z   ca-certificates-java default-jre default-jre-headless dvisvgm
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.6065104Z   fonts-droid-fallback fonts-gfs-baskerville fonts-gfs-porson fonts-lmodern
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.6065724Z   fonts-noto-mono fonts-texgyre fonts-texgyre-math fonts-urw-base35
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.6066235Z   libapache-pom-java libatk-wrapper-java libatk-wrapper-java-jni
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.6066739Z   libbit-vector-perl libcarp-clan-perl libcommons-logging-java
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.6067263Z   libcommons-parent-java libcrypt-rc4-perl libdate-calc-perl
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.6067747Z   libdate-calc-xs-perl libdate-manip-perl libdigest-perl-md5-perl
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.6068264Z   libfontbox-java libgif7 libgs-common libgs10 libgs10-common libgumbo2
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.6068955Z   libidn12 libijs-0.35 libio-stringy-perl libjbig2dec0 libjcode-pm-perl
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.6069500Z   libkpathsea6 libmujs3 libole-storage-lite-perl libpaper-utils libpaper1
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.6071992Z   libparse-recdescent-perl libpcsclite1 libpdfbox-java libpotrace0 libptexenc1
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.6072706Z   libspreadsheet-parseexcel-perl libspreadsheet-writeexcel-perl libsynctex2
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.6073385Z   libteckit0 libtexlua53-5 libunicode-map-perl libwoff1 libxcb-shape0 libxv1
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.6074795Z   libxxf86dga1 libzzip-0-13t64 lmodern mupdf-tools openjdk-21-jre
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.6077352Z   openjdk-21-jre-headless poppler-data preview-latex-style t1utils tex-gyre
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.6078316Z   texlive-base texlive-binaries texlive-fonts-recommended texlive-lang-greek
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.6079141Z   texlive-latex-base texlive-latex-extra texlive-latex-recommended
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.6079709Z   texlive-pictures texlive-plain-generic texlive-science tipa x11-utils
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.6080176Z   xfonts-encodings xfonts-utils
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.6290161Z 0 upgraded, 78 newly installed, 0 to remove and 57 not upgraded.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.6290607Z Need to get 356 MB of archives.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.6290929Z After this operation, 976 MB of additional disk space will be used.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.6291257Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.6561671Z Get:2 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 fonts-droid-fallback all 1:6.0.1r16-1.1build1 [1805 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.7319922Z Get:3 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 poppler-data all 0.4.12-1 [2060 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.8655616Z Get:4 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 ca-certificates-java all 20240118ubuntu0.24.04.2 [12.4 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.8700186Z Get:5 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 libpcsclite1 amd64 2.0.3-1build1 [21.4 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:20.8781888Z Get:6 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 openjdk-21-jre-headless amd64 21.0.13.1+2-1~24.04.1 [46.7 MB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:25.7137596Z Get:7 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 default-jre-headless amd64 2:1.21-75+exp1 [3094 B]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:25.7153423Z Get:8 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 libgif7 amd64 5.2.2-1ubuntu1.2 [35.6 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:25.7219608Z Get:9 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 openjdk-21-jre amd64 21.0.13.1+2-1~24.04.1 [232 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:25.8261042Z Get:10 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 default-jre amd64 2:1.21-75+exp1 [922 B]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:25.8284611Z Get:11 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 xfonts-encodings all 1:1.0.5-0ubuntu2 [578 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:25.8791926Z Get:12 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 xfonts-utils amd64 1:7.7+6build3 [94.4 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:25.8897459Z Get:13 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 fonts-urw-base35 all 20200910-8 [11.0 MB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:26.6715414Z Get:14 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 libgs-common all 10.02.1~dfsg1-0ubuntu7.10 [176 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:26.6848758Z Get:15 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 libgs10-common all 10.02.1~dfsg1-0ubuntu7.10 [488 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:26.7159386Z Get:16 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 libidn12 amd64 1.42-1ubuntu0.1 [56.1 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:26.7217334Z Get:17 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 libijs-0.35 amd64 0.35-15.1build1 [15.3 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:26.7248384Z Get:18 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 libjbig2dec0 amd64 0.20-1ubuntu0.24.04.1 [65.2 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:26.7303341Z Get:19 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 libpaper1 amd64 1.1.29build1 [13.4 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:26.7736799Z Get:20 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 libgs10 amd64 10.02.1~dfsg1-0ubuntu7.10 [3900 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:26.9872998Z Get:21 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 libkpathsea6 amd64 2023.20230311.66589-9build3 [63.0 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:26.9930477Z Get:22 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libpotrace0 amd64 1.16-2build1 [17.7 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:26.9962490Z Get:23 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 libwoff1 amd64 1.0.2-2build1 [45.3 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:27.0012738Z Get:24 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 dvisvgm amd64 3.2.1+ds-1build1 [1042 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:27.0716991Z Get:25 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 fonts-gfs-baskerville all 1.1-6 [43.7 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:27.0756227Z Get:26 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 fonts-gfs-porson all 1.1-7 [33.9 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:27.0793127Z Get:27 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 fonts-lmodern all 2.005-1 [4799 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:27.5017180Z Get:28 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 fonts-noto-mono all 20201225-2 [435 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:27.5193224Z Get:29 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 fonts-texgyre all 20180621-6 [8350 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:27.8288230Z Get:30 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 fonts-texgyre-math all 20180621-6 [2373 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:27.8930644Z Get:31 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libapache-pom-java all 29-2 [5284 B]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:27.8940079Z Get:32 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 libxcb-shape0 amd64 1.15-1ubuntu2 [6100 B]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:27.8949940Z Get:33 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 libxv1 amd64 2:1.0.11-1.1build1 [10.7 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:27.8960565Z Get:34 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 libxxf86dga1 amd64 2:1.1.5-1build1 [11.6 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:27.8971592Z Get:35 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 x11-utils amd64 7.7+6build2 [189 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:27.9013226Z Get:36 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 libatk-wrapper-java all 0.40.0-3build2 [54.3 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:27.9027883Z Get:37 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 libatk-wrapper-java-jni amd64 0.40.0-3build2 [46.4 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:27.9042077Z Get:38 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libcarp-clan-perl all 6.08-2 [11.9 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:27.9490924Z Get:39 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libbit-vector-perl amd64 7.4-3build1 [139 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:27.9565485Z Get:40 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libcommons-parent-java all 56-1 [10.7 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:27.9580011Z Get:41 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libcommons-logging-java all 1.3.0-1ubuntu1 [63.8 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:27.9601137Z Get:42 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libcrypt-rc4-perl all 2.02-5 [7064 B]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:27.9614527Z Get:43 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libdate-calc-perl all 6.4-2 [187 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:27.9682430Z Get:44 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libdate-calc-xs-perl amd64 6.4-2build4 [46.8 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:27.9707279Z Get:45 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 libdate-manip-perl all 6.95-1 [923 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:27.9995869Z Get:46 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libdigest-perl-md5-perl all 1.9-5 [11.1 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:28.0010341Z Get:47 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libgumbo2 amd64 0.12.0+dfsg-2build1 [126 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:28.0070100Z Get:48 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 libio-stringy-perl all 2.111-3 [55.8 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:28.0102569Z Get:49 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libjcode-pm-perl amd64 2.06-1.1build1 [26.8 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:28.0126343Z Get:50 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libmujs3 amd64 1.3.3-3build2 [134 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:28.0212710Z Get:51 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libole-storage-lite-perl all 0.22-1 [21.6 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:28.0235468Z Get:52 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 libpaper-utils amd64 1.1.29build1 [8650 B]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:28.0250728Z Get:53 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libparse-recdescent-perl all 1.967015+dfsg-4 [139 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:28.0302654Z Get:54 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 libptexenc1 amd64 2023.20230311.66589-9build3 [40.4 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:28.0326835Z Get:55 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libspreadsheet-writeexcel-perl all 2.40-4 [497 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:28.0881298Z Get:56 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libunicode-map-perl amd64 0.112-13build4 [203 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:28.0998322Z Get:57 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libspreadsheet-parseexcel-perl all 0.6600-1 [144 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:28.1110955Z Get:58 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 libsynctex2 amd64 2023.20230311.66589-9build3 [59.6 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:28.1140948Z Get:59 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libteckit0 amd64 2.5.12+ds1-1 [411 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:28.1260772Z Get:60 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 libtexlua53-5 amd64 2023.20230311.66589-9build3 [123 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:28.1296783Z Get:61 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libzzip-0-13t64 amd64 0.13.72+dfsg.1-1.2build1 [28.1 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:28.1315624Z Get:62 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 lmodern all 2.005-1 [9542 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:28.3869166Z Get:63 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 mupdf-tools amd64 1.23.10+ds1-1build3 [49.3 MB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:30.9007190Z Get:64 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 preview-latex-style all 13.2-1 [347 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:30.9122821Z Get:65 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 t1utils amd64 1.41-4build3 [61.3 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:30.9153538Z Get:66 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 tex-gyre all 20180621-6 [6396 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:31.4273542Z Get:67 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 texlive-binaries amd64 2023.20230311.66589-9build3 [8529 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:32.2741827Z Get:68 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 texlive-base all 2023.20240207-1 [21.7 MB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:34.6331095Z Get:69 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 texlive-fonts-recommended all 2023.20240207-1 [4973 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:34.9166820Z Get:70 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 texlive-lang-greek all 2023.20240207-1 [79.2 MB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:39.9444603Z Get:71 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 texlive-latex-base all 2023.20240207-1 [1238 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:39.9661471Z Get:72 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libfontbox-java all 1:1.8.16-5 [208 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:39.9709793Z Get:73 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libpdfbox-java all 1:1.8.16-5 [5521 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:40.0892941Z Get:74 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 texlive-latex-recommended all 2023.20240207-1 [8826 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:40.2757086Z Get:75 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 texlive-pictures all 2023.20240207-1 [16.7 MB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:40.8523954Z Get:76 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 texlive-latex-extra all 2023.20240207-1 [19.2 MB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:41.4682904Z Get:77 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 texlive-plain-generic all 2023.20240207-1 [29.0 MB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:42.3886706Z Get:78 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 texlive-science all 2023.20240207-1 [3779 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:42.4196113Z Get:79 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 tipa all 2:1.3-21 [2967 kB]
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:42.8170705Z Preconfiguring packages ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:42.8953023Z Fetched 356 MB in 22s (16.2 MB/s)
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:42.9353459Z Selecting previously unselected package fonts-droid-fallback.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:42.9547543Z (Reading database ... 
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:42.9547849Z (Reading database ... 5%
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:42.9548325Z (Reading database ... 10%
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:42.9548694Z (Reading database ... 15%
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:42.9548871Z (Reading database ... 20%
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:42.9549107Z (Reading database ... 25%
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:42.9549330Z (Reading database ... 30%
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:42.9549908Z (Reading database ... 35%
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:42.9550149Z (Reading database ... 40%
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:42.9550350Z (Reading database ... 45%
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:42.9550563Z (Reading database ... 50%
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:42.9621795Z (Reading database ... 55%
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:43.1045366Z (Reading database ... 60%
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:43.2611757Z (Reading database ... 65%
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:43.4189255Z (Reading database ... 70%
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:43.6091398Z (Reading database ... 75%
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:43.7702207Z (Reading database ... 80%
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:43.9726859Z (Reading database ... 85%
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:44.1139442Z (Reading database ... 90%
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:44.2176650Z (Reading database ... 95%
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:44.2177064Z (Reading database ... 100%
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:44.2177352Z (Reading database ... 217194 files and directories currently installed.)
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:44.2220283Z Preparing to unpack .../00-fonts-droid-fallback_1%3a6.0.1r16-1.1build1_all.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:44.2468211Z Unpacking fonts-droid-fallback (1:6.0.1r16-1.1build1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:44.4047598Z Selecting previously unselected package poppler-data.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:44.4173758Z Preparing to unpack .../01-poppler-data_0.4.12-1_all.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:44.4181423Z Unpacking poppler-data (0.4.12-1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:44.5535399Z Selecting previously unselected package ca-certificates-java.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:44.5664608Z Preparing to unpack .../02-ca-certificates-java_20240118ubuntu0.24.04.2_all.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:44.5866377Z Unpacking ca-certificates-java (20240118ubuntu0.24.04.2) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:44.6302050Z Selecting previously unselected package libpcsclite1:amd64.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:44.6432184Z Preparing to unpack .../03-libpcsclite1_2.0.3-1build1_amd64.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:44.6448341Z Unpacking libpcsclite1:amd64 (2.0.3-1build1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:44.6790805Z Selecting previously unselected package openjdk-21-jre-headless:amd64.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:44.6919558Z Preparing to unpack .../04-openjdk-21-jre-headless_21.0.13.1+2-1~24.04.1_amd64.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:44.6928807Z Unpacking openjdk-21-jre-headless:amd64 (21.0.13.1+2-1~24.04.1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:46.1944187Z Selecting previously unselected package default-jre-headless.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:46.2068569Z Preparing to unpack .../05-default-jre-headless_2%3a1.21-75+exp1_amd64.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:46.2077557Z Unpacking default-jre-headless (2:1.21-75+exp1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:46.2343601Z Selecting previously unselected package libgif7:amd64.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:46.2465364Z Preparing to unpack .../06-libgif7_5.2.2-1ubuntu1.2_amd64.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:46.2472164Z Unpacking libgif7:amd64 (5.2.2-1ubuntu1.2) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:46.2669480Z Selecting previously unselected package openjdk-21-jre:amd64.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:46.2795462Z Preparing to unpack .../07-openjdk-21-jre_21.0.13.1+2-1~24.04.1_amd64.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:46.2802661Z Unpacking openjdk-21-jre:amd64 (21.0.13.1+2-1~24.04.1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:46.3606205Z Selecting previously unselected package default-jre.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:46.3731367Z Preparing to unpack .../08-default-jre_2%3a1.21-75+exp1_amd64.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:46.3738587Z Unpacking default-jre (2:1.21-75+exp1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:46.3929603Z Selecting previously unselected package xfonts-encodings.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:46.4050009Z Preparing to unpack .../09-xfonts-encodings_1%3a1.0.5-0ubuntu2_all.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:46.4057093Z Unpacking xfonts-encodings (1:1.0.5-0ubuntu2) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:46.4349059Z Selecting previously unselected package xfonts-utils.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:46.4470225Z Preparing to unpack .../10-xfonts-utils_1%3a7.7+6build3_amd64.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:46.4477475Z Unpacking xfonts-utils (1:7.7+6build3) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:46.4826297Z Selecting previously unselected package fonts-urw-base35.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:46.4946657Z Preparing to unpack .../11-fonts-urw-base35_20200910-8_all.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:46.5501087Z Unpacking fonts-urw-base35 (20200910-8) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:46.6858372Z Selecting previously unselected package libgs-common.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:46.6984636Z Preparing to unpack .../12-libgs-common_10.02.1~dfsg1-0ubuntu7.10_all.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:46.6991227Z Unpacking libgs-common (10.02.1~dfsg1-0ubuntu7.10) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:46.7204672Z Selecting previously unselected package libgs10-common.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:46.7326782Z Preparing to unpack .../13-libgs10-common_10.02.1~dfsg1-0ubuntu7.10_all.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:46.7334358Z Unpacking libgs10-common (10.02.1~dfsg1-0ubuntu7.10) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:46.7849034Z Selecting previously unselected package libidn12:amd64.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:46.7975481Z Preparing to unpack .../14-libidn12_1.42-1ubuntu0.1_amd64.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:46.7982609Z Unpacking libidn12:amd64 (1.42-1ubuntu0.1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:46.8377006Z Selecting previously unselected package libijs-0.35:amd64.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:46.8501429Z Preparing to unpack .../15-libijs-0.35_0.35-15.1build1_amd64.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:46.8509282Z Unpacking libijs-0.35:amd64 (0.35-15.1build1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:46.8703864Z Selecting previously unselected package libjbig2dec0:amd64.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:46.8825899Z Preparing to unpack .../16-libjbig2dec0_0.20-1ubuntu0.24.04.1_amd64.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:46.8832565Z Unpacking libjbig2dec0:amd64 (0.20-1ubuntu0.24.04.1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:46.9039160Z Selecting previously unselected package libpaper1:amd64.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:46.9160190Z Preparing to unpack .../17-libpaper1_1.1.29build1_amd64.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:46.9168265Z Unpacking libpaper1:amd64 (1.1.29build1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:46.9536321Z Selecting previously unselected package libgs10:amd64.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:46.9656936Z Preparing to unpack .../18-libgs10_10.02.1~dfsg1-0ubuntu7.10_amd64.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:46.9664503Z Unpacking libgs10:amd64 (10.02.1~dfsg1-0ubuntu7.10) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.1896875Z Selecting previously unselected package libkpathsea6:amd64.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.2022608Z Preparing to unpack .../19-libkpathsea6_2023.20230311.66589-9build3_amd64.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.2029475Z Unpacking libkpathsea6:amd64 (2023.20230311.66589-9build3) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.2259969Z Selecting previously unselected package libpotrace0:amd64.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.2379445Z Preparing to unpack .../20-libpotrace0_1.16-2build1_amd64.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.2386463Z Unpacking libpotrace0:amd64 (1.16-2build1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.2730735Z Selecting previously unselected package libwoff1:amd64.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.2853952Z Preparing to unpack .../21-libwoff1_1.0.2-2build1_amd64.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.2860892Z Unpacking libwoff1:amd64 (1.0.2-2build1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.3052849Z Selecting previously unselected package dvisvgm.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.3174530Z Preparing to unpack .../22-dvisvgm_3.2.1+ds-1build1_amd64.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.3181329Z Unpacking dvisvgm (3.2.1+ds-1build1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.3534229Z Selecting previously unselected package fonts-gfs-baskerville.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.3656963Z Preparing to unpack .../23-fonts-gfs-baskerville_1.1-6_all.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.3664053Z Unpacking fonts-gfs-baskerville (1.1-6) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.3870344Z Selecting previously unselected package fonts-gfs-porson.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.3993153Z Preparing to unpack .../24-fonts-gfs-porson_1.1-7_all.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.4154479Z Unpacking fonts-gfs-porson (1.1-7) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.4359982Z Selecting previously unselected package fonts-lmodern.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.4484850Z Preparing to unpack .../25-fonts-lmodern_2.005-1_all.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.4491591Z Unpacking fonts-lmodern (2.005-1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.5475499Z Selecting previously unselected package fonts-noto-mono.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.5600701Z Preparing to unpack .../26-fonts-noto-mono_20201225-2_all.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.5606956Z Unpacking fonts-noto-mono (20201225-2) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.5855529Z Selecting previously unselected package fonts-texgyre.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.5980952Z Preparing to unpack .../27-fonts-texgyre_20180621-6_all.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.5988053Z Unpacking fonts-texgyre (20180621-6) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.7140463Z Selecting previously unselected package fonts-texgyre-math.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.7267492Z Preparing to unpack .../28-fonts-texgyre-math_20180621-6_all.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.7274160Z Unpacking fonts-texgyre-math (20180621-6) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.7834363Z Selecting previously unselected package libapache-pom-java.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.7960605Z Preparing to unpack .../29-libapache-pom-java_29-2_all.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.7966574Z Unpacking libapache-pom-java (29-2) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.8266861Z Selecting previously unselected package libxcb-shape0:amd64.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.8394214Z Preparing to unpack .../30-libxcb-shape0_1.15-1ubuntu2_amd64.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.8401582Z Unpacking libxcb-shape0:amd64 (1.15-1ubuntu2) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.8592994Z Selecting previously unselected package libxv1:amd64.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.8713296Z Preparing to unpack .../31-libxv1_2%3a1.0.11-1.1build1_amd64.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.8720389Z Unpacking libxv1:amd64 (2:1.0.11-1.1build1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.9117767Z Selecting previously unselected package libxxf86dga1:amd64.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.9236224Z Preparing to unpack .../32-libxxf86dga1_2%3a1.1.5-1build1_amd64.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.9242756Z Unpacking libxxf86dga1:amd64 (2:1.1.5-1build1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.9432619Z Selecting previously unselected package x11-utils.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.9550260Z Preparing to unpack .../33-x11-utils_7.7+6build2_amd64.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.9556608Z Unpacking x11-utils (7.7+6build2) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.9827165Z Selecting previously unselected package libatk-wrapper-java.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.9946637Z Preparing to unpack .../34-libatk-wrapper-java_0.40.0-3build2_all.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:47.9952923Z Unpacking libatk-wrapper-java (0.40.0-3build2) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.0136977Z Selecting previously unselected package libatk-wrapper-java-jni:amd64.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.0253754Z Preparing to unpack .../35-libatk-wrapper-java-jni_0.40.0-3build2_amd64.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.0260646Z Unpacking libatk-wrapper-java-jni:amd64 (0.40.0-3build2) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.0453340Z Selecting previously unselected package libcarp-clan-perl.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.0565483Z Preparing to unpack .../36-libcarp-clan-perl_6.08-2_all.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.0578173Z Unpacking libcarp-clan-perl (6.08-2) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.0767702Z Selecting previously unselected package libbit-vector-perl:amd64.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.0882311Z Preparing to unpack .../37-libbit-vector-perl_7.4-3build1_amd64.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.0890004Z Unpacking libbit-vector-perl:amd64 (7.4-3build1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.1113692Z Selecting previously unselected package libcommons-parent-java.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.1231523Z Preparing to unpack .../38-libcommons-parent-java_56-1_all.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.1334361Z Unpacking libcommons-parent-java (56-1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.1534028Z Selecting previously unselected package libcommons-logging-java.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.1648940Z Preparing to unpack .../39-libcommons-logging-java_1.3.0-1ubuntu1_all.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.1656134Z Unpacking libcommons-logging-java (1.3.0-1ubuntu1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.1875776Z Selecting previously unselected package libcrypt-rc4-perl.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.1991902Z Preparing to unpack .../40-libcrypt-rc4-perl_2.02-5_all.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.1998836Z Unpacking libcrypt-rc4-perl (2.02-5) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.2184690Z Selecting previously unselected package libdate-calc-perl.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.2299121Z Preparing to unpack .../41-libdate-calc-perl_6.4-2_all.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.2306624Z Unpacking libdate-calc-perl (6.4-2) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.2589168Z Selecting previously unselected package libdate-calc-xs-perl:amd64.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.2707638Z Preparing to unpack .../42-libdate-calc-xs-perl_6.4-2build4_amd64.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.2721209Z Unpacking libdate-calc-xs-perl:amd64 (6.4-2build4) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.2921301Z Selecting previously unselected package libdate-manip-perl.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.3038666Z Preparing to unpack .../43-libdate-manip-perl_6.95-1_all.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.3044677Z Unpacking libdate-manip-perl (6.95-1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.5315011Z Selecting previously unselected package libdigest-perl-md5-perl.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.5442333Z Preparing to unpack .../44-libdigest-perl-md5-perl_1.9-5_all.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.5448269Z Unpacking libdigest-perl-md5-perl (1.9-5) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.5827221Z Selecting previously unselected package libgumbo2:amd64.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.5948859Z Preparing to unpack .../45-libgumbo2_0.12.0+dfsg-2build1_amd64.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.6133239Z Unpacking libgumbo2:amd64 (0.12.0+dfsg-2build1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.6333038Z Selecting previously unselected package libio-stringy-perl.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.6453229Z Preparing to unpack .../46-libio-stringy-perl_2.111-3_all.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.6459584Z Unpacking libio-stringy-perl (2.111-3) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.6679676Z Selecting previously unselected package libjcode-pm-perl.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.6798408Z Preparing to unpack .../47-libjcode-pm-perl_2.06-1.1build1_amd64.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.6805534Z Unpacking libjcode-pm-perl (2.06-1.1build1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.7012223Z Selecting previously unselected package libmujs3:amd64.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.7130978Z Preparing to unpack .../48-libmujs3_1.3.3-3build2_amd64.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.7138647Z Unpacking libmujs3:amd64 (1.3.3-3build2) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.7335121Z Selecting previously unselected package libole-storage-lite-perl.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.7457781Z Preparing to unpack .../49-libole-storage-lite-perl_0.22-1_all.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.7464461Z Unpacking libole-storage-lite-perl (0.22-1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.7661488Z Selecting previously unselected package libpaper-utils.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.7785273Z Preparing to unpack .../50-libpaper-utils_1.1.29build1_amd64.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.7792314Z Unpacking libpaper-utils (1.1.29build1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.7983336Z Selecting previously unselected package libparse-recdescent-perl.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.8103765Z Preparing to unpack .../51-libparse-recdescent-perl_1.967015+dfsg-4_all.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.8151914Z Unpacking libparse-recdescent-perl (1.967015+dfsg-4) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.8621526Z Selecting previously unselected package libptexenc1:amd64.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.8744838Z Preparing to unpack .../52-libptexenc1_2023.20230311.66589-9build3_amd64.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.8890087Z Unpacking libptexenc1:amd64 (2023.20230311.66589-9build3) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.9078977Z Selecting previously unselected package libspreadsheet-writeexcel-perl.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.9198886Z Preparing to unpack .../53-libspreadsheet-writeexcel-perl_2.40-4_all.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.9212020Z Unpacking libspreadsheet-writeexcel-perl (2.40-4) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.9634320Z Selecting previously unselected package libunicode-map-perl.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.9757629Z Preparing to unpack .../54-libunicode-map-perl_0.112-13build4_amd64.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:48.9765418Z Unpacking libunicode-map-perl (0.112-13build4) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:49.0072611Z Selecting previously unselected package libspreadsheet-parseexcel-perl.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:49.0195628Z Preparing to unpack .../55-libspreadsheet-parseexcel-perl_0.6600-1_all.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:49.0202759Z Unpacking libspreadsheet-parseexcel-perl (0.6600-1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:49.0946240Z Selecting previously unselected package libsynctex2:amd64.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:49.1067737Z Preparing to unpack .../56-libsynctex2_2023.20230311.66589-9build3_amd64.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:49.1076904Z Unpacking libsynctex2:amd64 (2023.20230311.66589-9build3) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:49.1282625Z Selecting previously unselected package libteckit0:amd64.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:49.1400904Z Preparing to unpack .../57-libteckit0_2.5.12+ds1-1_amd64.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:49.1408254Z Unpacking libteckit0:amd64 (2.5.12+ds1-1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:49.1796041Z Selecting previously unselected package libtexlua53-5:amd64.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:49.1917391Z Preparing to unpack .../58-libtexlua53-5_2023.20230311.66589-9build3_amd64.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:49.1943464Z Unpacking libtexlua53-5:amd64 (2023.20230311.66589-9build3) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:49.2292749Z Selecting previously unselected package libzzip-0-13t64:amd64.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:49.2411525Z Preparing to unpack .../59-libzzip-0-13t64_0.13.72+dfsg.1-1.2build1_amd64.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:49.2418648Z Unpacking libzzip-0-13t64:amd64 (0.13.72+dfsg.1-1.2build1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:49.2634597Z Selecting previously unselected package lmodern.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:49.2752111Z Preparing to unpack .../60-lmodern_2.005-1_all.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:49.2769004Z Unpacking lmodern (2.005-1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:49.6150866Z Selecting previously unselected package mupdf-tools.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:49.6282482Z Preparing to unpack .../61-mupdf-tools_1.23.10+ds1-1build3_amd64.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:49.6289532Z Unpacking mupdf-tools (1.23.10+ds1-1build3) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:50.2764583Z Selecting previously unselected package preview-latex-style.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:50.2896646Z Preparing to unpack .../62-preview-latex-style_13.2-1_all.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:50.2904220Z Unpacking preview-latex-style (13.2-1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:50.3116427Z Selecting previously unselected package t1utils.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:50.3239885Z Preparing to unpack .../63-t1utils_1.41-4build3_amd64.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:50.3246551Z Unpacking t1utils (1.41-4build3) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:50.3669267Z Selecting previously unselected package tex-gyre.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:50.3792751Z Preparing to unpack .../64-tex-gyre_20180621-6_all.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:50.3799682Z Unpacking tex-gyre (20180621-6) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:51.5304891Z Selecting previously unselected package texlive-binaries.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:51.5435972Z Preparing to unpack .../65-texlive-binaries_2023.20230311.66589-9build3_amd64.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:51.5538920Z Unpacking texlive-binaries (2023.20230311.66589-9build3) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:51.8161545Z Selecting previously unselected package texlive-base.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:51.8297847Z Preparing to unpack .../66-texlive-base_2023.20240207-1_all.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:51.8305251Z Unpacking texlive-base (2023.20240207-1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:52.9669982Z Selecting previously unselected package texlive-fonts-recommended.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:52.9820770Z Preparing to unpack .../67-texlive-fonts-recommended_2023.20240207-1_all.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:52.9830619Z Unpacking texlive-fonts-recommended (2023.20240207-1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:53.4284567Z Selecting previously unselected package texlive-lang-greek.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:53.4426166Z Preparing to unpack .../68-texlive-lang-greek_2023.20240207-1_all.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:53.4599339Z Unpacking texlive-lang-greek (2023.20240207-1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:55.0459711Z Selecting previously unselected package texlive-latex-base.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:55.0607755Z Preparing to unpack .../69-texlive-latex-base_2023.20240207-1_all.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:55.0617233Z Unpacking texlive-latex-base (2023.20240207-1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:55.5130930Z Selecting previously unselected package libfontbox-java.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:55.5273822Z Preparing to unpack .../70-libfontbox-java_1%3a1.8.16-5_all.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:55.5280208Z Unpacking libfontbox-java (1:1.8.16-5) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:55.5894627Z Selecting previously unselected package libpdfbox-java.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:55.6026711Z Preparing to unpack .../71-libpdfbox-java_1%3a1.8.16-5_all.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:55.6071315Z Unpacking libpdfbox-java (1:1.8.16-5) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:55.6783517Z Selecting previously unselected package texlive-latex-recommended.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:55.6917891Z Preparing to unpack .../72-texlive-latex-recommended_2023.20240207-1_all.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:55.6925037Z Unpacking texlive-latex-recommended (2023.20240207-1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:56.3850185Z Selecting previously unselected package texlive-pictures.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:56.3993558Z Preparing to unpack .../73-texlive-pictures_2023.20240207-1_all.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:56.4000987Z Unpacking texlive-pictures (2023.20240207-1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:57.5766257Z Selecting previously unselected package texlive-latex-extra.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:57.5964761Z Preparing to unpack .../74-texlive-latex-extra_2023.20240207-1_all.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:57.5973022Z Unpacking texlive-latex-extra (2023.20240207-1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:58.9863708Z Selecting previously unselected package texlive-plain-generic.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:59.0033627Z Preparing to unpack .../75-texlive-plain-generic_2023.20240207-1_all.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:27:59.0040259Z Unpacking texlive-plain-generic (2023.20240207-1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:01.1941735Z Selecting previously unselected package texlive-science.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:01.2142991Z Preparing to unpack .../76-texlive-science_2023.20240207-1_all.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:01.2150776Z Unpacking texlive-science (2023.20240207-1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:01.4721383Z Selecting previously unselected package tipa.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:01.4879358Z Preparing to unpack .../77-tipa_2%3a1.3-21_all.deb ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:01.5072482Z Unpacking tipa (2:1.3-21) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:01.7690356Z Setting up libjcode-pm-perl (2.06-1.1build1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:01.7711105Z Setting up libpaper1:amd64 (1.1.29build1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:01.9939365Z 
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:01.9939966Z Creating config file /etc/papersize with new version
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.0697162Z Setting up fonts-noto-mono (20201225-2) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.0716755Z Setting up fonts-gfs-porson (1.1-7) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.0772043Z Setting up fonts-texgyre-math (20180621-6) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.0791426Z Setting up libwoff1:amd64 (1.0.2-2build1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.0808983Z Setting up libmujs3:amd64 (1.3.3-3build2) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.0824271Z Setting up libio-stringy-perl (2.111-3) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.0838905Z Setting up libijs-0.35:amd64 (0.35-15.1build1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.0853301Z Setting up preview-latex-style (13.2-1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.0937465Z Setting up libgs-common (10.02.1~dfsg1-0ubuntu7.10) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.0955952Z Setting up libfontbox-java (1:1.8.16-5) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.0975180Z Setting up libxcb-shape0:amd64 (1.15-1ubuntu2) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.0990207Z Setting up libxxf86dga1:amd64 (2:1.1.5-1build1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.2274918Z Setting up libpaper-utils (1.1.29build1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.2291683Z Setting up poppler-data (0.4.12-1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.2349102Z Setting up libdigest-perl-md5-perl (1.9-5) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.2365399Z Setting up libunicode-map-perl (0.112-13build4) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.2380040Z Setting up libzzip-0-13t64:amd64 (0.13.72+dfsg.1-1.2build1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.2399567Z Setting up libjbig2dec0:amd64 (0.20-1ubuntu0.24.04.1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.2416280Z Setting up libgumbo2:amd64 (0.12.0+dfsg-2build1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.2434726Z Setting up libteckit0:amd64 (2.5.12+ds1-1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.2453114Z Setting up libapache-pom-java (29-2) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.2472653Z Setting up xfonts-encodings (1:1.0.5-0ubuntu2) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.2549697Z Setting up t1utils (1.41-4build3) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.2566196Z Setting up libtexlua53-5:amd64 (2023.20230311.66589-9build3) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.2583293Z Setting up libcrypt-rc4-perl (2.02-5) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.2602496Z Setting up libxv1:amd64 (2:1.0.11-1.1build1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.2617388Z Setting up libidn12:amd64 (1.42-1ubuntu0.1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.2631816Z Setting up libpcsclite1:amd64 (2.0.3-1build1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.2651129Z Setting up fonts-texgyre (20180621-6) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.2672542Z Setting up libkpathsea6:amd64 (2023.20230311.66589-9build3) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.2690063Z Setting up libole-storage-lite-perl (0.22-1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.2704837Z Setting up libgif7:amd64 (5.2.2-1ubuntu1.2) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.2734791Z Setting up libparse-recdescent-perl (1.967015+dfsg-4) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.2753545Z Setting up fonts-gfs-baskerville (1.1-6) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.2778643Z Setting up x11-utils (7.7+6build2) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.4722235Z Setting up fonts-lmodern (2.005-1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.4741540Z Setting up libcarp-clan-perl (6.08-2) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.4756789Z Setting up fonts-droid-fallback (1:6.0.1r16-1.1build1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.4932533Z Setting up libatk-wrapper-java (0.40.0-3build2) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.4953461Z Setting up ca-certificates-java (20240118ubuntu0.24.04.2) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.9628222Z Adding debian:ACCVRAIZ1.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.9649591Z Adding debian:AC_RAIZ_FNMT-RCM.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.9763067Z Adding debian:AC_RAIZ_FNMT-RCM_SERVIDORES_SEGUROS.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.9785401Z Adding debian:ANF_Secure_Server_Root_CA.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.9807258Z Adding debian:Actalis_Authentication_Root_CA.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.9820752Z Adding debian:Amazon_Root_CA_1.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.9839498Z Adding debian:Amazon_Root_CA_2.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.9847855Z Adding debian:Amazon_Root_CA_3.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.9857019Z Adding debian:Amazon_Root_CA_4.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.9866355Z Adding debian:Atos_TrustedRoot_Root_CA_ECC_TLS_2021.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.9886323Z Adding debian:Atos_TrustedRoot_Root_CA_RSA_TLS_2021.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.9908663Z Adding debian:Autoridad_de_Certificacion_Firmaprofesional_CIF_A62634068.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.9928128Z Adding debian:BJCA_Global_Root_CA1.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.9938326Z Adding debian:BJCA_Global_Root_CA2.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:02.9957579Z Adding debian:Buypass_Class_2_Root_CA.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0113086Z Adding debian:Buypass_Class_3_Root_CA.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0133123Z Adding debian:CA_Disig_Root_R2.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0152258Z Adding debian:CFCA_EV_ROOT.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0162987Z Adding debian:COMODO_ECC_Certification_Authority.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0182813Z Adding debian:COMODO_RSA_Certification_Authority.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0191476Z Adding debian:Certainly_Root_E1.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0210003Z Adding debian:Certainly_Root_R1.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0236855Z Adding debian:Certigna_Root_CA.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0248061Z Adding debian:Certum_EC-384_CA.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0264734Z Adding debian:Certum_Trusted_Network_CA.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0285381Z Adding debian:Certum_Trusted_Network_CA_2.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0305520Z Adding debian:Certum_Trusted_Root_CA.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0318443Z Adding debian:D-TRUST_BR_Root_CA_1_2020.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0338157Z Adding debian:D-TRUST_BR_Root_CA_2_2023.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0356053Z Adding debian:D-TRUST_EV_Root_CA_1_2020.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0371387Z Adding debian:D-TRUST_EV_Root_CA_2_2023.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0390667Z Adding debian:D-TRUST_Root_Class_3_CA_2_2009.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0407812Z Adding debian:D-TRUST_Root_Class_3_CA_2_EV_2009.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0422147Z Adding debian:DigiCert_Assured_ID_Root_G2.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0431962Z Adding debian:DigiCert_Assured_ID_Root_G3.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0446301Z Adding debian:DigiCert_Global_Root_G2.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0457008Z Adding debian:DigiCert_Global_Root_G3.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0469129Z Adding debian:DigiCert_TLS_ECC_P384_Root_G5.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0492143Z Adding debian:DigiCert_TLS_RSA4096_Root_G5.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0529147Z Adding debian:DigiCert_Trusted_Root_G4.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0535568Z Adding debian:GDCA_TrustAUTH_R5_ROOT.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0553562Z Adding debian:GTS_Root_R1.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0562242Z Adding debian:GTS_Root_R3.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0570434Z Adding debian:GTS_Root_R4.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0578187Z Adding debian:GlobalSign_ECC_Root_CA_-_R4.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0586539Z Adding debian:GlobalSign_ECC_Root_CA_-_R5.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0598182Z Adding debian:GlobalSign_Root_CA_-_R3.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0615842Z Adding debian:GlobalSign_Root_CA_-_R6.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0624088Z Adding debian:GlobalSign_Root_E46.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0640672Z Adding debian:GlobalSign_Root_R46.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0653437Z Adding debian:Go_Daddy_Root_Certificate_Authority_-_G2.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0663016Z Adding debian:HARICA_TLS_ECC_Root_CA_2021.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0686812Z Adding debian:HARICA_TLS_RSA_Root_CA_2021.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0698770Z Adding debian:Hellenic_Academic_and_Research_Institutions_ECC_RootCA_2015.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0718899Z Adding debian:Hellenic_Academic_and_Research_Institutions_RootCA_2015.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0736578Z Adding debian:HiPKI_Root_CA_-_G1.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0756253Z Adding debian:Hongkong_Post_Root_CA_3.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0773659Z Adding debian:ISRG_Root_X1.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0782040Z Adding debian:ISRG_Root_X2.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0798732Z Adding debian:IdenTrust_Commercial_Root_CA_1.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0816072Z Adding debian:IdenTrust_Public_Sector_Root_CA_1.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0835790Z Adding debian:Izenpe.com.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0850657Z Adding debian:Microsec_e-Szigno_Root_CA_2009.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0861560Z Adding debian:Microsoft_ECC_Root_Certificate_Authority_2017.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0885308Z Adding debian:Microsoft_RSA_Root_Certificate_Authority_2017.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0907723Z Adding debian:NAVER_Global_Root_Certification_Authority.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0934760Z Adding debian:NetLock_Arany_=Class_Gold=_Főtanúsítvány.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0943998Z Adding debian:OISTE_Server_Root_ECC_G1.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0961518Z Adding debian:OISTE_Server_Root_RSA_G1.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0974714Z Adding debian:OISTE_WISeKey_Global_Root_GB_CA.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.0985736Z Adding debian:OISTE_WISeKey_Global_Root_GC_CA.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1002997Z Adding debian:QuoVadis_Root_CA_1_G3.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1020230Z Adding debian:QuoVadis_Root_CA_2_G3.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1039273Z Adding debian:QuoVadis_Root_CA_3_G3.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1048381Z Adding debian:SECOM_TLS_ECC_Root_CA_2024.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1068665Z Adding debian:SECOM_TLS_RSA_Root_CA_2024.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1081062Z Adding debian:SSL.com_EV_Root_Certification_Authority_ECC.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1100620Z Adding debian:SSL.com_EV_Root_Certification_Authority_RSA_R2.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1110068Z Adding debian:SSL.com_Root_Certification_Authority_ECC.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1131849Z Adding debian:SSL.com_Root_Certification_Authority_RSA.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1141643Z Adding debian:SSL.com_TLS_ECC_Root_CA_2022.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1165959Z Adding debian:SSL.com_TLS_RSA_Root_CA_2022.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1180886Z Adding debian:SZAFIR_ROOT_CA2.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1192708Z Adding debian:Sectigo_Public_Server_Authentication_Root_E46.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1213961Z Adding debian:Sectigo_Public_Server_Authentication_Root_R46.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1236161Z Adding debian:SecureSign_Root_CA14.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1246953Z Adding debian:SecureSign_Root_CA15.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1258934Z Adding debian:Security_Communication_ECC_RootCA1.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1272899Z Adding debian:Security_Communication_RootCA2.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1289240Z Adding debian:Starfield_Root_Certificate_Authority_-_G2.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1305477Z Adding debian:Starfield_Services_Root_Certificate_Authority_-_G2.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1327917Z Adding debian:SwissSign_RSA_TLS_Root_CA_2022_-_1.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1344057Z Adding debian:T-TeleSec_GlobalRoot_Class_2.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1360209Z Adding debian:T-TeleSec_GlobalRoot_Class_3.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1378289Z Adding debian:TUBITAK_Kamu_SM_SSL_Kok_Sertifikasi_-_Surum_1.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1402568Z Adding debian:TWCA_CYBER_Root_CA.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1421530Z Adding debian:TWCA_Global_Root_CA.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1437519Z Adding debian:TWCA_Root_Certification_Authority.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1446437Z Adding debian:Telekom_Security_TLS_ECC_Root_2020.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1469492Z Adding debian:Telekom_Security_TLS_RSA_Root_2023.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1479299Z Adding debian:Telia_EC_TLS_Root_CA_v3.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1500300Z Adding debian:Telia_RSA_TLS_Root_CA_v3.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1521855Z Adding debian:Telia_Root_CA_v2.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1540097Z Adding debian:TrustAsia_Global_Root_CA_G3.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1548147Z Adding debian:TrustAsia_Global_Root_CA_G4.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1556681Z Adding debian:TrustAsia_TLS_ECC_Root_CA.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1577755Z Adding debian:TrustAsia_TLS_RSA_Root_CA.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1595704Z Adding debian:TunTrust_Root_CA.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1614975Z Adding debian:UCA_Extended_Validation_Root.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1631140Z Adding debian:UCA_Global_G2_Root.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1642525Z Adding debian:USERTrust_ECC_Certification_Authority.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1661637Z Adding debian:USERTrust_RSA_Certification_Authority.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1677772Z Adding debian:certSIGN_Root_CA_G2.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1709911Z Adding debian:e-Szigno_Root_CA_2017.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1711214Z Adding debian:e-Szigno_TLS_Root_CA_2023.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1711725Z Adding debian:emSign_ECC_Root_CA_-_C3.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1721681Z Adding debian:emSign_Root_CA_-_C1.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1732648Z Adding debian:emSign_Root_CA_-_G1.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1741902Z Adding debian:vTrus_ECC_Root_CA.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.1757583Z Adding debian:vTrus_Root_CA.pem
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.2107371Z done.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.2320684Z Setting up libdate-manip-perl (6.95-1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.2406432Z Setting up libsynctex2:amd64 (2023.20230311.66589-9build3) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.4312134Z Setting up libpotrace0:amd64 (1.16-2build1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.4635455Z Setting up libpdfbox-java (1:1.8.16-5) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.4655536Z Setting up openjdk-21-jre-headless:amd64 (21.0.13.1+2-1~24.04.1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.5544067Z Setting up libcommons-parent-java (56-1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.5558282Z Setting up libcommons-logging-java (1.3.0-1ubuntu1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.5577198Z Setting up xfonts-utils (1:7.7+6build3) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.5619039Z Setting up mupdf-tools (1.23.10+ds1-1build3) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.5636629Z Setting up libspreadsheet-writeexcel-perl (2.40-4) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.5652667Z Setting up libatk-wrapper-java-jni:amd64 (0.40.0-3build2) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.5896692Z Setting up libbit-vector-perl:amd64 (7.4-3build1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.5915683Z Setting up libptexenc1:amd64 (2023.20230311.66589-9build3) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.6751444Z Setting up libspreadsheet-parseexcel-perl (0.6600-1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.6774009Z Setting up texlive-binaries (2023.20230311.66589-9build3) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.6828865Z update-alternatives: using /usr/bin/xdvi-xaw to provide /usr/bin/xdvi.bin (xdvi.bin) in auto mode
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.6866489Z update-alternatives: using /usr/bin/bibtex.original to provide /usr/bin/bibtex (bibtex) in auto mode
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.6902374Z Setting up lmodern (2.005-1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:03.8287424Z Setting up texlive-base (2023.20240207-1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:04.6592122Z tl-paper: setting paper size for dvips to a4: /var/lib/texmf/dvips/config/config-paper.ps
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:04.8297345Z tl-paper: setting paper size for dvipdfmx to a4: /var/lib/texmf/dvipdfmx/dvipdfmx-paper.cfg
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:04.9975524Z tl-paper: setting paper size for xdvi to a4: /var/lib/texmf/xdvi/XDvi-paper
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:05.1650583Z tl-paper: setting paper size for pdftex to a4: /var/lib/texmf/tex/generic/tex-ini-files/pdftexconfig.tex
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:05.6992861Z Setting up tex-gyre (20180621-6) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:05.8357128Z Setting up libdate-calc-perl (6.4-2) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:05.8372959Z Setting up libdate-calc-xs-perl:amd64 (6.4-2build4) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:05.8388047Z Setting up texlive-plain-generic (2023.20240207-1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:05.8420395Z Setting up texlive-lang-greek (2023.20240207-1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:05.8483095Z Setting up fonts-urw-base35 (20200910-8) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:06.1709368Z Setting up texlive-latex-base (2023.20240207-1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:06.1761836Z Setting up texlive-latex-recommended (2023.20240207-1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:06.1790518Z Setting up texlive-pictures (2023.20240207-1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:06.1832357Z Setting up texlive-fonts-recommended (2023.20240207-1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:06.1880776Z Setting up tipa (2:1.3-21) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:06.1950457Z Setting up libgs10-common (10.02.1~dfsg1-0ubuntu7.10) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:06.1963452Z Setting up texlive-science (2023.20240207-1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:06.2015121Z Setting up texlive-latex-extra (2023.20240207-1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:06.2069513Z Setting up libgs10:amd64 (10.02.1~dfsg1-0ubuntu7.10) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:06.2083365Z Setting up dvisvgm (3.2.1+ds-1build1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:06.2153287Z Processing triggers for install-info (7.1-3build2) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:06.4505039Z Processing triggers for fontconfig (2.15.0-1.1ubuntu2) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:06.8064460Z Processing triggers for hicolor-icon-theme (0.17-2) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:07.2938092Z Processing triggers for libc-bin (2.39-0ubuntu8.12) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:07.5007935Z Processing triggers for man-db (2.12.0-4build2) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:07.5026633Z Not building database; man-db/auto-update is not 'true'.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:07.5035038Z Processing triggers for tex-common (6.18) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:07.6716823Z Running mktexlsr. This may take some time... done.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:08.1572902Z Running updmap-sys. This may take some time... done.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:08.1788110Z Running mktexlsr /var/lib/texmf ... done.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:08.2444751Z Building format(s) --all.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:42.7351952Z 	This may take some time... done.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:42.7464545Z Processing triggers for ca-certificates-java (20240118ubuntu0.24.04.2) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:42.7789625Z done.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:42.7813398Z Setting up default-jre-headless (2:1.21-75+exp1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:42.7846705Z Setting up openjdk-21-jre:amd64 (21.0.13.1+2-1~24.04.1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:42.7897588Z Setting up default-jre (2:1.21-75+exp1) ...
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:43.5815314Z 
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:43.5815808Z Running kernel seems to be up-to-date.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:43.5816093Z 
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:43.5816216Z No services need to be restarted.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:43.5816424Z 
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:43.5816552Z No containers need to be restarted.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:43.5817377Z 
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:43.5817663Z No user sessions are running outdated binaries.
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:43.5817914Z 
+lambda	Run sudo apt-get update && sudo apt-get install -y texlive-latex-extra texlive-science	2026-12-05T17:28:43.5818160Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+lambda	Written proof and submission archive	﻿2026-12-05T17:28:44.6706294Z ##[group]Run pdflatex -halt-on-error -interaction=nonstopmode assign2.tex
+lambda	Written proof and submission archive	2026-12-05T17:28:44.6706759Z ^[[36;1mpdflatex -halt-on-error -interaction=nonstopmode assign2.tex^[[0m
+lambda	Written proof and submission archive	2026-12-05T17:28:44.6707092Z ^[[36;1mcp assign2.pdf assign2.log ../../results/assign2/^[[0m
+lambda	Written proof and submission archive	2026-12-05T17:28:44.6707342Z ^[[36;1mcd ../program^[[0m
+lambda	Written proof and submission archive	2026-12-05T17:28:44.6707559Z ^[[36;1mbash make_submission.sh^[[0m
+lambda	Written proof and submission archive	2026-12-05T17:28:44.6707777Z ^[[36;1mcp assign2.zip ../../results/assign2/^[[0m
+lambda	Written proof and submission archive	2026-12-05T17:28:44.6748328Z shell: /usr/bin/bash -e {0}
+lambda	Written proof and submission archive	2026-12-05T17:28:44.6749178Z ##[endgroup]
+lambda	Written proof and submission archive	2026-12-05T17:28:44.6897569Z This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex)
+lambda	Written proof and submission archive	2026-12-05T17:28:44.6898125Z  restricted \write18 enabled.
+lambda	Written proof and submission archive	2026-12-05T17:28:44.7566475Z entering extended mode
+lambda	Written proof and submission archive	2026-12-05T17:28:44.7578099Z (./assign2.tex
+lambda	Written proof and submission archive	2026-12-05T17:28:44.7578408Z LaTeX2e <2023-11-01> patch level 1
+lambda	Written proof and submission archive	2026-12-05T17:28:44.7578841Z L3 programming layer <2024-01-22>
+lambda	Written proof and submission archive	2026-12-05T17:28:44.7584930Z (/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
+lambda	Written proof and submission archive	2026-12-05T17:28:44.7585538Z Document Class: article 2023/05/17 v1.4n Standard LaTeX document class
+lambda	Written proof and submission archive	2026-12-05T17:28:44.7613874Z (/usr/share/texlive/texmf-dist/tex/latex/base/size11.clo))
+lambda	Written proof and submission archive	2026-12-05T17:28:44.7622581Z (/usr/share/texlive/texmf-dist/tex/latex/geometry/geometry.sty
+lambda	Written proof and submission archive	2026-12-05T17:28:44.7635341Z (/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty)
+lambda	Written proof and submission archive	2026-12-05T17:28:44.7643786Z (/usr/share/texlive/texmf-dist/tex/generic/iftex/ifvtex.sty
+lambda	Written proof and submission archive	2026-12-05T17:28:44.7742951Z (/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty)))
+lambda	Written proof and submission archive	2026-12-05T17:28:44.7755482Z (/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+lambda	Written proof and submission archive	2026-12-05T17:28:44.7755962Z For additional information on amsmath, use the `?' option.
+lambda	Written proof and submission archive	2026-12-05T17:28:44.7764124Z (/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+lambda	Written proof and submission archive	2026-12-05T17:28:44.7778434Z (/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty))
+lambda	Written proof and submission archive	2026-12-05T17:28:44.7791668Z (/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+lambda	Written proof and submission archive	2026-12-05T17:28:44.7840766Z (/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty))
+lambda	Written proof and submission archive	2026-12-05T17:28:44.7850110Z (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amssymb.sty
+lambda	Written proof and submission archive	2026-12-05T17:28:44.7884088Z (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+lambda	Written proof and submission archive	2026-12-05T17:28:44.7899848Z (/usr/share/texlive/texmf-dist/tex/latex/amscls/amsthm.sty)
+lambda	Written proof and submission archive	2026-12-05T17:28:44.7919390Z (/usr/share/texlive/texmf-dist/tex/latex/mathpartir/mathpartir.sty)
+lambda	Written proof and submission archive	2026-12-05T17:28:44.7935776Z (/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
+lambda	Written proof and submission archive	2026-12-05T17:28:44.7953579Z (/usr/share/texlive/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)
+lambda	Written proof and submission archive	2026-12-05T17:28:44.7969633Z (/usr/share/texlive/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+lambda	Written proof and submission archive	2026-12-05T17:28:44.7980197Z (/usr/share/texlive/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+lambda	Written proof and submission archive	2026-12-05T17:28:44.7996946Z (/usr/share/texlive/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+lambda	Written proof and submission archive	2026-12-05T17:28:44.8008605Z (/usr/share/texlive/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+lambda	Written proof and submission archive	2026-12-05T17:28:44.8032799Z (/usr/share/texlive/texmf-dist/tex/generic/infwarerr/infwarerr.sty)))
+lambda	Written proof and submission archive	2026-12-05T17:28:44.8064571Z (/usr/share/texlive/texmf-dist/tex/latex/hycolor/hycolor.sty)
+lambda	Written proof and submission archive	2026-12-05T17:28:44.8077536Z (/usr/share/texlive/texmf-dist/tex/latex/auxhook/auxhook.sty)
+lambda	Written proof and submission archive	2026-12-05T17:28:44.8087223Z (/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
+lambda	Written proof and submission archive	2026-12-05T17:28:44.8108091Z (/usr/share/texlive/texmf-dist/tex/latex/refcount/refcount.sty)
+lambda	Written proof and submission archive	2026-12-05T17:28:44.8118802Z (/usr/share/texlive/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+lambda	Written proof and submission archive	2026-12-05T17:28:44.8189032Z (/usr/share/texlive/texmf-dist/tex/latex/kvoptions/kvoptions.sty)))
+lambda	Written proof and submission archive	2026-12-05T17:28:44.8219816Z (/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+lambda	Written proof and submission archive	2026-12-05T17:28:44.8245232Z (/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def)
+lambda	Written proof and submission archive	2026-12-05T17:28:44.8267848Z (/usr/share/texlive/texmf-dist/tex/generic/intcalc/intcalc.sty)
+lambda	Written proof and submission archive	2026-12-05T17:28:44.8381357Z (/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def)
+lambda	Written proof and submission archive	2026-12-05T17:28:44.8401316Z (/usr/share/texlive/texmf-dist/tex/latex/url/url.sty)
+lambda	Written proof and submission archive	2026-12-05T17:28:44.8417305Z (/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
+lambda	Written proof and submission archive	2026-12-05T17:28:44.8457628Z (/usr/share/texlive/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty))
+lambda	Written proof and submission archive	2026-12-05T17:28:44.8512240Z (/usr/share/texlive/texmf-dist/tex/latex/base/atbegshi-ltx.sty))
+lambda	Written proof and submission archive	2026-12-05T17:28:44.8526297Z (/usr/share/texlive/texmf-dist/tex/latex/hyperref/hpdftex.def
+lambda	Written proof and submission archive	2026-12-05T17:28:44.8553029Z (/usr/share/texlive/texmf-dist/tex/latex/base/atveryend-ltx.sty)
+lambda	Written proof and submission archive	2026-12-05T17:28:44.8585952Z (/usr/share/texlive/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+lambda	Written proof and submission archive	2026-12-05T17:28:44.8660237Z (/usr/share/texlive/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+lambda	Written proof and submission archive	2026-12-05T17:28:44.8737693Z (/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
+lambda	Written proof and submission archive	2026-12-05T17:28:44.8738287Z No file assign2.aux.
+lambda	Written proof and submission archive	2026-12-05T17:28:44.8738782Z *geometry* driver: auto-detecting
+lambda	Written proof and submission archive	2026-12-05T17:28:44.8739199Z *geometry* detected driver: pdftex
+lambda	Written proof and submission archive	2026-12-05T17:28:44.8744356Z (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd)
+lambda	Written proof and submission archive	2026-12-05T17:28:44.8791774Z (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd) [1{/var/lib/texmf/fo
+lambda	Written proof and submission archive	2026-12-05T17:28:44.8906735Z 
+lambda	Written proof and submission archive	2026-12-05T17:28:44.8907279Z kpathsea: Running mktexpk --mfmode / --bdpi 600 --mag 1+0/600 --dpi 600 tcrm1095
+lambda	Written proof and submission archive	2026-12-05T17:28:45.0805157Z mktexpk: Running mf-nowin -progname=mf \mode:=ljfour; mag:=1+0/600; nonstopmode; input tcrm1095
+lambda	Written proof and submission archive	2026-12-05T17:28:45.0886123Z This is METAFONT, Version 2.71828182 (TeX Live 2023/Debian) (preloaded base=mf)
+lambda	Written proof and submission archive	2026-12-05T17:28:45.0892760Z 
+lambda	Written proof and submission archive	2026-12-05T17:28:45.0893520Z (/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/tcrm1095.mf
+lambda	Written proof and submission archive	2026-12-05T17:28:45.0901641Z (/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exbase.mf)
+lambda	Written proof and submission archive	2026-12-05T17:28:45.0933587Z (/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/tcrm.mf
+lambda	Written proof and submission archive	2026-12-05T17:28:45.0934052Z (/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/txsymb.mf
+lambda	Written proof and submission archive	2026-12-05T17:28:45.0937864Z  Ok (/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exaccess.mf
+lambda	Written proof and submission archive	2026-12-05T17:28:45.0938973Z  Ok) (/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/txpseudo.mf
+lambda	Written proof and submission archive	2026-12-05T17:28:45.0946369Z  Ok) (/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/txaccent.mf
+lambda	Written proof and submission archive	2026-12-05T17:28:45.0968312Z  Ok [0] [1] [2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12] [27] [29])
+lambda	Written proof and submission archive	2026-12-05T17:28:45.0969522Z (/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/txgen.mf
+lambda	Written proof and submission archive	2026-12-05T17:28:45.0977150Z  Ok [100] [109] [98] [99] [108])
+lambda	Written proof and submission archive	2026-12-05T17:28:45.0978127Z (/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/txsymbol.mf
+lambda	Written proof and submission archive	2026-12-05T17:28:45.0991291Z  Ok [13] [18] [21] [22] [23] [24] [25] [26] [28] [31] [32] [36] [39] [44]
+lambda	Written proof and submission archive	2026-12-05T17:28:45.1003207Z [45] [46] [42] [47] [60] [61] [62] [77] [79] [87] [110] [91] [93] [94] [95]
+lambda	Written proof and submission archive	2026-12-05T17:28:45.1019836Z [96] [126] [127] [128] [129] [130] [131] [132] [133] [134] [135] [136] [137]
+lambda	Written proof and submission archive	2026-12-05T17:28:45.1055271Z [138] [139] [140] [141] [142] [143] [144] [145] [146] [147] [148] [149]
+lambda	Written proof and submission archive	2026-12-05T17:28:45.1077721Z [150] [151] [152] [153] [154] [155] [156] [157] [158] [159] [160] [161]
+lambda	Written proof and submission archive	2026-12-05T17:28:45.1100014Z [162] [163] [164] [165] [166] [167] [168] [169] [171] [172] [173] [174]
+lambda	Written proof and submission archive	2026-12-05T17:28:45.1113915Z [175] [177] [176] [180] [181] [182] [183] [184] [187] [191] [214] [246])
+lambda	Written proof and submission archive	2026-12-05T17:28:45.1115454Z (/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/txromod.mf
+lambda	Written proof and submission archive	2026-12-05T17:28:45.1134876Z  Ok [48] [49] [50] [51] [52] [53] [54] [55] [56] [57])
+lambda	Written proof and submission archive	2026-12-05T17:28:45.1137000Z (/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/txrsuper.mf
+lambda	Written proof and submission archive	2026-12-05T17:28:45.1147214Z  Ok [185] [178] [179] [170] [186])
+lambda	Written proof and submission archive	2026-12-05T17:28:45.1151971Z (/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/txrfract.mf
+lambda	Written proof and submission archive	2026-12-05T17:28:45.1161801Z  Ok [188] [189] [190]) ) ) )
+lambda	Written proof and submission archive	2026-12-05T17:28:45.1162224Z (some charht values had to be adjusted by as much as 0.06952pt)
+lambda	Written proof and submission archive	2026-12-05T17:28:45.1162678Z Font metrics written on tcrm1095.tfm.
+lambda	Written proof and submission archive	2026-12-05T17:28:45.1163347Z Output written on tcrm1095.600gf (128 characters, 25592 bytes).
+lambda	Written proof and submission archive	2026-12-05T17:28:45.1163779Z Transcript written on tcrm1095.log.
+lambda	Written proof and submission archive	2026-12-05T17:28:45.1430580Z mktexpk: /home/runner/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/tcrm1095.600pk: successfully generated.
+lambda	Written proof and submission archive	2026-12-05T17:28:45.1448922Z nts/map/pdftex/updmap/pdftex.map}] [2] [3] (./assign2.aux)
+lambda	Written proof and submission archive	2026-12-05T17:28:45.1449270Z 
+lambda	Written proof and submission archive	2026-12-05T17:28:45.1449478Z Package rerunfilecheck Warning: File `assign2.out' has changed.
+lambda	Written proof and submission archive	2026-12-05T17:28:45.1449961Z (rerunfilecheck)                Rerun to get outlines right
+lambda	Written proof and submission archive	2026-12-05T17:28:45.1450450Z (rerunfilecheck)                or use package `bookmark'.
+lambda	Written proof and submission archive	2026-12-05T17:28:45.1450764Z 
+lambda	Written proof and submission archive	2026-12-05T17:28:45.1451057Z  ) </home/runner/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/tcrm1095.60
+lambda	Written proof and submission archive	2026-12-05T17:28:45.1463593Z 0pk></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></
+lambda	Written proof and submission archive	2026-12-05T17:28:45.1470472Z usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmcsc10.pfb></usr/s
+lambda	Written proof and submission archive	2026-12-05T17:28:45.1477682Z hare/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/share/t
+lambda	Written proof and submission archive	2026-12-05T17:28:45.1483990Z exlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></usr/share/texlive/
+lambda	Written proof and submission archive	2026-12-05T17:28:45.1494846Z texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/share/texlive/texmf-d
+lambda	Written proof and submission archive	2026-12-05T17:28:45.1502149Z ist/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/share/texlive/texmf-dist/fon
+lambda	Written proof and submission archive	2026-12-05T17:28:45.1509467Z ts/type1/public/amsfonts/cm/cmr17.pfb></usr/share/texlive/texmf-dist/fonts/type
+lambda	Written proof and submission archive	2026-12-05T17:28:45.1515494Z 1/public/amsfonts/cm/cmr8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public
+lambda	Written proof and submission archive	2026-12-05T17:28:45.1521876Z /amsfonts/cm/cmss10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfo
+lambda	Written proof and submission archive	2026-12-05T17:28:45.1528321Z nts/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm
+lambda	Written proof and submission archive	2026-12-05T17:28:45.1534611Z /cmsy8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10
+lambda	Written proof and submission archive	2026-12-05T17:28:45.1541701Z .pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.
+lambda	Written proof and submission archive	2026-12-05T17:28:45.1580423Z pfb>
+lambda	Written proof and submission archive	2026-12-05T17:28:45.1580756Z Output written on assign2.pdf (3 pages, 151635 bytes).
+lambda	Written proof and submission archive	2026-12-05T17:28:45.1581173Z Transcript written on assign2.log.
+lambda	Written proof and submission archive	2026-12-05T17:28:45.1812372Z   adding: even.lam (deflated 65%)
+lambda	Written proof and submission archive	2026-12-05T17:28:45.1812790Z   adding: mult.lam (deflated 68%)
+lambda	Written proof and submission archive	2026-12-05T17:28:45.1813107Z   adding: sum.lam (deflated 64%)
+lambda	Run actions/upload-artifact@v4	﻿2026-12-05T17:28:45.1880380Z ##[group]Run actions/upload-artifact@v4
+lambda	Run actions/upload-artifact@v4	2026-12-05T17:28:45.1880615Z with:
+lambda	Run actions/upload-artifact@v4	2026-12-05T17:28:45.1880775Z   name: assign2-results
+lambda	Run actions/upload-artifact@v4	2026-12-05T17:28:45.1880959Z   path: results/assign2/
+lambda	Run actions/upload-artifact@v4	2026-12-05T17:28:45.1881148Z   if-no-files-found: warn
+lambda	Run actions/upload-artifact@v4	2026-12-05T17:28:45.1881335Z   compression-level: 6
+lambda	Run actions/upload-artifact@v4	2026-12-05T17:28:45.1881509Z   overwrite: false
+lambda	Run actions/upload-artifact@v4	2026-12-05T17:28:45.1881685Z   include-hidden-files: false
+lambda	Run actions/upload-artifact@v4	2026-12-05T17:28:45.1881885Z ##[endgroup]
+lambda	Run actions/upload-artifact@v4	2026-12-05T17:28:45.3285218Z (node:4809) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+lambda	Run actions/upload-artifact@v4	2026-12-05T17:28:45.3285849Z (Use `node --trace-deprecation ...` to show where the warning was created)
+lambda	Run actions/upload-artifact@v4	2026-12-05T17:28:45.3419317Z With the provided path, there will be 13 files uploaded
+lambda	Run actions/upload-artifact@v4	2026-12-05T17:28:45.3440852Z Artifact name is valid!
+lambda	Run actions/upload-artifact@v4	2026-12-05T17:28:45.3441114Z Root directory input is valid!
+lambda	Run actions/upload-artifact@v4	2026-12-05T17:28:45.6913169Z Beginning upload of artifact content to blob storage
+lambda	Run actions/upload-artifact@v4	2026-12-05T17:28:45.7379964Z (node:4809) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+lambda	Run actions/upload-artifact@v4	2026-12-05T17:28:46.0702787Z Uploaded bytes 156713
+lambda	Run actions/upload-artifact@v4	2026-12-05T17:28:46.1279805Z Finished uploading artifact content to blob storage!
+lambda	Run actions/upload-artifact@v4	2026-12-05T17:28:46.1280426Z SHA256 digest of uploaded artifact zip is 905b06dd1e02eb8a2bdf6f23b7a0a74cc51d00186a23006503c3dac5722a6abd
+lambda	Run actions/upload-artifact@v4	2026-12-05T17:28:46.1281840Z Finalizing artifact upload
+lambda	Run actions/upload-artifact@v4	2026-12-05T17:28:46.5001304Z Artifact assign2-results.zip successfully finalized. Artifact ID 15944387990
+lambda	Run actions/upload-artifact@v4	2026-12-05T17:28:46.5001966Z Artifact assign2-results has been successfully uploaded! Final size is 156713 bytes. Artifact ID is 15944387990
+lambda	Run actions/upload-artifact@v4	2026-12-05T17:28:46.5006826Z Artifact download URL: https://github.com/edidada/cs242-f19-assignments/actions/runs/47547900579/artifacts/15944387990
+lambda	Post Run actions/checkout@v4	﻿2026-12-05T17:28:46.5214664Z Post job cleanup.
+lambda	Post Run actions/checkout@v4	2026-12-05T17:28:46.5909168Z [command]/usr/bin/git version
+lambda	Post Run actions/checkout@v4	2026-12-05T17:28:46.5945251Z git version 2.56.1
+lambda	Post Run actions/checkout@v4	2026-12-05T17:28:46.5976078Z Temporarily overriding HOME='/home/runner/work/_temp/735ab6c7-f06d-4b05-924d-cef680868a7c' before making global git config changes
+lambda	Post Run actions/checkout@v4	2026-12-05T17:28:46.5977155Z Adding repository directory to the temporary git global config as a safe directory
+lambda	Post Run actions/checkout@v4	2026-12-05T17:28:46.5978832Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/cs242-f19-assignments/cs242-f19-assignments
+lambda	Post Run actions/checkout@v4	2026-12-05T17:28:46.6078026Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+lambda	Post Run actions/checkout@v4	2026-12-05T17:28:46.6098126Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+lambda	Post Run actions/checkout@v4	2026-12-05T17:28:46.6304550Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+lambda	Post Run actions/checkout@v4	2026-12-05T17:28:46.6330630Z http.https://github.com/.extraheader
+lambda	Post Run actions/checkout@v4	2026-12-05T17:28:46.6348608Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+lambda	Post Run actions/checkout@v4	2026-12-05T17:28:46.6378233Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+lambda	Post Run actions/checkout@v4	2026-12-05T17:28:46.6632047Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+lambda	Post Run actions/checkout@v4	2026-12-05T17:28:46.6667810Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+lambda	Complete job	﻿2026-12-05T17:28:46.7032413Z Cleaning up orphan processes
+lambda	Complete job	2026-12-05T17:28:46.7354962Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

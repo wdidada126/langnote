@@ -1,0 +1,20 @@
+error[E0596]: cannot borrow `vec` as mutable, as it is not declared as mutable
+  --> /home/runner/work/cs242-f19-assignments/cs242-f19-assignments/validation/lab2/rustlings-original/move_semantics3.rs:19:13
+   |
+19 | fn fill_vec(vec: Vec<i32>) -> Vec<i32> {
+   |             ^^^ not mutable
+20 |     vec.push(22);
+   |     --- cannot borrow as mutable
+21 |     vec.push(44);
+   |     --- cannot borrow as mutable
+22 |     vec.push(66);
+   |     --- cannot borrow as mutable
+   |
+help: consider changing this to be mutable
+   |
+19 | fn fill_vec(mut vec: Vec<i32>) -> Vec<i32> {
+   |             +++
+
+error: aborting due to 1 previous error
+
+For more information about this error, try `rustc --explain E0596`.
