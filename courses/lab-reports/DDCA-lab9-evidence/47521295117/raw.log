@@ -1,0 +1,398 @@
+hdl	UNKNOWN STEP	﻿2026-12-05T12:45:00.6174667Z Current runner version: '2.338.2'
+hdl	UNKNOWN STEP	2026-12-05T12:45:00.6201042Z ##[group]Runner Image Provisioner
+hdl	UNKNOWN STEP	2026-12-05T12:45:00.6201972Z Hosted Compute Agent
+hdl	UNKNOWN STEP	2026-12-05T12:45:00.6202627Z Version: 20261111.635
+hdl	UNKNOWN STEP	2026-12-05T12:45:00.6203316Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+hdl	UNKNOWN STEP	2026-12-05T12:45:00.6204073Z Build Date: 2026-11-11T01:49:01Z
+hdl	UNKNOWN STEP	2026-12-05T12:45:00.6204777Z Worker ID: {576ece0d-c717-4f6b-b0d0-4bb75be4045f}
+hdl	UNKNOWN STEP	2026-12-05T12:45:00.6205495Z Region: us-east-1
+hdl	UNKNOWN STEP	2026-12-05T12:45:00.6206104Z Cloud: AWS
+hdl	UNKNOWN STEP	2026-12-05T12:45:00.6206629Z ##[endgroup]
+hdl	UNKNOWN STEP	2026-12-05T12:45:00.6208154Z ##[group]Operating System
+hdl	UNKNOWN STEP	2026-12-05T12:45:00.6208769Z Ubuntu
+hdl	UNKNOWN STEP	2026-12-05T12:45:00.6209292Z 26.04.1
+hdl	UNKNOWN STEP	2026-12-05T12:45:00.6209841Z LTS
+hdl	UNKNOWN STEP	2026-12-05T12:45:00.6210640Z ##[endgroup]
+hdl	UNKNOWN STEP	2026-12-05T12:45:00.6211233Z ##[group]Runner Image
+hdl	UNKNOWN STEP	2026-12-05T12:45:00.6212098Z Image: ubuntu-26.04
+hdl	UNKNOWN STEP	2026-12-05T12:45:00.6212668Z Version: 20261129.15.1
+hdl	UNKNOWN STEP	2026-12-05T12:45:00.6214017Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+hdl	UNKNOWN STEP	2026-12-05T12:45:00.6215562Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+hdl	UNKNOWN STEP	2026-12-05T12:45:00.6216552Z ##[endgroup]
+hdl	UNKNOWN STEP	2026-12-05T12:45:00.6217923Z ##[group]GITHUB_TOKEN Permissions
+hdl	UNKNOWN STEP	2026-12-05T12:45:00.6220613Z Contents: read
+hdl	UNKNOWN STEP	2026-12-05T12:45:00.6221260Z Metadata: read
+hdl	UNKNOWN STEP	2026-12-05T12:45:00.6221826Z ##[endgroup]
+hdl	UNKNOWN STEP	2026-12-05T12:45:00.6224355Z Secret source: Actions
+hdl	UNKNOWN STEP	2026-12-05T12:45:00.6225309Z Cache mode: write
+hdl	UNKNOWN STEP	2026-12-05T12:45:00.6226212Z Prepare workflow directory
+hdl	UNKNOWN STEP	2026-12-05T12:45:00.6566567Z Prepare all required actions
+hdl	UNKNOWN STEP	2026-12-05T12:45:00.6637618Z Getting action download info
+hdl	UNKNOWN STEP	2026-12-05T12:45:00.8126001Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+hdl	UNKNOWN STEP	2026-12-05T12:45:02.6148582Z Download action repository 'actions/setup-java@v5' (SHA:b6effb05e454b25005698d916606bdc6ffcbf961)
+hdl	UNKNOWN STEP	2026-12-05T12:45:02.7773992Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+hdl	UNKNOWN STEP	2026-12-05T12:45:03.1042625Z Complete job name: hdl
+hdl	UNKNOWN STEP	2026-12-05T12:45:03.1804424Z ##[group]Run actions/checkout@v4
+hdl	UNKNOWN STEP	2026-12-05T12:45:03.1805627Z with:
+hdl	UNKNOWN STEP	2026-12-05T12:45:03.1806427Z   repository: edidada/eth-ddca-s26
+hdl	UNKNOWN STEP	2026-12-05T12:45:03.1813534Z   token: ***
+hdl	UNKNOWN STEP	2026-12-05T12:45:03.1814352Z   ssh-strict: true
+hdl	UNKNOWN STEP	2026-12-05T12:45:03.1815120Z   ssh-user: git
+hdl	UNKNOWN STEP	2026-12-05T12:45:03.1815924Z   persist-credentials: true
+hdl	UNKNOWN STEP	2026-12-05T12:45:03.1816774Z   clean: true
+hdl	UNKNOWN STEP	2026-12-05T12:45:03.1817585Z   sparse-checkout-cone-mode: true
+hdl	UNKNOWN STEP	2026-12-05T12:45:03.1818592Z   fetch-depth: 1
+hdl	UNKNOWN STEP	2026-12-05T12:45:03.1819347Z   fetch-tags: false
+hdl	UNKNOWN STEP	2026-12-05T12:45:03.1820131Z   show-progress: true
+hdl	UNKNOWN STEP	2026-12-05T12:45:03.1821186Z   lfs: false
+hdl	UNKNOWN STEP	2026-12-05T12:45:03.1821950Z   submodules: false
+hdl	UNKNOWN STEP	2026-12-05T12:45:03.1822765Z   set-safe-directory: true
+hdl	UNKNOWN STEP	2026-12-05T12:45:03.1823761Z   allow-unsafe-pr-checkout: false
+hdl	UNKNOWN STEP	2026-12-05T12:45:03.1825027Z ##[endgroup]
+hdl	UNKNOWN STEP	2026-12-05T12:45:05.4102712Z Syncing repository: edidada/eth-ddca-s26
+hdl	UNKNOWN STEP	2026-12-05T12:45:05.4104396Z ##[group]Getting Git version info
+hdl	UNKNOWN STEP	2026-12-05T12:45:05.4105068Z Working directory is '/home/runner/work/eth-ddca-s26/eth-ddca-s26'
+hdl	UNKNOWN STEP	2026-12-05T12:45:05.4105875Z [command]/usr/bin/git version
+hdl	UNKNOWN STEP	2026-12-05T12:45:05.4127568Z git version 2.56.1
+hdl	UNKNOWN STEP	2026-12-05T12:45:05.4140997Z ##[endgroup]
+hdl	UNKNOWN STEP	2026-12-05T12:45:05.4151759Z Temporarily overriding HOME='/home/runner/work/_temp/ef69baa2-9862-4512-ad03-ffe89d81554b' before making global git config changes
+hdl	UNKNOWN STEP	2026-12-05T12:45:05.4155889Z Adding repository directory to the temporary git global config as a safe directory
+hdl	UNKNOWN STEP	2026-12-05T12:45:05.4156754Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/eth-ddca-s26/eth-ddca-s26
+hdl	UNKNOWN STEP	2026-12-05T12:45:05.4586786Z Deleting the contents of '/home/runner/work/eth-ddca-s26/eth-ddca-s26'
+hdl	UNKNOWN STEP	2026-12-05T12:45:05.4593577Z ##[group]Initializing the repository
+hdl	UNKNOWN STEP	2026-12-05T12:45:05.4597999Z [command]/usr/bin/git init /home/runner/work/eth-ddca-s26/eth-ddca-s26
+hdl	UNKNOWN STEP	2026-12-05T12:45:05.5435122Z hint: Using 'master' as the name for the initial branch. This default branch name
+hdl	UNKNOWN STEP	2026-12-05T12:45:05.5436572Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+hdl	UNKNOWN STEP	2026-12-05T12:45:05.5437096Z hint: to use in all of your new repositories, which will suppress this warning,
+hdl	UNKNOWN STEP	2026-12-05T12:45:05.5437551Z hint: call:
+hdl	UNKNOWN STEP	2026-12-05T12:45:05.5437871Z hint:
+hdl	UNKNOWN STEP	2026-12-05T12:45:05.5438261Z hint: 	git config --global init.defaultBranch <name>
+hdl	UNKNOWN STEP	2026-12-05T12:45:05.5438588Z hint:
+hdl	UNKNOWN STEP	2026-12-05T12:45:05.5438937Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hdl	UNKNOWN STEP	2026-12-05T12:45:05.5439404Z hint: 'development'. The just-created branch can be renamed via this command:
+hdl	UNKNOWN STEP	2026-12-05T12:45:05.5439801Z hint:
+hdl	UNKNOWN STEP	2026-12-05T12:45:05.5440082Z hint: 	git branch -m <name>
+hdl	UNKNOWN STEP	2026-12-05T12:45:05.5440576Z hint:
+hdl	UNKNOWN STEP	2026-12-05T12:45:05.5441067Z hint: Disable this message with "git config set advice.defaultBranchName false"
+hdl	UNKNOWN STEP	2026-12-05T12:45:05.5455956Z Initialized empty Git repository in /home/runner/work/eth-ddca-s26/eth-ddca-s26/.git/
+hdl	UNKNOWN STEP	2026-12-05T12:45:05.5466076Z [command]/usr/bin/git remote add origin https://github.com/edidada/eth-ddca-s26
+hdl	UNKNOWN STEP	2026-12-05T12:45:05.5527869Z ##[endgroup]
+hdl	UNKNOWN STEP	2026-12-05T12:45:05.5528607Z ##[group]Disabling automatic garbage collection
+hdl	UNKNOWN STEP	2026-12-05T12:45:05.5530973Z [command]/usr/bin/git config --local gc.auto 0
+hdl	UNKNOWN STEP	2026-12-05T12:45:05.5555341Z ##[endgroup]
+hdl	UNKNOWN STEP	2026-12-05T12:45:05.5555969Z ##[group]Setting up auth
+hdl	UNKNOWN STEP	2026-12-05T12:45:05.5561489Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+hdl	UNKNOWN STEP	2026-12-05T12:45:05.5585815Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+hdl	UNKNOWN STEP	2026-12-05T12:45:05.9472221Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+hdl	UNKNOWN STEP	2026-12-05T12:45:05.9493871Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+hdl	UNKNOWN STEP	2026-12-05T12:45:05.9687217Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+hdl	UNKNOWN STEP	2026-12-05T12:45:05.9698785Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+hdl	UNKNOWN STEP	2026-12-05T12:45:05.9874090Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+hdl	UNKNOWN STEP	2026-12-05T12:45:05.9899490Z ##[endgroup]
+hdl	UNKNOWN STEP	2026-12-05T12:45:05.9900075Z ##[group]Fetching the repository
+hdl	UNKNOWN STEP	2026-12-05T12:45:05.9905880Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +8cc520f22102de5520829de182c399a9df29ee63:refs/remotes/origin/edidada/lab9-performance
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.3585731Z From https://github.com/edidada/eth-ddca-s26
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.3586720Z  * [new ref]         8cc520f22102de5520829de182c399a9df29ee63 -> origin/edidada/lab9-performance
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.3589491Z ##[endgroup]
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.3590025Z ##[group]Determining the checkout info
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.3591692Z ##[endgroup]
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.3595836Z [command]/usr/bin/git sparse-checkout disable
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.3650492Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.3672180Z ##[group]Checking out the ref
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.3675781Z [command]/usr/bin/git checkout --progress --force -B edidada/lab9-performance refs/remotes/origin/edidada/lab9-performance
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.3904152Z Switched to a new branch 'edidada/lab9-performance'
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.3912534Z branch 'edidada/lab9-performance' set up to track 'origin/edidada/lab9-performance'.
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.3916157Z ##[endgroup]
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.3960989Z [command]/usr/bin/git log -1 --format=%H
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.3978918Z 8cc520f22102de5520829de182c399a9df29ee63
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.4214659Z ##[group]Run actions/setup-java@v5
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.4214948Z with:
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.4215183Z   distribution: temurin
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.4215547Z   java-version: 17
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.4215793Z   java-package: jdk
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.4216034Z   check-latest: false
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.4216289Z   set-default: true
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.4216538Z   verify-signature: false
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.4216820Z   server-id: github
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.4217065Z   server-username: GITHUB_ACTOR
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.4217380Z   server-password: GITHUB_TOKEN
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.4217632Z   overwrite-settings: true
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.4217861Z   job-status: success
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.4219826Z   token: ***
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.4220060Z   show-download-progress: false
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.4220552Z ##[endgroup]
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.5424500Z ##[group]Installed distributions
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.5479638Z Resolved Java 17.0.21+2 from tool-cache
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.5480557Z Setting Java 17.0.21+2 as the default
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.5487212Z Creating toolchains.xml for JDK version 17 from temurin
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.5538396Z Writing to /home/runner/.m2/toolchains.xml
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.5538819Z 
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.5543956Z Java configuration:
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.5544368Z   Distribution: temurin
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.5544695Z   Version: 17.0.21+2
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.5545081Z   Path: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.5545383Z 
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.5545820Z ##[endgroup]
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.5574672Z Creating settings.xml with server-id: github
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.5575136Z Writing to /home/runner/.m2/settings.xml
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.5575762Z Configured MAVEN_ARGS to include -ntp to suppress Maven transfer progress logs. Set 'show-download-progress: true' to keep the download progress output.
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.5691943Z ##[group]Run sudo apt-get update -qq && sudo apt-get install -y iverilog yosys
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.5692693Z ^[[36;1msudo apt-get update -qq && sudo apt-get install -y iverilog yosys^[[0m
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.5720769Z shell: /usr/bin/bash -e {0}
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.5721126Z env:
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.5721613Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.5722232Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.5722959Z   MAVEN_ARGS: -ntp
+hdl	UNKNOWN STEP	2026-12-05T12:45:06.5723288Z ##[endgroup]
+hdl	UNKNOWN STEP	2026-12-05T12:45:19.1385591Z Reading package lists...
+hdl	UNKNOWN STEP	2026-12-05T12:45:19.2889573Z Building dependency tree...
+hdl	UNKNOWN STEP	2026-12-05T12:45:19.2894621Z Reading state information...
+hdl	UNKNOWN STEP	2026-12-05T12:45:19.3657760Z Solving dependencies...
+hdl	UNKNOWN STEP	2026-12-05T12:45:19.4493120Z The following additional packages will be installed:
+hdl	UNKNOWN STEP	2026-12-05T12:45:19.4493618Z   gir1.2-atk-1.0 gir1.2-freedesktop gir1.2-gdkpixbuf-2.0 gir1.2-gtk-3.0
+hdl	UNKNOWN STEP	2026-12-05T12:45:19.4494401Z   gir1.2-harfbuzz-0.0 gir1.2-pango-1.0 graphviz libblas3 libcdt6 libcgraph8
+hdl	UNKNOWN STEP	2026-12-05T12:45:19.4501190Z   libgvc7 libgvplugin-gd8 libgvplugin-pango8 libgvpr2 libharfbuzz-gobject0
+hdl	UNKNOWN STEP	2026-12-05T12:45:19.4501724Z   liblapack3 libpangoxft-1.0-0 libpathplan4 libxdot4 python3-cairo
+hdl	UNKNOWN STEP	2026-12-05T12:45:19.4502165Z   python3-gi-cairo python3-numpy python3-numpy-dev xdot yosys-abc
+hdl	UNKNOWN STEP	2026-12-05T12:45:19.4508638Z Suggested packages:
+hdl	UNKNOWN STEP	2026-12-05T12:45:19.4509109Z   gsfonts graphviz-doc gtkwave python-numpy-doc python3-pytest
+hdl	UNKNOWN STEP	2026-12-05T12:45:19.5705939Z The following NEW packages will be installed:
+hdl	UNKNOWN STEP	2026-12-05T12:45:19.5706860Z   gir1.2-atk-1.0 gir1.2-freedesktop gir1.2-gdkpixbuf-2.0 gir1.2-gtk-3.0
+hdl	UNKNOWN STEP	2026-12-05T12:45:19.5707394Z   gir1.2-harfbuzz-0.0 gir1.2-pango-1.0 graphviz iverilog libblas3 libcdt6
+hdl	UNKNOWN STEP	2026-12-05T12:45:19.5707795Z   libcgraph8 libgvc7 libgvplugin-gd8 libgvplugin-pango8 libgvpr2
+hdl	UNKNOWN STEP	2026-12-05T12:45:19.5712380Z   libharfbuzz-gobject0 liblapack3 libpangoxft-1.0-0 libpathplan4 libxdot4
+hdl	UNKNOWN STEP	2026-12-05T12:45:19.5713142Z   python3-cairo python3-gi-cairo python3-numpy python3-numpy-dev xdot yosys
+hdl	UNKNOWN STEP	2026-12-05T12:45:19.5713803Z   yosys-abc
+hdl	UNKNOWN STEP	2026-12-05T12:45:19.5885910Z 0 upgraded, 27 newly installed, 0 to remove and 59 not upgraded.
+hdl	UNKNOWN STEP	2026-12-05T12:45:19.5886453Z Need to get 23.7 MB of archives.
+hdl	UNKNOWN STEP	2026-12-05T12:45:19.5887042Z After this operation, 86.0 MB of additional disk space will be used.
+hdl	UNKNOWN STEP	2026-12-05T12:45:19.5887900Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [152 B]
+hdl	UNKNOWN STEP	2026-12-05T12:45:19.6153631Z Get:2 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/main amd64v3 python3-numpy-dev amd64 1:2.3.5+ds-3ubuntu1 [143 kB]
+hdl	UNKNOWN STEP	2026-12-05T12:45:19.6355810Z Get:3 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/main amd64v3 libblas3 amd64 3.12.1-7ubuntu1 [258 kB]
+hdl	UNKNOWN STEP	2026-12-05T12:45:19.6607543Z Get:4 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/main amd64v3 liblapack3 amd64 3.12.1-7ubuntu1 [2763 kB]
+hdl	UNKNOWN STEP	2026-12-05T12:45:19.7275952Z Get:5 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/main amd64v3 python3-numpy amd64 1:2.3.5+ds-3ubuntu1 [5086 kB]
+hdl	UNKNOWN STEP	2026-12-05T12:45:19.8432191Z Get:6 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 gir1.2-atk-1.0 amd64 2.60.4-0ubuntu0.1 [23.2 kB]
+hdl	UNKNOWN STEP	2026-12-05T12:45:19.8593134Z Get:7 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/main amd64v3 gir1.2-freedesktop amd64 1.86.0-6build1 [66.0 kB]
+hdl	UNKNOWN STEP	2026-12-05T12:45:19.8777592Z Get:8 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/main amd64v3 gir1.2-gdkpixbuf-2.0 amd64 2.44.5+dfsg-4ubuntu1 [9326 B]
+hdl	UNKNOWN STEP	2026-12-05T12:45:19.8948504Z Get:9 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/main amd64v3 libharfbuzz-gobject0 amd64 12.3.2-2 [33.3 kB]
+hdl	UNKNOWN STEP	2026-12-05T12:45:19.9107167Z Get:10 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/main amd64v3 gir1.2-harfbuzz-0.0 amd64 12.3.2-2 [44.6 kB]
+hdl	UNKNOWN STEP	2026-12-05T12:45:19.9276046Z Get:11 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/main amd64v3 libpangoxft-1.0-0 amd64 1.57.0-1 [20.6 kB]
+hdl	UNKNOWN STEP	2026-12-05T12:45:19.9453277Z Get:12 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/main amd64v3 gir1.2-pango-1.0 amd64 1.57.0-1 [34.9 kB]
+hdl	UNKNOWN STEP	2026-12-05T12:45:19.9608051Z Get:13 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/main amd64v3 gir1.2-gtk-3.0 amd64 3.24.52-0ubuntu1 [241 kB]
+hdl	UNKNOWN STEP	2026-12-05T12:45:19.9783548Z Get:14 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libcdt6 amd64 14.1.2-1ubuntu1 [20.2 kB]
+hdl	UNKNOWN STEP	2026-12-05T12:45:19.9953666Z Get:15 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libcgraph8 amd64 14.1.2-1ubuntu1 [55.7 kB]
+hdl	UNKNOWN STEP	2026-12-05T12:45:20.0111253Z Get:16 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libpathplan4 amd64 14.1.2-1ubuntu1 [26.6 kB]
+hdl	UNKNOWN STEP	2026-12-05T12:45:20.0276524Z Get:17 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libxdot4 amd64 14.1.2-1ubuntu1 [23.6 kB]
+hdl	UNKNOWN STEP	2026-12-05T12:45:20.0422346Z Get:18 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libgvc7 amd64 14.1.2-1ubuntu1 [403 kB]
+hdl	UNKNOWN STEP	2026-12-05T12:45:20.0617629Z Get:19 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libgvpr2 amd64 14.1.2-1ubuntu1 [128 kB]
+hdl	UNKNOWN STEP	2026-12-05T12:45:20.0795673Z Get:20 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libgvplugin-gd8 amd64 14.1.2-1ubuntu1 [26.8 kB]
+hdl	UNKNOWN STEP	2026-12-05T12:45:20.3321227Z Get:21 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libgvplugin-pango8 amd64 14.1.2-1ubuntu1 [24.6 kB]
+hdl	UNKNOWN STEP	2026-12-05T12:45:20.3660817Z Get:22 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 graphviz amd64 14.1.2-1ubuntu1 [58.6 kB]
+hdl	UNKNOWN STEP	2026-12-05T12:45:20.3863124Z Get:23 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 iverilog amd64 12.0-3 [2204 kB]
+hdl	UNKNOWN STEP	2026-12-05T12:45:20.4447330Z Get:24 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/main amd64v3 python3-cairo amd64 1.27.0-2build2 [119 kB]
+hdl	UNKNOWN STEP	2026-12-05T12:45:20.4631715Z Get:25 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/main amd64v3 python3-gi-cairo amd64 3.56.2-1 [8548 B]
+hdl	UNKNOWN STEP	2026-12-05T12:45:20.4823120Z Get:26 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 xdot all 1.6-1 [31.5 kB]
+hdl	UNKNOWN STEP	2026-12-05T12:45:20.5039126Z Get:27 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 yosys-abc amd64 0.52-2 [5297 kB]
+hdl	UNKNOWN STEP	2026-12-05T12:45:20.5813509Z Get:28 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 yosys amd64 0.52-2 [6601 kB]
+hdl	UNKNOWN STEP	2026-12-05T12:45:21.7044494Z Fetched 23.7 MB in 1s (22.3 MB/s)
+hdl	UNKNOWN STEP	2026-12-05T12:45:21.7807036Z Selecting previously unselected package python3-numpy-dev:amd64.
+hdl	UNKNOWN STEP	2026-12-05T12:45:21.9114084Z (Reading database ... 
+hdl	UNKNOWN STEP	2026-12-05T12:45:21.9114530Z (Reading database ... 5%
+hdl	UNKNOWN STEP	2026-12-05T12:45:21.9114809Z (Reading database ... 10%
+hdl	UNKNOWN STEP	2026-12-05T12:45:21.9115144Z (Reading database ... 15%
+hdl	UNKNOWN STEP	2026-12-05T12:45:21.9115391Z (Reading database ... 20%
+hdl	UNKNOWN STEP	2026-12-05T12:45:21.9115622Z (Reading database ... 25%
+hdl	UNKNOWN STEP	2026-12-05T12:45:21.9115898Z (Reading database ... 30%
+hdl	UNKNOWN STEP	2026-12-05T12:45:21.9116140Z (Reading database ... 35%
+hdl	UNKNOWN STEP	2026-12-05T12:45:21.9116438Z (Reading database ... 40%
+hdl	UNKNOWN STEP	2026-12-05T12:45:21.9116721Z (Reading database ... 45%
+hdl	UNKNOWN STEP	2026-12-05T12:45:21.9116950Z (Reading database ... 50%
+hdl	UNKNOWN STEP	2026-12-05T12:45:22.6922612Z (Reading database ... 55%
+hdl	UNKNOWN STEP	2026-12-05T12:45:22.7696308Z (Reading database ... 60%
+hdl	UNKNOWN STEP	2026-12-05T12:45:22.8903071Z (Reading database ... 65%
+hdl	UNKNOWN STEP	2026-12-05T12:45:22.9689311Z (Reading database ... 70%
+hdl	UNKNOWN STEP	2026-12-05T12:45:23.1472264Z (Reading database ... 75%
+hdl	UNKNOWN STEP	2026-12-05T12:45:24.7159495Z (Reading database ... 80%
+hdl	UNKNOWN STEP	2026-12-05T12:45:25.6628566Z (Reading database ... 85%
+hdl	UNKNOWN STEP	2026-12-05T12:45:26.5874247Z (Reading database ... 90%
+hdl	UNKNOWN STEP	2026-12-05T12:45:27.4561202Z (Reading database ... 95%
+hdl	UNKNOWN STEP	2026-12-05T12:45:27.4561616Z (Reading database ... 100%
+hdl	UNKNOWN STEP	2026-12-05T12:45:27.4562150Z (Reading database ... 214064 files and directories currently installed.)
+hdl	UNKNOWN STEP	2026-12-05T12:45:27.4605745Z Preparing to unpack .../00-python3-numpy-dev_1%3a2.3.5+ds-3ubuntu1_amd64v3.deb ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:27.4620163Z Unpacking python3-numpy-dev:amd64 (1:2.3.5+ds-3ubuntu1) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:27.5187372Z Selecting previously unselected package libblas3:amd64.
+hdl	UNKNOWN STEP	2026-12-05T12:45:27.5288343Z Preparing to unpack .../01-libblas3_3.12.1-7ubuntu1_amd64v3.deb ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:27.5656060Z Unpacking libblas3:amd64 (3.12.1-7ubuntu1) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:27.6201838Z Selecting previously unselected package liblapack3:amd64.
+hdl	UNKNOWN STEP	2026-12-05T12:45:27.6303351Z Preparing to unpack .../02-liblapack3_3.12.1-7ubuntu1_amd64v3.deb ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:27.6329586Z Unpacking liblapack3:amd64 (3.12.1-7ubuntu1) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:27.7382952Z Selecting previously unselected package python3-numpy.
+hdl	UNKNOWN STEP	2026-12-05T12:45:27.7482597Z Preparing to unpack .../03-python3-numpy_1%3a2.3.5+ds-3ubuntu1_amd64v3.deb ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:27.7589952Z Unpacking python3-numpy (1:2.3.5+ds-3ubuntu1) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:27.8727258Z Selecting previously unselected package gir1.2-atk-1.0:amd64.
+hdl	UNKNOWN STEP	2026-12-05T12:45:27.8835699Z Preparing to unpack .../04-gir1.2-atk-1.0_2.60.4-0ubuntu0.1_amd64v3.deb ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:27.8837460Z Unpacking gir1.2-atk-1.0:amd64 (2.60.4-0ubuntu0.1) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:27.8986904Z Selecting previously unselected package gir1.2-freedesktop:amd64.
+hdl	UNKNOWN STEP	2026-12-05T12:45:27.9089466Z Preparing to unpack .../05-gir1.2-freedesktop_1.86.0-6build1_amd64v3.deb ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:27.9093477Z Unpacking gir1.2-freedesktop:amd64 (1.86.0-6build1) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:27.9248953Z Selecting previously unselected package gir1.2-gdkpixbuf-2.0:amd64.
+hdl	UNKNOWN STEP	2026-12-05T12:45:27.9352447Z Preparing to unpack .../06-gir1.2-gdkpixbuf-2.0_2.44.5+dfsg-4ubuntu1_amd64v3.deb ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:27.9356938Z Unpacking gir1.2-gdkpixbuf-2.0:amd64 (2.44.5+dfsg-4ubuntu1) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:27.9501953Z Selecting previously unselected package libharfbuzz-gobject0:amd64.
+hdl	UNKNOWN STEP	2026-12-05T12:45:27.9606594Z Preparing to unpack .../07-libharfbuzz-gobject0_12.3.2-2_amd64v3.deb ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:27.9610838Z Unpacking libharfbuzz-gobject0:amd64 (12.3.2-2) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:27.9755190Z Selecting previously unselected package gir1.2-harfbuzz-0.0:amd64.
+hdl	UNKNOWN STEP	2026-12-05T12:45:27.9856203Z Preparing to unpack .../08-gir1.2-harfbuzz-0.0_12.3.2-2_amd64v3.deb ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:27.9861007Z Unpacking gir1.2-harfbuzz-0.0:amd64 (12.3.2-2) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.0009005Z Selecting previously unselected package libpangoxft-1.0-0:amd64.
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.0110242Z Preparing to unpack .../09-libpangoxft-1.0-0_1.57.0-1_amd64v3.deb ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.0114691Z Unpacking libpangoxft-1.0-0:amd64 (1.57.0-1) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.0251899Z Selecting previously unselected package gir1.2-pango-1.0:amd64.
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.0352927Z Preparing to unpack .../10-gir1.2-pango-1.0_1.57.0-1_amd64v3.deb ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.0356745Z Unpacking gir1.2-pango-1.0:amd64 (1.57.0-1) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.0499321Z Selecting previously unselected package gir1.2-gtk-3.0:amd64.
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.0598941Z Preparing to unpack .../11-gir1.2-gtk-3.0_3.24.52-0ubuntu1_amd64v3.deb ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.0604044Z Unpacking gir1.2-gtk-3.0:amd64 (3.24.52-0ubuntu1) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.0780911Z Selecting previously unselected package libcdt6:amd64.
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.0881560Z Preparing to unpack .../12-libcdt6_14.1.2-1ubuntu1_amd64v3.deb ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.0885212Z Unpacking libcdt6:amd64 (14.1.2-1ubuntu1) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.1025344Z Selecting previously unselected package libcgraph8:amd64.
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.1125946Z Preparing to unpack .../13-libcgraph8_14.1.2-1ubuntu1_amd64v3.deb ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.1133036Z Unpacking libcgraph8:amd64 (14.1.2-1ubuntu1) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.1278251Z Selecting previously unselected package libpathplan4:amd64.
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.1380692Z Preparing to unpack .../14-libpathplan4_14.1.2-1ubuntu1_amd64v3.deb ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.1385411Z Unpacking libpathplan4:amd64 (14.1.2-1ubuntu1) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.1524891Z Selecting previously unselected package libxdot4:amd64.
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.1623319Z Preparing to unpack .../15-libxdot4_14.1.2-1ubuntu1_amd64v3.deb ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.1628461Z Unpacking libxdot4:amd64 (14.1.2-1ubuntu1) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.1789382Z Selecting previously unselected package libgvc7:amd64.
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.1888636Z Preparing to unpack .../16-libgvc7_14.1.2-1ubuntu1_amd64v3.deb ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.1892287Z Unpacking libgvc7:amd64 (14.1.2-1ubuntu1) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.2426176Z Selecting previously unselected package libgvpr2:amd64.
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.2528062Z Preparing to unpack .../17-libgvpr2_14.1.2-1ubuntu1_amd64v3.deb ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.2531772Z Unpacking libgvpr2:amd64 (14.1.2-1ubuntu1) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.2701732Z Selecting previously unselected package libgvplugin-gd8:amd64.
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.2804632Z Preparing to unpack .../18-libgvplugin-gd8_14.1.2-1ubuntu1_amd64v3.deb ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.2808949Z Unpacking libgvplugin-gd8:amd64 (14.1.2-1ubuntu1) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.2954178Z Selecting previously unselected package libgvplugin-pango8:amd64.
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.3055747Z Preparing to unpack .../19-libgvplugin-pango8_14.1.2-1ubuntu1_amd64v3.deb ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.3059967Z Unpacking libgvplugin-pango8:amd64 (14.1.2-1ubuntu1) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.3207213Z Selecting previously unselected package graphviz.
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.3309902Z Preparing to unpack .../20-graphviz_14.1.2-1ubuntu1_amd64v3.deb ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.3313963Z Unpacking graphviz (14.1.2-1ubuntu1) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.4201116Z Selecting previously unselected package iverilog.
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.4303485Z Preparing to unpack .../21-iverilog_12.0-3_amd64v3.deb ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.4306809Z Unpacking iverilog (12.0-3) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.4735897Z Selecting previously unselected package python3-cairo.
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.4838444Z Preparing to unpack .../22-python3-cairo_1.27.0-2build2_amd64v3.deb ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.4841828Z Unpacking python3-cairo (1.27.0-2build2) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.4997731Z Selecting previously unselected package python3-gi-cairo.
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.5099495Z Preparing to unpack .../23-python3-gi-cairo_3.56.2-1_amd64v3.deb ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.5103788Z Unpacking python3-gi-cairo (3.56.2-1) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.5241595Z Selecting previously unselected package xdot.
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.5342556Z Preparing to unpack .../24-xdot_1.6-1_all.deb ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.5346053Z Unpacking xdot (1.6-1) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.5495122Z Selecting previously unselected package yosys-abc.
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.5596342Z Preparing to unpack .../25-yosys-abc_0.52-2_amd64.deb ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.5600580Z Unpacking yosys-abc (0.52-2) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.6273113Z Selecting previously unselected package yosys.
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.6377037Z Preparing to unpack .../26-yosys_0.52-2_amd64.deb ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.6381476Z Unpacking yosys (0.52-2) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.7566450Z Setting up libxdot4:amd64 (14.1.2-1ubuntu1) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.7577675Z Setting up libcdt6:amd64 (14.1.2-1ubuntu1) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.7589268Z Setting up gir1.2-freedesktop:amd64 (1.86.0-6build1) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.7601030Z Setting up python3-cairo (1.27.0-2build2) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.8788937Z Setting up libpangoxft-1.0-0:amd64 (1.57.0-1) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.8802359Z Setting up gir1.2-gdkpixbuf-2.0:amd64 (2.44.5+dfsg-4ubuntu1) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.8813464Z Setting up gir1.2-atk-1.0:amd64 (2.60.4-0ubuntu0.1) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.8825588Z Setting up yosys-abc (0.52-2) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.8836292Z Setting up libharfbuzz-gobject0:amd64 (12.3.2-2) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.8847410Z Setting up gir1.2-harfbuzz-0.0:amd64 (12.3.2-2) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.8859410Z Setting up iverilog (12.0-3) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.8872227Z Setting up gir1.2-pango-1.0:amd64 (1.57.0-1) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.8883113Z Setting up libblas3:amd64 (3.12.1-7ubuntu1) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.8923657Z update-alternatives: using /usr/lib/x86_64-linux-gnu/blas/libblas.so.3 to provide /usr/lib/x86_64-linux-gnu/libblas.so.3 (libblas.so.3-x86_64-linux-gnu) in auto mode
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.8933105Z Setting up libpathplan4:amd64 (14.1.2-1ubuntu1) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.8945914Z Setting up python3-numpy-dev:amd64 (1:2.3.5+ds-3ubuntu1) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.8957475Z Setting up libcgraph8:amd64 (14.1.2-1ubuntu1) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.8967934Z Setting up libgvpr2:amd64 (14.1.2-1ubuntu1) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.8978409Z Setting up python3-gi-cairo (3.56.2-1) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.8988515Z Setting up liblapack3:amd64 (3.12.1-7ubuntu1) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.9027554Z update-alternatives: using /usr/lib/x86_64-linux-gnu/lapack/liblapack.so.3 to provide /usr/lib/x86_64-linux-gnu/liblapack.so.3 (liblapack.so.3-x86_64-linux-gnu) in auto mode
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.9037194Z Setting up yosys (0.52-2) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:28.9999827Z Setting up gir1.2-gtk-3.0:amd64 (3.24.52-0ubuntu1) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:29.0012489Z Setting up python3-numpy (1:2.3.5+ds-3ubuntu1) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:30.0558553Z Setting up libgvc7:amd64 (14.1.2-1ubuntu1) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:30.0671576Z Setting up libgvplugin-pango8:amd64 (14.1.2-1ubuntu1) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:30.0682025Z Setting up libgvplugin-gd8:amd64 (14.1.2-1ubuntu1) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:30.0692923Z Setting up graphviz (14.1.2-1ubuntu1) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:30.2961272Z Setting up xdot (1.6-1) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:30.3991599Z Processing triggers for man-db (2.13.1-1build1) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:30.4397359Z Not building database; man-db/auto-update is not 'true'.
+hdl	UNKNOWN STEP	2026-12-05T12:45:30.4409443Z Processing triggers for libc-bin (2.43-2ubuntu2.7) ...
+hdl	UNKNOWN STEP	2026-12-05T12:45:35.6556508Z 
+hdl	UNKNOWN STEP	2026-12-05T12:45:35.6557464Z Running kernel seems to be up-to-date.
+hdl	UNKNOWN STEP	2026-12-05T12:45:35.6557744Z 
+hdl	UNKNOWN STEP	2026-12-05T12:45:35.6557894Z Restarting services...
+hdl	UNKNOWN STEP	2026-12-05T12:45:35.6638355Z 
+hdl	UNKNOWN STEP	2026-12-05T12:45:35.6638935Z Service restarts being deferred:
+hdl	UNKNOWN STEP	2026-12-05T12:45:35.6643606Z  systemctl restart hosted-compute-agent.service
+hdl	UNKNOWN STEP	2026-12-05T12:45:35.6644014Z 
+hdl	UNKNOWN STEP	2026-12-05T12:45:35.6644290Z No containers need to be restarted.
+hdl	UNKNOWN STEP	2026-12-05T12:45:35.6644492Z 
+hdl	UNKNOWN STEP	2026-12-05T12:45:35.6644663Z No user sessions are running outdated binaries.
+hdl	UNKNOWN STEP	2026-12-05T12:45:35.6644906Z 
+hdl	UNKNOWN STEP	2026-12-05T12:45:35.6645170Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+hdl	UNKNOWN STEP	2026-12-05T12:45:36.4487380Z ##[group]Run python3 scripts/check_lab9.py
+hdl	UNKNOWN STEP	2026-12-05T12:45:36.4487761Z ^[[36;1mpython3 scripts/check_lab9.py^[[0m
+hdl	UNKNOWN STEP	2026-12-05T12:45:36.4505234Z shell: /usr/bin/bash -e {0}
+hdl	UNKNOWN STEP	2026-12-05T12:45:36.4505570Z env:
+hdl	UNKNOWN STEP	2026-12-05T12:45:36.4505914Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+hdl	UNKNOWN STEP	2026-12-05T12:45:36.4506466Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+hdl	UNKNOWN STEP	2026-12-05T12:45:36.4506833Z   MAVEN_ARGS: -ntp
+hdl	UNKNOWN STEP	2026-12-05T12:45:36.4507064Z ##[endgroup]
+hdl	UNKNOWN STEP	2026-12-05T12:45:40.8838995Z {"alu_vectors": 4096, "cpu_programs": 195, "ranges": 97, "mars_sha256": "b1536bbe41fe5b71d2b5790dadc6d9fe01b234970d4ec35a5b48085c95ef8502", "baseline_cycles": "4*(B-A+1)+2 including initial PC=0x2ffc NOP", "fast_cycles": 12, "vivado_or_fpga_verified": false}
+hdl	UNKNOWN STEP	2026-12-05T12:45:40.8952198Z ##[group]Run actions/upload-artifact@v4
+hdl	UNKNOWN STEP	2026-12-05T12:45:40.8952510Z with:
+hdl	UNKNOWN STEP	2026-12-05T12:45:40.8952722Z   name: lab9-results
+hdl	UNKNOWN STEP	2026-12-05T12:45:40.8952978Z   path: lab9/results/
+hdl	UNKNOWN STEP	2026-12-05T12:45:40.8953229Z   if-no-files-found: warn
+hdl	UNKNOWN STEP	2026-12-05T12:45:40.8953457Z   compression-level: 6
+hdl	UNKNOWN STEP	2026-12-05T12:45:40.8953704Z   overwrite: false
+hdl	UNKNOWN STEP	2026-12-05T12:45:40.8953933Z   include-hidden-files: false
+hdl	UNKNOWN STEP	2026-12-05T12:45:40.8954173Z env:
+hdl	UNKNOWN STEP	2026-12-05T12:45:40.8954483Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+hdl	UNKNOWN STEP	2026-12-05T12:45:40.8954915Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+hdl	UNKNOWN STEP	2026-12-05T12:45:40.8955285Z   MAVEN_ARGS: -ntp
+hdl	UNKNOWN STEP	2026-12-05T12:45:40.8955498Z ##[endgroup]
+hdl	UNKNOWN STEP	2026-12-05T12:45:41.0207288Z (node:3118) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+hdl	UNKNOWN STEP	2026-12-05T12:45:41.0207969Z (Use `node --trace-deprecation ...` to show where the warning was created)
+hdl	UNKNOWN STEP	2026-12-05T12:45:41.0621824Z With the provided path, there will be 403 files uploaded
+hdl	UNKNOWN STEP	2026-12-05T12:45:41.0623105Z Artifact name is valid!
+hdl	UNKNOWN STEP	2026-12-05T12:45:41.0623506Z Root directory input is valid!
+hdl	UNKNOWN STEP	2026-12-05T12:45:41.2441999Z Beginning upload of artifact content to blob storage
+hdl	UNKNOWN STEP	2026-12-05T12:45:41.4608393Z (node:3118) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+hdl	UNKNOWN STEP	2026-12-05T12:45:41.5877397Z Uploaded bytes 203590
+hdl	UNKNOWN STEP	2026-12-05T12:45:41.6165297Z Finished uploading artifact content to blob storage!
+hdl	UNKNOWN STEP	2026-12-05T12:45:41.6165836Z SHA256 digest of uploaded artifact zip is c9665e92bb38fe5a40a45109714dcecac241d8ec50e8f00a93b3c2aee73ccc6b
+hdl	UNKNOWN STEP	2026-12-05T12:45:41.6166466Z Finalizing artifact upload
+hdl	UNKNOWN STEP	2026-12-05T12:45:41.9473600Z Artifact lab9-results.zip successfully finalized. Artifact ID 15933076686
+hdl	UNKNOWN STEP	2026-12-05T12:45:41.9474172Z Artifact lab9-results has been successfully uploaded! Final size is 203590 bytes. Artifact ID is 15933076686
+hdl	UNKNOWN STEP	2026-12-05T12:45:41.9478683Z Artifact download URL: https://github.com/edidada/eth-ddca-s26/actions/runs/47521295117/artifacts/15933076686
+hdl	UNKNOWN STEP	2026-12-05T12:45:41.9644931Z Post job cleanup.
+hdl	UNKNOWN STEP	2026-12-05T12:45:42.0731552Z Post job cleanup.
+hdl	UNKNOWN STEP	2026-12-05T12:45:42.1428471Z [command]/usr/bin/git version
+hdl	UNKNOWN STEP	2026-12-05T12:45:42.1459045Z git version 2.56.1
+hdl	UNKNOWN STEP	2026-12-05T12:45:42.1485202Z Temporarily overriding HOME='/home/runner/work/_temp/2ebf58b3-feeb-4ebe-8195-fc65c46225a9' before making global git config changes
+hdl	UNKNOWN STEP	2026-12-05T12:45:42.1486350Z Adding repository directory to the temporary git global config as a safe directory
+hdl	UNKNOWN STEP	2026-12-05T12:45:42.1489289Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/eth-ddca-s26/eth-ddca-s26
+hdl	UNKNOWN STEP	2026-12-05T12:45:42.1518241Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+hdl	UNKNOWN STEP	2026-12-05T12:45:42.1541913Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+hdl	UNKNOWN STEP	2026-12-05T12:45:42.1861813Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+hdl	UNKNOWN STEP	2026-12-05T12:45:42.1884611Z http.https://github.com/.extraheader
+hdl	UNKNOWN STEP	2026-12-05T12:45:42.1893698Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+hdl	UNKNOWN STEP	2026-12-05T12:45:42.1908796Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+hdl	UNKNOWN STEP	2026-12-05T12:45:42.2153182Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+hdl	UNKNOWN STEP	2026-12-05T12:45:42.2177201Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+hdl	UNKNOWN STEP	2026-12-05T12:45:42.2493513Z Cleaning up orphan processes
+hdl	UNKNOWN STEP	2026-12-05T12:45:42.2746801Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

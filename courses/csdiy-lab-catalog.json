@@ -2839,6 +2839,16 @@
           "status": "课程原MARS执行968个逻辑案例通过；受限ISA求和、SAD完整内存、递归与O32六参数RGB；双延迟分支模式，TA/Moodle未验收",
           "report": "https://github.com/edidada/eth-ddca-s26/blob/edidada/lab7-mips/reports/lab7.md",
           "run_url": "https://github.com/edidada/eth-ddca-s26/actions/runs/41659226653"
+        },
+        {
+          "lab": "lab9-performance",
+          "repository": "edidada/eth-ddca-s26",
+          "branch": "edidada/lab9-performance",
+          "commit": "8cc520f22102de5520829de182c399a9df29ee63",
+          "run_url": "https://github.com/edidada/eth-ddca-s26/actions/runs/47521295117",
+          "report": "courses/lab-reports/DDCA-lab9-analysis.md",
+          "evidence": "courses/lab-reports/DDCA-lab9-evidence/47521295117/audit.json",
+          "status": "4096 ALU向量、195 CPU程序、97区间周期比较、MARS原helper及Yosys通过；Vivado/FPGA/TA未验收"
         }
       ]
     },
@@ -2880,11 +2890,11 @@
           "local_commit": "7bc7a60f7b36b95504bac2ce23512ab9d5fb55b2",
           "verified_at": "2026-12-05",
           "checkout_status": "已导入官方发行包并建立实验分支",
-          "labs_status": "Lab1公开自学范围实现与远程验收；Lab2待实现，额外学分和私有grader未验收"
+          "labs_status": "Lab1/Lab2公开自学范围实现与远程验收；物理UPMEM、extra credit及私有grader未验收"
         }
       ],
       "status": "官方公开starter已导入；期次以来源说明为准",
-      "labs_status": "Lab1公开自学范围实现与远程验收；Lab2待实现，额外学分和私有grader未验收",
+      "labs_status": "Lab1/Lab2公开自学范围实现与远程验收；物理UPMEM、extra credit及私有grader未验收",
       "verified_at": "2026-12-05",
       "csdiy_source_path": "docs/体系结构/CA.md",
       "csdiy_source_blob": "f82a274149bcc4e28e75e4d4a8dd5ee7f0e34cf6",
@@ -2931,6 +2941,16 @@
           "report": "courses/lab-reports/CA-lab1-analysis.md",
           "evidence": "courses/lab-reports/CA-lab1-evidence/47518934637/audit.json",
           "status": "四种配置各95原始输入架构回归；缓存/DRAM/仲裁/MSHR/分支取消sanitizer断言；实测PDF已逐页检查。公开自学范围，非私有grader或正式提交，未做可选extra credit"
+        },
+        {
+          "lab": "lab2-upmem-public",
+          "repository": "edidada/eth-ca-f26",
+          "branch": "edidada/ca-lab2",
+          "commit": "6fde50bc327ca9a5d2fccdf171b39663c7046c27",
+          "run_url": "https://github.com/edidada/eth-ca-f26/actions/runs/47519890746",
+          "report": "courses/lab-reports/CA-lab2-analysis.md",
+          "evidence": "courses/lab-reports/CA-lab2-evidence/47519890746/audit.json",
+          "status": "SDK模拟器九job成功：63传输、144大容量AXPY、24运算、60归约及非整除重复launch；六页PDF已检查；物理硬件、私有grader及bonus未验收"
         }
       ]
     },
