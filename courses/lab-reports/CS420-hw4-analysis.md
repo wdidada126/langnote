@@ -17,3 +17,9 @@
 ## 大聚合复制回归（2026-12-07）
 
 最新提交 `8a0552378a05d8e1e545f59d7d89eb9d5568cbb7`，[Actions47671515117](https://github.com/edidada/kaist-kecc/actions/runs/47671515117) completed/success，远程分支与run HEAD一致。复制及undef清零按2048字节分段构造基址，使每条load/store偏移保持0至2047；保留原来源和目的寄存器。原small/large/端到端和独立9组全部通过，新增2400字节结构体的完整初始化、传值、副本修改、返回和原值保留检查，clang/IR/QEMU均返回56。该案例用显式嵌套数组花括号，尚未修复C聚合初始化的省略括号形式。证据见CS420-hw4-evidence/47671515117，旧run保留但final_head=false。前文超大复制立即数边界已由本修正及该案例覆盖，任意尺寸/重叠复制与外部硬浮点小聚合ABI仍未全面验收。
+
+## GCC 双向链接基础 ABI（2026-12-07）
+
+最新提交 `63dfbf10d78035710df985e35784ec4f59845385`，[Actions47672146033](https://github.com/edidada/kaist-kecc/actions/runs/47672146033) completed/success，HEAD、远程分支和run一致。新增独立测试分别将KECC函数与GCC调用方、KECC调用方与GCC函数以 `-static -O2` 链接，再由带10秒超时的QEMU执行并断言退出0。覆盖10个long参数的栈溢出、int/double/int/float混合参数和double返回、16字节整数结构体传值/返回、24字节结构体隐式返回及原值保留。链接错误、超时和非零退出均直接失败，不使用跳过路径。
+
+原有五组步骤和新增外部链接步骤全部通过，证据目录 `CS420-hw4-evidence/47672146033` 包含6份测试日志、完整Actions日志和run元数据，并记录SHA256；上一run保留为历史证据。含浮点字段的小聚合、寄存器耗尽时的聚合分类、窄无符号整数ABI及省略初始化括号仍需继续检查，不能据本次基础测试宣称完整外部ABI兼容。
