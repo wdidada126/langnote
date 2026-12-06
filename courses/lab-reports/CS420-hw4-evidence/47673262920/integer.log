@@ -1,0 +1,112 @@
+info: syncing channel updates for 1.85.0-x86_64-unknown-linux-gnu
+info: latest update on 2025-02-20 for version 1.85.0 (4d91de4e4 2025-02-17)
+info: downloading 3 components
+[1m[32m    Updating[0m crates.io index
+[1m[32m Downloading[0m crates ...
+[1m[32m  Downloaded[0m autocfg v1.4.0
+[1m[32m  Downloaded[0m hexf-parse v0.2.1
+[1m[32m  Downloaded[0m fastrand v2.3.0
+[1m[32m  Downloaded[0m cfg-if v1.0.0
+[1m[32m  Downloaded[0m peg-runtime v0.8.3
+[1m[32m  Downloaded[0m errno v0.3.10
+[1m[32m  Downloaded[0m wait-timeout v0.2.1
+[1m[32m  Downloaded[0m either v1.13.0
+[1m[32m  Downloaded[0m quote v1.0.38
+[1m[32m  Downloaded[0m rand_core v0.9.1
+[1m[32m  Downloaded[0m thiserror-impl v2.0.11
+[1m[32m  Downloaded[0m thiserror v2.0.11
+[1m[32m  Downloaded[0m zerocopy-derive v0.7.35
+[1m[32m  Downloaded[0m proc-macro2 v1.0.93
+[1m[32m  Downloaded[0m num-traits v0.2.19
+[1m[32m  Downloaded[0m lang-c v0.15.1
+[1m[32m  Downloaded[0m rand v0.9.0
+[1m[32m  Downloaded[0m itertools v0.14.0
+[1m[32m  Downloaded[0m zerocopy v0.7.35
+[1m[32m  Downloaded[0m unicode-ident v1.0.16
+[1m[32m  Downloaded[0m tempfile v3.17.1
+[1m[32m  Downloaded[0m once_cell v1.20.3
+[1m[32m  Downloaded[0m zerocopy v0.8.18
+[1m[32m  Downloaded[0m rand_chacha v0.9.0
+[1m[32m  Downloaded[0m ordered-float v5.0.0
+[1m[32m  Downloaded[0m syn v2.0.98
+[1m[32m  Downloaded[0m getrandom v0.3.1
+[1m[32m  Downloaded[0m peg-macros v0.8.4
+[1m[32m  Downloaded[0m byteorder v1.5.0
+[1m[32m  Downloaded[0m bitflags v2.8.0
+[1m[32m  Downloaded[0m ppv-lite86 v0.2.20
+[1m[32m  Downloaded[0m rustix v0.38.44
+[1m[32m  Downloaded[0m peg v0.8.4
+[1m[32m  Downloaded[0m libc v0.2.169
+[1m[32m  Downloaded[0m linux-raw-sys v0.4.15
+[1m[32m   Compiling[0m proc-macro2 v1.0.93
+[1m[32m   Compiling[0m unicode-ident v1.0.16
+[1m[32m   Compiling[0m libc v0.2.169
+[1m[32m   Compiling[0m getrandom v0.3.1
+[1m[32m   Compiling[0m cfg-if v1.0.0
+[1m[32m   Compiling[0m zerocopy v0.8.18
+[1m[32m   Compiling[0m autocfg v1.4.0
+[1m[32m   Compiling[0m byteorder v1.5.0
+[1m[32m   Compiling[0m num-traits v0.2.19
+[1m[32m   Compiling[0m quote v1.0.38
+[1m[32m   Compiling[0m rustix v0.38.44
+[1m[32m   Compiling[0m syn v2.0.98
+[1m[32m   Compiling[0m linux-raw-sys v0.4.15
+[1m[32m   Compiling[0m thiserror v2.0.11
+[1m[32m   Compiling[0m bitflags v2.8.0
+[1m[32m   Compiling[0m peg-runtime v0.8.3
+[1m[32m   Compiling[0m peg-macros v0.8.4
+[1m[32m   Compiling[0m rand_core v0.9.1
+[1m[32m   Compiling[0m either v1.13.0
+[1m[32m   Compiling[0m once_cell v1.20.3
+[1m[32m   Compiling[0m fastrand v2.3.0
+[1m[32m   Compiling[0m tempfile v3.17.1
+[1m[32m   Compiling[0m zerocopy-derive v0.7.35
+[1m[32m   Compiling[0m thiserror-impl v2.0.11
+[1m[32m   Compiling[0m peg v0.8.4
+[1m[32m   Compiling[0m itertools v0.14.0
+[1m[32m   Compiling[0m ordered-float v5.0.0
+[1m[32m   Compiling[0m wait-timeout v0.2.1
+[1m[32m   Compiling[0m zerocopy v0.7.35
+[1m[32m   Compiling[0m hexf-parse v0.2.1
+[1m[32m   Compiling[0m lang-c v0.15.1
+[1m[32m   Compiling[0m ppv-lite86 v0.2.20
+[1m[32m   Compiling[0m rand_chacha v0.9.0
+[1m[32m   Compiling[0m rand v0.9.0
+[1m[32m   Compiling[0m kecc v0.1.0 (/home/runner/work/kaist-kecc/kaist-kecc)
+[1m[32m    Finished[0m `test` profile [unoptimized + debuginfo] target(s) in 11.57s
+[1m[32m     Running[0m tests/asm_integer.rs (target/debug/deps/asm_integer-5fc179240b215c0d)
+
+running 2 tests
+floating/global assembly: minus_constant
+integer assembly: hello_main
+kecc interp (expected): 1, qemu: 1
+floating/global assembly: float
+kecc interp (expected): 1, qemu: 1
+integer assembly: bitwise
+kecc interp (expected): 1, qemu: 1
+floating/global assembly: float2
+kecc interp (expected): 1, qemu: 1
+integer assembly: cmp
+kecc interp (expected): 1, qemu: 1
+integer assembly: fibonacci
+kecc interp (expected): 1, qemu: 1
+integer assembly: gcd
+kecc interp (expected): 1, qemu: 1
+integer assembly: for_continue_break
+kecc interp (expected): 1, qemu: 1
+integer assembly: lost_copy
+kecc interp (expected): 3, qemu: 3
+integer assembly: swap
+kecc interp (expected): 216, qemu: 216
+floating/global assembly: array5
+kecc interp (expected): 12, qemu: 12
+integer assembly: pointer
+kecc interp (expected): 11, qemu: 11
+test floating_calls_conversions_and_global_storage ... ok
+kecc interp (expected): 1, qemu: 1
+integer assembly: cond_and_loop
+kecc interp (expected): 19, qemu: 19
+test integer_control_flow_and_parallel_copies ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.45s
+

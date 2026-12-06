@@ -31,3 +31,13 @@
 扩展原GCC双向链接程序，增加单float、双float、float/int混合、嵌套double数组的传值和返回，并检查7个double参数后双float聚合整体回退及后续float参数、8个long参数后混合聚合落栈。两个编译方向均在QEMU退出0；此前整数聚合、大返回值、混合标量与栈参数检查继续保留。6个远程测试步骤全部成功，原测试文件与starter一致；证据目录 `CS420-hw4-evidence/47672678730` 已记录日志与SHA256，前一run降为历史证据。
 
 以上覆盖已列举的硬浮点聚合和耗尽路径，仍不是完整C/ABI证明。窄无符号整数的寄存器扩展、任意聚合布局、省略初始化括号仍需继续审计。另核对starter的 `scripts/grade-asmgen.sh` 与 `scripts/grade-all.sh`，官方脚本要求fmt、Clippy和Release模式测试；当前Debug测试不能代替这些尚待完成的检查。CS420及总清单继续保持未完成。
+
+## 课程脚本 fmt、Clippy 与 Release 验收（2026-12-07）
+
+最终提交 `3205696e43624ba00c05261f4a99b42712a2b7a4`，[Actions47673262920](https://github.com/edidada/kaist-kecc/actions/runs/47673262920) completed/success，两个job均成功，本地HEAD与远程分支一致。本地仅编辑、rustfmt及Git静态检查，编译、Clippy和运行均位于远程Ubuntu24.04/Rust1.85.0。原 `scripts/grade-asmgen.sh`、`tests/test_examples.rs` 和 `src/tests.rs` 与starter一致。
+
+独立lint job执行 `cargo fmt --all -- --check` 和 `cargo clippy --locked`；保留库中 `deny(clippy::all)`，没有添加allow或降低规则。首次run [47673095213](https://github.com/edidada/kaist-kecc/actions/runs/47673095213) 的fmt和asm job成功，Clippy在IR生成的整数宽度比较上报comparison_chain；修复为Ordering的三路match，行为保持原类型提升逻辑。该首次失败run不作为最终验收证据。
+
+最终HEAD再次通过fmt/Clippy和原有6个Debug测试步骤，并执行课程脚本的Release过滤命令（额外加 `--locked`）：`cargo test --locked --release test_examples_asmgen -- --nocapture`。原small/large两测试均通过，结果为2 passed、0 failed。证据目录 `CS420-hw4-evidence/47673262920` 含7份测试日志、fmt与Clippy日志、完整Actions日志和run元数据，共11个文件的SHA256。fmt日志包含rustup同步/组件信息，无格式差异；成功状态另由run步骤确认。
+
+本节完成HW4集成分支的课程脚本检查，不代表前置独立分支的相同检查已补齐。核对 `scripts/grade-write_c.sh`、`scripts/grade-irgen.sh`、`scripts/grade-all.sh` 后发现HW1/HW2还要求 `tests/fuzz.py` 固定种子22、`-n80`，这些检查仍待远程执行；不能以已有手写独立样例替代。窄无符号整数ABI及省略初始化括号等边界继续保留，CS420和总清单未完成。
