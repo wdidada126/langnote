@@ -179,7 +179,7 @@ CS161、CS170、CS110、CS168、CS50AI、CS162、CMU 10-414、CS142、CS148、CS
 ### P1：系统/数据库/编译主线，形成第二组完整证据链
 
 - [ ] CS186：SQL Proj1 `7e8b5a1` / `47553080429` 原17项输出+18独立断言已归档；Java Proj0与RookieDB按过滤规则延后
-- [ ] 15445：Fall2026 P0 Robin Hood `885a8c7` / `47585221452` 双配置原16+独立2/ASan/格式lint-tidy已归档；P1 ARC `2e8dc7e` / `47585463440` 双配置原14+独立2/ASan/性能/格式lint-tidy已归档；P2 B+树 `92fb956` / `47585472222` 双配置原18+独立5/ASan/格式lint-tidy/短基准已归档；P0–2严格clang-tidy15补验完成；P3–4未验收
+- [ ] 15445：Fall2026 P0 Robin Hood `885a8c7` / `47585221452` 双配置原16+独立2/ASan/格式lint-tidy已归档；P1 ARC `2e8dc7e` / `47585463440` 双配置原14+独立2/ASan/性能/格式lint-tidy已归档；P2 B+树 `92fb956` / `47585472222` 双配置原18+独立5/ASan/格式lint-tidy/短基准已归档；P0–2严格clang-tidy15补验完成；P3 `5e8f089` / `47586070957` 双配置22原SQL+99独立对照/ASan/完整tidy/文件磁盘回收断言已归档；P4时间戳与版本链推进中未验收
 - [ ] CS346：RedBase 存储 → 索引
 - [ ] CS420：KECC 编译实验
 - [ ] NJU-SoftwareAnalysis：Tai-e 前两项

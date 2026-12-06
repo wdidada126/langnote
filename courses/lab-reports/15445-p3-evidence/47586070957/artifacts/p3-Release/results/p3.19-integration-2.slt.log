@@ -1,0 +1,53 @@
+<main>:11
+<main>:15
+<main>:19
+<main>:23
+<main>:26
+<main>:31
+<main>:37
+<main>:51
+=== OPTIMIZER ===
+Insert { table_oid=34 }
+  Filter { predicate=(#0.4=#0.4) }
+    Projection { exprs=["#0.0", "#0.7", "#0.2", "#0.9", "(#0.4+#0.10)", "(#0.5+1)"] }
+      HashJoin { type=Inner, left_key=["#0.1"], right_key=["#0.0"] }
+        SeqScan { table=result }
+        SeqScan { table=graph }
+	
+<main>:67
+<main>:70
+=== OPTIMIZER ===
+Insert { table_oid=34 }
+  Filter { predicate=(#0.4=#0.4) }
+    Projection { exprs=["#0.0", "#0.7", "#0.2", "#0.9", "(#0.4+#0.10)", "(#0.5+1)"] }
+      HashJoin { type=Inner, left_key=["#0.1"], right_key=["#0.0"] }
+        SeqScan { table=result }
+        SeqScan { table=graph }
+	
+<main>:86
+<main>:89
+=== OPTIMIZER ===
+Insert { table_oid=34 }
+  Filter { predicate=(#0.4=#0.4) }
+    Projection { exprs=["#0.0", "#0.7", "#0.2", "#0.9", "(#0.4+#0.10)", "(#0.5+1)"] }
+      HashJoin { type=Inner, left_key=["#0.1"], right_key=["#0.0"] }
+        SeqScan { table=result }
+        SeqScan { table=graph }
+	
+<main>:105
+<main>:108
+=== OPTIMIZER ===
+Insert { table_oid=34 }
+  Filter { predicate=(#0.4=#0.4) }
+    Projection { exprs=["#0.0", "#0.7", "#0.2", "#0.9", "(#0.4+#0.10)", "(#0.5+1)"] }
+      HashJoin { type=Inner, left_key=["#0.1"], right_key=["#0.0"] }
+        SeqScan { table=result, filter=(#0.0=1) }
+        SeqScan { table=graph }
+	
+<main>:124
+<main>:127
+=== OPTIMIZER ===
+ExternalMergeSort { order_bys=[("Default", "Default", "#0.2")] }
+  Agg { types=["count_star", "min", "max", "min", "max"], aggregates=["1", "#0.4", "#0.4", "#0.5", "#0.5"], group_by=["#0.0", "#0.2", "#0.1", "#0.3"] }
+    SeqScan { table=result, filter=(#0.0=1) }
+	
