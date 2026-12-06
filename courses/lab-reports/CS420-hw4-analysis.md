@@ -1,0 +1,15 @@
+# CS420 KECC HW4：RISC-V汇编与端到端执行
+
+独立starter分支 `edidada/cs420-hw4-asm`，起点 `1aa18bce300b40a213c540988a4c4234d73244cb`，导入前置打印器、IR生成、优化与解析。最终提交 `618392e6b66f56458786ef1208335990765b01c7`，[Actions47658053977](https://github.com/edidada/kaist-kecc/actions/runs/47658053977) completed/success。本地HEAD、远程分支与run headSha一致。全部编译与执行位于GitHub Actions Ubuntu24.04/Rust1.85.0，安装RISC-V GCC及QEMU user-static；本地仅rustfmt/Git静态检查。
+
+后端为每个SSA值分配栈槽，局部分配按实际大小/对齐布局，栈帧向16字节对齐，保存/恢复ra。地址和较大栈偏移用li/add构造，避免局部对象或帧尺寸受12位立即数限制。整数运算、比较、移位、指针偏移、load/store、类型转换与函数调用落为框架已有指令类型，按IR结果类型完成窄整数截断/扩展。每条边单独生成复制块，先暂存所有phi来源再写目的，覆盖swap/lost-copy；聚合undef与phi暂存区分开。
+
+浮点栈槽保存原始位模式，运算时移入浮点寄存器，使用单/双精度算术、比较、符号取反及转换指令。浮点到整数使用向零舍入；浮点布尔转换比较零；<=/>=由小于与相等合成，保持NaN无序语义。调用使用独立整数/浮点参数寄存器序列，寄存器溢出落到栈参数区。参考[官方RISC-V psABI](https://riscv-non-isa.github.io/riscv-elf-psabi-doc/)核对基础调用约定。
+
+聚合SSA栈槽按实际跨度保留完整数据，load/store/Value与phi执行逐字节复制。大于16字节结构体参数通过调用方副本地址传入，被调用方复制到自己的值槽；大返回值使用保存的隐式结果地址。当前小聚合按一个或两个整数寄存器块处理。全局整数、浮点、数组及结构体初始化按类型布局生成字节，结构体字段偏移与填充保留，默认全局使用zero指令。
+
+原始test_examples_asmgen_small、test_examples_asmgen_large及test_examples_end_to_end全部通过。small/large逐个比较IR解释器与静态RISC-V可执行文件的QEMU退出值；端到端比较系统clang、优化IR解释器及生成汇编在QEMU中的结果。原tests/test_examples.rs及src/tests.rs与starter一致，未修改忽略名单或失败处理；辅助程序退出102会让cargo测试失败，不算通过。
+
+另有14个公开IR回归（整数/指针/循环/递归/phi复制/浮点/全局数组）。新增独立8组C程序检查10个整数参数、混合浮点参数、16字节结构体返回、大结构体传值返回且保留原值、全局数组尾项零、700元素数组的大栈帧、浮点条件以及递归；均执行原生clang/优化IR/QEMU三方对照。最终HEAD的5组测试步骤全部成功，证据包含5份测试日志、run元数据、Actions原始日志及SHA256审计。
+
+本次完成公开样例和上述独立程序的汇编/端到端验证，不能推断任意输入或完整外部ABI兼容。尤其含浮点字段的小结构体当前未按硬浮点ABI展开到浮点寄存器，尚无与另行GCC编译对象的双向链接测试；超大聚合复制的指令立即数范围也未全面验证。CS420在清单中仍保留未完成，继续核对课程要求与这些边界；私有grader、正式评分及全清单目标未完成。

@@ -1,0 +1,33 @@
+[1m[32m   Compiling[0m kecc v0.1.0 (/home/runner/work/kaist-kecc/kaist-kecc)
+[1m[32m    Finished[0m `test` profile [unoptimized + debuginfo] target(s) in 0.56s
+[1m[32m     Running[0m tests/asm_independent.rs (target/debug/deps/asm_independent-fc15252ff403cd9d)
+
+running 1 test
+independent end-to-end: stack_args
+clang (expected): 55, kecc interp: 55
+clang (expected): 55, qemu: 55
+independent end-to-end: mixed
+clang (expected): 16, kecc interp: 16
+clang (expected): 16, qemu: 16
+independent end-to-end: small_return
+clang (expected): 40, kecc interp: 40
+clang (expected): 40, qemu: 40
+independent end-to-end: big_value
+clang (expected): 17, kecc interp: 17
+clang (expected): 17, qemu: 17
+independent end-to-end: array_global
+clang (expected): 5, kecc interp: 5
+clang (expected): 5, qemu: 5
+independent end-to-end: frame
+clang (expected): 30, kecc interp: 30
+clang (expected): 30, qemu: 30
+independent end-to-end: float_truth
+clang (expected): 18, kecc interp: 18
+clang (expected): 18, qemu: 18
+independent end-to-end: recursion
+clang (expected): 120, kecc interp: 120
+clang (expected): 120, qemu: 120
+test source_level_abi_and_aggregate_regressions ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.56s
+
