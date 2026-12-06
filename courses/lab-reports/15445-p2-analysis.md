@@ -1,8 +1,8 @@
 # BusTub Fall2026 Project2：B+树验收
 
-静态检查更正（2026-12-06）：该run的clang-format和cpplint有效，但tidy日志出现AnalyzeTemporaryDtors配置解析错误，原“完整tidy通过”结论撤回；功能/ASan测试证据仍有效。已安排兼容配置与固定工具版本的严格补验，完成前不把tidy记为已验收。
+静态检查更正已补验（2026-12-06）：旧run的AnalyzeTemporaryDtors解析错误使完整tidy结论撤回。最终补验移除失效项，按课程CMake/packages.sh固定clang-tidy15，先--verify-config，再执行原完整规则与WarningsAsErrors；双配置成功，功能/ASan/格式/cpplint也重新执行。
 
-独立分支 `edidada/15445-p2-btree`，starter `c0a5431985287e258a6f25f53d822f0d0d2e63e8`，最终提交 `2c554348f132c730fa87c3dc7f34fb05b9ed64b1`。[Actions 47555732869](https://github.com/edidada/bustub-lab/actions/runs/47555732869) completed/success，headSha与本地分支和远程一致。仅GitHub Actions编译运行，本地只做格式、lint及Git静态核验。
+独立分支 `edidada/15445-p2-btree`，starter `c0a5431985287e258a6f25f53d822f0d0d2e63e8`，最终提交 `92fb95657c3ad8e4b23a7bda0dd00c4667c92f52`。[Actions 47585472222](https://github.com/edidada/bustub-lab/actions/runs/47585472222) completed/success，headSha与本地分支和远程一致。仅GitHub Actions编译运行，本地只做格式、lint及Git静态核验。
 
 按[官方Fall2026 P2](https://15445.courses.cs.cmu.edu/fall2026/project2/)完成三类页面、唯一键查找/插入/删除、递归分裂与合并、根更新、跳过墓碑的有序迭代器及乐观页面锁耦合。P1依赖使用已验收分支的ARC、缓冲池、磁盘调度与guard。P2从已有本地edidada/master提取实现并审查修复，不复用旧CI结论。
 
@@ -12,6 +12,6 @@
 
 原5份测试文件与starter逐字节一致，全部以--gtest_also_run_disabled_tests运行。Debug/ASan与Release每个配置通过18项原测试：插入4、删除3、并发6、顺序规模1、墓碑4。独立5项测试另放文件：墓碑容量0/1/2/3各12000步固定种子操作，与std::map核对插入返回值、值、点查找、周期全序扫描及最后清空；另以500轮扫描并发30轮删除/逆序插入100键，检查顺序、唯一性和最终全集。
 
-双配置均通过clang-format18、仓库自带120列cpplint、check-clang-tidy-p2及原bustub-btree-bench：100000初始键、1024缓冲帧，--duration 1000，原程序完成读写校验。测得Debug写16502.75/读48761.90次每秒，Release写99976.24/读343244.55次每秒，仅代表该runner的短测量，不等于完整30秒leaderboard或私有压力评分。
+双配置均通过clang-format18、仓库自带120列cpplint、check-clang-tidy-p2及原bustub-btree-bench：100000初始键、1024缓冲帧，--duration 1000，原程序完成读写校验。测得Debug写19005.71/读55800.95次每秒，Release写93268.85/读351783.73次每秒，仅代表该runner的短测量，不等于完整30秒leaderboard或私有压力评分。
 
-完整run元数据、原日志及双配置测试/基准产物归档于15445-p2-evidence/47555732869，audit.json记录逐文件SHA256。早期ea83a40的47555556147亦成功，但不是最终HEAD证据。私有grader、Gradescope提交和正式课程评分未验收；P3/P4与总清单仍未完成。
+完整run元数据、原日志及双配置测试/基准产物归档于15445-p2-evidence/47585472222，audit.json记录逐文件SHA256。严格检查补齐叶页/内部页分裂临时数组reserve；磁盘请求辅助函数保留在缓冲池私有访问边界内。旧47555732869保留功能历史并标记final_head=false，早期47555556147也不是当前HEAD。私有grader、Gradescope提交和正式课程评分未验收；P3/P4与总清单仍未完成。
