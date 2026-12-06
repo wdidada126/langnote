@@ -181,7 +181,7 @@ CS161、CS170、CS110、CS168、CS50AI、CS162、CMU 10-414、CS142、CS148、CS
 - [ ] CS186：SQL Proj1 `7e8b5a1` / `47553080429` 原17项输出+18独立断言已归档；Java Proj0与RookieDB按过滤规则延后
 - [x] 15445：Fall2026 P0 Robin Hood `885a8c7` / `47585221452` 双配置原16+独立2/ASan/格式lint-tidy已归档；P1 ARC `2e8dc7e` / `47585463440` 双配置原14+独立2/ASan/性能/格式lint-tidy已归档；P2 B+树 `92fb956` / `47585472222` 双配置原18+独立5/ASan/格式lint-tidy/短基准已归档；P0–2严格clang-tidy15补验完成；P3 `5e8f089` / `47586070957` 双配置22原SQL+99独立对照/ASan/完整tidy/文件磁盘回收断言已归档；P4 `576de18` / `47587809163` 双配置28原+独立4/ASan/完整tidy/双Terrier短基准已归档；私有grader与正式评分未验收
 - [x] CS346：RedBase `5ae39de` / `47589245094` 原67+独立2、PF/RM/IX、24次SQLite SQL及EX有界块哈希连接验收；45份证据归档，正式课程审批评分未验收
-- [ ] CS420：KECC 编译实验
+- [ ] CS420：KECC HW1 `5848a23` / `47650217379` 原样例+独立16组AST/原生C对照已归档；IR/优化/汇编继续
 - [ ] NJU-SoftwareAnalysis：Tai-e 前两项
 - [ ] PKU-SoftwareAnalysis：`project1`
 - [ ] CS149：先补 asst1 prog6 官方数据；asst5 等硬件

@@ -1,0 +1,534 @@
+printer	Set up job	﻿2026-12-06T12:36:26.5420339Z Current runner version: '2.338.2'
+printer	Set up job	2026-12-06T12:36:26.5456797Z ##[group]Runner Image Provisioner
+printer	Set up job	2026-12-06T12:36:26.5458077Z Hosted Compute Agent
+printer	Set up job	2026-12-06T12:36:26.5459116Z Version: 20261111.635
+printer	Set up job	2026-12-06T12:36:26.5460311Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+printer	Set up job	2026-12-06T12:36:26.5461593Z Build Date: 2026-11-11T01:49:01Z
+printer	Set up job	2026-12-06T12:36:26.5462860Z Worker ID: {58859ef4-2e46-4de5-9a1d-c0f6527cfb3a}
+printer	Set up job	2026-12-06T12:36:26.5464083Z Region: eastus
+printer	Set up job	2026-12-06T12:36:26.5465216Z Cloud: Azure
+printer	Set up job	2026-12-06T12:36:26.5466386Z ##[endgroup]
+printer	Set up job	2026-12-06T12:36:26.5468710Z ##[group]Operating System
+printer	Set up job	2026-12-06T12:36:26.5469934Z Ubuntu
+printer	Set up job	2026-12-06T12:36:26.5470887Z 24.04.5
+printer	Set up job	2026-12-06T12:36:26.5471849Z LTS
+printer	Set up job	2026-12-06T12:36:26.5472798Z ##[endgroup]
+printer	Set up job	2026-12-06T12:36:26.5474339Z ##[group]Runner Image
+printer	Set up job	2026-12-06T12:36:26.5475355Z Image: ubuntu-24.04
+printer	Set up job	2026-12-06T12:36:26.5476625Z Version: 20261129.29.1
+printer	Set up job	2026-12-06T12:36:26.5478554Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+printer	Set up job	2026-12-06T12:36:26.5481666Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+printer	Set up job	2026-12-06T12:36:26.5483373Z ##[endgroup]
+printer	Set up job	2026-12-06T12:36:26.5485593Z ##[group]GITHUB_TOKEN Permissions
+printer	Set up job	2026-12-06T12:36:26.5488704Z Contents: read
+printer	Set up job	2026-12-06T12:36:26.5489794Z Metadata: read
+printer	Set up job	2026-12-06T12:36:26.5490772Z Packages: read
+printer	Set up job	2026-12-06T12:36:26.5491662Z ##[endgroup]
+printer	Set up job	2026-12-06T12:36:26.5494731Z Secret source: Actions
+printer	Set up job	2026-12-06T12:36:26.5496964Z Cache mode: write
+printer	Set up job	2026-12-06T12:36:26.5498472Z Prepare workflow directory
+printer	Set up job	2026-12-06T12:36:26.6092710Z Prepare all required actions
+printer	Set up job	2026-12-06T12:36:26.6194749Z Getting action download info
+printer	Set up job	2026-12-06T12:36:26.8084933Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+printer	Set up job	2026-12-06T12:36:27.3761949Z Download action repository 'dtolnay/rust-toolchain@1.85.0' (SHA:9d8ce8d04e0f46cc2c817f1369e4bd480df4ccc6)
+printer	Set up job	2026-12-06T12:36:27.4698658Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+printer	Set up job	2026-12-06T12:36:27.7696159Z Complete job name: printer
+printer	Run actions/checkout@v4	﻿2026-12-06T12:36:27.8632170Z ##[group]Run actions/checkout@v4
+printer	Run actions/checkout@v4	2026-12-06T12:36:27.8633153Z with:
+printer	Run actions/checkout@v4	2026-12-06T12:36:27.8633647Z   repository: edidada/kaist-kecc
+printer	Run actions/checkout@v4	2026-12-06T12:36:27.8638123Z   token: ***
+printer	Run actions/checkout@v4	2026-12-06T12:36:27.8638625Z   ssh-strict: true
+printer	Run actions/checkout@v4	2026-12-06T12:36:27.8639095Z   ssh-user: git
+printer	Run actions/checkout@v4	2026-12-06T12:36:27.8639562Z   persist-credentials: true
+printer	Run actions/checkout@v4	2026-12-06T12:36:27.8640074Z   clean: true
+printer	Run actions/checkout@v4	2026-12-06T12:36:27.8640547Z   sparse-checkout-cone-mode: true
+printer	Run actions/checkout@v4	2026-12-06T12:36:27.8641099Z   fetch-depth: 1
+printer	Run actions/checkout@v4	2026-12-06T12:36:27.8641556Z   fetch-tags: false
+printer	Run actions/checkout@v4	2026-12-06T12:36:27.8642038Z   show-progress: true
+printer	Run actions/checkout@v4	2026-12-06T12:36:27.8642533Z   lfs: false
+printer	Run actions/checkout@v4	2026-12-06T12:36:27.8642970Z   submodules: false
+printer	Run actions/checkout@v4	2026-12-06T12:36:27.8643446Z   set-safe-directory: true
+printer	Run actions/checkout@v4	2026-12-06T12:36:27.8643985Z   allow-unsafe-pr-checkout: false
+printer	Run actions/checkout@v4	2026-12-06T12:36:27.8644829Z env:
+printer	Run actions/checkout@v4	2026-12-06T12:36:27.8645283Z   RUST_MIN_STACK: 33554432
+printer	Run actions/checkout@v4	2026-12-06T12:36:27.8645946Z ##[endgroup]
+printer	Run actions/checkout@v4	2026-12-06T12:36:29.9177643Z Syncing repository: edidada/kaist-kecc
+printer	Run actions/checkout@v4	2026-12-06T12:36:29.9179095Z ##[group]Getting Git version info
+printer	Run actions/checkout@v4	2026-12-06T12:36:29.9179692Z Working directory is '/home/runner/work/kaist-kecc/kaist-kecc'
+printer	Run actions/checkout@v4	2026-12-06T12:36:29.9180428Z [command]/usr/bin/git version
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.0356955Z git version 2.56.1
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.0380046Z ##[endgroup]
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.0394957Z Temporarily overriding HOME='/home/runner/work/_temp/a85e5779-5e97-40e2-a529-6b28b6e497ca' before making global git config changes
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.0396785Z Adding repository directory to the temporary git global config as a safe directory
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.0401174Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/kaist-kecc/kaist-kecc
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.0747040Z Deleting the contents of '/home/runner/work/kaist-kecc/kaist-kecc'
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.0751600Z ##[group]Initializing the repository
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.0756313Z [command]/usr/bin/git init /home/runner/work/kaist-kecc/kaist-kecc
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.1663382Z hint: Using 'master' as the name for the initial branch. This default branch name
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.1664577Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.1665678Z hint: to use in all of your new repositories, which will suppress this warning,
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.1667053Z hint: call:
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.1667601Z hint:
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.1668400Z hint: 	git config --global init.defaultBranch <name>
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.1669274Z hint:
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.1670313Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.1671495Z hint: 'development'. The just-created branch can be renamed via this command:
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.1672139Z hint:
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.1672501Z hint: 	git branch -m <name>
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.1672885Z hint:
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.1673428Z hint: Disable this message with "git config set advice.defaultBranchName false"
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.1746604Z Initialized empty Git repository in /home/runner/work/kaist-kecc/kaist-kecc/.git/
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.1760318Z [command]/usr/bin/git remote add origin https://github.com/edidada/kaist-kecc
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.1966557Z ##[endgroup]
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.1967902Z ##[group]Disabling automatic garbage collection
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.1971855Z [command]/usr/bin/git config --local gc.auto 0
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.2014756Z ##[endgroup]
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.2015655Z ##[group]Setting up auth
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.2023270Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.2067859Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.4005161Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.4050516Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.4323926Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.4378317Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.4638836Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.4690541Z ##[endgroup]
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.4691462Z ##[group]Fetching the repository
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.4705331Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +5848a23706228a873e2c40b205ffb0b498d9fb6b:refs/remotes/origin/edidada/cs420-labs
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.8786867Z From https://github.com/edidada/kaist-kecc
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.8797466Z  * [new ref]         5848a23706228a873e2c40b205ffb0b498d9fb6b -> origin/edidada/cs420-labs
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.8799323Z ##[endgroup]
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.8800096Z ##[group]Determining the checkout info
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.8801052Z ##[endgroup]
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.8801566Z [command]/usr/bin/git sparse-checkout disable
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.8957252Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.9001855Z ##[group]Checking out the ref
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.9014787Z [command]/usr/bin/git checkout --progress --force -B edidada/cs420-labs refs/remotes/origin/edidada/cs420-labs
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.9403753Z Switched to a new branch 'edidada/cs420-labs'
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.9450647Z branch 'edidada/cs420-labs' set up to track 'origin/edidada/cs420-labs'.
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.9457260Z ##[endgroup]
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.9508906Z [command]/usr/bin/git log -1 --format=%H
+printer	Run actions/checkout@v4	2026-12-06T12:36:30.9542950Z 5848a23706228a873e2c40b205ffb0b498d9fb6b
+printer	Run dtolnay/rust-toolchain@1.85.0	﻿2026-12-06T12:36:31.0040961Z ##[group]Run dtolnay/rust-toolchain@1.85.0
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0041478Z with:
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0041683Z   components: rustfmt
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0041893Z env:
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0042078Z   RUST_MIN_STACK: 33554432
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0042297Z ##[endgroup]
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0108326Z ##[start-action display=Parse toolchain version;id=__dtolnay_rust-toolchain.parse]
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0166439Z ##[group]Run if [[ -z $toolchain ]]; then
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0166831Z ^[[36;1mif [[ -z $toolchain ]]; then^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0167377Z ^[[36;1m  # GitHub does not enforce `required: true` inputs itself. https://github.com/actions/runner/issues/1070^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0167945Z ^[[36;1m  echo "'toolchain' is a required input" >&2^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0168239Z ^[[36;1m  exit 1^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0168568Z ^[[36;1melif [[ $toolchain =~ ^stable' '[0-9]+' '(year|month|week|day)s?' 'ago$ ]]; then^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0168977Z ^[[36;1m  if [[ Linux == macOS ]]; then^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0169503Z ^[[36;1m    echo "toolchain=1.$((($(date -v-$(sed 's/stable \([0-9]*\) \(.\).*/\1\2/' <<< $toolchain) +%s)/60/60/24-16569)/7/6))" >> $GITHUB_OUTPUT^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0170108Z ^[[36;1m  else^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0170547Z ^[[36;1m    echo "toolchain=1.$((($(date --date "${toolchain#stable }" +%s)/60/60/24-16569)/7/6))" >> $GITHUB_OUTPUT^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0171022Z ^[[36;1m  fi^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0171325Z ^[[36;1melif [[ $toolchain =~ ^stable' 'minus' '[0-9]+' 'releases?$ ]]; then^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0171866Z ^[[36;1m  echo "toolchain=1.$((($(date +%s)/60/60/24-16569)/7/6-${toolchain//[^0-9]/}))" >> $GITHUB_OUTPUT^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0172338Z ^[[36;1melif [[ $toolchain =~ ^1\.[0-9]+$ ]]; then^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0172860Z ^[[36;1m  echo "toolchain=1.$((i=${toolchain#1.}, c=($(date +%s)/60/60/24-16569)/7/6, i+9*i*(10*i<=c)+90*i*(100*i<=c)))" >> $GITHUB_OUTPUT^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0173359Z ^[[36;1melse^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0173556Z ^[[36;1m  delimiter=EOF^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0173860Z ^[[36;1m  while [[ $toolchain == *$delimiter* ]]; do delimiter+=_; done^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0174376Z ^[[36;1m  printf 'toolchain<<%s\n%s\n%s\n' "$delimiter" "$toolchain" "$delimiter" >> $GITHUB_OUTPUT^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0174800Z ^[[36;1mfi^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0220492Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0220858Z env:
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0221074Z   RUST_MIN_STACK: 33554432
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0221314Z   toolchain: 1.85.0
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0221519Z ##[endgroup]
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0339814Z ##[end-action id=__dtolnay_rust-toolchain.parse;outcome=success;conclusion=success;duration_ms=23]
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0344333Z ##[start-action display=Set $CARGO_HOME;id=__dtolnay_rust-toolchain.__run]
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0376333Z ##[group]Run echo CARGO_HOME=${CARGO_HOME:-"$HOME/.cargo"} >> $GITHUB_ENV
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0376829Z ^[[36;1mecho CARGO_HOME=${CARGO_HOME:-"$HOME/.cargo"} >> $GITHUB_ENV^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0417436Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0417816Z env:
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0418014Z   RUST_MIN_STACK: 33554432
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0418324Z ##[endgroup]
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0486648Z ##[end-action id=__dtolnay_rust-toolchain.__run;outcome=success;conclusion=success;duration_ms=14]
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0488830Z ##[start-action display=Install rustup if needed;id=__dtolnay_rust-toolchain.__run_2]
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0514454Z ##[group]Run if ! command -v rustup &>/dev/null; then
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0514824Z ^[[36;1mif ! command -v rustup &>/dev/null; then^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0515579Z ^[[36;1m  curl --proto '=https' --tlsv1.2 --retry 10 --retry-connrefused --location --silent --show-error --fail https://sh.rustup.rs | sh -s -- --default-toolchain none -y^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0516662Z ^[[36;1m  echo "$CARGO_HOME/bin" >> $GITHUB_PATH^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0516948Z ^[[36;1mfi^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0555272Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0555627Z env:
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0556319Z   RUST_MIN_STACK: 33554432
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0556725Z   CARGO_HOME: /home/runner/.cargo
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0556983Z ##[endgroup]
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0623847Z ##[end-action id=__dtolnay_rust-toolchain.__run_2;outcome=success;conclusion=success;duration_ms=13]
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0626612Z ##[start-action display=Install rustup if needed on windows;id=__dtolnay_rust-toolchain.__run_3]
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0633009Z ##[end-action id=__dtolnay_rust-toolchain.__run_3;outcome=skipped;conclusion=skipped;duration_ms=0]
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0647212Z ##[start-action display=rustup toolchain install 1.85.0;id=__dtolnay_rust-toolchain.__run_4]
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0666032Z ##[group]Run set -f  # split targets and components on commas and whitespace, without glob expansion
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0666736Z ^[[36;1mset -f  # split targets and components on commas and whitespace, without glob expansion^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0667176Z ^[[36;1mflags=()^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0667453Z ^[[36;1mfor t in ${targets//,/ }; do flags+=(--target "$t"); done^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0667885Z ^[[36;1mfor c in ${components//,/ }; do flags+=(--component "$c"); done^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0668386Z ^[[36;1mif [[ $toolchain == nightly && -n $components ]]; then flags+=(--allow-downgrade); fi^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0668805Z ^[[36;1mlog=$(mktemp)^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0669045Z ^[[36;1mtrap 'rm -f "$log"' EXIT^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0669305Z ^[[36;1mfor attempt in 1 2 3 4 5; do^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0669879Z ^[[36;1m  if rustup toolchain install "$toolchain" "${flags[@]}" --profile minimal --no-self-update --force-non-host 2>&1 | tee "$log"; then^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0670443Z ^[[36;1m    break^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0670644Z ^[[36;1m  else^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0670839Z ^[[36;1m    status=$?^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0671049Z ^[[36;1m  fi^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0671335Z ^[[36;1m  if [[ $attempt == 5 ]] || ! grep -Fq 'checksum failed for ' "$log" \^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0671894Z ^[[36;1m      || ! grep -Fq 'this is likely due to an ongoing update of the official release server' "$log"; then^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0672380Z ^[[36;1m    exit "$status"^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0672606Z ^[[36;1m  fi^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0672964Z ^[[36;1m  echo "Retrying rustup toolchain install in 30 seconds (retry $attempt of 4)" >&2^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0673387Z ^[[36;1m  sleep 30^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0673592Z ^[[36;1mdone^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0712241Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0712590Z env:
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0712783Z   RUST_MIN_STACK: 33554432
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0713023Z   CARGO_HOME: /home/runner/.cargo
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0713276Z   toolchain: 1.85.0
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0713477Z   targets: 
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0713675Z   components: rustfmt
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0713902Z   RUSTUP_PERMIT_COPY_RENAME: 1
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.0714140Z ##[endgroup]
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.5824406Z info: syncing channel updates for 1.85.0-x86_64-unknown-linux-gnu
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.8298015Z info: latest update on 2025-02-20 for version 1.85.0 (4d91de4e4 2025-02-17)
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:31.8298806Z info: downloading 4 components
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:38.9592768Z 
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:38.9667777Z   1.85.0-x86_64-unknown-linux-gnu installed - rustc 1.85.0 (4d91de4e4 2025-02-17)
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:38.9668402Z 
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:38.9934401Z ##[end-action id=__dtolnay_rust-toolchain.__run_4;outcome=success;conclusion=success;duration_ms=7928]
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:38.9940975Z ##[start-action display=rustup default 1.85.0;id=__dtolnay_rust-toolchain.__run_5]
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:38.9958580Z ##[group]Run rustup default "$toolchain" --force-non-host
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:38.9958988Z ^[[36;1mrustup default "$toolchain" --force-non-host^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0000203Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0000544Z env:
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0000735Z   RUST_MIN_STACK: 33554432
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0000973Z   CARGO_HOME: /home/runner/.cargo
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0001218Z   toolchain: 1.85.0
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0001431Z ##[endgroup]
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0103734Z info: using existing install for 1.85.0-x86_64-unknown-linux-gnu
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0110387Z info: default toolchain set to 1.85.0-x86_64-unknown-linux-gnu
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0110763Z 
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0183984Z   1.85.0-x86_64-unknown-linux-gnu unchanged - rustc 1.85.0 (4d91de4e4 2025-02-17)
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0184669Z 
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0187086Z info: note that the toolchain '1.85.0-x86_64-unknown-linux-gnu' is currently in use (overridden by '/home/runner/work/kaist-kecc/kaist-kecc/rust-toolchain.toml')
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0201237Z ##[end-action id=__dtolnay_rust-toolchain.__run_5;outcome=success;conclusion=success;duration_ms=25]
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0204688Z ##[start-action display=Create cachekey;id=__dtolnay_rust-toolchain.rustc-version]
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0222012Z ##[group]Run DATE=$(rustc +"$toolchain" --version --verbose | sed -ne 's/^commit-date: \(20[0-9][0-9]\)-\([01][0-9]\)-\([0-3][0-9]\)$/\1\2\3/p')
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0222881Z ^[[36;1mDATE=$(rustc +"$toolchain" --version --verbose | sed -ne 's/^commit-date: \(20[0-9][0-9]\)-\([01][0-9]\)-\([0-3][0-9]\)$/\1\2\3/p')^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0223586Z ^[[36;1mHASH=$(rustc +"$toolchain" --version --verbose | sed -ne 's/^commit-hash: //p')^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0224096Z ^[[36;1mecho "cachekey=$(echo $DATE$HASH | head -c12)" >> $GITHUB_OUTPUT^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0263368Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0263735Z env:
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0263925Z   RUST_MIN_STACK: 33554432
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0264175Z   CARGO_HOME: /home/runner/.cargo
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0264425Z   toolchain: 1.85.0
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0264624Z ##[endgroup]
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0593041Z ##[end-action id=__dtolnay_rust-toolchain.rustc-version;outcome=success;conclusion=success;duration_ms=38]
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0595346Z ##[start-action display=Disable incremental compilation;id=__dtolnay_rust-toolchain.__run_6]
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0613341Z ##[group]Run if [ -z "${CARGO_INCREMENTAL+set}" ]; then
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0613721Z ^[[36;1mif [ -z "${CARGO_INCREMENTAL+set}" ]; then^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0614071Z ^[[36;1m  echo CARGO_INCREMENTAL=0 >> $GITHUB_ENV^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0614356Z ^[[36;1mfi^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0653624Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0653971Z env:
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0654173Z   RUST_MIN_STACK: 33554432
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0654412Z   CARGO_HOME: /home/runner/.cargo
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0654665Z ##[endgroup]
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0719204Z ##[end-action id=__dtolnay_rust-toolchain.__run_6;outcome=success;conclusion=success;duration_ms=12]
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0721296Z ##[start-action display=Enable colors in Cargo output;id=__dtolnay_rust-toolchain.__run_7]
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0759678Z ##[group]Run if [ -z "${CARGO_TERM_COLOR+set}" ]; then
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0760053Z ^[[36;1mif [ -z "${CARGO_TERM_COLOR+set}" ]; then^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0760380Z ^[[36;1m  echo CARGO_TERM_COLOR=always >> $GITHUB_ENV^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0760669Z ^[[36;1mfi^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0798168Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0798522Z env:
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0798717Z   RUST_MIN_STACK: 33554432
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0798957Z   CARGO_HOME: /home/runner/.cargo
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0799203Z   CARGO_INCREMENTAL: 0
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0799414Z ##[endgroup]
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0861878Z ##[end-action id=__dtolnay_rust-toolchain.__run_7;outcome=success;conclusion=success;duration_ms=13]
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0865104Z ##[start-action display=Enable Cargo sparse registry;id=__dtolnay_rust-toolchain.__run_8]
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0883227Z ##[group]Run # implemented in 1.66, stabilized in 1.68, made default in 1.70
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0883745Z ^[[36;1m# implemented in 1.66, stabilized in 1.68, made default in 1.70^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0884458Z ^[[36;1mif [ -z "${CARGO_REGISTRIES_CRATES_IO_PROTOCOL+set}" -o -f "/home/runner/work/_temp"/.implicit_cargo_registries_crates_io_protocol ]; then^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0885201Z ^[[36;1m  if rustc +"$toolchain" --version --verbose | grep -q '^release: 1\.6[89]\.'; then^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0886371Z ^[[36;1m    touch "/home/runner/work/_temp"/.implicit_cargo_registries_crates_io_protocol || true^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0886925Z ^[[36;1m    echo CARGO_REGISTRIES_CRATES_IO_PROTOCOL=sparse >> $GITHUB_ENV^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0887454Z ^[[36;1m  elif rustc +"$toolchain" --version --verbose | grep -q '^release: 1\.6[67]\.'; then^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0888036Z ^[[36;1m    touch "/home/runner/work/_temp"/.implicit_cargo_registries_crates_io_protocol || true^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0888554Z ^[[36;1m    echo CARGO_REGISTRIES_CRATES_IO_PROTOCOL=git >> $GITHUB_ENV^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0888896Z ^[[36;1m  fi^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0889081Z ^[[36;1mfi^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0926331Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0926676Z env:
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0926870Z   RUST_MIN_STACK: 33554432
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0927104Z   CARGO_HOME: /home/runner/.cargo
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0927359Z   CARGO_INCREMENTAL: 0
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0927593Z   CARGO_TERM_COLOR: always
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0927815Z   toolchain: 1.85.0
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.0928010Z ##[endgroup]
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.1230949Z ##[end-action id=__dtolnay_rust-toolchain.__run_8;outcome=success;conclusion=success;duration_ms=36]
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.1234300Z ##[start-action display=Work around spurious network errors in curl 8.0;id=__dtolnay_rust-toolchain.__run_9]
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.1251669Z ##[group]Run # https://rust-lang.zulipchat.com/#narrow/stream/246057-t-cargo/topic/timeout.20investigation
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.1252407Z ^[[36;1m# https://rust-lang.zulipchat.com/#narrow/stream/246057-t-cargo/topic/timeout.20investigation^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.1253025Z ^[[36;1mif rustc +"$toolchain" --version --verbose | grep -q '^release: 1\.7[01]\.'; then^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.1253502Z ^[[36;1m  echo CARGO_HTTP_MULTIPLEXING=false >> $GITHUB_ENV^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.1253808Z ^[[36;1mfi^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.1292116Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.1292480Z env:
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.1292674Z   RUST_MIN_STACK: 33554432
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.1292908Z   CARGO_HOME: /home/runner/.cargo
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.1293159Z   CARGO_INCREMENTAL: 0
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.1293378Z   CARGO_TERM_COLOR: always
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.1293595Z   toolchain: 1.85.0
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.1293789Z ##[endgroup]
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.1476168Z ##[end-action id=__dtolnay_rust-toolchain.__run_9;outcome=success;conclusion=success;duration_ms=24]
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.1480525Z ##[start-action display=rustc +1.85.0 --version --verbose;id=__dtolnay_rust-toolchain.__run_10]
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.1497509Z ##[group]Run rustc +"$toolchain" --version --verbose
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.1497945Z ^[[36;1mrustc +"$toolchain" --version --verbose^[[0m
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.1536381Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.1536744Z env:
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.1536952Z   RUST_MIN_STACK: 33554432
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.1537210Z   CARGO_HOME: /home/runner/.cargo
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.1537500Z   CARGO_INCREMENTAL: 0
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.1537751Z   CARGO_TERM_COLOR: always
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.1537992Z   toolchain: 1.85.0
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.1538209Z ##[endgroup]
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.1701931Z rustc 1.85.0 (4d91de4e4 2025-02-17)
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.1702518Z binary: rustc
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.1703055Z commit-hash: 4d91de4e48198da2e33413efdcd9cd2cc0c46688
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.1703711Z commit-date: 2025-02-17
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.1704140Z host: x86_64-unknown-linux-gnu
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.1704464Z release: 1.85.0
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.1704743Z LLVM version: 19.1.7
+printer	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:36:39.1719062Z ##[end-action id=__dtolnay_rust-toolchain.__run_10;outcome=success;conclusion=success;duration_ms=23]
+printer	Run rustfmt --edition 2024 --check src/c/write_c.rs tests/printer_independent.rs	﻿2026-12-06T12:36:39.1767018Z ##[group]Run rustfmt --edition 2024 --check src/c/write_c.rs tests/printer_independent.rs
+printer	Run rustfmt --edition 2024 --check src/c/write_c.rs tests/printer_independent.rs	2026-12-06T12:36:39.1767651Z ^[[36;1mrustfmt --edition 2024 --check src/c/write_c.rs tests/printer_independent.rs^[[0m
+printer	Run rustfmt --edition 2024 --check src/c/write_c.rs tests/printer_independent.rs	2026-12-06T12:36:39.1805514Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+printer	Run rustfmt --edition 2024 --check src/c/write_c.rs tests/printer_independent.rs	2026-12-06T12:36:39.1806214Z env:
+printer	Run rustfmt --edition 2024 --check src/c/write_c.rs tests/printer_independent.rs	2026-12-06T12:36:39.1806410Z   RUST_MIN_STACK: 33554432
+printer	Run rustfmt --edition 2024 --check src/c/write_c.rs tests/printer_independent.rs	2026-12-06T12:36:39.1806651Z   CARGO_HOME: /home/runner/.cargo
+printer	Run rustfmt --edition 2024 --check src/c/write_c.rs tests/printer_independent.rs	2026-12-06T12:36:39.1806907Z   CARGO_INCREMENTAL: 0
+printer	Run rustfmt --edition 2024 --check src/c/write_c.rs tests/printer_independent.rs	2026-12-06T12:36:39.1807128Z   CARGO_TERM_COLOR: always
+printer	Run rustfmt --edition 2024 --check src/c/write_c.rs tests/printer_independent.rs	2026-12-06T12:36:39.1807344Z ##[endgroup]
+printer	Run rustfmt --edition 2024 --check src/c/write_c.rs tests/printer_independent.rs	2026-12-06T12:36:39.2476058Z info: syncing channel updates for 1.85.0-x86_64-unknown-linux-gnu
+printer	Run rustfmt --edition 2024 --check src/c/write_c.rs tests/printer_independent.rs	2026-12-06T12:36:39.3241238Z info: latest update on 2025-02-20 for version 1.85.0 (4d91de4e4 2025-02-17)
+printer	Run rustfmt --edition 2024 --check src/c/write_c.rs tests/printer_independent.rs	2026-12-06T12:36:39.3384618Z info: component rustfmt is up to date
+printer	Run rustfmt --edition 2024 --check src/c/write_c.rs tests/printer_independent.rs	2026-12-06T12:36:39.3389224Z info: downloading 2 components
+printer	Run mkdir -p results	﻿2026-12-06T12:36:40.2862846Z ##[group]Run mkdir -p results
+printer	Run mkdir -p results	2026-12-06T12:36:40.2863199Z ^[[36;1mmkdir -p results^[[0m
+printer	Run mkdir -p results	2026-12-06T12:36:40.2863753Z ^[[36;1mcargo test --locked --test test_examples test_examples_write_c -- --exact --nocapture 2>&1 | tee results/original.log^[[0m
+printer	Run mkdir -p results	2026-12-06T12:36:40.2904901Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+printer	Run mkdir -p results	2026-12-06T12:36:40.2905261Z env:
+printer	Run mkdir -p results	2026-12-06T12:36:40.2905491Z   RUST_MIN_STACK: 33554432
+printer	Run mkdir -p results	2026-12-06T12:36:40.2905981Z   CARGO_HOME: /home/runner/.cargo
+printer	Run mkdir -p results	2026-12-06T12:36:40.2906282Z   CARGO_INCREMENTAL: 0
+printer	Run mkdir -p results	2026-12-06T12:36:40.2906522Z   CARGO_TERM_COLOR: always
+printer	Run mkdir -p results	2026-12-06T12:36:40.2906768Z ##[endgroup]
+printer	Run mkdir -p results	2026-12-06T12:36:40.3572386Z ^[[1m^[[32m    Updating^[[0m crates.io index
+printer	Run mkdir -p results	2026-12-06T12:36:40.5057037Z ^[[1m^[[32m Downloading^[[0m crates ...
+printer	Run mkdir -p results	2026-12-06T12:36:40.6126953Z ^[[1m^[[32m  Downloaded^[[0m byteorder v1.5.0
+printer	Run mkdir -p results	2026-12-06T12:36:40.6149428Z ^[[1m^[[32m  Downloaded^[[0m ppv-lite86 v0.2.20
+printer	Run mkdir -p results	2026-12-06T12:36:40.6169762Z ^[[1m^[[32m  Downloaded^[[0m fastrand v2.3.0
+printer	Run mkdir -p results	2026-12-06T12:36:40.6187191Z ^[[1m^[[32m  Downloaded^[[0m cfg-if v1.0.0
+printer	Run mkdir -p results	2026-12-06T12:36:40.6202829Z ^[[1m^[[32m  Downloaded^[[0m bitflags v2.8.0
+printer	Run mkdir -p results	2026-12-06T12:36:40.6260806Z ^[[1m^[[32m  Downloaded^[[0m zerocopy-derive v0.7.35
+printer	Run mkdir -p results	2026-12-06T12:36:40.6319625Z ^[[1m^[[32m  Downloaded^[[0m thiserror v2.0.11
+printer	Run mkdir -p results	2026-12-06T12:36:40.6394126Z ^[[1m^[[32m  Downloaded^[[0m rand_core v0.9.1
+printer	Run mkdir -p results	2026-12-06T12:36:40.6413579Z ^[[1m^[[32m  Downloaded^[[0m unicode-ident v1.0.16
+printer	Run mkdir -p results	2026-12-06T12:36:40.6447569Z ^[[1m^[[32m  Downloaded^[[0m peg v0.8.4
+printer	Run mkdir -p results	2026-12-06T12:36:40.6496044Z ^[[1m^[[32m  Downloaded^[[0m ordered-float v5.0.0
+printer	Run mkdir -p results	2026-12-06T12:36:40.6516357Z ^[[1m^[[32m  Downloaded^[[0m lang-c v0.15.1
+printer	Run mkdir -p results	2026-12-06T12:36:40.6555694Z ^[[1m^[[32m  Downloaded^[[0m itertools v0.14.0
+printer	Run mkdir -p results	2026-12-06T12:36:40.6639450Z ^[[1m^[[32m  Downloaded^[[0m syn v2.0.98
+printer	Run mkdir -p results	2026-12-06T12:36:40.6766172Z ^[[1m^[[32m  Downloaded^[[0m zerocopy v0.7.35
+printer	Run mkdir -p results	2026-12-06T12:36:40.6959049Z ^[[1m^[[32m  Downloaded^[[0m rand_chacha v0.9.0
+printer	Run mkdir -p results	2026-12-06T12:36:40.6973083Z ^[[1m^[[32m  Downloaded^[[0m num-traits v0.2.19
+printer	Run mkdir -p results	2026-12-06T12:36:40.7004103Z ^[[1m^[[32m  Downloaded^[[0m rand v0.9.0
+printer	Run mkdir -p results	2026-12-06T12:36:40.7049181Z ^[[1m^[[32m  Downloaded^[[0m quote v1.0.38
+printer	Run mkdir -p results	2026-12-06T12:36:40.7079582Z ^[[1m^[[32m  Downloaded^[[0m peg-runtime v0.8.3
+printer	Run mkdir -p results	2026-12-06T12:36:40.7087768Z ^[[1m^[[32m  Downloaded^[[0m zerocopy v0.8.18
+printer	Run mkdir -p results	2026-12-06T12:36:40.7392211Z ^[[1m^[[32m  Downloaded^[[0m wait-timeout v0.2.1
+printer	Run mkdir -p results	2026-12-06T12:36:40.7410004Z ^[[1m^[[32m  Downloaded^[[0m thiserror-impl v2.0.11
+printer	Run mkdir -p results	2026-12-06T12:36:40.7426525Z ^[[1m^[[32m  Downloaded^[[0m tempfile v3.17.1
+printer	Run mkdir -p results	2026-12-06T12:36:40.7458541Z ^[[1m^[[32m  Downloaded^[[0m proc-macro2 v1.0.93
+printer	Run mkdir -p results	2026-12-06T12:36:40.7488982Z ^[[1m^[[32m  Downloaded^[[0m rustix v0.38.44
+printer	Run mkdir -p results	2026-12-06T12:36:40.7818805Z ^[[1m^[[32m  Downloaded^[[0m peg-macros v0.8.4
+printer	Run mkdir -p results	2026-12-06T12:36:40.7841344Z ^[[1m^[[32m  Downloaded^[[0m once_cell v1.20.3
+printer	Run mkdir -p results	2026-12-06T12:36:40.7869849Z ^[[1m^[[32m  Downloaded^[[0m hexf-parse v0.2.1
+printer	Run mkdir -p results	2026-12-06T12:36:40.7876842Z ^[[1m^[[32m  Downloaded^[[0m getrandom v0.3.1
+printer	Run mkdir -p results	2026-12-06T12:36:40.7911467Z ^[[1m^[[32m  Downloaded^[[0m autocfg v1.4.0
+printer	Run mkdir -p results	2026-12-06T12:36:40.7932246Z ^[[1m^[[32m  Downloaded^[[0m errno v0.3.10
+printer	Run mkdir -p results	2026-12-06T12:36:40.7948239Z ^[[1m^[[32m  Downloaded^[[0m either v1.13.0
+printer	Run mkdir -p results	2026-12-06T12:36:40.7981828Z ^[[1m^[[32m  Downloaded^[[0m libc v0.2.169
+printer	Run mkdir -p results	2026-12-06T12:36:40.8307589Z ^[[1m^[[32m  Downloaded^[[0m linux-raw-sys v0.4.15
+printer	Run mkdir -p results	2026-12-06T12:36:40.9063691Z ^[[1m^[[32m   Compiling^[[0m proc-macro2 v1.0.93
+printer	Run mkdir -p results	2026-12-06T12:36:40.9064822Z ^[[1m^[[32m   Compiling^[[0m unicode-ident v1.0.16
+printer	Run mkdir -p results	2026-12-06T12:36:40.9066483Z ^[[1m^[[32m   Compiling^[[0m libc v0.2.169
+printer	Run mkdir -p results	2026-12-06T12:36:40.9067394Z ^[[1m^[[32m   Compiling^[[0m getrandom v0.3.1
+printer	Run mkdir -p results	2026-12-06T12:36:40.9732652Z ^[[1m^[[32m   Compiling^[[0m cfg-if v1.0.0
+printer	Run mkdir -p results	2026-12-06T12:36:40.9996726Z ^[[1m^[[32m   Compiling^[[0m zerocopy v0.8.18
+printer	Run mkdir -p results	2026-12-06T12:36:41.4537942Z ^[[1m^[[32m   Compiling^[[0m autocfg v1.4.0
+printer	Run mkdir -p results	2026-12-06T12:36:41.4767433Z ^[[1m^[[32m   Compiling^[[0m byteorder v1.5.0
+printer	Run mkdir -p results	2026-12-06T12:36:41.7916948Z ^[[1m^[[32m   Compiling^[[0m num-traits v0.2.19
+printer	Run mkdir -p results	2026-12-06T12:36:41.9627217Z ^[[1m^[[32m   Compiling^[[0m quote v1.0.38
+printer	Run mkdir -p results	2026-12-06T12:36:42.1598618Z ^[[1m^[[32m   Compiling^[[0m syn v2.0.98
+printer	Run mkdir -p results	2026-12-06T12:36:42.2437271Z ^[[1m^[[32m   Compiling^[[0m rustix v0.38.44
+printer	Run mkdir -p results	2026-12-06T12:36:42.4130204Z ^[[1m^[[32m   Compiling^[[0m thiserror v2.0.11
+printer	Run mkdir -p results	2026-12-06T12:36:42.5837188Z ^[[1m^[[32m   Compiling^[[0m linux-raw-sys v0.4.15
+printer	Run mkdir -p results	2026-12-06T12:36:42.6801300Z ^[[1m^[[32m   Compiling^[[0m peg-runtime v0.8.3
+printer	Run mkdir -p results	2026-12-06T12:36:42.8787256Z ^[[1m^[[32m   Compiling^[[0m bitflags v2.8.0
+printer	Run mkdir -p results	2026-12-06T12:36:43.0544053Z ^[[1m^[[32m   Compiling^[[0m peg-macros v0.8.4
+printer	Run mkdir -p results	2026-12-06T12:36:43.1119082Z ^[[1m^[[32m   Compiling^[[0m rand_core v0.9.1
+printer	Run mkdir -p results	2026-12-06T12:36:44.1347075Z ^[[1m^[[32m   Compiling^[[0m either v1.13.0
+printer	Run mkdir -p results	2026-12-06T12:36:44.3189523Z ^[[1m^[[32m   Compiling^[[0m fastrand v2.3.0
+printer	Run mkdir -p results	2026-12-06T12:36:44.5054451Z ^[[1m^[[32m   Compiling^[[0m once_cell v1.20.3
+printer	Run mkdir -p results	2026-12-06T12:36:44.7132294Z ^[[1m^[[32m   Compiling^[[0m itertools v0.14.0
+printer	Run mkdir -p results	2026-12-06T12:36:44.8647224Z ^[[1m^[[32m   Compiling^[[0m zerocopy-derive v0.7.35
+printer	Run mkdir -p results	2026-12-06T12:36:44.9377461Z ^[[1m^[[32m   Compiling^[[0m thiserror-impl v2.0.11
+printer	Run mkdir -p results	2026-12-06T12:36:45.3452096Z ^[[1m^[[32m   Compiling^[[0m peg v0.8.4
+printer	Run mkdir -p results	2026-12-06T12:36:45.3756956Z ^[[1m^[[32m   Compiling^[[0m tempfile v3.17.1
+printer	Run mkdir -p results	2026-12-06T12:36:45.8249770Z ^[[1m^[[32m   Compiling^[[0m ordered-float v5.0.0
+printer	Run mkdir -p results	2026-12-06T12:36:45.8466261Z ^[[1m^[[32m   Compiling^[[0m zerocopy v0.7.35
+printer	Run mkdir -p results	2026-12-06T12:36:46.1697701Z ^[[1m^[[32m   Compiling^[[0m wait-timeout v0.2.1
+printer	Run mkdir -p results	2026-12-06T12:36:46.2886811Z ^[[1m^[[32m   Compiling^[[0m hexf-parse v0.2.1
+printer	Run mkdir -p results	2026-12-06T12:36:46.3746984Z ^[[1m^[[32m   Compiling^[[0m lang-c v0.15.1
+printer	Run mkdir -p results	2026-12-06T12:36:46.4318874Z ^[[1m^[[32m   Compiling^[[0m ppv-lite86 v0.2.20
+printer	Run mkdir -p results	2026-12-06T12:36:46.6590524Z ^[[1m^[[32m   Compiling^[[0m rand_chacha v0.9.0
+printer	Run mkdir -p results	2026-12-06T12:36:46.7802922Z ^[[1m^[[32m   Compiling^[[0m rand v0.9.0
+printer	Run mkdir -p results	2026-12-06T12:36:47.4111751Z ^[[1m^[[32m   Compiling^[[0m kecc v0.1.0 (/home/runner/work/kaist-kecc/kaist-kecc)
+printer	Run mkdir -p results	2026-12-06T12:36:50.1718284Z ^[[1m^[[32m    Finished^[[0m `test` profile [unoptimized + debuginfo] target(s) in 9.84s
+printer	Run mkdir -p results	2026-12-06T12:36:50.1883745Z ^[[1m^[[32m     Running^[[0m tests/test_examples.rs (target/debug/deps/test_examples-6a2d393c5e03ff99)
+printer	Run mkdir -p results	2026-12-06T12:36:50.1899130Z 
+printer	Run mkdir -p results	2026-12-06T12:36:50.1899386Z running 1 test
+printer	Run mkdir -p results	2026-12-06T12:36:50.1901206Z [testing write_c for "examples/c/hello_main.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:50.7178368Z [testing write_c for "examples/c/array.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:50.7323977Z [testing write_c for "examples/c/simple_for.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:50.7455523Z [testing write_c for "examples/c/fib4.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:50.7595104Z [testing write_c for "examples/c/unary.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:50.7721315Z [testing write_c for "examples/c/cond.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:50.7850806Z [testing write_c for "examples/c/array3.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:50.7988177Z [testing write_c for "examples/c/sizeof.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:50.8114098Z [testing write_c for "examples/c/integer_literal.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:50.8242086Z [testing write_c for "examples/c/simple_if.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:50.8378158Z [testing write_c for "examples/c/test.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:50.8512508Z [testing write_c for "examples/c/cond_and_loop.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:50.8658715Z [testing write_c for "examples/c/fib5.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:50.8798853Z [testing write_c for "examples/c/foo4.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:50.8939380Z [testing write_c for "examples/c/side_effect.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:50.9073464Z [testing write_c for "examples/c/struct2.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:50.9210763Z [testing write_c for "examples/c/pointer.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:50.9351142Z [testing write_c for "examples/c/complement.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:50.9476596Z [testing write_c for "examples/c/simple.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:50.9602767Z [testing write_c for "examples/c/bar.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:50.9742409Z [testing write_c for "examples/c/temp2.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:50.9893457Z [testing write_c for "examples/c/typedef.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:51.0024390Z [testing write_c for "examples/c/float.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:51.0191920Z [testing write_c for "examples/c/comma.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:51.0323888Z [testing write_c for "examples/c/simple_cond.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:51.0463936Z [testing write_c for "examples/c/struct4.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:51.0596913Z [testing write_c for "examples/c/sizeof3.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:51.0725002Z [testing write_c for "examples/c/array2.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:51.0880676Z [testing write_c for "examples/c/minus_constant.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:51.1017931Z [testing write_c for "examples/c/foo2.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:51.1149039Z [testing write_c for "examples/c/fib3.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:51.1289701Z [testing write_c for "examples/c/switch.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:51.1423994Z [testing write_c for "examples/c/typecast.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:51.1550614Z [testing write_c for "examples/c/return_void.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:51.1678811Z [testing write_c for "examples/c/foo.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:51.1814497Z [testing write_c for "examples/c/float2.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:51.8220341Z [testing write_c for "examples/c/integer_literal2.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:51.8361153Z [testing write_c for "examples/c/negate.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:51.8496163Z [testing write_c for "examples/c/alignof.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:51.8619765Z [testing write_c for "examples/c/array5.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:51.8759407Z [testing write_c for "examples/c/fibonacci.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:51.8893891Z [testing write_c for "examples/c/sizeof2.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:51.9023663Z [testing write_c for "examples/c/sizeof4.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:51.9149612Z [testing write_c for "examples/c/cmp.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:51.9289544Z [testing write_c for "examples/c/while_continue_break.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:51.9427316Z [testing write_c for "examples/c/logical_op.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:51.9563850Z [testing write_c for "examples/c/for_continue_break.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:51.9704301Z [testing write_c for "examples/c/shift.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:51.9836606Z [testing write_c for "examples/c/gcd.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:51.9979921Z [testing write_c for "examples/c/swap.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:52.0112318Z [testing write_c for "examples/c/struct.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:52.0263436Z [testing write_c for "examples/c/temp.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:52.0396683Z [testing write_c for "examples/c/array4.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:52.0535172Z [testing write_c for "examples/c/switch-in-loop.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:52.0673348Z [testing write_c for "examples/c/complete_cond.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:52.5115494Z [testing write_c for "examples/c/fib2.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:52.5260753Z [testing write_c for "examples/c/lost_copy.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:52.5388472Z [testing write_c for "examples/c/foo3.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:52.5520640Z [testing write_c for "examples/c/struct3.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:52.5660973Z [testing write_c for "examples/c/bitwise.c"]
+printer	Run mkdir -p results	2026-12-06T12:36:52.5814466Z test test_examples_write_c ... ok
+printer	Run mkdir -p results	2026-12-06T12:36:52.5818816Z 
+printer	Run mkdir -p results	2026-12-06T12:36:52.5819312Z test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 11 filtered out; finished in 2.39s
+printer	Run mkdir -p results	2026-12-06T12:36:52.5819711Z 
+printer	Run cargo test --locked --test printer_independent -- --nocapture 2>&1 | tee results/independent.log	﻿2026-12-06T12:36:52.5917422Z ##[group]Run cargo test --locked --test printer_independent -- --nocapture 2>&1 | tee results/independent.log
+printer	Run cargo test --locked --test printer_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:36:52.5919283Z ^[[36;1mcargo test --locked --test printer_independent -- --nocapture 2>&1 | tee results/independent.log^[[0m
+printer	Run cargo test --locked --test printer_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:36:52.5967951Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+printer	Run cargo test --locked --test printer_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:36:52.5968419Z env:
+printer	Run cargo test --locked --test printer_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:36:52.5968743Z   RUST_MIN_STACK: 33554432
+printer	Run cargo test --locked --test printer_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:36:52.6024835Z   CARGO_HOME: /home/runner/.cargo
+printer	Run cargo test --locked --test printer_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:36:52.6025173Z   CARGO_INCREMENTAL: 0
+printer	Run cargo test --locked --test printer_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:36:52.6025407Z   CARGO_TERM_COLOR: always
+printer	Run cargo test --locked --test printer_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:36:52.6025639Z ##[endgroup]
+printer	Run cargo test --locked --test printer_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:36:52.6696562Z ^[[1m^[[32m   Compiling^[[0m kecc v0.1.0 (/home/runner/work/kaist-kecc/kaist-kecc)
+printer	Run cargo test --locked --test printer_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:36:53.1300185Z ^[[1m^[[32m    Finished^[[0m `test` profile [unoptimized + debuginfo] target(s) in 0.49s
+printer	Run cargo test --locked --test printer_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:36:53.1329340Z ^[[1m^[[32m     Running^[[0m tests/printer_independent.rs (target/debug/deps/printer_independent-d1194135fcfa1117)
+printer	Run cargo test --locked --test printer_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:36:53.1341962Z 
+printer	Run cargo test --locked --test printer_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:36:53.1342141Z running 1 test
+printer	Run cargo test --locked --test printer_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:36:55.4926582Z test supported_syntax_roundtrip_and_native_result ... ok
+printer	Run cargo test --locked --test printer_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:36:55.4927088Z 
+printer	Run cargo test --locked --test printer_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:36:55.4927529Z test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.36s
+printer	Run cargo test --locked --test printer_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:36:55.4928155Z 
+printer	Run actions/upload-artifact@v4	﻿2026-12-06T12:36:55.5011538Z ##[group]Run actions/upload-artifact@v4
+printer	Run actions/upload-artifact@v4	2026-12-06T12:36:55.5011839Z with:
+printer	Run actions/upload-artifact@v4	2026-12-06T12:36:55.5012036Z   name: hw1-printer
+printer	Run actions/upload-artifact@v4	2026-12-06T12:36:55.5012243Z   path: results/
+printer	Run actions/upload-artifact@v4	2026-12-06T12:36:55.5012461Z   if-no-files-found: warn
+printer	Run actions/upload-artifact@v4	2026-12-06T12:36:55.5012691Z   compression-level: 6
+printer	Run actions/upload-artifact@v4	2026-12-06T12:36:55.5012903Z   overwrite: false
+printer	Run actions/upload-artifact@v4	2026-12-06T12:36:55.5013130Z   include-hidden-files: false
+printer	Run actions/upload-artifact@v4	2026-12-06T12:36:55.5013354Z env:
+printer	Run actions/upload-artifact@v4	2026-12-06T12:36:55.5013534Z   RUST_MIN_STACK: 33554432
+printer	Run actions/upload-artifact@v4	2026-12-06T12:36:55.5013767Z   CARGO_HOME: /home/runner/.cargo
+printer	Run actions/upload-artifact@v4	2026-12-06T12:36:55.5014013Z   CARGO_INCREMENTAL: 0
+printer	Run actions/upload-artifact@v4	2026-12-06T12:36:55.5014225Z   CARGO_TERM_COLOR: always
+printer	Run actions/upload-artifact@v4	2026-12-06T12:36:55.5014437Z ##[endgroup]
+printer	Run actions/upload-artifact@v4	2026-12-06T12:36:55.6897976Z (node:3540) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+printer	Run actions/upload-artifact@v4	2026-12-06T12:36:55.6899280Z (Use `node --trace-deprecation ...` to show where the warning was created)
+printer	Run actions/upload-artifact@v4	2026-12-06T12:36:55.6975138Z With the provided path, there will be 2 files uploaded
+printer	Run actions/upload-artifact@v4	2026-12-06T12:36:55.6976614Z Artifact name is valid!
+printer	Run actions/upload-artifact@v4	2026-12-06T12:36:55.6977217Z Root directory input is valid!
+printer	Run actions/upload-artifact@v4	2026-12-06T12:36:55.9962452Z Beginning upload of artifact content to blob storage
+printer	Run actions/upload-artifact@v4	2026-12-06T12:36:56.0696661Z (node:3540) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+printer	Run actions/upload-artifact@v4	2026-12-06T12:36:56.1171320Z Uploaded bytes 1679
+printer	Run actions/upload-artifact@v4	2026-12-06T12:36:56.1371552Z Finished uploading artifact content to blob storage!
+printer	Run actions/upload-artifact@v4	2026-12-06T12:36:56.1373229Z SHA256 digest of uploaded artifact zip is 11486a7a7c61cb84f7157d5f29ed1508ca9bc87f2c4d4cec02cb3ba7480885f1
+printer	Run actions/upload-artifact@v4	2026-12-06T12:36:56.1375105Z Finalizing artifact upload
+printer	Run actions/upload-artifact@v4	2026-12-06T12:36:56.4667340Z Artifact hw1-printer.zip successfully finalized. Artifact ID 15988365606
+printer	Run actions/upload-artifact@v4	2026-12-06T12:36:56.4669017Z Artifact hw1-printer has been successfully uploaded! Final size is 1679 bytes. Artifact ID is 15988365606
+printer	Run actions/upload-artifact@v4	2026-12-06T12:36:56.4675158Z Artifact download URL: https://github.com/edidada/kaist-kecc/actions/runs/47650217379/artifacts/15988365606
+printer	Post Run actions/checkout@v4	﻿2026-12-06T12:36:56.4930688Z Post job cleanup.
+printer	Post Run actions/checkout@v4	2026-12-06T12:36:56.5850353Z [command]/usr/bin/git version
+printer	Post Run actions/checkout@v4	2026-12-06T12:36:56.5898310Z git version 2.56.1
+printer	Post Run actions/checkout@v4	2026-12-06T12:36:56.5939132Z Temporarily overriding HOME='/home/runner/work/_temp/d6b6585d-6ab6-4365-9e0f-b7167a70fd1a' before making global git config changes
+printer	Post Run actions/checkout@v4	2026-12-06T12:36:56.5940758Z Adding repository directory to the temporary git global config as a safe directory
+printer	Post Run actions/checkout@v4	2026-12-06T12:36:56.5944560Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/kaist-kecc/kaist-kecc
+printer	Post Run actions/checkout@v4	2026-12-06T12:36:56.5987720Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+printer	Post Run actions/checkout@v4	2026-12-06T12:36:56.6028182Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+printer	Post Run actions/checkout@v4	2026-12-06T12:36:56.6327339Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+printer	Post Run actions/checkout@v4	2026-12-06T12:36:56.6355693Z http.https://github.com/.extraheader
+printer	Post Run actions/checkout@v4	2026-12-06T12:36:56.6370466Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+printer	Post Run actions/checkout@v4	2026-12-06T12:36:56.6408379Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+printer	Post Run actions/checkout@v4	2026-12-06T12:36:56.6671420Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+printer	Post Run actions/checkout@v4	2026-12-06T12:36:56.6718439Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+printer	Complete job	﻿2026-12-06T12:36:56.7159805Z Cleaning up orphan processes
+printer	Complete job	2026-12-06T12:36:56.7523975Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
