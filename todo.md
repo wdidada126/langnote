@@ -2167,3 +2167,5 @@ Lab6：官方 origin/lab6 起点合并到 c753956 分支 edidada/lab6。远端 C
 - 2026-12-06：审查P3失败日志发现P0–2旧tidy步骤也有AnalyzeTemporaryDtors配置解析错误，撤回完整tidy通过结论，功能/ASan与格式cpplint证据保留；已按课程CMake固定clang-tidy15并verify-config；P0严格补验完成，P1–2继续。
 
 - 2026-12-06：BusTub P0严格补验 `885a8c7` / `47585221452` 双配置成功，原16+独立2、ASan、原完整tidy规则，速度1.60088x/1.86875x；最终证据替代旧配置解析失败的tidy结论。P1–4及总清单继续。
+
+- 2026-12-06：BusTub P1严格补验 `2e8dc7e` / `47585463440` 双配置成功，原14+独立2/ASan/ARC性能/短基准及原完整tidy规则通过。P2–4继续。
