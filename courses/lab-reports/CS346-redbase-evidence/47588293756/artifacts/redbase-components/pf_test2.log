@@ -1,0 +1,30 @@
+********************
+Starting PF layer test.
+----------------------
+Creating file: file1
+Opening file: file1
+Allocating 40 pages.
+Asking for the same pages again.
+Verifying the statistics for buffer manager:  Correct!
+Unpinning pages.
+Verifying the write statistics for buffer manager:  Correct!
+Allocating an additional 40 pages to clearout the buffer pool.
+Now asking for the original pages again.
+Verifying that pages were not found in buffer pool:  Correct!
+Flushing the File handle to disk.
+Flushing the File handle to disk. (Again)
+Testing number of pages written to disk:  Correct!
+PF Layer Statistics
+-------------------
+Total number of calls to GetPage Routine: 80
+  Number found: 40
+  Number not found: 40
+-------------------
+Number of read requests: 40
+Number of write requests: 80
+-------------------
+Number of flushes: 3
+-------------------
+Ending PF layer test.
+********************
+

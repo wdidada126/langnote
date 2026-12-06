@@ -1,0 +1,65 @@
+Starting IX component test.
+
+No such file or directory
+No such file or directory
+No such file or directory
+No such file or directory
+No such file or directory
+-rw------- 1 runner runner 12288 Dec  6 00:33 testrel.0
+-rw------- 1 runner runner 12288 Dec  6 00:33 testrel.0
+-rw------- 1 runner runner 12288 Dec  6 00:33 testrel.0
+-rw------- 1 runner runner 12288 Dec  6 00:33 testrel.0
+-rw------- 1 runner runner 12288 Dec  6 00:33 testrel.0
+-rw------- 1 runner runner 12288 Dec  6 00:33 testrel.0
+Test 1: create, open, close, delete an index... 
+Doing "ls -l *testrel*"
+Passed Test 1
+
+Test2: Insert a few integer entries into an index... 
+             Adding 20 int entries
+	100%      
+Verifying index contents
+Verifying index contents
+Doing "ls -l *testrel*"
+Passed Test 2
+
+Test3: Delete a few integer entries from an index... 
+             Adding 20 int entries
+	100%      
+        Deleting 16 int entries
+	100%      
+Verifying index contents
+Verifying index contents
+Doing "ls -l *testrel*"
+Passed Test 3
+
+Test4: Inequality scans... 
+             Adding 20 int entries
+	100%      
+Found 9 entries in <-scan.Found 10 entries in <=-scan.
+Found 10 entries in >-scan.
+Found 11 entries in >=-scan.
+Doing "ls -l *testrel*"
+Passed Test 4
+
+Test5: Delete a few float entries from an index... 
+             Adding 20 float entries
+	100%      
+        Deleting 16 float entries
+	100%      
+Verifying index contents
+Verifying index contents
+Doing "ls -l *testrel*"
+Passed Test 3
+
+Test6: Inequality scans for strings... 
+             Adding 20 string entries
+	100%      
+Found 1 entries in <-scan.Found 2 entries in <=-scan.
+Found 18 entries in >-scan.
+Found 19 entries in >=-scan.
+Doing "ls -l *testrel*"
+Passed Test 6
+
+Ending IX component test.
+

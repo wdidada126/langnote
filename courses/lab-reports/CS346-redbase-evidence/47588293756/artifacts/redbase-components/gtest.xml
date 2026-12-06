@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="69" failures="0" disabled="0" errors="0" time="3.769" timestamp="2026-12-06T00:33:14.070" name="AllTests">
+  <testsuite name="bitmapTest" tests="3" failures="0" disabled="0" skipped="0" errors="0" time="0." timestamp="2026-12-06T00:33:14.070">
+    <testcase name="DefCons" file="bitmap_gtest.cc" line="11" status="run" result="completed" time="0." timestamp="2026-12-06T00:33:14.070" classname="bitmapTest" />
+    <testcase name="Set3" file="bitmap_gtest.cc" line="20" status="run" result="completed" time="0." timestamp="2026-12-06T00:33:14.070" classname="bitmapTest" />
+    <testcase name="Set16" file="bitmap_gtest.cc" line="52" status="run" result="completed" time="0." timestamp="2026-12-06T00:33:14.070" classname="bitmapTest" />
+  </testsuite>
+  <testsuite name="BtreeNodeTest" tests="9" failures="0" disabled="0" skipped="0" errors="0" time="0.027" timestamp="2026-12-06T00:33:14.070">
+    <testcase name="Cons" file="btree_node_gtest.cc" line="73" status="run" result="completed" time="0.002" timestamp="2026-12-06T00:33:14.070" classname="BtreeNodeTest" />
+    <testcase name="GetSetKey" file="btree_node_gtest.cc" line="97" status="run" result="completed" time="0.002" timestamp="2026-12-06T00:33:14.073" classname="BtreeNodeTest" />
+    <testcase name="Insert" file="btree_node_gtest.cc" line="133" status="run" result="completed" time="0.004" timestamp="2026-12-06T00:33:14.076" classname="BtreeNodeTest" />
+    <testcase name="Find" file="btree_node_gtest.cc" line="147" status="run" result="completed" time="0.002" timestamp="2026-12-06T00:33:14.081" classname="BtreeNodeTest" />
+    <testcase name="Remove" file="btree_node_gtest.cc" line="181" status="run" result="completed" time="0.002" timestamp="2026-12-06T00:33:14.083" classname="BtreeNodeTest" />
+    <testcase name="ReCons" file="btree_node_gtest.cc" line="217" status="run" result="completed" time="0.002" timestamp="2026-12-06T00:33:14.086" classname="BtreeNodeTest" />
+    <testcase name="Sort" file="btree_node_gtest.cc" line="238" status="run" result="completed" time="0.002" timestamp="2026-12-06T00:33:14.089" classname="BtreeNodeTest" />
+    <testcase name="SetLeft" file="btree_node_gtest.cc" line="254" status="run" result="completed" time="0.004" timestamp="2026-12-06T00:33:14.091" classname="BtreeNodeTest" />
+    <testcase name="Split" file="btree_node_gtest.cc" line="288" status="run" result="completed" time="0.002" timestamp="2026-12-06T00:33:14.096" classname="BtreeNodeTest" />
+  </testsuite>
+  <testsuite name="FileScanTest" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="0.022" timestamp="2026-12-06T00:33:14.098">
+    <testcase name="Cons" file="file_scan_gtest.cc" line="27" status="run" result="completed" time="0.022" timestamp="2026-12-06T00:33:14.098" classname="FileScanTest" />
+  </testsuite>
+  <testsuite name="IndexScanTest" tests="2" failures="0" disabled="0" skipped="0" errors="0" time="0.067" timestamp="2026-12-06T00:33:14.120">
+    <testcase name="Cons" file="index_scan_gtest.cc" line="27" status="run" result="completed" time="0.021" timestamp="2026-12-06T00:33:14.120" classname="IndexScanTest" />
+    <testcase name="Contest" file="index_scan_gtest.cc" line="118" status="run" result="completed" time="0.045" timestamp="2026-12-06T00:33:14.142" classname="IndexScanTest" />
+  </testsuite>
+  <testsuite name="IX_IndexHandleTest" tests="16" failures="0" disabled="0" skipped="0" errors="0" time="1.368" timestamp="2026-12-06T00:33:14.188">
+    <testcase name="RootInsert" file="ix_indexhandle_gtest.cc" line="105" status="run" result="completed" time="0.002" timestamp="2026-12-06T00:33:14.188" classname="IX_IndexHandleTest" />
+    <testcase name="RootOverflow" file="ix_indexhandle_gtest.cc" line="154" status="run" result="completed" time="0.012" timestamp="2026-12-06T00:33:14.191" classname="IX_IndexHandleTest" />
+    <testcase name="SmallPage" file="ix_indexhandle_gtest.cc" line="199" status="run" result="completed" time="0.003" timestamp="2026-12-06T00:33:14.203" classname="IX_IndexHandleTest" />
+    <testcase name="SmallPageStr" file="ix_indexhandle_gtest.cc" line="227" status="run" result="completed" time="0.004" timestamp="2026-12-06T00:33:14.207" classname="IX_IndexHandleTest" />
+    <testcase name="2SmallPage" file="ix_indexhandle_gtest.cc" line="260" status="run" result="completed" time="0.002" timestamp="2026-12-06T00:33:14.211" classname="IX_IndexHandleTest" />
+    <testcase name="3SmallPage" file="ix_indexhandle_gtest.cc" line="287" status="run" result="completed" time="0.002" timestamp="2026-12-06T00:33:14.214" classname="IX_IndexHandleTest" />
+    <testcase name="4SmallPage" file="ix_indexhandle_gtest.cc" line="314" status="run" result="completed" time="0.002" timestamp="2026-12-06T00:33:14.217" classname="IX_IndexHandleTest" />
+    <testcase name="SmallDups" file="ix_indexhandle_gtest.cc" line="341" status="run" result="completed" time="0.002" timestamp="2026-12-06T00:33:14.220" classname="IX_IndexHandleTest" />
+    <testcase name="2SmallDups" file="ix_indexhandle_gtest.cc" line="370" status="run" result="completed" time="0.003" timestamp="2026-12-06T00:33:14.223" classname="IX_IndexHandleTest" />
+    <testcase name="DelOrder1" file="ix_indexhandle_gtest.cc" line="492" status="run" result="completed" time="0.005" timestamp="2026-12-06T00:33:14.226" classname="IX_IndexHandleTest" />
+    <testcase name="DelOrder2" file="ix_indexhandle_gtest.cc" line="499" status="run" result="completed" time="0.004" timestamp="2026-12-06T00:33:14.231" classname="IX_IndexHandleTest" />
+    <testcase name="DelOrder3" file="ix_indexhandle_gtest.cc" line="507" status="run" result="completed" time="0.005" timestamp="2026-12-06T00:33:14.236" classname="IX_IndexHandleTest" />
+    <testcase name="DelDups" file="ix_indexhandle_gtest.cc" line="603" status="run" result="completed" time="0.005" timestamp="2026-12-06T00:33:14.241" classname="IX_IndexHandleTest" />
+    <testcase name="over40pages" file="ix_indexhandle_gtest.cc" line="608" status="run" result="completed" time="0.336" timestamp="2026-12-06T00:33:14.246" classname="IX_IndexHandleTest" />
+    <testcase name="Big3levels" file="ix_indexhandle_gtest.cc" line="646" status="run" result="completed" time="0.97" timestamp="2026-12-06T00:33:14.583" classname="IX_IndexHandleTest" />
+    <testcase name="sifh4levels" file="ix_indexhandle_gtest.cc" line="674" status="run" result="completed" time="0.003" timestamp="2026-12-06T00:33:15.553" classname="IX_IndexHandleTest" />
+  </testsuite>
+  <testsuite name="IX_IndexScanTest" tests="3" failures="0" disabled="0" skipped="0" errors="0" time="0.034" timestamp="2026-12-06T00:33:15.557">
+    <testcase name="DeleteDuring" file="ix_indexscan_gtest.cc" line="82" status="run" result="completed" time="0.006" timestamp="2026-12-06T00:33:15.557" classname="IX_IndexScanTest" />
+    <testcase name="OpOptimizeAsc" file="ix_indexscan_gtest.cc" line="146" status="run" result="completed" time="0.013" timestamp="2026-12-06T00:33:15.564" classname="IX_IndexScanTest" />
+    <testcase name="OpOptimizeDesc" file="ix_indexscan_gtest.cc" line="322" status="run" result="completed" time="0.013" timestamp="2026-12-06T00:33:15.578" classname="IX_IndexScanTest" />
+  </testsuite>
+  <testsuite name="IX_ManagerTest" tests="2" failures="0" disabled="0" skipped="0" errors="0" time="0.015" timestamp="2026-12-06T00:33:15.592">
+    <testcase name="Cons" file="ix_manager_gtest.cc" line="8" status="run" result="completed" time="0.012" timestamp="2026-12-06T00:33:15.592" classname="IX_ManagerTest" />
+    <testcase name="ZeroRec" file="ix_manager_gtest.cc" line="72" status="run" result="completed" time="0.002" timestamp="2026-12-06T00:33:15.604" classname="IX_ManagerTest" />
+  </testsuite>
+  <testsuite name="MergeJoinTest" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="0.037" timestamp="2026-12-06T00:33:15.607">
+    <testcase name="Cons" file="merge_join_gtest.cc" line="28" status="run" result="completed" time="0.036" timestamp="2026-12-06T00:33:15.607" classname="MergeJoinTest" />
+  </testsuite>
+  <testsuite name="NestedBlockJoinTest" tests="3" failures="0" disabled="0" skipped="0" errors="0" time="0.986" timestamp="2026-12-06T00:33:15.644">
+    <testcase name="Contest" file="nested_block_join_gtest.cc" line="27" status="run" result="completed" time="0.444" timestamp="2026-12-06T00:33:15.644" classname="NestedBlockJoinTest" />
+    <testcase name="ContestSmallBuf" file="nested_block_join_gtest.cc" line="140" status="run" result="completed" time="0.498" timestamp="2026-12-06T00:33:16.088" classname="NestedBlockJoinTest" />
+    <testcase name="Cons" file="nested_block_join_gtest.cc" line="257" status="run" result="completed" time="0.043" timestamp="2026-12-06T00:33:16.586" classname="NestedBlockJoinTest" />
+  </testsuite>
+  <testsuite name="NestedLoopJoinTest" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="0.049" timestamp="2026-12-06T00:33:16.630">
+    <testcase name="Cons" file="nested_loop_join_gtest.cc" line="28" status="run" result="completed" time="0.049" timestamp="2026-12-06T00:33:16.630" classname="NestedLoopJoinTest" />
+  </testsuite>
+  <testsuite name="PFIndependent" tests="2" failures="0" disabled="0" skipped="0" errors="0" time="0.008" timestamp="2026-12-06T00:33:16.680">
+    <testcase name="AnonymousBlocksPreserveLivePayloadAcrossReuse" file="pf_independent_gtest.cc" line="12" status="run" result="completed" time="0.008" timestamp="2026-12-06T00:33:16.680" classname="PFIndependent" />
+    <testcase name="SignedExtremeHashKeysMatchMap" file="pf_independent_gtest.cc" line="41" status="run" result="completed" time="0." timestamp="2026-12-06T00:33:16.688" classname="PFIndependent" />
+  </testsuite>
+  <testsuite name="PF_ManagerTest" tests="2" failures="0" disabled="0" skipped="0" errors="0" time="0.003" timestamp="2026-12-06T00:33:16.688">
+    <testcase name="Close" file="pf_manager_gtest.cc" line="31" status="run" result="completed" time="0.001" timestamp="2026-12-06T00:33:16.688" classname="PF_ManagerTest" />
+    <testcase name="Header" file="pf_manager_gtest.cc" line="35" status="run" result="completed" time="0.001" timestamp="2026-12-06T00:33:16.690" classname="PF_ManagerTest" />
+  </testsuite>
+  <testsuite name="ProjectionTest" tests="2" failures="0" disabled="0" skipped="0" errors="0" time="0.032" timestamp="2026-12-06T00:33:16.692">
+    <testcase name="BadAttributeError" file="projection_gtest.cc" line="33" status="run" result="completed" time="0.016" timestamp="2026-12-06T00:33:16.692" classname="ProjectionTest" />
+    <testcase name="ValidProjectionFunctionality" file="projection_gtest.cc" line="142" status="run" result="completed" time="0.015" timestamp="2026-12-06T00:33:16.708" classname="ProjectionTest" />
+  </testsuite>
+  <testsuite name="QL_ManagerTest" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="0.154" timestamp="2026-12-06T00:33:16.724">
+    <testcase name="Cons" file="ql_manager_gtest.cc" line="9" status="run" result="completed" time="0.154" timestamp="2026-12-06T00:33:16.724" classname="QL_ManagerTest" />
+  </testsuite>
+  <testsuite name="RM_FileHandleTest" tests="8" failures="0" disabled="0" skipped="0" errors="0" time="0.547" timestamp="2026-12-06T00:33:16.879">
+    <testcase name="FullSize" file="rm_filehandle_gtest.cc" line="40" status="run" result="completed" time="0.001" timestamp="2026-12-06T00:33:16.879" classname="RM_FileHandleTest" />
+    <testcase name="ZeroRec" file="rm_filehandle_gtest.cc" line="46" status="run" result="completed" time="0.002" timestamp="2026-12-06T00:33:16.880" classname="RM_FileHandleTest" />
+    <testcase name="SmallRec" file="rm_filehandle_gtest.cc" line="63" status="run" result="completed" time="0.003" timestamp="2026-12-06T00:33:16.883" classname="RM_FileHandleTest" />
+    <testcase name="Persist" file="rm_filehandle_gtest.cc" line="94" status="run" result="completed" time="0.002" timestamp="2026-12-06T00:33:16.886" classname="RM_FileHandleTest" />
+    <testcase name="WrongDelGet" file="rm_filehandle_gtest.cc" line="119" status="run" result="completed" time="0.001" timestamp="2026-12-06T00:33:16.889" classname="RM_FileHandleTest" />
+    <testcase name="FreeList" file="rm_filehandle_gtest.cc" line="160" status="run" result="completed" time="0.004" timestamp="2026-12-06T00:33:16.890" classname="RM_FileHandleTest" />
+    <testcase name="SmallRecIntegrity" file="rm_filehandle_gtest.cc" line="185" status="run" result="completed" time="0.375" timestamp="2026-12-06T00:33:16.894" classname="RM_FileHandleTest" />
+    <testcase name="over40pages" file="rm_filehandle_gtest.cc" line="245" status="run" result="completed" time="0.155" timestamp="2026-12-06T00:33:17.270" classname="RM_FileHandleTest" />
+  </testsuite>
+  <testsuite name="RM_FileScanTest" tests="4" failures="0" disabled="0" skipped="0" errors="0" time="0.265" timestamp="2026-12-06T00:33:17.426">
+    <testcase name="Update" file="rm_filescan_gtest.cc" line="40" status="run" result="completed" time="0.019" timestamp="2026-12-06T00:33:17.426" classname="RM_FileScanTest" />
+    <testcase name="UpdateAll" file="rm_filescan_gtest.cc" line="132" status="run" result="completed" time="0.213" timestamp="2026-12-06T00:33:17.446" classname="RM_FileScanTest" />
+    <testcase name="Delete" file="rm_filescan_gtest.cc" line="239" status="run" result="completed" time="0.017" timestamp="2026-12-06T00:33:17.659" classname="RM_FileScanTest" />
+    <testcase name="DeleteDuring" file="rm_filescan_gtest.cc" line="312" status="run" result="completed" time="0.014" timestamp="2026-12-06T00:33:17.677" classname="RM_FileScanTest" />
+  </testsuite>
+  <testsuite name="RM_RecordTest" tests="3" failures="0" disabled="0" skipped="0" errors="0" time="0." timestamp="2026-12-06T00:33:17.692">
+    <testcase name="DefCons" file="rm_record_gtest.cc" line="24" status="run" result="completed" time="0." timestamp="2026-12-06T00:33:17.692" classname="RM_RecordTest" />
+    <testcase name="SetData" file="rm_record_gtest.cc" line="28" status="run" result="completed" time="0." timestamp="2026-12-06T00:33:17.692" classname="RM_RecordTest" />
+    <testcase name="RM_PageHdr" file="rm_record_gtest.cc" line="47" status="run" result="completed" time="0." timestamp="2026-12-06T00:33:17.692" classname="RM_RecordTest" />
+  </testsuite>
+  <testsuite name="SM_ManagerTest" tests="5" failures="0" disabled="0" skipped="0" errors="0" time="0.119" timestamp="2026-12-06T00:33:17.692">
+    <testcase name="Cons" file="sm_manager_gtest.cc" line="9" status="run" result="completed" time="0.009" timestamp="2026-12-06T00:33:17.692" classname="SM_ManagerTest" />
+    <testcase name="CreateDrop" file="sm_manager_gtest.cc" line="71" status="run" result="completed" time="0.055" timestamp="2026-12-06T00:33:17.701" classname="SM_ManagerTest" />
+    <testcase name="loadafter_testdir" file="sm_manager_gtest.cc" line="230" status="run" result="completed" time="0.016" timestamp="2026-12-06T00:33:17.757" classname="SM_ManagerTest" />
+    <testcase name="loadbefore_testdir" file="sm_manager_gtest.cc" line="311" status="run" result="completed" time="0.02" timestamp="2026-12-06T00:33:17.773" classname="SM_ManagerTest" />
+    <testcase name="SemCheck" file="sm_manager_gtest.cc" line="392" status="run" result="completed" time="0.016" timestamp="2026-12-06T00:33:17.794" classname="SM_ManagerTest" />
+  </testsuite>
+  <testsuite name="SortTest" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="0.028" timestamp="2026-12-06T00:33:17.811">
+    <testcase name="Cons" file="sort_gtest.cc" line="10" status="run" result="completed" time="0.028" timestamp="2026-12-06T00:33:17.811" classname="SortTest" />
+  </testsuite>
+</testsuites>

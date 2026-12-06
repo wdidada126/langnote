@@ -1,0 +1,2049 @@
+Running main() from ../gtest/googletest/src/gtest_main.cc
+[==========] Running 69 tests from 19 test suites.
+[----------] Global test environment set-up.
+[----------] 3 tests from bitmapTest
+[ RUN      ] bitmapTest.DefCons
+[       OK ] bitmapTest.DefCons (0 ms)
+[ RUN      ] bitmapTest.Set3
+[       OK ] bitmapTest.Set3 (0 ms)
+[ RUN      ] bitmapTest.Set16
+[       OK ] bitmapTest.Set16 (0 ms)
+[----------] 3 tests from bitmapTest (0 ms total)
+
+[----------] 9 tests from BtreeNodeTest
+[ RUN      ] BtreeNodeTest.Cons
+[       OK ] BtreeNodeTest.Cons (2 ms)
+[ RUN      ] BtreeNodeTest.GetSetKey
+[       OK ] BtreeNodeTest.GetSetKey (2 ms)
+[ RUN      ] BtreeNodeTest.Insert
+[       OK ] BtreeNodeTest.Insert (4 ms)
+[ RUN      ] BtreeNodeTest.Find
+[       OK ] BtreeNodeTest.Find (2 ms)
+[ RUN      ] BtreeNodeTest.Remove
+[       OK ] BtreeNodeTest.Remove (2 ms)
+[ RUN      ] BtreeNodeTest.ReCons
+[       OK ] BtreeNodeTest.ReCons (2 ms)
+[ RUN      ] BtreeNodeTest.Sort
+[       OK ] BtreeNodeTest.Sort (2 ms)
+[ RUN      ] BtreeNodeTest.SetLeft
+[       OK ] BtreeNodeTest.SetLeft (4 ms)
+[ RUN      ] BtreeNodeTest.Split
+[       OK ] BtreeNodeTest.Split (2 ms)
+[----------] 9 tests from BtreeNodeTest (27 ms total)
+
+[----------] 1 test from FileScanTest
+[ RUN      ] FileScanTest.Cons
+
+REDBASE >> create table in (in = i, out = f, bw = c2);
+
+REDBASE >> Bye.
+
+REDBASE >> create index in(bw);
+
+REDBASE >> Bye.
+
+REDBASE >> load in("../data");
+SM_Manager::Load truncating to 2 - ggrgdg
+SM_Manager::Load truncating to 2 - Max
+SM_Manager::Load truncating to 2 - rrtrt
+
+REDBASE >> Bye.
+
+REDBASE >> help in;
+attrName                 offset      attrType    attrLength  indexNo     func        
+-------------------------------------------------------------------------------------
+in                       0           0           4           -1          0           
+out                      4           1           4           -1          0           
+bw                       8           2           2           8           0           
+
+3 tuple(s).
+
+REDBASE >> Bye.
+{1, 2.1, a, }	[1,0]
+{2, 2.1, bb, }	[1,1]
+{3, 3.4, gg, }	[1,2]
+{5, 6, Ma, }	[1,3]
+{3333, 3333, rr, }	[1,4]
+[       OK ] FileScanTest.Cons (22 ms)
+[----------] 1 test from FileScanTest (22 ms total)
+
+[----------] 2 tests from IndexScanTest
+[ RUN      ] IndexScanTest.Cons
+
+REDBASE >> create table in (in = i, out = f, bw = c2);
+
+REDBASE >> Bye.
+
+REDBASE >> create index in(bw);
+
+REDBASE >> Bye.
+
+REDBASE >> load in("../data");
+SM_Manager::Load truncating to 2 - ggrgdg
+SM_Manager::Load truncating to 2 - Max
+SM_Manager::Load truncating to 2 - rrtrt
+
+REDBASE >> Bye.
+
+REDBASE >> print in;
+in          out         bw 
+---------------------------
+1           2.100000    a  
+2           2.100000    bb 
+3           3.400000    gg 
+5           6.000000    Ma 
+3333        3333.000000 rr 
+
+5 tuple(s).
+
+REDBASE >> Bye.
+{3, 3.4, gg, }	[1,2]
+{3333, 3333, rr, }	[1,4]
+[       OK ] IndexScanTest.Cons (21 ms)
+[ RUN      ] IndexScanTest.Contest
+
+REDBASE >> create table CUSTOMER (C_CUSTKEY = i4, C_NAME = c25, C_ADDRESS = c40, C_NATIONKEY = i4, C_PHONE = c15, C_ACCTBAL = f4, C_MKTSEGMENT = c10, C_COMMENT = c117);
+
+REDBASE >> Bye.
+
+REDBASE >> create index CUSTOMER(C_PHONE);
+
+REDBASE >> Bye.
+
+REDBASE >> load CUSTOMER("../../data/contest/customer.data");
+
+REDBASE >> Bye.
+
+REDBASE >> print relcat;
+relName                  recordSize  attrCount   numPages    numRecords  
+-------------------------------------------------------------------------
+relcat                   41          5           1           2           
+attrcat                  70          7           1           12          
+CUSTOMER                 219         8           85          1500        
+
+3 tuple(s).
+
+REDBASE >> Bye.
+[       OK ] IndexScanTest.Contest (45 ms)
+[----------] 2 tests from IndexScanTest (67 ms total)
+
+[----------] 16 tests from IX_IndexHandleTest
+[ RUN      ] IX_IndexHandleTest.RootInsert
+PF warning: invalid page number
+[       OK ] IX_IndexHandleTest.RootInsert (2 ms)
+[ RUN      ] IX_IndexHandleTest.RootOverflow
+[       OK ] IX_IndexHandleTest.RootOverflow (12 ms)
+[ RUN      ] IX_IndexHandleTest.SmallPage
+[       OK ] IX_IndexHandleTest.SmallPage (3 ms)
+[ RUN      ] IX_IndexHandleTest.SmallPageStr
+-1<--1{(0crc,[0,0]), }-->-1
+
+-1<--1{(0crc,[0,0]), (1crc,[0,1]), }-->-1
+
+-1<--1{(0crc,[0,0]), (1crc,[0,1]), (2crc,[0,2]), }-->-1
+
+-1<--3{(1crc,[1,-1]), (3crc,[2,-1]), }-->-1
+-1<--1{(0crc,[0,0]), (1crc,[0,1]), }-->2
+1<--2{(2crc,[0,2]), (3crc,[0,3]), }-->-1
+
+-1<--3{(1crc,[1,-1]), (4crc,[2,-1]), }-->-1
+-1<--1{(0crc,[0,0]), (1crc,[0,1]), }-->2
+1<--2{(2crc,[0,2]), (3crc,[0,3]), (4crc,[0,4]), }-->-1
+
+-1<--3{(1crc,[1,-1]), (3crc,[2,-1]), (5crc,[4,-1]), }-->-1
+-1<--1{(0crc,[0,0]), (1crc,[0,1]), }-->2
+1<--2{(2crc,[0,2]), (3crc,[0,3]), }-->4
+2<--4{(4crc,[0,4]), (5crc,[0,5]), }-->-1
+
+-1<--3{(1crc,[1,-1]), (3crc,[2,-1]), (6crc,[4,-1]), }-->-1
+-1<--1{(0crc,[0,0]), (1crc,[0,1]), }-->2
+1<--2{(2crc,[0,2]), (3crc,[0,3]), }-->4
+2<--4{(4crc,[0,4]), (5crc,[0,5]), (6crc,[0,6]), }-->-1
+
+[       OK ] IX_IndexHandleTest.SmallPageStr (4 ms)
+[ RUN      ] IX_IndexHandleTest.2SmallPage
+[       OK ] IX_IndexHandleTest.2SmallPage (2 ms)
+[ RUN      ] IX_IndexHandleTest.3SmallPage
+[       OK ] IX_IndexHandleTest.3SmallPage (2 ms)
+[ RUN      ] IX_IndexHandleTest.4SmallPage
+[       OK ] IX_IndexHandleTest.4SmallPage (2 ms)
+[ RUN      ] IX_IndexHandleTest.SmallDups
+[       OK ] IX_IndexHandleTest.SmallDups (2 ms)
+[ RUN      ] IX_IndexHandleTest.2SmallDups
+[       OK ] IX_IndexHandleTest.2SmallDups (3 ms)
+[ RUN      ] IX_IndexHandleTest.DelOrder1
+-1<--1{(102,[0,0]), }-->-1
+
+
+
+-1<--1{(100,[0,0]), (102,[0,0]), }-->-1
+
+
+
+-1<--1{(31,[0,0]), (100,[0,0]), (102,[0,0]), }-->-1
+
+
+
+-1<--3{(100,[1,-1]), (102,[2,-1]), }-->-1
+-1<--1{(30,[0,0]), (31,[0,0]), (100,[0,0]), }-->2
+1<--2{(102,[0,0]), }-->-1
+
+
+
+-1<--3{(31,[1,-1]), (100,[4,-1]), (102,[2,-1]), }-->-1
+-1<--1{(11,[0,0]), (30,[0,0]), (31,[0,0]), }-->4
+1<--4{(100,[0,0]), }-->2
+4<--2{(102,[0,0]), }-->-1
+
+
+
+-1<--7{(100,[3,-1]), (102,[6,-1]), }-->-1
+-1<--3{(30,[1,-1]), (31,[5,-1]), (100,[4,-1]), }-->6
+-1<--1{(5,[0,0]), (11,[0,0]), (30,[0,0]), }-->5
+1<--5{(31,[0,0]), }-->4
+5<--4{(100,[0,0]), }-->2
+3<--6{(102,[2,-1]), }-->-1
+4<--2{(102,[0,0]), }-->-1
+
+
+
+-1<--7{(31,[3,-1]), (100,[9,-1]), (102,[6,-1]), }-->-1
+-1<--3{(11,[1,-1]), (30,[8,-1]), (31,[5,-1]), }-->9
+-1<--1{(3,[0,0]), (5,[0,0]), (11,[0,0]), }-->8
+1<--8{(30,[0,0]), }-->5
+8<--5{(31,[0,0]), }-->4
+3<--9{(100,[4,-1]), }-->6
+5<--4{(100,[0,0]), }-->2
+9<--6{(102,[2,-1]), }-->-1
+4<--2{(102,[0,0]), }-->-1
+
+
+
+Deleting 3
+-1<--7{(31,[3,-1]), (100,[9,-1]), (102,[6,-1]), }-->-1
+-1<--3{(11,[1,-1]), (30,[8,-1]), (31,[5,-1]), }-->9
+-1<--1{(5,[0,0]), (11,[0,0]), }-->8
+1<--8{(30,[0,0]), }-->5
+8<--5{(31,[0,0]), }-->4
+3<--9{(100,[4,-1]), }-->6
+5<--4{(100,[0,0]), }-->2
+9<--6{(102,[2,-1]), }-->-1
+4<--2{(102,[0,0]), }-->-1
+
+Deleting 11
+-1<--7{(31,[3,-1]), (100,[9,-1]), (102,[6,-1]), }-->-1
+-1<--3{(5,[1,-1]), (30,[8,-1]), (31,[5,-1]), }-->9
+-1<--1{(5,[0,0]), }-->8
+1<--8{(30,[0,0]), }-->5
+8<--5{(31,[0,0]), }-->4
+3<--9{(100,[4,-1]), }-->6
+5<--4{(100,[0,0]), }-->2
+9<--6{(102,[2,-1]), }-->-1
+4<--2{(102,[0,0]), }-->-1
+
+-1<--7{(31,[3,-1]), (100,[9,-1]), (102,[6,-1]), }-->-1
+-1<--3{(5,[1,-1]), (30,[8,-1]), (31,[5,-1]), }-->9
+-1<--1{(5,[0,0]), (5,[1,1]), }-->8
+1<--8{(30,[0,0]), }-->5
+8<--5{(31,[0,0]), }-->4
+3<--9{(100,[4,-1]), }-->6
+5<--4{(100,[0,0]), }-->2
+9<--6{(102,[2,-1]), }-->-1
+4<--2{(102,[0,0]), }-->-1
+
+Deleting 5
+-1<--7{(31,[3,-1]), (100,[9,-1]), (102,[6,-1]), }-->-1
+-1<--3{(5,[1,-1]), (30,[8,-1]), (31,[5,-1]), }-->9
+-1<--1{(5,[0,0]), }-->8
+1<--8{(30,[0,0]), }-->5
+8<--5{(31,[0,0]), }-->4
+3<--9{(100,[4,-1]), }-->6
+5<--4{(100,[0,0]), }-->2
+9<--6{(102,[2,-1]), }-->-1
+4<--2{(102,[0,0]), }-->-1
+
+-1<--7{(31,[3,-1]), (100,[9,-1]), (102,[6,-1]), }-->-1
+-1<--3{(5,[1,-1]), (30,[8,-1]), (31,[5,-1]), }-->9
+-1<--1{(5,[0,0]), (5,[11,11]), }-->8
+1<--8{(30,[0,0]), }-->5
+8<--5{(31,[0,0]), }-->4
+3<--9{(100,[4,-1]), }-->6
+5<--4{(100,[0,0]), }-->2
+9<--6{(102,[2,-1]), }-->-1
+4<--2{(102,[0,0]), }-->-1
+
+Deleting 5
+-1<--7{(31,[3,-1]), (100,[9,-1]), (102,[6,-1]), }-->-1
+-1<--3{(5,[1,-1]), (30,[8,-1]), (31,[5,-1]), }-->9
+-1<--1{(5,[11,11]), }-->8
+1<--8{(30,[0,0]), }-->5
+8<--5{(31,[0,0]), }-->4
+3<--9{(100,[4,-1]), }-->6
+5<--4{(100,[0,0]), }-->2
+9<--6{(102,[2,-1]), }-->-1
+4<--2{(102,[0,0]), }-->-1
+
+Deleting 5
+-1<--7{(31,[3,-1]), (100,[9,-1]), (102,[6,-1]), }-->-1
+-1<--3{(30,[8,-1]), (31,[5,-1]), }-->9
+-1<--8{(30,[0,0]), }-->5
+8<--5{(31,[0,0]), }-->4
+3<--9{(100,[4,-1]), }-->6
+5<--4{(100,[0,0]), }-->2
+9<--6{(102,[2,-1]), }-->-1
+4<--2{(102,[0,0]), }-->-1
+
+Deleting 102
+-1<--7{(31,[3,-1]), (100,[9,-1]), }-->-1
+-1<--3{(30,[8,-1]), (31,[5,-1]), }-->9
+-1<--8{(30,[0,0]), }-->5
+8<--5{(31,[0,0]), }-->4
+3<--9{(100,[4,-1]), }-->-1
+5<--4{(100,[0,0]), }-->-1
+
+Deleting 100
+-1<--3{(30,[8,-1]), (31,[5,-1]), }-->-1
+-1<--8{(30,[0,0]), }-->5
+8<--5{(31,[0,0]), }-->-1
+
+Deleting 31
+-1<--8{(30,[0,0]), }-->-1
+
+Deleting 30
+-1<--8{}-->-1
+
+[       OK ] IX_IndexHandleTest.DelOrder1 (5 ms)
+[ RUN      ] IX_IndexHandleTest.DelOrder2
+-1<--1{(3,[0,0]), }-->-1
+
+
+
+-1<--1{(3,[0,0]), (5,[0,0]), }-->-1
+
+
+
+-1<--1{(3,[0,0]), (5,[0,0]), (11,[0,0]), }-->-1
+
+
+
+-1<--3{(5,[1,-1]), (30,[2,-1]), }-->-1
+-1<--1{(3,[0,0]), (5,[0,0]), }-->2
+1<--2{(11,[0,0]), (30,[0,0]), }-->-1
+
+
+
+-1<--3{(5,[1,-1]), (31,[2,-1]), }-->-1
+-1<--1{(3,[0,0]), (5,[0,0]), }-->2
+1<--2{(11,[0,0]), (30,[0,0]), (31,[0,0]), }-->-1
+
+
+
+-1<--3{(5,[1,-1]), (30,[2,-1]), (100,[4,-1]), }-->-1
+-1<--1{(3,[0,0]), (5,[0,0]), }-->2
+1<--2{(11,[0,0]), (30,[0,0]), }-->4
+2<--4{(31,[0,0]), (100,[0,0]), }-->-1
+
+
+
+-1<--3{(5,[1,-1]), (30,[2,-1]), (102,[4,-1]), }-->-1
+-1<--1{(3,[0,0]), (5,[0,0]), }-->2
+1<--2{(11,[0,0]), (30,[0,0]), }-->4
+2<--4{(31,[0,0]), (100,[0,0]), (102,[0,0]), }-->-1
+
+
+
+Deleting 3
+-1<--3{(5,[1,-1]), (30,[2,-1]), (102,[4,-1]), }-->-1
+-1<--1{(5,[0,0]), }-->2
+1<--2{(11,[0,0]), (30,[0,0]), }-->4
+2<--4{(31,[0,0]), (100,[0,0]), (102,[0,0]), }-->-1
+
+Deleting 11
+-1<--3{(5,[1,-1]), (30,[2,-1]), (102,[4,-1]), }-->-1
+-1<--1{(5,[0,0]), }-->2
+1<--2{(30,[0,0]), }-->4
+2<--4{(31,[0,0]), (100,[0,0]), (102,[0,0]), }-->-1
+
+-1<--3{(5,[1,-1]), (30,[2,-1]), (102,[4,-1]), }-->-1
+-1<--1{(5,[0,0]), (5,[1,1]), }-->2
+1<--2{(30,[0,0]), }-->4
+2<--4{(31,[0,0]), (100,[0,0]), (102,[0,0]), }-->-1
+
+Deleting 5
+-1<--3{(5,[1,-1]), (30,[2,-1]), (102,[4,-1]), }-->-1
+-1<--1{(5,[0,0]), }-->2
+1<--2{(30,[0,0]), }-->4
+2<--4{(31,[0,0]), (100,[0,0]), (102,[0,0]), }-->-1
+
+-1<--3{(5,[1,-1]), (30,[2,-1]), (102,[4,-1]), }-->-1
+-1<--1{(5,[0,0]), (5,[11,11]), }-->2
+1<--2{(30,[0,0]), }-->4
+2<--4{(31,[0,0]), (100,[0,0]), (102,[0,0]), }-->-1
+
+Deleting 5
+-1<--3{(5,[1,-1]), (30,[2,-1]), (102,[4,-1]), }-->-1
+-1<--1{(5,[11,11]), }-->2
+1<--2{(30,[0,0]), }-->4
+2<--4{(31,[0,0]), (100,[0,0]), (102,[0,0]), }-->-1
+
+Deleting 5
+-1<--3{(30,[2,-1]), (102,[4,-1]), }-->-1
+-1<--2{(30,[0,0]), }-->4
+2<--4{(31,[0,0]), (100,[0,0]), (102,[0,0]), }-->-1
+
+Deleting 102
+-1<--3{(30,[2,-1]), (100,[4,-1]), }-->-1
+-1<--2{(30,[0,0]), }-->4
+2<--4{(31,[0,0]), (100,[0,0]), }-->-1
+
+Deleting 100
+-1<--3{(30,[2,-1]), (31,[4,-1]), }-->-1
+-1<--2{(30,[0,0]), }-->4
+2<--4{(31,[0,0]), }-->-1
+
+Deleting 31
+-1<--2{(30,[0,0]), }-->-1
+
+Deleting 30
+-1<--2{}-->-1
+
+[       OK ] IX_IndexHandleTest.DelOrder2 (4 ms)
+[ RUN      ] IX_IndexHandleTest.DelOrder3
+-1<--1{(31,[0,0]), }-->-1
+
+
+
+-1<--1{(31,[0,0]), (102,[0,0]), }-->-1
+
+
+
+-1<--1{(31,[0,0]), (100,[0,0]), (102,[0,0]), }-->-1
+
+
+
+-1<--3{(100,[1,-1]), (102,[2,-1]), }-->-1
+-1<--1{(30,[0,0]), (31,[0,0]), (100,[0,0]), }-->2
+1<--2{(102,[0,0]), }-->-1
+
+
+
+-1<--3{(31,[1,-1]), (100,[4,-1]), (102,[2,-1]), }-->-1
+-1<--1{(3,[0,0]), (30,[0,0]), (31,[0,0]), }-->4
+1<--4{(100,[0,0]), }-->2
+4<--2{(102,[0,0]), }-->-1
+
+
+
+-1<--7{(100,[3,-1]), (102,[6,-1]), }-->-1
+-1<--3{(30,[1,-1]), (31,[5,-1]), (100,[4,-1]), }-->6
+-1<--1{(3,[0,0]), (11,[0,0]), (30,[0,0]), }-->5
+1<--5{(31,[0,0]), }-->4
+5<--4{(100,[0,0]), }-->2
+3<--6{(102,[2,-1]), }-->-1
+4<--2{(102,[0,0]), }-->-1
+
+
+
+-1<--7{(31,[3,-1]), (100,[9,-1]), (102,[6,-1]), }-->-1
+-1<--3{(11,[1,-1]), (30,[8,-1]), (31,[5,-1]), }-->9
+-1<--1{(3,[0,0]), (5,[0,0]), (11,[0,0]), }-->8
+1<--8{(30,[0,0]), }-->5
+8<--5{(31,[0,0]), }-->4
+3<--9{(100,[4,-1]), }-->6
+5<--4{(100,[0,0]), }-->2
+9<--6{(102,[2,-1]), }-->-1
+4<--2{(102,[0,0]), }-->-1
+
+
+
+Deleting 3
+-1<--7{(31,[3,-1]), (100,[9,-1]), (102,[6,-1]), }-->-1
+-1<--3{(11,[1,-1]), (30,[8,-1]), (31,[5,-1]), }-->9
+-1<--1{(5,[0,0]), (11,[0,0]), }-->8
+1<--8{(30,[0,0]), }-->5
+8<--5{(31,[0,0]), }-->4
+3<--9{(100,[4,-1]), }-->6
+5<--4{(100,[0,0]), }-->2
+9<--6{(102,[2,-1]), }-->-1
+4<--2{(102,[0,0]), }-->-1
+
+Deleting 11
+-1<--7{(31,[3,-1]), (100,[9,-1]), (102,[6,-1]), }-->-1
+-1<--3{(5,[1,-1]), (30,[8,-1]), (31,[5,-1]), }-->9
+-1<--1{(5,[0,0]), }-->8
+1<--8{(30,[0,0]), }-->5
+8<--5{(31,[0,0]), }-->4
+3<--9{(100,[4,-1]), }-->6
+5<--4{(100,[0,0]), }-->2
+9<--6{(102,[2,-1]), }-->-1
+4<--2{(102,[0,0]), }-->-1
+
+-1<--7{(31,[3,-1]), (100,[9,-1]), (102,[6,-1]), }-->-1
+-1<--3{(5,[1,-1]), (30,[8,-1]), (31,[5,-1]), }-->9
+-1<--1{(5,[0,0]), (5,[1,1]), }-->8
+1<--8{(30,[0,0]), }-->5
+8<--5{(31,[0,0]), }-->4
+3<--9{(100,[4,-1]), }-->6
+5<--4{(100,[0,0]), }-->2
+9<--6{(102,[2,-1]), }-->-1
+4<--2{(102,[0,0]), }-->-1
+
+Deleting 5
+-1<--7{(31,[3,-1]), (100,[9,-1]), (102,[6,-1]), }-->-1
+-1<--3{(5,[1,-1]), (30,[8,-1]), (31,[5,-1]), }-->9
+-1<--1{(5,[0,0]), }-->8
+1<--8{(30,[0,0]), }-->5
+8<--5{(31,[0,0]), }-->4
+3<--9{(100,[4,-1]), }-->6
+5<--4{(100,[0,0]), }-->2
+9<--6{(102,[2,-1]), }-->-1
+4<--2{(102,[0,0]), }-->-1
+
+-1<--7{(31,[3,-1]), (100,[9,-1]), (102,[6,-1]), }-->-1
+-1<--3{(5,[1,-1]), (30,[8,-1]), (31,[5,-1]), }-->9
+-1<--1{(5,[0,0]), (5,[11,11]), }-->8
+1<--8{(30,[0,0]), }-->5
+8<--5{(31,[0,0]), }-->4
+3<--9{(100,[4,-1]), }-->6
+5<--4{(100,[0,0]), }-->2
+9<--6{(102,[2,-1]), }-->-1
+4<--2{(102,[0,0]), }-->-1
+
+Deleting 5
+-1<--7{(31,[3,-1]), (100,[9,-1]), (102,[6,-1]), }-->-1
+-1<--3{(5,[1,-1]), (30,[8,-1]), (31,[5,-1]), }-->9
+-1<--1{(5,[11,11]), }-->8
+1<--8{(30,[0,0]), }-->5
+8<--5{(31,[0,0]), }-->4
+3<--9{(100,[4,-1]), }-->6
+5<--4{(100,[0,0]), }-->2
+9<--6{(102,[2,-1]), }-->-1
+4<--2{(102,[0,0]), }-->-1
+
+Deleting 5
+-1<--7{(31,[3,-1]), (100,[9,-1]), (102,[6,-1]), }-->-1
+-1<--3{(30,[8,-1]), (31,[5,-1]), }-->9
+-1<--8{(30,[0,0]), }-->5
+8<--5{(31,[0,0]), }-->4
+3<--9{(100,[4,-1]), }-->6
+5<--4{(100,[0,0]), }-->2
+9<--6{(102,[2,-1]), }-->-1
+4<--2{(102,[0,0]), }-->-1
+
+Deleting 102
+-1<--7{(31,[3,-1]), (100,[9,-1]), }-->-1
+-1<--3{(30,[8,-1]), (31,[5,-1]), }-->9
+-1<--8{(30,[0,0]), }-->5
+8<--5{(31,[0,0]), }-->4
+3<--9{(100,[4,-1]), }-->-1
+5<--4{(100,[0,0]), }-->-1
+
+Deleting 100
+-1<--3{(30,[8,-1]), (31,[5,-1]), }-->-1
+-1<--8{(30,[0,0]), }-->5
+8<--5{(31,[0,0]), }-->-1
+
+Deleting 31
+-1<--8{(30,[0,0]), }-->-1
+
+Deleting 30
+-1<--8{}-->-1
+
+[       OK ] IX_IndexHandleTest.DelOrder3 (5 ms)
+[ RUN      ] IX_IndexHandleTest.DelDups
+Inserting 31	[0,0]
+-1<--1{(31,[0,0]), }-->-1
+
+
+
+Inserting 31	[1,1]
+-1<--1{(31,[0,0]), (31,[1,1]), }-->-1
+
+
+
+Inserting 31	[2,2]
+-1<--1{(31,[0,0]), (31,[1,1]), (31,[2,2]), }-->-1
+
+
+
+Inserting 31	[3,3]
+-1<--3{(31,[1,-1]), (31,[2,-1]), }-->-1
+-1<--1{(31,[0,0]), (31,[1,1]), }-->2
+1<--2{(31,[2,2]), (31,[3,3]), }-->-1
+
+
+
+Inserting 31	[4,4]
+-1<--3{(31,[1,-1]), (31,[2,-1]), }-->-1
+-1<--1{(31,[0,0]), (31,[1,1]), }-->2
+1<--2{(31,[2,2]), (31,[3,3]), (31,[4,4]), }-->-1
+
+
+
+Inserting 31	[5,5]
+-1<--3{(31,[1,-1]), (31,[2,-1]), (31,[4,-1]), }-->-1
+-1<--1{(31,[0,0]), (31,[1,1]), }-->2
+1<--2{(31,[2,2]), (31,[3,3]), }-->4
+2<--4{(31,[4,4]), (31,[5,5]), }-->-1
+
+
+
+Inserting 31	[6,6]
+-1<--3{(31,[1,-1]), (31,[2,-1]), (31,[4,-1]), }-->-1
+-1<--1{(31,[0,0]), (31,[1,1]), }-->2
+1<--2{(31,[2,2]), (31,[3,3]), }-->4
+2<--4{(31,[4,4]), (31,[5,5]), (31,[6,6]), }-->-1
+
+
+
+Deleting 31
+-1<--3{(31,[1,-1]), (31,[2,-1]), (31,[4,-1]), }-->-1
+-1<--1{(31,[1,1]), }-->2
+1<--2{(31,[2,2]), (31,[3,3]), }-->4
+2<--4{(31,[4,4]), (31,[5,5]), (31,[6,6]), }-->-1
+
+Deleting 31
+-1<--3{(31,[1,-1]), (31,[2,-1]), (31,[4,-1]), }-->-1
+-1<--1{}-->2
+1<--2{(31,[2,2]), (31,[3,3]), }-->4
+2<--4{(31,[4,4]), (31,[5,5]), (31,[6,6]), }-->-1
+
+-1<--7{(31,[3,-1]), (31,[6,-1]), }-->-1
+-1<--3{(31,[1,-1]), (31,[2,-1]), }-->6
+-1<--1{}-->2
+1<--2{(31,[2,2]), (31,[3,3]), }-->4
+3<--6{(31,[4,-1]), (31,[5,-1]), }-->-1
+2<--4{(31,[4,4]), (31,[5,5]), }-->5
+4<--5{(31,[6,6]), (31,[10,10]), }-->-1
+
+Deleting 31
+-1<--7{(31,[3,-1]), (31,[6,-1]), }-->-1
+-1<--3{(31,[1,-1]), (31,[2,-1]), }-->6
+-1<--1{}-->2
+1<--2{(31,[2,2]), (31,[3,3]), }-->4
+3<--6{(31,[4,-1]), (31,[5,-1]), }-->-1
+2<--4{(31,[4,4]), (31,[5,5]), }-->5
+4<--5{(31,[6,6]), }-->-1
+
+-1<--7{(31,[3,-1]), (32,[6,-1]), }-->-1
+-1<--3{(31,[1,-1]), (31,[2,-1]), }-->6
+-1<--1{}-->2
+1<--2{(31,[2,2]), (31,[3,3]), }-->4
+3<--6{(31,[4,-1]), (32,[5,-1]), }-->-1
+2<--4{(31,[4,4]), (31,[5,5]), }-->5
+4<--5{(31,[6,6]), (32,[11,11]), }-->-1
+
+Deleting 32
+-1<--7{(31,[3,-1]), (31,[6,-1]), }-->-1
+-1<--3{(31,[1,-1]), (31,[2,-1]), }-->6
+-1<--1{}-->2
+1<--2{(31,[2,2]), (31,[3,3]), }-->4
+3<--6{(31,[4,-1]), (31,[5,-1]), }-->-1
+2<--4{(31,[4,4]), (31,[5,5]), }-->5
+4<--5{(31,[6,6]), }-->-1
+
+Deleting 31
+-1<--7{(31,[3,-1]), (31,[6,-1]), }-->-1
+-1<--3{(31,[1,-1]), (31,[2,-1]), }-->6
+-1<--1{}-->2
+1<--2{(31,[3,3]), }-->4
+3<--6{(31,[4,-1]), (31,[5,-1]), }-->-1
+2<--4{(31,[4,4]), (31,[5,5]), }-->5
+4<--5{(31,[6,6]), }-->-1
+
+Deleting 31
+-1<--7{(31,[3,-1]), (31,[6,-1]), }-->-1
+-1<--3{(31,[1,-1]), (31,[2,-1]), }-->6
+-1<--1{}-->2
+1<--2{}-->4
+3<--6{(31,[4,-1]), (31,[5,-1]), }-->-1
+2<--4{(31,[4,4]), (31,[5,5]), }-->5
+4<--5{(31,[6,6]), }-->-1
+
+Deleting 31
+-1<--7{(31,[3,-1]), (31,[6,-1]), }-->-1
+-1<--3{(31,[1,-1]), (31,[2,-1]), }-->6
+-1<--1{}-->2
+1<--2{}-->4
+3<--6{(31,[4,-1]), (31,[5,-1]), }-->-1
+2<--4{(31,[5,5]), }-->5
+4<--5{(31,[6,6]), }-->-1
+
+Deleting 31
+-1<--7{(31,[3,-1]), (31,[6,-1]), }-->-1
+-1<--3{(31,[1,-1]), (31,[2,-1]), }-->6
+-1<--1{}-->2
+1<--2{}-->4
+3<--6{(31,[4,-1]), (31,[5,-1]), }-->-1
+2<--4{}-->5
+4<--5{(31,[6,6]), }-->-1
+
+Deleting 31
+-1<--7{(31,[3,-1]), (31,[6,-1]), }-->-1
+-1<--3{(31,[1,-1]), (31,[2,-1]), }-->6
+-1<--1{}-->2
+1<--2{}-->4
+3<--6{(31,[4,-1]), }-->-1
+2<--4{}-->-1
+
+[       OK ] IX_IndexHandleTest.DelDups (5 ms)
+[ RUN      ] IX_IndexHandleTest.over40pages
+[       OK ] IX_IndexHandleTest.over40pages (336 ms)
+[ RUN      ] IX_IndexHandleTest.Big3levels
+[       OK ] IX_IndexHandleTest.Big3levels (970 ms)
+[ RUN      ] IX_IndexHandleTest.sifh4levels
+[       OK ] IX_IndexHandleTest.sifh4levels (3 ms)
+[----------] 16 tests from IX_IndexHandleTest (1368 ms total)
+
+[----------] 3 tests from IX_IndexScanTest
+[ RUN      ] IX_IndexScanTest.DeleteDuring
+[       OK ] IX_IndexScanTest.DeleteDuring (6 ms)
+[ RUN      ] IX_IndexScanTest.OpOptimizeAsc
+[       OK ] IX_IndexScanTest.OpOptimizeAsc (13 ms)
+[ RUN      ] IX_IndexScanTest.OpOptimizeDesc
+[       OK ] IX_IndexScanTest.OpOptimizeDesc (13 ms)
+[----------] 3 tests from IX_IndexScanTest (34 ms total)
+
+[----------] 2 tests from IX_ManagerTest
+[ RUN      ] IX_ManagerTest.Cons
+File exists
+[       OK ] IX_ManagerTest.Cons (12 ms)
+[ RUN      ] IX_ManagerTest.ZeroRec
+ls: cannot access 'ixtfile.0': No such file or directory
+No such file or directory
+[       OK ] IX_ManagerTest.ZeroRec (2 ms)
+[----------] 2 tests from IX_ManagerTest (15 ms total)
+
+[----------] 1 test from MergeJoinTest
+[ RUN      ] MergeJoinTest.Cons
+
+REDBASE >> create table in (in = i, out = f, bw = c4);
+
+REDBASE >> Bye.
+
+REDBASE >> create table stars (starid = i, stname = c20, plays = c12, soapid = i);
+
+REDBASE >> Bye.
+
+REDBASE >> create index in(in);
+
+REDBASE >> Bye.
+
+REDBASE >> create index in(bw);
+
+REDBASE >> Bye.
+
+REDBASE >> create index stars(soapid);
+
+REDBASE >> Bye.
+
+REDBASE >> create index stars(stname);
+
+REDBASE >> Bye.
+
+REDBASE >> create index stars(plays);
+
+REDBASE >> Bye.
+
+REDBASE >> load in("../data");
+SM_Manager::Load truncating to 4 - ggrgdg
+SM_Manager::Load truncating to 4 - rrtrt
+
+REDBASE >> Bye.
+
+REDBASE >> load stars("../stars.data");
+
+REDBASE >> Bye.
+[       OK ] MergeJoinTest.Cons (36 ms)
+[----------] 1 test from MergeJoinTest (37 ms total)
+
+[----------] 3 tests from NestedBlockJoinTest
+[ RUN      ] NestedBlockJoinTest.Contest
+
+REDBASE >> create table CUSTOMER (C_CUSTKEY = i4, C_NAME = c25, C_ADDRESS = c40, C_NATIONKEY = i4, C_PHONE = c15, C_ACCTBAL = f4, C_MKTSEGMENT = c10, C_COMMENT = c117);
+
+REDBASE >> Bye.
+
+REDBASE >> create index CUSTOMER(C_PHONE);
+
+REDBASE >> Bye.
+
+REDBASE >> create table SUPPLIER (S_SUPPKEY = i4, S_NAME = c25, S_ADDRESS = c40, S_NATIONKEY = i4, S_PHONE = c15, S_ACCTBAL = f4, S_COMMENT = c101);
+
+REDBASE >> Bye.
+
+REDBASE >> load CUSTOMER("../../data/contest/customer.data");
+
+REDBASE >> Bye.
+
+REDBASE >> load SUPPLIER("../../data/contest/supplier.data");
+
+REDBASE >> Bye.
+
+REDBASE >> print relcat;
+relName                  recordSize  attrCount   numPages    numRecords  
+-------------------------------------------------------------------------
+relcat                   41          5           1           2           
+attrcat                  70          7           1           12          
+CUSTOMER                 219         8           85          1500        
+SUPPLIER                 193         7           6           100         
+
+4 tuple(s).
+
+REDBASE >> Bye.
+[       OK ] NestedBlockJoinTest.Contest (444 ms)
+[ RUN      ] NestedBlockJoinTest.ContestSmallBuf
+
+REDBASE >> create table CUSTOMER (C_CUSTKEY = i4, C_NAME = c25, C_ADDRESS = c40, C_NATIONKEY = i4, C_PHONE = c15, C_ACCTBAL = f4, C_MKTSEGMENT = c10, C_COMMENT = c117);
+
+REDBASE >> Bye.
+
+REDBASE >> create index CUSTOMER(C_PHONE);
+
+REDBASE >> Bye.
+
+REDBASE >> create table SUPPLIER (S_SUPPKEY = i4, S_NAME = c25, S_ADDRESS = c40, S_NATIONKEY = i4, S_PHONE = c15, S_ACCTBAL = f4, S_COMMENT = c101);
+
+REDBASE >> Bye.
+
+REDBASE >> load CUSTOMER("../../data/contest/customer.data");
+
+REDBASE >> Bye.
+
+REDBASE >> load SUPPLIER("../../data/contest/supplier.data");
+
+REDBASE >> Bye.
+
+REDBASE >> print relcat;
+relName                  recordSize  attrCount   numPages    numRecords  
+-------------------------------------------------------------------------
+relcat                   41          5           1           2           
+attrcat                  70          7           1           12          
+CUSTOMER                 219         8           85          1500        
+SUPPLIER                 193         7           6           100         
+
+4 tuple(s).
+
+REDBASE >> Bye.
+[       OK ] NestedBlockJoinTest.ContestSmallBuf (498 ms)
+[ RUN      ] NestedBlockJoinTest.Cons
+
+REDBASE >> create table soaps (soapid = i, sname = c28, network = c4, rating = f);
+
+REDBASE >> Bye.
+
+REDBASE >> create table networks (nid = i, name = c4, viewers = i);
+
+REDBASE >> Bye.
+echo "load soaps(\"../soaps.data\");" | ./redbase nested_block_join_test
+REDBASE >> load soaps("../soaps.data");
+
+REDBASE >> Bye.
+echo "load networks(\"../networks.data\");" | ./redbase nested_block_join_test
+REDBASE >> load networks("../networks.data");
+
+REDBASE >> Bye.
+
+REDBASE >> print relcat;
+relName                  recordSize  attrCount   numPages    numRecords  
+-------------------------------------------------------------------------
+relcat                   41          5           1           2           
+attrcat                  70          7           1           12          
+soaps                    40          4           2           9           
+networks                 12          3           2           4           
+
+4 tuple(s).
+
+REDBASE >> Bye.
+PrintError called with return code of 0
+{1, NBC, 70000, 0, Days of Our Lives, NBC, 7.02, }	[-1,-1]
+{2, ABC, 80000, 1, General Hospital, ABC, 9.81, }	[-1,-1]
+{3, CBS, 60000, 2, Guiding Light, CBS, 4.02, }	[-1,-1]
+{2, ABC, 80000, 3, One Life to Live, ABC, 2.31, }	[-1,-1]
+{1, NBC, 70000, 4, Santa Barbara, NBC, 6.44, }	[-1,-1]
+{3, CBS, 60000, 5, The Young and the Restless, CBS, 5.5, }	[-1,-1]
+{3, CBS, 60000, 6, As the World Turns, CBS, 7, }	[-1,-1]
+{1, NBC, 70000, 7, Another World, NBC, 1.97, }	[-1,-1]
+{2, ABC, 80000, 8, All My Children, ABC, 8.82, }	[-1,-1]
+[       OK ] NestedBlockJoinTest.Cons (43 ms)
+[----------] 3 tests from NestedBlockJoinTest (986 ms total)
+
+[----------] 1 test from NestedLoopJoinTest
+[ RUN      ] NestedLoopJoinTest.Cons
+
+REDBASE >> create table in (in = i, out = f, bw = c4);
+
+REDBASE >> Bye.
+
+REDBASE >> create table stars (starid = i, stname = c20, plays = c12, soapid = i);
+
+REDBASE >> Bye.
+
+REDBASE >> create index in(bw);
+
+REDBASE >> Bye.
+
+REDBASE >> load in("../data");
+SM_Manager::Load truncating to 4 - ggrgdg
+SM_Manager::Load truncating to 4 - rrtrt
+
+REDBASE >> Bye.
+
+REDBASE >> load stars("../stars.data");
+
+REDBASE >> Bye.
+[       OK ] NestedLoopJoinTest.Cons (49 ms)
+[----------] 1 test from NestedLoopJoinTest (49 ms total)
+
+[----------] 2 tests from PFIndependent
+[ RUN      ] PFIndependent.AnonymousBlocksPreserveLivePayloadAcrossReuse
+[       OK ] PFIndependent.AnonymousBlocksPreserveLivePayloadAcrossReuse (8 ms)
+[ RUN      ] PFIndependent.SignedExtremeHashKeysMatchMap
+[       OK ] PFIndependent.SignedExtremeHashKeysMatchMap (0 ms)
+[----------] 2 tests from PFIndependent (8 ms total)
+
+[----------] 2 tests from PF_ManagerTest
+[ RUN      ] PF_ManagerTest.Close
+[       OK ] PF_ManagerTest.Close (1 ms)
+[ RUN      ] PF_ManagerTest.Header
+[       OK ] PF_ManagerTest.Header (1 ms)
+[----------] 2 tests from PF_ManagerTest (3 ms total)
+
+[----------] 2 tests from ProjectionTest
+[ RUN      ] ProjectionTest.BadAttributeError
+
+REDBASE >> create table in (in = i, out = f, bw = c4);
+
+REDBASE >> Bye.
+
+REDBASE >> load in("../data");
+SM_Manager::Load truncating to 4 - ggrgdg
+SM_Manager::Load truncating to 4 - rrtrt
+
+REDBASE >> Bye.
+[       OK ] ProjectionTest.BadAttributeError (16 ms)
+[ RUN      ] ProjectionTest.ValidProjectionFunctionality
+
+REDBASE >> create table in (in = i, out = f, bw = c4);
+
+REDBASE >> Bye.
+
+REDBASE >> load in("../data");
+SM_Manager::Load truncating to 4 - ggrgdg
+SM_Manager::Load truncating to 4 - rrtrt
+
+REDBASE >> Bye.
+[       OK ] ProjectionTest.ValidProjectionFunctionality (15 ms)
+[----------] 2 tests from ProjectionTest (32 ms total)
+
+[----------] 1 test from QL_ManagerTest
+[ RUN      ] QL_ManagerTest.Cons
+
+REDBASE >> create table soaps (soapid = i, sname = c28, network = c4, rating = f);
+
+REDBASE >> Bye.
+
+REDBASE >> create table stars (starid = i, stname = c20, plays = c12, soapid = i);
+
+REDBASE >> Bye.
+
+REDBASE >> create table networks (nid = i, name = c4, viewers = i);
+
+REDBASE >> Bye.
+
+REDBASE >> create index soaps(soapid);
+
+REDBASE >> Bye.
+
+REDBASE >> create index stars(soapid);
+
+REDBASE >> Bye.
+
+REDBASE >> insert into soaps values (  "The Good Wife", "CBS", 4.000000);
+QL warning: QL_INVALIDSIZE invalid number of attributes
+
+REDBASE >> QL warning: QL_INVALIDSIZE invalid number of attributes
+
+REDBASE >> insert into soaps values (  133, "The Good Wife", "CBS", 4.000000);
+soapid      sname                       network rating      
+------------------------------------------------------------
+133         The Good Wife               CBS     4.000000    
+
+1 tuple(s).
+
+REDBASE >> Bye.
+
+REDBASE >> insert into soaps values (  133, "The Good Wife", "CBS", 4);
+QL error: QL_JOINKEYTYPEMISMATCH Type mismatch
+QL error: QL_JOINKEYTYPEMISMATCH Type mismatch
+
+REDBASE >> print soaps;
+soapid      sname                       network rating      
+------------------------------------------------------------
+133         The Good Wife               CBS     4.000000    
+
+1 tuple(s).
+
+REDBASE >> Bye.
+echo "load soaps(\"../soaps.data\");" | ./redbase qlfile
+REDBASE >> load soaps("../soaps.data");
+
+REDBASE >> Bye.
+echo "load stars(\"../stars.data\");" | ./redbase qlfile
+REDBASE >> load stars("../stars.data");
+
+REDBASE >> Bye.
+echo "load networks(\"../networks.data\");" | ./redbase qlfile
+REDBASE >> load networks("../networks.data");
+
+REDBASE >> Bye.
+
+REDBASE >> print soaps;
+soapid      sname                       network rating      
+------------------------------------------------------------
+133         The Good Wife               CBS     4.000000    
+0           Days of Our Lives           NBC     7.020000    
+1           General Hospital            ABC     9.810000    
+2           Guiding Light               CBS     4.020000    
+3           One Life to Live            ABC     2.310000    
+4           Santa Barbara               NBC     6.440000    
+5           The Young and the Restless  CBS     5.500000    
+6           As the World Turns          CBS     7.000000    
+7           Another World               NBC     1.970000    
+8           All My Children             ABC     8.820000    
+
+10 tuple(s).
+
+REDBASE >> Bye.
+
+REDBASE >> print stars;
+starid      stname              plays       soapid      
+--------------------------------------------------------
+0           Hayes Kathryn       Kim         6           
+1           DeFreitas Scott     Andy        6           
+2           Grahn Nancy         Julia       4           
+3           Linder Kate         Esther      5           
+4           Cooper Jeanne       Katherine   5           
+5           Ehlers Beth         Harley      2           
+6           Novak John          Keith       4           
+7           Elliot Patricia     Renee       3           
+8           Hutchinson Fiona    Gabrielle   5           
+9           Carey Phil          Asa         5           
+10          Walker Nicholas     Max         3           
+11          Ross Charlotte      Eve         0           
+12          Anthony Eugene      Stan        8           
+13          Douglas Jerry       John        5           
+14          Holbrook Anna       Sharlene    7           
+15          Hammer Jay          Fletcher    2           
+16          Sloan Tina          Lillian     2           
+17          DuClos Danielle     Lisa        3           
+18          Tuck Jessica        Megan       3           
+19          Ashford Matthew     Jack        0           
+20          Novak John          Keith       4           
+21          Larson Jill         Opal        8           
+22          McKinnon Mary       Denise      7           
+23          Barr Julia          Brooke      8           
+24          Borlenghi Matt      Brian       8           
+25          Hughes Finola       Anna        1           
+26          Rogers Tristan      Robert      1           
+27          Richardson Cheryl   Jenny       1           
+28          Evans Mary Beth     Kayla       0           
+
+29 tuple(s).
+
+REDBASE >> Bye.
+
+REDBASE >> print networks;
+nid         name viewers     
+-----------------------------
+1           NBC  70000       
+2           ABC  80000       
+3           CBS  60000       
+4           HBO  30000       
+
+4 tuple(s).
+
+REDBASE >> Bye.
+
+REDBASE >> Query plan display turned on.
+
+REDBASE >> Statistics reset.
+
+REDBASE >> select  *
+ from  stars, soaps
+where  soaps.soapid = stars.soapid;
+
+Project
+   nProjections = 8
+      soaps.soapid,soaps.sname,soaps.network,soaps.rating,stars.starid,stars.stname,stars.plays,stars.soapid,
+-----MergeJoin
+   nJoinConds = 1
+   joinConds[0]:
+      lhsAttr:soaps.soapid
+      op= =
+      bRhsIsAttr=TRUE 
+      rhsAttr:stars.soapid
+----------IndexScan
+   relName = soaps
+   attrName = soapid DESC
+----------IndexScan
+   relName = stars
+   attrName = soapid DESC
+
+soaps.soapid sname                       network rating      starid      stname              plays       stars.soapid 
+----------------------------------------------------------------------------------------------------------------------
+8            All My Children             ABC     8.820000    24          Borlenghi Matt      Brian       8            
+8            All My Children             ABC     8.820000    23          Barr Julia          Brooke      8            
+8            All My Children             ABC     8.820000    21          Larson Jill         Opal        8            
+8            All My Children             ABC     8.820000    12          Anthony Eugene      Stan        8            
+7            Another World               NBC     1.970000    22          McKinnon Mary       Denise      7            
+7            Another World               NBC     1.970000    14          Holbrook Anna       Sharlene    7            
+6            As the World Turns          CBS     7.000000    1           DeFreitas Scott     Andy        6            
+6            As the World Turns          CBS     7.000000    0           Hayes Kathryn       Kim         6            
+5            The Young and the Restless  CBS     5.500000    13          Douglas Jerry       John        5            
+5            The Young and the Restless  CBS     5.500000    9           Carey Phil          Asa         5            
+5            The Young and the Restless  CBS     5.500000    8           Hutchinson Fiona    Gabrielle   5            
+5            The Young and the Restless  CBS     5.500000    4           Cooper Jeanne       Katherine   5            
+5            The Young and the Restless  CBS     5.500000    3           Linder Kate         Esther      5            
+4            Santa Barbara               NBC     6.440000    20          Novak John          Keith       4            
+4            Santa Barbara               NBC     6.440000    6           Novak John          Keith       4            
+4            Santa Barbara               NBC     6.440000    2           Grahn Nancy         Julia       4            
+3            One Life to Live            ABC     2.310000    18          Tuck Jessica        Megan       3            
+3            One Life to Live            ABC     2.310000    17          DuClos Danielle     Lisa        3            
+3            One Life to Live            ABC     2.310000    10          Walker Nicholas     Max         3            
+3            One Life to Live            ABC     2.310000    7           Elliot Patricia     Renee       3            
+2            Guiding Light               CBS     4.020000    16          Sloan Tina          Lillian     2            
+2            Guiding Light               CBS     4.020000    15          Hammer Jay          Fletcher    2            
+2            Guiding Light               CBS     4.020000    5           Ehlers Beth         Harley      2            
+1            General Hospital            ABC     9.810000    27          Richardson Cheryl   Jenny       1            
+1            General Hospital            ABC     9.810000    26          Rogers Tristan      Robert      1            
+1            General Hospital            ABC     9.810000    25          Hughes Finola       Anna        1            
+0            Days of Our Lives           NBC     7.020000    28          Evans Mary Beth     Kayla       0            
+0            Days of Our Lives           NBC     7.020000    19          Ashford Matthew     Jack        0            
+0            Days of Our Lives           NBC     7.020000    11          Ross Charlotte      Eve         0            
+
+29 tuple(s).
+
+REDBASE >> Statistics
+----------
+GETPAGE::791
+PAGENOTFOUND::11
+READPAGE::11
+PAGEFOUND::780
+WRITEPAGE::1
+FLUSHPAGES::1
+
+REDBASE >> Bye.
+
+REDBASE >> Query plan display turned on.
+
+REDBASE >> Statistics reset.
+
+REDBASE >> select  *
+ from  soaps, stars;
+
+Project
+   nProjections = 8
+      soaps.soapid,soaps.sname,soaps.network,soaps.rating,stars.starid,stars.stname,stars.plays,stars.soapid,
+-----NestedBlockJoin
+----------FileScan
+   relName = soaps
+----------FileScan
+   relName = stars
+
+soaps.soapid sname                       network rating      starid      stname              plays       stars.soapid 
+----------------------------------------------------------------------------------------------------------------------
+133          The Good Wife               CBS     4.000000    0           Hayes Kathryn       Kim         6            
+0            Days of Our Lives           NBC     7.020000    0           Hayes Kathryn       Kim         6            
+1            General Hospital            ABC     9.810000    0           Hayes Kathryn       Kim         6            
+2            Guiding Light               CBS     4.020000    0           Hayes Kathryn       Kim         6            
+3            One Life to Live            ABC     2.310000    0           Hayes Kathryn       Kim         6            
+4            Santa Barbara               NBC     6.440000    0           Hayes Kathryn       Kim         6            
+5            The Young and the Restless  CBS     5.500000    0           Hayes Kathryn       Kim         6            
+6            As the World Turns          CBS     7.000000    0           Hayes Kathryn       Kim         6            
+7            Another World               NBC     1.970000    0           Hayes Kathryn       Kim         6            
+8            All My Children             ABC     8.820000    0           Hayes Kathryn       Kim         6            
+133          The Good Wife               CBS     4.000000    1           DeFreitas Scott     Andy        6            
+0            Days of Our Lives           NBC     7.020000    1           DeFreitas Scott     Andy        6            
+1            General Hospital            ABC     9.810000    1           DeFreitas Scott     Andy        6            
+2            Guiding Light               CBS     4.020000    1           DeFreitas Scott     Andy        6            
+3            One Life to Live            ABC     2.310000    1           DeFreitas Scott     Andy        6            
+4            Santa Barbara               NBC     6.440000    1           DeFreitas Scott     Andy        6            
+5            The Young and the Restless  CBS     5.500000    1           DeFreitas Scott     Andy        6            
+6            As the World Turns          CBS     7.000000    1           DeFreitas Scott     Andy        6            
+7            Another World               NBC     1.970000    1           DeFreitas Scott     Andy        6            
+8            All My Children             ABC     8.820000    1           DeFreitas Scott     Andy        6            
+133          The Good Wife               CBS     4.000000    2           Grahn Nancy         Julia       4            
+0            Days of Our Lives           NBC     7.020000    2           Grahn Nancy         Julia       4            
+1            General Hospital            ABC     9.810000    2           Grahn Nancy         Julia       4            
+2            Guiding Light               CBS     4.020000    2           Grahn Nancy         Julia       4            
+3            One Life to Live            ABC     2.310000    2           Grahn Nancy         Julia       4            
+4            Santa Barbara               NBC     6.440000    2           Grahn Nancy         Julia       4            
+5            The Young and the Restless  CBS     5.500000    2           Grahn Nancy         Julia       4            
+6            As the World Turns          CBS     7.000000    2           Grahn Nancy         Julia       4            
+7            Another World               NBC     1.970000    2           Grahn Nancy         Julia       4            
+8            All My Children             ABC     8.820000    2           Grahn Nancy         Julia       4            
+133          The Good Wife               CBS     4.000000    3           Linder Kate         Esther      5            
+0            Days of Our Lives           NBC     7.020000    3           Linder Kate         Esther      5            
+1            General Hospital            ABC     9.810000    3           Linder Kate         Esther      5            
+2            Guiding Light               CBS     4.020000    3           Linder Kate         Esther      5            
+3            One Life to Live            ABC     2.310000    3           Linder Kate         Esther      5            
+4            Santa Barbara               NBC     6.440000    3           Linder Kate         Esther      5            
+5            The Young and the Restless  CBS     5.500000    3           Linder Kate         Esther      5            
+6            As the World Turns          CBS     7.000000    3           Linder Kate         Esther      5            
+7            Another World               NBC     1.970000    3           Linder Kate         Esther      5            
+8            All My Children             ABC     8.820000    3           Linder Kate         Esther      5            
+133          The Good Wife               CBS     4.000000    4           Cooper Jeanne       Katherine   5            
+0            Days of Our Lives           NBC     7.020000    4           Cooper Jeanne       Katherine   5            
+1            General Hospital            ABC     9.810000    4           Cooper Jeanne       Katherine   5            
+2            Guiding Light               CBS     4.020000    4           Cooper Jeanne       Katherine   5            
+3            One Life to Live            ABC     2.310000    4           Cooper Jeanne       Katherine   5            
+4            Santa Barbara               NBC     6.440000    4           Cooper Jeanne       Katherine   5            
+5            The Young and the Restless  CBS     5.500000    4           Cooper Jeanne       Katherine   5            
+6            As the World Turns          CBS     7.000000    4           Cooper Jeanne       Katherine   5            
+7            Another World               NBC     1.970000    4           Cooper Jeanne       Katherine   5            
+8            All My Children             ABC     8.820000    4           Cooper Jeanne       Katherine   5            
+133          The Good Wife               CBS     4.000000    5           Ehlers Beth         Harley      2            
+0            Days of Our Lives           NBC     7.020000    5           Ehlers Beth         Harley      2            
+1            General Hospital            ABC     9.810000    5           Ehlers Beth         Harley      2            
+2            Guiding Light               CBS     4.020000    5           Ehlers Beth         Harley      2            
+3            One Life to Live            ABC     2.310000    5           Ehlers Beth         Harley      2            
+4            Santa Barbara               NBC     6.440000    5           Ehlers Beth         Harley      2            
+5            The Young and the Restless  CBS     5.500000    5           Ehlers Beth         Harley      2            
+6            As the World Turns          CBS     7.000000    5           Ehlers Beth         Harley      2            
+7            Another World               NBC     1.970000    5           Ehlers Beth         Harley      2            
+8            All My Children             ABC     8.820000    5           Ehlers Beth         Harley      2            
+133          The Good Wife               CBS     4.000000    6           Novak John          Keith       4            
+0            Days of Our Lives           NBC     7.020000    6           Novak John          Keith       4            
+1            General Hospital            ABC     9.810000    6           Novak John          Keith       4            
+2            Guiding Light               CBS     4.020000    6           Novak John          Keith       4            
+3            One Life to Live            ABC     2.310000    6           Novak John          Keith       4            
+4            Santa Barbara               NBC     6.440000    6           Novak John          Keith       4            
+5            The Young and the Restless  CBS     5.500000    6           Novak John          Keith       4            
+6            As the World Turns          CBS     7.000000    6           Novak John          Keith       4            
+7            Another World               NBC     1.970000    6           Novak John          Keith       4            
+8            All My Children             ABC     8.820000    6           Novak John          Keith       4            
+133          The Good Wife               CBS     4.000000    7           Elliot Patricia     Renee       3            
+0            Days of Our Lives           NBC     7.020000    7           Elliot Patricia     Renee       3            
+1            General Hospital            ABC     9.810000    7           Elliot Patricia     Renee       3            
+2            Guiding Light               CBS     4.020000    7           Elliot Patricia     Renee       3            
+3            One Life to Live            ABC     2.310000    7           Elliot Patricia     Renee       3            
+4            Santa Barbara               NBC     6.440000    7           Elliot Patricia     Renee       3            
+5            The Young and the Restless  CBS     5.500000    7           Elliot Patricia     Renee       3            
+6            As the World Turns          CBS     7.000000    7           Elliot Patricia     Renee       3            
+7            Another World               NBC     1.970000    7           Elliot Patricia     Renee       3            
+8            All My Children             ABC     8.820000    7           Elliot Patricia     Renee       3            
+133          The Good Wife               CBS     4.000000    8           Hutchinson Fiona    Gabrielle   5            
+0            Days of Our Lives           NBC     7.020000    8           Hutchinson Fiona    Gabrielle   5            
+1            General Hospital            ABC     9.810000    8           Hutchinson Fiona    Gabrielle   5            
+2            Guiding Light               CBS     4.020000    8           Hutchinson Fiona    Gabrielle   5            
+3            One Life to Live            ABC     2.310000    8           Hutchinson Fiona    Gabrielle   5            
+4            Santa Barbara               NBC     6.440000    8           Hutchinson Fiona    Gabrielle   5            
+5            The Young and the Restless  CBS     5.500000    8           Hutchinson Fiona    Gabrielle   5            
+6            As the World Turns          CBS     7.000000    8           Hutchinson Fiona    Gabrielle   5            
+7            Another World               NBC     1.970000    8           Hutchinson Fiona    Gabrielle   5            
+8            All My Children             ABC     8.820000    8           Hutchinson Fiona    Gabrielle   5            
+133          The Good Wife               CBS     4.000000    9           Carey Phil          Asa         5            
+0            Days of Our Lives           NBC     7.020000    9           Carey Phil          Asa         5            
+1            General Hospital            ABC     9.810000    9           Carey Phil          Asa         5            
+2            Guiding Light               CBS     4.020000    9           Carey Phil          Asa         5            
+3            One Life to Live            ABC     2.310000    9           Carey Phil          Asa         5            
+4            Santa Barbara               NBC     6.440000    9           Carey Phil          Asa         5            
+5            The Young and the Restless  CBS     5.500000    9           Carey Phil          Asa         5            
+6            As the World Turns          CBS     7.000000    9           Carey Phil          Asa         5            
+7            Another World               NBC     1.970000    9           Carey Phil          Asa         5            
+8            All My Children             ABC     8.820000    9           Carey Phil          Asa         5            
+133          The Good Wife               CBS     4.000000    10          Walker Nicholas     Max         3            
+0            Days of Our Lives           NBC     7.020000    10          Walker Nicholas     Max         3            
+1            General Hospital            ABC     9.810000    10          Walker Nicholas     Max         3            
+2            Guiding Light               CBS     4.020000    10          Walker Nicholas     Max         3            
+3            One Life to Live            ABC     2.310000    10          Walker Nicholas     Max         3            
+4            Santa Barbara               NBC     6.440000    10          Walker Nicholas     Max         3            
+5            The Young and the Restless  CBS     5.500000    10          Walker Nicholas     Max         3            
+6            As the World Turns          CBS     7.000000    10          Walker Nicholas     Max         3            
+7            Another World               NBC     1.970000    10          Walker Nicholas     Max         3            
+8            All My Children             ABC     8.820000    10          Walker Nicholas     Max         3            
+133          The Good Wife               CBS     4.000000    11          Ross Charlotte      Eve         0            
+0            Days of Our Lives           NBC     7.020000    11          Ross Charlotte      Eve         0            
+1            General Hospital            ABC     9.810000    11          Ross Charlotte      Eve         0            
+2            Guiding Light               CBS     4.020000    11          Ross Charlotte      Eve         0            
+3            One Life to Live            ABC     2.310000    11          Ross Charlotte      Eve         0            
+4            Santa Barbara               NBC     6.440000    11          Ross Charlotte      Eve         0            
+5            The Young and the Restless  CBS     5.500000    11          Ross Charlotte      Eve         0            
+6            As the World Turns          CBS     7.000000    11          Ross Charlotte      Eve         0            
+7            Another World               NBC     1.970000    11          Ross Charlotte      Eve         0            
+8            All My Children             ABC     8.820000    11          Ross Charlotte      Eve         0            
+133          The Good Wife               CBS     4.000000    12          Anthony Eugene      Stan        8            
+0            Days of Our Lives           NBC     7.020000    12          Anthony Eugene      Stan        8            
+1            General Hospital            ABC     9.810000    12          Anthony Eugene      Stan        8            
+2            Guiding Light               CBS     4.020000    12          Anthony Eugene      Stan        8            
+3            One Life to Live            ABC     2.310000    12          Anthony Eugene      Stan        8            
+4            Santa Barbara               NBC     6.440000    12          Anthony Eugene      Stan        8            
+5            The Young and the Restless  CBS     5.500000    12          Anthony Eugene      Stan        8            
+6            As the World Turns          CBS     7.000000    12          Anthony Eugene      Stan        8            
+7            Another World               NBC     1.970000    12          Anthony Eugene      Stan        8            
+8            All My Children             ABC     8.820000    12          Anthony Eugene      Stan        8            
+133          The Good Wife               CBS     4.000000    13          Douglas Jerry       John        5            
+0            Days of Our Lives           NBC     7.020000    13          Douglas Jerry       John        5            
+1            General Hospital            ABC     9.810000    13          Douglas Jerry       John        5            
+2            Guiding Light               CBS     4.020000    13          Douglas Jerry       John        5            
+3            One Life to Live            ABC     2.310000    13          Douglas Jerry       John        5            
+4            Santa Barbara               NBC     6.440000    13          Douglas Jerry       John        5            
+5            The Young and the Restless  CBS     5.500000    13          Douglas Jerry       John        5            
+6            As the World Turns          CBS     7.000000    13          Douglas Jerry       John        5            
+7            Another World               NBC     1.970000    13          Douglas Jerry       John        5            
+8            All My Children             ABC     8.820000    13          Douglas Jerry       John        5            
+133          The Good Wife               CBS     4.000000    14          Holbrook Anna       Sharlene    7            
+0            Days of Our Lives           NBC     7.020000    14          Holbrook Anna       Sharlene    7            
+1            General Hospital            ABC     9.810000    14          Holbrook Anna       Sharlene    7            
+2            Guiding Light               CBS     4.020000    14          Holbrook Anna       Sharlene    7            
+3            One Life to Live            ABC     2.310000    14          Holbrook Anna       Sharlene    7            
+4            Santa Barbara               NBC     6.440000    14          Holbrook Anna       Sharlene    7            
+5            The Young and the Restless  CBS     5.500000    14          Holbrook Anna       Sharlene    7            
+6            As the World Turns          CBS     7.000000    14          Holbrook Anna       Sharlene    7            
+7            Another World               NBC     1.970000    14          Holbrook Anna       Sharlene    7            
+8            All My Children             ABC     8.820000    14          Holbrook Anna       Sharlene    7            
+133          The Good Wife               CBS     4.000000    15          Hammer Jay          Fletcher    2            
+0            Days of Our Lives           NBC     7.020000    15          Hammer Jay          Fletcher    2            
+1            General Hospital            ABC     9.810000    15          Hammer Jay          Fletcher    2            
+2            Guiding Light               CBS     4.020000    15          Hammer Jay          Fletcher    2            
+3            One Life to Live            ABC     2.310000    15          Hammer Jay          Fletcher    2            
+4            Santa Barbara               NBC     6.440000    15          Hammer Jay          Fletcher    2            
+5            The Young and the Restless  CBS     5.500000    15          Hammer Jay          Fletcher    2            
+6            As the World Turns          CBS     7.000000    15          Hammer Jay          Fletcher    2            
+7            Another World               NBC     1.970000    15          Hammer Jay          Fletcher    2            
+8            All My Children             ABC     8.820000    15          Hammer Jay          Fletcher    2            
+133          The Good Wife               CBS     4.000000    16          Sloan Tina          Lillian     2            
+0            Days of Our Lives           NBC     7.020000    16          Sloan Tina          Lillian     2            
+1            General Hospital            ABC     9.810000    16          Sloan Tina          Lillian     2            
+2            Guiding Light               CBS     4.020000    16          Sloan Tina          Lillian     2            
+3            One Life to Live            ABC     2.310000    16          Sloan Tina          Lillian     2            
+4            Santa Barbara               NBC     6.440000    16          Sloan Tina          Lillian     2            
+5            The Young and the Restless  CBS     5.500000    16          Sloan Tina          Lillian     2            
+6            As the World Turns          CBS     7.000000    16          Sloan Tina          Lillian     2            
+7            Another World               NBC     1.970000    16          Sloan Tina          Lillian     2            
+8            All My Children             ABC     8.820000    16          Sloan Tina          Lillian     2            
+133          The Good Wife               CBS     4.000000    17          DuClos Danielle     Lisa        3            
+0            Days of Our Lives           NBC     7.020000    17          DuClos Danielle     Lisa        3            
+1            General Hospital            ABC     9.810000    17          DuClos Danielle     Lisa        3            
+2            Guiding Light               CBS     4.020000    17          DuClos Danielle     Lisa        3            
+3            One Life to Live            ABC     2.310000    17          DuClos Danielle     Lisa        3            
+4            Santa Barbara               NBC     6.440000    17          DuClos Danielle     Lisa        3            
+5            The Young and the Restless  CBS     5.500000    17          DuClos Danielle     Lisa        3            
+6            As the World Turns          CBS     7.000000    17          DuClos Danielle     Lisa        3            
+7            Another World               NBC     1.970000    17          DuClos Danielle     Lisa        3            
+8            All My Children             ABC     8.820000    17          DuClos Danielle     Lisa        3            
+133          The Good Wife               CBS     4.000000    18          Tuck Jessica        Megan       3            
+0            Days of Our Lives           NBC     7.020000    18          Tuck Jessica        Megan       3            
+1            General Hospital            ABC     9.810000    18          Tuck Jessica        Megan       3            
+2            Guiding Light               CBS     4.020000    18          Tuck Jessica        Megan       3            
+3            One Life to Live            ABC     2.310000    18          Tuck Jessica        Megan       3            
+4            Santa Barbara               NBC     6.440000    18          Tuck Jessica        Megan       3            
+5            The Young and the Restless  CBS     5.500000    18          Tuck Jessica        Megan       3            
+6            As the World Turns          CBS     7.000000    18          Tuck Jessica        Megan       3            
+7            Another World               NBC     1.970000    18          Tuck Jessica        Megan       3            
+8            All My Children             ABC     8.820000    18          Tuck Jessica        Megan       3            
+133          The Good Wife               CBS     4.000000    19          Ashford Matthew     Jack        0            
+0            Days of Our Lives           NBC     7.020000    19          Ashford Matthew     Jack        0            
+1            General Hospital            ABC     9.810000    19          Ashford Matthew     Jack        0            
+2            Guiding Light               CBS     4.020000    19          Ashford Matthew     Jack        0            
+3            One Life to Live            ABC     2.310000    19          Ashford Matthew     Jack        0            
+4            Santa Barbara               NBC     6.440000    19          Ashford Matthew     Jack        0            
+5            The Young and the Restless  CBS     5.500000    19          Ashford Matthew     Jack        0            
+6            As the World Turns          CBS     7.000000    19          Ashford Matthew     Jack        0            
+7            Another World               NBC     1.970000    19          Ashford Matthew     Jack        0            
+8            All My Children             ABC     8.820000    19          Ashford Matthew     Jack        0            
+133          The Good Wife               CBS     4.000000    20          Novak John          Keith       4            
+0            Days of Our Lives           NBC     7.020000    20          Novak John          Keith       4            
+1            General Hospital            ABC     9.810000    20          Novak John          Keith       4            
+2            Guiding Light               CBS     4.020000    20          Novak John          Keith       4            
+3            One Life to Live            ABC     2.310000    20          Novak John          Keith       4            
+4            Santa Barbara               NBC     6.440000    20          Novak John          Keith       4            
+5            The Young and the Restless  CBS     5.500000    20          Novak John          Keith       4            
+6            As the World Turns          CBS     7.000000    20          Novak John          Keith       4            
+7            Another World               NBC     1.970000    20          Novak John          Keith       4            
+8            All My Children             ABC     8.820000    20          Novak John          Keith       4            
+133          The Good Wife               CBS     4.000000    21          Larson Jill         Opal        8            
+0            Days of Our Lives           NBC     7.020000    21          Larson Jill         Opal        8            
+1            General Hospital            ABC     9.810000    21          Larson Jill         Opal        8            
+2            Guiding Light               CBS     4.020000    21          Larson Jill         Opal        8            
+3            One Life to Live            ABC     2.310000    21          Larson Jill         Opal        8            
+4            Santa Barbara               NBC     6.440000    21          Larson Jill         Opal        8            
+5            The Young and the Restless  CBS     5.500000    21          Larson Jill         Opal        8            
+6            As the World Turns          CBS     7.000000    21          Larson Jill         Opal        8            
+7            Another World               NBC     1.970000    21          Larson Jill         Opal        8            
+8            All My Children             ABC     8.820000    21          Larson Jill         Opal        8            
+133          The Good Wife               CBS     4.000000    22          McKinnon Mary       Denise      7            
+0            Days of Our Lives           NBC     7.020000    22          McKinnon Mary       Denise      7            
+1            General Hospital            ABC     9.810000    22          McKinnon Mary       Denise      7            
+2            Guiding Light               CBS     4.020000    22          McKinnon Mary       Denise      7            
+3            One Life to Live            ABC     2.310000    22          McKinnon Mary       Denise      7            
+4            Santa Barbara               NBC     6.440000    22          McKinnon Mary       Denise      7            
+5            The Young and the Restless  CBS     5.500000    22          McKinnon Mary       Denise      7            
+6            As the World Turns          CBS     7.000000    22          McKinnon Mary       Denise      7            
+7            Another World               NBC     1.970000    22          McKinnon Mary       Denise      7            
+8            All My Children             ABC     8.820000    22          McKinnon Mary       Denise      7            
+133          The Good Wife               CBS     4.000000    23          Barr Julia          Brooke      8            
+0            Days of Our Lives           NBC     7.020000    23          Barr Julia          Brooke      8            
+1            General Hospital            ABC     9.810000    23          Barr Julia          Brooke      8            
+2            Guiding Light               CBS     4.020000    23          Barr Julia          Brooke      8            
+3            One Life to Live            ABC     2.310000    23          Barr Julia          Brooke      8            
+4            Santa Barbara               NBC     6.440000    23          Barr Julia          Brooke      8            
+5            The Young and the Restless  CBS     5.500000    23          Barr Julia          Brooke      8            
+6            As the World Turns          CBS     7.000000    23          Barr Julia          Brooke      8            
+7            Another World               NBC     1.970000    23          Barr Julia          Brooke      8            
+8            All My Children             ABC     8.820000    23          Barr Julia          Brooke      8            
+133          The Good Wife               CBS     4.000000    24          Borlenghi Matt      Brian       8            
+0            Days of Our Lives           NBC     7.020000    24          Borlenghi Matt      Brian       8            
+1            General Hospital            ABC     9.810000    24          Borlenghi Matt      Brian       8            
+2            Guiding Light               CBS     4.020000    24          Borlenghi Matt      Brian       8            
+3            One Life to Live            ABC     2.310000    24          Borlenghi Matt      Brian       8            
+4            Santa Barbara               NBC     6.440000    24          Borlenghi Matt      Brian       8            
+5            The Young and the Restless  CBS     5.500000    24          Borlenghi Matt      Brian       8            
+6            As the World Turns          CBS     7.000000    24          Borlenghi Matt      Brian       8            
+7            Another World               NBC     1.970000    24          Borlenghi Matt      Brian       8            
+8            All My Children             ABC     8.820000    24          Borlenghi Matt      Brian       8            
+133          The Good Wife               CBS     4.000000    25          Hughes Finola       Anna        1            
+0            Days of Our Lives           NBC     7.020000    25          Hughes Finola       Anna        1            
+1            General Hospital            ABC     9.810000    25          Hughes Finola       Anna        1            
+2            Guiding Light               CBS     4.020000    25          Hughes Finola       Anna        1            
+3            One Life to Live            ABC     2.310000    25          Hughes Finola       Anna        1            
+4            Santa Barbara               NBC     6.440000    25          Hughes Finola       Anna        1            
+5            The Young and the Restless  CBS     5.500000    25          Hughes Finola       Anna        1            
+6            As the World Turns          CBS     7.000000    25          Hughes Finola       Anna        1            
+7            Another World               NBC     1.970000    25          Hughes Finola       Anna        1            
+8            All My Children             ABC     8.820000    25          Hughes Finola       Anna        1            
+133          The Good Wife               CBS     4.000000    26          Rogers Tristan      Robert      1            
+0            Days of Our Lives           NBC     7.020000    26          Rogers Tristan      Robert      1            
+1            General Hospital            ABC     9.810000    26          Rogers Tristan      Robert      1            
+2            Guiding Light               CBS     4.020000    26          Rogers Tristan      Robert      1            
+3            One Life to Live            ABC     2.310000    26          Rogers Tristan      Robert      1            
+4            Santa Barbara               NBC     6.440000    26          Rogers Tristan      Robert      1            
+5            The Young and the Restless  CBS     5.500000    26          Rogers Tristan      Robert      1            
+6            As the World Turns          CBS     7.000000    26          Rogers Tristan      Robert      1            
+7            Another World               NBC     1.970000    26          Rogers Tristan      Robert      1            
+8            All My Children             ABC     8.820000    26          Rogers Tristan      Robert      1            
+133          The Good Wife               CBS     4.000000    27          Richardson Cheryl   Jenny       1            
+0            Days of Our Lives           NBC     7.020000    27          Richardson Cheryl   Jenny       1            
+1            General Hospital            ABC     9.810000    27          Richardson Cheryl   Jenny       1            
+2            Guiding Light               CBS     4.020000    27          Richardson Cheryl   Jenny       1            
+3            One Life to Live            ABC     2.310000    27          Richardson Cheryl   Jenny       1            
+4            Santa Barbara               NBC     6.440000    27          Richardson Cheryl   Jenny       1            
+5            The Young and the Restless  CBS     5.500000    27          Richardson Cheryl   Jenny       1            
+6            As the World Turns          CBS     7.000000    27          Richardson Cheryl   Jenny       1            
+7            Another World               NBC     1.970000    27          Richardson Cheryl   Jenny       1            
+8            All My Children             ABC     8.820000    27          Richardson Cheryl   Jenny       1            
+133          The Good Wife               CBS     4.000000    28          Evans Mary Beth     Kayla       0            
+0            Days of Our Lives           NBC     7.020000    28          Evans Mary Beth     Kayla       0            
+1            General Hospital            ABC     9.810000    28          Evans Mary Beth     Kayla       0            
+2            Guiding Light               CBS     4.020000    28          Evans Mary Beth     Kayla       0            
+3            One Life to Live            ABC     2.310000    28          Evans Mary Beth     Kayla       0            
+4            Santa Barbara               NBC     6.440000    28          Evans Mary Beth     Kayla       0            
+5            The Young and the Restless  CBS     5.500000    28          Evans Mary Beth     Kayla       0            
+6            As the World Turns          CBS     7.000000    28          Evans Mary Beth     Kayla       0            
+7            Another World               NBC     1.970000    28          Evans Mary Beth     Kayla       0            
+8            All My Children             ABC     8.820000    28          Evans Mary Beth     Kayla       0            
+
+290 tuple(s).
+
+REDBASE >> Statistics
+----------
+GETPAGE::1327
+PAGENOTFOUND::6
+READPAGE::6
+PAGEFOUND::1321
+
+REDBASE >> Bye.
+
+REDBASE >> Query plan display turned on.
+
+REDBASE >> select  *
+ from  stars, networks, soaps
+where  soaps.soapid = stars.soapid and soaps.network = networks.name;
+
+Project
+   nProjections = 11
+      networks.nid,networks.name,networks.viewers,soaps.soapid,soaps.sname,soaps.network,soaps.rating,stars.starid,stars.stname,stars.plays,stars.soapid,
+-----NestedLoopIndexJoin
+   nJoinConds = 1
+   joinConds[0]:
+      lhsAttr:soaps.soapid
+      op= =
+      bRhsIsAttr=TRUE 
+      rhsAttr:stars.soapid
+----------NestedBlockJoin
+   nJoinConds = 1
+   joinConds[0]:
+      lhsAttr:soaps.network
+      op= =
+      bRhsIsAttr=TRUE 
+      rhsAttr:networks.name
+---------------FileScan
+   relName = networks
+---------------FileScan
+   relName = soaps
+----------IndexScan
+   relName = stars
+   attrName = soapid DESC
+
+nid         name viewers     soaps.soapid sname                       network rating      starid      stname              plays       stars.soapid 
+---------------------------------------------------------------------------------------------------------------------------------------------------
+1           NBC  70000       0            Days of Our Lives           NBC     7.020000    28          Evans Mary Beth     Kayla       0            
+1           NBC  70000       0            Days of Our Lives           NBC     7.020000    19          Ashford Matthew     Jack        0            
+1           NBC  70000       0            Days of Our Lives           NBC     7.020000    11          Ross Charlotte      Eve         0            
+2           ABC  80000       1            General Hospital            ABC     9.810000    27          Richardson Cheryl   Jenny       1            
+2           ABC  80000       1            General Hospital            ABC     9.810000    26          Rogers Tristan      Robert      1            
+2           ABC  80000       1            General Hospital            ABC     9.810000    25          Hughes Finola       Anna        1            
+3           CBS  60000       2            Guiding Light               CBS     4.020000    16          Sloan Tina          Lillian     2            
+3           CBS  60000       2            Guiding Light               CBS     4.020000    15          Hammer Jay          Fletcher    2            
+3           CBS  60000       2            Guiding Light               CBS     4.020000    5           Ehlers Beth         Harley      2            
+2           ABC  80000       3            One Life to Live            ABC     2.310000    18          Tuck Jessica        Megan       3            
+2           ABC  80000       3            One Life to Live            ABC     2.310000    17          DuClos Danielle     Lisa        3            
+2           ABC  80000       3            One Life to Live            ABC     2.310000    10          Walker Nicholas     Max         3            
+2           ABC  80000       3            One Life to Live            ABC     2.310000    7           Elliot Patricia     Renee       3            
+1           NBC  70000       4            Santa Barbara               NBC     6.440000    20          Novak John          Keith       4            
+1           NBC  70000       4            Santa Barbara               NBC     6.440000    6           Novak John          Keith       4            
+1           NBC  70000       4            Santa Barbara               NBC     6.440000    2           Grahn Nancy         Julia       4            
+3           CBS  60000       5            The Young and the Restless  CBS     5.500000    13          Douglas Jerry       John        5            
+3           CBS  60000       5            The Young and the Restless  CBS     5.500000    9           Carey Phil          Asa         5            
+3           CBS  60000       5            The Young and the Restless  CBS     5.500000    8           Hutchinson Fiona    Gabrielle   5            
+3           CBS  60000       5            The Young and the Restless  CBS     5.500000    4           Cooper Jeanne       Katherine   5            
+3           CBS  60000       5            The Young and the Restless  CBS     5.500000    3           Linder Kate         Esther      5            
+3           CBS  60000       6            As the World Turns          CBS     7.000000    1           DeFreitas Scott     Andy        6            
+3           CBS  60000       6            As the World Turns          CBS     7.000000    0           Hayes Kathryn       Kim         6            
+1           NBC  70000       7            Another World               NBC     1.970000    22          McKinnon Mary       Denise      7            
+1           NBC  70000       7            Another World               NBC     1.970000    14          Holbrook Anna       Sharlene    7            
+2           ABC  80000       8            All My Children             ABC     8.820000    24          Borlenghi Matt      Brian       8            
+2           ABC  80000       8            All My Children             ABC     8.820000    23          Barr Julia          Brooke      8            
+2           ABC  80000       8            All My Children             ABC     8.820000    21          Larson Jill         Opal        8            
+2           ABC  80000       8            All My Children             ABC     8.820000    12          Anthony Eugene      Stan        8            
+
+29 tuple(s).
+
+REDBASE >> Bye.
+
+REDBASE >> Query plan display turned on.
+
+REDBASE >> update soaps set  rating =  4.100000where  soapid = 133;
+
+IndexScan
+   relName = soaps
+   attrName = soapid DESC
+   ScanCond = 
+      lhsAttr:soaps.soapid
+      op= =
+      bRshIsAttr=FALSE
+      rhsValue:AttrType: INT *(int *)data=133
+
+soapid      sname                       network rating      
+------------------------------------------------------------
+133         The Good Wife               CBS     4.100000    
+
+1 tuple(s).
+
+REDBASE >> Bye.
+attrName soapid early in DropIndexFromAttrCatAlone
+data->attrName soapid found in DropIndexFromAttrCatAlone
+attrName soapid found in DropIndexFromAttrCatAlone
+
+REDBASE >> Query plan display turned on.
+
+REDBASE >> update soaps set  soapid =  132where  soapid = 133;
+
+FileScan
+   relName = soaps
+   nFilters = 1
+   filters[0]:
+      lhsAttr:soaps.soapid
+      op= =
+      bRshIsAttr=FALSE
+      rhsValue:AttrType: INT *(int *)data=133
+
+soapid      sname                       network rating      
+------------------------------------------------------------
+132         The Good Wife               CBS     4.100000    
+
+1 tuple(s).
+
+REDBASE >> Bye.
+attrName soapid early in DropIndexFromAttrCatAlone
+data->attrName soapid found in DropIndexFromAttrCatAlone
+attrName soapid found in DropIndexFromAttrCatAlone
+
+REDBASE >> Query plan display turned on.
+
+REDBASE >> update soaps set  soapid =  133where  soapid = 132;
+
+FileScan
+   relName = soaps
+   nFilters = 1
+   filters[0]:
+      lhsAttr:soaps.soapid
+      op= =
+      bRshIsAttr=FALSE
+      rhsValue:AttrType: INT *(int *)data=132
+
+soapid      sname                       network rating      
+------------------------------------------------------------
+133         The Good Wife               CBS     4.100000    
+
+1 tuple(s).
+
+REDBASE >> Bye.
+
+REDBASE >> Query plan display turned on.
+
+REDBASE >> delete soaps where  soapid = 133;
+
+IndexScan
+   relName = soaps
+   attrName = soapid DESC
+   ScanCond = 
+      lhsAttr:soaps.soapid
+      op= =
+      bRshIsAttr=FALSE
+      rhsValue:AttrType: INT *(int *)data=133
+
+soapid      sname                       network rating      
+------------------------------------------------------------
+133         The Good Wife               CBS     4.100000    
+
+1 tuple(s).
+
+REDBASE >> Bye.
+
+REDBASE >> Query plan display turned on.
+
+REDBASE >> delete soaps where  network = "CBS" and rating > 1.000000;
+
+FileScan
+   relName = soaps
+   nFilters = 2
+   filters[0]:
+      lhsAttr:soaps.network
+      op= =
+      bRshIsAttr=FALSE
+      rhsValue:AttrType: STRING (char *)data=CBS
+   filters[1]:
+      lhsAttr:soaps.rating
+      op= >
+      bRshIsAttr=FALSE
+      rhsValue:AttrType: FLOAT *(float *)data=1
+
+soapid      sname                       network rating      
+------------------------------------------------------------
+2           Guiding Light               CBS     4.020000    
+5           The Young and the Restless  CBS     5.500000    
+6           As the World Turns          CBS     7.000000    
+
+3 tuple(s).
+
+REDBASE >> Bye.
+
+REDBASE >> Query plan display turned on.
+
+REDBASE >> delete soaps where  soapid > 3 and rating > 1.000000;
+
+IndexScan
+   relName = soaps
+   attrName = soapid DESC
+   ScanCond = 
+      lhsAttr:soaps.soapid
+      op= >
+      bRshIsAttr=FALSE
+      rhsValue:AttrType: INT *(int *)data=3
+   nFilters = 1
+   filters[0]:
+      lhsAttr:soaps.rating
+      op= >
+      bRshIsAttr=FALSE
+      rhsValue:AttrType: FLOAT *(float *)data=1
+
+soapid      sname                       network rating      
+------------------------------------------------------------
+8           All My Children             ABC     8.820000    
+7           Another World               NBC     1.970000    
+4           Santa Barbara               NBC     6.440000    
+
+3 tuple(s).
+
+REDBASE >> Bye.
+
+REDBASE >> print soaps;
+soapid      sname                       network rating      
+------------------------------------------------------------
+0           Days of Our Lives           NBC     7.020000    
+1           General Hospital            ABC     9.810000    
+3           One Life to Live            ABC     2.310000    
+
+3 tuple(s).
+
+REDBASE >> Bye.
+
+REDBASE >> Query plan display turned on.
+
+REDBASE >> update soaps set  rating =  1.111000;
+
+FileScan
+   relName = soaps
+
+soapid      sname                       network rating      
+------------------------------------------------------------
+0           Days of Our Lives           NBC     1.111000    
+1           General Hospital            ABC     1.111000    
+3           One Life to Live            ABC     1.111000    
+
+3 tuple(s).
+
+REDBASE >> Bye.
+
+REDBASE >> Query plan display turned on.
+
+REDBASE >> delete soaps ;
+
+FileScan
+   relName = soaps
+
+soapid      sname                       network rating      
+------------------------------------------------------------
+0           Days of Our Lives           NBC     1.111000    
+1           General Hospital            ABC     1.111000    
+3           One Life to Live            ABC     1.111000    
+
+3 tuple(s).
+
+REDBASE >> Bye.
+
+REDBASE >> print soaps;
+soapid      sname                       network rating      
+------------------------------------------------------------
+
+0 tuple(s).
+
+REDBASE >> Bye.
+
+REDBASE >> Query plan display turned on.
+
+REDBASE >> delete soaps where  sname = "The Good Wife";
+
+FileScan
+   relName = soaps
+   nFilters = 1
+   filters[0]:
+      lhsAttr:soaps.sname
+      op= =
+      bRshIsAttr=FALSE
+      rhsValue:AttrType: STRING (char *)data=The Good Wife
+
+soapid      sname                       network rating      
+------------------------------------------------------------
+
+0 tuple(s).
+
+REDBASE >> Bye.
+soapid      sname                       network rating      
+------------------------------------------------------------
+
+0 tuple(s).
+relName                  recordSize  attrCount   numPages    numRecords  
+-------------------------------------------------------------------------
+relcat                   41          5           1           2           
+attrcat                  70          7           1           12          
+soaps                    40          4           2           10          
+stars                    40          4           2           29          
+networks                 12          3           2           4           
+
+5 tuple(s).
+[       OK ] QL_ManagerTest.Cons (154 ms)
+[----------] 1 test from QL_ManagerTest (154 ms total)
+
+[----------] 8 tests from RM_FileHandleTest
+[ RUN      ] RM_FileHandleTest.FullSize
+[       OK ] RM_FileHandleTest.FullSize (1 ms)
+[ RUN      ] RM_FileHandleTest.ZeroRec
+No such file or directory
+No such file or directory
+[       OK ] RM_FileHandleTest.ZeroRec (2 ms)
+[ RUN      ] RM_FileHandleTest.SmallRec
+[       OK ] RM_FileHandleTest.SmallRec (3 ms)
+[ RUN      ] RM_FileHandleTest.Persist
+[       OK ] RM_FileHandleTest.Persist (2 ms)
+[ RUN      ] RM_FileHandleTest.WrongDelGet
+[       OK ] RM_FileHandleTest.WrongDelGet (1 ms)
+[ RUN      ] RM_FileHandleTest.FreeList
+[       OK ] RM_FileHandleTest.FreeList (4 ms)
+[ RUN      ] RM_FileHandleTest.SmallRecIntegrity
+[       OK ] RM_FileHandleTest.SmallRecIntegrity (375 ms)
+[ RUN      ] RM_FileHandleTest.over40pages
+[       OK ] RM_FileHandleTest.over40pages (155 ms)
+[----------] 8 tests from RM_FileHandleTest (547 ms total)
+
+[----------] 4 tests from RM_FileScanTest
+[ RUN      ] RM_FileScanTest.Update
+[       OK ] RM_FileScanTest.Update (19 ms)
+[ RUN      ] RM_FileScanTest.UpdateAll
+[       OK ] RM_FileScanTest.UpdateAll (213 ms)
+[ RUN      ] RM_FileScanTest.Delete
+[       OK ] RM_FileScanTest.Delete (17 ms)
+[ RUN      ] RM_FileScanTest.DeleteDuring
+[       OK ] RM_FileScanTest.DeleteDuring (14 ms)
+[----------] 4 tests from RM_FileScanTest (265 ms total)
+
+[----------] 3 tests from RM_RecordTest
+[ RUN      ] RM_RecordTest.DefCons
+[       OK ] RM_RecordTest.DefCons (0 ms)
+[ RUN      ] RM_RecordTest.SetData
+[       OK ] RM_RecordTest.SetData (0 ms)
+[ RUN      ] RM_RecordTest.RM_PageHdr
+[1111]
+[       OK ] RM_RecordTest.RM_PageHdr (0 ms)
+[----------] 3 tests from RM_RecordTest (0 ms total)
+
+[----------] 5 tests from SM_ManagerTest
+[ RUN      ] SM_ManagerTest.Cons
+relName                  recordSize  attrCount   numPages    numRecords  
+-------------------------------------------------------------------------
+relcat                   41          5           1           2           
+attrcat                  70          7           1           12          
+
+2 tuple(s).
+relName                  attrName                 offset      attrType    attrLength  indexNo     func        
+--------------------------------------------------------------------------------------------------------------
+relcat                   relName                  16          2           25          -1          7602176     
+relcat                   recordSize               0           0           4           -1          7602176     
+relcat                   attrCount                4           0           4           -1          7602176     
+relcat                   numPages                 8           0           4           -1          7602176     
+relcat                   numRecords               12          0           4           -1          7602176     
+attrcat                  relName                  16          2           25          -1          7602176     
+attrcat                  attrName                 41          2           25          -1          7602176     
+attrcat                  offset                   0           0           4           -1          7602176     
+attrcat                  attrType                 4           0           4           -1          7602176     
+attrcat                  attrLength               8           0           4           -1          7602176     
+attrcat                  indexNo                  12          0           4           -1          7602176     
+attrcat                  func                     68          0           4           -1          7602176     
+
+12 tuple(s).
+relName                  
+-------------------------
+relcat                   
+attrcat                  
+
+2 tuple(s).
+attrName                 offset      attrType    attrLength  indexNo     func        
+-------------------------------------------------------------------------------------
+relName                  16          2           25          -1          0           
+attrName                 41          2           25          -1          0           
+offset                   0           0           4           -1          0           
+attrType                 4           0           4           -1          0           
+attrLength               8           0           4           -1          0           
+indexNo                  12          0           4           -1          0           
+func                     68          0           4           -1          0           
+
+7 tuple(s).
+attrName                 offset      attrType    attrLength  indexNo     func        
+-------------------------------------------------------------------------------------
+relName                  16          2           25          -1          0           
+recordSize               0           0           4           -1          0           
+attrCount                4           0           4           -1          0           
+numPages                 8           0           4           -1          0           
+numRecords               12          0           4           -1          0           
+
+5 tuple(s).
+[       OK ] SM_ManagerTest.Cons (9 ms)
+[ RUN      ] SM_ManagerTest.CreateDrop
+
+REDBASE >> drop table in;
+SM error: Bad Table name - no such table
+SM error: Bad Table name - no such table
+
+REDBASE >> create table in (in = i, fl = f);
+
+REDBASE >> Bye.
+cdtest/in
+
+REDBASE >> drop index in(in);
+No such file or directory
+IX error: error is in the PF component
+IX error: error is in the PF component
+
+REDBASE >> create index in(in);
+
+REDBASE >> Bye.
+
+REDBASE >> create index in(fl);
+
+REDBASE >> Bye.
+
+REDBASE >> create index in(fl);
+SM error: SM_INDEXEXISTS Index already exists.
+SM error: SM_INDEXEXISTS Index already exists.
+cdtest/in.0
+cdtest/in.4
+
+REDBASE >> drop table in;
+
+REDBASE >> Bye.
+ls: cannot access 'cdtest/in.0': No such file or directory
+ls: cannot access 'cdtest/in.4': No such file or directory
+ls: cannot access 'cdtest/in': No such file or directory
+
+REDBASE >> create table in (in = i, out = f, bw = c2);
+
+REDBASE >> Bye.
+
+REDBASE >> create index in(out);
+
+REDBASE >> Bye.
+echo "load in(\"../data\");" | ./redbase cdtest
+REDBASE >> load in("../data");
+SM_Manager::Load truncating to 2 - ggrgdg
+SM_Manager::Load truncating to 2 - Max
+SM_Manager::Load truncating to 2 - rrtrt
+
+REDBASE >> Bye.
+
+REDBASE >> print in;
+in          out         bw 
+---------------------------
+1           2.100000    a  
+2           2.100000    bb 
+3           3.400000    gg 
+5           6.000000    Ma 
+3333        3333.000000 rr 
+
+5 tuple(s).
+
+REDBASE >> Bye.
+5
+data
+[       OK ] SM_ManagerTest.CreateDrop (55 ms)
+[ RUN      ] SM_ManagerTest.loadafter_testdir
+
+REDBASE >> create table in (in = i, out = f, bw = c2);
+
+REDBASE >> Bye.
+
+REDBASE >> create index in(bw);
+
+REDBASE >> Bye.
+
+REDBASE >> load in("../data");
+SM_Manager::Load truncating to 2 - ggrgdg
+SM_Manager::Load truncating to 2 - Max
+SM_Manager::Load truncating to 2 - rrtrt
+
+REDBASE >> Bye.
+
+REDBASE >> help in;
+attrName                 offset      attrType    attrLength  indexNo     func        
+-------------------------------------------------------------------------------------
+in                       0           0           4           -1          0           
+out                      4           1           4           -1          0           
+bw                       8           2           2           8           0           
+
+3 tuple(s).
+
+REDBASE >> Bye.
+Ma	[1,3]
+a	[1,0]
+bb	[1,1]
+gg	[1,2]
+rr	[1,4]
+[       OK ] SM_ManagerTest.loadafter_testdir (16 ms)
+[ RUN      ] SM_ManagerTest.loadbefore_testdir
+
+REDBASE >> create table in (in = i, out = f, bw = c2);
+
+REDBASE >> Bye.
+
+REDBASE >> load in("../data");
+SM_Manager::Load truncating to 2 - ggrgdg
+SM_Manager::Load truncating to 2 - Max
+SM_Manager::Load truncating to 2 - rrtrt
+
+REDBASE >> Bye.
+
+REDBASE >> create index in(bw);
+
+REDBASE >> Bye.
+
+REDBASE >> help in;
+attrName                 offset      attrType    attrLength  indexNo     func        
+-------------------------------------------------------------------------------------
+in                       0           0           4           -1          0           
+out                      4           1           4           -1          0           
+bw                       8           2           2           8           0           
+
+3 tuple(s).
+
+REDBASE >> Bye.
+[       OK ] SM_ManagerTest.loadbefore_testdir (20 ms)
+[ RUN      ] SM_ManagerTest.SemCheck
+
+REDBASE >> create table in (in = i, fl = f, st = c4);
+
+REDBASE >> Bye.
+
+REDBASE >> create table in2 (inn = i, fl = f, stt = c4);
+
+REDBASE >> Bye.
+
+REDBASE >> load in("../data");
+SM_Manager::Load truncating to 4 - ggrgdg
+SM_Manager::Load truncating to 4 - rrtrt
+
+REDBASE >> Bye.
+[       OK ] SM_ManagerTest.SemCheck (16 ms)
+[----------] 5 tests from SM_ManagerTest (119 ms total)
+
+[----------] 1 test from SortTest
+[ RUN      ] SortTest.Cons
+
+REDBASE >> create table in (in = i, out = f, bw = c4);
+
+REDBASE >> Bye.
+
+REDBASE >> create table stars (starid = i, stname = c20, plays = c12, soapid = i);
+
+REDBASE >> Bye.
+
+REDBASE >> create index in(in);
+
+REDBASE >> Bye.
+
+REDBASE >> create index in(bw);
+
+REDBASE >> Bye.
+
+REDBASE >> create index stars(soapid);
+
+REDBASE >> Bye.
+
+REDBASE >> create index stars(stname);
+
+REDBASE >> Bye.
+
+REDBASE >> create index stars(plays);
+
+REDBASE >> Bye.
+
+REDBASE >> load in("../data");
+SM_Manager::Load truncating to 4 - ggrgdg
+SM_Manager::Load truncating to 4 - rrtrt
+
+REDBASE >> Bye.
+
+REDBASE >> load stars("../stars.data");
+
+REDBASE >> Bye.
+=-----= {5, 6, Max, }
+=-----= {1, 2.1, a, }
+=-----= {2, 2.1, bb, }
+=-----= {3, 3.4, ggrg, }
+=-----= {3333, 3333, rrtr, }
+[       OK ] SortTest.Cons (28 ms)
+[----------] 1 test from SortTest (28 ms total)
+
+[----------] Global test environment tear-down
+[==========] 69 tests from 19 test suites ran. (3769 ms total)
+[  PASSED  ] 69 tests.
