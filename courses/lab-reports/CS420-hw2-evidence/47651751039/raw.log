@@ -1,0 +1,813 @@
+irgen	Set up job	﻿2026-12-06T12:53:04.6321350Z Current runner version: '2.338.2'
+irgen	Set up job	2026-12-06T12:53:04.6347941Z ##[group]Runner Image Provisioner
+irgen	Set up job	2026-12-06T12:53:04.6349089Z Hosted Compute Agent
+irgen	Set up job	2026-12-06T12:53:04.6349712Z Version: 20261111.635
+irgen	Set up job	2026-12-06T12:53:04.6350502Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+irgen	Set up job	2026-12-06T12:53:04.6351250Z Build Date: 2026-11-11T01:49:01Z
+irgen	Set up job	2026-12-06T12:53:04.6352034Z Worker ID: {40893437-87e4-41e7-b4e1-da15a2610eeb}
+irgen	Set up job	2026-12-06T12:53:04.6352819Z Region: westus2
+irgen	Set up job	2026-12-06T12:53:04.6353394Z Cloud: Azure
+irgen	Set up job	2026-12-06T12:53:04.6353995Z ##[endgroup]
+irgen	Set up job	2026-12-06T12:53:04.6355524Z ##[group]Operating System
+irgen	Set up job	2026-12-06T12:53:04.6356263Z Ubuntu
+irgen	Set up job	2026-12-06T12:53:04.6356859Z 24.04.5
+irgen	Set up job	2026-12-06T12:53:04.6357385Z LTS
+irgen	Set up job	2026-12-06T12:53:04.6357969Z ##[endgroup]
+irgen	Set up job	2026-12-06T12:53:04.6358927Z ##[group]Runner Image
+irgen	Set up job	2026-12-06T12:53:04.6359548Z Image: ubuntu-24.04
+irgen	Set up job	2026-12-06T12:53:04.6360247Z Version: 20261129.29.1
+irgen	Set up job	2026-12-06T12:53:04.6361319Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+irgen	Set up job	2026-12-06T12:53:04.6363169Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+irgen	Set up job	2026-12-06T12:53:04.6364143Z ##[endgroup]
+irgen	Set up job	2026-12-06T12:53:04.6365468Z ##[group]GITHUB_TOKEN Permissions
+irgen	Set up job	2026-12-06T12:53:04.6367830Z Contents: read
+irgen	Set up job	2026-12-06T12:53:04.6368874Z Metadata: read
+irgen	Set up job	2026-12-06T12:53:04.6369516Z Packages: read
+irgen	Set up job	2026-12-06T12:53:04.6370190Z ##[endgroup]
+irgen	Set up job	2026-12-06T12:53:04.6372696Z Secret source: Actions
+irgen	Set up job	2026-12-06T12:53:04.6373776Z Cache mode: write
+irgen	Set up job	2026-12-06T12:53:04.6374743Z Prepare workflow directory
+irgen	Set up job	2026-12-06T12:53:04.6862090Z Prepare all required actions
+irgen	Set up job	2026-12-06T12:53:04.6931626Z Getting action download info
+irgen	Set up job	2026-12-06T12:53:05.0849072Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+irgen	Set up job	2026-12-06T12:53:05.2344388Z Download action repository 'dtolnay/rust-toolchain@1.85.0' (SHA:9d8ce8d04e0f46cc2c817f1369e4bd480df4ccc6)
+irgen	Set up job	2026-12-06T12:53:05.3887438Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+irgen	Set up job	2026-12-06T12:53:05.6398511Z Complete job name: irgen
+irgen	Run actions/checkout@v4	﻿2026-12-06T12:53:05.7263214Z ##[group]Run actions/checkout@v4
+irgen	Run actions/checkout@v4	2026-12-06T12:53:05.7264155Z with:
+irgen	Run actions/checkout@v4	2026-12-06T12:53:05.7264894Z   repository: edidada/kaist-kecc
+irgen	Run actions/checkout@v4	2026-12-06T12:53:05.7269156Z   token: ***
+irgen	Run actions/checkout@v4	2026-12-06T12:53:05.7269623Z   ssh-strict: true
+irgen	Run actions/checkout@v4	2026-12-06T12:53:05.7270081Z   ssh-user: git
+irgen	Run actions/checkout@v4	2026-12-06T12:53:05.7270538Z   persist-credentials: true
+irgen	Run actions/checkout@v4	2026-12-06T12:53:05.7271036Z   clean: true
+irgen	Run actions/checkout@v4	2026-12-06T12:53:05.7271489Z   sparse-checkout-cone-mode: true
+irgen	Run actions/checkout@v4	2026-12-06T12:53:05.7272020Z   fetch-depth: 1
+irgen	Run actions/checkout@v4	2026-12-06T12:53:05.7272458Z   fetch-tags: false
+irgen	Run actions/checkout@v4	2026-12-06T12:53:05.7272916Z   show-progress: true
+irgen	Run actions/checkout@v4	2026-12-06T12:53:05.7273397Z   lfs: false
+irgen	Run actions/checkout@v4	2026-12-06T12:53:05.7273828Z   submodules: false
+irgen	Run actions/checkout@v4	2026-12-06T12:53:05.7274293Z   set-safe-directory: true
+irgen	Run actions/checkout@v4	2026-12-06T12:53:05.7274856Z   allow-unsafe-pr-checkout: false
+irgen	Run actions/checkout@v4	2026-12-06T12:53:05.7275697Z env:
+irgen	Run actions/checkout@v4	2026-12-06T12:53:05.7276140Z   RUST_MIN_STACK: 33554432
+irgen	Run actions/checkout@v4	2026-12-06T12:53:05.7276649Z ##[endgroup]
+irgen	Run actions/checkout@v4	2026-12-06T12:53:05.9862962Z Syncing repository: edidada/kaist-kecc
+irgen	Run actions/checkout@v4	2026-12-06T12:53:05.9865295Z ##[group]Getting Git version info
+irgen	Run actions/checkout@v4	2026-12-06T12:53:05.9866446Z Working directory is '/home/runner/work/kaist-kecc/kaist-kecc'
+irgen	Run actions/checkout@v4	2026-12-06T12:53:05.9867887Z [command]/usr/bin/git version
+irgen	Run actions/checkout@v4	2026-12-06T12:53:05.9946798Z git version 2.56.1
+irgen	Run actions/checkout@v4	2026-12-06T12:53:05.9969052Z ##[endgroup]
+irgen	Run actions/checkout@v4	2026-12-06T12:53:05.9984953Z Temporarily overriding HOME='/home/runner/work/_temp/43bd5199-4f88-4111-bd2e-cc165f20fe7f' before making global git config changes
+irgen	Run actions/checkout@v4	2026-12-06T12:53:05.9987465Z Adding repository directory to the temporary git global config as a safe directory
+irgen	Run actions/checkout@v4	2026-12-06T12:53:05.9990908Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/kaist-kecc/kaist-kecc
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.0046045Z Deleting the contents of '/home/runner/work/kaist-kecc/kaist-kecc'
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.0049798Z ##[group]Initializing the repository
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.0054041Z [command]/usr/bin/git init /home/runner/work/kaist-kecc/kaist-kecc
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.0175699Z hint: Using 'master' as the name for the initial branch. This default branch name
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.0177573Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.0179284Z hint: to use in all of your new repositories, which will suppress this warning,
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.0180501Z hint: call:
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.0181176Z hint:
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.0182022Z hint: 	git config --global init.defaultBranch <name>
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.0183053Z hint:
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.0183977Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.0185482Z hint: 'development'. The just-created branch can be renamed via this command:
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.0186719Z hint:
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.0187409Z hint: 	git branch -m <name>
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.0188161Z hint:
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.0189336Z hint: Disable this message with "git config set advice.defaultBranchName false"
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.0194153Z Initialized empty Git repository in /home/runner/work/kaist-kecc/kaist-kecc/.git/
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.0207181Z [command]/usr/bin/git remote add origin https://github.com/edidada/kaist-kecc
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.0277414Z ##[endgroup]
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.0279302Z ##[group]Disabling automatic garbage collection
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.0282735Z [command]/usr/bin/git config --local gc.auto 0
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.0320753Z ##[endgroup]
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.0322083Z ##[group]Setting up auth
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.0328166Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.0369596Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.0802879Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.0844444Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.1130473Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.1177041Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.1422107Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.1471345Z ##[endgroup]
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.1472402Z ##[group]Fetching the repository
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.1484633Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +68c448fc27e5c88e3ca1a66ae6a69b25b04aa82e:refs/remotes/origin/edidada/cs420-hw2-irgen
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.5465106Z From https://github.com/edidada/kaist-kecc
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.5466719Z  * [new ref]         68c448fc27e5c88e3ca1a66ae6a69b25b04aa82e -> origin/edidada/cs420-hw2-irgen
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.5471406Z ##[endgroup]
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.5472651Z ##[group]Determining the checkout info
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.5475131Z ##[endgroup]
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.5481975Z [command]/usr/bin/git sparse-checkout disable
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.5552612Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.5594185Z ##[group]Checking out the ref
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.5601361Z [command]/usr/bin/git checkout --progress --force -B edidada/cs420-hw2-irgen refs/remotes/origin/edidada/cs420-hw2-irgen
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.5968413Z Switched to a new branch 'edidada/cs420-hw2-irgen'
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.5973437Z branch 'edidada/cs420-hw2-irgen' set up to track 'origin/edidada/cs420-hw2-irgen'.
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.5986439Z ##[endgroup]
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.6044373Z [command]/usr/bin/git log -1 --format=%H
+irgen	Run actions/checkout@v4	2026-12-06T12:53:06.6084637Z 68c448fc27e5c88e3ca1a66ae6a69b25b04aa82e
+irgen	Run dtolnay/rust-toolchain@1.85.0	﻿2026-12-06T12:53:06.6569468Z ##[group]Run dtolnay/rust-toolchain@1.85.0
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.6570644Z with:
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.6571056Z env:
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.6571465Z   RUST_MIN_STACK: 33554432
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.6571929Z ##[endgroup]
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.6643964Z ##[start-action display=Parse toolchain version;id=__dtolnay_rust-toolchain.parse]
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.6712341Z ##[group]Run if [[ -z $toolchain ]]; then
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.6713017Z ^[[36;1mif [[ -z $toolchain ]]; then^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.6713842Z ^[[36;1m  # GitHub does not enforce `required: true` inputs itself. https://github.com/actions/runner/issues/1070^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.6714693Z ^[[36;1m  echo "'toolchain' is a required input" >&2^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.6715222Z ^[[36;1m  exit 1^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.6715767Z ^[[36;1melif [[ $toolchain =~ ^stable' '[0-9]+' '(year|month|week|day)s?' 'ago$ ]]; then^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.6716401Z ^[[36;1m  if [[ Linux == macOS ]]; then^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.6717167Z ^[[36;1m    echo "toolchain=1.$((($(date -v-$(sed 's/stable \([0-9]*\) \(.\).*/\1\2/' <<< $toolchain) +%s)/60/60/24-16569)/7/6))" >> $GITHUB_OUTPUT^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.6717994Z ^[[36;1m  else^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.6718830Z ^[[36;1m    echo "toolchain=1.$((($(date --date "${toolchain#stable }" +%s)/60/60/24-16569)/7/6))" >> $GITHUB_OUTPUT^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.6719518Z ^[[36;1m  fi^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.6720020Z ^[[36;1melif [[ $toolchain =~ ^stable' 'minus' '[0-9]+' 'releases?$ ]]; then^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.6720793Z ^[[36;1m  echo "toolchain=1.$((($(date +%s)/60/60/24-16569)/7/6-${toolchain//[^0-9]/}))" >> $GITHUB_OUTPUT^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.6721490Z ^[[36;1melif [[ $toolchain =~ ^1\.[0-9]+$ ]]; then^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.6722248Z ^[[36;1m  echo "toolchain=1.$((i=${toolchain#1.}, c=($(date +%s)/60/60/24-16569)/7/6, i+9*i*(10*i<=c)+90*i*(100*i<=c)))" >> $GITHUB_OUTPUT^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.6722980Z ^[[36;1melse^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.6723368Z ^[[36;1m  delimiter=EOF^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.6723887Z ^[[36;1m  while [[ $toolchain == *$delimiter* ]]; do delimiter+=_; done^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.6724653Z ^[[36;1m  printf 'toolchain<<%s\n%s\n%s\n' "$delimiter" "$toolchain" "$delimiter" >> $GITHUB_OUTPUT^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.6725287Z ^[[36;1mfi^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.6779255Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.6780263Z env:
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.6780942Z   RUST_MIN_STACK: 33554432
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.6781726Z   toolchain: 1.85.0
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.6782355Z ##[endgroup]
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.6960784Z ##[end-action id=__dtolnay_rust-toolchain.parse;outcome=success;conclusion=success;duration_ms=31]
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.6970118Z ##[start-action display=Set $CARGO_HOME;id=__dtolnay_rust-toolchain.__run]
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7034835Z ##[group]Run echo CARGO_HOME=${CARGO_HOME:-"$HOME/.cargo"} >> $GITHUB_ENV
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7036220Z ^[[36;1mecho CARGO_HOME=${CARGO_HOME:-"$HOME/.cargo"} >> $GITHUB_ENV^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7098916Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7099968Z env:
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7100764Z   RUST_MIN_STACK: 33554432
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7101582Z ##[endgroup]
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7183523Z ##[end-action id=__dtolnay_rust-toolchain.__run;outcome=success;conclusion=success;duration_ms=21]
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7186843Z ##[start-action display=Install rustup if needed;id=__dtolnay_rust-toolchain.__run_2]
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7221812Z ##[group]Run if ! command -v rustup &>/dev/null; then
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7222431Z ^[[36;1mif ! command -v rustup &>/dev/null; then^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7223470Z ^[[36;1m  curl --proto '=https' --tlsv1.2 --retry 10 --retry-connrefused --location --silent --show-error --fail https://sh.rustup.rs | sh -s -- --default-toolchain none -y^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7224483Z ^[[36;1m  echo "$CARGO_HOME/bin" >> $GITHUB_PATH^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7224976Z ^[[36;1mfi^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7264076Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7264654Z env:
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7265052Z   RUST_MIN_STACK: 33554432
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7265900Z   CARGO_HOME: /home/runner/.cargo
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7266367Z ##[endgroup]
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7338680Z ##[end-action id=__dtolnay_rust-toolchain.__run_2;outcome=success;conclusion=success;duration_ms=15]
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7342161Z ##[start-action display=Install rustup if needed on windows;id=__dtolnay_rust-toolchain.__run_3]
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7351520Z ##[end-action id=__dtolnay_rust-toolchain.__run_3;outcome=skipped;conclusion=skipped;duration_ms=0]
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7368690Z ##[start-action display=rustup toolchain install 1.85.0;id=__dtolnay_rust-toolchain.__run_4]
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7394058Z ##[group]Run set -f  # split targets and components on commas and whitespace, without glob expansion
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7395011Z ^[[36;1mset -f  # split targets and components on commas and whitespace, without glob expansion^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7395699Z ^[[36;1mflags=()^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7396185Z ^[[36;1mfor t in ${targets//,/ }; do flags+=(--target "$t"); done^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7396849Z ^[[36;1mfor c in ${components//,/ }; do flags+=(--component "$c"); done^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7397608Z ^[[36;1mif [[ $toolchain == nightly && -n $components ]]; then flags+=(--allow-downgrade); fi^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7398467Z ^[[36;1mlog=$(mktemp)^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7398926Z ^[[36;1mtrap 'rm -f "$log"' EXIT^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7399412Z ^[[36;1mfor attempt in 1 2 3 4 5; do^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7400337Z ^[[36;1m  if rustup toolchain install "$toolchain" "${flags[@]}" --profile minimal --no-self-update --force-non-host 2>&1 | tee "$log"; then^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7401682Z ^[[36;1m    break^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7402380Z ^[[36;1m  else^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7403000Z ^[[36;1m    status=$?^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7403626Z ^[[36;1m  fi^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7404483Z ^[[36;1m  if [[ $attempt == 5 ]] || ! grep -Fq 'checksum failed for ' "$log" \^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7405878Z ^[[36;1m      || ! grep -Fq 'this is likely due to an ongoing update of the official release server' "$log"; then^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7407253Z ^[[36;1m    exit "$status"^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7408014Z ^[[36;1m  fi^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7409234Z ^[[36;1m  echo "Retrying rustup toolchain install in 30 seconds (retry $attempt of 4)" >&2^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7410427Z ^[[36;1m  sleep 30^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7411178Z ^[[36;1mdone^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7456633Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7457200Z env:
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7457580Z   RUST_MIN_STACK: 33554432
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7458019Z   CARGO_HOME: /home/runner/.cargo
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7458704Z   toolchain: 1.85.0
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7459087Z   targets: 
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7459449Z   components: 
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7459839Z   RUSTUP_PERMIT_COPY_RENAME: 1
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.7460265Z ##[endgroup]
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.8054916Z info: syncing channel updates for 1.85.0-x86_64-unknown-linux-gnu
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.9479911Z info: latest update on 2025-02-20 for version 1.85.0 (4d91de4e4 2025-02-17)
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:06.9480591Z info: downloading 3 components
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.0480434Z 
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.0559577Z   1.85.0-x86_64-unknown-linux-gnu installed - rustc 1.85.0 (4d91de4e4 2025-02-17)
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.0560666Z 
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.0797597Z ##[end-action id=__dtolnay_rust-toolchain.__run_4;outcome=success;conclusion=success;duration_ms=7342]
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.0808951Z ##[start-action display=rustup default 1.85.0;id=__dtolnay_rust-toolchain.__run_5]
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.0832416Z ##[group]Run rustup default "$toolchain" --force-non-host
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.0832887Z ^[[36;1mrustup default "$toolchain" --force-non-host^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.0877765Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.0878163Z env:
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.0878728Z   RUST_MIN_STACK: 33554432
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.0879061Z   CARGO_HOME: /home/runner/.cargo
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.0879371Z   toolchain: 1.85.0
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.0879633Z ##[endgroup]
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.0991392Z info: using existing install for 1.85.0-x86_64-unknown-linux-gnu
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.0999569Z info: default toolchain set to 1.85.0-x86_64-unknown-linux-gnu
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1000064Z 
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1073876Z   1.85.0-x86_64-unknown-linux-gnu unchanged - rustc 1.85.0 (4d91de4e4 2025-02-17)
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1074373Z 
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1075215Z info: note that the toolchain '1.85.0-x86_64-unknown-linux-gnu' is currently in use (overridden by '/home/runner/work/kaist-kecc/kaist-kecc/rust-toolchain.toml')
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1094658Z ##[end-action id=__dtolnay_rust-toolchain.__run_5;outcome=success;conclusion=success;duration_ms=28]
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1099512Z ##[start-action display=Create cachekey;id=__dtolnay_rust-toolchain.rustc-version]
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1121464Z ##[group]Run DATE=$(rustc +"$toolchain" --version --verbose | sed -ne 's/^commit-date: \(20[0-9][0-9]\)-\([01][0-9]\)-\([0-3][0-9]\)$/\1\2\3/p')
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1122401Z ^[[36;1mDATE=$(rustc +"$toolchain" --version --verbose | sed -ne 's/^commit-date: \(20[0-9][0-9]\)-\([01][0-9]\)-\([0-3][0-9]\)$/\1\2\3/p')^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1123197Z ^[[36;1mHASH=$(rustc +"$toolchain" --version --verbose | sed -ne 's/^commit-hash: //p')^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1123767Z ^[[36;1mecho "cachekey=$(echo $DATE$HASH | head -c12)" >> $GITHUB_OUTPUT^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1168664Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1169063Z env:
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1169311Z   RUST_MIN_STACK: 33554432
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1169592Z   CARGO_HOME: /home/runner/.cargo
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1169898Z   toolchain: 1.85.0
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1170170Z ##[endgroup]
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1526428Z ##[end-action id=__dtolnay_rust-toolchain.rustc-version;outcome=success;conclusion=success;duration_ms=42]
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1530078Z ##[start-action display=Disable incremental compilation;id=__dtolnay_rust-toolchain.__run_6]
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1553175Z ##[group]Run if [ -z "${CARGO_INCREMENTAL+set}" ]; then
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1553664Z ^[[36;1mif [ -z "${CARGO_INCREMENTAL+set}" ]; then^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1554084Z ^[[36;1m  echo CARGO_INCREMENTAL=0 >> $GITHUB_ENV^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1554427Z ^[[36;1mfi^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1600043Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1600440Z env:
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1600691Z   RUST_MIN_STACK: 33554432
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1600981Z   CARGO_HOME: /home/runner/.cargo
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1601282Z ##[endgroup]
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1672812Z ##[end-action id=__dtolnay_rust-toolchain.__run_6;outcome=success;conclusion=success;duration_ms=14]
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1675231Z ##[start-action display=Enable colors in Cargo output;id=__dtolnay_rust-toolchain.__run_7]
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1719338Z ##[group]Run if [ -z "${CARGO_TERM_COLOR+set}" ]; then
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1719879Z ^[[36;1mif [ -z "${CARGO_TERM_COLOR+set}" ]; then^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1720264Z ^[[36;1m  echo CARGO_TERM_COLOR=always >> $GITHUB_ENV^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1720601Z ^[[36;1mfi^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1763523Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1763948Z env:
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1764189Z   RUST_MIN_STACK: 33554432
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1764473Z   CARGO_HOME: /home/runner/.cargo
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1764783Z   CARGO_INCREMENTAL: 0
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1765037Z ##[endgroup]
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1836969Z ##[end-action id=__dtolnay_rust-toolchain.__run_7;outcome=success;conclusion=success;duration_ms=16]
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1841346Z ##[start-action display=Enable Cargo sparse registry;id=__dtolnay_rust-toolchain.__run_8]
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1863871Z ##[group]Run # implemented in 1.66, stabilized in 1.68, made default in 1.70
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1864460Z ^[[36;1m# implemented in 1.66, stabilized in 1.68, made default in 1.70^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1865234Z ^[[36;1mif [ -z "${CARGO_REGISTRIES_CRATES_IO_PROTOCOL+set}" -o -f "/home/runner/work/_temp"/.implicit_cargo_registries_crates_io_protocol ]; then^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1866060Z ^[[36;1m  if rustc +"$toolchain" --version --verbose | grep -q '^release: 1\.6[89]\.'; then^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1867043Z ^[[36;1m    touch "/home/runner/work/_temp"/.implicit_cargo_registries_crates_io_protocol || true^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1867640Z ^[[36;1m    echo CARGO_REGISTRIES_CRATES_IO_PROTOCOL=sparse >> $GITHUB_ENV^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1868489Z ^[[36;1m  elif rustc +"$toolchain" --version --verbose | grep -q '^release: 1\.6[67]\.'; then^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1869177Z ^[[36;1m    touch "/home/runner/work/_temp"/.implicit_cargo_registries_crates_io_protocol || true^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1869756Z ^[[36;1m    echo CARGO_REGISTRIES_CRATES_IO_PROTOCOL=git >> $GITHUB_ENV^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1870158Z ^[[36;1m  fi^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1870393Z ^[[36;1mfi^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1913648Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1914043Z env:
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1914285Z   RUST_MIN_STACK: 33554432
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1914578Z   CARGO_HOME: /home/runner/.cargo
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1914878Z   CARGO_INCREMENTAL: 0
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1915142Z   CARGO_TERM_COLOR: always
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1915440Z   toolchain: 1.85.0
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.1915687Z ##[endgroup]
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.2240733Z ##[end-action id=__dtolnay_rust-toolchain.__run_8;outcome=success;conclusion=success;duration_ms=39]
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.2245626Z ##[start-action display=Work around spurious network errors in curl 8.0;id=__dtolnay_rust-toolchain.__run_9]
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.2268863Z ##[group]Run # https://rust-lang.zulipchat.com/#narrow/stream/246057-t-cargo/topic/timeout.20investigation
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.2269721Z ^[[36;1m# https://rust-lang.zulipchat.com/#narrow/stream/246057-t-cargo/topic/timeout.20investigation^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.2270425Z ^[[36;1mif rustc +"$toolchain" --version --verbose | grep -q '^release: 1\.7[01]\.'; then^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.2270962Z ^[[36;1m  echo CARGO_HTTP_MULTIPLEXING=false >> $GITHUB_ENV^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.2271322Z ^[[36;1mfi^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.2318096Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.2318655Z env:
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.2318953Z   RUST_MIN_STACK: 33554432
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.2319240Z   CARGO_HOME: /home/runner/.cargo
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.2319544Z   CARGO_INCREMENTAL: 0
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.2319806Z   CARGO_TERM_COLOR: always
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.2320072Z   toolchain: 1.85.0
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.2320324Z ##[endgroup]
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.2520678Z ##[end-action id=__dtolnay_rust-toolchain.__run_9;outcome=success;conclusion=success;duration_ms=27]
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.2526230Z ##[start-action display=rustc +1.85.0 --version --verbose;id=__dtolnay_rust-toolchain.__run_10]
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.2547937Z ##[group]Run rustc +"$toolchain" --version --verbose
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.2548602Z ^[[36;1mrustc +"$toolchain" --version --verbose^[[0m
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.2594880Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.2595287Z env:
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.2595533Z   RUST_MIN_STACK: 33554432
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.2595820Z   CARGO_HOME: /home/runner/.cargo
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.2596147Z   CARGO_INCREMENTAL: 0
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.2596446Z   CARGO_TERM_COLOR: always
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.2596712Z   toolchain: 1.85.0
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.2596959Z ##[endgroup]
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.2773893Z rustc 1.85.0 (4d91de4e4 2025-02-17)
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.2774698Z binary: rustc
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.2775319Z commit-hash: 4d91de4e48198da2e33413efdcd9cd2cc0c46688
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.2776055Z commit-date: 2025-02-17
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.2776612Z host: x86_64-unknown-linux-gnu
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.2777191Z release: 1.85.0
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.2786600Z LLVM version: 19.1.7
+irgen	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T12:53:14.2793263Z ##[end-action id=__dtolnay_rust-toolchain.__run_10;outcome=success;conclusion=success;duration_ms=26]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	﻿2026-12-06T12:53:14.2849363Z ##[group]Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:14.2850135Z ^[[36;1msudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static^[[0m
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:14.2896623Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:14.2897449Z env:
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:14.2897697Z   RUST_MIN_STACK: 33554432
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:14.2897985Z   CARGO_HOME: /home/runner/.cargo
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:14.2898477Z   CARGO_INCREMENTAL: 0
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:14.2898750Z   CARGO_TERM_COLOR: always
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:14.2899016Z ##[endgroup]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:14.3713319Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:14.3948908Z Get:6 https://packages.microsoft.com/ubuntu/24.04/prod noble InRelease [3600 B]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:14.4052318Z Hit:2 http://azure.archive.ubuntu.com/ubuntu noble InRelease
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:14.4074402Z Get:3 http://azure.archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:14.4129494Z Get:4 http://azure.archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:14.4149558Z Get:5 http://azure.archive.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:14.4852607Z Get:7 https://packages.microsoft.com/ubuntu/24.04/prod noble/main amd64 Packages [903 kB]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:14.5212297Z Get:8 https://packages.microsoft.com/ubuntu/24.04/prod noble/main arm64 Packages [825 kB]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:14.6179708Z Get:9 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1540 kB]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:14.6271137Z Get:10 http://azure.archive.ubuntu.com/ubuntu noble-updates/main Translation-en [326 kB]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:14.6319540Z Get:11 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [1730 kB]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:14.6414829Z Get:12 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe Translation-en [348 kB]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:14.6442486Z Get:13 http://azure.archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [2069 kB]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:14.6598507Z Get:14 http://azure.archive.ubuntu.com/ubuntu noble-updates/restricted Translation-en [470 kB]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:14.6609857Z Get:15 http://azure.archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Packages [59.6 kB]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:14.6621279Z Get:16 http://azure.archive.ubuntu.com/ubuntu noble-updates/multiverse Translation-en [15.1 kB]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:14.6856028Z Get:17 http://azure.archive.ubuntu.com/ubuntu noble-backports/universe amd64 Packages [31.2 kB]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:14.7369670Z Get:18 http://azure.archive.ubuntu.com/ubuntu noble-security/main amd64 Packages [1264 kB]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:14.7880419Z Get:19 http://azure.archive.ubuntu.com/ubuntu noble-security/main Translation-en [250 kB]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:14.7902182Z Get:20 http://azure.archive.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1258 kB]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:14.7973500Z Get:21 http://azure.archive.ubuntu.com/ubuntu noble-security/universe Translation-en [257 kB]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:14.7993567Z Get:22 http://azure.archive.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [1916 kB]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:14.8085754Z Get:23 http://azure.archive.ubuntu.com/ubuntu noble-security/restricted Translation-en [435 kB]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:14.8112811Z Get:24 http://azure.archive.ubuntu.com/ubuntu noble-security/multiverse amd64 Packages [54.3 kB]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:14.8125027Z Get:25 http://azure.archive.ubuntu.com/ubuntu noble-security/multiverse Translation-en [13.2 kB]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:19.5802301Z Fetched 14.1 MB in 1s (9989 kB/s)
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:21.0469133Z Reading package lists...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:21.0863638Z Reading package lists...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:21.3849840Z Building dependency tree...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:21.3857550Z Reading state information...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:21.5403276Z The following additional packages will be installed:
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:21.5404177Z   binutils-riscv64-linux-gnu cpp-13-riscv64-linux-gnu cpp-riscv64-linux-gnu
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:21.5405081Z   gcc-13-cross-base gcc-13-riscv64-linux-gnu gcc-13-riscv64-linux-gnu-base
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:21.5406546Z   gcc-14-cross-base libasan8-riscv64-cross libatomic1-riscv64-cross
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:21.5407392Z   libc6-dev-riscv64-cross libc6-riscv64-cross libgcc-13-dev-riscv64-cross
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:21.5408610Z   libgcc-s1-riscv64-cross libgomp1-riscv64-cross libitm1-riscv64-cross
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:21.5409569Z   libstdc++6-riscv64-cross libubsan1-riscv64-cross
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:21.5412064Z   linux-libc-dev-riscv64-cross
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:21.5419683Z Suggested packages:
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:21.5420538Z   binutils-doc gcc-13-locales cpp-13-doc cpp-doc gcc-13-doc manpages-dev
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:21.5421677Z   gdb-riscv64-linux-gnu gcc-doc
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:21.5716571Z The following NEW packages will be installed:
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:21.5717527Z   binutils-riscv64-linux-gnu cpp-13-riscv64-linux-gnu cpp-riscv64-linux-gnu
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:21.5718675Z   gcc-13-cross-base gcc-13-riscv64-linux-gnu gcc-13-riscv64-linux-gnu-base
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:21.5719553Z   gcc-14-cross-base gcc-riscv64-linux-gnu libasan8-riscv64-cross
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:21.5720426Z   libatomic1-riscv64-cross libc6-dev-riscv64-cross libc6-riscv64-cross
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:21.5721361Z   libgcc-13-dev-riscv64-cross libgcc-s1-riscv64-cross libgomp1-riscv64-cross
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:21.5729447Z   libitm1-riscv64-cross libstdc++6-riscv64-cross libubsan1-riscv64-cross
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:21.5730282Z   linux-libc-dev-riscv64-cross qemu-user-static
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:21.5956659Z 0 upgraded, 20 newly installed, 0 to remove and 57 not upgraded.
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:21.5957571Z Need to get 55.1 MB of archives.
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:21.5958514Z After this operation, 274 MB of additional disk space will be used.
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:21.5959438Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:21.6156682Z Get:2 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 binutils-riscv64-linux-gnu amd64 2.42-4ubuntu2.11 [1425 kB]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:21.6417739Z Get:3 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 gcc-13-riscv64-linux-gnu-base amd64 13.3.0-6ubuntu2~24.04.1cross1 [51.8 kB]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:21.6442475Z Get:4 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 cpp-13-riscv64-linux-gnu amd64 13.3.0-6ubuntu2~24.04.1cross1 [10.0 MB]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:21.9349676Z Get:5 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 cpp-riscv64-linux-gnu amd64 4:13.2.0-7ubuntu1 [5328 B]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:21.9357208Z Get:6 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 gcc-13-cross-base all 13.3.0-6ubuntu2~24.04.1cross1 [46.5 kB]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:21.9560574Z Get:7 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 gcc-14-cross-base all 14.2.0-4ubuntu2~24.04.1cross1 [46.1 kB]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:21.9575850Z Get:8 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 libc6-riscv64-cross all 2.39-0ubuntu8cross1 [1244 kB]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:21.9869212Z Get:9 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 libgcc-s1-riscv64-cross all 14.2.0-4ubuntu2~24.04.1cross1 [63.0 kB]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:21.9897545Z Get:10 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 libgomp1-riscv64-cross all 14.2.0-4ubuntu2~24.04.1cross1 [114 kB]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:21.9935015Z Get:11 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 libitm1-riscv64-cross all 14.2.0-4ubuntu2~24.04.1cross1 [32.5 kB]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:21.9953038Z Get:12 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 libatomic1-riscv64-cross all 14.2.0-4ubuntu2~24.04.1cross1 [9606 B]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:21.9980579Z Get:13 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 libasan8-riscv64-cross all 14.2.0-4ubuntu2~24.04.1cross1 [568 kB]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:22.0127226Z Get:14 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 libstdc++6-riscv64-cross all 14.2.0-4ubuntu2~24.04.1cross1 [751 kB]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:22.0326799Z Get:15 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 libubsan1-riscv64-cross all 14.2.0-4ubuntu2~24.04.1cross1 [229 kB]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:22.0421248Z Get:16 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 libgcc-13-dev-riscv64-cross all 13.3.0-6ubuntu2~24.04.1cross1 [1712 kB]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:22.0978115Z Get:17 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 gcc-13-riscv64-linux-gnu amd64 13.3.0-6ubuntu2~24.04.1cross1 [19.3 MB]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:23.1419525Z Get:18 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 gcc-riscv64-linux-gnu amd64 4:13.2.0-7ubuntu1 [1212 B]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:23.1443858Z Get:19 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe amd64 qemu-user-static amd64 1:8.2.2+ds-0ubuntu1.20 [14.7 MB]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:23.5321223Z Get:20 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 linux-libc-dev-riscv64-cross all 6.8.0-25.25cross1 [1370 kB]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:23.5634079Z Get:21 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 libc6-dev-riscv64-cross all 2.39-0ubuntu8cross1 [3501 kB]
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:23.9088764Z Fetched 55.1 MB in 2s (26.9 MB/s)
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:23.9322496Z Selecting previously unselected package binutils-riscv64-linux-gnu.
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:23.9594067Z (Reading database ... 
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:23.9594885Z (Reading database ... 5%
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:23.9595462Z (Reading database ... 10%
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:23.9596000Z (Reading database ... 15%
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:23.9596454Z (Reading database ... 20%
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:23.9596877Z (Reading database ... 25%
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:23.9597338Z (Reading database ... 30%
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:23.9597690Z (Reading database ... 35%
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:23.9598007Z (Reading database ... 40%
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:23.9598639Z (Reading database ... 45%
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:23.9598967Z (Reading database ... 50%
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:23.9646746Z (Reading database ... 55%
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:24.0879620Z (Reading database ... 60%
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:24.2273846Z (Reading database ... 65%
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:24.3849322Z (Reading database ... 70%
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:24.5944009Z (Reading database ... 75%
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:24.7353825Z (Reading database ... 80%
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:24.8363498Z (Reading database ... 85%
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.0005786Z (Reading database ... 90%
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.1410150Z (Reading database ... 95%
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.1410569Z (Reading database ... 100%
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.1411156Z (Reading database ... 217194 files and directories currently installed.)
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.1454890Z Preparing to unpack .../00-binutils-riscv64-linux-gnu_2.42-4ubuntu2.11_amd64.deb ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.1496809Z Unpacking binutils-riscv64-linux-gnu (2.42-4ubuntu2.11) ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.2522899Z Selecting previously unselected package gcc-13-riscv64-linux-gnu-base:amd64.
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.2665958Z Preparing to unpack .../01-gcc-13-riscv64-linux-gnu-base_13.3.0-6ubuntu2~24.04.1cross1_amd64.deb ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.2675055Z Unpacking gcc-13-riscv64-linux-gnu-base:amd64 (13.3.0-6ubuntu2~24.04.1cross1) ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.2913818Z Selecting previously unselected package cpp-13-riscv64-linux-gnu.
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.3059134Z Preparing to unpack .../02-cpp-13-riscv64-linux-gnu_13.3.0-6ubuntu2~24.04.1cross1_amd64.deb ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.3104523Z Unpacking cpp-13-riscv64-linux-gnu (13.3.0-6ubuntu2~24.04.1cross1) ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.4450114Z Selecting previously unselected package cpp-riscv64-linux-gnu.
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.4594555Z Preparing to unpack .../03-cpp-riscv64-linux-gnu_4%3a13.2.0-7ubuntu1_amd64.deb ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.4601289Z Unpacking cpp-riscv64-linux-gnu (4:13.2.0-7ubuntu1) ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.4822475Z Selecting previously unselected package gcc-13-cross-base.
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.4965266Z Preparing to unpack .../04-gcc-13-cross-base_13.3.0-6ubuntu2~24.04.1cross1_all.deb ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.4973387Z Unpacking gcc-13-cross-base (13.3.0-6ubuntu2~24.04.1cross1) ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.5191280Z Selecting previously unselected package gcc-14-cross-base.
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.5335462Z Preparing to unpack .../05-gcc-14-cross-base_14.2.0-4ubuntu2~24.04.1cross1_all.deb ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.5345991Z Unpacking gcc-14-cross-base (14.2.0-4ubuntu2~24.04.1cross1) ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.5593410Z Selecting previously unselected package libc6-riscv64-cross.
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.5735866Z Preparing to unpack .../06-libc6-riscv64-cross_2.39-0ubuntu8cross1_all.deb ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.5759197Z Unpacking libc6-riscv64-cross (2.39-0ubuntu8cross1) ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.6128857Z Selecting previously unselected package libgcc-s1-riscv64-cross.
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.6270853Z Preparing to unpack .../07-libgcc-s1-riscv64-cross_14.2.0-4ubuntu2~24.04.1cross1_all.deb ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.6279938Z Unpacking libgcc-s1-riscv64-cross (14.2.0-4ubuntu2~24.04.1cross1) ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.6519541Z Selecting previously unselected package libgomp1-riscv64-cross.
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.6662517Z Preparing to unpack .../08-libgomp1-riscv64-cross_14.2.0-4ubuntu2~24.04.1cross1_all.deb ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.6673247Z Unpacking libgomp1-riscv64-cross (14.2.0-4ubuntu2~24.04.1cross1) ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.6906871Z Selecting previously unselected package libitm1-riscv64-cross.
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.7047518Z Preparing to unpack .../09-libitm1-riscv64-cross_14.2.0-4ubuntu2~24.04.1cross1_all.deb ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.7055359Z Unpacking libitm1-riscv64-cross (14.2.0-4ubuntu2~24.04.1cross1) ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.7281291Z Selecting previously unselected package libatomic1-riscv64-cross.
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.7421743Z Preparing to unpack .../10-libatomic1-riscv64-cross_14.2.0-4ubuntu2~24.04.1cross1_all.deb ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.7429920Z Unpacking libatomic1-riscv64-cross (14.2.0-4ubuntu2~24.04.1cross1) ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.7652940Z Selecting previously unselected package libasan8-riscv64-cross.
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.7794694Z Preparing to unpack .../11-libasan8-riscv64-cross_14.2.0-4ubuntu2~24.04.1cross1_all.deb ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.7803630Z Unpacking libasan8-riscv64-cross (14.2.0-4ubuntu2~24.04.1cross1) ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.8133328Z Selecting previously unselected package libstdc++6-riscv64-cross.
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.8279183Z Preparing to unpack .../12-libstdc++6-riscv64-cross_14.2.0-4ubuntu2~24.04.1cross1_all.deb ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.8287279Z Unpacking libstdc++6-riscv64-cross (14.2.0-4ubuntu2~24.04.1cross1) ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.8657503Z Selecting previously unselected package libubsan1-riscv64-cross.
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.8797822Z Preparing to unpack .../13-libubsan1-riscv64-cross_14.2.0-4ubuntu2~24.04.1cross1_all.deb ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.8805219Z Unpacking libubsan1-riscv64-cross (14.2.0-4ubuntu2~24.04.1cross1) ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.9058619Z Selecting previously unselected package libgcc-13-dev-riscv64-cross.
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.9198913Z Preparing to unpack .../14-libgcc-13-dev-riscv64-cross_13.3.0-6ubuntu2~24.04.1cross1_all.deb ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:25.9207180Z Unpacking libgcc-13-dev-riscv64-cross (13.3.0-6ubuntu2~24.04.1cross1) ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:26.0016432Z Selecting previously unselected package gcc-13-riscv64-linux-gnu.
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:26.0160809Z Preparing to unpack .../15-gcc-13-riscv64-linux-gnu_13.3.0-6ubuntu2~24.04.1cross1_amd64.deb ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:26.0200439Z Unpacking gcc-13-riscv64-linux-gnu (13.3.0-6ubuntu2~24.04.1cross1) ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:26.2659153Z Selecting previously unselected package gcc-riscv64-linux-gnu.
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:26.2801040Z Preparing to unpack .../16-gcc-riscv64-linux-gnu_4%3a13.2.0-7ubuntu1_amd64.deb ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:26.2808656Z Unpacking gcc-riscv64-linux-gnu (4:13.2.0-7ubuntu1) ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:26.3044989Z Selecting previously unselected package qemu-user-static.
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:26.3186716Z Preparing to unpack .../17-qemu-user-static_1%3a8.2.2+ds-0ubuntu1.20_amd64.deb ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:26.3196257Z Unpacking qemu-user-static (1:8.2.2+ds-0ubuntu1.20) ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:26.7331972Z Selecting previously unselected package linux-libc-dev-riscv64-cross.
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:26.7472222Z Preparing to unpack .../18-linux-libc-dev-riscv64-cross_6.8.0-25.25cross1_all.deb ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:26.7481568Z Unpacking linux-libc-dev-riscv64-cross (6.8.0-25.25cross1) ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:26.9190871Z Selecting previously unselected package libc6-dev-riscv64-cross.
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:26.9335423Z Preparing to unpack .../19-libc6-dev-riscv64-cross_2.39-0ubuntu8cross1_all.deb ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:26.9342609Z Unpacking libc6-dev-riscv64-cross (2.39-0ubuntu8cross1) ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:27.1295233Z Setting up gcc-13-riscv64-linux-gnu-base:amd64 (13.3.0-6ubuntu2~24.04.1cross1) ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:27.1319870Z Setting up cpp-13-riscv64-linux-gnu (13.3.0-6ubuntu2~24.04.1cross1) ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:27.1346450Z Setting up qemu-user-static (1:8.2.2+ds-0ubuntu1.20) ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:27.1392886Z Setting up binutils-riscv64-linux-gnu (2.42-4ubuntu2.11) ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:27.1415613Z Setting up gcc-14-cross-base (14.2.0-4ubuntu2~24.04.1cross1) ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:27.1438790Z Setting up gcc-13-cross-base (13.3.0-6ubuntu2~24.04.1cross1) ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:27.1457051Z Setting up linux-libc-dev-riscv64-cross (6.8.0-25.25cross1) ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:27.1476725Z Setting up libc6-riscv64-cross (2.39-0ubuntu8cross1) ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:27.1501177Z Setting up libgomp1-riscv64-cross (14.2.0-4ubuntu2~24.04.1cross1) ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:27.1523307Z Setting up libatomic1-riscv64-cross (14.2.0-4ubuntu2~24.04.1cross1) ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:27.1544812Z Setting up cpp-riscv64-linux-gnu (4:13.2.0-7ubuntu1) ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:27.1566072Z Setting up libitm1-riscv64-cross (14.2.0-4ubuntu2~24.04.1cross1) ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:27.1586781Z Setting up libgcc-s1-riscv64-cross (14.2.0-4ubuntu2~24.04.1cross1) ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:27.1606943Z Setting up libc6-dev-riscv64-cross (2.39-0ubuntu8cross1) ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:27.1626526Z Setting up libasan8-riscv64-cross (14.2.0-4ubuntu2~24.04.1cross1) ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:27.1653067Z Setting up libstdc++6-riscv64-cross (14.2.0-4ubuntu2~24.04.1cross1) ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:27.1676137Z Setting up libubsan1-riscv64-cross (14.2.0-4ubuntu2~24.04.1cross1) ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:27.1698187Z Setting up libgcc-13-dev-riscv64-cross (13.3.0-6ubuntu2~24.04.1cross1) ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:27.1719085Z Setting up gcc-13-riscv64-linux-gnu (13.3.0-6ubuntu2~24.04.1cross1) ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:27.1740661Z Setting up gcc-riscv64-linux-gnu (4:13.2.0-7ubuntu1) ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:27.1766281Z Processing triggers for systemd (255.4-1ubuntu8.19) ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:27.2174142Z Processing triggers for man-db (2.12.0-4build2) ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:27.2190298Z Not building database; man-db/auto-update is not 'true'.
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:27.2202085Z Processing triggers for libc-bin (2.39-0ubuntu8.12) ...
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:27.9238381Z 
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:27.9239172Z Running kernel seems to be up-to-date.
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:27.9239633Z 
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:27.9239838Z No services need to be restarted.
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:27.9240207Z 
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:27.9240402Z No containers need to be restarted.
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:27.9240741Z 
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:27.9240981Z No user sessions are running outdated binaries.
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:27.9241402Z 
+irgen	Run sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu qemu-user-static	2026-12-06T12:53:27.9241807Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+irgen	Run mkdir -p results	﻿2026-12-06T12:53:29.0279288Z ##[group]Run mkdir -p results
+irgen	Run mkdir -p results	2026-12-06T12:53:29.0279634Z ^[[36;1mmkdir -p results^[[0m
+irgen	Run mkdir -p results	2026-12-06T12:53:29.0280194Z ^[[36;1mcargo test --locked --test test_examples test_examples_irgen_small -- --exact --nocapture 2>&1 | tee results/irgen-small.log^[[0m
+irgen	Run mkdir -p results	2026-12-06T12:53:29.0322726Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+irgen	Run mkdir -p results	2026-12-06T12:53:29.0323061Z env:
+irgen	Run mkdir -p results	2026-12-06T12:53:29.0323266Z   RUST_MIN_STACK: 33554432
+irgen	Run mkdir -p results	2026-12-06T12:53:29.0323502Z   CARGO_HOME: /home/runner/.cargo
+irgen	Run mkdir -p results	2026-12-06T12:53:29.0323743Z   CARGO_INCREMENTAL: 0
+irgen	Run mkdir -p results	2026-12-06T12:53:29.0323955Z   CARGO_TERM_COLOR: always
+irgen	Run mkdir -p results	2026-12-06T12:53:29.0324174Z ##[endgroup]
+irgen	Run mkdir -p results	2026-12-06T12:53:29.1017109Z info: syncing channel updates for 1.85.0-x86_64-unknown-linux-gnu
+irgen	Run mkdir -p results	2026-12-06T12:53:29.2182921Z info: latest update on 2025-02-20 for version 1.85.0 (4d91de4e4 2025-02-17)
+irgen	Run mkdir -p results	2026-12-06T12:53:29.2324775Z info: downloading 3 components
+irgen	Run mkdir -p results	2026-12-06T12:53:30.4959419Z ^[[1m^[[32m    Updating^[[0m crates.io index
+irgen	Run mkdir -p results	2026-12-06T12:53:30.6796941Z ^[[1m^[[32m Downloading^[[0m crates ...
+irgen	Run mkdir -p results	2026-12-06T12:53:30.7798578Z ^[[1m^[[32m  Downloaded^[[0m byteorder v1.5.0
+irgen	Run mkdir -p results	2026-12-06T12:53:30.7855513Z ^[[1m^[[32m  Downloaded^[[0m bitflags v2.8.0
+irgen	Run mkdir -p results	2026-12-06T12:53:30.7908043Z ^[[1m^[[32m  Downloaded^[[0m wait-timeout v0.2.1
+irgen	Run mkdir -p results	2026-12-06T12:53:30.7926855Z ^[[1m^[[32m  Downloaded^[[0m getrandom v0.3.1
+irgen	Run mkdir -p results	2026-12-06T12:53:30.7973190Z ^[[1m^[[32m  Downloaded^[[0m rand_core v0.9.1
+irgen	Run mkdir -p results	2026-12-06T12:53:30.7988659Z ^[[1m^[[32m  Downloaded^[[0m peg-runtime v0.8.3
+irgen	Run mkdir -p results	2026-12-06T12:53:30.7996246Z ^[[1m^[[32m  Downloaded^[[0m proc-macro2 v1.0.93
+irgen	Run mkdir -p results	2026-12-06T12:53:30.8031559Z ^[[1m^[[32m  Downloaded^[[0m thiserror v2.0.11
+irgen	Run mkdir -p results	2026-12-06T12:53:30.8104840Z ^[[1m^[[32m  Downloaded^[[0m zerocopy-derive v0.7.35
+irgen	Run mkdir -p results	2026-12-06T12:53:30.8157506Z ^[[1m^[[32m  Downloaded^[[0m rand_chacha v0.9.0
+irgen	Run mkdir -p results	2026-12-06T12:53:30.8174790Z ^[[1m^[[32m  Downloaded^[[0m unicode-ident v1.0.16
+irgen	Run mkdir -p results	2026-12-06T12:53:30.8210443Z ^[[1m^[[32m  Downloaded^[[0m lang-c v0.15.1
+irgen	Run mkdir -p results	2026-12-06T12:53:30.8249007Z ^[[1m^[[32m  Downloaded^[[0m rand v0.9.0
+irgen	Run mkdir -p results	2026-12-06T12:53:30.8295538Z ^[[1m^[[32m  Downloaded^[[0m zerocopy v0.7.35
+irgen	Run mkdir -p results	2026-12-06T12:53:30.8490870Z ^[[1m^[[32m  Downloaded^[[0m ordered-float v5.0.0
+irgen	Run mkdir -p results	2026-12-06T12:53:30.8509118Z ^[[1m^[[32m  Downloaded^[[0m itertools v0.14.0
+irgen	Run mkdir -p results	2026-12-06T12:53:30.8591241Z ^[[1m^[[32m  Downloaded^[[0m once_cell v1.20.3
+irgen	Run mkdir -p results	2026-12-06T12:53:30.8620463Z ^[[1m^[[32m  Downloaded^[[0m zerocopy v0.8.18
+irgen	Run mkdir -p results	2026-12-06T12:53:30.8923696Z ^[[1m^[[32m  Downloaded^[[0m num-traits v0.2.19
+irgen	Run mkdir -p results	2026-12-06T12:53:30.8953874Z ^[[1m^[[32m  Downloaded^[[0m thiserror-impl v2.0.11
+irgen	Run mkdir -p results	2026-12-06T12:53:30.8971358Z ^[[1m^[[32m  Downloaded^[[0m tempfile v3.17.1
+irgen	Run mkdir -p results	2026-12-06T12:53:30.9004357Z ^[[1m^[[32m  Downloaded^[[0m ppv-lite86 v0.2.20
+irgen	Run mkdir -p results	2026-12-06T12:53:30.9019810Z ^[[1m^[[32m  Downloaded^[[0m peg v0.8.4
+irgen	Run mkdir -p results	2026-12-06T12:53:30.9064941Z ^[[1m^[[32m  Downloaded^[[0m syn v2.0.98
+irgen	Run mkdir -p results	2026-12-06T12:53:30.9187371Z ^[[1m^[[32m  Downloaded^[[0m quote v1.0.38
+irgen	Run mkdir -p results	2026-12-06T12:53:30.9218708Z ^[[1m^[[32m  Downloaded^[[0m peg-macros v0.8.4
+irgen	Run mkdir -p results	2026-12-06T12:53:30.9236710Z ^[[1m^[[32m  Downloaded^[[0m rustix v0.38.44
+irgen	Run mkdir -p results	2026-12-06T12:53:30.9514576Z ^[[1m^[[32m  Downloaded^[[0m fastrand v2.3.0
+irgen	Run mkdir -p results	2026-12-06T12:53:30.9528472Z ^[[1m^[[32m  Downloaded^[[0m either v1.13.0
+irgen	Run mkdir -p results	2026-12-06T12:53:30.9544378Z ^[[1m^[[32m  Downloaded^[[0m autocfg v1.4.0
+irgen	Run mkdir -p results	2026-12-06T12:53:30.9565139Z ^[[1m^[[32m  Downloaded^[[0m hexf-parse v0.2.1
+irgen	Run mkdir -p results	2026-12-06T12:53:30.9572109Z ^[[1m^[[32m  Downloaded^[[0m errno v0.3.10
+irgen	Run mkdir -p results	2026-12-06T12:53:30.9587149Z ^[[1m^[[32m  Downloaded^[[0m cfg-if v1.0.0
+irgen	Run mkdir -p results	2026-12-06T12:53:30.9607796Z ^[[1m^[[32m  Downloaded^[[0m libc v0.2.169
+irgen	Run mkdir -p results	2026-12-06T12:53:31.0025693Z ^[[1m^[[32m  Downloaded^[[0m linux-raw-sys v0.4.15
+irgen	Run mkdir -p results	2026-12-06T12:53:31.0789760Z ^[[1m^[[32m   Compiling^[[0m proc-macro2 v1.0.93
+irgen	Run mkdir -p results	2026-12-06T12:53:31.0791915Z ^[[1m^[[32m   Compiling^[[0m unicode-ident v1.0.16
+irgen	Run mkdir -p results	2026-12-06T12:53:31.0792636Z ^[[1m^[[32m   Compiling^[[0m libc v0.2.169
+irgen	Run mkdir -p results	2026-12-06T12:53:31.0793244Z ^[[1m^[[32m   Compiling^[[0m getrandom v0.3.1
+irgen	Run mkdir -p results	2026-12-06T12:53:31.1409870Z ^[[1m^[[32m   Compiling^[[0m zerocopy v0.8.18
+irgen	Run mkdir -p results	2026-12-06T12:53:31.3209580Z ^[[1m^[[32m   Compiling^[[0m cfg-if v1.0.0
+irgen	Run mkdir -p results	2026-12-06T12:53:31.3489625Z ^[[1m^[[32m   Compiling^[[0m autocfg v1.4.0
+irgen	Run mkdir -p results	2026-12-06T12:53:31.5312342Z ^[[1m^[[32m   Compiling^[[0m byteorder v1.5.0
+irgen	Run mkdir -p results	2026-12-06T12:53:31.6829625Z ^[[1m^[[32m   Compiling^[[0m num-traits v0.2.19
+irgen	Run mkdir -p results	2026-12-06T12:53:31.8792952Z ^[[1m^[[32m   Compiling^[[0m quote v1.0.38
+irgen	Run mkdir -p results	2026-12-06T12:53:32.0456365Z ^[[1m^[[32m   Compiling^[[0m syn v2.0.98
+irgen	Run mkdir -p results	2026-12-06T12:53:32.1149584Z ^[[1m^[[32m   Compiling^[[0m rustix v0.38.44
+irgen	Run mkdir -p results	2026-12-06T12:53:32.3989656Z ^[[1m^[[32m   Compiling^[[0m thiserror v2.0.11
+irgen	Run mkdir -p results	2026-12-06T12:53:32.4769649Z ^[[1m^[[32m   Compiling^[[0m linux-raw-sys v0.4.15
+irgen	Run mkdir -p results	2026-12-06T12:53:32.6994241Z ^[[1m^[[32m   Compiling^[[0m bitflags v2.8.0
+irgen	Run mkdir -p results	2026-12-06T12:53:32.8839698Z ^[[1m^[[32m   Compiling^[[0m peg-runtime v0.8.3
+irgen	Run mkdir -p results	2026-12-06T12:53:33.0909561Z ^[[1m^[[32m   Compiling^[[0m peg-macros v0.8.4
+irgen	Run mkdir -p results	2026-12-06T12:53:33.2739600Z ^[[1m^[[32m   Compiling^[[0m rand_core v0.9.1
+irgen	Run mkdir -p results	2026-12-06T12:53:34.3009689Z ^[[1m^[[32m   Compiling^[[0m once_cell v1.20.3
+irgen	Run mkdir -p results	2026-12-06T12:53:34.4746588Z ^[[1m^[[32m   Compiling^[[0m either v1.13.0
+irgen	Run mkdir -p results	2026-12-06T12:53:34.6415512Z ^[[1m^[[32m   Compiling^[[0m fastrand v2.3.0
+irgen	Run mkdir -p results	2026-12-06T12:53:34.8069474Z ^[[1m^[[32m   Compiling^[[0m zerocopy-derive v0.7.35
+irgen	Run mkdir -p results	2026-12-06T12:53:34.8102623Z ^[[1m^[[32m   Compiling^[[0m thiserror-impl v2.0.11
+irgen	Run mkdir -p results	2026-12-06T12:53:35.1582375Z ^[[1m^[[32m   Compiling^[[0m peg v0.8.4
+irgen	Run mkdir -p results	2026-12-06T12:53:35.1873847Z ^[[1m^[[32m   Compiling^[[0m tempfile v3.17.1
+irgen	Run mkdir -p results	2026-12-06T12:53:35.3412438Z ^[[1m^[[32m   Compiling^[[0m itertools v0.14.0
+irgen	Run mkdir -p results	2026-12-06T12:53:35.6010264Z ^[[1m^[[32m   Compiling^[[0m ordered-float v5.0.0
+irgen	Run mkdir -p results	2026-12-06T12:53:35.8299651Z ^[[1m^[[32m   Compiling^[[0m zerocopy v0.7.35
+irgen	Run mkdir -p results	2026-12-06T12:53:35.9609836Z ^[[1m^[[32m   Compiling^[[0m wait-timeout v0.2.1
+irgen	Run mkdir -p results	2026-12-06T12:53:36.2259773Z ^[[1m^[[32m   Compiling^[[0m lang-c v0.15.1
+irgen	Run mkdir -p results	2026-12-06T12:53:36.3909677Z ^[[1m^[[32m   Compiling^[[0m hexf-parse v0.2.1
+irgen	Run mkdir -p results	2026-12-06T12:53:36.4599682Z ^[[1m^[[32m   Compiling^[[0m ppv-lite86 v0.2.20
+irgen	Run mkdir -p results	2026-12-06T12:53:36.7899624Z ^[[1m^[[32m   Compiling^[[0m rand_chacha v0.9.0
+irgen	Run mkdir -p results	2026-12-06T12:53:36.9043832Z ^[[1m^[[32m   Compiling^[[0m rand v0.9.0
+irgen	Run mkdir -p results	2026-12-06T12:53:37.4358602Z ^[[1m^[[32m   Compiling^[[0m kecc v0.1.0 (/home/runner/work/kaist-kecc/kaist-kecc)
+irgen	Run mkdir -p results	2026-12-06T12:53:40.4003388Z ^[[1m^[[32m    Finished^[[0m `test` profile [unoptimized + debuginfo] target(s) in 9.93s
+irgen	Run mkdir -p results	2026-12-06T12:53:40.4166009Z ^[[1m^[[32m     Running^[[0m tests/test_examples.rs (target/debug/deps/test_examples-6a2d393c5e03ff99)
+irgen	Run mkdir -p results	2026-12-06T12:53:40.4181197Z 
+irgen	Run mkdir -p results	2026-12-06T12:53:40.4181476Z running 1 test
+irgen	Run mkdir -p results	2026-12-06T12:53:40.4183231Z [testing irgen for "examples/c/hello_main.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:40.8751284Z clang (expected): 1, kecc: 1
+irgen	Run mkdir -p results	2026-12-06T12:53:40.8753332Z [testing irgen for "examples/c/simple_for.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:40.9832233Z clang (expected): 1, kecc: 1
+irgen	Run mkdir -p results	2026-12-06T12:53:40.9833757Z [testing irgen for "examples/c/fib4.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:41.0809269Z clang (expected): 1, kecc: 1
+irgen	Run mkdir -p results	2026-12-06T12:53:41.0811272Z [testing irgen for "examples/c/unary.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:41.1733305Z clang (expected): 0, kecc: 0
+irgen	Run mkdir -p results	2026-12-06T12:53:41.1734678Z [testing irgen for "examples/c/cond.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:41.2654795Z clang (expected): 1, kecc: 1
+irgen	Run mkdir -p results	2026-12-06T12:53:41.2656386Z [testing irgen for "examples/c/sizeof.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:41.3587010Z clang (expected): 1, kecc: 1
+irgen	Run mkdir -p results	2026-12-06T12:53:41.3588606Z [testing irgen for "examples/c/integer_literal.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:41.4568371Z clang (expected): 1, kecc: 1
+irgen	Run mkdir -p results	2026-12-06T12:53:41.4570055Z [testing irgen for "examples/c/simple_if.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:41.5500449Z clang (expected): 1, kecc: 1
+irgen	Run mkdir -p results	2026-12-06T12:53:41.5501938Z [testing irgen for "examples/c/test.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:41.6454816Z clang (expected): 1, kecc: 1
+irgen	Run mkdir -p results	2026-12-06T12:53:41.6456787Z [testing irgen for "examples/c/cond_and_loop.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:41.7434052Z clang (expected): 254, kecc: 254
+irgen	Run mkdir -p results	2026-12-06T12:53:41.7435819Z [testing irgen for "examples/c/fib5.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:41.8390699Z clang (expected): 1, kecc: 1
+irgen	Run mkdir -p results	2026-12-06T12:53:41.8392313Z [testing irgen for "examples/c/foo4.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:41.9340527Z clang (expected): 1, kecc: 1
+irgen	Run mkdir -p results	2026-12-06T12:53:41.9342649Z [testing irgen for "examples/c/pointer.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:42.0281852Z clang (expected): 1, kecc: 1
+irgen	Run mkdir -p results	2026-12-06T12:53:42.0283355Z [testing irgen for "examples/c/complement.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:42.1225100Z clang (expected): 176, kecc: 176
+irgen	Run mkdir -p results	2026-12-06T12:53:42.1226474Z [testing irgen for "examples/c/simple.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:42.2175499Z clang (expected): 18, kecc: 18
+irgen	Run mkdir -p results	2026-12-06T12:53:42.2177244Z [testing irgen for "examples/c/bar.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:42.3129615Z clang (expected): 1, kecc: 1
+irgen	Run mkdir -p results	2026-12-06T12:53:42.3131585Z [testing irgen for "examples/c/typedef.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:42.4076702Z clang (expected): 1, kecc: 1
+irgen	Run mkdir -p results	2026-12-06T12:53:42.4077919Z [testing irgen for "examples/c/comma.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:42.5067792Z clang (expected): 1, kecc: 1
+irgen	Run mkdir -p results	2026-12-06T12:53:42.5069465Z [testing irgen for "examples/c/simple_cond.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:42.6026318Z clang (expected): 1, kecc: 1
+irgen	Run mkdir -p results	2026-12-06T12:53:42.6027776Z [testing irgen for "examples/c/sizeof3.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:42.6960614Z clang (expected): 3, kecc: 3
+irgen	Run mkdir -p results	2026-12-06T12:53:42.6962339Z [testing irgen for "examples/c/minus_constant.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:42.7986698Z clang (expected): 1, kecc: 1
+irgen	Run mkdir -p results	2026-12-06T12:53:42.7988083Z [testing irgen for "examples/c/foo2.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:42.8920053Z clang (expected): 1, kecc: 1
+irgen	Run mkdir -p results	2026-12-06T12:53:42.8921484Z [testing irgen for "examples/c/fib3.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:42.9861287Z clang (expected): 1, kecc: 1
+irgen	Run mkdir -p results	2026-12-06T12:53:42.9862526Z [testing irgen for "examples/c/switch.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:43.0937649Z clang (expected): 1, kecc: 1
+irgen	Run mkdir -p results	2026-12-06T12:53:43.0939317Z [testing irgen for "examples/c/typecast.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:43.1908654Z clang (expected): 1, kecc: 1
+irgen	Run mkdir -p results	2026-12-06T12:53:43.1910433Z [testing irgen for "examples/c/return_void.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:43.2840119Z clang (expected): 1, kecc: 1
+irgen	Run mkdir -p results	2026-12-06T12:53:43.2841653Z [testing irgen for "examples/c/foo.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:43.3780972Z clang (expected): 1, kecc: 1
+irgen	Run mkdir -p results	2026-12-06T12:53:43.3782688Z [testing irgen for "examples/c/float2.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:43.9224721Z clang (expected): 216, kecc: 216
+irgen	Run mkdir -p results	2026-12-06T12:53:43.9264952Z [testing irgen for "examples/c/integer_literal2.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:44.1407991Z clang (expected): 1, kecc: 1
+irgen	Run mkdir -p results	2026-12-06T12:53:44.1410115Z [testing irgen for "examples/c/negate.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:44.3455428Z clang (expected): 1, kecc: 1
+irgen	Run mkdir -p results	2026-12-06T12:53:44.3457602Z [testing irgen for "examples/c/alignof.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:44.4417153Z clang (expected): 1, kecc: 1
+irgen	Run mkdir -p results	2026-12-06T12:53:44.4418583Z [testing irgen for "examples/c/fibonacci.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:44.5372006Z clang (expected): 5, kecc: 5
+irgen	Run mkdir -p results	2026-12-06T12:53:44.5373526Z [testing irgen for "examples/c/sizeof4.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:44.6323044Z clang (expected): 7, kecc: 7
+irgen	Run mkdir -p results	2026-12-06T12:53:44.6324743Z [testing irgen for "examples/c/cmp.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:44.7284540Z clang (expected): 1, kecc: 1
+irgen	Run mkdir -p results	2026-12-06T12:53:44.7286487Z [testing irgen for "examples/c/while_continue_break.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:44.8233750Z clang (expected): 2, kecc: 2
+irgen	Run mkdir -p results	2026-12-06T12:53:44.8235638Z [testing irgen for "examples/c/logical_op.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:44.9178859Z clang (expected): 1, kecc: 1
+irgen	Run mkdir -p results	2026-12-06T12:53:44.9180302Z [testing irgen for "examples/c/for_continue_break.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:45.0111583Z clang (expected): 1, kecc: 1
+irgen	Run mkdir -p results	2026-12-06T12:53:45.0112964Z [testing irgen for "examples/c/shift.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:45.1051214Z clang (expected): 1, kecc: 1
+irgen	Run mkdir -p results	2026-12-06T12:53:45.1052808Z [testing irgen for "examples/c/gcd.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:45.2002177Z clang (expected): 1, kecc: 1
+irgen	Run mkdir -p results	2026-12-06T12:53:45.2003764Z [testing irgen for "examples/c/swap.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:45.2928384Z clang (expected): 12, kecc: 12
+irgen	Run mkdir -p results	2026-12-06T12:53:45.2930043Z [testing irgen for "examples/c/temp.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:45.3854696Z clang (expected): 1, kecc: 1
+irgen	Run mkdir -p results	2026-12-06T12:53:45.3855875Z [testing irgen for "examples/c/switch-in-loop.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:45.4792913Z clang (expected): 9, kecc: 9
+irgen	Run mkdir -p results	2026-12-06T12:53:45.4794067Z [testing irgen for "examples/c/complete_cond.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:45.8676829Z clang (expected): 1, kecc: 1
+irgen	Run mkdir -p results	2026-12-06T12:53:45.8725833Z [testing irgen for "examples/c/fib2.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:45.9682743Z clang (expected): 1, kecc: 1
+irgen	Run mkdir -p results	2026-12-06T12:53:45.9684076Z [testing irgen for "examples/c/lost_copy.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:46.0615803Z clang (expected): 3, kecc: 3
+irgen	Run mkdir -p results	2026-12-06T12:53:46.0617847Z [testing irgen for "examples/c/foo3.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:46.1560056Z clang (expected): 43, kecc: 43
+irgen	Run mkdir -p results	2026-12-06T12:53:46.1561751Z [testing irgen for "examples/c/bitwise.c"]
+irgen	Run mkdir -p results	2026-12-06T12:53:46.2506607Z clang (expected): 1, kecc: 1
+irgen	Run mkdir -p results	2026-12-06T12:53:46.2533170Z test test_examples_irgen_small ... ok
+irgen	Run mkdir -p results	2026-12-06T12:53:46.2533794Z 
+irgen	Run mkdir -p results	2026-12-06T12:53:46.2534343Z test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 11 filtered out; finished in 5.84s
+irgen	Run mkdir -p results	2026-12-06T12:53:46.2535103Z 
+irgen	Run cargo test --locked --test test_examples test_examples_irgen_large -- --exact --nocapture 2>&1 | tee results/irgen-large.log	﻿2026-12-06T12:53:46.2623200Z ##[group]Run cargo test --locked --test test_examples test_examples_irgen_large -- --exact --nocapture 2>&1 | tee results/irgen-large.log
+irgen	Run cargo test --locked --test test_examples test_examples_irgen_large -- --exact --nocapture 2>&1 | tee results/irgen-large.log	2026-12-06T12:53:46.2624403Z ^[[36;1mcargo test --locked --test test_examples test_examples_irgen_large -- --exact --nocapture 2>&1 | tee results/irgen-large.log^[[0m
+irgen	Run cargo test --locked --test test_examples test_examples_irgen_large -- --exact --nocapture 2>&1 | tee results/irgen-large.log	2026-12-06T12:53:46.2666154Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+irgen	Run cargo test --locked --test test_examples test_examples_irgen_large -- --exact --nocapture 2>&1 | tee results/irgen-large.log	2026-12-06T12:53:46.2666594Z env:
+irgen	Run cargo test --locked --test test_examples test_examples_irgen_large -- --exact --nocapture 2>&1 | tee results/irgen-large.log	2026-12-06T12:53:46.2666930Z   RUST_MIN_STACK: 33554432
+irgen	Run cargo test --locked --test test_examples test_examples_irgen_large -- --exact --nocapture 2>&1 | tee results/irgen-large.log	2026-12-06T12:53:46.2667356Z   CARGO_HOME: /home/runner/.cargo
+irgen	Run cargo test --locked --test test_examples test_examples_irgen_large -- --exact --nocapture 2>&1 | tee results/irgen-large.log	2026-12-06T12:53:46.2667707Z   CARGO_INCREMENTAL: 0
+irgen	Run cargo test --locked --test test_examples test_examples_irgen_large -- --exact --nocapture 2>&1 | tee results/irgen-large.log	2026-12-06T12:53:46.2668075Z   CARGO_TERM_COLOR: always
+irgen	Run cargo test --locked --test test_examples test_examples_irgen_large -- --exact --nocapture 2>&1 | tee results/irgen-large.log	2026-12-06T12:53:46.2668553Z ##[endgroup]
+irgen	Run cargo test --locked --test test_examples test_examples_irgen_large -- --exact --nocapture 2>&1 | tee results/irgen-large.log	2026-12-06T12:53:46.3338882Z ^[[1m^[[32m    Finished^[[0m `test` profile [unoptimized + debuginfo] target(s) in 0.03s
+irgen	Run cargo test --locked --test test_examples test_examples_irgen_large -- --exact --nocapture 2>&1 | tee results/irgen-large.log	2026-12-06T12:53:46.3353039Z ^[[1m^[[32m     Running^[[0m tests/test_examples.rs (target/debug/deps/test_examples-6a2d393c5e03ff99)
+irgen	Run cargo test --locked --test test_examples test_examples_irgen_large -- --exact --nocapture 2>&1 | tee results/irgen-large.log	2026-12-06T12:53:46.3365680Z 
+irgen	Run cargo test --locked --test test_examples test_examples_irgen_large -- --exact --nocapture 2>&1 | tee results/irgen-large.log	2026-12-06T12:53:46.3365990Z running 1 test
+irgen	Run cargo test --locked --test test_examples test_examples_irgen_large -- --exact --nocapture 2>&1 | tee results/irgen-large.log	2026-12-06T12:53:46.3369196Z [testing irgen for "examples/c/array.c"]
+irgen	Run cargo test --locked --test test_examples test_examples_irgen_large -- --exact --nocapture 2>&1 | tee results/irgen-large.log	2026-12-06T12:53:46.4361908Z clang (expected): 1, kecc: 1
+irgen	Run cargo test --locked --test test_examples test_examples_irgen_large -- --exact --nocapture 2>&1 | tee results/irgen-large.log	2026-12-06T12:53:46.4364144Z [testing irgen for "examples/c/array3.c"]
+irgen	Run cargo test --locked --test test_examples test_examples_irgen_large -- --exact --nocapture 2>&1 | tee results/irgen-large.log	2026-12-06T12:53:46.5322167Z clang (expected): 1, kecc: 1
+irgen	Run cargo test --locked --test test_examples test_examples_irgen_large -- --exact --nocapture 2>&1 | tee results/irgen-large.log	2026-12-06T12:53:46.5323785Z [testing irgen for "examples/c/struct2.c"]
+irgen	Run cargo test --locked --test test_examples test_examples_irgen_large -- --exact --nocapture 2>&1 | tee results/irgen-large.log	2026-12-06T12:53:46.6304540Z clang (expected): 1, kecc: 1
+irgen	Run cargo test --locked --test test_examples test_examples_irgen_large -- --exact --nocapture 2>&1 | tee results/irgen-large.log	2026-12-06T12:53:46.6306589Z [testing irgen for "examples/c/temp2.c"]
+irgen	Run cargo test --locked --test test_examples test_examples_irgen_large -- --exact --nocapture 2>&1 | tee results/irgen-large.log	2026-12-06T12:53:46.7427114Z clang (expected): 7, kecc: 7
+irgen	Run cargo test --locked --test test_examples test_examples_irgen_large -- --exact --nocapture 2>&1 | tee results/irgen-large.log	2026-12-06T12:53:46.7428884Z [testing irgen for "examples/c/float.c"]
+irgen	Run cargo test --locked --test test_examples test_examples_irgen_large -- --exact --nocapture 2>&1 | tee results/irgen-large.log	2026-12-06T12:53:46.8426077Z clang (expected): 1, kecc: 1
+irgen	Run cargo test --locked --test test_examples test_examples_irgen_large -- --exact --nocapture 2>&1 | tee results/irgen-large.log	2026-12-06T12:53:46.8427959Z [testing irgen for "examples/c/struct4.c"]
+irgen	Run cargo test --locked --test test_examples test_examples_irgen_large -- --exact --nocapture 2>&1 | tee results/irgen-large.log	2026-12-06T12:53:46.9340486Z clang (expected): 16, kecc: 16
+irgen	Run cargo test --locked --test test_examples test_examples_irgen_large -- --exact --nocapture 2>&1 | tee results/irgen-large.log	2026-12-06T12:53:46.9341853Z [testing irgen for "examples/c/array2.c"]
+irgen	Run cargo test --locked --test test_examples test_examples_irgen_large -- --exact --nocapture 2>&1 | tee results/irgen-large.log	2026-12-06T12:53:47.0306382Z clang (expected): 1, kecc: 1
+irgen	Run cargo test --locked --test test_examples test_examples_irgen_large -- --exact --nocapture 2>&1 | tee results/irgen-large.log	2026-12-06T12:53:47.0308182Z [testing irgen for "examples/c/array5.c"]
+irgen	Run cargo test --locked --test test_examples test_examples_irgen_large -- --exact --nocapture 2>&1 | tee results/irgen-large.log	2026-12-06T12:53:47.1260996Z clang (expected): 11, kecc: 11
+irgen	Run cargo test --locked --test test_examples test_examples_irgen_large -- --exact --nocapture 2>&1 | tee results/irgen-large.log	2026-12-06T12:53:47.1262454Z [testing irgen for "examples/c/sizeof2.c"]
+irgen	Run cargo test --locked --test test_examples test_examples_irgen_large -- --exact --nocapture 2>&1 | tee results/irgen-large.log	2026-12-06T12:53:47.2190901Z clang (expected): 1, kecc: 1
+irgen	Run cargo test --locked --test test_examples test_examples_irgen_large -- --exact --nocapture 2>&1 | tee results/irgen-large.log	2026-12-06T12:53:47.2192600Z [testing irgen for "examples/c/struct.c"]
+irgen	Run cargo test --locked --test test_examples test_examples_irgen_large -- --exact --nocapture 2>&1 | tee results/irgen-large.log	2026-12-06T12:53:47.3170938Z clang (expected): 1, kecc: 1
+irgen	Run cargo test --locked --test test_examples test_examples_irgen_large -- --exact --nocapture 2>&1 | tee results/irgen-large.log	2026-12-06T12:53:47.3173275Z [testing irgen for "examples/c/array4.c"]
+irgen	Run cargo test --locked --test test_examples test_examples_irgen_large -- --exact --nocapture 2>&1 | tee results/irgen-large.log	2026-12-06T12:53:47.4110549Z clang (expected): 1, kecc: 1
+irgen	Run cargo test --locked --test test_examples test_examples_irgen_large -- --exact --nocapture 2>&1 | tee results/irgen-large.log	2026-12-06T12:53:47.4111925Z [testing irgen for "examples/c/struct3.c"]
+irgen	Run cargo test --locked --test test_examples test_examples_irgen_large -- --exact --nocapture 2>&1 | tee results/irgen-large.log	2026-12-06T12:53:47.5068095Z clang (expected): 1, kecc: 1
+irgen	Run cargo test --locked --test test_examples test_examples_irgen_large -- --exact --nocapture 2>&1 | tee results/irgen-large.log	2026-12-06T12:53:47.5071249Z test test_examples_irgen_large ... ok
+irgen	Run cargo test --locked --test test_examples test_examples_irgen_large -- --exact --nocapture 2>&1 | tee results/irgen-large.log	2026-12-06T12:53:47.5071606Z 
+irgen	Run cargo test --locked --test test_examples test_examples_irgen_large -- --exact --nocapture 2>&1 | tee results/irgen-large.log	2026-12-06T12:53:47.5072037Z test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 11 filtered out; finished in 1.17s
+irgen	Run cargo test --locked --test test_examples test_examples_irgen_large -- --exact --nocapture 2>&1 | tee results/irgen-large.log	2026-12-06T12:53:47.5072502Z 
+irgen	Run cargo test --locked --test irgen_independent -- --nocapture 2>&1 | tee results/independent.log	﻿2026-12-06T12:53:47.5138679Z ##[group]Run cargo test --locked --test irgen_independent -- --nocapture 2>&1 | tee results/independent.log
+irgen	Run cargo test --locked --test irgen_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:53:47.5139495Z ^[[36;1mcargo test --locked --test irgen_independent -- --nocapture 2>&1 | tee results/independent.log^[[0m
+irgen	Run cargo test --locked --test irgen_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:53:47.5181213Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+irgen	Run cargo test --locked --test irgen_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:53:47.5181612Z env:
+irgen	Run cargo test --locked --test irgen_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:53:47.5181834Z   RUST_MIN_STACK: 33554432
+irgen	Run cargo test --locked --test irgen_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:53:47.5182084Z   CARGO_HOME: /home/runner/.cargo
+irgen	Run cargo test --locked --test irgen_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:53:47.5182337Z   CARGO_INCREMENTAL: 0
+irgen	Run cargo test --locked --test irgen_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:53:47.5182558Z   CARGO_TERM_COLOR: always
+irgen	Run cargo test --locked --test irgen_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:53:47.5182781Z ##[endgroup]
+irgen	Run cargo test --locked --test irgen_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:53:47.5847894Z ^[[1m^[[32m   Compiling^[[0m kecc v0.1.0 (/home/runner/work/kaist-kecc/kaist-kecc)
+irgen	Run cargo test --locked --test irgen_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:53:48.0547056Z ^[[1m^[[32m    Finished^[[0m `test` profile [unoptimized + debuginfo] target(s) in 0.50s
+irgen	Run cargo test --locked --test irgen_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:53:48.0577730Z ^[[1m^[[32m     Running^[[0m tests/irgen_independent.rs (target/debug/deps/irgen_independent-7b513e49ad9c19c4)
+irgen	Run cargo test --locked --test irgen_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:53:48.0590329Z 
+irgen	Run cargo test --locked --test irgen_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:53:48.0590576Z running 1 test
+irgen	Run cargo test --locked --test irgen_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:53:48.0593332Z independent case 0
+irgen	Run cargo test --locked --test irgen_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:53:48.1529583Z clang (expected): 1, kecc: 1
+irgen	Run cargo test --locked --test irgen_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:53:48.1532302Z independent case 1
+irgen	Run cargo test --locked --test irgen_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:53:48.2454190Z clang (expected): 2, kecc: 2
+irgen	Run cargo test --locked --test irgen_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:53:48.2456694Z independent case 2
+irgen	Run cargo test --locked --test irgen_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:53:48.3383945Z clang (expected): 33, kecc: 33
+irgen	Run cargo test --locked --test irgen_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:53:48.3386813Z independent case 3
+irgen	Run cargo test --locked --test irgen_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:53:48.4304911Z clang (expected): 12, kecc: 12
+irgen	Run cargo test --locked --test irgen_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:53:48.4307328Z independent case 4
+irgen	Run cargo test --locked --test irgen_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:53:48.5234199Z clang (expected): 1, kecc: 1
+irgen	Run cargo test --locked --test irgen_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:53:48.5237337Z independent case 5
+irgen	Run cargo test --locked --test irgen_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:53:48.6171215Z clang (expected): 16, kecc: 16
+irgen	Run cargo test --locked --test irgen_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:53:48.6173995Z independent case 6
+irgen	Run cargo test --locked --test irgen_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:53:48.7090764Z clang (expected): 8, kecc: 8
+irgen	Run cargo test --locked --test irgen_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:53:48.7093565Z independent case 7
+irgen	Run cargo test --locked --test irgen_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:53:48.8019806Z clang (expected): 20, kecc: 20
+irgen	Run cargo test --locked --test irgen_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:53:48.8023180Z test ir_behavior_matches_c_across_control_and_aggregate_cases ... ok
+irgen	Run cargo test --locked --test irgen_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:53:48.8024131Z 
+irgen	Run cargo test --locked --test irgen_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:53:48.8024418Z test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.74s
+irgen	Run cargo test --locked --test irgen_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T12:53:48.8024803Z 
+irgen	Run actions/upload-artifact@v4	﻿2026-12-06T12:53:48.8110073Z ##[group]Run actions/upload-artifact@v4
+irgen	Run actions/upload-artifact@v4	2026-12-06T12:53:48.8110376Z with:
+irgen	Run actions/upload-artifact@v4	2026-12-06T12:53:48.8110560Z   name: hw2-irgen
+irgen	Run actions/upload-artifact@v4	2026-12-06T12:53:48.8110755Z   path: results/
+irgen	Run actions/upload-artifact@v4	2026-12-06T12:53:48.8110959Z   if-no-files-found: warn
+irgen	Run actions/upload-artifact@v4	2026-12-06T12:53:48.8111189Z   compression-level: 6
+irgen	Run actions/upload-artifact@v4	2026-12-06T12:53:48.8111405Z   overwrite: false
+irgen	Run actions/upload-artifact@v4	2026-12-06T12:53:48.8111613Z   include-hidden-files: false
+irgen	Run actions/upload-artifact@v4	2026-12-06T12:53:48.8111840Z env:
+irgen	Run actions/upload-artifact@v4	2026-12-06T12:53:48.8112020Z   RUST_MIN_STACK: 33554432
+irgen	Run actions/upload-artifact@v4	2026-12-06T12:53:48.8112254Z   CARGO_HOME: /home/runner/.cargo
+irgen	Run actions/upload-artifact@v4	2026-12-06T12:53:48.8112498Z   CARGO_INCREMENTAL: 0
+irgen	Run actions/upload-artifact@v4	2026-12-06T12:53:48.8112706Z   CARGO_TERM_COLOR: always
+irgen	Run actions/upload-artifact@v4	2026-12-06T12:53:48.8112920Z ##[endgroup]
+irgen	Run actions/upload-artifact@v4	2026-12-06T12:53:48.9826322Z (node:4483) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+irgen	Run actions/upload-artifact@v4	2026-12-06T12:53:48.9827712Z (Use `node --trace-deprecation ...` to show where the warning was created)
+irgen	Run actions/upload-artifact@v4	2026-12-06T12:53:48.9902183Z With the provided path, there will be 3 files uploaded
+irgen	Run actions/upload-artifact@v4	2026-12-06T12:53:48.9907191Z Artifact name is valid!
+irgen	Run actions/upload-artifact@v4	2026-12-06T12:53:48.9907550Z Root directory input is valid!
+irgen	Run actions/upload-artifact@v4	2026-12-06T12:53:49.3538435Z Beginning upload of artifact content to blob storage
+irgen	Run actions/upload-artifact@v4	2026-12-06T12:53:49.3796738Z (node:4483) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+irgen	Run actions/upload-artifact@v4	2026-12-06T12:53:49.6452933Z Uploaded bytes 2401
+irgen	Run actions/upload-artifact@v4	2026-12-06T12:53:49.7195906Z Finished uploading artifact content to blob storage!
+irgen	Run actions/upload-artifact@v4	2026-12-06T12:53:49.7196767Z SHA256 digest of uploaded artifact zip is f93a162fa676e7a0d61b0ea8f8eb16e4a4ee4e6257cc0faad058d2aeed161036
+irgen	Run actions/upload-artifact@v4	2026-12-06T12:53:49.7198521Z Finalizing artifact upload
+irgen	Run actions/upload-artifact@v4	2026-12-06T12:53:50.0977523Z Artifact hw2-irgen.zip successfully finalized. Artifact ID 15988656446
+irgen	Run actions/upload-artifact@v4	2026-12-06T12:53:50.0979029Z Artifact hw2-irgen has been successfully uploaded! Final size is 2401 bytes. Artifact ID is 15988656446
+irgen	Run actions/upload-artifact@v4	2026-12-06T12:53:50.0985532Z Artifact download URL: https://github.com/edidada/kaist-kecc/actions/runs/47651751039/artifacts/15988656446
+irgen	Post Run actions/checkout@v4	﻿2026-12-06T12:53:50.1212414Z Post job cleanup.
+irgen	Post Run actions/checkout@v4	2026-12-06T12:53:50.2104297Z [command]/usr/bin/git version
+irgen	Post Run actions/checkout@v4	2026-12-06T12:53:50.2151381Z git version 2.56.1
+irgen	Post Run actions/checkout@v4	2026-12-06T12:53:50.2227520Z Temporarily overriding HOME='/home/runner/work/_temp/1af18fef-862c-4d68-b33f-057674e96ed9' before making global git config changes
+irgen	Post Run actions/checkout@v4	2026-12-06T12:53:50.2229333Z Adding repository directory to the temporary git global config as a safe directory
+irgen	Post Run actions/checkout@v4	2026-12-06T12:53:50.2234572Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/kaist-kecc/kaist-kecc
+irgen	Post Run actions/checkout@v4	2026-12-06T12:53:50.2289762Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+irgen	Post Run actions/checkout@v4	2026-12-06T12:53:50.2349923Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+irgen	Post Run actions/checkout@v4	2026-12-06T12:53:50.2651111Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+irgen	Post Run actions/checkout@v4	2026-12-06T12:53:50.2688614Z http.https://github.com/.extraheader
+irgen	Post Run actions/checkout@v4	2026-12-06T12:53:50.2710621Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+irgen	Post Run actions/checkout@v4	2026-12-06T12:53:50.2766734Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+irgen	Post Run actions/checkout@v4	2026-12-06T12:53:50.3033592Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+irgen	Post Run actions/checkout@v4	2026-12-06T12:53:50.3087789Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+irgen	Complete job	﻿2026-12-06T12:53:50.3541256Z Cleaning up orphan processes
+irgen	Complete job	2026-12-06T12:53:50.4006437Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
