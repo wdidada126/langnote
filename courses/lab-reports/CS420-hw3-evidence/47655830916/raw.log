@@ -1,0 +1,852 @@
+optimize	Set up job	﻿2026-12-06T13:35:10.4533611Z Current runner version: '2.338.2'
+optimize	Set up job	2026-12-06T13:35:10.4552577Z ##[group]Runner Image Provisioner
+optimize	Set up job	2026-12-06T13:35:10.4553195Z Hosted Compute Agent
+optimize	Set up job	2026-12-06T13:35:10.4553664Z Version: 20261111.635
+optimize	Set up job	2026-12-06T13:35:10.4554128Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+optimize	Set up job	2026-12-06T13:35:10.4554595Z Build Date: 2026-11-11T01:49:01Z
+optimize	Set up job	2026-12-06T13:35:10.4555100Z Worker ID: {ab661ef4-d8d2-40fb-b01a-9d5dbcba64d2}
+optimize	Set up job	2026-12-06T13:35:10.4555569Z Region: centralus
+optimize	Set up job	2026-12-06T13:35:10.4555962Z Cloud: Azure
+optimize	Set up job	2026-12-06T13:35:10.4556409Z ##[endgroup]
+optimize	Set up job	2026-12-06T13:35:10.4557223Z ##[group]Operating System
+optimize	Set up job	2026-12-06T13:35:10.4557686Z Ubuntu
+optimize	Set up job	2026-12-06T13:35:10.4558040Z 24.04.5
+optimize	Set up job	2026-12-06T13:35:10.4558407Z LTS
+optimize	Set up job	2026-12-06T13:35:10.4558813Z ##[endgroup]
+optimize	Set up job	2026-12-06T13:35:10.4559180Z ##[group]Runner Image
+optimize	Set up job	2026-12-06T13:35:10.4559612Z Image: ubuntu-24.04
+optimize	Set up job	2026-12-06T13:35:10.4559993Z Version: 20261129.29.1
+optimize	Set up job	2026-12-06T13:35:10.4560714Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+optimize	Set up job	2026-12-06T13:35:10.4562050Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+optimize	Set up job	2026-12-06T13:35:10.4562731Z ##[endgroup]
+optimize	Set up job	2026-12-06T13:35:10.4563532Z ##[group]GITHUB_TOKEN Permissions
+optimize	Set up job	2026-12-06T13:35:10.4565232Z Contents: read
+optimize	Set up job	2026-12-06T13:35:10.4565653Z Metadata: read
+optimize	Set up job	2026-12-06T13:35:10.4566064Z Packages: read
+optimize	Set up job	2026-12-06T13:35:10.4566451Z ##[endgroup]
+optimize	Set up job	2026-12-06T13:35:10.4567896Z Secret source: Actions
+optimize	Set up job	2026-12-06T13:35:10.4568563Z Cache mode: write
+optimize	Set up job	2026-12-06T13:35:10.4569051Z Prepare workflow directory
+optimize	Set up job	2026-12-06T13:35:10.4851557Z Prepare all required actions
+optimize	Set up job	2026-12-06T13:35:10.4902939Z Getting action download info
+optimize	Set up job	2026-12-06T13:35:10.7324676Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+optimize	Set up job	2026-12-06T13:35:10.8501652Z Download action repository 'dtolnay/rust-toolchain@1.85.0' (SHA:9d8ce8d04e0f46cc2c817f1369e4bd480df4ccc6)
+optimize	Set up job	2026-12-06T13:35:11.0240021Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+optimize	Set up job	2026-12-06T13:35:11.4206592Z Complete job name: optimize
+optimize	Run actions/checkout@v4	﻿2026-12-06T13:35:11.4868418Z ##[group]Run actions/checkout@v4
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.4869177Z with:
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.4869662Z   repository: edidada/kaist-kecc
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.4875058Z   token: ***
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.4875780Z   ssh-strict: true
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.4876279Z   ssh-user: git
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.4876779Z   persist-credentials: true
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.4877327Z   clean: true
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.4877858Z   sparse-checkout-cone-mode: true
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.4878448Z   fetch-depth: 1
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.4878934Z   fetch-tags: false
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.4879427Z   show-progress: true
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.4879921Z   lfs: false
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.4880386Z   submodules: false
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.4880915Z   set-safe-directory: true
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.4881661Z   allow-unsafe-pr-checkout: false
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.4882390Z env:
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.4882836Z   RUST_MIN_STACK: 33554432
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.4883391Z ##[endgroup]
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.7133492Z Syncing repository: edidada/kaist-kecc
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.7135845Z ##[group]Getting Git version info
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.7137125Z Working directory is '/home/runner/work/kaist-kecc/kaist-kecc'
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.7138844Z [command]/usr/bin/git version
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.7242547Z git version 2.56.1
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.7246105Z ##[endgroup]
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.7253852Z Temporarily overriding HOME='/home/runner/work/_temp/9ab261d6-c092-479f-933c-a1219efc900c' before making global git config changes
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.7257213Z Adding repository directory to the temporary git global config as a safe directory
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.7259405Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/kaist-kecc/kaist-kecc
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.7311266Z Deleting the contents of '/home/runner/work/kaist-kecc/kaist-kecc'
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.7313906Z ##[group]Initializing the repository
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.7317350Z [command]/usr/bin/git init /home/runner/work/kaist-kecc/kaist-kecc
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.7418116Z hint: Using 'master' as the name for the initial branch. This default branch name
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.7420215Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.7422292Z hint: to use in all of your new repositories, which will suppress this warning,
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.7423873Z hint: call:
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.7424664Z hint:
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.7425717Z hint: 	git config --global init.defaultBranch <name>
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.7426948Z hint:
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.7428159Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.7429987Z hint: 'development'. The just-created branch can be renamed via this command:
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.7431605Z hint:
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.7432456Z hint: 	git branch -m <name>
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.7433972Z hint:
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.7435196Z hint: Disable this message with "git config set advice.defaultBranchName false"
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.7437581Z Initialized empty Git repository in /home/runner/work/kaist-kecc/kaist-kecc/.git/
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.7442820Z [command]/usr/bin/git remote add origin https://github.com/edidada/kaist-kecc
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.7498005Z ##[endgroup]
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.7499291Z ##[group]Disabling automatic garbage collection
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.7501276Z [command]/usr/bin/git config --local gc.auto 0
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.7532482Z ##[endgroup]
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.7533674Z ##[group]Setting up auth
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.7537867Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.7575944Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.7921126Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.7960958Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.8159470Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.8197086Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.8392772Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.8435351Z ##[endgroup]
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.8436196Z ##[group]Fetching the repository
+optimize	Run actions/checkout@v4	2026-12-06T13:35:11.8443985Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +d2bfce0869c92d4f274c15c3a6892cb58b2d580a:refs/remotes/origin/edidada/cs420-hw3-opt
+optimize	Run actions/checkout@v4	2026-12-06T13:35:12.3631670Z From https://github.com/edidada/kaist-kecc
+optimize	Run actions/checkout@v4	2026-12-06T13:35:12.3633652Z  * [new ref]         d2bfce0869c92d4f274c15c3a6892cb58b2d580a -> origin/edidada/cs420-hw3-opt
+optimize	Run actions/checkout@v4	2026-12-06T13:35:12.3636078Z ##[endgroup]
+optimize	Run actions/checkout@v4	2026-12-06T13:35:12.3636628Z ##[group]Determining the checkout info
+optimize	Run actions/checkout@v4	2026-12-06T13:35:12.3637460Z ##[endgroup]
+optimize	Run actions/checkout@v4	2026-12-06T13:35:12.3642537Z [command]/usr/bin/git sparse-checkout disable
+optimize	Run actions/checkout@v4	2026-12-06T13:35:12.3707045Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+optimize	Run actions/checkout@v4	2026-12-06T13:35:12.3746876Z ##[group]Checking out the ref
+optimize	Run actions/checkout@v4	2026-12-06T13:35:12.3747642Z [command]/usr/bin/git checkout --progress --force -B edidada/cs420-hw3-opt refs/remotes/origin/edidada/cs420-hw3-opt
+optimize	Run actions/checkout@v4	2026-12-06T13:35:12.4054864Z Switched to a new branch 'edidada/cs420-hw3-opt'
+optimize	Run actions/checkout@v4	2026-12-06T13:35:12.4059188Z branch 'edidada/cs420-hw3-opt' set up to track 'origin/edidada/cs420-hw3-opt'.
+optimize	Run actions/checkout@v4	2026-12-06T13:35:12.4067236Z ##[endgroup]
+optimize	Run actions/checkout@v4	2026-12-06T13:35:12.4116434Z [command]/usr/bin/git log -1 --format=%H
+optimize	Run actions/checkout@v4	2026-12-06T13:35:12.4148444Z d2bfce0869c92d4f274c15c3a6892cb58b2d580a
+optimize	Run dtolnay/rust-toolchain@1.85.0	﻿2026-12-06T13:35:12.4508242Z ##[group]Run dtolnay/rust-toolchain@1.85.0
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4508774Z with:
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4509043Z env:
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4509306Z   RUST_MIN_STACK: 33554432
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4509596Z ##[endgroup]
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4558466Z ##[start-action display=Parse toolchain version;id=__dtolnay_rust-toolchain.parse]
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4605527Z ##[group]Run if [[ -z $toolchain ]]; then
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4605933Z ^[[36;1mif [[ -z $toolchain ]]; then^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4606403Z ^[[36;1m  # GitHub does not enforce `required: true` inputs itself. https://github.com/actions/runner/issues/1070^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4606875Z ^[[36;1m  echo "'toolchain' is a required input" >&2^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4607182Z ^[[36;1m  exit 1^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4607515Z ^[[36;1melif [[ $toolchain =~ ^stable' '[0-9]+' '(year|month|week|day)s?' 'ago$ ]]; then^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4607901Z ^[[36;1m  if [[ Linux == macOS ]]; then^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4608357Z ^[[36;1m    echo "toolchain=1.$((($(date -v-$(sed 's/stable \([0-9]*\) \(.\).*/\1\2/' <<< $toolchain) +%s)/60/60/24-16569)/7/6))" >> $GITHUB_OUTPUT^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4608843Z ^[[36;1m  else^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4609224Z ^[[36;1m    echo "toolchain=1.$((($(date --date "${toolchain#stable }" +%s)/60/60/24-16569)/7/6))" >> $GITHUB_OUTPUT^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4609627Z ^[[36;1m  fi^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4609937Z ^[[36;1melif [[ $toolchain =~ ^stable' 'minus' '[0-9]+' 'releases?$ ]]; then^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4610389Z ^[[36;1m  echo "toolchain=1.$((($(date +%s)/60/60/24-16569)/7/6-${toolchain//[^0-9]/}))" >> $GITHUB_OUTPUT^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4610801Z ^[[36;1melif [[ $toolchain =~ ^1\.[0-9]+$ ]]; then^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4611435Z ^[[36;1m  echo "toolchain=1.$((i=${toolchain#1.}, c=($(date +%s)/60/60/24-16569)/7/6, i+9*i*(10*i<=c)+90*i*(100*i<=c)))" >> $GITHUB_OUTPUT^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4611852Z ^[[36;1melse^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4612095Z ^[[36;1m  delimiter=EOF^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4612409Z ^[[36;1m  while [[ $toolchain == *$delimiter* ]]; do delimiter+=_; done^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4612858Z ^[[36;1m  printf 'toolchain<<%s\n%s\n%s\n' "$delimiter" "$toolchain" "$delimiter" >> $GITHUB_OUTPUT^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4613231Z ^[[36;1mfi^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4653870Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4654222Z env:
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4654474Z   RUST_MIN_STACK: 33554432
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4654736Z   toolchain: 1.85.0
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4654983Z ##[endgroup]
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4749942Z ##[end-action id=__dtolnay_rust-toolchain.parse;outcome=success;conclusion=success;duration_ms=19]
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4753676Z ##[start-action display=Set $CARGO_HOME;id=__dtolnay_rust-toolchain.__run]
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4779928Z ##[group]Run echo CARGO_HOME=${CARGO_HOME:-"$HOME/.cargo"} >> $GITHUB_ENV
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4780379Z ^[[36;1mecho CARGO_HOME=${CARGO_HOME:-"$HOME/.cargo"} >> $GITHUB_ENV^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4812232Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4812578Z env:
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4812856Z   RUST_MIN_STACK: 33554432
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4813142Z ##[endgroup]
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4868384Z ##[end-action id=__dtolnay_rust-toolchain.__run;outcome=success;conclusion=success;duration_ms=11]
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4870489Z ##[start-action display=Install rustup if needed;id=__dtolnay_rust-toolchain.__run_2]
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4893915Z ##[group]Run if ! command -v rustup &>/dev/null; then
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4894304Z ^[[36;1mif ! command -v rustup &>/dev/null; then^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4894912Z ^[[36;1m  curl --proto '=https' --tlsv1.2 --retry 10 --retry-connrefused --location --silent --show-error --fail https://sh.rustup.rs | sh -s -- --default-toolchain none -y^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4895493Z ^[[36;1m  echo "$CARGO_HOME/bin" >> $GITHUB_PATH^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4895800Z ^[[36;1mfi^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4928066Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4928405Z env:
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4928662Z   RUST_MIN_STACK: 33554432
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4929108Z   CARGO_HOME: /home/runner/.cargo
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4929503Z ##[endgroup]
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4987345Z ##[end-action id=__dtolnay_rust-toolchain.__run_2;outcome=success;conclusion=success;duration_ms=11]
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4990643Z ##[start-action display=Install rustup if needed on windows;id=__dtolnay_rust-toolchain.__run_3]
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.4999502Z ##[end-action id=__dtolnay_rust-toolchain.__run_3;outcome=skipped;conclusion=skipped;duration_ms=0]
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.5013358Z ##[start-action display=rustup toolchain install 1.85.0;id=__dtolnay_rust-toolchain.__run_4]
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.5038535Z ##[group]Run set -f  # split targets and components on commas and whitespace, without glob expansion
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.5039456Z ^[[36;1mset -f  # split targets and components on commas and whitespace, without glob expansion^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.5040091Z ^[[36;1mflags=()^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.5040557Z ^[[36;1mfor t in ${targets//,/ }; do flags+=(--target "$t"); done^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.5041357Z ^[[36;1mfor c in ${components//,/ }; do flags+=(--component "$c"); done^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.5042073Z ^[[36;1mif [[ $toolchain == nightly && -n $components ]]; then flags+=(--allow-downgrade); fi^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.5042678Z ^[[36;1mlog=$(mktemp)^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.5043119Z ^[[36;1mtrap 'rm -f "$log"' EXIT^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.5043555Z ^[[36;1mfor attempt in 1 2 3 4 5; do^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.5044330Z ^[[36;1m  if rustup toolchain install "$toolchain" "${flags[@]}" --profile minimal --no-self-update --force-non-host 2>&1 | tee "$log"; then^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.5045090Z ^[[36;1m    break^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.5045481Z ^[[36;1m  else^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.5045842Z ^[[36;1m    status=$?^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.5046232Z ^[[36;1m  fi^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.5046711Z ^[[36;1m  if [[ $attempt == 5 ]] || ! grep -Fq 'checksum failed for ' "$log" \^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.5047460Z ^[[36;1m      || ! grep -Fq 'this is likely due to an ongoing update of the official release server' "$log"; then^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.5048140Z ^[[36;1m    exit "$status"^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.5048543Z ^[[36;1m  fi^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.5049082Z ^[[36;1m  echo "Retrying rustup toolchain install in 30 seconds (retry $attempt of 4)" >&2^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.5049689Z ^[[36;1m  sleep 30^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.5050058Z ^[[36;1mdone^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.5092540Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.5093086Z env:
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.5093461Z   RUST_MIN_STACK: 33554432
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.5093898Z   CARGO_HOME: /home/runner/.cargo
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.5094364Z   toolchain: 1.85.0
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.5094739Z   targets: 
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.5095103Z   components: 
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.5095486Z   RUSTUP_PERMIT_COPY_RENAME: 1
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.5095902Z ##[endgroup]
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.5579616Z info: syncing channel updates for 1.85.0-x86_64-unknown-linux-gnu
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.7833957Z info: latest update on 2025-02-20 for version 1.85.0 (4d91de4e4 2025-02-17)
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:12.7834626Z info: downloading 3 components
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.8778952Z 
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.8848179Z   1.85.0-x86_64-unknown-linux-gnu installed - rustc 1.85.0 (4d91de4e4 2025-02-17)
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.8848656Z 
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9095249Z ##[end-action id=__dtolnay_rust-toolchain.__run_4;outcome=success;conclusion=success;duration_ms=6408]
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9101491Z ##[start-action display=rustup default 1.85.0;id=__dtolnay_rust-toolchain.__run_5]
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9115744Z ##[group]Run rustup default "$toolchain" --force-non-host
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9116015Z ^[[36;1mrustup default "$toolchain" --force-non-host^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9152088Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9152295Z env:
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9152417Z   RUST_MIN_STACK: 33554432
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9152570Z   CARGO_HOME: /home/runner/.cargo
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9152721Z   toolchain: 1.85.0
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9152843Z ##[endgroup]
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9243263Z info: using existing install for 1.85.0-x86_64-unknown-linux-gnu
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9249207Z info: default toolchain set to 1.85.0-x86_64-unknown-linux-gnu
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9249456Z 
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9314107Z   1.85.0-x86_64-unknown-linux-gnu unchanged - rustc 1.85.0 (4d91de4e4 2025-02-17)
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9315019Z info: note that the toolchain '1.85.0-x86_64-unknown-linux-gnu' is currently in use (overridden by '/home/runner/work/kaist-kecc/kaist-kecc/rust-toolchain.toml')
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9315528Z 
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9330098Z ##[end-action id=__dtolnay_rust-toolchain.__run_5;outcome=success;conclusion=success;duration_ms=22]
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9333403Z ##[start-action display=Create cachekey;id=__dtolnay_rust-toolchain.rustc-version]
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9346462Z ##[group]Run DATE=$(rustc +"$toolchain" --version --verbose | sed -ne 's/^commit-date: \(20[0-9][0-9]\)-\([01][0-9]\)-\([0-3][0-9]\)$/\1\2\3/p')
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9346988Z ^[[36;1mDATE=$(rustc +"$toolchain" --version --verbose | sed -ne 's/^commit-date: \(20[0-9][0-9]\)-\([01][0-9]\)-\([0-3][0-9]\)$/\1\2\3/p')^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9347408Z ^[[36;1mHASH=$(rustc +"$toolchain" --version --verbose | sed -ne 's/^commit-hash: //p')^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9347697Z ^[[36;1mecho "cachekey=$(echo $DATE$HASH | head -c12)" >> $GITHUB_OUTPUT^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9382922Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9383117Z env:
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9383251Z   RUST_MIN_STACK: 33554432
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9383392Z   CARGO_HOME: /home/runner/.cargo
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9383561Z   toolchain: 1.85.0
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9383701Z ##[endgroup]
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9679908Z ##[end-action id=__dtolnay_rust-toolchain.rustc-version;outcome=success;conclusion=success;duration_ms=34]
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9682212Z ##[start-action display=Disable incremental compilation;id=__dtolnay_rust-toolchain.__run_6]
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9697339Z ##[group]Run if [ -z "${CARGO_INCREMENTAL+set}" ]; then
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9697654Z ^[[36;1mif [ -z "${CARGO_INCREMENTAL+set}" ]; then^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9697884Z ^[[36;1m  echo CARGO_INCREMENTAL=0 >> $GITHUB_ENV^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9698055Z ^[[36;1mfi^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9734460Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9734665Z env:
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9734791Z   RUST_MIN_STACK: 33554432
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9734939Z   CARGO_HOME: /home/runner/.cargo
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9735090Z ##[endgroup]
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9815141Z ##[end-action id=__dtolnay_rust-toolchain.__run_6;outcome=success;conclusion=success;duration_ms=13]
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9816863Z ##[start-action display=Enable colors in Cargo output;id=__dtolnay_rust-toolchain.__run_7]
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9830253Z ##[group]Run if [ -z "${CARGO_TERM_COLOR+set}" ]; then
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9830492Z ^[[36;1mif [ -z "${CARGO_TERM_COLOR+set}" ]; then^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9830687Z ^[[36;1m  echo CARGO_TERM_COLOR=always >> $GITHUB_ENV^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9830858Z ^[[36;1mfi^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9865769Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9866001Z env:
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9866120Z   RUST_MIN_STACK: 33554432
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9866265Z   CARGO_HOME: /home/runner/.cargo
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9866412Z   CARGO_INCREMENTAL: 0
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9866542Z ##[endgroup]
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9924998Z ##[end-action id=__dtolnay_rust-toolchain.__run_7;outcome=success;conclusion=success;duration_ms=10]
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9928213Z ##[start-action display=Enable Cargo sparse registry;id=__dtolnay_rust-toolchain.__run_8]
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9943120Z ##[group]Run # implemented in 1.66, stabilized in 1.68, made default in 1.70
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9943457Z ^[[36;1m# implemented in 1.66, stabilized in 1.68, made default in 1.70^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9943873Z ^[[36;1mif [ -z "${CARGO_REGISTRIES_CRATES_IO_PROTOCOL+set}" -o -f "/home/runner/work/_temp"/.implicit_cargo_registries_crates_io_protocol ]; then^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9944311Z ^[[36;1m  if rustc +"$toolchain" --version --verbose | grep -q '^release: 1\.6[89]\.'; then^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9944939Z ^[[36;1m    touch "/home/runner/work/_temp"/.implicit_cargo_registries_crates_io_protocol || true^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9945253Z ^[[36;1m    echo CARGO_REGISTRIES_CRATES_IO_PROTOCOL=sparse >> $GITHUB_ENV^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9945564Z ^[[36;1m  elif rustc +"$toolchain" --version --verbose | grep -q '^release: 1\.6[67]\.'; then^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9945900Z ^[[36;1m    touch "/home/runner/work/_temp"/.implicit_cargo_registries_crates_io_protocol || true^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9946199Z ^[[36;1m    echo CARGO_REGISTRIES_CRATES_IO_PROTOCOL=git >> $GITHUB_ENV^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9946404Z ^[[36;1m  fi^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9946525Z ^[[36;1mfi^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9981435Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9981636Z env:
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9981758Z   RUST_MIN_STACK: 33554432
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9981908Z   CARGO_HOME: /home/runner/.cargo
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9982060Z   CARGO_INCREMENTAL: 0
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9982194Z   CARGO_TERM_COLOR: always
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9982364Z   toolchain: 1.85.0
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:18.9982490Z ##[endgroup]
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:19.0261201Z ##[end-action id=__dtolnay_rust-toolchain.__run_8;outcome=success;conclusion=success;duration_ms=33]
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:19.0264884Z ##[start-action display=Work around spurious network errors in curl 8.0;id=__dtolnay_rust-toolchain.__run_9]
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:19.0279260Z ##[group]Run # https://rust-lang.zulipchat.com/#narrow/stream/246057-t-cargo/topic/timeout.20investigation
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:19.0279731Z ^[[36;1m# https://rust-lang.zulipchat.com/#narrow/stream/246057-t-cargo/topic/timeout.20investigation^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:19.0280106Z ^[[36;1mif rustc +"$toolchain" --version --verbose | grep -q '^release: 1\.7[01]\.'; then^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:19.0280391Z ^[[36;1m  echo CARGO_HTTP_MULTIPLEXING=false >> $GITHUB_ENV^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:19.0280579Z ^[[36;1mfi^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:19.0317538Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:19.0317748Z env:
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:19.0317906Z   RUST_MIN_STACK: 33554432
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:19.0318054Z   CARGO_HOME: /home/runner/.cargo
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:19.0318211Z   CARGO_INCREMENTAL: 0
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:19.0318352Z   CARGO_TERM_COLOR: always
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:19.0318486Z   toolchain: 1.85.0
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:19.0318611Z ##[endgroup]
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:19.0490876Z ##[end-action id=__dtolnay_rust-toolchain.__run_9;outcome=success;conclusion=success;duration_ms=22]
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:19.0495562Z ##[start-action display=rustc +1.85.0 --version --verbose;id=__dtolnay_rust-toolchain.__run_10]
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:19.0509275Z ##[group]Run rustc +"$toolchain" --version --verbose
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:19.0509530Z ^[[36;1mrustc +"$toolchain" --version --verbose^[[0m
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:19.0545960Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:19.0546164Z env:
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:19.0546290Z   RUST_MIN_STACK: 33554432
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:19.0546441Z   CARGO_HOME: /home/runner/.cargo
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:19.0546599Z   CARGO_INCREMENTAL: 0
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:19.0546769Z   CARGO_TERM_COLOR: always
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:19.0546907Z   toolchain: 1.85.0
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:19.0547033Z ##[endgroup]
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:19.0703818Z rustc 1.85.0 (4d91de4e4 2025-02-17)
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:19.0704329Z binary: rustc
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:19.0704495Z commit-hash: 4d91de4e48198da2e33413efdcd9cd2cc0c46688
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:19.0704699Z commit-date: 2025-02-17
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:19.0704847Z host: x86_64-unknown-linux-gnu
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:19.0704997Z release: 1.85.0
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:19.0705189Z LLVM version: 19.1.7
+optimize	Run dtolnay/rust-toolchain@1.85.0	2026-12-06T13:35:19.0719692Z ##[end-action id=__dtolnay_rust-toolchain.__run_10;outcome=success;conclusion=success;duration_ms=22]
+optimize	Run mkdir -p results	﻿2026-12-06T13:35:19.0761471Z ##[group]Run mkdir -p results
+optimize	Run mkdir -p results	2026-12-06T13:35:19.0761715Z ^[[36;1mmkdir -p results^[[0m
+optimize	Run mkdir -p results	2026-12-06T13:35:19.0761961Z ^[[36;1mcargo test --locked --test cfg_initial -- --nocapture 2>&1 | tee results/cfg-initial.log^[[0m
+optimize	Run mkdir -p results	2026-12-06T13:35:19.0799178Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+optimize	Run mkdir -p results	2026-12-06T13:35:19.0799388Z env:
+optimize	Run mkdir -p results	2026-12-06T13:35:19.0799672Z   RUST_MIN_STACK: 33554432
+optimize	Run mkdir -p results	2026-12-06T13:35:19.0799822Z   CARGO_HOME: /home/runner/.cargo
+optimize	Run mkdir -p results	2026-12-06T13:35:19.0799983Z   CARGO_INCREMENTAL: 0
+optimize	Run mkdir -p results	2026-12-06T13:35:19.0800119Z   CARGO_TERM_COLOR: always
+optimize	Run mkdir -p results	2026-12-06T13:35:19.0800255Z ##[endgroup]
+optimize	Run mkdir -p results	2026-12-06T13:35:19.1298069Z info: syncing channel updates for 1.85.0-x86_64-unknown-linux-gnu
+optimize	Run mkdir -p results	2026-12-06T13:35:19.3095591Z info: latest update on 2025-02-20 for version 1.85.0 (4d91de4e4 2025-02-17)
+optimize	Run mkdir -p results	2026-12-06T13:35:19.3194992Z info: downloading 3 components
+optimize	Run mkdir -p results	2026-12-06T13:35:20.5266559Z ^[[1m^[[32m    Updating^[[0m crates.io index
+optimize	Run mkdir -p results	2026-12-06T13:35:20.8615810Z ^[[1m^[[32m Downloading^[[0m crates ...
+optimize	Run mkdir -p results	2026-12-06T13:35:21.0509427Z ^[[1m^[[32m  Downloaded^[[0m cfg-if v1.0.0
+optimize	Run mkdir -p results	2026-12-06T13:35:21.0522668Z ^[[1m^[[32m  Downloaded^[[0m errno v0.3.10
+optimize	Run mkdir -p results	2026-12-06T13:35:21.0595165Z ^[[1m^[[32m  Downloaded^[[0m either v1.13.0
+optimize	Run mkdir -p results	2026-12-06T13:35:21.0608993Z ^[[1m^[[32m  Downloaded^[[0m byteorder v1.5.0
+optimize	Run mkdir -p results	2026-12-06T13:35:21.0625033Z ^[[1m^[[32m  Downloaded^[[0m fastrand v2.3.0
+optimize	Run mkdir -p results	2026-12-06T13:35:21.0636776Z ^[[1m^[[32m  Downloaded^[[0m autocfg v1.4.0
+optimize	Run mkdir -p results	2026-12-06T13:35:21.0686191Z ^[[1m^[[32m  Downloaded^[[0m bitflags v2.8.0
+optimize	Run mkdir -p results	2026-12-06T13:35:21.0725432Z ^[[1m^[[32m  Downloaded^[[0m hexf-parse v0.2.1
+optimize	Run mkdir -p results	2026-12-06T13:35:21.0759243Z ^[[1m^[[32m  Downloaded^[[0m rand_chacha v0.9.0
+optimize	Run mkdir -p results	2026-12-06T13:35:21.0771363Z ^[[1m^[[32m  Downloaded^[[0m wait-timeout v0.2.1
+optimize	Run mkdir -p results	2026-12-06T13:35:21.0791909Z ^[[1m^[[32m  Downloaded^[[0m peg-runtime v0.8.3
+optimize	Run mkdir -p results	2026-12-06T13:35:21.0803169Z ^[[1m^[[32m  Downloaded^[[0m ordered-float v5.0.0
+optimize	Run mkdir -p results	2026-12-06T13:35:21.0818677Z ^[[1m^[[32m  Downloaded^[[0m rand_core v0.9.1
+optimize	Run mkdir -p results	2026-12-06T13:35:21.0855214Z ^[[1m^[[32m  Downloaded^[[0m peg v0.8.4
+optimize	Run mkdir -p results	2026-12-06T13:35:21.0896626Z ^[[1m^[[32m  Downloaded^[[0m unicode-ident v1.0.16
+optimize	Run mkdir -p results	2026-12-06T13:35:21.0923762Z ^[[1m^[[32m  Downloaded^[[0m zerocopy-derive v0.7.35
+optimize	Run mkdir -p results	2026-12-06T13:35:21.0968845Z ^[[1m^[[32m  Downloaded^[[0m tempfile v3.17.1
+optimize	Run mkdir -p results	2026-12-06T13:35:21.0994729Z ^[[1m^[[32m  Downloaded^[[0m rand v0.9.0
+optimize	Run mkdir -p results	2026-12-06T13:35:21.1031331Z ^[[1m^[[32m  Downloaded^[[0m proc-macro2 v1.0.93
+optimize	Run mkdir -p results	2026-12-06T13:35:21.1057143Z ^[[1m^[[32m  Downloaded^[[0m lang-c v0.15.1
+optimize	Run mkdir -p results	2026-12-06T13:35:21.1088709Z ^[[1m^[[32m  Downloaded^[[0m zerocopy v0.7.35
+optimize	Run mkdir -p results	2026-12-06T13:35:21.1244621Z ^[[1m^[[32m  Downloaded^[[0m itertools v0.14.0
+optimize	Run mkdir -p results	2026-12-06T13:35:21.1309231Z ^[[1m^[[32m  Downloaded^[[0m peg-macros v0.8.4
+optimize	Run mkdir -p results	2026-12-06T13:35:21.1323549Z ^[[1m^[[32m  Downloaded^[[0m once_cell v1.20.3
+optimize	Run mkdir -p results	2026-12-06T13:35:21.1347054Z ^[[1m^[[32m  Downloaded^[[0m num-traits v0.2.19
+optimize	Run mkdir -p results	2026-12-06T13:35:21.1370673Z ^[[1m^[[32m  Downloaded^[[0m getrandom v0.3.1
+optimize	Run mkdir -p results	2026-12-06T13:35:21.1399842Z ^[[1m^[[32m  Downloaded^[[0m zerocopy v0.8.18
+optimize	Run mkdir -p results	2026-12-06T13:35:21.1642852Z ^[[1m^[[32m  Downloaded^[[0m thiserror-impl v2.0.11
+optimize	Run mkdir -p results	2026-12-06T13:35:21.1656430Z ^[[1m^[[32m  Downloaded^[[0m syn v2.0.98
+optimize	Run mkdir -p results	2026-12-06T13:35:21.1756138Z ^[[1m^[[32m  Downloaded^[[0m thiserror v2.0.11
+optimize	Run mkdir -p results	2026-12-06T13:35:21.1807869Z ^[[1m^[[32m  Downloaded^[[0m quote v1.0.38
+optimize	Run mkdir -p results	2026-12-06T13:35:21.1830430Z ^[[1m^[[32m  Downloaded^[[0m ppv-lite86 v0.2.20
+optimize	Run mkdir -p results	2026-12-06T13:35:21.1843388Z ^[[1m^[[32m  Downloaded^[[0m rustix v0.38.44
+optimize	Run mkdir -p results	2026-12-06T13:35:21.2071303Z ^[[1m^[[32m  Downloaded^[[0m libc v0.2.169
+optimize	Run mkdir -p results	2026-12-06T13:35:21.2329848Z ^[[1m^[[32m  Downloaded^[[0m linux-raw-sys v0.4.15
+optimize	Run mkdir -p results	2026-12-06T13:35:21.2996738Z ^[[1m^[[32m   Compiling^[[0m proc-macro2 v1.0.93
+optimize	Run mkdir -p results	2026-12-06T13:35:21.2997259Z ^[[1m^[[32m   Compiling^[[0m unicode-ident v1.0.16
+optimize	Run mkdir -p results	2026-12-06T13:35:21.2998369Z ^[[1m^[[32m   Compiling^[[0m libc v0.2.169
+optimize	Run mkdir -p results	2026-12-06T13:35:21.2998679Z ^[[1m^[[32m   Compiling^[[0m getrandom v0.3.1
+optimize	Run mkdir -p results	2026-12-06T13:35:21.3430041Z ^[[1m^[[32m   Compiling^[[0m cfg-if v1.0.0
+optimize	Run mkdir -p results	2026-12-06T13:35:21.3669249Z ^[[1m^[[32m   Compiling^[[0m zerocopy v0.8.18
+optimize	Run mkdir -p results	2026-12-06T13:35:21.4936573Z ^[[1m^[[32m   Compiling^[[0m autocfg v1.4.0
+optimize	Run mkdir -p results	2026-12-06T13:35:21.6679318Z ^[[1m^[[32m   Compiling^[[0m byteorder v1.5.0
+optimize	Run mkdir -p results	2026-12-06T13:35:21.7602682Z ^[[1m^[[32m   Compiling^[[0m num-traits v0.2.19
+optimize	Run mkdir -p results	2026-12-06T13:35:21.9082512Z ^[[1m^[[32m   Compiling^[[0m quote v1.0.38
+optimize	Run mkdir -p results	2026-12-06T13:35:22.0054061Z ^[[1m^[[32m   Compiling^[[0m rustix v0.38.44
+optimize	Run mkdir -p results	2026-12-06T13:35:22.0711140Z ^[[1m^[[32m   Compiling^[[0m syn v2.0.98
+optimize	Run mkdir -p results	2026-12-06T13:35:22.2722856Z ^[[1m^[[32m   Compiling^[[0m thiserror v2.0.11
+optimize	Run mkdir -p results	2026-12-06T13:35:22.2792222Z ^[[1m^[[32m   Compiling^[[0m bitflags v2.8.0
+optimize	Run mkdir -p results	2026-12-06T13:35:22.4050254Z ^[[1m^[[32m   Compiling^[[0m peg-runtime v0.8.3
+optimize	Run mkdir -p results	2026-12-06T13:35:22.4812455Z ^[[1m^[[32m   Compiling^[[0m linux-raw-sys v0.4.15
+optimize	Run mkdir -p results	2026-12-06T13:35:22.5698152Z ^[[1m^[[32m   Compiling^[[0m peg-macros v0.8.4
+optimize	Run mkdir -p results	2026-12-06T13:35:22.9173164Z ^[[1m^[[32m   Compiling^[[0m rand_core v0.9.1
+optimize	Run mkdir -p results	2026-12-06T13:35:23.6370714Z ^[[1m^[[32m   Compiling^[[0m fastrand v2.3.0
+optimize	Run mkdir -p results	2026-12-06T13:35:23.8190040Z ^[[1m^[[32m   Compiling^[[0m once_cell v1.20.3
+optimize	Run mkdir -p results	2026-12-06T13:35:23.9393540Z ^[[1m^[[32m   Compiling^[[0m either v1.13.0
+optimize	Run mkdir -p results	2026-12-06T13:35:23.9704714Z ^[[1m^[[32m   Compiling^[[0m zerocopy-derive v0.7.35
+optimize	Run mkdir -p results	2026-12-06T13:35:24.0228516Z ^[[1m^[[32m   Compiling^[[0m thiserror-impl v2.0.11
+optimize	Run mkdir -p results	2026-12-06T13:35:24.0613409Z ^[[1m^[[32m   Compiling^[[0m itertools v0.14.0
+optimize	Run mkdir -p results	2026-12-06T13:35:24.4902246Z ^[[1m^[[32m   Compiling^[[0m tempfile v3.17.1
+optimize	Run mkdir -p results	2026-12-06T13:35:24.7620252Z ^[[1m^[[32m   Compiling^[[0m zerocopy v0.7.35
+optimize	Run mkdir -p results	2026-12-06T13:35:24.8058806Z ^[[1m^[[32m   Compiling^[[0m peg v0.8.4
+optimize	Run mkdir -p results	2026-12-06T13:35:24.8343938Z ^[[1m^[[32m   Compiling^[[0m ordered-float v5.0.0
+optimize	Run mkdir -p results	2026-12-06T13:35:25.0832351Z ^[[1m^[[32m   Compiling^[[0m wait-timeout v0.2.1
+optimize	Run mkdir -p results	2026-12-06T13:35:25.1869167Z ^[[1m^[[32m   Compiling^[[0m lang-c v0.15.1
+optimize	Run mkdir -p results	2026-12-06T13:35:25.1909257Z ^[[1m^[[32m   Compiling^[[0m ppv-lite86 v0.2.20
+optimize	Run mkdir -p results	2026-12-06T13:35:25.2242461Z ^[[1m^[[32m   Compiling^[[0m hexf-parse v0.2.1
+optimize	Run mkdir -p results	2026-12-06T13:35:25.3897406Z ^[[1m^[[32m   Compiling^[[0m rand_chacha v0.9.0
+optimize	Run mkdir -p results	2026-12-06T13:35:25.4831388Z ^[[1m^[[32m   Compiling^[[0m rand v0.9.0
+optimize	Run mkdir -p results	2026-12-06T13:35:26.0296214Z ^[[1m^[[32m   Compiling^[[0m kecc v0.1.0 (/home/runner/work/kaist-kecc/kaist-kecc)
+optimize	Run mkdir -p results	2026-12-06T13:35:28.7156588Z ^[[1m^[[32m    Finished^[[0m `test` profile [unoptimized + debuginfo] target(s) in 8.21s
+optimize	Run mkdir -p results	2026-12-06T13:35:28.7311281Z ^[[1m^[[32m     Running^[[0m tests/cfg_initial.rs (target/debug/deps/cfg_initial-fbe3ec002b40aa55)
+optimize	Run mkdir -p results	2026-12-06T13:35:28.7325619Z 
+optimize	Run mkdir -p results	2026-12-06T13:35:28.7325841Z running 4 tests
+optimize	Run mkdir -p results	2026-12-06T13:35:28.7331127Z test original_reachability_fixtures ... ok
+optimize	Run mkdir -p results	2026-12-06T13:35:28.7331475Z test original_merge_fixture ... ok
+optimize	Run mkdir -p results	2026-12-06T13:35:28.7331989Z test original_empty_fixture ... ok
+optimize	Run mkdir -p results	2026-12-06T13:35:28.7332227Z test original_constant_branch_fixtures ... ok
+optimize	Run mkdir -p results	2026-12-06T13:35:28.7332409Z 
+optimize	Run mkdir -p results	2026-12-06T13:35:28.7332625Z test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+optimize	Run mkdir -p results	2026-12-06T13:35:28.7332921Z 
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	﻿2026-12-06T13:35:28.8012892Z ##[group]Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:28.8013468Z ^[[36;1mcargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log^[[0m
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:28.8050063Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:28.8050266Z env:
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:28.8050388Z   RUST_MIN_STACK: 33554432
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:28.8050530Z   CARGO_HOME: /home/runner/.cargo
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:28.8050680Z   CARGO_INCREMENTAL: 0
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:28.8050827Z   CARGO_TERM_COLOR: always
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:28.8050959Z ##[endgroup]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:28.9757594Z ^[[1m^[[32m   Compiling^[[0m kecc v0.1.0 (/home/runner/work/kaist-kecc/kaist-kecc)
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.4956312Z ^[[1m^[[32m    Finished^[[0m `test` profile [unoptimized + debuginfo] target(s) in 0.54s
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.4982781Z ^[[1m^[[32m     Running^[[0m tests/test_examples.rs (target/debug/deps/test_examples-6a2d393c5e03ff99)
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.4994469Z 
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.4994556Z running 1 test
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.5003392Z [testing "examples/ir0/struct2.ir" to "examples/ir1/struct2.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.5008134Z [testing "examples/ir0/simple.ir" to "examples/ir1/simple.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.5009147Z [testing "examples/ir0/return_void.ir" to "examples/ir1/return_void.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.5009882Z [testing "examples/ir0/unary.ir" to "examples/ir1/unary.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.5011621Z [testing "examples/ir0/fib4.ir" to "examples/ir1/fib4.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.5014840Z [testing "examples/ir0/typecast.ir" to "examples/ir1/typecast.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.5016044Z [testing "examples/ir0/test.ir" to "examples/ir1/test.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.5018968Z [testing "examples/ir0/fib3.ir" to "examples/ir1/fib3.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.5023143Z [testing "examples/ir0/gcd.ir" to "examples/ir1/gcd.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.5028701Z [testing "examples/ir0/cond.ir" to "examples/ir1/cond.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.5030658Z [testing "examples/ir0/fib2.ir" to "examples/ir1/fib2.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.5033423Z [testing "examples/ir0/array4.ir" to "examples/ir1/array4.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.5036618Z [testing "examples/ir0/simple_cond.ir" to "examples/ir1/simple_cond.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.5039968Z [testing "examples/ir0/sizeof2.ir" to "examples/ir1/sizeof2.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.5042937Z [testing "examples/ir0/cmp.ir" to "examples/ir1/cmp.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.5047303Z [testing "examples/ir0/shift.ir" to "examples/ir1/shift.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.5050085Z [testing "examples/ir0/foo4.ir" to "examples/ir1/foo4.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.5053580Z [testing "examples/ir0/array2.ir" to "examples/ir1/array2.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.5060257Z [testing "examples/ir0/minus_constant.ir" to "examples/ir1/minus_constant.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.5062641Z [testing "examples/ir0/typedef.ir" to "examples/ir1/typedef.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.5064065Z [testing "examples/ir0/for_continue_break.ir" to "examples/ir1/for_continue_break.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.5067853Z [testing "examples/ir0/struct4.ir" to "examples/ir1/struct4.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.5070025Z [testing "examples/ir0/foo3.ir" to "examples/ir1/foo3.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.5072441Z [testing "examples/ir0/side_effect.ir" to "examples/ir1/side_effect.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.5074120Z [testing "examples/ir0/lost_copy.ir" to "examples/ir1/lost_copy.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.5076091Z [testing "examples/ir0/switch-in-loop.ir" to "examples/ir1/switch-in-loop.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.5078574Z [testing "examples/ir0/logical_op.ir" to "examples/ir1/logical_op.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.5083889Z [testing "examples/ir0/bitwise.ir" to "examples/ir1/bitwise.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.5092189Z [testing "examples/ir0/simple_for.ir" to "examples/ir1/simple_for.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.5094770Z [testing "examples/ir0/while_continue_break.ir" to "examples/ir1/while_continue_break.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.5099439Z [testing "examples/ir0/negate.ir" to "examples/ir1/negate.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.5102112Z [testing "examples/ir0/float.ir" to "examples/ir1/float.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.5113778Z [testing "examples/ir0/sizeof3.ir" to "examples/ir1/sizeof3.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.5114773Z [testing "examples/ir0/struct3.ir" to "examples/ir1/struct3.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.5123281Z [testing "examples/ir0/fibonacci.ir" to "examples/ir1/fibonacci.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.5123857Z [testing "examples/ir0/temp.ir" to "examples/ir1/temp.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.5125025Z [testing "examples/ir0/alignof.ir" to "examples/ir1/alignof.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.5125858Z [testing "examples/ir0/struct.ir" to "examples/ir1/struct.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.5133497Z [testing "examples/ir0/bar.ir" to "examples/ir1/bar.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.5136216Z [testing "examples/ir0/foo.ir" to "examples/ir1/foo.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.5138267Z [testing "examples/ir0/float2.ir" to "examples/ir1/float2.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.6062355Z [testing "examples/ir0/foo2.ir" to "examples/ir1/foo2.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.6064535Z [testing "examples/ir0/integer_literal.ir" to "examples/ir1/integer_literal.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.6065595Z [testing "examples/ir0/array.ir" to "examples/ir1/array.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.6070854Z [testing "examples/ir0/temp2.ir" to "examples/ir1/temp2.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.6077657Z [testing "examples/ir0/comma.ir" to "examples/ir1/comma.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.6078973Z [testing "examples/ir0/complement.ir" to "examples/ir1/complement.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.6079947Z [testing "examples/ir0/integer_literal2.ir" to "examples/ir1/integer_literal2.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.6080739Z [testing "examples/ir0/swap.ir" to "examples/ir1/swap.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.6082999Z [testing "examples/ir0/sizeof.ir" to "examples/ir1/sizeof.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.6083895Z [testing "examples/ir0/array5.ir" to "examples/ir1/array5.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.6090519Z [testing "examples/ir0/array3.ir" to "examples/ir1/array3.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.6094443Z [testing "examples/ir0/simple_if.ir" to "examples/ir1/simple_if.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.6096879Z [testing "examples/ir0/fib5.ir" to "examples/ir1/fib5.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.6100712Z [testing "examples/ir0/hello_main.ir" to "examples/ir1/hello_main.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.6101352Z [testing "examples/ir0/switch.ir" to "examples/ir1/switch.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.6103984Z [testing "examples/ir0/pointer.ir" to "examples/ir1/pointer.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.6106505Z [testing "examples/ir0/sizeof4.ir" to "examples/ir1/sizeof4.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.6107700Z [testing "examples/ir0/complete_cond.ir" to "examples/ir1/complete_cond.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.7583154Z [testing "examples/ir0/cond_and_loop.ir" to "examples/ir1/cond_and_loop.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.7624422Z test test_examples_simplify_cfg ... ok
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.7624882Z 
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.7625127Z test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 11 filtered out; finished in 0.26s
+optimize	Run cargo test --locked --test test_examples test_examples_simplify_cfg -- --exact --nocapture 2>&1 | tee results/cfg-full.log	2026-12-06T13:35:29.7625479Z 
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	﻿2026-12-06T13:35:29.7721912Z ##[group]Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.7722428Z ^[[36;1mcargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log^[[0m
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.7758708Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.7758897Z env:
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.7759015Z   RUST_MIN_STACK: 33554432
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.7759156Z   CARGO_HOME: /home/runner/.cargo
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.7759300Z   CARGO_INCREMENTAL: 0
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.7759434Z   CARGO_TERM_COLOR: always
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.7759567Z ##[endgroup]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.8241377Z ^[[1m^[[32m    Finished^[[0m `test` profile [unoptimized + debuginfo] target(s) in 0.02s
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.8255899Z ^[[1m^[[32m     Running^[[0m tests/test_examples.rs (target/debug/deps/test_examples-6a2d393c5e03ff99)
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.8267600Z 
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.8267679Z running 1 test
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.8274950Z [testing "examples/ir2/struct2.ir" to "examples/ir3/struct2.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.8281409Z [testing "examples/ir2/simple.ir" to "examples/ir3/simple.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.8282403Z [testing "examples/ir2/return_void.ir" to "examples/ir3/return_void.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.8283110Z [testing "examples/ir2/unary.ir" to "examples/ir3/unary.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.8284262Z [testing "examples/ir2/fib4.ir" to "examples/ir3/fib4.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.8287502Z [testing "examples/ir2/typecast.ir" to "examples/ir3/typecast.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.8288617Z [testing "examples/ir2/test.ir" to "examples/ir3/test.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.8291807Z [testing "examples/ir2/fib3.ir" to "examples/ir3/fib3.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.8294861Z [testing "examples/ir2/gcd.ir" to "examples/ir3/gcd.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.8299965Z [testing "examples/ir2/cond.ir" to "examples/ir3/cond.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.8302067Z [testing "examples/ir2/fib2.ir" to "examples/ir3/fib2.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.8304684Z [testing "examples/ir2/array4.ir" to "examples/ir3/array4.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.8308090Z [testing "examples/ir2/simple_cond.ir" to "examples/ir3/simple_cond.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.8311124Z [testing "examples/ir2/sizeof2.ir" to "examples/ir3/sizeof2.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.8313637Z [testing "examples/ir2/cmp.ir" to "examples/ir3/cmp.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.8317570Z [testing "examples/ir2/shift.ir" to "examples/ir3/shift.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.8320251Z [testing "examples/ir2/foo4.ir" to "examples/ir3/foo4.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.8323571Z [testing "examples/ir2/array2.ir" to "examples/ir3/array2.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.8329256Z [testing "examples/ir2/minus_constant.ir" to "examples/ir3/minus_constant.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.8331994Z [testing "examples/ir2/typedef.ir" to "examples/ir3/typedef.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.8333081Z [testing "examples/ir2/for_continue_break.ir" to "examples/ir3/for_continue_break.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.8335936Z [testing "examples/ir2/struct4.ir" to "examples/ir3/struct4.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.8338298Z [testing "examples/ir2/foo3.ir" to "examples/ir3/foo3.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.8340304Z [testing "examples/ir2/side_effect.ir" to "examples/ir3/side_effect.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.8342223Z [testing "examples/ir2/lost_copy.ir" to "examples/ir3/lost_copy.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.8343809Z [testing "examples/ir2/switch-in-loop.ir" to "examples/ir3/switch-in-loop.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.8345885Z [testing "examples/ir2/logical_op.ir" to "examples/ir3/logical_op.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.8350065Z [testing "examples/ir2/bitwise.ir" to "examples/ir3/bitwise.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.8358020Z [testing "examples/ir2/simple_for.ir" to "examples/ir3/simple_for.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.8360130Z [testing "examples/ir2/while_continue_break.ir" to "examples/ir3/while_continue_break.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.8363685Z [testing "examples/ir2/negate.ir" to "examples/ir3/negate.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.8365417Z [testing "examples/ir2/float.ir" to "examples/ir3/float.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.8374409Z [testing "examples/ir2/sizeof3.ir" to "examples/ir3/sizeof3.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.8375005Z [testing "examples/ir2/struct3.ir" to "examples/ir3/struct3.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.8381781Z [testing "examples/ir2/fibonacci.ir" to "examples/ir3/fibonacci.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.8384435Z [testing "examples/ir2/temp.ir" to "examples/ir3/temp.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.8385916Z [testing "examples/ir2/alignof.ir" to "examples/ir3/alignof.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.8386738Z [testing "examples/ir2/struct.ir" to "examples/ir3/struct.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.8393695Z [testing "examples/ir2/bar.ir" to "examples/ir3/bar.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.8396337Z [testing "examples/ir2/foo.ir" to "examples/ir3/foo.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.8398481Z [testing "examples/ir2/float2.ir" to "examples/ir3/float2.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.9259378Z [testing "examples/ir2/foo2.ir" to "examples/ir3/foo2.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.9261160Z [testing "examples/ir2/integer_literal.ir" to "examples/ir3/integer_literal.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.9262970Z [testing "examples/ir2/array.ir" to "examples/ir3/array.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.9267195Z [testing "examples/ir2/temp2.ir" to "examples/ir3/temp2.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.9273547Z [testing "examples/ir2/comma.ir" to "examples/ir3/comma.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.9274619Z [testing "examples/ir2/complement.ir" to "examples/ir3/complement.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.9275543Z [testing "examples/ir2/integer_literal2.ir" to "examples/ir3/integer_literal2.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.9276271Z [testing "examples/ir2/swap.ir" to "examples/ir3/swap.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.9278076Z [testing "examples/ir2/sizeof.ir" to "examples/ir3/sizeof.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.9278915Z [testing "examples/ir2/array5.ir" to "examples/ir3/array5.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.9284603Z [testing "examples/ir2/array3.ir" to "examples/ir3/array3.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.9288513Z [testing "examples/ir2/simple_if.ir" to "examples/ir3/simple_if.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.9291099Z [testing "examples/ir2/fib5.ir" to "examples/ir3/fib5.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.9294164Z [testing "examples/ir2/hello_main.ir" to "examples/ir3/hello_main.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.9294594Z [testing "examples/ir2/switch.ir" to "examples/ir3/switch.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.9296927Z [testing "examples/ir2/pointer.ir" to "examples/ir3/pointer.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.9299448Z [testing "examples/ir2/sizeof4.ir" to "examples/ir3/sizeof4.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:29.9300222Z [testing "examples/ir2/complete_cond.ir" to "examples/ir3/complete_cond.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:30.0512542Z [testing "examples/ir2/cond_and_loop.ir" to "examples/ir3/cond_and_loop.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:30.0542433Z test test_examples_deadcode ... ok
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:30.0542658Z 
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:30.0542877Z test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 11 filtered out; finished in 0.23s
+optimize	Run cargo test --locked --test test_examples test_examples_deadcode -- --exact --nocapture 2>&1 | tee results/deadcode.log	2026-12-06T13:35:30.0543434Z 
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	﻿2026-12-06T13:35:30.0593074Z ##[group]Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.0593572Z ^[[36;1mcargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log^[[0m
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.0629768Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.0629958Z env:
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.0630095Z   RUST_MIN_STACK: 33554432
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.0630238Z   CARGO_HOME: /home/runner/.cargo
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.0630383Z   CARGO_INCREMENTAL: 0
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.0630512Z   CARGO_TERM_COLOR: always
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.0630641Z ##[endgroup]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.1118884Z ^[[1m^[[32m    Finished^[[0m `test` profile [unoptimized + debuginfo] target(s) in 0.02s
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.1135254Z ^[[1m^[[32m     Running^[[0m tests/test_examples.rs (target/debug/deps/test_examples-6a2d393c5e03ff99)
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.1147243Z 
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.1147336Z running 1 test
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.1163016Z [testing "examples/ir1/struct2.ir" to "examples/ir2/struct2.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.1168323Z [testing "examples/ir1/simple.ir" to "examples/ir2/simple.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.1169420Z [testing "examples/ir1/return_void.ir" to "examples/ir2/return_void.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.1170115Z [testing "examples/ir1/unary.ir" to "examples/ir2/unary.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.1171729Z [testing "examples/ir1/fib4.ir" to "examples/ir2/fib4.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.1176243Z [testing "examples/ir1/typecast.ir" to "examples/ir2/typecast.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.1177138Z [testing "examples/ir1/test.ir" to "examples/ir2/test.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.1180681Z [testing "examples/ir1/fib3.ir" to "examples/ir2/fib3.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.1185337Z [testing "examples/ir1/gcd.ir" to "examples/ir2/gcd.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.1192535Z [testing "examples/ir1/cond.ir" to "examples/ir2/cond.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.1194711Z [testing "examples/ir1/fib2.ir" to "examples/ir2/fib2.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.1197435Z [testing "examples/ir1/array4.ir" to "examples/ir2/array4.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.1201200Z [testing "examples/ir1/simple_cond.ir" to "examples/ir2/simple_cond.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.1205468Z [testing "examples/ir1/sizeof2.ir" to "examples/ir2/sizeof2.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.1209304Z [testing "examples/ir1/cmp.ir" to "examples/ir2/cmp.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.1214678Z [testing "examples/ir1/shift.ir" to "examples/ir2/shift.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.1218060Z [testing "examples/ir1/foo4.ir" to "examples/ir2/foo4.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.1221639Z [testing "examples/ir1/array2.ir" to "examples/ir2/array2.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.1228751Z [testing "examples/ir1/minus_constant.ir" to "examples/ir2/minus_constant.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.1231099Z [testing "examples/ir1/typedef.ir" to "examples/ir2/typedef.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.1232647Z [testing "examples/ir1/for_continue_break.ir" to "examples/ir2/for_continue_break.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.1236393Z [testing "examples/ir1/struct4.ir" to "examples/ir2/struct4.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.1238744Z [testing "examples/ir1/foo3.ir" to "examples/ir2/foo3.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.1241254Z [testing "examples/ir1/side_effect.ir" to "examples/ir2/side_effect.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.1242959Z [testing "examples/ir1/lost_copy.ir" to "examples/ir2/lost_copy.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.1244772Z [testing "examples/ir1/switch-in-loop.ir" to "examples/ir2/switch-in-loop.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.1247243Z [testing "examples/ir1/logical_op.ir" to "examples/ir2/logical_op.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.1255960Z [testing "examples/ir1/bitwise.ir" to "examples/ir2/bitwise.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.1270746Z [testing "examples/ir1/simple_for.ir" to "examples/ir2/simple_for.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.1273489Z [testing "examples/ir1/while_continue_break.ir" to "examples/ir2/while_continue_break.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.1277787Z [testing "examples/ir1/negate.ir" to "examples/ir2/negate.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.1280263Z [testing "examples/ir1/float.ir" to "examples/ir2/float.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.1291976Z [testing "examples/ir1/sizeof3.ir" to "examples/ir2/sizeof3.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.1293200Z [testing "examples/ir1/struct3.ir" to "examples/ir2/struct3.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.1299364Z [testing "examples/ir1/fibonacci.ir" to "examples/ir2/fibonacci.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.1302533Z [testing "examples/ir1/temp.ir" to "examples/ir2/temp.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.1304544Z [testing "examples/ir1/alignof.ir" to "examples/ir2/alignof.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.1305142Z [testing "examples/ir1/struct.ir" to "examples/ir2/struct.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.1312915Z [testing "examples/ir1/bar.ir" to "examples/ir2/bar.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.1316402Z [testing "examples/ir1/foo.ir" to "examples/ir2/foo.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.1318977Z [testing "examples/ir1/float2.ir" to "examples/ir2/float2.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.2354675Z [testing "examples/ir1/foo2.ir" to "examples/ir2/foo2.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.2357852Z [testing "examples/ir1/integer_literal.ir" to "examples/ir2/integer_literal.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.2359211Z [testing "examples/ir1/array.ir" to "examples/ir2/array.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.2365416Z [testing "examples/ir1/temp2.ir" to "examples/ir2/temp2.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.2373726Z [testing "examples/ir1/comma.ir" to "examples/ir2/comma.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.2375619Z [testing "examples/ir1/complement.ir" to "examples/ir2/complement.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.2376914Z [testing "examples/ir1/integer_literal2.ir" to "examples/ir2/integer_literal2.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.2377966Z [testing "examples/ir1/swap.ir" to "examples/ir2/swap.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.2380807Z [testing "examples/ir1/sizeof.ir" to "examples/ir2/sizeof.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.2381511Z [testing "examples/ir1/array5.ir" to "examples/ir2/array5.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.2387218Z [testing "examples/ir1/array3.ir" to "examples/ir2/array3.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.2391217Z [testing "examples/ir1/simple_if.ir" to "examples/ir2/simple_if.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.2394135Z [testing "examples/ir1/fib5.ir" to "examples/ir2/fib5.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.2398457Z [testing "examples/ir1/hello_main.ir" to "examples/ir2/hello_main.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.2398884Z [testing "examples/ir1/switch.ir" to "examples/ir2/switch.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.2402619Z [testing "examples/ir1/pointer.ir" to "examples/ir2/pointer.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.2405997Z [testing "examples/ir1/sizeof4.ir" to "examples/ir2/sizeof4.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:30.2406821Z [testing "examples/ir1/complete_cond.ir" to "examples/ir2/complete_cond.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:33.9479226Z [testing "examples/ir1/cond_and_loop.ir" to "examples/ir2/cond_and_loop.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:33.9520674Z test test_examples_mem2reg ... ok
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:33.9520908Z 
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:33.9521263Z test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 11 filtered out; finished in 3.84s
+optimize	Run cargo test --locked --test test_examples test_examples_mem2reg -- --exact --nocapture 2>&1 | tee results/mem2reg.log	2026-12-06T13:35:33.9521560Z 
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	﻿2026-12-06T13:35:33.9571399Z ##[group]Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:33.9571889Z ^[[36;1mcargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log^[[0m
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:33.9607965Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:33.9608157Z env:
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:33.9608275Z   RUST_MIN_STACK: 33554432
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:33.9608418Z   CARGO_HOME: /home/runner/.cargo
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:33.9608562Z   CARGO_INCREMENTAL: 0
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:33.9608690Z   CARGO_TERM_COLOR: always
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:33.9608816Z ##[endgroup]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.0098258Z ^[[1m^[[32m    Finished^[[0m `test` profile [unoptimized + debuginfo] target(s) in 0.02s
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.0113611Z ^[[1m^[[32m     Running^[[0m tests/test_examples.rs (target/debug/deps/test_examples-6a2d393c5e03ff99)
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.0125561Z 
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.0125648Z running 1 test
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.0135948Z [testing "examples/ir3/struct2.ir" to "examples/ir4/struct2.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.0146807Z [testing "examples/ir3/simple.ir" to "examples/ir4/simple.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.0147498Z [testing "examples/ir3/return_void.ir" to "examples/ir4/return_void.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.0148419Z [testing "examples/ir3/unary.ir" to "examples/ir4/unary.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.0150202Z [testing "examples/ir3/fib4.ir" to "examples/ir4/fib4.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.0154527Z [testing "examples/ir3/typecast.ir" to "examples/ir4/typecast.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.0156158Z [testing "examples/ir3/test.ir" to "examples/ir4/test.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.0159791Z [testing "examples/ir3/fib3.ir" to "examples/ir4/fib3.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.0164010Z [testing "examples/ir3/gcd.ir" to "examples/ir4/gcd.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.0172158Z [testing "examples/ir3/cond.ir" to "examples/ir4/cond.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.0174532Z [testing "examples/ir3/fib2.ir" to "examples/ir4/fib2.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.0177780Z [testing "examples/ir3/array4.ir" to "examples/ir4/array4.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.0183211Z [testing "examples/ir3/simple_cond.ir" to "examples/ir4/simple_cond.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.0187462Z [testing "examples/ir3/sizeof2.ir" to "examples/ir4/sizeof2.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.0192767Z [testing "examples/ir3/cmp.ir" to "examples/ir4/cmp.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.0198985Z [testing "examples/ir3/shift.ir" to "examples/ir4/shift.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.0203465Z [testing "examples/ir3/foo4.ir" to "examples/ir4/foo4.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.0206991Z [testing "examples/ir3/array2.ir" to "examples/ir4/array2.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.0216793Z [testing "examples/ir3/minus_constant.ir" to "examples/ir4/minus_constant.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.0220227Z [testing "examples/ir3/typedef.ir" to "examples/ir4/typedef.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.0221517Z [testing "examples/ir3/for_continue_break.ir" to "examples/ir4/for_continue_break.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.0225807Z [testing "examples/ir3/struct4.ir" to "examples/ir4/struct4.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.0228470Z [testing "examples/ir3/foo3.ir" to "examples/ir4/foo3.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.0230618Z [testing "examples/ir3/side_effect.ir" to "examples/ir4/side_effect.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.0233010Z [testing "examples/ir3/lost_copy.ir" to "examples/ir4/lost_copy.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.0234882Z [testing "examples/ir3/switch-in-loop.ir" to "examples/ir4/switch-in-loop.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.0237835Z [testing "examples/ir3/logical_op.ir" to "examples/ir4/logical_op.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.0250593Z [testing "examples/ir3/bitwise.ir" to "examples/ir4/bitwise.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.0299037Z [testing "examples/ir3/simple_for.ir" to "examples/ir4/simple_for.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.0302159Z [testing "examples/ir3/while_continue_break.ir" to "examples/ir4/while_continue_break.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.0307198Z [testing "examples/ir3/negate.ir" to "examples/ir4/negate.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.0309926Z [testing "examples/ir3/float.ir" to "examples/ir4/float.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.0321535Z [testing "examples/ir3/sizeof3.ir" to "examples/ir4/sizeof3.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.0322453Z [testing "examples/ir3/struct3.ir" to "examples/ir4/struct3.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.0341682Z [testing "examples/ir3/fibonacci.ir" to "examples/ir4/fibonacci.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.0345167Z [testing "examples/ir3/temp.ir" to "examples/ir4/temp.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.0347174Z [testing "examples/ir3/alignof.ir" to "examples/ir4/alignof.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.0348217Z [testing "examples/ir3/struct.ir" to "examples/ir4/struct.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.0358529Z [testing "examples/ir3/bar.ir" to "examples/ir4/bar.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.0360473Z [testing "examples/ir3/foo.ir" to "examples/ir4/foo.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.0363582Z [testing "examples/ir3/float2.ir" to "examples/ir4/float2.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.2074246Z [testing "examples/ir3/foo2.ir" to "examples/ir4/foo2.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.2076268Z [testing "examples/ir3/integer_literal.ir" to "examples/ir4/integer_literal.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.2078034Z [testing "examples/ir3/array.ir" to "examples/ir4/array.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.2084778Z [testing "examples/ir3/temp2.ir" to "examples/ir4/temp2.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.2100699Z [testing "examples/ir3/comma.ir" to "examples/ir4/comma.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.2102380Z [testing "examples/ir3/complement.ir" to "examples/ir4/complement.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.2103868Z [testing "examples/ir3/integer_literal2.ir" to "examples/ir4/integer_literal2.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.2104922Z [testing "examples/ir3/swap.ir" to "examples/ir4/swap.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.2107259Z [testing "examples/ir3/sizeof.ir" to "examples/ir4/sizeof.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.2108261Z [testing "examples/ir3/array5.ir" to "examples/ir4/array5.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.2121245Z [testing "examples/ir3/array3.ir" to "examples/ir4/array3.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.2126109Z [testing "examples/ir3/simple_if.ir" to "examples/ir4/simple_if.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.2129229Z [testing "examples/ir3/fib5.ir" to "examples/ir4/fib5.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.2133364Z [testing "examples/ir3/hello_main.ir" to "examples/ir4/hello_main.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.2134143Z [testing "examples/ir3/switch.ir" to "examples/ir4/switch.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.2137137Z [testing "examples/ir3/pointer.ir" to "examples/ir4/pointer.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.2140037Z [testing "examples/ir3/sizeof4.ir" to "examples/ir4/sizeof4.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:34.2140947Z [testing "examples/ir3/complete_cond.ir" to "examples/ir4/complete_cond.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:41.8770462Z [testing "examples/ir3/cond_and_loop.ir" to "examples/ir4/cond_and_loop.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:41.8810473Z test test_examples_gvn ... ok
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:41.8810807Z 
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:41.8811277Z test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 11 filtered out; finished in 7.87s
+optimize	Run cargo test --locked --test test_examples test_examples_gvn -- --exact --nocapture 2>&1 | tee results/gvn.log	2026-12-06T13:35:41.8811588Z 
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	﻿2026-12-06T13:35:41.8863606Z ##[group]Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.8864126Z ^[[36;1mcargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log^[[0m
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.8902814Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.8903018Z env:
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.8903150Z   RUST_MIN_STACK: 33554432
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.8903297Z   CARGO_HOME: /home/runner/.cargo
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.8903453Z   CARGO_INCREMENTAL: 0
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.8903591Z   CARGO_TERM_COLOR: always
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.8903729Z ##[endgroup]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.9437417Z ^[[1m^[[32m    Finished^[[0m `test` profile [unoptimized + debuginfo] target(s) in 0.02s
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.9460063Z ^[[1m^[[32m     Running^[[0m tests/test_examples.rs (target/debug/deps/test_examples-6a2d393c5e03ff99)
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.9471797Z 
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.9472176Z running 1 test
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.9473671Z [testing "examples/ir0/struct2.ir" to "examples/opt/struct2.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.9499473Z [testing "examples/ir0/simple.ir" to "examples/opt/simple.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.9501812Z [testing "examples/ir0/return_void.ir" to "examples/opt/return_void.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.9503720Z [testing "examples/ir0/unary.ir" to "examples/opt/unary.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.9506857Z [testing "examples/ir0/fib4.ir" to "examples/opt/fib4.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.9520257Z [testing "examples/ir0/typecast.ir" to "examples/opt/typecast.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.9523742Z [testing "examples/ir0/test.ir" to "examples/opt/test.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.9532434Z [testing "examples/ir0/fib3.ir" to "examples/opt/fib3.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.9545701Z [testing "examples/ir0/gcd.ir" to "examples/opt/gcd.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.9572116Z [testing "examples/ir0/cond.ir" to "examples/opt/cond.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.9578062Z [testing "examples/ir0/fib2.ir" to "examples/opt/fib2.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.9585352Z [testing "examples/ir0/array4.ir" to "examples/opt/array4.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.9596539Z [testing "examples/ir0/simple_cond.ir" to "examples/opt/simple_cond.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.9608192Z [testing "examples/ir0/sizeof2.ir" to "examples/opt/sizeof2.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.9622197Z [testing "examples/ir0/cmp.ir" to "examples/opt/cmp.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.9639386Z [testing "examples/ir0/shift.ir" to "examples/opt/shift.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.9651907Z [testing "examples/ir0/foo4.ir" to "examples/opt/foo4.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.9658907Z [testing "examples/ir0/array2.ir" to "examples/opt/array2.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.9688789Z [testing "examples/ir0/minus_constant.ir" to "examples/opt/minus_constant.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.9694600Z [testing "examples/ir0/typedef.ir" to "examples/opt/typedef.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.9697053Z [testing "examples/ir0/for_continue_break.ir" to "examples/opt/for_continue_break.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.9707683Z [testing "examples/ir0/struct4.ir" to "examples/opt/struct4.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.9712572Z [testing "examples/ir0/foo3.ir" to "examples/opt/foo3.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.9717005Z [testing "examples/ir0/side_effect.ir" to "examples/opt/side_effect.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.9720485Z [testing "examples/ir0/lost_copy.ir" to "examples/opt/lost_copy.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.9725384Z [testing "examples/ir0/switch-in-loop.ir" to "examples/opt/switch-in-loop.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.9732681Z [testing "examples/ir0/logical_op.ir" to "examples/opt/logical_op.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.9765935Z [testing "examples/ir0/bitwise.ir" to "examples/opt/bitwise.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.9885124Z [testing "examples/ir0/simple_for.ir" to "examples/opt/simple_for.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.9893179Z [testing "examples/ir0/while_continue_break.ir" to "examples/opt/while_continue_break.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.9906843Z [testing "examples/ir0/negate.ir" to "examples/opt/negate.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.9912852Z [testing "examples/ir0/float.ir" to "examples/opt/float.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.9949305Z [testing "examples/ir0/sizeof3.ir" to "examples/opt/sizeof3.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.9951436Z [testing "examples/ir0/struct3.ir" to "examples/opt/struct3.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.9981585Z [testing "examples/ir0/fibonacci.ir" to "examples/opt/fibonacci.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.9988857Z [testing "examples/ir0/temp.ir" to "examples/opt/temp.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.9993633Z [testing "examples/ir0/alignof.ir" to "examples/opt/alignof.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:41.9995683Z [testing "examples/ir0/struct.ir" to "examples/opt/struct.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:42.0026873Z [testing "examples/ir0/bar.ir" to "examples/opt/bar.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:42.0035124Z [testing "examples/ir0/foo.ir" to "examples/opt/foo.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:42.0040957Z [testing "examples/ir0/float2.ir" to "examples/opt/float2.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:42.4055411Z [testing "examples/ir0/foo2.ir" to "examples/opt/foo2.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:42.4062926Z [testing "examples/ir0/integer_literal.ir" to "examples/opt/integer_literal.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:42.4066835Z [testing "examples/ir0/array.ir" to "examples/opt/array.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:42.4083238Z [testing "examples/ir0/temp2.ir" to "examples/opt/temp2.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:42.4125787Z [testing "examples/ir0/comma.ir" to "examples/opt/comma.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:42.4129092Z [testing "examples/ir0/complement.ir" to "examples/opt/complement.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:42.4131529Z [testing "examples/ir0/integer_literal2.ir" to "examples/opt/integer_literal2.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:42.4133763Z [testing "examples/ir0/swap.ir" to "examples/opt/swap.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:42.4139444Z [testing "examples/ir0/sizeof.ir" to "examples/opt/sizeof.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:42.4141701Z [testing "examples/ir0/array5.ir" to "examples/opt/array5.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:42.4164361Z [testing "examples/ir0/array3.ir" to "examples/opt/array3.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:42.4176380Z [testing "examples/ir0/simple_if.ir" to "examples/opt/simple_if.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:42.4183470Z [testing "examples/ir0/fib5.ir" to "examples/opt/fib5.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:42.4194961Z [testing "examples/ir0/hello_main.ir" to "examples/opt/hello_main.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:42.4196494Z [testing "examples/ir0/switch.ir" to "examples/opt/switch.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:42.4203114Z [testing "examples/ir0/pointer.ir" to "examples/opt/pointer.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:42.4211854Z [testing "examples/ir0/sizeof4.ir" to "examples/opt/sizeof4.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:35:42.4214419Z [testing "examples/ir0/complete_cond.ir" to "examples/opt/complete_cond.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:36:08.2931889Z [testing "examples/ir0/cond_and_loop.ir" to "examples/opt/cond_and_loop.ir"]
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:36:08.2986149Z test test_examples_optimize ... ok
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:36:08.3014829Z 
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:36:08.3015023Z test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 11 filtered out; finished in 26.35s
+optimize	Run cargo test --locked --test test_examples test_examples_optimize -- --exact --nocapture 2>&1 | tee results/optimize.log	2026-12-06T13:36:08.3015229Z 
+optimize	Run cargo test --locked --test optimization_independent -- --nocapture 2>&1 | tee results/independent.log	﻿2026-12-06T13:36:08.3069939Z ##[group]Run cargo test --locked --test optimization_independent -- --nocapture 2>&1 | tee results/independent.log
+optimize	Run cargo test --locked --test optimization_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T13:36:08.3083357Z ^[[36;1mcargo test --locked --test optimization_independent -- --nocapture 2>&1 | tee results/independent.log^[[0m
+optimize	Run cargo test --locked --test optimization_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T13:36:08.3124382Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+optimize	Run cargo test --locked --test optimization_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T13:36:08.3124588Z env:
+optimize	Run cargo test --locked --test optimization_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T13:36:08.3124709Z   RUST_MIN_STACK: 33554432
+optimize	Run cargo test --locked --test optimization_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T13:36:08.3124855Z   CARGO_HOME: /home/runner/.cargo
+optimize	Run cargo test --locked --test optimization_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T13:36:08.3125018Z   CARGO_INCREMENTAL: 0
+optimize	Run cargo test --locked --test optimization_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T13:36:08.3125148Z   CARGO_TERM_COLOR: always
+optimize	Run cargo test --locked --test optimization_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T13:36:08.3125277Z ##[endgroup]
+optimize	Run cargo test --locked --test optimization_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T13:36:08.3617174Z ^[[1m^[[32m   Compiling^[[0m kecc v0.1.0 (/home/runner/work/kaist-kecc/kaist-kecc)
+optimize	Run cargo test --locked --test optimization_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T13:36:08.7900941Z ^[[1m^[[32m    Finished^[[0m `test` profile [unoptimized + debuginfo] target(s) in 0.45s
+optimize	Run cargo test --locked --test optimization_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T13:36:08.7929812Z ^[[1m^[[32m     Running^[[0m tests/optimization_independent.rs (target/debug/deps/optimization_independent-1f9270aed190f649)
+optimize	Run cargo test --locked --test optimization_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T13:36:08.7942044Z 
+optimize	Run cargo test --locked --test optimization_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T13:36:08.7942142Z running 1 test
+optimize	Run cargo test --locked --test optimization_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T13:36:08.8655422Z test optimization_preserves_control_flow_and_escaping_memory ... ok
+optimize	Run cargo test --locked --test optimization_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T13:36:08.8655705Z 
+optimize	Run cargo test --locked --test optimization_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T13:36:08.8655862Z test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+optimize	Run cargo test --locked --test optimization_independent -- --nocapture 2>&1 | tee results/independent.log	2026-12-06T13:36:08.8656066Z 
+optimize	Run actions/upload-artifact@v4	﻿2026-12-06T13:36:08.8725162Z ##[group]Run actions/upload-artifact@v4
+optimize	Run actions/upload-artifact@v4	2026-12-06T13:36:08.8725353Z with:
+optimize	Run actions/upload-artifact@v4	2026-12-06T13:36:08.8725481Z   name: hw3-opt
+optimize	Run actions/upload-artifact@v4	2026-12-06T13:36:08.8725596Z   path: results/
+optimize	Run actions/upload-artifact@v4	2026-12-06T13:36:08.8725721Z   if-no-files-found: warn
+optimize	Run actions/upload-artifact@v4	2026-12-06T13:36:08.8725860Z   compression-level: 6
+optimize	Run actions/upload-artifact@v4	2026-12-06T13:36:08.8725986Z   overwrite: false
+optimize	Run actions/upload-artifact@v4	2026-12-06T13:36:08.8726111Z   include-hidden-files: false
+optimize	Run actions/upload-artifact@v4	2026-12-06T13:36:08.8726249Z env:
+optimize	Run actions/upload-artifact@v4	2026-12-06T13:36:08.8726361Z   RUST_MIN_STACK: 33554432
+optimize	Run actions/upload-artifact@v4	2026-12-06T13:36:08.8726502Z   CARGO_HOME: /home/runner/.cargo
+optimize	Run actions/upload-artifact@v4	2026-12-06T13:36:08.8726646Z   CARGO_INCREMENTAL: 0
+optimize	Run actions/upload-artifact@v4	2026-12-06T13:36:08.8726771Z   CARGO_TERM_COLOR: always
+optimize	Run actions/upload-artifact@v4	2026-12-06T13:36:08.8726903Z ##[endgroup]
+optimize	Run actions/upload-artifact@v4	2026-12-06T13:36:08.9932471Z (node:2914) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+optimize	Run actions/upload-artifact@v4	2026-12-06T13:36:08.9932927Z (Use `node --trace-deprecation ...` to show where the warning was created)
+optimize	Run actions/upload-artifact@v4	2026-12-06T13:36:09.0003232Z With the provided path, there will be 7 files uploaded
+optimize	Run actions/upload-artifact@v4	2026-12-06T13:36:09.0003812Z Artifact name is valid!
+optimize	Run actions/upload-artifact@v4	2026-12-06T13:36:09.0004121Z Root directory input is valid!
+optimize	Run actions/upload-artifact@v4	2026-12-06T13:36:09.2724620Z Beginning upload of artifact content to blob storage
+optimize	Run actions/upload-artifact@v4	2026-12-06T13:36:09.2936322Z (node:2914) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+optimize	Run actions/upload-artifact@v4	2026-12-06T13:36:09.4332588Z Uploaded bytes 5849
+optimize	Run actions/upload-artifact@v4	2026-12-06T13:36:09.4741810Z Finished uploading artifact content to blob storage!
+optimize	Run actions/upload-artifact@v4	2026-12-06T13:36:09.4742515Z SHA256 digest of uploaded artifact zip is f945188e83cf8bfb1e3ecd9259abb31515f118ed7957ce51c3916c11051f3711
+optimize	Run actions/upload-artifact@v4	2026-12-06T13:36:09.4743386Z Finalizing artifact upload
+optimize	Run actions/upload-artifact@v4	2026-12-06T13:36:09.8263003Z Artifact hw3-opt.zip successfully finalized. Artifact ID 15989494322
+optimize	Run actions/upload-artifact@v4	2026-12-06T13:36:09.8263618Z Artifact hw3-opt has been successfully uploaded! Final size is 5849 bytes. Artifact ID is 15989494322
+optimize	Run actions/upload-artifact@v4	2026-12-06T13:36:09.8269017Z Artifact download URL: https://github.com/edidada/kaist-kecc/actions/runs/47655830916/artifacts/15989494322
+optimize	Post Run actions/checkout@v4	﻿2026-12-06T13:36:09.8446703Z Post job cleanup.
+optimize	Post Run actions/checkout@v4	2026-12-06T13:36:09.9053401Z [command]/usr/bin/git version
+optimize	Post Run actions/checkout@v4	2026-12-06T13:36:09.9090367Z git version 2.56.1
+optimize	Post Run actions/checkout@v4	2026-12-06T13:36:09.9116965Z Temporarily overriding HOME='/home/runner/work/_temp/07f854b6-6c9c-41b4-8529-1ef9744d63a2' before making global git config changes
+optimize	Post Run actions/checkout@v4	2026-12-06T13:36:09.9117849Z Adding repository directory to the temporary git global config as a safe directory
+optimize	Post Run actions/checkout@v4	2026-12-06T13:36:09.9120803Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/kaist-kecc/kaist-kecc
+optimize	Post Run actions/checkout@v4	2026-12-06T13:36:09.9158942Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+optimize	Post Run actions/checkout@v4	2026-12-06T13:36:09.9223171Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+optimize	Post Run actions/checkout@v4	2026-12-06T13:36:09.9461993Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+optimize	Post Run actions/checkout@v4	2026-12-06T13:36:09.9524142Z http.https://github.com/.extraheader
+optimize	Post Run actions/checkout@v4	2026-12-06T13:36:09.9536776Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+optimize	Post Run actions/checkout@v4	2026-12-06T13:36:09.9594212Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+optimize	Post Run actions/checkout@v4	2026-12-06T13:36:09.9849690Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+optimize	Post Run actions/checkout@v4	2026-12-06T13:36:09.9897664Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+optimize	Complete job	﻿2026-12-06T13:36:10.0253147Z Cleaning up orphan processes
+optimize	Complete job	2026-12-06T13:36:10.0515676Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
