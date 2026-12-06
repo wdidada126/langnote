@@ -1,0 +1,31 @@
+Running main() from gmock_main.cc
+[==========] Running 11 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 11 tests from TxnExecutorTest
+[ RUN      ] TxnExecutorTest.DISABLED_InsertTest
+[       OK ] TxnExecutorTest.DISABLED_InsertTest (13 ms)
+[ RUN      ] TxnExecutorTest.DISABLED_InsertCommitTest
+[       OK ] TxnExecutorTest.DISABLED_InsertCommitTest (14 ms)
+[ RUN      ] TxnExecutorTest.DISABLED_InsertDeleteTest
+[       OK ] TxnExecutorTest.DISABLED_InsertDeleteTest (20 ms)
+[ RUN      ] TxnExecutorTest.DISABLED_InsertDeleteConflictTest
+[       OK ] TxnExecutorTest.DISABLED_InsertDeleteConflictTest (26 ms)
+[ RUN      ] TxnExecutorTest.DISABLED_GenerateUndoLogTest
+[       OK ] TxnExecutorTest.DISABLED_GenerateUndoLogTest (0 ms)
+[ RUN      ] TxnExecutorTest.DISABLED_UpdateTest1
+[       OK ] TxnExecutorTest.DISABLED_UpdateTest1 (20 ms)
+[ RUN      ] TxnExecutorTest.DISABLED_UpdateTest2
+[       OK ] TxnExecutorTest.DISABLED_UpdateTest2 (22 ms)
+[ RUN      ] TxnExecutorTest.DISABLED_UpdateTestWithUndoLog
+[       OK ] TxnExecutorTest.DISABLED_UpdateTestWithUndoLog (25 ms)
+[ RUN      ] TxnExecutorTest.DISABLED_UpdateConflict
+[       OK ] TxnExecutorTest.DISABLED_UpdateConflict (18 ms)
+[ RUN      ] TxnExecutorTest.DISABLED_GarbageCollection
+[       OK ] TxnExecutorTest.DISABLED_GarbageCollection (21 ms)
+[ RUN      ] TxnExecutorTest.DISABLED_GarbageCollectionWithTainted
+[       OK ] TxnExecutorTest.DISABLED_GarbageCollectionWithTainted (27 ms)
+[----------] 11 tests from TxnExecutorTest (211 ms total)
+
+[----------] Global test environment tear-down
+[==========] 11 tests from 1 test suite ran. (211 ms total)
+[  PASSED  ] 11 tests.

@@ -1,0 +1,18 @@
+Running main() from gmock_main.cc
+[==========] Running 3 tests from 2 test suites.
+[----------] Global test environment set-up.
+[----------] 2 tests from TxnIndexTest
+[ RUN      ] TxnIndexTest.DISABLED_IndexConcurrentInsertTest
+[       OK ] TxnIndexTest.DISABLED_IndexConcurrentInsertTest (733 ms)
+[ RUN      ] TxnIndexTest.DISABLED_IndexConcurrentUpdateTest
+[       OK ] TxnIndexTest.DISABLED_IndexConcurrentUpdateTest (1229 ms)
+[----------] 2 tests from TxnIndexTest (1963 ms total)
+
+[----------] 1 test from TxnAbortTest
+[ RUN      ] TxnAbortTest.DISABLED_IndexConcurrentUpdateAbortTest
+[       OK ] TxnAbortTest.DISABLED_IndexConcurrentUpdateAbortTest (303 ms)
+[----------] 1 test from TxnAbortTest (303 ms total)
+
+[----------] Global test environment tear-down
+[==========] 3 tests from 2 test suites ran. (2266 ms total)
+[  PASSED  ] 3 tests.

@@ -1,0 +1,85 @@
+x: benchmark for 3000 ms
+x: terrier_num=10
+x: thread_cnt=2
+x: create schema for benchmark #2
+Table created with id = 0, Primary key index created with id = 0	
+x: please ensure plans are correct for all queries
+> UPDATE terriers SET token = token + 1 WHERE terrier = 0
+[PLAN]
+=== OPTIMIZER ===
+Update { table_oid=0, target_exprs=["#0.0", "(#0.1+1)", "#0.2"] }
+  IndexScan { index_oid=0, filter=(#0.0=0) }
+	
+
+> UPDATE terriers SET token = token - 1 WHERE terrier = 0
+[PLAN]
+=== OPTIMIZER ===
+Update { table_oid=0, target_exprs=["#0.0", "(#0.1-1)", "#0.2"] }
+  IndexScan { index_oid=0, filter=(#0.0=0) }
+	
+
+> UPDATE terriers SET network = 1, token = token + 1000 WHERE terrier = 0
+[PLAN]
+=== OPTIMIZER ===
+Update { table_oid=0, target_exprs=["#0.0", "(#0.1+1000)", "1"] }
+  IndexScan { index_oid=0, filter=(#0.0=0) }
+	
+
+> UPDATE terriers SET network = 1, token = token - 1000 WHERE terrier = 0
+[PLAN]
+=== OPTIMIZER ===
+Update { table_oid=0, target_exprs=["#0.0", "(#0.1-1000)", "1"] }
+  IndexScan { index_oid=0, filter=(#0.0=0) }
+	
+
+> SELECT network from terriers WHERE terrier = 0
+[PLAN]
+=== OPTIMIZER ===
+Projection { exprs=["#0.2"] }
+  IndexScan { index_oid=0, filter=(#0.0=0) }
+	
+
+> DELETE FROM terriers WHERE terrier = 0
+[PLAN]
+=== OPTIMIZER ===
+Delete { table_oid=0 }
+  IndexScan { index_oid=0, filter=(#0.0=0) }
+	
+
+> INSERT INTO terriers VALUES (0, 0, 0)
+[PLAN]
+=== OPTIMIZER ===
+Insert { table_oid=0 }
+  Values { rows=1 }
+	
+
+> SELECT * from terriers
+[PLAN]
+=== OPTIMIZER ===
+SeqScan { table=terriers }
+	
+
+x: initialize data
+x: benchmark start
+[ 1.00] Xfr  1: total_committed_txn=728      total_aborted_txn=133      throughput=724.378  avg_throughput=724.378 
+[ 1.01] Join 0: total_committed_txn=432      total_aborted_txn=323      throughput=429.423  avg_throughput=429.423 
+[ 2.01] Xfr  1: total_committed_txn=1428     total_aborted_txn=243      throughput=699.301  avg_throughput=711.864 
+[ 2.01] Join 0: total_committed_txn=843      total_aborted_txn=602      throughput=410.589  avg_throughput=420.030 
+--- the following data might be manually inspected by TAs ---
+[1mterriers.terrier[0m	[1mterriers.token[0m	[1mterriers.network[0m	
+0	46240	4	
+1	60483	6	
+2	16553	6	
+3	46720	3	
+4	34839	6	
+5	42531	6	
+6	32948	4	
+7	47497	6	
+8	20487	0	
+9	42482	4	
+<<< BEGIN
+transfer: 351.3153513153513
+join: 197.13619713619715
+db_size: 4530
+db_size per committed txn: 1.3752276867030966
+>>> END

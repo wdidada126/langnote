@@ -1,0 +1,22 @@
+Running main() from gmock_main.cc
+[==========] Running 5 tests from 2 test suites.
+[----------] Global test environment set-up.
+[----------] 4 tests from TxnIndexTest
+[ RUN      ] TxnIndexTest.DISABLED_IndexInsertTest
+[       OK ] TxnIndexTest.DISABLED_IndexInsertTest (22 ms)
+[ RUN      ] TxnIndexTest.DISABLED_InsertDeleteTest
+[       OK ] TxnIndexTest.DISABLED_InsertDeleteTest (22 ms)
+[ RUN      ] TxnIndexTest.DISABLED_UpdateTest
+[       OK ] TxnIndexTest.DISABLED_UpdateTest (38 ms)
+[ RUN      ] TxnIndexTest.DISABLED_UpdatePrimaryKeyTest
+[       OK ] TxnIndexTest.DISABLED_UpdatePrimaryKeyTest (21 ms)
+[----------] 4 tests from TxnIndexTest (105 ms total)
+
+[----------] 1 test from GradingTxnIndexTest
+[ RUN      ] GradingTxnIndexTest.DISABLED_IndexUpdateConflictTest
+[       OK ] GradingTxnIndexTest.DISABLED_IndexUpdateConflictTest (12 ms)
+[----------] 1 test from GradingTxnIndexTest (12 ms total)
+
+[----------] Global test environment tear-down
+[==========] 5 tests from 2 test suites ran. (117 ms total)
+[  PASSED  ] 5 tests.

@@ -1,0 +1,20 @@
+Running main() from gmock_main.cc
+[==========] Running 4 tests from 2 test suites.
+[----------] Global test environment set-up.
+[----------] 2 tests from TxnSerializableTest
+[ RUN      ] TxnSerializableTest.DISABLED_SerializableTest
+[       OK ] TxnSerializableTest.DISABLED_SerializableTest (17 ms)
+[ RUN      ] TxnSerializableTest.DISABLED_ConcurrentSerializableTest
+[       OK ] TxnSerializableTest.DISABLED_ConcurrentSerializableTest (5016 ms)
+[----------] 2 tests from TxnSerializableTest (5034 ms total)
+
+[----------] 2 tests from TxnAbortTest
+[ RUN      ] TxnAbortTest.DISABLED_SimpleAbortTest
+[       OK ] TxnAbortTest.DISABLED_SimpleAbortTest (17 ms)
+[ RUN      ] TxnAbortTest.DISABLED_AbortIndexTest
+[       OK ] TxnAbortTest.DISABLED_AbortIndexTest (9 ms)
+[----------] 2 tests from TxnAbortTest (26 ms total)
+
+[----------] Global test environment tear-down
+[==========] 4 tests from 2 test suites ran. (5061 ms total)
+[  PASSED  ] 4 tests.

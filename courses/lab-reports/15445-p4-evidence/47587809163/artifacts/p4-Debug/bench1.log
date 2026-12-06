@@ -1,0 +1,64 @@
+x: benchmark for 3000 ms
+x: terrier_num=10
+x: thread_cnt=2
+x: create schema for benchmark #1
+Table created with id = 0, Primary key index created with id = 0	
+x: please ensure plans are correct for all queries
+> UPDATE terriers SET token = token + 1 WHERE terrier = 0
+[PLAN]
+=== OPTIMIZER ===
+Update { table_oid=0, target_exprs=["#0.0", "(#0.1+1)"] }
+  IndexScan { index_oid=0, filter=(#0.0=0) }
+	
+
+> UPDATE terriers SET token = token - 1 WHERE terrier = 0
+[PLAN]
+=== OPTIMIZER ===
+Update { table_oid=0, target_exprs=["#0.0", "(#0.1-1)"] }
+  IndexScan { index_oid=0, filter=(#0.0=0) }
+	
+
+> DELETE FROM terriers WHERE terrier = 0
+[PLAN]
+=== OPTIMIZER ===
+Delete { table_oid=0 }
+  IndexScan { index_oid=0, filter=(#0.0=0) }
+	
+
+> INSERT INTO terriers VALUES (0, 0)
+[PLAN]
+=== OPTIMIZER ===
+Insert { table_oid=0 }
+  Values { rows=1 }
+	
+
+> SELECT * from terriers
+[PLAN]
+=== OPTIMIZER ===
+SeqScan { table=terriers }
+	
+
+x: initialize data
+x: benchmark start
+[ 1.00] Xfr  1: total_committed_txn=690      total_aborted_txn=291      throughput=689.311  avg_throughput=689.311 
+[ 1.00] Xfr  0: total_committed_txn=691      total_aborted_txn=296      throughput=690.310  avg_throughput=690.310 
+[ 2.00] Xfr  1: total_committed_txn=1434     total_aborted_txn=582      throughput=742.515  avg_throughput=715.926 
+[ 2.00] Xfr  0: total_committed_txn=1405     total_aborted_txn=626      throughput=711.864  avg_throughput=701.098 
+--- the following data might be manually inspected by TAs ---
+[1mterriers.terrier[0m	[1mterriers.token[0m	
+0	18609	
+1	31574	
+2	-13007	
+3	12915	
+4	25582	
+5	13164	
+6	4530	
+7	-3215	
+8	20394	
+9	-10546	
+<<< BEGIN
+transfer: 712.5977700116491
+join: 0
+db_size: 9678
+db_size per committed txn: 2.2601588042970575
+>>> END

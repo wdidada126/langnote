@@ -1,0 +1,17 @@
+Running main() from gmock_main.cc
+[==========] Running 4 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 4 tests from TxnIndependentTest
+[ RUN      ] TxnIndependentTest.RandomWatermarkMultisetOracle
+[       OK ] TxnIndependentTest.RandomWatermarkMultisetOracle (43 ms)
+[ RUN      ] TxnIndependentTest.ConcurrentReadOnlyTimestampPublication
+[       OK ] TxnIndependentTest.ConcurrentReadOnlyTimestampPublication (19 ms)
+[ RUN      ] TxnIndependentTest.RandomUndoBeforeImageOracle
+[       OK ] TxnIndependentTest.RandomUndoBeforeImageOracle (193 ms)
+[ RUN      ] TxnIndependentTest.SnapshotHistoryAgainstMapWithAbortAndGarbageCollection
+[       OK ] TxnIndependentTest.SnapshotHistoryAgainstMapWithAbortAndGarbageCollection (1163 ms)
+[----------] 4 tests from TxnIndependentTest (1420 ms total)
+
+[----------] Global test environment tear-down
+[==========] 4 tests from 1 test suite ran. (1420 ms total)
+[  PASSED  ] 4 tests.
