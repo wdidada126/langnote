@@ -181,7 +181,7 @@ CS161、CS170、CS110、CS168、CS50AI、CS162、CMU 10-414、CS142、CS148、CS
 - [ ] CS186：SQL Proj1 `7e8b5a1` / `47553080429` 原17项输出+18独立断言已归档；Java Proj0与RookieDB按过滤规则延后
 - [x] 15445：Fall2026 P0 Robin Hood `885a8c7` / `47585221452` 双配置原16+独立2/ASan/格式lint-tidy已归档；P1 ARC `2e8dc7e` / `47585463440` 双配置原14+独立2/ASan/性能/格式lint-tidy已归档；P2 B+树 `92fb956` / `47585472222` 双配置原18+独立5/ASan/格式lint-tidy/短基准已归档；P0–2严格clang-tidy15补验完成；P3 `5e8f089` / `47586070957` 双配置22原SQL+99独立对照/ASan/完整tidy/文件磁盘回收断言已归档；P4 `576de18` / `47587809163` 双配置28原+独立4/ASan/完整tidy/双Terrier短基准已归档；私有grader与正式评分未验收
 - [x] CS346：RedBase `5ae39de` / `47589245094` 原67+独立2、PF/RM/IX、24次SQLite SQL及EX有界块哈希连接验收；45份证据归档，正式课程审批评分未验收
-- [ ] CS420：KECC HW1 `5848a23` / `47650217379` 原样例+独立16组AST/原生C对照已归档；HW2 `68c448f` / `47651751039` 原small/large+独立8组C/IR对照通过；HW3 `d2bfce0` / `47655830916` 原CFG/Mem2reg/死代码/GVN/O1及独立8组运行/不动点检查通过；IR文本 `2beb0bd` / `47656408200` 原始/独立往返检查通过；HW4 `63dfbf1` / `47672146033` 原small/large/端到端、独立9组（含2400字节结构体）及GCC双向链接基础ABI通过；浮点字段聚合ABI和课程范围审计继续
+- [ ] CS420：KECC HW1 `5848a23` / `47650217379` 原样例+独立16组AST/原生C对照已归档；HW2 `68c448f` / `47651751039` 原small/large+独立8组C/IR对照通过；HW3 `d2bfce0` / `47655830916` 原CFG/Mem2reg/死代码/GVN/O1及独立8组运行/不动点检查通过；IR文本 `2beb0bd` / `47656408200` 原始/独立往返检查通过；HW4 `e222c0d` / `47672678730` 原small/large/端到端、独立9组（含2400字节结构体）及GCC双向链接（含硬浮点聚合和寄存器耗尽）通过；课程脚本Release/lint与完整范围审计继续
 - [ ] NJU-SoftwareAnalysis：Tai-e 前两项
 - [ ] PKU-SoftwareAnalysis：`project1`
 - [ ] CS149：先补 asst1 prog6 官方数据；asst5 等硬件
