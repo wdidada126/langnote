@@ -1,0 +1,32 @@
+
+REDBASE >> Query plan display turned on.
+
+REDBASE >> select  id, k, v
+ from  oracle_a
+where  k = 3;
+
+Project
+   nProjections = 3
+      oracle_a.id,oracle_a.k,oracle_a.v,
+-----FileScan
+   relName = oracle_a
+   nFilters = 1
+   filters[0]:
+      lhsAttr:oracle_a.k
+      op= =
+      bRshIsAttr=FALSE
+      rhsValue:AttrType: INT *(int *)data=3
+
+id          k           v           
+------------------------------------
+3           3           -91         
+14          3           -58         
+25          3           -25         
+36          3           8           
+47          3           41          
+58          3           74          
+69          3           107         
+
+7 tuple(s).
+
+REDBASE >> Bye.

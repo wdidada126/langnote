@@ -1,0 +1,35 @@
+
+REDBASE >> Query plan display turned on.
+
+REDBASE >> select  id, k, v
+ from  oracle_a
+where  id >= 70;
+
+Project
+   nProjections = 3
+      oracle_a.id,oracle_a.k,oracle_a.v,
+-----FileScan
+   relName = oracle_a
+   nFilters = 1
+   filters[0]:
+      lhsAttr:oracle_a.id
+      op= >=
+      bRshIsAttr=FALSE
+      rhsValue:AttrType: INT *(int *)data=70
+
+id          k           v           
+------------------------------------
+70          4           110         
+71          5           113         
+72          6           116         
+73          7           119         
+74          8           122         
+75          9           125         
+76          10          128         
+77          0           131         
+78          1           134         
+79          2           137         
+
+10 tuple(s).
+
+REDBASE >> Bye.

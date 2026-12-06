@@ -1,0 +1,25 @@
+
+REDBASE >> Query plan display turned on.
+
+REDBASE >> select  id, k, v
+ from  oracle_a
+where  id = 100;
+
+Project
+   nProjections = 3
+      oracle_a.id,oracle_a.k,oracle_a.v,
+-----IndexScan
+   relName = oracle_a
+   attrName = id DESC
+   ScanCond = 
+      lhsAttr:oracle_a.id
+      op= =
+      bRshIsAttr=FALSE
+      rhsValue:AttrType: INT *(int *)data=100
+
+id          k           v           
+------------------------------------
+
+0 tuple(s).
+
+REDBASE >> Bye.

@@ -1,0 +1,38 @@
+
+REDBASE >> Query plan display turned on.
+
+REDBASE >> select  id, k, v
+ from  oracle_a
+where  id >= 4 and id < 12;
+
+Project
+   nProjections = 3
+      oracle_a.id,oracle_a.k,oracle_a.v,
+-----FileScan
+   relName = oracle_a
+   nFilters = 2
+   filters[0]:
+      lhsAttr:oracle_a.id
+      op= >=
+      bRshIsAttr=FALSE
+      rhsValue:AttrType: INT *(int *)data=4
+   filters[1]:
+      lhsAttr:oracle_a.id
+      op= <
+      bRshIsAttr=FALSE
+      rhsValue:AttrType: INT *(int *)data=12
+
+id          k           v           
+------------------------------------
+4           4           -88         
+5           5           -85         
+6           6           -82         
+7           7           -79         
+8           8           -76         
+9           9           -73         
+10          10          -70         
+11          0           -67         
+
+8 tuple(s).
+
+REDBASE >> Bye.
