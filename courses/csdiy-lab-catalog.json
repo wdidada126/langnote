@@ -7870,10 +7870,10 @@
           "verified_at": "2026-12-08",
           "fork": "https://github.com/edidada/cs571-s26-hw4",
           "local_path": "D:\\develops\\git\\github\\js\\cs571-s26-hw4",
-          "labs_status": "HW4公开功能已实现；最终HEAD远程构建/浏览器验收进行中，未计通过",
+          "labs_status": "HW4公开功能完成；原生产构建/任务组件lint/36项Chromium断言通过，真实ID/API/Gradescope未验收",
           "work_branch": "edidada/cs571-hw4",
-          "checkout_status": "已推送；Actions进行中",
-          "local_commit": "69a50144fcdec8cde6c04f63e5e7c93cf469e671"
+          "checkout_status": "已推送；最终HEAD远程构建及浏览器验收成功",
+          "local_commit": "feb17b4c5dee5bd2bd3be5e4e997d9d8787f8ddf"
         },
         {
           "course": "CS571",
@@ -7888,10 +7888,10 @@
           "verified_at": "2026-12-08",
           "fork": "https://github.com/edidada/cs571-s26-hw5",
           "local_path": "D:\\develops\\git\\github\\js\\cs571-s26-hw5",
-          "labs_status": "HW5公开功能已实现；最终HEAD远程构建/浏览器验收进行中，未计通过",
+          "labs_status": "HW5公开功能完成；原生产构建/任务组件lint/24项Chromium断言通过，真实ID/API/Gradescope未验收",
           "work_branch": "edidada/cs571-hw5",
-          "checkout_status": "已推送；Actions进行中",
-          "local_commit": "95ce10cbb2955f845bf3b5e7c31176c7dcf9d9a8"
+          "checkout_status": "已推送；最终HEAD远程构建及浏览器验收成功",
+          "local_commit": "5a4608fb88f127b1898b49d9b6f90be36e1bcd36"
         },
         {
           "course": "CS571",
@@ -8003,7 +8003,7 @@
         }
       ],
       "status": "待核实最新期次",
-      "labs_status": "HW0–HW3公开功能完成；真实Badger ID/API/Gradescope未验收，HW4/HW5实现后复验中，HW6–11继续",
+      "labs_status": "HW0–HW5公开功能完成；真实Badger ID/API/Gradescope未验收，HW6–11继续",
       "verified_at": "2026-12-08",
       "csdiy_source_path": "docs/Web开发/CS571.md",
       "csdiy_source_blob": "e3a95bc080d21ab3e5e5ccd772f21acae71c5de5",
@@ -8061,6 +8061,22 @@
           "run_id": "47934476983",
           "conclusion": "success (explicit API fixtures)",
           "report": "courses/lab-reports/CS571-hw3-analysis.md"
+        },
+        {
+          "lab": "HW4 public React requirements",
+          "branch": "edidada/cs571-hw4",
+          "head_sha": "feb17b4c5dee5bd2bd3be5e4e997d9d8787f8ddf",
+          "run_id": "47936049218",
+          "conclusion": "success (explicit API fixtures)",
+          "report": "courses/lab-reports/CS571-hw4-analysis.md"
+        },
+        {
+          "lab": "HW5 public React requirements",
+          "branch": "edidada/cs571-hw5",
+          "head_sha": "5a4608fb88f127b1898b49d9b6f90be36e1bcd36",
+          "run_id": "47936062178",
+          "conclusion": "success (explicit API fixtures)",
+          "report": "courses/lab-reports/CS571-hw5-analysis.md"
         }
       ],
       "lab_results": [
@@ -8095,6 +8111,22 @@
           "scope": "公开范围；以报告边界为准，fixture不代表真实API，结构验证不代表GPU执行",
           "run_id": "47934476983",
           "report": "courses/lab-reports/CS571-hw3-analysis.md"
+        },
+        {
+          "lab": "HW4 public React requirements",
+          "commit": "feb17b4c5dee5bd2bd3be5e4e997d9d8787f8ddf",
+          "status": "生产构建/任务组件lint/36项浏览器断言通过",
+          "scope": "公开功能；显式API fixture，真实ID/API/Gradescope未验收",
+          "run_id": "47936049218",
+          "report": "courses/lab-reports/CS571-hw4-analysis.md"
+        },
+        {
+          "lab": "HW5 public React requirements",
+          "commit": "5a4608fb88f127b1898b49d9b6f90be36e1bcd36",
+          "status": "生产构建/任务组件lint/24项浏览器断言通过",
+          "scope": "公开功能；显式API fixture，真实ID/API/Gradescope未验收",
+          "run_id": "47936062178",
+          "report": "courses/lab-reports/CS571-hw5-analysis.md"
         }
       ]
     },
