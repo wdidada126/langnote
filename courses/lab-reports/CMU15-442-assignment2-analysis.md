@@ -1,6 +1,6 @@
 # CMU15-442 Assignment2 GPU 调度实现与验收边界
 
-官方 starter：`mlsyscourse/assignment2` / `730507edb09afe78add4d9a8c1ca10009a141478`。实现分支：`edidada/mlsys-assignment2` / `edidada/cmu15-442-assignment2`，当前提交 `582f5aa6d9276db554b0a505b47bf6afe689d913`。
+官方 starter：`mlsyscourse/assignment2` / `730507edb09afe78add4d9a8c1ca10009a141478`。实现分支：`edidada/mlsys-assignment2` / `edidada/cmu15-442-assignment2`，当前提交 `782064d33a182b4c8ff149ea3b776870198e5530`。
 
 ## 实现
 
@@ -12,7 +12,7 @@
 
 最初 [47848765378](https://github.com/edidada/mlsys-assignment2/actions/runs/47848765378) 显示 success，但日志证明 MLC wheel 导入时发生 FFI 缺符号错误。默认管道没有传播 Python 退出码，因此该绿色结论无效，不能算调度通过。已改用显式 bash（Actions 的 `-eo pipefail`）并在远程从上游 v0.20.0 构建 Apache TVM，避免不兼容的预编译 MLC/FFI 组合。
 
-复验 [47849189385](https://github.com/edidada/mlsys-assignment2/actions/runs/47849189385) 正在构建 TVM，尚未取得调度验证结论。验证脚本目标为手工调度与原 reference 的结构等价、64 次 trace 重放一致性及全部 12 种搜索配置覆盖；这些目标尚不能按完成记账。
+复验 [47849189385](https://github.com/edidada/mlsys-assignment2/actions/runs/47849189385) 的 TVM C++ 库构建完成，但默认 all 目标随后因可选 Python Cython 扩展缺依赖失败，调度验证没有执行。已改为只构建 tvm/tvm_runtime、使用 ctypes 接口并缓存构建库；新 [47853446869](https://github.com/edidada/mlsys-assignment2/actions/runs/47853446869) 正在运行，尚未取得调度验证结论。验证脚本目标为手工调度与原 reference 的结构等价、64 次 trace 重放一致性及全部 12 种搜索配置覆盖；这些目标尚不能按完成记账。
 
 本地只做 AST 语法与 Git blob 完整性检查：10 个未修改原文件保持 starter 内容，原 workload 与 manual_schedule AST 不变。没有本地 TVM 编译或课程执行。
 

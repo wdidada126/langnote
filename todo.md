@@ -2191,3 +2191,5 @@ Lab6：官方 origin/lab6 起点合并到 c753956 分支 edidada/lab6。远端 C
 - CMU15-442 分布式 `5e8a708` / `47850966309`：原33+独立7、ZeRO训练90.5%、原全量DP/naive/Megatron准确率91.54%/94.89%/96.79%通过；38原文件不变，四文件handin包与最终HEAD证据归档。非多机性能或私有评分。
 - CS571 HW0 `175e0fb` / `47852339081`：原README要求的介绍JSON、字段类型、兴趣数量与hw0/me.json提交ZIP路径通过；虚构练习资料已标明，未提交Gradescope。
 - CMU15-442 Assignment2调度已实现；初次wheel导入失败与管道误绿已排除，远程TVM构建仍在运行，GPU数值/调优/性能未验收。CS571 HW1已实现，远程浏览器复验中。继续跳过安全Lab，Ruby/Java沿现行规则顺延，总目标active。
+
+- 2026-12-07：Assignment2 `782064d` / `47853446869` 远程重建中；前次C++库构建成功后停在可选Cython扩展，已改必需库目标和ctypes，仍未计调度或GPU通过。CS571 HW1/HW2功能已推送，最终HEAD浏览器验证进行中。
