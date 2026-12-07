@@ -1,0 +1,650 @@
+browser	Set up job	﻿2026-12-07T22:58:14.1004230Z Current runner version: '2.338.2'
+browser	Set up job	2026-12-07T22:58:14.1028871Z ##[group]Runner Image Provisioner
+browser	Set up job	2026-12-07T22:58:14.1029773Z Hosted Compute Agent
+browser	Set up job	2026-12-07T22:58:14.1030402Z Version: 20261111.635
+browser	Set up job	2026-12-07T22:58:14.1030974Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+browser	Set up job	2026-12-07T22:58:14.1031633Z Build Date: 2026-11-11T01:49:01Z
+browser	Set up job	2026-12-07T22:58:14.1032365Z Worker ID: {d555e6d1-96ff-4141-925a-2f604a5f2330}
+browser	Set up job	2026-12-07T22:58:14.1033059Z Region: us-west-2
+browser	Set up job	2026-12-07T22:58:14.1033622Z Cloud: AWS
+browser	Set up job	2026-12-07T22:58:14.1034123Z ##[endgroup]
+browser	Set up job	2026-12-07T22:58:14.1035936Z ##[group]Operating System
+browser	Set up job	2026-12-07T22:58:14.1036660Z Ubuntu
+browser	Set up job	2026-12-07T22:58:14.1037154Z 24.04.5
+browser	Set up job	2026-12-07T22:58:14.1037648Z LTS
+browser	Set up job	2026-12-07T22:58:14.1038132Z ##[endgroup]
+browser	Set up job	2026-12-07T22:58:14.1038648Z ##[group]Runner Image
+browser	Set up job	2026-12-07T22:58:14.1039246Z Image: ubuntu-24.04
+browser	Set up job	2026-12-07T22:58:14.1039810Z Version: 20261129.29.1
+browser	Set up job	2026-12-07T22:58:14.1040854Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+browser	Set up job	2026-12-07T22:58:14.1042472Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+browser	Set up job	2026-12-07T22:58:14.1043478Z ##[endgroup]
+browser	Set up job	2026-12-07T22:58:14.1044521Z ##[group]GITHUB_TOKEN Permissions
+browser	Set up job	2026-12-07T22:58:14.1046863Z Contents: read
+browser	Set up job	2026-12-07T22:58:14.1047463Z Metadata: read
+browser	Set up job	2026-12-07T22:58:14.1048040Z ##[endgroup]
+browser	Set up job	2026-12-07T22:58:14.1050527Z Secret source: Actions
+browser	Set up job	2026-12-07T22:58:14.1051511Z Cache mode: write
+browser	Set up job	2026-12-07T22:58:14.1052356Z Prepare workflow directory
+browser	Set up job	2026-12-07T22:58:14.1413122Z Prepare all required actions
+browser	Set up job	2026-12-07T22:58:14.1465552Z Getting action download info
+browser	Set up job	2026-12-07T22:58:14.5023370Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+browser	Set up job	2026-12-07T22:58:16.2684181Z Download action repository 'actions/setup-node@v4' (SHA:49933ea5288caeca8642d1e84afbd3f7d6820020)
+browser	Set up job	2026-12-07T22:58:16.4391022Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+browser	Set up job	2026-12-07T22:58:16.8211859Z Complete job name: browser
+browser	Run actions/checkout@v4	﻿2026-12-07T22:58:16.8775132Z ##[group]Run actions/checkout@v4
+browser	Run actions/checkout@v4	2026-12-07T22:58:16.8776068Z with:
+browser	Run actions/checkout@v4	2026-12-07T22:58:16.8776375Z   repository: edidada/cs571-s26-hw6
+browser	Run actions/checkout@v4	2026-12-07T22:58:16.8778365Z   token: ***
+browser	Run actions/checkout@v4	2026-12-07T22:58:16.8778650Z   ssh-strict: true
+browser	Run actions/checkout@v4	2026-12-07T22:58:16.8778949Z   ssh-user: git
+browser	Run actions/checkout@v4	2026-12-07T22:58:16.8779218Z   persist-credentials: true
+browser	Run actions/checkout@v4	2026-12-07T22:58:16.8779502Z   clean: true
+browser	Run actions/checkout@v4	2026-12-07T22:58:16.8779796Z   sparse-checkout-cone-mode: true
+browser	Run actions/checkout@v4	2026-12-07T22:58:16.8780104Z   fetch-depth: 1
+browser	Run actions/checkout@v4	2026-12-07T22:58:16.8780356Z   fetch-tags: false
+browser	Run actions/checkout@v4	2026-12-07T22:58:16.8780613Z   show-progress: true
+browser	Run actions/checkout@v4	2026-12-07T22:58:16.8780904Z   lfs: false
+browser	Run actions/checkout@v4	2026-12-07T22:58:16.8781169Z   submodules: false
+browser	Run actions/checkout@v4	2026-12-07T22:58:16.8781442Z   set-safe-directory: true
+browser	Run actions/checkout@v4	2026-12-07T22:58:16.8781763Z   allow-unsafe-pr-checkout: false
+browser	Run actions/checkout@v4	2026-12-07T22:58:16.8782140Z ##[endgroup]
+browser	Run actions/checkout@v4	2026-12-07T22:58:20.6230784Z Syncing repository: edidada/cs571-s26-hw6
+browser	Run actions/checkout@v4	2026-12-07T22:58:20.6232475Z ##[group]Getting Git version info
+browser	Run actions/checkout@v4	2026-12-07T22:58:20.6233039Z Working directory is '/home/runner/work/cs571-s26-hw6/cs571-s26-hw6'
+browser	Run actions/checkout@v4	2026-12-07T22:58:20.6233823Z [command]/usr/bin/git version
+browser	Run actions/checkout@v4	2026-12-07T22:58:20.9041087Z git version 2.56.1
+browser	Run actions/checkout@v4	2026-12-07T22:58:20.9057510Z ##[endgroup]
+browser	Run actions/checkout@v4	2026-12-07T22:58:20.9068297Z Temporarily overriding HOME='/home/runner/work/_temp/ee39c9d3-2bff-41ff-92eb-3cca4d3c6862' before making global git config changes
+browser	Run actions/checkout@v4	2026-12-07T22:58:20.9072376Z Adding repository directory to the temporary git global config as a safe directory
+browser	Run actions/checkout@v4	2026-12-07T22:58:20.9072886Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/cs571-s26-hw6/cs571-s26-hw6
+browser	Run actions/checkout@v4	2026-12-07T22:58:20.9451787Z Deleting the contents of '/home/runner/work/cs571-s26-hw6/cs571-s26-hw6'
+browser	Run actions/checkout@v4	2026-12-07T22:58:20.9454321Z ##[group]Initializing the repository
+browser	Run actions/checkout@v4	2026-12-07T22:58:20.9457907Z [command]/usr/bin/git init /home/runner/work/cs571-s26-hw6/cs571-s26-hw6
+browser	Run actions/checkout@v4	2026-12-07T22:58:20.9587907Z hint: Using 'master' as the name for the initial branch. This default branch name
+browser	Run actions/checkout@v4	2026-12-07T22:58:20.9588600Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+browser	Run actions/checkout@v4	2026-12-07T22:58:20.9589053Z hint: to use in all of your new repositories, which will suppress this warning,
+browser	Run actions/checkout@v4	2026-12-07T22:58:20.9589650Z hint: call:
+browser	Run actions/checkout@v4	2026-12-07T22:58:20.9589871Z hint:
+browser	Run actions/checkout@v4	2026-12-07T22:58:20.9590169Z hint: 	git config --global init.defaultBranch <name>
+browser	Run actions/checkout@v4	2026-12-07T22:58:20.9590457Z hint:
+browser	Run actions/checkout@v4	2026-12-07T22:58:20.9590751Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+browser	Run actions/checkout@v4	2026-12-07T22:58:20.9591353Z hint: 'development'. The just-created branch can be renamed via this command:
+browser	Run actions/checkout@v4	2026-12-07T22:58:20.9591721Z hint:
+browser	Run actions/checkout@v4	2026-12-07T22:58:20.9591944Z hint: 	git branch -m <name>
+browser	Run actions/checkout@v4	2026-12-07T22:58:20.9592185Z hint:
+browser	Run actions/checkout@v4	2026-12-07T22:58:20.9592491Z hint: Disable this message with "git config set advice.defaultBranchName false"
+browser	Run actions/checkout@v4	2026-12-07T22:58:20.9594632Z Initialized empty Git repository in /home/runner/work/cs571-s26-hw6/cs571-s26-hw6/.git/
+browser	Run actions/checkout@v4	2026-12-07T22:58:20.9602973Z [command]/usr/bin/git remote add origin https://github.com/edidada/cs571-s26-hw6
+browser	Run actions/checkout@v4	2026-12-07T22:58:20.9644284Z ##[endgroup]
+browser	Run actions/checkout@v4	2026-12-07T22:58:20.9644932Z ##[group]Disabling automatic garbage collection
+browser	Run actions/checkout@v4	2026-12-07T22:58:20.9647548Z [command]/usr/bin/git config --local gc.auto 0
+browser	Run actions/checkout@v4	2026-12-07T22:58:20.9668295Z ##[endgroup]
+browser	Run actions/checkout@v4	2026-12-07T22:58:20.9668786Z ##[group]Setting up auth
+browser	Run actions/checkout@v4	2026-12-07T22:58:20.9673389Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+browser	Run actions/checkout@v4	2026-12-07T22:58:20.9698552Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+browser	Run actions/checkout@v4	2026-12-07T22:58:21.3282055Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+browser	Run actions/checkout@v4	2026-12-07T22:58:21.3308602Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+browser	Run actions/checkout@v4	2026-12-07T22:58:21.3460048Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+browser	Run actions/checkout@v4	2026-12-07T22:58:21.3486953Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+browser	Run actions/checkout@v4	2026-12-07T22:58:21.3632902Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+browser	Run actions/checkout@v4	2026-12-07T22:58:21.3657625Z ##[endgroup]
+browser	Run actions/checkout@v4	2026-12-07T22:58:21.3658157Z ##[group]Fetching the repository
+browser	Run actions/checkout@v4	2026-12-07T22:58:21.3670451Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +e36c91658afa000bb2a3ead720ba1e93afea6728:refs/remotes/origin/edidada/cs571-hw6
+browser	Run actions/checkout@v4	2026-12-07T22:58:21.9341844Z From https://github.com/edidada/cs571-s26-hw6
+browser	Run actions/checkout@v4	2026-12-07T22:58:21.9342641Z  * [new ref]         e36c91658afa000bb2a3ead720ba1e93afea6728 -> origin/edidada/cs571-hw6
+browser	Run actions/checkout@v4	2026-12-07T22:58:21.9345073Z ##[endgroup]
+browser	Run actions/checkout@v4	2026-12-07T22:58:21.9345943Z ##[group]Determining the checkout info
+browser	Run actions/checkout@v4	2026-12-07T22:58:21.9347260Z ##[endgroup]
+browser	Run actions/checkout@v4	2026-12-07T22:58:21.9351653Z [command]/usr/bin/git sparse-checkout disable
+browser	Run actions/checkout@v4	2026-12-07T22:58:21.9401187Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+browser	Run actions/checkout@v4	2026-12-07T22:58:21.9449391Z ##[group]Checking out the ref
+browser	Run actions/checkout@v4	2026-12-07T22:58:21.9453540Z [command]/usr/bin/git checkout --progress --force -B edidada/cs571-hw6 refs/remotes/origin/edidada/cs571-hw6
+browser	Run actions/checkout@v4	2026-12-07T22:58:21.9562836Z Switched to a new branch 'edidada/cs571-hw6'
+browser	Run actions/checkout@v4	2026-12-07T22:58:21.9567121Z branch 'edidada/cs571-hw6' set up to track 'origin/edidada/cs571-hw6'.
+browser	Run actions/checkout@v4	2026-12-07T22:58:21.9570564Z ##[endgroup]
+browser	Run actions/checkout@v4	2026-12-07T22:58:21.9608622Z [command]/usr/bin/git log -1 --format=%H
+browser	Run actions/checkout@v4	2026-12-07T22:58:21.9627707Z e36c91658afa000bb2a3ead720ba1e93afea6728
+browser	Run actions/setup-node@v4	﻿2026-12-07T22:58:21.9841487Z ##[group]Run actions/setup-node@v4
+browser	Run actions/setup-node@v4	2026-12-07T22:58:21.9841744Z with:
+browser	Run actions/setup-node@v4	2026-12-07T22:58:21.9842008Z   node-version: 22
+browser	Run actions/setup-node@v4	2026-12-07T22:58:21.9842338Z   always-auth: false
+browser	Run actions/setup-node@v4	2026-12-07T22:58:21.9842575Z   check-latest: false
+browser	Run actions/setup-node@v4	2026-12-07T22:58:21.9844338Z   token: ***
+browser	Run actions/setup-node@v4	2026-12-07T22:58:21.9844534Z ##[endgroup]
+browser	Run actions/setup-node@v4	2026-12-07T22:58:22.1971891Z Found in cache @ /opt/hostedtoolcache/node/22.23.5/x64
+browser	Run actions/setup-node@v4	2026-12-07T22:58:22.1975095Z (node:2133) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+browser	Run actions/setup-node@v4	2026-12-07T22:58:22.1976126Z (Use `node --trace-deprecation ...` to show where the warning was created)
+browser	Run actions/setup-node@v4	2026-12-07T22:58:22.1977886Z ##[group]Environment details
+browser	Run actions/setup-node@v4	2026-12-07T22:58:26.8758367Z node: v22.23.5
+browser	Run actions/setup-node@v4	2026-12-07T22:58:26.8758750Z npm: 10.9.9
+browser	Run actions/setup-node@v4	2026-12-07T22:58:26.8759129Z yarn: 1.22.22
+browser	Run actions/setup-node@v4	2026-12-07T22:58:26.8760084Z ##[endgroup]
+browser	Install browser CLI	﻿2026-12-07T22:58:26.8859679Z ##[group]Run command -v npx
+browser	Install browser CLI	2026-12-07T22:58:26.8860066Z ^[[36;1mcommand -v npx^[[0m
+browser	Install browser CLI	2026-12-07T22:58:26.8860375Z ^[[36;1mnpm install --global @playwright/cli@0.1.1^[[0m
+browser	Install browser CLI	2026-12-07T22:58:26.8860726Z ^[[36;1mnpm ci^[[0m
+browser	Install browser CLI	2026-12-07T22:58:26.8861039Z ^[[36;1mnpm install --prefix /tmp/bootstrap-fixture --no-save bootstrap@5.3.5^[[0m
+browser	Install browser CLI	2026-12-07T22:58:26.8861655Z ^[[36;1mnpm run build 2>&1 | tee build.log^[[0m
+browser	Install browser CLI	2026-12-07T22:58:26.8862232Z ^[[36;1mnpx eslint src/components/auth/*.jsx src/components/content/BadgerChatroom.jsx src/components/content/BadgerMessage.jsx src/components/structural/*.jsx^[[0m
+browser	Install browser CLI	2026-12-07T22:58:26.8862901Z ^[[36;1mnode "$(npm root -g)/@playwright/cli/node_modules/playwright/cli.js" install --with-deps chromium^[[0m
+browser	Install browser CLI	2026-12-07T22:58:26.8863338Z ^[[36;1mmkdir -p output/playwright^[[0m
+browser	Install browser CLI	2026-12-07T22:58:27.7722023Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+browser	Install browser CLI	2026-12-07T22:58:27.7722391Z ##[endgroup]
+browser	Install browser CLI	2026-12-07T22:58:27.7796269Z /opt/hostedtoolcache/node/22.23.5/x64/bin/npx
+browser	Install browser CLI	2026-12-07T22:58:30.3602653Z 
+browser	Install browser CLI	2026-12-07T22:58:30.3603430Z added 4 packages in 3s
+browser	Install browser CLI	2026-12-07T22:58:30.3603861Z 
+browser	Install browser CLI	2026-12-07T22:58:30.3611765Z 1 package is looking for funding
+browser	Install browser CLI	2026-12-07T22:58:30.3612348Z   run `npm fund` for details
+browser	Install browser CLI	2026-12-07T22:58:32.9598548Z 
+browser	Install browser CLI	2026-12-07T22:58:32.9599775Z added 186 packages, and audited 187 packages in 3s
+browser	Install browser CLI	2026-12-07T22:58:32.9600209Z 
+browser	Install browser CLI	2026-12-07T22:58:32.9600447Z 35 packages are looking for funding
+browser	Install browser CLI	2026-12-07T22:58:32.9601009Z   run `npm fund` for details
+browser	Install browser CLI	2026-12-07T22:58:32.9963862Z 
+browser	Install browser CLI	2026-12-07T22:58:32.9965062Z 16 vulnerabilities (1 low, 2 moderate, 12 high, 1 critical)
+browser	Install browser CLI	2026-12-07T22:58:32.9965671Z 
+browser	Install browser CLI	2026-12-07T22:58:32.9966040Z To address all issues, run:
+browser	Install browser CLI	2026-12-07T22:58:32.9966395Z   npm audit fix
+browser	Install browser CLI	2026-12-07T22:58:32.9966578Z 
+browser	Install browser CLI	2026-12-07T22:58:32.9966735Z Run `npm audit` for details.
+browser	Install browser CLI	2026-12-07T22:58:33.4471364Z 
+browser	Install browser CLI	2026-12-07T22:58:33.4472565Z added 2 packages in 405ms
+browser	Install browser CLI	2026-12-07T22:58:33.4472873Z 
+browser	Install browser CLI	2026-12-07T22:58:33.4473311Z 2 packages are looking for funding
+browser	Install browser CLI	2026-12-07T22:58:33.4473701Z   run `npm fund` for details
+browser	Install browser CLI	2026-12-07T22:58:33.5167680Z 
+browser	Install browser CLI	2026-12-07T22:58:33.5168553Z > hw6@0.0.0 build
+browser	Install browser CLI	2026-12-07T22:58:33.5168871Z > vite build
+browser	Install browser CLI	2026-12-07T22:58:33.5169023Z 
+browser	Install browser CLI	2026-12-07T22:58:34.2115156Z ^[[36mvite v6.4.1 ^[[32mbuilding for production...^[[36m^[[39m
+browser	Install browser CLI	2026-12-07T22:58:34.2575061Z transforming...
+browser	Install browser CLI	2026-12-07T22:58:35.4058424Z ^[[32m✓^[[39m 361 modules transformed.
+browser	Install browser CLI	2026-12-07T22:58:35.5766248Z rendering chunks...
+browser	Install browser CLI	2026-12-07T22:58:35.5824308Z computing gzip size...
+browser	Install browser CLI	2026-12-07T22:58:35.7497664Z ^[[2mdist/^[[22m^[[32mindex.html                    ^[[39m^[[1m^[[2m  0.80 kB^[[22m^[[1m^[[22m^[[2m │ gzip:   0.49 kB^[[22m
+browser	Install browser CLI	2026-12-07T22:58:35.7498558Z ^[[2mdist/^[[22m^[[2massets/^[[22m^[[32muw-crest-CjofXveo.svg  ^[[39m^[[1m^[[2m  6.98 kB^[[22m^[[1m^[[22m^[[2m │ gzip:   2.86 kB^[[22m
+browser	Install browser CLI	2026-12-07T22:58:35.7499340Z ^[[2mdist/^[[22m^[[2massets/^[[22m^[[35mindex-DhAbcaWn.css     ^[[39m^[[1m^[[2m231.16 kB^[[22m^[[1m^[[22m^[[2m │ gzip:  30.67 kB^[[22m
+browser	Install browser CLI	2026-12-07T22:58:35.7500050Z ^[[2mdist/^[[22m^[[2massets/^[[22m^[[36mindex-BZlF0wk1.js      ^[[39m^[[1m^[[2m312.49 kB^[[22m^[[1m^[[22m^[[2m │ gzip: 101.74 kB^[[22m
+browser	Install browser CLI	2026-12-07T22:58:35.7500614Z ^[[32m✓ built in 1.52s^[[39m
+browser	Install browser CLI	2026-12-07T22:58:36.7499988Z Installing dependencies...
+browser	Install browser CLI	2026-12-07T22:58:36.7582179Z Switching to root user to install dependencies...
+browser	Install browser CLI	2026-12-07T22:58:36.8564910Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [152 B]
+browser	Install browser CLI	2026-12-07T22:58:36.8763628Z Hit:2 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble InRelease
+browser	Install browser CLI	2026-12-07T22:58:36.8797631Z Get:3 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+browser	Install browser CLI	2026-12-07T22:58:36.8859628Z Get:4 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+browser	Install browser CLI	2026-12-07T22:58:36.8907877Z Get:5 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+browser	Install browser CLI	2026-12-07T22:58:36.9615878Z Get:6 https://packages.microsoft.com/ubuntu/24.04/prod noble InRelease [3600 B]
+browser	Install browser CLI	2026-12-07T22:58:37.0074662Z Get:7 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1549 kB]
+browser	Install browser CLI	2026-12-07T22:58:37.0558251Z Get:8 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble-updates/main Translation-en [329 kB]
+browser	Install browser CLI	2026-12-07T22:58:37.0765968Z Get:9 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [1731 kB]
+browser	Install browser CLI	2026-12-07T22:58:37.1184215Z Get:24 https://packages.microsoft.com/ubuntu/24.04/prod noble/main arm64 Packages [833 kB]
+browser	Install browser CLI	2026-12-07T22:58:37.1395490Z Get:10 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble-updates/universe Translation-en [349 kB]
+browser	Install browser CLI	2026-12-07T22:58:37.1594890Z Get:11 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [2082 kB]
+browser	Install browser CLI	2026-12-07T22:58:37.2004047Z Get:25 https://packages.microsoft.com/ubuntu/24.04/prod noble/main amd64 Packages [911 kB]
+browser	Install browser CLI	2026-12-07T22:58:37.2112963Z Get:12 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble-updates/restricted Translation-en [471 kB]
+browser	Install browser CLI	2026-12-07T22:58:37.2327510Z Get:13 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Packages [50.7 kB]
+browser	Install browser CLI	2026-12-07T22:58:37.2362253Z Get:14 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble-updates/multiverse Translation-en [14.5 kB]
+browser	Install browser CLI	2026-12-07T22:58:37.2377278Z Get:15 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble-backports/universe amd64 Packages [31.2 kB]
+browser	Install browser CLI	2026-12-07T22:58:37.2413342Z Get:16 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble-security/main amd64 Packages [1274 kB]
+browser	Install browser CLI	2026-12-07T22:58:37.2687461Z Get:17 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble-security/main Translation-en [254 kB]
+browser	Install browser CLI	2026-12-07T22:58:37.2858213Z Get:18 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1284 kB]
+browser	Install browser CLI	2026-12-07T22:58:37.3310214Z Get:19 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble-security/universe Translation-en [272 kB]
+browser	Install browser CLI	2026-12-07T22:58:37.3536320Z Get:20 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [1916 kB]
+browser	Install browser CLI	2026-12-07T22:58:37.3814888Z Get:21 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble-security/restricted Translation-en [435 kB]
+browser	Install browser CLI	2026-12-07T22:58:37.3884842Z Get:22 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble-security/multiverse amd64 Packages [54.3 kB]
+browser	Install browser CLI	2026-12-07T22:58:37.3909142Z Get:23 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble-security/multiverse Translation-en [13.2 kB]
+browser	Install browser CLI	2026-12-07T22:58:46.8772704Z Fetched 14.2 MB in 1s (11.6 MB/s)
+browser	Install browser CLI	2026-12-07T22:58:47.9502617Z Reading package lists...
+browser	Install browser CLI	2026-12-07T22:58:47.9756683Z Reading package lists...
+browser	Install browser CLI	2026-12-07T22:58:48.2017495Z Building dependency tree...
+browser	Install browser CLI	2026-12-07T22:58:48.2024844Z Reading state information...
+browser	Install browser CLI	2026-12-07T22:58:48.3492120Z libatk-bridge2.0-0t64 is already the newest version (2.52.0-1build1).
+browser	Install browser CLI	2026-12-07T22:58:48.3493359Z libatk-bridge2.0-0t64 set to manually installed.
+browser	Install browser CLI	2026-12-07T22:58:48.3494215Z libatk1.0-0t64 is already the newest version (2.52.0-1build1).
+browser	Install browser CLI	2026-12-07T22:58:48.3494726Z libatk1.0-0t64 set to manually installed.
+browser	Install browser CLI	2026-12-07T22:58:48.3495610Z libatspi2.0-0t64 is already the newest version (2.52.0-1build1).
+browser	Install browser CLI	2026-12-07T22:58:48.3496193Z libatspi2.0-0t64 set to manually installed.
+browser	Install browser CLI	2026-12-07T22:58:48.3496876Z libcairo2 is already the newest version (1.18.0-3build1).
+browser	Install browser CLI	2026-12-07T22:58:48.3497429Z libcairo2 set to manually installed.
+browser	Install browser CLI	2026-12-07T22:58:48.3497943Z libcups2t64 is already the newest version (2.4.7-1.2ubuntu7.14).
+browser	Install browser CLI	2026-12-07T22:58:48.3499347Z libcups2t64 set to manually installed.
+browser	Install browser CLI	2026-12-07T22:58:48.3499937Z libdbus-1-3 is already the newest version (1.14.10-4ubuntu4.1).
+browser	Install browser CLI	2026-12-07T22:58:48.3500627Z libdbus-1-3 set to manually installed.
+browser	Install browser CLI	2026-12-07T22:58:48.3501295Z libdrm2 is already the newest version (2.4.125-1ubuntu0.1~24.04.2).
+browser	Install browser CLI	2026-12-07T22:58:48.3501890Z libdrm2 set to manually installed.
+browser	Install browser CLI	2026-12-07T22:58:48.3502533Z libgbm1 is already the newest version (25.2.8-0ubuntu0.24.04.5).
+browser	Install browser CLI	2026-12-07T22:58:48.3503076Z libgbm1 set to manually installed.
+browser	Install browser CLI	2026-12-07T22:58:48.3503724Z libglib2.0-0t64 is already the newest version (2.80.0-6ubuntu3.10).
+browser	Install browser CLI	2026-12-07T22:58:48.3504311Z libglib2.0-0t64 set to manually installed.
+browser	Install browser CLI	2026-12-07T22:58:48.3505176Z libnspr4 is already the newest version (2:4.35-1.1build1).
+browser	Install browser CLI	2026-12-07T22:58:48.3506028Z libnspr4 set to manually installed.
+browser	Install browser CLI	2026-12-07T22:58:48.3506491Z libnss3 is already the newest version (2:3.98-1ubuntu0.3).
+browser	Install browser CLI	2026-12-07T22:58:48.3506915Z libnss3 set to manually installed.
+browser	Install browser CLI	2026-12-07T22:58:48.3507376Z libpango-1.0-0 is already the newest version (1.52.1+ds-1build1).
+browser	Install browser CLI	2026-12-07T22:58:48.3507764Z libpango-1.0-0 set to manually installed.
+browser	Install browser CLI	2026-12-07T22:58:48.3508179Z libx11-6 is already the newest version (2:1.8.7-1ubuntu0.1).
+browser	Install browser CLI	2026-12-07T22:58:48.3508534Z libx11-6 set to manually installed.
+browser	Install browser CLI	2026-12-07T22:58:48.3508865Z libxcb1 is already the newest version (1.15-1ubuntu2).
+browser	Install browser CLI	2026-12-07T22:58:48.3509194Z libxcb1 set to manually installed.
+browser	Install browser CLI	2026-12-07T22:58:48.3509550Z libxcomposite1 is already the newest version (1:0.4.5-1build3).
+browser	Install browser CLI	2026-12-07T22:58:48.3509953Z libxcomposite1 set to manually installed.
+browser	Install browser CLI	2026-12-07T22:58:48.3510321Z libxdamage1 is already the newest version (1:1.1.6-1build1).
+browser	Install browser CLI	2026-12-07T22:58:48.3510669Z libxdamage1 set to manually installed.
+browser	Install browser CLI	2026-12-07T22:58:48.3511075Z libxext6 is already the newest version (2:1.3.4-1build2).
+browser	Install browser CLI	2026-12-07T22:58:48.3511489Z libxext6 set to manually installed.
+browser	Install browser CLI	2026-12-07T22:58:48.3511996Z libxfixes3 is already the newest version (1:6.0.0-2build1).
+browser	Install browser CLI	2026-12-07T22:58:48.3512358Z libxfixes3 set to manually installed.
+browser	Install browser CLI	2026-12-07T22:58:48.3512710Z libxkbcommon0 is already the newest version (1.6.0-1build1).
+browser	Install browser CLI	2026-12-07T22:58:48.3513064Z libxkbcommon0 set to manually installed.
+browser	Install browser CLI	2026-12-07T22:58:48.3513411Z libxrandr2 is already the newest version (2:1.5.2-2build1).
+browser	Install browser CLI	2026-12-07T22:58:48.3513808Z libxrandr2 set to manually installed.
+browser	Install browser CLI	2026-12-07T22:58:48.3514147Z xvfb is already the newest version (2:21.1.12-1ubuntu1.9).
+browser	Install browser CLI	2026-12-07T22:58:48.3514667Z fonts-noto-color-emoji is already the newest version (2.047-0ubuntu0.24.04.1).
+browser	Install browser CLI	2026-12-07T22:58:48.3515136Z libfontconfig1 is already the newest version (2.15.0-1.1ubuntu2).
+browser	Install browser CLI	2026-12-07T22:58:48.3515708Z libfontconfig1 set to manually installed.
+browser	Install browser CLI	2026-12-07T22:58:48.3516153Z libfreetype6 is already the newest version (2.13.2+dfsg-1ubuntu0.2).
+browser	Install browser CLI	2026-12-07T22:58:48.3516521Z libfreetype6 set to manually installed.
+browser	Install browser CLI	2026-12-07T22:58:48.3516875Z fonts-liberation is already the newest version (1:2.1.5-3).
+browser	Install browser CLI	2026-12-07T22:58:48.3517239Z fonts-liberation set to manually installed.
+browser	Install browser CLI	2026-12-07T22:58:48.3517604Z The following additional packages will be installed:
+browser	Install browser CLI	2026-12-07T22:58:48.3518023Z   libasound2-data xfonts-encodings xfonts-utils
+browser	Install browser CLI	2026-12-07T22:58:48.3518320Z Suggested packages:
+browser	Install browser CLI	2026-12-07T22:58:48.3518582Z   alsa-utils libasound2-plugins
+browser	Install browser CLI	2026-12-07T22:58:48.3518861Z Recommended packages:
+browser	Install browser CLI	2026-12-07T22:58:48.3519208Z   fonts-ipafont-mincho fonts-tlwg-loma alsa-ucm-conf alsa-topology-conf
+browser	Install browser CLI	2026-12-07T22:58:48.4366815Z The following NEW packages will be installed:
+browser	Install browser CLI	2026-12-07T22:58:48.4367664Z   fonts-freefont-ttf fonts-ipafont-gothic fonts-tlwg-loma-otf fonts-unifont
+browser	Install browser CLI	2026-12-07T22:58:48.4375766Z   fonts-wqy-zenhei xfonts-cyrillic xfonts-encodings xfonts-scalable
+browser	Install browser CLI	2026-12-07T22:58:48.4376840Z   xfonts-utils
+browser	Install browser CLI	2026-12-07T22:58:48.4379877Z The following packages will be upgraded:
+browser	Install browser CLI	2026-12-07T22:58:48.4385577Z   libasound2-data libasound2t64
+browser	Install browser CLI	2026-12-07T22:58:48.4539270Z 2 upgraded, 9 newly installed, 0 to remove and 75 not upgraded.
+browser	Install browser CLI	2026-12-07T22:58:48.4540192Z Need to get 21.5 MB of archives.
+browser	Install browser CLI	2026-12-07T22:58:48.4540618Z After this operation, 79.5 MB of additional disk space will be used.
+browser	Install browser CLI	2026-12-07T22:58:48.4541040Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [152 B]
+browser	Install browser CLI	2026-12-07T22:58:48.5558294Z Get:2 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble/universe amd64 fonts-ipafont-gothic all 00303-21ubuntu1 [3513 kB]
+browser	Install browser CLI	2026-12-07T22:58:49.4539678Z Get:3 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble/main amd64 fonts-freefont-ttf all 20211204+svn4273-2 [5641 kB]
+browser	Install browser CLI	2026-12-07T22:58:52.7615509Z Get:4 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble/universe amd64 fonts-tlwg-loma-otf all 1:0.7.3-1 [107 kB]
+browser	Install browser CLI	2026-12-07T22:58:52.8662081Z Get:5 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble/universe amd64 fonts-unifont all 1:15.1.01-1build1 [2993 kB]
+browser	Install browser CLI	2026-12-07T22:58:53.3301579Z Get:6 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble/universe amd64 fonts-wqy-zenhei all 0.9.45-8 [7472 kB]
+browser	Install browser CLI	2026-12-07T22:58:54.5749812Z Get:7 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble-updates/main amd64 libasound2t64 amd64 1.2.11-1ubuntu0.6 [397 kB]
+browser	Install browser CLI	2026-12-07T22:58:54.7557065Z Get:8 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble-updates/main amd64 libasound2-data all 1.2.11-1ubuntu0.6 [21.8 kB]
+browser	Install browser CLI	2026-12-07T22:58:54.8335498Z Get:9 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble/main amd64 xfonts-encodings all 1:1.0.5-0ubuntu2 [578 kB]
+browser	Install browser CLI	2026-12-07T22:58:55.0222499Z Get:10 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble/main amd64 xfonts-utils amd64 1:7.7+6build3 [94.4 kB]
+browser	Install browser CLI	2026-12-07T22:58:55.1167102Z Get:11 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble/universe amd64 xfonts-cyrillic all 1:1.0.5+nmu1 [384 kB]
+browser	Install browser CLI	2026-12-07T22:58:55.9032062Z Get:12 http://us-west-2.ec2.archive.ubuntu.com/ubuntu noble/main amd64 xfonts-scalable all 1:1.0.3-1.3 [304 kB]
+browser	Install browser CLI	2026-12-07T22:58:56.7736921Z Fetched 21.5 MB in 7s (2869 kB/s)
+browser	Install browser CLI	2026-12-07T22:58:56.8276462Z Selecting previously unselected package fonts-ipafont-gothic.
+browser	Install browser CLI	2026-12-07T22:58:57.2382510Z (Reading database ... 
+browser	Install browser CLI	2026-12-07T22:58:57.2383550Z (Reading database ... 5%
+browser	Install browser CLI	2026-12-07T22:58:57.2383925Z (Reading database ... 10%
+browser	Install browser CLI	2026-12-07T22:58:57.2384406Z (Reading database ... 15%
+browser	Install browser CLI	2026-12-07T22:58:57.2384811Z (Reading database ... 20%
+browser	Install browser CLI	2026-12-07T22:58:57.2385101Z (Reading database ... 25%
+browser	Install browser CLI	2026-12-07T22:58:57.2385553Z (Reading database ... 30%
+browser	Install browser CLI	2026-12-07T22:58:57.2385882Z (Reading database ... 35%
+browser	Install browser CLI	2026-12-07T22:58:57.2386114Z (Reading database ... 40%
+browser	Install browser CLI	2026-12-07T22:58:57.2386374Z (Reading database ... 45%
+browser	Install browser CLI	2026-12-07T22:58:57.2386661Z (Reading database ... 50%
+browser	Install browser CLI	2026-12-07T22:58:57.2453829Z (Reading database ... 55%
+browser	Install browser CLI	2026-12-07T22:58:57.4115168Z (Reading database ... 60%
+browser	Install browser CLI	2026-12-07T22:58:57.5187041Z (Reading database ... 65%
+browser	Install browser CLI	2026-12-07T22:58:57.6066430Z (Reading database ... 70%
+browser	Install browser CLI	2026-12-07T22:58:57.6610378Z (Reading database ... 75%
+browser	Install browser CLI	2026-12-07T22:58:58.2004416Z (Reading database ... 80%
+browser	Install browser CLI	2026-12-07T22:58:59.2785475Z (Reading database ... 85%
+browser	Install browser CLI	2026-12-07T22:59:01.3997058Z (Reading database ... 90%
+browser	Install browser CLI	2026-12-07T22:59:02.7324984Z (Reading database ... 95%
+browser	Install browser CLI	2026-12-07T22:59:02.7325908Z (Reading database ... 100%
+browser	Install browser CLI	2026-12-07T22:59:02.7326313Z (Reading database ... 216822 files and directories currently installed.)
+browser	Install browser CLI	2026-12-07T22:59:02.7366029Z Preparing to unpack .../00-fonts-ipafont-gothic_00303-21ubuntu1_all.deb ...
+browser	Install browser CLI	2026-12-07T22:59:02.7445059Z Unpacking fonts-ipafont-gothic (00303-21ubuntu1) ...
+browser	Install browser CLI	2026-12-07T22:59:02.9432783Z Selecting previously unselected package fonts-freefont-ttf.
+browser	Install browser CLI	2026-12-07T22:59:02.9552112Z Preparing to unpack .../01-fonts-freefont-ttf_20211204+svn4273-2_all.deb ...
+browser	Install browser CLI	2026-12-07T22:59:02.9575040Z Unpacking fonts-freefont-ttf (20211204+svn4273-2) ...
+browser	Install browser CLI	2026-12-07T22:59:03.0636627Z Selecting previously unselected package fonts-tlwg-loma-otf.
+browser	Install browser CLI	2026-12-07T22:59:03.0738863Z Preparing to unpack .../02-fonts-tlwg-loma-otf_1%3a0.7.3-1_all.deb ...
+browser	Install browser CLI	2026-12-07T22:59:03.0742822Z Unpacking fonts-tlwg-loma-otf (1:0.7.3-1) ...
+browser	Install browser CLI	2026-12-07T22:59:03.0889638Z Selecting previously unselected package fonts-unifont.
+browser	Install browser CLI	2026-12-07T22:59:03.0986545Z Preparing to unpack .../03-fonts-unifont_1%3a15.1.01-1build1_all.deb ...
+browser	Install browser CLI	2026-12-07T22:59:03.0990176Z Unpacking fonts-unifont (1:15.1.01-1build1) ...
+browser	Install browser CLI	2026-12-07T22:59:03.1930303Z Selecting previously unselected package fonts-wqy-zenhei.
+browser	Install browser CLI	2026-12-07T22:59:03.2028459Z Preparing to unpack .../04-fonts-wqy-zenhei_0.9.45-8_all.deb ...
+browser	Install browser CLI	2026-12-07T22:59:03.2105166Z Unpacking fonts-wqy-zenhei (0.9.45-8) ...
+browser	Install browser CLI	2026-12-07T22:59:03.6199791Z Preparing to unpack .../05-libasound2t64_1.2.11-1ubuntu0.6_amd64.deb ...
+browser	Install browser CLI	2026-12-07T22:59:03.6556725Z Unpacking libasound2t64:amd64 (1.2.11-1ubuntu0.6) over (1.2.11-1ubuntu0.5) ...
+browser	Install browser CLI	2026-12-07T22:59:03.7146649Z Preparing to unpack .../06-libasound2-data_1.2.11-1ubuntu0.6_all.deb ...
+browser	Install browser CLI	2026-12-07T22:59:03.7156798Z Unpacking libasound2-data (1.2.11-1ubuntu0.6) over (1.2.11-1ubuntu0.5) ...
+browser	Install browser CLI	2026-12-07T22:59:03.8847936Z Selecting previously unselected package xfonts-encodings.
+browser	Install browser CLI	2026-12-07T22:59:03.8947105Z Preparing to unpack .../07-xfonts-encodings_1%3a1.0.5-0ubuntu2_all.deb ...
+browser	Install browser CLI	2026-12-07T22:59:03.8951113Z Unpacking xfonts-encodings (1:1.0.5-0ubuntu2) ...
+browser	Install browser CLI	2026-12-07T22:59:03.9125826Z Selecting previously unselected package xfonts-utils.
+browser	Install browser CLI	2026-12-07T22:59:03.9222241Z Preparing to unpack .../08-xfonts-utils_1%3a7.7+6build3_amd64.deb ...
+browser	Install browser CLI	2026-12-07T22:59:03.9225881Z Unpacking xfonts-utils (1:7.7+6build3) ...
+browser	Install browser CLI	2026-12-07T22:59:04.1090556Z Selecting previously unselected package xfonts-cyrillic.
+browser	Install browser CLI	2026-12-07T22:59:04.1186567Z Preparing to unpack .../09-xfonts-cyrillic_1%3a1.0.5+nmu1_all.deb ...
+browser	Install browser CLI	2026-12-07T22:59:04.1191741Z Unpacking xfonts-cyrillic (1:1.0.5+nmu1) ...
+browser	Install browser CLI	2026-12-07T22:59:04.1385657Z Selecting previously unselected package xfonts-scalable.
+browser	Install browser CLI	2026-12-07T22:59:04.1479472Z Preparing to unpack .../10-xfonts-scalable_1%3a1.0.3-1.3_all.deb ...
+browser	Install browser CLI	2026-12-07T22:59:04.1484321Z Unpacking xfonts-scalable (1:1.0.3-1.3) ...
+browser	Install browser CLI	2026-12-07T22:59:04.1752304Z Setting up fonts-wqy-zenhei (0.9.45-8) ...
+browser	Install browser CLI	2026-12-07T22:59:04.1831821Z Setting up fonts-freefont-ttf (20211204+svn4273-2) ...
+browser	Install browser CLI	2026-12-07T22:59:04.1843624Z Setting up libasound2-data (1.2.11-1ubuntu0.6) ...
+browser	Install browser CLI	2026-12-07T22:59:04.1856117Z Setting up libasound2t64:amd64 (1.2.11-1ubuntu0.6) ...
+browser	Install browser CLI	2026-12-07T22:59:04.1866960Z Setting up fonts-tlwg-loma-otf (1:0.7.3-1) ...
+browser	Install browser CLI	2026-12-07T22:59:04.1877283Z Setting up xfonts-encodings (1:1.0.5-0ubuntu2) ...
+browser	Install browser CLI	2026-12-07T22:59:04.1887884Z Setting up fonts-ipafont-gothic (00303-21ubuntu1) ...
+browser	Install browser CLI	2026-12-07T22:59:04.1929259Z update-alternatives: using /usr/share/fonts/opentype/ipafont-gothic/ipag.ttf to provide /usr/share/fonts/truetype/fonts-japanese-gothic.ttf (fonts-japanese-gothic.ttf) in auto mode
+browser	Install browser CLI	2026-12-07T22:59:04.1938721Z Setting up fonts-unifont (1:15.1.01-1build1) ...
+browser	Install browser CLI	2026-12-07T22:59:04.1949882Z Setting up xfonts-utils (1:7.7+6build3) ...
+browser	Install browser CLI	2026-12-07T22:59:04.1977234Z Setting up xfonts-cyrillic (1:1.0.5+nmu1) ...
+browser	Install browser CLI	2026-12-07T22:59:04.2215128Z Setting up xfonts-scalable (1:1.0.3-1.3) ...
+browser	Install browser CLI	2026-12-07T22:59:04.2405791Z Processing triggers for libc-bin (2.39-0ubuntu8.12) ...
+browser	Install browser CLI	2026-12-07T22:59:10.5274544Z Processing triggers for man-db (2.12.0-4build2) ...
+browser	Install browser CLI	2026-12-07T22:59:10.5298538Z Not building database; man-db/auto-update is not 'true'.
+browser	Install browser CLI	2026-12-07T22:59:10.5309204Z Processing triggers for fontconfig (2.15.0-1.1ubuntu2) ...
+browser	Install browser CLI	2026-12-07T22:59:11.4374564Z 
+browser	Install browser CLI	2026-12-07T22:59:11.4375131Z Running kernel seems to be up-to-date.
+browser	Install browser CLI	2026-12-07T22:59:11.4375822Z 
+browser	Install browser CLI	2026-12-07T22:59:11.4375999Z No services need to be restarted.
+browser	Install browser CLI	2026-12-07T22:59:11.4376184Z 
+browser	Install browser CLI	2026-12-07T22:59:11.4376312Z No containers need to be restarted.
+browser	Install browser CLI	2026-12-07T22:59:11.4376496Z 
+browser	Install browser CLI	2026-12-07T22:59:11.4376706Z No user sessions are running outdated binaries.
+browser	Install browser CLI	2026-12-07T22:59:11.4376909Z 
+browser	Install browser CLI	2026-12-07T22:59:11.4377152Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+browser	Install browser CLI	2026-12-07T22:59:12.2789310Z Downloading Chrome for Testing 146.0.7680.0 (playwright chromium v1212) from https://cdn.playwright.dev/builds/cft/146.0.7680.0/linux64/chrome-linux64.zip
+browser	Install browser CLI	2026-12-07T22:59:12.4690882Z |                                                                                |   0% of 174.4 MiB
+browser	Install browser CLI	2026-12-07T22:59:12.6010880Z |■■■■■■■■                                                                        |  10% of 174.4 MiB
+browser	Install browser CLI	2026-12-07T22:59:12.7041261Z |■■■■■■■■■■■■■■■■                                                                |  20% of 174.4 MiB
+browser	Install browser CLI	2026-12-07T22:59:12.7954469Z |■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 174.4 MiB
+browser	Install browser CLI	2026-12-07T22:59:12.9032379Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 174.4 MiB
+browser	Install browser CLI	2026-12-07T22:59:12.9967632Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 174.4 MiB
+browser	Install browser CLI	2026-12-07T22:59:13.0897630Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 174.4 MiB
+browser	Install browser CLI	2026-12-07T22:59:13.1922349Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 174.4 MiB
+browser	Install browser CLI	2026-12-07T22:59:13.3036986Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 174.4 MiB
+browser	Install browser CLI	2026-12-07T22:59:13.4188934Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 174.4 MiB
+browser	Install browser CLI	2026-12-07T22:59:13.5409680Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 174.4 MiB
+browser	Install browser CLI	2026-12-07T22:59:15.6288126Z Chrome for Testing 146.0.7680.0 (playwright chromium v1212) downloaded to /home/runner/.cache/ms-playwright/chromium-1212
+browser	Install browser CLI	2026-12-07T22:59:15.6289572Z Downloading FFmpeg (playwright ffmpeg v1011) from https://cdn.playwright.dev/dbazure/download/playwright/builds/ffmpeg/1011/ffmpeg-linux.zip
+browser	Install browser CLI	2026-12-07T22:59:15.7798162Z |                                                                                |   0% of 2.3 MiB
+browser	Install browser CLI	2026-12-07T22:59:15.7932875Z |■■■■■■■■                                                                        |  10% of 2.3 MiB
+browser	Install browser CLI	2026-12-07T22:59:15.8005441Z |■■■■■■■■■■■■■■■■                                                                |  20% of 2.3 MiB
+browser	Install browser CLI	2026-12-07T22:59:15.8048910Z |■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 2.3 MiB
+browser	Install browser CLI	2026-12-07T22:59:15.8068240Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 2.3 MiB
+browser	Install browser CLI	2026-12-07T22:59:15.8103740Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 2.3 MiB
+browser	Install browser CLI	2026-12-07T22:59:15.8111110Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 2.3 MiB
+browser	Install browser CLI	2026-12-07T22:59:15.8120502Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 2.3 MiB
+browser	Install browser CLI	2026-12-07T22:59:15.8132268Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 2.3 MiB
+browser	Install browser CLI	2026-12-07T22:59:15.8156722Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 2.3 MiB
+browser	Install browser CLI	2026-12-07T22:59:15.8165192Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 2.3 MiB
+browser	Install browser CLI	2026-12-07T22:59:15.8555165Z FFmpeg (playwright ffmpeg v1011) downloaded to /home/runner/.cache/ms-playwright/ffmpeg-1011
+browser	Install browser CLI	2026-12-07T22:59:15.8558103Z Downloading Chrome Headless Shell 146.0.7680.0 (playwright chromium-headless-shell v1212) from https://cdn.playwright.dev/builds/cft/146.0.7680.0/linux64/chrome-headless-shell-linux64.zip
+browser	Install browser CLI	2026-12-07T22:59:16.0428871Z |                                                                                |   0% of 112.3 MiB
+browser	Install browser CLI	2026-12-07T22:59:16.1768731Z |■■■■■■■■                                                                        |  10% of 112.3 MiB
+browser	Install browser CLI	2026-12-07T22:59:16.2082867Z |■■■■■■■■■■■■■■■■                                                                |  20% of 112.3 MiB
+browser	Install browser CLI	2026-12-07T22:59:16.2489321Z |■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 112.3 MiB
+browser	Install browser CLI	2026-12-07T22:59:16.2914723Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 112.3 MiB
+browser	Install browser CLI	2026-12-07T22:59:16.3387849Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 112.3 MiB
+browser	Install browser CLI	2026-12-07T22:59:16.3786061Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 112.3 MiB
+browser	Install browser CLI	2026-12-07T22:59:16.4264050Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 112.3 MiB
+browser	Install browser CLI	2026-12-07T22:59:16.4617375Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 112.3 MiB
+browser	Install browser CLI	2026-12-07T22:59:16.6120668Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 112.3 MiB
+browser	Install browser CLI	2026-12-07T22:59:16.6544419Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 112.3 MiB
+browser	Install browser CLI	2026-12-07T22:59:18.1769801Z Chrome Headless Shell 146.0.7680.0 (playwright chromium-headless-shell v1212) downloaded to /home/runner/.cache/ms-playwright/chromium_headless_shell-1212
+browser	Browser flow with explicit API fixture	﻿2026-12-07T22:59:18.1904936Z ##[group]Run npm run preview -- --host 127.0.0.1 --port 8765 > output/playwright/server.log 2>&1 &
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:18.1905759Z ^[[36;1mnpm run preview -- --host 127.0.0.1 --port 8765 > output/playwright/server.log 2>&1 &^[[0m
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:18.1906155Z ^[[36;1mserver_pid=$!^[[0m
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:18.1906434Z ^[[36;1mtrap 'kill "$server_pid" 2>/dev/null || true' EXIT^[[0m
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:18.1906745Z ^[[36;1mfor attempt in {1..30}; do^[[0m
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:18.1907118Z ^[[36;1m  if curl --fail --silent http://127.0.0.1:8765/index.html > /dev/null; then break; fi^[[0m
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:18.1907747Z ^[[36;1m  sleep 1^[[0m
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:18.1907984Z ^[[36;1mdone^[[0m
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:18.1908253Z ^[[36;1mplaywright-cli open about:blank --browser chromium^[[0m
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:18.1908646Z ^[[36;1mplaywright-cli snapshot > output/playwright/initial-snapshot.txt^[[0m
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:18.1908979Z ^[[36;1mpython - <<'PY'^[[0m
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:18.1909214Z ^[[36;1mfrom pathlib import Path^[[0m
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:18.1909592Z ^[[36;1msource = Path('validation/browser.js').read_text(encoding='utf-8-sig')^[[0m
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:18.1910241Z ^[[36;1msource = source.replace('__ROOT__', 'http://127.0.0.1:8765')^[[0m
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:18.1910616Z ^[[36;1mPath('/tmp/hw6-browser.js').write_text(source)^[[0m
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:18.1910914Z ^[[36;1mPY^[[0m
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:18.1911284Z ^[[36;1mplaywright-cli run-code "$(cat /tmp/hw6-browser.js)" 2>&1 | tee output/playwright/browser.log^[[0m
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:18.1911714Z ^[[36;1mgrep -q '^### Result' output/playwright/browser.log^[[0m
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:18.1912064Z ^[[36;1mgrep -q HW6_BROWSER_CHECKS_PASSED output/playwright/browser.log^[[0m
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:18.1912491Z ^[[36;1mif grep -q '^### Error' output/playwright/browser.log; then exit 1; fi^[[0m
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:18.1912896Z ^[[36;1mplaywright-cli snapshot > output/playwright/final-snapshot.txt^[[0m
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:18.1913234Z ^[[36;1mplaywright-cli close^[[0m
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:18.1942766Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:18.1943127Z ##[endgroup]
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:22.9739843Z ### Browser `default` opened with pid 2983.
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:22.9740473Z - default:
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:22.9740779Z   - browser-type: chromium
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:22.9741146Z   - user-data-dir: <in-memory>
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:22.9741467Z   - headed: false
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:22.9741946Z ---
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:23.1023833Z ### Ran Playwright code
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:23.1024550Z ```js
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:23.1025070Z await page.goto('about:blank');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:23.1025795Z ```
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:23.1026170Z ### Page
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:23.1026530Z - Page URL: about:blank
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:23.1026928Z ### Snapshot
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:23.1027433Z - [Snapshot](.playwright-cli/page-2026-12-07T22-59-23-100Z.yml)
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9287487Z ### Result
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9292235Z {"result":"HW6_BROWSER_CHECKS_PASSED","checks":75,"requests":[{"method":"GET","path":"chatrooms","query":""},{"method":"GET","path":"messages","query":"chatroom=Bascom%20Hill%20Hangout&page=1"},{"method":"GET","path":"messages","query":"chatroom=Bascom%20Hill%20Hangout&page=2"},{"method":"GET","path":"messages","query":"chatroom=Bascom%20Hill%20Hangout&page=4"},{"method":"GET","path":"messages","query":"chatroom=Fixture%20%26%20Friends&page=1"},{"method":"POST","path":"register","query":""},{"method":"POST","path":"register","query":""},{"method":"GET","path":"chatrooms","query":""},{"method":"GET","path":"messages","query":"chatroom=Bascom%20Hill%20Hangout&page=1"},{"method":"POST","path":"messages","query":"chatroom=Bascom%20Hill%20Hangout"},{"method":"GET","path":"messages","query":"chatroom=Bascom%20Hill%20Hangout&page=1"},{"method":"DELETE","path":"messages","query":"id=100"},{"method":"GET","path":"messages","query":"chatroom=Bascom%20Hill%20Hangout&page=1"},{"method":"POST","path":"logout","query":""},{"method":"POST","path":"login","query":""},{"method":"POST","path":"login","query":""},{"method":"GET","path":"chatrooms","query":""}],"externalWrites":0,"api":"explicit local fixtures only"}
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9295215Z ### Ran Playwright code
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9295952Z ```js
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9296304Z await (async (page) => {
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9296643Z   let checks = 0;
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9297043Z   const assert = (ok, label) => { if (!ok) throw new Error(label); checks++; };
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9297472Z   const errors = [], requests = [];
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9297853Z   page.on('pageerror', error => errors.push(error.message));
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9298365Z   page.on('console', message => { if (/unique.*key|same key/i.test(message.text())) errors.push(message.text()); });
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9298829Z   await page.addInitScript(() => {
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9299118Z     window.__alerts = [];
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9299455Z     window.alert = value => window.__alerts.push(String(value));
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9299846Z     const originalFetch = window.fetch;
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9300104Z     window.__fetches = [];
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9300397Z     window.fetch = (url, options = {}) => {
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9300910Z       window.__fetches.push({ url: String(url), credentials: options.credentials, method: options.method || 'GET' });
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9301478Z       return originalFetch(url, options);
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9301776Z     };
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9301968Z   });
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9302702Z   await page.route('https://cdn.jsdelivr.net/**', route => route.fulfill({path:'/tmp/bootstrap-fixture/node_modules/bootstrap/dist/css/bootstrap.min.css',contentType:'text/css'}));
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9303431Z   const roomA = 'Bascom Hill Hangout', roomB = 'Fixture & Friends';
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9303777Z   let session = null, nextId = 100;
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9304541Z   let messages = Array.from({length: 5}, (_, i) => ({id: i + 1, poster: i === 0 ? 'Alice' : 'Other', title: `Fixture message ${i + 1}`, content: '<b>Literal fixture content</b>', created: '2026-01-02T03:04:05.000Z', chatroom: roomA}));
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9305394Z   await page.route('https://cs571api.cs.wisc.edu/**', async route => {
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9305771Z     try {
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9306031Z     const request = route.request();
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9306409Z     const raw = request.url(), query = raw.split('?')[1] || '';
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9306786Z     const url = { pathname: raw.split('?')[0], search: query,
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9307361Z       searchParams: { get: key => decodeURIComponent((query.split('&').find(part => part.split('=')[0] === key) || '=').split('=').slice(1).join('=')) } };
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9308278Z     if (url.pathname.endsWith('badgerguard.js')) return route.fulfill({contentType:'application/javascript',body:'window.CS571={getBadgerId:()=>"fixture-only"};'});
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9308968Z     const method = request.method(), path = url.pathname.split('/').pop();
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9309379Z     requests.push({method,path,query:url.search});
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9309792Z     assert(request.headers()['x-cs571-id'] === 'fixture-only', 'API identity header');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9310142Z     let status = 200, data;
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9310457Z     const body = request.postDataJSON();
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9310846Z     if (path === 'chatrooms' && method === 'GET') data = [roomA, roomB];
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9311276Z     else if (path === 'messages' && method === 'GET') {
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9311667Z       const number = Number(url.searchParams.get('page'));
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9312043Z       assert([1,2,3,4].includes(number), 'valid page request');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9312874Z       data = {messages: url.searchParams.get('chatroom') === roomA ? (number === 1 ? messages : number === 2 ? [{...messages[1], id: 50, title:'Second page fixture'}] : []) : []};
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9313660Z     } else if ((path === 'login' || path === 'register') && method === 'POST') {
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9314291Z       assert(request.headers()['content-type'] === 'application/json', 'authentication JSON header');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9315008Z       assert(typeof body.pin === 'string' && /^\d{7}$/.test(body.pin), 'PIN remains seven-digit string');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9315772Z       if (path === 'register' && body.username === 'taken') {status = 409;data = {};}
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9316405Z       else if (path === 'login' && body.pin === '9999999') {status = 401;data = {};}
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9316836Z       else {session = {id: 1,username:body.username};data = {user:session};}
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9317277Z     } else if (path === 'logout' && method === 'POST') {session = null;data = {};}
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9317658Z     else if (path === 'messages' && method === 'POST') {
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9318103Z       assert(Boolean(session), 'posting requires authenticated fixture session');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9318596Z       assert(request.headers()['content-type'] === 'application/json', 'message JSON header');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9319287Z       messages.unshift({...body,id:nextId++,poster:session.username,created:'2026-01-02T03:04:05.000Z',chatroom:url.searchParams.get('chatroom')});data = {};
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9319877Z     } else if (path === 'messages' && method === 'DELETE') {
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9320247Z       const id = Number(url.searchParams.get('id'));
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9320874Z       assert(messages.some(m => m.id === id && m.poster.toLowerCase() === session?.username.toLowerCase()), 'deletion is own post only');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9321396Z       messages = messages.filter(m => m.id !== id);data = {};
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9321785Z     } else throw new Error(`Unexpected fixture request ${method} ${url}`);
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9322302Z     await route.fulfill({status,contentType:'application/json',body:JSON.stringify(data)});
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9323111Z     } catch (error) { errors.push('Fixture handler: ' + error.message); console.log('FIXTURE_ERROR',error.message); await route.fulfill({status:500,contentType:'application/json',body:'{}'}); }
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9323693Z   });
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9324146Z   const alertIs = async expected => assert(await page.evaluate(() => window.__alerts.pop()) === expected, `alert: ${expected}`);
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9324880Z   const submit = async name => page.getByRole('button',{name,exact:true}).click();
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9325562Z   const openRoom = async room => {
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9326043Z     await page.getByRole('button',{name:'Chatrooms'}).click();
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9326441Z     await page.getByRole('link',{name:room,exact:true}).click();
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9327027Z     await page.getByRole('heading',{name:`${room} Chatroom`,exact:true}).waitFor();
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9327362Z   };
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9327644Z   await page.goto('http://127.0.0.1:8765');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9328574Z   await page.getByRole('link',{name:'Login',exact:true}).waitFor().catch(async error => { await page.screenshot({path:'output/playwright/failure.png',fullPage:true}); throw new Error(JSON.stringify({cause:error.message,errors,body:await page.locator('body').innerText()})); });
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9329766Z   assert(await page.getByRole('link',{name:'Logout',exact:true}).count() === 0, 'logged out navigation');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9330181Z   await openRoom(roomA);
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9330545Z   await page.getByRole('heading',{name:'Fixture message 1',exact:true}).waitFor();
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9331049Z   assert(await page.locator('.card').count() === 5, 'all first page messages');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9331674Z   assert(await page.getByText('You must be logged in to post!',{exact:true}).count() === 1, 'public readers cannot post');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9332311Z   assert(await page.getByRole('button',{name:'Delete',exact:true}).count() === 0, 'public readers cannot delete');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9332952Z   assert(await page.getByText('<b>Literal fixture content</b>',{exact:true}).count() === 5, 'message content remains text');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9333612Z   for (const [width, columns] of [[400,1],[800,2],[1024,3],[1280,4]]) {
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9334204Z     await page.setViewportSize({width,height:1000});
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9334827Z     const tops = await page.locator('.row > div').evaluateAll(nodes => nodes.map(node => node.getBoundingClientRect().top));
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9335621Z     assert(tops.filter(top => Math.abs(top-tops[0])<1).length === columns, `responsive columns ${width}`);
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9336429Z     assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `no horizontal overflow ${width}`);
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9337132Z     if ([400,1280].includes(width)) await page.screenshot({path:`output/playwright/chatroom-${width}.png`,fullPage:true});
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9337576Z   }
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9337984Z   const pageLink = number => page.locator('.pagination .page-link').filter({hasText:new RegExp(`^${number}$`)});
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9338411Z   await pageLink(2).click();
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9338808Z   await page.getByRole('heading',{name:'Second page fixture',exact:true}).waitFor();
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9339729Z   assert((await page.locator('.page-item.active').innerText()).startsWith('2'), 'active second page');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9340168Z   await pageLink(4).click();
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9340541Z   await page.getByText('There are no messages on  this page yet.',{exact:true}).waitFor();
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9341008Z   await openRoom(roomB);
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9341540Z   await page.getByText('There are no messages on  this page yet.',{exact:true}).waitFor();
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9342298Z   assert((await page.locator('.page-item.active').innerText()).startsWith('1'), 'room change resets pagination');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9342865Z   await page.getByRole('link',{name:'Register',exact:true}).click();
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9343258Z   await page.getByLabel('Repeat PIN',{exact:true}).waitFor();
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9343722Z   assert(await page.locator('form input').count() === 3, 'registration field count');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9344244Z   assert(await page.locator('form input[type=password]').count() === 2, 'both registration PINs masked');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9344810Z   await submit('Register'); await alertIs('You must provide both a username and pin!');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9345398Z   await page.getByLabel('Username',{exact:true}).fill('alice');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9345794Z   await page.getByLabel('PIN',{exact:true}).fill('123');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9346202Z   await page.getByLabel('Repeat PIN',{exact:true}).fill('123');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9346617Z   await submit('Register'); await alertIs('Your pin must be a 7-digit number!');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9347041Z   await page.getByLabel('PIN',{exact:true}).fill('0123456');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9347439Z   await page.getByLabel('Repeat PIN',{exact:true}).fill('1234567');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9347857Z   await submit('Register'); await alertIs('Your pins do not match!');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9348327Z   assert(!requests.some(r => r.path === 'register'), 'invalid registration never calls API');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9348760Z   await page.getByLabel('Username',{exact:true}).fill('taken');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9349216Z   await page.getByLabel('Repeat PIN',{exact:true}).fill('0123456');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9349544Z   await submit('Register');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9349870Z   await page.waitForFunction(() => window.__alerts.length > 0);
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9350257Z   await alertIs('That username has already been taken!');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9350637Z   await page.getByLabel('Username',{exact:true}).fill('alice');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9350944Z   await submit('Register');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9351322Z   await page.getByRole('heading',{name:'Welcome to BadgerChat!',exact:true}).waitFor();
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9351756Z   await alertIs('You have successfully registered!');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9352449Z   assert(await page.getByRole('link',{name:'Login',exact:true}).count() === 0 && await page.getByRole('link',{name:'Register',exact:true}).count() === 0, 'registration switches navigation immediately');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9353058Z   await page.reload();
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9353373Z   await page.getByRole('link',{name:'Logout',exact:true}).waitFor();
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9353997Z   assert(await page.evaluate(() => JSON.parse(sessionStorage.getItem('badgerchat-user')).username) === 'alice', 'session persists refresh');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9354468Z   await openRoom(roomA);
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9354943Z   await page.getByRole('heading',{name:'Fixture message 1',exact:true}).waitFor();
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9355720Z   assert(await page.getByRole('button',{name:'Delete',exact:true}).count() === 1, 'only own case-insensitive username gets delete');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9356356Z   await submit('Create Post'); await alertIs('You must provide both a title and content!');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9356881Z   assert(!requests.some(r => r.method === 'POST' && r.path === 'messages'), 'invalid post never calls API');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9357370Z   await page.getByLabel('Post Title',{exact:true}).fill('Created fixture post');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9357888Z   await page.getByLabel('Post Content',{exact:true}).fill('This stays inside the explicit mock.');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9358333Z   await submit('Create Post');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9358710Z   await page.getByRole('heading',{name:'Created fixture post',exact:true}).waitFor();
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9359089Z   await alertIs('Successfully posted!');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9359700Z   assert(await page.getByLabel('Post Title',{exact:true}).inputValue() === '' && await page.getByLabel('Post Content',{exact:true}).inputValue() === '', 'post clears both inputs');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9360490Z   await page.screenshot({path:'output/playwright/authenticated.png',fullPage:true});
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9361206Z   await page.locator('.card').filter({has:page.getByRole('heading',{name:'Created fixture post',exact:true})}).getByRole('button',{name:'Delete',exact:true}).click();
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9361898Z   await page.getByRole('heading',{name:'Created fixture post',exact:true}).waitFor({state:'detached'});
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9362332Z   await alertIs('Successfully deleted the post!');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9362679Z   await page.getByRole('link',{name:'Logout',exact:true}).click();
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9363187Z   await page.getByText('You have been successfully logged out.',{exact:true}).waitFor();
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9363770Z   assert(await page.evaluate(() => sessionStorage.getItem('badgerchat-user')) === null, 'logout clears storage');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9364281Z   await page.getByRole('link',{name:'Login',exact:true}).click();
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9364640Z   await page.getByLabel('PIN',{exact:true}).waitFor();
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9365374Z   assert(await page.locator('form input').count() === 2 && await page.locator('form input[type=password]').count() === 1, 'login fields ordered and PIN masked');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9366050Z   await submit('Login'); await alertIs('You must provide both a username and pin!');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9366467Z   await page.getByLabel('Username',{exact:true}).fill('alice');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9366843Z   await page.getByLabel('PIN',{exact:true}).fill('123');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9367255Z   await submit('Login'); await alertIs('Your pin is not a 7-digit number!');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9367709Z   assert(!requests.some(r => r.path === 'login'), 'invalid login never calls API');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9368133Z   await page.getByLabel('PIN',{exact:true}).fill('9999999');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9368559Z   await submit('Login'); await page.waitForFunction(() => window.__alerts.length > 0);
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9368966Z   await alertIs('Incorrect username or pin!');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9369429Z   await page.getByLabel('PIN',{exact:true}).fill('0123456');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9369758Z   await submit('Login');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9370138Z   await page.getByRole('heading',{name:'Welcome to BadgerChat!',exact:true}).waitFor();
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9370560Z   await alertIs('You have been successfully logged in!');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9370971Z   await page.getByRole('link',{name:'Logout',exact:true}).waitFor();
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9371360Z   const fetches = await page.evaluate(() => window.__fetches);
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9371985Z   assert(fetches.filter(f => ['POST','DELETE'].includes(f.method)).every(f => f.credentials === 'include'), 'all authenticated mutations include credentials');
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9372497Z   await page.reload();
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9372809Z   await page.getByRole('link',{name:'Logout',exact:true}).waitFor();
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9373350Z   assert(errors.length === 0, `no page errors or React key warnings: ${errors}`);
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9373914Z   return {result:'HW6_BROWSER_CHECKS_PASSED',checks,requests,externalWrites:0,api:'explicit local fixtures only'};
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9374444Z })(page);
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9374697Z ```
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9374902Z ### Page
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9375208Z - Page URL: http://127.0.0.1:8765/
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9375637Z - Page Title: BadgerChat
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9375980Z - Console: 2 errors, 0 warnings
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9376251Z ### Events
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:25.9376624Z - New console entries: .playwright-cli/console-2026-12-07T22-59-23-052Z.log#L1-L2
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:26.0334969Z Browser 'default' closed
+browser	Browser flow with explicit API fixture	2026-12-07T22:59:26.0335628Z 
+browser	Run actions/upload-artifact@v4	﻿2026-12-07T22:59:26.0430808Z ##[group]Run actions/upload-artifact@v4
+browser	Run actions/upload-artifact@v4	2026-12-07T22:59:26.0431103Z with:
+browser	Run actions/upload-artifact@v4	2026-12-07T22:59:26.0431337Z   name: hw6-browser-evidence
+browser	Run actions/upload-artifact@v4	2026-12-07T22:59:26.0431630Z   path: output/playwright/
+browser	Run actions/upload-artifact@v4	build.log
+browser	Run actions/upload-artifact@v4	.playwright-cli/
+browser	Run actions/upload-artifact@v4	
+browser	Run actions/upload-artifact@v4	2026-12-07T22:59:26.0432062Z   if-no-files-found: warn
+browser	Run actions/upload-artifact@v4	2026-12-07T22:59:26.0432337Z   compression-level: 6
+browser	Run actions/upload-artifact@v4	2026-12-07T22:59:26.0432563Z   overwrite: false
+browser	Run actions/upload-artifact@v4	2026-12-07T22:59:26.0432839Z   include-hidden-files: false
+browser	Run actions/upload-artifact@v4	2026-12-07T22:59:26.0433110Z ##[endgroup]
+browser	Run actions/upload-artifact@v4	2026-12-07T22:59:26.1628337Z (node:3142) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+browser	Run actions/upload-artifact@v4	2026-12-07T22:59:26.1629066Z (Use `node --trace-deprecation ...` to show where the warning was created)
+browser	Run actions/upload-artifact@v4	2026-12-07T22:59:26.1697787Z Multiple search paths detected. Calculating the least common ancestor of all paths
+browser	Run actions/upload-artifact@v4	2026-12-07T22:59:26.1699963Z The least common ancestor is /home/runner/work/cs571-s26-hw6/cs571-s26-hw6. This will be the root directory of the artifact
+browser	Run actions/upload-artifact@v4	2026-12-07T22:59:26.1700933Z With the provided path, there will be 8 files uploaded
+browser	Run actions/upload-artifact@v4	2026-12-07T22:59:26.1702688Z Artifact name is valid!
+browser	Run actions/upload-artifact@v4	2026-12-07T22:59:26.1703141Z Root directory input is valid!
+browser	Run actions/upload-artifact@v4	2026-12-07T22:59:26.6696462Z Beginning upload of artifact content to blob storage
+browser	Run actions/upload-artifact@v4	2026-12-07T22:59:26.9011739Z (node:3142) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+browser	Run actions/upload-artifact@v4	2026-12-07T22:59:27.4845120Z Uploaded bytes 187406
+browser	Run actions/upload-artifact@v4	2026-12-07T22:59:27.5763393Z Finished uploading artifact content to blob storage!
+browser	Run actions/upload-artifact@v4	2026-12-07T22:59:27.5764182Z SHA256 digest of uploaded artifact zip is 7532e2b61490067be00043b89849720f10140484626fa7a2828976cdc8c42e52
+browser	Run actions/upload-artifact@v4	2026-12-07T22:59:27.5764778Z Finalizing artifact upload
+browser	Run actions/upload-artifact@v4	2026-12-07T22:59:27.9916255Z Artifact hw6-browser-evidence.zip successfully finalized. Artifact ID 16114107010
+browser	Run actions/upload-artifact@v4	2026-12-07T22:59:27.9917261Z Artifact hw6-browser-evidence has been successfully uploaded! Final size is 187406 bytes. Artifact ID is 16114107010
+browser	Run actions/upload-artifact@v4	2026-12-07T22:59:27.9921970Z Artifact download URL: https://github.com/edidada/cs571-s26-hw6/actions/runs/47939593826/artifacts/16114107010
+browser	Post Run actions/setup-node@v4	﻿2026-12-07T22:59:28.0074088Z Post job cleanup.
+browser	Post Run actions/setup-node@v4	2026-12-07T22:59:28.0989214Z (node:3155) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+browser	Post Run actions/setup-node@v4	2026-12-07T22:59:28.0989906Z (Use `node --trace-deprecation ...` to show where the warning was created)
+browser	Post Run actions/checkout@v4	﻿2026-12-07T22:59:28.1125948Z Post job cleanup.
+browser	Post Run actions/checkout@v4	2026-12-07T22:59:28.1805562Z [command]/usr/bin/git version
+browser	Post Run actions/checkout@v4	2026-12-07T22:59:28.1839669Z git version 2.56.1
+browser	Post Run actions/checkout@v4	2026-12-07T22:59:28.1870157Z Temporarily overriding HOME='/home/runner/work/_temp/cc087242-2758-4ae4-8456-5095391f158b' before making global git config changes
+browser	Post Run actions/checkout@v4	2026-12-07T22:59:28.1871228Z Adding repository directory to the temporary git global config as a safe directory
+browser	Post Run actions/checkout@v4	2026-12-07T22:59:28.1874749Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/cs571-s26-hw6/cs571-s26-hw6
+browser	Post Run actions/checkout@v4	2026-12-07T22:59:28.1906811Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+browser	Post Run actions/checkout@v4	2026-12-07T22:59:28.1931064Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+browser	Post Run actions/checkout@v4	2026-12-07T22:59:28.2087883Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+browser	Post Run actions/checkout@v4	2026-12-07T22:59:28.2117863Z http.https://github.com/.extraheader
+browser	Post Run actions/checkout@v4	2026-12-07T22:59:28.2127705Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+browser	Post Run actions/checkout@v4	2026-12-07T22:59:28.2162440Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+browser	Post Run actions/checkout@v4	2026-12-07T22:59:28.2316233Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+browser	Post Run actions/checkout@v4	2026-12-07T22:59:28.2338703Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+browser	Complete job	﻿2026-12-07T22:59:28.2617925Z Cleaning up orphan processes
+browser	Complete job	2026-12-07T22:59:28.2885412Z Terminate orphan process: pid (2953) (node)
+browser	Complete job	2026-12-07T22:59:28.2993151Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-node@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
