@@ -41,3 +41,13 @@
 最终HEAD再次通过fmt/Clippy和原有6个Debug测试步骤，并执行课程脚本的Release过滤命令（额外加 `--locked`）：`cargo test --locked --release test_examples_asmgen -- --nocapture`。原small/large两测试均通过，结果为2 passed、0 failed。证据目录 `CS420-hw4-evidence/47673262920` 含7份测试日志、fmt与Clippy日志、完整Actions日志和run元数据，共11个文件的SHA256。fmt日志包含rustup同步/组件信息，无格式差异；成功状态另由run步骤确认。
 
 本节完成HW4集成分支的课程脚本检查，不代表前置独立分支的相同检查已补齐。核对 `scripts/grade-write_c.sh`、`scripts/grade-irgen.sh`、`scripts/grade-all.sh` 后发现HW1/HW2还要求 `tests/fuzz.py` 固定种子22、`-n80`，这些检查仍待远程执行；不能以已有手写独立样例替代。窄无符号整数ABI及省略初始化括号等边界继续保留，CS420和总清单未完成。
+
+## RV64窄整数ABI与局部初始化合并验收（2026-12-07）
+
+最新提交 `3a2731923c22a04c20c1178727f5da0fe6f167be`，[Actions47842906304](https://github.com/edidada/kaist-kecc/actions/runs/47842906304) completed/success，两个job均成功，本地HEAD、远程分支与run一致。修正参数/返回值边界的窄整数扩展：保留表达式内部按C类型的截断/扩展，在ABI边界将低32位符号扩展到64位，包括unsigned int。规则参考[官方psABI第2.1节](https://riscv-non-isa.github.io/riscv-elf-psabi-doc/#_integer_calling_convention)。该修正同时作用于整数参数寄存器、溢出栈参数及标量返回值，不改变小聚合的原始字节块传递。
+
+新增独立手写RISC-V汇编探针，直接检查0x80000001U的完整参数寄存器、0xffffffffU的第九参数栈槽、unsigned char 255、unsigned short 65535、signed char -1，以及调用KECC unsigned int返回函数后a0的高32位；另由外部汇编返回符号扩展的unsigned int，检查KECC调用方恢复C类型语义。它避免普通C调用方截断掩盖错误。所有探针、原GCC双向链接均在最终HEAD成功，external日志2 passed、0 failed。
+
+同时导入HW2提交100056b的局部省略花括号初始化修正。2400字节结构体案例从显式嵌套 `{{0}}` 改为此前失败的 `{0}`，继续验证副本修改、返回及原值保留；另加二维数组扁平初始化及结构体数组字段/尾字段，独立端到端共11组，逐例clang/优化IR/QEMU一致。原small/large、端到端、整数/浮点IR回归、Release原始汇编两测试及fmt/Clippy全部成功。
+
+证据 `CS420-hw4-evidence/47842906304` 含11个文件的SHA256：7份运行测试日志、2份lint日志、完整Actions日志及run元数据；原测试与starter一致。编译和运行全部远程，本地只编辑、rustfmt及Git静态检查。先前47673262920保留为历史。已修复这里列出的窄整数与局部初始化问题；全局常量聚合的另一条初始化转换路径、完整课程范围及任意C/ABI输入不据本节宣称全部验收，总目标继续。
