@@ -7849,13 +7849,13 @@
           "source_commit": "b3c64dd65b1272b27398004f01e9dcaa64ee15fc",
           "source_branch": "main",
           "source_pushed_at": "2026-01-29T21:15:58Z",
-          "verified_at": "2026-11-02",
+          "verified_at": "2026-12-08",
           "fork": "https://github.com/edidada/cs571-s26-hw3",
           "local_path": "D:\\develops\\git\\github\\js\\cs571-s26-hw3",
-          "labs_status": "未实现；仅建立源码工作区",
-          "work_branch": "edidada/cs571-labs",
-          "checkout_status": "已克隆并建立实验分支",
-          "local_commit": "b3c64dd65b1272b27398004f01e9dcaa64ee15fc"
+          "labs_status": "五项公开功能完成；原生产构建、修改组件lint、79项Chromium断言通过；真实ID/API/Gradescope未验收",
+          "work_branch": "edidada/cs571-hw3",
+          "checkout_status": "已推送；最终HEAD生产构建及浏览器通过",
+          "local_commit": "05d26fb66c7091db8b8c9b5ac9868688fce07c16"
         },
         {
           "course": "CS571",
@@ -8003,7 +8003,7 @@
         }
       ],
       "status": "待核实最新期次",
-      "labs_status": "HW0–HW2公开功能完成；HW1/HW2真实Badger ID/API/Gradescope未验收，HW3–11继续",
+      "labs_status": "HW0–HW3公开功能完成；真实Badger ID/API/Gradescope未验收，HW4实现后复验中，HW5–11继续",
       "verified_at": "2026-12-08",
       "csdiy_source_path": "docs/Web开发/CS571.md",
       "csdiy_source_blob": "e3a95bc080d21ab3e5e5ccd772f21acae71c5de5",
@@ -8053,6 +8053,14 @@
           "run_id": "47933778242",
           "conclusion": "success (explicit API fixture)",
           "report": "courses/lab-reports/CS571-hw1-analysis.md"
+        },
+        {
+          "lab": "HW3 React Badger Mart public tasks",
+          "branch": "edidada/cs571-hw3",
+          "head_sha": "05d26fb66c7091db8b8c9b5ac9868688fce07c16",
+          "run_id": "47934476983",
+          "conclusion": "success (explicit API fixtures)",
+          "report": "courses/lab-reports/CS571-hw3-analysis.md"
         }
       ]
     },
@@ -8748,13 +8756,13 @@
           "source_commit": "730507edb09afe78add4d9a8c1ca10009a141478",
           "source_branch": "main",
           "source_pushed_at": "2025-02-06T20:50:56Z",
-          "verified_at": "2026-12-07",
+          "verified_at": "2026-12-08",
           "fork": "https://github.com/edidada/mlsys-assignment2",
           "local_path": "D:\\develops\\git\\github\\py\\mlsys-assignment2",
-          "labs_status": "五项手工调度与采样搜索空间已实现；上游TVM远程构建验证中，GPU数值/性能/获胜trace未验收",
+          "labs_status": "手工结构等价、64 trace重放/12配置远程通过；GPU数值/实际调优/性能/最佳trace未验收",
           "work_branch": "edidada/cmu15-442-assignment2",
-          "checkout_status": "已推送；初次wheel导入失败且管道误绿，不计验收；新工作流复验中",
-          "local_commit": "782064d33a182b4c8ff149ea3b776870198e5530"
+          "checkout_status": "已推送；最终HEAD仅调度结构验收通过",
+          "local_commit": "f7dc3872cb42f792e9e53bd07c2af3a3b599d383"
         },
         {
           "course": "CMU15-442",
@@ -8794,8 +8802,8 @@
         }
       ],
       "status": "公开源码已核实；期次以各仓库说明为准",
-      "labs_status": "Assignment1与分布式task01–11公开范围完成；分布式最终原33+独立7、ZeRO及三种全量训练通过；Assignment2结构/GPU验收待完成，Blackwell GEMM继续",
-      "verified_at": "2026-12-07",
+      "labs_status": "Assignment1/分布式公开范围完成；Assignment2结构验证完成，GPU数值/性能/最佳trace未验收，Blackwell GEMM继续",
+      "verified_at": "2026-12-08",
       "csdiy_source_path": "docs/机器学习系统/CMU15-442.md",
       "csdiy_source_blob": "5beb949f9fad0aa1eb889b8371414db9afce159a",
       "current_document_github_links": [
@@ -8852,6 +8860,14 @@
           "run_id": "47850966309",
           "conclusion": "success",
           "report": "courses/lab-reports/CMU15-442-distributed-analysis.md"
+        },
+        {
+          "lab": "Assignment2 structural scheduling validation only",
+          "branch": "edidada/cmu15-442-assignment2",
+          "head_sha": "f7dc3872cb42f792e9e53bd07c2af3a3b599d383",
+          "run_id": "47934579766",
+          "conclusion": "success (GPU execution and tuning NOT RUN)",
+          "report": "courses/lab-reports/CMU15-442-assignment2-analysis.md"
         }
       ]
     },

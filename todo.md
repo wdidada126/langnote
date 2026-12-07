@@ -2197,3 +2197,6 @@ Lab6：官方 origin/lab6 起点合并到 c753956 分支 edidada/lab6。远端 C
 - 2026-12-08：CS571 HW2 `c9358c5` / `47853854548` 六项公开功能、44项Chromium断言和五种视口布局通过；仅改app.js，原index.html不变。显式API fixture，真实ID/API/Gradescope未验收，报告/截图/代码包/哈希已归档。
 
 - 2026-12-08：CS571 HW1 `a4fa344` / `47933778242` 公开页面/订单/职位申请与25项远程Chromium断言通过；报告、三截图、公开代码包及哈希归档，API为显式fixture，真实ID/API/Gradescope未验收。继续HW3–11，安全Lab跳过。
+
+- 2026-12-08：CMU15-442 A2 `f7dc387` / `47934579766` 最终调度结构检查成功：原reference结构等价、64 trace重放与12配置覆盖；GPU实际调优0次，CUDA数值/性能/最佳trace未验收。原TIR/日志/哈希归档，非完整GPU验收。
+- 2026-12-08：CS571 HW3 `05d26fb` / `47934476983` 原npm生产构建、修改组件lint及79项浏览器断言通过，三种fixture营养值和反复切换核对；报告/三截图/代码包/哈希已归档。真实ID/API/Gradescope未验收，HW4复验中，继续余项并跳过安全Lab。

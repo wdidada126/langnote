@@ -1,0 +1,381 @@
+schedule	Set up job	﻿2026-12-07T22:29:25.9454327Z Current runner version: '2.338.2'
+schedule	Set up job	2026-12-07T22:29:25.9474563Z ##[group]Runner Image Provisioner
+schedule	Set up job	2026-12-07T22:29:25.9475299Z Hosted Compute Agent
+schedule	Set up job	2026-12-07T22:29:25.9475803Z Version: 20261111.635
+schedule	Set up job	2026-12-07T22:29:25.9476388Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+schedule	Set up job	2026-12-07T22:29:25.9477006Z Build Date: 2026-11-11T01:49:01Z
+schedule	Set up job	2026-12-07T22:29:25.9477606Z Worker ID: {4aec6778-4f85-4cd8-b31a-2ec44642322b}
+schedule	Set up job	2026-12-07T22:29:25.9478261Z Region: eastus
+schedule	Set up job	2026-12-07T22:29:25.9478772Z Cloud: Azure
+schedule	Set up job	2026-12-07T22:29:25.9479648Z ##[endgroup]
+schedule	Set up job	2026-12-07T22:29:25.9481833Z ##[group]Operating System
+schedule	Set up job	2026-12-07T22:29:25.9482600Z Ubuntu
+schedule	Set up job	2026-12-07T22:29:25.9483316Z 24.04.5
+schedule	Set up job	2026-12-07T22:29:25.9483914Z LTS
+schedule	Set up job	2026-12-07T22:29:25.9484534Z ##[endgroup]
+schedule	Set up job	2026-12-07T22:29:25.9485100Z ##[group]Runner Image
+schedule	Set up job	2026-12-07T22:29:25.9485650Z Image: ubuntu-24.04
+schedule	Set up job	2026-12-07T22:29:25.9486176Z Version: 20261129.29.1
+schedule	Set up job	2026-12-07T22:29:25.9487087Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+schedule	Set up job	2026-12-07T22:29:25.9488839Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+schedule	Set up job	2026-12-07T22:29:25.9489914Z ##[endgroup]
+schedule	Set up job	2026-12-07T22:29:25.9490909Z ##[group]GITHUB_TOKEN Permissions
+schedule	Set up job	2026-12-07T22:29:25.9492724Z Contents: read
+schedule	Set up job	2026-12-07T22:29:25.9493320Z Metadata: read
+schedule	Set up job	2026-12-07T22:29:25.9493826Z ##[endgroup]
+schedule	Set up job	2026-12-07T22:29:25.9495596Z Secret source: Actions
+schedule	Set up job	2026-12-07T22:29:25.9496384Z Cache mode: write
+schedule	Set up job	2026-12-07T22:29:25.9497012Z Prepare workflow directory
+schedule	Set up job	2026-12-07T22:29:25.9765247Z Prepare all required actions
+schedule	Set up job	2026-12-07T22:29:25.9819464Z Getting action download info
+schedule	Set up job	2026-12-07T22:29:26.2023689Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+schedule	Set up job	2026-12-07T22:29:26.3623986Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+schedule	Set up job	2026-12-07T22:29:26.4971713Z Download action repository 'actions/cache@v4' (SHA:0057852bfaa89a56745cba8c7296529d2fc39830)
+schedule	Set up job	2026-12-07T22:29:26.6352582Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+schedule	Set up job	2026-12-07T22:29:26.8825705Z Complete job name: schedule
+schedule	Run actions/checkout@v4	﻿2026-12-07T22:29:26.9565088Z ##[group]Run actions/checkout@v4
+schedule	Run actions/checkout@v4	2026-12-07T22:29:26.9566332Z with:
+schedule	Run actions/checkout@v4	2026-12-07T22:29:26.9567099Z   repository: edidada/mlsys-assignment2
+schedule	Run actions/checkout@v4	2026-12-07T22:29:26.9573305Z   token: ***
+schedule	Run actions/checkout@v4	2026-12-07T22:29:26.9573900Z   ssh-strict: true
+schedule	Run actions/checkout@v4	2026-12-07T22:29:26.9574483Z   ssh-user: git
+schedule	Run actions/checkout@v4	2026-12-07T22:29:26.9575043Z   persist-credentials: true
+schedule	Run actions/checkout@v4	2026-12-07T22:29:26.9575643Z   clean: true
+schedule	Run actions/checkout@v4	2026-12-07T22:29:26.9576176Z   sparse-checkout-cone-mode: true
+schedule	Run actions/checkout@v4	2026-12-07T22:29:26.9576783Z   fetch-depth: 1
+schedule	Run actions/checkout@v4	2026-12-07T22:29:26.9577308Z   fetch-tags: false
+schedule	Run actions/checkout@v4	2026-12-07T22:29:26.9577829Z   show-progress: true
+schedule	Run actions/checkout@v4	2026-12-07T22:29:26.9578389Z   lfs: false
+schedule	Run actions/checkout@v4	2026-12-07T22:29:26.9578916Z   submodules: false
+schedule	Run actions/checkout@v4	2026-12-07T22:29:26.9579648Z   set-safe-directory: true
+schedule	Run actions/checkout@v4	2026-12-07T22:29:26.9580267Z   allow-unsafe-pr-checkout: false
+schedule	Run actions/checkout@v4	2026-12-07T22:29:26.9581398Z ##[endgroup]
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.1651309Z Syncing repository: edidada/mlsys-assignment2
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.1653490Z ##[group]Getting Git version info
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.1654505Z Working directory is '/home/runner/work/mlsys-assignment2/mlsys-assignment2'
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.1656022Z [command]/usr/bin/git version
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.1689221Z git version 2.56.1
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.1705021Z ##[endgroup]
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.1717019Z Temporarily overriding HOME='/home/runner/work/_temp/5698f7c8-e50c-42e2-aba2-9c2c8ff0d637' before making global git config changes
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.1718879Z Adding repository directory to the temporary git global config as a safe directory
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.1720989Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/mlsys-assignment2/mlsys-assignment2
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.1765857Z Deleting the contents of '/home/runner/work/mlsys-assignment2/mlsys-assignment2'
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.1773611Z ##[group]Initializing the repository
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.1781491Z [command]/usr/bin/git init /home/runner/work/mlsys-assignment2/mlsys-assignment2
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.1850416Z hint: Using 'master' as the name for the initial branch. This default branch name
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.1851385Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.1852109Z hint: to use in all of your new repositories, which will suppress this warning,
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.1852697Z hint: call:
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.1853046Z hint:
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.1853487Z hint: 	git config --global init.defaultBranch <name>
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.1853993Z hint:
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.1854460Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.1855189Z hint: 'development'. The just-created branch can be renamed via this command:
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.1855770Z hint:
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.1856099Z hint: 	git branch -m <name>
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.1856487Z hint:
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.1856974Z hint: Disable this message with "git config set advice.defaultBranchName false"
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.1862345Z Initialized empty Git repository in /home/runner/work/mlsys-assignment2/mlsys-assignment2/.git/
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.1872330Z [command]/usr/bin/git remote add origin https://github.com/edidada/mlsys-assignment2
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.1920312Z ##[endgroup]
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.1920962Z ##[group]Disabling automatic garbage collection
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.1924192Z [command]/usr/bin/git config --local gc.auto 0
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.1966825Z ##[endgroup]
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.1967891Z ##[group]Setting up auth
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.1968734Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.1995070Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.2329368Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.2370476Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.2592784Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.2629462Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.2831788Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.2872726Z ##[endgroup]
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.2882148Z ##[group]Fetching the repository
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.2883514Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +f7dc3872cb42f792e9e53bd07c2af3a3b599d383:refs/remotes/origin/edidada/cmu15-442-assignment2
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.5669402Z From https://github.com/edidada/mlsys-assignment2
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.5671088Z  * [new ref]         f7dc3872cb42f792e9e53bd07c2af3a3b599d383 -> origin/edidada/cmu15-442-assignment2
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.5703099Z ##[endgroup]
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.5704020Z ##[group]Determining the checkout info
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.5704976Z ##[endgroup]
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.5705567Z [command]/usr/bin/git sparse-checkout disable
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.5746368Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.5784758Z ##[group]Checking out the ref
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.5789793Z [command]/usr/bin/git checkout --progress --force -B edidada/cmu15-442-assignment2 refs/remotes/origin/edidada/cmu15-442-assignment2
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.5886518Z Switched to a new branch 'edidada/cmu15-442-assignment2'
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.5892074Z branch 'edidada/cmu15-442-assignment2' set up to track 'origin/edidada/cmu15-442-assignment2'.
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.5896124Z ##[endgroup]
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.5937146Z [command]/usr/bin/git log -1 --format=%H
+schedule	Run actions/checkout@v4	2026-12-07T22:29:27.5964962Z f7dc3872cb42f792e9e53bd07c2af3a3b599d383
+schedule	Run actions/setup-python@v5	﻿2026-12-07T22:29:27.6263319Z ##[group]Run actions/setup-python@v5
+schedule	Run actions/setup-python@v5	2026-12-07T22:29:27.6263963Z with:
+schedule	Run actions/setup-python@v5	2026-12-07T22:29:27.6264337Z   python-version: 3.11
+schedule	Run actions/setup-python@v5	2026-12-07T22:29:27.6264801Z   check-latest: false
+schedule	Run actions/setup-python@v5	2026-12-07T22:29:27.6272313Z   token: ***
+schedule	Run actions/setup-python@v5	2026-12-07T22:29:27.6272731Z   update-environment: true
+schedule	Run actions/setup-python@v5	2026-12-07T22:29:27.6273252Z   allow-prereleases: false
+schedule	Run actions/setup-python@v5	2026-12-07T22:29:27.6273760Z   freethreaded: false
+schedule	Run actions/setup-python@v5	2026-12-07T22:29:27.6274198Z ##[endgroup]
+schedule	Run actions/setup-python@v5	2026-12-07T22:29:27.7380585Z ##[group]Installed versions
+schedule	Run actions/setup-python@v5	2026-12-07T22:29:27.7485978Z (node:2106) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+schedule	Run actions/setup-python@v5	2026-12-07T22:29:27.7488614Z (Use `node --trace-deprecation ...` to show where the warning was created)
+schedule	Run actions/setup-python@v5	2026-12-07T22:29:27.7490077Z Successfully set up CPython (3.11.18)
+schedule	Run actions/setup-python@v5	2026-12-07T22:29:27.7491215Z ##[endgroup]
+schedule	Run actions/cache@v4	﻿2026-12-07T22:29:27.7687319Z ##[group]Run actions/cache@v4
+schedule	Run actions/cache@v4	2026-12-07T22:29:27.7688187Z with:
+schedule	Run actions/cache@v4	2026-12-07T22:29:27.7689210Z   path: /tmp/tvm/build/libtvm.so
+schedule	Run actions/cache@v4	/tmp/tvm/build/libtvm_runtime.so
+schedule	Run actions/cache@v4	
+schedule	Run actions/cache@v4	2026-12-07T22:29:27.7690632Z   key: tvm-v0.20.0-ubuntu2404-py311-ctypes-v1
+schedule	Run actions/cache@v4	2026-12-07T22:29:27.7691606Z   enableCrossOsArchive: false
+schedule	Run actions/cache@v4	2026-12-07T22:29:27.7692418Z   fail-on-cache-miss: false
+schedule	Run actions/cache@v4	2026-12-07T22:29:27.7693213Z   lookup-only: false
+schedule	Run actions/cache@v4	2026-12-07T22:29:27.7693875Z   save-always: false
+schedule	Run actions/cache@v4	2026-12-07T22:29:27.7694506Z env:
+schedule	Run actions/cache@v4	2026-12-07T22:29:27.7695314Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+schedule	Run actions/cache@v4	2026-12-07T22:29:27.7696528Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+schedule	Run actions/cache@v4	2026-12-07T22:29:27.7697578Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+schedule	Run actions/cache@v4	2026-12-07T22:29:27.7698575Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+schedule	Run actions/cache@v4	2026-12-07T22:29:27.7699688Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+schedule	Run actions/cache@v4	2026-12-07T22:29:27.7701029Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+schedule	Run actions/cache@v4	2026-12-07T22:29:27.7702233Z ##[endgroup]
+schedule	Run actions/cache@v4	2026-12-07T22:29:27.8587757Z (node:2114) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+schedule	Run actions/cache@v4	2026-12-07T22:29:27.8590454Z (Use `node --trace-deprecation ...` to show where the warning was created)
+schedule	Run actions/cache@v4	2026-12-07T22:29:27.9425213Z Cache hit for: tvm-v0.20.0-ubuntu2404-py311-ctypes-v1
+schedule	Run actions/cache@v4	2026-12-07T22:29:27.9502484Z (node:2114) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+schedule	Run actions/cache@v4	2026-12-07T22:29:28.1808757Z Received 17627646 of 17627646 (100.0%), 87.1 MBs/sec
+schedule	Run actions/cache@v4	2026-12-07T22:29:28.1810135Z Cache Size: ~17 MB (17627646 B)
+schedule	Run actions/cache@v4	2026-12-07T22:29:28.1831832Z [command]/usr/bin/tar -xf /home/runner/work/_temp/2f7b4bb9-04c1-4a30-887f-5c7d34dacccc/cache.tzst -P -C /home/runner/work/mlsys-assignment2/mlsys-assignment2 --use-compress-program unzstd
+schedule	Run actions/cache@v4	2026-12-07T22:29:28.2669434Z Cache restored successfully
+schedule	Run actions/cache@v4	2026-12-07T22:29:28.2798200Z Cache restored from key: tvm-v0.20.0-ubuntu2404-py311-ctypes-v1
+schedule	Build original Apache TVM v0.20.0 on remote runner	﻿2026-12-07T22:29:28.2973994Z ##[group]Run python -m pip install 'numpy==1.26.4' 'scipy==1.15.2' attrs cloudpickle decorator ml_dtypes psutil tornado typing_extensions cython setuptools pytest
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:28.2977344Z ^[[36;1mpython -m pip install 'numpy==1.26.4' 'scipy==1.15.2' attrs cloudpickle decorator ml_dtypes psutil tornado typing_extensions cython setuptools pytest^[[0m
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:28.2980345Z ^[[36;1mgit clone --branch v0.20.0 --depth 1 --recursive https://github.com/apache/tvm.git /tmp/tvm-source^[[0m
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:28.2981972Z ^[[36;1mmkdir -p /tmp/tvm^[[0m
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:28.2982924Z ^[[36;1mcp -a /tmp/tvm-source/. /tmp/tvm/^[[0m
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:28.2984352Z ^[[36;1mif [ ! -f /tmp/tvm/build/libtvm.so ] || [ ! -f /tmp/tvm/build/libtvm_runtime.so ]; then^[[0m
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:28.2986310Z ^[[36;1m  cmake -S /tmp/tvm -B /tmp/tvm/build -DCMAKE_BUILD_TYPE=Release -DUSE_LLVM=OFF -DUSE_CUDA=OFF^[[0m
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:28.2988399Z ^[[36;1m  cmake --build /tmp/tvm/build --target tvm tvm_runtime --parallel 4^[[0m
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:28.2989905Z ^[[36;1mfi^[[0m
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:28.2990911Z ^[[36;1m(cd /tmp/tvm/python && python setup.py build_ext --inplace)^[[0m
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:28.2992315Z ^[[36;1mgit -C /tmp/tvm rev-parse HEAD | tee tvm-source.txt^[[0m
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:28.3099929Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:28.3101102Z env:
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:28.3102025Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:28.3103457Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:28.3104890Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:28.3106209Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:28.3107526Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:28.3108860Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:28.3110124Z ##[endgroup]
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:30.9950287Z Collecting numpy==1.26.4
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:31.0432873Z   Downloading numpy-1.26.4-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (61 kB)
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:31.1625137Z Collecting scipy==1.15.2
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:31.1669866Z   Downloading scipy-1.15.2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (61 kB)
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:31.2048837Z Collecting attrs
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:31.2088100Z   Downloading attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:31.2262565Z Collecting cloudpickle
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:31.2296529Z   Downloading cloudpickle-3.1.3-py3-none-any.whl.metadata (7.1 kB)
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:31.2462595Z Collecting decorator
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:31.2499388Z   Downloading decorator-5.3.2-py3-none-any.whl.metadata (4.1 kB)
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:31.2764707Z Collecting ml_dtypes
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:31.2830146Z   Downloading ml_dtypes-0.7.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (11 kB)
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:31.3384875Z Collecting psutil
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:31.3419843Z   Downloading psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl.metadata (22 kB)
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:31.3892033Z Collecting tornado
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:31.3926060Z   Downloading tornado-6.6.2-cp311-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (2.6 kB)
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:31.4102404Z Collecting typing_extensions
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:31.4137962Z   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:31.5887770Z Collecting cython
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:31.5926090Z   Downloading cython-3.3.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (5.0 kB)
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:31.5955468Z Requirement already satisfied: setuptools in /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages (79.0.1)
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:31.6209548Z Collecting pytest
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:31.6242727Z   Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:31.6296704Z Collecting ml_dtypes
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:31.6340018Z   Downloading ml_dtypes-0.6.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (8.8 kB)
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:31.6369757Z INFO: pip is looking at multiple versions of ml-dtypes to determine which version is compatible with other requirements. This could take a while.
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:31.6434359Z   Downloading ml_dtypes-0.5.4-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (8.9 kB)
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:31.6661912Z Collecting iniconfig>=2 (from pytest)
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:31.6696584Z   Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:31.6898908Z Collecting packaging>=24 (from pytest)
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:31.6938603Z   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:31.7112656Z Collecting pluggy<2,>=1.6 (from pytest)
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:31.7148250Z   Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:31.7342495Z Collecting pygments>=2.15 (from pytest)
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:31.7382286Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:31.7584665Z Downloading numpy-1.26.4-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (18.3 MB)
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:31.9951514Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 18.3/18.3 MB 81.8 MB/s  0:00:00
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:32.0016603Z Downloading scipy-1.15.2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (37.6 MB)
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:32.3797693Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 37.6/37.6 MB 99.4 MB/s  0:00:00
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:32.3843714Z Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:32.3894363Z Downloading cloudpickle-3.1.3-py3-none-any.whl (22 kB)
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:32.3942721Z Downloading decorator-5.3.2-py3-none-any.whl (11 kB)
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:32.3996483Z Downloading ml_dtypes-0.5.4-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (5.0 MB)
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:32.4326826Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.0/5.0 MB 154.0 MB/s  0:00:00
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:32.4368875Z Downloading psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl (155 kB)
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:32.4425046Z Downloading tornado-6.6.2-cp311-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (542 kB)
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:32.4489415Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 542.5/542.5 kB 72.1 MB/s  0:00:00
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:32.4559603Z Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:32.4611309Z Downloading cython-3.3.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (3.5 MB)
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:32.4941344Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.5/3.5 MB 103.4 MB/s  0:00:00
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:32.4983662Z Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:32.5062285Z Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:32.5112313Z Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:32.5168080Z Downloading packaging-26.4-py3-none-any.whl (140 kB)
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:32.5222663Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:32.5318481Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 127.0 MB/s  0:00:00
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:32.8547376Z Installing collected packages: typing_extensions, tornado, pygments, psutil, pluggy, packaging, numpy, iniconfig, decorator, cython, cloudpickle, attrs, scipy, pytest, ml_dtypes
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:38.9962493Z 
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:38.9973411Z Successfully installed attrs-26.1.0 cloudpickle-3.1.3 cython-3.3.2 decorator-5.3.2 iniconfig-2.3.1 ml_dtypes-0.5.4 numpy-1.26.4 packaging-26.4 pluggy-1.7.0 psutil-7.2.2 pygments-2.21.0 pytest-9.2.0 scipy-1.15.2 tornado-6.6.2 typing_extensions-4.16.0
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:39.0611288Z Cloning into '/tmp/tvm-source'...
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:41.3084387Z Submodule '3rdparty/OpenCL-Headers' (https://github.com/KhronosGroup/OpenCL-Headers.git) registered for path '3rdparty/OpenCL-Headers'
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:41.3086067Z Submodule '3rdparty/cnpy' (https://github.com/rogersce/cnpy.git) registered for path '3rdparty/cnpy'
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:41.3089427Z Submodule '3rdparty/cutlass' (https://github.com/NVIDIA/cutlass.git) registered for path '3rdparty/cutlass'
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:41.3092807Z Submodule '3rdparty/cutlass_fpA_intB_gemm' (https://github.com/tlc-pack/cutlass_fpA_intB_gemm) registered for path '3rdparty/cutlass_fpA_intB_gemm'
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:41.3095478Z Submodule 'dlpack' (https://github.com/dmlc/dlpack.git) registered for path '3rdparty/dlpack'
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:41.3098429Z Submodule 'dmlc-core' (https://github.com/dmlc/dmlc-core.git) registered for path '3rdparty/dmlc-core'
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:41.3101809Z Submodule '3rdparty/flashinfer' (https://github.com/flashinfer-ai/flashinfer.git) registered for path '3rdparty/flashinfer'
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:41.3104677Z Submodule '3rdparty/libbacktrace' (https://github.com/tlc-pack/libbacktrace.git) registered for path '3rdparty/libbacktrace'
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:41.3107823Z Submodule '3rdparty/libflash_attn' (https://github.com/tlc-pack/libflash_attn) registered for path '3rdparty/libflash_attn'
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:41.3111289Z Submodule '3rdparty/rang' (https://github.com/agauniyal/rang.git) registered for path '3rdparty/rang'
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:41.3114364Z Submodule '3rdparty/zlib' (https://github.com/madler/zlib.git) registered for path '3rdparty/zlib'
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:41.3137896Z Cloning into '/tmp/tvm-source/3rdparty/OpenCL-Headers'...
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:41.6899310Z Cloning into '/tmp/tvm-source/3rdparty/cnpy'...
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:41.8615127Z Cloning into '/tmp/tvm-source/3rdparty/cutlass'...
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:45.9321290Z Cloning into '/tmp/tvm-source/3rdparty/cutlass_fpA_intB_gemm'...
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:46.2092293Z Cloning into '/tmp/tvm-source/3rdparty/dlpack'...
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:46.4266223Z Cloning into '/tmp/tvm-source/3rdparty/dmlc-core'...
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:29:46.6867686Z Cloning into '/tmp/tvm-source/3rdparty/flashinfer'...
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:03.4730801Z Cloning into '/tmp/tvm-source/3rdparty/libbacktrace'...
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:03.7538185Z Cloning into '/tmp/tvm-source/3rdparty/libflash_attn'...
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:03.9462755Z Cloning into '/tmp/tvm-source/3rdparty/rang'...
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:04.1258459Z Cloning into '/tmp/tvm-source/3rdparty/zlib'...
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:04.6796268Z Submodule path '3rdparty/OpenCL-Headers': checked out 'b590a6bfe034ea3a418b7b523e3490956bcb367a'
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:04.6877041Z Submodule path '3rdparty/cnpy': checked out '4e8810b1a8637695171ed346ce68f6984e585ef4'
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:05.1589722Z Submodule path '3rdparty/cutlass': checked out 'afa1772203677c5118fcd82537a9c8fefbcc7008'
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:05.1731063Z Submodule path '3rdparty/cutlass_fpA_intB_gemm': checked out 'fdef2307917ec2c7cc5becc29fb95d77498484bd'
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:05.1748737Z Submodule 'cutlass' (https://github.com/NVIDIA/cutlass) registered for path '3rdparty/cutlass_fpA_intB_gemm/cutlass'
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:05.1771749Z Cloning into '/tmp/tvm-source/3rdparty/cutlass_fpA_intB_gemm/cutlass'...
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:09.4335261Z Submodule path '3rdparty/cutlass_fpA_intB_gemm/cutlass': checked out 'cc85b64cf676c45f98a17e3a47c0aafcf817f088'
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:09.4454617Z Submodule path '3rdparty/dlpack': checked out 'e2bdd3bee8cb6501558042633fa59144cc8b7f5f'
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:09.4638785Z Submodule path '3rdparty/dmlc-core': checked out '3031e4a61a98f49f07a42cfdec6242340fb2fd8c'
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:10.1143026Z From https://github.com/flashinfer-ai/flashinfer
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:10.1143664Z  * branch                a76ceedb9495d3d05648c29a8e6bb45baa265f6c -> FETCH_HEAD
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:10.1360095Z Submodule path '3rdparty/flashinfer': checked out 'a76ceedb9495d3d05648c29a8e6bb45baa265f6c'
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:10.1379607Z Submodule '3rdparty/composable_kernels' (https://github.com/ROCm/composable_kernel.git) registered for path '3rdparty/flashinfer/3rdparty/composable_kernels'
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:10.1384811Z Submodule '3rdparty/cutlass' (https://github.com/NVIDIA/cutlass.git) registered for path '3rdparty/flashinfer/3rdparty/cutlass'
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:10.1427260Z Submodule '3rdparty/googletest' (https://github.com/google/googletest.git) registered for path '3rdparty/flashinfer/3rdparty/googletest'
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:10.1454361Z Submodule '3rdparty/mscclpp' (https://github.com/microsoft/mscclpp.git) registered for path '3rdparty/flashinfer/3rdparty/mscclpp'
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:10.1460209Z Submodule '3rdparty/nvbench' (https://github.com/NVIDIA/nvbench.git) registered for path '3rdparty/flashinfer/3rdparty/nvbench'
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:10.1465823Z Submodule '3rdparty/spdlog' (https://github.com/gabime/spdlog.git) registered for path '3rdparty/flashinfer/3rdparty/spdlog'
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:10.1489272Z Cloning into '/tmp/tvm-source/3rdparty/flashinfer/3rdparty/composable_kernels'...
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:15.6585141Z Cloning into '/tmp/tvm-source/3rdparty/flashinfer/3rdparty/cutlass'...
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:19.5005540Z Cloning into '/tmp/tvm-source/3rdparty/flashinfer/3rdparty/googletest'...
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:20.9774020Z Cloning into '/tmp/tvm-source/3rdparty/flashinfer/3rdparty/mscclpp'...
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:21.7382499Z Cloning into '/tmp/tvm-source/3rdparty/flashinfer/3rdparty/nvbench'...
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:22.1610201Z Cloning into '/tmp/tvm-source/3rdparty/flashinfer/3rdparty/spdlog'...
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:23.9774786Z Submodule path '3rdparty/flashinfer/3rdparty/composable_kernels': checked out '5055b3bdcb5a7f0b8f359b606d3c5b75efd6df54'
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:24.4244473Z Submodule path '3rdparty/flashinfer/3rdparty/cutlass': checked out '033d9efd2db0bbbcf3b3b0650acde6c472f3948e'
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:24.4667132Z Submodule path '3rdparty/flashinfer/3rdparty/googletest': checked out '5a37b517ad4ab6738556f0284c256cae1466c5b4'
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:24.4883675Z Submodule path '3rdparty/flashinfer/3rdparty/mscclpp': checked out 'cddffbc8b6dfa6facf7c64c1b7d73acf30e600b3'
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:24.5192832Z Submodule path '3rdparty/flashinfer/3rdparty/nvbench': checked out '555d628e9b250868c9da003e4407087ff1982e8e'
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:24.5422500Z Submodule path '3rdparty/flashinfer/3rdparty/spdlog': checked out 'c3aed4b68373955e1cc94307683d44dca1515d2b'
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:24.5631258Z Submodule path '3rdparty/libbacktrace': checked out '08f7c7e69f8ea61a0c4151359bc8023be8e9217b'
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:24.5721388Z Submodule path '3rdparty/libflash_attn': checked out '07ba35bae96900e51b4d63ef3487ba24850da870'
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:24.5738606Z Submodule 'cutlass' (https://github.com/NVIDIA/cutlass/) registered for path '3rdparty/libflash_attn/cutlass'
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:24.5761233Z Cloning into '/tmp/tvm-source/3rdparty/libflash_attn/cutlass'...
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:28.8539935Z Submodule path '3rdparty/libflash_attn/cutlass': checked out 'e0aaa3c3b38db9a89c31f04fef91e92123ad5e2e'
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:28.8641087Z Submodule path '3rdparty/rang': checked out 'cabe04d6d6b05356fa8f9741704924788f0dd762'
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:28.9023270Z Submodule path '3rdparty/zlib': checked out 'ef24c4c7502169f016dcd2a26923dbaf3216748c'
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:33.9593968Z performance hint: tvm/_ffi/_cython/./packed_func.pxi:26:0: Exception check on 'tvm_callback_finalize' will always require the GIL to be acquired.
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:33.9594571Z Possible solutions:
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:33.9595019Z 	1. Declare 'tvm_callback_finalize' as 'noexcept' if you control the definition and you're sure you don't want the function to raise exceptions.
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:33.9595604Z 	2. Use an 'int' return type on 'tvm_callback_finalize' to allow an error code to be returned.
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:34.0975609Z Compiling tvm/_ffi/_cython/core.pyx because it changed.
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:34.0976445Z [1/1] Cythonizing tvm/_ffi/_cython/core.pyx
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:34.1515734Z /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/setuptools/dist.py:759: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:34.1516698Z !!
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:34.1516837Z 
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:34.1517013Z         ********************************************************************************
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:34.1517702Z         Please consider removing the following classifiers in favor of a SPDX license expression:
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:34.1518221Z 
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:34.1519223Z         License :: OSI Approved :: Apache Software License
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:34.1519808Z 
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:34.1520097Z         See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:34.1520523Z         ********************************************************************************
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:34.1520714Z 
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:34.1520778Z !!
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:34.1520971Z   self._finalize_license_expression()
+schedule	Build original Apache TVM v0.20.0 on remote runner	2026-12-07T22:30:40.9344401Z 1c60502cfba5ca4ed948e07bf6c064426418187d
+schedule	Compare original reference and replay sampled traces	﻿2026-12-07T22:30:40.9774959Z ##[group]Run python validation/check_schedule.py 2>&1 | tee schedule.log
+schedule	Compare original reference and replay sampled traces	2026-12-07T22:30:40.9775413Z ^[[36;1mpython validation/check_schedule.py 2>&1 | tee schedule.log^[[0m
+schedule	Compare original reference and replay sampled traces	2026-12-07T22:30:40.9813566Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+schedule	Compare original reference and replay sampled traces	2026-12-07T22:30:40.9813850Z env:
+schedule	Compare original reference and replay sampled traces	2026-12-07T22:30:40.9814073Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+schedule	Compare original reference and replay sampled traces	2026-12-07T22:30:40.9814575Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+schedule	Compare original reference and replay sampled traces	2026-12-07T22:30:40.9814918Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+schedule	Compare original reference and replay sampled traces	2026-12-07T22:30:40.9815221Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+schedule	Compare original reference and replay sampled traces	2026-12-07T22:30:40.9815518Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+schedule	Compare original reference and replay sampled traces	2026-12-07T22:30:40.9815815Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+schedule	Compare original reference and replay sampled traces	2026-12-07T22:30:40.9816094Z   PYTHONPATH: /tmp/tvm/python:.
+schedule	Compare original reference and replay sampled traces	2026-12-07T22:30:40.9816296Z   TVM_FFI: cython
+schedule	Compare original reference and replay sampled traces	2026-12-07T22:30:40.9816469Z ##[endgroup]
+schedule	Compare original reference and replay sampled traces	2026-12-07T22:30:47.1824156Z Manual schedule matches original reference structurally.
+schedule	Compare original reference and replay sampled traces	2026-12-07T22:30:47.1824921Z 64 traces replayed; all 12 distinct configurations generated. GPU checks pending.
+schedule	Run actions/upload-artifact@v4	﻿2026-12-07T22:30:47.2379626Z ##[group]Run actions/upload-artifact@v4
+schedule	Run actions/upload-artifact@v4	2026-12-07T22:30:47.2379888Z with:
+schedule	Run actions/upload-artifact@v4	2026-12-07T22:30:47.2380065Z   name: assignment2-structure
+schedule	Run actions/upload-artifact@v4	2026-12-07T22:30:47.2380330Z   path: schedule.log
+schedule	Run actions/upload-artifact@v4	tvm-source.txt
+schedule	Run actions/upload-artifact@v4	validation-results/
+schedule	Run actions/upload-artifact@v4	
+schedule	Run actions/upload-artifact@v4	2026-12-07T22:30:47.2380621Z   if-no-files-found: warn
+schedule	Run actions/upload-artifact@v4	2026-12-07T22:30:47.2380816Z   compression-level: 6
+schedule	Run actions/upload-artifact@v4	2026-12-07T22:30:47.2380994Z   overwrite: false
+schedule	Run actions/upload-artifact@v4	2026-12-07T22:30:47.2381180Z   include-hidden-files: false
+schedule	Run actions/upload-artifact@v4	2026-12-07T22:30:47.2381372Z env:
+schedule	Run actions/upload-artifact@v4	2026-12-07T22:30:47.2381579Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+schedule	Run actions/upload-artifact@v4	2026-12-07T22:30:47.2381912Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+schedule	Run actions/upload-artifact@v4	2026-12-07T22:30:47.2382245Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+schedule	Run actions/upload-artifact@v4	2026-12-07T22:30:47.2382542Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+schedule	Run actions/upload-artifact@v4	2026-12-07T22:30:47.2382830Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+schedule	Run actions/upload-artifact@v4	2026-12-07T22:30:47.2383136Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+schedule	Run actions/upload-artifact@v4	2026-12-07T22:30:47.2383425Z ##[endgroup]
+schedule	Run actions/upload-artifact@v4	2026-12-07T22:30:47.3689721Z (node:2574) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+schedule	Run actions/upload-artifact@v4	2026-12-07T22:30:47.3690703Z (Use `node --trace-deprecation ...` to show where the warning was created)
+schedule	Run actions/upload-artifact@v4	2026-12-07T22:30:47.3777987Z Multiple search paths detected. Calculating the least common ancestor of all paths
+schedule	Run actions/upload-artifact@v4	2026-12-07T22:30:47.3780249Z The least common ancestor is /home/runner/work/mlsys-assignment2/mlsys-assignment2. This will be the root directory of the artifact
+schedule	Run actions/upload-artifact@v4	2026-12-07T22:30:47.3781025Z With the provided path, there will be 16 files uploaded
+schedule	Run actions/upload-artifact@v4	2026-12-07T22:30:47.3784691Z Artifact name is valid!
+schedule	Run actions/upload-artifact@v4	2026-12-07T22:30:47.3785650Z Root directory input is valid!
+schedule	Run actions/upload-artifact@v4	2026-12-07T22:30:47.5858407Z Beginning upload of artifact content to blob storage
+schedule	Run actions/upload-artifact@v4	2026-12-07T22:30:47.6167753Z (node:2574) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+schedule	Run actions/upload-artifact@v4	2026-12-07T22:30:47.6732621Z Uploaded bytes 12895
+schedule	Run actions/upload-artifact@v4	2026-12-07T22:30:47.6902655Z Finished uploading artifact content to blob storage!
+schedule	Run actions/upload-artifact@v4	2026-12-07T22:30:47.6903540Z SHA256 digest of uploaded artifact zip is e42ab5b7c7f16dde1f488efc6fbfe177c697e165baa45b72b862e6f224f2c11e
+schedule	Run actions/upload-artifact@v4	2026-12-07T22:30:47.6905078Z Finalizing artifact upload
+schedule	Run actions/upload-artifact@v4	2026-12-07T22:30:48.0298536Z Artifact assignment2-structure.zip successfully finalized. Artifact ID 16111141641
+schedule	Run actions/upload-artifact@v4	2026-12-07T22:30:48.0299592Z Artifact assignment2-structure has been successfully uploaded! Final size is 12895 bytes. Artifact ID is 16111141641
+schedule	Run actions/upload-artifact@v4	2026-12-07T22:30:48.0304517Z Artifact download URL: https://github.com/edidada/mlsys-assignment2/actions/runs/47934579766/artifacts/16111141641
+schedule	Post Run actions/cache@v4	﻿2026-12-07T22:30:48.0469876Z Post job cleanup.
+schedule	Post Run actions/cache@v4	2026-12-07T22:30:48.1366236Z Cache hit occurred on the primary key tvm-v0.20.0-ubuntu2404-py311-ctypes-v1, not saving cache.
+schedule	Post Run actions/cache@v4	2026-12-07T22:30:48.1367430Z (node:2586) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+schedule	Post Run actions/cache@v4	2026-12-07T22:30:48.1368278Z (Use `node --trace-deprecation ...` to show where the warning was created)
+schedule	Post Run actions/setup-python@v5	﻿2026-12-07T22:30:48.1470838Z Post job cleanup.
+schedule	Post Run actions/setup-python@v5	2026-12-07T22:30:48.2448150Z (node:2594) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+schedule	Post Run actions/setup-python@v5	2026-12-07T22:30:48.2449227Z (Use `node --trace-deprecation ...` to show where the warning was created)
+schedule	Post Run actions/checkout@v4	﻿2026-12-07T22:30:48.2609614Z Post job cleanup.
+schedule	Post Run actions/checkout@v4	2026-12-07T22:30:48.3347235Z [command]/usr/bin/git version
+schedule	Post Run actions/checkout@v4	2026-12-07T22:30:48.3415045Z git version 2.56.1
+schedule	Post Run actions/checkout@v4	2026-12-07T22:30:48.3461376Z Temporarily overriding HOME='/home/runner/work/_temp/3a9b4ce2-ddfb-4700-8a1f-e94d4b01213e' before making global git config changes
+schedule	Post Run actions/checkout@v4	2026-12-07T22:30:48.3462631Z Adding repository directory to the temporary git global config as a safe directory
+schedule	Post Run actions/checkout@v4	2026-12-07T22:30:48.3467006Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/mlsys-assignment2/mlsys-assignment2
+schedule	Post Run actions/checkout@v4	2026-12-07T22:30:48.3512057Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+schedule	Post Run actions/checkout@v4	2026-12-07T22:30:48.3550415Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+schedule	Post Run actions/checkout@v4	2026-12-07T22:30:48.3814457Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+schedule	Post Run actions/checkout@v4	2026-12-07T22:30:48.3859654Z http.https://github.com/.extraheader
+schedule	Post Run actions/checkout@v4	2026-12-07T22:30:48.3880831Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+schedule	Post Run actions/checkout@v4	2026-12-07T22:30:48.3932690Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+schedule	Post Run actions/checkout@v4	2026-12-07T22:30:48.4250421Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+schedule	Post Run actions/checkout@v4	2026-12-07T22:30:48.4288451Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+schedule	Complete job	﻿2026-12-07T22:30:48.4690058Z Cleaning up orphan processes
+schedule	Complete job	2026-12-07T22:30:48.5012176Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/cache@v4, actions/checkout@v4, actions/setup-python@v5, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

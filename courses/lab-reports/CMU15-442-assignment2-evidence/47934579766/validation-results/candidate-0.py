@@ -1,0 +1,69 @@
+# from tvm.script import ir as I
+# from tvm.script import tir as T
+
+@I.ir_module
+class Module:
+    @T.prim_func
+    def main(A: T.Buffer((2048, 2048), "float32"), B: T.Buffer((2048, 2048), "float32"), C: T.Buffer((2048, 2048), "float32"), D: T.Buffer((2048, 2048), "float32")):
+        T.func_attr({"global_symbol": "gemm_relu_add"})
+        # with T.block("root"):
+        A_shared = T.alloc_buffer((2048, 2048), scope="shared")
+        B_shared = T.alloc_buffer((2048, 2048), scope="shared")
+        A_shared_local = T.alloc_buffer((2048, 2048), scope="local")
+        B_shared_local = T.alloc_buffer((2048, 2048), scope="local")
+        matmul_local = T.alloc_buffer((2048, 2048), scope="local")
+        for i_0 in T.thread_binding(32, thread="blockIdx.x"):
+            for j_0 in T.thread_binding(32, thread="blockIdx.y"):
+                for k_0 in range(128):
+                    for ax0_ax1_fused_0 in range(16):
+                        for ax0_ax1_fused_1 in T.thread_binding(8, thread="threadIdx.y"):
+                            for ax0_ax1_fused_2 in T.thread_binding(8, thread="threadIdx.x"):
+                                with T.block("A_shared"):
+                                    v0 = T.axis.spatial(2048, i_0 * 64 + (ax0_ax1_fused_0 * 64 + ax0_ax1_fused_1 * 8 + ax0_ax1_fused_2) // 16)
+                                    v1 = T.axis.spatial(2048, k_0 * 16 + (ax0_ax1_fused_0 * 64 + ax0_ax1_fused_1 * 8 + ax0_ax1_fused_2) % 16)
+                                    T.reads(A[v0, v1])
+                                    T.writes(A_shared[v0, v1])
+                                    A_shared[v0, v1] = A[v0, v1]
+                    for ax0_ax1_fused_0 in range(16):
+                        for ax0_ax1_fused_1 in T.thread_binding(8, thread="threadIdx.y"):
+                            for ax0_ax1_fused_2 in T.thread_binding(8, thread="threadIdx.x"):
+                                with T.block("B_shared"):
+                                    v0 = T.axis.spatial(2048, k_0 * 16 + (ax0_ax1_fused_0 * 64 + ax0_ax1_fused_1 * 8 + ax0_ax1_fused_2) // 64)
+                                    v1 = T.axis.spatial(2048, j_0 * 64 + (ax0_ax1_fused_0 * 64 + ax0_ax1_fused_1 * 8 + ax0_ax1_fused_2) % 64)
+                                    T.reads(B[v0, v1])
+                                    T.writes(B_shared[v0, v1])
+                                    B_shared[v0, v1] = B[v0, v1]
+                    for i_1 in T.thread_binding(8, thread="threadIdx.x"):
+                        for j_1 in T.thread_binding(8, thread="threadIdx.y"):
+                            for k_1_0 in range(16):
+                                for ax0, ax1 in T.grid(8, 1):
+                                    with T.block("A_shared_local"):
+                                        v0 = T.axis.spatial(2048, i_0 * 64 + i_1 * 8 + ax0)
+                                        v1 = T.axis.spatial(2048, k_0 * 16 + k_1_0 + ax1)
+                                        T.reads(A_shared[v0, v1])
+                                        T.writes(A_shared_local[v0, v1])
+                                        A_shared_local[v0, v1] = A_shared[v0, v1]
+                                for ax0, ax1 in T.grid(1, 8):
+                                    with T.block("B_shared_local"):
+                                        v0 = T.axis.spatial(2048, k_0 * 16 + k_1_0 + ax0)
+                                        v1 = T.axis.spatial(2048, j_0 * 64 + j_1 * 8 + ax1)
+                                        T.reads(B_shared[v0, v1])
+                                        T.writes(B_shared_local[v0, v1])
+                                        B_shared_local[v0, v1] = B_shared[v0, v1]
+                                for i_2, j_2, k_1_1 in T.grid(8, 8, 1):
+                                    with T.block("gemm"):
+                                        vi = T.axis.spatial(2048, i_0 * 64 + i_1 * 8 + i_2)
+                                        vj = T.axis.spatial(2048, j_0 * 64 + j_1 * 8 + j_2)
+                                        vk = T.axis.reduce(2048, k_0 * 16 + k_1_0 + k_1_1)
+                                        T.reads(A_shared_local[vi, vk], B_shared_local[vk, vj])
+                                        T.writes(matmul_local[vi, vj])
+                                        with T.init():
+                                            matmul_local[vi, vj] = T.float32(0.0)
+                                        matmul_local[vi, vj] = matmul_local[vi, vj] + A_shared_local[vi, vk] * B_shared_local[vk, vj]
+                            for ax0, ax1 in T.grid(8, 8):
+                                with T.block("matmul_local"):
+                                    v0 = T.axis.spatial(2048, i_0 * 64 + i_1 * 8 + ax0)
+                                    v1 = T.axis.spatial(2048, j_0 * 64 + j_1 * 8 + ax1)
+                                    T.reads(matmul_local[v0, v1], C[v0, v1])
+                                    T.writes(D[v0, v1])
+                                    D[v0, v1] = T.max(matmul_local[v0, v1], T.float32(0.0)) + C[v0, v1]
