@@ -1,0 +1,406 @@
+In file included from mr.cc:18:
+mapreduce-server.h:23:42: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   23 |   MapReduceServer(int argc, char **argv) throw (MapReduceServerException);
+      |                                          ^~~~~
+mapreduce-server.h:29:50: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   29 |   void parseArgumentList(int argc, char *argv[]) throw (MapReduceServerException);
+      |                                                  ^~~~~
+mapreduce-server.h:30:68: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   30 |   void initializeFromConfigFile(const std::string& configFileName) throw (MapReduceServerException);
+      |                                                                    ^~~~~
+mapreduce-server.h:31:84: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   31 |   void confirmRequiredArgumentsArePresent(const std::string& configFilename) const throw (MapReduceServerException);
+      |                                                                                    ^~~~~
+mapreduce-server.h:32:48: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   32 |   void confirmExecutablesAreExecutable() const throw (MapReduceServerException);
+      |                                                ^~~~~
+mapreduce-server.h:33:72: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   33 |   void applyToServer(const std::string& key, const std::string& value) throw (MapReduceServerException);
+      |                                                                        ^~~~~
+mapreduce-server.h:36:22: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   36 |   void startServer() throw (MapReduceServerException);
+      |                      ^~~~~
+In file included from mapreduce-server.cc:7:
+mapreduce-server.h:23:42: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   23 |   MapReduceServer(int argc, char **argv) throw (MapReduceServerException);
+      |                                          ^~~~~
+mapreduce-server.h:29:50: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   29 |   void parseArgumentList(int argc, char *argv[]) throw (MapReduceServerException);
+      |                                                  ^~~~~
+mapreduce-server.h:30:68: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   30 |   void initializeFromConfigFile(const std::string& configFileName) throw (MapReduceServerException);
+      |                                                                    ^~~~~
+mapreduce-server.h:31:84: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   31 |   void confirmRequiredArgumentsArePresent(const std::string& configFilename) const throw (MapReduceServerException);
+      |                                                                                    ^~~~~
+mapreduce-server.h:32:48: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   32 |   void confirmExecutablesAreExecutable() const throw (MapReduceServerException);
+      |                                                ^~~~~
+mapreduce-server.h:33:72: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   33 |   void applyToServer(const std::string& key, const std::string& value) throw (MapReduceServerException);
+      |                                                                        ^~~~~
+mapreduce-server.h:36:22: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   36 |   void startServer() throw (MapReduceServerException);
+      |                      ^~~~~
+In file included from mapreduce-server.cc:28:
+mr-utils.h:20:60: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   20 | unsigned short extractPortNumber(const char *portArgument) throw (MapReduceServerException);
+      |                                                            ^~~~~
+mr-utils.h:30:52: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   30 |                           size_t low, size_t high) throw (MapReduceServerException);
+      |                                                    ^~~~~
+mr-utils.h:41:59: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   41 |                                   const std::string& cwd) throw (MapReduceServerException);
+      |                                                           ^~~~~
+In file included from mapreduce-server.cc:29:
+mr-env.h:20:23: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   20 | std::string getUser() throw (MapReduceServerException);
+      |                       ^~~~~
+mr-env.h:29:23: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   29 | std::string getHost() throw (MapReduceServerException);
+      |                       ^~~~~
+mr-env.h:38:42: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   38 | std::string getCurrentWorkingDirectory() throw (MapReduceServerException);
+      |                                          ^~~~~
+In file included from mapreduce-server.cc:32:
+../extra/include/string-utils.h: In function ‘std::string& ltrim(std::string&)’:
+../extra/include/string-utils.h:23:87: warning: ‘std::pointer_to_unary_function<_Arg, _Result> std::ptr_fun(_Result (*)(_Arg)) [with _Arg = int; _Result = int]’ is deprecated: use 'std::function' instead [-Wdeprecated-declarations]
+   23 |   s.erase(s.begin(), std::find_if(s.begin(), s.end(), std::not1(std::ptr_fun<int, int>(std::isspace))));
+      |                                                                 ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+In file included from /usr/include/c++/13/string:49,
+                 from mapreduce-server.h:10:
+/usr/include/c++/13/bits/stl_function.h:1126:5: note: declared here
+ 1126 |     ptr_fun(_Result (*__x)(_Arg))
+      |     ^~~~~~~
+../extra/include/string-utils.h: In function ‘std::string& rtrim(std::string&)’:
+../extra/include/string-utils.h:28:78: warning: ‘std::pointer_to_unary_function<_Arg, _Result> std::ptr_fun(_Result (*)(_Arg)) [with _Arg = int; _Result = int]’ is deprecated: use 'std::function' instead [-Wdeprecated-declarations]
+   28 |   s.erase(std::find_if(s.rbegin(), s.rend(), std::not1(std::ptr_fun<int, int>(std::isspace))).base(), s.end());
+      |                                                        ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+/usr/include/c++/13/bits/stl_function.h:1126:5: note: declared here
+ 1126 |     ptr_fun(_Result (*__x)(_Arg))
+      |     ^~~~~~~
+mapreduce-server.cc: At global scope:
+mapreduce-server.cc:46:58: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   46 | MapReduceServer::MapReduceServer(int argc, char *argv[]) throw (MapReduceServerException)
+      |                                                          ^~~~~
+mapreduce-server.cc:81:65: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   81 | void MapReduceServer::parseArgumentList(int argc, char *argv[]) throw (MapReduceServerException) {
+      |                                                                 ^~~~~
+mapreduce-server.cc:163:94: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+  163 | void MapReduceServer::confirmRequiredArgumentsArePresent(const string& configFilename) const throw (MapReduceServerException) {
+      |                                                                                              ^~~~~
+mapreduce-server.cc:188:63: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+  188 | void MapReduceServer::confirmExecutablesAreExecutable() const throw (MapReduceServerException) {
+      |                                                               ^~~~~
+mapreduce-server.cc:223:78: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+  223 | void MapReduceServer::initializeFromConfigFile(const string& configFileName) throw (MapReduceServerException) {
+      |                                                                              ^~~~~
+mapreduce-server.cc:272:77: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+  272 | void MapReduceServer::applyToServer(const string& key, const string& value) throw (MapReduceServerException) {
+      |                                                                             ^~~~~
+mapreduce-server.cc:367:37: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+  367 | void MapReduceServer::startServer() throw (MapReduceServerException) {
+      |                                     ^~~~~
+In file included from mr-nodes.cc:18:
+../extra/include/string-utils.h: In function ‘std::string& ltrim(std::string&)’:
+../extra/include/string-utils.h:23:87: warning: ‘std::pointer_to_unary_function<_Arg, _Result> std::ptr_fun(_Result (*)(_Arg)) [with _Arg = int; _Result = int]’ is deprecated: use 'std::function' instead [-Wdeprecated-declarations]
+   23 |   s.erase(s.begin(), std::find_if(s.begin(), s.end(), std::not1(std::ptr_fun<int, int>(std::isspace))));
+      |                                                                 ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+In file included from /usr/include/c++/13/bits/refwrap.h:39,
+                 from /usr/include/c++/13/vector:68,
+                 from mr-nodes.h:10,
+                 from mr-nodes.cc:10:
+/usr/include/c++/13/bits/stl_function.h:1126:5: note: declared here
+ 1126 |     ptr_fun(_Result (*__x)(_Arg))
+      |     ^~~~~~~
+../extra/include/string-utils.h: In function ‘std::string& rtrim(std::string&)’:
+../extra/include/string-utils.h:28:78: warning: ‘std::pointer_to_unary_function<_Arg, _Result> std::ptr_fun(_Result (*)(_Arg)) [with _Arg = int; _Result = int]’ is deprecated: use 'std::function' instead [-Wdeprecated-declarations]
+   28 |   s.erase(std::find_if(s.rbegin(), s.rend(), std::not1(std::ptr_fun<int, int>(std::isspace))).base(), s.end());
+      |                                                        ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+/usr/include/c++/13/bits/stl_function.h:1126:5: note: declared here
+ 1126 |     ptr_fun(_Result (*__x)(_Arg))
+      |     ^~~~~~~
+In file included from mr-utils.cc:6:
+mr-utils.h:20:60: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   20 | unsigned short extractPortNumber(const char *portArgument) throw (MapReduceServerException);
+      |                                                            ^~~~~
+mr-utils.h:30:52: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   30 |                           size_t low, size_t high) throw (MapReduceServerException);
+      |                                                    ^~~~~
+mr-utils.h:41:59: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   41 |                                   const std::string& cwd) throw (MapReduceServerException);
+      |                                                           ^~~~~
+mr-utils.cc:15:60: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   15 | unsigned short extractPortNumber(const char *portArgument) throw (MapReduceServerException) {
+      |                                                            ^~~~~
+mr-utils.cc:33:92: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   33 | size_t parseNumberInRange(const string& key, const string& value, size_t low, size_t high) throw (MapReduceServerException) {
+      |                                                                                            ^~~~~
+mr-utils.cc:62:88: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   62 | string ensureDirectoryExists(const string& key, const string& path, const string& cwd) throw (MapReduceServerException) {
+      |                                                                                        ^~~~~
+In file included from mr-messages.cc:13:
+../extra/include/string-utils.h: In function ‘std::string& ltrim(std::string&)’:
+../extra/include/string-utils.h:23:87: warning: ‘std::pointer_to_unary_function<_Arg, _Result> std::ptr_fun(_Result (*)(_Arg)) [with _Arg = int; _Result = int]’ is deprecated: use 'std::function' instead [-Wdeprecated-declarations]
+   23 |   s.erase(s.begin(), std::find_if(s.begin(), s.end(), std::not1(std::ptr_fun<int, int>(std::isspace))));
+      |                                                                 ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+In file included from /usr/include/c++/13/string:49,
+                 from /usr/include/c++/13/bits/locale_classes.h:40,
+                 from /usr/include/c++/13/bits/ios_base.h:41,
+                 from /usr/include/c++/13/ios:44,
+                 from /usr/include/c++/13/istream:40,
+                 from /usr/include/c++/13/sstream:40,
+                 from mr-messages.cc:9:
+/usr/include/c++/13/bits/stl_function.h:1126:5: note: declared here
+ 1126 |     ptr_fun(_Result (*__x)(_Arg))
+      |     ^~~~~~~
+../extra/include/string-utils.h: In function ‘std::string& rtrim(std::string&)’:
+../extra/include/string-utils.h:28:78: warning: ‘std::pointer_to_unary_function<_Arg, _Result> std::ptr_fun(_Result (*)(_Arg)) [with _Arg = int; _Result = int]’ is deprecated: use 'std::function' instead [-Wdeprecated-declarations]
+   28 |   s.erase(std::find_if(s.rbegin(), s.rend(), std::not1(std::ptr_fun<int, int>(std::isspace))).base(), s.end());
+      |                                                        ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+/usr/include/c++/13/bits/stl_function.h:1126:5: note: declared here
+ 1126 |     ptr_fun(_Result (*__x)(_Arg))
+      |     ^~~~~~~
+In file included from mr-messages.cc:15:
+mr-env.h: At global scope:
+mr-env.h:20:23: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   20 | std::string getUser() throw (MapReduceServerException);
+      |                       ^~~~~
+mr-env.h:29:23: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   29 | std::string getHost() throw (MapReduceServerException);
+      |                       ^~~~~
+mr-env.h:38:42: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   38 | std::string getCurrentWorkingDirectory() throw (MapReduceServerException);
+      |                                          ^~~~~
+In file included from mr-env.cc:8:
+mr-env.h:20:23: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   20 | std::string getUser() throw (MapReduceServerException);
+      |                       ^~~~~
+mr-env.h:29:23: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   29 | std::string getHost() throw (MapReduceServerException);
+      |                       ^~~~~
+mr-env.h:38:42: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   38 | std::string getCurrentWorkingDirectory() throw (MapReduceServerException);
+      |                                          ^~~~~
+mr-env.cc:19:18: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   19 | string getUser() throw (MapReduceServerException) {
+      |                  ^~~~~
+mr-env.cc:34:18: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   34 | string getHost() throw (MapReduceServerException) {
+      |                  ^~~~~
+mr-env.cc:46:37: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   46 | string getCurrentWorkingDirectory() throw (MapReduceServerException) {
+      |                                     ^~~~~
+In file included from mr-names.cc:8:
+../extra/include/string-utils.h: In function ‘std::string& ltrim(std::string&)’:
+../extra/include/string-utils.h:23:87: warning: ‘std::pointer_to_unary_function<_Arg, _Result> std::ptr_fun(_Result (*)(_Arg)) [with _Arg = int; _Result = int]’ is deprecated: use 'std::function' instead [-Wdeprecated-declarations]
+   23 |   s.erase(s.begin(), std::find_if(s.begin(), s.end(), std::not1(std::ptr_fun<int, int>(std::isspace))));
+      |                                                                 ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+In file included from /usr/include/c++/13/string:49,
+                 from mr-names.h:8,
+                 from mr-names.cc:7:
+/usr/include/c++/13/bits/stl_function.h:1126:5: note: declared here
+ 1126 |     ptr_fun(_Result (*__x)(_Arg))
+      |     ^~~~~~~
+../extra/include/string-utils.h: In function ‘std::string& rtrim(std::string&)’:
+../extra/include/string-utils.h:28:78: warning: ‘std::pointer_to_unary_function<_Arg, _Result> std::ptr_fun(_Result (*)(_Arg)) [with _Arg = int; _Result = int]’ is deprecated: use 'std::function' instead [-Wdeprecated-declarations]
+   28 |   s.erase(std::find_if(s.rbegin(), s.rend(), std::not1(std::ptr_fun<int, int>(std::isspace))).base(), s.end());
+      |                                                        ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+/usr/include/c++/13/bits/stl_function.h:1126:5: note: declared here
+ 1126 |     ptr_fun(_Result (*__x)(_Arg))
+      |     ^~~~~~~
+In file included from mapreduce-worker.cc:11:
+../extra/include/string-utils.h: In function ‘std::string& ltrim(std::string&)’:
+../extra/include/string-utils.h:23:87: warning: ‘std::pointer_to_unary_function<_Arg, _Result> std::ptr_fun(_Result (*)(_Arg)) [with _Arg = int; _Result = int]’ is deprecated: use 'std::function' instead [-Wdeprecated-declarations]
+   23 |   s.erase(s.begin(), std::find_if(s.begin(), s.end(), std::not1(std::ptr_fun<int, int>(std::isspace))));
+      |                                                                 ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+In file included from /usr/include/c++/13/string:49,
+                 from mapreduce-worker.h:12,
+                 from mapreduce-worker.cc:7:
+/usr/include/c++/13/bits/stl_function.h:1126:5: note: declared here
+ 1126 |     ptr_fun(_Result (*__x)(_Arg))
+      |     ^~~~~~~
+../extra/include/string-utils.h: In function ‘std::string& rtrim(std::string&)’:
+../extra/include/string-utils.h:28:78: warning: ‘std::pointer_to_unary_function<_Arg, _Result> std::ptr_fun(_Result (*)(_Arg)) [with _Arg = int; _Result = int]’ is deprecated: use 'std::function' instead [-Wdeprecated-declarations]
+   28 |   s.erase(std::find_if(s.rbegin(), s.rend(), std::not1(std::ptr_fun<int, int>(std::isspace))).base(), s.end());
+      |                                                        ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+/usr/include/c++/13/bits/stl_function.h:1126:5: note: declared here
+ 1126 |     ptr_fun(_Result (*__x)(_Arg))
+      |     ^~~~~~~
+In file included from mapreduce-mapper.cc:14:
+../extra/include/string-utils.h: In function ‘std::string& ltrim(std::string&)’:
+../extra/include/string-utils.h:23:87: warning: ‘std::pointer_to_unary_function<_Arg, _Result> std::ptr_fun(_Result (*)(_Arg)) [with _Arg = int; _Result = int]’ is deprecated: use 'std::function' instead [-Wdeprecated-declarations]
+   23 |   s.erase(s.begin(), std::find_if(s.begin(), s.end(), std::not1(std::ptr_fun<int, int>(std::isspace))));
+      |                                                                 ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+In file included from /usr/include/c++/13/string:49,
+                 from mapreduce-worker.h:12,
+                 from mapreduce-mapper.h:22,
+                 from mapreduce-mapper.cc:12:
+/usr/include/c++/13/bits/stl_function.h:1126:5: note: declared here
+ 1126 |     ptr_fun(_Result (*__x)(_Arg))
+      |     ^~~~~~~
+../extra/include/string-utils.h: In function ‘std::string& rtrim(std::string&)’:
+../extra/include/string-utils.h:28:78: warning: ‘std::pointer_to_unary_function<_Arg, _Result> std::ptr_fun(_Result (*)(_Arg)) [with _Arg = int; _Result = int]’ is deprecated: use 'std::function' instead [-Wdeprecated-declarations]
+   28 |   s.erase(std::find_if(s.rbegin(), s.rend(), std::not1(std::ptr_fun<int, int>(std::isspace))).base(), s.end());
+      |                                                        ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+/usr/include/c++/13/bits/stl_function.h:1126:5: note: declared here
+ 1126 |     ptr_fun(_Result (*__x)(_Arg))
+      |     ^~~~~~~
+In file included from mr-messages.cc:13:
+../extra/include/string-utils.h: In function ‘std::string& ltrim(std::string&)’:
+../extra/include/string-utils.h:23:87: warning: ‘std::pointer_to_unary_function<_Arg, _Result> std::ptr_fun(_Result (*)(_Arg)) [with _Arg = int; _Result = int]’ is deprecated: use 'std::function' instead [-Wdeprecated-declarations]
+   23 |   s.erase(s.begin(), std::find_if(s.begin(), s.end(), std::not1(std::ptr_fun<int, int>(std::isspace))));
+      |                                                                 ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+In file included from /usr/include/c++/13/string:49,
+                 from /usr/include/c++/13/bits/locale_classes.h:40,
+                 from /usr/include/c++/13/bits/ios_base.h:41,
+                 from /usr/include/c++/13/ios:44,
+                 from /usr/include/c++/13/istream:40,
+                 from /usr/include/c++/13/sstream:40,
+                 from mr-messages.cc:9:
+/usr/include/c++/13/bits/stl_function.h:1126:5: note: declared here
+ 1126 |     ptr_fun(_Result (*__x)(_Arg))
+      |     ^~~~~~~
+../extra/include/string-utils.h: In function ‘std::string& rtrim(std::string&)’:
+../extra/include/string-utils.h:28:78: warning: ‘std::pointer_to_unary_function<_Arg, _Result> std::ptr_fun(_Result (*)(_Arg)) [with _Arg = int; _Result = int]’ is deprecated: use 'std::function' instead [-Wdeprecated-declarations]
+   28 |   s.erase(std::find_if(s.rbegin(), s.rend(), std::not1(std::ptr_fun<int, int>(std::isspace))).base(), s.end());
+      |                                                        ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+/usr/include/c++/13/bits/stl_function.h:1126:5: note: declared here
+ 1126 |     ptr_fun(_Result (*__x)(_Arg))
+      |     ^~~~~~~
+In file included from mr-messages.cc:15:
+mr-env.h: At global scope:
+mr-env.h:20:23: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   20 | std::string getUser() throw (MapReduceServerException);
+      |                       ^~~~~
+mr-env.h:29:23: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   29 | std::string getHost() throw (MapReduceServerException);
+      |                       ^~~~~
+mr-env.h:38:42: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   38 | std::string getCurrentWorkingDirectory() throw (MapReduceServerException);
+      |                                          ^~~~~
+In file included from mr-env.cc:8:
+mr-env.h:20:23: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   20 | std::string getUser() throw (MapReduceServerException);
+      |                       ^~~~~
+mr-env.h:29:23: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   29 | std::string getHost() throw (MapReduceServerException);
+      |                       ^~~~~
+mr-env.h:38:42: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   38 | std::string getCurrentWorkingDirectory() throw (MapReduceServerException);
+      |                                          ^~~~~
+mr-env.cc:19:18: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   19 | string getUser() throw (MapReduceServerException) {
+      |                  ^~~~~
+mr-env.cc:34:18: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   34 | string getHost() throw (MapReduceServerException) {
+      |                  ^~~~~
+mr-env.cc:46:37: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   46 | string getCurrentWorkingDirectory() throw (MapReduceServerException) {
+      |                                     ^~~~~
+In file included from mr-names.cc:8:
+../extra/include/string-utils.h: In function ‘std::string& ltrim(std::string&)’:
+../extra/include/string-utils.h:23:87: warning: ‘std::pointer_to_unary_function<_Arg, _Result> std::ptr_fun(_Result (*)(_Arg)) [with _Arg = int; _Result = int]’ is deprecated: use 'std::function' instead [-Wdeprecated-declarations]
+   23 |   s.erase(s.begin(), std::find_if(s.begin(), s.end(), std::not1(std::ptr_fun<int, int>(std::isspace))));
+      |                                                                 ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+In file included from /usr/include/c++/13/string:49,
+                 from mr-names.h:8,
+                 from mr-names.cc:7:
+/usr/include/c++/13/bits/stl_function.h:1126:5: note: declared here
+ 1126 |     ptr_fun(_Result (*__x)(_Arg))
+      |     ^~~~~~~
+../extra/include/string-utils.h: In function ‘std::string& rtrim(std::string&)’:
+../extra/include/string-utils.h:28:78: warning: ‘std::pointer_to_unary_function<_Arg, _Result> std::ptr_fun(_Result (*)(_Arg)) [with _Arg = int; _Result = int]’ is deprecated: use 'std::function' instead [-Wdeprecated-declarations]
+   28 |   s.erase(std::find_if(s.rbegin(), s.rend(), std::not1(std::ptr_fun<int, int>(std::isspace))).base(), s.end());
+      |                                                        ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+/usr/include/c++/13/bits/stl_function.h:1126:5: note: declared here
+ 1126 |     ptr_fun(_Result (*__x)(_Arg))
+      |     ^~~~~~~
+In file included from mapreduce-worker.cc:11:
+../extra/include/string-utils.h: In function ‘std::string& ltrim(std::string&)’:
+../extra/include/string-utils.h:23:87: warning: ‘std::pointer_to_unary_function<_Arg, _Result> std::ptr_fun(_Result (*)(_Arg)) [with _Arg = int; _Result = int]’ is deprecated: use 'std::function' instead [-Wdeprecated-declarations]
+   23 |   s.erase(s.begin(), std::find_if(s.begin(), s.end(), std::not1(std::ptr_fun<int, int>(std::isspace))));
+      |                                                                 ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+In file included from /usr/include/c++/13/string:49,
+                 from mapreduce-worker.h:12,
+                 from mapreduce-worker.cc:7:
+/usr/include/c++/13/bits/stl_function.h:1126:5: note: declared here
+ 1126 |     ptr_fun(_Result (*__x)(_Arg))
+      |     ^~~~~~~
+../extra/include/string-utils.h: In function ‘std::string& rtrim(std::string&)’:
+../extra/include/string-utils.h:28:78: warning: ‘std::pointer_to_unary_function<_Arg, _Result> std::ptr_fun(_Result (*)(_Arg)) [with _Arg = int; _Result = int]’ is deprecated: use 'std::function' instead [-Wdeprecated-declarations]
+   28 |   s.erase(std::find_if(s.rbegin(), s.rend(), std::not1(std::ptr_fun<int, int>(std::isspace))).base(), s.end());
+      |                                                        ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+/usr/include/c++/13/bits/stl_function.h:1126:5: note: declared here
+ 1126 |     ptr_fun(_Result (*__x)(_Arg))
+      |     ^~~~~~~
+In file included from mr-messages.cc:13:
+../extra/include/string-utils.h: In function ‘std::string& ltrim(std::string&)’:
+../extra/include/string-utils.h:23:87: warning: ‘std::pointer_to_unary_function<_Arg, _Result> std::ptr_fun(_Result (*)(_Arg)) [with _Arg = int; _Result = int]’ is deprecated: use 'std::function' instead [-Wdeprecated-declarations]
+   23 |   s.erase(s.begin(), std::find_if(s.begin(), s.end(), std::not1(std::ptr_fun<int, int>(std::isspace))));
+      |                                                                 ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+In file included from /usr/include/c++/13/string:49,
+                 from /usr/include/c++/13/bits/locale_classes.h:40,
+                 from /usr/include/c++/13/bits/ios_base.h:41,
+                 from /usr/include/c++/13/ios:44,
+                 from /usr/include/c++/13/istream:40,
+                 from /usr/include/c++/13/sstream:40,
+                 from mr-messages.cc:9:
+/usr/include/c++/13/bits/stl_function.h:1126:5: note: declared here
+ 1126 |     ptr_fun(_Result (*__x)(_Arg))
+      |     ^~~~~~~
+../extra/include/string-utils.h: In function ‘std::string& rtrim(std::string&)’:
+../extra/include/string-utils.h:28:78: warning: ‘std::pointer_to_unary_function<_Arg, _Result> std::ptr_fun(_Result (*)(_Arg)) [with _Arg = int; _Result = int]’ is deprecated: use 'std::function' instead [-Wdeprecated-declarations]
+   28 |   s.erase(std::find_if(s.rbegin(), s.rend(), std::not1(std::ptr_fun<int, int>(std::isspace))).base(), s.end());
+      |                                                        ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+/usr/include/c++/13/bits/stl_function.h:1126:5: note: declared here
+ 1126 |     ptr_fun(_Result (*__x)(_Arg))
+      |     ^~~~~~~
+In file included from mr-messages.cc:15:
+mr-env.h: At global scope:
+mr-env.h:20:23: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   20 | std::string getUser() throw (MapReduceServerException);
+      |                       ^~~~~
+mr-env.h:29:23: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   29 | std::string getHost() throw (MapReduceServerException);
+      |                       ^~~~~
+mr-env.h:38:42: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   38 | std::string getCurrentWorkingDirectory() throw (MapReduceServerException);
+      |                                          ^~~~~
+In file included from mr-env.cc:8:
+mr-env.h:20:23: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   20 | std::string getUser() throw (MapReduceServerException);
+      |                       ^~~~~
+mr-env.h:29:23: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   29 | std::string getHost() throw (MapReduceServerException);
+      |                       ^~~~~
+mr-env.h:38:42: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   38 | std::string getCurrentWorkingDirectory() throw (MapReduceServerException);
+      |                                          ^~~~~
+mr-env.cc:19:18: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   19 | string getUser() throw (MapReduceServerException) {
+      |                  ^~~~~
+mr-env.cc:34:18: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   34 | string getHost() throw (MapReduceServerException) {
+      |                  ^~~~~
+mr-env.cc:46:37: warning: dynamic exception specifications are deprecated in C++11 [-Wdeprecated]
+   46 | string getCurrentWorkingDirectory() throw (MapReduceServerException) {
+      |                                     ^~~~~
+In file included from mr-names.cc:8:
+../extra/include/string-utils.h: In function ‘std::string& ltrim(std::string&)’:
+../extra/include/string-utils.h:23:87: warning: ‘std::pointer_to_unary_function<_Arg, _Result> std::ptr_fun(_Result (*)(_Arg)) [with _Arg = int; _Result = int]’ is deprecated: use 'std::function' instead [-Wdeprecated-declarations]
+   23 |   s.erase(s.begin(), std::find_if(s.begin(), s.end(), std::not1(std::ptr_fun<int, int>(std::isspace))));
+      |                                                                 ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+In file included from /usr/include/c++/13/string:49,
+                 from mr-names.h:8,
+                 from mr-names.cc:7:
+/usr/include/c++/13/bits/stl_function.h:1126:5: note: declared here
+ 1126 |     ptr_fun(_Result (*__x)(_Arg))
+      |     ^~~~~~~
+../extra/include/string-utils.h: In function ‘std::string& rtrim(std::string&)’:
+../extra/include/string-utils.h:28:78: warning: ‘std::pointer_to_unary_function<_Arg, _Result> std::ptr_fun(_Result (*)(_Arg)) [with _Arg = int; _Result = int]’ is deprecated: use 'std::function' instead [-Wdeprecated-declarations]
+   28 |   s.erase(std::find_if(s.rbegin(), s.rend(), std::not1(std::ptr_fun<int, int>(std::isspace))).base(), s.end());
+      |                                                        ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+/usr/include/c++/13/bits/stl_function.h:1126:5: note: declared here
+ 1126 |     ptr_fun(_Result (*__x)(_Arg))
+      |     ^~~~~~~
