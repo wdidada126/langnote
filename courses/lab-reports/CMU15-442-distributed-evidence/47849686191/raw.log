@@ -1,0 +1,1021 @@
+mpi	Set up job	﻿2026-12-07T15:05:23.7861157Z Current runner version: '2.338.2'
+mpi	Set up job	2026-12-07T15:05:23.7889073Z ##[group]Runner Image Provisioner
+mpi	Set up job	2026-12-07T15:05:23.7890533Z Hosted Compute Agent
+mpi	Set up job	2026-12-07T15:05:23.7891527Z Version: 20261111.635
+mpi	Set up job	2026-12-07T15:05:23.7892623Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+mpi	Set up job	2026-12-07T15:05:23.7894269Z Build Date: 2026-11-11T01:49:01Z
+mpi	Set up job	2026-12-07T15:05:23.7895395Z Worker ID: {e2740694-6f95-4ca1-9d5f-93bf75884d68}
+mpi	Set up job	2026-12-07T15:05:23.7896730Z Region: eastus
+mpi	Set up job	2026-12-07T15:05:23.7897674Z Cloud: Azure
+mpi	Set up job	2026-12-07T15:05:23.7898659Z ##[endgroup]
+mpi	Set up job	2026-12-07T15:05:23.7901091Z ##[group]Operating System
+mpi	Set up job	2026-12-07T15:05:23.7902202Z Ubuntu
+mpi	Set up job	2026-12-07T15:05:23.7903381Z 24.04.5
+mpi	Set up job	2026-12-07T15:05:23.7904650Z LTS
+mpi	Set up job	2026-12-07T15:05:23.7905548Z ##[endgroup]
+mpi	Set up job	2026-12-07T15:05:23.7906629Z ##[group]Runner Image
+mpi	Set up job	2026-12-07T15:05:23.7907788Z Image: ubuntu-24.04
+mpi	Set up job	2026-12-07T15:05:23.7909039Z Version: 20261129.29.1
+mpi	Set up job	2026-12-07T15:05:23.7910946Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+mpi	Set up job	2026-12-07T15:05:23.7914528Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+mpi	Set up job	2026-12-07T15:05:23.7916200Z ##[endgroup]
+mpi	Set up job	2026-12-07T15:05:23.7918295Z ##[group]GITHUB_TOKEN Permissions
+mpi	Set up job	2026-12-07T15:05:23.7921241Z Contents: read
+mpi	Set up job	2026-12-07T15:05:23.7922284Z Metadata: read
+mpi	Set up job	2026-12-07T15:05:23.7923293Z ##[endgroup]
+mpi	Set up job	2026-12-07T15:05:23.7927001Z Secret source: Actions
+mpi	Set up job	2026-12-07T15:05:23.7928615Z Cache mode: write
+mpi	Set up job	2026-12-07T15:05:23.7930229Z Prepare workflow directory
+mpi	Set up job	2026-12-07T15:05:23.8527897Z Prepare all required actions
+mpi	Set up job	2026-12-07T15:05:23.8630291Z Getting action download info
+mpi	Set up job	2026-12-07T15:05:24.0994429Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+mpi	Set up job	2026-12-07T15:05:24.2110573Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+mpi	Set up job	2026-12-07T15:05:24.2952962Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+mpi	Set up job	2026-12-07T15:05:24.5168010Z Complete job name: mpi
+mpi	Run actions/checkout@v4	﻿2026-12-07T15:05:24.6099020Z ##[group]Run actions/checkout@v4
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.6099953Z with:
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.6100489Z   repository: edidada/mlsys-distributed-training
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.6105220Z   token: ***
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.6105682Z   ssh-strict: true
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.6106143Z   ssh-user: git
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.6106614Z   persist-credentials: true
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.6107134Z   clean: true
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.6107604Z   sparse-checkout-cone-mode: true
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.6108156Z   fetch-depth: 1
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.6108613Z   fetch-tags: false
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.6109084Z   show-progress: true
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.6109570Z   lfs: false
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.6110011Z   submodules: false
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.6110496Z   set-safe-directory: true
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.6111036Z   allow-unsafe-pr-checkout: false
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.6111817Z env:
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.6112266Z   OPENBLAS_NUM_THREADS: 1
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.6112776Z   OMP_NUM_THREADS: 1
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.6113287Z   OMPI_MCA_rmaps_base_oversubscribe: 1
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.6114008Z ##[endgroup]
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.8860605Z Syncing repository: edidada/mlsys-distributed-training
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.8863417Z ##[group]Getting Git version info
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.8864916Z Working directory is '/home/runner/work/mlsys-distributed-training/mlsys-distributed-training'
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.8866301Z [command]/usr/bin/git version
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.8975033Z git version 2.56.1
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.9004480Z ##[endgroup]
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.9025822Z Temporarily overriding HOME='/home/runner/work/_temp/46f228e6-1814-41a7-9391-c82b3ce8a158' before making global git config changes
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.9028728Z Adding repository directory to the temporary git global config as a safe directory
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.9034032Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/mlsys-distributed-training/mlsys-distributed-training
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.9105808Z Deleting the contents of '/home/runner/work/mlsys-distributed-training/mlsys-distributed-training'
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.9110141Z ##[group]Initializing the repository
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.9116782Z [command]/usr/bin/git init /home/runner/work/mlsys-distributed-training/mlsys-distributed-training
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.9245304Z hint: Using 'master' as the name for the initial branch. This default branch name
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.9247166Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.9249154Z hint: to use in all of your new repositories, which will suppress this warning,
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.9250639Z hint: call:
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.9251290Z hint:
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.9252379Z hint: 	git config --global init.defaultBranch <name>
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.9254520Z hint:
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.9255876Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.9257842Z hint: 'development'. The just-created branch can be renamed via this command:
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.9259500Z hint:
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.9260381Z hint: 	git branch -m <name>
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.9261335Z hint:
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.9262931Z hint: Disable this message with "git config set advice.defaultBranchName false"
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.9266536Z Initialized empty Git repository in /home/runner/work/mlsys-distributed-training/mlsys-distributed-training/.git/
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.9271340Z [command]/usr/bin/git remote add origin https://github.com/edidada/mlsys-distributed-training
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.9365609Z ##[endgroup]
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.9367521Z ##[group]Disabling automatic garbage collection
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.9369190Z [command]/usr/bin/git config --local gc.auto 0
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.9395010Z ##[endgroup]
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.9396936Z ##[group]Setting up auth
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.9404262Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.9458715Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.9878562Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+mpi	Run actions/checkout@v4	2026-12-07T15:05:24.9931955Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+mpi	Run actions/checkout@v4	2026-12-07T15:05:25.0191279Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+mpi	Run actions/checkout@v4	2026-12-07T15:05:25.0242869Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+mpi	Run actions/checkout@v4	2026-12-07T15:05:25.0494169Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+mpi	Run actions/checkout@v4	2026-12-07T15:05:25.0546385Z ##[endgroup]
+mpi	Run actions/checkout@v4	2026-12-07T15:05:25.0547560Z ##[group]Fetching the repository
+mpi	Run actions/checkout@v4	2026-12-07T15:05:25.0560559Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +6df422ce35cdc1501a5e31034d8802efe6d3bb4f:refs/remotes/origin/edidada/cmu15-442-distributed
+mpi	Run actions/checkout@v4	2026-12-07T15:05:26.2022833Z From https://github.com/edidada/mlsys-distributed-training
+mpi	Run actions/checkout@v4	2026-12-07T15:05:26.2026590Z  * [new ref]         6df422ce35cdc1501a5e31034d8802efe6d3bb4f -> origin/edidada/cmu15-442-distributed
+mpi	Run actions/checkout@v4	2026-12-07T15:05:26.2030460Z ##[endgroup]
+mpi	Run actions/checkout@v4	2026-12-07T15:05:26.2032194Z ##[group]Determining the checkout info
+mpi	Run actions/checkout@v4	2026-12-07T15:05:26.2033835Z ##[endgroup]
+mpi	Run actions/checkout@v4	2026-12-07T15:05:26.2036920Z [command]/usr/bin/git sparse-checkout disable
+mpi	Run actions/checkout@v4	2026-12-07T15:05:26.2107650Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+mpi	Run actions/checkout@v4	2026-12-07T15:05:26.2151229Z ##[group]Checking out the ref
+mpi	Run actions/checkout@v4	2026-12-07T15:05:26.2156793Z [command]/usr/bin/git checkout --progress --force -B edidada/cmu15-442-distributed refs/remotes/origin/edidada/cmu15-442-distributed
+mpi	Run actions/checkout@v4	2026-12-07T15:05:26.3261731Z Switched to a new branch 'edidada/cmu15-442-distributed'
+mpi	Run actions/checkout@v4	2026-12-07T15:05:26.3267985Z branch 'edidada/cmu15-442-distributed' set up to track 'origin/edidada/cmu15-442-distributed'.
+mpi	Run actions/checkout@v4	2026-12-07T15:05:26.3275747Z ##[endgroup]
+mpi	Run actions/checkout@v4	2026-12-07T15:05:26.3332670Z [command]/usr/bin/git log -1 --format=%H
+mpi	Run actions/checkout@v4	2026-12-07T15:05:26.3368861Z 6df422ce35cdc1501a5e31034d8802efe6d3bb4f
+mpi	Run actions/setup-python@v5	﻿2026-12-07T15:05:26.3754755Z ##[group]Run actions/setup-python@v5
+mpi	Run actions/setup-python@v5	2026-12-07T15:05:26.3755381Z with:
+mpi	Run actions/setup-python@v5	2026-12-07T15:05:26.3755770Z   python-version: 3.11
+mpi	Run actions/setup-python@v5	2026-12-07T15:05:26.3756200Z   check-latest: false
+mpi	Run actions/setup-python@v5	2026-12-07T15:05:26.3760416Z   token: ***
+mpi	Run actions/setup-python@v5	2026-12-07T15:05:26.3760808Z   update-environment: true
+mpi	Run actions/setup-python@v5	2026-12-07T15:05:26.3761248Z   allow-prereleases: false
+mpi	Run actions/setup-python@v5	2026-12-07T15:05:26.3761670Z   freethreaded: false
+mpi	Run actions/setup-python@v5	2026-12-07T15:05:26.3762041Z env:
+mpi	Run actions/setup-python@v5	2026-12-07T15:05:26.3762386Z   OPENBLAS_NUM_THREADS: 1
+mpi	Run actions/setup-python@v5	2026-12-07T15:05:26.3762818Z   OMP_NUM_THREADS: 1
+mpi	Run actions/setup-python@v5	2026-12-07T15:05:26.3763256Z   OMPI_MCA_rmaps_base_oversubscribe: 1
+mpi	Run actions/setup-python@v5	2026-12-07T15:05:26.3763880Z ##[endgroup]
+mpi	Run actions/setup-python@v5	2026-12-07T15:05:26.5161611Z ##[group]Installed versions
+mpi	Run actions/setup-python@v5	2026-12-07T15:05:26.5274447Z (node:2353) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+mpi	Run actions/setup-python@v5	2026-12-07T15:05:26.5276026Z (Use `node --trace-deprecation ...` to show where the warning was created)
+mpi	Run actions/setup-python@v5	2026-12-07T15:05:26.5276926Z Successfully set up CPython (3.11.18)
+mpi	Run actions/setup-python@v5	2026-12-07T15:05:26.5307428Z ##[endgroup]
+mpi	Install MPI and Python dependencies	﻿2026-12-07T15:05:26.5461680Z ##[group]Run sudo apt-get update -qq
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:26.5462194Z ^[[36;1msudo apt-get update -qq^[[0m
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:26.5462645Z ^[[36;1msudo apt-get install -y openmpi-bin libopenmpi-dev^[[0m
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:26.5463328Z ^[[36;1mpython -m pip install 'numpy==1.26.4' 'mpi4py==4.0.3' 'pytest==8.3.5' 'pytest-mpi==0.6' 'h5py==3.13.0'^[[0m
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:26.5464236Z ^[[36;1mmkdir -p results^[[0m
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:26.5528845Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:26.5529688Z env:
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:26.5530297Z   OPENBLAS_NUM_THREADS: 1
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:26.5530986Z   OMP_NUM_THREADS: 1
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:26.5531682Z   OMPI_MCA_rmaps_base_oversubscribe: 1
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:26.5532459Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:26.5533954Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:26.5535132Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:26.5535820Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:26.5536515Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:26.5537170Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:26.5538189Z ##[endgroup]
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:33.3465015Z Reading package lists...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:33.6305392Z Building dependency tree...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:33.6313249Z Reading state information...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:33.7861648Z The following additional packages will be installed:
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:33.7862890Z   libamd-comgr2 libamdhip64-5 libcaf-openmpi-3t64 libcoarrays-dev
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:33.7864445Z   libcoarrays-openmpi-dev libevent-2.1-7t64 libevent-core-2.1-7t64
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:33.7865910Z   libevent-dev libevent-extra-2.1-7t64 libevent-openssl-2.1-7t64
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:33.7867489Z   libevent-pthreads-2.1-7t64 libfabric1 libhsa-runtime64-1 libhsakmt1
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:33.7869039Z   libhwloc-dev libhwloc-plugins libhwloc15 libibverbs-dev libjs-jquery-ui
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:33.7870507Z   libltdl-dev libmunge2 libnl-3-dev libnl-route-3-dev libnuma-dev
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:33.7871923Z   libopenmpi3t64 libpmix-dev libpmix2t64 libpsm-infinipath1 libpsm2-2
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:33.7874551Z   librdmacm1t64 libucx0 libxnvctrl0 ocl-icd-libopencl1 openmpi-common
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:33.7877435Z Suggested packages:
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:33.7877836Z   libhwloc-contrib-plugins libjs-jquery-ui-docs libtool-doc openmpi-doc
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:33.7878425Z   opencl-icd
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:33.8197953Z The following NEW packages will be installed:
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:33.8199025Z   libamd-comgr2 libamdhip64-5 libcaf-openmpi-3t64 libcoarrays-dev
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:33.8200761Z   libcoarrays-openmpi-dev libevent-2.1-7t64 libevent-dev
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:33.8201970Z   libevent-extra-2.1-7t64 libevent-openssl-2.1-7t64 libfabric1
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:33.8203193Z   libhsa-runtime64-1 libhsakmt1 libhwloc-dev libhwloc-plugins libhwloc15
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:33.8204774Z   libibverbs-dev libjs-jquery-ui libltdl-dev libmunge2 libnl-3-dev
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:33.8205986Z   libnl-route-3-dev libnuma-dev libopenmpi-dev libopenmpi3t64 libpmix-dev
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:33.8207058Z   libpmix2t64 libpsm-infinipath1 libpsm2-2 librdmacm1t64 libucx0 libxnvctrl0
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:33.8209172Z   ocl-icd-libopencl1 openmpi-bin openmpi-common
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:33.8214275Z The following packages will be upgraded:
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:33.8224481Z   libevent-core-2.1-7t64 libevent-pthreads-2.1-7t64
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:33.8436487Z 2 upgraded, 34 newly installed, 0 to remove and 62 not upgraded.
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:33.8437253Z Need to get 38.3 MB of archives.
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:33.8437894Z After this operation, 145 MB of additional disk space will be used.
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:33.8438717Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:33.8667221Z Get:2 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libamd-comgr2 amd64 6.0+git20231212.4510c28+dfsg-3build2 [14.4 MB]
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:33.9605593Z Get:3 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libhsakmt1 amd64 5.7.0-1build1 [62.9 kB]
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:33.9627840Z Get:4 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libhsa-runtime64-1 amd64 5.7.1-2build1 [491 kB]
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:33.9684642Z Get:5 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libamdhip64-5 amd64 5.7.1-3 [9621 kB]
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.0880316Z Get:6 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 libevent-pthreads-2.1-7t64 amd64 2.1.12-stable-9ubuntu2.3 [7984 B]
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.0891639Z Get:7 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 libevent-core-2.1-7t64 amd64 2.1.12-stable-9ubuntu2.3 [92.0 kB]
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.0919975Z Get:8 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libpsm-infinipath1 amd64 3.3+20.604758e7-6.3build1 [178 kB]
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.0957318Z Get:9 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libpsm2-2 amd64 11.2.185-2build1 [194 kB]
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.1009841Z Get:10 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 librdmacm1t64 amd64 50.0-2ubuntu0.2 [70.7 kB]
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.1029402Z Get:11 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libfabric1 amd64 1.17.0-3build2 [657 kB]
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.1155515Z Get:12 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libhwloc15 amd64 2.10.0-1build1 [172 kB]
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.1184153Z Get:13 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe amd64 libmunge2 amd64 0.5.15-4ubuntu0.1 [14.8 kB]
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.1199888Z Get:14 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 libxnvctrl0 amd64 510.47.03-0ubuntu4.24.04.1 [12.7 kB]
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.1214394Z Get:15 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 ocl-icd-libopencl1 amd64 2.3.2-1build1 [38.5 kB]
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.1230228Z Get:16 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libhwloc-plugins amd64 2.10.0-1build1 [15.7 kB]
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.1247238Z Get:17 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libpmix2t64 amd64 5.0.1-4.1build1 [697 kB]
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.1302818Z Get:18 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libucx0 amd64 1.16.0+ds-5ubuntu1 [1140 kB]
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.1383057Z Get:19 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libopenmpi3t64 amd64 4.1.6-7ubuntu2 [2563 kB]
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.2397543Z Get:20 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libcaf-openmpi-3t64 amd64 2.10.2+ds-2.1build2 [39.1 kB]
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.2419761Z Get:21 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libcoarrays-dev amd64 2.10.2+ds-2.1build2 [37.5 kB]
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.2438107Z Get:22 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 openmpi-common all 4.1.6-7ubuntu2 [170 kB]
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.2465655Z Get:23 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 openmpi-bin amd64 4.1.6-7ubuntu2 [114 kB]
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.2499644Z Get:24 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libcoarrays-openmpi-dev amd64 2.10.2+ds-2.1build2 [372 kB]
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.2578529Z Get:25 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 libevent-2.1-7t64 amd64 2.1.12-stable-9ubuntu2.3 [145 kB]
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.2605554Z Get:26 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 libevent-extra-2.1-7t64 amd64 2.1.12-stable-9ubuntu2.3 [64.7 kB]
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.2625189Z Get:27 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 libevent-openssl-2.1-7t64 amd64 2.1.12-stable-9ubuntu2.3 [15.8 kB]
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.2639445Z Get:28 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 libevent-dev amd64 2.1.12-stable-9ubuntu2.3 [274 kB]
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.2671704Z Get:29 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libjs-jquery-ui all 1.13.2+dfsg-1 [252 kB]
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.2698532Z Get:30 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 libltdl-dev amd64 2.4.7-7build1 [168 kB]
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.2726905Z Get:31 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 libnl-3-dev amd64 3.7.0-0.3build1.1 [99.5 kB]
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.2759548Z Get:32 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 libnl-route-3-dev amd64 3.7.0-0.3build1.1 [216 kB]
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.2840749Z Get:33 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 libnuma-dev amd64 2.0.18-1ubuntu0.24.04.1 [37.0 kB]
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.2856472Z Get:34 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libhwloc-dev amd64 2.10.0-1build1 [268 kB]
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.2888858Z Get:35 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libpmix-dev amd64 5.0.1-4.1build1 [4018 kB]
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.3710586Z Get:36 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 libibverbs-dev amd64 50.0-2ubuntu0.2 [686 kB]
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.3766505Z Get:37 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libopenmpi-dev amd64 4.1.6-7ubuntu2 [864 kB]
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.7107118Z Fetched 38.3 MB in 1s (67.9 MB/s)
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.7357550Z Selecting previously unselected package libamd-comgr2:amd64.
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.7638648Z (Reading database ... 
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.7639611Z (Reading database ... 5%
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.7640527Z (Reading database ... 10%
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.7641688Z (Reading database ... 15%
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.7642243Z (Reading database ... 20%
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.7642754Z (Reading database ... 25%
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.7643243Z (Reading database ... 30%
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.7644036Z (Reading database ... 35%
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.7644576Z (Reading database ... 40%
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.7645120Z (Reading database ... 45%
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.7645667Z (Reading database ... 50%
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.7694925Z (Reading database ... 55%
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:34.8936000Z (Reading database ... 60%
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:35.0482238Z (Reading database ... 65%
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:35.1920442Z (Reading database ... 70%
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:35.3971978Z (Reading database ... 75%
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:35.5565622Z (Reading database ... 80%
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:35.6977800Z (Reading database ... 85%
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:35.8494200Z (Reading database ... 90%
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:35.9548968Z (Reading database ... 95%
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:35.9549774Z (Reading database ... 100%
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:35.9550430Z (Reading database ... 217194 files and directories currently installed.)
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:35.9596479Z Preparing to unpack .../00-libamd-comgr2_6.0+git20231212.4510c28+dfsg-3build2_amd64.deb ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:35.9634077Z Unpacking libamd-comgr2:amd64 (6.0+git20231212.4510c28+dfsg-3build2) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:36.1977412Z Selecting previously unselected package libhsakmt1:amd64.
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:36.2124874Z Preparing to unpack .../01-libhsakmt1_5.7.0-1build1_amd64.deb ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:36.2134016Z Unpacking libhsakmt1:amd64 (5.7.0-1build1) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:36.2396656Z Selecting previously unselected package libhsa-runtime64-1.
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:36.2545466Z Preparing to unpack .../02-libhsa-runtime64-1_5.7.1-2build1_amd64.deb ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:36.2554294Z Unpacking libhsa-runtime64-1 (5.7.1-2build1) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:36.2910684Z Selecting previously unselected package libamdhip64-5.
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:36.3055088Z Preparing to unpack .../03-libamdhip64-5_5.7.1-3_amd64.deb ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:36.3065405Z Unpacking libamdhip64-5 (5.7.1-3) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:36.4451474Z Preparing to unpack .../04-libevent-pthreads-2.1-7t64_2.1.12-stable-9ubuntu2.3_amd64.deb ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:36.4541367Z Unpacking libevent-pthreads-2.1-7t64:amd64 (2.1.12-stable-9ubuntu2.3) over (2.1.12-stable-9ubuntu2.2) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:36.5048650Z Preparing to unpack .../05-libevent-core-2.1-7t64_2.1.12-stable-9ubuntu2.3_amd64.deb ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:36.5075461Z Unpacking libevent-core-2.1-7t64:amd64 (2.1.12-stable-9ubuntu2.3) over (2.1.12-stable-9ubuntu2.2) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:36.5367706Z Selecting previously unselected package libpsm-infinipath1.
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:36.5517501Z Preparing to unpack .../06-libpsm-infinipath1_3.3+20.604758e7-6.3build1_amd64.deb ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:36.5525733Z Unpacking libpsm-infinipath1 (3.3+20.604758e7-6.3build1) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:36.5800412Z Selecting previously unselected package libpsm2-2.
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:36.5948360Z Preparing to unpack .../07-libpsm2-2_11.2.185-2build1_amd64.deb ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:36.5957857Z Unpacking libpsm2-2 (11.2.185-2build1) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:36.6251871Z Selecting previously unselected package librdmacm1t64:amd64.
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:36.6404436Z Preparing to unpack .../08-librdmacm1t64_50.0-2ubuntu0.2_amd64.deb ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:36.6603937Z Unpacking librdmacm1t64:amd64 (50.0-2ubuntu0.2) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:36.6893754Z Selecting previously unselected package libfabric1:amd64.
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:36.7043416Z Preparing to unpack .../09-libfabric1_1.17.0-3build2_amd64.deb ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:36.7053068Z Unpacking libfabric1:amd64 (1.17.0-3build2) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:36.7401318Z Selecting previously unselected package libhwloc15:amd64.
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:36.7550923Z Preparing to unpack .../10-libhwloc15_2.10.0-1build1_amd64.deb ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:36.7559324Z Unpacking libhwloc15:amd64 (2.10.0-1build1) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:36.7848598Z Selecting previously unselected package libmunge2:amd64.
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:36.7994843Z Preparing to unpack .../11-libmunge2_0.5.15-4ubuntu0.1_amd64.deb ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:36.8003260Z Unpacking libmunge2:amd64 (0.5.15-4ubuntu0.1) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:36.8251742Z Selecting previously unselected package libxnvctrl0:amd64.
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:36.8398072Z Preparing to unpack .../12-libxnvctrl0_510.47.03-0ubuntu4.24.04.1_amd64.deb ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:36.8408098Z Unpacking libxnvctrl0:amd64 (510.47.03-0ubuntu4.24.04.1) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:36.8652767Z Selecting previously unselected package ocl-icd-libopencl1:amd64.
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:36.8798881Z Preparing to unpack .../13-ocl-icd-libopencl1_2.3.2-1build1_amd64.deb ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:36.8807301Z Unpacking ocl-icd-libopencl1:amd64 (2.3.2-1build1) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:36.9094300Z Selecting previously unselected package libhwloc-plugins:amd64.
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:36.9237397Z Preparing to unpack .../14-libhwloc-plugins_2.10.0-1build1_amd64.deb ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:36.9246697Z Unpacking libhwloc-plugins:amd64 (2.10.0-1build1) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:36.9495250Z Selecting previously unselected package libpmix2t64:amd64.
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:36.9643474Z Preparing to unpack .../15-libpmix2t64_5.0.1-4.1build1_amd64.deb ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:36.9652489Z Unpacking libpmix2t64:amd64 (5.0.1-4.1build1) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.0043498Z Selecting previously unselected package libucx0:amd64.
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.0191025Z Preparing to unpack .../16-libucx0_1.16.0+ds-5ubuntu1_amd64.deb ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.0215613Z Unpacking libucx0:amd64 (1.16.0+ds-5ubuntu1) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.0637306Z Selecting previously unselected package libopenmpi3t64:amd64.
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.0783104Z Preparing to unpack .../17-libopenmpi3t64_4.1.6-7ubuntu2_amd64.deb ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.0791889Z Unpacking libopenmpi3t64:amd64 (4.1.6-7ubuntu2) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.1634794Z Selecting previously unselected package libcaf-openmpi-3t64:amd64.
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.1781895Z Preparing to unpack .../18-libcaf-openmpi-3t64_2.10.2+ds-2.1build2_amd64.deb ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.1790511Z Unpacking libcaf-openmpi-3t64:amd64 (2.10.2+ds-2.1build2) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.2043745Z Selecting previously unselected package libcoarrays-dev:amd64.
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.2191658Z Preparing to unpack .../19-libcoarrays-dev_2.10.2+ds-2.1build2_amd64.deb ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.2421231Z Unpacking libcoarrays-dev:amd64 (2.10.2+ds-2.1build2) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.2697985Z Selecting previously unselected package openmpi-common.
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.2844203Z Preparing to unpack .../20-openmpi-common_4.1.6-7ubuntu2_all.deb ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.2852850Z Unpacking openmpi-common (4.1.6-7ubuntu2) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.3257828Z Selecting previously unselected package openmpi-bin.
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.3403037Z Preparing to unpack .../21-openmpi-bin_4.1.6-7ubuntu2_amd64.deb ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.3412391Z Unpacking openmpi-bin (4.1.6-7ubuntu2) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.3873238Z Selecting previously unselected package libcoarrays-openmpi-dev:amd64.
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.4020205Z Preparing to unpack .../22-libcoarrays-openmpi-dev_2.10.2+ds-2.1build2_amd64.deb ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.4028910Z Unpacking libcoarrays-openmpi-dev:amd64 (2.10.2+ds-2.1build2) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.4529660Z Selecting previously unselected package libevent-2.1-7t64:amd64.
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.4676430Z Preparing to unpack .../23-libevent-2.1-7t64_2.1.12-stable-9ubuntu2.3_amd64.deb ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.4685356Z Unpacking libevent-2.1-7t64:amd64 (2.1.12-stable-9ubuntu2.3) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.4963431Z Selecting previously unselected package libevent-extra-2.1-7t64:amd64.
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.5108608Z Preparing to unpack .../24-libevent-extra-2.1-7t64_2.1.12-stable-9ubuntu2.3_amd64.deb ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.5118197Z Unpacking libevent-extra-2.1-7t64:amd64 (2.1.12-stable-9ubuntu2.3) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.5372422Z Selecting previously unselected package libevent-openssl-2.1-7t64:amd64.
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.5519129Z Preparing to unpack .../25-libevent-openssl-2.1-7t64_2.1.12-stable-9ubuntu2.3_amd64.deb ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.5527498Z Unpacking libevent-openssl-2.1-7t64:amd64 (2.1.12-stable-9ubuntu2.3) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.5766418Z Selecting previously unselected package libevent-dev.
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.5912374Z Preparing to unpack .../26-libevent-dev_2.1.12-stable-9ubuntu2.3_amd64.deb ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.5920168Z Unpacking libevent-dev (2.1.12-stable-9ubuntu2.3) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.6303809Z Selecting previously unselected package libjs-jquery-ui.
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.6452142Z Preparing to unpack .../27-libjs-jquery-ui_1.13.2+dfsg-1_all.deb ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.6460478Z Unpacking libjs-jquery-ui (1.13.2+dfsg-1) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.7224889Z Selecting previously unselected package libltdl-dev:amd64.
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.7374978Z Preparing to unpack .../28-libltdl-dev_2.4.7-7build1_amd64.deb ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.7383752Z Unpacking libltdl-dev:amd64 (2.4.7-7build1) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.7802173Z Selecting previously unselected package libnl-3-dev:amd64.
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.7950823Z Preparing to unpack .../29-libnl-3-dev_3.7.0-0.3build1.1_amd64.deb ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.7960576Z Unpacking libnl-3-dev:amd64 (3.7.0-0.3build1.1) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.8382654Z Selecting previously unselected package libnl-route-3-dev:amd64.
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.8531077Z Preparing to unpack .../30-libnl-route-3-dev_3.7.0-0.3build1.1_amd64.deb ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.8539460Z Unpacking libnl-route-3-dev:amd64 (3.7.0-0.3build1.1) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.8825756Z Selecting previously unselected package libnuma-dev:amd64.
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.8969632Z Preparing to unpack .../31-libnuma-dev_2.0.18-1ubuntu0.24.04.1_amd64.deb ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.8978461Z Unpacking libnuma-dev:amd64 (2.0.18-1ubuntu0.24.04.1) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.9285062Z Selecting previously unselected package libhwloc-dev:amd64.
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.9432166Z Preparing to unpack .../32-libhwloc-dev_2.10.0-1build1_amd64.deb ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.9440273Z Unpacking libhwloc-dev:amd64 (2.10.0-1build1) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.9755775Z Selecting previously unselected package libpmix-dev:amd64.
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.9903229Z Preparing to unpack .../33-libpmix-dev_5.0.1-4.1build1_amd64.deb ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:37.9911538Z Unpacking libpmix-dev:amd64 (5.0.1-4.1build1) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.1112668Z Selecting previously unselected package libibverbs-dev:amd64.
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.1264395Z Preparing to unpack .../34-libibverbs-dev_50.0-2ubuntu0.2_amd64.deb ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.1272321Z Unpacking libibverbs-dev:amd64 (50.0-2ubuntu0.2) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.1976768Z Selecting previously unselected package libopenmpi-dev:amd64.
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.2128939Z Preparing to unpack .../35-libopenmpi-dev_4.1.6-7ubuntu2_amd64.deb ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.2312683Z Unpacking libopenmpi-dev:amd64 (4.1.6-7ubuntu2) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.4693537Z Setting up libcoarrays-dev:amd64 (2.10.2+ds-2.1build2) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.4718736Z Setting up libevent-2.1-7t64:amd64 (2.1.12-stable-9ubuntu2.3) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.4740511Z Setting up libnuma-dev:amd64 (2.0.18-1ubuntu0.24.04.1) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.4762237Z Setting up libxnvctrl0:amd64 (510.47.03-0ubuntu4.24.04.1) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.4785516Z Setting up libltdl-dev:amd64 (2.4.7-7build1) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.4807017Z Setting up libjs-jquery-ui (1.13.2+dfsg-1) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.4827204Z Setting up libmunge2:amd64 (0.5.15-4ubuntu0.1) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.4848922Z Setting up libhwloc15:amd64 (2.10.0-1build1) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.4870634Z Setting up libnl-3-dev:amd64 (3.7.0-0.3build1.1) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.4896126Z Setting up ocl-icd-libopencl1:amd64 (2.3.2-1build1) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.4918991Z Setting up libpsm2-2 (11.2.185-2build1) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.4943309Z Setting up openmpi-common (4.1.6-7ubuntu2) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.4967443Z Setting up librdmacm1t64:amd64 (50.0-2ubuntu0.2) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.4992867Z Setting up libhwloc-dev:amd64 (2.10.0-1build1) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.5016294Z Setting up libevent-core-2.1-7t64:amd64 (2.1.12-stable-9ubuntu2.3) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.5041146Z Setting up libamd-comgr2:amd64 (6.0+git20231212.4510c28+dfsg-3build2) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.5065199Z Setting up libpsm-infinipath1 (3.3+20.604758e7-6.3build1) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.5130742Z update-alternatives: using /usr/lib/libpsm1/libpsm_infinipath.so.1.16 to provide /usr/lib/x86_64-linux-gnu/libpsm_infinipath.so.1 (libpsm_infinipath.so.1) in auto mode
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.5148292Z Setting up libhsakmt1:amd64 (5.7.0-1build1) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.5170762Z Setting up libfabric1:amd64 (1.17.0-3build2) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.5207000Z Setting up libevent-pthreads-2.1-7t64:amd64 (2.1.12-stable-9ubuntu2.3) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.5230241Z Setting up libevent-openssl-2.1-7t64:amd64 (2.1.12-stable-9ubuntu2.3) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.5251825Z Setting up libhwloc-plugins:amd64 (2.10.0-1build1) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.5275477Z Setting up libnl-route-3-dev:amd64 (3.7.0-0.3build1.1) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.5296809Z Setting up libpmix2t64:amd64 (5.0.1-4.1build1) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.5319183Z Setting up libevent-extra-2.1-7t64:amd64 (2.1.12-stable-9ubuntu2.3) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.5338112Z Setting up libhsa-runtime64-1 (5.7.1-2build1) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.5363753Z Setting up libibverbs-dev:amd64 (50.0-2ubuntu0.2) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.5385984Z Setting up libamdhip64-5 (5.7.1-3) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.5408684Z Setting up libevent-dev (2.1.12-stable-9ubuntu2.3) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.5430693Z Setting up libpmix-dev:amd64 (5.0.1-4.1build1) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.5451958Z Setting up libucx0:amd64 (1.16.0+ds-5ubuntu1) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.5475317Z Setting up libopenmpi3t64:amd64 (4.1.6-7ubuntu2) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.5496197Z Setting up openmpi-bin (4.1.6-7ubuntu2) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.5590822Z update-alternatives: using /usr/bin/mpirun.openmpi to provide /usr/bin/mpirun (mpirun) in auto mode
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.5642065Z update-alternatives: using /usr/bin/mpicc.openmpi to provide /usr/bin/mpicc (mpi) in auto mode
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.5704552Z Setting up libcaf-openmpi-3t64:amd64 (2.10.2+ds-2.1build2) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.5714391Z Setting up libopenmpi-dev:amd64 (4.1.6-7ubuntu2) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.5777602Z update-alternatives: using /usr/lib/x86_64-linux-gnu/openmpi/include to provide /usr/include/x86_64-linux-gnu/mpi (mpi-x86_64-linux-gnu) in auto mode
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.5804717Z Setting up libcoarrays-openmpi-dev:amd64 (2.10.2+ds-2.1build2) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.5868991Z update-alternatives: using /usr/lib/x86_64-linux-gnu/open-coarrays/openmpi/bin/caf to provide /usr/bin/caf.openmpi (caf-openmpi) in auto mode
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.5914534Z update-alternatives: using /usr/bin/caf.openmpi to provide /usr/bin/caf (caf) in auto mode
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.5939061Z Processing triggers for libc-bin (2.39-0ubuntu8.12) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.6287704Z Processing triggers for man-db (2.12.0-4build2) ...
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:38.6312225Z Not building database; man-db/auto-update is not 'true'.
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:39.3421887Z 
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:39.3422920Z Running kernel seems to be up-to-date.
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:39.3423341Z 
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:39.3423530Z No services need to be restarted.
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:39.3424151Z 
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:39.3424337Z No containers need to be restarted.
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:39.3424680Z 
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:39.3424905Z No user sessions are running outdated binaries.
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:39.3425297Z 
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:39.3425664Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:42.9721060Z Collecting numpy==1.26.4
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:43.0213833Z   Downloading numpy-1.26.4-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (61 kB)
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:43.0774249Z Collecting mpi4py==4.0.3
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:43.0827321Z   Downloading mpi4py-4.0.3.tar.gz (466 kB)
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:43.2177891Z   Installing build dependencies: started
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:44.1359892Z   Installing build dependencies: finished with status 'done'
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:44.1366229Z   Getting requirements to build wheel: started
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:44.6650601Z   Getting requirements to build wheel: finished with status 'done'
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:44.6664970Z   Installing backend dependencies: started
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:45.4957097Z   Installing backend dependencies: finished with status 'done'
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:45.4963921Z   Preparing metadata (pyproject.toml): started
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:45.8849462Z   Preparing metadata (pyproject.toml): finished with status 'done'
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:45.9069639Z Collecting pytest==8.3.5
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:45.9113138Z   Downloading pytest-8.3.5-py3-none-any.whl.metadata (7.6 kB)
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:45.9232309Z Collecting pytest-mpi==0.6
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:45.9285829Z   Downloading pytest_mpi-0.6-py2.py3-none-any.whl.metadata (1.7 kB)
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:45.9647898Z Collecting h5py==3.13.0
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:45.9748088Z   Downloading h5py-3.13.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (2.5 kB)
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:45.9855843Z Collecting iniconfig (from pytest==8.3.5)
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:45.9892710Z   Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:46.0003371Z Collecting packaging (from pytest==8.3.5)
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:46.0018029Z   Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:46.0108249Z Collecting pluggy<2,>=1.5 (from pytest==8.3.5)
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:46.0161849Z   Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:46.0248452Z Downloading numpy-1.26.4-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (18.3 MB)
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:46.1207226Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 18.3/18.3 MB 200.5 MB/s  0:00:00
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:46.1248082Z Downloading pytest-8.3.5-py3-none-any.whl (343 kB)
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:46.1390506Z Downloading pytest_mpi-0.6-py2.py3-none-any.whl (5.9 kB)
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:46.1509105Z Downloading h5py-3.13.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (4.5 MB)
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:46.2072997Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.5/4.5 MB 79.0 MB/s  0:00:00
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:46.2113379Z Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:46.2167287Z Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:46.2199971Z Using cached packaging-26.4-py3-none-any.whl (140 kB)
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:46.2686728Z Building wheels for collected packages: mpi4py
+mpi	Install MPI and Python dependencies	2026-12-07T15:05:46.2695200Z   Building wheel for mpi4py (pyproject.toml): started
+mpi	Install MPI and Python dependencies	2026-12-07T15:07:22.5248084Z   Building wheel for mpi4py (pyproject.toml): still running...
+mpi	Install MPI and Python dependencies	2026-12-07T15:07:32.0619106Z   Building wheel for mpi4py (pyproject.toml): finished with status 'done'
+mpi	Install MPI and Python dependencies	2026-12-07T15:07:32.0668868Z   Created wheel for mpi4py: filename=mpi4py-4.0.3-cp311-cp311-linux_x86_64.whl size=5664057 sha256=ccb8140e4f49b45c12359cd1a031b2ec657705398d6335ce834b15be0e777ec8
+mpi	Install MPI and Python dependencies	2026-12-07T15:07:32.0672556Z   Stored in directory: /home/runner/.cache/pip/wheels/5c/56/17/bf6ba37aa971a191a8b9eaa188bf5ec855b8911c1c56fb1f84
+mpi	Install MPI and Python dependencies	2026-12-07T15:07:32.0695739Z Successfully built mpi4py
+mpi	Install MPI and Python dependencies	2026-12-07T15:07:32.1056342Z Installing collected packages: pluggy, packaging, numpy, mpi4py, iniconfig, pytest, h5py, pytest-mpi
+mpi	Install MPI and Python dependencies	2026-12-07T15:07:34.4904968Z 
+mpi	Install MPI and Python dependencies	2026-12-07T15:07:34.4915395Z Successfully installed h5py-3.13.0 iniconfig-2.3.1 mpi4py-4.0.3 numpy-1.26.4 packaging-26.4 pluggy-1.7.0 pytest-8.3.5 pytest-mpi-0.6
+mpi	Original eight-rank group tests	﻿2026-12-07T15:07:34.6983267Z ##[group]Run mpirun -n 8 bash -c 'python -m pytest -v --with-mpi tests/test_get_info.py --junitxml=results/groups-$OMPI_COMM_WORLD_RANK.xml'  2>&1 | tee results/groups.log
+mpi	Original eight-rank group tests	2026-12-07T15:07:34.6984918Z ^[[36;1mmpirun -n 8 bash -c 'python -m pytest -v --with-mpi tests/test_get_info.py --junitxml=results/groups-$OMPI_COMM_WORLD_RANK.xml'  2>&1 | tee results/groups.log^[[0m
+mpi	Original eight-rank group tests	2026-12-07T15:07:34.7031807Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+mpi	Original eight-rank group tests	2026-12-07T15:07:34.7032222Z env:
+mpi	Original eight-rank group tests	2026-12-07T15:07:34.7032451Z   OPENBLAS_NUM_THREADS: 1
+mpi	Original eight-rank group tests	2026-12-07T15:07:34.7032730Z   OMP_NUM_THREADS: 1
+mpi	Original eight-rank group tests	2026-12-07T15:07:34.7032999Z   OMPI_MCA_rmaps_base_oversubscribe: 1
+mpi	Original eight-rank group tests	2026-12-07T15:07:34.7033404Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+mpi	Original eight-rank group tests	2026-12-07T15:07:34.7034156Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+mpi	Original eight-rank group tests	2026-12-07T15:07:34.7034681Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+mpi	Original eight-rank group tests	2026-12-07T15:07:34.7035142Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+mpi	Original eight-rank group tests	2026-12-07T15:07:34.7035646Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+mpi	Original eight-rank group tests	2026-12-07T15:07:34.7036111Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+mpi	Original eight-rank group tests	2026-12-07T15:07:34.7036498Z ##[endgroup]
+mpi	Original eight-rank group tests	2026-12-07T15:07:35.5440502Z ^[[1m============================= test session starts ==============================^[[0m
+mpi	Original eight-rank group tests	2026-12-07T15:07:35.5514660Z ^[[1m============================= test session starts ==============================^[[0m
+mpi	Original eight-rank group tests	2026-12-07T15:07:35.5526528Z ^[[1m============================= test session starts ==============================^[[0m
+mpi	Original eight-rank group tests	2026-12-07T15:07:35.5674526Z ^[[1m============================= test session starts ==============================^[[0m
+mpi	Original eight-rank group tests	2026-12-07T15:07:35.5743692Z ^[[1m============================= test session starts ==============================^[[0m
+mpi	Original eight-rank group tests	2026-12-07T15:07:35.5794601Z platform linux -- Python 3.11.18, pytest-8.3.5, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.11.18/x64/bin/python
+mpi	Original eight-rank group tests	2026-12-07T15:07:35.5834702Z platform linux -- Python 3.11.18, pytest-8.3.5, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.11.18/x64/bin/python
+mpi	Original eight-rank group tests	2026-12-07T15:07:35.5905053Z ^[[1m============================= test session starts ==============================^[[0m
+mpi	Original eight-rank group tests	2026-12-07T15:07:35.5956739Z platform linux -- Python 3.11.18, pytest-8.3.5, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.11.18/x64/bin/python
+mpi	Original eight-rank group tests	2026-12-07T15:07:35.5984639Z platform linux -- Python 3.11.18, pytest-8.3.5, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.11.18/x64/bin/python
+mpi	Original eight-rank group tests	2026-12-07T15:07:35.6010189Z cachedir: .pytest_cache
+mpi	Original eight-rank group tests	2026-12-07T15:07:35.6044756Z platform linux -- Python 3.11.18, pytest-8.3.5, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.11.18/x64/bin/python
+mpi	Original eight-rank group tests	2026-12-07T15:07:35.6061229Z platform linux -- Python 3.11.18, pytest-8.3.5, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.11.18/x64/bin/python
+mpi	Original eight-rank group tests	2026-12-07T15:07:35.6074275Z cachedir: .pytest_cache
+mpi	Original eight-rank group tests	2026-12-07T15:07:35.6085558Z rootdir: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training
+mpi	Original eight-rank group tests	2026-12-07T15:07:35.6086550Z plugins: mpi-0.6
+mpi	Original eight-rank group tests	2026-12-07T15:07:35.6087468Z ^[[1mcollecting ... ^[[0mcachedir: .pytest_cache
+mpi	Original eight-rank group tests	2026-12-07T15:07:35.6088490Z rootdir: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training
+mpi	Original eight-rank group tests	2026-12-07T15:07:35.6089414Z plugins: mpi-0.6
+mpi	Original eight-rank group tests	2026-12-07T15:07:35.6090125Z ^[[1mcollecting ... ^[[0mcachedir: .pytest_cache
+mpi	Original eight-rank group tests	2026-12-07T15:07:35.6091071Z rootdir: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training
+mpi	Original eight-rank group tests	2026-12-07T15:07:35.6091960Z plugins: mpi-0.6
+mpi	Original eight-rank group tests	2026-12-07T15:07:35.6093124Z ^[[1mcollecting ... ^[[0m^[[1m============================= test session starts ==============================^[[0m
+mpi	Original eight-rank group tests	2026-12-07T15:07:35.6094782Z rootdir: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training
+mpi	Original eight-rank group tests	2026-12-07T15:07:35.6095867Z plugins: mpi-0.6
+mpi	Original eight-rank group tests	2026-12-07T15:07:35.6096657Z ^[[1mcollecting ... ^[[0mcachedir: .pytest_cache
+mpi	Original eight-rank group tests	2026-12-07T15:07:35.6097715Z rootdir: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training
+mpi	Original eight-rank group tests	2026-12-07T15:07:35.6099001Z plugins: mpi-0.6
+mpi	Original eight-rank group tests	2026-12-07T15:07:35.6100257Z ^[[1mcollecting ... ^[[0mcachedir: .pytest_cache
+mpi	Original eight-rank group tests	2026-12-07T15:07:35.6134097Z rootdir: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training
+mpi	Original eight-rank group tests	2026-12-07T15:07:35.6136663Z plugins: mpi-0.6
+mpi	Original eight-rank group tests	2026-12-07T15:07:35.6137742Z ^[[1mcollecting ... ^[[0m^[[1m============================= test session starts ==============================^[[0m
+mpi	Original eight-rank group tests	2026-12-07T15:07:35.6138865Z platform linux -- Python 3.11.18, pytest-8.3.5, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.11.18/x64/bin/python
+mpi	Original eight-rank group tests	2026-12-07T15:07:35.6139979Z platform linux -- Python 3.11.18, pytest-8.3.5, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.11.18/x64/bin/python
+mpi	Original eight-rank group tests	2026-12-07T15:07:35.6140856Z cachedir: .pytest_cache
+mpi	Original eight-rank group tests	2026-12-07T15:07:35.6141596Z rootdir: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training
+mpi	Original eight-rank group tests	2026-12-07T15:07:35.6142229Z plugins: mpi-0.6
+mpi	Original eight-rank group tests	2026-12-07T15:07:35.6142958Z ^[[1mcollecting ... ^[[0mcachedir: .pytest_cache
+mpi	Original eight-rank group tests	2026-12-07T15:07:35.6143752Z rootdir: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training
+mpi	Original eight-rank group tests	2026-12-07T15:07:35.6145522Z plugins: mpi-0.6
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.1305633Z ^[[1mcollecting ... ^[[0m^[[1m
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.1364689Z collecting 4 items                                                             ^[[0m^[[1m
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.1374475Z collected 4 items                                                              ^[[0m
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.1375061Z 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.1614941Z tests/test_get_info.py::test_fc1_naive ^[[1m
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.1674769Z collecting 4 items                                                             ^[[0m^[[1m
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.1734582Z collected 4 items                                                              ^[[0m
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.1793899Z 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.1854513Z tests/test_get_info.py::test_fc1_naive ^[[1m
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.1855392Z collecting 4 items                                                             ^[[0m^[[1m
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.1856306Z collected 4 items                                                              ^[[0m
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.1856831Z 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.1857113Z tests/test_get_info.py::test_fc1_naive ^[[1m
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.1857879Z collecting 4 items                                                             ^[[0m^[[1m
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.1858773Z collecting 4 items                                                             ^[[0m^[[1m
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.1860338Z collected 4 items                                                              ^[[0m
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.1860830Z 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.1861107Z tests/test_get_info.py::test_fc1_naive ^[[1m
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.1861863Z collected 4 items                                                              ^[[0m^[[1m
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.1862745Z collecting 4 items                                                             ^[[0m^[[1m
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.1863791Z collected 4 items                                                              ^[[0m
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.1864277Z 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.1864459Z tests/test_get_info.py::test_fc1_naive 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.1864789Z 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.1984378Z tests/test_get_info.py::test_fc1_naive ^[[1m
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.1985226Z collecting 4 items                                                             ^[[0m^[[1m
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.1986122Z collected 4 items                                                              ^[[0m
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.1986614Z 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.2014425Z tests/test_get_info.py::test_fc1_naive ^[[1m
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.2034323Z collecting 4 items                                                             ^[[0m^[[1m
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.2035290Z collected 4 items                                                              ^[[0m
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.2035778Z 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.2306880Z tests/test_get_info.py::test_fc1_naive ^[[32mPASSED^[[0m^[[32m                            [ 25%]^[[0m^[[32mPASSED^[[0m^[[32m                            [ 25%]^[[0m^[[32mPASSED^[[0m^[[32m                            [ 25%]^[[0m^[[32mPASSED^[[0m^[[32m                            [ 25%]^[[0m^[[32mPASSED^[[0m^[[32m                            [ 25%]^[[0m^[[32mPASSED^[[0m^[[32m                            [ 25%]^[[0m^[[32mPASSED^[[0m^[[32m                            [ 25%]^[[0m^[[32mPASSED^[[0m^[[32m                            [ 25%]^[[0m
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.2411234Z tests/test_get_info.py::test_fc2_naive 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.2411804Z tests/test_get_info.py::test_fc2_naive 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.2412324Z tests/test_get_info.py::test_fc2_naive 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.2412807Z tests/test_get_info.py::test_fc2_naive 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.2481285Z tests/test_get_info.py::test_fc2_naive 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.2506556Z tests/test_get_info.py::test_fc2_naive 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.2525629Z tests/test_get_info.py::test_fc2_naive 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.2574604Z tests/test_get_info.py::test_fc2_naive ^[[32mPASSED^[[0m^[[32m                            [ 50%]^[[0m^[[32mPASSED^[[0m^[[32m                            [ 50%]^[[0m^[[32mPASSED^[[0m^[[32m                            [ 50%]^[[0m^[[32mPASSED^[[0m^[[32m                            [ 50%]^[[0m
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.2576182Z tests/test_get_info.py::test_fc1_megatron 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.2576628Z 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.2576851Z tests/test_get_info.py::test_fc1_megatron 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.2578819Z tests/test_get_info.py::test_fc1_megatron tests/test_get_info.py::test_fc1_megatron ^[[32mPASSED^[[0m^[[32m                            [ 50%]^[[0m^[[32mPASSED^[[0m^[[32m                            [ 50%]^[[0m^[[32mPASSED^[[0m^[[32m                            [ 50%]^[[0m
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.2580455Z tests/test_get_info.py::test_fc1_megatron 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.2581048Z tests/test_get_info.py::test_fc1_megatron 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.2582121Z tests/test_get_info.py::test_fc1_megatron ^[[32mPASSED^[[0m^[[32m                            [ 50%]^[[0m
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.2605280Z tests/test_get_info.py::test_fc1_megatron ^[[32mPASSED^[[0m^[[32m                         [ 75%]^[[0m^[[32mPASSED^[[0m^[[32m                         [ 75%]^[[0m^[[32mPASSED^[[0m^[[32m                         [ 75%]^[[0m^[[32mPASSED^[[0m^[[32m                         [ 75%]^[[0m
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.2608961Z tests/test_get_info.py::test_fc2_megatron 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.2609612Z 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.2610014Z tests/test_get_info.py::test_fc2_megatron 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.2618672Z tests/test_get_info.py::test_fc2_megatron tests/test_get_info.py::test_fc2_megatron ^[[32mPASSED^[[0m^[[32m                         [ 75%]^[[0m^[[32mPASSED^[[0m^[[32m                         [ 75%]^[[0m^[[32mPASSED^[[0m^[[32m                         [ 75%]^[[0m
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.2621574Z tests/test_get_info.py::test_fc2_megatron 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.2622298Z tests/test_get_info.py::test_fc2_megatron 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.2634790Z tests/test_get_info.py::test_fc2_megatron ^[[32mPASSED^[[0m^[[32m                         [ 75%]^[[0m
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.2705886Z tests/test_get_info.py::test_fc2_megatron ^[[32mPASSED^[[0m^[[32m                         [100%]^[[0m^[[32mPASSED^[[0m^[[32m                         [100%]^[[0m^[[32mPASSED^[[0m^[[32m                         [100%]^[[0m^[[32mPASSED^[[0m^[[32m                         [100%]^[[0m^[[32mPASSED^[[0m^[[32m                         [100%]^[[0m
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.2709803Z ^[[32mPASSED^[[0m^[[32m                         [100%]^[[0m
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.2717938Z - generated xml file: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training/results/groups-2.xml -
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.2764595Z =============================== MPI Information ================================
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.2765452Z rank: 2
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.2794068Z size: 8
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.2824063Z MPI version: 3.1
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.2824930Z MPI library version: Open MPI v4.1.6, package: Debian OpenMPI, ident: 4.1.6, repo rev: v4.1.6, Sep 30, 2023^@
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.2854199Z MPI vendor: Open MPI 4.1.6
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.2884200Z mpi4py rc: 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.2904046Z mpi4py config:
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.2913842Z 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.2943792Z 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.2974837Z - generated xml file: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training/results/groups-3.xml -
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.2976194Z =============================== MPI Information ================================
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3004580Z ^[[32mPASSED^[[0m^[[32m                         [100%]^[[0mrank: 3
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3034090Z size: 8
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3064037Z MPI version: 3.1
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3065156Z MPI library version: Open MPI v4.1.6, package: Debian OpenMPI, ident: 4.1.6, repo rev: v4.1.6, Sep 30, 2023^@
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3094049Z MPI vendor: Open MPI 4.1.6
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3124136Z mpi4py rc: 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3153992Z mpi4py config:
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3154528Z 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3183910Z 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3210777Z - generated xml file: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training/results/groups-7.xml -
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3234084Z =============================== MPI Information ================================
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3263991Z rank: 7
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3264506Z size: 8
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3269866Z MPI version: 3.1
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3270933Z MPI library version: Open MPI v4.1.6, package: Debian OpenMPI, ident: 4.1.6, repo rev: v4.1.6, Sep 30, 2023^@
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3272325Z MPI vendor: Open MPI 4.1.6
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3272853Z mpi4py rc: 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3273310Z mpi4py config:
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3274882Z ^[[32mPASSED^[[0m^[[32m                         [100%]^[[0m^[[32m============================== ^[[32m^[[1m4 passed^[[0m^[[32m in 0.73s^[[0m^[[32m ===============================^[[0m
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3275920Z 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3276072Z 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3276838Z - generated xml file: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training/results/groups-4.xml -
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3278269Z =============================== MPI Information ================================
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3279060Z rank: 4
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3279496Z size: 8
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3280100Z MPI version: 3.1
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3281193Z MPI library version: Open MPI v4.1.6, package: Debian OpenMPI, ident: 4.1.6, repo rev: v4.1.6, Sep 30, 2023^@
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3282257Z MPI vendor: Open MPI 4.1.6
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3282839Z mpi4py rc: 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3283340Z mpi4py config:
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3284368Z ^[[32m============================== ^[[32m^[[1m4 passed^[[0m^[[32m in 0.74s^[[0m^[[32m ===============================^[[0m
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3285281Z 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3285422Z 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3286130Z - generated xml file: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training/results/groups-5.xml -
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3287968Z =============================== MPI Information ================================
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3288671Z rank: 5
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3289080Z size: 8
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3289501Z MPI version: 3.1
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3290386Z MPI library version: Open MPI v4.1.6, package: Debian OpenMPI, ident: 4.1.6, repo rev: v4.1.6, Sep 30, 2023^@
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3291411Z MPI vendor: Open MPI 4.1.6
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3291885Z mpi4py rc: 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3292319Z mpi4py config:
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3293490Z ^[[32m============================== ^[[32m^[[1m4 passed^[[0m^[[32m in 0.74s^[[0m^[[32m ===============================^[[0m
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3294871Z ^[[32m============================== ^[[32m^[[1m4 passed^[[0m^[[32m in 0.74s^[[0m^[[32m ===============================^[[0m
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3295503Z 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3295639Z 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3296435Z - generated xml file: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training/results/groups-6.xml -
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3297586Z =============================== MPI Information ================================
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3298294Z rank: 6
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3298684Z size: 8
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3299076Z MPI version: 3.1
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3299962Z MPI library version: Open MPI v4.1.6, package: Debian OpenMPI, ident: 4.1.6, repo rev: v4.1.6, Sep 30, 2023^@
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3300985Z MPI vendor: Open MPI 4.1.6
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3301450Z mpi4py rc: 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3301855Z mpi4py config:
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3302164Z 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3302448Z 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3303197Z - generated xml file: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training/results/groups-1.xml -
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3304867Z =============================== MPI Information ================================
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3305588Z rank: 1
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3305988Z size: 8
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3306385Z MPI version: 3.1
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3307255Z MPI library version: Open MPI v4.1.6, package: Debian OpenMPI, ident: 4.1.6, repo rev: v4.1.6, Sep 30, 2023^@
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3308279Z MPI vendor: Open MPI 4.1.6
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3308764Z mpi4py rc: 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3309169Z mpi4py config:
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3309478Z 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3309771Z 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3310809Z - generated xml file: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training/results/groups-0.xml -
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3312048Z =============================== MPI Information ================================
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3312717Z rank: 0
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3313105Z size: 8
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3313496Z MPI version: 3.1
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3314577Z MPI library version: Open MPI v4.1.6, package: Debian OpenMPI, ident: 4.1.6, repo rev: v4.1.6, Sep 30, 2023^@
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3315421Z MPI vendor: Open MPI 4.1.6
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3316011Z mpi4py rc: 
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3316442Z mpi4py config:
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3317199Z ^[[32m============================== ^[[32m^[[1m4 passed^[[0m^[[32m in 0.73s^[[0m^[[32m ===============================^[[0m
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3318426Z ^[[32m============================== ^[[32m^[[1m4 passed^[[0m^[[32m in 0.75s^[[0m^[[32m ===============================^[[0m
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3319543Z ^[[32m============================== ^[[32m^[[1m4 passed^[[0m^[[32m in 0.74s^[[0m^[[32m ===============================^[[0m
+mpi	Original eight-rank group tests	2026-12-07T15:07:36.3320701Z ^[[32m============================== ^[[32m^[[1m4 passed^[[0m^[[32m in 0.76s^[[0m^[[32m ===============================^[[0m
+mpi	Original four-rank communication tests	﻿2026-12-07T15:07:36.4973125Z ##[group]Run mpirun -n 4 bash -c 'python -m pytest -v --with-mpi tests/test_naive_mp_forward.py tests/test_megatron_mp_forward.py tests/test_naive_mp_backward.py tests/test_megatron_mp_backward.py tests/test_collect_weight_grad.py tests/test_zero_dp_stage3_partition.py tests/test_zero_dp_stage3_fc_forward.py tests/test_zero_dp_stage3_fc_backward.py --junitxml=results/communication-$OMPI_COMM_WORLD_RANK.xml' 2>&1 | tee results/communication.log
+mpi	Original four-rank communication tests	2026-12-07T15:07:36.4977586Z ^[[36;1mmpirun -n 4 bash -c 'python -m pytest -v --with-mpi tests/test_naive_mp_forward.py tests/test_megatron_mp_forward.py tests/test_naive_mp_backward.py tests/test_megatron_mp_backward.py tests/test_collect_weight_grad.py tests/test_zero_dp_stage3_partition.py tests/test_zero_dp_stage3_fc_forward.py tests/test_zero_dp_stage3_fc_backward.py --junitxml=results/communication-$OMPI_COMM_WORLD_RANK.xml' 2>&1 | tee results/communication.log^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:36.5023194Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+mpi	Original four-rank communication tests	2026-12-07T15:07:36.5023935Z env:
+mpi	Original four-rank communication tests	2026-12-07T15:07:36.5024219Z   OPENBLAS_NUM_THREADS: 1
+mpi	Original four-rank communication tests	2026-12-07T15:07:36.5024509Z   OMP_NUM_THREADS: 1
+mpi	Original four-rank communication tests	2026-12-07T15:07:36.5024788Z   OMPI_MCA_rmaps_base_oversubscribe: 1
+mpi	Original four-rank communication tests	2026-12-07T15:07:36.5025186Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+mpi	Original four-rank communication tests	2026-12-07T15:07:36.5025721Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+mpi	Original four-rank communication tests	2026-12-07T15:07:36.5026240Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+mpi	Original four-rank communication tests	2026-12-07T15:07:36.5026723Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+mpi	Original four-rank communication tests	2026-12-07T15:07:36.5027191Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+mpi	Original four-rank communication tests	2026-12-07T15:07:36.5027660Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+mpi	Original four-rank communication tests	2026-12-07T15:07:36.5028048Z ##[endgroup]
+mpi	Original four-rank communication tests	2026-12-07T15:07:36.7725095Z ^[[1m============================= test session starts ==============================^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:36.7755842Z ^[[1m============================= test session starts ==============================^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:36.7775964Z platform linux -- Python 3.11.18, pytest-8.3.5, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.11.18/x64/bin/python
+mpi	Original four-rank communication tests	2026-12-07T15:07:36.7794737Z cachedir: .pytest_cache
+mpi	Original four-rank communication tests	2026-12-07T15:07:36.7814405Z rootdir: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training
+mpi	Original four-rank communication tests	2026-12-07T15:07:36.7815242Z plugins: mpi-0.6
+mpi	Original four-rank communication tests	2026-12-07T15:07:36.7816514Z ^[[1mcollecting ... ^[[0mplatform linux -- Python 3.11.18, pytest-8.3.5, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.11.18/x64/bin/python
+mpi	Original four-rank communication tests	2026-12-07T15:07:36.7817635Z cachedir: .pytest_cache
+mpi	Original four-rank communication tests	2026-12-07T15:07:36.7818364Z rootdir: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training
+mpi	Original four-rank communication tests	2026-12-07T15:07:36.7819163Z plugins: mpi-0.6
+mpi	Original four-rank communication tests	2026-12-07T15:07:36.7820077Z ^[[1mcollecting ... ^[[0m^[[1m============================= test session starts ==============================^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:36.7844521Z platform linux -- Python 3.11.18, pytest-8.3.5, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.11.18/x64/bin/python
+mpi	Original four-rank communication tests	2026-12-07T15:07:36.7845547Z cachedir: .pytest_cache
+mpi	Original four-rank communication tests	2026-12-07T15:07:36.7846287Z rootdir: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training
+mpi	Original four-rank communication tests	2026-12-07T15:07:36.7847096Z plugins: mpi-0.6
+mpi	Original four-rank communication tests	2026-12-07T15:07:36.8221409Z ^[[1mcollecting ... ^[[0m^[[1m============================= test session starts ==============================^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:36.8237280Z platform linux -- Python 3.11.18, pytest-8.3.5, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.11.18/x64/bin/python
+mpi	Original four-rank communication tests	2026-12-07T15:07:36.8242232Z cachedir: .pytest_cache
+mpi	Original four-rank communication tests	2026-12-07T15:07:36.8243027Z rootdir: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training
+mpi	Original four-rank communication tests	2026-12-07T15:07:36.8244089Z plugins: mpi-0.6
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.2648288Z ^[[1mcollecting ... ^[[0m^[[1m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.2660795Z collected 24 items                                                             ^[[0m^[[1m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.2661993Z collected 24 items                                                             ^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.2662588Z 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.2662958Z 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.2663528Z ^[[1m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.2664337Z collected 24 items                                                             ^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.2665218Z tests/test_naive_mp_forward.py::test_fc2_naive_mp_forward_x_1d 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.2665971Z tests/test_naive_mp_forward.py::test_fc2_naive_mp_forward_x_1d 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.2666882Z tests/test_naive_mp_forward.py::test_fc2_naive_mp_forward_x_1d ^[[1m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.2668110Z collected 24 items                                                             ^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.2668645Z 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.2855626Z tests/test_naive_mp_forward.py::test_fc2_naive_mp_forward_x_1d ^[[32mPASSED^[[0m^[[32m    [  4%]^[[0m^[[32mPASSED^[[0m^[[32m    [  4%]^[[0m^[[32mPASSED^[[0m^[[32m    [  4%]^[[0m^[[32mPASSED^[[0m^[[32m    [  4%]^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.2864286Z tests/test_naive_mp_forward.py::test_fc2_naive_mp_forward_x_2d 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.2890890Z tests/test_naive_mp_forward.py::test_fc2_naive_mp_forward_x_2d 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.2891992Z tests/test_naive_mp_forward.py::test_fc2_naive_mp_forward_x_2d 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.2894238Z tests/test_naive_mp_forward.py::test_fc2_naive_mp_forward_x_2d ^[[32mPASSED^[[0m^[[32m    [  8%]^[[0m^[[32mPASSED^[[0m^[[32m    [  8%]^[[0m^[[32mPASSED^[[0m^[[32m    [  8%]^[[0m^[[32mPASSED^[[0m^[[32m    [  8%]^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.2907253Z tests/test_naive_mp_forward.py::test_fc2_naive_mp_forward_output_1d 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.2909820Z 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.2910551Z tests/test_naive_mp_forward.py::test_fc2_naive_mp_forward_output_1d 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.2914690Z tests/test_naive_mp_forward.py::test_fc2_naive_mp_forward_output_1d tests/test_naive_mp_forward.py::test_fc2_naive_mp_forward_output_1d ^[[32mPASSED^[[0m^[[32m [ 12%]^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.2952028Z tests/test_naive_mp_forward.py::test_fc2_naive_mp_forward_output_2d ^[[32mPASSED^[[0m^[[32m [ 12%]^[[0m^[[32mPASSED^[[0m^[[32m [ 12%]^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.2953775Z tests/test_naive_mp_forward.py::test_fc2_naive_mp_forward_output_2d ^[[32mPASSED^[[0m^[[32m [ 12%]^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.2954810Z tests/test_naive_mp_forward.py::test_fc2_naive_mp_forward_output_2d 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.2956499Z tests/test_naive_mp_forward.py::test_fc2_naive_mp_forward_output_2d ^[[32mPASSED^[[0m^[[32m [ 16%]^[[0m^[[32mPASSED^[[0m^[[32m [ 16%]^[[0m^[[32mPASSED^[[0m^[[32m [ 16%]^[[0m^[[32mPASSED^[[0m^[[32m [ 16%]^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.2957946Z tests/test_megatron_mp_forward.py::test_fc2_megatron_mp_forward_x_1d 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.2958771Z tests/test_megatron_mp_forward.py::test_fc2_megatron_mp_forward_x_1d 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.2959598Z tests/test_megatron_mp_forward.py::test_fc2_megatron_mp_forward_x_1d 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.2961275Z tests/test_megatron_mp_forward.py::test_fc2_megatron_mp_forward_x_1d ^[[32mPASSED^[[0m^[[32m [ 20%]^[[0m^[[32mPASSED^[[0m^[[32m [ 20%]^[[0m^[[32mPASSED^[[0m^[[32m [ 20%]^[[0m^[[32mPASSED^[[0m^[[32m [ 20%]^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.2962735Z tests/test_megatron_mp_forward.py::test_fc2_megatron_mp_forward_x_2d 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.2963725Z tests/test_megatron_mp_forward.py::test_fc2_megatron_mp_forward_x_2d 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.2964580Z tests/test_megatron_mp_forward.py::test_fc2_megatron_mp_forward_x_2d 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.2966266Z tests/test_megatron_mp_forward.py::test_fc2_megatron_mp_forward_x_2d ^[[32mPASSED^[[0m^[[32m [ 25%]^[[0m^[[32mPASSED^[[0m^[[32m [ 25%]^[[0m^[[32mPASSED^[[0m^[[32m [ 25%]^[[0m^[[32mPASSED^[[0m^[[32m [ 25%]^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.2967743Z tests/test_megatron_mp_forward.py::test_fc2_megatron_mp_forward_output_1d 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.2968614Z tests/test_megatron_mp_forward.py::test_fc2_megatron_mp_forward_output_1d 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.2969497Z tests/test_megatron_mp_forward.py::test_fc2_megatron_mp_forward_output_1d 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.2987951Z tests/test_megatron_mp_forward.py::test_fc2_megatron_mp_forward_output_1d ^[[32mPASSED^[[0m^[[32m [ 29%]^[[0m^[[32mPASSED^[[0m^[[32m [ 29%]^[[0m^[[32mPASSED^[[0m^[[32m [ 29%]^[[0m^[[32mPASSED^[[0m^[[32m [ 29%]^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.2989638Z tests/test_megatron_mp_forward.py::test_fc2_megatron_mp_forward_output_2d 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.2990256Z 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.2990728Z tests/test_megatron_mp_forward.py::test_fc2_megatron_mp_forward_output_2d 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3012648Z tests/test_megatron_mp_forward.py::test_fc2_megatron_mp_forward_output_2d tests/test_megatron_mp_forward.py::test_fc2_megatron_mp_forward_output_2d ^[[32mPASSED^[[0m^[[32m [ 33%]^[[0m^[[32mPASSED^[[0m^[[32m [ 33%]^[[0m^[[32mPASSED^[[0m^[[32m [ 33%]^[[0m^[[32mPASSED^[[0m^[[32m [ 33%]^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3027227Z 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3070316Z tests/test_naive_mp_backward.py::test_fc2_naive_mp_backward_output_1d tests/test_naive_mp_backward.py::test_fc2_naive_mp_backward_output_1d 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3072086Z tests/test_naive_mp_backward.py::test_fc2_naive_mp_backward_output_1d 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3073882Z tests/test_naive_mp_backward.py::test_fc2_naive_mp_backward_output_1d ^[[32mPASSED^[[0m^[[32m [ 37%]^[[0m^[[32mPASSED^[[0m^[[32m [ 37%]^[[0m^[[32mPASSED^[[0m^[[32m [ 37%]^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3075195Z tests/test_naive_mp_backward.py::test_fc2_naive_mp_backward_output_2d 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3076327Z tests/test_naive_mp_backward.py::test_fc2_naive_mp_backward_output_2d ^[[32mPASSED^[[0m^[[32m [ 37%]^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3077622Z tests/test_naive_mp_backward.py::test_fc2_naive_mp_backward_output_2d ^[[32mPASSED^[[0m^[[32m [ 41%]^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3078884Z tests/test_naive_mp_backward.py::test_fc2_naive_mp_backward_output_2d ^[[32mPASSED^[[0m^[[32m [ 41%]^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3080887Z ^[[32mPASSED^[[0m^[[32m [ 41%]^[[0mtests/test_naive_mp_backward.py::test_fc2_naive_mp_backward_x_1d ^[[32mPASSED^[[0m^[[32m [ 41%]^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3082000Z tests/test_naive_mp_backward.py::test_fc2_naive_mp_backward_x_1d 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3082773Z tests/test_naive_mp_backward.py::test_fc2_naive_mp_backward_x_1d 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3084188Z tests/test_naive_mp_backward.py::test_fc2_naive_mp_backward_x_1d ^[[32mPASSED^[[0m^[[32m  [ 45%]^[[0m^[[32mPASSED^[[0m^[[32m  [ 45%]^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3085315Z tests/test_naive_mp_backward.py::test_fc2_naive_mp_backward_x_2d 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3086584Z tests/test_naive_mp_backward.py::test_fc2_naive_mp_backward_x_2d ^[[32mPASSED^[[0m^[[32m  [ 45%]^[[0m^[[32mPASSED^[[0m^[[32m  [ 45%]^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3087702Z tests/test_naive_mp_backward.py::test_fc2_naive_mp_backward_x_2d 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3145531Z tests/test_naive_mp_backward.py::test_fc2_naive_mp_backward_x_2d ^[[32mPASSED^[[0m^[[32m  [ 50%]^[[0m^[[32mPASSED^[[0m^[[32m  [ 50%]^[[0m^[[32mPASSED^[[0m^[[32m  [ 50%]^[[0m^[[32mPASSED^[[0m^[[32m  [ 50%]^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3155681Z tests/test_megatron_mp_backward.py::test_fc2_megatron_mp_backward_output_1d ^[[32mPASSED^[[0m^[[32m [ 54%]^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3157247Z tests/test_megatron_mp_backward.py::test_fc2_megatron_mp_backward_output_2d ^[[32mPASSED^[[0m^[[32m [ 58%]^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3158384Z tests/test_megatron_mp_backward.py::test_fc2_megatron_mp_backward_x_1d 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3159672Z tests/test_megatron_mp_backward.py::test_fc2_megatron_mp_backward_output_1d ^[[32mPASSED^[[0m^[[32m [ 54%]^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3161141Z tests/test_megatron_mp_backward.py::test_fc2_megatron_mp_backward_output_2d ^[[32mPASSED^[[0m^[[32m [ 58%]^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3162301Z tests/test_megatron_mp_backward.py::test_fc2_megatron_mp_backward_x_1d 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3163729Z tests/test_megatron_mp_backward.py::test_fc2_megatron_mp_backward_output_1d ^[[32mPASSED^[[0m^[[32m [ 54%]^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3165204Z tests/test_megatron_mp_backward.py::test_fc2_megatron_mp_backward_output_2d ^[[32mPASSED^[[0m^[[32m [ 58%]^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3166304Z tests/test_megatron_mp_backward.py::test_fc2_megatron_mp_backward_x_1d 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3167552Z tests/test_megatron_mp_backward.py::test_fc2_megatron_mp_backward_output_1d ^[[32mPASSED^[[0m^[[32m [ 54%]^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3168978Z tests/test_megatron_mp_backward.py::test_fc2_megatron_mp_backward_output_2d ^[[32mPASSED^[[0m^[[32m [ 58%]^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3170935Z tests/test_megatron_mp_backward.py::test_fc2_megatron_mp_backward_x_1d ^[[32mPASSED^[[0m^[[32m [ 62%]^[[0m^[[32mPASSED^[[0m^[[32m [ 62%]^[[0m^[[32mPASSED^[[0m^[[32m [ 62%]^[[0m^[[32mPASSED^[[0m^[[32m [ 62%]^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3172473Z tests/test_megatron_mp_backward.py::test_fc2_megatron_mp_backward_x_2d 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3173925Z tests/test_megatron_mp_backward.py::test_fc2_megatron_mp_backward_x_2d 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3174831Z tests/test_megatron_mp_backward.py::test_fc2_megatron_mp_backward_x_2d 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3176593Z tests/test_megatron_mp_backward.py::test_fc2_megatron_mp_backward_x_2d ^[[32mPASSED^[[0m^[[32m [ 66%]^[[0m^[[32mPASSED^[[0m^[[32m [ 66%]^[[0m^[[32mPASSED^[[0m^[[32m [ 66%]^[[0m^[[32mPASSED^[[0m^[[32m [ 66%]^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3178279Z tests/test_collect_weight_grad.py::test_collect_weight_grad_1 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3179064Z tests/test_collect_weight_grad.py::test_collect_weight_grad_1 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3179857Z tests/test_collect_weight_grad.py::test_collect_weight_grad_1 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3196572Z tests/test_collect_weight_grad.py::test_collect_weight_grad_1 ^[[32mPASSED^[[0m^[[32m     [ 70%]^[[0m^[[32mPASSED^[[0m^[[32m     [ 70%]^[[0m^[[32mPASSED^[[0m^[[32m     [ 70%]^[[0m^[[32mPASSED^[[0m^[[32m     [ 70%]^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3197756Z 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3198067Z tests/test_collect_weight_grad.py::test_collect_weight_grad_2 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3199184Z tests/test_collect_weight_grad.py::test_collect_weight_grad_2 tests/test_collect_weight_grad.py::test_collect_weight_grad_2 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3224743Z tests/test_collect_weight_grad.py::test_collect_weight_grad_2 ^[[32mPASSED^[[0m^[[32m     [ 75%]^[[0m^[[32mPASSED^[[0m^[[32m     [ 75%]^[[0m^[[32mPASSED^[[0m^[[32m     [ 75%]^[[0m^[[32mPASSED^[[0m^[[32m     [ 75%]^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3242121Z tests/test_zero_dp_stage3_partition.py::test_partition_flat_tensor_divisible_case 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3243502Z tests/test_zero_dp_stage3_partition.py::test_partition_flat_tensor_divisible_case 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3244982Z tests/test_zero_dp_stage3_partition.py::test_partition_flat_tensor_divisible_case 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3246944Z tests/test_zero_dp_stage3_partition.py::test_partition_flat_tensor_divisible_case ^[[32mPASSED^[[0m^[[32m [ 79%]^[[0m^[[32mPASSED^[[0m^[[32m [ 79%]^[[0m^[[32mPASSED^[[0m^[[32m [ 79%]^[[0m^[[32mPASSED^[[0m^[[32m [ 79%]^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3248165Z 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3249133Z tests/test_zero_dp_stage3_partition.py::test_partition_flat_tensor_with_padding_case tests/test_zero_dp_stage3_partition.py::test_partition_flat_tensor_with_padding_case 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3250673Z tests/test_zero_dp_stage3_partition.py::test_partition_flat_tensor_with_padding_case 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3252465Z tests/test_zero_dp_stage3_partition.py::test_partition_flat_tensor_with_padding_case ^[[32mPASSED^[[0m^[[32m [ 83%]^[[0m^[[32mPASSED^[[0m^[[32m [ 83%]^[[0m^[[32mPASSED^[[0m^[[32m [ 83%]^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3254196Z tests/test_zero_dp_stage3_fc_forward.py::test_zero_dp_stage3_fc_forward_divisible_case 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3255216Z tests/test_zero_dp_stage3_fc_forward.py::test_zero_dp_stage3_fc_forward_divisible_case 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3256572Z tests/test_zero_dp_stage3_fc_forward.py::test_zero_dp_stage3_fc_forward_divisible_case ^[[32mPASSED^[[0m^[[32m [ 83%]^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3273730Z tests/test_zero_dp_stage3_fc_forward.py::test_zero_dp_stage3_fc_forward_divisible_case ^[[32mPASSED^[[0m^[[32m [ 87%]^[[0m^[[32mPASSED^[[0m^[[32m [ 87%]^[[0m^[[32mPASSED^[[0m^[[32m [ 87%]^[[0m^[[32mPASSED^[[0m^[[32m [ 87%]^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3275611Z tests/test_zero_dp_stage3_fc_forward.py::test_zero_dp_stage3_fc_forward_with_padding_case 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3276743Z tests/test_zero_dp_stage3_fc_forward.py::test_zero_dp_stage3_fc_forward_with_padding_case 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3277838Z tests/test_zero_dp_stage3_fc_forward.py::test_zero_dp_stage3_fc_forward_with_padding_case 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3295710Z tests/test_zero_dp_stage3_fc_forward.py::test_zero_dp_stage3_fc_forward_with_padding_case ^[[32mPASSED^[[0m^[[32m [ 91%]^[[0m^[[32mPASSED^[[0m^[[32m [ 91%]^[[0m^[[32mPASSED^[[0m^[[32m [ 91%]^[[0m^[[32mPASSED^[[0m^[[32m [ 91%]^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3297553Z tests/test_zero_dp_stage3_fc_backward.py::test_zero_dp_stage3_fc_backward_divisible_case 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3298676Z tests/test_zero_dp_stage3_fc_backward.py::test_zero_dp_stage3_fc_backward_divisible_case 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3300085Z tests/test_zero_dp_stage3_fc_backward.py::test_zero_dp_stage3_fc_backward_divisible_case 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3320036Z tests/test_zero_dp_stage3_fc_backward.py::test_zero_dp_stage3_fc_backward_divisible_case ^[[32mPASSED^[[0m^[[32m [ 95%]^[[0m^[[32mPASSED^[[0m^[[32m [ 95%]^[[0m^[[32mPASSED^[[0m^[[32m [ 95%]^[[0m^[[32mPASSED^[[0m^[[32m [ 95%]^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3321912Z tests/test_zero_dp_stage3_fc_backward.py::test_zero_dp_stage3_fc_backward_with_padding_case 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3323397Z tests/test_zero_dp_stage3_fc_backward.py::test_zero_dp_stage3_fc_backward_with_padding_case 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3324787Z tests/test_zero_dp_stage3_fc_backward.py::test_zero_dp_stage3_fc_backward_with_padding_case 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3351980Z tests/test_zero_dp_stage3_fc_backward.py::test_zero_dp_stage3_fc_backward_with_padding_case ^[[32mPASSED^[[0m^[[32m [100%]^[[0m^[[32mPASSED^[[0m^[[32m [100%]^[[0m^[[32mPASSED^[[0m^[[32m [100%]^[[0m^[[32mPASSED^[[0m^[[32m [100%]^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3354610Z 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3355527Z - generated xml file: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training/results/communication-2.xml -
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3356855Z =============================== MPI Information ================================
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3358006Z rank: 2
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3358774Z size: 4
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3359354Z MPI version: 3.1
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3360256Z MPI library version: Open MPI v4.1.6, package: Debian OpenMPI, ident: 4.1.6, repo rev: v4.1.6, Sep 30, 2023^@
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3361349Z MPI vendor: Open MPI 4.1.6
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3361931Z mpi4py rc: 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3362434Z mpi4py config:
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3384823Z 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3414267Z 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3435090Z - generated xml file: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training/results/communication-0.xml -
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3436318Z =============================== MPI Information ================================
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3436998Z rank: 0
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3437426Z size: 4
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3437843Z MPI version: 3.1
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3438622Z MPI library version: Open MPI v4.1.6, package: Debian OpenMPI, ident: 4.1.6, repo rev: v4.1.6, Sep 30, 2023^@
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3439613Z MPI vendor: Open MPI 4.1.6
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3440105Z mpi4py rc: 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3440537Z mpi4py config:
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3440853Z 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3440990Z 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3441793Z - generated xml file: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training/results/communication-3.xml -
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3443015Z =============================== MPI Information ================================
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3443886Z rank: 3
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3444392Z size: 4
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3444801Z MPI version: 3.1
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3445636Z MPI library version: Open MPI v4.1.6, package: Debian OpenMPI, ident: 4.1.6, repo rev: v4.1.6, Sep 30, 2023^@
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3447101Z MPI vendor: Open MPI 4.1.6
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3447625Z mpi4py rc: 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3448074Z mpi4py config:
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3449064Z ^[[32m============================== ^[[32m^[[1m24 passed^[[0m^[[32m in 0.57s^[[0m^[[32m ==============================^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3450376Z ^[[32m============================== ^[[32m^[[1m24 passed^[[0m^[[32m in 0.57s^[[0m^[[32m ==============================^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3451062Z 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3451200Z 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3451978Z - generated xml file: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training/results/communication-1.xml -
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3453159Z =============================== MPI Information ================================
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3454004Z rank: 1
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3454477Z size: 4
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3454884Z MPI version: 3.1
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3455658Z MPI library version: Open MPI v4.1.6, package: Debian OpenMPI, ident: 4.1.6, repo rev: v4.1.6, Sep 30, 2023^@
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3456563Z MPI vendor: Open MPI 4.1.6
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3457051Z mpi4py rc: 
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3457813Z mpi4py config:
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3458662Z ^[[32m============================== ^[[32m^[[1m24 passed^[[0m^[[32m in 0.57s^[[0m^[[32m ==============================^[[0m
+mpi	Original four-rank communication tests	2026-12-07T15:07:37.3459884Z ^[[32m============================== ^[[32m^[[1m24 passed^[[0m^[[32m in 0.52s^[[0m^[[32m ==============================^[[0m
+mpi	Original data split and actual training test	﻿2026-12-07T15:07:37.4665967Z ##[group]Run python -m pytest -v -s tests/test_data_split.py tests/test_zero_dp_stage3_adam.py --junitxml=results/training.xml 2>&1 | tee results/training.log
+mpi	Original data split and actual training test	2026-12-07T15:07:37.4667641Z ^[[36;1mpython -m pytest -v -s tests/test_data_split.py tests/test_zero_dp_stage3_adam.py --junitxml=results/training.xml 2>&1 | tee results/training.log^[[0m
+mpi	Original data split and actual training test	2026-12-07T15:07:37.4712739Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+mpi	Original data split and actual training test	2026-12-07T15:07:37.4713221Z env:
+mpi	Original data split and actual training test	2026-12-07T15:07:37.4713491Z   OPENBLAS_NUM_THREADS: 1
+mpi	Original data split and actual training test	2026-12-07T15:07:37.4713989Z   OMP_NUM_THREADS: 1
+mpi	Original data split and actual training test	2026-12-07T15:07:37.4714316Z   OMPI_MCA_rmaps_base_oversubscribe: 1
+mpi	Original data split and actual training test	2026-12-07T15:07:37.4714795Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+mpi	Original data split and actual training test	2026-12-07T15:07:37.4715418Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+mpi	Original data split and actual training test	2026-12-07T15:07:37.4716032Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+mpi	Original data split and actual training test	2026-12-07T15:07:37.4716582Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+mpi	Original data split and actual training test	2026-12-07T15:07:37.4717178Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+mpi	Original data split and actual training test	2026-12-07T15:07:37.4717734Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+mpi	Original data split and actual training test	2026-12-07T15:07:37.4718208Z ##[endgroup]
+mpi	Original data split and actual training test	2026-12-07T15:07:37.6213305Z ============================= test session starts ==============================
+mpi	Original data split and actual training test	2026-12-07T15:07:37.6214783Z platform linux -- Python 3.11.18, pytest-8.3.5, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.11.18/x64/bin/python
+mpi	Original data split and actual training test	2026-12-07T15:07:37.6215841Z cachedir: .pytest_cache
+mpi	Original data split and actual training test	2026-12-07T15:07:37.6216650Z rootdir: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training
+mpi	Original data split and actual training test	2026-12-07T15:07:37.6217604Z plugins: mpi-0.6
+mpi	Original data split and actual training test	2026-12-07T15:07:37.7054731Z collecting ... collected 5 items
+mpi	Original data split and actual training test	2026-12-07T15:07:37.7055168Z 
+mpi	Original data split and actual training test	2026-12-07T15:07:37.7186056Z tests/test_data_split.py::test_mp_2_dp_1 PASSED
+mpi	Original data split and actual training test	2026-12-07T15:07:37.7196249Z tests/test_data_split.py::test_mp_1_dp_2 PASSED
+mpi	Original data split and actual training test	2026-12-07T15:07:37.7210198Z tests/test_data_split.py::test_mp_2_dp_2 PASSED
+mpi	Original data split and actual training test	2026-12-07T15:07:37.7234868Z tests/test_data_split.py::test_mp_2_dp_4 PASSED
+mpi	Original data split and actual training test	2026-12-07T15:07:38.2536577Z tests/test_zero_dp_stage3_adam.py::test_zero_dp_stage3_train ****************************************Training Args****************************************
+mpi	Original data split and actual training test	2026-12-07T15:07:38.2538372Z batch_size  ------------------------------------------------------------     100
+mpi	Original data split and actual training test	2026-12-07T15:07:38.2539521Z init_lr     ------------------------------------------------------------    0.01
+mpi	Original data split and actual training test	2026-12-07T15:07:38.2540542Z dp_size     ------------------------------------------------------------       4
+mpi	Original data split and actual training test	2026-12-07T15:07:38.2541609Z model_type  ------------------------------------------------------------zero-dp-stage3
+mpi	Original data split and actual training test	2026-12-07T15:07:38.2542764Z optimizer   ------------------------------------------------------------    adam
+mpi	Original data split and actual training test	2026-12-07T15:07:38.2543908Z *********************************************************************************************
+mpi	Original data split and actual training test	2026-12-07T15:07:38.2544639Z 
+mpi	Original data split and actual training test	2026-12-07T15:07:38.2544812Z 
+mpi	Original data split and actual training test	2026-12-07T15:07:39.0676007Z ****************************************Training****************************************
+mpi	Original data split and actual training test	2026-12-07T15:07:39.2240331Z Epoch:1 iter_num:200/2000: Train Loss: 0.6432972372053909, Train Acc: 0.76, lr_rate: 0.01
+mpi	Original data split and actual training test	2026-12-07T15:07:39.3369896Z Epoch:1 iter_num:450/2000: Train Loss: 0.8733573979025614, Train Acc: 0.76, lr_rate: 0.01
+mpi	Original data split and actual training test	2026-12-07T15:07:39.4498207Z Epoch:1 iter_num:700/2000: Train Loss: 0.8065490532576534, Train Acc: 0.84, lr_rate: 0.009000000000000001
+mpi	Original data split and actual training test	2026-12-07T15:07:39.5618957Z Epoch:1 iter_num:950/2000: Train Loss: 0.4500063347879381, Train Acc: 0.88, lr_rate: 0.009000000000000001
+mpi	Original data split and actual training test	2026-12-07T15:07:39.6812470Z Epoch:1 iter_num:1200/2000: Train Loss: 0.4968673253842221, Train Acc: 0.8, lr_rate: 0.009000000000000001
+mpi	Original data split and actual training test	2026-12-07T15:07:39.7924931Z Epoch:1 iter_num:1450/2000: Train Loss: 0.04574428648792508, Train Acc: 1.0, lr_rate: 0.008100000000000001
+mpi	Original data split and actual training test	2026-12-07T15:07:39.9039233Z Epoch:1 iter_num:1700/2000: Train Loss: 0.15435246564279706, Train Acc: 0.96, lr_rate: 0.008100000000000001
+mpi	Original data split and actual training test	2026-12-07T15:07:40.0160064Z Epoch:1 iter_num:1950/2000: Train Loss: 0.1766141882474105, Train Acc: 0.92, lr_rate: 0.007290000000000001
+mpi	Original data split and actual training test	2026-12-07T15:07:40.0279160Z ****************************************************************************************
+mpi	Original data split and actual training test	2026-12-07T15:07:40.0866822Z 
+mpi	Original data split and actual training test	2026-12-07T15:07:40.0894652Z ****************************************Evaluating****************************************
+mpi	Original data split and actual training test	2026-12-07T15:07:40.0914046Z Test Acc: 0.905
+mpi	Original data split and actual training test	2026-12-07T15:07:40.0944140Z ******************************************************************************************
+mpi	Original data split and actual training test	2026-12-07T15:07:40.1834077Z PASSED
+mpi	Original data split and actual training test	2026-12-07T15:07:40.1834336Z 
+mpi	Original data split and actual training test	2026-12-07T15:07:40.1834909Z - generated xml file: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training/results/training.xml -
+mpi	Original data split and actual training test	2026-12-07T15:07:40.1835754Z ============================== 5 passed in 2.56s ===============================
+mpi	Independent dense oracle and padding tests	﻿2026-12-07T15:07:40.2158085Z ##[group]Run mpirun -n 4 bash -c 'python -m pytest -v validation/test_independent.py --junitxml=results/independent-$OMPI_COMM_WORLD_RANK.xml' 2>&1 | tee results/independent.log
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.2159506Z ^[[36;1mmpirun -n 4 bash -c 'python -m pytest -v validation/test_independent.py --junitxml=results/independent-$OMPI_COMM_WORLD_RANK.xml' 2>&1 | tee results/independent.log^[[0m
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.2202848Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.2203257Z env:
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.2203491Z   OPENBLAS_NUM_THREADS: 1
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.2204221Z   OMP_NUM_THREADS: 1
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.2204502Z   OMPI_MCA_rmaps_base_oversubscribe: 1
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.2204908Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.2205430Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.2205944Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.2206403Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.2206908Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.2207380Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.2207771Z ##[endgroup]
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.4845285Z ^[[1m============================= test session starts ==============================^[[0m
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.4874640Z platform linux -- Python 3.11.18, pytest-8.3.5, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.11.18/x64/bin/python
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.4904637Z ^[[1m============================= test session starts ==============================^[[0m
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.4934568Z platform linux -- Python 3.11.18, pytest-8.3.5, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.11.18/x64/bin/python
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.4935552Z cachedir: .pytest_cache
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.4936255Z rootdir: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.4937031Z plugins: mpi-0.6
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.4937591Z ^[[1mcollecting ... ^[[0mcachedir: .pytest_cache
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.4938433Z rootdir: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.4939196Z plugins: mpi-0.6
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.4939955Z ^[[1mcollecting ... ^[[0m^[[1m============================= test session starts ==============================^[[0m
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.4941189Z platform linux -- Python 3.11.18, pytest-8.3.5, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.11.18/x64/bin/python
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.4994062Z cachedir: .pytest_cache
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.5034331Z rootdir: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.5064079Z plugins: mpi-0.6
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.5094666Z ^[[1mcollecting ... ^[[0m^[[1m============================= test session starts ==============================^[[0m
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.5124481Z platform linux -- Python 3.11.18, pytest-8.3.5, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.11.18/x64/bin/python
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.5154085Z cachedir: .pytest_cache
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.5184355Z rootdir: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.5214076Z plugins: mpi-0.6
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.8900075Z ^[[1mcollecting ... ^[[0m^[[1m
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.8914592Z collected 7 items                                                              ^[[0m
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.8944239Z ^[[1m
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.8945263Z collected 7 items                                                              ^[[0m^[[1m
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.8994672Z collected 7 items                                                              ^[[0m
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.8995680Z 
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.9007035Z ^[[1m
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.9007995Z collected 7 items                                                              ^[[0m
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.9009661Z 
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.9010426Z validation/test_independent.py::test_zero_random_dense_adam_oracle[dims0-float32] 
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.9011905Z validation/test_independent.py::test_zero_random_dense_adam_oracle[dims0-float32] 
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.9014120Z validation/test_independent.py::test_zero_random_dense_adam_oracle[dims0-float32] 
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.9193910Z validation/test_independent.py::test_zero_random_dense_adam_oracle[dims0-float32] ^[[32mPASSED^[[0m^[[32m [ 14%]^[[0m^[[32mPASSED^[[0m^[[32m [ 14%]^[[0m^[[32mPASSED^[[0m^[[32m [ 14%]^[[0m^[[32mPASSED^[[0m^[[32m [ 14%]^[[0m
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.9200699Z validation/test_independent.py::test_zero_random_dense_adam_oracle[dims0-float64] 
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.9214037Z validation/test_independent.py::test_zero_random_dense_adam_oracle[dims0-float64] 
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.9215913Z validation/test_independent.py::test_zero_random_dense_adam_oracle[dims0-float64] 
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.9274655Z validation/test_independent.py::test_zero_random_dense_adam_oracle[dims0-float64] ^[[32mPASSED^[[0m^[[32m [ 28%]^[[0m^[[32mPASSED^[[0m^[[32m [ 28%]^[[0m^[[32mPASSED^[[0m^[[32m [ 28%]^[[0m^[[32mPASSED^[[0m^[[32m [ 28%]^[[0m
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.9278873Z validation/test_independent.py::test_zero_random_dense_adam_oracle[dims1-float32] 
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.9280011Z validation/test_independent.py::test_zero_random_dense_adam_oracle[dims1-float32] 
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.9281159Z validation/test_independent.py::test_zero_random_dense_adam_oracle[dims1-float32] 
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.9341213Z validation/test_independent.py::test_zero_random_dense_adam_oracle[dims1-float32] ^[[32mPASSED^[[0m^[[32m [ 42%]^[[0m^[[32mPASSED^[[0m^[[32m [ 42%]^[[0m^[[32mPASSED^[[0m^[[32m [ 42%]^[[0m^[[32mPASSED^[[0m^[[32m [ 42%]^[[0m
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.9342957Z validation/test_independent.py::test_zero_random_dense_adam_oracle[dims1-float64] 
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.9344294Z validation/test_independent.py::test_zero_random_dense_adam_oracle[dims1-float64] 
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.9345364Z validation/test_independent.py::test_zero_random_dense_adam_oracle[dims1-float64] 
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.9407114Z validation/test_independent.py::test_zero_random_dense_adam_oracle[dims1-float64] ^[[32mPASSED^[[0m^[[32m [ 57%]^[[0m^[[32mPASSED^[[0m^[[32m [ 57%]^[[0m^[[32mPASSED^[[0m^[[32m [ 57%]^[[0m^[[32mPASSED^[[0m^[[32m [ 57%]^[[0m
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.9414408Z validation/test_independent.py::test_noncontiguous_collectives[float32] 
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.9431065Z validation/test_independent.py::test_noncontiguous_collectives[float32] 
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.9432094Z validation/test_independent.py::test_noncontiguous_collectives[float32] 
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.9434235Z validation/test_independent.py::test_noncontiguous_collectives[float32] ^[[32mPASSED^[[0m^[[32m [ 71%]^[[0m^[[32mPASSED^[[0m^[[32m [ 71%]^[[0m^[[32mPASSED^[[0m^[[32m [ 71%]^[[0m^[[32mPASSED^[[0m^[[32m [ 71%]^[[0m
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.9435932Z validation/test_independent.py::test_noncontiguous_collectives[float64] 
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.9436857Z validation/test_independent.py::test_noncontiguous_collectives[float64] 
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.9437729Z validation/test_independent.py::test_noncontiguous_collectives[float64] 
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.9474091Z validation/test_independent.py::test_noncontiguous_collectives[float64] ^[[32mPASSED^[[0m^[[32m [ 85%]^[[0m^[[32mPASSED^[[0m^[[32m [ 85%]^[[0m^[[32mPASSED^[[0m^[[32m [ 85%]^[[0m^[[32mPASSED^[[0m^[[32m [ 85%]^[[0m
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.9475865Z validation/test_independent.py::test_uneven_data_retains_samples 
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.9477007Z validation/test_independent.py::test_uneven_data_retains_samples 
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.9478319Z validation/test_independent.py::test_uneven_data_retains_samples ^[[32mPASSED^[[0m^[[32m  [100%]^[[0m^[[32mPASSED^[[0m^[[32m  [100%]^[[0m
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.9479603Z validation/test_independent.py::test_uneven_data_retains_samples ^[[32mPASSED^[[0m^[[32m  [100%]^[[0m^[[32mPASSED^[[0m^[[32m  [100%]^[[0m
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.9504262Z 
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.9505239Z - generated xml file: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training/results/independent-2.xml -
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.9506231Z 
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.9507161Z ^[[32m============================== ^[[32m^[[1m7 passed^[[0m^[[32m in 0.44s^[[0m^[[32m ===============================^[[0m
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.9507853Z 
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.9508016Z 
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.9508205Z 
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.9509269Z - generated xml file: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training/results/independent-3.xml -
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.9524394Z 
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.9524951Z 
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.9525785Z - generated xml file: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training/results/independent-0.xml -
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.9527281Z ^[[32m============================== ^[[32m^[[1m7 passed^[[0m^[[32m in 0.47s^[[0m^[[32m ===============================^[[0m
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.9528463Z ^[[32m============================== ^[[32m^[[1m7 passed^[[0m^[[32m in 0.47s^[[0m^[[32m ===============================^[[0m
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.9529727Z - generated xml file: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training/results/independent-1.xml -
+mpi	Independent dense oracle and padding tests	2026-12-07T15:07:40.9531122Z ^[[32m============================== ^[[32m^[[1m7 passed^[[0m^[[32m in 0.47s^[[0m^[[32m ===============================^[[0m
+mpi	Run actions/upload-artifact@v4	﻿2026-12-07T15:07:41.0692903Z ##[group]Run actions/upload-artifact@v4
+mpi	Run actions/upload-artifact@v4	2026-12-07T15:07:41.0693246Z with:
+mpi	Run actions/upload-artifact@v4	2026-12-07T15:07:41.0693479Z   name: distributed-original-results
+mpi	Run actions/upload-artifact@v4	2026-12-07T15:07:41.0694053Z   path: results/
+mpi	Run actions/upload-artifact@v4	2026-12-07T15:07:41.0694297Z   if-no-files-found: warn
+mpi	Run actions/upload-artifact@v4	2026-12-07T15:07:41.0694559Z   compression-level: 6
+mpi	Run actions/upload-artifact@v4	2026-12-07T15:07:41.0694801Z   overwrite: false
+mpi	Run actions/upload-artifact@v4	2026-12-07T15:07:41.0695055Z   include-hidden-files: false
+mpi	Run actions/upload-artifact@v4	2026-12-07T15:07:41.0695313Z env:
+mpi	Run actions/upload-artifact@v4	2026-12-07T15:07:41.0695519Z   OPENBLAS_NUM_THREADS: 1
+mpi	Run actions/upload-artifact@v4	2026-12-07T15:07:41.0695770Z   OMP_NUM_THREADS: 1
+mpi	Run actions/upload-artifact@v4	2026-12-07T15:07:41.0696022Z   OMPI_MCA_rmaps_base_oversubscribe: 1
+mpi	Run actions/upload-artifact@v4	2026-12-07T15:07:41.0696392Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+mpi	Run actions/upload-artifact@v4	2026-12-07T15:07:41.0696878Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+mpi	Run actions/upload-artifact@v4	2026-12-07T15:07:41.0697370Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+mpi	Run actions/upload-artifact@v4	2026-12-07T15:07:41.0697797Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+mpi	Run actions/upload-artifact@v4	2026-12-07T15:07:41.0698231Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+mpi	Run actions/upload-artifact@v4	2026-12-07T15:07:41.0698703Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+mpi	Run actions/upload-artifact@v4	2026-12-07T15:07:41.0699074Z ##[endgroup]
+mpi	Run actions/upload-artifact@v4	2026-12-07T15:07:41.2443311Z (node:3461) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+mpi	Run actions/upload-artifact@v4	2026-12-07T15:07:41.2445717Z (Use `node --trace-deprecation ...` to show where the warning was created)
+mpi	Run actions/upload-artifact@v4	2026-12-07T15:07:41.2554092Z With the provided path, there will be 21 files uploaded
+mpi	Run actions/upload-artifact@v4	2026-12-07T15:07:41.2559457Z Artifact name is valid!
+mpi	Run actions/upload-artifact@v4	2026-12-07T15:07:41.2560372Z Root directory input is valid!
+mpi	Run actions/upload-artifact@v4	2026-12-07T15:07:41.5487704Z Beginning upload of artifact content to blob storage
+mpi	Run actions/upload-artifact@v4	2026-12-07T15:07:41.5945798Z (node:3461) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+mpi	Run actions/upload-artifact@v4	2026-12-07T15:07:41.6272305Z Uploaded bytes 10536
+mpi	Run actions/upload-artifact@v4	2026-12-07T15:07:41.6422660Z Finished uploading artifact content to blob storage!
+mpi	Run actions/upload-artifact@v4	2026-12-07T15:07:41.6424671Z SHA256 digest of uploaded artifact zip is e8d1f9afafd9827adc8640d341e59f7ce5dba4fcef379c875982c631a24a4b2a
+mpi	Run actions/upload-artifact@v4	2026-12-07T15:07:41.6426029Z Finalizing artifact upload
+mpi	Run actions/upload-artifact@v4	2026-12-07T15:07:41.9766731Z Artifact distributed-original-results.zip successfully finalized. Artifact ID 16072689481
+mpi	Run actions/upload-artifact@v4	2026-12-07T15:07:41.9768688Z Artifact distributed-original-results has been successfully uploaded! Final size is 10536 bytes. Artifact ID is 16072689481
+mpi	Run actions/upload-artifact@v4	2026-12-07T15:07:41.9774841Z Artifact download URL: https://github.com/edidada/mlsys-distributed-training/actions/runs/47849686191/artifacts/16072689481
+mpi	Post Run actions/setup-python@v5	﻿2026-12-07T15:07:41.9981582Z Post job cleanup.
+mpi	Post Run actions/setup-python@v5	2026-12-07T15:07:42.1219793Z (node:3473) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+mpi	Post Run actions/setup-python@v5	2026-12-07T15:07:42.1221155Z (Use `node --trace-deprecation ...` to show where the warning was created)
+mpi	Post Run actions/checkout@v4	﻿2026-12-07T15:07:42.1446304Z Post job cleanup.
+mpi	Post Run actions/checkout@v4	2026-12-07T15:07:42.2454387Z [command]/usr/bin/git version
+mpi	Post Run actions/checkout@v4	2026-12-07T15:07:42.2487830Z git version 2.56.1
+mpi	Post Run actions/checkout@v4	2026-12-07T15:07:42.2530606Z Temporarily overriding HOME='/home/runner/work/_temp/7d436cc4-afb1-430f-909a-1526b4a19418' before making global git config changes
+mpi	Post Run actions/checkout@v4	2026-12-07T15:07:42.2534412Z Adding repository directory to the temporary git global config as a safe directory
+mpi	Post Run actions/checkout@v4	2026-12-07T15:07:42.2538764Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/mlsys-distributed-training/mlsys-distributed-training
+mpi	Post Run actions/checkout@v4	2026-12-07T15:07:42.2583329Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+mpi	Post Run actions/checkout@v4	2026-12-07T15:07:42.2624541Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+mpi	Post Run actions/checkout@v4	2026-12-07T15:07:42.2974707Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+mpi	Post Run actions/checkout@v4	2026-12-07T15:07:42.2984433Z http.https://github.com/.extraheader
+mpi	Post Run actions/checkout@v4	2026-12-07T15:07:42.3004743Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+mpi	Post Run actions/checkout@v4	2026-12-07T15:07:42.3038818Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+mpi	Post Run actions/checkout@v4	2026-12-07T15:07:42.3391503Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+mpi	Post Run actions/checkout@v4	2026-12-07T15:07:42.3449411Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+mpi	Complete job	﻿2026-12-07T15:07:42.3915788Z Cleaning up orphan processes
+mpi	Complete job	2026-12-07T15:07:42.4322783Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

@@ -8722,13 +8722,13 @@
           "source_commit": "730507edb09afe78add4d9a8c1ca10009a141478",
           "source_branch": "main",
           "source_pushed_at": "2025-02-06T20:50:56Z",
-          "verified_at": "2026-11-02",
+          "verified_at": "2026-12-07",
           "fork": "https://github.com/edidada/mlsys-assignment2",
           "local_path": "D:\\develops\\git\\github\\py\\mlsys-assignment2",
-          "labs_status": "未实现；仅建立源码工作区",
-          "work_branch": "edidada/cmu15-442-labs",
-          "checkout_status": "已克隆并建立实验分支",
-          "local_commit": "730507edb09afe78add4d9a8c1ca10009a141478"
+          "labs_status": "五项手工调度与采样搜索空间已实现；上游TVM远程构建验证中，GPU数值/性能/获胜trace未验收",
+          "work_branch": "edidada/cmu15-442-assignment2",
+          "checkout_status": "已推送；初次wheel导入失败且管道误绿，不计验收；新工作流复验中",
+          "local_commit": "582f5aa6d9276db554b0a505b47bf6afe689d913"
         },
         {
           "course": "CMU15-442",
@@ -8758,17 +8758,17 @@
           "source_commit": "d83f14785b70628e494526a11892f52c7b4475d8",
           "source_branch": "main",
           "source_pushed_at": "2026-02-15T20:49:16Z",
-          "verified_at": "2026-11-02",
+          "verified_at": "2026-12-07",
           "fork": "https://github.com/edidada/mlsys-distributed-training",
           "local_path": "D:\\develops\\git\\github\\py\\mlsys-distributed-training",
-          "labs_status": "未实现；仅建立源码工作区",
-          "work_branch": "edidada/cmu15-442-labs",
-          "checkout_status": "已克隆并建立实验分支",
-          "local_commit": "d83f14785b70628e494526a11892f52c7b4475d8"
+          "labs_status": "task01–11实现；中间提交原33+独立7、ZeRO训练90.5%通过，最终HEAD含全量统一训练复验中",
+          "work_branch": "edidada/cmu15-442-distributed",
+          "checkout_status": "已推送；最新HEAD远程验收尚在运行",
+          "local_commit": "5e8a7084e0586ca2d3e570b09242797e104d4bfd"
         }
       ],
       "status": "公开源码已核实；期次以各仓库说明为准",
-      "labs_status": "Assignment1七项必做公开范围完成：原28+独立13测试、原100轮digits准确率96.1111%；Assignment2/GEMM/分布式训练继续",
+      "labs_status": "Assignment1公开范围完成；分布式task01–11实现且中间原33+独立7和90.5%训练通过，最终HEAD复验中；Assignment2结构/GPU验收待完成，Blackwell GEMM继续",
       "verified_at": "2026-12-07",
       "csdiy_source_path": "docs/机器学习系统/CMU15-442.md",
       "csdiy_source_blob": "5beb949f9fad0aa1eb889b8371414db9afce159a",
@@ -8810,6 +8810,14 @@
           "run_id": "47847133672",
           "conclusion": "success",
           "report": "courses/lab-reports/CMU15-442-assignment1-analysis.md"
+        },
+        {
+          "lab": "Distributed training intermediate original and independent tests",
+          "branch": "edidada/cmu15-442-distributed",
+          "head_sha": "6df422ce35cdc1501a5e31034d8802efe6d3bb4f",
+          "run_id": "47849686191",
+          "conclusion": "success (intermediate SHA only; latest HEAD pending)",
+          "report": "courses/lab-reports/CMU15-442-distributed-analysis.md"
         }
       ]
     },

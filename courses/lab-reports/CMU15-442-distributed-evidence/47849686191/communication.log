@@ -1,0 +1,168 @@
+[1m============================= test session starts ==============================[0m
+[1m============================= test session starts ==============================[0m
+platform linux -- Python 3.11.18, pytest-8.3.5, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.11.18/x64/bin/python
+cachedir: .pytest_cache
+rootdir: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training
+plugins: mpi-0.6
+[1mcollecting ... [0mplatform linux -- Python 3.11.18, pytest-8.3.5, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.11.18/x64/bin/python
+cachedir: .pytest_cache
+rootdir: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training
+plugins: mpi-0.6
+[1mcollecting ... [0m[1m============================= test session starts ==============================[0m
+platform linux -- Python 3.11.18, pytest-8.3.5, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.11.18/x64/bin/python
+cachedir: .pytest_cache
+rootdir: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training
+plugins: mpi-0.6
+[1mcollecting ... [0m[1m============================= test session starts ==============================[0m
+platform linux -- Python 3.11.18, pytest-8.3.5, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.11.18/x64/bin/python
+cachedir: .pytest_cache
+rootdir: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training
+plugins: mpi-0.6
+[1mcollecting ... [0m[1mcollected 24 items                                                             [0m[1mcollected 24 items                                                             [0m
+
+
+[1mcollected 24 items                                                             [0m
+tests/test_naive_mp_forward.py::test_fc2_naive_mp_forward_x_1d 
+tests/test_naive_mp_forward.py::test_fc2_naive_mp_forward_x_1d 
+tests/test_naive_mp_forward.py::test_fc2_naive_mp_forward_x_1d [1mcollected 24 items                                                             [0m
+
+tests/test_naive_mp_forward.py::test_fc2_naive_mp_forward_x_1d [32mPASSED[0m[32m    [  4%][0m[32mPASSED[0m[32m    [  4%][0m[32mPASSED[0m[32m    [  4%][0m[32mPASSED[0m[32m    [  4%][0m
+tests/test_naive_mp_forward.py::test_fc2_naive_mp_forward_x_2d 
+tests/test_naive_mp_forward.py::test_fc2_naive_mp_forward_x_2d 
+tests/test_naive_mp_forward.py::test_fc2_naive_mp_forward_x_2d 
+tests/test_naive_mp_forward.py::test_fc2_naive_mp_forward_x_2d [32mPASSED[0m[32m    [  8%][0m[32mPASSED[0m[32m    [  8%][0m[32mPASSED[0m[32m    [  8%][0m[32mPASSED[0m[32m    [  8%][0m
+tests/test_naive_mp_forward.py::test_fc2_naive_mp_forward_output_1d 
+
+tests/test_naive_mp_forward.py::test_fc2_naive_mp_forward_output_1d 
+tests/test_naive_mp_forward.py::test_fc2_naive_mp_forward_output_1d tests/test_naive_mp_forward.py::test_fc2_naive_mp_forward_output_1d [32mPASSED[0m[32m [ 12%][0m
+tests/test_naive_mp_forward.py::test_fc2_naive_mp_forward_output_2d [32mPASSED[0m[32m [ 12%][0m[32mPASSED[0m[32m [ 12%][0m
+tests/test_naive_mp_forward.py::test_fc2_naive_mp_forward_output_2d [32mPASSED[0m[32m [ 12%][0m
+tests/test_naive_mp_forward.py::test_fc2_naive_mp_forward_output_2d 
+tests/test_naive_mp_forward.py::test_fc2_naive_mp_forward_output_2d [32mPASSED[0m[32m [ 16%][0m[32mPASSED[0m[32m [ 16%][0m[32mPASSED[0m[32m [ 16%][0m[32mPASSED[0m[32m [ 16%][0m
+tests/test_megatron_mp_forward.py::test_fc2_megatron_mp_forward_x_1d 
+tests/test_megatron_mp_forward.py::test_fc2_megatron_mp_forward_x_1d 
+tests/test_megatron_mp_forward.py::test_fc2_megatron_mp_forward_x_1d 
+tests/test_megatron_mp_forward.py::test_fc2_megatron_mp_forward_x_1d [32mPASSED[0m[32m [ 20%][0m[32mPASSED[0m[32m [ 20%][0m[32mPASSED[0m[32m [ 20%][0m[32mPASSED[0m[32m [ 20%][0m
+tests/test_megatron_mp_forward.py::test_fc2_megatron_mp_forward_x_2d 
+tests/test_megatron_mp_forward.py::test_fc2_megatron_mp_forward_x_2d 
+tests/test_megatron_mp_forward.py::test_fc2_megatron_mp_forward_x_2d 
+tests/test_megatron_mp_forward.py::test_fc2_megatron_mp_forward_x_2d [32mPASSED[0m[32m [ 25%][0m[32mPASSED[0m[32m [ 25%][0m[32mPASSED[0m[32m [ 25%][0m[32mPASSED[0m[32m [ 25%][0m
+tests/test_megatron_mp_forward.py::test_fc2_megatron_mp_forward_output_1d 
+tests/test_megatron_mp_forward.py::test_fc2_megatron_mp_forward_output_1d 
+tests/test_megatron_mp_forward.py::test_fc2_megatron_mp_forward_output_1d 
+tests/test_megatron_mp_forward.py::test_fc2_megatron_mp_forward_output_1d [32mPASSED[0m[32m [ 29%][0m[32mPASSED[0m[32m [ 29%][0m[32mPASSED[0m[32m [ 29%][0m[32mPASSED[0m[32m [ 29%][0m
+tests/test_megatron_mp_forward.py::test_fc2_megatron_mp_forward_output_2d 
+
+tests/test_megatron_mp_forward.py::test_fc2_megatron_mp_forward_output_2d 
+tests/test_megatron_mp_forward.py::test_fc2_megatron_mp_forward_output_2d tests/test_megatron_mp_forward.py::test_fc2_megatron_mp_forward_output_2d [32mPASSED[0m[32m [ 33%][0m[32mPASSED[0m[32m [ 33%][0m[32mPASSED[0m[32m [ 33%][0m[32mPASSED[0m[32m [ 33%][0m
+
+tests/test_naive_mp_backward.py::test_fc2_naive_mp_backward_output_1d tests/test_naive_mp_backward.py::test_fc2_naive_mp_backward_output_1d 
+tests/test_naive_mp_backward.py::test_fc2_naive_mp_backward_output_1d 
+tests/test_naive_mp_backward.py::test_fc2_naive_mp_backward_output_1d [32mPASSED[0m[32m [ 37%][0m[32mPASSED[0m[32m [ 37%][0m[32mPASSED[0m[32m [ 37%][0m
+tests/test_naive_mp_backward.py::test_fc2_naive_mp_backward_output_2d 
+tests/test_naive_mp_backward.py::test_fc2_naive_mp_backward_output_2d [32mPASSED[0m[32m [ 37%][0m
+tests/test_naive_mp_backward.py::test_fc2_naive_mp_backward_output_2d [32mPASSED[0m[32m [ 41%][0m
+tests/test_naive_mp_backward.py::test_fc2_naive_mp_backward_output_2d [32mPASSED[0m[32m [ 41%][0m
+[32mPASSED[0m[32m [ 41%][0mtests/test_naive_mp_backward.py::test_fc2_naive_mp_backward_x_1d [32mPASSED[0m[32m [ 41%][0m
+tests/test_naive_mp_backward.py::test_fc2_naive_mp_backward_x_1d 
+tests/test_naive_mp_backward.py::test_fc2_naive_mp_backward_x_1d 
+tests/test_naive_mp_backward.py::test_fc2_naive_mp_backward_x_1d [32mPASSED[0m[32m  [ 45%][0m[32mPASSED[0m[32m  [ 45%][0m
+tests/test_naive_mp_backward.py::test_fc2_naive_mp_backward_x_2d 
+tests/test_naive_mp_backward.py::test_fc2_naive_mp_backward_x_2d [32mPASSED[0m[32m  [ 45%][0m[32mPASSED[0m[32m  [ 45%][0m
+tests/test_naive_mp_backward.py::test_fc2_naive_mp_backward_x_2d 
+tests/test_naive_mp_backward.py::test_fc2_naive_mp_backward_x_2d [32mPASSED[0m[32m  [ 50%][0m[32mPASSED[0m[32m  [ 50%][0m[32mPASSED[0m[32m  [ 50%][0m[32mPASSED[0m[32m  [ 50%][0m
+tests/test_megatron_mp_backward.py::test_fc2_megatron_mp_backward_output_1d [32mPASSED[0m[32m [ 54%][0m
+tests/test_megatron_mp_backward.py::test_fc2_megatron_mp_backward_output_2d [32mPASSED[0m[32m [ 58%][0m
+tests/test_megatron_mp_backward.py::test_fc2_megatron_mp_backward_x_1d 
+tests/test_megatron_mp_backward.py::test_fc2_megatron_mp_backward_output_1d [32mPASSED[0m[32m [ 54%][0m
+tests/test_megatron_mp_backward.py::test_fc2_megatron_mp_backward_output_2d [32mPASSED[0m[32m [ 58%][0m
+tests/test_megatron_mp_backward.py::test_fc2_megatron_mp_backward_x_1d 
+tests/test_megatron_mp_backward.py::test_fc2_megatron_mp_backward_output_1d [32mPASSED[0m[32m [ 54%][0m
+tests/test_megatron_mp_backward.py::test_fc2_megatron_mp_backward_output_2d [32mPASSED[0m[32m [ 58%][0m
+tests/test_megatron_mp_backward.py::test_fc2_megatron_mp_backward_x_1d 
+tests/test_megatron_mp_backward.py::test_fc2_megatron_mp_backward_output_1d [32mPASSED[0m[32m [ 54%][0m
+tests/test_megatron_mp_backward.py::test_fc2_megatron_mp_backward_output_2d [32mPASSED[0m[32m [ 58%][0m
+tests/test_megatron_mp_backward.py::test_fc2_megatron_mp_backward_x_1d [32mPASSED[0m[32m [ 62%][0m[32mPASSED[0m[32m [ 62%][0m[32mPASSED[0m[32m [ 62%][0m[32mPASSED[0m[32m [ 62%][0m
+tests/test_megatron_mp_backward.py::test_fc2_megatron_mp_backward_x_2d 
+tests/test_megatron_mp_backward.py::test_fc2_megatron_mp_backward_x_2d 
+tests/test_megatron_mp_backward.py::test_fc2_megatron_mp_backward_x_2d 
+tests/test_megatron_mp_backward.py::test_fc2_megatron_mp_backward_x_2d [32mPASSED[0m[32m [ 66%][0m[32mPASSED[0m[32m [ 66%][0m[32mPASSED[0m[32m [ 66%][0m[32mPASSED[0m[32m [ 66%][0m
+tests/test_collect_weight_grad.py::test_collect_weight_grad_1 
+tests/test_collect_weight_grad.py::test_collect_weight_grad_1 
+tests/test_collect_weight_grad.py::test_collect_weight_grad_1 
+tests/test_collect_weight_grad.py::test_collect_weight_grad_1 [32mPASSED[0m[32m     [ 70%][0m[32mPASSED[0m[32m     [ 70%][0m[32mPASSED[0m[32m     [ 70%][0m[32mPASSED[0m[32m     [ 70%][0m
+
+tests/test_collect_weight_grad.py::test_collect_weight_grad_2 
+tests/test_collect_weight_grad.py::test_collect_weight_grad_2 tests/test_collect_weight_grad.py::test_collect_weight_grad_2 
+tests/test_collect_weight_grad.py::test_collect_weight_grad_2 [32mPASSED[0m[32m     [ 75%][0m[32mPASSED[0m[32m     [ 75%][0m[32mPASSED[0m[32m     [ 75%][0m[32mPASSED[0m[32m     [ 75%][0m
+tests/test_zero_dp_stage3_partition.py::test_partition_flat_tensor_divisible_case 
+tests/test_zero_dp_stage3_partition.py::test_partition_flat_tensor_divisible_case 
+tests/test_zero_dp_stage3_partition.py::test_partition_flat_tensor_divisible_case 
+tests/test_zero_dp_stage3_partition.py::test_partition_flat_tensor_divisible_case [32mPASSED[0m[32m [ 79%][0m[32mPASSED[0m[32m [ 79%][0m[32mPASSED[0m[32m [ 79%][0m[32mPASSED[0m[32m [ 79%][0m
+
+tests/test_zero_dp_stage3_partition.py::test_partition_flat_tensor_with_padding_case tests/test_zero_dp_stage3_partition.py::test_partition_flat_tensor_with_padding_case 
+tests/test_zero_dp_stage3_partition.py::test_partition_flat_tensor_with_padding_case 
+tests/test_zero_dp_stage3_partition.py::test_partition_flat_tensor_with_padding_case [32mPASSED[0m[32m [ 83%][0m[32mPASSED[0m[32m [ 83%][0m[32mPASSED[0m[32m [ 83%][0m
+tests/test_zero_dp_stage3_fc_forward.py::test_zero_dp_stage3_fc_forward_divisible_case 
+tests/test_zero_dp_stage3_fc_forward.py::test_zero_dp_stage3_fc_forward_divisible_case 
+tests/test_zero_dp_stage3_fc_forward.py::test_zero_dp_stage3_fc_forward_divisible_case [32mPASSED[0m[32m [ 83%][0m
+tests/test_zero_dp_stage3_fc_forward.py::test_zero_dp_stage3_fc_forward_divisible_case [32mPASSED[0m[32m [ 87%][0m[32mPASSED[0m[32m [ 87%][0m[32mPASSED[0m[32m [ 87%][0m[32mPASSED[0m[32m [ 87%][0m
+tests/test_zero_dp_stage3_fc_forward.py::test_zero_dp_stage3_fc_forward_with_padding_case 
+tests/test_zero_dp_stage3_fc_forward.py::test_zero_dp_stage3_fc_forward_with_padding_case 
+tests/test_zero_dp_stage3_fc_forward.py::test_zero_dp_stage3_fc_forward_with_padding_case 
+tests/test_zero_dp_stage3_fc_forward.py::test_zero_dp_stage3_fc_forward_with_padding_case [32mPASSED[0m[32m [ 91%][0m[32mPASSED[0m[32m [ 91%][0m[32mPASSED[0m[32m [ 91%][0m[32mPASSED[0m[32m [ 91%][0m
+tests/test_zero_dp_stage3_fc_backward.py::test_zero_dp_stage3_fc_backward_divisible_case 
+tests/test_zero_dp_stage3_fc_backward.py::test_zero_dp_stage3_fc_backward_divisible_case 
+tests/test_zero_dp_stage3_fc_backward.py::test_zero_dp_stage3_fc_backward_divisible_case 
+tests/test_zero_dp_stage3_fc_backward.py::test_zero_dp_stage3_fc_backward_divisible_case [32mPASSED[0m[32m [ 95%][0m[32mPASSED[0m[32m [ 95%][0m[32mPASSED[0m[32m [ 95%][0m[32mPASSED[0m[32m [ 95%][0m
+tests/test_zero_dp_stage3_fc_backward.py::test_zero_dp_stage3_fc_backward_with_padding_case 
+tests/test_zero_dp_stage3_fc_backward.py::test_zero_dp_stage3_fc_backward_with_padding_case 
+tests/test_zero_dp_stage3_fc_backward.py::test_zero_dp_stage3_fc_backward_with_padding_case 
+tests/test_zero_dp_stage3_fc_backward.py::test_zero_dp_stage3_fc_backward_with_padding_case [32mPASSED[0m[32m [100%][0m[32mPASSED[0m[32m [100%][0m[32mPASSED[0m[32m [100%][0m[32mPASSED[0m[32m [100%][0m
+
+- generated xml file: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training/results/communication-2.xml -
+=============================== MPI Information ================================
+rank: 2
+size: 4
+MPI version: 3.1
+MPI library version: Open MPI v4.1.6, package: Debian OpenMPI, ident: 4.1.6, repo rev: v4.1.6, Sep 30, 2023 
+MPI vendor: Open MPI 4.1.6
+mpi4py rc: 
+mpi4py config:
+
+
+- generated xml file: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training/results/communication-0.xml -
+=============================== MPI Information ================================
+rank: 0
+size: 4
+MPI version: 3.1
+MPI library version: Open MPI v4.1.6, package: Debian OpenMPI, ident: 4.1.6, repo rev: v4.1.6, Sep 30, 2023 
+MPI vendor: Open MPI 4.1.6
+mpi4py rc: 
+mpi4py config:
+
+
+- generated xml file: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training/results/communication-3.xml -
+=============================== MPI Information ================================
+rank: 3
+size: 4
+MPI version: 3.1
+MPI library version: Open MPI v4.1.6, package: Debian OpenMPI, ident: 4.1.6, repo rev: v4.1.6, Sep 30, 2023 
+MPI vendor: Open MPI 4.1.6
+mpi4py rc: 
+mpi4py config:
+[32m============================== [32m[1m24 passed[0m[32m in 0.57s[0m[32m ==============================[0m
+[32m============================== [32m[1m24 passed[0m[32m in 0.57s[0m[32m ==============================[0m
+
+
+- generated xml file: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training/results/communication-1.xml -
+=============================== MPI Information ================================
+rank: 1
+size: 4
+MPI version: 3.1
+MPI library version: Open MPI v4.1.6, package: Debian OpenMPI, ident: 4.1.6, repo rev: v4.1.6, Sep 30, 2023 
+MPI vendor: Open MPI 4.1.6
+mpi4py rc: 
+mpi4py config:
+[32m============================== [32m[1m24 passed[0m[32m in 0.57s[0m[32m ==============================[0m
+[32m============================== [32m[1m24 passed[0m[32m in 0.52s[0m[32m ==============================[0m
