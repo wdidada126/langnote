@@ -1,0 +1,489 @@
+[1m[32m   Compiling[0m kecc v0.1.0 (/home/runner/work/kaist-kecc/kaist-kecc)
+[1m[32m    Finished[0m `test` profile [unoptimized + debuginfo] target(s) in 0.51s
+[1m[32m     Running[0m tests/test_examples.rs (target/debug/deps/test_examples-6a2d393c5e03ff99)
+
+running 1 test
+[testing asmgen for "examples/ir0/hello_main.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir1/hello_main.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir2/hello_main.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir3/hello_main.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir4/hello_main.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir0/bar.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir0/foo.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir0/typecast.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir0/sizeof3.ir"]
+kecc interp (expected): 3, qemu: 3
+[testing asmgen for "examples/ir0/switch-in-loop.ir"]
+kecc interp (expected): 9, qemu: 9
+[testing asmgen for "examples/ir0/fibonacci.ir"]
+kecc interp (expected): 3, qemu: 3
+[testing asmgen for "examples/ir0/alignof.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir0/swap.ir"]
+kecc interp (expected): 12, qemu: 12
+[testing asmgen for "examples/ir0/simple_cond.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir0/test.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir0/cmp.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir0/foo2.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir0/shift.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir0/foo3.ir"]
+kecc interp (expected): 110, qemu: 110
+[testing asmgen for "examples/ir0/simple_for.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir0/complete_cond.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir0/integer_literal2.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir0/typedef.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir0/bitwise.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir0/pointer.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir0/gcd.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir0/fib2.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir0/lost_copy.ir"]
+kecc interp (expected): 3, qemu: 3
+[testing asmgen for "examples/ir0/fib5.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir0/foo4.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir0/fib4.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir0/return_void.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir0/sizeof4.ir"]
+kecc interp (expected): 7, qemu: 7
+[testing asmgen for "examples/ir0/cond.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir0/negate.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir0/while_continue_break.ir"]
+kecc interp (expected): 169, qemu: 169
+[testing asmgen for "examples/ir0/complement.ir"]
+kecc interp (expected): 170, qemu: 170
+[testing asmgen for "examples/ir0/minus_constant.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir0/for_continue_break.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir0/simple.ir"]
+kecc interp (expected): 40, qemu: 40
+[testing asmgen for "examples/ir0/comma.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir0/switch.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir0/temp.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir0/float2.ir"]
+kecc interp (expected): 216, qemu: 216
+[testing asmgen for "examples/ir0/logical_op.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir0/unary.ir"]
+kecc interp (expected): 0, qemu: 0
+[testing asmgen for "examples/ir0/simple_if.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir0/integer_literal.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir0/cond_and_loop.ir"]
+kecc interp (expected): 199, qemu: 199
+[testing asmgen for "examples/ir0/sizeof.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir0/fib3.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir0/side_effect.ir"]
+kecc interp (expected): 11, qemu: 11
+[testing asmgen for "examples/ir1/bar.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir1/foo.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir1/typecast.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir1/sizeof3.ir"]
+kecc interp (expected): 3, qemu: 3
+[testing asmgen for "examples/ir1/switch-in-loop.ir"]
+kecc interp (expected): 9, qemu: 9
+[testing asmgen for "examples/ir1/fibonacci.ir"]
+kecc interp (expected): 219, qemu: 219
+[testing asmgen for "examples/ir1/alignof.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir1/swap.ir"]
+kecc interp (expected): 12, qemu: 12
+[testing asmgen for "examples/ir1/simple_cond.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir1/test.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir1/cmp.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir1/foo2.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir1/shift.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir1/foo3.ir"]
+kecc interp (expected): 62, qemu: 62
+[testing asmgen for "examples/ir1/simple_for.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir1/complete_cond.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir1/integer_literal2.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir1/typedef.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir1/bitwise.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir1/pointer.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir1/gcd.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir1/fib2.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir1/lost_copy.ir"]
+kecc interp (expected): 3, qemu: 3
+[testing asmgen for "examples/ir1/fib5.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir1/foo4.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir1/fib4.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir1/return_void.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir1/sizeof4.ir"]
+kecc interp (expected): 7, qemu: 7
+[testing asmgen for "examples/ir1/cond.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir1/negate.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir1/while_continue_break.ir"]
+kecc interp (expected): 49, qemu: 49
+[testing asmgen for "examples/ir1/complement.ir"]
+kecc interp (expected): 248, qemu: 248
+[testing asmgen for "examples/ir1/minus_constant.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir1/for_continue_break.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir1/simple.ir"]
+kecc interp (expected): 3, qemu: 3
+[testing asmgen for "examples/ir1/comma.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir1/switch.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir1/temp.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir1/float2.ir"]
+kecc interp (expected): 216, qemu: 216
+[testing asmgen for "examples/ir1/logical_op.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir1/unary.ir"]
+kecc interp (expected): 0, qemu: 0
+[testing asmgen for "examples/ir1/simple_if.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir1/integer_literal.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir1/cond_and_loop.ir"]
+kecc interp (expected): 239, qemu: 239
+[testing asmgen for "examples/ir1/sizeof.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir1/fib3.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir1/side_effect.ir"]
+kecc interp (expected): 11, qemu: 11
+[testing asmgen for "examples/ir2/bar.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir2/foo.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir2/typecast.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir2/sizeof3.ir"]
+kecc interp (expected): 3, qemu: 3
+[testing asmgen for "examples/ir2/switch-in-loop.ir"]
+kecc interp (expected): 9, qemu: 9
+[testing asmgen for "examples/ir2/fibonacci.ir"]
+kecc interp (expected): 8, qemu: 8
+[testing asmgen for "examples/ir2/alignof.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir2/swap.ir"]
+kecc interp (expected): 12, qemu: 12
+[testing asmgen for "examples/ir2/simple_cond.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir2/test.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir2/cmp.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir2/foo2.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir2/shift.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir2/foo3.ir"]
+kecc interp (expected): 35, qemu: 35
+[testing asmgen for "examples/ir2/simple_for.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir2/complete_cond.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir2/integer_literal2.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir2/typedef.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir2/bitwise.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir2/pointer.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir2/gcd.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir2/fib2.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir2/lost_copy.ir"]
+kecc interp (expected): 3, qemu: 3
+[testing asmgen for "examples/ir2/fib5.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir2/foo4.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir2/fib4.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir2/return_void.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir2/sizeof4.ir"]
+kecc interp (expected): 7, qemu: 7
+[testing asmgen for "examples/ir2/cond.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir2/negate.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir2/while_continue_break.ir"]
+kecc interp (expected): 192, qemu: 192
+[testing asmgen for "examples/ir2/complement.ir"]
+kecc interp (expected): 248, qemu: 248
+[testing asmgen for "examples/ir2/minus_constant.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir2/for_continue_break.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir2/simple.ir"]
+kecc interp (expected): 52, qemu: 52
+[testing asmgen for "examples/ir2/comma.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir2/switch.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir2/temp.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir2/float2.ir"]
+kecc interp (expected): 216, qemu: 216
+[testing asmgen for "examples/ir2/logical_op.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir2/unary.ir"]
+kecc interp (expected): 0, qemu: 0
+[testing asmgen for "examples/ir2/simple_if.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir2/integer_literal.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir2/cond_and_loop.ir"]
+kecc interp (expected): 199, qemu: 199
+[testing asmgen for "examples/ir2/sizeof.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir2/fib3.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir2/side_effect.ir"]
+kecc interp (expected): 11, qemu: 11
+[testing asmgen for "examples/ir3/bar.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir3/foo.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir3/typecast.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir3/sizeof3.ir"]
+kecc interp (expected): 3, qemu: 3
+[testing asmgen for "examples/ir3/switch-in-loop.ir"]
+kecc interp (expected): 9, qemu: 9
+[testing asmgen for "examples/ir3/fibonacci.ir"]
+kecc interp (expected): 61, qemu: 61
+[testing asmgen for "examples/ir3/alignof.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir3/swap.ir"]
+kecc interp (expected): 12, qemu: 12
+[testing asmgen for "examples/ir3/simple_cond.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir3/test.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir3/cmp.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir3/foo2.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir3/shift.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir3/foo3.ir"]
+kecc interp (expected): 60, qemu: 60
+[testing asmgen for "examples/ir3/simple_for.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir3/complete_cond.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir3/integer_literal2.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir3/typedef.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir3/bitwise.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir3/pointer.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir3/gcd.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir3/fib2.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir3/lost_copy.ir"]
+kecc interp (expected): 3, qemu: 3
+[testing asmgen for "examples/ir3/fib5.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir3/foo4.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir3/fib4.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir3/return_void.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir3/sizeof4.ir"]
+kecc interp (expected): 7, qemu: 7
+[testing asmgen for "examples/ir3/cond.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir3/negate.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir3/while_continue_break.ir"]
+kecc interp (expected): 209, qemu: 209
+[testing asmgen for "examples/ir3/complement.ir"]
+kecc interp (expected): 195, qemu: 195
+[testing asmgen for "examples/ir3/minus_constant.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir3/for_continue_break.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir3/simple.ir"]
+kecc interp (expected): 31, qemu: 31
+[testing asmgen for "examples/ir3/comma.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir3/switch.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir3/temp.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir3/float2.ir"]
+kecc interp (expected): 216, qemu: 216
+[testing asmgen for "examples/ir3/logical_op.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir3/unary.ir"]
+kecc interp (expected): 0, qemu: 0
+[testing asmgen for "examples/ir3/simple_if.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir3/integer_literal.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir3/cond_and_loop.ir"]
+kecc interp (expected): 59, qemu: 59
+[testing asmgen for "examples/ir3/sizeof.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir3/fib3.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir3/side_effect.ir"]
+kecc interp (expected): 11, qemu: 11
+[testing asmgen for "examples/ir4/bar.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir4/foo.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir4/typecast.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir4/sizeof3.ir"]
+kecc interp (expected): 3, qemu: 3
+[testing asmgen for "examples/ir4/switch-in-loop.ir"]
+kecc interp (expected): 9, qemu: 9
+[testing asmgen for "examples/ir4/fibonacci.ir"]
+kecc interp (expected): 13, qemu: 13
+[testing asmgen for "examples/ir4/alignof.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir4/swap.ir"]
+kecc interp (expected): 12, qemu: 12
+[testing asmgen for "examples/ir4/simple_cond.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir4/test.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir4/cmp.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir4/foo2.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir4/shift.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir4/foo3.ir"]
+kecc interp (expected): 106, qemu: 106
+[testing asmgen for "examples/ir4/simple_for.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir4/complete_cond.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir4/integer_literal2.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir4/typedef.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir4/bitwise.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir4/pointer.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir4/gcd.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir4/fib2.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir4/lost_copy.ir"]
+kecc interp (expected): 3, qemu: 3
+[testing asmgen for "examples/ir4/fib5.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir4/foo4.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir4/fib4.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir4/return_void.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir4/sizeof4.ir"]
+kecc interp (expected): 7, qemu: 7
+[testing asmgen for "examples/ir4/cond.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir4/negate.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir4/while_continue_break.ir"]
+kecc interp (expected): 84, qemu: 84
+[testing asmgen for "examples/ir4/complement.ir"]
+kecc interp (expected): 237, qemu: 237
+[testing asmgen for "examples/ir4/minus_constant.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir4/for_continue_break.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir4/simple.ir"]
+kecc interp (expected): 63, qemu: 63
+[testing asmgen for "examples/ir4/comma.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir4/switch.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir4/temp.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir4/float2.ir"]
+kecc interp (expected): 216, qemu: 216
+[testing asmgen for "examples/ir4/logical_op.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir4/unary.ir"]
+kecc interp (expected): 0, qemu: 0
+[testing asmgen for "examples/ir4/simple_if.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir4/integer_literal.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir4/cond_and_loop.ir"]
+kecc interp (expected): 119, qemu: 119
+[testing asmgen for "examples/ir4/sizeof.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir4/fib3.ir"]
+kecc interp (expected): 1, qemu: 1
+[testing asmgen for "examples/ir4/side_effect.ir"]
+kecc interp (expected): 11, qemu: 11
+test test_examples_asmgen_small ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 11 filtered out; finished in 21.42s
+

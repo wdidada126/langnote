@@ -181,7 +181,7 @@ CS161、CS170、CS110、CS168、CS50AI、CS162、CMU 10-414、CS142、CS148、CS
 - [ ] CS186：SQL Proj1 `7e8b5a1` / `47553080429` 原17项输出+18独立断言已归档；Java Proj0与RookieDB按过滤规则延后
 - [x] 15445：Fall2026 P0 Robin Hood `885a8c7` / `47585221452` 双配置原16+独立2/ASan/格式lint-tidy已归档；P1 ARC `2e8dc7e` / `47585463440` 双配置原14+独立2/ASan/性能/格式lint-tidy已归档；P2 B+树 `92fb956` / `47585472222` 双配置原18+独立5/ASan/格式lint-tidy/短基准已归档；P0–2严格clang-tidy15补验完成；P3 `5e8f089` / `47586070957` 双配置22原SQL+99独立对照/ASan/完整tidy/文件磁盘回收断言已归档；P4 `576de18` / `47587809163` 双配置28原+独立4/ASan/完整tidy/双Terrier短基准已归档；私有grader与正式评分未验收
 - [x] CS346：RedBase `5ae39de` / `47589245094` 原67+独立2、PF/RM/IX、24次SQLite SQL及EX有界块哈希连接验收；45份证据归档，正式课程审批评分未验收
-- [ ] CS420：KECC HW1 `af72f80` / `47840702899` fmt/Clippy/Release、原样例+独立16组及固定种子81例fuzz（0跳过）通过；HW2 `100056b` / `47842531108` fmt/Clippy/Release、原small/large+独立13组含局部省略括号及fuzz 81例成功/36例跳过；HW3 `27cb667` / `47841219021` fmt/Clippy、原五组优化Debug/Release及独立8组运行/不动点通过；IR文本 `2beb0bd` / `47656408200` 原始/独立往返检查通过；HW4 `3a27319` / `47842906304` fmt/Clippy/Release、原测试/独立11组/GCC双向链接与窄整数寄存器/栈/返回探针通过；全局聚合初始化路径与课程完整范围审计继续
+- [x] CS420：固定公开starter范围已验收；HW1 af72f80 / 47840702899；HW2 3e370d1 / 47844101203；HW3 27cb667 / 47841219021；IR文本2beb0bd / 47656408200；最终集成387b043 / 47844896427原样grade-all、12项原Release、16组端到端和外部ABI全部通过；fuzz各81例、跳过0/36分开记录，详见[范围审计](CS420-scope-audit.md)；私有grader/正式评分未验收
 - [ ] NJU-SoftwareAnalysis：Tai-e 前两项
 - [ ] PKU-SoftwareAnalysis：`project1`
 - [ ] CS149：先补 asst1 prog6 官方数据；asst5 等硬件

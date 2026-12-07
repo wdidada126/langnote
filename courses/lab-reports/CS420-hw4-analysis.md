@@ -51,3 +51,11 @@
 同时导入HW2提交100056b的局部省略花括号初始化修正。2400字节结构体案例从显式嵌套 `{{0}}` 改为此前失败的 `{0}`，继续验证副本修改、返回及原值保留；另加二维数组扁平初始化及结构体数组字段/尾字段，独立端到端共11组，逐例clang/优化IR/QEMU一致。原small/large、端到端、整数/浮点IR回归、Release原始汇编两测试及fmt/Clippy全部成功。
 
 证据 `CS420-hw4-evidence/47842906304` 含11个文件的SHA256：7份运行测试日志、2份lint日志、完整Actions日志及run元数据；原测试与starter一致。编译和运行全部远程，本地只编辑、rustfmt及Git静态检查。先前47673262920保留为历史。已修复这里列出的窄整数与局部初始化问题；全局常量聚合的另一条初始化转换路径、完整课程范围及任意C/ABI输入不据本节宣称全部验收，总目标继续。
+
+## 全局聚合与完整公开脚本集成验收（2026-12-07）
+
+最终提交 `387b0430a994d7df44e6b1c791efa597c9fb7a20`，[Actions47844896427](https://github.com/edidada/kaist-kecc/actions/runs/47844896427) completed/success，lint、asm、course-grade-all三个job均成功。导入HW2的全局Value转换与校验统一修正，独立端到端从11组增为16组：全局二维数组、结构体数组字段/尾字段、2400字节全局结构体 `{0}`、显式与省略括号混用/标量花括号、浮点字段布局均由clang/优化IR/QEMU对照成功。原GCC双向链接及窄整数寄存器/栈/返回探针继续通过。
+
+最终HEAD的 `cargo test --locked --release --test test_examples -- --nocapture` 完整执行原始12项测试，12 passed、0 failed、0 ignored、0 filtered；包含打印器、IR生成small/large、IR解析、CFG/Mem2reg/死代码/GVN/O1、汇编small/large及端到端。另一个job以原样 `bash scripts/grade-all.sh` 完成fmt、Clippy、各阶段Release和两轮原始fuzz，日志以All tests successful结束。Csmith固定2.3.0提交30dccd73；printer 81例/跳过0，IRgen 81例/跳过36，保持原脚本-n80的实际行为，未将跳过项计入通过。该job有20分钟外层超时，未触发。
+
+原始测试、辅助、AssertSupported、fuzz/安装及grade脚本共15个文件与starter Git对象逐字一致。集成分支的10个前置实现文件与已验收来源逐字一致，详见source-integrity.json。证据 `CS420-hw4-evidence/47844896427` 共18个文件的SHA256，保留完整日志、run元数据、lint/运行日志、原grade-all产物及其最后生成输入。所有编译和执行远程完成，本地只编辑、rustfmt及Git静态核验。完整要求映射与边界见 `CS420-scope-audit.md`；据此完成固定starter的公开脚本范围，不宣称私有评分、完整C标准兼容或任意输入正确性。总清单继续。

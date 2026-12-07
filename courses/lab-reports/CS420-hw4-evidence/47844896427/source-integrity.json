@@ -1,0 +1,63 @@
+{
+  "starter": "1aa18bce300b40a213c540988a4c4234d73244cb",
+  "head_sha": "387b0430a994d7df44e6b1c791efa597c9fb7a20",
+  "unchanged_original_files": {
+    "src/tests.rs": "a898aa13c307c78e94f6df4689172cb45463c5634ea812ce34e37153bc0ee7ca",
+    "tests/test_examples.rs": "2818d136afd494a034c6172d512abed4732be45662f7aadb2a266e5435baddef",
+    "src/c/parse.rs": "ee6dd33a5fa6049c378b0dcfe20324498fb5eea22b5cdc9087e71516bb079926",
+    "tests/fuzz.py": "a1fccd79b90b3ca2e10b061fa0e53f1a93080521890b00321dcab45372f91e2e",
+    "tests/install_csmith.py": "3a04a6768c30c541547fe678fcd301dcc04e9b823e4c32f8dd447390560ac1c7",
+    "scripts/grade-all.sh": "4a506b901bcbcfcf4d969215b838e037e7d578b88d4494c175fddfd978f8e68a",
+    "scripts/grade-asmgen-small.sh": "9db427feb9a056c760c8361b745fc80d5a2e8c04b2d053acd9182b9fed4bed8c",
+    "scripts/grade-asmgen.sh": "4d504fbaded7fe9dfeb7628da468eb69ae24110b2b80fbdb88144f3b69c72d9a",
+    "scripts/grade-deadcode.sh": "2732516cedf983ef32987dcc13b8c12a582acb372b6ed30393b092c75f0bc535",
+    "scripts/grade-gvn.sh": "4ae8f2db462d124c6997856e68b849551801c37dadf522d74113bbee46ee77c4",
+    "scripts/grade-irgen-small.sh": "0646f6e53c6b2cf829f24eaf29ed9b781408fc36f920207ad35d07d8bb76db2d",
+    "scripts/grade-irgen.sh": "065122426717c84a95af1e4760659fe823bb2d59fba87589baaabb1c2affe558",
+    "scripts/grade-mem2reg.sh": "974f3ab31a93deb1d4f1c8fce19c9e680d0f892c34b51660353751dc3f666794",
+    "scripts/grade-simplify_cfg.sh": "83e9c67d0db3ab9f34a2641527886c39c90fe8a1dbc4269f45384789cd4d19bd",
+    "scripts/grade-write_c.sh": "3187934f93e7b1a411fc76d1941806c17c0765636d17e1c1fed5e6c9f56d6d97"
+  },
+  "matching_component_sources": {
+    "src/c/write_c.rs": {
+      "source_commit": "5848a23706228a873e2c40b205ffb0b498d9fb6b",
+      "sha256": "6ff9c892b475e442ec67eee8f7f6d4e23c749d06d3ceb38d48453944de025ae6"
+    },
+    "src/irgen/mod.rs": {
+      "source_commit": "3e370d1159b59ebd24803e2f875189d848632e61",
+      "sha256": "69203d0505398b08b4a4cb89ad52fee42fadaae6636d6d66592b9bc12cba4754"
+    },
+    "src/ir/interp.rs": {
+      "source_commit": "3e370d1159b59ebd24803e2f875189d848632e61",
+      "sha256": "a68c6f63b8c30b95c2b5ed7da2755158ac49a6e6ab193e8cb68e6d327cb4a7bb"
+    },
+    "src/opt/deadcode.rs": {
+      "source_commit": "27cb667e2285357094269ab67e5062ad284492ab",
+      "sha256": "fa2a9e7bb6622d4fd95da4daecf764d9919d839e4a8230a82d7efdf504dd08dc"
+    },
+    "src/opt/gvn.rs": {
+      "source_commit": "27cb667e2285357094269ab67e5062ad284492ab",
+      "sha256": "0ca879a34c6cfc0885ad659c5f7aee9a7b5e2795711f9ba308b68bc88b64e4ab"
+    },
+    "src/opt/mem2reg.rs": {
+      "source_commit": "27cb667e2285357094269ab67e5062ad284492ab",
+      "sha256": "933be8c075cbd8f72a428310486c48ad875f4128bef091d3fd628c49d2ff8331"
+    },
+    "src/opt/mod.rs": {
+      "source_commit": "27cb667e2285357094269ab67e5062ad284492ab",
+      "sha256": "23822e9154813756a5dd18d3f8780e7686652903448d770cfec28a5889d9d74e"
+    },
+    "src/opt/opt_utils.rs": {
+      "source_commit": "27cb667e2285357094269ab67e5062ad284492ab",
+      "sha256": "fc4e59f223abd2480692027c55cfb98e0cbd8b4fa0401d5b9d4ad3ef84f81fd0"
+    },
+    "src/opt/simplify_cfg.rs": {
+      "source_commit": "27cb667e2285357094269ab67e5062ad284492ab",
+      "sha256": "bc70c13833615bf2503cb1d4aa900554f64f34adedc4b30ffb38beff77dc807d"
+    },
+    "src/ir/parse.rs": {
+      "source_commit": "2beb0bd98d1fb57a5118ed23f3dbbd79d6d47821",
+      "sha256": "fb9a174ae0737a12d7574a1cd6247515da951ede2ab32d7d2920ed72e04e1ed9"
+    }
+  }
+}
