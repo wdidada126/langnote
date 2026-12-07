@@ -1,6 +1,6 @@
 # CS571 S26 HW1 Badger Mart 公开功能验收
 
-最终提交 `a4fa344a91477475b98223f80137688171b6a32f`，独立分支 `edidada/cs571-hw1`。[Actions 47933778242](https://github.com/edidada/cs571-s26-hw1/actions/runs/47933778242) completed-success，远端 HEAD 待同步核对记录；starter `8579be1a3e194c24c9b316fffdf621f77caecea7`。
+最终提交 `a4fa344a91477475b98223f80137688171b6a32f`，独立分支 `edidada/cs571-hw1`。[Actions 47933778242](https://github.com/edidada/cs571-s26-hw1/actions/runs/47933778242) completed-success，远端分支 HEAD 已核对一致；starter `8579be1a3e194c24c9b316fffdf621f77caecea7`。
 
 ## 逐项实现
 
