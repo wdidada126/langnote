@@ -190,7 +190,7 @@ CS161、CS170、CS110、CS168、CS50AI、CS162、CMU 10-414、CS142、CS148、CS
 ### P2：Web/图形/ML 大批量仓库，按课程批量推进
 
 - [ ] CS571：HW0 → HW1 → HW2（先做无外部 API 的题）
-- [ ] CMU15-442：assignment1 → assignment2
+- [ ] CMU15-442：Assignment1 `64e9b9f` / `47847133672` 七项必做、原28+独立13、原100轮digits准确率96.1111%已归档；Assignment2、TIRx GEMM和分布式训练继续
 - [ ] Data100：hw01 → hw02
 - [ ] CS231：assignment1
 - [ ] CS285：hw1

@@ -1,0 +1,473 @@
+autodiff-and-training	Set up job	﻿2026-12-07T14:52:47.8467307Z Current runner version: '2.338.2'
+autodiff-and-training	Set up job	2026-12-07T14:52:47.8484942Z ##[group]Runner Image Provisioner
+autodiff-and-training	Set up job	2026-12-07T14:52:47.8485590Z Hosted Compute Agent
+autodiff-and-training	Set up job	2026-12-07T14:52:47.8485985Z Version: 20261111.635
+autodiff-and-training	Set up job	2026-12-07T14:52:47.8486464Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+autodiff-and-training	Set up job	2026-12-07T14:52:47.8486981Z Build Date: 2026-11-11T01:49:01Z
+autodiff-and-training	Set up job	2026-12-07T14:52:47.8487485Z Worker ID: {c94c36dc-2644-479c-bb1c-332c2e74c090}
+autodiff-and-training	Set up job	2026-12-07T14:52:47.8487997Z Region: us-west-2
+autodiff-and-training	Set up job	2026-12-07T14:52:47.8488421Z Cloud: AWS
+autodiff-and-training	Set up job	2026-12-07T14:52:47.8488829Z ##[endgroup]
+autodiff-and-training	Set up job	2026-12-07T14:52:47.8489660Z ##[group]Operating System
+autodiff-and-training	Set up job	2026-12-07T14:52:47.8490106Z Ubuntu
+autodiff-and-training	Set up job	2026-12-07T14:52:47.8490481Z 24.04.5
+autodiff-and-training	Set up job	2026-12-07T14:52:47.8490835Z LTS
+autodiff-and-training	Set up job	2026-12-07T14:52:47.8491470Z ##[endgroup]
+autodiff-and-training	Set up job	2026-12-07T14:52:47.8491883Z ##[group]Runner Image
+autodiff-and-training	Set up job	2026-12-07T14:52:47.8492307Z Image: ubuntu-24.04
+autodiff-and-training	Set up job	2026-12-07T14:52:47.8492830Z Version: 20261129.29.1
+autodiff-and-training	Set up job	2026-12-07T14:52:47.8493635Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+autodiff-and-training	Set up job	2026-12-07T14:52:47.8494907Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+autodiff-and-training	Set up job	2026-12-07T14:52:47.8495812Z ##[endgroup]
+autodiff-and-training	Set up job	2026-12-07T14:52:47.8496707Z ##[group]GITHUB_TOKEN Permissions
+autodiff-and-training	Set up job	2026-12-07T14:52:47.8498264Z Contents: read
+autodiff-and-training	Set up job	2026-12-07T14:52:47.8498716Z Metadata: read
+autodiff-and-training	Set up job	2026-12-07T14:52:47.8499117Z Packages: read
+autodiff-and-training	Set up job	2026-12-07T14:52:47.8499513Z ##[endgroup]
+autodiff-and-training	Set up job	2026-12-07T14:52:47.8500947Z Secret source: Actions
+autodiff-and-training	Set up job	2026-12-07T14:52:47.8501832Z Cache mode: write
+autodiff-and-training	Set up job	2026-12-07T14:52:47.8502380Z Prepare workflow directory
+autodiff-and-training	Set up job	2026-12-07T14:52:47.8775794Z Prepare all required actions
+autodiff-and-training	Set up job	2026-12-07T14:52:47.8826116Z Getting action download info
+autodiff-and-training	Set up job	2026-12-07T14:52:48.3051991Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+autodiff-and-training	Set up job	2026-12-07T14:52:50.2564045Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+autodiff-and-training	Set up job	2026-12-07T14:52:50.4904061Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+autodiff-and-training	Set up job	2026-12-07T14:52:50.8752658Z Complete job name: autodiff-and-training
+autodiff-and-training	Run actions/checkout@v4	﻿2026-12-07T14:52:50.9329273Z ##[group]Run actions/checkout@v4
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:50.9329822Z with:
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:50.9330073Z   fetch-depth: 0
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:50.9330412Z   repository: edidada/mlsys-assignment1
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:50.9332712Z   token: ***
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:50.9333004Z   ssh-strict: true
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:50.9333275Z   ssh-user: git
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:50.9333579Z   persist-credentials: true
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:50.9333882Z   clean: true
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:50.9334155Z   sparse-checkout-cone-mode: true
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:50.9334458Z   fetch-tags: false
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:50.9334739Z   show-progress: true
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:50.9335032Z   lfs: false
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:50.9335292Z   submodules: false
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:50.9335560Z   set-safe-directory: true
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:50.9335898Z   allow-unsafe-pr-checkout: false
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:50.9336372Z env:
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:50.9336664Z   PYTHONPATH: .
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:50.9336972Z   OPENBLAS_NUM_THREADS: 1
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:50.9337252Z   OMP_NUM_THREADS: 1
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:50.9337509Z   MKL_NUM_THREADS: 1
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:50.9337868Z ##[endgroup]
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:55.0409580Z Syncing repository: edidada/mlsys-assignment1
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:55.0410878Z ##[group]Getting Git version info
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:55.0411553Z Working directory is '/home/runner/work/mlsys-assignment1/mlsys-assignment1'
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:55.0412313Z [command]/usr/bin/git version
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:55.4052942Z git version 2.56.1
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:55.4068353Z ##[endgroup]
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:55.4081372Z Temporarily overriding HOME='/home/runner/work/_temp/ca927918-8eec-4306-8fe7-9364488643c2' before making global git config changes
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:55.4082399Z Adding repository directory to the temporary git global config as a safe directory
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:55.4086022Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/mlsys-assignment1/mlsys-assignment1
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:55.4488886Z Deleting the contents of '/home/runner/work/mlsys-assignment1/mlsys-assignment1'
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:55.4492088Z ##[group]Initializing the repository
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:55.4494752Z [command]/usr/bin/git init /home/runner/work/mlsys-assignment1/mlsys-assignment1
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:55.5734455Z hint: Using 'master' as the name for the initial branch. This default branch name
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:55.5744969Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:55.5745681Z hint: to use in all of your new repositories, which will suppress this warning,
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:55.5746087Z hint: call:
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:55.5746340Z hint:
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:55.5746701Z hint: 	git config --global init.defaultBranch <name>
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:55.5746982Z hint:
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:55.5747290Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:55.5747759Z hint: 'development'. The just-created branch can be renamed via this command:
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:55.5748125Z hint:
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:55.5748368Z hint: 	git branch -m <name>
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:55.5748622Z hint:
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:55.5748995Z hint: Disable this message with "git config set advice.defaultBranchName false"
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:55.5749626Z Initialized empty Git repository in /home/runner/work/mlsys-assignment1/mlsys-assignment1/.git/
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:55.5753961Z [command]/usr/bin/git remote add origin https://github.com/edidada/mlsys-assignment1
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:55.5805290Z ##[endgroup]
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:55.5805731Z ##[group]Disabling automatic garbage collection
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:55.5808567Z [command]/usr/bin/git config --local gc.auto 0
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:55.5831580Z ##[endgroup]
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:55.5832163Z ##[group]Setting up auth
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:55.5836861Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:55.5865664Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:56.0398298Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:56.0430527Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:56.0590157Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:56.0608182Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:56.0755234Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:56.0781537Z ##[endgroup]
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:56.0782050Z ##[group]Fetching the repository
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:56.0794371Z [command]/usr/bin/git -c protocol.version=2 fetch --prune --no-recurse-submodules origin +refs/heads/*:refs/remotes/origin/* +refs/tags/*:refs/tags/*
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:56.7622105Z From https://github.com/edidada/mlsys-assignment1
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:56.7622922Z  * [new branch]      edidada/cmu15-442-assignment1 -> origin/edidada/cmu15-442-assignment1
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:56.7623616Z  * [new branch]      main       -> origin/main
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:56.7633458Z [command]/usr/bin/git branch --list --remote origin/edidada/cmu15-442-assignment1
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:56.7669528Z   origin/edidada/cmu15-442-assignment1
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:56.7676477Z [command]/usr/bin/git rev-parse refs/remotes/origin/edidada/cmu15-442-assignment1
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:56.7703783Z 64e9b9f573e3cd39e058d07983ffc154084f6ca0
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:56.7705790Z ##[endgroup]
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:56.7706401Z ##[group]Determining the checkout info
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:56.7707120Z ##[endgroup]
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:56.7710831Z [command]/usr/bin/git sparse-checkout disable
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:56.7767252Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:56.7790015Z ##[group]Checking out the ref
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:56.7790903Z [command]/usr/bin/git checkout --progress --force -B edidada/cmu15-442-assignment1 refs/remotes/origin/edidada/cmu15-442-assignment1
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:56.7850067Z Switched to a new branch 'edidada/cmu15-442-assignment1'
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:56.7859540Z branch 'edidada/cmu15-442-assignment1' set up to track 'origin/edidada/cmu15-442-assignment1'.
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:56.7862970Z ##[endgroup]
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:56.7901602Z [command]/usr/bin/git log -1 --format=%H
+autodiff-and-training	Run actions/checkout@v4	2026-12-07T14:52:56.7918327Z 64e9b9f573e3cd39e058d07983ffc154084f6ca0
+autodiff-and-training	Run actions/setup-python@v5	﻿2026-12-07T14:52:56.8106574Z ##[group]Run actions/setup-python@v5
+autodiff-and-training	Run actions/setup-python@v5	2026-12-07T14:52:56.8106878Z with:
+autodiff-and-training	Run actions/setup-python@v5	2026-12-07T14:52:56.8107114Z   python-version: 3.11
+autodiff-and-training	Run actions/setup-python@v5	2026-12-07T14:52:56.8107349Z   check-latest: false
+autodiff-and-training	Run actions/setup-python@v5	2026-12-07T14:52:56.8109128Z   token: ***
+autodiff-and-training	Run actions/setup-python@v5	2026-12-07T14:52:56.8109347Z   update-environment: true
+autodiff-and-training	Run actions/setup-python@v5	2026-12-07T14:52:56.8109613Z   allow-prereleases: false
+autodiff-and-training	Run actions/setup-python@v5	2026-12-07T14:52:56.8109890Z   freethreaded: false
+autodiff-and-training	Run actions/setup-python@v5	2026-12-07T14:52:56.8110141Z env:
+autodiff-and-training	Run actions/setup-python@v5	2026-12-07T14:52:56.8110347Z   PYTHONPATH: .
+autodiff-and-training	Run actions/setup-python@v5	2026-12-07T14:52:56.8110563Z   OPENBLAS_NUM_THREADS: 1
+autodiff-and-training	Run actions/setup-python@v5	2026-12-07T14:52:56.8110815Z   OMP_NUM_THREADS: 1
+autodiff-and-training	Run actions/setup-python@v5	2026-12-07T14:52:56.8111089Z   MKL_NUM_THREADS: 1
+autodiff-and-training	Run actions/setup-python@v5	2026-12-07T14:52:56.8111492Z ##[endgroup]
+autodiff-and-training	Run actions/setup-python@v5	2026-12-07T14:52:56.9092865Z ##[group]Installed versions
+autodiff-and-training	Run actions/setup-python@v5	2026-12-07T14:52:57.1925377Z (node:2141) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+autodiff-and-training	Run actions/setup-python@v5	2026-12-07T14:52:57.1926277Z (Use `node --trace-deprecation ...` to show where the warning was created)
+autodiff-and-training	Run actions/setup-python@v5	2026-12-07T14:52:57.1926779Z Successfully set up CPython (3.11.18)
+autodiff-and-training	Run actions/setup-python@v5	2026-12-07T14:52:57.1927824Z ##[endgroup]
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	﻿2026-12-07T14:52:57.2049387Z ##[group]Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:52:57.2050670Z ^[[36;1mpython -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0^[[0m
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:52:57.7631818Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:52:57.7632288Z env:
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:52:57.7632512Z   PYTHONPATH: .
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:52:57.7632739Z   OPENBLAS_NUM_THREADS: 1
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:52:57.7632996Z   OMP_NUM_THREADS: 1
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:52:57.7633218Z   MKL_NUM_THREADS: 1
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:52:57.7633535Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:52:57.7633925Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:52:57.7634302Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:52:57.7634660Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:52:57.7635002Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:52:57.7635472Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:52:57.7635833Z ##[endgroup]
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:53:03.1877020Z Collecting numpy==2.2.3
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:53:03.2492912Z   Downloading numpy-2.2.3-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (62 kB)
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:53:03.3540702Z Collecting scipy==1.15.2
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:53:03.3668410Z   Downloading scipy-1.15.2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (61 kB)
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:53:03.4355811Z Collecting scikit-learn==1.6.1
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:53:03.4468110Z   Downloading scikit_learn-1.6.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (18 kB)
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:53:03.4706106Z Collecting pytest==8.3.5
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:53:03.4808084Z   Downloading pytest-8.3.5-py3-none-any.whl.metadata (7.6 kB)
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:53:03.4979991Z Collecting joblib==1.4.2
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:53:03.5078469Z   Downloading joblib-1.4.2-py3-none-any.whl.metadata (5.4 kB)
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:53:03.5213829Z Collecting threadpoolctl==3.6.0
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:53:03.5313456Z   Downloading threadpoolctl-3.6.0-py3-none-any.whl.metadata (13 kB)
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:53:03.5470880Z Collecting iniconfig (from pytest==8.3.5)
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:53:03.5568898Z   Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:53:03.5727188Z Collecting packaging (from pytest==8.3.5)
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:53:03.5825042Z   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:53:03.5956376Z Collecting pluggy<2,>=1.5 (from pytest==8.3.5)
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:53:03.6053668Z   Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:53:03.6213276Z Downloading numpy-2.2.3-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (16.4 MB)
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:53:04.0772347Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.4/16.4 MB 40.7 MB/s  0:00:00
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:53:04.0879816Z Downloading scipy-1.15.2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (37.6 MB)
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:53:04.3189291Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 37.6/37.6 MB 163.7 MB/s  0:00:00
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:53:04.3324038Z Downloading scikit_learn-1.6.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (13.5 MB)
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:53:04.4159701Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 13.5/13.5 MB 161.6 MB/s  0:00:00
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:53:04.4278358Z Downloading pytest-8.3.5-py3-none-any.whl (343 kB)
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:53:04.4401628Z Downloading joblib-1.4.2-py3-none-any.whl (301 kB)
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:53:04.4531688Z Downloading threadpoolctl-3.6.0-py3-none-any.whl (18 kB)
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:53:04.4645506Z Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:53:04.4755700Z Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:53:04.4862872Z Downloading packaging-26.4-py3-none-any.whl (140 kB)
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:53:05.0486630Z Installing collected packages: threadpoolctl, pluggy, packaging, numpy, joblib, iniconfig, scipy, pytest, scikit-learn
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:53:09.9865247Z 
+autodiff-and-training	Run python -m pip install numpy==2.2.3 scipy==1.15.2 scikit-learn==1.6.1 pytest==8.3.5 joblib==1.4.2 threadpoolctl==3.6.0	2026-12-07T14:53:09.9874269Z Successfully installed iniconfig-2.3.1 joblib-1.4.2 numpy-2.2.3 packaging-26.4 pluggy-1.7.0 pytest-8.3.5 scikit-learn-1.6.1 scipy-1.15.2 threadpoolctl-3.6.0
+autodiff-and-training	Run mkdir -p results	﻿2026-12-07T14:53:10.0524680Z ##[group]Run mkdir -p results
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.0525035Z ^[[36;1mmkdir -p results^[[0m
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.0525349Z ^[[36;1mpython -m pip freeze | tee results/environment.log^[[0m
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.0525818Z ^[[36;1mpython -m pytest -v tests --junitxml=results/original.xml 2>&1 | tee results/original.log^[[0m
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.0553697Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.0554015Z env:
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.0554218Z   PYTHONPATH: .
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.0554494Z   OPENBLAS_NUM_THREADS: 1
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.0554737Z   OMP_NUM_THREADS: 1
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.0554958Z   MKL_NUM_THREADS: 1
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.0555234Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.0555610Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.0556031Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.0556372Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.0556830Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.0557188Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.0557501Z ##[endgroup]
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.1820115Z iniconfig==2.3.1
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.1820612Z joblib==1.4.2
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.1820845Z numpy==2.2.3
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.1821085Z packaging==26.4
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.1821568Z pluggy==1.7.0
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.1821782Z pytest==8.3.5
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.1821982Z scikit-learn==1.6.1
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.1822220Z scipy==1.15.2
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.1822455Z threadpoolctl==3.6.0
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.7839960Z ============================= test session starts ==============================
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.7840691Z platform linux -- Python 3.11.18, pytest-8.3.5, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.11.18/x64/bin/python
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.7841489Z cachedir: .pytest_cache
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.7841812Z rootdir: /home/runner/work/mlsys-assignment1/mlsys-assignment1
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.8381819Z collecting ... collected 28 items
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.8382177Z 
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.8483928Z tests/test_auto_diff_graph_backward.py::test_graph PASSED                [  3%]
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.8493864Z tests/test_auto_diff_graph_backward.py::test_gradient_of_gradient PASSED [  7%]
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.9315642Z tests/test_auto_diff_graph_forward.py::test_identity PASSED              [ 10%]
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.9319107Z tests/test_auto_diff_graph_forward.py::test_add PASSED                   [ 14%]
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.9324548Z tests/test_auto_diff_graph_forward.py::test_add_by_const PASSED          [ 17%]
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.9329076Z tests/test_auto_diff_graph_forward.py::test_mul PASSED                   [ 21%]
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.9333783Z tests/test_auto_diff_graph_forward.py::test_mul_by_const PASSED          [ 25%]
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.9338486Z tests/test_auto_diff_graph_forward.py::test_div PASSED                   [ 28%]
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.9343047Z tests/test_auto_diff_graph_forward.py::test_div_by_const PASSED          [ 32%]
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.9348628Z tests/test_auto_diff_graph_forward.py::test_matmul[False-False] PASSED   [ 35%]
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.9353995Z tests/test_auto_diff_graph_forward.py::test_matmul[False-True] PASSED    [ 39%]
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.9358963Z tests/test_auto_diff_graph_forward.py::test_matmul[True-False] PASSED    [ 42%]
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.9364210Z tests/test_auto_diff_graph_forward.py::test_matmul[True-True] PASSED     [ 46%]
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.9369064Z tests/test_auto_diff_graph_forward.py::test_graph PASSED                 [ 50%]
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.9377480Z tests/test_auto_diff_node_backward.py::test_mul PASSED                   [ 53%]
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.9385020Z tests/test_auto_diff_node_backward.py::test_div PASSED                   [ 57%]
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.9392643Z tests/test_auto_diff_node_backward.py::test_matmul[False-False] PASSED   [ 60%]
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.9400216Z tests/test_auto_diff_node_backward.py::test_matmul[False-True] PASSED    [ 64%]
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.9407748Z tests/test_auto_diff_node_backward.py::test_matmul[True-False] PASSED    [ 67%]
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.9417052Z tests/test_auto_diff_node_backward.py::test_matmul[True-True] PASSED     [ 71%]
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.9421763Z tests/test_auto_diff_node_forward.py::test_mul PASSED                    [ 75%]
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.9425683Z tests/test_auto_diff_node_forward.py::test_mul_by_const PASSED           [ 78%]
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.9429546Z tests/test_auto_diff_node_forward.py::test_div PASSED                    [ 82%]
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.9434032Z tests/test_auto_diff_node_forward.py::test_div_by_const PASSED           [ 85%]
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.9438814Z tests/test_auto_diff_node_forward.py::test_matmul[False-False] PASSED    [ 89%]
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.9443634Z tests/test_auto_diff_node_forward.py::test_matmul[False-True] PASSED     [ 92%]
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.9448324Z tests/test_auto_diff_node_forward.py::test_matmul[True-False] PASSED     [ 96%]
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.9462922Z tests/test_auto_diff_node_forward.py::test_matmul[True-True] PASSED      [100%]
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.9463279Z 
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.9463614Z - generated xml file: /home/runner/work/mlsys-assignment1/mlsys-assignment1/results/original.xml -
+autodiff-and-training	Run mkdir -p results	2026-12-07T14:53:10.9464204Z ============================== 28 passed in 0.16s ==============================
+autodiff-and-training	Run python -m pytest -v validation/test_independent.py --junitxml=results/independent.xml 2>&1 | tee results/independent.log	﻿2026-12-07T14:53:10.9775779Z ##[group]Run python -m pytest -v validation/test_independent.py --junitxml=results/independent.xml 2>&1 | tee results/independent.log
+autodiff-and-training	Run python -m pytest -v validation/test_independent.py --junitxml=results/independent.xml 2>&1 | tee results/independent.log	2026-12-07T14:53:10.9776614Z ^[[36;1mpython -m pytest -v validation/test_independent.py --junitxml=results/independent.xml 2>&1 | tee results/independent.log^[[0m
+autodiff-and-training	Run python -m pytest -v validation/test_independent.py --junitxml=results/independent.xml 2>&1 | tee results/independent.log	2026-12-07T14:53:10.9804828Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+autodiff-and-training	Run python -m pytest -v validation/test_independent.py --junitxml=results/independent.xml 2>&1 | tee results/independent.log	2026-12-07T14:53:10.9805133Z env:
+autodiff-and-training	Run python -m pytest -v validation/test_independent.py --junitxml=results/independent.xml 2>&1 | tee results/independent.log	2026-12-07T14:53:10.9805419Z   PYTHONPATH: .
+autodiff-and-training	Run python -m pytest -v validation/test_independent.py --junitxml=results/independent.xml 2>&1 | tee results/independent.log	2026-12-07T14:53:10.9805645Z   OPENBLAS_NUM_THREADS: 1
+autodiff-and-training	Run python -m pytest -v validation/test_independent.py --junitxml=results/independent.xml 2>&1 | tee results/independent.log	2026-12-07T14:53:10.9805891Z   OMP_NUM_THREADS: 1
+autodiff-and-training	Run python -m pytest -v validation/test_independent.py --junitxml=results/independent.xml 2>&1 | tee results/independent.log	2026-12-07T14:53:10.9806137Z   MKL_NUM_THREADS: 1
+autodiff-and-training	Run python -m pytest -v validation/test_independent.py --junitxml=results/independent.xml 2>&1 | tee results/independent.log	2026-12-07T14:53:10.9806404Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+autodiff-and-training	Run python -m pytest -v validation/test_independent.py --junitxml=results/independent.xml 2>&1 | tee results/independent.log	2026-12-07T14:53:10.9806805Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+autodiff-and-training	Run python -m pytest -v validation/test_independent.py --junitxml=results/independent.xml 2>&1 | tee results/independent.log	2026-12-07T14:53:10.9807266Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+autodiff-and-training	Run python -m pytest -v validation/test_independent.py --junitxml=results/independent.xml 2>&1 | tee results/independent.log	2026-12-07T14:53:10.9807622Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+autodiff-and-training	Run python -m pytest -v validation/test_independent.py --junitxml=results/independent.xml 2>&1 | tee results/independent.log	2026-12-07T14:53:10.9807964Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+autodiff-and-training	Run python -m pytest -v validation/test_independent.py --junitxml=results/independent.xml 2>&1 | tee results/independent.log	2026-12-07T14:53:10.9808380Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+autodiff-and-training	Run python -m pytest -v validation/test_independent.py --junitxml=results/independent.xml 2>&1 | tee results/independent.log	2026-12-07T14:53:10.9808677Z ##[endgroup]
+autodiff-and-training	Run python -m pytest -v validation/test_independent.py --junitxml=results/independent.xml 2>&1 | tee results/independent.log	2026-12-07T14:53:11.0785870Z ============================= test session starts ==============================
+autodiff-and-training	Run python -m pytest -v validation/test_independent.py --junitxml=results/independent.xml 2>&1 | tee results/independent.log	2026-12-07T14:53:11.0786440Z platform linux -- Python 3.11.18, pytest-8.3.5, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.11.18/x64/bin/python
+autodiff-and-training	Run python -m pytest -v validation/test_independent.py --junitxml=results/independent.xml 2>&1 | tee results/independent.log	2026-12-07T14:53:11.0786885Z cachedir: .pytest_cache
+autodiff-and-training	Run python -m pytest -v validation/test_independent.py --junitxml=results/independent.xml 2>&1 | tee results/independent.log	2026-12-07T14:53:11.0787206Z rootdir: /home/runner/work/mlsys-assignment1/mlsys-assignment1
+autodiff-and-training	Run python -m pytest -v validation/test_independent.py --junitxml=results/independent.xml 2>&1 | tee results/independent.log	2026-12-07T14:53:11.8275724Z collecting ... collected 13 items
+autodiff-and-training	Run python -m pytest -v validation/test_independent.py --junitxml=results/independent.xml 2>&1 | tee results/independent.log	2026-12-07T14:53:11.8276071Z 
+autodiff-and-training	Run python -m pytest -v validation/test_independent.py --junitxml=results/independent.xml 2>&1 | tee results/independent.log	2026-12-07T14:53:11.8320656Z validation/test_independent.py::test_matmul_weighted_finite_difference[False-False] PASSED [  7%]
+autodiff-and-training	Run python -m pytest -v validation/test_independent.py --junitxml=results/independent.xml 2>&1 | tee results/independent.log	2026-12-07T14:53:11.8331783Z validation/test_independent.py::test_matmul_weighted_finite_difference[False-True] PASSED [ 15%]
+autodiff-and-training	Run python -m pytest -v validation/test_independent.py --junitxml=results/independent.xml 2>&1 | tee results/independent.log	2026-12-07T14:53:11.8341481Z validation/test_independent.py::test_matmul_weighted_finite_difference[True-False] PASSED [ 23%]
+autodiff-and-training	Run python -m pytest -v validation/test_independent.py --junitxml=results/independent.xml 2>&1 | tee results/independent.log	2026-12-07T14:53:11.8350207Z validation/test_independent.py::test_matmul_weighted_finite_difference[True-True] PASSED [ 30%]
+autodiff-and-training	Run python -m pytest -v validation/test_independent.py --junitxml=results/independent.xml 2>&1 | tee results/independent.log	2026-12-07T14:53:11.8358364Z validation/test_independent.py::test_composed_elementwise_finite_difference PASSED [ 38%]
+autodiff-and-training	Run python -m pytest -v validation/test_independent.py --junitxml=results/independent.xml 2>&1 | tee results/independent.log	2026-12-07T14:53:11.8366000Z validation/test_independent.py::test_reduction_second_derivative[None-False] PASSED [ 46%]
+autodiff-and-training	Run python -m pytest -v validation/test_independent.py --junitxml=results/independent.xml 2>&1 | tee results/independent.log	2026-12-07T14:53:11.8373274Z validation/test_independent.py::test_reduction_second_derivative[1-False] PASSED [ 53%]
+autodiff-and-training	Run python -m pytest -v validation/test_independent.py --junitxml=results/independent.xml 2>&1 | tee results/independent.log	2026-12-07T14:53:11.8380381Z validation/test_independent.py::test_reduction_second_derivative[-2-True] PASSED [ 61%]
+autodiff-and-training	Run python -m pytest -v validation/test_independent.py --junitxml=results/independent.xml 2>&1 | tee results/independent.log	2026-12-07T14:53:11.8387292Z validation/test_independent.py::test_reduction_second_derivative[axis3-False] PASSED [ 69%]
+autodiff-and-training	Run python -m pytest -v validation/test_independent.py --junitxml=results/independent.xml 2>&1 | tee results/independent.log	2026-12-07T14:53:11.8393696Z validation/test_independent.py::test_broadcast_shared_paths_and_higher_order PASSED [ 76%]
+autodiff-and-training	Run python -m pytest -v validation/test_independent.py --junitxml=results/independent.xml 2>&1 | tee results/independent.log	2026-12-07T14:53:11.8401359Z validation/test_independent.py::test_logistic_loss_against_independent_numpy_formula PASSED [ 84%]
+autodiff-and-training	Run python -m pytest -v validation/test_independent.py --junitxml=results/independent.xml 2>&1 | tee results/independent.log	2026-12-07T14:53:11.8407699Z validation/test_independent.py::test_sgd_includes_short_final_batch_with_correct_normalization PASSED [ 92%]
+autodiff-and-training	Run python -m pytest -v validation/test_independent.py --junitxml=results/independent.xml 2>&1 | tee results/independent.log	2026-12-07T14:53:11.8671933Z validation/test_independent.py::test_iterative_graph_evaluation_and_input_validation PASSED [100%]
+autodiff-and-training	Run python -m pytest -v validation/test_independent.py --junitxml=results/independent.xml 2>&1 | tee results/independent.log	2026-12-07T14:53:11.8672307Z 
+autodiff-and-training	Run python -m pytest -v validation/test_independent.py --junitxml=results/independent.xml 2>&1 | tee results/independent.log	2026-12-07T14:53:11.8672602Z - generated xml file: /home/runner/work/mlsys-assignment1/mlsys-assignment1/results/independent.xml -
+autodiff-and-training	Run python -m pytest -v validation/test_independent.py --junitxml=results/independent.xml 2>&1 | tee results/independent.log	2026-12-07T14:53:11.8673099Z ============================== 13 passed in 0.79s ==============================
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	﻿2026-12-07T14:53:11.9410360Z ##[group]Run python validation/train_digits.py 2>&1 | tee results/training.log
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:11.9410848Z ^[[36;1mpython validation/train_digits.py 2>&1 | tee results/training.log^[[0m
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:11.9438227Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:11.9438568Z env:
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:11.9438779Z   PYTHONPATH: .
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:11.9439013Z   OPENBLAS_NUM_THREADS: 1
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:11.9439263Z   OMP_NUM_THREADS: 1
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:11.9439465Z   MKL_NUM_THREADS: 1
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:11.9439762Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:11.9440125Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:11.9440489Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:11.9440875Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:11.9441794Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:11.9442276Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:11.9442651Z ##[endgroup]
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5884935Z Epoch 0: test accuracy = 0.8555555555555555, loss = 8.812589948247407
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5885602Z Epoch 1: test accuracy = 0.925, loss = 0.5598141074096753
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5887696Z Epoch 2: test accuracy = 0.9305555555555556, loss = 0.416527348755801
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5888171Z Epoch 3: test accuracy = 0.9111111111111111, loss = 0.33656663505228074
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5888641Z Epoch 4: test accuracy = 0.9555555555555556, loss = 0.2694810644278724
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5889049Z Epoch 5: test accuracy = 0.9444444444444444, loss = 0.1962563882427918
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5889452Z Epoch 6: test accuracy = 0.9555555555555556, loss = 0.18452764588570836
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5889841Z Epoch 7: test accuracy = 0.9361111111111111, loss = 0.12991813798795757
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5890189Z Epoch 8: test accuracy = 0.95, loss = 0.1568274662410882
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5890574Z Epoch 9: test accuracy = 0.9527777777777777, loss = 0.12449283494858843
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5890953Z Epoch 10: test accuracy = 0.9527777777777777, loss = 0.13105212876863667
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5891553Z Epoch 11: test accuracy = 0.9472222222222222, loss = 0.11799169211762411
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5892575Z Epoch 12: test accuracy = 0.9472222222222222, loss = 0.06378624004313475
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5892928Z Epoch 13: test accuracy = 0.95, loss = 0.06707465769392812
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5893272Z Epoch 14: test accuracy = 0.95, loss = 0.06158281629382218
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5893616Z Epoch 15: test accuracy = 0.9472222222222222, loss = 0.06194893215313226
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5894089Z Epoch 16: test accuracy = 0.9388888888888889, loss = 0.048492473578854674
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5894486Z Epoch 17: test accuracy = 0.9555555555555556, loss = 0.04037110585843386
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5894840Z Epoch 18: test accuracy = 0.9583333333333334, loss = 0.0352211132253826
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5895219Z Epoch 19: test accuracy = 0.9555555555555556, loss = 0.040951680078780126
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5895585Z Epoch 20: test accuracy = 0.9527777777777777, loss = 0.03742328535438541
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5895950Z Epoch 21: test accuracy = 0.9611111111111111, loss = 0.030483300606478674
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5896329Z Epoch 22: test accuracy = 0.9361111111111111, loss = 0.030925078120036455
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5896715Z Epoch 23: test accuracy = 0.9583333333333334, loss = 0.038198799418696305
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5897111Z Epoch 24: test accuracy = 0.9527777777777777, loss = 0.025000406116059557
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5897517Z Epoch 25: test accuracy = 0.9527777777777777, loss = 0.048541424379752444
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5897878Z Epoch 26: test accuracy = 0.9555555555555556, loss = 0.02621908076707768
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5898250Z Epoch 27: test accuracy = 0.9555555555555556, loss = 0.02598233435510387
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5898597Z Epoch 28: test accuracy = 0.95, loss = 0.024344893083191387
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5898945Z Epoch 29: test accuracy = 0.9527777777777777, loss = 0.016032717226164984
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5899488Z Epoch 30: test accuracy = 0.9555555555555556, loss = 0.019487217831634603
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5899871Z Epoch 31: test accuracy = 0.9555555555555556, loss = 0.040980560724960764
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5900237Z Epoch 32: test accuracy = 0.9527777777777777, loss = 0.015324926714922502
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5900602Z Epoch 33: test accuracy = 0.9388888888888889, loss = 0.014811176865094243
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5900968Z Epoch 34: test accuracy = 0.9527777777777777, loss = 0.16845363443426226
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5901473Z Epoch 35: test accuracy = 0.95, loss = 0.02454413798154727
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5901816Z Epoch 36: test accuracy = 0.9583333333333334, loss = 0.026321148101119612
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5902163Z Epoch 37: test accuracy = 0.95, loss = 0.01613523730531844
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5902548Z Epoch 38: test accuracy = 0.9555555555555556, loss = 0.014991223140686925
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5902893Z Epoch 39: test accuracy = 0.9555555555555556, loss = 0.011109746784610415
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5903272Z Epoch 40: test accuracy = 0.9472222222222222, loss = 0.010973636853510145
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5903630Z Epoch 41: test accuracy = 0.9555555555555556, loss = 0.012651584389962962
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5903991Z Epoch 42: test accuracy = 0.9638888888888889, loss = 0.01051059849198707
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5904481Z Epoch 43: test accuracy = 0.9611111111111111, loss = 0.012689125557309031
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5904840Z Epoch 44: test accuracy = 0.9638888888888889, loss = 0.01166667775235813
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5905229Z Epoch 45: test accuracy = 0.9583333333333334, loss = 0.009207114367518327
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5905582Z Epoch 46: test accuracy = 0.9611111111111111, loss = 0.00916735978184352
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5905933Z Epoch 47: test accuracy = 0.9388888888888889, loss = 0.007703321724077945
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5906316Z Epoch 48: test accuracy = 0.9611111111111111, loss = 0.01298182635335474
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5906674Z Epoch 49: test accuracy = 0.9611111111111111, loss = 0.007595032343763746
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5907035Z Epoch 50: test accuracy = 0.9611111111111111, loss = 0.006882705260671691
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5907388Z Epoch 51: test accuracy = 0.9583333333333334, loss = 0.009413107133852827
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5907778Z Epoch 52: test accuracy = 0.9611111111111111, loss = 0.006846776087758677
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5908160Z Epoch 53: test accuracy = 0.9611111111111111, loss = 0.006109586750171774
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5908508Z Epoch 54: test accuracy = 0.9611111111111111, loss = 0.00652308010716843
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5908871Z Epoch 55: test accuracy = 0.9527777777777777, loss = 0.007115712274328219
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5909233Z Epoch 56: test accuracy = 0.9638888888888889, loss = 0.0068438822935290595
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5909584Z Epoch 57: test accuracy = 0.9583333333333334, loss = 0.006565797927825371
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5910004Z Epoch 58: test accuracy = 0.9583333333333334, loss = 0.004770303905673648
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5910359Z Epoch 59: test accuracy = 0.9638888888888889, loss = 0.005683549013366255
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5910755Z Epoch 60: test accuracy = 0.9555555555555556, loss = 0.005747824980865029
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5911111Z Epoch 61: test accuracy = 0.9611111111111111, loss = 0.005118643048656781
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5911790Z Epoch 62: test accuracy = 0.9638888888888889, loss = 0.005450547156632194
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5912179Z Epoch 63: test accuracy = 0.9611111111111111, loss = 0.0053301876864181325
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5912535Z Epoch 64: test accuracy = 0.9611111111111111, loss = 0.004998262988833437
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5913025Z Epoch 65: test accuracy = 0.9527777777777777, loss = 0.004961759033783821
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5913389Z Epoch 66: test accuracy = 0.9638888888888889, loss = 0.006051203965236061
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5913747Z Epoch 67: test accuracy = 0.9638888888888889, loss = 0.004661377806033085
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5914129Z Epoch 68: test accuracy = 0.9638888888888889, loss = 0.00461069158865554
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5914480Z Epoch 69: test accuracy = 0.9638888888888889, loss = 0.004547185982448619
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5914852Z Epoch 70: test accuracy = 0.9611111111111111, loss = 0.004437357087184816
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5915333Z Epoch 71: test accuracy = 0.9611111111111111, loss = 0.004198307534883512
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5915736Z Epoch 72: test accuracy = 0.9583333333333334, loss = 0.0045804430174673305
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5916107Z Epoch 73: test accuracy = 0.9611111111111111, loss = 0.004670273316868763
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5916456Z Epoch 74: test accuracy = 0.9611111111111111, loss = 0.004366523202090821
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5916812Z Epoch 75: test accuracy = 0.9611111111111111, loss = 0.004297600967998062
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5917166Z Epoch 76: test accuracy = 0.9611111111111111, loss = 0.004089470018158479
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5917529Z Epoch 77: test accuracy = 0.9611111111111111, loss = 0.004243426560743182
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5917906Z Epoch 78: test accuracy = 0.9611111111111111, loss = 0.004276538217515001
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5918425Z Epoch 79: test accuracy = 0.9611111111111111, loss = 0.004303739787194864
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5918882Z Epoch 80: test accuracy = 0.9611111111111111, loss = 0.004039989694244989
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5919335Z Epoch 81: test accuracy = 0.9611111111111111, loss = 0.004387039284388365
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5919935Z Epoch 82: test accuracy = 0.9611111111111111, loss = 0.0040995465135974405
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5920513Z Epoch 83: test accuracy = 0.9611111111111111, loss = 0.003888111825002573
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5920926Z Epoch 84: test accuracy = 0.9611111111111111, loss = 0.003992350840960895
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5921516Z Epoch 85: test accuracy = 0.9611111111111111, loss = 0.003740683824299918
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5922007Z Epoch 86: test accuracy = 0.9611111111111111, loss = 0.003834024242755997
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5922357Z Epoch 87: test accuracy = 0.9638888888888889, loss = 0.004011957696230434
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5922739Z Epoch 88: test accuracy = 0.9611111111111111, loss = 0.0038740767049445022
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5923100Z Epoch 89: test accuracy = 0.9611111111111111, loss = 0.003960493592464809
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5923462Z Epoch 90: test accuracy = 0.9611111111111111, loss = 0.003844315632983068
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5923826Z Epoch 91: test accuracy = 0.9611111111111111, loss = 0.003640153607804961
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5924203Z Epoch 92: test accuracy = 0.9611111111111111, loss = 0.003545088650372665
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5924573Z Epoch 93: test accuracy = 0.9611111111111111, loss = 0.0036322892462330785
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5924961Z Epoch 94: test accuracy = 0.9611111111111111, loss = 0.0035880394743691376
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5925325Z Epoch 95: test accuracy = 0.9611111111111111, loss = 0.0037377695747245272
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5925702Z Epoch 96: test accuracy = 0.9638888888888889, loss = 0.003706307843355169
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5926065Z Epoch 97: test accuracy = 0.9638888888888889, loss = 0.0035678428042265043
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5926752Z Epoch 98: test accuracy = 0.9611111111111111, loss = 0.0036065831998233
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5927100Z Epoch 99: test accuracy = 0.9611111111111111, loss = 0.0033982406913991036
+autodiff-and-training	Run python validation/train_digits.py 2>&1 | tee results/training.log	2026-12-07T14:53:12.5927440Z Verified final test accuracy: 0.9611111111111111
+autodiff-and-training	Run tar -cvf results/handin.tar auto_diff.py logistic_regression.py tests/test_customized_cases.py feedback.txt	﻿2026-12-07T14:53:12.6629420Z ##[group]Run tar -cvf results/handin.tar auto_diff.py logistic_regression.py tests/test_customized_cases.py feedback.txt
+autodiff-and-training	Run tar -cvf results/handin.tar auto_diff.py logistic_regression.py tests/test_customized_cases.py feedback.txt	2026-12-07T14:53:12.6630501Z ^[[36;1mtar -cvf results/handin.tar auto_diff.py logistic_regression.py tests/test_customized_cases.py feedback.txt^[[0m
+autodiff-and-training	Run tar -cvf results/handin.tar auto_diff.py logistic_regression.py tests/test_customized_cases.py feedback.txt	2026-12-07T14:53:12.6670765Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+autodiff-and-training	Run tar -cvf results/handin.tar auto_diff.py logistic_regression.py tests/test_customized_cases.py feedback.txt	2026-12-07T14:53:12.6671445Z env:
+autodiff-and-training	Run tar -cvf results/handin.tar auto_diff.py logistic_regression.py tests/test_customized_cases.py feedback.txt	2026-12-07T14:53:12.6671758Z   PYTHONPATH: .
+autodiff-and-training	Run tar -cvf results/handin.tar auto_diff.py logistic_regression.py tests/test_customized_cases.py feedback.txt	2026-12-07T14:53:12.6672101Z   OPENBLAS_NUM_THREADS: 1
+autodiff-and-training	Run tar -cvf results/handin.tar auto_diff.py logistic_regression.py tests/test_customized_cases.py feedback.txt	2026-12-07T14:53:12.6672423Z   OMP_NUM_THREADS: 1
+autodiff-and-training	Run tar -cvf results/handin.tar auto_diff.py logistic_regression.py tests/test_customized_cases.py feedback.txt	2026-12-07T14:53:12.6672748Z   MKL_NUM_THREADS: 1
+autodiff-and-training	Run tar -cvf results/handin.tar auto_diff.py logistic_regression.py tests/test_customized_cases.py feedback.txt	2026-12-07T14:53:12.6673132Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+autodiff-and-training	Run tar -cvf results/handin.tar auto_diff.py logistic_regression.py tests/test_customized_cases.py feedback.txt	2026-12-07T14:53:12.6673646Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+autodiff-and-training	Run tar -cvf results/handin.tar auto_diff.py logistic_regression.py tests/test_customized_cases.py feedback.txt	2026-12-07T14:53:12.6674179Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+autodiff-and-training	Run tar -cvf results/handin.tar auto_diff.py logistic_regression.py tests/test_customized_cases.py feedback.txt	2026-12-07T14:53:12.6674676Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+autodiff-and-training	Run tar -cvf results/handin.tar auto_diff.py logistic_regression.py tests/test_customized_cases.py feedback.txt	2026-12-07T14:53:12.6675165Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+autodiff-and-training	Run tar -cvf results/handin.tar auto_diff.py logistic_regression.py tests/test_customized_cases.py feedback.txt	2026-12-07T14:53:12.6675743Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+autodiff-and-training	Run tar -cvf results/handin.tar auto_diff.py logistic_regression.py tests/test_customized_cases.py feedback.txt	2026-12-07T14:53:12.6676196Z ##[endgroup]
+autodiff-and-training	Run tar -cvf results/handin.tar auto_diff.py logistic_regression.py tests/test_customized_cases.py feedback.txt	2026-12-07T14:53:12.6748632Z auto_diff.py
+autodiff-and-training	Run tar -cvf results/handin.tar auto_diff.py logistic_regression.py tests/test_customized_cases.py feedback.txt	2026-12-07T14:53:12.6749019Z logistic_regression.py
+autodiff-and-training	Run tar -cvf results/handin.tar auto_diff.py logistic_regression.py tests/test_customized_cases.py feedback.txt	2026-12-07T14:53:12.6749278Z tests/test_customized_cases.py
+autodiff-and-training	Run tar -cvf results/handin.tar auto_diff.py logistic_regression.py tests/test_customized_cases.py feedback.txt	2026-12-07T14:53:12.6749553Z feedback.txt
+autodiff-and-training	Run actions/upload-artifact@v4	﻿2026-12-07T14:53:12.6799545Z ##[group]Run actions/upload-artifact@v4
+autodiff-and-training	Run actions/upload-artifact@v4	2026-12-07T14:53:12.6799819Z with:
+autodiff-and-training	Run actions/upload-artifact@v4	2026-12-07T14:53:12.6800039Z   name: assignment1-results
+autodiff-and-training	Run actions/upload-artifact@v4	2026-12-07T14:53:12.6800305Z   path: results/
+autodiff-and-training	Run actions/upload-artifact@v4	2026-12-07T14:53:12.6800538Z   if-no-files-found: warn
+autodiff-and-training	Run actions/upload-artifact@v4	2026-12-07T14:53:12.6800781Z   compression-level: 6
+autodiff-and-training	Run actions/upload-artifact@v4	2026-12-07T14:53:12.6800999Z   overwrite: false
+autodiff-and-training	Run actions/upload-artifact@v4	2026-12-07T14:53:12.6801439Z   include-hidden-files: false
+autodiff-and-training	Run actions/upload-artifact@v4	2026-12-07T14:53:12.6801748Z env:
+autodiff-and-training	Run actions/upload-artifact@v4	2026-12-07T14:53:12.6801943Z   PYTHONPATH: .
+autodiff-and-training	Run actions/upload-artifact@v4	2026-12-07T14:53:12.6802170Z   OPENBLAS_NUM_THREADS: 1
+autodiff-and-training	Run actions/upload-artifact@v4	2026-12-07T14:53:12.6802394Z   OMP_NUM_THREADS: 1
+autodiff-and-training	Run actions/upload-artifact@v4	2026-12-07T14:53:12.6802584Z   MKL_NUM_THREADS: 1
+autodiff-and-training	Run actions/upload-artifact@v4	2026-12-07T14:53:12.6803096Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+autodiff-and-training	Run actions/upload-artifact@v4	2026-12-07T14:53:12.6803490Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+autodiff-and-training	Run actions/upload-artifact@v4	2026-12-07T14:53:12.6803962Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+autodiff-and-training	Run actions/upload-artifact@v4	2026-12-07T14:53:12.6804372Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+autodiff-and-training	Run actions/upload-artifact@v4	2026-12-07T14:53:12.6804724Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+autodiff-and-training	Run actions/upload-artifact@v4	2026-12-07T14:53:12.6805199Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+autodiff-and-training	Run actions/upload-artifact@v4	2026-12-07T14:53:12.6805477Z ##[endgroup]
+autodiff-and-training	Run actions/upload-artifact@v4	2026-12-07T14:53:12.7990551Z (node:2192) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+autodiff-and-training	Run actions/upload-artifact@v4	2026-12-07T14:53:12.7991264Z (Use `node --trace-deprecation ...` to show where the warning was created)
+autodiff-and-training	Run actions/upload-artifact@v4	2026-12-07T14:53:12.8051385Z With the provided path, there will be 8 files uploaded
+autodiff-and-training	Run actions/upload-artifact@v4	2026-12-07T14:53:12.8061331Z Artifact name is valid!
+autodiff-and-training	Run actions/upload-artifact@v4	2026-12-07T14:53:12.8062357Z Root directory input is valid!
+autodiff-and-training	Run actions/upload-artifact@v4	2026-12-07T14:53:13.3529195Z Beginning upload of artifact content to blob storage
+autodiff-and-training	Run actions/upload-artifact@v4	2026-12-07T14:53:13.5333745Z (node:2192) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+autodiff-and-training	Run actions/upload-artifact@v4	2026-12-07T14:53:13.8874415Z Uploaded bytes 11302
+autodiff-and-training	Run actions/upload-artifact@v4	2026-12-07T14:53:13.9827623Z Finished uploading artifact content to blob storage!
+autodiff-and-training	Run actions/upload-artifact@v4	2026-12-07T14:53:13.9828350Z SHA256 digest of uploaded artifact zip is 34f09b78d30b245c6ee0e013ebb4ce7f76f0299d0db18b51f91960ae7d92d7e7
+autodiff-and-training	Run actions/upload-artifact@v4	2026-12-07T14:53:13.9829375Z Finalizing artifact upload
+autodiff-and-training	Run actions/upload-artifact@v4	2026-12-07T14:53:14.4693178Z Artifact assignment1-results.zip successfully finalized. Artifact ID 16072043483
+autodiff-and-training	Run actions/upload-artifact@v4	2026-12-07T14:53:14.4694346Z Artifact assignment1-results has been successfully uploaded! Final size is 11302 bytes. Artifact ID is 16072043483
+autodiff-and-training	Run actions/upload-artifact@v4	2026-12-07T14:53:14.4699571Z Artifact download URL: https://github.com/edidada/mlsys-assignment1/actions/runs/47847133672/artifacts/16072043483
+autodiff-and-training	Post Run actions/setup-python@v5	﻿2026-12-07T14:53:14.4830992Z Post job cleanup.
+autodiff-and-training	Post Run actions/setup-python@v5	2026-12-07T14:53:14.5699851Z (node:2204) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+autodiff-and-training	Post Run actions/setup-python@v5	2026-12-07T14:53:14.5700564Z (Use `node --trace-deprecation ...` to show where the warning was created)
+autodiff-and-training	Post Run actions/checkout@v4	﻿2026-12-07T14:53:14.5821706Z Post job cleanup.
+autodiff-and-training	Post Run actions/checkout@v4	2026-12-07T14:53:14.6493741Z [command]/usr/bin/git version
+autodiff-and-training	Post Run actions/checkout@v4	2026-12-07T14:53:14.6532852Z git version 2.56.1
+autodiff-and-training	Post Run actions/checkout@v4	2026-12-07T14:53:14.6557804Z Temporarily overriding HOME='/home/runner/work/_temp/4e07cbe6-d213-426f-a907-54e4ed09e551' before making global git config changes
+autodiff-and-training	Post Run actions/checkout@v4	2026-12-07T14:53:14.6561735Z Adding repository directory to the temporary git global config as a safe directory
+autodiff-and-training	Post Run actions/checkout@v4	2026-12-07T14:53:14.6570513Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/mlsys-assignment1/mlsys-assignment1
+autodiff-and-training	Post Run actions/checkout@v4	2026-12-07T14:53:14.6598127Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+autodiff-and-training	Post Run actions/checkout@v4	2026-12-07T14:53:14.6623428Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+autodiff-and-training	Post Run actions/checkout@v4	2026-12-07T14:53:14.6808757Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+autodiff-and-training	Post Run actions/checkout@v4	2026-12-07T14:53:14.6828818Z http.https://github.com/.extraheader
+autodiff-and-training	Post Run actions/checkout@v4	2026-12-07T14:53:14.6836492Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+autodiff-and-training	Post Run actions/checkout@v4	2026-12-07T14:53:14.6867532Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+autodiff-and-training	Post Run actions/checkout@v4	2026-12-07T14:53:14.7027499Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+autodiff-and-training	Post Run actions/checkout@v4	2026-12-07T14:53:14.7048402Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+autodiff-and-training	Complete job	﻿2026-12-07T14:53:14.7320797Z Cleaning up orphan processes
+autodiff-and-training	Complete job	2026-12-07T14:53:14.7575550Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

@@ -1,0 +1,22 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.18, pytest-8.3.5, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.11.18/x64/bin/python
+cachedir: .pytest_cache
+rootdir: /home/runner/work/mlsys-assignment1/mlsys-assignment1
+collecting ... collected 13 items
+
+validation/test_independent.py::test_matmul_weighted_finite_difference[False-False] PASSED [  7%]
+validation/test_independent.py::test_matmul_weighted_finite_difference[False-True] PASSED [ 15%]
+validation/test_independent.py::test_matmul_weighted_finite_difference[True-False] PASSED [ 23%]
+validation/test_independent.py::test_matmul_weighted_finite_difference[True-True] PASSED [ 30%]
+validation/test_independent.py::test_composed_elementwise_finite_difference PASSED [ 38%]
+validation/test_independent.py::test_reduction_second_derivative[None-False] PASSED [ 46%]
+validation/test_independent.py::test_reduction_second_derivative[1-False] PASSED [ 53%]
+validation/test_independent.py::test_reduction_second_derivative[-2-True] PASSED [ 61%]
+validation/test_independent.py::test_reduction_second_derivative[axis3-False] PASSED [ 69%]
+validation/test_independent.py::test_broadcast_shared_paths_and_higher_order PASSED [ 76%]
+validation/test_independent.py::test_logistic_loss_against_independent_numpy_formula PASSED [ 84%]
+validation/test_independent.py::test_sgd_includes_short_final_batch_with_correct_normalization PASSED [ 92%]
+validation/test_independent.py::test_iterative_graph_evaluation_and_input_validation PASSED [100%]
+
+- generated xml file: /home/runner/work/mlsys-assignment1/mlsys-assignment1/results/independent.xml -
+============================== 13 passed in 0.79s ==============================
