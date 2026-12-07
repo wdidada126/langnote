@@ -2195,3 +2195,5 @@ Lab6：官方 origin/lab6 起点合并到 c753956 分支 edidada/lab6。远端 C
 - 2026-12-07：Assignment2 `782064d` / `47853446869` 远程重建中；前次C++库构建成功后停在可选Cython扩展，已改必需库目标和ctypes，仍未计调度或GPU通过。CS571 HW1/HW2功能已推送，最终HEAD浏览器验证进行中。
 
 - 2026-12-08：CS571 HW2 `c9358c5` / `47853854548` 六项公开功能、44项Chromium断言和五种视口布局通过；仅改app.js，原index.html不变。显式API fixture，真实ID/API/Gradescope未验收，报告/截图/代码包/哈希已归档。
+
+- 2026-12-08：CS571 HW1 `a4fa344` / `47933778242` 公开页面/订单/职位申请与25项远程Chromium断言通过；报告、三截图、公开代码包及哈希归档，API为显式fixture，真实ID/API/Gradescope未验收。继续HW3–11，安全Lab跳过。
