@@ -1,0 +1,68 @@
+[1m============================= test session starts ==============================[0m
+[1m============================= test session starts ==============================[0m
+platform linux -- Python 3.11.18, pytest-8.3.5, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.11.18/x64/bin/python
+platform linux -- Python 3.11.18, pytest-8.3.5, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.11.18/x64/bin/python
+cachedir: .pytest_cache
+rootdir: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training
+plugins: mpi-0.6
+[1mcollecting ... [0m[1m============================= test session starts ==============================[0m
+cachedir: .pytest_cache
+rootdir: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training
+plugins: mpi-0.6
+[1mcollecting ... [0mplatform linux -- Python 3.11.18, pytest-8.3.5, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.11.18/x64/bin/python
+cachedir: .pytest_cache
+rootdir: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training
+plugins: mpi-0.6
+[1mcollecting ... [0m[1m============================= test session starts ==============================[0m
+platform linux -- Python 3.11.18, pytest-8.3.5, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.11.18/x64/bin/python
+cachedir: .pytest_cache
+rootdir: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training
+plugins: mpi-0.6
+[1mcollecting ... [0m[1mcollected 7 items                                                              [0m
+[1mcollected 7 items                                                              [0m
+
+[1mcollected 7 items                                                              [0m
+
+[1mcollected 7 items                                                              [0m
+
+validation/test_independent.py::test_zero_random_dense_adam_oracle[dims0-float32] validation/test_independent.py::test_zero_random_dense_adam_oracle[dims0-float32] 
+validation/test_independent.py::test_zero_random_dense_adam_oracle[dims0-float32] validation/test_independent.py::test_zero_random_dense_adam_oracle[dims0-float32] [32mPASSED[0m[32m [ 14%][0m[32mPASSED[0m[32m [ 14%][0m[32mPASSED[0m[32m [ 14%][0m[32mPASSED[0m[32m [ 14%][0m
+validation/test_independent.py::test_zero_random_dense_adam_oracle[dims0-float64] 
+validation/test_independent.py::test_zero_random_dense_adam_oracle[dims0-float64] 
+validation/test_independent.py::test_zero_random_dense_adam_oracle[dims0-float64] 
+validation/test_independent.py::test_zero_random_dense_adam_oracle[dims0-float64] [32mPASSED[0m[32m [ 28%][0m[32mPASSED[0m[32m [ 28%][0m[32mPASSED[0m[32m [ 28%][0m[32mPASSED[0m[32m [ 28%][0m
+validation/test_independent.py::test_zero_random_dense_adam_oracle[dims1-float32] 
+
+validation/test_independent.py::test_zero_random_dense_adam_oracle[dims1-float32] 
+validation/test_independent.py::test_zero_random_dense_adam_oracle[dims1-float32] validation/test_independent.py::test_zero_random_dense_adam_oracle[dims1-float32] [32mPASSED[0m[32m [ 42%][0m[32mPASSED[0m[32m [ 42%][0m[32mPASSED[0m[32m [ 42%][0m[32mPASSED[0m[32m [ 42%][0m
+validation/test_independent.py::test_zero_random_dense_adam_oracle[dims1-float64] 
+
+validation/test_independent.py::test_zero_random_dense_adam_oracle[dims1-float64] 
+validation/test_independent.py::test_zero_random_dense_adam_oracle[dims1-float64] validation/test_independent.py::test_zero_random_dense_adam_oracle[dims1-float64] [32mPASSED[0m[32m [ 57%][0m[32mPASSED[0m[32m [ 57%][0m[32mPASSED[0m[32m [ 57%][0m[32mPASSED[0m[32m [ 57%][0m
+validation/test_independent.py::test_noncontiguous_collectives[float32] 
+validation/test_independent.py::test_noncontiguous_collectives[float32] 
+validation/test_independent.py::test_noncontiguous_collectives[float32] 
+validation/test_independent.py::test_noncontiguous_collectives[float32] [32mPASSED[0m[32m [ 71%][0m[32mPASSED[0m[32m [ 71%][0m[32mPASSED[0m[32m [ 71%][0m[32mPASSED[0m[32m [ 71%][0m
+validation/test_independent.py::test_noncontiguous_collectives[float64] 
+validation/test_independent.py::test_noncontiguous_collectives[float64] 
+validation/test_independent.py::test_noncontiguous_collectives[float64] 
+validation/test_independent.py::test_noncontiguous_collectives[float64] [32mPASSED[0m[32m [ 85%][0m[32mPASSED[0m[32m [ 85%][0m[32mPASSED[0m[32m [ 85%][0m[32mPASSED[0m[32m [ 85%][0m
+validation/test_independent.py::test_uneven_data_retains_samples 
+validation/test_independent.py::test_uneven_data_retains_samples 
+validation/test_independent.py::test_uneven_data_retains_samples 
+validation/test_independent.py::test_uneven_data_retains_samples [32mPASSED[0m[32m  [100%][0m[32mPASSED[0m[32m  [100%][0m[32mPASSED[0m[32m  [100%][0m[32mPASSED[0m[32m  [100%][0m
+
+- generated xml file: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training/results/independent-3.xml -
+[32m============================== [32m[1m7 passed[0m[32m in 0.42s[0m[32m ===============================[0m
+
+
+- generated xml file: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training/results/independent-1.xml -
+
+
+- generated xml file: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training/results/independent-2.xml -
+[32m============================== [32m[1m7 passed[0m[32m in 0.43s[0m[32m ===============================[0m
+[32m============================== [32m[1m7 passed[0m[32m in 0.35s[0m[32m ===============================[0m
+
+
+- generated xml file: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training/results/independent-0.xml -
+[32m============================== [32m[1m7 passed[0m[32m in 0.43s[0m[32m ===============================[0m

@@ -1,0 +1,38 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.18, pytest-8.3.5, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.11.18/x64/bin/python
+cachedir: .pytest_cache
+rootdir: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training
+plugins: mpi-0.6
+collecting ... collected 5 items
+
+tests/test_data_split.py::test_mp_2_dp_1 PASSED
+tests/test_data_split.py::test_mp_1_dp_2 PASSED
+tests/test_data_split.py::test_mp_2_dp_2 PASSED
+tests/test_data_split.py::test_mp_2_dp_4 PASSED
+tests/test_zero_dp_stage3_adam.py::test_zero_dp_stage3_train ****************************************Training Args****************************************
+batch_size  ------------------------------------------------------------     100
+init_lr     ------------------------------------------------------------    0.01
+dp_size     ------------------------------------------------------------       4
+model_type  ------------------------------------------------------------zero-dp-stage3
+optimizer   ------------------------------------------------------------    adam
+*********************************************************************************************
+
+
+****************************************Training****************************************
+Epoch:1 iter_num:200/2000: Train Loss: 0.6432972372053908, Train Acc: 0.76, lr_rate: 0.01
+Epoch:1 iter_num:450/2000: Train Loss: 0.8733573979025614, Train Acc: 0.76, lr_rate: 0.01
+Epoch:1 iter_num:700/2000: Train Loss: 0.8065490532576536, Train Acc: 0.84, lr_rate: 0.009000000000000001
+Epoch:1 iter_num:950/2000: Train Loss: 0.450006334787938, Train Acc: 0.88, lr_rate: 0.009000000000000001
+Epoch:1 iter_num:1200/2000: Train Loss: 0.49686732538422185, Train Acc: 0.8, lr_rate: 0.009000000000000001
+Epoch:1 iter_num:1450/2000: Train Loss: 0.045744286487925064, Train Acc: 1.0, lr_rate: 0.008100000000000001
+Epoch:1 iter_num:1700/2000: Train Loss: 0.15435246564279712, Train Acc: 0.96, lr_rate: 0.008100000000000001
+Epoch:1 iter_num:1950/2000: Train Loss: 0.17661418824741063, Train Acc: 0.92, lr_rate: 0.007290000000000001
+****************************************************************************************
+
+****************************************Evaluating****************************************
+Test Acc: 0.905
+******************************************************************************************
+PASSED
+
+- generated xml file: /home/runner/work/mlsys-distributed-training/mlsys-distributed-training/results/training.xml -
+============================== 5 passed in 1.80s ===============================
