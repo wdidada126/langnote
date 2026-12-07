@@ -1,0 +1,182 @@
+verify	Set up job	﻿2026-12-07T15:18:04.3771080Z Current runner version: '2.338.2'
+verify	Set up job	2026-12-07T15:18:04.3790460Z ##[group]Runner Image Provisioner
+verify	Set up job	2026-12-07T15:18:04.3791235Z Hosted Compute Agent
+verify	Set up job	2026-12-07T15:18:04.3791649Z Version: 20261111.635
+verify	Set up job	2026-12-07T15:18:04.3792098Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+verify	Set up job	2026-12-07T15:18:04.3792770Z Build Date: 2026-11-11T01:49:01Z
+verify	Set up job	2026-12-07T15:18:04.3793267Z Worker ID: {aca8ce18-db79-4f27-a739-4eabefeae191}
+verify	Set up job	2026-12-07T15:18:04.3793796Z Region: us-east-1
+verify	Set up job	2026-12-07T15:18:04.3794175Z Cloud: AWS
+verify	Set up job	2026-12-07T15:18:04.3794535Z ##[endgroup]
+verify	Set up job	2026-12-07T15:18:04.3795830Z ##[group]Operating System
+verify	Set up job	2026-12-07T15:18:04.3796279Z Ubuntu
+verify	Set up job	2026-12-07T15:18:04.3796658Z 24.04.5
+verify	Set up job	2026-12-07T15:18:04.3797001Z LTS
+verify	Set up job	2026-12-07T15:18:04.3797353Z ##[endgroup]
+verify	Set up job	2026-12-07T15:18:04.3797820Z ##[group]Runner Image
+verify	Set up job	2026-12-07T15:18:04.3798229Z Image: ubuntu-24.04
+verify	Set up job	2026-12-07T15:18:04.3798621Z Version: 20261129.29.1
+verify	Set up job	2026-12-07T15:18:04.3799361Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+verify	Set up job	2026-12-07T15:18:04.3800642Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+verify	Set up job	2026-12-07T15:18:04.3801300Z ##[endgroup]
+verify	Set up job	2026-12-07T15:18:04.3802106Z ##[group]GITHUB_TOKEN Permissions
+verify	Set up job	2026-12-07T15:18:04.3803633Z Contents: read
+verify	Set up job	2026-12-07T15:18:04.3804342Z Metadata: read
+verify	Set up job	2026-12-07T15:18:04.3804764Z ##[endgroup]
+verify	Set up job	2026-12-07T15:18:04.3806487Z Secret source: Actions
+verify	Set up job	2026-12-07T15:18:04.3807140Z Cache mode: write
+verify	Set up job	2026-12-07T15:18:04.3807643Z Prepare workflow directory
+verify	Set up job	2026-12-07T15:18:04.4044065Z Prepare all required actions
+verify	Set up job	2026-12-07T15:18:04.4099606Z Getting action download info
+verify	Set up job	2026-12-07T15:18:04.6439683Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+verify	Set up job	2026-12-07T15:18:05.9495366Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+verify	Set up job	2026-12-07T15:18:06.0351641Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+verify	Set up job	2026-12-07T15:18:06.3040549Z Complete job name: verify
+verify	Run actions/checkout@v4	﻿2026-12-07T15:18:06.3809551Z ##[group]Run actions/checkout@v4
+verify	Run actions/checkout@v4	2026-12-07T15:18:06.3811259Z with:
+verify	Run actions/checkout@v4	2026-12-07T15:18:06.3812229Z   repository: edidada/cs571-s26-hw0
+verify	Run actions/checkout@v4	2026-12-07T15:18:06.3822954Z   token: ***
+verify	Run actions/checkout@v4	2026-12-07T15:18:06.3824095Z   ssh-strict: true
+verify	Run actions/checkout@v4	2026-12-07T15:18:06.3825268Z   ssh-user: git
+verify	Run actions/checkout@v4	2026-12-07T15:18:06.3826450Z   persist-credentials: true
+verify	Run actions/checkout@v4	2026-12-07T15:18:06.3827568Z   clean: true
+verify	Run actions/checkout@v4	2026-12-07T15:18:06.3828611Z   sparse-checkout-cone-mode: true
+verify	Run actions/checkout@v4	2026-12-07T15:18:06.3829823Z   fetch-depth: 1
+verify	Run actions/checkout@v4	2026-12-07T15:18:06.3830850Z   fetch-tags: false
+verify	Run actions/checkout@v4	2026-12-07T15:18:06.3831944Z   show-progress: true
+verify	Run actions/checkout@v4	2026-12-07T15:18:06.3833108Z   lfs: false
+verify	Run actions/checkout@v4	2026-12-07T15:18:06.3834070Z   submodules: false
+verify	Run actions/checkout@v4	2026-12-07T15:18:06.3835344Z   set-safe-directory: true
+verify	Run actions/checkout@v4	2026-12-07T15:18:06.3836553Z   allow-unsafe-pr-checkout: false
+verify	Run actions/checkout@v4	2026-12-07T15:18:06.3838199Z ##[endgroup]
+verify	Run actions/checkout@v4	2026-12-07T15:18:09.0485577Z Syncing repository: edidada/cs571-s26-hw0
+verify	Run actions/checkout@v4	2026-12-07T15:18:09.0487189Z ##[group]Getting Git version info
+verify	Run actions/checkout@v4	2026-12-07T15:18:09.0487607Z Working directory is '/home/runner/work/cs571-s26-hw0/cs571-s26-hw0'
+verify	Run actions/checkout@v4	2026-12-07T15:18:09.0488356Z [command]/usr/bin/git version
+verify	Run actions/checkout@v4	2026-12-07T15:18:09.2934012Z git version 2.56.1
+verify	Run actions/checkout@v4	2026-12-07T15:18:09.2948719Z ##[endgroup]
+verify	Run actions/checkout@v4	2026-12-07T15:18:09.2959861Z Temporarily overriding HOME='/home/runner/work/_temp/d7349b60-0da1-4871-b4b8-f4c53daaf65c' before making global git config changes
+verify	Run actions/checkout@v4	2026-12-07T15:18:09.2960603Z Adding repository directory to the temporary git global config as a safe directory
+verify	Run actions/checkout@v4	2026-12-07T15:18:09.2963742Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/cs571-s26-hw0/cs571-s26-hw0
+verify	Run actions/checkout@v4	2026-12-07T15:18:09.3010909Z Deleting the contents of '/home/runner/work/cs571-s26-hw0/cs571-s26-hw0'
+verify	Run actions/checkout@v4	2026-12-07T15:18:09.3014288Z ##[group]Initializing the repository
+verify	Run actions/checkout@v4	2026-12-07T15:18:09.3017629Z [command]/usr/bin/git init /home/runner/work/cs571-s26-hw0/cs571-s26-hw0
+verify	Run actions/checkout@v4	2026-12-07T15:18:09.4127799Z hint: Using 'master' as the name for the initial branch. This default branch name
+verify	Run actions/checkout@v4	2026-12-07T15:18:09.4129063Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+verify	Run actions/checkout@v4	2026-12-07T15:18:09.4129564Z hint: to use in all of your new repositories, which will suppress this warning,
+verify	Run actions/checkout@v4	2026-12-07T15:18:09.4129997Z hint: call:
+verify	Run actions/checkout@v4	2026-12-07T15:18:09.4130288Z hint:
+verify	Run actions/checkout@v4	2026-12-07T15:18:09.4130640Z hint: 	git config --global init.defaultBranch <name>
+verify	Run actions/checkout@v4	2026-12-07T15:18:09.4130954Z hint:
+verify	Run actions/checkout@v4	2026-12-07T15:18:09.4131317Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+verify	Run actions/checkout@v4	2026-12-07T15:18:09.4131897Z hint: 'development'. The just-created branch can be renamed via this command:
+verify	Run actions/checkout@v4	2026-12-07T15:18:09.4132396Z hint:
+verify	Run actions/checkout@v4	2026-12-07T15:18:09.4132714Z hint: 	git branch -m <name>
+verify	Run actions/checkout@v4	2026-12-07T15:18:09.4133034Z hint:
+verify	Run actions/checkout@v4	2026-12-07T15:18:09.4133518Z hint: Disable this message with "git config set advice.defaultBranchName false"
+verify	Run actions/checkout@v4	2026-12-07T15:18:09.4134670Z Initialized empty Git repository in /home/runner/work/cs571-s26-hw0/cs571-s26-hw0/.git/
+verify	Run actions/checkout@v4	2026-12-07T15:18:09.4143236Z [command]/usr/bin/git remote add origin https://github.com/edidada/cs571-s26-hw0
+verify	Run actions/checkout@v4	2026-12-07T15:18:09.4197907Z ##[endgroup]
+verify	Run actions/checkout@v4	2026-12-07T15:18:09.4198470Z ##[group]Disabling automatic garbage collection
+verify	Run actions/checkout@v4	2026-12-07T15:18:09.4200593Z [command]/usr/bin/git config --local gc.auto 0
+verify	Run actions/checkout@v4	2026-12-07T15:18:09.4224846Z ##[endgroup]
+verify	Run actions/checkout@v4	2026-12-07T15:18:09.4225627Z ##[group]Setting up auth
+verify	Run actions/checkout@v4	2026-12-07T15:18:09.4229962Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+verify	Run actions/checkout@v4	2026-12-07T15:18:09.4265626Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+verify	Run actions/checkout@v4	2026-12-07T15:18:09.7604076Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+verify	Run actions/checkout@v4	2026-12-07T15:18:09.7630145Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+verify	Run actions/checkout@v4	2026-12-07T15:18:09.7783413Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+verify	Run actions/checkout@v4	2026-12-07T15:18:09.7808309Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+verify	Run actions/checkout@v4	2026-12-07T15:18:09.7960854Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+verify	Run actions/checkout@v4	2026-12-07T15:18:09.7988478Z ##[endgroup]
+verify	Run actions/checkout@v4	2026-12-07T15:18:09.7989277Z ##[group]Fetching the repository
+verify	Run actions/checkout@v4	2026-12-07T15:18:09.8000927Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +175e0fb3e3563f35efcceab59195277c1a7ecb88:refs/remotes/origin/edidada/cs571-hw0
+verify	Run actions/checkout@v4	2026-12-07T15:18:10.1388133Z From https://github.com/edidada/cs571-s26-hw0
+verify	Run actions/checkout@v4	2026-12-07T15:18:10.1388764Z  * [new ref]         175e0fb3e3563f35efcceab59195277c1a7ecb88 -> origin/edidada/cs571-hw0
+verify	Run actions/checkout@v4	2026-12-07T15:18:10.1393958Z ##[endgroup]
+verify	Run actions/checkout@v4	2026-12-07T15:18:10.1394601Z ##[group]Determining the checkout info
+verify	Run actions/checkout@v4	2026-12-07T15:18:10.1399173Z ##[endgroup]
+verify	Run actions/checkout@v4	2026-12-07T15:18:10.1408003Z [command]/usr/bin/git sparse-checkout disable
+verify	Run actions/checkout@v4	2026-12-07T15:18:10.1470196Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+verify	Run actions/checkout@v4	2026-12-07T15:18:10.1494260Z ##[group]Checking out the ref
+verify	Run actions/checkout@v4	2026-12-07T15:18:10.1498339Z [command]/usr/bin/git checkout --progress --force -B edidada/cs571-hw0 refs/remotes/origin/edidada/cs571-hw0
+verify	Run actions/checkout@v4	2026-12-07T15:18:10.1561339Z Switched to a new branch 'edidada/cs571-hw0'
+verify	Run actions/checkout@v4	2026-12-07T15:18:10.1569363Z branch 'edidada/cs571-hw0' set up to track 'origin/edidada/cs571-hw0'.
+verify	Run actions/checkout@v4	2026-12-07T15:18:10.1572713Z ##[endgroup]
+verify	Run actions/checkout@v4	2026-12-07T15:18:10.1606131Z [command]/usr/bin/git log -1 --format=%H
+verify	Run actions/checkout@v4	2026-12-07T15:18:10.1635687Z 175e0fb3e3563f35efcceab59195277c1a7ecb88
+verify	Run actions/setup-python@v5	﻿2026-12-07T15:18:10.1844394Z ##[group]Run actions/setup-python@v5
+verify	Run actions/setup-python@v5	2026-12-07T15:18:10.1844705Z with:
+verify	Run actions/setup-python@v5	2026-12-07T15:18:10.1844922Z   python-version: 3.11
+verify	Run actions/setup-python@v5	2026-12-07T15:18:10.1845505Z   check-latest: false
+verify	Run actions/setup-python@v5	2026-12-07T15:18:10.1847560Z   token: ***
+verify	Run actions/setup-python@v5	2026-12-07T15:18:10.1847848Z   update-environment: true
+verify	Run actions/setup-python@v5	2026-12-07T15:18:10.1848142Z   allow-prereleases: false
+verify	Run actions/setup-python@v5	2026-12-07T15:18:10.1848397Z   freethreaded: false
+verify	Run actions/setup-python@v5	2026-12-07T15:18:10.1848668Z ##[endgroup]
+verify	Run actions/setup-python@v5	2026-12-07T15:18:10.2918537Z ##[group]Installed versions
+verify	Run actions/setup-python@v5	2026-12-07T15:18:10.4676556Z (node:2134) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+verify	Run actions/setup-python@v5	2026-12-07T15:18:10.4677168Z (Use `node --trace-deprecation ...` to show where the warning was created)
+verify	Run actions/setup-python@v5	2026-12-07T15:18:10.4677648Z Successfully set up CPython (3.11.18)
+verify	Run actions/setup-python@v5	2026-12-07T15:18:10.4678153Z ##[endgroup]
+verify	Run python validation/check.py	﻿2026-12-07T15:18:10.4823869Z ##[group]Run python validation/check.py
+verify	Run python validation/check.py	2026-12-07T15:18:10.4824278Z ^[[36;1mpython validation/check.py^[[0m
+verify	Run python validation/check.py	2026-12-07T15:18:11.1241598Z shell: /usr/bin/bash -e {0}
+verify	Run python validation/check.py	2026-12-07T15:18:11.1242011Z env:
+verify	Run python validation/check.py	2026-12-07T15:18:11.1242368Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+verify	Run python validation/check.py	2026-12-07T15:18:11.1242794Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+verify	Run python validation/check.py	2026-12-07T15:18:11.1243165Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+verify	Run python validation/check.py	2026-12-07T15:18:11.1243518Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+verify	Run python validation/check.py	2026-12-07T15:18:11.1243868Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+verify	Run python validation/check.py	2026-12-07T15:18:11.1244232Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+verify	Run python validation/check.py	2026-12-07T15:18:11.1244525Z ##[endgroup]
+verify	Run python validation/check.py	2026-12-07T15:18:12.1506143Z All README JSON fields and exact hw0/me.json ZIP path verified.
+verify	Run actions/upload-artifact@v4	﻿2026-12-07T15:18:12.1603357Z ##[group]Run actions/upload-artifact@v4
+verify	Run actions/upload-artifact@v4	2026-12-07T15:18:12.1603667Z with:
+verify	Run actions/upload-artifact@v4	2026-12-07T15:18:12.1603877Z   name: hw0-submission-and-validation
+verify	Run actions/upload-artifact@v4	2026-12-07T15:18:12.1604174Z   path: results/
+verify	Run actions/upload-artifact@v4	2026-12-07T15:18:12.1604390Z   if-no-files-found: warn
+verify	Run actions/upload-artifact@v4	2026-12-07T15:18:12.1604625Z   compression-level: 6
+verify	Run actions/upload-artifact@v4	2026-12-07T15:18:12.1604841Z   overwrite: false
+verify	Run actions/upload-artifact@v4	2026-12-07T15:18:12.1605293Z   include-hidden-files: false
+verify	Run actions/upload-artifact@v4	2026-12-07T15:18:12.1605554Z env:
+verify	Run actions/upload-artifact@v4	2026-12-07T15:18:12.1605815Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+verify	Run actions/upload-artifact@v4	2026-12-07T15:18:12.1606197Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+verify	Run actions/upload-artifact@v4	2026-12-07T15:18:12.1606557Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+verify	Run actions/upload-artifact@v4	2026-12-07T15:18:12.1606933Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+verify	Run actions/upload-artifact@v4	2026-12-07T15:18:12.1607291Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+verify	Run actions/upload-artifact@v4	2026-12-07T15:18:12.1607622Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+verify	Run actions/upload-artifact@v4	2026-12-07T15:18:12.1607887Z ##[endgroup]
+verify	Run actions/upload-artifact@v4	2026-12-07T15:18:12.2843287Z (node:2145) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+verify	Run actions/upload-artifact@v4	2026-12-07T15:18:12.2843924Z (Use `node --trace-deprecation ...` to show where the warning was created)
+verify	Run actions/upload-artifact@v4	2026-12-07T15:18:12.2917566Z With the provided path, there will be 2 files uploaded
+verify	Run actions/upload-artifact@v4	2026-12-07T15:18:12.2918837Z Artifact name is valid!
+verify	Run actions/upload-artifact@v4	2026-12-07T15:18:12.2919553Z Root directory input is valid!
+verify	Run actions/upload-artifact@v4	2026-12-07T15:18:12.5597513Z Beginning upload of artifact content to blob storage
+verify	Run actions/upload-artifact@v4	2026-12-07T15:18:12.6149826Z (node:2145) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+verify	Run actions/upload-artifact@v4	2026-12-07T15:18:12.6577942Z Uploaded bytes 647
+verify	Run actions/upload-artifact@v4	2026-12-07T15:18:12.6759628Z Finished uploading artifact content to blob storage!
+verify	Run actions/upload-artifact@v4	2026-12-07T15:18:12.6760302Z SHA256 digest of uploaded artifact zip is 4bb78b94b32ed1e58582fa34b6ce1f8d5a21ead8ad134bc50da75315f2bc8758
+verify	Run actions/upload-artifact@v4	2026-12-07T15:18:12.6761140Z Finalizing artifact upload
+verify	Run actions/upload-artifact@v4	2026-12-07T15:18:13.0152183Z Artifact hw0-submission-and-validation.zip successfully finalized. Artifact ID 16073349114
+verify	Run actions/upload-artifact@v4	2026-12-07T15:18:13.0152917Z Artifact hw0-submission-and-validation has been successfully uploaded! Final size is 647 bytes. Artifact ID is 16073349114
+verify	Run actions/upload-artifact@v4	2026-12-07T15:18:13.0156832Z Artifact download URL: https://github.com/edidada/cs571-s26-hw0/actions/runs/47852339081/artifacts/16073349114
+verify	Post Run actions/setup-python@v5	﻿2026-12-07T15:18:13.0293196Z Post job cleanup.
+verify	Post Run actions/setup-python@v5	2026-12-07T15:18:13.1223207Z (node:2158) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+verify	Post Run actions/setup-python@v5	2026-12-07T15:18:13.1224263Z (Use `node --trace-deprecation ...` to show where the warning was created)
+verify	Post Run actions/checkout@v4	﻿2026-12-07T15:18:13.1364688Z Post job cleanup.
+verify	Post Run actions/checkout@v4	2026-12-07T15:18:13.2056202Z [command]/usr/bin/git version
+verify	Post Run actions/checkout@v4	2026-12-07T15:18:13.2090282Z git version 2.56.1
+verify	Post Run actions/checkout@v4	2026-12-07T15:18:13.2116602Z Temporarily overriding HOME='/home/runner/work/_temp/2779132b-5b65-45d4-9c9d-0f8930a99b25' before making global git config changes
+verify	Post Run actions/checkout@v4	2026-12-07T15:18:13.2117720Z Adding repository directory to the temporary git global config as a safe directory
+verify	Post Run actions/checkout@v4	2026-12-07T15:18:13.2120513Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/cs571-s26-hw0/cs571-s26-hw0
+verify	Post Run actions/checkout@v4	2026-12-07T15:18:13.2151810Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+verify	Post Run actions/checkout@v4	2026-12-07T15:18:13.2175838Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+verify	Post Run actions/checkout@v4	2026-12-07T15:18:13.2358823Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+verify	Post Run actions/checkout@v4	2026-12-07T15:18:13.2390587Z http.https://github.com/.extraheader
+verify	Post Run actions/checkout@v4	2026-12-07T15:18:13.2402417Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+verify	Post Run actions/checkout@v4	2026-12-07T15:18:13.2429013Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+verify	Post Run actions/checkout@v4	2026-12-07T15:18:13.2592568Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+verify	Post Run actions/checkout@v4	2026-12-07T15:18:13.2618493Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+verify	Complete job	﻿2026-12-07T15:18:13.2924702Z Cleaning up orphan processes
+verify	Complete job	2026-12-07T15:18:13.3181229Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
