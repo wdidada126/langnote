@@ -1,0 +1,174 @@
+[1m[32m   Compiling[0m proc-macro2 v1.0.93
+[1m[32m   Compiling[0m unicode-ident v1.0.16
+[1m[32m   Compiling[0m libc v0.2.169
+[1m[32m   Compiling[0m getrandom v0.3.1
+[1m[32m   Compiling[0m cfg-if v1.0.0
+[1m[32m   Compiling[0m zerocopy v0.8.18
+[1m[32m   Compiling[0m byteorder v1.5.0
+[1m[32m   Compiling[0m autocfg v1.4.0
+[1m[32m   Compiling[0m num-traits v0.2.19
+[1m[32m   Compiling[0m quote v1.0.38
+[1m[32m   Compiling[0m rustix v0.38.44
+[1m[32m   Compiling[0m syn v2.0.98
+[1m[32m   Compiling[0m peg-runtime v0.8.3
+[1m[32m   Compiling[0m bitflags v2.8.0
+[1m[32m   Compiling[0m thiserror v2.0.11
+[1m[32m   Compiling[0m linux-raw-sys v0.4.15
+[1m[32m   Compiling[0m peg-macros v0.8.4
+[1m[32m   Compiling[0m rand_core v0.9.1
+[1m[32m   Compiling[0m fastrand v2.3.0
+[1m[32m   Compiling[0m either v1.13.0
+[1m[32m   Compiling[0m once_cell v1.20.3
+[1m[32m   Compiling[0m zerocopy-derive v0.7.35
+[1m[32m   Compiling[0m thiserror-impl v2.0.11
+[1m[32m   Compiling[0m tempfile v3.17.1
+[1m[32m   Compiling[0m zerocopy v0.7.35
+[1m[32m   Compiling[0m itertools v0.14.0
+[1m[32m   Compiling[0m ppv-lite86 v0.2.20
+[1m[32m   Compiling[0m peg v0.8.4
+[1m[32m   Compiling[0m ordered-float v5.0.0
+[1m[32m   Compiling[0m rand_chacha v0.9.0
+[1m[32m   Compiling[0m wait-timeout v0.2.1
+[1m[32m   Compiling[0m rand v0.9.0
+[1m[32m   Compiling[0m hexf-parse v0.2.1
+[1m[32m   Compiling[0m lang-c v0.15.1
+[1m[32m   Compiling[0m kecc v0.1.0 (/home/runner/work/kaist-kecc/kaist-kecc)
+[1m[32m    Finished[0m `release` profile [optimized] target(s) in 13.86s
+[1m[32m     Running[0m unittests src/lib.rs (target/release/deps/kecc-df0cbab1c78f5dd7)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+[1m[32m     Running[0m tests/irgen_independent.rs (target/release/deps/irgen_independent-66f7fc5d4ab273d9)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 1 filtered out; finished in 0.00s
+
+[1m[32m     Running[0m tests/test_examples.rs (target/release/deps/test_examples-ed7684841acb2c9f)
+
+running 2 tests
+[testing irgen for "examples/c/hello_main.c"]
+[testing irgen for "examples/c/array.c"]
+clang (expected): 1, kecc: 1
+[testing irgen for "examples/c/minus_constant.c"]
+clang (expected): 1, kecc: 1
+[testing irgen for "examples/c/struct3.c"]
+clang (expected): 1, kecc: 1
+[testing irgen for "examples/c/array5.c"]
+clang (expected): 1, kecc: 1
+[testing irgen for "examples/c/integer_literal2.c"]
+clang (expected): 11, kecc: 11
+[testing irgen for "examples/c/sizeof2.c"]
+clang (expected): 1, kecc: 1
+[testing irgen for "examples/c/simple.c"]
+clang (expected): 9, kecc: 9
+[testing irgen for "examples/c/foo4.c"]
+clang (expected): 1, kecc: 1
+[testing irgen for "examples/c/float.c"]
+clang (expected): 1, kecc: 1
+[testing irgen for "examples/c/simple_if.c"]
+clang (expected): 1, kecc: 1
+[testing irgen for "examples/c/array3.c"]
+clang (expected): 1, kecc: 1
+[testing irgen for "examples/c/switch-in-loop.c"]
+clang (expected): 1, kecc: 1
+[testing irgen for "examples/c/array4.c"]
+clang (expected): 9, kecc: 9
+[testing irgen for "examples/c/cond_and_loop.c"]
+clang (expected): 1, kecc: 1
+[testing irgen for "examples/c/struct.c"]
+clang (expected): 24, kecc: 24
+[testing irgen for "examples/c/float2.c"]
+clang (expected): 1, kecc: 1
+[testing irgen for "examples/c/struct2.c"]
+clang (expected): 1, kecc: 1
+[testing irgen for "examples/c/array2.c"]
+clang (expected): 1, kecc: 1
+[testing irgen for "examples/c/temp2.c"]
+clang (expected): 216, kecc: 216
+[testing irgen for "examples/c/simple_cond.c"]
+clang (expected): 7, kecc: 7
+[testing irgen for "examples/c/struct4.c"]
+clang (expected): 1, kecc: 1
+[testing irgen for "examples/c/fib3.c"]
+clang (expected): 50, kecc: 50
+test test_examples_irgen_large ... ok
+clang (expected): 1, kecc: 1
+[testing irgen for "examples/c/temp.c"]
+clang (expected): 1, kecc: 1
+[testing irgen for "examples/c/lost_copy.c"]
+clang (expected): 3, kecc: 3
+[testing irgen for "examples/c/alignof.c"]
+clang (expected): 1, kecc: 1
+[testing irgen for "examples/c/negate.c"]
+clang (expected): 1, kecc: 1
+[testing irgen for "examples/c/test.c"]
+clang (expected): 1, kecc: 1
+[testing irgen for "examples/c/fib2.c"]
+clang (expected): 1, kecc: 1
+[testing irgen for "examples/c/typecast.c"]
+clang (expected): 1, kecc: 1
+[testing irgen for "examples/c/cond.c"]
+clang (expected): 1, kecc: 1
+[testing irgen for "examples/c/sizeof.c"]
+clang (expected): 1, kecc: 1
+[testing irgen for "examples/c/gcd.c"]
+clang (expected): 1, kecc: 1
+[testing irgen for "examples/c/fibonacci.c"]
+clang (expected): 144, kecc: 144
+[testing irgen for "examples/c/unary.c"]
+clang (expected): 0, kecc: 0
+[testing irgen for "examples/c/bar.c"]
+clang (expected): 1, kecc: 1
+[testing irgen for "examples/c/sizeof3.c"]
+clang (expected): 3, kecc: 3
+[testing irgen for "examples/c/bitwise.c"]
+clang (expected): 1, kecc: 1
+[testing irgen for "examples/c/complete_cond.c"]
+clang (expected): 1, kecc: 1
+[testing irgen for "examples/c/return_void.c"]
+clang (expected): 1, kecc: 1
+[testing irgen for "examples/c/foo2.c"]
+clang (expected): 1, kecc: 1
+[testing irgen for "examples/c/fib5.c"]
+clang (expected): 1, kecc: 1
+[testing irgen for "examples/c/fib4.c"]
+clang (expected): 1, kecc: 1
+[testing irgen for "examples/c/pointer.c"]
+clang (expected): 1, kecc: 1
+[testing irgen for "examples/c/foo3.c"]
+clang (expected): 94, kecc: 94
+[testing irgen for "examples/c/cmp.c"]
+clang (expected): 1, kecc: 1
+[testing irgen for "examples/c/complement.c"]
+clang (expected): 179, kecc: 179
+[testing irgen for "examples/c/shift.c"]
+clang (expected): 1, kecc: 1
+[testing irgen for "examples/c/integer_literal.c"]
+clang (expected): 1, kecc: 1
+[testing irgen for "examples/c/simple_for.c"]
+clang (expected): 1, kecc: 1
+[testing irgen for "examples/c/sizeof4.c"]
+clang (expected): 7, kecc: 7
+[testing irgen for "examples/c/switch.c"]
+clang (expected): 1, kecc: 1
+[testing irgen for "examples/c/for_continue_break.c"]
+clang (expected): 1, kecc: 1
+[testing irgen for "examples/c/foo.c"]
+clang (expected): 1, kecc: 1
+[testing irgen for "examples/c/swap.c"]
+clang (expected): 12, kecc: 12
+[testing irgen for "examples/c/typedef.c"]
+clang (expected): 1, kecc: 1
+[testing irgen for "examples/c/comma.c"]
+clang (expected): 1, kecc: 1
+[testing irgen for "examples/c/while_continue_break.c"]
+clang (expected): 2, kecc: 2
+[testing irgen for "examples/c/logical_op.c"]
+clang (expected): 1, kecc: 1
+test test_examples_irgen_small ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 10 filtered out; finished in 3.13s
+
