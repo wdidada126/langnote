@@ -2193,3 +2193,5 @@ Lab6：官方 origin/lab6 起点合并到 c753956 分支 edidada/lab6。远端 C
 - CMU15-442 Assignment2调度已实现；初次wheel导入失败与管道误绿已排除，远程TVM构建仍在运行，GPU数值/调优/性能未验收。CS571 HW1已实现，远程浏览器复验中。继续跳过安全Lab，Ruby/Java沿现行规则顺延，总目标active。
 
 - 2026-12-07：Assignment2 `782064d` / `47853446869` 远程重建中；前次C++库构建成功后停在可选Cython扩展，已改必需库目标和ctypes，仍未计调度或GPU通过。CS571 HW1/HW2功能已推送，最终HEAD浏览器验证进行中。
+
+- 2026-12-08：CS571 HW2 `c9358c5` / `47853854548` 六项公开功能、44项Chromium断言和五种视口布局通过；仅改app.js，原index.html不变。显式API fixture，真实ID/API/Gradescope未验收，报告/截图/代码包/哈希已归档。
