@@ -1,0 +1,9 @@
+# CS571 S26 HW10 BadgerChatGPT 实现与待验收项
+
+原始提交 `e150dff648337f4a72313b5b23b929e915890f55`；分支 `edidada/cs571-hw10`；当前 `c10dbc1` 已推送。原 README 四项功能已完成源码实现，尚未浏览器验收，不计完成。
+
+TextApp 使用原 API_DOCUMENTATION 的消息数组和 JSON/CS571 ID 请求头发送 POST completions，完整历史前插选定 persona 的 developer prompt，界面仅显示 user/assistant。选定 persona 的 initialMessage 作为欢迎消息；保留 Bucky/Pirate Pete 并增加 Garden Guide。New Chat 与 persona 切换均重置消息并卸载旧对话，AbortController 取消旧请求，避免旧回复污染新会话。空输入不请求，进行中阻止重复发送，异常显示可见错误。
+
+localStorage 同时保存 personaName 和消息数组，初始化验证角色/内容/已知 persona，损坏数据回到默认会话；存储失败提示用户。切换同一 persona 也开启新会话。原依赖/锁文件不变，没有伪造 .badgerid。
+
+独立 hw10.yml 仅进行远程 npm ci/lint/production build，不等价于交互功能验收。后续需要远程浏览器明确 mock 验证真实请求 payload、隐藏 developer、完整上下文、三 personas、切换/新建/重载持久化、空输入/重复提交、失败与取消旧请求，以及窄屏布局。不得对真实 AI API 产生测试流量；真实 BadgerID/API/Gradescope 未验收。仅运行本地 git diff 静态检查，未本地编译或运行。
