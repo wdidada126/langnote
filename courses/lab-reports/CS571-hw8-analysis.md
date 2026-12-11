@@ -29,3 +29,5 @@ useFocusEffect每次详情聚焦重置数据及opacity、重新获取并启动�
 b0084d0 / 48702826263未通过；关闭Expo教程用Android返回键后退到启动器，初始第二条新闻检查失败，未进入详情。产物D:/Temp/hw8-failed-48702826263已核对。后续改为仅在教程文字及Continue按钮同时存在时点击Continue，不使用返回键。保留系统Launcher ANR区分、截图前台/渲染等待和原25项完整断言，等待新HEAD复验。
 
 eb47f6d / 48703522254失败于启动：没有摘要业务请求，logcat显示Expo Go原生SIGSEGV，backtrace为scudo deallocate → RawPropsParser::prepare<RNCAndroidDropdownPickerProps>，并非已证明的JS业务缺陷。官方expo-go-releases当前SDK54最新APK仍为54.0.8，无更新版；9b45ac5改用同SDK官方54.0.7做兼容性复验，保留原生产导出及全部原生断言、截图要求。尚未证明修复，失败产物D:/Temp/hw8-failed-48703522254。
+
+9b45ac5 / 48704230231仍失败，news.png及XML明确显示教程Continue之后出现实际Expo开发菜单，遮住新闻卡片。1d2ce33按菜单特有Connected to expo-cli/Reload文字识别，使用原生XML右上角小按钮bounds关闭，不触发Android返回；完整断言保留，新HEAD复验中。

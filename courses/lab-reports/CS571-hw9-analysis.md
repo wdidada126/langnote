@@ -15,3 +15,5 @@
 e9f5821 / 48702177536 已验证注册和重启恢复SecureStore JWT，Metro明确whoami Bearer及HW9_RESTORED_TOKEN。后续drawer从x=0边缘滑动触发Android系统返回，失败截图及XML为启动器，Logout找不到；7f43699改为点击Open navigation menu并选择可点击抽屉项，保留退出/重启等完整断言。新HEAD复验中，未计完成。
 
 7f43699 / 48703209435停在正常Landing页；实际failure.xml显示唯一导航按钮content-desc为Show navigation menu。2245689按真实原生可访问性标签修正测试定位，生产源码不变，等待完整新HEAD验证。
+
+2245689 / 48704097421首次启动未开始打包，failure为启动器，日志仅LauncherActivity深链接。141dffc在首次启动加入am start -W、三秒等待和再次发深链接，与已证明可恢复JWT的重启流程一致，业务代码不变，新HEAD复验中。
