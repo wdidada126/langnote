@@ -9,3 +9,5 @@ localStorage 同时保存 personaName 和消息数组，初始化验证角色/�
 独立 hw10.yml 仅进行远程 npm ci/lint/production build，不等价于交互功能验收。后续需要远程浏览器明确 mock 验证真实请求 payload、隐藏 developer、完整上下文、三 personas、切换/新建/重载持久化、空输入/重复提交、失败与取消旧请求，以及窄屏布局。不得对真实 AI API 产生测试流量；真实 BadgerID/API/Gradescope 未验收。仅运行本地 git diff 静态检查，未本地编译或运行。
 
 c10dbc1 / 48701524201 的远程 lint/生产构建已 completed-success，仅证明构建检查。最新 e08d07a26195c9e9fafb63bb0880b4a8f7c54a84 已推送 Playwright CLI 独立 fixture 验证，Actions [48701709768](https://github.com/edidada/cs571-s26-hw10/actions/runs/48701709768) 正在运行；覆盖完整上下文、developer隐藏、三persona、切换清理、重载/新建持久化、错误恢复、取消旧回复和375px窄屏，尚未计验收成功。
+
+后续验证记录：e08d07a / 48701709768构建/lint通过，浏览器脚本已有garden.png但CLI在后续场景返回Session closed，未验收。e2a8478将模拟慢请求的裸setTimeout改为Playwright等待，并捕获模拟路由异常，避免未处理异常丢失诊断；具体原因仍需新远程日志验证，不声称已经修复成功。
