@@ -2215,3 +2215,5 @@ Lab6：官方 origin/lab6 起点合并到 c753956 分支 edidada/lab6。远端 C
 - 2026-12-11：CS571 HW8 `3a77fa4` 已实现五项原生新闻功能并推送；最新HEAD Actions `48606310471` 原生产Android导出/原生UI/动画/外部链接验证中，尚未计通过。报告记录fixture与真实API/Canvas/Kaltura边界；安全Lab跳过，总目标active。
 
 - 2026-12-11：CS571 HW10 e2a8478 / 48702168480 最终HEAD生产构建/lint/61项浏览器断言通过，截图/日志/代码ZIP/完整性归档；明确模拟API，真实API及Gradescope未验收。HW8–9原生验证、HW11继续，安全Lab跳过，总目标active。
+
+- 2026-12-11：CS571 HW11 bc1dc3c / 48703354469 最终HEAD构建/任务lint/342项浏览器断言通过；确认/取消、UI认证引导、协议回传、消息数量与工具上限、28秒录屏/截图/代码ZIP/审计归档。明确AI/Chat模拟，真实API与Canvas/Kaltura未验收。HW8–9及其它非安全Lab继续，总目标active。
