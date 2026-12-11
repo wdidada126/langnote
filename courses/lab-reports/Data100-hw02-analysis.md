@@ -11,3 +11,7 @@
 48704643458 虽被GitHub标为success，实际下载hw02.log末尾AssertionError(5,49)，不是验收成功：shell管道掩盖Python退出码。四项Q2a断言指向left join应改inner join；Q1a在末尾重放时ins已过滤，原测试应在原题状态运行。9059dd6修正连接、在每个原grader.check位置严格执行对应原测试，配置bash pipefail及显式成功标志。保留全部原测试，不按旧绿灯归档成功。Q3/Q4仍未实现。HW01旧证据已单独核对明确50项全部通过和执行标志，不受此次HW02实际失败推翻；HW01流程也补pipefail防止未来误绿，最新HEAD需再复验。
 
 9059dd6 / 48705179545严格流程已completed-success，启用bash pipefail并在原题状态执行原测试，旧假绿灯已被替代；其范围仍不含Q3/Q4。最新32b0b0a在原Q4c答题单元通过pl.read_csv直接读取CDE官方 https://www3.cde.ca.gov/demo-downloads/census/cdenroll2425.txt，tab分隔、Latin-1解码；来源页为https://www.cde.ca.gov/ds/ad/filesenrcensus.asp，对应2025入学前毕业班2024–25学年。独立runner已加入原Q4c测试，最新HEAD待复验。UC招生官方页面确认Tableau视图为https://visualizedata.ucop.edu/t/Public/views/AdmissionsDataTable/Menu，尚未下载所需筛选原始CSV，不用课堂pivoted数据替代。Q4a/b/d/e/f和Q3继续未完成。
+
+32b0b0a / 48705374527 completed-success，官方CDE 2024–25文件直接读取并通过原Q4c行数检查；此前九题49项原测试也在严格流程通过。f1f4375补写Q3a–f六项书面草稿，核对本地原图和原论文Figure 3图注/数据定义：州级粒度、四列视觉变量、申请粒度、稳定学生ID去重、ACT等价阈值和按申请人数加权回归。原题建议不用LLM，本次为AI辅助草稿，未冒充个人独立完成或人工评分；仍需用户审阅，正式提交未完成。Q4a/b/d/e/f及整体HW02继续未完成。新HEAD自动远程复验待终态。
+
+UC源下载诊断：官方页面当前嵌入Tableau AdmissionsDataTable/Menu，直接读取HTML为vizportal shell，Menu.csv响应为text/csv但内容空，不能声称已取得招生数据。应通过真实筛选视图下载题目要求的2025 Berkeley/CA public HS/race-ethnicity原始CSV；课堂pivoted-ucb-data.csv仅作结果对照，不替代源数据。
