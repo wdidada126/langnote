@@ -7,3 +7,5 @@ starter `b4f8587cb3c23738aea91c70ecbb76155d06116a`，分支 `edidada/cs571-hw11`
 agent循环每轮向原AI wrapper发送历史和工具定义，保留function_call与对应call_id的字符串function_call_output，串行处理多个工具并继续请求最终自然语言回复；工具错误作为结果反馈，上限五轮，空输入及重复发送被阻止。原UI组件和模态框复用，未修改依赖及锁文件。
 
 独立 hw11.yml 远程运行依赖安装、任务源码lint及生产构建；本地仅git diff检查。后续须明确模拟AI/Chat API的浏览器覆盖全部十五个演示场景，核对动态enum、无凭证聊天、跨轮协议、1/3/5/10条及超限、可选房间编码、错误/未知工具/循环上限、确认与取消写入边界，以及实际UI登录注册退出。需要演示视频及Kaltura/Canvas正式提交，当前均未完成；禁止测试写入共享真实论坛或调用真实AI付费流量。
+
+c8a26168cfe5e9b1fcd9bd5b5b78723da7d8ae71 / 48702544738 已远程 completed-success，仅证明任务源码lint与生产构建；没有浏览器工具调用或确认弹窗验收证据。
