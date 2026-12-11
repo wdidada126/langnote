@@ -9,3 +9,5 @@
 尚未完成：Q3图表阅读与六段书面分析；Q4 UC Berkeley 2025加州公立高中来源学校数据下载、2024–25年高中毕业班招生数据源文档核对、清理pivot和跨来源join，以及4d/4e书面答复。原题要求源URL读取CDE数据，不能用合成数据代替。Pensive/PDF与正式评分均未验收。
 
 48704643458 虽被GitHub标为success，实际下载hw02.log末尾AssertionError(5,49)，不是验收成功：shell管道掩盖Python退出码。四项Q2a断言指向left join应改inner join；Q1a在末尾重放时ins已过滤，原测试应在原题状态运行。9059dd6修正连接、在每个原grader.check位置严格执行对应原测试，配置bash pipefail及显式成功标志。保留全部原测试，不按旧绿灯归档成功。Q3/Q4仍未实现。HW01旧证据已单独核对明确50项全部通过和执行标志，不受此次HW02实际失败推翻；HW01流程也补pipefail防止未来误绿，最新HEAD需再复验。
+
+9059dd6 / 48705179545严格流程已completed-success，启用bash pipefail并在原题状态执行原测试，旧假绿灯已被替代；其范围仍不含Q3/Q4。最新32b0b0a在原Q4c答题单元通过pl.read_csv直接读取CDE官方 https://www3.cde.ca.gov/demo-downloads/census/cdenroll2425.txt，tab分隔、Latin-1解码；来源页为https://www.cde.ca.gov/ds/ad/filesenrcensus.asp，对应2025入学前毕业班2024–25学年。独立runner已加入原Q4c测试，最新HEAD待复验。UC招生官方页面确认Tableau视图为https://visualizedata.ucop.edu/t/Public/views/AdmissionsDataTable/Menu，尚未下载所需筛选原始CSV，不用课堂pivoted数据替代。Q4a/b/d/e/f和Q3继续未完成。
