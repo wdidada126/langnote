@@ -13,3 +13,5 @@
 后续验证记录：24e5366 / 48701065383失败位置为强制重启后的欢迎页检查；注册成功与chatrooms请求已发生。logcat显示脚本按要求force-stop旧进程，随后冷LauncherActivity退出且没有whoami请求。e9f5821加入冷启动等待、am start -W与再次发送深链接，仍要求原生SecureStore恢复并通过whoami断言；等待新远程结果。
 
 e9f5821 / 48702177536 已验证注册和重启恢复SecureStore JWT，Metro明确whoami Bearer及HW9_RESTORED_TOKEN。后续drawer从x=0边缘滑动触发Android系统返回，失败截图及XML为启动器，Logout找不到；7f43699改为点击Open navigation menu并选择可点击抽屉项，保留退出/重启等完整断言。新HEAD复验中，未计完成。
+
+7f43699 / 48703209435停在正常Landing页；实际failure.xml显示唯一导航按钮content-desc为Show navigation menu。2245689按真实原生可访问性标签修正测试定位，生产源码不变，等待完整新HEAD验证。

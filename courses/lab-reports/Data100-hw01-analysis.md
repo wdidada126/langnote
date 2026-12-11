@@ -7,3 +7,5 @@
 hw01.yml 在远程安装依赖、记录pip freeze、执行原notebook（只排除提交导出单元），并在runner副本末尾附加严格执行原嵌入doctest的检查，避免Otter仅显示失败却让CI误绿。输出执行后notebook、日志和依赖清单；没有修改原测试，未在本地运行课程，只做JSON/Python AST静态检查。
 
 未完成：Q2d需要结合缺失ZIP商户实际结果书写；Q5要求60–90秒本人声音与本人撰写讲稿，原cell84明确禁止LLM生成所说文字，当前保留未完成，不生成假录音或公开链接；Q6需要实际LLM分析及课堂对照材料，尚未完成；Gradescope/PDF/正式提交均未验收。不得把编程测试通过声称为整份HW完成。
+
+编程阶段远程结果：44398baec24d0e5c9c4086d0f2702018ecd1755b / [48703962500](https://github.com/edidada/data100-fa26/actions/runs/48703962500) completed-success，原notebook执行与50项原嵌入公开测试通过，SHA与远端一致。执行后notebook/依赖/完整日志/原测试metadata和单元完整性/SHA256归档Data100-hw01-evidence/48703962500。只修改13个答题单元，所有原tests metadata、单元顺序与数量保持。Q2d/Q5/Q6和正式提交仍未完成，不计整份HW完成。

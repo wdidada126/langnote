@@ -1,0 +1,748 @@
+notebook	Set up job	﻿2026-12-11T03:11:54.7648711Z Current runner version: '2.338.2'
+notebook	Set up job	2026-12-11T03:11:54.7670011Z ##[group]Runner Image Provisioner
+notebook	Set up job	2026-12-11T03:11:54.7671518Z Hosted Compute Agent
+notebook	Set up job	2026-12-11T03:11:54.7672339Z Version: 20261111.635
+notebook	Set up job	2026-12-11T03:11:54.7672814Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+notebook	Set up job	2026-12-11T03:11:54.7673308Z Build Date: 2026-11-11T01:49:01Z
+notebook	Set up job	2026-12-11T03:11:54.7673732Z Worker ID: {92a9a230-f855-4742-8508-ed783e1fbbcf}
+notebook	Set up job	2026-12-11T03:11:54.7674162Z Region: centralus
+notebook	Set up job	2026-12-11T03:11:54.7674561Z Cloud: Azure
+notebook	Set up job	2026-12-11T03:11:54.7674940Z ##[endgroup]
+notebook	Set up job	2026-12-11T03:11:54.7675856Z ##[group]Operating System
+notebook	Set up job	2026-12-11T03:11:54.7676252Z Ubuntu
+notebook	Set up job	2026-12-11T03:11:54.7676581Z 24.04.5
+notebook	Set up job	2026-12-11T03:11:54.7676940Z LTS
+notebook	Set up job	2026-12-11T03:11:54.7677334Z ##[endgroup]
+notebook	Set up job	2026-12-11T03:11:54.7677717Z ##[group]Runner Image
+notebook	Set up job	2026-12-11T03:11:54.7678106Z Image: ubuntu-24.04
+notebook	Set up job	2026-12-11T03:11:54.7678467Z Version: 20261129.29.1
+notebook	Set up job	2026-12-11T03:11:54.7679130Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+notebook	Set up job	2026-12-11T03:11:54.7680262Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+notebook	Set up job	2026-12-11T03:11:54.7680860Z ##[endgroup]
+notebook	Set up job	2026-12-11T03:11:54.7681534Z ##[group]GITHUB_TOKEN Permissions
+notebook	Set up job	2026-12-11T03:11:54.7683360Z Contents: read
+notebook	Set up job	2026-12-11T03:11:54.7684049Z Metadata: read
+notebook	Set up job	2026-12-11T03:11:54.7684411Z ##[endgroup]
+notebook	Set up job	2026-12-11T03:11:54.7685912Z Secret source: Actions
+notebook	Set up job	2026-12-11T03:11:54.7686546Z Cache mode: write
+notebook	Set up job	2026-12-11T03:11:54.7687042Z Prepare workflow directory
+notebook	Set up job	2026-12-11T03:11:54.7951905Z Prepare all required actions
+notebook	Set up job	2026-12-11T03:11:54.7988234Z Getting action download info
+notebook	Set up job	2026-12-11T03:11:55.1701271Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+notebook	Set up job	2026-12-11T03:11:55.3130600Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+notebook	Set up job	2026-12-11T03:11:55.4374091Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+notebook	Set up job	2026-12-11T03:11:55.6751974Z Complete job name: notebook
+notebook	Run actions/checkout@v4	﻿2026-12-11T03:11:55.7317001Z ##[group]Run actions/checkout@v4
+notebook	Run actions/checkout@v4	2026-12-11T03:11:55.7317523Z with:
+notebook	Run actions/checkout@v4	2026-12-11T03:11:55.7317787Z   repository: edidada/data100-fa26
+notebook	Run actions/checkout@v4	2026-12-11T03:11:55.7319856Z   token: ***
+notebook	Run actions/checkout@v4	2026-12-11T03:11:55.7320099Z   ssh-strict: true
+notebook	Run actions/checkout@v4	2026-12-11T03:11:55.7320346Z   ssh-user: git
+notebook	Run actions/checkout@v4	2026-12-11T03:11:55.7320596Z   persist-credentials: true
+notebook	Run actions/checkout@v4	2026-12-11T03:11:55.7320867Z   clean: true
+notebook	Run actions/checkout@v4	2026-12-11T03:11:55.7321117Z   sparse-checkout-cone-mode: true
+notebook	Run actions/checkout@v4	2026-12-11T03:11:55.7321405Z   fetch-depth: 1
+notebook	Run actions/checkout@v4	2026-12-11T03:11:55.7321775Z   fetch-tags: false
+notebook	Run actions/checkout@v4	2026-12-11T03:11:55.7322022Z   show-progress: true
+notebook	Run actions/checkout@v4	2026-12-11T03:11:55.7322269Z   lfs: false
+notebook	Run actions/checkout@v4	2026-12-11T03:11:55.7322500Z   submodules: false
+notebook	Run actions/checkout@v4	2026-12-11T03:11:55.7322777Z   set-safe-directory: true
+notebook	Run actions/checkout@v4	2026-12-11T03:11:55.7323067Z   allow-unsafe-pr-checkout: false
+notebook	Run actions/checkout@v4	2026-12-11T03:11:55.7323442Z ##[endgroup]
+notebook	Run actions/checkout@v4	2026-12-11T03:11:55.9647980Z Syncing repository: edidada/data100-fa26
+notebook	Run actions/checkout@v4	2026-12-11T03:11:55.9649883Z ##[group]Getting Git version info
+notebook	Run actions/checkout@v4	2026-12-11T03:11:55.9650301Z Working directory is '/home/runner/work/data100-fa26/data100-fa26'
+notebook	Run actions/checkout@v4	2026-12-11T03:11:55.9650933Z [command]/usr/bin/git version
+notebook	Run actions/checkout@v4	2026-12-11T03:11:55.9732813Z git version 2.56.1
+notebook	Run actions/checkout@v4	2026-12-11T03:11:55.9747341Z ##[endgroup]
+notebook	Run actions/checkout@v4	2026-12-11T03:11:55.9760057Z Temporarily overriding HOME='/home/runner/work/_temp/75cad524-23be-4451-abdd-300f7c1233a4' before making global git config changes
+notebook	Run actions/checkout@v4	2026-12-11T03:11:55.9761531Z Adding repository directory to the temporary git global config as a safe directory
+notebook	Run actions/checkout@v4	2026-12-11T03:11:55.9773142Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/data100-fa26/data100-fa26
+notebook	Run actions/checkout@v4	2026-12-11T03:11:55.9823671Z Deleting the contents of '/home/runner/work/data100-fa26/data100-fa26'
+notebook	Run actions/checkout@v4	2026-12-11T03:11:55.9828566Z ##[group]Initializing the repository
+notebook	Run actions/checkout@v4	2026-12-11T03:11:55.9832906Z [command]/usr/bin/git init /home/runner/work/data100-fa26/data100-fa26
+notebook	Run actions/checkout@v4	2026-12-11T03:11:55.9961400Z hint: Using 'master' as the name for the initial branch. This default branch name
+notebook	Run actions/checkout@v4	2026-12-11T03:11:55.9963846Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+notebook	Run actions/checkout@v4	2026-12-11T03:11:55.9965049Z hint: to use in all of your new repositories, which will suppress this warning,
+notebook	Run actions/checkout@v4	2026-12-11T03:11:55.9966277Z hint: call:
+notebook	Run actions/checkout@v4	2026-12-11T03:11:55.9967013Z hint:
+notebook	Run actions/checkout@v4	2026-12-11T03:11:55.9967722Z hint: 	git config --global init.defaultBranch <name>
+notebook	Run actions/checkout@v4	2026-12-11T03:11:55.9968699Z hint:
+notebook	Run actions/checkout@v4	2026-12-11T03:11:55.9969486Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+notebook	Run actions/checkout@v4	2026-12-11T03:11:55.9970537Z hint: 'development'. The just-created branch can be renamed via this command:
+notebook	Run actions/checkout@v4	2026-12-11T03:11:55.9971479Z hint:
+notebook	Run actions/checkout@v4	2026-12-11T03:11:55.9972299Z hint: 	git branch -m <name>
+notebook	Run actions/checkout@v4	2026-12-11T03:11:55.9972902Z hint:
+notebook	Run actions/checkout@v4	2026-12-11T03:11:55.9973627Z hint: Disable this message with "git config set advice.defaultBranchName false"
+notebook	Run actions/checkout@v4	2026-12-11T03:11:55.9975014Z Initialized empty Git repository in /home/runner/work/data100-fa26/data100-fa26/.git/
+notebook	Run actions/checkout@v4	2026-12-11T03:11:55.9984444Z [command]/usr/bin/git remote add origin https://github.com/edidada/data100-fa26
+notebook	Run actions/checkout@v4	2026-12-11T03:11:56.0056267Z ##[endgroup]
+notebook	Run actions/checkout@v4	2026-12-11T03:11:56.0057378Z ##[group]Disabling automatic garbage collection
+notebook	Run actions/checkout@v4	2026-12-11T03:11:56.0058325Z [command]/usr/bin/git config --local gc.auto 0
+notebook	Run actions/checkout@v4	2026-12-11T03:11:56.0184555Z ##[endgroup]
+notebook	Run actions/checkout@v4	2026-12-11T03:11:56.0185416Z ##[group]Setting up auth
+notebook	Run actions/checkout@v4	2026-12-11T03:11:56.0191728Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+notebook	Run actions/checkout@v4	2026-12-11T03:11:56.0246498Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+notebook	Run actions/checkout@v4	2026-12-11T03:11:56.0595207Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+notebook	Run actions/checkout@v4	2026-12-11T03:11:56.0637564Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+notebook	Run actions/checkout@v4	2026-12-11T03:11:56.0840074Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+notebook	Run actions/checkout@v4	2026-12-11T03:11:56.0883842Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+notebook	Run actions/checkout@v4	2026-12-11T03:11:56.1085775Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+notebook	Run actions/checkout@v4	2026-12-11T03:11:56.1133058Z ##[endgroup]
+notebook	Run actions/checkout@v4	2026-12-11T03:11:56.1133839Z ##[group]Fetching the repository
+notebook	Run actions/checkout@v4	2026-12-11T03:11:56.1143358Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +44398baec24d0e5c9c4086d0f2702018ecd1755b:refs/remotes/origin/edidada/data100-hw01
+notebook	Run actions/checkout@v4	2026-12-11T03:12:00.4991400Z From https://github.com/edidada/data100-fa26
+notebook	Run actions/checkout@v4	2026-12-11T03:12:00.4993776Z  * [new ref]         44398baec24d0e5c9c4086d0f2702018ecd1755b -> origin/edidada/data100-hw01
+notebook	Run actions/checkout@v4	2026-12-11T03:12:00.5016257Z ##[endgroup]
+notebook	Run actions/checkout@v4	2026-12-11T03:12:00.5018157Z ##[group]Determining the checkout info
+notebook	Run actions/checkout@v4	2026-12-11T03:12:00.5019677Z ##[endgroup]
+notebook	Run actions/checkout@v4	2026-12-11T03:12:00.5021799Z [command]/usr/bin/git sparse-checkout disable
+notebook	Run actions/checkout@v4	2026-12-11T03:12:00.5084929Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+notebook	Run actions/checkout@v4	2026-12-11T03:12:00.5139574Z ##[group]Checking out the ref
+notebook	Run actions/checkout@v4	2026-12-11T03:12:00.5148855Z [command]/usr/bin/git checkout --progress --force -B edidada/data100-hw01 refs/remotes/origin/edidada/data100-hw01
+notebook	Run actions/checkout@v4	2026-12-11T03:12:01.0463921Z Switched to a new branch 'edidada/data100-hw01'
+notebook	Run actions/checkout@v4	2026-12-11T03:12:01.0472426Z branch 'edidada/data100-hw01' set up to track 'origin/edidada/data100-hw01'.
+notebook	Run actions/checkout@v4	2026-12-11T03:12:01.0518608Z ##[endgroup]
+notebook	Run actions/checkout@v4	2026-12-11T03:12:01.0570897Z [command]/usr/bin/git log -1 --format=%H
+notebook	Run actions/checkout@v4	2026-12-11T03:12:01.0606804Z 44398baec24d0e5c9c4086d0f2702018ecd1755b
+notebook	Run actions/setup-python@v5	﻿2026-12-11T03:12:01.0839773Z ##[group]Run actions/setup-python@v5
+notebook	Run actions/setup-python@v5	2026-12-11T03:12:01.0840018Z with:
+notebook	Run actions/setup-python@v5	2026-12-11T03:12:01.0840141Z   python-version: 3.11
+notebook	Run actions/setup-python@v5	2026-12-11T03:12:01.0840474Z   check-latest: false
+notebook	Run actions/setup-python@v5	2026-12-11T03:12:01.0841984Z   token: ***
+notebook	Run actions/setup-python@v5	2026-12-11T03:12:01.0842117Z   update-environment: true
+notebook	Run actions/setup-python@v5	2026-12-11T03:12:01.0842262Z   allow-prereleases: false
+notebook	Run actions/setup-python@v5	2026-12-11T03:12:01.0842398Z   freethreaded: false
+notebook	Run actions/setup-python@v5	2026-12-11T03:12:01.0842531Z ##[endgroup]
+notebook	Run actions/setup-python@v5	2026-12-11T03:12:01.2024892Z ##[group]Installed versions
+notebook	Run actions/setup-python@v5	2026-12-11T03:12:01.2545372Z (node:2121) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+notebook	Run actions/setup-python@v5	2026-12-11T03:12:01.2545850Z (Use `node --trace-deprecation ...` to show where the warning was created)
+notebook	Run actions/setup-python@v5	2026-12-11T03:12:01.2546604Z Successfully set up CPython (3.11.18)
+notebook	Run actions/setup-python@v5	2026-12-11T03:12:01.2547035Z ##[endgroup]
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	﻿2026-12-11T03:12:01.2719277Z ##[group]Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:01.2720068Z ^[[36;1mpython -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel^[[0m
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:01.2839755Z shell: /usr/bin/bash -e {0}
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:01.2840203Z env:
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:01.2840496Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:01.2840928Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:01.2841344Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:01.2841833Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:01.2842199Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:01.2842564Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:01.2842884Z ##[endgroup]
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:04.2015549Z Collecting polars<2,>=1.35
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:04.2831057Z   Downloading polars-1.44.2-py3-none-any.whl.metadata (11 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:04.4368637Z Collecting numpy
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:04.4480028Z   Downloading numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:04.5335462Z Collecting matplotlib
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:04.5442431Z   Downloading matplotlib-3.11.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (80 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:04.5886413Z Collecting seaborn
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:04.5989946Z   Downloading seaborn-0.13.2-py3-none-any.whl.metadata (5.4 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:04.6917846Z Collecting otter-grader
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:04.7036014Z   Downloading otter_grader-7.0.0-py3-none-any.whl.metadata (3.9 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:04.7691112Z Collecting nbclient
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:04.7798978Z   Downloading nbclient-0.11.0-py3-none-any.whl.metadata (7.3 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:04.8112558Z Collecting ipykernel
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:04.8221390Z   Downloading ipykernel-7.4.0-py3-none-any.whl.metadata (3.4 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:04.8497452Z Collecting polars-runtime-32==1.44.2 (from polars<2,>=1.35)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:04.8612709Z   Downloading polars_runtime_32-1.44.2-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (1.5 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:04.9116096Z Collecting contourpy>=1.0.1 (from matplotlib)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:04.9226069Z   Downloading contourpy-1.3.3-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (5.5 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:04.9453029Z Collecting cycler>=0.10 (from matplotlib)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:04.9559581Z   Downloading cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:05.0514784Z Collecting fonttools>=4.28.2 (from matplotlib)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:05.0625855Z   Downloading fonttools-4.69.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (147 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:05.1322599Z Collecting kiwisolver>=1.3.1 (from matplotlib)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:05.1428819Z   Downloading kiwisolver-1.5.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.2 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:05.1831002Z Collecting packaging>=20.0 (from matplotlib)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:05.1939742Z   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:05.3416296Z Collecting pillow>=9 (from matplotlib)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:05.3522886Z   Downloading pillow-13.0.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:05.3839500Z Collecting pyparsing>=3 (from matplotlib)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:05.3944404Z   Downloading pyparsing-3.3.3-py3-none-any.whl.metadata (5.9 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:05.4170842Z Collecting python-dateutil>=2.7 (from matplotlib)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:05.4275573Z   Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:05.5150074Z Collecting pandas>=1.2 (from seaborn)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:05.5258302Z   Downloading pandas-3.1.2-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (16 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:05.5569351Z Collecting click<9.0.0,>=8.1.7 (from otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:05.5674336Z   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:05.5920266Z Collecting dill>=0.3.0 (from otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:05.6027228Z   Downloading dill-0.4.1-py3-none-any.whl.metadata (10 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:05.6733871Z Collecting fica>=0.4.1 (from otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:05.6852756Z   Downloading fica-0.4.1-py3-none-any.whl.metadata (2.0 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:05.7117435Z Collecting ipylab<2.0.0,>=1.0.0 (from otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:05.7261844Z   Downloading ipylab-1.1.0-py3-none-any.whl.metadata (6.7 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:05.7616125Z Collecting ipython (from otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:05.7721379Z   Downloading ipython-9.19.1-py3-none-any.whl.metadata (4.6 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:05.8017204Z Collecting ipywidgets<9.0.0,>=8.1.5 (from otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:05.8125639Z   Downloading ipywidgets-8.1.9-py3-none-any.whl.metadata (2.4 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:05.8355577Z Collecting jinja2<4.0,>=3.1 (from otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:05.8459256Z   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:05.8732548Z Collecting jupytext<2.0.0,>=1.19.3 (from otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:05.8850160Z   Downloading jupytext-1.19.8-py3-none-any.whl.metadata (15 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:05.9149306Z Collecting nbconvert>=6.0.0 (from nbconvert[webpdf]>=6.0.0; sys_platform != "emscripten" and sys_platform != "wasi"->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:05.9260644Z   Downloading nbconvert-7.18.0-py3-none-any.whl.metadata (8.4 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:05.9569419Z Collecting nbformat>=5.0.0 (from otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:05.9676141Z   Downloading nbformat-5.11.1-py3-none-any.whl.metadata (3.7 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:05.9917354Z Collecting python-frontmatter<2.0.0,>=1.3.0 (from otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:06.0023700Z   Downloading python_frontmatter-1.3.0-py3-none-any.whl.metadata (4.4 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:06.0306397Z Collecting python-on-whales<1.0.0,>=0.72.0 (from otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:06.0409661Z   Downloading python_on_whales-0.81.0-py3-none-any.whl.metadata (18 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:06.0768452Z Collecting pyyaml<7,>=6 (from otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:06.0872317Z   Downloading pyyaml-6.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:06.1129936Z Collecting requests<3.0,>=2.31 (from otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:06.1237712Z   Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:06.3610615Z Collecting wrapt<2.0.0,>=1.16.0 (from otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:06.3722140Z   Downloading wrapt-1.17.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (6.4 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:06.3954457Z Collecting comm>=0.1.3 (from ipywidgets<9.0.0,>=8.1.5->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:06.4061102Z   Downloading comm-0.2.3-py3-none-any.whl.metadata (3.7 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:06.4405970Z Collecting traitlets>=4.3.1 (from ipywidgets<9.0.0,>=8.1.5->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:06.4514926Z   Downloading traitlets-5.16.1-py3-none-any.whl.metadata (10 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:06.4799497Z Collecting widgetsnbextension~=4.0.16 (from ipywidgets<9.0.0,>=8.1.5->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:06.4905120Z   Downloading widgetsnbextension-4.0.16-py3-none-any.whl.metadata (1.6 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:06.5145903Z Collecting jupyterlab_widgets~=3.0.17 (from ipywidgets<9.0.0,>=8.1.5->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:06.5256211Z   Downloading jupyterlab_widgets-3.0.17-py3-none-any.whl.metadata (20 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:06.5751849Z Collecting MarkupSafe>=2.0 (from jinja2<4.0,>=3.1->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:06.5860531Z   Downloading markupsafe-3.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:06.6103889Z Collecting markdown-it-py>=1.0 (from jupytext<2.0.0,>=1.19.3->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:06.6212398Z   Downloading markdown_it_py-4.3.0-py3-none-any.whl.metadata (7.9 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:06.6452310Z Collecting mdit-py-plugins (from jupytext<2.0.0,>=1.19.3->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:06.6566825Z   Downloading mdit_py_plugins-0.7.0-py3-none-any.whl.metadata (2.9 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:06.7612437Z Collecting pydantic!=2.0.*,<3,>=2 (from python-on-whales<1.0.0,>=0.72.0->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:06.7721406Z   Downloading pydantic-2.14.4-py3-none-any.whl.metadata (143 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:06.8018704Z Collecting typing-extensions (from python-on-whales<1.0.0,>=0.72.0->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:06.8122212Z   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:06.8331811Z Collecting annotated-types>=0.6.0 (from pydantic!=2.0.*,<3,>=2->python-on-whales<1.0.0,>=0.72.0->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:06.8440349Z   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:07.2909292Z Collecting pydantic-core==2.50.5 (from pydantic!=2.0.*,<3,>=2->python-on-whales<1.0.0,>=0.72.0->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:07.3016396Z   Downloading pydantic_core-2.50.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.6 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:07.3625962Z Collecting typing-inspection>=0.4.4 (from pydantic!=2.0.*,<3,>=2->python-on-whales<1.0.0,>=0.72.0->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:07.3731175Z   Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:07.5056069Z Collecting charset_normalizer<4,>=2 (from requests<3.0,>=2.31->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:07.5164275Z   Downloading charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:07.5607499Z Collecting idna<4,>=2.5 (from requests<3.0,>=2.31->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:07.5708945Z   Downloading idna-3.22-py3-none-any.whl.metadata (7.2 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:07.6105805Z Collecting urllib3<3,>=1.26 (from requests<3.0,>=2.31->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:07.6214421Z   Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:07.6692916Z Collecting certifi>=2023.5.7 (from requests<3.0,>=2.31->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:07.6800011Z   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:07.7497424Z Collecting jupyter-client>=7.0.0 (from nbclient)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:07.7604616Z   Downloading jupyter_client-8.10.0-py3-none-any.whl.metadata (8.5 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:07.7976566Z Collecting jupyter-core>=5.4.0 (from nbclient)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:07.8087405Z   Downloading jupyter_core-5.9.1-py3-none-any.whl.metadata (1.5 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:07.8877236Z Collecting debugpy>=1.6.5 (from ipykernel)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:07.8983671Z   Downloading debugpy-1.8.22-cp311-cp311-manylinux_2_34_x86_64.whl.metadata (1.4 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:07.9763494Z Collecting matplotlib-inline>=0.1 (from ipykernel)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:07.9868972Z   Downloading matplotlib_inline-0.2.2-py3-none-any.whl.metadata (2.4 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:08.0076475Z Collecting nest-asyncio2>=1.7.0 (from ipykernel)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:08.0179348Z   Downloading nest_asyncio2-1.7.4-py3-none-any.whl.metadata (7.0 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:08.1419113Z Collecting pyzmq>=25 (from ipykernel)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:08.1549174Z   Downloading pyzmq-27.3.0-cp311-cp311-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:08.2651871Z Collecting tornado>=6.5.7 (from ipykernel)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:08.2761990Z   Downloading tornado-6.6.2-cp311-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (2.6 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:08.3029333Z Collecting docutils (from fica>=0.4.1->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:08.3137443Z   Downloading docutils-0.23.1-py3-none-any.whl.metadata (15 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:08.3840734Z Collecting sphinx (from fica>=0.4.1->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:08.3950456Z   Downloading sphinx-9.0.4-py3-none-any.whl.metadata (5.8 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:08.4219383Z Collecting ipython-pygments-lexers>=1.0.0 (from ipython->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:08.4330060Z   Downloading ipython_pygments_lexers-1.2.0-py3-none-any.whl.metadata (1.5 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:08.4548976Z Collecting jedi>=0.18.2 (from ipython->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:08.4654598Z   Downloading jedi-0.20.2-py2.py3-none-any.whl.metadata (24 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:08.4878005Z Collecting pexpect>4.6 (from ipython->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:08.4982261Z   Downloading pexpect-4.9.0-py2.py3-none-any.whl.metadata (2.5 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:08.5268282Z Collecting prompt_toolkit<3.1.0,>=3.0.41 (from ipython->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:08.5372103Z   Downloading prompt_toolkit-3.0.53-py3-none-any.whl.metadata (6.4 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:08.5869848Z Collecting psutil>=7 (from ipython->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:08.5977541Z   Downloading psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl.metadata (22 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:08.6227637Z Collecting pygments>=2.14.0 (from ipython->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:08.6331430Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:08.6559972Z Collecting stack_data>=0.6.0 (from ipython->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:08.6670605Z   Downloading stack_data-0.6.3-py3-none-any.whl.metadata (18 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:08.6982089Z Collecting wcwidth>=0.1.4 (from prompt_toolkit<3.1.0,>=3.0.41->ipython->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:08.7086192Z   Downloading wcwidth-0.9.6-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (26 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:08.7489097Z Collecting parso<0.9.0,>=0.8.7 (from jedi>=0.18.2->ipython->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:08.7595721Z   Downloading parso-0.8.8-py2.py3-none-any.whl.metadata (8.4 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:08.7906011Z Collecting platformdirs>=2.5 (from jupyter-core>=5.4.0->nbclient)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:08.8014555Z   Downloading platformdirs-4.14.10-py3-none-any.whl.metadata (5.7 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:08.8235111Z Collecting mdurl~=0.1 (from markdown-it-py>=1.0->jupytext<2.0.0,>=1.19.3->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:08.8340848Z   Downloading mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:08.8599151Z Collecting beautifulsoup4 (from nbconvert>=6.0.0->nbconvert[webpdf]>=6.0.0; sys_platform != "emscripten" and sys_platform != "wasi"->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:08.8706250Z   Downloading beautifulsoup4-4.15.0-py3-none-any.whl.metadata (3.8 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:08.9076030Z Collecting defusedxml (from nbconvert>=6.0.0->nbconvert[webpdf]>=6.0.0; sys_platform != "emscripten" and sys_platform != "wasi"->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:08.9178818Z   Downloading defusedxml-0.7.1-py2.py3-none-any.whl.metadata (32 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:08.9399514Z Collecting jupyterlab-pygments (from nbconvert>=6.0.0->nbconvert[webpdf]>=6.0.0; sys_platform != "emscripten" and sys_platform != "wasi"->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:08.9504960Z   Downloading jupyterlab_pygments-0.3.0-py3-none-any.whl.metadata (4.4 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:08.9757166Z Collecting mistune<4,>=2.0.3 (from nbconvert>=6.0.0->nbconvert[webpdf]>=6.0.0; sys_platform != "emscripten" and sys_platform != "wasi"->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:08.9861858Z   Downloading mistune-3.4.0-py3-none-any.whl.metadata (2.1 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:09.0089306Z Collecting pandocfilters>=1.4.1 (from nbconvert>=6.0.0->nbconvert[webpdf]>=6.0.0; sys_platform != "emscripten" and sys_platform != "wasi"->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:09.0196859Z   Downloading pandocfilters-1.5.1-py2.py3-none-any.whl.metadata (9.0 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:09.1136710Z Collecting turbohtml>=1.16.1 (from nbconvert>=6.0.0->nbconvert[webpdf]>=6.0.0; sys_platform != "emscripten" and sys_platform != "wasi"->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:09.1247493Z   Downloading turbohtml-1.16.5-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (9.7 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:09.1643965Z Collecting playwright (from nbconvert[webpdf]>=6.0.0; sys_platform != "emscripten" and sys_platform != "wasi"->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:09.1759576Z   Downloading playwright-1.66.0-py3-none-manylinux1_x86_64.whl.metadata (3.9 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:09.1988911Z Collecting fastjsonschema>=2.15 (from nbformat>=5.0.0->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:09.2094892Z   Downloading fastjsonschema-2.22.3-py3-none-any.whl.metadata (2.1 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:09.2540818Z Collecting jsonschema>=2.6 (from nbformat>=5.0.0->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:09.2646753Z   Downloading jsonschema-4.26.0-py3-none-any.whl.metadata (7.6 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:09.2898401Z Collecting attrs>=22.2.0 (from jsonschema>=2.6->nbformat>=5.0.0->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:09.3002802Z   Downloading attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:09.3229747Z Collecting jsonschema-specifications>=2023.03.6 (from jsonschema>=2.6->nbformat>=5.0.0->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:09.3337417Z   Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl.metadata (2.9 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:09.3607754Z Collecting referencing>=0.28.4 (from jsonschema>=2.6->nbformat>=5.0.0->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:09.3714179Z   Downloading referencing-0.37.0-py3-none-any.whl.metadata (2.8 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:09.6285527Z Collecting rpds-py>=0.25.0 (from jsonschema>=2.6->nbformat>=5.0.0->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:09.6393364Z   Downloading rpds_py-2026.9.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.1 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:09.6665777Z Collecting ptyprocess>=0.5 (from pexpect>4.6->ipython->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:09.6772460Z   Downloading ptyprocess-0.7.0-py2.py3-none-any.whl.metadata (1.3 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:09.7092002Z Collecting tzdata (from python-dateutil>=2.7->matplotlib)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:09.7205159Z   Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:09.7462846Z Collecting executing>=1.2.0 (from stack_data>=0.6.0->ipython->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:09.7569554Z   Downloading executing-2.3.0-py3-none-any.whl.metadata (9.1 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:09.7821407Z Collecting asttokens>=2.1.0 (from stack_data>=0.6.0->ipython->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:09.7927495Z   Downloading asttokens-3.0.2-py3-none-any.whl.metadata (5.7 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:09.8151201Z Collecting pure-eval (from stack_data>=0.6.0->ipython->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:09.8263462Z   Downloading pure_eval-0.2.4-py3-none-any.whl.metadata (6.4 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:09.8703576Z Collecting soupsieve>=1.6.1 (from beautifulsoup4->nbconvert>=6.0.0->nbconvert[webpdf]>=6.0.0; sys_platform != "emscripten" and sys_platform != "wasi"->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:09.8810442Z   Downloading soupsieve-4.1.4-py3-none-any.whl.metadata (4.4 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:09.9764672Z Collecting greenlet<4.0.0,>=3.1.1 (from playwright->nbconvert[webpdf]>=6.0.0; sys_platform != "emscripten" and sys_platform != "wasi"->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:09.9873123Z   Downloading greenlet-3.5.6-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:10.0262374Z Collecting sphinxcontrib-applehelp>=1.0.7 (from sphinx->fica>=0.4.1->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:10.0367009Z   Downloading sphinxcontrib_applehelp-2.0.0-py3-none-any.whl.metadata (2.3 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:10.0588353Z Collecting sphinxcontrib-devhelp>=1.0.6 (from sphinx->fica>=0.4.1->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:10.0698250Z   Downloading sphinxcontrib_devhelp-2.0.0-py3-none-any.whl.metadata (2.3 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:10.0948841Z Collecting sphinxcontrib-htmlhelp>=2.0.6 (from sphinx->fica>=0.4.1->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:10.1053576Z   Downloading sphinxcontrib_htmlhelp-2.1.0-py3-none-any.whl.metadata (2.3 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:10.1257981Z Collecting sphinxcontrib-jsmath>=1.0.1 (from sphinx->fica>=0.4.1->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:10.1363085Z   Downloading sphinxcontrib_jsmath-2.0.0-py3-none-any.whl.metadata (2.6 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:10.1612936Z Collecting sphinxcontrib-qthelp>=1.0.6 (from sphinx->fica>=0.4.1->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:10.1714581Z   Downloading sphinxcontrib_qthelp-2.0.0-py3-none-any.whl.metadata (2.3 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:10.2057734Z Collecting sphinxcontrib-serializinghtml>=1.1.9 (from sphinx->fica>=0.4.1->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:10.2165178Z   Downloading sphinxcontrib_serializinghtml-2.0.0-py3-none-any.whl.metadata (2.4 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:10.2215531Z Collecting docutils (from fica>=0.4.1->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:10.2320748Z   Downloading docutils-0.22.4-py3-none-any.whl.metadata (15 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:10.2541785Z Collecting snowballstemmer>=2.2 (from sphinx->fica>=0.4.1->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:10.2648970Z   Downloading snowballstemmer-3.2.1-py3-none-any.whl.metadata (8.1 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:10.2878760Z Collecting babel>=2.13 (from sphinx->fica>=0.4.1->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:10.2983415Z   Downloading babel-2.19.0-py3-none-any.whl.metadata (2.6 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:10.3223721Z Collecting alabaster>=0.7.14 (from sphinx->fica>=0.4.1->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:10.3329048Z   Downloading alabaster-1.0.0-py3-none-any.whl.metadata (2.8 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:10.3726016Z Collecting imagesize>=1.3 (from sphinx->fica>=0.4.1->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:10.3831959Z   Downloading imagesize-2.0.1-py3-none-any.whl.metadata (7.0 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:10.4068983Z Collecting roman-numerals>=1.0.0 (from sphinx->fica>=0.4.1->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:10.4176976Z   Downloading roman_numerals-4.1.0-py3-none-any.whl.metadata (3.3 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:10.4379947Z Downloading polars-1.44.2-py3-none-any.whl (865 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:10.4618391Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 865.8/865.8 kB 40.7 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:10.4725443Z Downloading polars_runtime_32-1.44.2-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (49.9 MB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:11.1512510Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 49.9/49.9 MB 73.4 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:11.1619766Z Downloading numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.9 MB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:11.4689387Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.9/16.9 MB 54.6 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:11.4800089Z Downloading matplotlib-3.11.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (9.9 MB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:11.6112651Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.9/9.9 MB 74.2 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:11.6219372Z Downloading seaborn-0.13.2-py3-none-any.whl (294 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:11.6986681Z Downloading otter_grader-7.0.0-py3-none-any.whl (145 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:11.7115725Z Downloading click-8.5.1-py3-none-any.whl (126 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:11.7270292Z Downloading ipylab-1.1.0-py3-none-any.whl (101 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:11.7415556Z Downloading ipywidgets-8.1.9-py3-none-any.whl (140 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:11.7710359Z Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:11.7837680Z Downloading jupyterlab_widgets-3.0.17-py3-none-any.whl (217 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:11.8008208Z Downloading jupytext-1.19.8-py3-none-any.whl (234 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:11.8150301Z Downloading python_frontmatter-1.3.0-py3-none-any.whl (10 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:11.8419335Z Downloading python_on_whales-0.81.0-py3-none-any.whl (119 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:11.8543895Z Downloading pydantic-2.14.4-py3-none-any.whl (494 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:11.8672865Z Downloading pydantic_core-2.50.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.3 MB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:11.8814222Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 160.9 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:11.8921095Z Downloading pyyaml-6.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (828 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:11.8966062Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 828.0/828.0 kB 212.9 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:11.9072516Z Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:11.9194360Z Downloading charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (263 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:11.9318733Z Downloading idna-3.22-py3-none-any.whl (70 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:11.9443973Z Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:11.9575886Z Downloading widgetsnbextension-4.0.16-py3-none-any.whl (2.2 MB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:11.9713073Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.2/2.2 MB 165.4 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:11.9822575Z Downloading wrapt-1.17.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (82 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.0015602Z Downloading nbclient-0.11.0-py3-none-any.whl (25 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.0137474Z Downloading ipykernel-7.4.0-py3-none-any.whl (123 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.0260693Z Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.1606783Z Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.1929152Z Downloading comm-0.2.3-py3-none-any.whl (7.3 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.2053294Z Downloading contourpy-1.3.3-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (355 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.2176667Z Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.2295885Z Downloading debugpy-1.8.22-cp311-cp311-manylinux_2_34_x86_64.whl (3.1 MB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.2513859Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.1/3.1 MB 142.9 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.2624016Z Downloading dill-0.4.1-py3-none-any.whl (120 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.2778497Z Downloading fica-0.4.1-py3-none-any.whl (13 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.2895571Z Downloading fonttools-4.69.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (6.8 MB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.3518571Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.8/6.8 MB 107.9 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.3627780Z Downloading ipython-9.19.1-py3-none-any.whl (649 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.3665966Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 649.9/649.9 kB 169.3 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.3771375Z Downloading prompt_toolkit-3.0.53-py3-none-any.whl (392 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.3900816Z Downloading ipython_pygments_lexers-1.2.0-py3-none-any.whl (8.7 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.4016597Z Downloading jedi-0.20.2-py2.py3-none-any.whl (4.9 MB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.4315618Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.9/4.9 MB 164.4 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.4419850Z Downloading parso-0.8.8-py2.py3-none-any.whl (107 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.4548429Z Downloading jupyter_client-8.10.0-py3-none-any.whl (110 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.4664861Z Downloading jupyter_core-5.9.1-py3-none-any.whl (29 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.4786626Z Downloading kiwisolver-1.5.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.4 MB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.4829480Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.4/1.4 MB 352.9 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.4930543Z Downloading markdown_it_py-4.3.0-py3-none-any.whl (96 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.5046835Z Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.5209949Z Downloading markupsafe-3.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.5327562Z Downloading matplotlib_inline-0.2.2-py3-none-any.whl (9.5 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.5444115Z Downloading nbconvert-7.18.0-py3-none-any.whl (266 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.5567505Z Downloading mistune-3.4.0-py3-none-any.whl (70 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.5690912Z Downloading nbformat-5.11.1-py3-none-any.whl (79 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.5812332Z Downloading fastjsonschema-2.22.3-py3-none-any.whl (28 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.5937695Z Downloading jsonschema-4.26.0-py3-none-any.whl (90 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.6053637Z Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.6168524Z Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.6283490Z Downloading nest_asyncio2-1.7.4-py3-none-any.whl (8.5 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.6402144Z Downloading packaging-26.4-py3-none-any.whl (140 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.6530518Z Downloading pandas-3.1.2-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (12.4 MB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.7324192Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.4/12.4 MB 155.6 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.7430274Z Downloading pandocfilters-1.5.1-py2.py3-none-any.whl (8.7 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.7551218Z Downloading pexpect-4.9.0-py2.py3-none-any.whl (63 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.7674578Z Downloading pillow-13.0.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.8317534Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.1/7.1 MB 109.7 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.8429869Z Downloading platformdirs-4.14.10-py3-none-any.whl (94 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.8554073Z Downloading psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl (155 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.8677422Z Downloading ptyprocess-0.7.0-py2.py3-none-any.whl (13 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.8813383Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.8865573Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 260.1 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.8970714Z Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.9094585Z Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.9225375Z Downloading pyzmq-27.3.0-cp311-cp311-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl (875 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.9264052Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 875.0/875.0 kB 221.3 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.9373515Z Downloading referencing-0.37.0-py3-none-any.whl (26 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.9491380Z Downloading rpds_py-2026.9.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (375 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.9620460Z Downloading stack_data-0.6.3-py3-none-any.whl (24 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:12.9739792Z Downloading asttokens-3.0.2-py3-none-any.whl (28 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:13.0229840Z Downloading executing-2.3.0-py3-none-any.whl (29 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:13.0381158Z Downloading tornado-6.6.2-cp311-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (542 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:13.0440843Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 542.5/542.5 kB 62.5 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:13.0548365Z Downloading traitlets-5.16.1-py3-none-any.whl (86 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:13.0697324Z Downloading turbohtml-1.16.5-cp311-cp311-manylinux_2_28_x86_64.whl (2.3 MB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:13.1052267Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 61.0 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:13.1167192Z Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:13.1438611Z Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:13.1595717Z Downloading wcwidth-0.9.6-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (827 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:13.2248285Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 827.3/827.3 kB 8.9 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:13.2356094Z Downloading beautifulsoup4-4.15.0-py3-none-any.whl (109 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:13.2663894Z Downloading soupsieve-4.1.4-py3-none-any.whl (62 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:13.2963065Z Downloading defusedxml-0.7.1-py2.py3-none-any.whl (25 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:13.3116031Z Downloading jupyterlab_pygments-0.3.0-py3-none-any.whl (15 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:13.3269610Z Downloading mdit_py_plugins-0.7.0-py3-none-any.whl (72 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:13.3419273Z Downloading playwright-1.66.0-py3-none-manylinux1_x86_64.whl (54.5 MB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:13.7399469Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54.5/54.5 MB 136.9 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:13.7504808Z Downloading greenlet-3.5.6-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (624 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:13.7542486Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 624.4/624.4 kB 151.5 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:13.7648648Z Downloading pure_eval-0.2.4-py3-none-any.whl (11 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:13.7768626Z Downloading sphinx-9.0.4-py3-none-any.whl (3.9 MB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:13.8483211Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.9/3.9 MB 53.6 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:13.8588003Z Downloading docutils-0.22.4-py3-none-any.whl (633 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:13.8624644Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 633.2/633.2 kB 167.6 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:13.8727313Z Downloading alabaster-1.0.0-py3-none-any.whl (13 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:13.8849793Z Downloading babel-2.19.0-py3-none-any.whl (11.0 MB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:14.0268797Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 11.0/11.0 MB 76.6 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:14.0377097Z Downloading imagesize-2.0.1-py3-none-any.whl (14 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:14.0502405Z Downloading roman_numerals-4.1.0-py3-none-any.whl (7.7 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:14.0837909Z Downloading snowballstemmer-3.2.1-py3-none-any.whl (115 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:14.0988714Z Downloading sphinxcontrib_applehelp-2.0.0-py3-none-any.whl (119 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:14.1149876Z Downloading sphinxcontrib_devhelp-2.0.0-py3-none-any.whl (82 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:14.1309864Z Downloading sphinxcontrib_htmlhelp-2.1.0-py3-none-any.whl (98 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:14.1467568Z Downloading sphinxcontrib_jsmath-2.0.0-py3-none-any.whl (78 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:14.1621837Z Downloading sphinxcontrib_qthelp-2.0.0-py3-none-any.whl (88 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:14.1916385Z Downloading sphinxcontrib_serializinghtml-2.0.0-py3-none-any.whl (92 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:14.2229555Z Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:14.8596463Z Installing collected packages: pure-eval, ptyprocess, wrapt, widgetsnbextension, wcwidth, urllib3, tzdata, typing-extensions, turbohtml, traitlets, tornado, sphinxcontrib-serializinghtml, sphinxcontrib-qthelp, sphinxcontrib-jsmath, sphinxcontrib-htmlhelp, sphinxcontrib-devhelp, sphinxcontrib-applehelp, soupsieve, snowballstemmer, rpds-py, roman-numerals, pyzmq, pyyaml, pyparsing, pygments, psutil, polars-runtime-32, platformdirs, pillow, pexpect, parso, pandocfilters, packaging, numpy, nest-asyncio2, mistune, mdurl, MarkupSafe, kiwisolver, jupyterlab_widgets, jupyterlab-pygments, imagesize, idna, greenlet, fonttools, fastjsonschema, executing, docutils, dill, defusedxml, debugpy, cycler, comm, click, charset_normalizer, certifi, babel, attrs, asttokens, annotated-types, alabaster, typing-inspection, stack_data, requests, referencing, python-frontmatter, python-dateutil, pydantic-core, prompt_toolkit, polars, playwright, matplotlib-inline, markdown-it-py, jupyter-core, jinja2, jedi, ipython-pygments-lexers, contourpy, beautifulsoup4, sphinx, pydantic, pandas, mdit-py-plugins, matplotlib, jupyter-client, jsonschema-specifications, ipython, seaborn, python-on-whales, jsonschema, ipywidgets, ipykernel, fica, nbformat, ipylab, nbclient, jupytext, nbconvert, otter-grader
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:28.3264194Z 
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:28.3291104Z Successfully installed MarkupSafe-3.0.4 alabaster-1.0.0 annotated-types-0.8.0 asttokens-3.0.2 attrs-26.1.0 babel-2.19.0 beautifulsoup4-4.15.0 certifi-2026.11.20 charset_normalizer-3.5.3 click-8.5.1 comm-0.2.3 contourpy-1.3.3 cycler-0.12.1 debugpy-1.8.22 defusedxml-0.7.1 dill-0.4.1 docutils-0.22.4 executing-2.3.0 fastjsonschema-2.22.3 fica-0.4.1 fonttools-4.69.1 greenlet-3.5.6 idna-3.22 imagesize-2.0.1 ipykernel-7.4.0 ipylab-1.1.0 ipython-9.19.1 ipython-pygments-lexers-1.2.0 ipywidgets-8.1.9 jedi-0.20.2 jinja2-3.1.6 jsonschema-4.26.0 jsonschema-specifications-2025.9.1 jupyter-client-8.10.0 jupyter-core-5.9.1 jupyterlab-pygments-0.3.0 jupyterlab_widgets-3.0.17 jupytext-1.19.8 kiwisolver-1.5.1 markdown-it-py-4.3.0 matplotlib-3.11.2 matplotlib-inline-0.2.2 mdit-py-plugins-0.7.0 mdurl-0.1.2 mistune-3.4.0 nbclient-0.11.0 nbconvert-7.18.0 nbformat-5.11.1 nest-asyncio2-1.7.4 numpy-2.4.6 otter-grader-7.0.0 packaging-26.4 pandas-3.1.2 pandocfilters-1.5.1 parso-0.8.8 pexpect-4.9.0 pillow-13.0.0 platformdirs-4.14.10 playwright-1.66.0 polars-1.44.2 polars-runtime-32-1.44.2 prompt_toolkit-3.0.53 psutil-7.2.2 ptyprocess-0.7.0 pure-eval-0.2.4 pydantic-2.14.4 pydantic-core-2.50.5 pygments-2.21.0 pyparsing-3.3.3 python-dateutil-4.0.0 python-frontmatter-1.3.0 python-on-whales-0.81.0 pyyaml-6.0.4 pyzmq-27.3.0 referencing-0.37.0 requests-2.34.2 roman-numerals-4.1.0 rpds-py-2026.9.1 seaborn-0.13.2 snowballstemmer-3.2.1 soupsieve-4.1.4 sphinx-9.0.4 sphinxcontrib-applehelp-2.0.0 sphinxcontrib-devhelp-2.0.0 sphinxcontrib-htmlhelp-2.1.0 sphinxcontrib-jsmath-2.0.0 sphinxcontrib-qthelp-2.0.0 sphinxcontrib-serializinghtml-2.0.0 stack_data-0.6.3 tornado-6.6.2 traitlets-5.16.1 turbohtml-1.16.5 typing-extensions-4.16.0 typing-inspection-0.4.5 tzdata-2026.6 urllib3-2.8.0 wcwidth-0.9.6 widgetsnbextension-4.0.16 wrapt-1.17.3
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:28.3299601Z 
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:28.8008629Z [notice] A new release of pip is available: 26.3 -> 26.3.1
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel	2026-12-11T03:12:28.8008916Z [notice] To update, run: pip install --upgrade pip
+notebook	Run python -m pip freeze > dependencies.txt	﻿2026-12-11T03:12:28.8040160Z ##[group]Run python -m pip freeze > dependencies.txt
+notebook	Run python -m pip freeze > dependencies.txt	2026-12-11T03:12:28.8040437Z ^[[36;1mpython -m pip freeze > dependencies.txt^[[0m
+notebook	Run python -m pip freeze > dependencies.txt	2026-12-11T03:12:28.8077784Z shell: /usr/bin/bash -e {0}
+notebook	Run python -m pip freeze > dependencies.txt	2026-12-11T03:12:28.8077946Z env:
+notebook	Run python -m pip freeze > dependencies.txt	2026-12-11T03:12:28.8078112Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	Run python -m pip freeze > dependencies.txt	2026-12-11T03:12:28.8078352Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+notebook	Run python -m pip freeze > dependencies.txt	2026-12-11T03:12:28.8078599Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	Run python -m pip freeze > dependencies.txt	2026-12-11T03:12:28.8078811Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	Run python -m pip freeze > dependencies.txt	2026-12-11T03:12:28.8079021Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	Run python -m pip freeze > dependencies.txt	2026-12-11T03:12:28.8079234Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+notebook	Run python -m pip freeze > dependencies.txt	2026-12-11T03:12:28.8079414Z ##[endgroup]
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	﻿2026-12-11T03:12:29.0041711Z ##[group]Run python validation/run-hw01.py 2>&1 | tee hw01.log
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:29.0042002Z ^[[36;1mpython validation/run-hw01.py 2>&1 | tee hw01.log^[[0m
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:29.0078988Z shell: /usr/bin/bash -e {0}
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:29.0079134Z env:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:29.0079287Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:29.0079531Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:29.0079770Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:29.0079986Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:29.0080209Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:29.0080423Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:29.0080606Z ##[endgroup]
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:29.6705872Z [IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1029488Z What we expect from your Businesses DataFrame:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1029806Z 
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1029926Z What we expect from your Inspections DataFrame:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1030112Z 
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1030218Z What we expect from your Violations DataFrame:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1030400Z 
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1030478Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1030682Z     assert bool(is_bid_unique or ~is_bid_unique)
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1030938Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1031389Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1031669Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1031845Z     assert bool(is_bid_unique)
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1032056Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1032231Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1032381Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1032555Z     assert q1b.upper() == 'C'
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1032763Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1032936Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1033086Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1033284Z     assert type(zip_counts) == pl.DataFrame
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1033525Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1033695Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1033843Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1034016Z     assert zip_counts.shape[0] > 50
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1034239Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1034407Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1034554Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1034727Z     assert zip_counts.shape[0] == 63
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1034949Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1035120Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1035268Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1035548Z     assert bool(zip_counts.filter(pl.col('postal_code') == '94103')['count'][0] == 562)
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1035934Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1036102Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1036255Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1036470Z     assert bool(np.isclose(zip_counts['count'].var(), bus['postal_code'].value_counts()['count'].var()))
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1036733Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1036962Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1037062Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1037270Z     assert bool(np.isclose(zip_counts['count'].mean(), bus['postal_code'].value_counts()['count'].mean()))
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1037521Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1037629Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1037724Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1037849Z     assert type(invalid_zip_bus) == pl.DataFrame
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1038008Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1038115Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1038213Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1038324Z     assert len(invalid_zip_bus) > 200
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1038467Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1038579Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1038673Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1038806Z     assert len(invalid_zip_bus) == 230
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1038949Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1039056Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1039153Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1039397Z     assert set(invalid_zip_bus['postal_code']) == set(bus.filter(~pl.col('postal_code').is_in(valid_zip_codes))['postal_code'])
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1039677Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1039982Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1040076Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1040292Z     assert invalid_zip_bus['name'][:3].to_list() == ['Lamas Peruvian Food Truck', 'COMPASS ONE, LLC', 'TEAPENTER']
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1040540Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1040648Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1040743Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1040867Z     assert invalid_zip_bus['bid'].sum() == 17332481
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1041035Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1041141Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1041235Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1041353Z     assert type(missing_postal_code) == str
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1041514Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1041786Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1041879Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1041992Z     assert bus_missing.shape[0] == 194
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1042133Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1042241Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1042334Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1042445Z     assert missing_postal_code == '-9999'
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1042597Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1042711Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1042807Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1042947Z     assert bool((bus_missing['postal_code'] == '-9999').all())
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1043127Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1043233Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1043328Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1043461Z     assert type(missing_zip_address_count) == pl.DataFrame
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1043633Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1043739Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1043833Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1043955Z     assert len(missing_zip_address_count) == 135
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1044114Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1044331Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1044424Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1044634Z     assert bool(missing_zip_address_count.filter(pl.col('address') == '3914 Judah St')['count'][0] == 1)
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1044876Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1044983Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1045076Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1045279Z     assert bool(missing_zip_address_count.filter(pl.col('address') == 'Off The Grid')['count'][0] == 39)
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1045521Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1045629Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1045725Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1045836Z     assert 'postal5' in bus.columns
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1045984Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1046093Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1046189Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1046355Z     assert bool(bus['postal5'].str.len_chars().fill_null(0).ne(5).sum() == 221)
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1046559Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1046666Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1046762Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1046902Z     assert bus['postal5'].is_in(valid_zip_codes).sum() == 6032
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1047083Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1047191Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1047286Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1047413Z     assert bool(bus['postal5'].is_null().sum() == 221)
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1047574Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1047681Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1047774Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1047901Z     assert bool((bus['postal5'] == '-9999').sum() == 0)
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1048064Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1048175Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1048269Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1048394Z     assert bool(bus['postal5'].is_null().sum() == 221)
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1048574Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1048684Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1048779Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1048987Z     assert bus['postal5'].gather([22, 68, 96, 109, 144]).is_null().to_list() == [True, False, False, False, True]
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1049230Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1049338Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1049433Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1049550Z     assert bool(bus_valid.shape[0] > 6000)
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1049699Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1049806Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1049900Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1050017Z     assert bool(bus_valid.shape == (6032, 10))
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1050172Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1050280Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1050375Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1050579Z     assert bus_valid['name'][1000:1003].to_list() == ['R & G Executive Lounge, Inc', "Tad's", 'MOULIN ROUGE']
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1050934Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1051042Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1051136Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1051301Z     assert type(is_ins_iid_unique) == bool or type(is_ins_iid_unique) == np.bool_
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1051506Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1051841Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1051938Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1052044Z     assert bool(is_ins_iid_unique)
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1052184Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1052290Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1052387Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1052496Z     assert 'bid' in ins.columns
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1052629Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1052735Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1052832Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1052940Z     assert ins['bid'].dtype == pl.Int64
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1053084Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1053190Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1053285Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1053432Z     assert ins.filter(pl.col('score') > 0)['bid'].n_unique() > 5000
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1053620Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1053727Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1053821Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1053965Z     assert ins.filter(pl.col('score') > 0)['bid'].n_unique() == 5724
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1054150Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1054256Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1054350Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1054517Z     assert ins['bid'].equals(ins['iid'].str.split('_').list.get(0).cast(pl.Int64))
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1054721Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1054830Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1055031Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1055152Z     assert ins['timestamp'].dtype == pl.Datetime
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1055309Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1055418Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1055511Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1055628Z     assert 1000 < bus_coords.shape[0] < 3000
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1055779Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1055885Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1055981Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1056100Z     assert bool(bus_coords.shape == (2700, 10))
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1056258Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1056367Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1056461Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1056630Z     assert bool((bus_coords['latitude'] == -9999).sum() == 0)
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1056806Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1056912Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1057005Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1057141Z     assert bool((bus_coords['longitude'] == -9999).sum() == 0)
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1057315Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1057421Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1057515Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1057751Z     assert bus_coords['name'][:3].to_list() == ['HEUNG YUEN RESTAURANT', 'BIG MOUTH BURGERS', 'RINCON PERUANO RESTAURANT']
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1058016Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1058122Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1058215Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1058325Z     assert bool(top3.shape[0] == 3)
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1058465Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1058572Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1058665Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1058786Z     assert bool(type(top3) == pl.DataFrame)
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1058937Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1059043Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1059136Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1059272Z     assert top3.columns == ['name', 'address', 'postal5']
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1059443Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1059550Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1059644Z Trying:
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1059865Z     assert top3['name'].to_list() == ['Treasure Island Bar & Grill', 'Island Market & Deli', 'Alcatraz Landing Cafe']
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1060121Z Expecting nothing
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1060234Z ok
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1060343Z DATA100_HW01_PUBLIC_TESTS_PASSED 50
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1063034Z MISSING_POSTAL_BUSINESSES [{'name': 'Lamas Peruvian Food Truck', 'address': 'Private Location'}, {'name': 'Vendor Room 200', 'address': '1 Warriors Way Level 300 South West'}, {'name': 'Cochinita #2', 'address': '2 Marina Blvd Fort Mason'}, {'name': 'DROPBOX (Section 3, Floor 7)', 'address': '1800 Owens St'}, {'name': 'Vessell CA Operations (#4)', 'address': '2351 Mission St'}, {'name': 'The Napper Tandy', 'address': '3200 24th St'}, {'name': 'BERNAL HEIGHTS NEIGBORHOOD CENTER', 'address': '515 CORTLAND AVE'}, {'name': 'El Tonayense #1', 'address': '1717 Harrison St'}, {'name': 'Good Frikin Chicken', 'address': '10 29th St'}, {'name': 'Sunset Youth Services', 'address': '3918 Judah St'}, {'name': 'El Beach Burrito', 'address': '3914 Judah St'}, {'name': 'El Gallo Giro', 'address': '3055 23rd St'}, {'name': 'The Village Market & Pizza', 'address': '750 Font Blvd'}, {'name': 'Everett Middle School', 'address': '450 Church St'}, {'name': 'Taboun', 'address': '203 Parnassus Ave'}, {'name': 'Project Open Hand', 'address': '100 Diamond St'}, {'name': 'Pizzeria Delfina', 'address': '3611 18th St'}, {'name': "Joe's coffee Shop", 'address': '6134 Geary Blvd'}, {'name': 'Trouble Coffee Company', 'address': '4033 Judah St'}, {'name': "Stanley's Steamers", 'address': 'NW Corner Grant at Geary St on Grant'}, {'name': "Taqueria Angelica's", 'address': '1301 Cesar Chavez St'}, {'name': "San Pancho's Tacos", 'address': '491 Bayshore St'}, {'name': "Mateo's Bay Area Hot Dogs", 'address': '833 Bryant St'}, {'name': 'Ghirardelli Chocolate', 'address': '24 Willie Mays Plaza'}, {'name': 'Tacos San Buena #2', 'address': '79 Sansome St'}]
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1065703Z 
+notebook	Run python validation/run-hw01.py 2>&1 | tee hw01.log	2026-12-11T03:12:32.1065843Z DATA100_HW01_EXECUTION_PASSED; written Q2d/Q5/Q6 and formal submission remain unverified
+notebook	Run actions/upload-artifact@v4	﻿2026-12-11T03:12:32.1436193Z ##[group]Run actions/upload-artifact@v4
+notebook	Run actions/upload-artifact@v4	2026-12-11T03:12:32.1436383Z with:
+notebook	Run actions/upload-artifact@v4	2026-12-11T03:12:32.1436502Z   name: data100-hw01-evidence
+notebook	Run actions/upload-artifact@v4	2026-12-11T03:12:32.1436791Z   path: output/
+notebook	Run actions/upload-artifact@v4	hw01.log
+notebook	Run actions/upload-artifact@v4	dependencies.txt
+notebook	Run actions/upload-artifact@v4	
+notebook	Run actions/upload-artifact@v4	2026-12-11T03:12:32.1436959Z   if-no-files-found: warn
+notebook	Run actions/upload-artifact@v4	2026-12-11T03:12:32.1437094Z   compression-level: 6
+notebook	Run actions/upload-artifact@v4	2026-12-11T03:12:32.1437218Z   overwrite: false
+notebook	Run actions/upload-artifact@v4	2026-12-11T03:12:32.1437365Z   include-hidden-files: false
+notebook	Run actions/upload-artifact@v4	2026-12-11T03:12:32.1437501Z env:
+notebook	Run actions/upload-artifact@v4	2026-12-11T03:12:32.1437641Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	Run actions/upload-artifact@v4	2026-12-11T03:12:32.1437879Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+notebook	Run actions/upload-artifact@v4	2026-12-11T03:12:32.1438110Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	Run actions/upload-artifact@v4	2026-12-11T03:12:32.1438320Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	Run actions/upload-artifact@v4	2026-12-11T03:12:32.1438527Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	Run actions/upload-artifact@v4	2026-12-11T03:12:32.1438738Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+notebook	Run actions/upload-artifact@v4	2026-12-11T03:12:32.1438936Z ##[endgroup]
+notebook	Run actions/upload-artifact@v4	2026-12-11T03:12:32.2687179Z (node:2239) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+notebook	Run actions/upload-artifact@v4	2026-12-11T03:12:32.2687938Z (Use `node --trace-deprecation ...` to show where the warning was created)
+notebook	Run actions/upload-artifact@v4	2026-12-11T03:12:32.2763026Z Multiple search paths detected. Calculating the least common ancestor of all paths
+notebook	Run actions/upload-artifact@v4	2026-12-11T03:12:32.2782772Z The least common ancestor is /home/runner/work/data100-fa26/data100-fa26. This will be the root directory of the artifact
+notebook	Run actions/upload-artifact@v4	2026-12-11T03:12:32.2783281Z With the provided path, there will be 3 files uploaded
+notebook	Run actions/upload-artifact@v4	2026-12-11T03:12:32.2783739Z Artifact name is valid!
+notebook	Run actions/upload-artifact@v4	2026-12-11T03:12:32.2783998Z Root directory input is valid!
+notebook	Run actions/upload-artifact@v4	2026-12-11T03:12:32.5617757Z Beginning upload of artifact content to blob storage
+notebook	Run actions/upload-artifact@v4	2026-12-11T03:12:32.5881202Z (node:2239) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+notebook	Run actions/upload-artifact@v4	2026-12-11T03:12:32.7991949Z Uploaded bytes 33484
+notebook	Run actions/upload-artifact@v4	2026-12-11T03:12:32.8455250Z Finished uploading artifact content to blob storage!
+notebook	Run actions/upload-artifact@v4	2026-12-11T03:12:32.8455890Z SHA256 digest of uploaded artifact zip is 89bfbffef8aa3adccf0debae83acbede2b1fec999aa39bb60f8c36c0499957e2
+notebook	Run actions/upload-artifact@v4	2026-12-11T03:12:32.8456358Z Finalizing artifact upload
+notebook	Run actions/upload-artifact@v4	2026-12-11T03:12:33.2044064Z Artifact data100-hw01-evidence.zip successfully finalized. Artifact ID 16482637951
+notebook	Run actions/upload-artifact@v4	2026-12-11T03:12:33.2044769Z Artifact data100-hw01-evidence has been successfully uploaded! Final size is 33484 bytes. Artifact ID is 16482637951
+notebook	Run actions/upload-artifact@v4	2026-12-11T03:12:33.2049294Z Artifact download URL: https://github.com/edidada/data100-fa26/actions/runs/48703962500/artifacts/16482637951
+notebook	Post Run actions/setup-python@v5	﻿2026-12-11T03:12:33.2234832Z Post job cleanup.
+notebook	Post Run actions/setup-python@v5	2026-12-11T03:12:33.3170649Z (node:2251) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+notebook	Post Run actions/setup-python@v5	2026-12-11T03:12:33.3171342Z (Use `node --trace-deprecation ...` to show where the warning was created)
+notebook	Post Run actions/checkout@v4	﻿2026-12-11T03:12:33.3329764Z Post job cleanup.
+notebook	Post Run actions/checkout@v4	2026-12-11T03:12:33.4008475Z [command]/usr/bin/git version
+notebook	Post Run actions/checkout@v4	2026-12-11T03:12:33.4056307Z git version 2.56.1
+notebook	Post Run actions/checkout@v4	2026-12-11T03:12:33.4098497Z Temporarily overriding HOME='/home/runner/work/_temp/3bcb4d5d-2771-47d9-b6f0-08097b137571' before making global git config changes
+notebook	Post Run actions/checkout@v4	2026-12-11T03:12:33.4099214Z Adding repository directory to the temporary git global config as a safe directory
+notebook	Post Run actions/checkout@v4	2026-12-11T03:12:33.4100868Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/data100-fa26/data100-fa26
+notebook	Post Run actions/checkout@v4	2026-12-11T03:12:33.4165205Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+notebook	Post Run actions/checkout@v4	2026-12-11T03:12:33.4204032Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+notebook	Post Run actions/checkout@v4	2026-12-11T03:12:33.4574249Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+notebook	Post Run actions/checkout@v4	2026-12-11T03:12:33.4620887Z http.https://github.com/.extraheader
+notebook	Post Run actions/checkout@v4	2026-12-11T03:12:33.4633472Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+notebook	Post Run actions/checkout@v4	2026-12-11T03:12:33.4682108Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+notebook	Post Run actions/checkout@v4	2026-12-11T03:12:33.4997630Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+notebook	Post Run actions/checkout@v4	2026-12-11T03:12:33.5049963Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+notebook	Complete job	﻿2026-12-11T03:12:33.5447760Z Cleaning up orphan processes
+notebook	Complete job	2026-12-11T03:12:33.5717489Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
