@@ -11,3 +11,5 @@
 24e5366bf4053ca42ee185be8d28686681a46253 已推送独立 workflow 和 validation，远程 [48701065383](https://github.com/edidada/cs571-s26-hw9/actions/runs/48701065383) 正在执行。原入口先进行依赖安装及生产 Android export；临时模拟入口保留生产组件，对 API 使用独立状态。原生 UI 脚本覆盖注册三类PIN错误及已占用账号、成功注册、重启恢复原生SecureStore JWT、退出重启无会话、错误/正确登录、两聊天室、所有权按钮、实际下拉手势、Modal禁用和取消、授权发帖删帖、访客无写入口及转注册。事件日志检查 Bearer、SecureStore恢复与刷新次数。当前仅Python AST与git diff静态检查通过，尚未终态原生验收。
 
 后续验证记录：24e5366 / 48701065383失败位置为强制重启后的欢迎页检查；注册成功与chatrooms请求已发生。logcat显示脚本按要求force-stop旧进程，随后冷LauncherActivity退出且没有whoami请求。e9f5821加入冷启动等待、am start -W与再次发送深链接，仍要求原生SecureStore恢复并通过whoami断言；等待新远程结果。
+
+e9f5821 / 48702177536 已验证注册和重启恢复SecureStore JWT，Metro明确whoami Bearer及HW9_RESTORED_TOKEN。后续drawer从x=0边缘滑动触发Android系统返回，失败截图及XML为启动器，Logout找不到；7f43699改为点击Open navigation menu并选择可点击抽屉项，保留退出/重启等完整断言。新HEAD复验中，未计完成。
