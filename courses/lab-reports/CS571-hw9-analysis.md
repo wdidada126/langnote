@@ -7,3 +7,5 @@
 独立 api helper 注入原 CS571 ID，按需设置 JSON 和 Authorization，不使用 cookie、分页或不存在的 logout endpoint。原依赖/锁文件不变。请求序号避免旧消息覆盖新刷新结果，离开聊天室时废弃旧结果。
 
 后续必须在远程 GitHub Actions 对原入口生产 Android export，并在 Android/Expo Go 上验证全部六项功能及十三项录屏场景。将使用独立明确 API fixture，禁止测试写入与 HW6 共享的真实论坛；不得将 fixture 结果声称为真实 API 或 Canvas/Kaltura 提交。还需核对 SecureStore 写入/恢复/退出删除、错误分支、所有权、两聊天室、实际下拉手势、模态框取消/禁用及访客转注册。当前没有执行本地构建或应用运行。
+
+24e5366bf4053ca42ee185be8d28686681a46253 已推送独立 workflow 和 validation，远程 [48701065383](https://github.com/edidada/cs571-s26-hw9/actions/runs/48701065383) 正在执行。原入口先进行依赖安装及生产 Android export；临时模拟入口保留生产组件，对 API 使用独立状态。原生 UI 脚本覆盖注册三类PIN错误及已占用账号、成功注册、重启恢复原生SecureStore JWT、退出重启无会话、错误/正确登录、两聊天室、所有权按钮、实际下拉手势、Modal禁用和取消、授权发帖删帖、访客无写入口及转注册。事件日志检查 Bearer、SecureStore恢复与刷新次数。当前仅Python AST与git diff静态检查通过，尚未终态原生验收。
