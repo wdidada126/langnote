@@ -11,3 +11,5 @@ hw01.yml 在远程安装依赖、记录pip freeze、执行原notebook（只排�
 编程阶段远程结果：44398baec24d0e5c9c4086d0f2702018ecd1755b / [48703962500](https://github.com/edidada/data100-fa26/actions/runs/48703962500) completed-success，原notebook执行与50项原嵌入公开测试通过，SHA与远端一致。执行后notebook/依赖/完整日志/原测试metadata和单元完整性/SHA256归档Data100-hw01-evidence/48703962500。只修改13个答题单元，所有原tests metadata、单元顺序与数量保持。Q2d/Q5/Q6和正式提交仍未完成，不计整份HW完成。
 
 Q2d书面补全：从48703962500执行后notebook的cell53读取原远程计算结果，缺失ZIP最频繁地址为Off The Grid(39)、Off the Grid(10)、OTG(4)、Approved Private Locations(3)、OFF THE GRID(3)。核对[Off the Grid官方餐车市集](https://offthegrid.com/events/)后，fc5edda在原cell56补写两句说明：删除缺失ZIP会系统性排除流动餐饮商户。原计算/测试不变，新HEAD远程复验待完成；Q2d为已写答题但未人工评分，Q5本人讲稿/录音、Q6课堂对照和正式提交继续未完成。旧50项绿灯仅属于44398ba，不冒充新HEAD。
+
+最新编程复验：fc5edda25f92bed754da5f396161af4e4a7cd622 / [48704486315](https://github.com/edidada/data100-fa26/actions/runs/48704486315) completed-success，原notebook及50项原测试通过。与远端HW01分支SHA一致；原测试metadata/单元数量不变，仅14个答题单元含Q2d修改，最新证据归档Data100-hw01-evidence/48704486315。Q2d已写且未人工评分，Q5/Q6/正式提交继续未完成。
