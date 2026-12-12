@@ -269,3 +269,5 @@ python "$env:TEMP\catalog-stats.py"
 
 - EML Lab0完整产物：16620131649全包103130515字节SHA256与GitHub API一致、全部ZIP CRC及8项文件哈希已核验，详见Lab0报告。
 - EML Lab4：6ed80e3补齐量化/显著通道保护/自动缩放实现，48994382406独立远程检查待终态；真实OPT/PPL及完整Lab未完成，详见[Lab4报告](EML-lab4-analysis.md)。
+
+- EML Lab4最新验收：7edbf02 / 48994626203八项独立检查及原两项公开测试通过；同SHA Lab0/2、Lab3检查成功。真实OPT/PPL及完整Lab仍未完成。

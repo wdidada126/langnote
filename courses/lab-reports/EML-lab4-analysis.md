@@ -7,3 +7,5 @@
 [48994382406](https://github.com/edidada/mit-65940-f26-notebooks/actions/runs/48994382406)检查当前in_progress，尚不计通过。本地仅编辑和AST检查，未执行torch模型。原OPT-1.3B、WikiText评估、Pile校准、不同bitwidth和通道保护/缩放的真实PPL/大小/图表、完整书面答案及正式提交均未完成。理论bit计数和FP32伪量化不代表真实低比特部署内存或加速；不以独立小夹具替代整份Lab。
 
 首次48994382406终态failure：七项通过（含两项原公开测试调用），自动搜索检查因独立提取嵌套函数后丢失外层原@torch.no_grad上下文而报leaf原地修改错误；原日志归档。7edbf02修正夹具调用上下文，48994626203正在验收，不能把旧失败称为通过。
+
+最终7edbf02 / [48994626203](https://github.com/edidada/mit-65940-f26-notebooks/actions/runs/48994626203)已completed-success，原工件日志明确Ran8tests/OK且无Traceback，包含原两项公开测试。日志和run元数据已归档。同SHA的Lab0/Lab2检查48994626117、Lab3检查48994626106亦success，远端分支SHA对齐。以上仍只验收代码数值和夹具，未执行真实OPT模型PPL。
