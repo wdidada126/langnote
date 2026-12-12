@@ -36,3 +36,10 @@ UC源下载诊断：官方页面当前嵌入Tableau AdmissionsDataTable/Menu，�
 - 9ee8b34 / 48919221828、80d9cc8 / 48919479293 的官方远程浏览检查均 completed-success。真实页面已进入 `FREthbyYr`，2025 / California public high school，选择 Berkeley 成功。Download 菜单中 Data 当前 disabled，Crosstab 可用。后续 b0844d2 继续检查 Crosstab 对话框；尚未取得 CSV，Q4a/b/f 仍未完成。
 - 同两次源码提交的 notebook 回归分别为 48919221884、48919479384，均 completed-success；仅覆盖现有10个编程题，不代表全作业。
 - CDE 官方字段说明 https://www.cde.ca.gov/ds/ad/fsenrcensus.asp 指明学校总计应选 AggregateLevel=S、ReportingCategory=TA，GR_12 为十二年级人数；后续合并须采用该口径，不能叠加各学生分组。已从远程执行 notebook 输出核对实际列名。
+
+
+### 2026-12-12：CSV 导出控件修正
+
+- b0844d2 / 48919844166 官方浏览 completed-success：Download Crosstab 只有 FR ENR 工作表，格式为 Excel/CSV，尚未下载。
+- 644f298 / 48920240143 失败，真实日志显示 CSV radio 的可见 label 拦截底层 input 的 pointer events；没有取得 CSV，不计为 Q4a 完成。
+- 1e897f3 改点可见 CSV 标签并校验 isChecked 后下载，失败时也保存截图和浏览器日志；新运行待验收。Q4a/b/f 仍未完成。
