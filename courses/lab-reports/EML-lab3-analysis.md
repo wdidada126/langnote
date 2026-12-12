@@ -38,3 +38,5 @@ summary、源包inventory、heldout-predictions、PNG、预测器checkpoint、�
 均使用 image_size=160、wid=0，约束为 ≤60M MACs、≤250KB、实测 ≥92%。进化结果比随机结果高约 0.7444 个百分点；这仅是 seed1 的一次明确预算比较，不证明全局最优或多种超参数已比较。完整结构 ks/e/d、搜索参数、4030 样本数、两份实际子网权重及日志保存在 [证据目录](EML-lab3-evidence/48993964834/lab3-nas-results/summary.json)。CPU helper 适配调用128次，不支持 MCU 实测内存/时延或 GPU 性能结论；250KB 是原解析器的峰值激活估算。
 
 完整 artifact 16625866408 为 5820632 bytes，SHA256 `75849586442285852eee064f426c041543957d737eda38d3aa7b6c3454c69c8e` 与 API digest 一致，全部 ZIP CRC 通过。下载字节哈希与训练源码 SHA 分别留证。后续源码只新增其他 Lab runner 时，不把本次训练/搜索归为新源码重新执行；其余设计空间探索与书面题仍待完成。
+
+Q9笔记本参数与书面实测已同步到 `7601c949f98f36169284d79cf45d2c7742ac0e4b`，不再保留Q9故意弱的10/10配置；Q8仍单独待多配置比较。该SHA的49011543240（Lab3七项）、49011543135（Lab0/Lab2）、49011543155（Lab4八项）均completed-success。训练和NAS实测继续绑定原80b29c4/d639c31源码，不伪称新SHA重新训练。

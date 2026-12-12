@@ -1,0 +1,206 @@
+diff --git a/kernels/starter_code/all_techniques.cc b/kernels/starter_code/all_techniques.cc
+index c902e7e..20f16f5 100644
+--- a/kernels/starter_code/all_techniques.cc
++++ b/kernels/starter_code/all_techniques.cc
+@@ -132,7 +132,10 @@ static void *all_techniques_worker_func(void *args) {
+                 // `w_128`, respectively For the last two blocks store the lower half and upper half of weights into
+                 // `w_0_next` and `w_128_next`, respectively
+                 const __m256i zero_point = _mm256_set1_epi8(8);
+-                __m256i w_0, w_128, w_0_next, w_128_next;
++                __m256i w_0 = _mm256_sub_epi8(_mm256_and_si256(raw_w, lowMask), zero_point);
++                __m256i w_128 = _mm256_sub_epi8(_mm256_and_si256(_mm256_srli_epi16(raw_w, 4), lowMask), zero_point);
++                __m256i w_0_next = _mm256_sub_epi8(_mm256_and_si256(raw_w_next, lowMask), zero_point);
++                __m256i w_128_next = _mm256_sub_epi8(_mm256_and_si256(_mm256_srli_epi16(raw_w_next, 4), lowMask), zero_point);
+ 
+                 // Perform int8 dot product with _mm256_maddubs_epi16
+                 /* Syntax of _mm256_maddubs_epi16:
+@@ -153,10 +156,10 @@ static void *all_techniques_worker_func(void *args) {
+                 const __m256i ax2 = _mm256_sign_epi8(w_128, w_128);
+                 const __m256i ax2_next = _mm256_sign_epi8(w_128_next, w_128_next);
+                 // Load activation
+-                __m256i activation = a_start[0];
+-                __m256i activation2 = a_start[1];
+-                __m256i activation_next = a_start[2];
+-                __m256i activation2_next = a_start[3];
++                __m256i activation = _mm256_loadu_si256(a_start);
++                __m256i activation2 = _mm256_loadu_si256(a_start + 1);
++                __m256i activation_next = _mm256_loadu_si256(a_start + 2);
++                __m256i activation2_next = _mm256_loadu_si256(a_start + 3);
+                 // Sign the values of the y vectors
+                 const __m256i sy = _mm256_sign_epi8(activation, w_0);
+                 const __m256i sy_next = _mm256_sign_epi8(activation_next, w_0_next);
+@@ -170,6 +173,10 @@ static void *all_techniques_worker_func(void *args) {
+                 // dot3 = ax_next * sy_next
+                 // dot4 = ax2_next * sy2_next
+ 
++                dot = _mm256_maddubs_epi16(ax, sy);
++                dot2 = _mm256_maddubs_epi16(ax2, sy2);
++                dot3 = _mm256_maddubs_epi16(ax_next, sy_next);
++                dot4 = _mm256_maddubs_epi16(ax2_next, sy2_next);
+                 // Convert int32 vectors to floating point vectors
+                 const __m256i ones = _mm256_set1_epi16(1);
+                 const __m256i summed_pairs = _mm256_madd_epi16(ones, dot);
+@@ -221,8 +228,19 @@ void MatmulOperator::mat_mul_all_techniques(struct matmul_params *params) {
+     struct w4a8_thread_args threads_args[num_thread];
+     assert(params->block_size == 32);  // support block size 32 for now
+ 
+-    // TODO: Thread creation
++    // Partition complete output columns; each worker owns disjoint C entries.
++    assert(C->column % 1 == 0);
++    bool launched[num_thread];
++    for (int t = 0; t < num_thread; ++t) {
++        threads_args[t].start_j = ((C->column / 1) * t / num_thread) * 1;
++        threads_args[t].end_j = ((C->column / 1) * (t + 1) / num_thread) * 1;
++        threads_args[t].params = params;
++        launched[t] = pthread_create(&thread_pool[t], NULL, all_techniques_worker_func, &threads_args[t]) == 0;
++        if (!launched[t]) all_techniques_worker_func(&threads_args[t]);
++    }
+ 
+-    // TODO: Join threads
++    for (int t = 0; t < num_thread; ++t) {
++        if (launched[t] && pthread_join(thread_pool[t], NULL) != 0) std::abort();
++    }
+ };
+ }  // namespace matmul
+diff --git a/kernels/starter_code/loop_unrolling.cc b/kernels/starter_code/loop_unrolling.cc
+index f64a536..e3d8da6 100644
+--- a/kernels/starter_code/loop_unrolling.cc
++++ b/kernels/starter_code/loop_unrolling.cc
+@@ -87,9 +87,23 @@ void MatmulOperator::mat_mul_loop_unrolling(struct matmul_params *params) {
+                 int intermediate_sum0_2nd = 0, intermediate_sum1_2nd = 0, intermediate_sum2_2nd = 0,
+                     intermediate_sum3_2nd = 0;
+                 for (int qj = 0; qj < 32; qj++) {
+-                    // TODO: decode a packed byte into two int8 in the range of (-8, 7)
++                    const int w0_low = (w0_int4[qj] & 15) - 8;
++                    const int w0_high = (w0_int4[qj] >> 4) - 8;
++const int w1_low = (w1_int4[qj] & 15) - 8;
++                    const int w1_high = (w1_int4[qj] >> 4) - 8;
++const int w2_low = (w2_int4[qj] & 15) - 8;
++                    const int w2_high = (w2_int4[qj] >> 4) - 8;
++const int w3_low = (w3_int4[qj] & 15) - 8;
++                    const int w3_high = (w3_int4[qj] >> 4) - 8;
+ 
+-                    // TODO: int8 multiply and accumulate operation
++                    intermediate_sum0 += a_int8[qj] * w0_low;
++                    intermediate_sum0_2nd += a_int8[qj + 32] * w0_high;
++intermediate_sum1 += a_int8[qj] * w1_low;
++                    intermediate_sum1_2nd += a_int8[qj + 32] * w1_high;
++intermediate_sum2 += a_int8[qj] * w2_low;
++                    intermediate_sum2_2nd += a_int8[qj + 32] * w2_high;
++intermediate_sum3 += a_int8[qj] * w3_low;
++                    intermediate_sum3_2nd += a_int8[qj + 32] * w3_high;
+                 }
+                 // dequantize the sum into floating point
+                 acc0 += (float)intermediate_sum0 * s_a * s_w0;
+diff --git a/kernels/starter_code/multithreading.cc b/kernels/starter_code/multithreading.cc
+index ffc540a..1154e4d 100644
+--- a/kernels/starter_code/multithreading.cc
++++ b/kernels/starter_code/multithreading.cc
+@@ -109,8 +109,19 @@ void MatmulOperator::mat_mul_multithreading(struct matmul_params* params) {
+     pthread_t thread_pool[num_thread];
+     struct multithreading_thread_args threads_args[num_thread];
+ 
+-    // TODO: Thread creation
++    // Partition complete output columns; each worker owns disjoint C entries.
++    assert(C->column % 1 == 0);
++    bool launched[num_thread];
++    for (int t = 0; t < num_thread; ++t) {
++        threads_args[t].start = ((C->column / 1) * t / num_thread) * 1;
++        threads_args[t].end = ((C->column / 1) * (t + 1) / num_thread) * 1;
++        threads_args[t].params = params;
++        launched[t] = pthread_create(&thread_pool[t], NULL, multithreading_worker_func, &threads_args[t]) == 0;
++        if (!launched[t]) multithreading_worker_func(&threads_args[t]);
++    }
+ 
+-    // TODO: Join threads
++    for (int t = 0; t < num_thread; ++t) {
++        if (launched[t] && pthread_join(thread_pool[t], NULL) != 0) std::abort();
++    }
+ };
+ }  // namespace matmul
+diff --git a/kernels/starter_code/multithreading_loop_unrolling.cc b/kernels/starter_code/multithreading_loop_unrolling.cc
+index 4a3b014..ef816d1 100644
+--- a/kernels/starter_code/multithreading_loop_unrolling.cc
++++ b/kernels/starter_code/multithreading_loop_unrolling.cc
+@@ -89,9 +89,23 @@ static void *multithreading_loop_unrolling_worker_func(void *args) {
+                 int intermediate_sum0_2nd = 0, intermediate_sum1_2nd = 0, intermediate_sum2_2nd = 0,
+                     intermediate_sum3_2nd = 0;
+                 for (int qj = 0; qj < 32; qj++) {
+-                    // TODO: decode a packed byte into two int8 in the range of (-8, 7)
++                    const int w0_low = (w0_int4[qj] & 15) - 8;
++                    const int w0_high = (w0_int4[qj] >> 4) - 8;
++const int w1_low = (w1_int4[qj] & 15) - 8;
++                    const int w1_high = (w1_int4[qj] >> 4) - 8;
++const int w2_low = (w2_int4[qj] & 15) - 8;
++                    const int w2_high = (w2_int4[qj] >> 4) - 8;
++const int w3_low = (w3_int4[qj] & 15) - 8;
++                    const int w3_high = (w3_int4[qj] >> 4) - 8;
+ 
+-                    // TODO: int8 multiply and accumulate operation
++                    intermediate_sum0 += a_int8[qj] * w0_low;
++                    intermediate_sum0_2nd += a_int8[qj + 32] * w0_high;
++intermediate_sum1 += a_int8[qj] * w1_low;
++                    intermediate_sum1_2nd += a_int8[qj + 32] * w1_high;
++intermediate_sum2 += a_int8[qj] * w2_low;
++                    intermediate_sum2_2nd += a_int8[qj + 32] * w2_high;
++intermediate_sum3 += a_int8[qj] * w3_low;
++                    intermediate_sum3_2nd += a_int8[qj + 32] * w3_high;
+                 }
+                 // dequantize the sum into floating point
+                 acc0 += (float)intermediate_sum0 * s_a * s_w0;
+@@ -130,8 +144,19 @@ void MatmulOperator::mat_mul_multithreading_loop_unrolling(struct matmul_params
+     struct multithreading_loop_unrolling_thread_args threads_args[num_thread];
+     assert(params->block_size == 32);  // support block size 32 for now
+ 
+-    // TODO: Thread creation
++    // Partition complete output columns; each worker owns disjoint C entries.
++    assert(C->column % 4 == 0);
++    bool launched[num_thread];
++    for (int t = 0; t < num_thread; ++t) {
++        threads_args[t].start = ((C->column / 4) * t / num_thread) * 4;
++        threads_args[t].end = ((C->column / 4) * (t + 1) / num_thread) * 4;
++        threads_args[t].params = params;
++        launched[t] = pthread_create(&thread_pool[t], NULL, multithreading_loop_unrolling_worker_func, &threads_args[t]) == 0;
++        if (!launched[t]) multithreading_loop_unrolling_worker_func(&threads_args[t]);
++    }
+ 
+-    // TODO: Join threads
++    for (int t = 0; t < num_thread; ++t) {
++        if (launched[t] && pthread_join(thread_pool[t], NULL) != 0) std::abort();
++    }
+ };
+ }  // namespace matmul
+diff --git a/kernels/starter_code/simd_programming.cc b/kernels/starter_code/simd_programming.cc
+index a65c48a..5f81c9e 100644
+--- a/kernels/starter_code/simd_programming.cc
++++ b/kernels/starter_code/simd_programming.cc
+@@ -123,7 +123,8 @@ void MatmulOperator::mat_mul_simd_programming(struct matmul_params *params) {
+                 // Hint: using `_mm256_sub_epi8` to the lower-half and upper-half vectors of weights
+                 // Note: Store the lower half and upper half of weights into `w_0` and `w_128`, respectively
+                 const __m256i zero_point = _mm256_set1_epi8(8);
+-                __m256i w_0, w_128;
++                __m256i w_0 = _mm256_sub_epi8(_mm256_and_si256(raw_w, lowMask), zero_point);
++                __m256i w_128 = _mm256_sub_epi8(_mm256_and_si256(_mm256_srli_epi16(raw_w, 4), lowMask), zero_point);
+ 
+                 // Perform int8 dot product with _mm256_maddubs_epi16
+                 /* Syntax of _mm256_maddubs_epi16:
+@@ -142,8 +143,8 @@ void MatmulOperator::mat_mul_simd_programming(struct matmul_params *params) {
+                 const __m256i ax = _mm256_sign_epi8(w_0, w_0);
+                 const __m256i ax2 = _mm256_sign_epi8(w_128, w_128);
+                 // Load activation
+-                __m256i activation = a_start[0];
+-                __m256i activation2 = a_start[1];
++                __m256i activation = _mm256_loadu_si256(a_start);
++                __m256i activation2 = _mm256_loadu_si256(a_start + 1);
+                 // Sign the values of the y vectors
+                 const __m256i sy = _mm256_sign_epi8(activation, w_0);
+                 const __m256i sy2 = _mm256_sign_epi8(activation2, w_128);
+@@ -153,6 +154,8 @@ void MatmulOperator::mat_mul_simd_programming(struct matmul_params *params) {
+                 // dot = ax * sy
+                 // dot2 = ax2 * sy2
+ 
++                dot = _mm256_maddubs_epi16(ax, sy);
++                dot2 = _mm256_maddubs_epi16(ax2, sy2);
+                 // Convert int32 vectors to floating point vectors
+                 const __m256i ones = _mm256_set1_epi16(1);
+                 const __m256i summed_pairs = _mm256_madd_epi16(ones, dot);
