@@ -26,3 +26,5 @@ ee3cba6 / 48955376595已有数学/理论图检查成功，新增decode GPU路径
 
 
 最终源码/远程分支/成功run均匹配d12af7a，48955492983完整日志确认7项数学检查和两版理论绘图通过且无traceback；已归档终态日志与Git blob哈希。此验收只覆盖数学实现与理论图执行，不覆盖GPU计时/profiler路径，也尚未完成最新版图像目视核对。
+
+最终run四种理论图（两版共8图）已下载归档，四张独特图目视核对：GEMM位于compute roof，GEMV各尺寸强度接近0.5因而图点几乎重叠，decode batch增大向ridge靠近，prefill长度增大后逼近compute roof。均清楚标注not measured。图像不证明GPU实测或完整notebook运行。
