@@ -1,0 +1,393 @@
+permitted-subset	Set up job	﻿2026-12-12T03:36:32.4322771Z Current runner version: '2.338.2'
+permitted-subset	Set up job	2026-12-12T03:36:32.4342179Z ##[group]Runner Image Provisioner
+permitted-subset	Set up job	2026-12-12T03:36:32.4342842Z Hosted Compute Agent
+permitted-subset	Set up job	2026-12-12T03:36:32.4343297Z Version: 20261111.635
+permitted-subset	Set up job	2026-12-12T03:36:32.4343854Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+permitted-subset	Set up job	2026-12-12T03:36:32.4344396Z Build Date: 2026-11-11T01:49:01Z
+permitted-subset	Set up job	2026-12-12T03:36:32.4344918Z Worker ID: {6fb4306b-4fb5-4ba0-befb-71ce4fd44fcd}
+permitted-subset	Set up job	2026-12-12T03:36:32.4345411Z Region: us-west-2
+permitted-subset	Set up job	2026-12-12T03:36:32.4345818Z Cloud: AWS
+permitted-subset	Set up job	2026-12-12T03:36:32.4346205Z ##[endgroup]
+permitted-subset	Set up job	2026-12-12T03:36:32.4347597Z ##[group]Operating System
+permitted-subset	Set up job	2026-12-12T03:36:32.4348054Z Ubuntu
+permitted-subset	Set up job	2026-12-12T03:36:32.4348410Z 24.04.5
+permitted-subset	Set up job	2026-12-12T03:36:32.4348781Z LTS
+permitted-subset	Set up job	2026-12-12T03:36:32.4349134Z ##[endgroup]
+permitted-subset	Set up job	2026-12-12T03:36:32.4349514Z ##[group]Runner Image
+permitted-subset	Set up job	2026-12-12T03:36:32.4349978Z Image: ubuntu-24.04
+permitted-subset	Set up job	2026-12-12T03:36:32.4350370Z Version: 20261129.29.1
+permitted-subset	Set up job	2026-12-12T03:36:32.4351114Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+permitted-subset	Set up job	2026-12-12T03:36:32.4352326Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+permitted-subset	Set up job	2026-12-12T03:36:32.4353044Z ##[endgroup]
+permitted-subset	Set up job	2026-12-12T03:36:32.4353792Z ##[group]GITHUB_TOKEN Permissions
+permitted-subset	Set up job	2026-12-12T03:36:32.4355494Z Contents: read
+permitted-subset	Set up job	2026-12-12T03:36:32.4356058Z Metadata: read
+permitted-subset	Set up job	2026-12-12T03:36:32.4356695Z ##[endgroup]
+permitted-subset	Set up job	2026-12-12T03:36:32.4358222Z Secret source: Actions
+permitted-subset	Set up job	2026-12-12T03:36:32.4358888Z Cache mode: write
+permitted-subset	Set up job	2026-12-12T03:36:32.4359372Z Prepare workflow directory
+permitted-subset	Set up job	2026-12-12T03:36:32.4585696Z Prepare all required actions
+permitted-subset	Set up job	2026-12-12T03:36:32.4621867Z Getting action download info
+permitted-subset	Set up job	2026-12-12T03:36:32.9385112Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+permitted-subset	Set up job	2026-12-12T03:36:34.6570685Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+permitted-subset	Set up job	2026-12-12T03:36:34.8556727Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+permitted-subset	Set up job	2026-12-12T03:36:35.2268135Z Complete job name: permitted-subset
+permitted-subset	Run actions/checkout@v4	﻿2026-12-12T03:36:35.2929261Z ##[group]Run actions/checkout@v4
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:35.2930265Z with:
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:35.2930875Z   repository: edidada/data100-fa26
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:35.2934854Z   token: ***
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:35.2935498Z   ssh-strict: true
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:35.2936366Z   ssh-user: git
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:35.2937232Z   persist-credentials: true
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:35.2937906Z   clean: true
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:35.2938515Z   sparse-checkout-cone-mode: true
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:35.2939223Z   fetch-depth: 1
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:35.2939810Z   fetch-tags: false
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:35.2940451Z   show-progress: true
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:35.2941088Z   lfs: false
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:35.2941670Z   submodules: false
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:35.2942284Z   set-safe-directory: true
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:35.2942955Z   allow-unsafe-pr-checkout: false
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:35.2943815Z ##[endgroup]
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:38.5174692Z Syncing repository: edidada/data100-fa26
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:38.5176147Z ##[group]Getting Git version info
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:38.5176883Z Working directory is '/home/runner/work/data100-fa26/data100-fa26'
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:38.5177699Z [command]/usr/bin/git version
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:38.7978519Z git version 2.56.1
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:38.7992604Z ##[endgroup]
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:38.8005529Z Temporarily overriding HOME='/home/runner/work/_temp/cf6c1df4-a939-422d-b60b-5d0a74194750' before making global git config changes
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:38.8007060Z Adding repository directory to the temporary git global config as a safe directory
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:38.8010039Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/data100-fa26/data100-fa26
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:38.8423058Z Deleting the contents of '/home/runner/work/data100-fa26/data100-fa26'
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:38.8428365Z ##[group]Initializing the repository
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:38.8432059Z [command]/usr/bin/git init /home/runner/work/data100-fa26/data100-fa26
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:38.8565559Z hint: Using 'master' as the name for the initial branch. This default branch name
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:38.8566853Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:38.8567392Z hint: to use in all of your new repositories, which will suppress this warning,
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:38.8567836Z hint: call:
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:38.8568086Z hint:
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:38.8568409Z hint: 	git config --global init.defaultBranch <name>
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:38.8568742Z hint:
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:38.8569062Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:38.8569497Z hint: 'development'. The just-created branch can be renamed via this command:
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:38.8569852Z hint:
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:38.8570095Z hint: 	git branch -m <name>
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:38.8570414Z hint:
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:38.8570743Z hint: Disable this message with "git config set advice.defaultBranchName false"
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:38.8572111Z Initialized empty Git repository in /home/runner/work/data100-fa26/data100-fa26/.git/
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:38.8580125Z [command]/usr/bin/git remote add origin https://github.com/edidada/data100-fa26
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:38.8623984Z ##[endgroup]
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:38.8624913Z ##[group]Disabling automatic garbage collection
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:38.8627843Z [command]/usr/bin/git config --local gc.auto 0
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:38.8649911Z ##[endgroup]
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:38.8650668Z ##[group]Setting up auth
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:38.8655173Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:38.8681121Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:39.2554532Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:39.2579848Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:39.2732304Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:39.2760181Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:39.2909517Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:39.2937118Z ##[endgroup]
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:39.2937832Z ##[group]Fetching the repository
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:39.2949452Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +e44b906d53c4036499529c19b6e13ee3741046b9:refs/remotes/origin/edidada/data100-proja1
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:43.6014247Z From https://github.com/edidada/data100-fa26
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:43.6014811Z  * [new ref]         e44b906d53c4036499529c19b6e13ee3741046b9 -> origin/edidada/data100-proja1
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:43.6017891Z ##[endgroup]
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:43.6018486Z ##[group]Determining the checkout info
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:43.6019849Z ##[endgroup]
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:43.6024809Z [command]/usr/bin/git sparse-checkout disable
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:43.6093347Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:43.6116088Z ##[group]Checking out the ref
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:43.6126997Z [command]/usr/bin/git checkout --progress --force -B edidada/data100-proja1 refs/remotes/origin/edidada/data100-proja1
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:44.2585866Z Switched to a new branch 'edidada/data100-proja1'
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:44.2595044Z branch 'edidada/data100-proja1' set up to track 'origin/edidada/data100-proja1'.
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:44.2622076Z ##[endgroup]
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:44.2660090Z [command]/usr/bin/git log -1 --format=%H
+permitted-subset	Run actions/checkout@v4	2026-12-12T03:36:44.2680177Z e44b906d53c4036499529c19b6e13ee3741046b9
+permitted-subset	Run actions/setup-python@v5	﻿2026-12-12T03:36:44.2881303Z ##[group]Run actions/setup-python@v5
+permitted-subset	Run actions/setup-python@v5	2026-12-12T03:36:44.2881601Z with:
+permitted-subset	Run actions/setup-python@v5	2026-12-12T03:36:44.2881813Z   python-version: 3.11
+permitted-subset	Run actions/setup-python@v5	2026-12-12T03:36:44.2882149Z   check-latest: false
+permitted-subset	Run actions/setup-python@v5	2026-12-12T03:36:44.2884172Z   token: ***
+permitted-subset	Run actions/setup-python@v5	2026-12-12T03:36:44.2884396Z   update-environment: true
+permitted-subset	Run actions/setup-python@v5	2026-12-12T03:36:44.2884660Z   allow-prereleases: false
+permitted-subset	Run actions/setup-python@v5	2026-12-12T03:36:44.2884908Z   freethreaded: false
+permitted-subset	Run actions/setup-python@v5	2026-12-12T03:36:44.2885144Z ##[endgroup]
+permitted-subset	Run actions/setup-python@v5	2026-12-12T03:36:44.3900318Z ##[group]Installed versions
+permitted-subset	Run actions/setup-python@v5	2026-12-12T03:36:44.6570210Z (node:2146) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+permitted-subset	Run actions/setup-python@v5	2026-12-12T03:36:44.6570888Z (Use `node --trace-deprecation ...` to show where the warning was created)
+permitted-subset	Run actions/setup-python@v5	2026-12-12T03:36:44.6571378Z Successfully set up CPython (3.11.18)
+permitted-subset	Run actions/setup-python@v5	2026-12-12T03:36:44.6572054Z ##[endgroup]
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	﻿2026-12-12T03:36:44.6701753Z ##[group]Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:44.6702727Z ^[[36;1mpython -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel^[[0m
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:44.6703485Z ^[[36;1mpython -m pip freeze > dependencies.txt^[[0m
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:45.3334480Z shell: /usr/bin/bash -e {0}
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:45.3335057Z env:
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:45.3335346Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:45.3335709Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:45.3336091Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:45.3336448Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:45.3337069Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:45.3337411Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:45.3337689Z ##[endgroup]
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:49.8642681Z Collecting polars<2,>=1.35
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:49.9477376Z   Downloading polars-1.44.2-py3-none-any.whl.metadata (11 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:50.0917855Z Collecting numpy
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:50.1006690Z   Downloading numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:50.1958979Z Collecting matplotlib
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:50.2055887Z   Downloading matplotlib-3.11.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (80 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:50.2449425Z Collecting seaborn
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:50.2526735Z   Downloading seaborn-0.13.2-py3-none-any.whl.metadata (5.4 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:50.3508091Z Collecting pandas
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:50.3616251Z   Downloading pandas-3.1.2-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (16 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:50.4217397Z Collecting pyarrow
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:50.4308156Z   Downloading pyarrow-26.0.1-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (3.0 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:50.4472123Z Collecting nbclient
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:50.4553358Z   Downloading nbclient-0.11.0-py3-none-any.whl.metadata (7.3 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:50.4868390Z Collecting ipykernel
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:50.4959434Z   Downloading ipykernel-7.4.0-py3-none-any.whl.metadata (3.4 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:50.5161913Z Collecting polars-runtime-32==1.44.2 (from polars<2,>=1.35)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:50.5249942Z   Downloading polars_runtime_32-1.44.2-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (1.5 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:50.5683343Z Collecting contourpy>=1.0.1 (from matplotlib)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:50.5772151Z   Downloading contourpy-1.3.3-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (5.5 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:50.5913822Z Collecting cycler>=0.10 (from matplotlib)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:50.6001985Z   Downloading cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:50.7106277Z Collecting fonttools>=4.28.2 (from matplotlib)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:50.7205171Z   Downloading fonttools-4.69.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (147 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:50.7799147Z Collecting kiwisolver>=1.3.1 (from matplotlib)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:50.7891750Z   Downloading kiwisolver-1.5.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.2 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:50.8080203Z Collecting packaging>=20.0 (from matplotlib)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:50.8179620Z   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:50.9238346Z Collecting pillow>=9 (from matplotlib)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:50.9324566Z   Downloading pillow-13.0.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:50.9553393Z Collecting pyparsing>=3 (from matplotlib)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:50.9637315Z   Downloading pyparsing-3.3.3-py3-none-any.whl.metadata (5.9 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:50.9779473Z Collecting python-dateutil>=2.7 (from matplotlib)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:50.9898032Z   Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.0184793Z Collecting jupyter-client>=7.0.0 (from nbclient)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.0283096Z   Downloading jupyter_client-8.10.0-py3-none-any.whl.metadata (8.5 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.0452990Z Collecting jupyter-core>=5.4.0 (from nbclient)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.0538743Z   Downloading jupyter_core-5.9.1-py3-none-any.whl.metadata (1.5 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.0705120Z Collecting nbformat>=5.2.0 (from nbclient)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.0805041Z   Downloading nbformat-5.11.1-py3-none-any.whl.metadata (3.7 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.0969509Z Collecting traitlets>=5.13 (from nbclient)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.1068799Z   Downloading traitlets-5.16.1-py3-none-any.whl.metadata (10 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.1240662Z Collecting comm>=0.1.1 (from ipykernel)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.1323706Z   Downloading comm-0.2.3-py3-none-any.whl.metadata (3.7 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.1950414Z Collecting debugpy>=1.6.5 (from ipykernel)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.2057546Z   Downloading debugpy-1.8.22-cp311-cp311-manylinux_2_34_x86_64.whl.metadata (1.4 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.2346247Z Collecting ipython>=7.23.1 (from ipykernel)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.2432418Z   Downloading ipython-9.19.1-py3-none-any.whl.metadata (4.6 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.2594973Z Collecting matplotlib-inline>=0.1 (from ipykernel)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.2684190Z   Downloading matplotlib_inline-0.2.2-py3-none-any.whl.metadata (2.4 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.2831928Z Collecting nest-asyncio2>=1.7.0 (from ipykernel)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.2922894Z   Downloading nest_asyncio2-1.7.4-py3-none-any.whl.metadata (7.0 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.4509248Z Collecting pyzmq>=25 (from ipykernel)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.4597500Z   Downloading pyzmq-27.3.0-cp311-cp311-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.4964594Z Collecting tornado>=6.5.7 (from ipykernel)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.5057266Z   Downloading tornado-6.6.2-cp311-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (2.6 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.5202996Z Collecting ipython-pygments-lexers>=1.0.0 (from ipython>=7.23.1->ipykernel)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.5282194Z   Downloading ipython_pygments_lexers-1.2.0-py3-none-any.whl.metadata (1.5 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.5424819Z Collecting jedi>=0.18.2 (from ipython>=7.23.1->ipykernel)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.5506073Z   Downloading jedi-0.20.2-py2.py3-none-any.whl.metadata (24 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.5655125Z Collecting pexpect>4.6 (from ipython>=7.23.1->ipykernel)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.5735582Z   Downloading pexpect-4.9.0-py2.py3-none-any.whl.metadata (2.5 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.5928560Z Collecting prompt_toolkit<3.1.0,>=3.0.41 (from ipython>=7.23.1->ipykernel)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.6021880Z   Downloading prompt_toolkit-3.0.53-py3-none-any.whl.metadata (6.4 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.6618432Z Collecting psutil>=7 (from ipython>=7.23.1->ipykernel)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.6709281Z   Downloading psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl.metadata (22 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.6893947Z Collecting pygments>=2.14.0 (from ipython>=7.23.1->ipykernel)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.7064171Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.7200313Z Collecting stack_data>=0.6.0 (from ipython>=7.23.1->ipykernel)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.7292412Z   Downloading stack_data-0.6.3-py3-none-any.whl.metadata (18 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.7456265Z Collecting typing_extensions>=4.6 (from ipython>=7.23.1->ipykernel)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.7543028Z   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.7754359Z Collecting wcwidth>=0.1.4 (from prompt_toolkit<3.1.0,>=3.0.41->ipython>=7.23.1->ipykernel)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.7884641Z   Downloading wcwidth-0.9.6-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (26 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.8059625Z Collecting parso<0.9.0,>=0.8.7 (from jedi>=0.18.2->ipython>=7.23.1->ipykernel)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.8144227Z   Downloading parso-0.8.8-py2.py3-none-any.whl.metadata (8.4 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.8390831Z Collecting platformdirs>=2.5 (from jupyter-core>=5.4.0->nbclient)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.8479095Z   Downloading platformdirs-4.14.10-py3-none-any.whl.metadata (5.7 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.8632473Z Collecting fastjsonschema>=2.15 (from nbformat>=5.2.0->nbclient)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.8721207Z   Downloading fastjsonschema-2.22.3-py3-none-any.whl.metadata (2.1 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.8907252Z Collecting jsonschema>=2.6 (from nbformat>=5.2.0->nbclient)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.8994227Z   Downloading jsonschema-4.26.0-py3-none-any.whl.metadata (7.6 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.9162013Z Collecting attrs>=22.2.0 (from jsonschema>=2.6->nbformat>=5.2.0->nbclient)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.9258518Z   Downloading attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.9391484Z Collecting jsonschema-specifications>=2023.03.6 (from jsonschema>=2.6->nbformat>=5.2.0->nbclient)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.9471716Z   Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl.metadata (2.9 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.9670748Z Collecting referencing>=0.28.4 (from jsonschema>=2.6->nbformat>=5.2.0->nbclient)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:51.9762097Z   Downloading referencing-0.37.0-py3-none-any.whl.metadata (2.8 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:52.1597922Z Collecting rpds-py>=0.25.0 (from jsonschema>=2.6->nbformat>=5.2.0->nbclient)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:52.1684181Z   Downloading rpds_py-2026.9.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.1 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:52.1843300Z Collecting ptyprocess>=0.5 (from pexpect>4.6->ipython>=7.23.1->ipykernel)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:52.1927488Z   Downloading ptyprocess-0.7.0-py2.py3-none-any.whl.metadata (1.3 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:52.2104972Z Collecting tzdata (from python-dateutil>=2.7->matplotlib)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:52.2189063Z   Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:52.2352157Z Collecting executing>=1.2.0 (from stack_data>=0.6.0->ipython>=7.23.1->ipykernel)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:52.2447743Z   Downloading executing-2.3.0-py3-none-any.whl.metadata (9.1 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:52.2587467Z Collecting asttokens>=2.1.0 (from stack_data>=0.6.0->ipython>=7.23.1->ipykernel)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:52.2674264Z   Downloading asttokens-3.0.2-py3-none-any.whl.metadata (5.7 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:52.2795020Z Collecting pure-eval (from stack_data>=0.6.0->ipython>=7.23.1->ipykernel)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:52.2886428Z   Downloading pure_eval-0.2.4-py3-none-any.whl.metadata (6.4 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:52.3021322Z Downloading polars-1.44.2-py3-none-any.whl (865 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:52.3602686Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 865.8/865.8 kB 17.1 MB/s  0:00:00
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:52.3706621Z Downloading polars_runtime_32-1.44.2-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (49.9 MB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:53.0449181Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 49.9/49.9 MB 75.4 MB/s  0:00:00
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:53.0529814Z Downloading numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.9 MB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:53.1218770Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.9/16.9 MB 249.4 MB/s  0:00:00
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:53.1302606Z Downloading matplotlib-3.11.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (9.9 MB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:53.1668512Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.9/9.9 MB 277.5 MB/s  0:00:00
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:53.1765949Z Downloading seaborn-0.13.2-py3-none-any.whl (294 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:53.1887351Z Downloading pandas-3.1.2-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (12.4 MB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:53.2600421Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.4/12.4 MB 176.3 MB/s  0:00:00
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:53.2695738Z Downloading pyarrow-26.0.1-cp311-cp311-manylinux_2_28_x86_64.whl (55.0 MB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:53.5871079Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 55.0/55.0 MB 173.5 MB/s  0:00:00
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:53.5955909Z Downloading nbclient-0.11.0-py3-none-any.whl (25 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:53.6053540Z Downloading ipykernel-7.4.0-py3-none-any.whl (123 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:53.6148783Z Downloading comm-0.2.3-py3-none-any.whl (7.3 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:53.6247957Z Downloading contourpy-1.3.3-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (355 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:53.6365617Z Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:53.6504201Z Downloading debugpy-1.8.22-cp311-cp311-manylinux_2_34_x86_64.whl (3.1 MB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:53.6837580Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.1/3.1 MB 89.3 MB/s  0:00:00
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:53.6929689Z Downloading fonttools-4.69.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (6.8 MB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:53.7175621Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.8/6.8 MB 287.3 MB/s  0:00:00
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:53.7264178Z Downloading ipython-9.19.1-py3-none-any.whl (649 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:53.7303007Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 649.9/649.9 kB 187.1 MB/s  0:00:00
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:53.7385108Z Downloading prompt_toolkit-3.0.53-py3-none-any.whl (392 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:53.7491551Z Downloading ipython_pygments_lexers-1.2.0-py3-none-any.whl (8.7 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:53.7610101Z Downloading jedi-0.20.2-py2.py3-none-any.whl (4.9 MB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:53.7784328Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.9/4.9 MB 299.2 MB/s  0:00:00
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:53.7866957Z Downloading parso-0.8.8-py2.py3-none-any.whl (107 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:53.8097551Z Downloading jupyter_client-8.10.0-py3-none-any.whl (110 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:53.8208569Z Downloading jupyter_core-5.9.1-py3-none-any.whl (29 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:53.8313811Z Downloading kiwisolver-1.5.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.4 MB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:53.8397586Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.4/1.4 MB 176.1 MB/s  0:00:00
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:53.8656964Z Downloading matplotlib_inline-0.2.2-py3-none-any.whl (9.5 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:53.8782297Z Downloading nbformat-5.11.1-py3-none-any.whl (79 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:53.8937385Z Downloading fastjsonschema-2.22.3-py3-none-any.whl (28 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:53.9034147Z Downloading jsonschema-4.26.0-py3-none-any.whl (90 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:53.9137281Z Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:53.9237664Z Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:53.9340201Z Downloading nest_asyncio2-1.7.4-py3-none-any.whl (8.5 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:53.9437128Z Downloading packaging-26.4-py3-none-any.whl (140 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:53.9542771Z Downloading pexpect-4.9.0-py2.py3-none-any.whl (63 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:53.9641888Z Downloading pillow-13.0.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:54.0105613Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.1/7.1 MB 154.5 MB/s  0:00:00
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:54.0202528Z Downloading platformdirs-4.14.10-py3-none-any.whl (94 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:54.0309246Z Downloading psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl (155 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:54.0433525Z Downloading ptyprocess-0.7.0-py2.py3-none-any.whl (13 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:54.0536042Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:54.0610245Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 182.8 MB/s  0:00:00
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:54.0691657Z Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:54.0787055Z Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:54.0887850Z Downloading pyzmq-27.3.0-cp311-cp311-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl (875 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:54.0953670Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 875.0/875.0 kB 169.3 MB/s  0:00:00
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:54.1046136Z Downloading referencing-0.37.0-py3-none-any.whl (26 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:54.1159860Z Downloading rpds_py-2026.9.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (375 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:54.1269419Z Downloading stack_data-0.6.3-py3-none-any.whl (24 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:54.1371148Z Downloading asttokens-3.0.2-py3-none-any.whl (28 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:54.1469585Z Downloading executing-2.3.0-py3-none-any.whl (29 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:54.1568235Z Downloading tornado-6.6.2-cp311-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (542 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:54.1627150Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 542.5/542.5 kB 95.4 MB/s  0:00:00
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:54.1734047Z Downloading traitlets-5.16.1-py3-none-any.whl (86 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:54.1839655Z Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:54.1943679Z Downloading wcwidth-0.9.6-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (827 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:54.1987020Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 827.3/827.3 kB 232.8 MB/s  0:00:00
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:54.2109581Z Downloading pure_eval-0.2.4-py3-none-any.whl (11 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:54.2213220Z Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:36:54.8795367Z Installing collected packages: pure-eval, ptyprocess, wcwidth, tzdata, typing_extensions, traitlets, tornado, rpds-py, pyzmq, pyparsing, pygments, pyarrow, psutil, polars-runtime-32, platformdirs, pillow, pexpect, parso, packaging, numpy, nest-asyncio2, kiwisolver, fonttools, fastjsonschema, executing, debugpy, cycler, comm, attrs, asttokens, stack_data, referencing, python-dateutil, prompt_toolkit, polars, matplotlib-inline, jupyter-core, jedi, ipython-pygments-lexers, contourpy, pandas, matplotlib, jupyter-client, jsonschema-specifications, ipython, seaborn, jsonschema, ipykernel, nbformat, nbclient
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:37:05.4419104Z 
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:37:05.4439199Z Successfully installed asttokens-3.0.2 attrs-26.1.0 comm-0.2.3 contourpy-1.3.3 cycler-0.12.1 debugpy-1.8.22 executing-2.3.0 fastjsonschema-2.22.3 fonttools-4.69.1 ipykernel-7.4.0 ipython-9.19.1 ipython-pygments-lexers-1.2.0 jedi-0.20.2 jsonschema-4.26.0 jsonschema-specifications-2025.9.1 jupyter-client-8.10.0 jupyter-core-5.9.1 kiwisolver-1.5.1 matplotlib-3.11.2 matplotlib-inline-0.2.2 nbclient-0.11.0 nbformat-5.11.1 nest-asyncio2-1.7.4 numpy-2.4.6 packaging-26.4 pandas-3.1.2 parso-0.8.8 pexpect-4.9.0 pillow-13.0.0 platformdirs-4.14.10 polars-1.44.2 polars-runtime-32-1.44.2 prompt_toolkit-3.0.53 psutil-7.2.2 ptyprocess-0.7.0 pure-eval-0.2.4 pyarrow-26.0.1 pygments-2.21.0 pyparsing-3.3.3 python-dateutil-4.0.0 pyzmq-27.3.0 referencing-0.37.0 rpds-py-2026.9.1 seaborn-0.13.2 stack_data-0.6.3 tornado-6.6.2 traitlets-5.16.1 typing_extensions-4.16.0 tzdata-2026.6 wcwidth-0.9.6
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:37:05.4445427Z 
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:37:05.4446185Z [notice] A new release of pip is available: 26.3 -> 26.3.1
+permitted-subset	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow nbclient ipykernel	2026-12-12T03:37:05.4447438Z [notice] To update, run: pip install --upgrade pip
+permitted-subset	Run set -euo pipefail	﻿2026-12-12T03:37:05.7428229Z ##[group]Run set -euo pipefail
+permitted-subset	Run set -euo pipefail	2026-12-12T03:37:05.7428547Z ^[[36;1mset -euo pipefail^[[0m
+permitted-subset	Run set -euo pipefail	2026-12-12T03:37:05.7428882Z ^[[36;1mpython validation/run-proja1.py 2>&1 | tee proja1.log^[[0m
+permitted-subset	Run set -euo pipefail	2026-12-12T03:37:05.7429255Z ^[[36;1mgrep -q '^PROJA1_PERMITTED_SUBSET_EXECUTED' proja1.log^[[0m
+permitted-subset	Run set -euo pipefail	2026-12-12T03:37:05.7460981Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+permitted-subset	Run set -euo pipefail	2026-12-12T03:37:05.7461343Z env:
+permitted-subset	Run set -euo pipefail	2026-12-12T03:37:05.7461668Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+permitted-subset	Run set -euo pipefail	2026-12-12T03:37:05.7462027Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+permitted-subset	Run set -euo pipefail	2026-12-12T03:37:05.7462379Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+permitted-subset	Run set -euo pipefail	2026-12-12T03:37:05.7462757Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+permitted-subset	Run set -euo pipefail	2026-12-12T03:37:05.7463096Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+permitted-subset	Run set -euo pipefail	2026-12-12T03:37:05.7463459Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+permitted-subset	Run set -euo pipefail	2026-12-12T03:37:05.7463749Z ##[endgroup]
+permitted-subset	Run set -euo pipefail	2026-12-12T03:37:06.4924443Z [IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+permitted-subset	Run set -euo pipefail	2026-12-12T03:37:10.3767842Z Trying:
+permitted-subset	Run set -euo pipefail	2026-12-12T03:37:10.3768683Z     isinstance(q2a, list) and len(q2a) >= 3 and isinstance(q2a[0], int)
+permitted-subset	Run set -euo pipefail	2026-12-12T03:37:10.3769383Z Expecting:
+permitted-subset	Run set -euo pipefail	2026-12-12T03:37:10.3769792Z     True
+permitted-subset	Run set -euo pipefail	2026-12-12T03:37:10.3770188Z ok
+permitted-subset	Run set -euo pipefail	2026-12-12T03:37:10.3770532Z Trying:
+permitted-subset	Run set -euo pipefail	2026-12-12T03:37:10.3770982Z     q2a == [1, 100, 10, 101]
+permitted-subset	Run set -euo pipefail	2026-12-12T03:37:10.3771445Z Expecting:
+permitted-subset	Run set -euo pipefail	2026-12-12T03:37:10.3771887Z     True
+permitted-subset	Run set -euo pipefail	2026-12-12T03:37:10.3772257Z ok
+permitted-subset	Run set -euo pipefail	2026-12-12T03:37:10.3772599Z Trying:
+permitted-subset	Run set -euo pipefail	2026-12-12T03:37:10.3773028Z     len(q2a) == 4
+permitted-subset	Run set -euo pipefail	2026-12-12T03:37:10.3773425Z Expecting:
+permitted-subset	Run set -euo pipefail	2026-12-12T03:37:10.3773839Z     True
+permitted-subset	Run set -euo pipefail	2026-12-12T03:37:10.3774206Z ok
+permitted-subset	Run set -euo pipefail	2026-12-12T03:37:10.3774812Z PROJA1_ORIGINAL_Q2AII_CHECK 3 actual source dataset (204792, 62) [1, 100, 10, 101]
+permitted-subset	Run set -euo pipefail	2026-12-12T03:37:10.3775523Z 
+permitted-subset	Run set -euo pipefail	2026-12-12T03:37:10.3776036Z PROJA1_FIXTURE_CHECKS_PASSED; downstream functions and plot tested ONLY with synthetic fixture
+permitted-subset	Run set -euo pipefail	2026-12-12T03:37:10.3777784Z PROJA1_PERMITTED_SUBSET_EXECUTED; individual plans, restricted answers, actual cleaned-data plots, manual grading and formal submission incomplete
+permitted-subset	Run set -euo pipefail	2026-12-12T03:37:10.3778791Z 
+permitted-subset	Run actions/upload-artifact@v4	﻿2026-12-12T03:37:10.4184086Z ##[group]Run actions/upload-artifact@v4
+permitted-subset	Run actions/upload-artifact@v4	2026-12-12T03:37:10.4184378Z with:
+permitted-subset	Run actions/upload-artifact@v4	2026-12-12T03:37:10.4184610Z   name: data100-proja1-permitted-evidence
+permitted-subset	Run actions/upload-artifact@v4	2026-12-12T03:37:10.4184945Z   path: output/
+permitted-subset	Run actions/upload-artifact@v4	proja1.log
+permitted-subset	Run actions/upload-artifact@v4	dependencies.txt
+permitted-subset	Run actions/upload-artifact@v4	
+permitted-subset	Run actions/upload-artifact@v4	2026-12-12T03:37:10.4185204Z   if-no-files-found: warn
+permitted-subset	Run actions/upload-artifact@v4	2026-12-12T03:37:10.4185461Z   compression-level: 6
+permitted-subset	Run actions/upload-artifact@v4	2026-12-12T03:37:10.4185715Z   overwrite: false
+permitted-subset	Run actions/upload-artifact@v4	2026-12-12T03:37:10.4185947Z   include-hidden-files: false
+permitted-subset	Run actions/upload-artifact@v4	2026-12-12T03:37:10.4186180Z env:
+permitted-subset	Run actions/upload-artifact@v4	2026-12-12T03:37:10.4186454Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+permitted-subset	Run actions/upload-artifact@v4	2026-12-12T03:37:10.4187043Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+permitted-subset	Run actions/upload-artifact@v4	2026-12-12T03:37:10.4187400Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+permitted-subset	Run actions/upload-artifact@v4	2026-12-12T03:37:10.4187758Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+permitted-subset	Run actions/upload-artifact@v4	2026-12-12T03:37:10.4188118Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+permitted-subset	Run actions/upload-artifact@v4	2026-12-12T03:37:10.4188452Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+permitted-subset	Run actions/upload-artifact@v4	2026-12-12T03:37:10.4188917Z ##[endgroup]
+permitted-subset	Run actions/upload-artifact@v4	2026-12-12T03:37:10.5403027Z (node:2250) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+permitted-subset	Run actions/upload-artifact@v4	2026-12-12T03:37:10.5403710Z (Use `node --trace-deprecation ...` to show where the warning was created)
+permitted-subset	Run actions/upload-artifact@v4	2026-12-12T03:37:10.5457959Z Multiple search paths detected. Calculating the least common ancestor of all paths
+permitted-subset	Run actions/upload-artifact@v4	2026-12-12T03:37:10.5459337Z The least common ancestor is /home/runner/work/data100-fa26/data100-fa26. This will be the root directory of the artifact
+permitted-subset	Run actions/upload-artifact@v4	2026-12-12T03:37:10.5460112Z With the provided path, there will be 4 files uploaded
+permitted-subset	Run actions/upload-artifact@v4	2026-12-12T03:37:10.5460679Z Artifact name is valid!
+permitted-subset	Run actions/upload-artifact@v4	2026-12-12T03:37:10.5466266Z Root directory input is valid!
+permitted-subset	Run actions/upload-artifact@v4	2026-12-12T03:37:13.0342021Z Beginning upload of artifact content to blob storage
+permitted-subset	Run actions/upload-artifact@v4	2026-12-12T03:37:13.1864938Z (node:2250) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+permitted-subset	Run actions/upload-artifact@v4	2026-12-12T03:37:13.6635104Z Uploaded bytes 51241
+permitted-subset	Run actions/upload-artifact@v4	2026-12-12T03:37:13.7530034Z Finished uploading artifact content to blob storage!
+permitted-subset	Run actions/upload-artifact@v4	2026-12-12T03:37:13.7531235Z SHA256 digest of uploaded artifact zip is 97be057ff089dcf4b7581c205b520952f404f37dce17b4d6e48500ecc9882a38
+permitted-subset	Run actions/upload-artifact@v4	2026-12-12T03:37:13.7531864Z Finalizing artifact upload
+permitted-subset	Run actions/upload-artifact@v4	2026-12-12T03:37:14.1322462Z Artifact data100-proja1-permitted-evidence.zip successfully finalized. Artifact ID 16595472164
+permitted-subset	Run actions/upload-artifact@v4	2026-12-12T03:37:14.1323221Z Artifact data100-proja1-permitted-evidence has been successfully uploaded! Final size is 51241 bytes. Artifact ID is 16595472164
+permitted-subset	Run actions/upload-artifact@v4	2026-12-12T03:37:14.1327502Z Artifact download URL: https://github.com/edidada/data100-fa26/actions/runs/48926056535/artifacts/16595472164
+permitted-subset	Post Run actions/setup-python@v5	﻿2026-12-12T03:37:14.1474797Z Post job cleanup.
+permitted-subset	Post Run actions/setup-python@v5	2026-12-12T03:37:14.2374160Z (node:2262) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+permitted-subset	Post Run actions/setup-python@v5	2026-12-12T03:37:14.2374927Z (Use `node --trace-deprecation ...` to show where the warning was created)
+permitted-subset	Post Run actions/checkout@v4	﻿2026-12-12T03:37:14.2510549Z Post job cleanup.
+permitted-subset	Post Run actions/checkout@v4	2026-12-12T03:37:14.3234022Z [command]/usr/bin/git version
+permitted-subset	Post Run actions/checkout@v4	2026-12-12T03:37:14.3264617Z git version 2.56.1
+permitted-subset	Post Run actions/checkout@v4	2026-12-12T03:37:14.3292223Z Temporarily overriding HOME='/home/runner/work/_temp/0f70a7d4-8e9a-41f9-ba09-613ed06d2dcb' before making global git config changes
+permitted-subset	Post Run actions/checkout@v4	2026-12-12T03:37:14.3293103Z Adding repository directory to the temporary git global config as a safe directory
+permitted-subset	Post Run actions/checkout@v4	2026-12-12T03:37:14.3294669Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/data100-fa26/data100-fa26
+permitted-subset	Post Run actions/checkout@v4	2026-12-12T03:37:14.3323675Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+permitted-subset	Post Run actions/checkout@v4	2026-12-12T03:37:14.3348957Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+permitted-subset	Post Run actions/checkout@v4	2026-12-12T03:37:14.3547588Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+permitted-subset	Post Run actions/checkout@v4	2026-12-12T03:37:14.3586800Z http.https://github.com/.extraheader
+permitted-subset	Post Run actions/checkout@v4	2026-12-12T03:37:14.3600365Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+permitted-subset	Post Run actions/checkout@v4	2026-12-12T03:37:14.3640579Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+permitted-subset	Post Run actions/checkout@v4	2026-12-12T03:37:14.3885080Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+permitted-subset	Post Run actions/checkout@v4	2026-12-12T03:37:14.3922236Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+permitted-subset	Complete job	﻿2026-12-12T03:37:14.4273124Z Cleaning up orphan processes
+permitted-subset	Complete job	2026-12-12T03:37:14.4529444Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

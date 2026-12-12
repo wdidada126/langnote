@@ -1,0 +1,21 @@
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+Trying:
+    isinstance(q2a, list) and len(q2a) >= 3 and isinstance(q2a[0], int)
+Expecting:
+    True
+ok
+Trying:
+    q2a == [1, 100, 10, 101]
+Expecting:
+    True
+ok
+Trying:
+    len(q2a) == 4
+Expecting:
+    True
+ok
+PROJA1_ORIGINAL_Q2AII_CHECK 3 actual source dataset (204792, 62) [1, 100, 10, 101]
+
+PROJA1_FIXTURE_CHECKS_PASSED; downstream functions and plot tested ONLY with synthetic fixture
+PROJA1_PERMITTED_SUBSET_EXECUTED; individual plans, restricted answers, actual cleaned-data plots, manual grading and formal submission incomplete
+
