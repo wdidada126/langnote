@@ -253,3 +253,6 @@ python "$env:TEMP\catalog-stats.py"
 
 - EML Lab1 已开始：4a0abae同步实现两notebook的GEMM/attention/GeLU数学核心，新增远程独立检查；roofline、GPU profiling/性能及完整lab仍未完成，详见EML-lab1-analysis.md。
 
+
+- EML Lab0：8ab874b / 48955721682结构与梯度通过；bd9480c已配置原20轮完整CIFAR训练及恢复checkpoint，准确率与预测图待验收，不计完成。
+

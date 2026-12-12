@@ -5,3 +5,6 @@
 新增独立Actions检查从原notebook抽取VGG类，在CPU核对卷积/池化层数、原参数总数、原32×32输入的特征形状及batch1/3输出，与分解参考前向比较，并检查cross-entropy梯度到达首层和分类器。CPU检查不冒充原CUDA测试，结果待终态。
 
 仍需真实CIFAR-10完整20轮训练、>92.5%准确率、最佳性能回答和预测图。原数据增强、512 batch、SGD momentum/weight decay与piecewise学习率保持不变。无真实训练结果，不填虚构准确率，不声称完成或正式Canvas提交。
+
+8ab874b / 48955721682独立结构与梯度检查终态success。bd9480c新增完整20轮、原5万训练/1万测试样本的Actions训练，保持原batch512、全部数据增强/SGD/scheduler。运行器从原notebook提取原代码，仅将.cuda()调用适配CPU设备，原公开测试单元原文未改；适配执行须单独注明，不冒充原CUDA测试。每轮保存模型/优化器/scheduler与Python/numpy/torch随机状态，可恢复；330分钟超时仍失败并保留checkpoint。完整训练结果、>92.5%门槛与40图预测尚待完成。
+
