@@ -1,0 +1,380 @@
+visualizations	Set up job	﻿2026-12-12T03:28:19.8752298Z Current runner version: '2.338.2'
+visualizations	Set up job	2026-12-12T03:28:19.8769020Z ##[group]Runner Image Provisioner
+visualizations	Set up job	2026-12-12T03:28:19.8769618Z Hosted Compute Agent
+visualizations	Set up job	2026-12-12T03:28:19.8770002Z Version: 20261111.635
+visualizations	Set up job	2026-12-12T03:28:19.8770395Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+visualizations	Set up job	2026-12-12T03:28:19.8770833Z Build Date: 2026-11-11T01:49:01Z
+visualizations	Set up job	2026-12-12T03:28:19.8771253Z Worker ID: {064adbc7-5774-410d-aee4-a426670aca4b}
+visualizations	Set up job	2026-12-12T03:28:19.8771706Z Region: eastus
+visualizations	Set up job	2026-12-12T03:28:19.8772060Z Cloud: Azure
+visualizations	Set up job	2026-12-12T03:28:19.8772404Z ##[endgroup]
+visualizations	Set up job	2026-12-12T03:28:19.8773219Z ##[group]Operating System
+visualizations	Set up job	2026-12-12T03:28:19.8773577Z Ubuntu
+visualizations	Set up job	2026-12-12T03:28:19.8773923Z 24.04.5
+visualizations	Set up job	2026-12-12T03:28:19.8774262Z LTS
+visualizations	Set up job	2026-12-12T03:28:19.8774562Z ##[endgroup]
+visualizations	Set up job	2026-12-12T03:28:19.8775061Z ##[group]Runner Image
+visualizations	Set up job	2026-12-12T03:28:19.8775477Z Image: ubuntu-24.04
+visualizations	Set up job	2026-12-12T03:28:19.8775878Z Version: 20261129.29.1
+visualizations	Set up job	2026-12-12T03:28:19.8776467Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+visualizations	Set up job	2026-12-12T03:28:19.8777448Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+visualizations	Set up job	2026-12-12T03:28:19.8778019Z ##[endgroup]
+visualizations	Set up job	2026-12-12T03:28:19.8778707Z ##[group]GITHUB_TOKEN Permissions
+visualizations	Set up job	2026-12-12T03:28:19.8780156Z Contents: read
+visualizations	Set up job	2026-12-12T03:28:19.8780567Z Metadata: read
+visualizations	Set up job	2026-12-12T03:28:19.8781031Z ##[endgroup]
+visualizations	Set up job	2026-12-12T03:28:19.8782958Z Secret source: Actions
+visualizations	Set up job	2026-12-12T03:28:19.8783789Z Cache mode: write
+visualizations	Set up job	2026-12-12T03:28:19.8784420Z Prepare workflow directory
+visualizations	Set up job	2026-12-12T03:28:19.9051466Z Prepare all required actions
+visualizations	Set up job	2026-12-12T03:28:19.9092173Z Getting action download info
+visualizations	Set up job	2026-12-12T03:28:20.1898355Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+visualizations	Set up job	2026-12-12T03:28:20.2687996Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+visualizations	Set up job	2026-12-12T03:28:20.3698116Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+visualizations	Set up job	2026-12-12T03:28:20.5925161Z Complete job name: visualizations
+visualizations	Run actions/checkout@v4	﻿2026-12-12T03:28:20.6422197Z ##[group]Run actions/checkout@v4
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.6422611Z with:
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.6422847Z   repository: edidada/data100-fa26
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.6425120Z   token: ***
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.6425347Z   ssh-strict: true
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.6425575Z   ssh-user: git
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.6425809Z   persist-credentials: true
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.6426061Z   clean: true
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.6426299Z   sparse-checkout-cone-mode: true
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.6426574Z   fetch-depth: 1
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.6426800Z   fetch-tags: false
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.6427033Z   show-progress: true
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.6427265Z   lfs: false
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.6427477Z   submodules: false
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.6427711Z   set-safe-directory: true
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.6427977Z   allow-unsafe-pr-checkout: false
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.6428331Z ##[endgroup]
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.8620441Z Syncing repository: edidada/data100-fa26
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.8621606Z ##[group]Getting Git version info
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.8622021Z Working directory is '/home/runner/work/data100-fa26/data100-fa26'
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.8622629Z [command]/usr/bin/git version
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.8721728Z git version 2.56.1
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.8738356Z ##[endgroup]
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.8742495Z Temporarily overriding HOME='/home/runner/work/_temp/effc16b0-5424-4958-9d49-16e8d6b0cecf' before making global git config changes
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.8744158Z Adding repository directory to the temporary git global config as a safe directory
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.8746043Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/data100-fa26/data100-fa26
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.8793187Z Deleting the contents of '/home/runner/work/data100-fa26/data100-fa26'
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.8806937Z ##[group]Initializing the repository
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.8810194Z [command]/usr/bin/git init /home/runner/work/data100-fa26/data100-fa26
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.8936617Z hint: Using 'master' as the name for the initial branch. This default branch name
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.8938548Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.8939612Z hint: to use in all of your new repositories, which will suppress this warning,
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.8952450Z hint: call:
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.8953157Z hint:
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.8955032Z hint: 	git config --global init.defaultBranch <name>
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.8956606Z hint:
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.8958335Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.8959937Z hint: 'development'. The just-created branch can be renamed via this command:
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.8960630Z hint:
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.8961127Z hint: 	git branch -m <name>
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.8961774Z hint:
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.8962496Z hint: Disable this message with "git config set advice.defaultBranchName false"
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.8964004Z Initialized empty Git repository in /home/runner/work/data100-fa26/data100-fa26/.git/
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.8966660Z [command]/usr/bin/git remote add origin https://github.com/edidada/data100-fa26
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.9017433Z ##[endgroup]
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.9018204Z ##[group]Disabling automatic garbage collection
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.9018912Z [command]/usr/bin/git config --local gc.auto 0
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.9042972Z ##[endgroup]
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.9043729Z ##[group]Setting up auth
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.9047219Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.9079157Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.9421959Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.9458609Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.9655443Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.9689912Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.9867177Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.9907050Z ##[endgroup]
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.9907649Z ##[group]Fetching the repository
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:20.9916070Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +0719e365bde554ff426ef9ccaaaa4c1f341f1441:refs/remotes/origin/edidada/data100-hw06
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:24.0232585Z From https://github.com/edidada/data100-fa26
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:24.0234249Z  * [new ref]         0719e365bde554ff426ef9ccaaaa4c1f341f1441 -> origin/edidada/data100-hw06
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:24.0237299Z ##[endgroup]
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:24.0238458Z ##[group]Determining the checkout info
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:24.0239713Z ##[endgroup]
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:24.0242752Z [command]/usr/bin/git sparse-checkout disable
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:24.0304253Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:24.0337747Z ##[group]Checking out the ref
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:24.0340432Z [command]/usr/bin/git checkout --progress --force -B edidada/data100-hw06 refs/remotes/origin/edidada/data100-hw06
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:24.5142753Z Switched to a new branch 'edidada/data100-hw06'
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:24.5146429Z branch 'edidada/data100-hw06' set up to track 'origin/edidada/data100-hw06'.
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:24.5189310Z ##[endgroup]
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:24.5236878Z [command]/usr/bin/git log -1 --format=%H
+visualizations	Run actions/checkout@v4	2026-12-12T03:28:24.5266442Z 0719e365bde554ff426ef9ccaaaa4c1f341f1441
+visualizations	Run actions/setup-python@v5	﻿2026-12-12T03:28:24.5488200Z ##[group]Run actions/setup-python@v5
+visualizations	Run actions/setup-python@v5	2026-12-12T03:28:24.5488393Z with:
+visualizations	Run actions/setup-python@v5	2026-12-12T03:28:24.5488512Z   python-version: 3.11
+visualizations	Run actions/setup-python@v5	2026-12-12T03:28:24.5488787Z   check-latest: false
+visualizations	Run actions/setup-python@v5	2026-12-12T03:28:24.5490171Z   token: ***
+visualizations	Run actions/setup-python@v5	2026-12-12T03:28:24.5490289Z   update-environment: true
+visualizations	Run actions/setup-python@v5	2026-12-12T03:28:24.5490426Z   allow-prereleases: false
+visualizations	Run actions/setup-python@v5	2026-12-12T03:28:24.5490550Z   freethreaded: false
+visualizations	Run actions/setup-python@v5	2026-12-12T03:28:24.5490666Z ##[endgroup]
+visualizations	Run actions/setup-python@v5	2026-12-12T03:28:24.6366282Z ##[group]Installed versions
+visualizations	Run actions/setup-python@v5	2026-12-12T03:28:24.6437262Z (node:2108) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+visualizations	Run actions/setup-python@v5	2026-12-12T03:28:24.6437913Z (Use `node --trace-deprecation ...` to show where the warning was created)
+visualizations	Run actions/setup-python@v5	2026-12-12T03:28:24.6438276Z Successfully set up CPython (3.11.18)
+visualizations	Run actions/setup-python@v5	2026-12-12T03:28:24.6438656Z ##[endgroup]
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	﻿2026-12-12T03:28:24.6567672Z ##[group]Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:24.6568147Z ^[[36;1mpython -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel^[[0m
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:24.6568452Z ^[[36;1mpython -m pip freeze > dependencies.txt^[[0m
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:24.6629021Z shell: /usr/bin/bash -e {0}
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:24.6629271Z env:
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:24.6629503Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:24.6629881Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:24.6630241Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:24.6630564Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:24.6630888Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:24.6631217Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:24.6631453Z ##[endgroup]
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:26.6802883Z Collecting polars<2,>=1.35
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:26.7822926Z   Downloading polars-1.44.2-py3-none-any.whl.metadata (11 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:26.9019038Z Collecting numpy
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:26.9200141Z   Downloading numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:26.9976179Z Collecting matplotlib
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:27.0166363Z   Downloading matplotlib-3.11.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (80 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:27.0676891Z Collecting seaborn
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:27.0853641Z   Downloading seaborn-0.13.2-py3-none-any.whl.metadata (5.4 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:27.1278681Z Collecting plotly
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:27.1484150Z   Downloading plotly-7.2.0-py3-none-any.whl.metadata (9.2 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:27.1884769Z Collecting nbclient
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:27.2059053Z   Downloading nbclient-0.11.0-py3-none-any.whl.metadata (7.3 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:27.2336041Z Collecting ipykernel
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:27.2541397Z   Downloading ipykernel-7.4.0-py3-none-any.whl.metadata (3.4 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:27.2827002Z Collecting polars-runtime-32==1.44.2 (from polars<2,>=1.35)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:27.3002955Z   Downloading polars_runtime_32-1.44.2-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (1.5 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:27.3426350Z Collecting contourpy>=1.0.1 (from matplotlib)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:27.3601403Z   Downloading contourpy-1.3.3-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (5.5 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:27.6869677Z Collecting cycler>=0.10 (from matplotlib)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:27.7050478Z   Downloading cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:28.0412413Z Collecting fonttools>=4.28.2 (from matplotlib)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:28.0594580Z   Downloading fonttools-4.69.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (147 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:28.2559207Z Collecting kiwisolver>=1.3.1 (from matplotlib)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:28.2739236Z   Downloading kiwisolver-1.5.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.2 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:28.3131769Z Collecting packaging>=20.0 (from matplotlib)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:28.3307864Z   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:28.4411779Z Collecting pillow>=9 (from matplotlib)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:28.4594146Z   Downloading pillow-13.0.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:28.4847087Z Collecting pyparsing>=3 (from matplotlib)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:28.5025255Z   Downloading pyparsing-3.3.3-py3-none-any.whl.metadata (5.9 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:28.5233595Z Collecting python-dateutil>=2.7 (from matplotlib)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:28.5408287Z   Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:28.6112773Z Collecting pandas>=1.2 (from seaborn)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:28.6290997Z   Downloading pandas-3.1.2-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (16 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:28.6658084Z Collecting narwhals>=1.15.1 (from plotly)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:28.6860934Z   Downloading narwhals-2.31.0-py3-none-any.whl.metadata (15 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:28.7111724Z Collecting jupyter-client>=7.0.0 (from nbclient)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:28.7287525Z   Downloading jupyter_client-8.10.0-py3-none-any.whl.metadata (8.5 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:28.7514775Z Collecting jupyter-core>=5.4.0 (from nbclient)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:28.7692619Z   Downloading jupyter_core-5.9.1-py3-none-any.whl.metadata (1.5 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:28.7945058Z Collecting nbformat>=5.2.0 (from nbclient)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:28.8119069Z   Downloading nbformat-5.11.1-py3-none-any.whl.metadata (3.7 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:28.8338721Z Collecting traitlets>=5.13 (from nbclient)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:28.8512561Z   Downloading traitlets-5.16.1-py3-none-any.whl.metadata (10 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:28.8718008Z Collecting comm>=0.1.1 (from ipykernel)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:28.8893284Z   Downloading comm-0.2.3-py3-none-any.whl.metadata (3.7 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:28.9415622Z Collecting debugpy>=1.6.5 (from ipykernel)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:28.9599138Z   Downloading debugpy-1.8.22-cp311-cp311-manylinux_2_34_x86_64.whl.metadata (1.4 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:28.9887120Z Collecting ipython>=7.23.1 (from ipykernel)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:29.0066066Z   Downloading ipython-9.19.1-py3-none-any.whl.metadata (4.6 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:29.0279810Z Collecting matplotlib-inline>=0.1 (from ipykernel)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:29.0487415Z   Downloading matplotlib_inline-0.2.2-py3-none-any.whl.metadata (2.4 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:29.0696941Z Collecting nest-asyncio2>=1.7.0 (from ipykernel)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:29.0878542Z   Downloading nest_asyncio2-1.7.4-py3-none-any.whl.metadata (7.0 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:29.2365416Z Collecting pyzmq>=25 (from ipykernel)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:29.2558046Z   Downloading pyzmq-27.3.0-cp311-cp311-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:29.3045733Z Collecting tornado>=6.5.7 (from ipykernel)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:29.3223867Z   Downloading tornado-6.6.2-cp311-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (2.6 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:29.3452441Z Collecting ipython-pygments-lexers>=1.0.0 (from ipython>=7.23.1->ipykernel)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:29.3628897Z   Downloading ipython_pygments_lexers-1.2.0-py3-none-any.whl.metadata (1.5 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:29.3831308Z Collecting jedi>=0.18.2 (from ipython>=7.23.1->ipykernel)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:29.4008617Z   Downloading jedi-0.20.2-py2.py3-none-any.whl.metadata (24 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:29.4220274Z Collecting pexpect>4.6 (from ipython>=7.23.1->ipykernel)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:29.4395729Z   Downloading pexpect-4.9.0-py2.py3-none-any.whl.metadata (2.5 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:29.4832883Z Collecting prompt_toolkit<3.1.0,>=3.0.41 (from ipython>=7.23.1->ipykernel)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:29.5008196Z   Downloading prompt_toolkit-3.0.53-py3-none-any.whl.metadata (6.4 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:29.5442274Z Collecting psutil>=7 (from ipython>=7.23.1->ipykernel)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:29.5622917Z   Downloading psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl.metadata (22 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:29.5859463Z Collecting pygments>=2.14.0 (from ipython>=7.23.1->ipykernel)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:29.6038599Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:29.6252947Z Collecting stack_data>=0.6.0 (from ipython>=7.23.1->ipykernel)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:29.6432465Z   Downloading stack_data-0.6.3-py3-none-any.whl.metadata (18 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:29.6651509Z Collecting typing_extensions>=4.6 (from ipython>=7.23.1->ipykernel)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:29.6827026Z   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:29.7078016Z Collecting wcwidth>=0.1.4 (from prompt_toolkit<3.1.0,>=3.0.41->ipython>=7.23.1->ipykernel)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:29.7255766Z   Downloading wcwidth-0.9.6-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (26 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:29.7468372Z Collecting parso<0.9.0,>=0.8.7 (from jedi>=0.18.2->ipython>=7.23.1->ipykernel)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:29.7644904Z   Downloading parso-0.8.8-py2.py3-none-any.whl.metadata (8.4 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:29.7999078Z Collecting platformdirs>=2.5 (from jupyter-core>=5.4.0->nbclient)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:29.8184207Z   Downloading platformdirs-4.14.10-py3-none-any.whl.metadata (5.7 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:29.8398363Z Collecting fastjsonschema>=2.15 (from nbformat>=5.2.0->nbclient)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:29.8575773Z   Downloading fastjsonschema-2.22.3-py3-none-any.whl.metadata (2.1 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:29.8816665Z Collecting jsonschema>=2.6 (from nbformat>=5.2.0->nbclient)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:29.8991349Z   Downloading jsonschema-4.26.0-py3-none-any.whl.metadata (7.6 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:29.9219888Z Collecting attrs>=22.2.0 (from jsonschema>=2.6->nbformat>=5.2.0->nbclient)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:29.9403248Z   Downloading attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:29.9735884Z Collecting jsonschema-specifications>=2023.03.6 (from jsonschema>=2.6->nbformat>=5.2.0->nbclient)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:29.9909450Z   Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl.metadata (2.9 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:30.0147036Z Collecting referencing>=0.28.4 (from jsonschema>=2.6->nbformat>=5.2.0->nbclient)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:30.0330616Z   Downloading referencing-0.37.0-py3-none-any.whl.metadata (2.8 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:30.1974150Z Collecting rpds-py>=0.25.0 (from jsonschema>=2.6->nbformat>=5.2.0->nbclient)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:30.2154930Z   Downloading rpds_py-2026.9.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.1 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:30.2388689Z Collecting ptyprocess>=0.5 (from pexpect>4.6->ipython>=7.23.1->ipykernel)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:30.2562639Z   Downloading ptyprocess-0.7.0-py2.py3-none-any.whl.metadata (1.3 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:30.2938423Z Collecting tzdata (from python-dateutil>=2.7->matplotlib)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:30.3116978Z   Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:30.3336821Z Collecting executing>=1.2.0 (from stack_data>=0.6.0->ipython>=7.23.1->ipykernel)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:30.3512793Z   Downloading executing-2.3.0-py3-none-any.whl.metadata (9.1 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:30.3725814Z Collecting asttokens>=2.1.0 (from stack_data>=0.6.0->ipython>=7.23.1->ipykernel)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:30.3909934Z   Downloading asttokens-3.0.2-py3-none-any.whl.metadata (5.7 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:30.4112072Z Collecting pure-eval (from stack_data>=0.6.0->ipython>=7.23.1->ipykernel)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:30.4291267Z   Downloading pure_eval-0.2.4-py3-none-any.whl.metadata (6.4 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:30.4574311Z Downloading polars-1.44.2-py3-none-any.whl (865 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:30.4963748Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 865.8/865.8 kB 32.5 MB/s  0:00:00
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:30.5144565Z Downloading polars_runtime_32-1.44.2-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (49.9 MB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:31.0021334Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 49.9/49.9 MB 102.3 MB/s  0:00:00
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:31.0216927Z Downloading numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.9 MB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:31.1395162Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.9/16.9 MB 143.3 MB/s  0:00:00
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:31.1579435Z Downloading matplotlib-3.11.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (9.9 MB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:31.2375510Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.9/9.9 MB 123.4 MB/s  0:00:00
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:31.2557284Z Downloading seaborn-0.13.2-py3-none-any.whl (294 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:31.2782814Z Downloading plotly-7.2.0-py3-none-any.whl (9.7 MB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:31.3568597Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.7/9.7 MB 122.3 MB/s  0:00:00
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:31.3747535Z Downloading nbclient-0.11.0-py3-none-any.whl (25 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:31.3940411Z Downloading ipykernel-7.4.0-py3-none-any.whl (123 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:31.4217467Z Downloading comm-0.2.3-py3-none-any.whl (7.3 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:31.4409081Z Downloading contourpy-1.3.3-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (355 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:31.4603802Z Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:31.4796917Z Downloading debugpy-1.8.22-cp311-cp311-manylinux_2_34_x86_64.whl (3.1 MB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:31.4983836Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.1/3.1 MB 163.7 MB/s  0:00:00
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:31.5161375Z Downloading fonttools-4.69.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (6.8 MB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:31.5798643Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.8/6.8 MB 104.6 MB/s  0:00:00
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:31.5976984Z Downloading ipython-9.19.1-py3-none-any.whl (649 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:31.6009673Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 649.9/649.9 kB 182.8 MB/s  0:00:00
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:31.6187116Z Downloading prompt_toolkit-3.0.53-py3-none-any.whl (392 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:31.6389281Z Downloading ipython_pygments_lexers-1.2.0-py3-none-any.whl (8.7 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:31.6586100Z Downloading jedi-0.20.2-py2.py3-none-any.whl (4.9 MB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:31.6859167Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.9/4.9 MB 177.9 MB/s  0:00:00
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:31.7046032Z Downloading parso-0.8.8-py2.py3-none-any.whl (107 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:31.7239865Z Downloading jupyter_client-8.10.0-py3-none-any.whl (110 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:31.7436883Z Downloading jupyter_core-5.9.1-py3-none-any.whl (29 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:31.7637462Z Downloading kiwisolver-1.5.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.4 MB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:31.7702630Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.4/1.4 MB 228.0 MB/s  0:00:00
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:31.7877419Z Downloading matplotlib_inline-0.2.2-py3-none-any.whl (9.5 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:31.8068231Z Downloading narwhals-2.31.0-py3-none-any.whl (510 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:31.8268816Z Downloading nbformat-5.11.1-py3-none-any.whl (79 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:31.8475620Z Downloading fastjsonschema-2.22.3-py3-none-any.whl (28 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:31.8663892Z Downloading jsonschema-4.26.0-py3-none-any.whl (90 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:31.8881595Z Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:31.9100683Z Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:31.9324752Z Downloading nest_asyncio2-1.7.4-py3-none-any.whl (8.5 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:31.9514457Z Downloading packaging-26.4-py3-none-any.whl (140 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:31.9708389Z Downloading pandas-3.1.2-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (12.4 MB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:32.0620936Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.4/12.4 MB 134.9 MB/s  0:00:00
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:32.0802873Z Downloading pexpect-4.9.0-py2.py3-none-any.whl (63 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:32.0996019Z Downloading pillow-13.0.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:32.1407483Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.1/7.1 MB 173.1 MB/s  0:00:00
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:32.1586907Z Downloading platformdirs-4.14.10-py3-none-any.whl (94 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:32.1780855Z Downloading psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl (155 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:32.1973661Z Downloading ptyprocess-0.7.0-py2.py3-none-any.whl (13 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:32.2179615Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:32.2229969Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 280.0 MB/s  0:00:00
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:32.2414760Z Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:32.2608631Z Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:32.2837384Z Downloading pyzmq-27.3.0-cp311-cp311-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl (875 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:32.2875735Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 875.0/875.0 kB 232.5 MB/s  0:00:00
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:32.3049552Z Downloading referencing-0.37.0-py3-none-any.whl (26 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:32.3244713Z Downloading rpds_py-2026.9.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (375 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:32.3469981Z Downloading stack_data-0.6.3-py3-none-any.whl (24 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:32.3676050Z Downloading asttokens-3.0.2-py3-none-any.whl (28 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:32.3870466Z Downloading executing-2.3.0-py3-none-any.whl (29 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:32.4061603Z Downloading tornado-6.6.2-cp311-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (542 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:32.4106337Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 542.5/542.5 kB 93.2 MB/s  0:00:00
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:32.4283569Z Downloading traitlets-5.16.1-py3-none-any.whl (86 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:32.4475874Z Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:32.4668516Z Downloading wcwidth-0.9.6-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (827 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:32.4705281Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 827.3/827.3 kB 247.8 MB/s  0:00:00
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:32.4884919Z Downloading pure_eval-0.2.4-py3-none-any.whl (11 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:32.5078831Z Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:32.8689509Z Installing collected packages: pure-eval, ptyprocess, wcwidth, tzdata, typing_extensions, traitlets, tornado, rpds-py, pyzmq, pyparsing, pygments, psutil, polars-runtime-32, platformdirs, pillow, pexpect, parso, packaging, numpy, nest-asyncio2, narwhals, kiwisolver, fonttools, fastjsonschema, executing, debugpy, cycler, comm, attrs, asttokens, stack_data, referencing, python-dateutil, prompt_toolkit, polars, plotly, matplotlib-inline, jupyter-core, jedi, ipython-pygments-lexers, contourpy, pandas, matplotlib, jupyter-client, jsonschema-specifications, ipython, seaborn, jsonschema, ipykernel, nbformat, nbclient
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:42.5068901Z 
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:42.5083191Z Successfully installed asttokens-3.0.2 attrs-26.1.0 comm-0.2.3 contourpy-1.3.3 cycler-0.12.1 debugpy-1.8.22 executing-2.3.0 fastjsonschema-2.22.3 fonttools-4.69.1 ipykernel-7.4.0 ipython-9.19.1 ipython-pygments-lexers-1.2.0 jedi-0.20.2 jsonschema-4.26.0 jsonschema-specifications-2025.9.1 jupyter-client-8.10.0 jupyter-core-5.9.1 kiwisolver-1.5.1 matplotlib-3.11.2 matplotlib-inline-0.2.2 narwhals-2.31.0 nbclient-0.11.0 nbformat-5.11.1 nest-asyncio2-1.7.4 numpy-2.4.6 packaging-26.4 pandas-3.1.2 parso-0.8.8 pexpect-4.9.0 pillow-13.0.0 platformdirs-4.14.10 plotly-7.2.0 polars-1.44.2 polars-runtime-32-1.44.2 prompt_toolkit-3.0.53 psutil-7.2.2 ptyprocess-0.7.0 pure-eval-0.2.4 pygments-2.21.0 pyparsing-3.3.3 python-dateutil-4.0.0 pyzmq-27.3.0 referencing-0.37.0 rpds-py-2026.9.1 seaborn-0.13.2 stack_data-0.6.3 tornado-6.6.2 traitlets-5.16.1 typing_extensions-4.16.0 tzdata-2026.6 wcwidth-0.9.6
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:42.5088419Z 
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:42.5088617Z [notice] A new release of pip is available: 26.3 -> 26.3.1
+visualizations	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly nbclient ipykernel	2026-12-12T03:28:42.5088842Z [notice] To update, run: pip install --upgrade pip
+visualizations	Run set -euo pipefail	﻿2026-12-12T03:28:42.7664504Z ##[group]Run set -euo pipefail
+visualizations	Run set -euo pipefail	2026-12-12T03:28:42.7664899Z ^[[36;1mset -euo pipefail^[[0m
+visualizations	Run set -euo pipefail	2026-12-12T03:28:42.7665055Z ^[[36;1mpython validation/run-hw06.py 2>&1 | tee hw06.log^[[0m
+visualizations	Run set -euo pipefail	2026-12-12T03:28:42.7665267Z ^[[36;1mgrep -q '^HW06_ALLOWED_VISUALIZATIONS_EXECUTED' hw06.log^[[0m
+visualizations	Run set -euo pipefail	2026-12-12T03:28:42.7701767Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+visualizations	Run set -euo pipefail	2026-12-12T03:28:42.7701949Z env:
+visualizations	Run set -euo pipefail	2026-12-12T03:28:42.7702091Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+visualizations	Run set -euo pipefail	2026-12-12T03:28:42.7702313Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+visualizations	Run set -euo pipefail	2026-12-12T03:28:42.7702533Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+visualizations	Run set -euo pipefail	2026-12-12T03:28:42.7702744Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+visualizations	Run set -euo pipefail	2026-12-12T03:28:42.7702942Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+visualizations	Run set -euo pipefail	2026-12-12T03:28:42.7703140Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+visualizations	Run set -euo pipefail	2026-12-12T03:28:42.7703309Z ##[endgroup]
+visualizations	Run set -euo pipefail	2026-12-12T03:28:43.2790444Z [IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+visualizations	Run set -euo pipefail	2026-12-12T03:28:45.2415218Z HW06_VISUALIZATION_TRAJECTORY [[3.0, -5.0], [-3.3407975107371026, 6.373929337843835], [3.709802946195251, -28.275004013955623], [0.18891682112889097, 16.46944237709829], [1.7670386668481932, 16.007245516078367], [1.0754895014383705, 21.766867016299642], [-2.130375612752514, 32.31469322020906], [8.953518689380482, 46.71746888108561], [-6.504955811691461, 97.98097343392871], [12.087921232502088, -76.96753557142515], [-12.687923850797402, 94.4285365447347]]
+visualizations	Run set -euo pipefail	2026-12-12T03:28:45.2416619Z HW06_VISUALIZATION_LOSSES [np.float64(3.240931265555845), np.float64(6.784219507967818), np.float64(3.4308964499145773), np.float64(1.077292380409487), np.float64(0.7877260407336655), np.float64(2.2602847489639943), np.float64(7.648816850309768), np.float64(32.7540886951579), np.float64(27.886430858979637), np.float64(62.42459800338307), np.float64(29.19398511583464)]
+visualizations	Run set -euo pipefail	2026-12-12T03:28:45.2417410Z HW06_ALLOWED_VISUALIZATIONS_EXECUTED; no original grading checks run; restricted answers, survey and handwriting incomplete
+visualizations	Run set -euo pipefail	2026-12-12T03:28:45.2417656Z 
+visualizations	Run actions/upload-artifact@v4	﻿2026-12-12T03:28:45.2721430Z ##[group]Run actions/upload-artifact@v4
+visualizations	Run actions/upload-artifact@v4	2026-12-12T03:28:45.2721600Z with:
+visualizations	Run actions/upload-artifact@v4	2026-12-12T03:28:45.2721718Z   name: data100-hw06-permitted-evidence
+visualizations	Run actions/upload-artifact@v4	2026-12-12T03:28:45.2721894Z   path: output/
+visualizations	Run actions/upload-artifact@v4	hw06.log
+visualizations	Run actions/upload-artifact@v4	dependencies.txt
+visualizations	Run actions/upload-artifact@v4	
+visualizations	Run actions/upload-artifact@v4	2026-12-12T03:28:45.2722045Z   if-no-files-found: warn
+visualizations	Run actions/upload-artifact@v4	2026-12-12T03:28:45.2722172Z   compression-level: 6
+visualizations	Run actions/upload-artifact@v4	2026-12-12T03:28:45.2722299Z   overwrite: false
+visualizations	Run actions/upload-artifact@v4	2026-12-12T03:28:45.2722414Z   include-hidden-files: false
+visualizations	Run actions/upload-artifact@v4	2026-12-12T03:28:45.2722538Z env:
+visualizations	Run actions/upload-artifact@v4	2026-12-12T03:28:45.2722675Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+visualizations	Run actions/upload-artifact@v4	2026-12-12T03:28:45.2722898Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+visualizations	Run actions/upload-artifact@v4	2026-12-12T03:28:45.2723121Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+visualizations	Run actions/upload-artifact@v4	2026-12-12T03:28:45.2723318Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+visualizations	Run actions/upload-artifact@v4	2026-12-12T03:28:45.2723513Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+visualizations	Run actions/upload-artifact@v4	2026-12-12T03:28:45.2723714Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+visualizations	Run actions/upload-artifact@v4	2026-12-12T03:28:45.2723908Z ##[endgroup]
+visualizations	Run actions/upload-artifact@v4	2026-12-12T03:28:45.3742190Z (node:2207) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+visualizations	Run actions/upload-artifact@v4	2026-12-12T03:28:45.3742717Z (Use `node --trace-deprecation ...` to show where the warning was created)
+visualizations	Run actions/upload-artifact@v4	2026-12-12T03:28:45.3794906Z Multiple search paths detected. Calculating the least common ancestor of all paths
+visualizations	Run actions/upload-artifact@v4	2026-12-12T03:28:45.3805573Z The least common ancestor is /home/runner/work/data100-fa26/data100-fa26. This will be the root directory of the artifact
+visualizations	Run actions/upload-artifact@v4	2026-12-12T03:28:45.3806237Z With the provided path, there will be 6 files uploaded
+visualizations	Run actions/upload-artifact@v4	2026-12-12T03:28:45.3808254Z Artifact name is valid!
+visualizations	Run actions/upload-artifact@v4	2026-12-12T03:28:45.3808480Z Root directory input is valid!
+visualizations	Run actions/upload-artifact@v4	2026-12-12T03:28:45.5937663Z Beginning upload of artifact content to blob storage
+visualizations	Run actions/upload-artifact@v4	2026-12-12T03:28:45.6302957Z (node:2207) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+visualizations	Run actions/upload-artifact@v4	2026-12-12T03:28:45.7009584Z Uploaded bytes 552278
+visualizations	Run actions/upload-artifact@v4	2026-12-12T03:28:45.7144290Z Finished uploading artifact content to blob storage!
+visualizations	Run actions/upload-artifact@v4	2026-12-12T03:28:45.7144932Z SHA256 digest of uploaded artifact zip is 5d908c2ec12b7e88e450f846b4045c865c3cdddb2123950c3fd3efec5695462b
+visualizations	Run actions/upload-artifact@v4	2026-12-12T03:28:45.7146261Z Finalizing artifact upload
+visualizations	Run actions/upload-artifact@v4	2026-12-12T03:28:46.0042644Z Artifact data100-hw06-permitted-evidence.zip successfully finalized. Artifact ID 16595257087
+visualizations	Run actions/upload-artifact@v4	2026-12-12T03:28:46.0043144Z Artifact data100-hw06-permitted-evidence has been successfully uploaded! Final size is 552278 bytes. Artifact ID is 16595257087
+visualizations	Run actions/upload-artifact@v4	2026-12-12T03:28:46.0046967Z Artifact download URL: https://github.com/edidada/data100-fa26/actions/runs/48925268150/artifacts/16595257087
+visualizations	Post Run actions/setup-python@v5	﻿2026-12-12T03:28:46.0212078Z Post job cleanup.
+visualizations	Post Run actions/setup-python@v5	2026-12-12T03:28:46.0957713Z (node:2222) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+visualizations	Post Run actions/setup-python@v5	2026-12-12T03:28:46.0958145Z (Use `node --trace-deprecation ...` to show where the warning was created)
+visualizations	Post Run actions/checkout@v4	﻿2026-12-12T03:28:46.1087959Z Post job cleanup.
+visualizations	Post Run actions/checkout@v4	2026-12-12T03:28:46.1705149Z [command]/usr/bin/git version
+visualizations	Post Run actions/checkout@v4	2026-12-12T03:28:46.1737033Z git version 2.56.1
+visualizations	Post Run actions/checkout@v4	2026-12-12T03:28:46.1760474Z Temporarily overriding HOME='/home/runner/work/_temp/bf63439e-26e4-48a1-a131-88cc7f7a39ad' before making global git config changes
+visualizations	Post Run actions/checkout@v4	2026-12-12T03:28:46.1761166Z Adding repository directory to the temporary git global config as a safe directory
+visualizations	Post Run actions/checkout@v4	2026-12-12T03:28:46.1763440Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/data100-fa26/data100-fa26
+visualizations	Post Run actions/checkout@v4	2026-12-12T03:28:46.1795111Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+visualizations	Post Run actions/checkout@v4	2026-12-12T03:28:46.1822023Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+visualizations	Post Run actions/checkout@v4	2026-12-12T03:28:46.2031980Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+visualizations	Post Run actions/checkout@v4	2026-12-12T03:28:46.2063391Z http.https://github.com/.extraheader
+visualizations	Post Run actions/checkout@v4	2026-12-12T03:28:46.2071191Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+visualizations	Post Run actions/checkout@v4	2026-12-12T03:28:46.2099829Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+visualizations	Post Run actions/checkout@v4	2026-12-12T03:28:46.2357232Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+visualizations	Post Run actions/checkout@v4	2026-12-12T03:28:46.2403940Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+visualizations	Complete job	﻿2026-12-12T03:28:46.2724999Z Cleaning up orphan processes
+visualizations	Complete job	2026-12-12T03:28:46.2958474Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
