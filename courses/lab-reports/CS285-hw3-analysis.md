@@ -1,0 +1,11 @@
+# CS285 Spring 2026 HW3：DQN 与 SAC（远程验收中）
+
+独立分支 `edidada/hw3`，源码 `7409bb58d558e5b4556b01a971ecd25ac3214038`，远端SHA一致；[Actions 48950441394](https://github.com/edidada/cs285-spring2026/actions/runs/48950441394) 的9项新增独立检查已成功，下载完整日志含Ran 9 tests / OK且无traceback；12组完整实验运行/排队，实际奖励尚未验收。
+
+已实现epsilon-greedy DQN、终止掩码Bellman目标、Double-DQN在线选动作/目标网络估值、梯度裁剪和周期同步；SAC实现目标critic、连续重参数动作梯度、同一样本熵项、自动温度双对偶更新、多个critic更新、clipped-min备份与Polyak/硬同步。采样循环对TimeLimit截断保留bootstrap，环境/动作空间及numpy/torch均设种子。新版W&B移除不支持的start_method，允许离线模式；未执行本地课程代码。
+
+9项新增独立检查验证DQN精确目标/终止/Double-Q、随机贪心、目标周期；SAC精确目标/终止、clipped-min/Polyak、重参数梯度、温度方向/梯度隔离、多次更新，以及真实小步环境训练与离线日志启动。这些不是官方grader，短集成运行不代表完整奖励验收。
+
+按[官方HW3要求](https://rail.eecs.berkeley.edu/deeprlcourse/static/homeworks/hw3.pdf)配置12组完整步数实验：CartPole；LunarLander默认及target周期250/500/2000对照；MsPacman；InvertedPendulum固定/自动温度；HalfCheetah固定/自动温度；Hopper单Q/clipped双Q。保留原官方YAML总步数与网络，仅对照组明确改变一个target周期。每组记录精确参数、解析YAML、实际依赖、原CSV/PKL/模型、离线W&B及自绘回报曲线。门槛、完整曲线比较、PDF和小于100MB交付包均待实际训练核对，正式提交未做。CPU长实验可能耗时很长，不能用小步测试替代。
+
+原pyproject/uv.lock、replay buffer、策略分布与网络文件均与starter59e40fc字节一致。原MuJoCo2.2.0 wheel按lock的URL/SHA256引用；实际CPU依赖联合解析，非原lock冻结环境。阶段快照仅记录源码及运行状态，后续须匹配最终分支SHA和终态日志；安全及TS/JS继续跳过，全课程目标继续。
