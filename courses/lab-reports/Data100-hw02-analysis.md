@@ -43,3 +43,12 @@ UC源下载诊断：官方页面当前嵌入Tableau AdmissionsDataTable/Menu，�
 - b0844d2 / 48919844166 官方浏览 completed-success：Download Crosstab 只有 FR ENR 工作表，格式为 Excel/CSV，尚未下载。
 - 644f298 / 48920240143 失败，真实日志显示 CSV radio 的可见 label 拦截底层 input 的 pointer events；没有取得 CSV，不计为 Q4a 完成。
 - 1e897f3 改点可见 CSV 标签并校验 isChecked 后下载，失败时也保存截图和浏览器日志；新运行待验收。Q4a/b/f 仍未完成。
+
+
+### 2026-12-12：取得官方原始 CSV，Q4a/b 已通过，合并受名称漂移影响
+
+- 官方下载 1e897f3 / 48920580980 completed-success。原始 UTF-16 tab-delimited CSV 已原字节存入 `hw/hw02/data/admitdata.csv`，4671行，SHA256 `936f283e685898178880741152c20b1f74ab56420fede34e0c46cbb5df192167`；来源、2025/Berkeley/California public high school 筛选、FR ENR 工作表记录在 `validation/hw02-uc-source.json`。
+- 425000d 已实现 Q4a/b/f，runner覆盖全部13个原编程题，原测试元数据及原cell数量未修改。Q4a的4671行、Q4b的1268行原断言已通过。
+- Q4f 初次失败为学校代码非唯一。28691e9 / 48921161883诊断证实只有0000000（District Office，160行）、0000001（Nonpublic, Nonsectarian Schools，449行）重复；translator无这两个代码。3457efe排除这两类汇总，继续保留多对一校验。
+- 3457efe / 48921383403、6c0f9a7 / 48921594866仍失败：按真实学校代码合并1205行，原测试要求1232，不改测试。静态对照官方CSV与provided translator发现32个学校名称已变化，如GROVER CLEVELAND HIGH SCHOOL vs CLEVELAND HIGH SCHOOL，导致27个有CDE对应的学校无法用旧名称精确匹配。不能为满足行数直接拼凑别名或填补行；后续需核对稳定学校身份并记录别名来源。
+- 当前提交6c0f9a7保持诊断，尚未通过整个HW02；Q3/Q4书面AI辅助草稿未人工评分，正式提交未完成。
