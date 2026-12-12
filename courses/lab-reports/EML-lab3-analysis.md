@@ -23,3 +23,5 @@ Q1真实VWW设计空间采样、Q8进化超参数比较、Q9 250KB/60M MACs/实�
 summary、源包inventory、heldout-predictions、PNG、预测器checkpoint、完整训练日志和下载校验证据均归档 `EML-lab3-evidence/48991553956/`。CPU适配不支持任何GPU时延结论；torch/torchvision版本固定，但未声称整个联合依赖环境完全冻结。NAS各约束的真实VWW验证和其余书面题仍未完成。
 
 真实VWW后续：`d639c31abeae9fc3ae16419f396d1139d64863bf` 新增专用NAS runner，[48993964834](https://github.com/edidada/mit-65940-f26-notebooks/actions/runs/48993964834)已in_progress。复用48991553956已核验predictor并检查checkpoint哈希；下载原data.zip，CRC及完整源包哈希留证；对60M MACs/250KB分别运行随机100样本、进化population100/50代（parent .25、mutation .5、架构变异.1、分辨率变异.5），再执行原BN校准和VWW验证。原helpers直接.cuda调用仅运行时映射到CPU，记录次数；架构JSON替代图形渲染，不改变搜索或准确率测量。该预算是明确记录的一次调参候选，尚不代表最优或92%达标。最新SHA检查及NAS终态待确认，旧80b29c4训练证据仍明确绑定原训练源码。
+
+最新d639c31检查终态：48993964754（Lab0/Lab2）及48993964821（Lab3七项）均completed-success，与当前远端SHA一致；48993964834已下载预测器和原代码包，实际VWW步骤仍in_progress，尚无NAS成功或精度结论。
