@@ -10,3 +10,6 @@
 
 首轮真实OGBench训练已配置独立hw5-training.yml：SAC+BC/IQL/FQL各cube与soccer，共六组，原256×4网络、batch256、百万步、25回合评估，IQL expectile=.9。CPU Actions每组保留checkpoint和完整日志，330分钟超时退出仍属未完成，可从同名工件恢复；额外cube alpha扫描与奖励验收仍待完成。源码分支新增CI提交18b920b，旧数值检查证据8f97417不冒充新HEAD验收。首次dispatch因工作流不在默认分支返回404，已改分支路径限定push触发。
 
+
+最新48954437862：SAC+BC cube/soccer两job终态failure，IQL两组运行、FQL两组排队。失败原因及checkpoint需核对，不计百万步完成，也不因观察超时重启整组。
+

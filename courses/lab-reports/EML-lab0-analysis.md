@@ -8,3 +8,6 @@
 
 8ab874b / 48955721682独立结构与梯度检查终态success。bd9480c新增完整20轮、原5万训练/1万测试样本的Actions训练，保持原batch512、全部数据增强/SGD/scheduler。运行器从原notebook提取原代码，仅将.cuda()调用适配CPU设备，原公开测试单元原文未改；适配执行须单独注明，不冒充原CUDA测试。每轮保存模型/优化器/scheduler与Python/numpy/torch随机状态，可恢复；330分钟超时仍失败并保留checkpoint。完整训练结果、>92.5%门槛与40图预测尚待完成。
 
+
+48955837566完整20轮训练run现已completed-success，正在下载模型/history/summary与预测图；尚未核对工件具体准确率与图像，不提前标完整交付完成。该run源码bd9480c，与后续Lab2分支HEAD分别记录。
+
