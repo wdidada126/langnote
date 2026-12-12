@@ -271,3 +271,5 @@ python "$env:TEMP\catalog-stats.py"
 - EML Lab4：6ed80e3补齐量化/显著通道保护/自动缩放实现，48994382406独立远程检查待终态；真实OPT/PPL及完整Lab未完成，详见[Lab4报告](EML-lab4-analysis.md)。
 
 - EML Lab4最新验收：7edbf02 / 48994626203八项独立检查及原两项公开测试通过；同SHA Lab0/2、Lab3检查成功。真实OPT/PPL及完整Lab仍未完成。
+
+- EML Lab4真实基线：17ca673 / 48994892910已启动原OPT-1.3B FP32、40×2048 WikiText窗口评估，尚未生成PPL验收结果。原VWW搜索48993964834及HW5续训48989377163仍在运行。

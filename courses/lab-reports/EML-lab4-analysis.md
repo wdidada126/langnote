@@ -9,3 +9,5 @@
 首次48994382406终态failure：七项通过（含两项原公开测试调用），自动搜索检查因独立提取嵌套函数后丢失外层原@torch.no_grad上下文而报leaf原地修改错误；原日志归档。7edbf02修正夹具调用上下文，48994626203正在验收，不能把旧失败称为通过。
 
 最终7edbf02 / [48994626203](https://github.com/edidada/mit-65940-f26-notebooks/actions/runs/48994626203)已completed-success，原工件日志明确Ran8tests/OK且无Traceback，包含原两项公开测试。日志和run元数据已归档。同SHA的Lab0/Lab2检查48994626117、Lab3检查48994626106亦success，远端分支SHA对齐。以上仍只验收代码数值和夹具，未执行真实OPT模型PPL。
+
+真实基线已启动：`17ca67332aed363d38863bd64a7f2055e62b3e8c` / [48994892910](https://github.com/edidada/mit-65940-f26-notebooks/actions/runs/48994892910)当前in_progress。runner直接提取原evaluate/get_model_size，加载原facebook/opt-1.3b FP32并执行WikiText-2完整40×2048窗口（40×2047个causal预测），设备明确CPU；未复制整模型保留无关baseline副本，不改变模型、窗口数或PPL计算。分别报告原group128理论bit估算和实际parameter storage bytes，不以理论低比特容量冒充真实内存。尚无模型加载/PPL成功结论，最新SHA数值检查亦待终态。
