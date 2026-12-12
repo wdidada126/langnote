@@ -1,0 +1,27 @@
+{
+  "python_args": [
+    "src/scripts/run_dqn.py",
+    "-cfg",
+    "resolved-config.yaml",
+    "--no_gpu"
+  ],
+  "resolved_yaml": {
+    "base_config": "dqn_basic",
+    "env_name": "LunarLander-v2",
+    "exp_name": "dqn_target_500",
+    "hidden_size": 256,
+    "num_layers": 2,
+    "learning_rate": 0.001,
+    "total_steps": 500000,
+    "discount": 0.99,
+    "target_update_period": 500,
+    "use_double_q": true,
+    "learning_starts": 20000,
+    "batch_size": 64
+  },
+  "environment": {
+    "WANDB_MODE": "offline",
+    "OMP_NUM_THREADS": "1"
+  },
+  "full_official_step_budget": true
+}
