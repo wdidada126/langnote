@@ -1,9 +1,134 @@
 {
   "run_id": "48948623395",
   "head_sha": "40bc56a093462d913a5b356d0975e7c361e189e8",
-  "scope": "10 independent checks and two complete pendulum experiments; other groups running; full assignment not accepted",
+  "scope": "10 independent checks, 8 CartPole + 3 HalfCheetah + 2 Pendulum experiments complete; LunarLander running; full HW2 not accepted",
   "hash_basis": "staged Git blob bytes",
   "files": [
+    {
+      "path": "cartpole/cartpole/flags.json",
+      "bytes": 511,
+      "sha256": "ff5e42c7ee346e6bfd59869e0e9850b3aeeffac27f6be337e346f19560b51900"
+    },
+    {
+      "path": "cartpole/cartpole/log.csv",
+      "bytes": 12944,
+      "sha256": "c0effbc7b19f41531fa44d7185bc2e6d31f37d10cbbdd813c44b7cde2c5eeb86"
+    },
+    {
+      "path": "cartpole/cartpole_lb/flags.json",
+      "bytes": 517,
+      "sha256": "6b3b7227782ce300a038ab36159591cd6ca5266cabbfed11b21c6ea4df7337ca"
+    },
+    {
+      "path": "cartpole/cartpole_lb/log.csv",
+      "bytes": 12733,
+      "sha256": "53a8b81739fe780e0bcf65f51a0f4039305dc25bb8d1643d286ec9f4cacd359a"
+    },
+    {
+      "path": "cartpole/cartpole_lb_na/flags.json",
+      "bytes": 522,
+      "sha256": "d8c1f8677b0389f3b941329b116ee45d56c7f281042d42feb5a90cc424099ce9"
+    },
+    {
+      "path": "cartpole/cartpole_lb_na/log.csv",
+      "bytes": 10083,
+      "sha256": "1e7e8991b9890157e928a0e34ddfc7a14a586fc97050f0d2968fb2cc292df9c5"
+    },
+    {
+      "path": "cartpole/cartpole_lb_rtg/flags.json",
+      "bytes": 524,
+      "sha256": "b740b0468cbf458b43a62908505bea701ad04b9435bd345c207e5e07ba3ebbfd"
+    },
+    {
+      "path": "cartpole/cartpole_lb_rtg/log.csv",
+      "bytes": 11991,
+      "sha256": "f73f823a4b24e972929b9e86b415b370a5b8e04a137144c7a1b63818b1881957"
+    },
+    {
+      "path": "cartpole/cartpole_lb_rtg_na/flags.json",
+      "bytes": 529,
+      "sha256": "62ca8d77a5b0ae84c75d9dd20c2ccd2dbec6c6b7cae114cee15233598aa59fd4"
+    },
+    {
+      "path": "cartpole/cartpole_lb_rtg_na/log.csv",
+      "bytes": 12176,
+      "sha256": "110fa1d8b2a309d03f0b1661b79bdcc0579be2e5a222d2dec0200448475bd298"
+    },
+    {
+      "path": "cartpole/cartpole_na/flags.json",
+      "bytes": 516,
+      "sha256": "865bc27c7ff44d1c4799c6764227d22f8600ae888bdcfed1b41d2752101009ad"
+    },
+    {
+      "path": "cartpole/cartpole_na/log.csv",
+      "bytes": 11445,
+      "sha256": "6567ae3fc31c105d0a94d407689f0b1db85120432cf56393e7a4aa09bf22a2df"
+    },
+    {
+      "path": "cartpole/cartpole_rtg/flags.json",
+      "bytes": 518,
+      "sha256": "210d7abcac613707f40bae22056d4678cae659ffc8493c5c222bcda7ba6f8e72"
+    },
+    {
+      "path": "cartpole/cartpole_rtg/log.csv",
+      "bytes": 11906,
+      "sha256": "c58d9ccea5ca4fb4fc5de7cbe569f201587f83740068dcd66e95c3377ad6e450"
+    },
+    {
+      "path": "cartpole/cartpole_rtg_na/flags.json",
+      "bytes": 523,
+      "sha256": "5e088c23a79fa11c5c16e71941bc22d6232c6b0b66d38ee1ab6709e53347ea6f"
+    },
+    {
+      "path": "cartpole/cartpole_rtg_na/log.csv",
+      "bytes": 12719,
+      "sha256": "022d72ee85c59606c9752ffd88762103dcb4fcf7065a611aeac58c88f665af8e"
+    },
+    {
+      "path": "cartpole/commands.json",
+      "bytes": 1111,
+      "sha256": "c0be3f4fc41a00bbf07a0149cd249295152d331945faf57cab3014350db2a029"
+    },
+    {
+      "path": "cartpole-cheetah-summary.json",
+      "bytes": 1832,
+      "sha256": "5d0a24a2143bac1a581a39f27a46bdd55201aaec04fe1b382bad1cc1f6b58a1b"
+    },
+    {
+      "path": "cheetah/cheetah/flags.json",
+      "bytes": 515,
+      "sha256": "93e9adc0d6c937003fdf1083a337c3ae252c449c99826c8ddc54173916456897"
+    },
+    {
+      "path": "cheetah/cheetah/log.csv",
+      "bytes": 14748,
+      "sha256": "7f1d03b5076859522ae3b6551f01c402bd451cea5a3dd669b8543623fe727bcf"
+    },
+    {
+      "path": "cheetah/cheetah_baseline/flags.json",
+      "bytes": 531,
+      "sha256": "7eb00b47b18913296b739ce1440383a1e544bfa3adafd71e3a278346dbe1e9c5"
+    },
+    {
+      "path": "cheetah/cheetah_baseline/log.csv",
+      "bytes": 16413,
+      "sha256": "2ac57443d3b32d4f6206fbbfb6b8d25e21b933dbf8976f8ce7bedfaed8abc9a7"
+    },
+    {
+      "path": "cheetah/cheetah_baseline_bgs1/flags.json",
+      "bytes": 541,
+      "sha256": "71901870908aedfc915237d7d925ee51bad0a6b607f95315262d141d3dd259d3"
+    },
+    {
+      "path": "cheetah/cheetah_baseline_bgs1/log.csv",
+      "bytes": 16470,
+      "sha256": "7ce46c46353f7bbf4945e144702bd57a7dad80dc4dcaf42dffed7486c23124e7"
+    },
+    {
+      "path": "cheetah/commands.json",
+      "bytes": 788,
+      "sha256": "44a53da0dcf43371a4bbc1a2425bbe6a1a93ca8c45afb20113749f8637f4bd82"
+    },
     {
       "path": "hw2-checks.log",
       "bytes": 5318,
@@ -41,8 +166,8 @@
     },
     {
       "path": "run-in-progress.json",
-      "bytes": 12421,
-      "sha256": "fb2f2b1a553200870256098d2f1d5d727a2b7631e545735b8429bd03403cc731"
+      "bytes": 12979,
+      "sha256": "813b2c63ac32a585dd58f97093a42b06415b8cfce58b06308c397e37733a82f6"
     },
     {
       "path": "source-integrity.json",
