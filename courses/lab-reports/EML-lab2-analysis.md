@@ -11,3 +11,6 @@ c2b8537 / 48955966987基础检查成功。6a42905新增真实tiny nn.Module校�
 
 6a42905 / 48956062837终态success，已实际覆盖tiny校准、Wanda mask/应用、通道分数及原结构化裁剪forward。38607f6补齐Q3 self-check的target_sparsity=.6（25项中剪15项，保留10项），新增直接执行原test_fine_grained_prune两次并核对原打印通过标记，未修改原测试定义。原模型为google/gemma-3-270m-it，WikiText-2数据与原30步微调预算已核对，真实模型实验仍未验收；最新公开测试检查待终态。
 
+
+完整实验前复核发现原evaluate在4000 token预算末段读取至4096并仍除4000。f3b7b1c已将end_loc限制到subset_len，按labels[:,1:]非忽略项数加权窗口loss并归一化，尊重causal shift及上下文重叠。新增4100-token夹具检查最大读取3999，计算出的PPL与3999个有效预测token的显式参考一致，等待远程终态。该更改属于评估正确性修复，不能与旧预算外计算的PPL直接冒充同一口径比较。真实Gemma/WikiText结果仍未生成。
+
