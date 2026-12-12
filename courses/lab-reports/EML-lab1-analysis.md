@@ -21,3 +21,6 @@
 
 
 8628cbe / 48955263990终态success，完整日志确认6项数学测试及两版四类理论roofline执行标记，无traceback，证据与Git blob哈希归档。ee3cba6补齐cached decoder profiler：重建原8×4096输入及cache，单独预填充/预热，导出CPU/CUDA时间线；新增GPU路径尚未运行。模块I/O及GPU实测、图像核对与正式提交仍未完成。CS285 HW3四组长任务运行、Hopper-clip排队；HW5两组SAC+BC运行、四组排队。
+
+ee3cba6 / 48955376595已有数学/理论图检查成功，新增decode GPU路径不在CPU运行覆盖内。d12af7a完成最后prefill模块I/O实现，两版notebook已无NotImplementedError代码stub，AST语法通过。I/O明确是逻辑算子边界模型：忽略权重、bf16、norm/rotary单次读写、共享cos/sin、materialized attention/五pass softmax与contiguous输出；不等于Flash/fused kernel实测HBM流量。独立检查新增小配置492字节及batch线性缩放/非prefill拒绝。首个新增测试常数手算有误，已修正为492后推送，最终远程结果待核实。无stub不代表完整lab完成：原GPU实验、真实trace/图像、性能及书面观察未验收。
+
