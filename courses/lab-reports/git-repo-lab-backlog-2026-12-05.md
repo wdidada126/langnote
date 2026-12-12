@@ -122,7 +122,7 @@ CS161、CS170、CS110、CS168、CS50AI、CS162、CMU 10-414、CS142、CS148、CS
 | CMU15-442 | `py\mlsys-assignment2` | Assignment2 |
 | CMU15-442 | `py\mlsys-tirx-gemm` | TIRx GEMM |
 | CMU15-442 | `py\mlsys-distributed-training` | 分布式训练实验 |
-| EML | `py\mit-65940-f26-lab1` | Lab1 GPU Basics → Lab0/2/3/4 notebooks；Lab5 官网已给出文件夹，内容下载待核验 |
+| EML | `py\mit-65940-f26-lab1` | Lab1 GPU Basics → Lab0/2/3/4 notebooks；Lab5 官方 DOCX 完整校验，五项 x86 内核已实现，原始远程验收待结果 |
 | EML | `py\mit-65940-f26-notebooks` | Lab0、Lab2、Lab3、Lab4 notebook |
 | MLC | `py\mlc-notebooks` | `assignment` → `tutorial`；`mlc-llm` 为依赖 |
 | CSE234 | `py\cse234-w25-pa` | PA1 → PA2 → PA3 |
@@ -263,7 +263,7 @@ python "$env:TEMP\catalog-stats.py"
 - EML Lab2 真实模型基线：3bc76dd / 48989946294 已实际加载原 Gemma，但 Hugging Face 返回401 gated repo，真实PPL/剪枝训练仍待授权访问；同SHA独立检查48989946151成功。未用其他模型替代，其他Lab继续。
 
 - EML Lab3：80b29c4 / 48991553956原准确率数据40000训练/10000验证、10epoch完成，MAE约0.175个百分点；48991553974七项独立检查与同SHA Lab0/2检查成功，checkpoint及完整ZIP已核验。Q2–Q7代码补齐，真实VWW NAS/完整书面题未完成，详见[Lab3报告](EML-lab3-analysis.md)。
-- EML Lab5：2026-12-12复查[官方Fall2026页面](https://hanlab.mit.edu/courses/2026-fall-65940)已出现[Lab5 Drive文件夹](https://drive.google.com/drive/folders/1ZA9ZpLFHnEXr8sJ-e4lkJyMGvtoQ55A0)链接；旧“未公开”为11月快照，不能据此排除后续Lab5。文件内容下载尚未核验，仍待导入。
+- EML Lab5：2026-12-12复查[官方Fall2026页面](https://hanlab.mit.edu/courses/2026-fall-65940)已出现[Lab5 Drive文件夹](https://drive.google.com/drive/folders/1ZA9ZpLFHnEXr8sJ-e4lkJyMGvtoQ55A0)链接；旧“未公开”为11月快照，不能据此排除后续Lab5。两份官方DOCX完整artifact哈希/CRC已核验；指定tinychat-tutorial五项x86 W4A8内核已实现，原始远程评价已推送，性能/聊天部署/PDF尚未验收，详见[Lab5报告](EML-lab5-analysis.md)。
 
 - EML Lab3真实VWW NAS：d639c31 / 48993964834已启动60M MACs/250KB随机与进化搜索及原BN校准/验证，尚无实测结果，不计完成。
 

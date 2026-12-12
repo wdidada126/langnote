@@ -1,0 +1,15 @@
+original-evaluation	Record original configuration	﻿2026-12-12T16:14:44.6079993Z ##[group]Run mkdir -p evidence
+original-evaluation	Record original configuration	2026-12-12T16:14:44.6080303Z ^[[36;1mmkdir -p evidence^[[0m
+original-evaluation	Record original configuration	2026-12-12T16:14:44.6080578Z ^[[36;1mgit rev-parse HEAD > evidence/source-sha.txt^[[0m
+original-evaluation	Record original configuration	2026-12-12T16:14:44.6080922Z ^[[36;1mgit submodule status -- transformer/json > evidence/submodules.txt^[[0m
+original-evaluation	Record original configuration	2026-12-12T16:14:44.6081252Z ^[[36;1mlscpu > evidence/lscpu.txt^[[0m
+original-evaluation	Record original configuration	2026-12-12T16:14:44.6081495Z ^[[36;1mg++ --version > evidence/compiler.txt^[[0m
+original-evaluation	Record original configuration	2026-12-12T16:14:44.6081779Z ^[[36;1mcp transformer/Makefile evidence/original-Makefile^[[0m
+original-evaluation	Record original configuration	2026-12-12T16:14:44.6082292Z ^[[36;1mgit diff f24121529bbbb34582bbc78f0f7c36bd3488fc26 -- kernels/starter_code > evidence/implementation-x86.patch^[[0m
+original-evaluation	Record original configuration	2026-12-12T16:14:44.6082964Z ^[[36;1mecho 'MAKEFLAGS=-l2; original compiler flags, test dimensions and iteration counts retained' > evidence/build-environment.txt^[[0m
+original-evaluation	Record original configuration	2026-12-12T16:14:44.6123072Z shell: /usr/bin/bash -e {0}
+original-evaluation	Record original configuration	2026-12-12T16:14:44.6123296Z env:
+original-evaluation	Record original configuration	2026-12-12T16:14:44.6123471Z   MAKEFLAGS: -l2
+original-evaluation	Record original configuration	2026-12-12T16:14:44.6123650Z ##[endgroup]
+original-evaluation	Record original configuration	2026-12-12T16:14:44.7099033Z fatal: bad object f24121529bbbb34582bbc78f0f7c36bd3488fc26
+original-evaluation	Record original configuration	2026-12-12T16:14:44.7112632Z ##[error]Process completed with exit code 128.

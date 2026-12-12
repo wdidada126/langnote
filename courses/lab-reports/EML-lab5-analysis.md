@@ -1,0 +1,25 @@
+# EML Fall2026 Lab5：五项 x86 内核已实现，原始验收进行中
+
+[官方课程页面](https://hanlab.mit.edu/courses/2026-fall-65940)的Lab5链接指向[lab5_release文件夹](https://drive.google.com/drive/folders/1ZA9ZpLFHnEXr8sJ-e4lkJyMGvtoQ55A0)。公开文件夹HTML已实际读取，列出实验说明 `MIT_Efficient_AI_Lab_5_Optimize_LLM_on_Edge.docx`（file ID 1yquttSVqB-h_v1nL3AlRkc7QuPdcnavs）和报告模板（1t04rVyodmLKp53rZpq8mmZjdG12sjjGF）。文档预览页面也可读取；文件夹清单归档EML-lab5-evidence/public-folder-inventory.json。
+
+远程获取工作流 [48995399897](https://github.com/edidada/mit-65940-f26-notebooks/actions/runs/48995399897) 在源码 `b0833acf0e3ecb00d4413908b879556b8872efc1` 上成功。完整 artifact 16624414896（2,361,388 bytes）已下载，SHA256 `965f51dccc5709b396bdb0d6528cc05aac2a8955ba5de93fdb17db124e0699b8` 与 GitHub API digest 一致，全部 ZIP entry CRC 通过。两份原 DOCX 自身也通过 ZIP CRC 校验；正文、下载 URL、文件哈希及外链保存在 [证据目录](EML-lab5-evidence/48995399897/manifest.json)。这仅证明官方要求已获取，不代表实验通过。
+
+官方指定 starter 为 [mit-han-lab/tinychat-tutorial](https://github.com/mit-han-lab/tinychat-tutorial)，W4A8 线性核量化组大小 32。只须实现本机 ISA，后续采用 GitHub Actions x86 CPU，并保留原始评价尺寸、次数和判定条件。ARM 路径不以 x86 结果代验。
+
+| 必需实现 | 原始验收命令 | 当前状态 |
+| --- | --- | --- |
+| `kernels/starter_code/loop_unrolling.cc` | `./evaluate.sh loop_unrolling` | 四输出通道展开，低/高 nibble 分组缩放；待远程验收 |
+| `kernels/starter_code/multithreading.cc` | `./evaluate.sh multithreading` | 原四线程按输出列无重叠划分；待远程验收 |
+| `kernels/starter_code/simd_programming.cc` | `./evaluate.sh simd_programming` | AVX2 解包、零点减 8、符号转移和 maddubs 点积；待远程验收 |
+| `kernels/starter_code/multithreading_loop_unrolling.cc` | `./evaluate.sh multithreading_loop_unrolling` | 四线程按四列组划分，合并通道展开；待远程验收 |
+| `kernels/starter_code/all_techniques.cc` | `./evaluate.sh all_techniques` | 原八线程、AVX2、四量化块展开；待远程验收 |
+
+先运行 `./evaluate.sh reference` 建立同一 runner 基线，再执行五项及无参数完整评价，记录 sanity check、GOPs、时延、CPU/线程和编译配置。每项报告需包含代码、相对于 reference 的性能及原因；虚拟 runner 的测量仅代表该 runner，不冒充个人电脑结果。
+
+官方还要求下载原始 `LLaMA_7B_2_chat` 的 `QM_x86` 模型，并以 `./chat` 部署聊天机器人；端到端结果尚未取得。不能只通过内核检查便宣称完成模型部署。交付包括填写报告后导出的 PDF，以及相对 starter 的 `{studentID}-x86.patch`；当前没有学生身份，不虚构 ID，也不提交 Canvas。最终公开自学包须保留未替换身份字段，并明确无正式评分。
+
+实现位于独立仓库 [edidada/tinychat-tutorial](https://github.com/edidada/tinychat-tutorial/tree/edidada/eml-lab5)，分支 `edidada/eml-lab5`，基于官方 `f24121529bbbb34582bbc78f0f7c36bd3488fc26`。代码提交 `47f8f42bf06b7499b11de8d234927fb8a9ca642f`；首次 run 48996292657 在构建前生成 patch 时失败，原因是 checkout 默认浅克隆没有 starter 对象，未执行内核测试。工作流改用完整历史后，`84844236126167fa157c3d16171ba3594ce6b001` 的 [48996382323](https://github.com/edidada/tinychat-tutorial/actions/runs/48996382323) 正在运行，尚无性能或通过结果。
+
+工作流保留原 `evaluate.sh`、Makefile、reference 与 `test_linear.cc`。当前源码中的原测试为 m=1、n=32000、k=4096，warmup 一次、计时十次；不把手册例图的 Count=100 当成当前源码参数。`MAKEFLAGS=-l2` 仅限制构建负载，未替换原 `-O0` 编译配置。原脚本不保证每个 `test_linear` 的失败都会成为最终退出码，因此额外要求六项均输出 Passed、无 Fail、各自十次计时及正 GOPs，才可通过工作流。模型下载沿用官方脚本与 QM_x86 的原 MD5，未替换模型。starter 遗留的无 URL whisper.cpp gitlink 不属于本实验构建依赖，仅初始化固定 JSON 子模块。
+
+完整要求和报告模板的提取正文见证据目录。旧“未公开”仅为历史快照，不再用于排除 Lab5；当前无性能数据、模型部署结果或提交 PDF。
