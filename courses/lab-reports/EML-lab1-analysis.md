@@ -16,3 +16,6 @@
 
 0d3c487 / 48955070129数学与四类理论roofline远程执行成功。410d916继续实现single-shot同步wall-clock计时、GeLU基准、两实现profiler对照、compiled MLP与CUDA Graph trace导出，预热置于计时窗口外，graph路径使用no_grad。两版notebook的非magic代码仅做本地AST语法核对，新增GPU路径尚未实际执行，不报告性能或trace成功。剩余stub为Gemma模块MAC/I/O与decode全层profiling，书面GPU观察仍待真实工件。
 
+
+410d916 / 48955164031数学/理论图检查成功，GPU新增路径未被CPU检查执行。8628cbe新增GQA全模块MAC计算与独立精确计数检查：cached decode仅对新token执行Q/K/V投影，attention消费全部kv_len，区分query heads与KV heads；不将RMSNorm/RoPE/softmax算为MAC。该函数按缓存解码语义，非无缓存重算全部K/V语义，prefill时两长度相同。最新检查待终态；余下module I/O与decode profiler仍未实现。
+
