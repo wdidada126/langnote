@@ -1,0 +1,35 @@
+[
+  [
+    "--env_name",
+    "InvertedPendulum-v4",
+    "-n",
+    "100",
+    "-b",
+    "5000",
+    "-eb",
+    "1000",
+    "--exp_name",
+    "pendulum"
+  ],
+  [
+    "--env_name",
+    "InvertedPendulum-v4",
+    "-n",
+    "100",
+    "-b",
+    "1000",
+    "-eb",
+    "1000",
+    "-rtg",
+    "-na",
+    "--discount",
+    ".99",
+    "-lr",
+    ".01",
+    "--use_baseline",
+    "--gae_lambda",
+    ".95",
+    "--exp_name",
+    "pendulum_tuned"
+  ]
+]
