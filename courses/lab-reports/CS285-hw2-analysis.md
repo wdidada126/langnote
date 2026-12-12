@@ -21,3 +21,7 @@
 ## 已完成的 CartPole 与 HalfCheetah 实验
 
 同一最终源码的cartpole/cheetah jobs均completed-success。8组CartPole各100次迭代，全部最终平均评估200；小batch的rtg、na以及大batch的rtg、na、rtg+na在最后10次评估均保持200，基础小batch最后10次均值162.52，说明不同配置的稳定性有差异。HalfCheetah各100次迭代：无baseline最终-342.92142；baseline每轮5步最终482.47656（超过300），最后10次均值498.90；降低为1步最终276.30994，最后10次均值187.04。本次单训练种子对照显示价值基线改善回报、较少baseline更新效果较差，不推断跨种子统计显著性。已归档11组原CSV、参数和精确命令；LunarLander、完整曲线及最终报告仍待完成。
+
+## 全18组训练终态更新
+
+40bc56a / 48948623395整体现已completed-success，包括四个训练组与最终actual-results。汇总核对18组完整迭代、真实环境步数、有限奖励及原模型/日志存在，五项奖励/步数条件均通过。原summary和六张曲线已归档，Lunar、Cheetah及小batch CartPole曲线已目视核对；Lunar回报明显波动，不宣称持续稳定解决任务。完整Lunar原始目录下载、其余三图目视核对、完整书面报告/PDF和提交ZIP尚待完成，正式提交未做。
