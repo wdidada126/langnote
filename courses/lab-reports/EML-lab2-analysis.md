@@ -1,0 +1,7 @@
+# EML Fall 2026 Lab2：剪枝（实现中）
+
+官方导入源见notebooks仓库SOURCE.json。c2b8537已实现细粒度幅度剪枝、Wanda逐输出行mask、基于down_proj输入通道L2范数的结构化重要性，以及activation-scale加权L2通道重要性。
+
+细粒度函数严格采用题面importance > kth threshold规则，因此幅度并列可能比目标多剪，不宣称任意权重均精确达到给定比例；舍入为零时直接保留。Wanda逐行按abs(weight)*sqrt(sum activation^2)稳定排序，剪int(sparsity*输入通道数)，保留原校准流程。结构化评分匹配down_proj输入通道，配套原函数同步裁剪gate/up输出及down输入。
+
+新增远程独立检查覆盖正负权重精确mask、边界比例、并列阈值及通道L2参考。Wanda校准/掩码、真实预训练模型WikiText PPL、微调、敏感度曲线、参数/体积/延迟和书面比较均待验收。模型实验未在本地执行，暂无真实PPL/性能结果，不计完整完成或正式提交。

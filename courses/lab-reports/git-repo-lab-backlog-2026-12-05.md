@@ -256,3 +256,6 @@ python "$env:TEMP\catalog-stats.py"
 
 - EML Lab0：8ab874b / 48955721682结构与梯度通过；bd9480c已配置原20轮完整CIFAR训练及恢复checkpoint，准确率与预测图待验收，不计完成。
 
+
+- EML Lab2 c2b8537开始实现幅度/Wanda/通道剪枝核心；仅配置独立数学检查，真实PPL/微调/性能尚未验收，详见EML-lab2-analysis.md。Lab0完整20轮训练仍观察原48955837566。
+
