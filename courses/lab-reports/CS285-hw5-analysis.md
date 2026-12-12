@@ -23,3 +23,15 @@ Soccer 部分进度已由修正审计 48989137277 / f347fa1 远程确认：check
 05eeac4 的独立数值检查 48989377130 已 completed-success，续训 48989377163 已下载工件成功且训练步骤 in_progress；未以检查成功替代训练终态。
 
 已取得原 job 日志最后24,000字节并归档（仅尾部节选，非完整日志）：150568985228 cube 在训练结束后由系统 python 验收时报 ModuleNotFoundError: torch、exit1；150568985310 soccer 达330分钟限制，KeyboardInterrupt、exit124。与 cube completed checkpoint / soccer running checkpoint 一致。专用 soccer 续训工作流已用 uv 环境进行最终验收，原六组训练工作流的系统 python 校验缺陷尚未直接修改，以免路径 push 触发六组重复训练；待原队列终态后修复并复用原工件。
+
+## Soccer alpha10 百万步续训终态
+
+`05eeac4a6f0d6ab8ad15dad00fe2d124fe3d77d8` / [48989377163](https://github.com/edidada/cs285-spring2026/actions/runs/48989377163) 已 completed-success。工作流先校验原48954437862的checkpoint SHA和next_step=600001，训练后在同一uv依赖环境重新加载最终checkpoint，断言status=completed、next_step=1000001，实际控制台输出 `HW5_FULL_MILLION_STEP_TRAINING_COMPLETED`。不是仅凭eval.csv推断完成；[终态证据](CS285-hw5-evidence/48989377163/completion-summary.json)及控制台记录已归档。本地只计算文件字节哈希，未加载或执行模型。
+
+原网络256×4、batch256、alpha10、seed0、25回合评估与原百万步预算保留。完整eval.csv包含0至1000000每100000步的11条记录。700k/800k/900k/1000k的成功率分别8%/16%/8%/16%；最终16%（4/25），全过程最好28%（7/25，发生在续训前600k）。本次补齐预算，没有提高历史最好值；单seed、每点25回合不证明稳定泛化。最终及最好成功率均超过题目SAC+BC soccer的5%目标，但额外cube alpha扫描、IQL/FQL、全部比较与整份交付仍未完成。
+
+![Soccer 原百万步成功率](CS285-hw5-evidence/48989377163/soccer-success.png)
+
+图按原CSV绘制并已目视检查，虚线标记原600001 checkpoint的续训位置。完整Actions artifact16628053337为13035291 bytes，SHA256 `0c40fc1f85a53ab9eebbbc152dbe9a6b806428ab70f6506cd6c88ea9bdcc7fe0` 与API digest一致，所有ZIP entry CRC通过。最终checkpoint9346489 bytes、SHA256 `a637bf1b28679ac6c7d8d2cee79b72e93b3c32fc6329b23ff0e8da787ddc8c41`。完整包已下载至本地Temp，报告仓库保留checkpoint哈希、原CSV/flags/命令/续训来源，以及无损gzip压缩的完整5003631-byte训练日志；解压后的日志SHA256 `1ec694083d276dd6dbf0143d883c9f0a0f12477372c9933f5a10debf10b4899f`。
+
+原六组工作流48954437862中，IQL cube/soccer仍in_progress、FQL cube/soccer仍queued；未重启现有队列，也未把原失败的SAC+BC jobs改记为成功。cube已完成的独立审计证据与本次soccer成功续训分别保留。
