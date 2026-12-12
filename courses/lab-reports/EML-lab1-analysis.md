@@ -24,3 +24,5 @@
 
 ee3cba6 / 48955376595已有数学/理论图检查成功，新增decode GPU路径不在CPU运行覆盖内。d12af7a完成最后prefill模块I/O实现，两版notebook已无NotImplementedError代码stub，AST语法通过。I/O明确是逻辑算子边界模型：忽略权重、bf16、norm/rotary单次读写、共享cos/sin、materialized attention/五pass softmax与contiguous输出；不等于Flash/fused kernel实测HBM流量。独立检查新增小配置492字节及batch线性缩放/非prefill拒绝。首个新增测试常数手算有误，已修正为492后推送，最终远程结果待核实。无stub不代表完整lab完成：原GPU实验、真实trace/图像、性能及书面观察未验收。
 
+
+最终源码/远程分支/成功run均匹配d12af7a，48955492983完整日志确认7项数学检查和两版理论绘图通过且无traceback；已归档终态日志与Git blob哈希。此验收只覆盖数学实现与理论图执行，不覆盖GPU计时/profiler路径，也尚未完成最新版图像目视核对。
