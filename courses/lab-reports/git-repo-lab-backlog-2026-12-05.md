@@ -122,7 +122,7 @@ CS161、CS170、CS110、CS168、CS50AI、CS162、CMU 10-414、CS142、CS148、CS
 | CMU15-442 | `py\mlsys-assignment2` | Assignment2 |
 | CMU15-442 | `py\mlsys-tirx-gemm` | TIRx GEMM |
 | CMU15-442 | `py\mlsys-distributed-training` | 分布式训练实验 |
-| EML | `py\mit-65940-f26-lab1` | Lab1 GPU Basics → Lab0/2/3/4 notebooks；Lab5 官方 DOCX 完整校验，五项 x86 内核已实现，原始远程验收待结果 |
+| EML | `py\mit-65940-f26-lab1` | Lab1 GPU Basics → Lab0/2/3/4 notebooks；Lab5 官方 DOCX 完整校验，五项 x86 内核已实现，原始远程内核验收通过，聊天部署与报告PDF待验收 |
 | EML | `py\mit-65940-f26-notebooks` | Lab0、Lab2、Lab3、Lab4 notebook |
 | MLC | `py\mlc-notebooks` | `assignment` → `tutorial`；`mlc-llm` 为依赖 |
 | CSE234 | `py\cse234-w25-pa` | PA1 → PA2 → PA3 |
@@ -263,13 +263,13 @@ python "$env:TEMP\catalog-stats.py"
 - EML Lab2 真实模型基线：3bc76dd / 48989946294 已实际加载原 Gemma，但 Hugging Face 返回401 gated repo，真实PPL/剪枝训练仍待授权访问；同SHA独立检查48989946151成功。未用其他模型替代，其他Lab继续。
 
 - EML Lab3：80b29c4 / 48991553956原准确率数据40000训练/10000验证、10epoch完成，MAE约0.175个百分点；48991553974七项独立检查与同SHA Lab0/2检查成功，checkpoint及完整ZIP已核验。Q2–Q7代码补齐，真实VWW NAS/完整书面题未完成，详见[Lab3报告](EML-lab3-analysis.md)。
-- EML Lab5：2026-12-12复查[官方Fall2026页面](https://hanlab.mit.edu/courses/2026-fall-65940)已出现[Lab5 Drive文件夹](https://drive.google.com/drive/folders/1ZA9ZpLFHnEXr8sJ-e4lkJyMGvtoQ55A0)链接；旧“未公开”为11月快照，不能据此排除后续Lab5。两份官方DOCX完整artifact哈希/CRC已核验；指定tinychat-tutorial五项x86 W4A8内核已实现，原始远程评价已推送，性能/聊天部署/PDF尚未验收，详见[Lab5报告](EML-lab5-analysis.md)。
+- EML Lab5：2026-12-12复查[官方Fall2026页面](https://hanlab.mit.edu/courses/2026-fall-65940)已出现[Lab5 Drive文件夹](https://drive.google.com/drive/folders/1ZA9ZpLFHnEXr8sJ-e4lkJyMGvtoQ55A0)链接；旧“未公开”为11月快照，不能据此排除后续Lab5。两份官方DOCX完整artifact哈希/CRC已核验；指定tinychat-tutorial五项x86 W4A8内核已实现，原始远程内核评价48996382323全通过、组合7.15倍；原聊天48996840002运行中、PDF尚未验收，详见[Lab5报告](EML-lab5-analysis.md)。
 
-- EML Lab3真实VWW NAS：d639c31 / 48993964834已启动60M MACs/250KB随机与进化搜索及原BN校准/验证，尚无实测结果，不计完成。
+- EML Lab3真实VWW NAS：d639c31 / 48993964834已completed-success，完整4030张真实VWW验证：随机92.134%/53.769M/250KB，进化92.878%/59.802M/250KB，均满足Q9三条件；原图像包与完整结果artifact哈希/CRC通过，其他探索/书面题未完成。
 
 - EML Lab0完整产物：16620131649全包103130515字节SHA256与GitHub API一致、全部ZIP CRC及8项文件哈希已核验，详见Lab0报告。
-- EML Lab4：6ed80e3补齐量化/显著通道保护/自动缩放实现，48994382406独立远程检查待终态；真实OPT/PPL及完整Lab未完成，详见[Lab4报告](EML-lab4-analysis.md)。
+- EML Lab4：6ed80e3补齐量化/显著通道保护/自动缩放实现；首次独立检查48994382406失败，后续修正通过，详见下条；完整Lab未完成，详见[Lab4报告](EML-lab4-analysis.md)。
 
-- EML Lab4最新验收：7edbf02 / 48994626203八项独立检查及原两项公开测试通过；同SHA Lab0/2、Lab3检查成功。真实OPT/PPL及完整Lab仍未完成。
+- EML Lab4最新验收：7edbf02 / 48994626203八项独立检查及原两项公开测试通过；同SHA Lab0/2、Lab3检查成功。真实OPT基线PPL已通过，量化比较和完整Lab仍未完成。
 
-- EML Lab4真实基线：17ca673 / 48994892910已启动原OPT-1.3B FP32、40×2048 WikiText窗口评估，尚未生成PPL验收结果。原VWW搜索48993964834及HW5续训48989377163仍在运行。
+- EML Lab4真实基线：17ca673 / 48994892910已completed-success，原OPT-1.3B FP32、40×2048 WikiText窗口PPL=14.468928；完整artifact哈希/CRC已验。后续完整八组量化比较首次48997087713因缺zstandard解压依赖失败，c3a56f4已补依赖重跑；HW5续训48989377163仍在运行。

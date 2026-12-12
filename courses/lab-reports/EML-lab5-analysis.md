@@ -23,3 +23,22 @@
 工作流保留原 `evaluate.sh`、Makefile、reference 与 `test_linear.cc`。当前源码中的原测试为 m=1、n=32000、k=4096，warmup 一次、计时十次；不把手册例图的 Count=100 当成当前源码参数。`MAKEFLAGS=-l2` 仅限制构建负载，未替换原 `-O0` 编译配置。原脚本不保证每个 `test_linear` 的失败都会成为最终退出码，因此额外要求六项均输出 Passed、无 Fail、各自十次计时及正 GOPs，才可通过工作流。模型下载沿用官方脚本与 QM_x86 的原 MD5，未替换模型。starter 遗留的无 URL whisper.cpp gitlink 不属于本实验构建依赖，仅初始化固定 JSON 子模块。
 
 完整要求和报告模板的提取正文见证据目录。旧“未公开”仅为历史快照，不再用于排除 Lab5；当前无性能数据、模型部署结果或提交 PDF。
+
+## 原始 x86 内核验收终态
+
+`84844236126167fa157c3d16171ba3594ce6b001` / [48996382323](https://github.com/edidada/tinychat-tutorial/actions/runs/48996382323) 已 completed-success：原六项 sanity check 全部 Passed，无 Fail，每项原计时 Count=10。官方 QM_x86 模型下载通过原 MD5 校验。runner 为 Intel Xeon 6975P-C、4逻辑CPU（2核×2线程），原 `-O0 -mavx2 -mfma` 等编译标志保留。
+
+| 实现 | 平均时延 ms | GOPs | 相对 reference 加速 |
+| --- | --- | --- | --- |
+| reference | 251.509003 | 1.042282 | 1.00× |
+| loop_unrolling | 128.953003 | 2.032863 | 1.95× |
+| multithreading | 97.971001 | 2.675711 | 2.57× |
+| simd_programming | 102.300003 | 2.562502 | 2.46× |
+| multithreading_loop_unrolling | 66.980003 | 3.913742 | 3.75× |
+| all_techniques | 35.172001 | 7.453180 | 7.15× |
+
+展开在同一激活块上累积四个输出通道，减少重复读取和循环控制；线程划分无重叠输出列，在4逻辑CPU上并行，收益受核数、调度和带宽限制；SIMD一次解包64个4bit权重，并以AVX2点积代替逐元素标量计算；组合版本同时展开量化块并分配8线程。加速不相乘，8线程也不代表8倍硬件并行。这些是该虚拟runner和原O0配置下的实测，不推广为优化发布构建或个人设备性能。
+
+完整 artifact 16625689893 为10187 bytes，SHA256 `126f3417d2a4357da4076fad3eaf13b6a3800ab66335fe8a890d467182a98b15` 与 API digest 一致，全部 ZIP CRC 通过。原日志、模型下载校验、完整环境、相对starter patch、summary及下载字节哈希均已[归档](EML-lab5-evidence/48996382323/summary.json)。尚无报告PDF，patch尚未填学生ID，无Canvas提交。
+
+后续 `d913da83f085c18b949b068ab0a342ae10eba4b4` / [48996840002](https://github.com/edidada/tinychat-tutorial/actions/runs/48996840002) 正在重跑原六项评价，并直接驱动未改动的 `./chat` 完成一轮对话。保留原512生成上限和采样配置，识别第二个 USER 提示后终止原交互循环并记录停止原因；尚未取得部署结果，不把内核通过当作聊天通过。

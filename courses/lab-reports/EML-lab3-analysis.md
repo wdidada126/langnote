@@ -8,7 +8,7 @@
 
 真实训练使用原Dropbox MCUNet代码/准确率数据包，下载后记录完整ZIP SHA256并做CRC校验；未用合成数据替代课程准确率数据。`9fd080c` / 48991339724原10epoch训练success。为确保产物一定对应刚训练模型，`80b29c4` 改为直接导出当前state_dict，并远程重新加载、比较相同输入的预测逐值一致；[48991553956](https://github.com/edidada/mit-65940-f26-notebooks/actions/runs/48991553956) 已completed-success。模型设备仅在runner中从原cuda:0适配为CPU，保留原数据划分/loader/400宽MLP/L1/Adam/10epochs，不声称原CUDA执行。最新同SHA独立检查48991553974也success；完整产物和误差指标已核验，见下文。
 
-Q1真实VWW设计空间采样、Q8进化超参数比较、Q9 250KB/60M MACs/实测92%条件、Q10可行性判断，以及随机/进化NAS实测、完整书面答案和正式提交仍待完成。原故意弱的evo_params暂不冒称已调优；独立检查、预测器训练成功不能替代完整NAS验收。本地只编辑源码和做AST/JSON检查，未训练或执行课程模型。
+Q1真实VWW设计空间采样、Q8多组进化超参数比较、Q10可行性判断、完整书面答案和正式提交仍待完成。Q9及一次随机/进化NAS实测现已有通过证据，见末尾终态结果。原故意弱的evo_params暂不冒称已调优；独立检查、预测器训练成功不能替代完整NAS验收。本地只编辑源码和做AST/JSON检查，未训练或执行课程模型。
 
 ## 原始准确率数据训练结果
 
@@ -25,3 +25,16 @@ summary、源包inventory、heldout-predictions、PNG、预测器checkpoint、�
 真实VWW后续：`d639c31abeae9fc3ae16419f396d1139d64863bf` 新增专用NAS runner，[48993964834](https://github.com/edidada/mit-65940-f26-notebooks/actions/runs/48993964834)已in_progress。复用48991553956已核验predictor并检查checkpoint哈希；下载原data.zip，CRC及完整源包哈希留证；对60M MACs/250KB分别运行随机100样本、进化population100/50代（parent .25、mutation .5、架构变异.1、分辨率变异.5），再执行原BN校准和VWW验证。原helpers直接.cuda调用仅运行时映射到CPU，记录次数；架构JSON替代图形渲染，不改变搜索或准确率测量。该预算是明确记录的一次调参候选，尚不代表最优或92%达标。最新SHA检查及NAS终态待确认，旧80b29c4训练证据仍明确绑定原训练源码。
 
 最新d639c31检查终态：48993964754（Lab0/Lab2）及48993964821（Lab3七项）均completed-success，与当前远端SHA一致；48993964834已下载预测器和原代码包，实际VWW步骤仍in_progress，尚无NAS成功或精度结论。
+
+## 原始 VWW 搜索终态
+
+`d639c31abeae9fc3ae16419f396d1139d64863bf` / [48993964834](https://github.com/edidada/mit-65940-f26-notebooks/actions/runs/48993964834) 已 completed-success。原 VWW 数据 ZIP 375960448 bytes，SHA256 `623782584192360042be870381a4ab5a161c4b96a8005e1af8f75eae6507d5dc`，CRC 通过。两种搜索均在完整 4030 张原验证图像上执行原 BN 校准及 validate，非预测器估计或合成夹具。
+
+| 方法 | 预测准确率 | 实测 VWW 准确率 | million MACs | KB 峰值激活内存 | Q9 三条件 |
+| --- | --- | --- | --- | --- | --- |
+| 随机，100 个可行候选 | 91.8789% | 92.133995% | 53.769104 | 250.0 | 通过 |
+| 进化，population100 / 50代 | 92.9387% | 92.878412% | 59.801952 | 250.0 | 通过 |
+
+均使用 image_size=160、wid=0，约束为 ≤60M MACs、≤250KB、实测 ≥92%。进化结果比随机结果高约 0.7444 个百分点；这仅是 seed1 的一次明确预算比较，不证明全局最优或多种超参数已比较。完整结构 ks/e/d、搜索参数、4030 样本数、两份实际子网权重及日志保存在 [证据目录](EML-lab3-evidence/48993964834/lab3-nas-results/summary.json)。CPU helper 适配调用128次，不支持 MCU 实测内存/时延或 GPU 性能结论；250KB 是原解析器的峰值激活估算。
+
+完整 artifact 16625866408 为 5820632 bytes，SHA256 `75849586442285852eee064f426c041543957d737eda38d3aa7b6c3454c69c8e` 与 API digest 一致，全部 ZIP CRC 通过。下载字节哈希与训练源码 SHA 分别留证。后续源码只新增其他 Lab runner 时，不把本次训练/搜索归为新源码重新执行；其余设计空间探索与书面题仍待完成。

@@ -1,0 +1,161 @@
+original-comparisons	Original calibration and eight forty-window evaluations	﻿2026-12-12T16:22:18.0133648Z ##[group]Run set -euo pipefail
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:22:18.0133884Z ^[[36;1mset -euo pipefail^[[0m
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:22:18.0134688Z ^[[36;1mtimeout --signal=INT --kill-after=60s 330m uv run --no-project --with 'torch==2.9.1+cpu' --with 'transformers==4.57.3' --with 'datasets==4.4.1' --with sentencepiece --with numpy --with tqdm --index https://download.pytorch.org/whl/cpu --index-strategy unsafe-best-match python -u validation/run_lab4_quantization.py 2>&1 | tee lab4-quantization.log^[[0m
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:22:18.0176339Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:22:18.0176562Z env:
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:22:18.0176690Z   OMP_NUM_THREADS: 2
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:22:18.0176917Z   HF_HUB_DISABLE_TELEMETRY: 1
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:22:18.0177063Z   UV_PYTHON: 3.11
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:22:18.0177221Z   UV_CACHE_DIR: /home/runner/work/_temp/setup-uv-cache
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:22:18.0177417Z ##[endgroup]
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:22:18.2430306Z Downloading cpython-3.11.18-linux-x86_64-gnu (download) (27.2MiB)
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:22:18.8336520Z  Downloaded cpython-3.11.18-linux-x86_64-gnu (download)
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:22:19.7471608Z Downloading pyarrow (52.5MiB)
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:22:19.7472808Z Downloading networkx (2.0MiB)
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:22:19.7475771Z Downloading aiohttp (1.8MiB)
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:22:19.7476287Z Downloading sentencepiece (1.6MiB)
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:22:19.7482010Z Downloading numpy (16.1MiB)
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:22:19.7483127Z Downloading tokenizers (3.1MiB)
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:22:19.7485515Z Downloading hf-xet (4.2MiB)
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:22:19.7489341Z Downloading pandas (11.8MiB)
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:22:19.7499192Z Downloading sympy (6.0MiB)
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:22:19.7512549Z Downloading transformers (11.4MiB)
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:22:19.7513790Z Downloading torch (175.9MiB)
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:22:19.8690515Z  Downloaded sentencepiece
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:22:19.8804981Z  Downloaded aiohttp
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:22:19.8858731Z  Downloaded networkx
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:22:19.9063344Z  Downloaded tokenizers
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:22:19.9261480Z  Downloaded hf-xet
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:22:19.9900308Z  Downloaded sympy
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:22:20.1000628Z  Downloaded pandas
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:22:20.1074155Z  Downloaded transformers
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:22:20.1178722Z  Downloaded numpy
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:22:20.3519786Z  Downloaded pyarrow
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:22:21.6749132Z  Downloaded torch
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:22:22.4291353Z Installed 45 packages in 697ms
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:22:52.9949465Z Collecting activation scales...
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:22:53.3303132Z Repo card metadata block was not found. Setting CardData to empty.
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5015282Z 
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5028467Z Generating validation split:   0%|          | 0/214670 [00:00<?, ? examples/s]
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5029212Z Generating validation split:   0%|          | 0/214670 [00:00<?, ? examples/s]
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5044188Z Traceback (most recent call last):
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5051427Z   File "/home/runner/work/_temp/setup-uv-cache/archive-v0/X64-oebh2H9Ni3zD/lib/python3.11/site-packages/datasets/builder.py", line 1818, in _prepare_split_single
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5052256Z     for _, table in generator:
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5053157Z   File "/home/runner/work/_temp/setup-uv-cache/archive-v0/X64-oebh2H9Ni3zD/lib/python3.11/site-packages/datasets/packaged_modules/json/json.py", line 113, in _generate_tables
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5054069Z     for file_idx, file in enumerate(itertools.chain.from_iterable(files)):
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5054831Z   File "/home/runner/work/_temp/setup-uv-cache/archive-v0/X64-oebh2H9Ni3zD/lib/python3.11/site-packages/datasets/utils/track.py", line 49, in __iter__
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5055475Z     for x in self.generator(*self.args):
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5056203Z   File "/home/runner/work/_temp/setup-uv-cache/archive-v0/X64-oebh2H9Ni3zD/lib/python3.11/site-packages/datasets/utils/file_utils.py", line 1385, in _iter_from_urlpaths
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5056940Z     elif xisdir(urlpath, download_config=download_config):
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5057285Z          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5057972Z   File "/home/runner/work/_temp/setup-uv-cache/archive-v0/X64-oebh2H9Ni3zD/lib/python3.11/site-packages/datasets/utils/file_utils.py", line 796, in xisdir
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5058894Z     return fs.isdir(inner_path)
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5059138Z            ^^^^^^^^^^^^^^^^^^^^
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5059728Z   File "/home/runner/work/_temp/setup-uv-cache/archive-v0/X64-oebh2H9Ni3zD/lib/python3.11/site-packages/fsspec/spec.py", line 734, in isdir
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5060345Z     return self.info(path)["type"] == "directory"
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5060634Z            ^^^^^^^^^^^^^^^
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5061199Z   File "/home/runner/work/_temp/setup-uv-cache/archive-v0/X64-oebh2H9Ni3zD/lib/python3.11/site-packages/fsspec/archive.py", line 40, in info
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5061762Z     self._get_dirs()
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5062422Z   File "/home/runner/work/_temp/setup-uv-cache/archive-v0/X64-oebh2H9Ni3zD/lib/python3.11/site-packages/datasets/filesystems/compression.py", line 66, in _get_dirs
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5063331Z     f = {**self._open_with_fsspec().fs.info(self.fo), "name": self.uncompressed_name}
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5063712Z            ^^^^^^^^^^^^^^^^^^^^^^^^
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5064282Z   File "/home/runner/work/_temp/setup-uv-cache/archive-v0/X64-oebh2H9Ni3zD/lib/python3.11/site-packages/fsspec/core.py", line 491, in open
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5064851Z     out = open_files(
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5065061Z           ^^^^^^^^^^^
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5065622Z   File "/home/runner/work/_temp/setup-uv-cache/archive-v0/X64-oebh2H9Ni3zD/lib/python3.11/site-packages/fsspec/core.py", line 314, in open_files
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5066206Z     [
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5066754Z   File "/home/runner/work/_temp/setup-uv-cache/archive-v0/X64-oebh2H9Ni3zD/lib/python3.11/site-packages/fsspec/core.py", line 315, in <listcomp>
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5067356Z     OpenFile(
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5067910Z   File "/home/runner/work/_temp/setup-uv-cache/archive-v0/X64-oebh2H9Ni3zD/lib/python3.11/site-packages/fsspec/core.py", line 78, in __init__
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5068576Z     self.compression = get_compression(path, compression)
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5068913Z                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5069594Z   File "/home/runner/work/_temp/setup-uv-cache/archive-v0/X64-oebh2H9Ni3zD/lib/python3.11/site-packages/fsspec/core.py", line 544, in get_compression
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5070611Z     raise ValueError(f"Compression type {compression} not supported")
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5071014Z ValueError: Compression type zstd not supported
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5071229Z 
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5071412Z The above exception was the direct cause of the following exception:
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5071681Z 
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5071784Z Traceback (most recent call last):
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5072413Z   File "/home/runner/work/mit-65940-f26-notebooks/mit-65940-f26-notebooks/validation/run_lab4_quantization.py", line 71, in <module>
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5073171Z     input_feat = ns['get_calib_feat'](model, tokenizer)
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5073488Z                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5074171Z   File "/home/runner/work/_temp/setup-uv-cache/archive-v0/X64-oebh2H9Ni3zD/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5074787Z     return func(*args, **kwargs)
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5074939Z            ^^^^^^^^^^^^^^^^^^^^^
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5075149Z   File "lab4.ipynb:original-functions", line 48, in get_calib_feat
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5075544Z   File "/home/runner/work/mit-65940-f26-notebooks/mit-65940-f26-notebooks/validation/run_lab4_quantization.py", line 60, in recorded_dataset
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5075895Z     samples = original_dataset(*args, **kwargs)
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5076075Z               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5076303Z   File "lab4.ipynb:original-functions", line 2, in get_calib_dataset
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5076708Z   File "/home/runner/work/_temp/setup-uv-cache/archive-v0/X64-oebh2H9Ni3zD/lib/python3.11/site-packages/datasets/load.py", line 1417, in load_dataset
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5077072Z     builder_instance.download_and_prepare(
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5077580Z   File "/home/runner/work/_temp/setup-uv-cache/archive-v0/X64-oebh2H9Ni3zD/lib/python3.11/site-packages/datasets/builder.py", line 897, in download_and_prepare
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5077957Z     self._download_and_prepare(
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5078328Z   File "/home/runner/work/_temp/setup-uv-cache/archive-v0/X64-oebh2H9Ni3zD/lib/python3.11/site-packages/datasets/builder.py", line 973, in _download_and_prepare
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5078738Z     self._prepare_split(split_generator, **prepare_split_kwargs)
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5079147Z   File "/home/runner/work/_temp/setup-uv-cache/archive-v0/X64-oebh2H9Ni3zD/lib/python3.11/site-packages/datasets/builder.py", line 1705, in _prepare_split
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5079539Z     for job_id, done, content in self._prepare_split_single(
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5079950Z   File "/home/runner/work/_temp/setup-uv-cache/archive-v0/X64-oebh2H9Ni3zD/lib/python3.11/site-packages/datasets/builder.py", line 1861, in _prepare_split_single
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5080434Z     raise DatasetGenerationError("An error occurred while generating the dataset") from e
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5080788Z datasets.exceptions.DatasetGenerationError: An error occurred while generating the dataset
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5081057Z Traceback (most recent call last):
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5081450Z   File "/home/runner/work/_temp/setup-uv-cache/archive-v0/X64-oebh2H9Ni3zD/lib/python3.11/site-packages/datasets/builder.py", line 1818, in _prepare_split_single
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5081839Z     for _, table in generator:
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5082232Z   File "/home/runner/work/_temp/setup-uv-cache/archive-v0/X64-oebh2H9Ni3zD/lib/python3.11/site-packages/datasets/packaged_modules/json/json.py", line 113, in _generate_tables
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5082683Z     for file_idx, file in enumerate(itertools.chain.from_iterable(files)):
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5083317Z   File "/home/runner/work/_temp/setup-uv-cache/archive-v0/X64-oebh2H9Ni3zD/lib/python3.11/site-packages/datasets/utils/track.py", line 49, in __iter__
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5083687Z     for x in self.generator(*self.args):
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5084082Z   File "/home/runner/work/_temp/setup-uv-cache/archive-v0/X64-oebh2H9Ni3zD/lib/python3.11/site-packages/datasets/utils/file_utils.py", line 1385, in _iter_from_urlpaths
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5084590Z     elif xisdir(urlpath, download_config=download_config):
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5084789Z          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5085164Z   File "/home/runner/work/_temp/setup-uv-cache/archive-v0/X64-oebh2H9Ni3zD/lib/python3.11/site-packages/datasets/utils/file_utils.py", line 796, in xisdir
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5085521Z     return fs.isdir(inner_path)
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5085668Z            ^^^^^^^^^^^^^^^^^^^^
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5085988Z   File "/home/runner/work/_temp/setup-uv-cache/archive-v0/X64-oebh2H9Ni3zD/lib/python3.11/site-packages/fsspec/spec.py", line 734, in isdir
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5086338Z     return self.info(path)["type"] == "directory"
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5086516Z            ^^^^^^^^^^^^^^^
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5086836Z   File "/home/runner/work/_temp/setup-uv-cache/archive-v0/X64-oebh2H9Ni3zD/lib/python3.11/site-packages/fsspec/archive.py", line 40, in info
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5087167Z     self._get_dirs()
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5087525Z   File "/home/runner/work/_temp/setup-uv-cache/archive-v0/X64-oebh2H9Ni3zD/lib/python3.11/site-packages/datasets/filesystems/compression.py", line 66, in _get_dirs
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5087967Z     f = {**self._open_with_fsspec().fs.info(self.fo), "name": self.uncompressed_name}
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5088202Z            ^^^^^^^^^^^^^^^^^^^^^^^^
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5088529Z   File "/home/runner/work/_temp/setup-uv-cache/archive-v0/X64-oebh2H9Ni3zD/lib/python3.11/site-packages/fsspec/core.py", line 491, in open
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5088853Z     out = open_files(
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5088985Z           ^^^^^^^^^^^
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5089301Z   File "/home/runner/work/_temp/setup-uv-cache/archive-v0/X64-oebh2H9Ni3zD/lib/python3.11/site-packages/fsspec/core.py", line 314, in open_files
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5089721Z     [
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5090030Z   File "/home/runner/work/_temp/setup-uv-cache/archive-v0/X64-oebh2H9Ni3zD/lib/python3.11/site-packages/fsspec/core.py", line 315, in <listcomp>
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5090364Z     OpenFile(
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5090671Z   File "/home/runner/work/_temp/setup-uv-cache/archive-v0/X64-oebh2H9Ni3zD/lib/python3.11/site-packages/fsspec/core.py", line 78, in __init__
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5091037Z     self.compression = get_compression(path, compression)
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5091238Z                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5091601Z   File "/home/runner/work/_temp/setup-uv-cache/archive-v0/X64-oebh2H9Ni3zD/lib/python3.11/site-packages/fsspec/core.py", line 544, in get_compression
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5092022Z     raise ValueError(f"Compression type {compression} not supported")
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5092253Z ValueError: Compression type zstd not supported
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5092380Z 
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5092491Z The above exception was the direct cause of the following exception:
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5092649Z 
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5092712Z Traceback (most recent call last):
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5093153Z   File "/home/runner/work/mit-65940-f26-notebooks/mit-65940-f26-notebooks/validation/run_lab4_quantization.py", line 71, in <module>
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5093503Z     input_feat = ns['get_calib_feat'](model, tokenizer)
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5093700Z                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5094090Z   File "/home/runner/work/_temp/setup-uv-cache/archive-v0/X64-oebh2H9Ni3zD/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5094466Z     return func(*args, **kwargs)
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5094617Z            ^^^^^^^^^^^^^^^^^^^^^
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5094820Z   File "lab4.ipynb:original-functions", line 48, in get_calib_feat
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5095210Z   File "/home/runner/work/mit-65940-f26-notebooks/mit-65940-f26-notebooks/validation/run_lab4_quantization.py", line 60, in recorded_dataset
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5095664Z     samples = original_dataset(*args, **kwargs)
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5095840Z               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5096063Z   File "lab4.ipynb:original-functions", line 2, in get_calib_dataset
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5096470Z   File "/home/runner/work/_temp/setup-uv-cache/archive-v0/X64-oebh2H9Ni3zD/lib/python3.11/site-packages/datasets/load.py", line 1417, in load_dataset
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5096831Z     builder_instance.download_and_prepare(
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5097217Z   File "/home/runner/work/_temp/setup-uv-cache/archive-v0/X64-oebh2H9Ni3zD/lib/python3.11/site-packages/datasets/builder.py", line 897, in download_and_prepare
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5097593Z     self._download_and_prepare(
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5097962Z   File "/home/runner/work/_temp/setup-uv-cache/archive-v0/X64-oebh2H9Ni3zD/lib/python3.11/site-packages/datasets/builder.py", line 973, in _download_and_prepare
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5098370Z     self._prepare_split(split_generator, **prepare_split_kwargs)
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5098783Z   File "/home/runner/work/_temp/setup-uv-cache/archive-v0/X64-oebh2H9Ni3zD/lib/python3.11/site-packages/datasets/builder.py", line 1705, in _prepare_split
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5099171Z     for job_id, done, content in self._prepare_split_single(
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5099586Z   File "/home/runner/work/_temp/setup-uv-cache/archive-v0/X64-oebh2H9Ni3zD/lib/python3.11/site-packages/datasets/builder.py", line 1861, in _prepare_split_single
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5100065Z     raise DatasetGenerationError("An error occurred while generating the dataset") from e
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:00.5100416Z datasets.exceptions.DatasetGenerationError: An error occurred while generating the dataset
+original-comparisons	Original calibration and eight forty-window evaluations	2026-12-12T16:23:08.2955370Z ##[error]Process completed with exit code 1.

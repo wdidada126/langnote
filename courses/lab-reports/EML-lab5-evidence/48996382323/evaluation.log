@@ -1,0 +1,26 @@
+make: 'test_linear' is up to date.
+-------- Sanity check of reference implementation: Passed! -------- 
+Section, Total time(ms), Average time(ms), Count, GOPs
+reference, 2515.095947, 251.509003, 10, 1.042282
+
+-------- Sanity check of loop_unrolling implementation: Passed! -------- 
+Section, Total time(ms), Average time(ms), Count, GOPs
+loop_unrolling, 1289.531006, 128.953003, 10, 2.032863
+
+-------- Sanity check of multithreading implementation: Passed! -------- 
+Section, Total time(ms), Average time(ms), Count, GOPs
+multithreading, 979.716980, 97.971001, 10, 2.675711
+
+-------- Sanity check of simd_programming implementation: Passed! -------- 
+Section, Total time(ms), Average time(ms), Count, GOPs
+simd_programming, 1023.000000, 102.300003, 10, 2.562502
+
+-------- Sanity check of multithreading_loop_unrolling implementation: Passed! -------- 
+Section, Total time(ms), Average time(ms), Count, GOPs
+multithreading_loop_unrolling, 669.804016, 66.980003, 10, 3.913742
+
+-------- Sanity check of all_techniques implementation: Passed! -------- 
+Section, Total time(ms), Average time(ms), Count, GOPs
+all_techniques, 351.721008, 35.172001, 10, 7.453180
+
+All tests completed!

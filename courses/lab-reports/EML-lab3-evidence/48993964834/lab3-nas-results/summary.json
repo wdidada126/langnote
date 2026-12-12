@@ -1,0 +1,168 @@
+{
+  "source_sha": "d639c31abeae9fc3ae16419f396d1139d64863bf",
+  "device": "cpu",
+  "seed": 1,
+  "formal_submission": false,
+  "results": [
+    {
+      "method": "random",
+      "constraint": {
+        "millionMACs": 60,
+        "KBPeakMemory": 250
+      },
+      "architecture": {
+        "ks": [
+          3,
+          3,
+          3,
+          7,
+          5,
+          5,
+          7,
+          7,
+          5,
+          3,
+          3,
+          5,
+          5,
+          3,
+          5,
+          5,
+          3,
+          7,
+          7,
+          7
+        ],
+        "e": [
+          4,
+          4,
+          3,
+          3,
+          6,
+          3,
+          4,
+          6,
+          4,
+          4,
+          6,
+          6,
+          4,
+          6,
+          4,
+          3,
+          3,
+          3,
+          6,
+          4
+        ],
+        "d": [
+          2,
+          0,
+          0,
+          2,
+          2,
+          0
+        ],
+        "image_size": 160,
+        "wid": 0
+      },
+      "efficiency": {
+        "millionMACs": 53.769104,
+        "KBPeakMemory": 250.0
+      },
+      "predicted_accuracy": 0.9187885522842407,
+      "measured_vww_accuracy_percent": 92.13399501450304,
+      "validation_examples": 4030,
+      "search_parameters": {
+        "n_subnets": 100
+      },
+      "q9_92percent_met": true
+    },
+    {
+      "method": "evolution",
+      "constraint": {
+        "millionMACs": 60,
+        "KBPeakMemory": 250
+      },
+      "architecture": {
+        "ks": [
+          3,
+          3,
+          3,
+          3,
+          5,
+          5,
+          5,
+          7,
+          5,
+          5,
+          5,
+          7,
+          3,
+          5,
+          3,
+          3,
+          3,
+          7,
+          7,
+          5
+        ],
+        "e": [
+          4,
+          4,
+          3,
+          6,
+          4,
+          4,
+          4,
+          4,
+          6,
+          6,
+          3,
+          6,
+          6,
+          4,
+          6,
+          6,
+          3,
+          6,
+          3,
+          4
+        ],
+        "d": [
+          2,
+          1,
+          2,
+          1,
+          2,
+          1
+        ],
+        "image_size": 160,
+        "wid": 0
+      },
+      "efficiency": {
+        "millionMACs": 59.801952,
+        "KBPeakMemory": 250.0
+      },
+      "predicted_accuracy": 0.9293874502182007,
+      "measured_vww_accuracy_percent": 92.87841188795217,
+      "validation_examples": 4030,
+      "search_parameters": {
+        "arch_mutate_prob": 0.1,
+        "resolution_mutate_prob": 0.5,
+        "population_size": 100,
+        "max_time_budget": 50,
+        "parent_ratio": 0.25,
+        "mutation_ratio": 0.5
+      },
+      "q9_92percent_met": true
+    }
+  ],
+  "device_adapter": "Original notebook device=cpu; helper Tensor/Module.cuda calls mapped to .to(cpu) at runtime. No CUDA performance claim.",
+  "dataset_url": "https://www.dropbox.com/s/169okcuuv64d4nn/data.zip?dl=1",
+  "dataset_zip_bytes": 375960448,
+  "dataset_zip_sha256": "623782584192360042be870381a4ab5a161c4b96a8005e1af8f75eae6507d5dc",
+  "dataset_zip_crc_pass": true,
+  "status": "nas_comparison_completed",
+  "helper_cuda_adapter_calls": 128
+}
