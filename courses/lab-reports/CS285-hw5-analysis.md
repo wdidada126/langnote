@@ -15,3 +15,5 @@
 
 
 2026-12-12 工件复核：原训练 SHA `18b920b1a9271b82b39dc4dbc3148243b2d7bc82` 的 SAC+BC cube 工件 `16619383860` 中，原始 eval.csv 已到 1,000,000 步，最后成功率 1.0（25 回合），100k–900k 为 0.88–0.96；flags.json 确认 alpha=100、原 256×4 网络及 batch256。所选条目已通过 ZIP CRC 并归档到 `CS285-hw5-evidence/48954437862/sacbc-cube/`。这证明评估记录存在，尚不证明 checkpoint 完成状态，也不把失败 job 改记成功。新增仅审计既有工件的工作流，源码 `94af8979c9a5ea2bcb193bae701c7bee2a5bca68`，run [48988905148](https://github.com/edidada/cs285-spring2026/actions/runs/48988905148) 当前 queued，未作为通过证据；相同 SHA 的数值检查 48988905056 亦待完成。未重启训练。
+
+补充终态：审计 run 48988905148 的 cube job completed-success；远程 torch.load 确认 checkpoint_status=completed、next_step=1000001，checkpoint SHA256 `652dd405224da75fcb170d072aa2fc36ab02b86ba84658a8970985a3c97208ad`，原始 audit.json/log 已归档。因此 cube alpha100 这一组已验证百万步及最终 100% 成功率；原训练 job failure 仍保留，原因尚待日志确认，不冒称原工作流成功。soccer 审计因缺少仅训练结束时生成的 flags.json 而失败，不能据此判定 checkpoint 状态；修正审计输出顺序的提交 f347fa1 已推送，将先保存部分状态再检查完成条件。94af897 的独立数值检查 48988905056 completed-success；最新 f347fa1 尚待检查，不混用 SHA。
