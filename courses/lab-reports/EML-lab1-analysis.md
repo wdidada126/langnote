@@ -13,3 +13,6 @@
 
 0833b17 / 48954915785数学和两notebook理论绘图执行终态success。新增0d3c487实现两版decode batch与prefill长度的MLP低精度roofline，复用原calc_mlp_flops/io与原硬件表，明确理论上界。远程检查增加这四个绘图单元执行及强度随复用增加的检查，最新HEAD结果待核实；GPU实测与未实现单元仍未完成。
 
+
+0d3c487 / 48955070129数学与四类理论roofline远程执行成功。410d916继续实现single-shot同步wall-clock计时、GeLU基准、两实现profiler对照、compiled MLP与CUDA Graph trace导出，预热置于计时窗口外，graph路径使用no_grad。两版notebook的非magic代码仅做本地AST语法核对，新增GPU路径尚未实际执行，不报告性能或trace成功。剩余stub为Gemma模块MAC/I/O与decode全层profiling，书面GPU观察仍待真实工件。
+
