@@ -1,0 +1,234 @@
+{
+  "conclusion": "",
+  "databaseId": 48926679487,
+  "headSha": "09f29181d43bc58bf93a36d62a86731717969d40",
+  "jobs": [
+    {
+      "completedAt": "2026-12-12T03:43:36Z",
+      "conclusion": "success",
+      "databaseId": 150478763524,
+      "name": "independent-checks",
+      "startedAt": "2026-12-12T03:43:10Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-12T03:43:12Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-12T03:43:10Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-12T03:43:13Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@v4",
+          "number": 2,
+          "startedAt": "2026-12-12T03:43:12Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-12T03:43:15Z",
+          "conclusion": "success",
+          "name": "Run astral-sh/setup-uv@v6",
+          "number": 3,
+          "startedAt": "2026-12-12T03:43:13Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-12T03:43:27Z",
+          "conclusion": "success",
+          "name": "Run set -euo pipefail",
+          "number": 4,
+          "startedAt": "2026-12-12T03:43:15Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-12T03:43:28Z",
+          "conclusion": "success",
+          "name": "Run actions/upload-artifact@v4",
+          "number": 5,
+          "startedAt": "2026-12-12T03:43:27Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-12T03:43:35Z",
+          "conclusion": "success",
+          "name": "Post Run astral-sh/setup-uv@v6",
+          "number": 9,
+          "startedAt": "2026-12-12T03:43:28Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-12T03:43:35Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@v4",
+          "number": 10,
+          "startedAt": "2026-12-12T03:43:35Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-12T03:43:35Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 11,
+          "startedAt": "2026-12-12T03:43:35Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/edidada/cs285-spring2026/actions/runs/48926679487/job/150478763524"
+    },
+    {
+      "completedAt": "0001-01-01T00:00:00Z",
+      "conclusion": "",
+      "databaseId": 150478902427,
+      "name": "train (flow)",
+      "startedAt": "2026-12-12T03:43:39Z",
+      "status": "in_progress",
+      "steps": [
+        {
+          "completedAt": "2026-12-12T03:43:41Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-12T03:43:40Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-12T03:43:42Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@v4",
+          "number": 2,
+          "startedAt": "2026-12-12T03:43:41Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-12T03:43:45Z",
+          "conclusion": "success",
+          "name": "Run astral-sh/setup-uv@v6",
+          "number": 3,
+          "startedAt": "2026-12-12T03:43:42Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "0001-01-01T00:00:00Z",
+          "conclusion": "",
+          "name": "Run set -euo pipefail",
+          "number": 4,
+          "startedAt": "2026-12-12T03:43:45Z",
+          "status": "in_progress"
+        },
+        {
+          "completedAt": "0001-01-01T00:00:00Z",
+          "conclusion": "",
+          "name": "Run uv run --no-project --with-editable . --with matplotlib --with 'torch==2.9.1+cpu' --index https://download.pytorch.org/whl/cpu --index-strategy unsafe-best-match python ../validation/summarize_hw1.py flow",
+          "number": 5,
+          "startedAt": "0001-01-01T00:00:00Z",
+          "status": "pending"
+        },
+        {
+          "completedAt": "0001-01-01T00:00:00Z",
+          "conclusion": "",
+          "name": "Run actions/upload-artifact@v4",
+          "number": 6,
+          "startedAt": "0001-01-01T00:00:00Z",
+          "status": "pending"
+        },
+        {
+          "completedAt": "0001-01-01T00:00:00Z",
+          "conclusion": "",
+          "name": "Post Run astral-sh/setup-uv@v6",
+          "number": 11,
+          "startedAt": "0001-01-01T00:00:00Z",
+          "status": "pending"
+        },
+        {
+          "completedAt": "0001-01-01T00:00:00Z",
+          "conclusion": "",
+          "name": "Post Run actions/checkout@v4",
+          "number": 12,
+          "startedAt": "0001-01-01T00:00:00Z",
+          "status": "pending"
+        }
+      ],
+      "url": "https://github.com/edidada/cs285-spring2026/actions/runs/48926679487/job/150478902427"
+    },
+    {
+      "completedAt": "0001-01-01T00:00:00Z",
+      "conclusion": "",
+      "databaseId": 150478902586,
+      "name": "train (mse)",
+      "startedAt": "2026-12-12T03:43:41Z",
+      "status": "in_progress",
+      "steps": [
+        {
+          "completedAt": "2026-12-12T03:43:45Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-12T03:43:42Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-12T03:43:50Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@v4",
+          "number": 2,
+          "startedAt": "2026-12-12T03:43:45Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-12T03:43:53Z",
+          "conclusion": "success",
+          "name": "Run astral-sh/setup-uv@v6",
+          "number": 3,
+          "startedAt": "2026-12-12T03:43:50Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "0001-01-01T00:00:00Z",
+          "conclusion": "",
+          "name": "Run set -euo pipefail",
+          "number": 4,
+          "startedAt": "2026-12-12T03:43:53Z",
+          "status": "in_progress"
+        },
+        {
+          "completedAt": "0001-01-01T00:00:00Z",
+          "conclusion": "",
+          "name": "Run uv run --no-project --with-editable . --with matplotlib --with 'torch==2.9.1+cpu' --index https://download.pytorch.org/whl/cpu --index-strategy unsafe-best-match python ../validation/summarize_hw1.py mse",
+          "number": 5,
+          "startedAt": "0001-01-01T00:00:00Z",
+          "status": "pending"
+        },
+        {
+          "completedAt": "0001-01-01T00:00:00Z",
+          "conclusion": "",
+          "name": "Run actions/upload-artifact@v4",
+          "number": 6,
+          "startedAt": "0001-01-01T00:00:00Z",
+          "status": "pending"
+        },
+        {
+          "completedAt": "0001-01-01T00:00:00Z",
+          "conclusion": "",
+          "name": "Post Run astral-sh/setup-uv@v6",
+          "number": 11,
+          "startedAt": "0001-01-01T00:00:00Z",
+          "status": "pending"
+        },
+        {
+          "completedAt": "0001-01-01T00:00:00Z",
+          "conclusion": "",
+          "name": "Post Run actions/checkout@v4",
+          "number": 12,
+          "startedAt": "0001-01-01T00:00:00Z",
+          "status": "pending"
+        }
+      ],
+      "url": "https://github.com/edidada/cs285-spring2026/actions/runs/48926679487/job/150478902586"
+    }
+  ],
+  "status": "in_progress",
+  "url": "https://github.com/edidada/cs285-spring2026/actions/runs/48926679487"
+}
