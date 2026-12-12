@@ -22,3 +22,10 @@ UC源下载诊断：官方页面当前嵌入Tableau AdmissionsDataTable/Menu，�
 - f1f43756ecc79ef008c401c8b261155f0f8bb116 的 Actions 48705631523 已 completed-success；原始日志逐题严格断言数为 5/7/8/5/1/8/3/5/4/4，共 50。仅证明 10 个已选编程题，不证明整个 HW02 完成。
 - 新提交 04ce139 补写 Q4d 的 inner join 理由与匹配覆盖偏差，以及 Q4e 的实际 translator 错配：GIRLS ACADEMIC LEADERSHIP ACAD → 0135996 / Boys Academic Leadership Academy。模糊匹配仅为原因假设；书面内容为 AI 辅助草稿，未人工评分。新提交远程测试待完成。
 - Q4a/b/f 的 UC 官方原始 CSV、清洗透视和最终合并仍未完成。TS/JS 相关 Lab 按用户新要求跳过，Data100 继续。
+
+
+### 2026-12-12：官方 UC 下载入口远程检查
+
+- Q4d/e 提交 04ce1396940f0412a7c689a2db7884d76cd76a37 的 Actions 48918500423 已 completed-success；书面题仍未人工评分。
+- 当前源码 842c3f0caba7af562fe7d532105643795adc4c3f 新增独立只读工作流 `.github/workflows/hw02-uc-source.yml`，使用 Playwright CLI 在 Actions 检查 UC 官方 Tableau 页面，保存快照、截图、网络记录。检查运行 48918650129、当前源码 notebook 回归 48918649959 已启动，尚未作为完成证据。
+- 分支首次加入的 workflow 无法通过 workflow_dispatch 调度（默认分支尚无该文件，GitHub 返回 404）；已改为该分支的工作流文件 push 触发，没有改动默认分支或课程测试。
