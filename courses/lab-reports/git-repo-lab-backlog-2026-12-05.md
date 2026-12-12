@@ -250,3 +250,6 @@ python "$env:TEMP\catalog-stats.py"
 
 
 - CS285 HW2 公开自学交付完成：40bc56a / 48948623395，18组完整训练、五项条件通过；六页报告含全部命令，2.13MB ZIP含18组完整目录和源码，89文件字节比对通过。详见 CS285-hw2-analysis.md；正式提交未做，HW3–5及全目标仍未完成。
+
+- EML Lab1 已开始：4a0abae同步实现两notebook的GEMM/attention/GeLU数学核心，新增远程独立检查；roofline、GPU profiling/性能及完整lab仍未完成，详见EML-lab1-analysis.md。
+

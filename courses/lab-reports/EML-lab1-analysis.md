@@ -1,0 +1,9 @@
+# EML Fall 2026 Lab1：GPU 基础（实现中）
+
+官方来源：https://hanlab.mit.edu/courses/2026-fall-65940 。当前仓库为官方ZIP导入，SOURCE.json保留下载URL与SHA256；原始提交794daf83727b48623829120bbde5b0b6e3b18918。独立分支edidada/mit-65940-f26-lab1-labs，首轮实现4a0abae。
+
+已在本地版与Colab版两份notebook同步实现三重循环GEMM、GEMM MAC/理想FP32 I/O、缩放点积注意力及布尔/加性掩码、attention MAC/按题设五pass softmax计算的I/O，以及tanh近似GeLU。全部为源码编辑，本地未执行课程代码。
+
+新增独立远程检查覆盖矩形/空维矩阵、精确运算量、两种掩码及全屏蔽行、注意力值/梯度对PyTorch SDPA、GeLU值/梯度对PyTorch参考及两notebook一致性。检查尚待Actions终态，不是原grader，也不代表完整notebook通过。
+
+仍待实现：roofline绘图与阈值、Gemma模块MAC/I/O、batch/prompt长度分析、延迟采样、profiler导出、compile/CUDA Graphs及书面分析。原GPU实验、真实延迟/显存/trace、bonus Flash Attention均未验收；不能用CPU数学检查替代GPU性能结论。无付费GPU资源操作，正式Canvas未提交。
