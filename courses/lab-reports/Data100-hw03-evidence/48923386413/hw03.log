@@ -1,0 +1,224 @@
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[{"web_url": "https://www.nytimes.com/2020/01/01/well/move/exercise-physical-activity-workout-time.html", "pub_date": "2020-01-01T10:00:13+0000", "lead_paragraph": "If, like many of us, your New Year’
+
+Trying:
+    q1a.startswith('[{"web_url": "https://www.nytimes.com/2020/01/01/well/move/exercise-physical-activity-workout-time.html"')
+Expecting:
+    True
+ok
+Trying:
+    exp = '[{"web_url": "https://www.nytimes.com/2020/01/01/well/move/exercise-physical-activity-workout-time.html", "pub_date": "2020-01-01T10:00:13+0000", "lead_paragraph": "If, like many of us, your New Year’'
+Expecting nothing
+ok
+Trying:
+    exp == q1a
+Expecting:
+    True
+ok
+DATA100_HW03_ORIGINAL_CHECK q1a 3
+
+Trying:
+    q1b.upper() == 'B'
+Expecting:
+    True
+ok
+DATA100_HW03_ORIGINAL_CHECK q1b 1
+
+Trying:
+    set(['web_url', 'pub_date', 'lead_paragraph']) == set(news_df.columns)
+Expecting:
+    True
+ok
+Trying:
+    news_df.shape == (8054, 3)
+Expecting:
+    True
+ok
+Trying:
+    news_df[50, 'web_url'] == 'https://www.nytimes.com/2020/03/31/realestate/coronavirus-home-schooling-simplified.html'
+Expecting:
+    True
+ok
+Trying:
+    news_df[203, 'pub_date'] == '2020-09-16T19:17:36+0000'
+Expecting:
+    True
+ok
+Trying:
+    news_df[919, 'lead_paragraph'] == 'The holidays are not everybody’s favorite time of year, I realize. There’s a lot of chaos and dashed expectations, and families can be complicated. Still: I have a soft spot for the season’s spirit, and a fond nostalgia for the extended break that swings, like a kid on a jungle gym, from Christmas or Hanukkah to New Year’s, leading us out of one thing and into the next, out of the past and into the future.'
+Expecting:
+    True
+ok
+DATA100_HW03_ORIGINAL_CHECK q1c 5
+
+Trying:
+    dates.height == news_df.height
+Expecting:
+    True
+ok
+Trying:
+    dates['Year'][291] == 2020
+Expecting:
+    True
+ok
+Trying:
+    dates['Month'][593] == 2
+Expecting:
+    True
+ok
+Trying:
+    (dates['Minute'] == 45).sum() == 96
+Expecting:
+    True
+ok
+DATA100_HW03_ORIGINAL_CHECK q2a 4
+
+Trying:
+    q2bi.upper() == 'B'
+Expecting:
+    True
+ok
+DATA100_HW03_ORIGINAL_CHECK q2bi 1
+
+Trying:
+    q2bii.upper() == 'A'
+Expecting:
+    True
+ok
+DATA100_HW03_ORIGINAL_CHECK q2bii 1
+
+Test string: "How are your classes?" the student asked. "Super challenging! But a lot of fun!" said their roommate.
+Original pattern identifies: ['"How are your classes?" the student asked. "Super challenging! But a lot of fun!"']
+Modified pattern identifies: ['"How are your classes?"', '"Super challenging! But a lot of fun!"']
+
+Trying:
+    re.findall(modified_pattern, '"Mitochondria is the powerhouse of the cell."') == ['"Mitochondria is the powerhouse of the cell."']
+Expecting:
+    True
+ok
+Trying:
+    re.findall(modified_pattern, 'there is no quote in this sentence') == []
+Expecting:
+    True
+ok
+Trying:
+    re.findall(modified_pattern, 'Skyla said, "Recently, DATA C100 course staffs have hosted a social event with staffs from DATA C8."') == ['"Recently, DATA C100 course staffs have hosted a social event with staffs from DATA C8."']
+Expecting:
+    True
+ok
+Trying:
+    re.findall(modified_pattern, '"R is great," a TA said, "but have you tried using Python?"') == ['"R is great,"', '"but have you tried using Python?"']
+Expecting:
+    True
+ok
+Trying:
+    re.findall(modified_pattern, '"How are your classes?" the student asked. "Super challenging! But a lot of fun!" said their roommate.') == ['"How are your classes?"', '"Super challenging! But a lot of fun!"']
+Expecting:
+    True
+ok
+Trying:
+    re.findall(modified_pattern, '"A quote within marks should be captured."But not this part, which is inside another pair of quotes."') == ['"A quote within marks should be captured."']
+Expecting:
+    True
+ok
+Trying:
+    re.findall(modified_pattern, '"A quote within marks but without punctuation shouldnt be matched"') == []
+Expecting:
+    True
+ok
+Trying:
+    re.findall(modified_pattern, 'Your sentence should involve a quote.') == []
+Expecting:
+    True
+ok
+Trying:
+    re.findall(modified_pattern, '"TESTING FOR QUESTION MARK?"') == ['"TESTING FOR QUESTION MARK?"']
+Expecting:
+    True
+ok
+Trying:
+    re.findall(modified_pattern, '"TESTING FOR EXCLAMATION MARK!"') == ['"TESTING FOR EXCLAMATION MARK!"']
+Expecting:
+    True
+ok
+DATA100_HW03_ORIGINAL_CHECK q2c 10
+
+Trying:
+    news_df_dates.shape[0] == 8054
+Expecting:
+    True
+ok
+Trying:
+    news_df_dates.shape[1] == 9
+Expecting:
+    True
+ok
+Trying:
+    set(news_df_dates.columns) == {'GPT Model', 'Minute', 'Month', 'New Year', 'Year', 'Zoom', 'lead_paragraph', 'pub_date', 'web_url'}
+Expecting:
+    True
+ok
+Trying:
+    bool(news_df_dates['Zoom'].sum() == 488)
+Expecting:
+    True
+ok
+Trying:
+    news_df_dates['New Year'].sum() == 447
+Expecting:
+    True
+ok
+Trying:
+    news_df_dates['GPT Model'].sum() == 189
+Expecting:
+    True
+ok
+DATA100_HW03_ORIGINAL_CHECK q2d 6
+
+Device set to use cpu
+
+Example 1: [{'label': 'POSITIVE', 'score': 0.9955033659934998}]
+Example 2: [{'label': 'NEGATIVE', 'score': 0.9987561702728271}]
+Example 3: [{'label': 'POSITIVE', 'score': 0.9975079298019409}]
+
+[{'label': 'POSITIVE', 'score': 0.6452467441558838}]
+
+HW03_LOW_CONFIDENCE_VERIFIED [{'label': 'POSITIVE', 'score': 0.6452467441558838}]
+
+Trying:
+    top_positive.shape[0] == 5
+Expecting:
+    True
+ok
+Trying:
+    top_negative.shape[0] == 5
+Expecting:
+    True
+ok
+Trying:
+    top_negative['lead_paragraph'][0].startswith('The day after Labor Day has got to be one of the worst days in the American')
+Expecting:
+    True
+ok
+Trying:
+    top_positive['lead_paragraph'][0] == 'Happy New Year, audiophiles!'
+Expecting:
+    True
+ok
+DATA100_HW03_ORIGINAL_CHECK q3ci 4
+
+HW03_Q4_SUMMARY [{'Quarter': '2023Q1', 'Topic': 'GPT Model', 'articles': 40, 'negative_fraction': 0.6}, {'Quarter': '2023Q1', 'Topic': 'New Year', 'articles': 58, 'negative_fraction': 0.6206896551724138}, {'Quarter': '2023Q1', 'Topic': 'Zoom', 'articles': 16, 'negative_fraction': 0.5625}, {'Quarter': '2023Q2', 'Topic': 'GPT Model', 'articles': 23, 'negative_fraction': 0.6956521739130435}, {'Quarter': '2023Q2', 'Topic': 'New Year', 'articles': 4, 'negative_fraction': 0.75}, {'Quarter': '2023Q2', 'Topic': 'Zoom', 'articles': 8, 'negative_fraction': 0.75}, {'Quarter': '2023Q3', 'Topic': 'GPT Model', 'articles': 27, 'negative_fraction': 0.6296296296296297}, {'Quarter': '2023Q3', 'Topic': 'New Year', 'articles': 2, 'negative_fraction': 0.5}, {'Quarter': '2023Q3', 'Topic': 'Zoom', 'articles': 6, 'negative_fraction': 0.8333333333333334}, {'Quarter': '2023Q4', 'Topic': 'GPT Model', 'articles': 26, 'negative_fraction': 0.5769230769230769}, {'Quarter': '2023Q4', 'Topic': 'New Year', 'articles': 24, 'negative_fraction': 0.2916666666666667}, {'Quarter': '2023Q4', 'Topic': 'Zoom', 'articles': 4, 'negative_fraction': 0.5}, {'Quarter': '2024Q1', 'Topic': 'GPT Model', 'articles': 9, 'negative_fraction': 0.4444444444444444}, {'Quarter': '2024Q1', 'Topic': 'New Year', 'articles': 39, 'negative_fraction': 0.41025641025641024}, {'Quarter': '2024Q1', 'Topic': 'Zoom', 'articles': 3, 'negative_fraction': 0.6666666666666666}, {'Quarter': '2024Q2', 'Topic': 'GPT Model', 'articles': 15, 'negative_fraction': 0.7333333333333333}, {'Quarter': '2024Q2', 'Topic': 'New Year', 'articles': 5, 'negative_fraction': 0.4}, {'Quarter': '2024Q2', 'Topic': 'Zoom', 'articles': 4, 'negative_fraction': 0.75}, {'Quarter': '2024Q3', 'Topic': 'GPT Model', 'articles': 13, 'negative_fraction': 0.8461538461538461}, {'Quarter': '2024Q3', 'Topic': 'New Year', 'articles': 3, 'negative_fraction': 0.3333333333333333}, {'Quarter': '2024Q3', 'Topic': 'Zoom', 'articles': 8, 'negative_fraction': 0.625}, {'Quarter': '2024Q4', 'Topic': 'GPT Model', 'articles': 12, 'negative_fraction': 0.25}, {'Quarter': '2024Q4', 'Topic': 'New Year', 'articles': 24, 'negative_fraction': 0.5416666666666666}, {'Quarter': '2024Q4', 'Topic': 'Zoom', 'articles': 10, 'negative_fraction': 0.5}]
+
+Trying:
+    assert commented_out == True
+Expecting nothing
+ok
+DATA100_HW03_ORIGINAL_CHECK q4 1
+
+HW03_TOPIC_COUNTS [{'Quarter': '2019Q1', 'Topic': 'GPT Model', 'Number of Articles': 0}, {'Quarter': '2019Q1', 'Topic': 'New Year', 'Number of Articles': 2}, {'Quarter': '2019Q1', 'Topic': 'Zoom', 'Number of Articles': 0}, {'Quarter': '2019Q2', 'Topic': 'GPT Model', 'Number of Articles': 0}, {'Quarter': '2019Q2', 'Topic': 'New Year', 'Number of Articles': 0}, {'Quarter': '2019Q2', 'Topic': 'Zoom', 'Number of Articles': 0}, {'Quarter': '2019Q3', 'Topic': 'GPT Model', 'Number of Articles': 0}, {'Quarter': '2019Q3', 'Topic': 'New Year', 'Number of Articles': 0}, {'Quarter': '2019Q3', 'Topic': 'Zoom', 'Number of Articles': 0}, {'Quarter': '2019Q4', 'Topic': 'GPT Model', 'Number of Articles': 0}, {'Quarter': '2019Q4', 'Topic': 'New Year', 'Number of Articles': 2}, {'Quarter': '2019Q4', 'Topic': 'Zoom', 'Number of Articles': 0}, {'Quarter': '2020Q1', 'Topic': 'GPT Model', 'Number of Articles': 0}, {'Quarter': '2020Q1', 'Topic': 'New Year', 'Number of Articles': 44}, {'Quarter': '2020Q1', 'Topic': 'Zoom', 'Number of Articles': 8}, {'Quarter': '2020Q2', 'Topic': 'GPT Model', 'Number of Articles': 0}, {'Quarter': '2020Q2', 'Topic': 'New Year', 'Number of Articles': 5}, {'Quarter': '2020Q2', 'Topic': 'Zoom', 'Number of Articles': 84}, {'Quarter': '2020Q3', 'Topic': 'GPT Model', 'Number of Articles': 0}, {'Quarter': '2020Q3', 'Topic': 'New Year', 'Number of Articles': 9}, {'Quarter': '2020Q3', 'Topic': 'Zoom', 'Number of Articles': 64}, {'Quarter': '2020Q4', 'Topic': 'GPT Model', 'Number of Articles': 2}, {'Quarter': '2020Q4', 'Topic': 'New Year', 'Number of Articles': 28}, {'Quarter': '2020Q4', 'Topic': 'Zoom', 'Number of Articles': 61}, {'Quarter': '2021Q1', 'Topic': 'GPT Model', 'Number of Articles': 0}, {'Quarter': '2021Q1', 'Topic': 'New Year', 'Number of Articles': 44}, {'Quarter': '2021Q1', 'Topic': 'Zoom', 'Number of Articles': 38}, {'Quarter': '2021Q2', 'Topic': 'GPT Model', 'Number of Articles': 0}, {'Quarter': '2021Q2', 'Topic': 'New Year', 'Number of Articles': 3}, {'Quarter': '2021Q2', 'Topic': 'Zoom', 'Number of Articles': 40}, {'Quarter': '2021Q3', 'Topic': 'GPT Model', 'Number of Articles': 0}, {'Quarter': '2021Q3', 'Topic': 'New Year', 'Number of Articles': 6}, {'Quarter': '2021Q3', 'Topic': 'Zoom', 'Number of Articles': 26}, {'Quarter': '2021Q4', 'Topic': 'GPT Model', 'Number of Articles': 0}, {'Quarter': '2021Q4', 'Topic': 'New Year', 'Number of Articles': 46}, {'Quarter': '2021Q4', 'Topic': 'Zoom', 'Number of Articles': 23}, {'Quarter': '2022Q1', 'Topic': 'GPT Model', 'Number of Articles': 0}, {'Quarter': '2022Q1', 'Topic': 'New Year', 'Number of Articles': 42}, {'Quarter': '2022Q1', 'Topic': 'Zoom', 'Number of Articles': 24}, {'Quarter': '2022Q2', 'Topic': 'GPT Model', 'Number of Articles': 0}, {'Quarter': '2022Q2', 'Topic': 'New Year', 'Number of Articles': 3}, {'Quarter': '2022Q2', 'Topic': 'Zoom', 'Number of Articles': 17}, {'Quarter': '2022Q3', 'Topic': 'GPT Model', 'Number of Articles': 0}, {'Quarter': '2022Q3', 'Topic': 'New Year', 'Number of Articles': 5}, {'Quarter': '2022Q3', 'Topic': 'Zoom', 'Number of Articles': 12}, {'Quarter': '2022Q4', 'Topic': 'GPT Model', 'Number of Articles': 6}, {'Quarter': '2022Q4', 'Topic': 'New Year', 'Number of Articles': 26}, {'Quarter': '2022Q4', 'Topic': 'Zoom', 'Number of Articles': 7}, {'Quarter': '2023Q1', 'Topic': 'GPT Model', 'Number of Articles': 40}, {'Quarter': '2023Q1', 'Topic': 'New Year', 'Number of Articles': 58}, {'Quarter': '2023Q1', 'Topic': 'Zoom', 'Number of Articles': 16}, {'Quarter': '2023Q2', 'Topic': 'GPT Model', 'Number of Articles': 23}, {'Quarter': '2023Q2', 'Topic': 'New Year', 'Number of Articles': 4}, {'Quarter': '2023Q2', 'Topic': 'Zoom', 'Number of Articles': 8}, {'Quarter': '2023Q3', 'Topic': 'GPT Model', 'Number of Articles': 27}, {'Quarter': '2023Q3', 'Topic': 'New Year', 'Number of Articles': 2}, {'Quarter': '2023Q3', 'Topic': 'Zoom', 'Number of Articles': 6}, {'Quarter': '2023Q4', 'Topic': 'GPT Model', 'Number of Articles': 26}, {'Quarter': '2023Q4', 'Topic': 'New Year', 'Number of Articles': 24}, {'Quarter': '2023Q4', 'Topic': 'Zoom', 'Number of Articles': 4}, {'Quarter': '2024Q1', 'Topic': 'GPT Model', 'Number of Articles': 9}, {'Quarter': '2024Q1', 'Topic': 'New Year', 'Number of Articles': 39}, {'Quarter': '2024Q1', 'Topic': 'Zoom', 'Number of Articles': 3}, {'Quarter': '2024Q2', 'Topic': 'GPT Model', 'Number of Articles': 15}, {'Quarter': '2024Q2', 'Topic': 'New Year', 'Number of Articles': 5}, {'Quarter': '2024Q2', 'Topic': 'Zoom', 'Number of Articles': 4}, {'Quarter': '2024Q3', 'Topic': 'GPT Model', 'Number of Articles': 13}, {'Quarter': '2024Q3', 'Topic': 'New Year', 'Number of Articles': 3}, {'Quarter': '2024Q3', 'Topic': 'Zoom', 'Number of Articles': 8}, {'Quarter': '2024Q4', 'Topic': 'GPT Model', 'Number of Articles': 12}, {'Quarter': '2024Q4', 'Topic': 'New Year', 'Number of Articles': 24}, {'Quarter': '2024Q4', 'Topic': 'Zoom', 'Number of Articles': 10}]
+HW03_SENTIMENT_TOP [{'lead_paragraph': 'Happy New Year, audiophiles!', 'article_sentiment': 0.9998759031295776}, {'lead_paragraph': 'It’s easy to think about Twyla Tharp and immediately picture her body of work. It’s impressive. Tharp has choreographed more than 150 dances for just about every surface and site imaginable: the concert stage, parks, Broadway, film, ice and now Zoom.', 'article_sentiment': 0.9998724460601808}, {'lead_paragraph': 'Merry Christmas, happy Hanukkah, joyous Kwanzaa and happy New Year.', 'article_sentiment': 0.9998712539672852}, {'lead_paragraph': 'Merry Christmas, happy Hanukkah, joyous Kwanzaa and happy New Year.', 'article_sentiment': 0.9998712539672852}, {'lead_paragraph': 'Happy New Year!', 'article_sentiment': 0.999868631362915}] [{'lead_paragraph': 'The day after Labor Day has got to be one of the worst days in the American calendar year. (Not quite as bad as the first workday after New Year’s, but worth mentioning in the same breath.)', 'article_sentiment': -0.9997766613960266}, {'lead_paragraph': 'One day this quarantine, who can say which, I encountered the following pieces of information: Zoom, the videoconferencing company, saw its stock hit a new high; Zūm, a ride-sharing venture, cut its work force by a third; and Zume, the robot pizza start-up, failed to raise more funding.', 'article_sentiment': -0.999758780002594}, {'lead_paragraph': 'In the beginning there was Covid-19, and the tribe of the white collars rent their garments, for their workdays were a formless void, and all their rituals were gone. New routines came to replace the old, but the routines were scattered, and there was chaos around how best to exit a Zoom, onboard an intern, end a workweek.', 'article_sentiment': -0.9997289776802064}, {'lead_paragraph': 'There’s a problem with leading artificial intelligence tools like ChatGPT, Gemini and Claude: We don’t really know how smart they are.', 'article_sentiment': -0.9997021555900574}, {'lead_paragraph': 'I was in Brooklyn on a Zoom meeting in mid-March, when I saw my mom’s name come up on my cellphone. "Your dad’s not feeling well," she said.', 'article_sentiment': -0.9996978044509888}]
+HW03_QUARTER_SENTIMENT [{'Quarter': '2019Q1', 'article_sentiment': 0.026846081018447987, 'Topic': 'New Year'}, {'Quarter': '2019Q4', 'article_sentiment': 0.9439832866191864, 'Topic': 'New Year'}, {'Quarter': '2020Q1', 'article_sentiment': -0.08329666067253459, 'Topic': 'New Year'}, {'Quarter': '2020Q2', 'article_sentiment': 0.1900496363639832, 'Topic': 'New Year'}, {'Quarter': '2020Q3', 'article_sentiment': 0.16797976361380682, 'Topic': 'New Year'}, {'Quarter': '2020Q4', 'article_sentiment': 0.13949577297483173, 'Topic': 'New Year'}, {'Quarter': '2021Q1', 'article_sentiment': 0.10854927247220819, 'Topic': 'New Year'}, {'Quarter': '2021Q2', 'article_sentiment': -0.3222323060035706, 'Topic': 'New Year'}, {'Quarter': '2021Q3', 'article_sentiment': 0.34735673666000366, 'Topic': 'New Year'}, {'Quarter': '2021Q4', 'article_sentiment': 0.027328188004701045, 'Topic': 'New Year'}, {'Quarter': '2022Q1', 'article_sentiment': -0.07979385200000946, 'Topic': 'New Year'}, {'Quarter': '2022Q2', 'article_sentiment': 0.9984868168830872, 'Topic': 'New Year'}, {'Quarter': '2022Q3', 'article_sentiment': 0.5988926887512207, 'Topic': 'New Year'}, {'Quarter': '2022Q4', 'article_sentiment': 0.45962293102191043, 'Topic': 'New Year'}, {'Quarter': '2023Q1', 'article_sentiment': -0.2229203067976853, 'Topic': 'New Year'}, {'Quarter': '2023Q2', 'article_sentiment': -0.5026936829090118, 'Topic': 'New Year'}, {'Quarter': '2023Q3', 'article_sentiment': -0.0004500150680541992, 'Topic': 'New Year'}, {'Quarter': '2023Q4', 'article_sentiment': 0.41780201345682144, 'Topic': 'New Year'}, {'Quarter': '2024Q1', 'article_sentiment': 0.18813415521230453, 'Topic': 'New Year'}, {'Quarter': '2024Q2', 'article_sentiment': 0.17666505575180053, 'Topic': 'New Year'}, {'Quarter': '2024Q3', 'article_sentiment': 0.32665097713470453, 'Topic': 'New Year'}, {'Quarter': '2024Q4', 'article_sentiment': -0.1161911661426226, 'Topic': 'New Year'}, {'Quarter': '2020Q1', 'article_sentiment': -0.20956519991159445, 'Topic': 'Zoom'}, {'Quarter': '2020Q2', 'article_sentiment': -0.2645502970332191, 'Topic': 'Zoom'}, {'Quarter': '2020Q3', 'article_sentiment': -0.08832087367773056, 'Topic': 'Zoom'}, {'Quarter': '2020Q4', 'article_sentiment': 0.05353555327556173, 'Topic': 'Zoom'}, {'Quarter': '2021Q1', 'article_sentiment': 0.02416851646021793, 'Topic': 'Zoom'}, {'Quarter': '2021Q2', 'article_sentiment': -0.27463141530752183, 'Topic': 'Zoom'}, {'Quarter': '2021Q3', 'article_sentiment': -0.0032377449365762648, 'Topic': 'Zoom'}, {'Quarter': '2021Q4', 'article_sentiment': -0.12002842063489168, 'Topic': 'Zoom'}, {'Quarter': '2022Q1', 'article_sentiment': -0.10560024778048198, 'Topic': 'Zoom'}, {'Quarter': '2022Q2', 'article_sentiment': 0.1858179709490608, 'Topic': 'Zoom'}, {'Quarter': '2022Q3', 'article_sentiment': -0.5005854020516077, 'Topic': 'Zoom'}, {'Quarter': '2022Q4', 'article_sentiment': -0.11320222275597709, 'Topic': 'Zoom'}, {'Quarter': '2023Q1', 'article_sentiment': -0.10439267754554749, 'Topic': 'Zoom'}, {'Quarter': '2023Q2', 'article_sentiment': -0.5078566074371338, 'Topic': 'Zoom'}, {'Quarter': '2023Q3', 'article_sentiment': -0.5604708393414816, 'Topic': 'Zoom'}, {'Quarter': '2023Q4', 'article_sentiment': 0.03325757384300232, 'Topic': 'Zoom'}, {'Quarter': '2024Q1', 'article_sentiment': -0.18034124374389646, 'Topic': 'Zoom'}, {'Quarter': '2024Q2', 'article_sentiment': -0.410300761461258, 'Topic': 'Zoom'}, {'Quarter': '2024Q3', 'article_sentiment': -0.25846192985773087, 'Topic': 'Zoom'}, {'Quarter': '2024Q4', 'article_sentiment': 0.05396929383277892, 'Topic': 'Zoom'}, {'Quarter': '2020Q4', 'article_sentiment': 0.9375788569450378, 'Topic': 'GPT Model'}, {'Quarter': '2022Q4', 'article_sentiment': -0.3404804766178131, 'Topic': 'GPT Model'}, {'Quarter': '2023Q1', 'article_sentiment': -0.19060779511928558, 'Topic': 'GPT Model'}, {'Quarter': '2023Q2', 'article_sentiment': -0.3681464013846024, 'Topic': 'GPT Model'}, {'Quarter': '2023Q3', 'article_sentiment': -0.26322770118713373, 'Topic': 'GPT Model'}, {'Quarter': '2023Q4', 'article_sentiment': -0.14116882131649897, 'Topic': 'GPT Model'}, {'Quarter': '2024Q1', 'article_sentiment': 0.10942413409550986, 'Topic': 'GPT Model'}, {'Quarter': '2024Q2', 'article_sentiment': -0.47296679417292276, 'Topic': 'GPT Model'}, {'Quarter': '2024Q3', 'article_sentiment': -0.6536444333883432, 'Topic': 'GPT Model'}, {'Quarter': '2024Q4', 'article_sentiment': 0.5202649037043253, 'Topic': 'GPT Model'}]
+
+HW03_AMBIGUOUS_SENTENCES [('The movie was good and bad.', {'label': 'POSITIVE', 'score': 0.9974157810211182}), ('I liked the beginning but disliked the ending.', {'label': 'NEGATIVE', 'score': 0.9638372659683228}), ('The result was acceptable.', {'label': 'POSITIVE', 'score': 0.9994542002677917}), ('Yes and no.', {'label': 'POSITIVE', 'score': 0.9975690245628357}), ('Not bad, not good.', {'label': 'NEGATIVE', 'score': 0.9951234459877014}), ('The table is made of wood.', {'label': 'NEGATIVE', 'score': 0.7814574241638184}), ('Good bad.', {'label': 'POSITIVE', 'score': 0.9986284971237183}), ('This is neither a recommendation nor a warning.', {'label': 'NEGATIVE', 'score': 0.9995583891868591}), ('The movie was good but good.', {'label': 'POSITIVE', 'score': 0.9998214840888977}), ('The movie was good but bad.', {'label': 'NEGATIVE', 'score': 0.9673568606376648}), ('The movie was good but fine.', {'label': 'POSITIVE', 'score': 0.9998094439506531}), ('The movie was good but boring.', {'label': 'NEGATIVE', 'score': 0.9527462720870972}), ('The movie was good but interesting.', {'label': 'POSITIVE', 'score': 0.9994463324546814}), ('The movie was good but average.', {'label': 'POSITIVE', 'score': 0.9929875731468201}), ('The movie was bad but good.', {'label': 'POSITIVE', 'score': 0.9958558678627014}), ('The movie was bad but bad.', {'label': 'NEGATIVE', 'score': 0.9989205598831177}), ('The movie was bad but fine.', {'label': 'POSITIVE', 'score': 0.9692890048027039}), ('The movie was bad but boring.', {'label': 'NEGATIVE', 'score': 0.9986100196838379}), ('The movie was bad but interesting.', {'label': 'POSITIVE', 'score': 0.6452467441558838}), ('The movie was bad but average.', {'label': 'NEGATIVE', 'score': 0.9936116337776184}), ('The movie was great but good.', {'label': 'POSITIVE', 'score': 0.9998283386230469}), ('The movie was great but bad.', {'label': 'NEGATIVE', 'score': 0.983953058719635}), ('The movie was great but fine.', {'label': 'POSITIVE', 'score': 0.99979168176651}), ('The movie was great but boring.', {'label': 'NEGATIVE', 'score': 0.9867671132087708}), ('The movie was great but interesting.', {'label': 'POSITIVE', 'score': 0.9984203577041626}), ('The movie was great but average.', {'label': 'POSITIVE', 'score': 0.574419379234314}), ('The movie was terrible but good.', {'label': 'POSITIVE', 'score': 0.9992565512657166}), ('The movie was terrible but bad.', {'label': 'NEGATIVE', 'score': 0.9987620115280151}), ('The movie was terrible but fine.', {'label': 'POSITIVE', 'score': 0.9919598698616028}), ('The movie was terrible but boring.', {'label': 'NEGATIVE', 'score': 0.9978830218315125}), ('The movie was terrible but interesting.', {'label': 'POSITIVE', 'score': 0.8811662793159485}), ('The movie was terrible but average.', {'label': 'NEGATIVE', 'score': 0.9918068647384644}), ('The movie was fine but good.', {'label': 'POSITIVE', 'score': 0.9998258948326111}), ('The movie was fine but bad.', {'label': 'NEGATIVE', 'score': 0.9907194972038269}), ('The movie was fine but fine.', {'label': 'POSITIVE', 'score': 0.9996137022972107}), ('The movie was fine but boring.', {'label': 'NEGATIVE', 'score': 0.9884437918663025}), ('The movie was fine but interesting.', {'label': 'POSITIVE', 'score': 0.9983217120170593}), ('The movie was fine but average.', {'label': 'POSITIVE', 'score': 0.890312135219574}), ('The movie was boring but good.', {'label': 'POSITIVE', 'score': 0.9955055713653564}), ('The movie was boring but bad.', {'label': 'NEGATIVE', 'score': 0.9989979863166809}), ('The movie was boring but fine.', {'label': 'POSITIVE', 'score': 0.9641371369361877}), ('The movie was boring but boring.', {'label': 'NEGATIVE', 'score': 0.9974825978279114}), ('The movie was boring but interesting.', {'label': 'NEGATIVE', 'score': 0.9082216620445251}), ('The movie was boring but average.', {'label': 'NEGATIVE', 'score': 0.9954556226730347}), ('The movie was interesting but good.', {'label': 'POSITIVE', 'score': 0.9998018145561218}), ('The movie was interesting but bad.', {'label': 'NEGATIVE', 'score': 0.9937390089035034}), ('The movie was interesting but fine.', {'label': 'POSITIVE', 'score': 0.9996490478515625}), ('The movie was interesting but boring.', {'label': 'NEGATIVE', 'score': 0.9849483370780945}), ('The movie was interesting but interesting.', {'label': 'POSITIVE', 'score': 0.968454897403717}), ('The movie was interesting but average.', {'label': 'NEGATIVE', 'score': 0.6507465839385986}), ('The movie was average but good.', {'label': 'POSITIVE', 'score': 0.9995892643928528}), ('The movie was average but bad.', {'label': 'NEGATIVE', 'score': 0.9986096620559692}), ('The movie was average but fine.', {'label': 'POSITIVE', 'score': 0.9983306527137756}), ('The movie was average but boring.', {'label': 'NEGATIVE', 'score': 0.997265100479126}), ('The movie was average but interesting.', {'label': 'POSITIVE', 'score': 0.9745323657989502}), ('The movie was average but average.', {'label': 'NEGATIVE', 'score': 0.9160531163215637})]
+
+HW03_ALL_ORIGINAL_CHECKS_EXECUTED; written drafts ungraded, formal submission incomplete

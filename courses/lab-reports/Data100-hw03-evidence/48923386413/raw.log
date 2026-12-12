@@ -1,0 +1,832 @@
+notebook	Set up job	﻿2026-12-12T03:08:58.1468038Z Current runner version: '2.338.2'
+notebook	Set up job	2026-12-12T03:08:58.1492546Z ##[group]Runner Image Provisioner
+notebook	Set up job	2026-12-12T03:08:58.1493567Z Hosted Compute Agent
+notebook	Set up job	2026-12-12T03:08:58.1494178Z Version: 20261111.635
+notebook	Set up job	2026-12-12T03:08:58.1494938Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+notebook	Set up job	2026-12-12T03:08:58.1495845Z Build Date: 2026-11-11T01:49:01Z
+notebook	Set up job	2026-12-12T03:08:58.1496751Z Worker ID: {b063dc30-336a-4abf-ab82-b0b6ba2ff0c5}
+notebook	Set up job	2026-12-12T03:08:58.1497903Z Region: centralus
+notebook	Set up job	2026-12-12T03:08:58.1498675Z Cloud: Azure
+notebook	Set up job	2026-12-12T03:08:58.1499498Z ##[endgroup]
+notebook	Set up job	2026-12-12T03:08:58.1501891Z ##[group]Operating System
+notebook	Set up job	2026-12-12T03:08:58.1503045Z Ubuntu
+notebook	Set up job	2026-12-12T03:08:58.1503875Z 24.04.5
+notebook	Set up job	2026-12-12T03:08:58.1504633Z LTS
+notebook	Set up job	2026-12-12T03:08:58.1505593Z ##[endgroup]
+notebook	Set up job	2026-12-12T03:08:58.1506402Z ##[group]Runner Image
+notebook	Set up job	2026-12-12T03:08:58.1507241Z Image: ubuntu-24.04
+notebook	Set up job	2026-12-12T03:08:58.1508018Z Version: 20261129.29.1
+notebook	Set up job	2026-12-12T03:08:58.1509594Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+notebook	Set up job	2026-12-12T03:08:58.1512397Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+notebook	Set up job	2026-12-12T03:08:58.1513794Z ##[endgroup]
+notebook	Set up job	2026-12-12T03:08:58.1515524Z ##[group]GITHUB_TOKEN Permissions
+notebook	Set up job	2026-12-12T03:08:58.1518592Z Contents: read
+notebook	Set up job	2026-12-12T03:08:58.1520012Z Metadata: read
+notebook	Set up job	2026-12-12T03:08:58.1520892Z ##[endgroup]
+notebook	Set up job	2026-12-12T03:08:58.1523779Z Secret source: Actions
+notebook	Set up job	2026-12-12T03:08:58.1525341Z Cache mode: write
+notebook	Set up job	2026-12-12T03:08:58.1526560Z Prepare workflow directory
+notebook	Set up job	2026-12-12T03:08:58.2000891Z Prepare all required actions
+notebook	Set up job	2026-12-12T03:08:58.2075530Z Getting action download info
+notebook	Set up job	2026-12-12T03:08:58.5978873Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+notebook	Set up job	2026-12-12T03:08:58.7220104Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+notebook	Set up job	2026-12-12T03:08:58.8341203Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+notebook	Set up job	2026-12-12T03:08:59.1125479Z Complete job name: notebook
+notebook	Run actions/checkout@v4	﻿2026-12-12T03:08:59.2026299Z ##[group]Run actions/checkout@v4
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.2027459Z with:
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.2028123Z   repository: edidada/data100-fa26
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.2036652Z   token: ***
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.2037712Z   ssh-strict: true
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.2038357Z   ssh-user: git
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.2039043Z   persist-credentials: true
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.2039786Z   clean: true
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.2040440Z   sparse-checkout-cone-mode: true
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.2041238Z   fetch-depth: 1
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.2041868Z   fetch-tags: false
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.2042758Z   show-progress: true
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.2043441Z   lfs: false
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.2044036Z   submodules: false
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.2044869Z   set-safe-directory: true
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.2045646Z   allow-unsafe-pr-checkout: false
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.2046698Z env:
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.2047266Z   MPLBACKEND: Agg
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.2047886Z   HF_HUB_DISABLE_TELEMETRY: 1
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.2048687Z   OMP_NUM_THREADS: 2
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.2049345Z ##[endgroup]
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.4981562Z Syncing repository: edidada/data100-fa26
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.4984847Z ##[group]Getting Git version info
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.4986409Z Working directory is '/home/runner/work/data100-fa26/data100-fa26'
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.4988451Z [command]/usr/bin/git version
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.5064879Z git version 2.56.1
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.5084721Z ##[endgroup]
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.5098451Z Temporarily overriding HOME='/home/runner/work/_temp/df175aab-8353-457b-b5dc-828df656f4e6' before making global git config changes
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.5103296Z Adding repository directory to the temporary git global config as a safe directory
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.5106825Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/data100-fa26/data100-fa26
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.5156867Z Deleting the contents of '/home/runner/work/data100-fa26/data100-fa26'
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.5162523Z ##[group]Initializing the repository
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.5167177Z [command]/usr/bin/git init /home/runner/work/data100-fa26/data100-fa26
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.5288699Z hint: Using 'master' as the name for the initial branch. This default branch name
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.5291242Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.5293794Z hint: to use in all of your new repositories, which will suppress this warning,
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.5295745Z hint: call:
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.5296934Z hint:
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.5298426Z hint: 	git config --global init.defaultBranch <name>
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.5300298Z hint:
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.5302430Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.5305699Z hint: 'development'. The just-created branch can be renamed via this command:
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.5307777Z hint:
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.5308958Z hint: 	git branch -m <name>
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.5310283Z hint:
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.5312860Z hint: Disable this message with "git config set advice.defaultBranchName false"
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.5315576Z Initialized empty Git repository in /home/runner/work/data100-fa26/data100-fa26/.git/
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.5319618Z [command]/usr/bin/git remote add origin https://github.com/edidada/data100-fa26
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.5384328Z ##[endgroup]
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.5386841Z ##[group]Disabling automatic garbage collection
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.5388650Z [command]/usr/bin/git config --local gc.auto 0
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.5425511Z ##[endgroup]
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.5428378Z ##[group]Setting up auth
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.5431816Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.5487241Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.5889531Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.5944659Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.6154942Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.6192530Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.6388800Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.6432781Z ##[endgroup]
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.6435255Z ##[group]Fetching the repository
+notebook	Run actions/checkout@v4	2026-12-12T03:08:59.6449155Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +875f043511dfb18038d779b7085074783dfc3831:refs/remotes/origin/edidada/data100-hw03
+notebook	Run actions/checkout@v4	2026-12-12T03:09:03.9355266Z From https://github.com/edidada/data100-fa26
+notebook	Run actions/checkout@v4	2026-12-12T03:09:03.9356651Z  * [new ref]         875f043511dfb18038d779b7085074783dfc3831 -> origin/edidada/data100-hw03
+notebook	Run actions/checkout@v4	2026-12-12T03:09:03.9360274Z ##[endgroup]
+notebook	Run actions/checkout@v4	2026-12-12T03:09:03.9361888Z ##[group]Determining the checkout info
+notebook	Run actions/checkout@v4	2026-12-12T03:09:03.9363406Z ##[endgroup]
+notebook	Run actions/checkout@v4	2026-12-12T03:09:03.9369718Z [command]/usr/bin/git sparse-checkout disable
+notebook	Run actions/checkout@v4	2026-12-12T03:09:03.9440115Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+notebook	Run actions/checkout@v4	2026-12-12T03:09:03.9479866Z ##[group]Checking out the ref
+notebook	Run actions/checkout@v4	2026-12-12T03:09:03.9484605Z [command]/usr/bin/git checkout --progress --force -B edidada/data100-hw03 refs/remotes/origin/edidada/data100-hw03
+notebook	Run actions/checkout@v4	2026-12-12T03:09:04.7392819Z Switched to a new branch 'edidada/data100-hw03'
+notebook	Run actions/checkout@v4	2026-12-12T03:09:04.7399282Z branch 'edidada/data100-hw03' set up to track 'origin/edidada/data100-hw03'.
+notebook	Run actions/checkout@v4	2026-12-12T03:09:04.7439164Z ##[endgroup]
+notebook	Run actions/checkout@v4	2026-12-12T03:09:04.7486352Z [command]/usr/bin/git log -1 --format=%H
+notebook	Run actions/checkout@v4	2026-12-12T03:09:04.7513810Z 875f043511dfb18038d779b7085074783dfc3831
+notebook	Run actions/setup-python@v5	﻿2026-12-12T03:09:04.7784954Z ##[group]Run actions/setup-python@v5
+notebook	Run actions/setup-python@v5	2026-12-12T03:09:04.7785449Z with:
+notebook	Run actions/setup-python@v5	2026-12-12T03:09:04.7785777Z   python-version: 3.11
+notebook	Run actions/setup-python@v5	2026-12-12T03:09:04.7786108Z   check-latest: false
+notebook	Run actions/setup-python@v5	2026-12-12T03:09:04.7788734Z   token: ***
+notebook	Run actions/setup-python@v5	2026-12-12T03:09:04.7789059Z   update-environment: true
+notebook	Run actions/setup-python@v5	2026-12-12T03:09:04.7789477Z   allow-prereleases: false
+notebook	Run actions/setup-python@v5	2026-12-12T03:09:04.7789830Z   freethreaded: false
+notebook	Run actions/setup-python@v5	2026-12-12T03:09:04.7790142Z env:
+notebook	Run actions/setup-python@v5	2026-12-12T03:09:04.7790455Z   MPLBACKEND: Agg
+notebook	Run actions/setup-python@v5	2026-12-12T03:09:04.7790780Z   HF_HUB_DISABLE_TELEMETRY: 1
+notebook	Run actions/setup-python@v5	2026-12-12T03:09:04.7791127Z   OMP_NUM_THREADS: 2
+notebook	Run actions/setup-python@v5	2026-12-12T03:09:04.7791470Z ##[endgroup]
+notebook	Run actions/setup-python@v5	2026-12-12T03:09:04.9165297Z ##[group]Installed versions
+notebook	Run actions/setup-python@v5	2026-12-12T03:09:04.9261921Z (node:2391) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+notebook	Run actions/setup-python@v5	2026-12-12T03:09:04.9263365Z (Use `node --trace-deprecation ...` to show where the warning was created)
+notebook	Run actions/setup-python@v5	2026-12-12T03:09:04.9264168Z Successfully set up CPython (3.11.18)
+notebook	Run actions/setup-python@v5	2026-12-12T03:09:04.9264962Z ##[endgroup]
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	﻿2026-12-12T03:09:04.9413431Z ##[group]Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:04.9414315Z ^[[36;1mpython -m pip install torch --index-url https://download.pytorch.org/whl/cpu^[[0m
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:04.9415171Z ^[[36;1mpython -m pip install 'transformers>=4.48,<5' 'polars>=1.35,<2' numpy matplotlib seaborn pandas pyarrow otter-grader nbclient ipykernel^[[0m
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:04.9416061Z ^[[36;1mpython -m pip freeze > dependencies.txt^[[0m
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:04.9512435Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:04.9513107Z env:
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:04.9513525Z   MPLBACKEND: Agg
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:04.9513865Z   HF_HUB_DISABLE_TELEMETRY: 1
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:04.9514201Z   OMP_NUM_THREADS: 2
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:04.9514639Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:04.9515182Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:04.9515767Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:04.9516522Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:04.9517030Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:04.9517520Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:04.9517916Z ##[endgroup]
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:07.8816429Z Looking in indexes: https://download.pytorch.org/whl/cpu
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:08.0492317Z Collecting torch
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:08.1475081Z   Downloading torch-2.15.0%2Bcpu-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (35 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:08.1989313Z Collecting filelock (from torch)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:08.2774226Z   Downloading filelock-4.2.4-py3-none-any.whl.metadata (2.0 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:08.3023792Z Collecting typing-extensions>=4.13.0 (from torch)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:08.3139227Z   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:08.3181501Z Requirement already satisfied: setuptools>=77.0.3 in /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages (from torch) (79.0.1)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:08.3516284Z Collecting sympy>=1.13.3 (from torch)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:08.3627136Z   Downloading sympy-1.14.0-py3-none-any.whl.metadata (12 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:08.3971799Z Collecting networkx>=2.5.1 (from torch)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:08.4085269Z   Downloading networkx-3.6.1-py3-none-any.whl.metadata (6.8 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:08.4334131Z Collecting jinja2 (from torch)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:08.4460822Z   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:08.4755201Z Collecting fsspec>=0.8.5 (from torch)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:08.4871580Z   Downloading fsspec-2026.9.0-py3-none-any.whl.metadata (10 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:08.5305329Z Collecting mpmath<1.4,>=1.1.0 (from sympy>=1.13.3->torch)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:08.5416648Z   Downloading mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:08.5741319Z Collecting MarkupSafe>=2.0 (from jinja2->torch)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:08.5867028Z   Downloading markupsafe-3.0.3-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:08.6040125Z Downloading torch-2.15.0%2Bcpu-cp311-cp311-manylinux_2_28_x86_64.whl (209.5 MB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:10.4798149Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 209.5/209.5 MB 113.1 MB/s  0:00:01
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:10.4914111Z Downloading fsspec-2026.9.0-py3-none-any.whl (221 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:10.5268710Z Downloading networkx-3.6.1-py3-none-any.whl (2.1 MB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:10.5590378Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 79.5 MB/s  0:00:00
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:10.5709426Z Downloading sympy-1.14.0-py3-none-any.whl (6.3 MB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:10.6192329Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.3/6.3 MB 132.6 MB/s  0:00:00
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:10.6305319Z Downloading mpmath-1.3.0-py3-none-any.whl (536 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:10.6366429Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 536.2/536.2 kB 71.8 MB/s  0:00:00
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:10.6479070Z Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:10.6697429Z Downloading filelock-4.2.4-py3-none-any.whl (162 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:10.6847434Z Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:10.7000442Z Downloading markupsafe-3.0.3-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:11.2320439Z Installing collected packages: mpmath, typing-extensions, sympy, networkx, MarkupSafe, fsspec, filelock, jinja2, torch
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:27.8307520Z 
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:27.8319915Z Successfully installed MarkupSafe-3.0.3 filelock-4.2.4 fsspec-2026.9.0 jinja2-3.1.6 mpmath-1.3.0 networkx-3.6.1 sympy-1.14.0 torch-2.15.0+cpu typing-extensions-4.16.0
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:28.8550813Z Collecting transformers<5,>=4.48
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:28.9425013Z   Downloading transformers-4.57.6-py3-none-any.whl.metadata (43 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:29.1448856Z Collecting polars<2,>=1.35
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:29.1617603Z   Downloading polars-1.44.2-py3-none-any.whl.metadata (11 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:29.3686819Z Collecting numpy
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:29.3853899Z   Downloading numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:29.5309778Z Collecting matplotlib
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:29.5475103Z   Downloading matplotlib-3.11.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (80 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:29.5925056Z Collecting seaborn
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:29.6088978Z   Downloading seaborn-0.13.2-py3-none-any.whl.metadata (5.4 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:29.7283375Z Collecting pandas
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:29.7446175Z   Downloading pandas-3.1.2-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (16 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:29.8418590Z Collecting pyarrow
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:29.8591120Z   Downloading pyarrow-26.0.1-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (3.0 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:29.9024143Z Collecting otter-grader
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:29.9200047Z   Downloading otter_grader-7.0.0-py3-none-any.whl.metadata (3.9 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:29.9429236Z Collecting nbclient
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:29.9593600Z   Downloading nbclient-0.11.0-py3-none-any.whl.metadata (7.3 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:29.9924162Z Collecting ipykernel
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:30.0096477Z   Downloading ipykernel-7.4.0-py3-none-any.whl.metadata (3.4 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:30.0140836Z Requirement already satisfied: filelock in /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages (from transformers<5,>=4.48) (4.2.4)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:30.2501872Z Collecting huggingface-hub<1.0,>=0.34.0 (from transformers<5,>=4.48)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:30.2668644Z   Downloading huggingface_hub-0.36.2-py3-none-any.whl.metadata (15 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:30.6927769Z Collecting packaging>=20.0 (from transformers<5,>=4.48)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:30.7091032Z   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:31.2004251Z Collecting pyyaml>=5.1 (from transformers<5,>=4.48)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:31.2170269Z   Downloading pyyaml-6.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:31.7318029Z Collecting regex!=2019.12.17 (from transformers<5,>=4.48)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:31.7483319Z   Downloading regex-2026.12.10-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (42 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:31.8084091Z Collecting requests (from transformers<5,>=4.48)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:31.8245503Z   Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:31.9855922Z Collecting tokenizers<=0.23.0,>=0.22.0 (from transformers<5,>=4.48)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:32.0020613Z   Downloading tokenizers-0.22.2-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (7.3 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:32.1463869Z Collecting safetensors>=0.4.3 (from transformers<5,>=4.48)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:32.1627883Z   Downloading safetensors-0.8.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.2 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:32.5028475Z Collecting tqdm>=4.27 (from transformers<5,>=4.48)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:32.5192449Z   Downloading tqdm-4.70.1-py3-none-any.whl.metadata (57 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:32.6173704Z Collecting polars-runtime-32==1.44.2 (from polars<2,>=1.35)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:32.6349174Z   Downloading polars_runtime_32-1.44.2-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (1.5 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:32.6484284Z Requirement already satisfied: fsspec>=2023.5.0 in /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages (from huggingface-hub<1.0,>=0.34.0->transformers<5,>=4.48) (2026.9.0)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:32.7020551Z Collecting hf-xet<2.0.0,>=1.1.3 (from huggingface-hub<1.0,>=0.34.0->transformers<5,>=4.48)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:32.7184836Z   Downloading hf_xet-1.8.2-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (4.9 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:32.7326704Z Requirement already satisfied: typing-extensions>=3.7.4.3 in /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages (from huggingface-hub<1.0,>=0.34.0->transformers<5,>=4.48) (4.16.0)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:32.8022745Z Collecting contourpy>=1.0.1 (from matplotlib)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:32.8186652Z   Downloading contourpy-1.3.3-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (5.5 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:32.8497387Z Collecting cycler>=0.10 (from matplotlib)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:32.8664829Z   Downloading cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:33.0603904Z Collecting fonttools>=4.28.2 (from matplotlib)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:33.0766591Z   Downloading fonttools-4.69.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (147 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:33.5207700Z Collecting kiwisolver>=1.3.1 (from matplotlib)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:33.5373890Z   Downloading kiwisolver-1.5.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.2 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:34.1661655Z Collecting pillow>=9 (from matplotlib)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:34.1827012Z   Downloading pillow-13.0.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:34.2481028Z Collecting pyparsing>=3 (from matplotlib)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:34.2643627Z   Downloading pyparsing-3.3.3-py3-none-any.whl.metadata (5.9 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:34.3601000Z Collecting python-dateutil>=2.7 (from matplotlib)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:34.3764510Z   Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:34.4519099Z Collecting click<9.0.0,>=8.1.7 (from otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:34.4681080Z   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:34.5252824Z Collecting dill>=0.3.0 (from otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:34.5561476Z   Downloading dill-0.4.1-py3-none-any.whl.metadata (10 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:34.5754623Z Collecting fica>=0.4.1 (from otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:34.5921694Z   Downloading fica-0.4.1-py3-none-any.whl.metadata (2.0 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:34.6197050Z Collecting ipylab<2.0.0,>=1.0.0 (from otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:34.6371752Z   Downloading ipylab-1.1.0-py3-none-any.whl.metadata (6.7 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:34.6755490Z Collecting ipython (from otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:34.6927073Z   Downloading ipython-9.19.1-py3-none-any.whl.metadata (4.6 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:34.7588495Z Collecting ipywidgets<9.0.0,>=8.1.5 (from otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:34.7751370Z   Downloading ipywidgets-8.1.9-py3-none-any.whl.metadata (2.4 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:34.7795737Z Requirement already satisfied: jinja2<4.0,>=3.1 in /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages (from otter-grader) (3.1.6)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:34.8226042Z Collecting jupytext<2.0.0,>=1.19.3 (from otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:34.8505459Z   Downloading jupytext-1.19.8-py3-none-any.whl.metadata (15 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:34.8862835Z Collecting nbconvert>=6.0.0 (from nbconvert[webpdf]>=6.0.0; sys_platform != "emscripten" and sys_platform != "wasi"->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:34.9026647Z   Downloading nbconvert-7.18.0-py3-none-any.whl.metadata (8.4 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:34.9257084Z Collecting nbformat>=5.0.0 (from otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:34.9442735Z   Downloading nbformat-5.11.1-py3-none-any.whl.metadata (3.7 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:34.9654613Z Collecting python-frontmatter<2.0.0,>=1.3.0 (from otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:34.9817710Z   Downloading python_frontmatter-1.3.0-py3-none-any.whl.metadata (4.4 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:35.0089259Z Collecting python-on-whales<1.0.0,>=0.72.0 (from otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:35.0256836Z   Downloading python_on_whales-0.81.0-py3-none-any.whl.metadata (18 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:35.3622572Z Collecting wrapt<2.0.0,>=1.16.0 (from otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:35.3784168Z   Downloading wrapt-1.17.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (6.4 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:35.3987966Z Collecting comm>=0.1.3 (from ipywidgets<9.0.0,>=8.1.5->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:35.4149393Z   Downloading comm-0.2.3-py3-none-any.whl.metadata (3.7 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:35.4422716Z Collecting traitlets>=4.3.1 (from ipywidgets<9.0.0,>=8.1.5->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:35.4581554Z   Downloading traitlets-5.16.1-py3-none-any.whl.metadata (10 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:35.4865064Z Collecting widgetsnbextension~=4.0.16 (from ipywidgets<9.0.0,>=8.1.5->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:35.5026315Z   Downloading widgetsnbextension-4.0.16-py3-none-any.whl.metadata (1.6 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:35.5264529Z Collecting jupyterlab_widgets~=3.0.17 (from ipywidgets<9.0.0,>=8.1.5->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:35.5435746Z   Downloading jupyterlab_widgets-3.0.17-py3-none-any.whl.metadata (20 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:35.5505279Z Requirement already satisfied: MarkupSafe>=2.0 in /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages (from jinja2<4.0,>=3.1->otter-grader) (3.0.3)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:35.5688495Z Collecting markdown-it-py>=1.0 (from jupytext<2.0.0,>=1.19.3->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:35.5849783Z   Downloading markdown_it_py-4.3.0-py3-none-any.whl.metadata (7.9 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:35.6160777Z Collecting mdit-py-plugins (from jupytext<2.0.0,>=1.19.3->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:35.6321577Z   Downloading mdit_py_plugins-0.7.0-py3-none-any.whl.metadata (2.9 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:35.7253185Z Collecting pydantic!=2.0.*,<3,>=2 (from python-on-whales<1.0.0,>=0.72.0->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:35.7417072Z   Downloading pydantic-2.14.4-py3-none-any.whl.metadata (143 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:35.7674298Z Collecting annotated-types>=0.6.0 (from pydantic!=2.0.*,<3,>=2->python-on-whales<1.0.0,>=0.72.0->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:35.7833939Z   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:36.3885438Z Collecting pydantic-core==2.50.5 (from pydantic!=2.0.*,<3,>=2->python-on-whales<1.0.0,>=0.72.0->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:36.4051014Z   Downloading pydantic_core-2.50.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.6 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:36.4234591Z Collecting typing-inspection>=0.4.4 (from pydantic!=2.0.*,<3,>=2->python-on-whales<1.0.0,>=0.72.0->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:36.4397259Z   Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:36.6164521Z Collecting charset_normalizer<4,>=2 (from requests->transformers<5,>=4.48)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:36.6329304Z   Downloading charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:36.6566419Z Collecting idna<4,>=2.5 (from requests->transformers<5,>=4.48)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:36.6741112Z   Downloading idna-3.22-py3-none-any.whl.metadata (7.2 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:36.7127457Z Collecting urllib3<3,>=1.26 (from requests->transformers<5,>=4.48)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:36.7291039Z   Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:36.7522705Z Collecting certifi>=2023.5.7 (from requests->transformers<5,>=4.48)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:36.7685697Z   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:36.7969306Z Collecting jupyter-client>=7.0.0 (from nbclient)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:36.8199572Z   Downloading jupyter_client-8.10.0-py3-none-any.whl.metadata (8.5 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:36.8438404Z Collecting jupyter-core>=5.4.0 (from nbclient)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:36.8599549Z   Downloading jupyter_core-5.9.1-py3-none-any.whl.metadata (1.5 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:36.9396176Z Collecting debugpy>=1.6.5 (from ipykernel)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:36.9560333Z   Downloading debugpy-1.8.22-cp311-cp311-manylinux_2_34_x86_64.whl.metadata (1.4 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:36.9796889Z Collecting matplotlib-inline>=0.1 (from ipykernel)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:36.9960713Z   Downloading matplotlib_inline-0.2.2-py3-none-any.whl.metadata (2.4 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:37.0140487Z Collecting nest-asyncio2>=1.7.0 (from ipykernel)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:37.0302060Z   Downloading nest_asyncio2-1.7.4-py3-none-any.whl.metadata (7.0 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:37.2101414Z Collecting pyzmq>=25 (from ipykernel)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:37.2293177Z   Downloading pyzmq-27.3.0-cp311-cp311-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:37.3273931Z Collecting tornado>=6.5.7 (from ipykernel)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:37.3432983Z   Downloading tornado-6.6.2-cp311-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (2.6 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:37.3852630Z Collecting docutils (from fica>=0.4.1->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:37.4013482Z   Downloading docutils-0.23.1-py3-none-any.whl.metadata (15 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:37.4429908Z Collecting sphinx (from fica>=0.4.1->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:37.4594339Z   Downloading sphinx-9.0.4-py3-none-any.whl.metadata (5.8 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:37.4845110Z Collecting ipython-pygments-lexers>=1.0.0 (from ipython->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:37.5005198Z   Downloading ipython_pygments_lexers-1.2.0-py3-none-any.whl.metadata (1.5 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:37.5199679Z Collecting jedi>=0.18.2 (from ipython->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:37.5373454Z   Downloading jedi-0.20.2-py2.py3-none-any.whl.metadata (24 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:37.5591686Z Collecting pexpect>4.6 (from ipython->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:37.5755708Z   Downloading pexpect-4.9.0-py2.py3-none-any.whl.metadata (2.5 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:37.6051684Z Collecting prompt_toolkit<3.1.0,>=3.0.41 (from ipython->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:37.6212601Z   Downloading prompt_toolkit-3.0.53-py3-none-any.whl.metadata (6.4 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:37.6833849Z Collecting psutil>=7 (from ipython->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:37.6995808Z   Downloading psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl.metadata (22 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:37.7258408Z Collecting pygments>=2.14.0 (from ipython->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:37.7420243Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:37.7615126Z Collecting stack_data>=0.6.0 (from ipython->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:37.7773954Z   Downloading stack_data-0.6.3-py3-none-any.whl.metadata (18 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:37.8126657Z Collecting wcwidth>=0.1.4 (from prompt_toolkit<3.1.0,>=3.0.41->ipython->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:37.8289010Z   Downloading wcwidth-0.9.6-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (26 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:37.8515878Z Collecting parso<0.9.0,>=0.8.7 (from jedi>=0.18.2->ipython->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:37.8675912Z   Downloading parso-0.8.8-py2.py3-none-any.whl.metadata (8.4 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:37.8996751Z Collecting platformdirs>=2.5 (from jupyter-core>=5.4.0->nbclient)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:37.9156897Z   Downloading platformdirs-4.14.10-py3-none-any.whl.metadata (5.7 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:37.9342601Z Collecting mdurl~=0.1 (from markdown-it-py>=1.0->jupytext<2.0.0,>=1.19.3->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:37.9515180Z   Downloading mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:37.9758936Z Collecting beautifulsoup4 (from nbconvert>=6.0.0->nbconvert[webpdf]>=6.0.0; sys_platform != "emscripten" and sys_platform != "wasi"->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:37.9919501Z   Downloading beautifulsoup4-4.15.0-py3-none-any.whl.metadata (3.8 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:38.0216730Z Collecting defusedxml (from nbconvert>=6.0.0->nbconvert[webpdf]>=6.0.0; sys_platform != "emscripten" and sys_platform != "wasi"->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:38.0384318Z   Downloading defusedxml-0.7.1-py2.py3-none-any.whl.metadata (32 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:38.0594067Z Collecting jupyterlab-pygments (from nbconvert>=6.0.0->nbconvert[webpdf]>=6.0.0; sys_platform != "emscripten" and sys_platform != "wasi"->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:38.0755237Z   Downloading jupyterlab_pygments-0.3.0-py3-none-any.whl.metadata (4.4 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:38.0985109Z Collecting mistune<4,>=2.0.3 (from nbconvert>=6.0.0->nbconvert[webpdf]>=6.0.0; sys_platform != "emscripten" and sys_platform != "wasi"->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:38.1148220Z   Downloading mistune-3.4.0-py3-none-any.whl.metadata (2.1 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:38.1348443Z Collecting pandocfilters>=1.4.1 (from nbconvert>=6.0.0->nbconvert[webpdf]>=6.0.0; sys_platform != "emscripten" and sys_platform != "wasi"->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:38.1506975Z   Downloading pandocfilters-1.5.1-py2.py3-none-any.whl.metadata (9.0 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:38.2555869Z Collecting turbohtml>=1.16.1 (from nbconvert>=6.0.0->nbconvert[webpdf]>=6.0.0; sys_platform != "emscripten" and sys_platform != "wasi"->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:38.2719036Z   Downloading turbohtml-1.17.0-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (9.7 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:38.3183498Z Collecting playwright (from nbconvert[webpdf]>=6.0.0; sys_platform != "emscripten" and sys_platform != "wasi"->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:38.3344734Z   Downloading playwright-1.66.0-py3-none-manylinux1_x86_64.whl.metadata (3.9 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:38.3553235Z Collecting fastjsonschema>=2.15 (from nbformat>=5.0.0->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:38.3711838Z   Downloading fastjsonschema-2.22.3-py3-none-any.whl.metadata (2.1 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:38.3975840Z Collecting jsonschema>=2.6 (from nbformat>=5.0.0->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:38.4140448Z   Downloading jsonschema-4.26.0-py3-none-any.whl.metadata (7.6 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:38.4377826Z Collecting attrs>=22.2.0 (from jsonschema>=2.6->nbformat>=5.0.0->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:38.4537294Z   Downloading attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:38.4761386Z Collecting jsonschema-specifications>=2023.03.6 (from jsonschema>=2.6->nbformat>=5.0.0->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:38.4923106Z   Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl.metadata (2.9 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:38.5177368Z Collecting referencing>=0.28.4 (from jsonschema>=2.6->nbformat>=5.0.0->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:38.5346716Z   Downloading referencing-0.37.0-py3-none-any.whl.metadata (2.8 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:38.8180511Z Collecting rpds-py>=0.25.0 (from jsonschema>=2.6->nbformat>=5.0.0->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:38.8343593Z   Downloading rpds_py-2026.9.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.1 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:38.8579060Z Collecting ptyprocess>=0.5 (from pexpect>4.6->ipython->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:38.8738876Z   Downloading ptyprocess-0.7.0-py2.py3-none-any.whl.metadata (1.3 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:38.9042469Z Collecting tzdata (from python-dateutil>=2.7->matplotlib)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:38.9203174Z   Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:38.9451051Z Collecting executing>=1.2.0 (from stack_data>=0.6.0->ipython->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:38.9611703Z   Downloading executing-2.3.0-py3-none-any.whl.metadata (9.1 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:38.9824307Z Collecting asttokens>=2.1.0 (from stack_data>=0.6.0->ipython->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:38.9985490Z   Downloading asttokens-3.0.2-py3-none-any.whl.metadata (5.7 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:39.0164737Z Collecting pure-eval (from stack_data>=0.6.0->ipython->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:39.0327848Z   Downloading pure_eval-0.2.4-py3-none-any.whl.metadata (6.4 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:39.0674574Z Collecting soupsieve>=1.6.1 (from beautifulsoup4->nbconvert>=6.0.0->nbconvert[webpdf]>=6.0.0; sys_platform != "emscripten" and sys_platform != "wasi"->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:39.0839120Z   Downloading soupsieve-4.1.4-py3-none-any.whl.metadata (4.4 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:39.2228971Z Collecting greenlet<4.0.0,>=3.1.1 (from playwright->nbconvert[webpdf]>=6.0.0; sys_platform != "emscripten" and sys_platform != "wasi"->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:39.2392704Z   Downloading greenlet-3.5.6-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:39.2596683Z Collecting sphinxcontrib-applehelp>=1.0.7 (from sphinx->fica>=0.4.1->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:39.2756111Z   Downloading sphinxcontrib_applehelp-2.0.0-py3-none-any.whl.metadata (2.3 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:39.2932375Z Collecting sphinxcontrib-devhelp>=1.0.6 (from sphinx->fica>=0.4.1->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:39.3092664Z   Downloading sphinxcontrib_devhelp-2.0.0-py3-none-any.whl.metadata (2.3 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:39.3347164Z Collecting sphinxcontrib-htmlhelp>=2.0.6 (from sphinx->fica>=0.4.1->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:39.3507638Z   Downloading sphinxcontrib_htmlhelp-2.1.0-py3-none-any.whl.metadata (2.3 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:39.3686452Z Collecting sphinxcontrib-jsmath>=1.0.1 (from sphinx->fica>=0.4.1->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:39.3846825Z   Downloading sphinxcontrib_jsmath-2.0.0-py3-none-any.whl.metadata (2.6 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:39.4025756Z Collecting sphinxcontrib-qthelp>=1.0.6 (from sphinx->fica>=0.4.1->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:39.4186664Z   Downloading sphinxcontrib_qthelp-2.0.0-py3-none-any.whl.metadata (2.3 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:39.4360958Z Collecting sphinxcontrib-serializinghtml>=1.1.9 (from sphinx->fica>=0.4.1->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:39.4521317Z   Downloading sphinxcontrib_serializinghtml-2.0.0-py3-none-any.whl.metadata (2.4 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:39.4580066Z Collecting docutils (from fica>=0.4.1->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:39.4742895Z   Downloading docutils-0.22.4-py3-none-any.whl.metadata (15 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:39.4941981Z Collecting snowballstemmer>=2.2 (from sphinx->fica>=0.4.1->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:39.5107052Z   Downloading snowballstemmer-3.2.1-py3-none-any.whl.metadata (8.1 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:39.5477699Z Collecting babel>=2.13 (from sphinx->fica>=0.4.1->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:39.5647069Z   Downloading babel-2.19.0-py3-none-any.whl.metadata (2.6 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:39.5860874Z Collecting alabaster>=0.7.14 (from sphinx->fica>=0.4.1->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:39.6028739Z   Downloading alabaster-1.0.0-py3-none-any.whl.metadata (2.8 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:39.6210985Z Collecting imagesize>=1.3 (from sphinx->fica>=0.4.1->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:39.6376443Z   Downloading imagesize-2.0.1-py3-none-any.whl.metadata (7.0 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:39.6557218Z Collecting roman-numerals>=1.0.0 (from sphinx->fica>=0.4.1->otter-grader)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:39.6725706Z   Downloading roman_numerals-4.1.0-py3-none-any.whl.metadata (3.3 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:39.7079481Z Downloading transformers-4.57.6-py3-none-any.whl (12.0 MB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:39.8557476Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.0/12.0 MB 83.6 MB/s  0:00:00
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:39.8724450Z Downloading polars-1.44.2-py3-none-any.whl (865 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:39.9161434Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 865.8/865.8 kB 14.9 MB/s  0:00:00
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:39.9359076Z Downloading polars_runtime_32-1.44.2-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (49.9 MB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:40.3096633Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 49.9/49.9 MB 133.7 MB/s  0:00:00
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:40.3262268Z Downloading huggingface_hub-0.36.2-py3-none-any.whl (566 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:40.3324830Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 566.4/566.4 kB 86.5 MB/s  0:00:00
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:40.3489491Z Downloading hf_xet-1.8.2-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (4.4 MB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:40.3762070Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.4/4.4 MB 166.6 MB/s  0:00:00
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:40.3927170Z Downloading tokenizers-0.22.2-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.3 MB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:40.4056965Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.3/3.3 MB 279.0 MB/s  0:00:00
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:40.4222490Z Downloading numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.9 MB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:40.5574158Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.9/16.9 MB 125.4 MB/s  0:00:00
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:40.5740445Z Downloading matplotlib-3.11.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (9.9 MB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:40.6413236Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.9/9.9 MB 149.0 MB/s  0:00:00
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:40.6577421Z Downloading seaborn-0.13.2-py3-none-any.whl (294 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:40.6777183Z Downloading pandas-3.1.2-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (12.4 MB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:40.7809964Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.4/12.4 MB 120.1 MB/s  0:00:00
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:40.7975302Z Downloading pyarrow-26.0.1-cp311-cp311-manylinux_2_28_x86_64.whl (55.0 MB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:41.1984777Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 55.0/55.0 MB 137.5 MB/s  0:00:00
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:41.2174106Z Downloading otter_grader-7.0.0-py3-none-any.whl (145 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:41.2368656Z Downloading click-8.5.1-py3-none-any.whl (126 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:41.2563719Z Downloading ipylab-1.1.0-py3-none-any.whl (101 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:41.2750461Z Downloading ipywidgets-8.1.9-py3-none-any.whl (140 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:41.2937317Z Downloading jupyterlab_widgets-3.0.17-py3-none-any.whl (217 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:41.3127499Z Downloading jupytext-1.19.8-py3-none-any.whl (234 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:41.3321218Z Downloading python_frontmatter-1.3.0-py3-none-any.whl (10 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:41.3510390Z Downloading python_on_whales-0.81.0-py3-none-any.whl (119 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:41.3697482Z Downloading pydantic-2.14.4-py3-none-any.whl (494 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:41.3895114Z Downloading pydantic_core-2.50.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.3 MB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:41.4156423Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 83.9 MB/s  0:00:00
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:41.4323716Z Downloading pyyaml-6.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (828 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:41.4386153Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 828.0/828.0 kB 138.8 MB/s  0:00:00
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:41.4547967Z Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:41.4738233Z Downloading charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (263 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:41.4938257Z Downloading idna-3.22-py3-none-any.whl (70 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:41.5188770Z Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:41.5378131Z Downloading widgetsnbextension-4.0.16-py3-none-any.whl (2.2 MB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:41.5551700Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.2/2.2 MB 132.3 MB/s  0:00:00
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:41.5712773Z Downloading wrapt-1.17.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (82 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:41.5896112Z Downloading nbclient-0.11.0-py3-none-any.whl (25 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:41.6082320Z Downloading ipykernel-7.4.0-py3-none-any.whl (123 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:41.6412300Z Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:41.6625569Z Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:41.6810180Z Downloading comm-0.2.3-py3-none-any.whl (7.3 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:41.6993030Z Downloading contourpy-1.3.3-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (355 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:41.7186539Z Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:41.7379011Z Downloading debugpy-1.8.22-cp311-cp311-manylinux_2_34_x86_64.whl (3.1 MB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:41.7557532Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.1/3.1 MB 181.3 MB/s  0:00:00
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:41.7720918Z Downloading dill-0.4.1-py3-none-any.whl (120 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:41.7913896Z Downloading fica-0.4.1-py3-none-any.whl (13 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:41.8098978Z Downloading fonttools-4.69.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (6.8 MB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:41.8761669Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.8/6.8 MB 102.2 MB/s  0:00:00
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:41.8928406Z Downloading ipython-9.19.1-py3-none-any.whl (649 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:41.8989608Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 649.9/649.9 kB 108.6 MB/s  0:00:00
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:41.9153997Z Downloading prompt_toolkit-3.0.53-py3-none-any.whl (392 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:41.9354621Z Downloading ipython_pygments_lexers-1.2.0-py3-none-any.whl (8.7 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:41.9545416Z Downloading jedi-0.20.2-py2.py3-none-any.whl (4.9 MB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:41.9857779Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.9/4.9 MB 160.5 MB/s  0:00:00
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.0021081Z Downloading parso-0.8.8-py2.py3-none-any.whl (107 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.0209956Z Downloading jupyter_client-8.10.0-py3-none-any.whl (110 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.0397195Z Downloading jupyter_core-5.9.1-py3-none-any.whl (29 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.0583125Z Downloading kiwisolver-1.5.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.4 MB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.0655575Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.4/1.4 MB 226.6 MB/s  0:00:00
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.0817889Z Downloading markdown_it_py-4.3.0-py3-none-any.whl (96 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.1122851Z Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.1313953Z Downloading matplotlib_inline-0.2.2-py3-none-any.whl (9.5 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.1500299Z Downloading nbconvert-7.18.0-py3-none-any.whl (266 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.1697180Z Downloading mistune-3.4.0-py3-none-any.whl (70 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.1882349Z Downloading nbformat-5.11.1-py3-none-any.whl (79 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.2070330Z Downloading fastjsonschema-2.22.3-py3-none-any.whl (28 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.2252983Z Downloading jsonschema-4.26.0-py3-none-any.whl (90 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.2439018Z Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.2627271Z Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.2816148Z Downloading nest_asyncio2-1.7.4-py3-none-any.whl (8.5 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.2997312Z Downloading packaging-26.4-py3-none-any.whl (140 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.3315449Z Downloading pandocfilters-1.5.1-py2.py3-none-any.whl (8.7 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.3499805Z Downloading pexpect-4.9.0-py2.py3-none-any.whl (63 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.3689376Z Downloading pillow-13.0.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.4167660Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.1/7.1 MB 152.0 MB/s  0:00:00
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.4332467Z Downloading platformdirs-4.14.10-py3-none-any.whl (94 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.4522979Z Downloading psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl (155 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.4713375Z Downloading ptyprocess-0.7.0-py2.py3-none-any.whl (13 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.4900890Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.4969634Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 213.4 MB/s  0:00:00
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.5137776Z Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.5325403Z Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.5511105Z Downloading pyzmq-27.3.0-cp311-cp311-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl (875 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.5598733Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 875.0/875.0 kB 98.2 MB/s  0:00:00
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.5760286Z Downloading referencing-0.37.0-py3-none-any.whl (26 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.5947561Z Downloading regex-2026.12.10-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (817 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.6002844Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 817.0/817.0 kB 159.6 MB/s  0:00:00
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.6161373Z Downloading rpds_py-2026.9.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (375 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.6354545Z Downloading safetensors-0.8.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (516 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.6551053Z Downloading stack_data-0.6.3-py3-none-any.whl (24 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.6732914Z Downloading asttokens-3.0.2-py3-none-any.whl (28 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.6924746Z Downloading executing-2.3.0-py3-none-any.whl (29 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.7106549Z Downloading tornado-6.6.2-cp311-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (542 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.7173890Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 542.5/542.5 kB 62.3 MB/s  0:00:00
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.7335636Z Downloading tqdm-4.70.1-py3-none-any.whl (80 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.7720302Z Downloading traitlets-5.16.1-py3-none-any.whl (86 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.7977039Z Downloading turbohtml-1.17.0-cp311-cp311-manylinux_2_28_x86_64.whl (2.3 MB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.8155403Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 131.4 MB/s  0:00:00
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.8319662Z Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.8510202Z Downloading wcwidth-0.9.6-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (827 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.8578699Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 827.3/827.3 kB 123.1 MB/s  0:00:00
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.8741917Z Downloading beautifulsoup4-4.15.0-py3-none-any.whl (109 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.8941498Z Downloading soupsieve-4.1.4-py3-none-any.whl (62 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.9130772Z Downloading defusedxml-0.7.1-py2.py3-none-any.whl (25 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.9319750Z Downloading jupyterlab_pygments-0.3.0-py3-none-any.whl (15 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.9512618Z Downloading mdit_py_plugins-0.7.0-py3-none-any.whl (72 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:42.9704339Z Downloading playwright-1.66.0-py3-none-manylinux1_x86_64.whl (54.5 MB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:43.3632537Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54.5/54.5 MB 138.9 MB/s  0:00:00
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:43.3799438Z Downloading greenlet-3.5.6-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (624 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:43.3862450Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 624.4/624.4 kB 88.5 MB/s  0:00:00
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:43.4026806Z Downloading pure_eval-0.2.4-py3-none-any.whl (11 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:43.4246072Z Downloading sphinx-9.0.4-py3-none-any.whl (3.9 MB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:43.4597197Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.9/3.9 MB 111.4 MB/s  0:00:00
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:43.4762958Z Downloading docutils-0.22.4-py3-none-any.whl (633 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:43.4827365Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 633.2/633.2 kB 84.4 MB/s  0:00:00
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:43.4989972Z Downloading alabaster-1.0.0-py3-none-any.whl (13 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:43.5179237Z Downloading babel-2.19.0-py3-none-any.whl (11.0 MB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:43.6109628Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 11.0/11.0 MB 118.5 MB/s  0:00:00
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:43.6274190Z Downloading imagesize-2.0.1-py3-none-any.whl (14 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:43.6461830Z Downloading roman_numerals-4.1.0-py3-none-any.whl (7.7 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:43.6649620Z Downloading snowballstemmer-3.2.1-py3-none-any.whl (115 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:43.6837408Z Downloading sphinxcontrib_applehelp-2.0.0-py3-none-any.whl (119 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:43.7029579Z Downloading sphinxcontrib_devhelp-2.0.0-py3-none-any.whl (82 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:43.7223166Z Downloading sphinxcontrib_htmlhelp-2.1.0-py3-none-any.whl (98 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:43.7412549Z Downloading sphinxcontrib_jsmath-2.0.0-py3-none-any.whl (78 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:43.7601711Z Downloading sphinxcontrib_qthelp-2.0.0-py3-none-any.whl (88 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:43.7793223Z Downloading sphinxcontrib_serializinghtml-2.0.0-py3-none-any.whl (92 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:43.7979664Z Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:09:44.5448569Z Installing collected packages: pure-eval, ptyprocess, wrapt, widgetsnbextension, wcwidth, urllib3, tzdata, typing-inspection, turbohtml, traitlets, tqdm, tornado, sphinxcontrib-serializinghtml, sphinxcontrib-qthelp, sphinxcontrib-jsmath, sphinxcontrib-htmlhelp, sphinxcontrib-devhelp, sphinxcontrib-applehelp, soupsieve, snowballstemmer, safetensors, rpds-py, roman-numerals, regex, pyzmq, pyyaml, pyparsing, pygments, pydantic-core, pyarrow, psutil, polars-runtime-32, platformdirs, pillow, pexpect, parso, pandocfilters, packaging, numpy, nest-asyncio2, mistune, mdurl, kiwisolver, jupyterlab_widgets, jupyterlab-pygments, imagesize, idna, hf-xet, greenlet, fonttools, fastjsonschema, executing, docutils, dill, defusedxml, debugpy, cycler, comm, click, charset_normalizer, certifi, babel, attrs, asttokens, annotated-types, alabaster, stack_data, requests, referencing, python-frontmatter, python-dateutil, pydantic, prompt_toolkit, polars, playwright, matplotlib-inline, markdown-it-py, jupyter-core, jedi, ipython-pygments-lexers, contourpy, beautifulsoup4, sphinx, python-on-whales, pandas, mdit-py-plugins, matplotlib, jupyter-client, jsonschema-specifications, ipython, huggingface-hub, tokenizers, seaborn, jsonschema, ipywidgets, ipykernel, fica, transformers, nbformat, ipylab, nbclient, jupytext, nbconvert, otter-grader
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:10:09.9708023Z 
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:10:09.9751333Z Successfully installed alabaster-1.0.0 annotated-types-0.8.0 asttokens-3.0.2 attrs-26.1.0 babel-2.19.0 beautifulsoup4-4.15.0 certifi-2026.11.20 charset_normalizer-3.5.3 click-8.5.1 comm-0.2.3 contourpy-1.3.3 cycler-0.12.1 debugpy-1.8.22 defusedxml-0.7.1 dill-0.4.1 docutils-0.22.4 executing-2.3.0 fastjsonschema-2.22.3 fica-0.4.1 fonttools-4.69.1 greenlet-3.5.6 hf-xet-1.8.2 huggingface-hub-0.36.2 idna-3.22 imagesize-2.0.1 ipykernel-7.4.0 ipylab-1.1.0 ipython-9.19.1 ipython-pygments-lexers-1.2.0 ipywidgets-8.1.9 jedi-0.20.2 jsonschema-4.26.0 jsonschema-specifications-2025.9.1 jupyter-client-8.10.0 jupyter-core-5.9.1 jupyterlab-pygments-0.3.0 jupyterlab_widgets-3.0.17 jupytext-1.19.8 kiwisolver-1.5.1 markdown-it-py-4.3.0 matplotlib-3.11.2 matplotlib-inline-0.2.2 mdit-py-plugins-0.7.0 mdurl-0.1.2 mistune-3.4.0 nbclient-0.11.0 nbconvert-7.18.0 nbformat-5.11.1 nest-asyncio2-1.7.4 numpy-2.4.6 otter-grader-7.0.0 packaging-26.4 pandas-3.1.2 pandocfilters-1.5.1 parso-0.8.8 pexpect-4.9.0 pillow-13.0.0 platformdirs-4.14.10 playwright-1.66.0 polars-1.44.2 polars-runtime-32-1.44.2 prompt_toolkit-3.0.53 psutil-7.2.2 ptyprocess-0.7.0 pure-eval-0.2.4 pyarrow-26.0.1 pydantic-2.14.4 pydantic-core-2.50.5 pygments-2.21.0 pyparsing-3.3.3 python-dateutil-4.0.0 python-frontmatter-1.3.0 python-on-whales-0.81.0 pyyaml-6.0.4 pyzmq-27.3.0 referencing-0.37.0 regex-2026.12.10 requests-2.34.2 roman-numerals-4.1.0 rpds-py-2026.9.1 safetensors-0.8.0 seaborn-0.13.2 snowballstemmer-3.2.1 soupsieve-4.1.4 sphinx-9.0.4 sphinxcontrib-applehelp-2.0.0 sphinxcontrib-devhelp-2.0.0 sphinxcontrib-htmlhelp-2.1.0 sphinxcontrib-jsmath-2.0.0 sphinxcontrib-qthelp-2.0.0 sphinxcontrib-serializinghtml-2.0.0 stack_data-0.6.3 tokenizers-0.22.2 tornado-6.6.2 tqdm-4.70.1 traitlets-5.16.1 transformers-4.57.6 turbohtml-1.17.0 typing-inspection-0.4.5 tzdata-2026.6 urllib3-2.8.0 wcwidth-0.9.6 widgetsnbextension-4.0.16 wrapt-1.17.3
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:10:09.9759765Z 
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:10:09.9760070Z [notice] A new release of pip is available: 26.3 -> 26.3.1
+notebook	Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu	2026-12-12T03:10:09.9760762Z [notice] To update, run: pip install --upgrade pip
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	﻿2026-12-12T03:10:10.6241198Z ##[group]Run python validation/run-hw03.py 2>&1 | tee hw03.log
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:10.6241768Z ^[[36;1mpython validation/run-hw03.py 2>&1 | tee hw03.log^[[0m
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:10.6242794Z ^[[36;1mgrep -q '^HW03_ALL_ORIGINAL_CHECKS_EXECUTED' hw03.log^[[0m
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:10.6272777Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:10.6273225Z env:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:10.6273542Z   MPLBACKEND: Agg
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:10.6273922Z   HF_HUB_DISABLE_TELEMETRY: 1
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:10.6274269Z   OMP_NUM_THREADS: 2
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:10.6274663Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:10.6275157Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:10.6275633Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:10.6276142Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:10.6276624Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:10.6277095Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:10.6277612Z ##[endgroup]
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:11.3586812Z [IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5246665Z [{"web_url": "https://www.nytimes.com/2020/01/01/well/move/exercise-physical-activity-workout-time.html", "pub_date": "2020-01-01T10:00:13+0000", "lead_paragraph": "If, like many of us, your New Year’
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5249156Z 
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5249440Z Trying:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5250617Z     q1a.startswith('[{"web_url": "https://www.nytimes.com/2020/01/01/well/move/exercise-physical-activity-workout-time.html"')
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5252341Z Expecting:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5252886Z     True
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5253459Z ok
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5253973Z Trying:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5256618Z     exp = '[{"web_url": "https://www.nytimes.com/2020/01/01/well/move/exercise-physical-activity-workout-time.html", "pub_date": "2020-01-01T10:00:13+0000", "lead_paragraph": "If, like many of us, your New Year’'
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5259030Z Expecting nothing
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5259633Z ok
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5260146Z Trying:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5260737Z     exp == q1a
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5261442Z Expecting:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5261985Z     True
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5262646Z ok
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5263215Z DATA100_HW03_ORIGINAL_CHECK q1a 3
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5263781Z 
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5263987Z Trying:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5264511Z     q1b.upper() == 'B'
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5265164Z Expecting:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5265786Z     True
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5266402Z ok
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5266988Z DATA100_HW03_ORIGINAL_CHECK q1b 1
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5267463Z 
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5267714Z Trying:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5268441Z     set(['web_url', 'pub_date', 'lead_paragraph']) == set(news_df.columns)
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5269032Z Expecting:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5269442Z     True
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5269859Z ok
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5270202Z Trying:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5270783Z     news_df.shape == (8054, 3)
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5271258Z Expecting:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5271688Z     True
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5272067Z ok
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5272663Z Trying:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5273444Z     news_df[50, 'web_url'] == 'https://www.nytimes.com/2020/03/31/realestate/coronavirus-home-schooling-simplified.html'
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5274279Z Expecting:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5274659Z     True
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5275033Z ok
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5275406Z Trying:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5275841Z     news_df[203, 'pub_date'] == '2020-09-16T19:17:36+0000'
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5276412Z Expecting:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5276885Z     True
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5277248Z ok
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5277601Z Trying:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5280204Z     news_df[919, 'lead_paragraph'] == 'The holidays are not everybody’s favorite time of year, I realize. There’s a lot of chaos and dashed expectations, and families can be complicated. Still: I have a soft spot for the season’s spirit, and a fond nostalgia for the extended break that swings, like a kid on a jungle gym, from Christmas or Hanukkah to New Year’s, leading us out of one thing and into the next, out of the past and into the future.'
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5282992Z Expecting:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5283463Z     True
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5283820Z ok
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5284208Z DATA100_HW03_ORIGINAL_CHECK q1c 5
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5284466Z 
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5284649Z Trying:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5285108Z     dates.height == news_df.height
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5285662Z Expecting:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5286009Z     True
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5286398Z ok
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5286739Z Trying:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5287150Z     dates['Year'][291] == 2020
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5287673Z Expecting:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5288041Z     True
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5288432Z ok
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5288880Z Trying:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5289297Z     dates['Month'][593] == 2
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5289888Z Expecting:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5290277Z     True
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5290637Z ok
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5291063Z Trying:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5291439Z     (dates['Minute'] == 45).sum() == 96
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5292299Z Expecting:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5292734Z     True
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5293119Z ok
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5293495Z DATA100_HW03_ORIGINAL_CHECK q2a 4
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5293901Z 
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5294017Z Trying:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5294425Z     q2bi.upper() == 'B'
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5294835Z Expecting:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5295185Z     True
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5295582Z ok
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5296032Z DATA100_HW03_ORIGINAL_CHECK q2bi 1
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5296329Z 
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5296525Z Trying:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5296938Z     q2bii.upper() == 'A'
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5297352Z Expecting:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5297749Z     True
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5298109Z ok
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5298703Z DATA100_HW03_ORIGINAL_CHECK q2bii 1
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5299130Z 
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5299738Z Test string: "How are your classes?" the student asked. "Super challenging! But a lot of fun!" said their roommate.
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5301176Z Original pattern identifies: ['"How are your classes?" the student asked. "Super challenging! But a lot of fun!"']
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5302399Z Modified pattern identifies: ['"How are your classes?"', '"Super challenging! But a lot of fun!"']
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5302948Z 
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5303128Z Trying:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5303893Z     re.findall(modified_pattern, '"Mitochondria is the powerhouse of the cell."') == ['"Mitochondria is the powerhouse of the cell."']
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5304713Z Expecting:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5305092Z     True
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5305478Z ok
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5305839Z Trying:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5306568Z     re.findall(modified_pattern, 'there is no quote in this sentence') == []
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5307183Z Expecting:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5307514Z     True
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5307908Z ok
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5308285Z Trying:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5309430Z     re.findall(modified_pattern, 'Skyla said, "Recently, DATA C100 course staffs have hosted a social event with staffs from DATA C8."') == ['"Recently, DATA C100 course staffs have hosted a social event with staffs from DATA C8."']
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5310636Z Expecting:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5310995Z     True
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5311435Z ok
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5311876Z Trying:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5312834Z     re.findall(modified_pattern, '"R is great," a TA said, "but have you tried using Python?"') == ['"R is great,"', '"but have you tried using Python?"']
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5313700Z Expecting:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5314204Z     True
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5314583Z ok
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5314950Z Trying:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5316488Z     re.findall(modified_pattern, '"How are your classes?" the student asked. "Super challenging! But a lot of fun!" said their roommate.') == ['"How are your classes?"', '"Super challenging! But a lot of fun!"']
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5318036Z Expecting:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5318430Z     True
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5318864Z ok
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5319227Z Trying:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5320503Z     re.findall(modified_pattern, '"A quote within marks should be captured."But not this part, which is inside another pair of quotes."') == ['"A quote within marks should be captured."']
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5321592Z Expecting:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5321952Z     True
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5322532Z ok
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5322914Z Trying:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5323566Z     re.findall(modified_pattern, '"A quote within marks but without punctuation shouldnt be matched"') == []
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5324385Z Expecting:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5324758Z     True
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5325138Z ok
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5325504Z Trying:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5326044Z     re.findall(modified_pattern, 'Your sentence should involve a quote.') == []
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5326693Z Expecting:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5327102Z     True
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5327466Z ok
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5327884Z Trying:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5328517Z     re.findall(modified_pattern, '"TESTING FOR QUESTION MARK?"') == ['"TESTING FOR QUESTION MARK?"']
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5329321Z Expecting:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5329685Z     True
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5330099Z ok
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5330490Z Trying:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5331129Z     re.findall(modified_pattern, '"TESTING FOR EXCLAMATION MARK!"') == ['"TESTING FOR EXCLAMATION MARK!"']
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5331860Z Expecting:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5332407Z     True
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5332802Z ok
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5333198Z DATA100_HW03_ORIGINAL_CHECK q2c 10
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5333510Z 
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5333694Z Trying:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5334076Z     news_df_dates.shape[0] == 8054
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5334526Z Expecting:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5334931Z     True
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5335290Z ok
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5335704Z Trying:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5336085Z     news_df_dates.shape[1] == 9
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5336583Z Expecting:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5337020Z     True
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5337483Z ok
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5338109Z Trying:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5338810Z     set(news_df_dates.columns) == {'GPT Model', 'Minute', 'Month', 'New Year', 'Year', 'Zoom', 'lead_paragraph', 'pub_date', 'web_url'}
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5339629Z Expecting:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5340037Z     True
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5340402Z ok
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5341313Z Trying:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5341716Z     bool(news_df_dates['Zoom'].sum() == 488)
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5342420Z Expecting:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5342829Z     True
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5343160Z ok
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5343604Z Trying:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5343986Z     news_df_dates['New Year'].sum() == 447
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5344506Z Expecting:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5344908Z     True
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5345224Z ok
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5345603Z Trying:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5346004Z     news_df_dates['GPT Model'].sum() == 189
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5346503Z Expecting:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5346917Z     True
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5347273Z ok
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5347765Z DATA100_HW03_ORIGINAL_CHECK q2d 6
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5348048Z 
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5348253Z Device set to use cpu
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5348485Z 
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5348792Z Example 1: [{'label': 'POSITIVE', 'score': 0.9955033659934998}]
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5349498Z Example 2: [{'label': 'NEGATIVE', 'score': 0.9987561702728271}]
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5350128Z Example 3: [{'label': 'POSITIVE', 'score': 0.9975079298019409}]
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5350527Z 
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5350761Z [{'label': 'POSITIVE', 'score': 0.6452467441558838}]
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5351141Z 
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5351521Z HW03_LOW_CONFIDENCE_VERIFIED [{'label': 'POSITIVE', 'score': 0.6452467441558838}]
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5352018Z 
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5352407Z Trying:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5352889Z     top_positive.shape[0] == 5
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5353347Z Expecting:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5353864Z     True
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5354349Z ok
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5354886Z Trying:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5355448Z     top_negative.shape[0] == 5
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5356353Z Expecting:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5356925Z     True
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5357396Z ok
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5357979Z Trying:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5359104Z     top_negative['lead_paragraph'][0].startswith('The day after Labor Day has got to be one of the worst days in the American')
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5360349Z Expecting:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5360879Z     True
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5361347Z ok
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5361885Z Trying:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5362773Z     top_positive['lead_paragraph'][0] == 'Happy New Year, audiophiles!'
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5363629Z Expecting:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5364051Z     True
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5364592Z ok
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5365089Z DATA100_HW03_ORIGINAL_CHECK q3ci 4
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5365580Z 
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5378418Z HW03_Q4_SUMMARY [{'Quarter': '2023Q1', 'Topic': 'GPT Model', 'articles': 40, 'negative_fraction': 0.6}, {'Quarter': '2023Q1', 'Topic': 'New Year', 'articles': 58, 'negative_fraction': 0.6206896551724138}, {'Quarter': '2023Q1', 'Topic': 'Zoom', 'articles': 16, 'negative_fraction': 0.5625}, {'Quarter': '2023Q2', 'Topic': 'GPT Model', 'articles': 23, 'negative_fraction': 0.6956521739130435}, {'Quarter': '2023Q2', 'Topic': 'New Year', 'articles': 4, 'negative_fraction': 0.75}, {'Quarter': '2023Q2', 'Topic': 'Zoom', 'articles': 8, 'negative_fraction': 0.75}, {'Quarter': '2023Q3', 'Topic': 'GPT Model', 'articles': 27, 'negative_fraction': 0.6296296296296297}, {'Quarter': '2023Q3', 'Topic': 'New Year', 'articles': 2, 'negative_fraction': 0.5}, {'Quarter': '2023Q3', 'Topic': 'Zoom', 'articles': 6, 'negative_fraction': 0.8333333333333334}, {'Quarter': '2023Q4', 'Topic': 'GPT Model', 'articles': 26, 'negative_fraction': 0.5769230769230769}, {'Quarter': '2023Q4', 'Topic': 'New Year', 'articles': 24, 'negative_fraction': 0.2916666666666667}, {'Quarter': '2023Q4', 'Topic': 'Zoom', 'articles': 4, 'negative_fraction': 0.5}, {'Quarter': '2024Q1', 'Topic': 'GPT Model', 'articles': 9, 'negative_fraction': 0.4444444444444444}, {'Quarter': '2024Q1', 'Topic': 'New Year', 'articles': 39, 'negative_fraction': 0.41025641025641024}, {'Quarter': '2024Q1', 'Topic': 'Zoom', 'articles': 3, 'negative_fraction': 0.6666666666666666}, {'Quarter': '2024Q2', 'Topic': 'GPT Model', 'articles': 15, 'negative_fraction': 0.7333333333333333}, {'Quarter': '2024Q2', 'Topic': 'New Year', 'articles': 5, 'negative_fraction': 0.4}, {'Quarter': '2024Q2', 'Topic': 'Zoom', 'articles': 4, 'negative_fraction': 0.75}, {'Quarter': '2024Q3', 'Topic': 'GPT Model', 'articles': 13, 'negative_fraction': 0.8461538461538461}, {'Quarter': '2024Q3', 'Topic': 'New Year', 'articles': 3, 'negative_fraction': 0.3333333333333333}, {'Quarter': '2024Q3', 'Topic': 'Zoom', 'articles': 8, 'negative_fraction': 0.625}, {'Quarter': '2024Q4', 'Topic': 'GPT Model', 'articles': 12, 'negative_fraction': 0.25}, {'Quarter': '2024Q4', 'Topic': 'New Year', 'articles': 24, 'negative_fraction': 0.5416666666666666}, {'Quarter': '2024Q4', 'Topic': 'Zoom', 'articles': 10, 'negative_fraction': 0.5}]
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5390188Z 
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5390559Z Trying:
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5391137Z     assert commented_out == True
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5391886Z Expecting nothing
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5392631Z ok
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5393156Z DATA100_HW03_ORIGINAL_CHECK q4 1
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5393578Z 
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5413569Z HW03_TOPIC_COUNTS [{'Quarter': '2019Q1', 'Topic': 'GPT Model', 'Number of Articles': 0}, {'Quarter': '2019Q1', 'Topic': 'New Year', 'Number of Articles': 2}, {'Quarter': '2019Q1', 'Topic': 'Zoom', 'Number of Articles': 0}, {'Quarter': '2019Q2', 'Topic': 'GPT Model', 'Number of Articles': 0}, {'Quarter': '2019Q2', 'Topic': 'New Year', 'Number of Articles': 0}, {'Quarter': '2019Q2', 'Topic': 'Zoom', 'Number of Articles': 0}, {'Quarter': '2019Q3', 'Topic': 'GPT Model', 'Number of Articles': 0}, {'Quarter': '2019Q3', 'Topic': 'New Year', 'Number of Articles': 0}, {'Quarter': '2019Q3', 'Topic': 'Zoom', 'Number of Articles': 0}, {'Quarter': '2019Q4', 'Topic': 'GPT Model', 'Number of Articles': 0}, {'Quarter': '2019Q4', 'Topic': 'New Year', 'Number of Articles': 2}, {'Quarter': '2019Q4', 'Topic': 'Zoom', 'Number of Articles': 0}, {'Quarter': '2020Q1', 'Topic': 'GPT Model', 'Number of Articles': 0}, {'Quarter': '2020Q1', 'Topic': 'New Year', 'Number of Articles': 44}, {'Quarter': '2020Q1', 'Topic': 'Zoom', 'Number of Articles': 8}, {'Quarter': '2020Q2', 'Topic': 'GPT Model', 'Number of Articles': 0}, {'Quarter': '2020Q2', 'Topic': 'New Year', 'Number of Articles': 5}, {'Quarter': '2020Q2', 'Topic': 'Zoom', 'Number of Articles': 84}, {'Quarter': '2020Q3', 'Topic': 'GPT Model', 'Number of Articles': 0}, {'Quarter': '2020Q3', 'Topic': 'New Year', 'Number of Articles': 9}, {'Quarter': '2020Q3', 'Topic': 'Zoom', 'Number of Articles': 64}, {'Quarter': '2020Q4', 'Topic': 'GPT Model', 'Number of Articles': 2}, {'Quarter': '2020Q4', 'Topic': 'New Year', 'Number of Articles': 28}, {'Quarter': '2020Q4', 'Topic': 'Zoom', 'Number of Articles': 61}, {'Quarter': '2021Q1', 'Topic': 'GPT Model', 'Number of Articles': 0}, {'Quarter': '2021Q1', 'Topic': 'New Year', 'Number of Articles': 44}, {'Quarter': '2021Q1', 'Topic': 'Zoom', 'Number of Articles': 38}, {'Quarter': '2021Q2', 'Topic': 'GPT Model', 'Number of Articles': 0}, {'Quarter': '2021Q2', 'Topic': 'New Year', 'Number of Articles': 3}, {'Quarter': '2021Q2', 'Topic': 'Zoom', 'Number of Articles': 40}, {'Quarter': '2021Q3', 'Topic': 'GPT Model', 'Number of Articles': 0}, {'Quarter': '2021Q3', 'Topic': 'New Year', 'Number of Articles': 6}, {'Quarter': '2021Q3', 'Topic': 'Zoom', 'Number of Articles': 26}, {'Quarter': '2021Q4', 'Topic': 'GPT Model', 'Number of Articles': 0}, {'Quarter': '2021Q4', 'Topic': 'New Year', 'Number of Articles': 46}, {'Quarter': '2021Q4', 'Topic': 'Zoom', 'Number of Articles': 23}, {'Quarter': '2022Q1', 'Topic': 'GPT Model', 'Number of Articles': 0}, {'Quarter': '2022Q1', 'Topic': 'New Year', 'Number of Articles': 42}, {'Quarter': '2022Q1', 'Topic': 'Zoom', 'Number of Articles': 24}, {'Quarter': '2022Q2', 'Topic': 'GPT Model', 'Number of Articles': 0}, {'Quarter': '2022Q2', 'Topic': 'New Year', 'Number of Articles': 3}, {'Quarter': '2022Q2', 'Topic': 'Zoom', 'Number of Articles': 17}, {'Quarter': '2022Q3', 'Topic': 'GPT Model', 'Number of Articles': 0}, {'Quarter': '2022Q3', 'Topic': 'New Year', 'Number of Articles': 5}, {'Quarter': '2022Q3', 'Topic': 'Zoom', 'Number of Articles': 12}, {'Quarter': '2022Q4', 'Topic': 'GPT Model', 'Number of Articles': 6}, {'Quarter': '2022Q4', 'Topic': 'New Year', 'Number of Articles': 26}, {'Quarter': '2022Q4', 'Topic': 'Zoom', 'Number of Articles': 7}, {'Quarter': '2023Q1', 'Topic': 'GPT Model', 'Number of Articles': 40}, {'Quarter': '2023Q1', 'Topic': 'New Year', 'Number of Articles': 58}, {'Quarter': '2023Q1', 'Topic': 'Zoom', 'Number of Articles': 16}, {'Quarter': '2023Q2', 'Topic': 'GPT Model', 'Number of Articles': 23}, {'Quarter': '2023Q2', 'Topic': 'New Year', 'Number of Articles': 4}, {'Quarter': '2023Q2', 'Topic': 'Zoom', 'Number of Articles': 8}, {'Quarter': '2023Q3', 'Topic': 'GPT Model', 'Number of Articles': 27}, {'Quarter': '2023Q3', 'Topic': 'New Year', 'Number of Articles': 2}, {'Quarter': '2023Q3', 'Topic': 'Zoom', 'Number of Articles': 6}, {'Quarter': '2023Q4', 'Topic': 'GPT Model', 'Number of Articles': 26}, {'Quarter': '2023Q4', 'Topic': 'New Year', 'Number of Articles': 24}, {'Quarter': '2023Q4', 'Topic': 'Zoom', 'Number of Articles': 4}, {'Quarter': '2024Q1', 'Topic': 'GPT Model', 'Number of Articles': 9}, {'Quarter': '2024Q1', 'Topic': 'New Year', 'Number of Articles': 39}, {'Quarter': '2024Q1', 'Topic': 'Zoom', 'Number of Articles': 3}, {'Quarter': '2024Q2', 'Topic': 'GPT Model', 'Number of Articles': 15}, {'Quarter': '2024Q2', 'Topic': 'New Year', 'Number of Articles': 5}, {'Quarter': '2024Q2', 'Topic': 'Zoom', 'Number of Articles': 4}, {'Quarter': '2024Q3', 'Topic': 'GPT Model', 'Number of Articles': 13}, {'Quarter': '2024Q3', 'Topic': 'New Year', 'Number of Articles': 3}, {'Quarter': '2024Q3', 'Topic': 'Zoom', 'Number of Articles': 8}, {'Quarter': '2024Q4', 'Topic': 'GPT Model', 'Number of Articles': 12}, {'Quarter': '2024Q4', 'Topic': 'New Year', 'Number of Articles': 24}, {'Quarter': '2024Q4', 'Topic': 'Zoom', 'Number of Articles': 10}]
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5448704Z HW03_SENTIMENT_TOP [{'lead_paragraph': 'Happy New Year, audiophiles!', 'article_sentiment': 0.9998759031295776}, {'lead_paragraph': 'It’s easy to think about Twyla Tharp and immediately picture her body of work. It’s impressive. Tharp has choreographed more than 150 dances for just about every surface and site imaginable: the concert stage, parks, Broadway, film, ice and now Zoom.', 'article_sentiment': 0.9998724460601808}, {'lead_paragraph': 'Merry Christmas, happy Hanukkah, joyous Kwanzaa and happy New Year.', 'article_sentiment': 0.9998712539672852}, {'lead_paragraph': 'Merry Christmas, happy Hanukkah, joyous Kwanzaa and happy New Year.', 'article_sentiment': 0.9998712539672852}, {'lead_paragraph': 'Happy New Year!', 'article_sentiment': 0.999868631362915}] [{'lead_paragraph': 'The day after Labor Day has got to be one of the worst days in the American calendar year. (Not quite as bad as the first workday after New Year’s, but worth mentioning in the same breath.)', 'article_sentiment': -0.9997766613960266}, {'lead_paragraph': 'One day this quarantine, who can say which, I encountered the following pieces of information: Zoom, the videoconferencing company, saw its stock hit a new high; Zūm, a ride-sharing venture, cut its work force by a third; and Zume, the robot pizza start-up, failed to raise more funding.', 'article_sentiment': -0.999758780002594}, {'lead_paragraph': 'In the beginning there was Covid-19, and the tribe of the white collars rent their garments, for their workdays were a formless void, and all their rituals were gone. New routines came to replace the old, but the routines were scattered, and there was chaos around how best to exit a Zoom, onboard an intern, end a workweek.', 'article_sentiment': -0.9997289776802064}, {'lead_paragraph': 'There’s a problem with leading artificial intelligence tools like ChatGPT, Gemini and Claude: We don’t really know how smart they are.', 'article_sentiment': -0.9997021555900574}, {'lead_paragraph': 'I was in Brooklyn on a Zoom meeting in mid-March, when I saw my mom’s name come up on my cellphone. "Your dad’s not feeling well," she said.', 'article_sentiment': -0.9996978044509888}]
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5468827Z HW03_QUARTER_SENTIMENT [{'Quarter': '2019Q1', 'article_sentiment': 0.026846081018447987, 'Topic': 'New Year'}, {'Quarter': '2019Q4', 'article_sentiment': 0.9439832866191864, 'Topic': 'New Year'}, {'Quarter': '2020Q1', 'article_sentiment': -0.08329666067253459, 'Topic': 'New Year'}, {'Quarter': '2020Q2', 'article_sentiment': 0.1900496363639832, 'Topic': 'New Year'}, {'Quarter': '2020Q3', 'article_sentiment': 0.16797976361380682, 'Topic': 'New Year'}, {'Quarter': '2020Q4', 'article_sentiment': 0.13949577297483173, 'Topic': 'New Year'}, {'Quarter': '2021Q1', 'article_sentiment': 0.10854927247220819, 'Topic': 'New Year'}, {'Quarter': '2021Q2', 'article_sentiment': -0.3222323060035706, 'Topic': 'New Year'}, {'Quarter': '2021Q3', 'article_sentiment': 0.34735673666000366, 'Topic': 'New Year'}, {'Quarter': '2021Q4', 'article_sentiment': 0.027328188004701045, 'Topic': 'New Year'}, {'Quarter': '2022Q1', 'article_sentiment': -0.07979385200000946, 'Topic': 'New Year'}, {'Quarter': '2022Q2', 'article_sentiment': 0.9984868168830872, 'Topic': 'New Year'}, {'Quarter': '2022Q3', 'article_sentiment': 0.5988926887512207, 'Topic': 'New Year'}, {'Quarter': '2022Q4', 'article_sentiment': 0.45962293102191043, 'Topic': 'New Year'}, {'Quarter': '2023Q1', 'article_sentiment': -0.2229203067976853, 'Topic': 'New Year'}, {'Quarter': '2023Q2', 'article_sentiment': -0.5026936829090118, 'Topic': 'New Year'}, {'Quarter': '2023Q3', 'article_sentiment': -0.0004500150680541992, 'Topic': 'New Year'}, {'Quarter': '2023Q4', 'article_sentiment': 0.41780201345682144, 'Topic': 'New Year'}, {'Quarter': '2024Q1', 'article_sentiment': 0.18813415521230453, 'Topic': 'New Year'}, {'Quarter': '2024Q2', 'article_sentiment': 0.17666505575180053, 'Topic': 'New Year'}, {'Quarter': '2024Q3', 'article_sentiment': 0.32665097713470453, 'Topic': 'New Year'}, {'Quarter': '2024Q4', 'article_sentiment': -0.1161911661426226, 'Topic': 'New Year'}, {'Quarter': '2020Q1', 'article_sentiment': -0.20956519991159445, 'Topic': 'Zoom'}, {'Quarter': '2020Q2', 'article_sentiment': -0.2645502970332191, 'Topic': 'Zoom'}, {'Quarter': '2020Q3', 'article_sentiment': -0.08832087367773056, 'Topic': 'Zoom'}, {'Quarter': '2020Q4', 'article_sentiment': 0.05353555327556173, 'Topic': 'Zoom'}, {'Quarter': '2021Q1', 'article_sentiment': 0.02416851646021793, 'Topic': 'Zoom'}, {'Quarter': '2021Q2', 'article_sentiment': -0.27463141530752183, 'Topic': 'Zoom'}, {'Quarter': '2021Q3', 'article_sentiment': -0.0032377449365762648, 'Topic': 'Zoom'}, {'Quarter': '2021Q4', 'article_sentiment': -0.12002842063489168, 'Topic': 'Zoom'}, {'Quarter': '2022Q1', 'article_sentiment': -0.10560024778048198, 'Topic': 'Zoom'}, {'Quarter': '2022Q2', 'article_sentiment': 0.1858179709490608, 'Topic': 'Zoom'}, {'Quarter': '2022Q3', 'article_sentiment': -0.5005854020516077, 'Topic': 'Zoom'}, {'Quarter': '2022Q4', 'article_sentiment': -0.11320222275597709, 'Topic': 'Zoom'}, {'Quarter': '2023Q1', 'article_sentiment': -0.10439267754554749, 'Topic': 'Zoom'}, {'Quarter': '2023Q2', 'article_sentiment': -0.5078566074371338, 'Topic': 'Zoom'}, {'Quarter': '2023Q3', 'article_sentiment': -0.5604708393414816, 'Topic': 'Zoom'}, {'Quarter': '2023Q4', 'article_sentiment': 0.03325757384300232, 'Topic': 'Zoom'}, {'Quarter': '2024Q1', 'article_sentiment': -0.18034124374389646, 'Topic': 'Zoom'}, {'Quarter': '2024Q2', 'article_sentiment': -0.410300761461258, 'Topic': 'Zoom'}, {'Quarter': '2024Q3', 'article_sentiment': -0.25846192985773087, 'Topic': 'Zoom'}, {'Quarter': '2024Q4', 'article_sentiment': 0.05396929383277892, 'Topic': 'Zoom'}, {'Quarter': '2020Q4', 'article_sentiment': 0.9375788569450378, 'Topic': 'GPT Model'}, {'Quarter': '2022Q4', 'article_sentiment': -0.3404804766178131, 'Topic': 'GPT Model'}, {'Quarter': '2023Q1', 'article_sentiment': -0.19060779511928558, 'Topic': 'GPT Model'}, {'Quarter': '2023Q2', 'article_sentiment': -0.3681464013846024, 'Topic': 'GPT Model'}, {'Quarter': '2023Q3', 'article_sentiment': -0.26322770118713373, 'Topic': 'GPT Model'}, {'Quarter': '2023Q4', 'article_sentiment': -0.14116882131649897, 'Topic': 'GPT Model'}, {'Quarter': '2024Q1', 'article_sentiment': 0.10942413409550986, 'Topic': 'GPT Model'}, {'Quarter': '2024Q2', 'article_sentiment': -0.47296679417292276, 'Topic': 'GPT Model'}, {'Quarter': '2024Q3', 'article_sentiment': -0.6536444333883432, 'Topic': 'GPT Model'}, {'Quarter': '2024Q4', 'article_sentiment': 0.5202649037043253, 'Topic': 'GPT Model'}]
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5480608Z 
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5492934Z HW03_AMBIGUOUS_SENTENCES [('The movie was good and bad.', {'label': 'POSITIVE', 'score': 0.9974157810211182}), ('I liked the beginning but disliked the ending.', {'label': 'NEGATIVE', 'score': 0.9638372659683228}), ('The result was acceptable.', {'label': 'POSITIVE', 'score': 0.9994542002677917}), ('Yes and no.', {'label': 'POSITIVE', 'score': 0.9975690245628357}), ('Not bad, not good.', {'label': 'NEGATIVE', 'score': 0.9951234459877014}), ('The table is made of wood.', {'label': 'NEGATIVE', 'score': 0.7814574241638184}), ('Good bad.', {'label': 'POSITIVE', 'score': 0.9986284971237183}), ('This is neither a recommendation nor a warning.', {'label': 'NEGATIVE', 'score': 0.9995583891868591}), ('The movie was good but good.', {'label': 'POSITIVE', 'score': 0.9998214840888977}), ('The movie was good but bad.', {'label': 'NEGATIVE', 'score': 0.9673568606376648}), ('The movie was good but fine.', {'label': 'POSITIVE', 'score': 0.9998094439506531}), ('The movie was good but boring.', {'label': 'NEGATIVE', 'score': 0.9527462720870972}), ('The movie was good but interesting.', {'label': 'POSITIVE', 'score': 0.9994463324546814}), ('The movie was good but average.', {'label': 'POSITIVE', 'score': 0.9929875731468201}), ('The movie was bad but good.', {'label': 'POSITIVE', 'score': 0.9958558678627014}), ('The movie was bad but bad.', {'label': 'NEGATIVE', 'score': 0.9989205598831177}), ('The movie was bad but fine.', {'label': 'POSITIVE', 'score': 0.9692890048027039}), ('The movie was bad but boring.', {'label': 'NEGATIVE', 'score': 0.9986100196838379}), ('The movie was bad but interesting.', {'label': 'POSITIVE', 'score': 0.6452467441558838}), ('The movie was bad but average.', {'label': 'NEGATIVE', 'score': 0.9936116337776184}), ('The movie was great but good.', {'label': 'POSITIVE', 'score': 0.9998283386230469}), ('The movie was great but bad.', {'label': 'NEGATIVE', 'score': 0.983953058719635}), ('The movie was great but fine.', {'label': 'POSITIVE', 'score': 0.99979168176651}), ('The movie was great but boring.', {'label': 'NEGATIVE', 'score': 0.9867671132087708}), ('The movie was great but interesting.', {'label': 'POSITIVE', 'score': 0.9984203577041626}), ('The movie was great but average.', {'label': 'POSITIVE', 'score': 0.574419379234314}), ('The movie was terrible but good.', {'label': 'POSITIVE', 'score': 0.9992565512657166}), ('The movie was terrible but bad.', {'label': 'NEGATIVE', 'score': 0.9987620115280151}), ('The movie was terrible but fine.', {'label': 'POSITIVE', 'score': 0.9919598698616028}), ('The movie was terrible but boring.', {'label': 'NEGATIVE', 'score': 0.9978830218315125}), ('The movie was terrible but interesting.', {'label': 'POSITIVE', 'score': 0.8811662793159485}), ('The movie was terrible but average.', {'label': 'NEGATIVE', 'score': 0.9918068647384644}), ('The movie was fine but good.', {'label': 'POSITIVE', 'score': 0.9998258948326111}), ('The movie was fine but bad.', {'label': 'NEGATIVE', 'score': 0.9907194972038269}), ('The movie was fine but fine.', {'label': 'POSITIVE', 'score': 0.9996137022972107}), ('The movie was fine but boring.', {'label': 'NEGATIVE', 'score': 0.9884437918663025}), ('The movie was fine but interesting.', {'label': 'POSITIVE', 'score': 0.9983217120170593}), ('The movie was fine but average.', {'label': 'POSITIVE', 'score': 0.890312135219574}), ('The movie was boring but good.', {'label': 'POSITIVE', 'score': 0.9955055713653564}), ('The movie was boring but bad.', {'label': 'NEGATIVE', 'score': 0.9989979863166809}), ('The movie was boring but fine.', {'label': 'POSITIVE', 'score': 0.9641371369361877}), ('The movie was boring but boring.', {'label': 'NEGATIVE', 'score': 0.9974825978279114}), ('The movie was boring but interesting.', {'label': 'NEGATIVE', 'score': 0.9082216620445251}), ('The movie was boring but average.', {'label': 'NEGATIVE', 'score': 0.9954556226730347}), ('The movie was interesting but good.', {'label': 'POSITIVE', 'score': 0.9998018145561218}), ('The movie was interesting but bad.', {'label': 'NEGATIVE', 'score': 0.9937390089035034}), ('The movie was interesting but fine.', {'label': 'POSITIVE', 'score': 0.9996490478515625}), ('The movie was interesting but boring.', {'label': 'NEGATIVE', 'score': 0.9849483370780945}), ('The movie was interesting but interesting.', {'label': 'POSITIVE', 'score': 0.968454897403717}), ('The movie was interesting but average.', {'label': 'NEGATIVE', 'score': 0.6507465839385986}), ('The movie was average but good.', {'label': 'POSITIVE', 'score': 0.9995892643928528}), ('The movie was average but bad.', {'label': 'NEGATIVE', 'score': 0.9986096620559692}), ('The movie was average but fine.', {'label': 'POSITIVE', 'score': 0.9983306527137756}), ('The movie was average but boring.', {'label': 'NEGATIVE', 'score': 0.997265100479126}), ('The movie was average but interesting.', {'label': 'POSITIVE', 'score': 0.9745323657989502}), ('The movie was average but average.', {'label': 'NEGATIVE', 'score': 0.9160531163215637})]
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5505782Z 
+notebook	Run python validation/run-hw03.py 2>&1 | tee hw03.log	2026-12-12T03:10:25.5506077Z HW03_ALL_ORIGINAL_CHECKS_EXECUTED; written drafts ungraded, formal submission incomplete
+notebook	Run actions/upload-artifact@v4	﻿2026-12-12T03:10:25.5795382Z ##[group]Run actions/upload-artifact@v4
+notebook	Run actions/upload-artifact@v4	2026-12-12T03:10:25.5795880Z with:
+notebook	Run actions/upload-artifact@v4	2026-12-12T03:10:25.5796190Z   name: data100-hw03-evidence
+notebook	Run actions/upload-artifact@v4	2026-12-12T03:10:25.5796681Z   path: output/
+notebook	Run actions/upload-artifact@v4	hw03.log
+notebook	Run actions/upload-artifact@v4	dependencies.txt
+notebook	Run actions/upload-artifact@v4	
+notebook	Run actions/upload-artifact@v4	2026-12-12T03:10:25.5797084Z   if-no-files-found: warn
+notebook	Run actions/upload-artifact@v4	2026-12-12T03:10:25.5797458Z   compression-level: 6
+notebook	Run actions/upload-artifact@v4	2026-12-12T03:10:25.5797805Z   overwrite: false
+notebook	Run actions/upload-artifact@v4	2026-12-12T03:10:25.5798119Z   include-hidden-files: false
+notebook	Run actions/upload-artifact@v4	2026-12-12T03:10:25.5798524Z env:
+notebook	Run actions/upload-artifact@v4	2026-12-12T03:10:25.5798987Z   MPLBACKEND: Agg
+notebook	Run actions/upload-artifact@v4	2026-12-12T03:10:25.5799312Z   HF_HUB_DISABLE_TELEMETRY: 1
+notebook	Run actions/upload-artifact@v4	2026-12-12T03:10:25.5799663Z   OMP_NUM_THREADS: 2
+notebook	Run actions/upload-artifact@v4	2026-12-12T03:10:25.5800050Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	Run actions/upload-artifact@v4	2026-12-12T03:10:25.5800652Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+notebook	Run actions/upload-artifact@v4	2026-12-12T03:10:25.5801167Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	Run actions/upload-artifact@v4	2026-12-12T03:10:25.5801643Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	Run actions/upload-artifact@v4	2026-12-12T03:10:25.5802290Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	Run actions/upload-artifact@v4	2026-12-12T03:10:25.5802929Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+notebook	Run actions/upload-artifact@v4	2026-12-12T03:10:25.5803523Z ##[endgroup]
+notebook	Run actions/upload-artifact@v4	2026-12-12T03:10:25.7536264Z (node:2582) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+notebook	Run actions/upload-artifact@v4	2026-12-12T03:10:25.7538000Z (Use `node --trace-deprecation ...` to show where the warning was created)
+notebook	Run actions/upload-artifact@v4	2026-12-12T03:10:25.7668706Z Multiple search paths detected. Calculating the least common ancestor of all paths
+notebook	Run actions/upload-artifact@v4	2026-12-12T03:10:25.7672692Z The least common ancestor is /home/runner/work/data100-fa26/data100-fa26. This will be the root directory of the artifact
+notebook	Run actions/upload-artifact@v4	2026-12-12T03:10:25.7673900Z With the provided path, there will be 8 files uploaded
+notebook	Run actions/upload-artifact@v4	2026-12-12T03:10:25.7677897Z Artifact name is valid!
+notebook	Run actions/upload-artifact@v4	2026-12-12T03:10:25.7693152Z Root directory input is valid!
+notebook	Run actions/upload-artifact@v4	2026-12-12T03:10:26.0733847Z Beginning upload of artifact content to blob storage
+notebook	Run actions/upload-artifact@v4	2026-12-12T03:10:26.1810973Z (node:2582) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+notebook	Run actions/upload-artifact@v4	2026-12-12T03:10:26.5077108Z Uploaded bytes 1498570
+notebook	Run actions/upload-artifact@v4	2026-12-12T03:10:26.5568281Z Finished uploading artifact content to blob storage!
+notebook	Run actions/upload-artifact@v4	2026-12-12T03:10:26.5569475Z SHA256 digest of uploaded artifact zip is 2a3c484c5b1eb3ba0ade2b51b3f2c20eec71b1c024c29051a47c3549013cdf14
+notebook	Run actions/upload-artifact@v4	2026-12-12T03:10:26.5570522Z Finalizing artifact upload
+notebook	Run actions/upload-artifact@v4	2026-12-12T03:10:26.8779806Z Artifact data100-hw03-evidence.zip successfully finalized. Artifact ID 16594603265
+notebook	Run actions/upload-artifact@v4	2026-12-12T03:10:26.8781318Z Artifact data100-hw03-evidence has been successfully uploaded! Final size is 1498570 bytes. Artifact ID is 16594603265
+notebook	Run actions/upload-artifact@v4	2026-12-12T03:10:26.8787535Z Artifact download URL: https://github.com/edidada/data100-fa26/actions/runs/48923386413/artifacts/16594603265
+notebook	Post Run actions/setup-python@v5	﻿2026-12-12T03:10:26.8971183Z Post job cleanup.
+notebook	Post Run actions/setup-python@v5	2026-12-12T03:10:27.0186675Z (node:2595) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+notebook	Post Run actions/setup-python@v5	2026-12-12T03:10:27.0187540Z (Use `node --trace-deprecation ...` to show where the warning was created)
+notebook	Post Run actions/checkout@v4	﻿2026-12-12T03:10:27.0330620Z Post job cleanup.
+notebook	Post Run actions/checkout@v4	2026-12-12T03:10:27.1293660Z [command]/usr/bin/git version
+notebook	Post Run actions/checkout@v4	2026-12-12T03:10:27.1333686Z git version 2.56.1
+notebook	Post Run actions/checkout@v4	2026-12-12T03:10:27.1369787Z Temporarily overriding HOME='/home/runner/work/_temp/d7030ab9-4de5-4524-8f53-f07f3c631b2e' before making global git config changes
+notebook	Post Run actions/checkout@v4	2026-12-12T03:10:27.1371234Z Adding repository directory to the temporary git global config as a safe directory
+notebook	Post Run actions/checkout@v4	2026-12-12T03:10:27.1376350Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/data100-fa26/data100-fa26
+notebook	Post Run actions/checkout@v4	2026-12-12T03:10:27.1420556Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+notebook	Post Run actions/checkout@v4	2026-12-12T03:10:27.1456650Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+notebook	Post Run actions/checkout@v4	2026-12-12T03:10:27.1690893Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+notebook	Post Run actions/checkout@v4	2026-12-12T03:10:27.1724415Z http.https://github.com/.extraheader
+notebook	Post Run actions/checkout@v4	2026-12-12T03:10:27.1736625Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+notebook	Post Run actions/checkout@v4	2026-12-12T03:10:27.1773168Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+notebook	Post Run actions/checkout@v4	2026-12-12T03:10:27.2073607Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+notebook	Post Run actions/checkout@v4	2026-12-12T03:10:27.2139616Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+notebook	Complete job	﻿2026-12-12T03:10:27.2707611Z Cleaning up orphan processes
+notebook	Complete job	2026-12-12T03:10:27.3066724Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
