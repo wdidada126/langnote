@@ -29,3 +29,10 @@ UC源下载诊断：官方页面当前嵌入Tableau AdmissionsDataTable/Menu，�
 - Q4d/e 提交 04ce1396940f0412a7c689a2db7884d76cd76a37 的 Actions 48918500423 已 completed-success；书面题仍未人工评分。
 - 当前源码 842c3f0caba7af562fe7d532105643795adc4c3f 新增独立只读工作流 `.github/workflows/hw02-uc-source.yml`，使用 Playwright CLI 在 Actions 检查 UC 官方 Tableau 页面，保存快照、截图、网络记录。检查运行 48918650129、当前源码 notebook 回归 48918649959 已启动，尚未作为完成证据。
 - 分支首次加入的 workflow 无法通过 workflow_dispatch 调度（默认分支尚无该文件，GitHub 返回 404）；已改为该分支的工作流文件 push 触发，没有改动默认分支或课程测试。
+
+
+### 2026-12-12：UC 官方筛选与下载菜单已核实
+
+- 9ee8b34 / 48919221828、80d9cc8 / 48919479293 的官方远程浏览检查均 completed-success。真实页面已进入 `FREthbyYr`，2025 / California public high school，选择 Berkeley 成功。Download 菜单中 Data 当前 disabled，Crosstab 可用。后续 b0844d2 继续检查 Crosstab 对话框；尚未取得 CSV，Q4a/b/f 仍未完成。
+- 同两次源码提交的 notebook 回归分别为 48919221884、48919479384，均 completed-success；仅覆盖现有10个编程题，不代表全作业。
+- CDE 官方字段说明 https://www.cde.ca.gov/ds/ad/fsenrcensus.asp 指明学校总计应选 AggregateLevel=S、ReportingCategory=TA，GR_12 为十二年级人数；后续合并须采用该口径，不能叠加各学生分组。已从远程执行 notebook 输出核对实际列名。
