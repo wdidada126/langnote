@@ -1,0 +1,20 @@
+{
+  "source_sha": "80b29c406e488109089463d0ea0441590858d434",
+  "scope": "Original accuracy dataset and ten-epoch MLP training only; VWW inference and NAS accuracy targets not yet validated.",
+  "device": "cpu",
+  "device_adapter": "Only notebook cell23 device assignment changes from cuda:0 to cpu at runtime.",
+  "formal_submission": false,
+  "seed": 0,
+  "epochs": 10,
+  "train_examples": 40000,
+  "validation_examples": 10000,
+  "train_batch_size": 256,
+  "base_acc": 0.9025509749960892,
+  "encoding_dimensions": 128,
+  "status": "predictor_training_completed",
+  "heldout_mae": 0.0017497875034809113,
+  "heldout_rmse": 0.0022322652353871397,
+  "checkpoint_roundtrip_pass": true,
+  "checkpoint_sha256": "d26242ada162635410aeb9e4462f77849596dea7362d6c696aae03a6fb2a77fd",
+  "asset_zip_sha256": "8946f8093a9073f513a58b36a108209b3d49e0b391e71a73506bd1de897463ec"
+}
