@@ -7,3 +7,6 @@
 新增独立远程检查覆盖矩形/空维矩阵、精确运算量、两种掩码及全屏蔽行、注意力值/梯度对PyTorch SDPA、GeLU值/梯度对PyTorch参考及两notebook一致性。检查尚待Actions终态，不是原grader，也不代表完整notebook通过。
 
 仍待实现：roofline绘图与阈值、Gemma模块MAC/I/O、batch/prompt长度分析、延迟采样、profiler导出、compile/CUDA Graphs及书面分析。原GPU实验、真实延迟/显存/trace、bonus Flash Attention均未验收；不能用CPU数学检查替代GPU性能结论。无付费GPU资源操作，正式Canvas未提交。
+
+首轮4a0abae / 48954786825数学检查终态success；后续0833b17补齐两notebook的GEMM/GEMV理论roofline及A6000阈值推导，按原硬件表得到理想FP32方阵N>=303。新增远程绘图执行检查，最新HEAD仍待结果；全部理论点均标为非实测。GPU性能与完整lab未验收。
+
