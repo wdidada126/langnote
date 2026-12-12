@@ -1,0 +1,265 @@
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+Trying:
+    bool(len(ins_score_by_type.columns) == 2)
+Expecting:
+    True
+ok
+Trying:
+    bool(ins_score_by_type.columns == ['type', 'max_score'])
+Expecting:
+    True
+ok
+Trying:
+    bool(set(ins_score_by_type['type']) == set(ins['type'].unique()))
+Expecting:
+    True
+ok
+Trying:
+    bool(ins_score_by_type['max_score'].sum() == 86)
+Expecting:
+    True
+ok
+Trying:
+    bool(ins_score_by_type['max_score'][0] == 100)
+Expecting:
+    True
+ok
+DATA100_HW02_PROGRAMMING_SUBSET_PASSED 5
+
+Trying:
+    bool(ins_missing_score_group.filter((pl.col('type') == 'New Ownership - Followup') & (pl.col('Missing Score') == 'Yes')).height == 1)
+Expecting:
+    True
+ok
+Trying:
+    bool(ins_missing_score_group.columns == ['type', 'Missing Score', 'Count'])
+Expecting:
+    True
+ok
+Trying:
+    bool(len(ins_missing_score_group) == 16)
+Expecting:
+    True
+ok
+Trying:
+    bool(ins_missing_score_group.row(0)[:2] == ('Routine - Unscheduled', 'No'))
+Expecting:
+    True
+ok
+Trying:
+    bool(ins_missing_score_group['Count'][0] == 14031)
+Expecting:
+    True
+ok
+Trying:
+    bool(ins_missing_score_group['Missing Score'].to_list() == ['No'] + ['Yes'] * 15)
+Expecting:
+    True
+ok
+Trying:
+    bool(ins_missing_score_group['Count'].sum() == 26663)
+Expecting:
+    True
+ok
+DATA100_HW02_PROGRAMMING_SUBSET_PASSED 7
+
+Trying:
+    'name' in ins_named and 'address' in ins_named
+Expecting:
+    True
+ok
+Trying:
+    ins_named.filter(pl.col('Missing Score') == 'Yes').height == 0
+Expecting:
+    True
+ok
+Trying:
+    ins_named.shape == (13625, 9)
+Expecting:
+    True
+ok
+Trying:
+    ins_named['date'].equals(ins.filter(pl.col('score') > 0).join(bus.select(['bid', 'name', 'address']), left_on='bid', right_on='bid')['date'])
+Expecting:
+    True
+ok
+Trying:
+    bool(ins_named['name'].is_null().sum() == 0)
+Expecting:
+    True
+ok
+Trying:
+    from polars.testing import assert_frame_equal
+Expecting nothing
+ok
+Trying:
+    sol_merged = ins.filter(pl.col('score') > 0).join(bus.select(['bid', 'name', 'address']), left_on='bid', right_on='bid')
+Expecting nothing
+ok
+Trying:
+    assert_frame_equal(ins_named, sol_merged, check_row_order=False)
+Expecting nothing
+ok
+DATA100_HW02_PROGRAMMING_SUBSET_PASSED 8
+
+Trying:
+    assert ten_lowest_scoring.shape == (10, 3)
+Expecting nothing
+ok
+Trying:
+    assert ten_lowest_scoring.columns == ['bid', 'name', 'min score']
+Expecting nothing
+ok
+Trying:
+    ten_lowest_scoring['name'][0] == 'Lollipot'
+Expecting:
+    True
+ok
+Trying:
+    ten_lowest_scoring['name'][1] == 'SUNFLOWER RESTAURANT'
+Expecting:
+    True
+ok
+Trying:
+    bool(set(ten_lowest_scoring['min score'].to_list()) == {45, 46, 48, 51, 54, 55, 55, 55, 57, 57})
+Expecting:
+    True
+ok
+DATA100_HW02_PROGRAMMING_SUBSET_PASSED 5
+
+Trying:
+    assert q4a.height == 4671
+Expecting nothing
+ok
+DATA100_HW02_PROGRAMMING_SUBSET_PASSED 1
+
+Trying:
+    assert q4b.height == 1268
+Expecting nothing
+ok
+DATA100_HW02_PROGRAMMING_SUBSET_PASSED 1
+
+Trying:
+    assert q4c.height == 269158
+Expecting nothing
+ok
+DATA100_HW02_PROGRAMMING_SUBSET_PASSED 1
+
+CDE_DUPLICATE_SCHOOL_KEYS [{'SchoolCode': '0000000', 'SchoolName': 'District Office', 'len': 160}, {'SchoolCode': '0000001', 'SchoolName': 'Nonpublic, Nonsectarian Schools', 'len': 449}]
+
+CDE_UNMATCHED_CODES [{'school': 'METWEST HIGH SCHOOL', 'SchoolCode': '0100701', 'SchoolName': 'MetWest High'}, {'school': 'OCEAN GROVE CHARTER SCHOOL', 'SchoolCode': None, 'SchoolName': None}, {'school': 'DEL ORO HIGH SCHOOL', 'SchoolCode': None, 'SchoolName': None}, {'school': 'ALLIANCE MIT 6-12 COMPLEX', 'SchoolCode': None, 'SchoolName': None}, {'school': 'BOYLE HEIGHTS STEM MAGNET HIGH SCH', 'SchoolCode': None, 'SchoolName': None}, {'school': 'CHAVEZ LA ARTES', 'SchoolCode': None, 'SchoolName': None}, {'school': 'COMM&TECH SCHOOL RIVERA LRNG COMPLX', 'SchoolCode': None, 'SchoolName': None}, {'school': 'CRITICAL DESIGN AND GAMING SCH', 'SchoolCode': None, 'SchoolName': None}, {'school': 'DOWNTOWN MAGNETS HIGH SCHOOL', 'SchoolCode': None, 'SchoolName': None}, {'school': 'GREEN DESIGN STEAM ACADEMY', 'SchoolCode': None, 'SchoolName': None}, {'school': 'INTERNATIONAL STUDIES LEARNING CTR', 'SchoolCode': None, 'SchoolName': None}, {'school': 'M C LEARNING COMPLX-SCH OF BUS&TRSM', 'SchoolCode': None, 'SchoolName': None}, {'school': 'MAGNOLIA SCIENCE ACADEMY - 1 RESEDA', 'SchoolCode': None, 'SchoolName': None}, {'school': 'STEAM AT LEGACY HIGH SCHOOL COMPLEX', 'SchoolCode': None, 'SchoolName': None}, {'school': 'TORRES HIGH SCH RENAISSANCE ACADEMY', 'SchoolCode': None, 'SchoolName': None}, {'school': 'TORRES HS ENGINEERING & TECHNICAL', 'SchoolCode': None, 'SchoolName': None}, {'school': 'TORRES HS-HUMANITAS ACAD ART &TECH', 'SchoolCode': None, 'SchoolName': None}, {'school': 'USC MEDIA & ENGINEERING MAGNET SCH', 'SchoolCode': None, 'SchoolName': None}, {'school': 'VILLAGE ACADEMY HIGH SCHOOL', 'SchoolCode': None, 'SchoolName': None}, {'school': 'WESTCHESTER ENRICHED SCIENCE MAGNET', 'SchoolCode': None, 'SchoolName': None}, {'school': 'CA ONLINE PUBLIC SCHOOLS SOUTHRN CA', 'SchoolCode': None, 'SchoolName': None}, {'school': 'EXCEL ACADEMY CHARTER SCH-HELENDALE', 'SchoolCode': None, 'SchoolName': None}, {'school': 'RIVERSIDE POLY HIGH SCHOOL', 'SchoolCode': None, 'SchoolName': None}, {'school': 'ANTELOPE HIGH SCHOOL', 'SchoolCode': None, 'SchoolName': None}, {'school': 'WESTLAKE CHARTER HIGH SCHOOL', 'SchoolCode': None, 'SchoolName': None}, {'school': 'NORTON SCIENCE & LANGUAGE ACADEMY', 'SchoolCode': None, 'SchoolName': None}, {'school': 'OPTIONS FOR YOUTH - ACTON-FONTANA 2', 'SchoolCode': None, 'SchoolName': None}, {'school': 'BAYFRONT CHARTER HIGH SCHOOL', 'SchoolCode': None, 'SchoolName': None}, {'school': 'SAN FRANCISCO INTERNATIONAL HS', 'SchoolCode': None, 'SchoolName': None}, {'school': 'CA ONLINE PUBLIC SCH CENTRAL VALLEY', 'SchoolCode': None, 'SchoolName': None}, {'school': 'CA ONLINE PUBLIC SCH MONTEREY BAY', 'SchoolCode': None, 'SchoolName': None}, {'school': 'CA ONLINE PUBLIC SCH NORTHERN CA', 'SchoolCode': None, 'SchoolName': None}, {'school': 'MARE ISLAND TECHNOLOGY ACADEMY', 'SchoolCode': None, 'SchoolName': None}, {'school': 'RIO VISTA HIGH SCHOOL', 'SchoolCode': None, 'SchoolName': None}, {'school': 'CALIFORNIA VIRTUAL ACADEMY LA', 'SchoolCode': None, 'SchoolName': None}, {'school': 'CALIFORNIA VIRTUAL-SAN JOAQUIN', 'SchoolCode': None, 'SchoolName': None}]
+CDE_NAME_JOIN_ROWS 1453
+
+Trying:
+    assert q4f.height == 1232
+Expecting nothing
+ok
+DATA100_HW02_PROGRAMMING_SUBSET_PASSED 1
+
+Trying:
+    assert res_q5a.shape == (5, 3)
+Expecting nothing
+ok
+Trying:
+    assert bool(set(res_q5a.columns) == set(['startYear', 'primaryTitle', 'titleType']))
+Expecting nothing
+ok
+Trying:
+    assert bool((res_q5a['titleType'] == 'movie').all())
+Expecting nothing
+ok
+Trying:
+    actual_years = res_q5a['startYear'].cast(pl.String).to_list()
+Expecting nothing
+ok
+Trying:
+    actual_years = res_q5a['startYear'].cast(pl.String).to_list()
+Expecting nothing
+ok
+Trying:
+    expected_sets = [['1902', '1915', '1920', '1921', '1922'], ['1915', '1920', '1921', '1922', '1924']]
+Expecting nothing
+ok
+Trying:
+    assert actual_years in expected_sets
+Expecting nothing
+ok
+Trying:
+    assert bool(res_q5a[4, 'primaryTitle'] == 'Sherlock Jr.')
+Expecting nothing
+ok
+DATA100_HW02_PROGRAMMING_SUBSET_PASSED 8
+
+Trying:
+    assert bool(res_q5b.shape == (102, 2))
+Expecting nothing
+ok
+Trying:
+    assert bool(res_q5b.height * res_q5b.width == 204)
+Expecting nothing
+ok
+Trying:
+    assert bool(set(res_q5b.columns) == set(['startYear', 'total']))
+Expecting nothing
+ok
+DATA100_HW02_PROGRAMMING_SUBSET_PASSED 3
+
+Trying:
+    assert bool(res_q6.shape == (20, 2))
+Expecting nothing
+ok
+Trying:
+    assert bool(res_q6.shape[0] >= 10)
+Expecting nothing
+ok
+Trying:
+    assert bool(set(res_q6.columns) == set(['name', 'total']))
+Expecting nothing
+ok
+Trying:
+    assert bool(sum(res_q6['total']) == 833)
+Expecting nothing
+ok
+Trying:
+    assert bool(sorted(list(res_q6['name'])) == ['Adam Sandler', 'Anthony Hopkins', 'Brad Pitt', 'Bruce Willis', 'Eddie Murphy', 'Johnny Depp', 'Julia Roberts', 'Keanu Reeves', 'Liam Neeson', 'Mark Wahlberg', 'Matt Damon', 'Matthew McConaughey', 'Mel Gibson', 'Morgan Freeman', 'Nicolas Cage', 'Nicole Kidman', 'Robert De Niro', 'Samuel L. Jackson', 'Sylvester Stallone', 'Tom Hanks'])
+Expecting nothing
+ok
+DATA100_HW02_PROGRAMMING_SUBSET_PASSED 5
+
+Trying:
+    assert bool(res_q7.shape == (2, 2))
+Expecting nothing
+ok
+Trying:
+    assert bool(set(res_q7.columns) == set(['isBigHit', 'total']))
+Expecting nothing
+ok
+Trying:
+    assert bool(set(res_q7['isBigHit']) == set(['yes', 'no']))
+Expecting nothing
+ok
+Trying:
+    assert bool(set(res_q7['total']) == {2041, 4318})
+Expecting nothing
+ok
+DATA100_HW02_PROGRAMMING_SUBSET_PASSED 4
+
+Trying:
+    assert res_q8.shape == (10, 2)
+Expecting nothing
+ok
+Trying:
+    assert set(res_q8.columns) == set(['name', 'producerRating'])
+Expecting nothing
+ok
+Trying:
+    assert list(res_q8['name']) == ['Charles Roven', 'Steve Golin', 'David Heyman', 'Kathleen Kennedy', 'Joel Silver', 'Scott Rudin', 'Dede Gardner', 'Mark Johnson', 'Eric Fellner', 'Denise Di Novi']
+Expecting nothing
+ok
+Trying:
+    assert np.isclose(res_q8['producerRating'].sum(), 74.26734853015047, atol=0.0001)
+Expecting nothing
+ok
+DATA100_HW02_PROGRAMMING_SUBSET_PASSED 4
+
+HW02_ALL_PROGRAMMING_QUESTIONS; Q3 and Q4d/e are written drafts, not manually graded; formal submission incomplete

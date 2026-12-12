@@ -1,5 +1,7 @@
 # Data100 Fall2026 HW02 实现与待验收项
 
+当前结论（2026-12-12）：最终源码 `6d4410d237dcbf8f70dc8c1954054e244bb30b50` / Actions `48922084016` completed-success，分支远端SHA一致。全部13个编程题共53项原公开断言通过，Q4f为1232行；证据见 `Data100-hw02-evidence/48922084016/`。Q3/Q4书面为AI辅助草稿、未人工评分，正式Pensive/PDF提交未完成。以下早期失败及待办为历史记录，以本结论和末节为准。
+
 从原starter 492dcad6956b05a2b75fe15a217963d0f6237a3d建立独立分支edidada/data100-hw02；784043c已推送。未继承HW01答案，不覆盖其它实验分支。
 
 已实现Q1a/1b/2a/2b检查类型最大分数、缺失分数组合计数、商户名称地址连接及最低十分商户；Q5a/5b/6/7/可选8原SQL答题单元补齐最早电影、每年电影数量、1980后演员参演数、大热电影分组及加权制片人评分。保持原SQL保存片段、后续conn.query和原测试不变。未在本地运行课程，只做JSON/Python AST与git diff检查。
@@ -52,3 +54,11 @@ UC源下载诊断：官方页面当前嵌入Tableau AdmissionsDataTable/Menu，�
 - Q4f 初次失败为学校代码非唯一。28691e9 / 48921161883诊断证实只有0000000（District Office，160行）、0000001（Nonpublic, Nonsectarian Schools，449行）重复；translator无这两个代码。3457efe排除这两类汇总，继续保留多对一校验。
 - 3457efe / 48921383403、6c0f9a7 / 48921594866仍失败：按真实学校代码合并1205行，原测试要求1232，不改测试。静态对照官方CSV与provided translator发现32个学校名称已变化，如GROVER CLEVELAND HIGH SCHOOL vs CLEVELAND HIGH SCHOOL，导致27个有CDE对应的学校无法用旧名称精确匹配。不能为满足行数直接拼凑别名或填补行；后续需核对稳定学校身份并记录别名来源。
 - 当前提交6c0f9a7保持诊断，尚未通过整个HW02；Q3/Q4书面AI辅助草稿未人工评分，正式提交未完成。
+
+
+### 2026-12-12：全部编程题最终验收与归档
+
+- 32条显式UC学校名称对照保留当前名、课程名、city/county、UC源键及App/Adm/Enr；各对照与原讲义三项人数及地理字段完全一致，结合名称人工比对。计数相同本身不足以证明身份；依据和推断限制在源码 `validation/hw02-uc-name-reconciliation.md`，没有宣称旧讲义提供稳定UC ID。Arroyo/ArTES、SOCES、Health Professions、Green Design、Contreras、City of Angels另有官方学校/学区资料辅助。
+- 最终 6d4410d237dcbf8f70dc8c1954054e244bb30b50 / 48922084016 远程全部13题、53项原断言通过；Q4a4671、Q4b1268、Q4c269158、Q4f1232。保留官方原始CSV、原translator及其既有错配，Q4e讨论Girls/Boys错误，不把通过行数当作全部匹配正确的证明。
+- 原107cells及所有非source字段、notebook元数据/原测试完全保留，21个答案cell变化；runner临时插入严格原doctest并在题目当时状态执行。归档含执行notebook、原始日志、依赖、run.json、source-integrity、UC来源及名称对照、工件审计。
+- 全部编程题已验证；书面未人工评分、正式导出PDF/提交未完成，整个Data100课程继续。

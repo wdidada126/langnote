@@ -1,0 +1,854 @@
+notebook	Set up job	﻿2026-12-12T02:55:36.5934017Z Current runner version: '2.338.2'
+notebook	Set up job	2026-12-12T02:55:36.5961834Z ##[group]Runner Image Provisioner
+notebook	Set up job	2026-12-12T02:55:36.5962705Z Hosted Compute Agent
+notebook	Set up job	2026-12-12T02:55:36.5963336Z Version: 20261111.635
+notebook	Set up job	2026-12-12T02:55:36.5963936Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+notebook	Set up job	2026-12-12T02:55:36.5964964Z Build Date: 2026-11-11T01:49:01Z
+notebook	Set up job	2026-12-12T02:55:36.5965625Z Worker ID: {fd938c68-5181-4d4a-87a7-10ee43195f40}
+notebook	Set up job	2026-12-12T02:55:36.5966284Z Region: us-east-1
+notebook	Set up job	2026-12-12T02:55:36.5966871Z Cloud: AWS
+notebook	Set up job	2026-12-12T02:55:36.5967380Z ##[endgroup]
+notebook	Set up job	2026-12-12T02:55:36.5969212Z ##[group]Operating System
+notebook	Set up job	2026-12-12T02:55:36.5969853Z Ubuntu
+notebook	Set up job	2026-12-12T02:55:36.5970344Z 24.04.5
+notebook	Set up job	2026-12-12T02:55:36.5970924Z LTS
+notebook	Set up job	2026-12-12T02:55:36.5971411Z ##[endgroup]
+notebook	Set up job	2026-12-12T02:55:36.5972047Z ##[group]Runner Image
+notebook	Set up job	2026-12-12T02:55:36.5972647Z Image: ubuntu-24.04
+notebook	Set up job	2026-12-12T02:55:36.5973248Z Version: 20261129.29.1
+notebook	Set up job	2026-12-12T02:55:36.5974294Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+notebook	Set up job	2026-12-12T02:55:36.5976312Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+notebook	Set up job	2026-12-12T02:55:36.5977291Z ##[endgroup]
+notebook	Set up job	2026-12-12T02:55:36.5978408Z ##[group]GITHUB_TOKEN Permissions
+notebook	Set up job	2026-12-12T02:55:36.5981125Z Contents: read
+notebook	Set up job	2026-12-12T02:55:36.5981785Z Metadata: read
+notebook	Set up job	2026-12-12T02:55:36.5982341Z ##[endgroup]
+notebook	Set up job	2026-12-12T02:55:36.5985233Z Secret source: Actions
+notebook	Set up job	2026-12-12T02:55:36.5986182Z Cache mode: write
+notebook	Set up job	2026-12-12T02:55:36.5986942Z Prepare workflow directory
+notebook	Set up job	2026-12-12T02:55:36.6384562Z Prepare all required actions
+notebook	Set up job	2026-12-12T02:55:36.6436462Z Getting action download info
+notebook	Set up job	2026-12-12T02:55:36.8968807Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+notebook	Set up job	2026-12-12T02:55:38.5869751Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+notebook	Set up job	2026-12-12T02:55:38.7848920Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+notebook	Set up job	2026-12-12T02:55:39.1593140Z Complete job name: notebook
+notebook	Run actions/checkout@v4	﻿2026-12-12T02:55:39.2333096Z ##[group]Run actions/checkout@v4
+notebook	Run actions/checkout@v4	2026-12-12T02:55:39.2334179Z with:
+notebook	Run actions/checkout@v4	2026-12-12T02:55:39.2335181Z   repository: edidada/data100-fa26
+notebook	Run actions/checkout@v4	2026-12-12T02:55:39.2342184Z   token: ***
+notebook	Run actions/checkout@v4	2026-12-12T02:55:39.2342957Z   ssh-strict: true
+notebook	Run actions/checkout@v4	2026-12-12T02:55:39.2343706Z   ssh-user: git
+notebook	Run actions/checkout@v4	2026-12-12T02:55:39.2344466Z   persist-credentials: true
+notebook	Run actions/checkout@v4	2026-12-12T02:55:39.2345474Z   clean: true
+notebook	Run actions/checkout@v4	2026-12-12T02:55:39.2346267Z   sparse-checkout-cone-mode: true
+notebook	Run actions/checkout@v4	2026-12-12T02:55:39.2347130Z   fetch-depth: 1
+notebook	Run actions/checkout@v4	2026-12-12T02:55:39.2347885Z   fetch-tags: false
+notebook	Run actions/checkout@v4	2026-12-12T02:55:39.2348608Z   show-progress: true
+notebook	Run actions/checkout@v4	2026-12-12T02:55:39.2349416Z   lfs: false
+notebook	Run actions/checkout@v4	2026-12-12T02:55:39.2350123Z   submodules: false
+notebook	Run actions/checkout@v4	2026-12-12T02:55:39.2350885Z   set-safe-directory: true
+notebook	Run actions/checkout@v4	2026-12-12T02:55:39.2351756Z   allow-unsafe-pr-checkout: false
+notebook	Run actions/checkout@v4	2026-12-12T02:55:39.2352917Z ##[endgroup]
+notebook	Run actions/checkout@v4	2026-12-12T02:55:42.1700510Z Syncing repository: edidada/data100-fa26
+notebook	Run actions/checkout@v4	2026-12-12T02:55:42.1701933Z ##[group]Getting Git version info
+notebook	Run actions/checkout@v4	2026-12-12T02:55:42.1702428Z Working directory is '/home/runner/work/data100-fa26/data100-fa26'
+notebook	Run actions/checkout@v4	2026-12-12T02:55:42.1703168Z [command]/usr/bin/git version
+notebook	Run actions/checkout@v4	2026-12-12T02:55:42.4006129Z git version 2.56.1
+notebook	Run actions/checkout@v4	2026-12-12T02:55:42.4020379Z ##[endgroup]
+notebook	Run actions/checkout@v4	2026-12-12T02:55:42.4031701Z Temporarily overriding HOME='/home/runner/work/_temp/e0b337a9-4b57-4c2a-ba20-3a70afcf8dc6' before making global git config changes
+notebook	Run actions/checkout@v4	2026-12-12T02:55:42.4032568Z Adding repository directory to the temporary git global config as a safe directory
+notebook	Run actions/checkout@v4	2026-12-12T02:55:42.4035837Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/data100-fa26/data100-fa26
+notebook	Run actions/checkout@v4	2026-12-12T02:55:42.4081233Z Deleting the contents of '/home/runner/work/data100-fa26/data100-fa26'
+notebook	Run actions/checkout@v4	2026-12-12T02:55:42.4086275Z ##[group]Initializing the repository
+notebook	Run actions/checkout@v4	2026-12-12T02:55:42.4089234Z [command]/usr/bin/git init /home/runner/work/data100-fa26/data100-fa26
+notebook	Run actions/checkout@v4	2026-12-12T02:55:42.4863471Z hint: Using 'master' as the name for the initial branch. This default branch name
+notebook	Run actions/checkout@v4	2026-12-12T02:55:42.4865025Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+notebook	Run actions/checkout@v4	2026-12-12T02:55:42.4866084Z hint: to use in all of your new repositories, which will suppress this warning,
+notebook	Run actions/checkout@v4	2026-12-12T02:55:42.4866811Z hint: call:
+notebook	Run actions/checkout@v4	2026-12-12T02:55:42.4868008Z hint:
+notebook	Run actions/checkout@v4	2026-12-12T02:55:42.4868866Z hint: 	git config --global init.defaultBranch <name>
+notebook	Run actions/checkout@v4	2026-12-12T02:55:42.4869337Z hint:
+notebook	Run actions/checkout@v4	2026-12-12T02:55:42.4869872Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+notebook	Run actions/checkout@v4	2026-12-12T02:55:42.4870506Z hint: 'development'. The just-created branch can be renamed via this command:
+notebook	Run actions/checkout@v4	2026-12-12T02:55:42.4871663Z hint:
+notebook	Run actions/checkout@v4	2026-12-12T02:55:42.4872058Z hint: 	git branch -m <name>
+notebook	Run actions/checkout@v4	2026-12-12T02:55:42.4872411Z hint:
+notebook	Run actions/checkout@v4	2026-12-12T02:55:42.4872925Z hint: Disable this message with "git config set advice.defaultBranchName false"
+notebook	Run actions/checkout@v4	2026-12-12T02:55:42.4873760Z Initialized empty Git repository in /home/runner/work/data100-fa26/data100-fa26/.git/
+notebook	Run actions/checkout@v4	2026-12-12T02:55:42.4877521Z [command]/usr/bin/git remote add origin https://github.com/edidada/data100-fa26
+notebook	Run actions/checkout@v4	2026-12-12T02:55:42.4930609Z ##[endgroup]
+notebook	Run actions/checkout@v4	2026-12-12T02:55:42.4931370Z ##[group]Disabling automatic garbage collection
+notebook	Run actions/checkout@v4	2026-12-12T02:55:42.4933535Z [command]/usr/bin/git config --local gc.auto 0
+notebook	Run actions/checkout@v4	2026-12-12T02:55:42.4958445Z ##[endgroup]
+notebook	Run actions/checkout@v4	2026-12-12T02:55:42.4959154Z ##[group]Setting up auth
+notebook	Run actions/checkout@v4	2026-12-12T02:55:42.4963511Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+notebook	Run actions/checkout@v4	2026-12-12T02:55:42.4990070Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+notebook	Run actions/checkout@v4	2026-12-12T02:55:42.8361321Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+notebook	Run actions/checkout@v4	2026-12-12T02:55:42.8386221Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+notebook	Run actions/checkout@v4	2026-12-12T02:55:42.8539716Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+notebook	Run actions/checkout@v4	2026-12-12T02:55:42.8565622Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+notebook	Run actions/checkout@v4	2026-12-12T02:55:42.8712563Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+notebook	Run actions/checkout@v4	2026-12-12T02:55:42.8738454Z ##[endgroup]
+notebook	Run actions/checkout@v4	2026-12-12T02:55:42.8739115Z ##[group]Fetching the repository
+notebook	Run actions/checkout@v4	2026-12-12T02:55:42.8750593Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +6d4410d237dcbf8f70dc8c1954054e244bb30b50:refs/remotes/origin/edidada/data100-hw02
+notebook	Run actions/checkout@v4	2026-12-12T02:55:45.5697405Z From https://github.com/edidada/data100-fa26
+notebook	Run actions/checkout@v4	2026-12-12T02:55:45.5698228Z  * [new ref]         6d4410d237dcbf8f70dc8c1954054e244bb30b50 -> origin/edidada/data100-hw02
+notebook	Run actions/checkout@v4	2026-12-12T02:55:45.5708809Z ##[endgroup]
+notebook	Run actions/checkout@v4	2026-12-12T02:55:45.5709559Z ##[group]Determining the checkout info
+notebook	Run actions/checkout@v4	2026-12-12T02:55:45.5716575Z ##[endgroup]
+notebook	Run actions/checkout@v4	2026-12-12T02:55:45.5722269Z [command]/usr/bin/git sparse-checkout disable
+notebook	Run actions/checkout@v4	2026-12-12T02:55:45.5783501Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+notebook	Run actions/checkout@v4	2026-12-12T02:55:45.5808970Z ##[group]Checking out the ref
+notebook	Run actions/checkout@v4	2026-12-12T02:55:45.5813187Z [command]/usr/bin/git checkout --progress --force -B edidada/data100-hw02 refs/remotes/origin/edidada/data100-hw02
+notebook	Run actions/checkout@v4	2026-12-12T02:55:46.2222316Z Switched to a new branch 'edidada/data100-hw02'
+notebook	Run actions/checkout@v4	2026-12-12T02:55:46.2227169Z branch 'edidada/data100-hw02' set up to track 'origin/edidada/data100-hw02'.
+notebook	Run actions/checkout@v4	2026-12-12T02:55:46.2255021Z ##[endgroup]
+notebook	Run actions/checkout@v4	2026-12-12T02:55:46.2292994Z [command]/usr/bin/git log -1 --format=%H
+notebook	Run actions/checkout@v4	2026-12-12T02:55:46.2313337Z 6d4410d237dcbf8f70dc8c1954054e244bb30b50
+notebook	Run actions/setup-python@v5	﻿2026-12-12T02:55:46.2513172Z ##[group]Run actions/setup-python@v5
+notebook	Run actions/setup-python@v5	2026-12-12T02:55:46.2513481Z with:
+notebook	Run actions/setup-python@v5	2026-12-12T02:55:46.2513691Z   python-version: 3.11
+notebook	Run actions/setup-python@v5	2026-12-12T02:55:46.2514077Z   check-latest: false
+notebook	Run actions/setup-python@v5	2026-12-12T02:55:46.2516234Z   token: ***
+notebook	Run actions/setup-python@v5	2026-12-12T02:55:46.2516469Z   update-environment: true
+notebook	Run actions/setup-python@v5	2026-12-12T02:55:46.2516789Z   allow-prereleases: false
+notebook	Run actions/setup-python@v5	2026-12-12T02:55:46.2517065Z   freethreaded: false
+notebook	Run actions/setup-python@v5	2026-12-12T02:55:46.2517349Z ##[endgroup]
+notebook	Run actions/setup-python@v5	2026-12-12T02:55:46.3542175Z ##[group]Installed versions
+notebook	Run actions/setup-python@v5	2026-12-12T02:55:46.6276858Z (node:2164) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+notebook	Run actions/setup-python@v5	2026-12-12T02:55:46.6277633Z (Use `node --trace-deprecation ...` to show where the warning was created)
+notebook	Run actions/setup-python@v5	2026-12-12T02:55:46.6278281Z Successfully set up CPython (3.11.18)
+notebook	Run actions/setup-python@v5	2026-12-12T02:55:46.6281478Z ##[endgroup]
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	﻿2026-12-12T02:55:46.6449650Z ##[group]Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:46.6450943Z ^[[36;1mpython -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas^[[0m
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:47.4251354Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:47.4251917Z env:
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:47.4252262Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:47.4252637Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:47.4253012Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:47.4253353Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:47.4253692Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:47.4254041Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:47.4254486Z ##[endgroup]
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:53.0615985Z Collecting polars<2,>=1.35
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:53.1433272Z   Downloading polars-1.44.2-py3-none-any.whl.metadata (11 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:53.3011000Z Collecting numpy
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:53.3189725Z   Downloading numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:53.4137551Z Collecting matplotlib
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:53.4315848Z   Downloading matplotlib-3.11.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (80 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:53.4887146Z Collecting seaborn
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:53.5067260Z   Downloading seaborn-0.13.2-py3-none-any.whl.metadata (5.4 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:53.5577358Z Collecting plotly
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:53.5755025Z   Downloading plotly-7.2.0-py3-none-any.whl.metadata (9.2 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:53.6143217Z Collecting otter-grader
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:53.6331285Z   Downloading otter_grader-7.0.0-py3-none-any.whl.metadata (3.9 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:53.6623628Z Collecting nbclient
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:53.6794924Z   Downloading nbclient-0.11.0-py3-none-any.whl.metadata (7.3 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:53.7144949Z Collecting ipykernel
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:53.7320577Z   Downloading ipykernel-7.4.0-py3-none-any.whl.metadata (3.4 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:53.9007872Z Collecting duckdb
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:53.9183522Z   Downloading duckdb-2.0.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (4.1 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:53.9480289Z Collecting duckdb-engine
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:53.9666626Z   Downloading duckdb_engine-0.17.0-py3-none-any.whl.metadata (8.4 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:53.9930082Z Collecting jupysql
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:54.0126547Z   Downloading jupysql-0.11.1-py3-none-any.whl.metadata (5.9 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:54.0782484Z Collecting pyarrow
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:54.0965916Z   Downloading pyarrow-26.0.1-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (3.0 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:54.2007640Z Collecting pandas
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:54.2183277Z   Downloading pandas-3.1.2-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (16 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:54.2501891Z Collecting polars-runtime-32==1.44.2 (from polars<2,>=1.35)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:54.2693016Z   Downloading polars_runtime_32-1.44.2-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (1.5 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:54.3243736Z Collecting contourpy>=1.0.1 (from matplotlib)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:54.3416737Z   Downloading contourpy-1.3.3-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (5.5 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:54.3650554Z Collecting cycler>=0.10 (from matplotlib)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:54.3821987Z   Downloading cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:54.4825759Z Collecting fonttools>=4.28.2 (from matplotlib)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:54.5002392Z   Downloading fonttools-4.69.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (147 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:54.5808113Z Collecting kiwisolver>=1.3.1 (from matplotlib)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:54.5980696Z   Downloading kiwisolver-1.5.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.2 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:54.6257088Z Collecting packaging>=20.0 (from matplotlib)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:54.6444103Z   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:54.7814305Z Collecting pillow>=9 (from matplotlib)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:54.7989926Z   Downloading pillow-13.0.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:54.8294039Z Collecting pyparsing>=3 (from matplotlib)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:54.8492925Z   Downloading pyparsing-3.3.3-py3-none-any.whl.metadata (5.9 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:54.8741808Z Collecting python-dateutil>=2.7 (from matplotlib)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:54.8914459Z   Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:54.9331631Z Collecting narwhals>=1.15.1 (from plotly)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:54.9507780Z   Downloading narwhals-2.31.0-py3-none-any.whl.metadata (15 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:54.9782037Z Collecting click<9.0.0,>=8.1.7 (from otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:54.9979878Z   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:55.0215925Z Collecting dill>=0.3.0 (from otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:55.0416440Z   Downloading dill-0.4.1-py3-none-any.whl.metadata (10 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:55.0677436Z Collecting fica>=0.4.1 (from otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:55.0860098Z   Downloading fica-0.4.1-py3-none-any.whl.metadata (2.0 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:55.1461898Z Collecting ipylab<2.0.0,>=1.0.0 (from otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:55.1677420Z   Downloading ipylab-1.1.0-py3-none-any.whl.metadata (6.7 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:55.2057719Z Collecting ipython (from otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:55.2230089Z   Downloading ipython-9.19.1-py3-none-any.whl.metadata (4.6 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:55.2535901Z Collecting ipywidgets<9.0.0,>=8.1.5 (from otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:55.2717290Z   Downloading ipywidgets-8.1.9-py3-none-any.whl.metadata (2.4 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:55.2968364Z Collecting jinja2<4.0,>=3.1 (from otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:55.3150726Z   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:55.3440500Z Collecting jupytext<2.0.0,>=1.19.3 (from otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:55.3615865Z   Downloading jupytext-1.19.8-py3-none-any.whl.metadata (15 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:55.3936195Z Collecting nbconvert>=6.0.0 (from nbconvert[webpdf]>=6.0.0; sys_platform != "emscripten" and sys_platform != "wasi"->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:55.4110023Z   Downloading nbconvert-7.18.0-py3-none-any.whl.metadata (8.4 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:55.4372057Z Collecting nbformat>=5.0.0 (from otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:55.4544993Z   Downloading nbformat-5.11.1-py3-none-any.whl.metadata (3.7 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:55.4794201Z Collecting python-frontmatter<2.0.0,>=1.3.0 (from otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:55.4967391Z   Downloading python_frontmatter-1.3.0-py3-none-any.whl.metadata (4.4 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:55.5258137Z Collecting python-on-whales<1.0.0,>=0.72.0 (from otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:55.5463738Z   Downloading python_on_whales-0.81.0-py3-none-any.whl.metadata (18 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:55.5858210Z Collecting pyyaml<7,>=6 (from otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:55.6033095Z   Downloading pyyaml-6.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:55.6337304Z Collecting requests<3.0,>=2.31 (from otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:55.6513198Z   Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:55.9001022Z Collecting wrapt<2.0.0,>=1.16.0 (from otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:55.9190315Z   Downloading wrapt-1.17.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (6.4 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:55.9447005Z Collecting comm>=0.1.3 (from ipywidgets<9.0.0,>=8.1.5->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:55.9626386Z   Downloading comm-0.2.3-py3-none-any.whl.metadata (3.7 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:55.9930876Z Collecting traitlets>=4.3.1 (from ipywidgets<9.0.0,>=8.1.5->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:56.0109783Z   Downloading traitlets-5.16.1-py3-none-any.whl.metadata (10 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:56.0434065Z Collecting widgetsnbextension~=4.0.16 (from ipywidgets<9.0.0,>=8.1.5->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:56.0610782Z   Downloading widgetsnbextension-4.0.16-py3-none-any.whl.metadata (1.6 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:56.0916052Z Collecting jupyterlab_widgets~=3.0.17 (from ipywidgets<9.0.0,>=8.1.5->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:56.1092885Z   Downloading jupyterlab_widgets-3.0.17-py3-none-any.whl.metadata (20 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:56.1603706Z Collecting MarkupSafe>=2.0 (from jinja2<4.0,>=3.1->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:56.1782374Z   Downloading markupsafe-3.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:56.2045806Z Collecting markdown-it-py>=1.0 (from jupytext<2.0.0,>=1.19.3->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:56.2226024Z   Downloading markdown_it_py-4.3.0-py3-none-any.whl.metadata (7.9 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:56.2500192Z Collecting mdit-py-plugins (from jupytext<2.0.0,>=1.19.3->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:56.2680445Z   Downloading mdit_py_plugins-0.7.0-py3-none-any.whl.metadata (2.9 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:56.3856821Z Collecting pydantic!=2.0.*,<3,>=2 (from python-on-whales<1.0.0,>=0.72.0->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:56.4038250Z   Downloading pydantic-2.14.4-py3-none-any.whl.metadata (143 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:56.4396386Z Collecting typing-extensions (from python-on-whales<1.0.0,>=0.72.0->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:56.4572119Z   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:56.4815004Z Collecting annotated-types>=0.6.0 (from pydantic!=2.0.*,<3,>=2->python-on-whales<1.0.0,>=0.72.0->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:56.4992620Z   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:56.9509937Z Collecting pydantic-core==2.50.5 (from pydantic!=2.0.*,<3,>=2->python-on-whales<1.0.0,>=0.72.0->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:56.9682661Z   Downloading pydantic_core-2.50.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.6 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:56.9926969Z Collecting typing-inspection>=0.4.4 (from pydantic!=2.0.*,<3,>=2->python-on-whales<1.0.0,>=0.72.0->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:57.0105014Z   Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:57.1432046Z Collecting charset_normalizer<4,>=2 (from requests<3.0,>=2.31->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:57.1623152Z   Downloading charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:57.1899161Z Collecting idna<4,>=2.5 (from requests<3.0,>=2.31->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:57.2107666Z   Downloading idna-3.22-py3-none-any.whl.metadata (7.2 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:57.2407219Z Collecting urllib3<3,>=1.26 (from requests<3.0,>=2.31->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:57.2602063Z   Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:57.2875621Z Collecting certifi>=2023.5.7 (from requests<3.0,>=2.31->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:57.3053544Z   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:57.3369588Z Collecting jupyter-client>=7.0.0 (from nbclient)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:57.3543045Z   Downloading jupyter_client-8.10.0-py3-none-any.whl.metadata (8.5 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:57.3822092Z Collecting jupyter-core>=5.4.0 (from nbclient)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:57.4001106Z   Downloading jupyter_core-5.9.1-py3-none-any.whl.metadata (1.5 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:57.4765210Z Collecting debugpy>=1.6.5 (from ipykernel)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:57.4945377Z   Downloading debugpy-1.8.22-cp311-cp311-manylinux_2_34_x86_64.whl.metadata (1.4 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:57.5256101Z Collecting matplotlib-inline>=0.1 (from ipykernel)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:57.5434018Z   Downloading matplotlib_inline-0.2.2-py3-none-any.whl.metadata (2.4 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:57.5672533Z Collecting nest-asyncio2>=1.7.0 (from ipykernel)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:57.5864467Z   Downloading nest_asyncio2-1.7.4-py3-none-any.whl.metadata (7.0 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:57.7298133Z Collecting pyzmq>=25 (from ipykernel)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:57.7493001Z   Downloading pyzmq-27.3.0-cp311-cp311-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:57.8392696Z Collecting tornado>=6.5.7 (from ipykernel)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:57.8575704Z   Downloading tornado-6.6.2-cp311-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (2.6 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:58.0749859Z Collecting sqlalchemy>=1.3.22 (from duckdb-engine)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:58.0932560Z   Downloading sqlalchemy-2.1.10-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (9.7 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:58.1213066Z Collecting prettytable>=3.12.0 (from jupysql)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:58.1392953Z   Downloading prettytable-3.19.0-py3-none-any.whl.metadata (37 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:58.1654549Z Collecting sqlparse (from jupysql)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:58.1838025Z   Downloading sqlparse-0.6.1-py3-none-any.whl.metadata (6.9 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:58.2079585Z Collecting ipython-genutils>=0.1.0 (from jupysql)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:58.2252123Z   Downloading ipython_genutils-0.2.0-py2.py3-none-any.whl.metadata (755 bytes)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:58.3413429Z Collecting sqlglot>=11.3.7 (from jupysql)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:58.3600456Z   Downloading sqlglot-30.40.0-py3-none-any.whl.metadata (26 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:58.3866515Z Collecting jupysql-plugin>=0.4.2 (from jupysql)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:58.4050266Z   Downloading jupysql_plugin-0.4.5-py3-none-any.whl.metadata (7.8 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:58.4312929Z Collecting ploomber-core>=0.2.7 (from jupysql)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:58.4509600Z   Downloading ploomber_core-0.2.27-py3-none-any.whl.metadata (532 bytes)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:58.4836317Z Collecting docutils (from fica>=0.4.1->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:58.5013132Z   Downloading docutils-0.23.1-py3-none-any.whl.metadata (15 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:58.5411522Z Collecting sphinx (from fica>=0.4.1->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:58.5588836Z   Downloading sphinx-9.0.4-py3-none-any.whl.metadata (5.8 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:58.5847425Z Collecting ipython-pygments-lexers>=1.0.0 (from ipython->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:58.6021171Z   Downloading ipython_pygments_lexers-1.2.0-py3-none-any.whl.metadata (1.5 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:58.6270824Z Collecting jedi>=0.18.2 (from ipython->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:58.6446326Z   Downloading jedi-0.20.2-py2.py3-none-any.whl.metadata (24 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:58.6705367Z Collecting pexpect>4.6 (from ipython->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:58.6884117Z   Downloading pexpect-4.9.0-py2.py3-none-any.whl.metadata (2.5 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:58.7187449Z Collecting prompt_toolkit<3.1.0,>=3.0.41 (from ipython->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:58.7396966Z   Downloading prompt_toolkit-3.0.53-py3-none-any.whl.metadata (6.4 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:58.7974980Z Collecting psutil>=7 (from ipython->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:58.8152833Z   Downloading psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl.metadata (22 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:58.8448423Z Collecting pygments>=2.14.0 (from ipython->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:58.8681098Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:58.8928139Z Collecting stack_data>=0.6.0 (from ipython->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:58.9102872Z   Downloading stack_data-0.6.3-py3-none-any.whl.metadata (18 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:58.9425187Z Collecting wcwidth>=0.1.4 (from prompt_toolkit<3.1.0,>=3.0.41->ipython->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:58.9604933Z   Downloading wcwidth-0.9.6-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (26 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:58.9871158Z Collecting parso<0.9.0,>=0.8.7 (from jedi>=0.18.2->ipython->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:59.0047508Z   Downloading parso-0.8.8-py2.py3-none-any.whl.metadata (8.4 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:59.0402999Z Collecting platformdirs>=2.5 (from jupyter-core>=5.4.0->nbclient)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:59.0601340Z   Downloading platformdirs-4.14.10-py3-none-any.whl.metadata (5.7 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:59.0843842Z Collecting mdurl~=0.1 (from markdown-it-py>=1.0->jupytext<2.0.0,>=1.19.3->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:59.1022924Z   Downloading mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:59.1323484Z Collecting beautifulsoup4 (from nbconvert>=6.0.0->nbconvert[webpdf]>=6.0.0; sys_platform != "emscripten" and sys_platform != "wasi"->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:59.1503432Z   Downloading beautifulsoup4-4.15.0-py3-none-any.whl.metadata (3.8 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:59.1749089Z Collecting defusedxml (from nbconvert>=6.0.0->nbconvert[webpdf]>=6.0.0; sys_platform != "emscripten" and sys_platform != "wasi"->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:59.1938383Z   Downloading defusedxml-0.7.1-py2.py3-none-any.whl.metadata (32 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:59.2206626Z Collecting jupyterlab-pygments (from nbconvert>=6.0.0->nbconvert[webpdf]>=6.0.0; sys_platform != "emscripten" and sys_platform != "wasi"->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:59.2384005Z   Downloading jupyterlab_pygments-0.3.0-py3-none-any.whl.metadata (4.4 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:59.2677429Z Collecting mistune<4,>=2.0.3 (from nbconvert>=6.0.0->nbconvert[webpdf]>=6.0.0; sys_platform != "emscripten" and sys_platform != "wasi"->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:59.2861567Z   Downloading mistune-3.4.0-py3-none-any.whl.metadata (2.1 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:59.3142268Z Collecting pandocfilters>=1.4.1 (from nbconvert>=6.0.0->nbconvert[webpdf]>=6.0.0; sys_platform != "emscripten" and sys_platform != "wasi"->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:59.3317338Z   Downloading pandocfilters-1.5.1-py2.py3-none-any.whl.metadata (9.0 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:59.4190223Z Collecting turbohtml>=1.16.1 (from nbconvert>=6.0.0->nbconvert[webpdf]>=6.0.0; sys_platform != "emscripten" and sys_platform != "wasi"->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:59.4377575Z   Downloading turbohtml-1.17.0-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (9.7 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:59.4829207Z Collecting playwright (from nbconvert[webpdf]>=6.0.0; sys_platform != "emscripten" and sys_platform != "wasi"->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:59.5005638Z   Downloading playwright-1.66.0-py3-none-manylinux1_x86_64.whl.metadata (3.9 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:59.5277086Z Collecting fastjsonschema>=2.15 (from nbformat>=5.0.0->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:59.5459031Z   Downloading fastjsonschema-2.22.3-py3-none-any.whl.metadata (2.1 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:59.5756358Z Collecting jsonschema>=2.6 (from nbformat>=5.0.0->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:59.5940287Z   Downloading jsonschema-4.26.0-py3-none-any.whl.metadata (7.6 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:59.6220385Z Collecting attrs>=22.2.0 (from jsonschema>=2.6->nbformat>=5.0.0->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:59.6425980Z   Downloading attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:59.6676203Z Collecting jsonschema-specifications>=2023.03.6 (from jsonschema>=2.6->nbformat>=5.0.0->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:59.6853203Z   Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl.metadata (2.9 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:59.7150588Z Collecting referencing>=0.28.4 (from jsonschema>=2.6->nbformat>=5.0.0->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:59.7330423Z   Downloading referencing-0.37.0-py3-none-any.whl.metadata (2.8 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:59.9627191Z Collecting rpds-py>=0.25.0 (from jsonschema>=2.6->nbformat>=5.0.0->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:55:59.9815816Z   Downloading rpds_py-2026.9.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.1 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:00.0099270Z Collecting ptyprocess>=0.5 (from pexpect>4.6->ipython->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:00.0285844Z   Downloading ptyprocess-0.7.0-py2.py3-none-any.whl.metadata (1.3 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:00.0830948Z Collecting posthog>=3.0 (from ploomber-core>=0.2.7->jupysql)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:00.1010741Z   Downloading posthog-8.16.1-py3-none-any.whl.metadata (7.4 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:00.1299933Z Collecting distro>=1.5.0 (from posthog>=3.0->ploomber-core>=0.2.7->jupysql)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:00.1484587Z   Downloading distro-1.9.0-py3-none-any.whl.metadata (6.8 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:00.1801111Z Collecting tzdata (from python-dateutil>=2.7->matplotlib)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:00.1979098Z   Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:00.2285845Z Collecting executing>=1.2.0 (from stack_data>=0.6.0->ipython->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:00.2475761Z   Downloading executing-2.3.0-py3-none-any.whl.metadata (9.1 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:00.2729709Z Collecting asttokens>=2.1.0 (from stack_data>=0.6.0->ipython->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:00.2910628Z   Downloading asttokens-3.0.2-py3-none-any.whl.metadata (5.7 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:00.3154022Z Collecting pure-eval (from stack_data>=0.6.0->ipython->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:00.3331324Z   Downloading pure_eval-0.2.4-py3-none-any.whl.metadata (6.4 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:00.3670568Z Collecting soupsieve>=1.6.1 (from beautifulsoup4->nbconvert>=6.0.0->nbconvert[webpdf]>=6.0.0; sys_platform != "emscripten" and sys_platform != "wasi"->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:00.3857411Z   Downloading soupsieve-4.1.4-py3-none-any.whl.metadata (4.4 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:00.4936794Z Collecting greenlet<4.0.0,>=3.1.1 (from playwright->nbconvert[webpdf]>=6.0.0; sys_platform != "emscripten" and sys_platform != "wasi"->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:00.5133244Z   Downloading greenlet-3.5.6-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:00.5410904Z Collecting sphinxcontrib-applehelp>=1.0.7 (from sphinx->fica>=0.4.1->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:00.5593200Z   Downloading sphinxcontrib_applehelp-2.0.0-py3-none-any.whl.metadata (2.3 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:00.5855972Z Collecting sphinxcontrib-devhelp>=1.0.6 (from sphinx->fica>=0.4.1->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:00.6039372Z   Downloading sphinxcontrib_devhelp-2.0.0-py3-none-any.whl.metadata (2.3 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:00.6281088Z Collecting sphinxcontrib-htmlhelp>=2.0.6 (from sphinx->fica>=0.4.1->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:00.6563005Z   Downloading sphinxcontrib_htmlhelp-2.1.0-py3-none-any.whl.metadata (2.3 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:00.6816424Z Collecting sphinxcontrib-jsmath>=1.0.1 (from sphinx->fica>=0.4.1->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:00.7032229Z   Downloading sphinxcontrib_jsmath-2.0.0-py3-none-any.whl.metadata (2.6 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:00.7278287Z Collecting sphinxcontrib-qthelp>=1.0.6 (from sphinx->fica>=0.4.1->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:00.7456525Z   Downloading sphinxcontrib_qthelp-2.0.0-py3-none-any.whl.metadata (2.3 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:00.7721507Z Collecting sphinxcontrib-serializinghtml>=1.1.9 (from sphinx->fica>=0.4.1->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:00.7901265Z   Downloading sphinxcontrib_serializinghtml-2.0.0-py3-none-any.whl.metadata (2.4 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:00.7941733Z Collecting docutils (from fica>=0.4.1->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:00.8115605Z   Downloading docutils-0.22.4-py3-none-any.whl.metadata (15 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:00.8364005Z Collecting snowballstemmer>=2.2 (from sphinx->fica>=0.4.1->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:00.8543033Z   Downloading snowballstemmer-3.2.1-py3-none-any.whl.metadata (8.1 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:00.8793086Z Collecting babel>=2.13 (from sphinx->fica>=0.4.1->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:00.8971172Z   Downloading babel-2.19.0-py3-none-any.whl.metadata (2.6 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:00.9218278Z Collecting alabaster>=0.7.14 (from sphinx->fica>=0.4.1->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:00.9396525Z   Downloading alabaster-1.0.0-py3-none-any.whl.metadata (2.8 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:00.9643408Z Collecting imagesize>=1.3 (from sphinx->fica>=0.4.1->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:00.9820858Z   Downloading imagesize-2.0.1-py3-none-any.whl.metadata (7.0 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:01.0066816Z Collecting roman-numerals>=1.0.0 (from sphinx->fica>=0.4.1->otter-grader)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:01.0250696Z   Downloading roman_numerals-4.1.0-py3-none-any.whl.metadata (3.3 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:01.0572006Z Downloading polars-1.44.2-py3-none-any.whl (865 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:01.0908883Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 865.8/865.8 kB 23.1 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:01.1172627Z Downloading polars_runtime_32-1.44.2-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (49.9 MB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:01.3649370Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 49.9/49.9 MB 203.0 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:01.3842079Z Downloading numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.9 MB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:01.4676390Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.9/16.9 MB 204.7 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:01.4857852Z Downloading matplotlib-3.11.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (9.9 MB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:01.5359701Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.9/9.9 MB 199.5 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:01.5552348Z Downloading seaborn-0.13.2-py3-none-any.whl (294 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:01.5748774Z Downloading plotly-7.2.0-py3-none-any.whl (9.7 MB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:01.6234449Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.7/9.7 MB 202.9 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:01.6467742Z Downloading otter_grader-7.0.0-py3-none-any.whl (145 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:01.6662862Z Downloading click-8.5.1-py3-none-any.whl (126 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:01.6860109Z Downloading ipylab-1.1.0-py3-none-any.whl (101 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:01.7048104Z Downloading ipywidgets-8.1.9-py3-none-any.whl (140 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:01.7234880Z Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:01.7426983Z Downloading jupyterlab_widgets-3.0.17-py3-none-any.whl (217 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:01.7668931Z Downloading jupytext-1.19.8-py3-none-any.whl (234 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:01.7862654Z Downloading python_frontmatter-1.3.0-py3-none-any.whl (10 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:01.8051804Z Downloading python_on_whales-0.81.0-py3-none-any.whl (119 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:01.8241082Z Downloading pydantic-2.14.4-py3-none-any.whl (494 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:01.8469130Z Downloading pydantic_core-2.50.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.3 MB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:01.8580500Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 217.3 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:01.8763250Z Downloading pyyaml-6.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (828 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:01.8806004Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 828.0/828.0 kB 218.6 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:01.8982374Z Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:01.9173550Z Downloading charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (263 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:01.9367339Z Downloading idna-3.22-py3-none-any.whl (70 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:01.9558755Z Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:01.9746075Z Downloading widgetsnbextension-4.0.16-py3-none-any.whl (2.2 MB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:01.9854868Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.2/2.2 MB 217.9 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:02.0036625Z Downloading wrapt-1.17.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (82 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:02.0227476Z Downloading nbclient-0.11.0-py3-none-any.whl (25 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:02.0419609Z Downloading ipykernel-7.4.0-py3-none-any.whl (123 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:02.0637963Z Downloading duckdb-2.0.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (24.9 MB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:02.2039721Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 24.9/24.9 MB 178.3 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:02.2215632Z Downloading duckdb_engine-0.17.0-py3-none-any.whl (49 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:02.2420400Z Downloading jupysql-0.11.1-py3-none-any.whl (95 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:02.2611032Z Downloading pyarrow-26.0.1-cp311-cp311-manylinux_2_28_x86_64.whl (55.0 MB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:02.5331135Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 55.0/55.0 MB 202.6 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:02.5516598Z Downloading pandas-3.1.2-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (12.4 MB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:02.6119787Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.4/12.4 MB 208.2 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:02.6295540Z Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:02.6480530Z Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:02.6671440Z Downloading comm-0.2.3-py3-none-any.whl (7.3 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:02.6860585Z Downloading contourpy-1.3.3-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (355 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:02.7055933Z Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:02.7243012Z Downloading debugpy-1.8.22-cp311-cp311-manylinux_2_34_x86_64.whl (3.1 MB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:02.7431465Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.1/3.1 MB 164.6 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:02.7607269Z Downloading dill-0.4.1-py3-none-any.whl (120 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:02.7810293Z Downloading fica-0.4.1-py3-none-any.whl (13 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:02.8000050Z Downloading fonttools-4.69.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (6.8 MB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:02.8328714Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.8/6.8 MB 210.4 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:02.8512174Z Downloading ipython-9.19.1-py3-none-any.whl (649 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:02.8550164Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 649.9/649.9 kB 181.9 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:02.8725154Z Downloading prompt_toolkit-3.0.53-py3-none-any.whl (392 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:02.8917449Z Downloading ipython_genutils-0.2.0-py2.py3-none-any.whl (26 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:02.9106071Z Downloading ipython_pygments_lexers-1.2.0-py3-none-any.whl (8.7 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:02.9306847Z Downloading jedi-0.20.2-py2.py3-none-any.whl (4.9 MB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:02.9560043Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.9/4.9 MB 197.7 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:02.9738479Z Downloading parso-0.8.8-py2.py3-none-any.whl (107 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:02.9971572Z Downloading jupysql_plugin-0.4.5-py3-none-any.whl (192 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.0216080Z Downloading jupyter_client-8.10.0-py3-none-any.whl (110 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.0406684Z Downloading jupyter_core-5.9.1-py3-none-any.whl (29 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.0600937Z Downloading kiwisolver-1.5.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.4 MB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.0672385Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.4/1.4 MB 222.1 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.0844825Z Downloading markdown_it_py-4.3.0-py3-none-any.whl (96 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.1034452Z Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.1218993Z Downloading markupsafe-3.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.1406200Z Downloading matplotlib_inline-0.2.2-py3-none-any.whl (9.5 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.1593315Z Downloading narwhals-2.31.0-py3-none-any.whl (510 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.1809342Z Downloading nbconvert-7.18.0-py3-none-any.whl (266 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.2002896Z Downloading mistune-3.4.0-py3-none-any.whl (70 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.2192682Z Downloading nbformat-5.11.1-py3-none-any.whl (79 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.2391545Z Downloading fastjsonschema-2.22.3-py3-none-any.whl (28 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.2579815Z Downloading jsonschema-4.26.0-py3-none-any.whl (90 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.2775557Z Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.2963958Z Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.3149076Z Downloading nest_asyncio2-1.7.4-py3-none-any.whl (8.5 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.3336084Z Downloading packaging-26.4-py3-none-any.whl (140 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.3551956Z Downloading pandocfilters-1.5.1-py2.py3-none-any.whl (8.7 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.3740752Z Downloading pexpect-4.9.0-py2.py3-none-any.whl (63 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.3936819Z Downloading pillow-13.0.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.4276447Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.1/7.1 MB 214.7 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.4450041Z Downloading platformdirs-4.14.10-py3-none-any.whl (94 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.4646048Z Downloading ploomber_core-0.2.27-py3-none-any.whl (22 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.4833678Z Downloading posthog-8.16.1-py3-none-any.whl (679 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.4884530Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 679.8/679.8 kB 154.6 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.5055814Z Downloading distro-1.9.0-py3-none-any.whl (20 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.5241835Z Downloading prettytable-3.19.0-py3-none-any.whl (37 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.5428113Z Downloading psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl (155 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.5619395Z Downloading ptyprocess-0.7.0-py2.py3-none-any.whl (13 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.5808902Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.5874425Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 204.8 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.6049589Z Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.6240184Z Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.6593184Z Downloading pyzmq-27.3.0-cp311-cp311-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl (875 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.6648548Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 875.0/875.0 kB 217.3 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.6830614Z Downloading referencing-0.37.0-py3-none-any.whl (26 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.7031975Z Downloading rpds_py-2026.9.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (375 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.7231539Z Downloading sqlalchemy-2.1.10-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (4.7 MB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.7491163Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.7/4.7 MB 184.3 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.7664480Z Downloading sqlglot-30.40.0-py3-none-any.whl (878 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.7717094Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 878.4/878.4 kB 173.5 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.7893718Z Downloading stack_data-0.6.3-py3-none-any.whl (24 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.8082014Z Downloading asttokens-3.0.2-py3-none-any.whl (28 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.8280398Z Downloading executing-2.3.0-py3-none-any.whl (29 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.8477182Z Downloading tornado-6.6.2-cp311-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (542 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.8514327Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 542.5/542.5 kB 137.9 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.8688719Z Downloading traitlets-5.16.1-py3-none-any.whl (86 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.8877357Z Downloading turbohtml-1.17.0-cp311-cp311-manylinux_2_28_x86_64.whl (2.3 MB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.8985452Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 223.8 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.9165287Z Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.9351616Z Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.9538660Z Downloading wcwidth-0.9.6-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (827 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.9585372Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 827.3/827.3 kB 183.5 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.9767385Z Downloading beautifulsoup4-4.15.0-py3-none-any.whl (109 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:03.9956042Z Downloading soupsieve-4.1.4-py3-none-any.whl (62 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:04.0143738Z Downloading defusedxml-0.7.1-py2.py3-none-any.whl (25 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:04.0338005Z Downloading jupyterlab_pygments-0.3.0-py3-none-any.whl (15 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:04.0526311Z Downloading mdit_py_plugins-0.7.0-py3-none-any.whl (72 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:04.0719333Z Downloading playwright-1.66.0-py3-none-manylinux1_x86_64.whl (54.5 MB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:04.3478797Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54.5/54.5 MB 198.0 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:04.3668044Z Downloading greenlet-3.5.6-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (624 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:04.3724195Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 624.4/624.4 kB 97.9 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:04.3900127Z Downloading pure_eval-0.2.4-py3-none-any.whl (11 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:04.4100096Z Downloading sphinx-9.0.4-py3-none-any.whl (3.9 MB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:04.4283213Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.9/3.9 MB 222.9 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:04.4464365Z Downloading docutils-0.22.4-py3-none-any.whl (633 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:04.4505142Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 633.2/633.2 kB 167.3 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:04.4680649Z Downloading alabaster-1.0.0-py3-none-any.whl (13 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:04.4874845Z Downloading babel-2.19.0-py3-none-any.whl (11.0 MB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:04.5403710Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 11.0/11.0 MB 210.2 MB/s  0:00:00
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:04.5580254Z Downloading imagesize-2.0.1-py3-none-any.whl (14 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:04.5770477Z Downloading roman_numerals-4.1.0-py3-none-any.whl (7.7 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:04.5958470Z Downloading snowballstemmer-3.2.1-py3-none-any.whl (115 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:04.6150611Z Downloading sphinxcontrib_applehelp-2.0.0-py3-none-any.whl (119 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:04.6344812Z Downloading sphinxcontrib_devhelp-2.0.0-py3-none-any.whl (82 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:04.6532803Z Downloading sphinxcontrib_htmlhelp-2.1.0-py3-none-any.whl (98 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:04.6730110Z Downloading sphinxcontrib_jsmath-2.0.0-py3-none-any.whl (78 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:04.6923334Z Downloading sphinxcontrib_qthelp-2.0.0-py3-none-any.whl (88 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:04.7113513Z Downloading sphinxcontrib_serializinghtml-2.0.0-py3-none-any.whl (92 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:04.7302418Z Downloading sqlparse-0.6.1-py3-none-any.whl (51 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:04.7494311Z Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:05.7840825Z Installing collected packages: pure-eval, ptyprocess, ipython-genutils, wrapt, widgetsnbextension, wcwidth, urllib3, tzdata, typing-extensions, turbohtml, traitlets, tornado, sqlparse, sqlglot, sphinxcontrib-serializinghtml, sphinxcontrib-qthelp, sphinxcontrib-jsmath, sphinxcontrib-htmlhelp, sphinxcontrib-devhelp, sphinxcontrib-applehelp, soupsieve, snowballstemmer, rpds-py, roman-numerals, pyzmq, pyyaml, pyparsing, pygments, pyarrow, psutil, polars-runtime-32, platformdirs, pillow, pexpect, parso, pandocfilters, packaging, numpy, nest-asyncio2, narwhals, mistune, mdurl, MarkupSafe, kiwisolver, jupyterlab_widgets, jupyterlab-pygments, imagesize, idna, greenlet, fonttools, fastjsonschema, executing, duckdb, docutils, distro, dill, defusedxml, debugpy, cycler, comm, click, charset_normalizer, certifi, babel, attrs, asttokens, annotated-types, alabaster, typing-inspection, stack_data, sqlalchemy, requests, referencing, python-frontmatter, python-dateutil, pydantic-core, prompt_toolkit, prettytable, polars, plotly, playwright, matplotlib-inline, markdown-it-py, jupyter-core, jinja2, jedi, ipython-pygments-lexers, contourpy, beautifulsoup4, sphinx, pydantic, posthog, pandas, mdit-py-plugins, matplotlib, jupyter-client, jsonschema-specifications, ipython, duckdb-engine, seaborn, python-on-whales, ploomber-core, jsonschema, ipywidgets, ipykernel, fica, nbformat, jupysql-plugin, ipylab, nbclient, jupytext, jupysql, nbconvert, otter-grader
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:23.5212696Z 
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:23.5246671Z Successfully installed MarkupSafe-3.0.4 alabaster-1.0.0 annotated-types-0.8.0 asttokens-3.0.2 attrs-26.1.0 babel-2.19.0 beautifulsoup4-4.15.0 certifi-2026.11.20 charset_normalizer-3.5.3 click-8.5.1 comm-0.2.3 contourpy-1.3.3 cycler-0.12.1 debugpy-1.8.22 defusedxml-0.7.1 dill-0.4.1 distro-1.9.0 docutils-0.22.4 duckdb-2.0.1 duckdb-engine-0.17.0 executing-2.3.0 fastjsonschema-2.22.3 fica-0.4.1 fonttools-4.69.1 greenlet-3.5.6 idna-3.22 imagesize-2.0.1 ipykernel-7.4.0 ipylab-1.1.0 ipython-9.19.1 ipython-genutils-0.2.0 ipython-pygments-lexers-1.2.0 ipywidgets-8.1.9 jedi-0.20.2 jinja2-3.1.6 jsonschema-4.26.0 jsonschema-specifications-2025.9.1 jupysql-0.11.1 jupysql-plugin-0.4.5 jupyter-client-8.10.0 jupyter-core-5.9.1 jupyterlab-pygments-0.3.0 jupyterlab_widgets-3.0.17 jupytext-1.19.8 kiwisolver-1.5.1 markdown-it-py-4.3.0 matplotlib-3.11.2 matplotlib-inline-0.2.2 mdit-py-plugins-0.7.0 mdurl-0.1.2 mistune-3.4.0 narwhals-2.31.0 nbclient-0.11.0 nbconvert-7.18.0 nbformat-5.11.1 nest-asyncio2-1.7.4 numpy-2.4.6 otter-grader-7.0.0 packaging-26.4 pandas-3.1.2 pandocfilters-1.5.1 parso-0.8.8 pexpect-4.9.0 pillow-13.0.0 platformdirs-4.14.10 playwright-1.66.0 ploomber-core-0.2.27 plotly-7.2.0 polars-1.44.2 polars-runtime-32-1.44.2 posthog-8.16.1 prettytable-3.19.0 prompt_toolkit-3.0.53 psutil-7.2.2 ptyprocess-0.7.0 pure-eval-0.2.4 pyarrow-26.0.1 pydantic-2.14.4 pydantic-core-2.50.5 pygments-2.21.0 pyparsing-3.3.3 python-dateutil-4.0.0 python-frontmatter-1.3.0 python-on-whales-0.81.0 pyyaml-6.0.4 pyzmq-27.3.0 referencing-0.37.0 requests-2.34.2 roman-numerals-4.1.0 rpds-py-2026.9.1 seaborn-0.13.2 snowballstemmer-3.2.1 soupsieve-4.1.4 sphinx-9.0.4 sphinxcontrib-applehelp-2.0.0 sphinxcontrib-devhelp-2.0.0 sphinxcontrib-htmlhelp-2.1.0 sphinxcontrib-jsmath-2.0.0 sphinxcontrib-qthelp-2.0.0 sphinxcontrib-serializinghtml-2.0.0 sqlalchemy-2.1.10 sqlglot-30.40.0 sqlparse-0.6.1 stack_data-0.6.3 tornado-6.6.2 traitlets-5.16.1 turbohtml-1.17.0 typing-extensions-4.16.0 typing-inspection-0.4.5 tzdata-2026.6 urllib3-2.8.0 wcwidth-0.9.6 widgetsnbextension-4.0.16 wrapt-1.17.3
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:23.5254619Z 
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:23.5255029Z [notice] A new release of pip is available: 26.3 -> 26.3.1
+notebook	Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn plotly otter-grader nbclient ipykernel duckdb duckdb-engine jupysql pyarrow pandas	2026-12-12T02:56:23.5255454Z [notice] To update, run: pip install --upgrade pip
+notebook	Run python -m pip freeze > dependencies.txt	﻿2026-12-12T02:56:23.8029801Z ##[group]Run python -m pip freeze > dependencies.txt
+notebook	Run python -m pip freeze > dependencies.txt	2026-12-12T02:56:23.8030189Z ^[[36;1mpython -m pip freeze > dependencies.txt^[[0m
+notebook	Run python -m pip freeze > dependencies.txt	2026-12-12T02:56:23.8058894Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+notebook	Run python -m pip freeze > dependencies.txt	2026-12-12T02:56:23.8059272Z env:
+notebook	Run python -m pip freeze > dependencies.txt	2026-12-12T02:56:23.8059544Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	Run python -m pip freeze > dependencies.txt	2026-12-12T02:56:23.8059907Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+notebook	Run python -m pip freeze > dependencies.txt	2026-12-12T02:56:23.8060459Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	Run python -m pip freeze > dependencies.txt	2026-12-12T02:56:23.8060825Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	Run python -m pip freeze > dependencies.txt	2026-12-12T02:56:23.8061159Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	Run python -m pip freeze > dependencies.txt	2026-12-12T02:56:23.8061499Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+notebook	Run python -m pip freeze > dependencies.txt	2026-12-12T02:56:23.8061908Z ##[endgroup]
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	﻿2026-12-12T02:56:23.9969974Z ##[group]Run python validation/run-hw02.py 2>&1 | tee hw02.log
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:23.9970417Z ^[[36;1mpython validation/run-hw02.py 2>&1 | tee hw02.log^[[0m
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:23.9970778Z ^[[36;1mgrep -q "^DATA100_HW02_PROGRAMMING_SUBSET_PASSED" hw02.log^[[0m
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:23.9999354Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:23.9999684Z env:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:24.0000077Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:24.0000579Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:24.0000972Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:24.0001318Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:24.0001644Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:24.0002023Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:24.0002316Z ##[endgroup]
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:24.8896812Z [IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3074859Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3075358Z     bool(len(ins_score_by_type.columns) == 2)
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3075802Z Expecting:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3076089Z     True
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3076723Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3077027Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3077595Z     bool(ins_score_by_type.columns == ['type', 'max_score'])
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3077942Z Expecting:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3079144Z     True
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3079407Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3079674Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3080028Z     bool(set(ins_score_by_type['type']) == set(ins['type'].unique()))
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3080497Z Expecting:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3080735Z     True
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3081019Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3081272Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3081599Z     bool(ins_score_by_type['max_score'].sum() == 86)
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3081992Z Expecting:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3082246Z     True
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3082494Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3082725Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3083015Z     bool(ins_score_by_type['max_score'][0] == 100)
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3083410Z Expecting:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3083656Z     True
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3083902Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3084120Z DATA100_HW02_PROGRAMMING_SUBSET_PASSED 5
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3084262Z 
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3084388Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3085028Z     bool(ins_missing_score_group.filter((pl.col('type') == 'New Ownership - Followup') & (pl.col('Missing Score') == 'Yes')).height == 1)
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3085465Z Expecting:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3085690Z     True
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3085882Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3086103Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3086402Z     bool(ins_missing_score_group.columns == ['type', 'Missing Score', 'Count'])
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3086775Z Expecting:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3087031Z     True
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3087234Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3087426Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3087668Z     bool(len(ins_missing_score_group) == 16)
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3087925Z Expecting:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3088157Z     True
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3088393Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3088580Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3088884Z     bool(ins_missing_score_group.row(0)[:2] == ('Routine - Unscheduled', 'No'))
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3089203Z Expecting:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3089429Z     True
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3089615Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3090032Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3090274Z     bool(ins_missing_score_group['Count'][0] == 14031)
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3090561Z Expecting:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3090766Z     True
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3090951Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3091122Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3091452Z     bool(ins_missing_score_group['Missing Score'].to_list() == ['No'] + ['Yes'] * 15)
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3091778Z Expecting:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3092358Z     True
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3092552Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3092866Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3093128Z     bool(ins_missing_score_group['Count'].sum() == 26663)
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3093404Z Expecting:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3093596Z     True
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3093794Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3094015Z DATA100_HW02_PROGRAMMING_SUBSET_PASSED 7
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3094193Z 
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3094275Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3094496Z     'name' in ins_named and 'address' in ins_named
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3094977Z Expecting:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3095191Z     True
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3095410Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3095607Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3095869Z     ins_named.filter(pl.col('Missing Score') == 'Yes').height == 0
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3096159Z Expecting:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3096378Z     True
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3096582Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3096769Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3096987Z     ins_named.shape == (13625, 9)
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3097242Z Expecting:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3097466Z     True
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3097669Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3097853Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3098267Z     ins_named['date'].equals(ins.filter(pl.col('score') > 0).join(bus.select(['bid', 'name', 'address']), left_on='bid', right_on='bid')['date'])
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3098751Z Expecting:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3098951Z     True
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3099149Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3099321Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3099561Z     bool(ins_named['name'].is_null().sum() == 0)
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3099845Z Expecting:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3100041Z     True
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3100240Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3100414Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3100666Z     from polars.testing import assert_frame_equal
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3100936Z Expecting nothing
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3101146Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3101353Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3101778Z     sol_merged = ins.filter(pl.col('score') > 0).join(bus.select(['bid', 'name', 'address']), left_on='bid', right_on='bid')
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3102241Z Expecting nothing
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3102445Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3102633Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3102931Z     assert_frame_equal(ins_named, sol_merged, check_row_order=False)
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3103263Z Expecting nothing
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3103474Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3103682Z DATA100_HW02_PROGRAMMING_SUBSET_PASSED 8
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3103862Z 
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3103965Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3104209Z     assert ten_lowest_scoring.shape == (10, 3)
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3104468Z Expecting nothing
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3104998Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3105288Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3105580Z     assert ten_lowest_scoring.columns == ['bid', 'name', 'min score']
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3105964Z Expecting nothing
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3106176Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3106365Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3106599Z     ten_lowest_scoring['name'][0] == 'Lollipot'
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3106873Z Expecting:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3107107Z     True
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3107296Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3107485Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3107739Z     ten_lowest_scoring['name'][1] == 'SUNFLOWER RESTAURANT'
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3108026Z Expecting:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3108248Z     True
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3108437Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3108608Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3108939Z     bool(set(ten_lowest_scoring['min score'].to_list()) == {45, 46, 48, 51, 54, 55, 55, 55, 57, 57})
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3109367Z Expecting:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3109592Z     True
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3109789Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3109987Z DATA100_HW02_PROGRAMMING_SUBSET_PASSED 5
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3110156Z 
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3110269Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3110665Z     assert q4a.height == 4671
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3110929Z Expecting nothing
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3111149Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3111364Z DATA100_HW02_PROGRAMMING_SUBSET_PASSED 1
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3111545Z 
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3111660Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3111862Z     assert q4b.height == 1268
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3112114Z Expecting nothing
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3112329Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3112537Z DATA100_HW02_PROGRAMMING_SUBSET_PASSED 1
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3112804Z 
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3112890Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3113099Z     assert q4c.height == 269158
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3113349Z Expecting nothing
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3113581Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3113785Z DATA100_HW02_PROGRAMMING_SUBSET_PASSED 1
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3113947Z 
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3114374Z CDE_DUPLICATE_SCHOOL_KEYS [{'SchoolCode': '0000000', 'SchoolName': 'District Office', 'len': 160}, {'SchoolCode': '0000001', 'SchoolName': 'Nonpublic, Nonsectarian Schools', 'len': 449}]
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3114972Z 
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3121273Z CDE_UNMATCHED_CODES [{'school': 'METWEST HIGH SCHOOL', 'SchoolCode': '0100701', 'SchoolName': 'MetWest High'}, {'school': 'OCEAN GROVE CHARTER SCHOOL', 'SchoolCode': None, 'SchoolName': None}, {'school': 'DEL ORO HIGH SCHOOL', 'SchoolCode': None, 'SchoolName': None}, {'school': 'ALLIANCE MIT 6-12 COMPLEX', 'SchoolCode': None, 'SchoolName': None}, {'school': 'BOYLE HEIGHTS STEM MAGNET HIGH SCH', 'SchoolCode': None, 'SchoolName': None}, {'school': 'CHAVEZ LA ARTES', 'SchoolCode': None, 'SchoolName': None}, {'school': 'COMM&TECH SCHOOL RIVERA LRNG COMPLX', 'SchoolCode': None, 'SchoolName': None}, {'school': 'CRITICAL DESIGN AND GAMING SCH', 'SchoolCode': None, 'SchoolName': None}, {'school': 'DOWNTOWN MAGNETS HIGH SCHOOL', 'SchoolCode': None, 'SchoolName': None}, {'school': 'GREEN DESIGN STEAM ACADEMY', 'SchoolCode': None, 'SchoolName': None}, {'school': 'INTERNATIONAL STUDIES LEARNING CTR', 'SchoolCode': None, 'SchoolName': None}, {'school': 'M C LEARNING COMPLX-SCH OF BUS&TRSM', 'SchoolCode': None, 'SchoolName': None}, {'school': 'MAGNOLIA SCIENCE ACADEMY - 1 RESEDA', 'SchoolCode': None, 'SchoolName': None}, {'school': 'STEAM AT LEGACY HIGH SCHOOL COMPLEX', 'SchoolCode': None, 'SchoolName': None}, {'school': 'TORRES HIGH SCH RENAISSANCE ACADEMY', 'SchoolCode': None, 'SchoolName': None}, {'school': 'TORRES HS ENGINEERING & TECHNICAL', 'SchoolCode': None, 'SchoolName': None}, {'school': 'TORRES HS-HUMANITAS ACAD ART &TECH', 'SchoolCode': None, 'SchoolName': None}, {'school': 'USC MEDIA & ENGINEERING MAGNET SCH', 'SchoolCode': None, 'SchoolName': None}, {'school': 'VILLAGE ACADEMY HIGH SCHOOL', 'SchoolCode': None, 'SchoolName': None}, {'school': 'WESTCHESTER ENRICHED SCIENCE MAGNET', 'SchoolCode': None, 'SchoolName': None}, {'school': 'CA ONLINE PUBLIC SCHOOLS SOUTHRN CA', 'SchoolCode': None, 'SchoolName': None}, {'school': 'EXCEL ACADEMY CHARTER SCH-HELENDALE', 'SchoolCode': None, 'SchoolName': None}, {'school': 'RIVERSIDE POLY HIGH SCHOOL', 'SchoolCode': None, 'SchoolName': None}, {'school': 'ANTELOPE HIGH SCHOOL', 'SchoolCode': None, 'SchoolName': None}, {'school': 'WESTLAKE CHARTER HIGH SCHOOL', 'SchoolCode': None, 'SchoolName': None}, {'school': 'NORTON SCIENCE & LANGUAGE ACADEMY', 'SchoolCode': None, 'SchoolName': None}, {'school': 'OPTIONS FOR YOUTH - ACTON-FONTANA 2', 'SchoolCode': None, 'SchoolName': None}, {'school': 'BAYFRONT CHARTER HIGH SCHOOL', 'SchoolCode': None, 'SchoolName': None}, {'school': 'SAN FRANCISCO INTERNATIONAL HS', 'SchoolCode': None, 'SchoolName': None}, {'school': 'CA ONLINE PUBLIC SCH CENTRAL VALLEY', 'SchoolCode': None, 'SchoolName': None}, {'school': 'CA ONLINE PUBLIC SCH MONTEREY BAY', 'SchoolCode': None, 'SchoolName': None}, {'school': 'CA ONLINE PUBLIC SCH NORTHERN CA', 'SchoolCode': None, 'SchoolName': None}, {'school': 'MARE ISLAND TECHNOLOGY ACADEMY', 'SchoolCode': None, 'SchoolName': None}, {'school': 'RIO VISTA HIGH SCHOOL', 'SchoolCode': None, 'SchoolName': None}, {'school': 'CALIFORNIA VIRTUAL ACADEMY LA', 'SchoolCode': None, 'SchoolName': None}, {'school': 'CALIFORNIA VIRTUAL-SAN JOAQUIN', 'SchoolCode': None, 'SchoolName': None}]
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3128083Z CDE_NAME_JOIN_ROWS 1453
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3128263Z 
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3128402Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3128712Z     assert q4f.height == 1232
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3129015Z Expecting nothing
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3129280Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3129521Z DATA100_HW02_PROGRAMMING_SUBSET_PASSED 1
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3129757Z 
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3129837Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3130253Z     assert res_q5a.shape == (5, 3)
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3130578Z Expecting nothing
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3130843Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3131070Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3131464Z     assert bool(set(res_q5a.columns) == set(['startYear', 'primaryTitle', 'titleType']))
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3131937Z Expecting nothing
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3132204Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3132428Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3132693Z     assert bool((res_q5a['titleType'] == 'movie').all())
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3132977Z Expecting nothing
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3133212Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3133418Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3133673Z     actual_years = res_q5a['startYear'].cast(pl.String).to_list()
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3134049Z Expecting nothing
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3134271Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3134497Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3134881Z     actual_years = res_q5a['startYear'].cast(pl.String).to_list()
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3135203Z Expecting nothing
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3135459Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3135670Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3136003Z     expected_sets = [['1902', '1915', '1920', '1921', '1922'], ['1915', '1920', '1921', '1922', '1924']]
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3136373Z Expecting nothing
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3136583Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3136858Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3137070Z     assert actual_years in expected_sets
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3137342Z Expecting nothing
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3137580Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3137839Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3138126Z     assert bool(res_q5a[4, 'primaryTitle'] == 'Sherlock Jr.')
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3138416Z Expecting nothing
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3138625Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3138883Z DATA100_HW02_PROGRAMMING_SUBSET_PASSED 8
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3139060Z 
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3139134Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3139396Z     assert bool(res_q5b.shape == (102, 2))
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3139682Z Expecting nothing
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3139907Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3140145Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3140382Z     assert bool(res_q5b.height * res_q5b.width == 204)
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3140737Z Expecting nothing
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3140964Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3141204Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3141474Z     assert bool(set(res_q5b.columns) == set(['startYear', 'total']))
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3141904Z Expecting nothing
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3142151Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3142406Z DATA100_HW02_PROGRAMMING_SUBSET_PASSED 3
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3142568Z 
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3142695Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3142931Z     assert bool(res_q6.shape == (20, 2))
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3143210Z Expecting nothing
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3143418Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3143650Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3143902Z     assert bool(res_q6.shape[0] >= 10)
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3144178Z Expecting nothing
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3144446Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3144623Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3145092Z     assert bool(set(res_q6.columns) == set(['name', 'total']))
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3145425Z Expecting nothing
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3145641Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3145840Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3146067Z     assert bool(sum(res_q6['total']) == 833)
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3146343Z Expecting nothing
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3146568Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3146748Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3147754Z     assert bool(sorted(list(res_q6['name'])) == ['Adam Sandler', 'Anthony Hopkins', 'Brad Pitt', 'Bruce Willis', 'Eddie Murphy', 'Johnny Depp', 'Julia Roberts', 'Keanu Reeves', 'Liam Neeson', 'Mark Wahlberg', 'Matt Damon', 'Matthew McConaughey', 'Mel Gibson', 'Morgan Freeman', 'Nicolas Cage', 'Nicole Kidman', 'Robert De Niro', 'Samuel L. Jackson', 'Sylvester Stallone', 'Tom Hanks'])
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3148880Z Expecting nothing
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3149114Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3149355Z DATA100_HW02_PROGRAMMING_SUBSET_PASSED 5
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3149549Z 
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3149612Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3149854Z     assert bool(res_q7.shape == (2, 2))
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3150142Z Expecting nothing
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3150486Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3150681Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3150934Z     assert bool(set(res_q7.columns) == set(['isBigHit', 'total']))
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3151377Z Expecting nothing
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3151587Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3151801Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3152066Z     assert bool(set(res_q7['isBigHit']) == set(['yes', 'no']))
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3152361Z Expecting nothing
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3152657Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3152847Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3153098Z     assert bool(set(res_q7['total']) == {2041, 4318})
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3153383Z Expecting nothing
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3153597Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3153848Z DATA100_HW02_PROGRAMMING_SUBSET_PASSED 4
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3154002Z 
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3154106Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3154335Z     assert res_q8.shape == (10, 2)
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3154591Z Expecting nothing
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3154958Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3155181Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3155447Z     assert set(res_q8.columns) == set(['name', 'producerRating'])
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3155759Z Expecting nothing
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3156008Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3156200Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3156782Z     assert list(res_q8['name']) == ['Charles Roven', 'Steve Golin', 'David Heyman', 'Kathleen Kennedy', 'Joel Silver', 'Scott Rudin', 'Dede Gardner', 'Mark Johnson', 'Eric Fellner', 'Denise Di Novi']
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3157353Z Expecting nothing
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3157564Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3157777Z Trying:
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3158073Z     assert np.isclose(res_q8['producerRating'].sum(), 74.26734853015047, atol=0.0001)
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3158423Z Expecting nothing
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3158724Z ok
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3158951Z DATA100_HW02_PROGRAMMING_SUBSET_PASSED 4
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3159138Z 
+notebook	Run python validation/run-hw02.py 2>&1 | tee hw02.log	2026-12-12T02:56:45.3159443Z HW02_ALL_PROGRAMMING_QUESTIONS; Q3 and Q4d/e are written drafts, not manually graded; formal submission incomplete
+notebook	Run actions/upload-artifact@v4	﻿2026-12-12T02:56:45.3515151Z ##[group]Run actions/upload-artifact@v4
+notebook	Run actions/upload-artifact@v4	2026-12-12T02:56:45.3515439Z with:
+notebook	Run actions/upload-artifact@v4	2026-12-12T02:56:45.3515690Z   name: data100-hw02-evidence
+notebook	Run actions/upload-artifact@v4	2026-12-12T02:56:45.3515953Z   path: output/
+notebook	Run actions/upload-artifact@v4	hw02.log
+notebook	Run actions/upload-artifact@v4	dependencies.txt
+notebook	Run actions/upload-artifact@v4	
+notebook	Run actions/upload-artifact@v4	2026-12-12T02:56:45.3516255Z   if-no-files-found: warn
+notebook	Run actions/upload-artifact@v4	2026-12-12T02:56:45.3516500Z   compression-level: 6
+notebook	Run actions/upload-artifact@v4	2026-12-12T02:56:45.3516741Z   overwrite: false
+notebook	Run actions/upload-artifact@v4	2026-12-12T02:56:45.3516991Z   include-hidden-files: false
+notebook	Run actions/upload-artifact@v4	2026-12-12T02:56:45.3517222Z env:
+notebook	Run actions/upload-artifact@v4	2026-12-12T02:56:45.3517494Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	Run actions/upload-artifact@v4	2026-12-12T02:56:45.3517875Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+notebook	Run actions/upload-artifact@v4	2026-12-12T02:56:45.3518303Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	Run actions/upload-artifact@v4	2026-12-12T02:56:45.3518677Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	Run actions/upload-artifact@v4	2026-12-12T02:56:45.3519013Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	Run actions/upload-artifact@v4	2026-12-12T02:56:45.3519391Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+notebook	Run actions/upload-artifact@v4	2026-12-12T02:56:45.3519752Z ##[endgroup]
+notebook	Run actions/upload-artifact@v4	2026-12-12T02:56:45.4781425Z (node:2381) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+notebook	Run actions/upload-artifact@v4	2026-12-12T02:56:45.4782556Z (Use `node --trace-deprecation ...` to show where the warning was created)
+notebook	Run actions/upload-artifact@v4	2026-12-12T02:56:45.4827850Z Multiple search paths detected. Calculating the least common ancestor of all paths
+notebook	Run actions/upload-artifact@v4	2026-12-12T02:56:45.4846080Z The least common ancestor is /home/runner/work/data100-fa26/data100-fa26. This will be the root directory of the artifact
+notebook	Run actions/upload-artifact@v4	2026-12-12T02:56:45.4846964Z With the provided path, there will be 3 files uploaded
+notebook	Run actions/upload-artifact@v4	2026-12-12T02:56:45.4847796Z Artifact name is valid!
+notebook	Run actions/upload-artifact@v4	2026-12-12T02:56:45.4849067Z Root directory input is valid!
+notebook	Run actions/upload-artifact@v4	2026-12-12T02:56:45.7547364Z Beginning upload of artifact content to blob storage
+notebook	Run actions/upload-artifact@v4	2026-12-12T02:56:45.9624402Z (node:2381) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+notebook	Run actions/upload-artifact@v4	2026-12-12T02:56:46.0017836Z Uploaded bytes 41661
+notebook	Run actions/upload-artifact@v4	2026-12-12T02:56:46.0168363Z Finished uploading artifact content to blob storage!
+notebook	Run actions/upload-artifact@v4	2026-12-12T02:56:46.0169183Z SHA256 digest of uploaded artifact zip is d02efc0e6c2f119c2a0b88d342da90a0de58395f6227dd5fb55590e7edf29591
+notebook	Run actions/upload-artifact@v4	2026-12-12T02:56:46.0169769Z Finalizing artifact upload
+notebook	Run actions/upload-artifact@v4	2026-12-12T02:56:46.4500606Z Artifact data100-hw02-evidence.zip successfully finalized. Artifact ID 16593731803
+notebook	Run actions/upload-artifact@v4	2026-12-12T02:56:46.4501233Z Artifact data100-hw02-evidence has been successfully uploaded! Final size is 41661 bytes. Artifact ID is 16593731803
+notebook	Run actions/upload-artifact@v4	2026-12-12T02:56:46.4507146Z Artifact download URL: https://github.com/edidada/data100-fa26/actions/runs/48922084016/artifacts/16593731803
+notebook	Post Run actions/setup-python@v5	﻿2026-12-12T02:56:46.4647292Z Post job cleanup.
+notebook	Post Run actions/setup-python@v5	2026-12-12T02:56:46.5564211Z (node:2393) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+notebook	Post Run actions/setup-python@v5	2026-12-12T02:56:46.5565238Z (Use `node --trace-deprecation ...` to show where the warning was created)
+notebook	Post Run actions/checkout@v4	﻿2026-12-12T02:56:46.5671170Z Post job cleanup.
+notebook	Post Run actions/checkout@v4	2026-12-12T02:56:46.6361626Z [command]/usr/bin/git version
+notebook	Post Run actions/checkout@v4	2026-12-12T02:56:46.6394603Z git version 2.56.1
+notebook	Post Run actions/checkout@v4	2026-12-12T02:56:46.6420515Z Temporarily overriding HOME='/home/runner/work/_temp/25053653-d205-45ee-8ec6-d19d91edb107' before making global git config changes
+notebook	Post Run actions/checkout@v4	2026-12-12T02:56:46.6421606Z Adding repository directory to the temporary git global config as a safe directory
+notebook	Post Run actions/checkout@v4	2026-12-12T02:56:46.6423739Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/data100-fa26/data100-fa26
+notebook	Post Run actions/checkout@v4	2026-12-12T02:56:46.6453231Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+notebook	Post Run actions/checkout@v4	2026-12-12T02:56:46.6479082Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+notebook	Post Run actions/checkout@v4	2026-12-12T02:56:46.6641641Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+notebook	Post Run actions/checkout@v4	2026-12-12T02:56:46.6677627Z http.https://github.com/.extraheader
+notebook	Post Run actions/checkout@v4	2026-12-12T02:56:46.6686956Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+notebook	Post Run actions/checkout@v4	2026-12-12T02:56:46.6710427Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+notebook	Post Run actions/checkout@v4	2026-12-12T02:56:46.6905547Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+notebook	Post Run actions/checkout@v4	2026-12-12T02:56:46.6924487Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+notebook	Complete job	﻿2026-12-12T02:56:46.7202906Z Cleaning up orphan processes
+notebook	Complete job	2026-12-12T02:56:46.7461680Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
