@@ -1,7 +1,7 @@
 {
   "run_id": "48955837566",
   "source_sha": "bd9480c9cdae353192dee726eaa42c6ff6317db6",
-  "scope": "20-epoch original artifact history and reviewed accuracy curve only; full ZIP and predictions pending",
+  "scope": "20-epoch history, summary, reviewed accuracy/LR/prediction images and artifact metadata; full model ZIP unverified",
   "hash_basis": "staged Git blob bytes",
   "files": [
     {
@@ -10,9 +10,34 @@
       "sha256": "8bf01f73e8a2088dd33c3f92f57fc7e4e26acda5c7bffa9ed30a4bab7242aa96"
     },
     {
+      "path": "artifact-metadata.json",
+      "bytes": 830,
+      "sha256": "e4a607ae5d914a4caa69fd4d74691f93f9917e0af7d10133e09d3ee53166493c"
+    },
+    {
       "path": "history.json",
       "bytes": 1853,
       "sha256": "97e99cff100a0300880c513584da6924eb0cdfff90041f1565b3e084253ea682"
+    },
+    {
+      "path": "learning-rate.png",
+      "bytes": 32914,
+      "sha256": "c35d8d1fdc400a285a426ad7c212b9a831983557084a66c5cef9cd798b079249"
+    },
+    {
+      "path": "predictions.png",
+      "bytes": 274775,
+      "sha256": "af30516e6c9cbbb53bba82516e00c555bfb13fc34bca9af4b0f029951605d64e"
+    },
+    {
+      "path": "summary.json",
+      "bytes": 170,
+      "sha256": "dc2112e78421970501b31c2f3227d408552a1032cc39f5a26af589a9012fabdd"
+    },
+    {
+      "path": "zip-entry-list.json",
+      "bytes": 760,
+      "sha256": "01136bee65622ca820a748230fc95c6e6d55f7701c26a05cf922de0c14869ef8"
     }
   ]
 }
