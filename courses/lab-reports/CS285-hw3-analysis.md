@@ -35,3 +35,39 @@ Lunar target周期2000对照完成50万步，最佳243.40068、最终68.30974，
 
 
 2026-12-12 Hopper 工件复核：run 48950441394 / SHA `7409bb58d558e5b4556b01a971ecd25ac3214038` 的 `16611808468` 选定条目经 ZIP CRC 校验，原 log.csv、flags.json、summary.json、returns.png 已归档 `CS285-hw3-evidence/48950441394/hopper/`。500,000 步原预算，最高评估回报 872.00037，最终 682.45935；summary 未设置奖励阈值，因此其 criterion_met=true 仅支持预算/产物检查，不证明作业奖励目标达成。曲线已人工查看；全 HW3 仍未完成。
+
+## HalfCheetah、Hopper 与 Pacman 原始结果复核（2026-12-12）
+
+再次核对[官方 HW3 要求](https://rail.eecs.berkeley.edu/deeprlcourse/static/homeworks/hw3.pdf)。源训练 SHA 为 `7409bb58d558e5b4556b01a971ecd25ac3214038`，run `48950441394` 整体 cancelled；终态 job 元数据归档为 `CS285-hw3-evidence/48950441394/terminal-run.json`。三组新完成实验的原 CSV/配置/命令/依赖/summary/曲线均已通过所选 ZIP 条目 CRC 并归档，不冒充完整模型包哈希验证。
+
+| 实验 | 原预算 | 最后评估步 | 最高平均评估回报 | 最后平均评估回报 | 末十次均值 |
+|---|---:|---:|---:|---:|---:|
+| HalfCheetah fixed | 1,000,000 | 995,000 | 10,389.421 | 10,366.949 | 9,812.7932 |
+| HalfCheetah auto | 1,000,000 | 995,000 | 9,514.648 | 9,418.006 | 9,330.0158 |
+| Hopper single-Q | 500,000 | 495,000 | 872.00037 | 682.45935 | 747.140364 |
+| Hopper clipped double-Q | 500,000 | 495,000 | 2,155.7942 | 1,488.3798 | 1,525.06993 |
+| MsPacman **部分训练** | 1,000,000（未完成） | 400,000 | 1,397 | 634 | 903.1 |
+
+### HalfCheetah：固定温度与自动调温
+
+![回报与温度对照](CS285-hw3-evidence/48950441394/comparisons/cheetah-comparison.png)
+
+两组都完成原百万步预算，CSV 最后记录至999999，固定温度已超过6000要求。auto早期回报与fixed相近，后期fixed较高；本次自动调温未超越已调好的固定0.1，不能据单种子推出一般优劣。自动温度从约0.1先降至0.022401（31k），随后回升，763k达到0.121497，末次记录0.118868，后段约0.12波动。根据更新规则，早期策略熵高于目标时温度减小，之后策略收敛、熵下降时温度增大以维持探索；这是与数据相容的机制解释，未做独立因果实验。
+
+### Hopper：回报与记录的 Q 值
+
+![回报与Q值对照](CS285-hw3-evidence/48950441394/comparisons/hopper-comparison.png)
+
+clipped double-Q最高回报2155.79满足至少一次1500的要求；末次1488.38低于1500，不能写成末次达标或持续稳定达标。其末十次平均回报1525.07，高于single-Q的747.14，但波动明显。single-Q记录的Q值早期上升更快且大部分时间更高，clipped的min目标较保守，与抑制过估计的预期相容；不过两条Q曲线来自不同访问状态和batch，未与同状态真实折扣回报校准，不能直接把Q差值当作已测出的过估计误差。
+
+### Pacman：部分产物和恢复限制
+
+![部分训练曲线](CS285-hw3-evidence/48950441394/comparisons/pacman-partial.png)
+
+原job cancelled，CSV最大记录步408000、最后评估400000；没有完整训练summary。最高平均评估1397发生在360000步，未按本项目1500验收门槛通过，且原百万步预算尚未结束。训练单回合偶有超过1500，不替代平均评估。训练与评估早期不同，因为训练保留epsilon随机探索、评估采用贪心策略，且各自轨迹和统计方式不同。该图无平滑，不把训练回合与10回合评估均值混为同一统计量。
+
+原DQN工件虽周期保存agent.pt/log.pkl，但未保存优化器、replay buffer、环境状态与RNG，不能声称能够无损接续现有408k。后续需实现并验证完整可恢复checkpoint，或提供能够承载原完整预算的远程运行环境；不得仅加载权重并重置buffer/调度后冒充同一次百万步训练。其余11组完整实验已核对，Pacman、最终PDF/小于100MB完整ZIP及正式提交仍待完成。
+
+对照图由 `CS285-hw3-evidence/48950441394/plot-comparisons.py` 从归档CSV生成，统计在 `comparisons/comparison-summary.json`；三图已目视检查。本地只读取原始数据并绘图，未执行模型或训练。
+
+Pacman取消原因已由job annotations确认：`The job has exceeded the maximum execution time of 6h0m0s`，不是观察端超时，也不是已完成原百万步。原注释JSON已归档。
