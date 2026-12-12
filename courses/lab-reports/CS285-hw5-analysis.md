@@ -13,3 +13,5 @@
 
 最新48954437862：SAC+BC cube/soccer两job终态failure，IQL两组运行、FQL两组排队。失败原因及checkpoint需核对，不计百万步完成，也不因观察超时重启整组。
 
+
+2026-12-12 工件复核：原训练 SHA `18b920b1a9271b82b39dc4dbc3148243b2d7bc82` 的 SAC+BC cube 工件 `16619383860` 中，原始 eval.csv 已到 1,000,000 步，最后成功率 1.0（25 回合），100k–900k 为 0.88–0.96；flags.json 确认 alpha=100、原 256×4 网络及 batch256。所选条目已通过 ZIP CRC 并归档到 `CS285-hw5-evidence/48954437862/sacbc-cube/`。这证明评估记录存在，尚不证明 checkpoint 完成状态，也不把失败 job 改记成功。新增仅审计既有工件的工作流，源码 `94af8979c9a5ea2bcb193bae701c7bee2a5bca68`，run [48988905148](https://github.com/edidada/cs285-spring2026/actions/runs/48988905148) 当前 queued，未作为通过证据；相同 SHA 的数值检查 48988905056 亦待完成。未重启训练。

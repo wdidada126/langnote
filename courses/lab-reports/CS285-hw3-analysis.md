@@ -33,3 +33,5 @@ Lunar target周期2000对照完成50万步，最佳243.40068、最终68.30974，
 
 最新远程终态：48950441394整体cancelled；checks及除Pacman外11个实验job成功，Pacman job被取消且已有partial artifact，须检查步数/取消日志，不能将整体称success。其余四个新完成实验工件待下载验证，旧7组归档仍有效。
 
+
+2026-12-12 Hopper 工件复核：run 48950441394 / SHA `7409bb58d558e5b4556b01a971ecd25ac3214038` 的 `16611808468` 选定条目经 ZIP CRC 校验，原 log.csv、flags.json、summary.json、returns.png 已归档 `CS285-hw3-evidence/48950441394/hopper/`。500,000 步原预算，最高评估回报 872.00037，最终 682.45935；summary 未设置奖励阈值，因此其 criterion_met=true 仅支持预算/产物检查，不证明作业奖励目标达成。曲线已人工查看；全 HW3 仍未完成。
