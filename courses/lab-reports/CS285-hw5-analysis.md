@@ -21,3 +21,5 @@
 Soccer 部分进度已由修正审计 48989137277 / f347fa1 远程确认：checkpoint_status=running，next_step=600001，SHA256 `d2ce389eaebb3dfec5bbb90e4a08bf8d42ea8eedc212f3fbdda54d1d012177f1`，600k 评估成功率 0.28；audit.json/log 已归档。该审计整体 failure 符合尚未完成百万步的状态；f347fa1 独立数值检查 48989137258 success。新增专用续训工作流，源码 `05eeac4a6f0d6ab8ad15dad00fe2d124fe3d77d8`，[48989377163](https://github.com/edidada/cs285-spring2026/actions/runs/48989377163) 已 in_progress：下载原工件并严格校验上述哈希与600001，再保留原网络/数据/配置/优化器/RNG继续至1000000。末尾 checkpoint 验收也使用同一 uv 依赖环境，避免训练环境与系统 python 不一致。最新数值检查尚待终态；续训启动不等于完成。
 
 05eeac4 的独立数值检查 48989377130 已 completed-success，续训 48989377163 已下载工件成功且训练步骤 in_progress；未以检查成功替代训练终态。
+
+已取得原 job 日志最后24,000字节并归档（仅尾部节选，非完整日志）：150568985228 cube 在训练结束后由系统 python 验收时报 ModuleNotFoundError: torch、exit1；150568985310 soccer 达330分钟限制，KeyboardInterrupt、exit124。与 cube completed checkpoint / soccer running checkpoint 一致。专用 soccer 续训工作流已用 uv 环境进行最终验收，原六组训练工作流的系统 python 校验缺陷尚未直接修改，以免路径 push 触发六组重复训练；待原队列终态后修复并复用原工件。

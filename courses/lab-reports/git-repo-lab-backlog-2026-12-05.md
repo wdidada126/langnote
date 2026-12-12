@@ -259,3 +259,5 @@ python "$env:TEMP\catalog-stats.py"
 
 - EML Lab2 c2b8537开始实现幅度/Wanda/通道剪枝核心；仅配置独立数学检查，真实PPL/微调/性能尚未验收，详见EML-lab2-analysis.md。Lab0完整20轮训练仍观察原48955837566。
 
+
+- EML Lab2 真实模型基线：3bc76dd / 48989946294 已实际加载原 Gemma，但 Hugging Face 返回401 gated repo，真实PPL/剪枝训练仍待授权访问；同SHA独立检查48989946151成功。未用其他模型替代，其他Lab继续。
