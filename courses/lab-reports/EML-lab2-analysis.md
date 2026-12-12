@@ -8,3 +8,6 @@
 
 c2b8537 / 48955966987基础检查成功。6a42905新增真实tiny nn.Module校准路径检查：对gate/up/down每行Wanda mask用独立逐元素排序oracle核对，验证apply后被剪权重为零、校准hooks移除、activation加权通道分数精确，以及原结构化函数的gate/up/down同步形状裁剪与forward有效。夹具不冒充预训练模型或真实PPL。最新远程检查待终态，Lab0原完整训练run48955837566仍运行，未重复启动。
 
+
+6a42905 / 48956062837终态success，已实际覆盖tiny校准、Wanda mask/应用、通道分数及原结构化裁剪forward。38607f6补齐Q3 self-check的target_sparsity=.6（25项中剪15项，保留10项），新增直接执行原test_fine_grained_prune两次并核对原打印通过标记，未修改原测试定义。原模型为google/gemma-3-270m-it，WikiText-2数据与原30步微调预算已核对，真实模型实验仍未验收；最新公开测试检查待终态。
+
