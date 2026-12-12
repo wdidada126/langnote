@@ -17,3 +17,5 @@
 ## 结果与预测图核对
 
 Q1.2的实际答案：最佳测试准确率92.83000183105469%，发生在第20轮，最终值相同。原summary确认CPU、20轮及criterion_met=true。学习率图核对为原0→0.4→0的分段线性计划。原40图预测已目视核对，其中第16张（从1计数）真实ship被预测airplane，其余展示标签匹配；这是定性样本，不能用39/40替代完整1万测试集92.83%的指标。摘要、两图及工件元数据已归档并按条目CRC核验，完整ZIP/模型字节核验与最终代码包仍待完成。
+
+完整包核验完成：artifact16620131649，103130515字节，SHA256 `8bbcb101b711c38dbed66319aba9972d39faf380378ea913c4a94215c76478c6` 与GitHub API digest一致，所有ZIP条目CRC通过。已逐文件计算哈希，包括checkpoint.pt/best-model.pt、完整训练日志、history/summary和三图，记录于 EML-lab0-evidence/48955837566/full-package-file-hashes.json；下载校验JSON归档。未在本地加载或执行模型。原完整20epoch/92.83%训练证据仍绑定bd9480c / 48955837566，不与后续Lab3/4源码SHA混同。

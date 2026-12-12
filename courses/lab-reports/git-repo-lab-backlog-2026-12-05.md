@@ -266,3 +266,6 @@ python "$env:TEMP\catalog-stats.py"
 - EML Lab5：2026-12-12复查[官方Fall2026页面](https://hanlab.mit.edu/courses/2026-fall-65940)已出现[Lab5 Drive文件夹](https://drive.google.com/drive/folders/1ZA9ZpLFHnEXr8sJ-e4lkJyMGvtoQ55A0)链接；旧“未公开”为11月快照，不能据此排除后续Lab5。文件内容下载尚未核验，仍待导入。
 
 - EML Lab3真实VWW NAS：d639c31 / 48993964834已启动60M MACs/250KB随机与进化搜索及原BN校准/验证，尚无实测结果，不计完成。
+
+- EML Lab0完整产物：16620131649全包103130515字节SHA256与GitHub API一致、全部ZIP CRC及8项文件哈希已核验，详见Lab0报告。
+- EML Lab4：6ed80e3补齐量化/显著通道保护/自动缩放实现，48994382406独立远程检查待终态；真实OPT/PPL及完整Lab未完成，详见[Lab4报告](EML-lab4-analysis.md)。
