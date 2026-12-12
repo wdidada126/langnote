@@ -40,3 +40,21 @@ summary、源包inventory、heldout-predictions、PNG、预测器checkpoint、�
 完整 artifact 16625866408 为 5820632 bytes，SHA256 `75849586442285852eee064f426c041543957d737eda38d3aa7b6c3454c69c8e` 与 API digest 一致，全部 ZIP CRC 通过。下载字节哈希与训练源码 SHA 分别留证。后续源码只新增其他 Lab runner 时，不把本次训练/搜索归为新源码重新执行；其余设计空间探索与书面题仍待完成。
 
 Q9笔记本参数与书面实测已同步到 `7601c949f98f36169284d79cf45d2c7742ac0e4b`，不再保留Q9故意弱的10/10配置；Q8仍单独待多配置比较。该SHA的49011543240（Lab3七项）、49011543135（Lab0/Lab2）、49011543155（Lab4八项）均completed-success。训练和NAS实测继续绑定原80b29c4/d639c31源码，不伪称新SHA重新训练。
+
+## Q10 可行性与 Q1 设计探索推进
+
+`90f37de274266e6a3b659a55d44a66e731c2ee49` / [49012479826](https://github.com/edidada/mit-65940-f26-notebooks/actions/runs/49012479826) 已 completed-success，调用原解析效率API，保留原五种分辨率96/112/128/144/160和三种width multiplier，对最小ks/e/d作15组profile。Q10 A已找到明确见证：image_size96、wid0、ks全3、e全3、d全0，**8.302128M MACs / 72.0KB峰值激活**，同时满足≤15M及≤256KB。完整结构和逐卷积输入/输出形状已[归档](EML-lab3-evidence/49012479826/lab3-feasibility-results/summary.json)。本次不做分类准确率，也不把解析内存等同物理MCU实测。
+
+完整artifact16633107510为6533 bytes，SHA256 `9b3b3c2cc25e18ce5a3467be90f0d37faa3cd1dff7d014bb9b7fc8df3bf6e46e` 与API digest一致、全部CRC通过。原内存counter源码也归档，其SHA256为 `5d9e680e5543f33b15fb841ac43304a10195b997d432f2ceb8b0e8a096afcb83`。目前15组最小基因候选均未达到64KB，不单凭该网格宣称Q10 B不可能。最小子网的首个可变块扩展卷积同时持有8×48×48输入和24×48×48输出，合计73728元素，即72KB；要用它证明全设计空间下界，还需核对该块不可跳过及所有宽度/扩展选择。
+
+上述结构证据已继续配置 `c97ecf356d19c4459670dae73cce7e701597c6d0` / [49012705990](https://github.com/edidada/mit-65940-f26-notebooks/actions/runs/49012705990)：导出原OFAMCUNets构造/子网选择源码，并核对三宽度×三kernel×三expansion的27组必经扩展卷积buffer。尚待终态与源码审阅，不预先记作不可能性证明。
+
+Q1另由 `67c31ad8a27b81193a7c299e2b53a079ebb71489` / [49012598948](https://github.com/edidada/mit-65940-f26-notebooks/actions/runs/49012598948) 运行11组原图像评价：固定ks/e/d，交叉比较三分辨率96/128/160与三宽度，再补原最小/最大96子网。每组原BN校准、原4030张验证图像和batch128，记录真实准确率、MACs、内存及结构；尚无结果，不用预测器代替分类实测或预写维度重要性结论。
+
+Q10最终结构复核：`c97ecf356d19c4459670dae73cce7e701597c6d0` / [49012705990](https://github.com/edidada/mit-65940-f26-notebooks/actions/runs/49012705990) 已completed-success。完整artifact16632724019为10995 bytes，SHA256 `6f9e35f56a71e722f4b1282d6af35db752c56a9dac9645765235d0e40fb0bea3` 与API digest一致，全部CRC通过。原构造函数、set_active_subnet和get_active_subnet源码已逐段审阅：首个可变stage的runtime_depth为min(group_length,d[0])+base_depth[0]，base_depth[0]=1且d[0]≥0，因此block1必经；get_active_subnet按stage前缀选块，不能跳过它。
+
+该块的1×1扩展卷积在stride2 depthwise之前。合法分辨率最小96，经固定stride2 stem、stride1固定块后，空间至少48×48；三宽度×三kernel×三expansion的27组原模型形状核对给出最小输入8通道、输出24通道。原counter明确计该卷积的input+output，所以任何合法结构的峰值下界为 **(8+24)×48×48/1024=72KB>64KB**。其他ks/e/d基因不能在这之前减少必经buffer，分辨率增加也不能降低它；A见证恰好达到72KB，因此下界可达。结论：**Q10 A可行，B在原设计空间与原计数约定下不可行**，不依赖随机搜索未命中。原FP32执行的物理内存不等于此一字节激活计数。
+
+[独立结构推导](EML-lab3-evidence/49012705990/source-reviewed-q10-proof.json)与原数值summary分开保存，原B_impossibility_proven=false字段没有改写。笔记本Q10答案已同步提交da59c44，训练/NAS证据仍绑定原源码。Q1完整图像探索和Q8多参数比较尚未完成，不将Q10通过等同整份Lab3完成。
+
+最新答案源码 da59c44ed974cefc889086b76b8149fef05ee14a 的49012861195（Lab3七项）、49012861094（Lab0/Lab2）、49012861082（Lab4八项）均completed-success；Q10原计数执行仍明确绑定c97ecf3，未伪称新SHA重做profile。

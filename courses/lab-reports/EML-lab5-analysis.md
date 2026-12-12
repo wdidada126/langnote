@@ -60,3 +60,9 @@
 - [公开自学ZIP](EML-lab5-delivery/output/EML-lab5-public-self-study.zip)：46282 bytes、26文件，SHA256 `f6692c5847b3a697a9c8ed6853e1ed62a20fb9342ea8e24f368115483f3ae75d`，全部CRC及每文件SHA复核通过；[清单](EML-lab5-delivery/package-verification.json)记录原始字节。
 
 未提供学生ID，补丁命名self-study-x86.patch，不冒充课程身份文件，不提交Canvas，不声称正式得分。五项内核正确性、GOPs性能报告及一次原聊天部署已有证据；概述中提及的“每种技术端到端时延改善”还需要独立完整比较，单次chat不提供该结论。ARM路径和个人物理电脑性能不在本次x86远程验收范围。
+
+## 六种实现的端到端比较已启动
+
+`c04dbaa300b316d991f508776894de70f2b7bf9d` / [49012373804](https://github.com/edidada/tinychat-tutorial/actions/runs/49012373804) 正在同一runner上按reference、loop、thread、SIMD、thread+loop、all顺序，分别执行原evaluate.sh单项检查并运行一轮原chat。模型只下载一次，保留原prompt、512生成上限和采样参数；归档每次完整响应、原decode profiler与进程启动至下一USER提示的整轮耗时。summary将检查六轮均完成并披露响应/步数是否一致，单次顺序观测不提供置信区间或普遍加速结论。尚未取得比较终态；原d913da8的报告和单轮结果仍保留原源码绑定。
+
+同一c04dbaa的原六项完整评价和单轮聊天回归为49012373684，当前也在运行；只改harness参数化及新增比较工作流，五个内核未改动。以上任务不取消或替换正在运行的Lab4量化比较。

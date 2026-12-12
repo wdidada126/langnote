@@ -1,0 +1,44 @@
+{
+  "evidence_source_sha": "c97ecf356d19c4459670dae73cce7e701597c6d0",
+  "run_id": 49012705990,
+  "conclusion_A": "Feasible: the archived explicit subnet meets both constraints.",
+  "conclusion_B": "Infeasible under the original design space and activation counter.",
+  "mandatory_block": "First variable-stage block: base_depth[0]=1 and d[0]>=0; get_active_subnet takes the stage prefix.",
+  "minimum_resolution": 96,
+  "minimum_prefix_spatial": [
+    48,
+    48
+  ],
+  "minimum_input_channels": 8,
+  "minimum_expanded_channels": 24,
+  "enumerated_local_choices": 27,
+  "minimum_simultaneous_elements": 73728,
+  "minimum_peak_KB": 72,
+  "requested_B_peak_KB": 64,
+  "lower_bound_is_attained_by_A_witness": true,
+  "structural_reason": "Other depth/kernel choices occur after the compulsory 1x1 expansion buffer; larger legal resolutions cannot shrink it. The original counter includes this convolution input plus output.",
+  "convention": "Activation elements /1024, original one-byte convention; not FP32 CPU process memory or physical MCU measurement.",
+  "original_measurement_summary_unmodified": true,
+  "source_files": [
+    {
+      "file": "original-count-peak-activation.py",
+      "sha256": "5d9e680e5543f33b15fb841ac43304a10195b997d432f2ceb8b0e8a096afcb83"
+    },
+    {
+      "file": "original-OFAMCUNets-__init__.py",
+      "sha256": "57739169b8913366d40b506987b125d158f7b7aa9e888156476bfa5964b4031e"
+    },
+    {
+      "file": "original-OFAMCUNets-get_active_subnet.py",
+      "sha256": "70ff7f0fa2e7896ce0fc90664236a9e4625e4d3a7d0721904605c9e76d580366"
+    },
+    {
+      "file": "original-OFAMCUNets-sample_active_subnet.py",
+      "sha256": "4f5f16bd306e1ab3650dc7eb10e3f78b215b3e527c5c8a806410e480c1fcbabe"
+    },
+    {
+      "file": "original-OFAMCUNets-set_active_subnet.py",
+      "sha256": "20b2ee81867d72eace63c1a24866992b0b14a275bc24f1c586cf117bb042af57"
+    }
+  ]
+}
