@@ -1,0 +1,212 @@
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+What we expect from your Businesses DataFrame:
+
+What we expect from your Inspections DataFrame:
+
+What we expect from your Violations DataFrame:
+
+Trying:
+    assert bool(is_bid_unique or ~is_bid_unique)
+Expecting nothing
+ok
+Trying:
+    assert bool(is_bid_unique)
+Expecting nothing
+ok
+Trying:
+    assert q1b.upper() == 'C'
+Expecting nothing
+ok
+Trying:
+    assert type(zip_counts) == pl.DataFrame
+Expecting nothing
+ok
+Trying:
+    assert zip_counts.shape[0] > 50
+Expecting nothing
+ok
+Trying:
+    assert zip_counts.shape[0] == 63
+Expecting nothing
+ok
+Trying:
+    assert bool(zip_counts.filter(pl.col('postal_code') == '94103')['count'][0] == 562)
+Expecting nothing
+
+ok
+Trying:
+    assert bool(np.isclose(zip_counts['count'].var(), bus['postal_code'].value_counts()['count'].var()))
+Expecting nothing
+ok
+Trying:
+    assert bool(np.isclose(zip_counts['count'].mean(), bus['postal_code'].value_counts()['count'].mean()))
+Expecting nothing
+ok
+Trying:
+    assert type(invalid_zip_bus) == pl.DataFrame
+Expecting nothing
+ok
+Trying:
+    assert len(invalid_zip_bus) > 200
+Expecting nothing
+ok
+Trying:
+    assert len(invalid_zip_bus) == 230
+Expecting nothing
+ok
+Trying:
+    assert set(invalid_zip_bus['postal_code']) == set(bus.filter(~pl.col('postal_code').is_in(valid_zip_codes))['postal_code'])
+Expecting nothing
+ok
+Trying:
+    assert invalid_zip_bus['name'][:3].to_list() == ['Lamas Peruvian Food Truck', 'COMPASS ONE, LLC', 'TEAPENTER']
+Expecting nothing
+ok
+Trying:
+    assert invalid_zip_bus['bid'].sum() == 17332481
+Expecting nothing
+ok
+Trying:
+    assert type(missing_postal_code) == str
+Expecting nothing
+ok
+Trying:
+    assert bus_missing.shape[0] == 194
+Expecting nothing
+ok
+Trying:
+    assert missing_postal_code == '-9999'
+Expecting nothing
+ok
+Trying:
+    assert bool((bus_missing['postal_code'] == '-9999').all())
+Expecting nothing
+ok
+Trying:
+    assert type(missing_zip_address_count) == pl.DataFrame
+Expecting nothing
+ok
+Trying:
+    assert len(missing_zip_address_count) == 135
+Expecting nothing
+ok
+Trying:
+    assert bool(missing_zip_address_count.filter(pl.col('address') == '3914 Judah St')['count'][0] == 1)
+Expecting nothing
+ok
+Trying:
+    assert bool(missing_zip_address_count.filter(pl.col('address') == 'Off The Grid')['count'][0] == 39)
+Expecting nothing
+ok
+Trying:
+    assert 'postal5' in bus.columns
+Expecting nothing
+ok
+Trying:
+    assert bool(bus['postal5'].str.len_chars().fill_null(0).ne(5).sum() == 221)
+Expecting nothing
+ok
+Trying:
+    assert bus['postal5'].is_in(valid_zip_codes).sum() == 6032
+Expecting nothing
+ok
+Trying:
+    assert bool(bus['postal5'].is_null().sum() == 221)
+Expecting nothing
+ok
+Trying:
+    assert bool((bus['postal5'] == '-9999').sum() == 0)
+Expecting nothing
+ok
+Trying:
+    assert bool(bus['postal5'].is_null().sum() == 221)
+Expecting nothing
+ok
+Trying:
+    assert bus['postal5'].gather([22, 68, 96, 109, 144]).is_null().to_list() == [True, False, False, False, True]
+Expecting nothing
+ok
+Trying:
+    assert bool(bus_valid.shape[0] > 6000)
+Expecting nothing
+ok
+Trying:
+    assert bool(bus_valid.shape == (6032, 10))
+Expecting nothing
+ok
+Trying:
+    assert bus_valid['name'][1000:1003].to_list() == ['R & G Executive Lounge, Inc', "Tad's", 'MOULIN ROUGE']
+Expecting nothing
+ok
+Trying:
+    assert type(is_ins_iid_unique) == bool or type(is_ins_iid_unique) == np.bool_
+Expecting nothing
+ok
+Trying:
+    assert bool(is_ins_iid_unique)
+Expecting nothing
+ok
+Trying:
+    assert 'bid' in ins.columns
+Expecting nothing
+ok
+Trying:
+    assert ins['bid'].dtype == pl.Int64
+Expecting nothing
+ok
+Trying:
+    assert ins.filter(pl.col('score') > 0)['bid'].n_unique() > 5000
+Expecting nothing
+ok
+Trying:
+    assert ins.filter(pl.col('score') > 0)['bid'].n_unique() == 5724
+Expecting nothing
+ok
+Trying:
+    assert ins['bid'].equals(ins['iid'].str.split('_').list.get(0).cast(pl.Int64))
+Expecting nothing
+ok
+Trying:
+    assert ins['timestamp'].dtype == pl.Datetime
+Expecting nothing
+ok
+Trying:
+    assert 1000 < bus_coords.shape[0] < 3000
+Expecting nothing
+ok
+Trying:
+    assert bool(bus_coords.shape == (2700, 10))
+Expecting nothing
+ok
+Trying:
+    assert bool((bus_coords['latitude'] == -9999).sum() == 0)
+Expecting nothing
+ok
+Trying:
+    assert bool((bus_coords['longitude'] == -9999).sum() == 0)
+Expecting nothing
+ok
+Trying:
+    assert bus_coords['name'][:3].to_list() == ['HEUNG YUEN RESTAURANT', 'BIG MOUTH BURGERS', 'RINCON PERUANO RESTAURANT']
+Expecting nothing
+ok
+Trying:
+    assert bool(top3.shape[0] == 3)
+Expecting nothing
+ok
+Trying:
+    assert bool(type(top3) == pl.DataFrame)
+Expecting nothing
+ok
+Trying:
+    assert top3.columns == ['name', 'address', 'postal5']
+Expecting nothing
+ok
+Trying:
+    assert top3['name'].to_list() == ['Treasure Island Bar & Grill', 'Island Market & Deli', 'Alcatraz Landing Cafe']
+Expecting nothing
+ok
+DATA100_HW01_PUBLIC_TESTS_PASSED 50
+MISSING_POSTAL_BUSINESSES [{'name': 'Lamas Peruvian Food Truck', 'address': 'Private Location'}, {'name': 'Vendor Room 200', 'address': '1 Warriors Way Level 300 South West'}, {'name': 'Cochinita #2', 'address': '2 Marina Blvd Fort Mason'}, {'name': 'DROPBOX (Section 3, Floor 7)', 'address': '1800 Owens St'}, {'name': 'Vessell CA Operations (#4)', 'address': '2351 Mission St'}, {'name': 'The Napper Tandy', 'address': '3200 24th St'}, {'name': 'BERNAL HEIGHTS NEIGBORHOOD CENTER', 'address': '515 CORTLAND AVE'}, {'name': 'El Tonayense #1', 'address': '1717 Harrison St'}, {'name': 'Good Frikin Chicken', 'address': '10 29th St'}, {'name': 'Sunset Youth Services', 'address': '3918 Judah St'}, {'name': 'El Beach Burrito', 'address': '3914 Judah St'}, {'name': 'El Gallo Giro', 'address': '3055 23rd St'}, {'name': 'The Village Market & Pizza', 'address': '750 Font Blvd'}, {'name': 'Everett Middle School', 'address': '450 Church St'}, {'name': 'Taboun', 'address': '203 Parnassus Ave'}, {'name': 'Project Open Hand', 'address': '100 Diamond St'}, {'name': 'Pizzeria Delfina', 'address': '3611 18th St'}, {'name': "Joe's coffee Shop", 'address': '6134 Geary Blvd'}, {'name': 'Trouble Coffee Company', 'address': '4033 Judah St'}, {'name': "Stanley's Steamers", 'address': 'NW Corner Grant at Geary St on Grant'}, {'name': "Taqueria Angelica's", 'address': '1301 Cesar Chavez St'}, {'name': "San Pancho's Tacos", 'address': '491 Bayshore St'}, {'name': "Mateo's Bay Area Hot Dogs", 'address': '833 Bryant St'}, {'name': 'Ghirardelli Chocolate', 'address': '24 Willie Mays Plaza'}, {'name': 'Tacos San Buena #2', 'address': '79 Sansome St'}]
+
+DATA100_HW01_EXECUTION_PASSED; written Q2d/Q5/Q6 and formal submission remain unverified

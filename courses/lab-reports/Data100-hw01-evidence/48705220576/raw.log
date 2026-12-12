@@ -1,0 +1,750 @@
+notebook	UNKNOWN STEP	﻿2026-12-11T03:21:56.0057262Z Current runner version: '2.338.2'
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.0078127Z ##[group]Runner Image Provisioner
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.0078765Z Hosted Compute Agent
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.0079252Z Version: 20261111.635
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.0079719Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.0080224Z Build Date: 2026-11-11T01:49:01Z
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.0080700Z Worker ID: {8fe78db0-8cc5-42c2-9e21-929c5fbc4bf1}
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.0081170Z Region: southcentralus
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.0081670Z Cloud: Azure
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.0082838Z ##[endgroup]
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.0084007Z ##[group]Operating System
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.0084428Z Ubuntu
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.0085047Z 24.04.5
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.0085436Z LTS
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.0085824Z ##[endgroup]
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.0086187Z ##[group]Runner Image
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.0086642Z Image: ubuntu-24.04
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.0087031Z Version: 20261129.29.1
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.0087936Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.0088916Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.0089580Z ##[endgroup]
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.0090330Z ##[group]GITHUB_TOKEN Permissions
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.0091811Z Contents: read
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.0092256Z Metadata: read
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.0093049Z ##[endgroup]
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.0095306Z Secret source: Actions
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.0096067Z Cache mode: write
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.0096722Z Prepare workflow directory
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.0404011Z Prepare all required actions
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.0441715Z Getting action download info
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.4093994Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.5552690Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.6453293Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.8531154Z Complete job name: notebook
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.9128628Z ##[group]Run actions/checkout@v4
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.9129130Z with:
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.9129418Z   repository: edidada/data100-fa26
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.9131954Z   token: ***
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.9132233Z   ssh-strict: true
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.9132511Z   ssh-user: git
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.9132800Z   persist-credentials: true
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.9133108Z   clean: true
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.9133398Z   sparse-checkout-cone-mode: true
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.9133725Z   fetch-depth: 1
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.9134001Z   fetch-tags: false
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.9134295Z   show-progress: true
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.9134723Z   lfs: false
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.9134983Z   submodules: false
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.9135275Z   set-safe-directory: true
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.9135602Z   allow-unsafe-pr-checkout: false
+notebook	UNKNOWN STEP	2026-12-11T03:21:56.9136031Z ##[endgroup]
+notebook	UNKNOWN STEP	2026-12-11T03:21:57.1265493Z Syncing repository: edidada/data100-fa26
+notebook	UNKNOWN STEP	2026-12-11T03:21:57.1267562Z ##[group]Getting Git version info
+notebook	UNKNOWN STEP	2026-12-11T03:21:57.1268256Z Working directory is '/home/runner/work/data100-fa26/data100-fa26'
+notebook	UNKNOWN STEP	2026-12-11T03:21:57.1269060Z [command]/usr/bin/git version
+notebook	UNKNOWN STEP	2026-12-11T03:21:57.1319430Z git version 2.56.1
+notebook	UNKNOWN STEP	2026-12-11T03:21:57.1337728Z ##[endgroup]
+notebook	UNKNOWN STEP	2026-12-11T03:21:57.1351426Z Temporarily overriding HOME='/home/runner/work/_temp/943d2d77-1ed4-49f0-9774-d1b7e037ff1d' before making global git config changes
+notebook	UNKNOWN STEP	2026-12-11T03:21:57.1352302Z Adding repository directory to the temporary git global config as a safe directory
+notebook	UNKNOWN STEP	2026-12-11T03:21:57.1356243Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/data100-fa26/data100-fa26
+notebook	UNKNOWN STEP	2026-12-11T03:21:57.1410927Z Deleting the contents of '/home/runner/work/data100-fa26/data100-fa26'
+notebook	UNKNOWN STEP	2026-12-11T03:21:57.1416186Z ##[group]Initializing the repository
+notebook	UNKNOWN STEP	2026-12-11T03:21:57.1419896Z [command]/usr/bin/git init /home/runner/work/data100-fa26/data100-fa26
+notebook	UNKNOWN STEP	2026-12-11T03:21:57.1547863Z hint: Using 'master' as the name for the initial branch. This default branch name
+notebook	UNKNOWN STEP	2026-12-11T03:21:57.1558569Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+notebook	UNKNOWN STEP	2026-12-11T03:21:57.1559639Z hint: to use in all of your new repositories, which will suppress this warning,
+notebook	UNKNOWN STEP	2026-12-11T03:21:57.1560449Z hint: call:
+notebook	UNKNOWN STEP	2026-12-11T03:21:57.1560863Z hint:
+notebook	UNKNOWN STEP	2026-12-11T03:21:57.1561418Z hint: 	git config --global init.defaultBranch <name>
+notebook	UNKNOWN STEP	2026-12-11T03:21:57.1562036Z hint:
+notebook	UNKNOWN STEP	2026-12-11T03:21:57.1562647Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+notebook	UNKNOWN STEP	2026-12-11T03:21:57.1563868Z hint: 'development'. The just-created branch can be renamed via this command:
+notebook	UNKNOWN STEP	2026-12-11T03:21:57.1564924Z hint:
+notebook	UNKNOWN STEP	2026-12-11T03:21:57.1565447Z hint: 	git branch -m <name>
+notebook	UNKNOWN STEP	2026-12-11T03:21:57.1566213Z hint:
+notebook	UNKNOWN STEP	2026-12-11T03:21:57.1566848Z hint: Disable this message with "git config set advice.defaultBranchName false"
+notebook	UNKNOWN STEP	2026-12-11T03:21:57.1567924Z Initialized empty Git repository in /home/runner/work/data100-fa26/data100-fa26/.git/
+notebook	UNKNOWN STEP	2026-12-11T03:21:57.1570195Z [command]/usr/bin/git remote add origin https://github.com/edidada/data100-fa26
+notebook	UNKNOWN STEP	2026-12-11T03:21:57.1646019Z ##[endgroup]
+notebook	UNKNOWN STEP	2026-12-11T03:21:57.1646959Z ##[group]Disabling automatic garbage collection
+notebook	UNKNOWN STEP	2026-12-11T03:21:57.1648171Z [command]/usr/bin/git config --local gc.auto 0
+notebook	UNKNOWN STEP	2026-12-11T03:21:57.1690050Z ##[endgroup]
+notebook	UNKNOWN STEP	2026-12-11T03:21:57.1690586Z ##[group]Setting up auth
+notebook	UNKNOWN STEP	2026-12-11T03:21:57.1701300Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+notebook	UNKNOWN STEP	2026-12-11T03:21:57.1740061Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+notebook	UNKNOWN STEP	2026-12-11T03:21:57.2112143Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+notebook	UNKNOWN STEP	2026-12-11T03:21:57.2155967Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+notebook	UNKNOWN STEP	2026-12-11T03:21:57.2383407Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+notebook	UNKNOWN STEP	2026-12-11T03:21:57.2435371Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+notebook	UNKNOWN STEP	2026-12-11T03:21:57.2661587Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+notebook	UNKNOWN STEP	2026-12-11T03:21:57.2710676Z ##[endgroup]
+notebook	UNKNOWN STEP	2026-12-11T03:21:57.2711583Z ##[group]Fetching the repository
+notebook	UNKNOWN STEP	2026-12-11T03:21:57.2721501Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +1984889d6f05646d0cb207e5b7f12096b780c0e0:refs/remotes/origin/edidada/data100-hw01
+notebook	UNKNOWN STEP	2026-12-11T03:22:01.1860782Z From https://github.com/edidada/data100-fa26
+notebook	UNKNOWN STEP	2026-12-11T03:22:01.1862989Z  * [new ref]         1984889d6f05646d0cb207e5b7f12096b780c0e0 -> origin/edidada/data100-hw01
+notebook	UNKNOWN STEP	2026-12-11T03:22:01.1867002Z ##[endgroup]
+notebook	UNKNOWN STEP	2026-12-11T03:22:01.1868361Z ##[group]Determining the checkout info
+notebook	UNKNOWN STEP	2026-12-11T03:22:01.1869752Z ##[endgroup]
+notebook	UNKNOWN STEP	2026-12-11T03:22:01.1871848Z [command]/usr/bin/git sparse-checkout disable
+notebook	UNKNOWN STEP	2026-12-11T03:22:01.1940485Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+notebook	UNKNOWN STEP	2026-12-11T03:22:01.1982838Z ##[group]Checking out the ref
+notebook	UNKNOWN STEP	2026-12-11T03:22:01.1987515Z [command]/usr/bin/git checkout --progress --force -B edidada/data100-hw01 refs/remotes/origin/edidada/data100-hw01
+notebook	UNKNOWN STEP	2026-12-11T03:22:01.7325764Z Switched to a new branch 'edidada/data100-hw01'
+notebook	UNKNOWN STEP	2026-12-11T03:22:01.7327569Z branch 'edidada/data100-hw01' set up to track 'origin/edidada/data100-hw01'.
+notebook	UNKNOWN STEP	2026-12-11T03:22:01.7390455Z ##[endgroup]
+notebook	UNKNOWN STEP	2026-12-11T03:22:01.7445778Z [command]/usr/bin/git log -1 --format=%H
+notebook	UNKNOWN STEP	2026-12-11T03:22:01.7481546Z 1984889d6f05646d0cb207e5b7f12096b780c0e0
+notebook	UNKNOWN STEP	2026-12-11T03:22:01.7717883Z ##[group]Run actions/setup-python@v5
+notebook	UNKNOWN STEP	2026-12-11T03:22:01.7718110Z with:
+notebook	UNKNOWN STEP	2026-12-11T03:22:01.7718249Z   python-version: 3.11
+notebook	UNKNOWN STEP	2026-12-11T03:22:01.7718635Z   check-latest: false
+notebook	UNKNOWN STEP	2026-12-11T03:22:01.7720199Z   token: ***
+notebook	UNKNOWN STEP	2026-12-11T03:22:01.7720346Z   update-environment: true
+notebook	UNKNOWN STEP	2026-12-11T03:22:01.7720510Z   allow-prereleases: false
+notebook	UNKNOWN STEP	2026-12-11T03:22:01.7720658Z   freethreaded: false
+notebook	UNKNOWN STEP	2026-12-11T03:22:01.7720798Z ##[endgroup]
+notebook	UNKNOWN STEP	2026-12-11T03:22:01.8882245Z ##[group]Installed versions
+notebook	UNKNOWN STEP	2026-12-11T03:22:01.8959707Z (node:2128) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+notebook	UNKNOWN STEP	2026-12-11T03:22:01.8960309Z (Use `node --trace-deprecation ...` to show where the warning was created)
+notebook	UNKNOWN STEP	2026-12-11T03:22:01.8960688Z Successfully set up CPython (3.11.18)
+notebook	UNKNOWN STEP	2026-12-11T03:22:01.8961154Z ##[endgroup]
+notebook	UNKNOWN STEP	2026-12-11T03:22:01.9124943Z ##[group]Run python -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel
+notebook	UNKNOWN STEP	2026-12-11T03:22:01.9125784Z ^[[36;1mpython -m pip install 'polars>=1.35,<2' numpy matplotlib seaborn otter-grader nbclient ipykernel^[[0m
+notebook	UNKNOWN STEP	2026-12-11T03:22:01.9445107Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+notebook	UNKNOWN STEP	2026-12-11T03:22:01.9445429Z env:
+notebook	UNKNOWN STEP	2026-12-11T03:22:01.9445632Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	UNKNOWN STEP	2026-12-11T03:22:01.9445904Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+notebook	UNKNOWN STEP	2026-12-11T03:22:01.9446169Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	UNKNOWN STEP	2026-12-11T03:22:01.9446410Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	UNKNOWN STEP	2026-12-11T03:22:01.9446647Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	UNKNOWN STEP	2026-12-11T03:22:01.9446888Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+notebook	UNKNOWN STEP	2026-12-11T03:22:01.9447094Z ##[endgroup]
+notebook	UNKNOWN STEP	2026-12-11T03:22:05.3963496Z Collecting polars<2,>=1.35
+notebook	UNKNOWN STEP	2026-12-11T03:22:05.4851906Z   Downloading polars-1.44.2-py3-none-any.whl.metadata (11 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:05.6169540Z Collecting numpy
+notebook	UNKNOWN STEP	2026-12-11T03:22:05.6374652Z   Downloading numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:05.7275139Z Collecting matplotlib
+notebook	UNKNOWN STEP	2026-12-11T03:22:05.7424395Z   Downloading matplotlib-3.11.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (80 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:05.7906177Z Collecting seaborn
+notebook	UNKNOWN STEP	2026-12-11T03:22:05.8061333Z   Downloading seaborn-0.13.2-py3-none-any.whl.metadata (5.4 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:05.8519825Z Collecting otter-grader
+notebook	UNKNOWN STEP	2026-12-11T03:22:05.8691391Z   Downloading otter_grader-7.0.0-py3-none-any.whl.metadata (3.9 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:05.8886607Z Collecting nbclient
+notebook	UNKNOWN STEP	2026-12-11T03:22:05.9053537Z   Downloading nbclient-0.11.0-py3-none-any.whl.metadata (7.3 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:05.9489849Z Collecting ipykernel
+notebook	UNKNOWN STEP	2026-12-11T03:22:05.9632050Z   Downloading ipykernel-7.4.0-py3-none-any.whl.metadata (3.4 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:05.9899062Z Collecting polars-runtime-32==1.44.2 (from polars<2,>=1.35)
+notebook	UNKNOWN STEP	2026-12-11T03:22:06.0094968Z   Downloading polars_runtime_32-1.44.2-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (1.5 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:06.0653127Z Collecting contourpy>=1.0.1 (from matplotlib)
+notebook	UNKNOWN STEP	2026-12-11T03:22:06.0798931Z   Downloading contourpy-1.3.3-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (5.5 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:06.1001282Z Collecting cycler>=0.10 (from matplotlib)
+notebook	UNKNOWN STEP	2026-12-11T03:22:06.1185307Z   Downloading cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:06.2200333Z Collecting fonttools>=4.28.2 (from matplotlib)
+notebook	UNKNOWN STEP	2026-12-11T03:22:06.2356201Z   Downloading fonttools-4.69.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (147 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:06.3036032Z Collecting kiwisolver>=1.3.1 (from matplotlib)
+notebook	UNKNOWN STEP	2026-12-11T03:22:06.3191812Z   Downloading kiwisolver-1.5.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.2 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:06.3749579Z Collecting packaging>=20.0 (from matplotlib)
+notebook	UNKNOWN STEP	2026-12-11T03:22:06.3900719Z   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:06.5452845Z Collecting pillow>=9 (from matplotlib)
+notebook	UNKNOWN STEP	2026-12-11T03:22:06.5618154Z   Downloading pillow-13.0.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:06.5941460Z Collecting pyparsing>=3 (from matplotlib)
+notebook	UNKNOWN STEP	2026-12-11T03:22:06.6082793Z   Downloading pyparsing-3.3.3-py3-none-any.whl.metadata (5.9 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:06.6318479Z Collecting python-dateutil>=2.7 (from matplotlib)
+notebook	UNKNOWN STEP	2026-12-11T03:22:06.6465109Z   Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:06.7322313Z Collecting pandas>=1.2 (from seaborn)
+notebook	UNKNOWN STEP	2026-12-11T03:22:06.7468430Z   Downloading pandas-3.1.2-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (16 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:06.7730627Z Collecting click<9.0.0,>=8.1.7 (from otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:06.7874014Z   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:06.8129088Z Collecting dill>=0.3.0 (from otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:06.8269535Z   Downloading dill-0.4.1-py3-none-any.whl.metadata (10 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:06.8452900Z Collecting fica>=0.4.1 (from otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:06.8619555Z   Downloading fica-0.4.1-py3-none-any.whl.metadata (2.0 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:06.8800839Z Collecting ipylab<2.0.0,>=1.0.0 (from otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:06.8980460Z   Downloading ipylab-1.1.0-py3-none-any.whl.metadata (6.7 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:06.9310557Z Collecting ipython (from otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:06.9452032Z   Downloading ipython-9.19.1-py3-none-any.whl.metadata (4.6 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:06.9704930Z Collecting ipywidgets<9.0.0,>=8.1.5 (from otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:06.9903148Z   Downloading ipywidgets-8.1.9-py3-none-any.whl.metadata (2.4 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:07.0161773Z Collecting jinja2<4.0,>=3.1 (from otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:07.0302630Z   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:07.0582762Z Collecting jupytext<2.0.0,>=1.19.3 (from otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:07.0762505Z   Downloading jupytext-1.19.8-py3-none-any.whl.metadata (15 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:07.1023334Z Collecting nbconvert>=6.0.0 (from nbconvert[webpdf]>=6.0.0; sys_platform != "emscripten" and sys_platform != "wasi"->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:07.1218487Z   Downloading nbconvert-7.18.0-py3-none-any.whl.metadata (8.4 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:07.1452560Z Collecting nbformat>=5.0.0 (from otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:07.1602375Z   Downloading nbformat-5.11.1-py3-none-any.whl.metadata (3.7 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:07.1808291Z Collecting python-frontmatter<2.0.0,>=1.3.0 (from otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:07.1957819Z   Downloading python_frontmatter-1.3.0-py3-none-any.whl.metadata (4.4 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:07.2220899Z Collecting python-on-whales<1.0.0,>=0.72.0 (from otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:07.2398417Z   Downloading python_on_whales-0.81.0-py3-none-any.whl.metadata (18 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:07.2831317Z Collecting pyyaml<7,>=6 (from otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:07.2982183Z   Downloading pyyaml-6.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:07.3212865Z Collecting requests<3.0,>=2.31 (from otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:07.3374639Z   Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:07.5743748Z Collecting wrapt<2.0.0,>=1.16.0 (from otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:07.5893115Z   Downloading wrapt-1.17.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (6.4 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:07.6091405Z Collecting comm>=0.1.3 (from ipywidgets<9.0.0,>=8.1.5->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:07.6232827Z   Downloading comm-0.2.3-py3-none-any.whl.metadata (3.7 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:07.6481996Z Collecting traitlets>=4.3.1 (from ipywidgets<9.0.0,>=8.1.5->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:07.6628976Z   Downloading traitlets-5.16.1-py3-none-any.whl.metadata (10 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:07.7049334Z Collecting widgetsnbextension~=4.0.16 (from ipywidgets<9.0.0,>=8.1.5->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:07.7206912Z   Downloading widgetsnbextension-4.0.16-py3-none-any.whl.metadata (1.6 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:07.7445401Z Collecting jupyterlab_widgets~=3.0.17 (from ipywidgets<9.0.0,>=8.1.5->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:07.7608739Z   Downloading jupyterlab_widgets-3.0.17-py3-none-any.whl.metadata (20 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:07.8100144Z Collecting MarkupSafe>=2.0 (from jinja2<4.0,>=3.1->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:07.8269067Z   Downloading markupsafe-3.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:07.8471448Z Collecting markdown-it-py>=1.0 (from jupytext<2.0.0,>=1.19.3->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:07.8623952Z   Downloading markdown_it_py-4.3.0-py3-none-any.whl.metadata (7.9 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:07.8826792Z Collecting mdit-py-plugins (from jupytext<2.0.0,>=1.19.3->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:07.8976812Z   Downloading mdit_py_plugins-0.7.0-py3-none-any.whl.metadata (2.9 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:08.0147969Z Collecting pydantic!=2.0.*,<3,>=2 (from python-on-whales<1.0.0,>=0.72.0->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:08.0299832Z   Downloading pydantic-2.14.4-py3-none-any.whl.metadata (143 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:08.0571089Z Collecting typing-extensions (from python-on-whales<1.0.0,>=0.72.0->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:08.0716777Z   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:08.0909464Z Collecting annotated-types>=0.6.0 (from pydantic!=2.0.*,<3,>=2->python-on-whales<1.0.0,>=0.72.0->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:08.1056569Z   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:08.5626409Z Collecting pydantic-core==2.50.5 (from pydantic!=2.0.*,<3,>=2->python-on-whales<1.0.0,>=0.72.0->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:08.5776237Z   Downloading pydantic_core-2.50.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.6 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:08.5968174Z Collecting typing-inspection>=0.4.4 (from pydantic!=2.0.*,<3,>=2->python-on-whales<1.0.0,>=0.72.0->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:08.6108158Z   Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:08.7414839Z Collecting charset_normalizer<4,>=2 (from requests<3.0,>=2.31->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:08.7559685Z   Downloading charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:08.7918133Z Collecting idna<4,>=2.5 (from requests<3.0,>=2.31->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:08.8065626Z   Downloading idna-3.22-py3-none-any.whl.metadata (7.2 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:08.8293184Z Collecting urllib3<3,>=1.26 (from requests<3.0,>=2.31->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:08.8436022Z   Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:08.8658662Z Collecting certifi>=2023.5.7 (from requests<3.0,>=2.31->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:08.8846588Z   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:08.9096757Z Collecting jupyter-client>=7.0.0 (from nbclient)
+notebook	UNKNOWN STEP	2026-12-11T03:22:08.9247990Z   Downloading jupyter_client-8.10.0-py3-none-any.whl.metadata (8.5 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:08.9481641Z Collecting jupyter-core>=5.4.0 (from nbclient)
+notebook	UNKNOWN STEP	2026-12-11T03:22:08.9642225Z   Downloading jupyter_core-5.9.1-py3-none-any.whl.metadata (1.5 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:09.0386105Z Collecting debugpy>=1.6.5 (from ipykernel)
+notebook	UNKNOWN STEP	2026-12-11T03:22:09.0553362Z   Downloading debugpy-1.8.22-cp311-cp311-manylinux_2_34_x86_64.whl.metadata (1.4 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:09.0770823Z Collecting matplotlib-inline>=0.1 (from ipykernel)
+notebook	UNKNOWN STEP	2026-12-11T03:22:09.0911048Z   Downloading matplotlib_inline-0.2.2-py3-none-any.whl.metadata (2.4 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:09.1129041Z Collecting nest-asyncio2>=1.7.0 (from ipykernel)
+notebook	UNKNOWN STEP	2026-12-11T03:22:09.1293747Z   Downloading nest_asyncio2-1.7.4-py3-none-any.whl.metadata (7.0 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:09.2636592Z Collecting pyzmq>=25 (from ipykernel)
+notebook	UNKNOWN STEP	2026-12-11T03:22:09.2790860Z   Downloading pyzmq-27.3.0-cp311-cp311-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:09.3838291Z Collecting tornado>=6.5.7 (from ipykernel)
+notebook	UNKNOWN STEP	2026-12-11T03:22:09.3998191Z   Downloading tornado-6.6.2-cp311-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (2.6 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:09.4414390Z Collecting docutils (from fica>=0.4.1->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:09.4942066Z   Downloading docutils-0.23.1-py3-none-any.whl.metadata (15 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:09.5304423Z Collecting sphinx (from fica>=0.4.1->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:09.5633368Z   Downloading sphinx-9.0.4-py3-none-any.whl.metadata (5.8 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:09.5828204Z Collecting ipython-pygments-lexers>=1.0.0 (from ipython->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:09.5991520Z   Downloading ipython_pygments_lexers-1.2.0-py3-none-any.whl.metadata (1.5 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:09.6175725Z Collecting jedi>=0.18.2 (from ipython->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:09.6327996Z   Downloading jedi-0.20.2-py2.py3-none-any.whl.metadata (24 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:09.6549945Z Collecting pexpect>4.6 (from ipython->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:09.6710605Z   Downloading pexpect-4.9.0-py2.py3-none-any.whl.metadata (2.5 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:09.6992435Z Collecting prompt_toolkit<3.1.0,>=3.0.41 (from ipython->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:09.7183540Z   Downloading prompt_toolkit-3.0.53-py3-none-any.whl.metadata (6.4 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:09.7742768Z Collecting psutil>=7 (from ipython->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:09.7945066Z   Downloading psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl.metadata (22 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:09.8231350Z Collecting pygments>=2.14.0 (from ipython->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:09.8420999Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:09.8694312Z Collecting stack_data>=0.6.0 (from ipython->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:09.8862087Z   Downloading stack_data-0.6.3-py3-none-any.whl.metadata (18 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:09.9143948Z Collecting wcwidth>=0.1.4 (from prompt_toolkit<3.1.0,>=3.0.41->ipython->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:09.9296229Z   Downloading wcwidth-0.9.6-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (26 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:09.9520574Z Collecting parso<0.9.0,>=0.8.7 (from jedi>=0.18.2->ipython->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:09.9700188Z   Downloading parso-0.8.8-py2.py3-none-any.whl.metadata (8.4 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:09.9968414Z Collecting platformdirs>=2.5 (from jupyter-core>=5.4.0->nbclient)
+notebook	UNKNOWN STEP	2026-12-11T03:22:10.0124558Z   Downloading platformdirs-4.14.10-py3-none-any.whl.metadata (5.7 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:10.0299112Z Collecting mdurl~=0.1 (from markdown-it-py>=1.0->jupytext<2.0.0,>=1.19.3->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:10.0451160Z   Downloading mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:10.0665806Z Collecting beautifulsoup4 (from nbconvert>=6.0.0->nbconvert[webpdf]>=6.0.0; sys_platform != "emscripten" and sys_platform != "wasi"->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:10.0897267Z   Downloading beautifulsoup4-4.15.0-py3-none-any.whl.metadata (3.8 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:10.1074169Z Collecting defusedxml (from nbconvert>=6.0.0->nbconvert[webpdf]>=6.0.0; sys_platform != "emscripten" and sys_platform != "wasi"->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:10.1216865Z   Downloading defusedxml-0.7.1-py2.py3-none-any.whl.metadata (32 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:10.1434298Z Collecting jupyterlab-pygments (from nbconvert>=6.0.0->nbconvert[webpdf]>=6.0.0; sys_platform != "emscripten" and sys_platform != "wasi"->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:10.1620763Z   Downloading jupyterlab_pygments-0.3.0-py3-none-any.whl.metadata (4.4 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:10.1851284Z Collecting mistune<4,>=2.0.3 (from nbconvert>=6.0.0->nbconvert[webpdf]>=6.0.0; sys_platform != "emscripten" and sys_platform != "wasi"->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:10.2008251Z   Downloading mistune-3.4.0-py3-none-any.whl.metadata (2.1 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:10.2208733Z Collecting pandocfilters>=1.4.1 (from nbconvert>=6.0.0->nbconvert[webpdf]>=6.0.0; sys_platform != "emscripten" and sys_platform != "wasi"->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:10.2355809Z   Downloading pandocfilters-1.5.1-py2.py3-none-any.whl.metadata (9.0 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:10.3131403Z Collecting turbohtml>=1.16.1 (from nbconvert>=6.0.0->nbconvert[webpdf]>=6.0.0; sys_platform != "emscripten" and sys_platform != "wasi"->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:10.3304107Z   Downloading turbohtml-1.16.5-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (9.7 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:10.3657920Z Collecting playwright (from nbconvert[webpdf]>=6.0.0; sys_platform != "emscripten" and sys_platform != "wasi"->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:10.3807905Z   Downloading playwright-1.66.0-py3-none-manylinux1_x86_64.whl.metadata (3.9 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:10.4015948Z Collecting fastjsonschema>=2.15 (from nbformat>=5.0.0->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:10.4159957Z   Downloading fastjsonschema-2.22.3-py3-none-any.whl.metadata (2.1 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:10.4401168Z Collecting jsonschema>=2.6 (from nbformat>=5.0.0->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:10.4630122Z   Downloading jsonschema-4.26.0-py3-none-any.whl.metadata (7.6 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:10.4883372Z Collecting attrs>=22.2.0 (from jsonschema>=2.6->nbformat>=5.0.0->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:10.5131732Z   Downloading attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:10.5461252Z Collecting jsonschema-specifications>=2023.03.6 (from jsonschema>=2.6->nbformat>=5.0.0->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:10.5610967Z   Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl.metadata (2.9 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:10.5851129Z Collecting referencing>=0.28.4 (from jsonschema>=2.6->nbformat>=5.0.0->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:10.6045688Z   Downloading referencing-0.37.0-py3-none-any.whl.metadata (2.8 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:10.8535285Z Collecting rpds-py>=0.25.0 (from jsonschema>=2.6->nbformat>=5.0.0->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:10.8683399Z   Downloading rpds_py-2026.9.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.1 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:10.8947115Z Collecting ptyprocess>=0.5 (from pexpect>4.6->ipython->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:10.9103103Z   Downloading ptyprocess-0.7.0-py2.py3-none-any.whl.metadata (1.3 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:10.9513874Z Collecting tzdata (from python-dateutil>=2.7->matplotlib)
+notebook	UNKNOWN STEP	2026-12-11T03:22:10.9660971Z   Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:10.9891654Z Collecting executing>=1.2.0 (from stack_data>=0.6.0->ipython->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:11.0043218Z   Downloading executing-2.3.0-py3-none-any.whl.metadata (9.1 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:11.0266857Z Collecting asttokens>=2.1.0 (from stack_data>=0.6.0->ipython->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:11.0416300Z   Downloading asttokens-3.0.2-py3-none-any.whl.metadata (5.7 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:11.0597258Z Collecting pure-eval (from stack_data>=0.6.0->ipython->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:11.0750701Z   Downloading pure_eval-0.2.4-py3-none-any.whl.metadata (6.4 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:11.1014621Z Collecting soupsieve>=1.6.1 (from beautifulsoup4->nbconvert>=6.0.0->nbconvert[webpdf]>=6.0.0; sys_platform != "emscripten" and sys_platform != "wasi"->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:11.1172839Z   Downloading soupsieve-4.1.4-py3-none-any.whl.metadata (4.4 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:11.2156603Z Collecting greenlet<4.0.0,>=3.1.1 (from playwright->nbconvert[webpdf]>=6.0.0; sys_platform != "emscripten" and sys_platform != "wasi"->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:11.2308895Z   Downloading greenlet-3.5.6-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:11.2537682Z Collecting sphinxcontrib-applehelp>=1.0.7 (from sphinx->fica>=0.4.1->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:11.2683119Z   Downloading sphinxcontrib_applehelp-2.0.0-py3-none-any.whl.metadata (2.3 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:11.2885543Z Collecting sphinxcontrib-devhelp>=1.0.6 (from sphinx->fica>=0.4.1->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:11.3053440Z   Downloading sphinxcontrib_devhelp-2.0.0-py3-none-any.whl.metadata (2.3 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:11.3232606Z Collecting sphinxcontrib-htmlhelp>=2.0.6 (from sphinx->fica>=0.4.1->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:11.3377922Z   Downloading sphinxcontrib_htmlhelp-2.1.0-py3-none-any.whl.metadata (2.3 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:11.3557970Z Collecting sphinxcontrib-jsmath>=1.0.1 (from sphinx->fica>=0.4.1->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:11.3700856Z   Downloading sphinxcontrib_jsmath-2.0.0-py3-none-any.whl.metadata (2.6 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:11.4039670Z Collecting sphinxcontrib-qthelp>=1.0.6 (from sphinx->fica>=0.4.1->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:11.4181586Z   Downloading sphinxcontrib_qthelp-2.0.0-py3-none-any.whl.metadata (2.3 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:11.4352985Z Collecting sphinxcontrib-serializinghtml>=1.1.9 (from sphinx->fica>=0.4.1->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:11.4493597Z   Downloading sphinxcontrib_serializinghtml-2.0.0-py3-none-any.whl.metadata (2.4 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:11.4534613Z Collecting docutils (from fica>=0.4.1->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:11.4683306Z   Downloading docutils-0.22.4-py3-none-any.whl.metadata (15 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:11.4874917Z Collecting snowballstemmer>=2.2 (from sphinx->fica>=0.4.1->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:11.5032328Z   Downloading snowballstemmer-3.2.1-py3-none-any.whl.metadata (8.1 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:11.5225446Z Collecting babel>=2.13 (from sphinx->fica>=0.4.1->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:11.5368420Z   Downloading babel-2.19.0-py3-none-any.whl.metadata (2.6 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:11.5550793Z Collecting alabaster>=0.7.14 (from sphinx->fica>=0.4.1->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:11.5703093Z   Downloading alabaster-1.0.0-py3-none-any.whl.metadata (2.8 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:11.5991837Z Collecting imagesize>=1.3 (from sphinx->fica>=0.4.1->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:11.6140262Z   Downloading imagesize-2.0.1-py3-none-any.whl.metadata (7.0 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:11.6337295Z Collecting roman-numerals>=1.0.0 (from sphinx->fica>=0.4.1->otter-grader)
+notebook	UNKNOWN STEP	2026-12-11T03:22:11.6480705Z   Downloading roman_numerals-4.1.0-py3-none-any.whl.metadata (3.3 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:11.6743712Z Downloading polars-1.44.2-py3-none-any.whl (865 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:11.7308495Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 865.8/865.8 kB 26.7 MB/s  0:00:00
+notebook	UNKNOWN STEP	2026-12-11T03:22:11.7462747Z Downloading polars_runtime_32-1.44.2-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (49.9 MB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:12.3134340Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 49.9/49.9 MB 88.0 MB/s  0:00:00
+notebook	UNKNOWN STEP	2026-12-11T03:22:12.3283561Z Downloading numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.9 MB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:12.4615554Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.9/16.9 MB 127.0 MB/s  0:00:00
+notebook	UNKNOWN STEP	2026-12-11T03:22:12.4773339Z Downloading matplotlib-3.11.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (9.9 MB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:12.5906289Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.9/9.9 MB 86.4 MB/s  0:00:00
+notebook	UNKNOWN STEP	2026-12-11T03:22:12.6054032Z Downloading seaborn-0.13.2-py3-none-any.whl (294 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:12.6319115Z Downloading otter_grader-7.0.0-py3-none-any.whl (145 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:12.6496438Z Downloading click-8.5.1-py3-none-any.whl (126 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:12.6708486Z Downloading ipylab-1.1.0-py3-none-any.whl (101 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:12.6879370Z Downloading ipywidgets-8.1.9-py3-none-any.whl (140 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:12.7131896Z Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:12.7299485Z Downloading jupyterlab_widgets-3.0.17-py3-none-any.whl (217 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:12.7594981Z Downloading jupytext-1.19.8-py3-none-any.whl (234 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:12.7765918Z Downloading python_frontmatter-1.3.0-py3-none-any.whl (10 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:12.7944591Z Downloading python_on_whales-0.81.0-py3-none-any.whl (119 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:12.8109114Z Downloading pydantic-2.14.4-py3-none-any.whl (494 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:12.8302063Z Downloading pydantic_core-2.50.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.3 MB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:12.8494409Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 114.5 MB/s  0:00:00
+notebook	UNKNOWN STEP	2026-12-11T03:22:12.8648341Z Downloading pyyaml-6.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (828 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:12.8705958Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 828.0/828.0 kB 141.7 MB/s  0:00:00
+notebook	UNKNOWN STEP	2026-12-11T03:22:12.8869602Z Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:12.9046264Z Downloading charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (263 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:12.9333487Z Downloading idna-3.22-py3-none-any.whl (70 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:12.9513594Z Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:12.9733135Z Downloading widgetsnbextension-4.0.16-py3-none-any.whl (2.2 MB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:12.9895288Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.2/2.2 MB 140.6 MB/s  0:00:00
+notebook	UNKNOWN STEP	2026-12-11T03:22:13.0046079Z Downloading wrapt-1.17.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (82 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:13.0215420Z Downloading nbclient-0.11.0-py3-none-any.whl (25 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:13.0386682Z Downloading ipykernel-7.4.0-py3-none-any.whl (123 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:13.0561669Z Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:13.0757963Z Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:13.0959375Z Downloading comm-0.2.3-py3-none-any.whl (7.3 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:13.1129240Z Downloading contourpy-1.3.3-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (355 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:13.1302643Z Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:13.1526919Z Downloading debugpy-1.8.22-cp311-cp311-manylinux_2_34_x86_64.whl (3.1 MB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:13.2008307Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.1/3.1 MB 60.9 MB/s  0:00:00
+notebook	UNKNOWN STEP	2026-12-11T03:22:13.2154805Z Downloading dill-0.4.1-py3-none-any.whl (120 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:13.2345400Z Downloading fica-0.4.1-py3-none-any.whl (13 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:13.2518288Z Downloading fonttools-4.69.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (6.8 MB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:13.3112749Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.8/6.8 MB 113.8 MB/s  0:00:00
+notebook	UNKNOWN STEP	2026-12-11T03:22:13.3266204Z Downloading ipython-9.19.1-py3-none-any.whl (649 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:13.3507195Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 649.9/649.9 kB 17.4 MB/s  0:00:00
+notebook	UNKNOWN STEP	2026-12-11T03:22:13.3705710Z Downloading prompt_toolkit-3.0.53-py3-none-any.whl (392 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:13.3995574Z Downloading ipython_pygments_lexers-1.2.0-py3-none-any.whl (8.7 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:13.4171288Z Downloading jedi-0.20.2-py2.py3-none-any.whl (4.9 MB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:13.4714660Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.9/4.9 MB 88.4 MB/s  0:00:00
+notebook	UNKNOWN STEP	2026-12-11T03:22:13.4873729Z Downloading parso-0.8.8-py2.py3-none-any.whl (107 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:13.5079127Z Downloading jupyter_client-8.10.0-py3-none-any.whl (110 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:13.5266920Z Downloading jupyter_core-5.9.1-py3-none-any.whl (29 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:13.5454682Z Downloading kiwisolver-1.5.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.4 MB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:13.5522729Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.4/1.4 MB 229.6 MB/s  0:00:00
+notebook	UNKNOWN STEP	2026-12-11T03:22:13.5666682Z Downloading markdown_it_py-4.3.0-py3-none-any.whl (96 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:13.5853621Z Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:13.6025032Z Downloading markupsafe-3.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:13.6188001Z Downloading matplotlib_inline-0.2.2-py3-none-any.whl (9.5 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:13.6361644Z Downloading nbconvert-7.18.0-py3-none-any.whl (266 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:13.6596901Z Downloading mistune-3.4.0-py3-none-any.whl (70 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:13.6769718Z Downloading nbformat-5.11.1-py3-none-any.whl (79 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:13.6945785Z Downloading fastjsonschema-2.22.3-py3-none-any.whl (28 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:13.7238319Z Downloading jsonschema-4.26.0-py3-none-any.whl (90 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:13.7466804Z Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:13.7668503Z Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:13.8036692Z Downloading nest_asyncio2-1.7.4-py3-none-any.whl (8.5 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:13.8195404Z Downloading packaging-26.4-py3-none-any.whl (140 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:13.8375894Z Downloading pandas-3.1.2-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (12.4 MB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:13.9523030Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.4/12.4 MB 107.2 MB/s  0:00:00
+notebook	UNKNOWN STEP	2026-12-11T03:22:13.9670491Z Downloading pandocfilters-1.5.1-py2.py3-none-any.whl (8.7 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:13.9859383Z Downloading pexpect-4.9.0-py2.py3-none-any.whl (63 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:14.0018834Z Downloading pillow-13.0.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:14.0517685Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.1/7.1 MB 142.9 MB/s  0:00:00
+notebook	UNKNOWN STEP	2026-12-11T03:22:14.0670052Z Downloading platformdirs-4.14.10-py3-none-any.whl (94 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:14.0843901Z Downloading psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl (155 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:14.1003051Z Downloading ptyprocess-0.7.0-py2.py3-none-any.whl (13 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:14.1197775Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:14.1298561Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 113.4 MB/s  0:00:00
+notebook	UNKNOWN STEP	2026-12-11T03:22:14.1458443Z Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:14.1654599Z Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:14.1825123Z Downloading pyzmq-27.3.0-cp311-cp311-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl (875 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:14.1893380Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 875.0/875.0 kB 155.7 MB/s  0:00:00
+notebook	UNKNOWN STEP	2026-12-11T03:22:14.2033059Z Downloading referencing-0.37.0-py3-none-any.whl (26 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:14.2195002Z Downloading rpds_py-2026.9.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (375 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:14.2474798Z Downloading stack_data-0.6.3-py3-none-any.whl (24 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:14.2654413Z Downloading asttokens-3.0.2-py3-none-any.whl (28 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:14.2820835Z Downloading executing-2.3.0-py3-none-any.whl (29 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:14.2985144Z Downloading tornado-6.6.2-cp311-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (542 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:14.3024662Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 542.5/542.5 kB 119.9 MB/s  0:00:00
+notebook	UNKNOWN STEP	2026-12-11T03:22:14.3192936Z Downloading traitlets-5.16.1-py3-none-any.whl (86 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:14.3373203Z Downloading turbohtml-1.16.5-cp311-cp311-manylinux_2_28_x86_64.whl (2.3 MB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:14.3678281Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 75.4 MB/s  0:00:00
+notebook	UNKNOWN STEP	2026-12-11T03:22:14.3824653Z Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:14.3986287Z Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:14.4190403Z Downloading wcwidth-0.9.6-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (827 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:14.4233237Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 827.3/827.3 kB 209.2 MB/s  0:00:00
+notebook	UNKNOWN STEP	2026-12-11T03:22:14.4389880Z Downloading beautifulsoup4-4.15.0-py3-none-any.whl (109 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:14.4723354Z Downloading soupsieve-4.1.4-py3-none-any.whl (62 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:14.4892630Z Downloading defusedxml-0.7.1-py2.py3-none-any.whl (25 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:14.5069356Z Downloading jupyterlab_pygments-0.3.0-py3-none-any.whl (15 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:14.5269987Z Downloading mdit_py_plugins-0.7.0-py3-none-any.whl (72 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:14.5475250Z Downloading playwright-1.66.0-py3-none-manylinux1_x86_64.whl (54.5 MB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:15.0318066Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54.5/54.5 MB 112.8 MB/s  0:00:00
+notebook	UNKNOWN STEP	2026-12-11T03:22:15.0507304Z Downloading greenlet-3.5.6-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (624 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:15.0549733Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 624.4/624.4 kB 134.9 MB/s  0:00:00
+notebook	UNKNOWN STEP	2026-12-11T03:22:15.0700085Z Downloading pure_eval-0.2.4-py3-none-any.whl (11 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:15.0977572Z Downloading sphinx-9.0.4-py3-none-any.whl (3.9 MB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:15.1428901Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.9/3.9 MB 84.2 MB/s  0:00:00
+notebook	UNKNOWN STEP	2026-12-11T03:22:15.1610629Z Downloading docutils-0.22.4-py3-none-any.whl (633 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:15.1774174Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 633.2/633.2 kB 75.6 MB/s  0:00:00
+notebook	UNKNOWN STEP	2026-12-11T03:22:15.1926219Z Downloading alabaster-1.0.0-py3-none-any.whl (13 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:15.2098813Z Downloading babel-2.19.0-py3-none-any.whl (11.0 MB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:15.3034435Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 11.0/11.0 MB 117.5 MB/s  0:00:00
+notebook	UNKNOWN STEP	2026-12-11T03:22:15.3198307Z Downloading imagesize-2.0.1-py3-none-any.whl (14 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:15.3431198Z Downloading roman_numerals-4.1.0-py3-none-any.whl (7.7 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:15.3606366Z Downloading snowballstemmer-3.2.1-py3-none-any.whl (115 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:15.3771961Z Downloading sphinxcontrib_applehelp-2.0.0-py3-none-any.whl (119 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:15.3935515Z Downloading sphinxcontrib_devhelp-2.0.0-py3-none-any.whl (82 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:15.4095024Z Downloading sphinxcontrib_htmlhelp-2.1.0-py3-none-any.whl (98 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:15.4258721Z Downloading sphinxcontrib_jsmath-2.0.0-py3-none-any.whl (78 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:15.4420480Z Downloading sphinxcontrib_qthelp-2.0.0-py3-none-any.whl (88 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:15.4581436Z Downloading sphinxcontrib_serializinghtml-2.0.0-py3-none-any.whl (92 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:15.4918125Z Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+notebook	UNKNOWN STEP	2026-12-11T03:22:16.3755123Z Installing collected packages: pure-eval, ptyprocess, wrapt, widgetsnbextension, wcwidth, urllib3, tzdata, typing-extensions, turbohtml, traitlets, tornado, sphinxcontrib-serializinghtml, sphinxcontrib-qthelp, sphinxcontrib-jsmath, sphinxcontrib-htmlhelp, sphinxcontrib-devhelp, sphinxcontrib-applehelp, soupsieve, snowballstemmer, rpds-py, roman-numerals, pyzmq, pyyaml, pyparsing, pygments, psutil, polars-runtime-32, platformdirs, pillow, pexpect, parso, pandocfilters, packaging, numpy, nest-asyncio2, mistune, mdurl, MarkupSafe, kiwisolver, jupyterlab_widgets, jupyterlab-pygments, imagesize, idna, greenlet, fonttools, fastjsonschema, executing, docutils, dill, defusedxml, debugpy, cycler, comm, click, charset_normalizer, certifi, babel, attrs, asttokens, annotated-types, alabaster, typing-inspection, stack_data, requests, referencing, python-frontmatter, python-dateutil, pydantic-core, prompt_toolkit, polars, playwright, matplotlib-inline, markdown-it-py, jupyter-core, jinja2, jedi, ipython-pygments-lexers, contourpy, beautifulsoup4, sphinx, pydantic, pandas, mdit-py-plugins, matplotlib, jupyter-client, jsonschema-specifications, ipython, seaborn, python-on-whales, jsonschema, ipywidgets, ipykernel, fica, nbformat, ipylab, nbclient, jupytext, nbconvert, otter-grader
+notebook	UNKNOWN STEP	2026-12-11T03:22:29.1359409Z 
+notebook	UNKNOWN STEP	2026-12-11T03:22:29.1387971Z Successfully installed MarkupSafe-3.0.4 alabaster-1.0.0 annotated-types-0.8.0 asttokens-3.0.2 attrs-26.1.0 babel-2.19.0 beautifulsoup4-4.15.0 certifi-2026.11.20 charset_normalizer-3.5.3 click-8.5.1 comm-0.2.3 contourpy-1.3.3 cycler-0.12.1 debugpy-1.8.22 defusedxml-0.7.1 dill-0.4.1 docutils-0.22.4 executing-2.3.0 fastjsonschema-2.22.3 fica-0.4.1 fonttools-4.69.1 greenlet-3.5.6 idna-3.22 imagesize-2.0.1 ipykernel-7.4.0 ipylab-1.1.0 ipython-9.19.1 ipython-pygments-lexers-1.2.0 ipywidgets-8.1.9 jedi-0.20.2 jinja2-3.1.6 jsonschema-4.26.0 jsonschema-specifications-2025.9.1 jupyter-client-8.10.0 jupyter-core-5.9.1 jupyterlab-pygments-0.3.0 jupyterlab_widgets-3.0.17 jupytext-1.19.8 kiwisolver-1.5.1 markdown-it-py-4.3.0 matplotlib-3.11.2 matplotlib-inline-0.2.2 mdit-py-plugins-0.7.0 mdurl-0.1.2 mistune-3.4.0 nbclient-0.11.0 nbconvert-7.18.0 nbformat-5.11.1 nest-asyncio2-1.7.4 numpy-2.4.6 otter-grader-7.0.0 packaging-26.4 pandas-3.1.2 pandocfilters-1.5.1 parso-0.8.8 pexpect-4.9.0 pillow-13.0.0 platformdirs-4.14.10 playwright-1.66.0 polars-1.44.2 polars-runtime-32-1.44.2 prompt_toolkit-3.0.53 psutil-7.2.2 ptyprocess-0.7.0 pure-eval-0.2.4 pydantic-2.14.4 pydantic-core-2.50.5 pygments-2.21.0 pyparsing-3.3.3 python-dateutil-4.0.0 python-frontmatter-1.3.0 python-on-whales-0.81.0 pyyaml-6.0.4 pyzmq-27.3.0 referencing-0.37.0 requests-2.34.2 roman-numerals-4.1.0 rpds-py-2026.9.1 seaborn-0.13.2 snowballstemmer-3.2.1 soupsieve-4.1.4 sphinx-9.0.4 sphinxcontrib-applehelp-2.0.0 sphinxcontrib-devhelp-2.0.0 sphinxcontrib-htmlhelp-2.1.0 sphinxcontrib-jsmath-2.0.0 sphinxcontrib-qthelp-2.0.0 sphinxcontrib-serializinghtml-2.0.0 stack_data-0.6.3 tornado-6.6.2 traitlets-5.16.1 turbohtml-1.16.5 typing-extensions-4.16.0 typing-inspection-0.4.5 tzdata-2026.6 urllib3-2.8.0 wcwidth-0.9.6 widgetsnbextension-4.0.16 wrapt-1.17.3
+notebook	UNKNOWN STEP	2026-12-11T03:22:29.1396085Z 
+notebook	UNKNOWN STEP	2026-12-11T03:22:29.1396258Z [notice] A new release of pip is available: 26.3 -> 26.3.1
+notebook	UNKNOWN STEP	2026-12-11T03:22:29.1396599Z [notice] To update, run: pip install --upgrade pip
+notebook	UNKNOWN STEP	2026-12-11T03:22:29.5769268Z ##[group]Run python -m pip freeze > dependencies.txt
+notebook	UNKNOWN STEP	2026-12-11T03:22:29.5769526Z ^[[36;1mpython -m pip freeze > dependencies.txt^[[0m
+notebook	UNKNOWN STEP	2026-12-11T03:22:29.5807243Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+notebook	UNKNOWN STEP	2026-12-11T03:22:29.5807454Z env:
+notebook	UNKNOWN STEP	2026-12-11T03:22:29.5807624Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	UNKNOWN STEP	2026-12-11T03:22:29.5807893Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+notebook	UNKNOWN STEP	2026-12-11T03:22:29.5808145Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	UNKNOWN STEP	2026-12-11T03:22:29.5808371Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	UNKNOWN STEP	2026-12-11T03:22:29.5808597Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	UNKNOWN STEP	2026-12-11T03:22:29.5808830Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+notebook	UNKNOWN STEP	2026-12-11T03:22:29.5809028Z ##[endgroup]
+notebook	UNKNOWN STEP	2026-12-11T03:22:29.7714851Z ##[group]Run python validation/run-hw01.py 2>&1 | tee hw01.log
+notebook	UNKNOWN STEP	2026-12-11T03:22:29.7715227Z ^[[36;1mpython validation/run-hw01.py 2>&1 | tee hw01.log^[[0m
+notebook	UNKNOWN STEP	2026-12-11T03:22:29.7715475Z ^[[36;1mgrep -q "^DATA100_HW01_PUBLIC_TESTS_PASSED 50" hw01.log^[[0m
+notebook	UNKNOWN STEP	2026-12-11T03:22:29.7753554Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+notebook	UNKNOWN STEP	2026-12-11T03:22:29.7753754Z env:
+notebook	UNKNOWN STEP	2026-12-11T03:22:29.7753918Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	UNKNOWN STEP	2026-12-11T03:22:29.7754170Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+notebook	UNKNOWN STEP	2026-12-11T03:22:29.7754428Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	UNKNOWN STEP	2026-12-11T03:22:29.7754786Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	UNKNOWN STEP	2026-12-11T03:22:29.7755014Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	UNKNOWN STEP	2026-12-11T03:22:29.7755240Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+notebook	UNKNOWN STEP	2026-12-11T03:22:29.7755430Z ##[endgroup]
+notebook	UNKNOWN STEP	2026-12-11T03:22:30.9242309Z [IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5585429Z What we expect from your Businesses DataFrame:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5585634Z 
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5585729Z What we expect from your Inspections DataFrame:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5585855Z 
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5585930Z What we expect from your Violations DataFrame:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5586327Z 
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5586380Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5586529Z     assert bool(is_bid_unique or ~is_bid_unique)
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5586706Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5586840Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5586958Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5587086Z     assert bool(is_bid_unique)
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5587231Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5587349Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5587455Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5587588Z     assert q1b.upper() == 'C'
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5587733Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5587849Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5587953Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5588083Z     assert type(zip_counts) == pl.DataFrame
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5588248Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5588364Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5588471Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5588593Z     assert zip_counts.shape[0] > 50
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5588743Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5588860Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5588963Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5589090Z     assert zip_counts.shape[0] == 63
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5589244Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5589360Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5589463Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5589658Z     assert bool(zip_counts.filter(pl.col('postal_code') == '94103')['count'][0] == 562)
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5589897Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5589971Z 
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5590297Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5590457Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5590780Z     assert bool(np.isclose(zip_counts['count'].var(), bus['postal_code'].value_counts()['count'].var()))
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5591192Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5591372Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5591579Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5591904Z     assert bool(np.isclose(zip_counts['count'].mean(), bus['postal_code'].value_counts()['count'].mean()))
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5592304Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5592481Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5592635Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5592831Z     assert type(invalid_zip_bus) == pl.DataFrame
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5593081Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5593251Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5593403Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5593577Z     assert len(invalid_zip_bus) > 200
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5593797Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5593965Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5594118Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5594302Z     assert len(invalid_zip_bus) == 230
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5594677Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5594865Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5595029Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5595689Z     assert set(invalid_zip_bus['postal_code']) == set(bus.filter(~pl.col('postal_code').is_in(valid_zip_codes))['postal_code'])
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5596146Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5596330Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5596492Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5596848Z     assert invalid_zip_bus['name'][:3].to_list() == ['Lamas Peruvian Food Truck', 'COMPASS ONE, LLC', 'TEAPENTER']
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5597269Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5597450Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5597608Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5597813Z     assert invalid_zip_bus['bid'].sum() == 17332481
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5598082Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5598263Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5598421Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5598614Z     assert type(missing_postal_code) == str
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5598946Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5599159Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5599319Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5599505Z     assert bus_missing.shape[0] == 194
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5599771Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5599961Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5600123Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5600314Z     assert missing_postal_code == '-9999'
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5600514Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5600632Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5600737Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5600887Z     assert bool((bus_missing['postal_code'] == '-9999').all())
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5601078Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5601194Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5601298Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5601619Z     assert type(missing_zip_address_count) == pl.DataFrame
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5602067Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5602254Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5602412Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5602608Z     assert len(missing_zip_address_count) == 135
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5602866Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5603048Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5603208Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5603515Z     assert bool(missing_zip_address_count.filter(pl.col('address') == '3914 Judah St')['count'][0] == 1)
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5603783Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5603902Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5604006Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5604224Z     assert bool(missing_zip_address_count.filter(pl.col('address') == 'Off The Grid')['count'][0] == 39)
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5604673Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5604819Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5604924Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5605044Z     assert 'postal5' in bus.columns
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5605197Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5605314Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5605418Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5605593Z     assert bool(bus['postal5'].str.len_chars().fill_null(0).ne(5).sum() == 221)
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5605813Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5605929Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5606033Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5606185Z     assert bus['postal5'].is_in(valid_zip_codes).sum() == 6032
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5606371Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5606487Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5606591Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5606730Z     assert bool(bus['postal5'].is_null().sum() == 221)
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5606905Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5607021Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5607125Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5607281Z     assert bool((bus['postal5'] == '-9999').sum() == 0)
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5607453Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5607570Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5607676Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5607810Z     assert bool(bus['postal5'].is_null().sum() == 221)
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5607978Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5608093Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5608195Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5608421Z     assert bus['postal5'].gather([22, 68, 96, 109, 144]).is_null().to_list() == [True, False, False, False, True]
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5608676Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5608795Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5608899Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5609022Z     assert bool(bus_valid.shape[0] > 6000)
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5609179Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5609295Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5609397Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5609707Z     assert bool(bus_valid.shape == (6032, 10))
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5609875Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5609992Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5610095Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5610315Z     assert bus_valid['name'][1000:1003].to_list() == ['R & G Executive Lounge, Inc', "Tad's", 'MOULIN ROUGE']
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5610563Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5610680Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5610783Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5610960Z     assert type(is_ins_iid_unique) == bool or type(is_ins_iid_unique) == np.bool_
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5611172Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5611292Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5611394Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5611509Z     assert bool(is_ins_iid_unique)
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5611658Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5611778Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5611882Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5612001Z     assert 'bid' in ins.columns
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5612142Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5612258Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5612359Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5612482Z     assert ins['bid'].dtype == pl.Int64
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5612633Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5612747Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5612849Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5613005Z     assert ins.filter(pl.col('score') > 0)['bid'].n_unique() > 5000
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5613197Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5613314Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5613417Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5613571Z     assert ins.filter(pl.col('score') > 0)['bid'].n_unique() == 5724
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5613765Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5613879Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5614098Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5614274Z     assert ins['bid'].equals(ins['iid'].str.split('_').list.get(0).cast(pl.Int64))
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5614661Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5614778Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5614881Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5615010Z     assert ins['timestamp'].dtype == pl.Datetime
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5615178Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5615294Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5615395Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5615520Z     assert 1000 < bus_coords.shape[0] < 3000
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5615678Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5615794Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5615895Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5616023Z     assert bool(bus_coords.shape == (2700, 10))
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5616187Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5616301Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5616404Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5616585Z     assert bool((bus_coords['latitude'] == -9999).sum() == 0)
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5616773Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5616888Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5616990Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5617145Z     assert bool((bus_coords['longitude'] == -9999).sum() == 0)
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5617329Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5617444Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5617545Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5617787Z     assert bus_coords['name'][:3].to_list() == ['HEUNG YUEN RESTAURANT', 'BIG MOUTH BURGERS', 'RINCON PERUANO RESTAURANT']
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5618064Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5618178Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5618286Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5618404Z     assert bool(top3.shape[0] == 3)
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5618553Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5618667Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5618768Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5618891Z     assert bool(type(top3) == pl.DataFrame)
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5619072Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5619190Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5619294Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5619436Z     assert top3.columns == ['name', 'address', 'postal5']
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5619614Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5619730Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5619838Z Trying:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5620068Z     assert top3['name'].to_list() == ['Treasure Island Bar & Grill', 'Island Market & Deli', 'Alcatraz Landing Cafe']
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5620333Z Expecting nothing
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5620449Z ok
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5620565Z DATA100_HW01_PUBLIC_TESTS_PASSED 50
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5623242Z MISSING_POSTAL_BUSINESSES [{'name': 'Lamas Peruvian Food Truck', 'address': 'Private Location'}, {'name': 'Vendor Room 200', 'address': '1 Warriors Way Level 300 South West'}, {'name': 'Cochinita #2', 'address': '2 Marina Blvd Fort Mason'}, {'name': 'DROPBOX (Section 3, Floor 7)', 'address': '1800 Owens St'}, {'name': 'Vessell CA Operations (#4)', 'address': '2351 Mission St'}, {'name': 'The Napper Tandy', 'address': '3200 24th St'}, {'name': 'BERNAL HEIGHTS NEIGBORHOOD CENTER', 'address': '515 CORTLAND AVE'}, {'name': 'El Tonayense #1', 'address': '1717 Harrison St'}, {'name': 'Good Frikin Chicken', 'address': '10 29th St'}, {'name': 'Sunset Youth Services', 'address': '3918 Judah St'}, {'name': 'El Beach Burrito', 'address': '3914 Judah St'}, {'name': 'El Gallo Giro', 'address': '3055 23rd St'}, {'name': 'The Village Market & Pizza', 'address': '750 Font Blvd'}, {'name': 'Everett Middle School', 'address': '450 Church St'}, {'name': 'Taboun', 'address': '203 Parnassus Ave'}, {'name': 'Project Open Hand', 'address': '100 Diamond St'}, {'name': 'Pizzeria Delfina', 'address': '3611 18th St'}, {'name': "Joe's coffee Shop", 'address': '6134 Geary Blvd'}, {'name': 'Trouble Coffee Company', 'address': '4033 Judah St'}, {'name': "Stanley's Steamers", 'address': 'NW Corner Grant at Geary St on Grant'}, {'name': "Taqueria Angelica's", 'address': '1301 Cesar Chavez St'}, {'name': "San Pancho's Tacos", 'address': '491 Bayshore St'}, {'name': "Mateo's Bay Area Hot Dogs", 'address': '833 Bryant St'}, {'name': 'Ghirardelli Chocolate', 'address': '24 Willie Mays Plaza'}, {'name': 'Tacos San Buena #2', 'address': '79 Sansome St'}]
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5626078Z 
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5626306Z DATA100_HW01_EXECUTION_PASSED; written Q2d/Q5/Q6 and formal submission remain unverified
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5992426Z ##[group]Run actions/upload-artifact@v4
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5992605Z with:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5992733Z   name: data100-hw01-evidence
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5992920Z   path: output/
+notebook	UNKNOWN STEP	hw01.log
+notebook	UNKNOWN STEP	dependencies.txt
+notebook	UNKNOWN STEP	
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5993094Z   if-no-files-found: warn
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5993235Z   compression-level: 6
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5993367Z   overwrite: false
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5993500Z   include-hidden-files: false
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5993643Z env:
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5993796Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5994049Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5994294Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5994693Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5994922Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5995176Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.5995369Z ##[endgroup]
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.7242577Z (node:2242) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.7243719Z (Use `node --trace-deprecation ...` to show where the warning was created)
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.7313666Z Multiple search paths detected. Calculating the least common ancestor of all paths
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.7326050Z The least common ancestor is /home/runner/work/data100-fa26/data100-fa26. This will be the root directory of the artifact
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.7326705Z With the provided path, there will be 3 files uploaded
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.7327285Z Artifact name is valid!
+notebook	UNKNOWN STEP	2026-12-11T03:22:33.7327593Z Root directory input is valid!
+notebook	UNKNOWN STEP	2026-12-11T03:22:34.0798312Z Beginning upload of artifact content to blob storage
+notebook	UNKNOWN STEP	2026-12-11T03:22:34.1021459Z (node:2242) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+notebook	UNKNOWN STEP	2026-12-11T03:22:34.2744280Z Uploaded bytes 33652
+notebook	UNKNOWN STEP	2026-12-11T03:22:34.3180151Z Finished uploading artifact content to blob storage!
+notebook	UNKNOWN STEP	2026-12-11T03:22:34.3181754Z SHA256 digest of uploaded artifact zip is 5deed5ad83d0a517e5e4e691fb666118e24c9ee211850723e2d52366648f2e6b
+notebook	UNKNOWN STEP	2026-12-11T03:22:34.3182371Z Finalizing artifact upload
+notebook	UNKNOWN STEP	2026-12-11T03:22:34.6831220Z Artifact data100-hw01-evidence.zip successfully finalized. Artifact ID 16483122711
+notebook	UNKNOWN STEP	2026-12-11T03:22:34.6831748Z Artifact data100-hw01-evidence has been successfully uploaded! Final size is 33652 bytes. Artifact ID is 16483122711
+notebook	UNKNOWN STEP	2026-12-11T03:22:34.6836191Z Artifact download URL: https://github.com/edidada/data100-fa26/actions/runs/48705220576/artifacts/16483122711
+notebook	UNKNOWN STEP	2026-12-11T03:22:34.7004087Z Post job cleanup.
+notebook	UNKNOWN STEP	2026-12-11T03:22:34.7848508Z (node:2254) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+notebook	UNKNOWN STEP	2026-12-11T03:22:34.7848995Z (Use `node --trace-deprecation ...` to show where the warning was created)
+notebook	UNKNOWN STEP	2026-12-11T03:22:34.7962852Z Post job cleanup.
+notebook	UNKNOWN STEP	2026-12-11T03:22:34.8669105Z [command]/usr/bin/git version
+notebook	UNKNOWN STEP	2026-12-11T03:22:34.8708753Z git version 2.56.1
+notebook	UNKNOWN STEP	2026-12-11T03:22:34.8741847Z Temporarily overriding HOME='/home/runner/work/_temp/2b9bd6f7-7ddc-4a64-bf20-7f89dc48fefd' before making global git config changes
+notebook	UNKNOWN STEP	2026-12-11T03:22:34.8742759Z Adding repository directory to the temporary git global config as a safe directory
+notebook	UNKNOWN STEP	2026-12-11T03:22:34.8747370Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/data100-fa26/data100-fa26
+notebook	UNKNOWN STEP	2026-12-11T03:22:34.8794651Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+notebook	UNKNOWN STEP	2026-12-11T03:22:34.8848611Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+notebook	UNKNOWN STEP	2026-12-11T03:22:34.9188527Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+notebook	UNKNOWN STEP	2026-12-11T03:22:34.9241911Z http.https://github.com/.extraheader
+notebook	UNKNOWN STEP	2026-12-11T03:22:34.9255163Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+notebook	UNKNOWN STEP	2026-12-11T03:22:34.9308654Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+notebook	UNKNOWN STEP	2026-12-11T03:22:34.9621102Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+notebook	UNKNOWN STEP	2026-12-11T03:22:34.9676847Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+notebook	UNKNOWN STEP	2026-12-11T03:22:35.0065623Z Cleaning up orphan processes
+notebook	UNKNOWN STEP	2026-12-11T03:22:35.0350663Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

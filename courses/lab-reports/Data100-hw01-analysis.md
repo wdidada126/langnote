@@ -13,3 +13,8 @@ hw01.yml 在远程安装依赖、记录pip freeze、执行原notebook（只排�
 Q2d书面补全：从48703962500执行后notebook的cell53读取原远程计算结果，缺失ZIP最频繁地址为Off The Grid(39)、Off the Grid(10)、OTG(4)、Approved Private Locations(3)、OFF THE GRID(3)。核对[Off the Grid官方餐车市集](https://offthegrid.com/events/)后，fc5edda在原cell56补写两句说明：删除缺失ZIP会系统性排除流动餐饮商户。原计算/测试不变，新HEAD远程复验待完成；Q2d为已写答题但未人工评分，Q5本人讲稿/录音、Q6课堂对照和正式提交继续未完成。旧50项绿灯仅属于44398ba，不冒充新HEAD。
 
 最新编程复验：fc5edda25f92bed754da5f396161af4e4a7cd622 / [48704486315](https://github.com/edidada/data100-fa26/actions/runs/48704486315) completed-success，原notebook及50项原测试通过。与远端HW01分支SHA一致；原测试metadata/单元数量不变，仅14个答题单元含Q2d修改，最新证据归档Data100-hw01-evidence/48704486315。Q2d已写且未人工评分，Q5/Q6/正式提交继续未完成。
+
+
+### 2026-12-12：最新远程测试证据归档
+
+1984889d6f05646d0cb207e5b7f12096b780c0e0 / Actions 48705220576 已 completed-success，源码分支与远端 SHA 一致，原日志确认 50 项原公开断言通过。此提交显式启用 bash pipefail 并检查成功标记；证据保存在 `Data100-hw01-evidence/48705220576/`。原 notebook 元数据及测试未修改，仅14个答案 cell 与 starter 不同。Q2d未人工评分，Q5/Q6、本人录音及正式提交仍未完成。
