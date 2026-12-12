@@ -21,3 +21,5 @@ Q1真实VWW设计空间采样、Q8进化超参数比较、Q9 250KB/60M MACs/实�
 图已目视核对。新模型checkpoint远程重载预测逐值一致，下载后字节SHA256为 `d26242ada162635410aeb9e4462f77849596dea7362d6c696aae03a6fb2a77fd`，与summary一致。原Actions完整ZIP大小1631339字节，SHA256 `5cac527ae321bf8a9d277918e7bab55c6de933a418631ef0e888866206a0eac2` 与GitHub API digest一致，全部ZIP条目CRC通过。课程MCUNet ZIP为31675052字节，远程SHA256 `8946f8093a9073f513a58b36a108209b3d49e0b391e71a73506bd1de897463ec`；两次训练所得该源包哈希一致，包内无pretrained目录，旧9fd080c训练并未读取现成预测器作为训练结果。最终版本仍保留显式导出/重载检查，使交付与实际模型的对应关系可验证。
 
 summary、源包inventory、heldout-predictions、PNG、预测器checkpoint、完整训练日志和下载校验证据均归档 `EML-lab3-evidence/48991553956/`。CPU适配不支持任何GPU时延结论；torch/torchvision版本固定，但未声称整个联合依赖环境完全冻结。NAS各约束的真实VWW验证和其余书面题仍未完成。
+
+真实VWW后续：`d639c31abeae9fc3ae16419f396d1139d64863bf` 新增专用NAS runner，[48993964834](https://github.com/edidada/mit-65940-f26-notebooks/actions/runs/48993964834)已in_progress。复用48991553956已核验predictor并检查checkpoint哈希；下载原data.zip，CRC及完整源包哈希留证；对60M MACs/250KB分别运行随机100样本、进化population100/50代（parent .25、mutation .5、架构变异.1、分辨率变异.5），再执行原BN校准和VWW验证。原helpers直接.cuda调用仅运行时映射到CPU，记录次数；架构JSON替代图形渲染，不改变搜索或准确率测量。该预算是明确记录的一次调参候选，尚不代表最优或92%达标。最新SHA检查及NAS终态待确认，旧80b29c4训练证据仍明确绑定原训练源码。

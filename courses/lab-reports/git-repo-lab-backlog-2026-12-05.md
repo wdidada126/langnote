@@ -264,3 +264,5 @@ python "$env:TEMP\catalog-stats.py"
 
 - EML Lab3：80b29c4 / 48991553956原准确率数据40000训练/10000验证、10epoch完成，MAE约0.175个百分点；48991553974七项独立检查与同SHA Lab0/2检查成功，checkpoint及完整ZIP已核验。Q2–Q7代码补齐，真实VWW NAS/完整书面题未完成，详见[Lab3报告](EML-lab3-analysis.md)。
 - EML Lab5：2026-12-12复查[官方Fall2026页面](https://hanlab.mit.edu/courses/2026-fall-65940)已出现[Lab5 Drive文件夹](https://drive.google.com/drive/folders/1ZA9ZpLFHnEXr8sJ-e4lkJyMGvtoQ55A0)链接；旧“未公开”为11月快照，不能据此排除后续Lab5。文件内容下载尚未核验，仍待导入。
+
+- EML Lab3真实VWW NAS：d639c31 / 48993964834已启动60M MACs/250KB随机与进化搜索及原BN校准/验证，尚无实测结果，不计完成。
