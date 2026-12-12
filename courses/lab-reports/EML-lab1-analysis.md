@@ -19,3 +19,5 @@
 
 410d916 / 48955164031数学/理论图检查成功，GPU新增路径未被CPU检查执行。8628cbe新增GQA全模块MAC计算与独立精确计数检查：cached decode仅对新token执行Q/K/V投影，attention消费全部kv_len，区分query heads与KV heads；不将RMSNorm/RoPE/softmax算为MAC。该函数按缓存解码语义，非无缓存重算全部K/V语义，prefill时两长度相同。最新检查待终态；余下module I/O与decode profiler仍未实现。
 
+
+8628cbe / 48955263990终态success，完整日志确认6项数学测试及两版四类理论roofline执行标记，无traceback，证据与Git blob哈希归档。ee3cba6补齐cached decoder profiler：重建原8×4096输入及cache，单独预填充/预热，导出CPU/CUDA时间线；新增GPU路径尚未运行。模块I/O及GPU实测、图像核对与正式提交仍未完成。CS285 HW3四组长任务运行、Hopper-clip排队；HW5两组SAC+BC运行、四组排队。

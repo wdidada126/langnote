@@ -1,0 +1,250 @@
+checks	Set up job	﻿2026-12-12T09:00:15.1781517Z Current runner version: '2.338.2'
+checks	Set up job	2026-12-12T09:00:15.1799846Z ##[group]Runner Image Provisioner
+checks	Set up job	2026-12-12T09:00:15.1800584Z Hosted Compute Agent
+checks	Set up job	2026-12-12T09:00:15.1801275Z Version: 20261111.635
+checks	Set up job	2026-12-12T09:00:15.1801774Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+checks	Set up job	2026-12-12T09:00:15.1802295Z Build Date: 2026-11-11T01:49:01Z
+checks	Set up job	2026-12-12T09:00:15.1802760Z Worker ID: {73a0f6f5-0e2b-4417-8049-aa9a4e1ee4ad}
+checks	Set up job	2026-12-12T09:00:15.1803305Z Region: us-east-1
+checks	Set up job	2026-12-12T09:00:15.1803717Z Cloud: AWS
+checks	Set up job	2026-12-12T09:00:15.1804132Z ##[endgroup]
+checks	Set up job	2026-12-12T09:00:15.1805152Z ##[group]Operating System
+checks	Set up job	2026-12-12T09:00:15.1805573Z Ubuntu
+checks	Set up job	2026-12-12T09:00:15.1805964Z 24.04.5
+checks	Set up job	2026-12-12T09:00:15.1806359Z LTS
+checks	Set up job	2026-12-12T09:00:15.1806720Z ##[endgroup]
+checks	Set up job	2026-12-12T09:00:15.1807111Z ##[group]Runner Image
+checks	Set up job	2026-12-12T09:00:15.1807532Z Image: ubuntu-24.04
+checks	Set up job	2026-12-12T09:00:15.1807933Z Version: 20261129.29.1
+checks	Set up job	2026-12-12T09:00:15.1808722Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+checks	Set up job	2026-12-12T09:00:15.1809952Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+checks	Set up job	2026-12-12T09:00:15.1810630Z ##[endgroup]
+checks	Set up job	2026-12-12T09:00:15.1811681Z ##[group]GITHUB_TOKEN Permissions
+checks	Set up job	2026-12-12T09:00:15.1813451Z Contents: read
+checks	Set up job	2026-12-12T09:00:15.1814326Z Metadata: read
+checks	Set up job	2026-12-12T09:00:15.1814723Z ##[endgroup]
+checks	Set up job	2026-12-12T09:00:15.1817164Z Secret source: Actions
+checks	Set up job	2026-12-12T09:00:15.1817864Z Cache mode: write
+checks	Set up job	2026-12-12T09:00:15.1818504Z Prepare workflow directory
+checks	Set up job	2026-12-12T09:00:15.2045780Z Prepare all required actions
+checks	Set up job	2026-12-12T09:00:15.2096527Z Getting action download info
+checks	Set up job	2026-12-12T09:00:15.5082132Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+checks	Set up job	2026-12-12T09:00:17.2748533Z Download action repository 'astral-sh/setup-uv@v6' (SHA:d0cc045d04ccac9d8b7881df0226f9e82c39688e)
+checks	Set up job	2026-12-12T09:00:17.4418766Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+checks	Set up job	2026-12-12T09:00:17.7867453Z Complete job name: checks
+checks	Run actions/checkout@v4	﻿2026-12-12T09:00:17.8691454Z ##[group]Run actions/checkout@v4
+checks	Run actions/checkout@v4	2026-12-12T09:00:17.8692690Z with:
+checks	Run actions/checkout@v4	2026-12-12T09:00:17.8693521Z   repository: edidada/mit-65940-f26-lab1
+checks	Run actions/checkout@v4	2026-12-12T09:00:17.8700172Z   token: ***
+checks	Run actions/checkout@v4	2026-12-12T09:00:17.8701117Z   ssh-strict: true
+checks	Run actions/checkout@v4	2026-12-12T09:00:17.8702126Z   ssh-user: git
+checks	Run actions/checkout@v4	2026-12-12T09:00:17.8702913Z   persist-credentials: true
+checks	Run actions/checkout@v4	2026-12-12T09:00:17.8703771Z   clean: true
+checks	Run actions/checkout@v4	2026-12-12T09:00:17.8704593Z   sparse-checkout-cone-mode: true
+checks	Run actions/checkout@v4	2026-12-12T09:00:17.8705551Z   fetch-depth: 1
+checks	Run actions/checkout@v4	2026-12-12T09:00:17.8706329Z   fetch-tags: false
+checks	Run actions/checkout@v4	2026-12-12T09:00:17.8707122Z   show-progress: true
+checks	Run actions/checkout@v4	2026-12-12T09:00:17.8707962Z   lfs: false
+checks	Run actions/checkout@v4	2026-12-12T09:00:17.8708724Z   submodules: false
+checks	Run actions/checkout@v4	2026-12-12T09:00:17.8709524Z   set-safe-directory: true
+checks	Run actions/checkout@v4	2026-12-12T09:00:17.8710427Z   allow-unsafe-pr-checkout: false
+checks	Run actions/checkout@v4	2026-12-12T09:00:17.8711753Z ##[endgroup]
+checks	Run actions/checkout@v4	2026-12-12T09:00:20.9871783Z Syncing repository: edidada/mit-65940-f26-lab1
+checks	Run actions/checkout@v4	2026-12-12T09:00:20.9873201Z ##[group]Getting Git version info
+checks	Run actions/checkout@v4	2026-12-12T09:00:20.9873584Z Working directory is '/home/runner/work/mit-65940-f26-lab1/mit-65940-f26-lab1'
+checks	Run actions/checkout@v4	2026-12-12T09:00:20.9874247Z [command]/usr/bin/git version
+checks	Run actions/checkout@v4	2026-12-12T09:00:21.2162621Z git version 2.56.1
+checks	Run actions/checkout@v4	2026-12-12T09:00:21.2175967Z ##[endgroup]
+checks	Run actions/checkout@v4	2026-12-12T09:00:21.2188540Z Temporarily overriding HOME='/home/runner/work/_temp/bc86eafa-4921-440b-80cd-9c0966607b86' before making global git config changes
+checks	Run actions/checkout@v4	2026-12-12T09:00:21.2193427Z Adding repository directory to the temporary git global config as a safe directory
+checks	Run actions/checkout@v4	2026-12-12T09:00:21.2194242Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/mit-65940-f26-lab1/mit-65940-f26-lab1
+checks	Run actions/checkout@v4	2026-12-12T09:00:21.2585815Z Deleting the contents of '/home/runner/work/mit-65940-f26-lab1/mit-65940-f26-lab1'
+checks	Run actions/checkout@v4	2026-12-12T09:00:21.2588596Z ##[group]Initializing the repository
+checks	Run actions/checkout@v4	2026-12-12T09:00:21.2592572Z [command]/usr/bin/git init /home/runner/work/mit-65940-f26-lab1/mit-65940-f26-lab1
+checks	Run actions/checkout@v4	2026-12-12T09:00:21.3618860Z hint: Using 'master' as the name for the initial branch. This default branch name
+checks	Run actions/checkout@v4	2026-12-12T09:00:21.3619465Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+checks	Run actions/checkout@v4	2026-12-12T09:00:21.3619878Z hint: to use in all of your new repositories, which will suppress this warning,
+checks	Run actions/checkout@v4	2026-12-12T09:00:21.3620248Z hint: call:
+checks	Run actions/checkout@v4	2026-12-12T09:00:21.3620434Z hint:
+checks	Run actions/checkout@v4	2026-12-12T09:00:21.3620704Z hint: 	git config --global init.defaultBranch <name>
+checks	Run actions/checkout@v4	2026-12-12T09:00:21.3621174Z hint:
+checks	Run actions/checkout@v4	2026-12-12T09:00:21.3621513Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+checks	Run actions/checkout@v4	2026-12-12T09:00:21.3621925Z hint: 'development'. The just-created branch can be renamed via this command:
+checks	Run actions/checkout@v4	2026-12-12T09:00:21.3622252Z hint:
+checks	Run actions/checkout@v4	2026-12-12T09:00:21.3622462Z hint: 	git branch -m <name>
+checks	Run actions/checkout@v4	2026-12-12T09:00:21.3622686Z hint:
+checks	Run actions/checkout@v4	2026-12-12T09:00:21.3622977Z hint: Disable this message with "git config set advice.defaultBranchName false"
+checks	Run actions/checkout@v4	2026-12-12T09:00:21.3623768Z Initialized empty Git repository in /home/runner/work/mit-65940-f26-lab1/mit-65940-f26-lab1/.git/
+checks	Run actions/checkout@v4	2026-12-12T09:00:21.3632913Z [command]/usr/bin/git remote add origin https://github.com/edidada/mit-65940-f26-lab1
+checks	Run actions/checkout@v4	2026-12-12T09:00:21.3687292Z ##[endgroup]
+checks	Run actions/checkout@v4	2026-12-12T09:00:21.3687883Z ##[group]Disabling automatic garbage collection
+checks	Run actions/checkout@v4	2026-12-12T09:00:21.3690453Z [command]/usr/bin/git config --local gc.auto 0
+checks	Run actions/checkout@v4	2026-12-12T09:00:21.3712806Z ##[endgroup]
+checks	Run actions/checkout@v4	2026-12-12T09:00:21.3713312Z ##[group]Setting up auth
+checks	Run actions/checkout@v4	2026-12-12T09:00:21.3718071Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+checks	Run actions/checkout@v4	2026-12-12T09:00:21.3745565Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+checks	Run actions/checkout@v4	2026-12-12T09:00:21.7392219Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+checks	Run actions/checkout@v4	2026-12-12T09:00:21.7415338Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+checks	Run actions/checkout@v4	2026-12-12T09:00:21.7562751Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+checks	Run actions/checkout@v4	2026-12-12T09:00:21.7585717Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+checks	Run actions/checkout@v4	2026-12-12T09:00:21.7740276Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+checks	Run actions/checkout@v4	2026-12-12T09:00:21.7765090Z ##[endgroup]
+checks	Run actions/checkout@v4	2026-12-12T09:00:21.7765557Z ##[group]Fetching the repository
+checks	Run actions/checkout@v4	2026-12-12T09:00:21.7777968Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +8628cbeb47c821c907c264a19d885e3d15821e61:refs/remotes/origin/edidada/mit-65940-f26-lab1-labs
+checks	Run actions/checkout@v4	2026-12-12T09:00:22.2094665Z From https://github.com/edidada/mit-65940-f26-lab1
+checks	Run actions/checkout@v4	2026-12-12T09:00:22.2095206Z  * [new ref]         8628cbeb47c821c907c264a19d885e3d15821e61 -> origin/edidada/mit-65940-f26-lab1-labs
+checks	Run actions/checkout@v4	2026-12-12T09:00:22.2108665Z ##[endgroup]
+checks	Run actions/checkout@v4	2026-12-12T09:00:22.2109205Z ##[group]Determining the checkout info
+checks	Run actions/checkout@v4	2026-12-12T09:00:22.2109651Z ##[endgroup]
+checks	Run actions/checkout@v4	2026-12-12T09:00:22.2111983Z [command]/usr/bin/git sparse-checkout disable
+checks	Run actions/checkout@v4	2026-12-12T09:00:22.2173675Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+checks	Run actions/checkout@v4	2026-12-12T09:00:22.2194789Z ##[group]Checking out the ref
+checks	Run actions/checkout@v4	2026-12-12T09:00:22.2205002Z [command]/usr/bin/git checkout --progress --force -B edidada/mit-65940-f26-lab1-labs refs/remotes/origin/edidada/mit-65940-f26-lab1-labs
+checks	Run actions/checkout@v4	2026-12-12T09:00:22.2448024Z Switched to a new branch 'edidada/mit-65940-f26-lab1-labs'
+checks	Run actions/checkout@v4	2026-12-12T09:00:22.2454013Z branch 'edidada/mit-65940-f26-lab1-labs' set up to track 'origin/edidada/mit-65940-f26-lab1-labs'.
+checks	Run actions/checkout@v4	2026-12-12T09:00:22.2459498Z ##[endgroup]
+checks	Run actions/checkout@v4	2026-12-12T09:00:22.2491496Z [command]/usr/bin/git log -1 --format=%H
+checks	Run actions/checkout@v4	2026-12-12T09:00:22.2510371Z 8628cbeb47c821c907c264a19d885e3d15821e61
+checks	Run astral-sh/setup-uv@v6	﻿2026-12-12T09:00:22.2710263Z ##[group]Run astral-sh/setup-uv@v6
+checks	Run astral-sh/setup-uv@v6	2026-12-12T09:00:22.2710479Z with:
+checks	Run astral-sh/setup-uv@v6	2026-12-12T09:00:22.2710638Z   python-version: 3.11
+checks	Run astral-sh/setup-uv@v6	2026-12-12T09:00:22.2710821Z   activate-environment: false
+checks	Run astral-sh/setup-uv@v6	2026-12-12T09:00:22.2711285Z   working-directory: /home/runner/work/mit-65940-f26-lab1/mit-65940-f26-lab1
+checks	Run astral-sh/setup-uv@v6	2026-12-12T09:00:22.2711601Z   server-url: https://github.com
+checks	Run astral-sh/setup-uv@v6	2026-12-12T09:00:22.2713297Z   github-token: ***
+checks	Run astral-sh/setup-uv@v6	2026-12-12T09:00:22.2713484Z   enable-cache: auto
+checks	Run astral-sh/setup-uv@v6	2026-12-12T09:00:22.2713904Z   cache-dependency-glob: **/*requirements*.txt
+checks	Run astral-sh/setup-uv@v6	**/*requirements*.in
+checks	Run astral-sh/setup-uv@v6	**/*constraints*.txt
+checks	Run astral-sh/setup-uv@v6	**/*constraints*.in
+checks	Run astral-sh/setup-uv@v6	**/pyproject.toml
+checks	Run astral-sh/setup-uv@v6	**/uv.lock
+checks	Run astral-sh/setup-uv@v6	**/*.py.lock
+checks	Run astral-sh/setup-uv@v6	
+checks	Run astral-sh/setup-uv@v6	2026-12-12T09:00:22.2714331Z   restore-cache: true
+checks	Run astral-sh/setup-uv@v6	2026-12-12T09:00:22.2714499Z   save-cache: true
+checks	Run astral-sh/setup-uv@v6	2026-12-12T09:00:22.2714655Z   prune-cache: true
+checks	Run astral-sh/setup-uv@v6	2026-12-12T09:00:22.2714822Z   ignore-nothing-to-cache: false
+checks	Run astral-sh/setup-uv@v6	2026-12-12T09:00:22.2715018Z   ignore-empty-workdir: false
+checks	Run astral-sh/setup-uv@v6	2026-12-12T09:00:22.2715206Z   add-problem-matchers: true
+checks	Run astral-sh/setup-uv@v6	2026-12-12T09:00:22.2715380Z ##[endgroup]
+checks	Run astral-sh/setup-uv@v6	2026-12-12T09:00:22.4502632Z (node:2132) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+checks	Run astral-sh/setup-uv@v6	2026-12-12T09:00:22.4503347Z (Use `node --trace-deprecation ...` to show where the warning was created)
+checks	Run astral-sh/setup-uv@v6	2026-12-12T09:00:22.4586837Z Trying to find version for uv in: /home/runner/work/mit-65940-f26-lab1/mit-65940-f26-lab1/uv.toml
+checks	Run astral-sh/setup-uv@v6	2026-12-12T09:00:22.4587944Z Could not find file: /home/runner/work/mit-65940-f26-lab1/mit-65940-f26-lab1/uv.toml
+checks	Run astral-sh/setup-uv@v6	2026-12-12T09:00:22.4588897Z Trying to find version for uv in: /home/runner/work/mit-65940-f26-lab1/mit-65940-f26-lab1/pyproject.toml
+checks	Run astral-sh/setup-uv@v6	2026-12-12T09:00:22.4590068Z Could not find file: /home/runner/work/mit-65940-f26-lab1/mit-65940-f26-lab1/pyproject.toml
+checks	Run astral-sh/setup-uv@v6	2026-12-12T09:00:22.4591045Z Could not determine uv version from uv.toml or pyproject.toml. Falling back to latest.
+checks	Run astral-sh/setup-uv@v6	2026-12-12T09:00:22.4592264Z Getting latest version from GitHub API...
+checks	Run astral-sh/setup-uv@v6	2026-12-12T09:00:22.8268886Z manifest-file not provided, reading from local file.
+checks	Run astral-sh/setup-uv@v6	2026-12-12T09:00:22.8299503Z manifest-file does not contain version 0.13.14, arch x86_64, platform unknown-linux-gnu. Falling back to GitHub releases.
+checks	Run astral-sh/setup-uv@v6	2026-12-12T09:00:22.8300437Z Downloading uv from "https://github.com/astral-sh/uv/releases/download/0.13.14/uv-x86_64-unknown-linux-gnu.tar.gz" ...
+checks	Run astral-sh/setup-uv@v6	2026-12-12T09:00:23.0408117Z [command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/871f9942-f0c3-4eeb-a1c7-22bea823a683 -f /home/runner/work/_temp/356729c1-9a83-4540-863c-3ef46770e335
+checks	Run astral-sh/setup-uv@v6	2026-12-12T09:00:23.3316238Z Added /home/runner/.local/bin to the path
+checks	Run astral-sh/setup-uv@v6	2026-12-12T09:00:23.3317410Z Added /opt/hostedtoolcache/uv/0.13.14/x86_64 to the path
+checks	Run astral-sh/setup-uv@v6	2026-12-12T09:00:23.3317926Z Set UV_PYTHON to 3.11
+checks	Run astral-sh/setup-uv@v6	2026-12-12T09:00:23.3335403Z Set UV_CACHE_DIR to /home/runner/work/_temp/setup-uv-cache
+checks	Run astral-sh/setup-uv@v6	2026-12-12T09:00:23.3335851Z Successfully installed uv version 0.13.14
+checks	Run astral-sh/setup-uv@v6	2026-12-12T09:00:23.3337537Z Searching files using cache dependency glob: /home/runner/work/mit-65940-f26-lab1/mit-65940-f26-lab1/**/*requirements*.txt,/home/runner/work/mit-65940-f26-lab1/mit-65940-f26-lab1/**/*requirements*.in,/home/runner/work/mit-65940-f26-lab1/mit-65940-f26-lab1/**/*constraints*.txt,/home/runner/work/mit-65940-f26-lab1/mit-65940-f26-lab1/**/*constraints*.in,/home/runner/work/mit-65940-f26-lab1/mit-65940-f26-lab1/**/pyproject.toml,/home/runner/work/mit-65940-f26-lab1/mit-65940-f26-lab1/**/uv.lock,/home/runner/work/mit-65940-f26-lab1/mit-65940-f26-lab1/**/*.py.lock
+checks	Run astral-sh/setup-uv@v6	2026-12-12T09:00:23.3493829Z No matches found for glob
+checks	Run astral-sh/setup-uv@v6	2026-12-12T09:00:23.3515299Z ##[warning]No file matched to [/home/runner/work/mit-65940-f26-lab1/mit-65940-f26-lab1/**/*requirements*.txt,/home/runner/work/mit-65940-f26-lab1/mit-65940-f26-lab1/**/*requirements*.in,/home/runner/work/mit-65940-f26-lab1/mit-65940-f26-lab1/**/*constraints*.txt,/home/runner/work/mit-65940-f26-lab1/mit-65940-f26-lab1/**/*constraints*.in,/home/runner/work/mit-65940-f26-lab1/mit-65940-f26-lab1/**/pyproject.toml,/home/runner/work/mit-65940-f26-lab1/mit-65940-f26-lab1/**/uv.lock,/home/runner/work/mit-65940-f26-lab1/mit-65940-f26-lab1/**/*.py.lock]. The cache will never get invalidated. Make sure you have checked out the target repository and configured the cache-dependency-glob input correctly.
+checks	Run astral-sh/setup-uv@v6	2026-12-12T09:00:23.3550309Z Trying to restore uv cache from GitHub Actions cache with key: setup-uv-1-x86_64-unknown-linux-gnu-3.11-pruned-no-dependency-glob
+checks	Run astral-sh/setup-uv@v6	2026-12-12T09:00:23.4029315Z Cache hit for: setup-uv-1-x86_64-unknown-linux-gnu-3.11-pruned-no-dependency-glob
+checks	Run astral-sh/setup-uv@v6	2026-12-12T09:00:23.4102158Z (node:2132) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+checks	Run astral-sh/setup-uv@v6	2026-12-12T09:00:23.4925705Z Received 176825 of 176825 (100.0%), 4.2 MBs/sec
+checks	Run astral-sh/setup-uv@v6	2026-12-12T09:00:23.4926037Z Cache Size: ~0 MB (176825 B)
+checks	Run astral-sh/setup-uv@v6	2026-12-12T09:00:23.4941746Z [command]/usr/bin/tar -xf /home/runner/work/_temp/10f0b149-29fa-4228-a1cf-a05bb60efbfc/cache.tzst -P -C /home/runner/work/mit-65940-f26-lab1/mit-65940-f26-lab1 --use-compress-program unzstd
+checks	Run astral-sh/setup-uv@v6	2026-12-12T09:00:23.4993994Z Cache restored successfully
+checks	Run astral-sh/setup-uv@v6	2026-12-12T09:00:23.4997338Z uv cache restored from GitHub Actions cache with key: setup-uv-1-x86_64-unknown-linux-gnu-3.11-pruned-no-dependency-glob
+checks	Run set -euo pipefail	﻿2026-12-12T09:00:23.5102764Z ##[group]Run set -euo pipefail
+checks	Run set -euo pipefail	2026-12-12T09:00:23.5103072Z ^[[36;1mset -euo pipefail^[[0m
+checks	Run set -euo pipefail	2026-12-12T09:00:23.5103624Z ^[[36;1muv run --no-project --with 'torch==2.9.1+cpu' --with matplotlib --with pandas --index https://download.pytorch.org/whl/cpu python validation/check_lab1.py 2>&1 | tee lab1-checks.log^[[0m
+checks	Run set -euo pipefail	2026-12-12T09:00:23.5104342Z ^[[36;1muv run --no-project --with matplotlib --with pandas python validation/check_roofline.py 2>&1 | tee roofline-checks.log^[[0m
+checks	Run set -euo pipefail	2026-12-12T09:00:24.1998095Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+checks	Run set -euo pipefail	2026-12-12T09:00:24.1998391Z env:
+checks	Run set -euo pipefail	2026-12-12T09:00:24.1998550Z   UV_PYTHON: 3.11
+checks	Run set -euo pipefail	2026-12-12T09:00:24.1998752Z   UV_CACHE_DIR: /home/runner/work/_temp/setup-uv-cache
+checks	Run set -euo pipefail	2026-12-12T09:00:24.1998998Z ##[endgroup]
+checks	Run set -euo pipefail	2026-12-12T09:00:24.3469470Z Downloading cpython-3.11.18-linux-x86_64-gnu (download) (29.4MiB)
+checks	Run set -euo pipefail	2026-12-12T09:00:24.7571049Z  Downloaded cpython-3.11.18-linux-x86_64-gnu (download)
+checks	Run set -euo pipefail	2026-12-12T09:00:25.0175502Z Downloading kiwisolver (1.4MiB)
+checks	Run set -euo pipefail	2026-12-12T09:00:25.0176531Z Downloading matplotlib (9.4MiB)
+checks	Run set -euo pipefail	2026-12-12T09:00:25.0184836Z Downloading pandas (11.8MiB)
+checks	Run set -euo pipefail	2026-12-12T09:00:25.0185489Z Downloading networkx (2.0MiB)
+checks	Run set -euo pipefail	2026-12-12T09:00:25.0191311Z Downloading numpy (16.1MiB)
+checks	Run set -euo pipefail	2026-12-12T09:00:25.0201803Z Downloading pillow (6.8MiB)
+checks	Run set -euo pipefail	2026-12-12T09:00:25.0202121Z Downloading fonttools (6.5MiB)
+checks	Run set -euo pipefail	2026-12-12T09:00:25.0202385Z Downloading sympy (6.0MiB)
+checks	Run set -euo pipefail	2026-12-12T09:00:25.0306812Z Downloading torch (175.9MiB)
+checks	Run set -euo pipefail	2026-12-12T09:00:25.1575970Z  Downloaded kiwisolver
+checks	Run set -euo pipefail	2026-12-12T09:00:25.1779649Z  Downloaded networkx
+checks	Run set -euo pipefail	2026-12-12T09:00:25.3115091Z  Downloaded pillow
+checks	Run set -euo pipefail	2026-12-12T09:00:25.3151798Z  Downloaded fonttools
+checks	Run set -euo pipefail	2026-12-12T09:00:25.3303335Z  Downloaded sympy
+checks	Run set -euo pipefail	2026-12-12T09:00:25.3866730Z  Downloaded matplotlib
+checks	Run set -euo pipefail	2026-12-12T09:00:25.3906992Z  Downloaded numpy
+checks	Run set -euo pipefail	2026-12-12T09:00:25.4335990Z  Downloaded pandas
+checks	Run set -euo pipefail	2026-12-12T09:00:26.7671620Z  Downloaded torch
+checks	Run set -euo pipefail	2026-12-12T09:00:26.9034452Z Installed 21 packages in 135ms
+checks	Run set -euo pipefail	2026-12-12T09:00:28.9474682Z ......
+checks	Run set -euo pipefail	2026-12-12T09:00:28.9475167Z ----------------------------------------------------------------------
+checks	Run set -euo pipefail	2026-12-12T09:00:28.9475602Z Ran 6 tests in 0.018s
+checks	Run set -euo pipefail	2026-12-12T09:00:28.9475744Z 
+checks	Run set -euo pipefail	2026-12-12T09:00:28.9475841Z OK
+checks	Run set -euo pipefail	2026-12-12T09:00:29.2797411Z Downloading numpy (16.1MiB)
+checks	Run set -euo pipefail	2026-12-12T09:00:29.2804595Z Downloading pillow (6.8MiB)
+checks	Run set -euo pipefail	2026-12-12T09:00:29.3256465Z  Downloaded pillow
+checks	Run set -euo pipefail	2026-12-12T09:00:29.4189853Z  Downloaded numpy
+checks	Run set -euo pipefail	2026-12-12T09:00:29.4333968Z Installed 12 packages in 14ms
+checks	Run set -euo pipefail	2026-12-12T09:00:35.0867427Z BOTH_NOTEBOOK_THEORETICAL_ROOFLINES_EXECUTED; NO_GPU_MEASUREMENTS
+checks	Run actions/upload-artifact@v4	﻿2026-12-12T09:00:35.2116284Z ##[group]Run actions/upload-artifact@v4
+checks	Run actions/upload-artifact@v4	2026-12-12T09:00:35.2116528Z with:
+checks	Run actions/upload-artifact@v4	2026-12-12T09:00:35.2116695Z   name: eml-lab1-math-checks
+checks	Run actions/upload-artifact@v4	2026-12-12T09:00:35.2117045Z   path: lab1-checks.log
+checks	Run actions/upload-artifact@v4	roofline-checks.log
+checks	Run actions/upload-artifact@v4	validation-output
+checks	Run actions/upload-artifact@v4	
+checks	Run actions/upload-artifact@v4	2026-12-12T09:00:35.2117325Z   if-no-files-found: warn
+checks	Run actions/upload-artifact@v4	2026-12-12T09:00:35.2117508Z   compression-level: 6
+checks	Run actions/upload-artifact@v4	2026-12-12T09:00:35.2117675Z   overwrite: false
+checks	Run actions/upload-artifact@v4	2026-12-12T09:00:35.2117844Z   include-hidden-files: false
+checks	Run actions/upload-artifact@v4	2026-12-12T09:00:35.2118031Z env:
+checks	Run actions/upload-artifact@v4	2026-12-12T09:00:35.2118175Z   UV_PYTHON: 3.11
+checks	Run actions/upload-artifact@v4	2026-12-12T09:00:35.2118370Z   UV_CACHE_DIR: /home/runner/work/_temp/setup-uv-cache
+checks	Run actions/upload-artifact@v4	2026-12-12T09:00:35.2118601Z ##[endgroup]
+checks	Run actions/upload-artifact@v4	2026-12-12T09:00:35.3340534Z (node:2243) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+checks	Run actions/upload-artifact@v4	2026-12-12T09:00:35.3341751Z (Use `node --trace-deprecation ...` to show where the warning was created)
+checks	Run actions/upload-artifact@v4	2026-12-12T09:00:35.3427364Z Multiple search paths detected. Calculating the least common ancestor of all paths
+checks	Run actions/upload-artifact@v4	2026-12-12T09:00:35.3428906Z The least common ancestor is /home/runner/work/mit-65940-f26-lab1/mit-65940-f26-lab1. This will be the root directory of the artifact
+checks	Run actions/upload-artifact@v4	2026-12-12T09:00:35.3429618Z With the provided path, there will be 10 files uploaded
+checks	Run actions/upload-artifact@v4	2026-12-12T09:00:35.3431918Z Artifact name is valid!
+checks	Run actions/upload-artifact@v4	2026-12-12T09:00:35.3432403Z Root directory input is valid!
+checks	Run actions/upload-artifact@v4	2026-12-12T09:00:35.5103386Z Beginning upload of artifact content to blob storage
+checks	Run actions/upload-artifact@v4	2026-12-12T09:00:35.5949001Z (node:2243) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+checks	Run actions/upload-artifact@v4	2026-12-12T09:00:35.7632306Z Uploaded bytes 619843
+checks	Run actions/upload-artifact@v4	2026-12-12T09:00:35.7916257Z Finished uploading artifact content to blob storage!
+checks	Run actions/upload-artifact@v4	2026-12-12T09:00:35.7916982Z SHA256 digest of uploaded artifact zip is dbca5c35bbc01efee0753691735be1fa8f06d0dd93e9d1f48b83708bcc54f2be
+checks	Run actions/upload-artifact@v4	2026-12-12T09:00:35.7918527Z Finalizing artifact upload
+checks	Run actions/upload-artifact@v4	2026-12-12T09:00:36.1181658Z Artifact eml-lab1-math-checks.zip successfully finalized. Artifact ID 16609175375
+checks	Run actions/upload-artifact@v4	2026-12-12T09:00:36.1182467Z Artifact eml-lab1-math-checks has been successfully uploaded! Final size is 619843 bytes. Artifact ID is 16609175375
+checks	Run actions/upload-artifact@v4	2026-12-12T09:00:36.1185972Z Artifact download URL: https://github.com/edidada/mit-65940-f26-lab1/actions/runs/48955263990/artifacts/16609175375
+checks	Post Run astral-sh/setup-uv@v6	﻿2026-12-12T09:00:36.1331665Z Post job cleanup.
+checks	Post Run astral-sh/setup-uv@v6	2026-12-12T09:00:36.2299946Z (node:2257) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+checks	Post Run astral-sh/setup-uv@v6	2026-12-12T09:00:36.2300755Z (Use `node --trace-deprecation ...` to show where the warning was created)
+checks	Post Run astral-sh/setup-uv@v6	2026-12-12T09:00:36.2301572Z Cache hit occurred on key setup-uv-1-x86_64-unknown-linux-gnu-3.11-pruned-no-dependency-glob, not saving cache.
+checks	Post Run actions/checkout@v4	﻿2026-12-12T09:00:36.2389910Z Post job cleanup.
+checks	Post Run actions/checkout@v4	2026-12-12T09:00:36.3023221Z [command]/usr/bin/git version
+checks	Post Run actions/checkout@v4	2026-12-12T09:00:36.3058041Z git version 2.56.1
+checks	Post Run actions/checkout@v4	2026-12-12T09:00:36.3083322Z Temporarily overriding HOME='/home/runner/work/_temp/02028a87-3249-4b54-a7b6-54a69a0c81cf' before making global git config changes
+checks	Post Run actions/checkout@v4	2026-12-12T09:00:36.3084205Z Adding repository directory to the temporary git global config as a safe directory
+checks	Post Run actions/checkout@v4	2026-12-12T09:00:36.3087111Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/mit-65940-f26-lab1/mit-65940-f26-lab1
+checks	Post Run actions/checkout@v4	2026-12-12T09:00:36.3116264Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+checks	Post Run actions/checkout@v4	2026-12-12T09:00:36.3140020Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+checks	Post Run actions/checkout@v4	2026-12-12T09:00:36.3313071Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+checks	Post Run actions/checkout@v4	2026-12-12T09:00:36.3345467Z http.https://github.com/.extraheader
+checks	Post Run actions/checkout@v4	2026-12-12T09:00:36.3351983Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+checks	Post Run actions/checkout@v4	2026-12-12T09:00:36.3373057Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+checks	Post Run actions/checkout@v4	2026-12-12T09:00:36.3542517Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+checks	Post Run actions/checkout@v4	2026-12-12T09:00:36.3565966Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+checks	Complete job	﻿2026-12-12T09:00:36.3851952Z Cleaning up orphan processes
+checks	Complete job	2026-12-12T09:00:36.4135889Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/upload-artifact@v4, astral-sh/setup-uv@v6. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
