@@ -10603,14 +10603,14 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/cs285-spring2026",
           "local_path": "D:\\develops\\git\\github\\py\\cs285-spring2026",
-          "labs_status": "HW1 09f2918 / 48926679487公开自学实现/训练/曲线/视频抽帧/PDF/完整ZIP已验收，正式提交未做；HW2 40bc56a / 4894862339518组完整训练及五项条件通过，报告/交付待补齐；HW3 7409bb5 / 48950441394 DQN/SAC核心实现已推送，9项独立检查通过，CartPole完整10万步最高/末次500，其余11组运行/排队未验收；HW4 2f8bd2b / 48951044847八处算法实现及10项独立检查通过，1.5B四组训练/五组对照/PDF/打包未验收；HW5 8f97417 / 48953116730三算法实现及8独立检查通过，真实百万步训练未验收",
+          "labs_status": "HW1公开自学交付已验收，正式提交未做；HW2 40bc56a / 48948623395的18组训练、五项条件、PDF及89文件ZIP已验收；HW3 7409bb5 / 48950441394整体cancelled，11组实验job成功、Pacman取消，Hopper最高872/最终682，完整作业未完成；HW4 2f8bd2b / 48951044847十项独立检查通过，完整模型训练及交付未验收；HW5原18b920b的cube alpha100百万步checkpoint经48988905148审计确认完成、最终成功率100%，soccer原checkpoint至600001/成功率28%，05eeac4 / 48989377163续训中，IQL/FQL及额外alpha扫描和完整交付未验收",
           "work_branch": "edidada/hw5",
-          "checkout_status": "HW5三算法和8数值检查通过，真实OGBench训练待验收",
-          "local_commit": "8f97417c418e0fbef627717613caf13422deb9f1"
+          "checkout_status": "HW5 cube alpha100完整训练已核验，soccer从600001续训；其他实验及整份作业未完成",
+          "local_commit": "05eeac4a6f0d6ab8ad15dad00fe2d124fe3d77d8"
         }
       ],
       "status": "公开源码已核实；期次以各仓库说明为准",
-      "labs_status": "HW1 09f2918 / 48926679487公开自学实现/训练/曲线/视频抽帧/PDF/完整ZIP已验收，正式提交未做；HW2 40bc56a / 4894862339518组完整训练及五项条件通过，报告/交付待补齐；HW3 7409bb5 / 48950441394 DQN/SAC核心实现已推送，9项独立检查通过，CartPole完整10万步最高/末次500，其余11组运行/排队未验收；HW4 2f8bd2b / 48951044847八处算法实现及10项独立检查通过，1.5B四组训练/五组对照/PDF/打包未验收；HW5 8f97417 / 48953116730三算法实现及8独立检查通过，真实百万步训练未验收",
+      "labs_status": "HW1公开自学交付已验收，正式提交未做；HW2 40bc56a / 48948623395的18组训练、五项条件、PDF及89文件ZIP已验收；HW3 7409bb5 / 48950441394整体cancelled，11组实验job成功、Pacman取消，Hopper最高872/最终682，完整作业未完成；HW4 2f8bd2b / 48951044847十项独立检查通过，完整模型训练及交付未验收；HW5原18b920b的cube alpha100百万步checkpoint经48988905148审计确认完成、最终成功率100%，soccer原checkpoint至600001/成功率28%，05eeac4 / 48989377163续训中，IQL/FQL及额外alpha扫描和完整交付未验收",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/深度学习/CS285.md",
       "csdiy_source_blob": "435ed15a3c3ae85485a48512da2e86db04854438",
@@ -10700,6 +10700,15 @@
           "conclusion": "completed-success for eight independent numerical checks only; real million-step OGBench runs pending",
           "report": "courses/lab-reports/CS285-hw5-analysis.md",
           "evidence": "courses/lab-reports/CS285-hw5-evidence/48953116730/audit.json"
+        },
+        {
+          "lab": "HW5 SACBC cube alpha100 full-budget training checkpoint audit",
+          "head_sha": "18b920b1a9271b82b39dc4dbc3148243b2d7bc82",
+          "run_id": "48954437862",
+          "audit_run_id": "48988905148",
+          "audit_sha": "94af8979c9a5ea2bcb193bae701c7bee2a5bca68",
+          "conclusion": "original training job failure; independent remote checkpoint audit success: completed, next_step=1000001, final 25-episode success=1.0; not whole HW5 acceptance",
+          "evidence": "courses/lab-reports/CS285-hw5-evidence/48988905148/sacbc-cube/audit.json"
         }
       ]
     },
