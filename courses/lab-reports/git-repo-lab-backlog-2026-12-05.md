@@ -2,6 +2,8 @@
 
 生成日期：2026-12-05
 
+执行范围更新（2026-12-12）：按用户要求，后续跳过 TypeScript（TS）/JavaScript（JS）相关 Lab，包括以 TS/JS、React、React Native、Node.js 为主要实现内容的作业；目前明确包括 CS571 HW0–HW11、mitweb Catbook/skeleton、fullstackopen。已有源码、报告和验收证据保留；未完成项标记为“跳过”，不计为完成，也不再推进实现、补验或重新运行 CI。其他课程仅因配套页面、工具或依赖使用 JS/TS，不自动排除；仍按 Lab 的主要实现内容判断。安全相关跳过及 Ruby/Java 顺延规则继续生效。
+
 执行更新（2026-12-05）：按用户要求跳过安全相关 Lab（MIT6.1600、MIT6.858、CSE365、CSE466、SEEDLabs）。CA Lab1/Lab2 公开自学范围已实现并完成远程验收，详见 `CA-lab1-analysis.md`、`CA-lab2-analysis.md`；物理 UPMEM、私有 grader、bonus 未验收。DDCA Lab8/9 软件验证完成，FPGA/Vivado 另算。
 
 后续进展：CA Lab1 `06b9193` 已集成 L2/DRAM/写回/刷新，Actions `47518401274` 完成成功：四种宏组合各 95 个原输入架构回归，以及缓存/周期/刷新/MSHR 断言。对照数据已归档；独立时序终审和 PDF 报告尚未完成，继续保留未完成状态。
@@ -16,7 +18,7 @@
 - **完全未做**：**35 门课 / 55 个仓库**已克隆或已导入 starter，但 `lab_results` 为 0。
 - **无公开 starter / 身份受限**：**20 门课**，不应算作“有 Git 仓库但没做”，需要先解决获取渠道。
 - **局部未做**：部分已完成课程仍有未覆盖仓库或 Lab（CS169 两个 Ruby 作业、DDCA 实体硬件、CS149 asst5、CS168 2026 transport 等）。
-- **现行过滤**：`todo.md` 连续记录 `Ruby/Java/cs61b-fa26 过滤`。本清单仍完整列出，但执行顺序中把 Ruby/Java 标为“顺延”，不删除目标。
+- **现行过滤**：安全相关和 TS/JS 相关 Lab 跳过；Ruby/Java/cs61b-fa26 继续顺延。本清单保留历史条目与证据，跳过项不进入后续执行队列，也不标为完成。
 
 > 根目录下 132 个 `*.git` 目录是个人仓库镜像，与本清单统计的课程 Lab 仓库不是同一集合；本清单按台账中的 107 个课程仓库判定。
 
@@ -104,10 +106,10 @@ CS161、CS170、CS110、CS168、CS50AI、CS162、CMU 10-414、CS142、CS148、CS
 | GAMES103 | `csharp\games103-official` | Unity `HW1` → `HW2` → `HW3` → `HW4` |
 | 15462 | `cpp\csdiy-scotty3d` | Scotty3D `assignments` 顺序推进 |
 | USTC-CG | `cpp\ustc-cg-2026` | `Homeworks` + Framework2D/3D/DDPM/Renderformer，先核对当期要求 |
-| mitweb | `js\mit-weblab-catbook` | Catbook 系列 Lab |
-| mitweb | `js\mit-weblab-skeleton` | 课程 skeleton 基线，配合 Catbook |
-| fullstackopen | `js\fullstack-routed-anecdotes` | 从 routed anecdotes 继续后续 part |
-| CS571 | `js\cs571-s26-hw0` … `hw11` | HW0 → HW11；外部 API 身份需逐题核实 |
+| mitweb | `js\mit-weblab-catbook` | **跳过（TS/JS）**：Catbook 系列 Lab |
+| mitweb | `js\mit-weblab-skeleton` | **跳过（TS/JS）**：课程 skeleton 基线，配合 Catbook |
+| fullstackopen | `js\fullstack-routed-anecdotes` | **跳过（TS/JS）**：routed anecdotes 及后续 part |
+| CS571 | `js\cs571-s26-hw0` … `hw11` | **跳过（TS/JS）**：HW0–HW11；已有证据保留，未完成项不再推进 |
 
 ### 4.6 数据科学与机器学习（13 门 / 17 仓库）
 
@@ -189,9 +191,11 @@ CS161、CS170、CS110、CS168、CS50AI、CS162、CMU 10-414、CS142、CS148、CS
 
 ### P2：Web/图形/ML 大批量仓库，按课程批量推进
 
-- [ ] CS571：HW0 → HW1 → HW2（先做无外部 API 的题）；HW0 `175e0fb` / `47852339081` JSON字段与hw0/me.json提交ZIP已验收；HW2 `c9358c5` / `47853854548` 六项功能及44项浏览器断言通过；HW1 `a4fa344` / `47933778242` 25项浏览器断言通过；HW3 `05d26fb` / `47934476983` 生产构建/组件lint/79项浏览器断言通过；HW4 `feb17b4` / `47936049218` 36项浏览器断言、HW5 `5a4608f` / `47936062178` 24项浏览器断言及各生产构建通过；HW6 `e36c916` / `47939593826` 原生产构建/任务组件lint/75项浏览器断言通过（显式模拟接口，无真实论坛写操作）；HW7 `1de4f28` / `48600173474` 原Android生产导出及33项原生UI断言通过，四图/演示录屏归档；HW0–7公开功能已有证据，真实ID/API/Gradescope/Canvas未验收，HW10 e2a8478 / 48702168480 生产构建/lint/61项浏览器断言已通过并归档；HW11 bc1dc3c / 48703354469 构建/任务lint/342项浏览器断言、截图/28秒录屏已归档；HW8–9原生验收继续
+- **跳过（TS/JS）mitweb / fullstackopen**：Catbook、skeleton、routed anecdotes 及相关后续 Lab 不再进入执行队列。
+
+- **跳过（TS/JS）CS571 HW0–HW11**：以下仅保留历史验收记录；HW0 `175e0fb` / `47852339081` JSON字段与hw0/me.json提交ZIP已验收；HW2 `c9358c5` / `47853854548` 六项功能及44项浏览器断言通过；HW1 `a4fa344` / `47933778242` 25项浏览器断言通过；HW3 `05d26fb` / `47934476983` 生产构建/组件lint/79项浏览器断言通过；HW4 `feb17b4` / `47936049218` 36项浏览器断言、HW5 `5a4608f` / `47936062178` 24项浏览器断言及各生产构建通过；HW6 `e36c916` / `47939593826` 原生产构建/任务组件lint/75项浏览器断言通过（显式模拟接口，无真实论坛写操作）；HW7 `1de4f28` / `48600173474` 原Android生产导出及33项原生UI断言通过，四图/演示录屏归档；HW0–7公开功能已有证据，真实ID/API/Gradescope/Canvas未验收，HW10 e2a8478 / 48702168480 生产构建/lint/61项浏览器断言已通过并归档；HW11 bc1dc3c / 48703354469 构建/任务lint/342项浏览器断言、截图/28秒录屏已归档；HW8–9未完成，按新范围跳过，不再继续原生验收
 - [ ] CMU15-442：Assignment1 `64e9b9f` / `47847133672` 七项必做、原28+独立13、原100轮digits准确率96.1111%已归档；Assignment2、TIRx GEMM和分布式训练继续；分布式task01–11最终`5e8a708`/`47850966309`原33+独立7、ZeRO训练90.5%及三种全量训练通过；A2 `f7dc387` / `47934579766` 手工结构等价与64 trace/12配置通过，GPU数值/调优/性能/最佳trace仍待验收
-- [ ] Data100：HW01 fc5edda / 48704486315 原notebook执行与50项原公开测试通过，Q2d书面已写且未人工评分；Q5/Q6书面/本人录音及正式提交未完成。HW02 784043c餐厅/SQL源码已实现、原测试远程验证中，Q3/Q4继续
+- [ ] Data100：HW01 fc5edda / 48704486315 原notebook执行与50项原公开测试通过，Q2d书面已写且未人工评分；Q5/Q6书面/本人录音及正式提交未完成。HW02 f1f4375 / 48705631523 的10个已选编程题共50项原断言通过；04ce139补写Q4d/e错配分析，书面未人工评分、新提交CI待完成；Q4a/b/f原始CSV与合并继续，整份HW02未完成
 - [ ] CS231：assignment1
 - [ ] CS285：hw1
 - [ ] EML：Lab1 → Lab0 → Lab2

@@ -15,3 +15,10 @@
 32b0b0a / 48705374527 completed-success，官方CDE 2024–25文件直接读取并通过原Q4c行数检查；此前九题49项原测试也在严格流程通过。f1f4375补写Q3a–f六项书面草稿，核对本地原图和原论文Figure 3图注/数据定义：州级粒度、四列视觉变量、申请粒度、稳定学生ID去重、ACT等价阈值和按申请人数加权回归。原题建议不用LLM，本次为AI辅助草稿，未冒充个人独立完成或人工评分；仍需用户审阅，正式提交未完成。Q4a/b/d/e/f及整体HW02继续未完成。新HEAD自动远程复验待终态。
 
 UC源下载诊断：官方页面当前嵌入Tableau AdmissionsDataTable/Menu，直接读取HTML为vizportal shell，Menu.csv响应为text/csv但内容空，不能声称已取得招生数据。应通过真实筛选视图下载题目要求的2025 Berkeley/CA public HS/race-ethnicity原始CSV；课堂pivoted-ucb-data.csv仅作结果对照，不替代源数据。
+
+
+### 2026-12-12：Q4d/e 书面草稿与范围更新
+
+- f1f43756ecc79ef008c401c8b261155f0f8bb116 的 Actions 48705631523 已 completed-success；原始日志逐题严格断言数为 5/7/8/5/1/8/3/5/4/4，共 50。仅证明 10 个已选编程题，不证明整个 HW02 完成。
+- 新提交 04ce139 补写 Q4d 的 inner join 理由与匹配覆盖偏差，以及 Q4e 的实际 translator 错配：GIRLS ACADEMIC LEADERSHIP ACAD → 0135996 / Boys Academic Leadership Academy。模糊匹配仅为原因假设；书面内容为 AI 辅助草稿，未人工评分。新提交远程测试待完成。
+- Q4a/b/f 的 UC 官方原始 CSV、清洗透视和最终合并仍未完成。TS/JS 相关 Lab 按用户新要求跳过，Data100 继续。
