@@ -10,3 +10,6 @@
 
 首轮4a0abae / 48954786825数学检查终态success；后续0833b17补齐两notebook的GEMM/GEMV理论roofline及A6000阈值推导，按原硬件表得到理想FP32方阵N>=303。新增远程绘图执行检查，最新HEAD仍待结果；全部理论点均标为非实测。GPU性能与完整lab未验收。
 
+
+0833b17 / 48954915785数学和两notebook理论绘图执行终态success。新增0d3c487实现两版decode batch与prefill长度的MLP低精度roofline，复用原calc_mlp_flops/io与原硬件表，明确理论上界。远程检查增加这四个绘图单元执行及强度随复用增加的检查，最新HEAD结果待核实；GPU实测与未实现单元仍未完成。
+
