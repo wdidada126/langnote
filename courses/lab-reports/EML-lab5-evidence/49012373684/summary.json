@@ -1,0 +1,55 @@
+{
+  "source_sha": "c04dbaa300b316d991f508776894de70f2b7bf9d",
+  "isa": "QM_x86",
+  "dimensions": {
+    "m": 1,
+    "n": 32000,
+    "k": 4096
+  },
+  "original_test_unchanged": true,
+  "measurements": {
+    "reference": {
+      "total_ms": 2511.10498,
+      "average_ms": 251.110001,
+      "count": 10,
+      "gops": 1.043939,
+      "speedup_vs_reference": 1.0
+    },
+    "loop_unrolling": {
+      "total_ms": 1288.126953,
+      "average_ms": 128.811996,
+      "count": 10,
+      "gops": 2.035079,
+      "speedup_vs_reference": 1.9494302456115968
+    },
+    "multithreading": {
+      "total_ms": 977.573975,
+      "average_ms": 97.757004,
+      "count": 10,
+      "gops": 2.681577,
+      "speedup_vs_reference": 2.568716211883908
+    },
+    "simd_programming": {
+      "total_ms": 1025.417969,
+      "average_ms": 102.541,
+      "count": 10,
+      "gops": 2.55646,
+      "speedup_vs_reference": 2.448874118645225
+    },
+    "multithreading_loop_unrolling": {
+      "total_ms": 655.39502,
+      "average_ms": 65.539001,
+      "count": 10,
+      "gops": 3.999786,
+      "speedup_vs_reference": 3.831459088001662
+    },
+    "all_techniques": {
+      "total_ms": 345.338989,
+      "average_ms": 34.533001,
+      "count": 10,
+      "gops": 7.590918,
+      "speedup_vs_reference": 7.271595104057131
+    }
+  },
+  "chat_deployment_verified": false
+}

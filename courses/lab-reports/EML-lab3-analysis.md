@@ -58,3 +58,9 @@ Q10最终结构复核：`c97ecf356d19c4459670dae73cce7e701597c6d0` / [4901270599
 [独立结构推导](EML-lab3-evidence/49012705990/source-reviewed-q10-proof.json)与原数值summary分开保存，原B_impossibility_proven=false字段没有改写。笔记本Q10答案已同步提交da59c44，训练/NAS证据仍绑定原源码。Q1完整图像探索和Q8多参数比较尚未完成，不将Q10通过等同整份Lab3完成。
 
 最新答案源码 da59c44ed974cefc889086b76b8149fef05ee14a 的49012861195（Lab3七项）、49012861094（Lab0/Lab2）、49012861082（Lab4八项）均completed-success；Q10原计数执行仍明确绑定c97ecf3，未伪称新SHA重做profile。
+
+## Q8 四约束双配置比较已启动
+
+`743b2e06a92ba267f0bbd4017e08a3a002663ab6` / [49013185415](https://github.com/edidada/mit-65940-f26-notebooks/actions/runs/49013185415) 正在运行原Q8的四种约束：50M、100M MACs及256KB、512KB峰值激活内存。每种分别使用笔记本cell62原弱参数（population10、10代）与cell64已验证Q9候选（population100、50代），共八次搜索，并对每个结果执行原BN校准和完整4030图像分类验证。参数直接从对应原cell的evo_params赋值提取，逐次保存结构、预测准确率、真实准确率、效率、预算及子网权重。尚无比较终态，不预先宣称调参普遍提高真实准确率；多项参数及预算同时改变，不能归因于单个超参数。
+
+同SHA的49013185348（Lab3七项）、49013185343（Lab0/Lab2）和49013185326（Lab4八项）均completed-success。源码仅新增Q8专用runner和分支workflow，没有重启原Q1、Lab4或Lab5任务；已下载原预测器和课程代码，实际图像搜索/验证步骤在运行。

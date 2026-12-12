@@ -65,4 +65,6 @@
 
 `c04dbaa300b316d991f508776894de70f2b7bf9d` / [49012373804](https://github.com/edidada/tinychat-tutorial/actions/runs/49012373804) 正在同一runner上按reference、loop、thread、SIMD、thread+loop、all顺序，分别执行原evaluate.sh单项检查并运行一轮原chat。模型只下载一次，保留原prompt、512生成上限和采样参数；归档每次完整响应、原decode profiler与进程启动至下一USER提示的整轮耗时。summary将检查六轮均完成并披露响应/步数是否一致，单次顺序观测不提供置信区间或普遍加速结论。尚未取得比较终态；原d913da8的报告和单轮结果仍保留原源码绑定。
 
-同一c04dbaa的原六项完整评价和单轮聊天回归为49012373684，当前也在运行；只改harness参数化及新增比较工作流，五个内核未改动。以上任务不取消或替换正在运行的Lab4量化比较。
+同一c04dbaa的原六项完整评价和单轮聊天回归49012373684现已completed-success；只改harness参数化及新增比较工作流，五个内核未改动。以上任务不取消或替换正在运行的Lab4量化比较。
+
+当前提交回归工件16633202309已完整核验：10701 bytes，SHA256 `bc699aa4013748e3467548f1a947871c717130282a891c4548ff7fdbbdca9ce0` 与API digest一致，全部ZIP CRC通过。六项Count=10、原单轮chat completed_turn=true，两个summary均指向c04dbaa；当前内核patch与已交付d913da8补丁逐字节相同。[原始日志与summary](EML-lab5-evidence/49012373684/chat-summary.json)已归档，不改写先前PDF或混合不同runner的性能值。六种完整聊天比较49012373804仍在运行，未以本次单轮回归代验。
