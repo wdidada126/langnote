@@ -5,3 +5,6 @@
 细粒度函数严格采用题面importance > kth threshold规则，因此幅度并列可能比目标多剪，不宣称任意权重均精确达到给定比例；舍入为零时直接保留。Wanda逐行按abs(weight)*sqrt(sum activation^2)稳定排序，剪int(sparsity*输入通道数)，保留原校准流程。结构化评分匹配down_proj输入通道，配套原函数同步裁剪gate/up输出及down输入。
 
 新增远程独立检查覆盖正负权重精确mask、边界比例、并列阈值及通道L2参考。Wanda校准/掩码、真实预训练模型WikiText PPL、微调、敏感度曲线、参数/体积/延迟和书面比较均待验收。模型实验未在本地执行，暂无真实PPL/性能结果，不计完整完成或正式提交。
+
+c2b8537 / 48955966987基础检查成功。6a42905新增真实tiny nn.Module校准路径检查：对gate/up/down每行Wanda mask用独立逐元素排序oracle核对，验证apply后被剪权重为零、校准hooks移除、activation加权通道分数精确，以及原结构化函数的gate/up/down同步形状裁剪与forward有效。夹具不冒充预训练模型或真实PPL。最新远程检查待终态，Lab0原完整训练run48955837566仍运行，未重复启动。
+
