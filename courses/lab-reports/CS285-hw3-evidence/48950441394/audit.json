@@ -1,7 +1,7 @@
 {
   "run_id": "48950441394",
   "head_sha": "7409bb58d558e5b4556b01a971ecd25ac3214038",
-  "scope": "Nine independent checks plus full CartPole, Lunar target-250 and fixed-temperature Pendulum verified; other experiments pending",
+  "scope": "Nine checks and five full experiments verified: CartPole, default Lunar, target-250 Lunar, fixed/auto Pendulum; other results pending",
   "hash_basis": "staged Git blob bytes",
   "files": [
     {
@@ -38,6 +38,36 @@
       "path": "hw3-checks.log",
       "bytes": 8920,
       "sha256": "112ea05f02560fcd5caed2dd64e5d6aa9f5394b894522aa35eb937a9cebf6d25"
+    },
+    {
+      "path": "lunar/command.json",
+      "bytes": 589,
+      "sha256": "090dd2cebdabeace9d9d2cf6875a58a049bc5f81f199c5ddef92fc4c6245f817"
+    },
+    {
+      "path": "lunar/dependencies.txt",
+      "bytes": 1979,
+      "sha256": "373cdf32ee2aeb2ff6fe8ce811b90ea498d172c037cbcc78a18475caf6cd2d6c"
+    },
+    {
+      "path": "lunar/flags.json",
+      "bytes": 245,
+      "sha256": "fa9f33c1b4a5cb9362b2f9dd4b3e4434ece582acc0a1c2379e4044abf0153b75"
+    },
+    {
+      "path": "lunar/log.csv",
+      "bytes": 113152,
+      "sha256": "1f673ab9896725526f3ce42f8cb93ae1a7515f561bfea0e51f1a6e777b9e2590"
+    },
+    {
+      "path": "lunar/returns.png",
+      "bytes": 114947,
+      "sha256": "66cdeed26670719066c6b3fb23384f2b9f0ef78a8cf74929d157bf8a9b3ec59b"
+    },
+    {
+      "path": "lunar/summary.json",
+      "bytes": 206,
+      "sha256": "bdf814beecd53942f0a521be9bd44ba14b04d3047ae2fd7a268302d0192a753f"
     },
     {
       "path": "lunar-target-250/command.json",
@@ -98,6 +128,41 @@
       "path": "pendulum/summary.json",
       "bytes": 203,
       "sha256": "832643d083b0d53330291761bb000a1ad7ad634e62f5e1526c08e708cd71acce"
+    },
+    {
+      "path": "pendulum-auto/command.json",
+      "bytes": 974,
+      "sha256": "6d8e97f21a6b4f3fe92fa685c219e1870259f4d46ac1913cac435b1ed7f42beb"
+    },
+    {
+      "path": "pendulum-auto/dependencies.txt",
+      "bytes": 1979,
+      "sha256": "373cdf32ee2aeb2ff6fe8ce811b90ea498d172c037cbcc78a18475caf6cd2d6c"
+    },
+    {
+      "path": "pendulum-auto/flags.json",
+      "bytes": 265,
+      "sha256": "f3d7e47ce2d599f629794d207c638ab90646bf61114a4a55213f7df904e67987"
+    },
+    {
+      "path": "pendulum-auto/log.csv",
+      "bytes": 37696,
+      "sha256": "a67f60a6bdbd2e896c50d8c1db46d5dabb28f392cf03c35f07cec6448e4f56ef"
+    },
+    {
+      "path": "pendulum-auto/returns.png",
+      "bytes": 81174,
+      "sha256": "a47a6c3c008086f85e17eb5a662f6703c4ac990c1e5f80bfe802d435155f553e"
+    },
+    {
+      "path": "pendulum-auto/summary.json",
+      "bytes": 208,
+      "sha256": "8259bf5f7fa7da5d5318dc804a94064f9af6af28e6c0ac27a9f11a95559ed1f3"
+    },
+    {
+      "path": "pendulum-auto/temperature-summary.json",
+      "bytes": 159,
+      "sha256": "552d1b61e0d16a6136806f403f3e91c72347c81099ca4cb9d913d24eaeefb719"
     },
     {
       "path": "run-in-progress.json",
