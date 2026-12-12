@@ -1,0 +1,49 @@
+   Building cs285-hw4-llm-rl @ file:///home/runner/work/cs285-spring2026/cs285-spring2026/hw4
+Downloading torch (170.3MiB)
+Downloading hf-xet (4.2MiB)
+Downloading modal (1.1MiB)
+Downloading pygments (1.2MiB)
+Downloading networkx (2.0MiB)
+Downloading numpy (17.1MiB)
+Downloading pydantic-core (2.2MiB)
+Downloading tokenizers (3.1MiB)
+Downloading pandas (10.3MiB)
+Downloading aiohttp (1.8MiB)
+Downloading wandb (19.9MiB)
+Downloading pyarrow (52.5MiB)
+Downloading transformers (11.1MiB)
+Downloading sympy (5.9MiB)
+ Downloaded modal
+ Downloaded pygments
+ Downloaded aiohttp
+ Downloaded networkx
+ Downloaded pydantic-core
+ Downloaded tokenizers
+ Downloaded hf-xet
+ Downloaded sympy
+ Downloaded pandas
+ Downloaded numpy
+ Downloaded transformers
+ Downloaded wandb
+ Downloaded pyarrow
+      Built cs285-hw4-llm-rl @ file:///home/runner/work/cs285-spring2026/cs285-spring2026/hw4
+ Downloaded torch
+Installed 80 packages in 186ms
+test_completion_mask_includes_attended_eos (__main__.Checks.test_completion_mask_includes_attended_eos) ... ok
+test_empty_mask_and_nonfinite_skip (__main__.Checks.test_empty_mask_and_nonfinite_skip) ... ok
+test_group_population_normalization (__main__.Checks.test_group_population_normalization) ... ok
+test_grpo_signed_clipping_and_epochs (__main__.Checks.test_grpo_signed_clipping_and_epochs) ... ok
+test_minibatch_all_fields_and_shuffle (__main__.Checks.test_minibatch_all_fields_and_shuffle) ... ok
+test_next_token_alignment_and_grad_mode (__main__.Checks.test_next_token_alignment_and_grad_mode) ... ok
+test_original_format_reward (__main__.Checks.test_original_format_reward) ... ok
+test_real_hf_lora_sampler_and_updates (__main__.Checks.test_real_hf_lora_sampler_and_updates) ... /home/runner/work/_temp/setup-uv-cache/archive-v0/9OPu7U-yu31Hu4hT/lib/python3.12/site-packages/peft/tuners/lora/layer.py:2285: UserWarning: fan_in_fan_out is set to False but the target module is `Conv1D`. Setting fan_in_fan_out to True.
+  warnings.warn(
+`generation_config` default values have been modified to match model-specific defaults: {'bos_token_id': 1}. If this is not desired, please set these values explicitly.
+ok
+test_reinforce_direction_and_accumulation (__main__.Checks.test_reinforce_direction_and_accumulation) ... ok
+test_sampled_kl_mask_and_stability (__main__.Checks.test_sampled_kl_mask_and_stability) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.047s
+
+OK

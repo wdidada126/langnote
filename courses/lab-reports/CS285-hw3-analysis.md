@@ -9,3 +9,7 @@
 按[官方HW3要求](https://rail.eecs.berkeley.edu/deeprlcourse/static/homeworks/hw3.pdf)配置12组完整步数实验：CartPole；LunarLander默认及target周期250/500/2000对照；MsPacman；InvertedPendulum固定/自动温度；HalfCheetah固定/自动温度；Hopper单Q/clipped双Q。保留原官方YAML总步数与网络，仅对照组明确改变一个target周期。每组记录精确参数、解析YAML、实际依赖、原CSV/PKL/模型、离线W&B及自绘回报曲线。门槛、完整曲线比较、PDF和小于100MB交付包均待实际训练核对，正式提交未做。CPU长实验可能耗时很长，不能用小步测试替代。
 
 原pyproject/uv.lock、replay buffer、策略分布与网络文件均与starter59e40fc字节一致。原MuJoCo2.2.0 wheel按lock的URL/SHA256引用；实际CPU依赖联合解析，非原lock冻结环境。阶段快照仅记录源码及运行状态，后续须匹配最终分支SHA和终态日志；安全及TS/JS继续跳过，全课程目标继续。
+
+## CartPole完整训练
+
+同一7409bb5的cartpole job成功，按原配置完成100000训练步，每2500步评估。最佳与末次平均评估均500，首次达到500在40000步；曲线已目视核对，中期有明显回落，末段再次达到500，不能称全程稳定。原CSV、参数、命令、依赖、summary与曲线已归档；其余11组仍运行/排队，全HW3未验收。
