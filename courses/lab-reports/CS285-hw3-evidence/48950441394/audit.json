@@ -1,7 +1,7 @@
 {
   "run_id": "48950441394",
   "head_sha": "7409bb58d558e5b4556b01a971ecd25ac3214038",
-  "scope": "Nine independent checks and full CartPole training passed; remaining eleven experiments not accepted",
+  "scope": "Nine independent checks plus full CartPole, Lunar target-250 and fixed-temperature Pendulum verified; other experiments pending",
   "hash_basis": "staged Git blob bytes",
   "files": [
     {
@@ -38,6 +38,66 @@
       "path": "hw3-checks.log",
       "bytes": 8920,
       "sha256": "112ea05f02560fcd5caed2dd64e5d6aa9f5394b894522aa35eb937a9cebf6d25"
+    },
+    {
+      "path": "lunar-target-250/command.json",
+      "bytes": 587,
+      "sha256": "00441f442b615a7d039ec5f366f757ac93636bec1b5f86a9bf9861ac935e5d6d"
+    },
+    {
+      "path": "lunar-target-250/dependencies.txt",
+      "bytes": 1979,
+      "sha256": "373cdf32ee2aeb2ff6fe8ce811b90ea498d172c037cbcc78a18475caf6cd2d6c"
+    },
+    {
+      "path": "lunar-target-250/flags.json",
+      "bytes": 233,
+      "sha256": "120f53fb9ab6b10bc0cca5aaf00498d1572ca64ded02128b7e425a3f240f5bbb"
+    },
+    {
+      "path": "lunar-target-250/log.csv",
+      "bytes": 115270,
+      "sha256": "aa74eb23cd990729a94e37d3d37d3216556c9ea355101adce6a6768352492981"
+    },
+    {
+      "path": "lunar-target-250/returns.png",
+      "bytes": 118103,
+      "sha256": "2cedd741af99dd34ca9ea2f5252d56f4d9857607eb4a082da10b71a40020c5a1"
+    },
+    {
+      "path": "lunar-target-250/summary.json",
+      "bytes": 218,
+      "sha256": "b8e6a88d330e080dee27a53ac8810ec09ce3b210801dd8b2181d6fd2619f67b5"
+    },
+    {
+      "path": "pendulum/command.json",
+      "bytes": 886,
+      "sha256": "882a2ea0be7318be85fefe4e3281a9f440687bf2a91fece12d0fab90575c73ad"
+    },
+    {
+      "path": "pendulum/dependencies.txt",
+      "bytes": 1979,
+      "sha256": "373cdf32ee2aeb2ff6fe8ce811b90ea498d172c037cbcc78a18475caf6cd2d6c"
+    },
+    {
+      "path": "pendulum/flags.json",
+      "bytes": 256,
+      "sha256": "22e87ea9c013ea8fd0a3a42279be8a56820f04bb2c0405eec3b386fc201d3baa"
+    },
+    {
+      "path": "pendulum/log.csv",
+      "bytes": 34063,
+      "sha256": "37e65445b5f033fa96269dac5af321f0a90228fd543b71dafba72e76afd83c5f"
+    },
+    {
+      "path": "pendulum/returns.png",
+      "bytes": 70091,
+      "sha256": "3cc96390468953b5d06b40a2fa7160b6a135c738a2f69f05233459ed0b03b454"
+    },
+    {
+      "path": "pendulum/summary.json",
+      "bytes": 203,
+      "sha256": "832643d083b0d53330291761bb000a1ad7ad634e62f5e1526c08e708cd71acce"
     },
     {
       "path": "run-in-progress.json",
