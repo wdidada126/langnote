@@ -1,0 +1,209 @@
+{
+  "scope": "Original public Lab4 numbered code/written questions and original-budget CPU FP32 pseudo-quantization experiments.",
+  "answer_source_sha": "5f901d52020fab32db450af1ed3d747b808e3ceb",
+  "implementation_source_sha": "c3a56f4fe1947630b53cab2221a67eb987cc8425",
+  "plot_source_sha": "c477b3ccabfd1344414419263ccfca492e779f1f",
+  "latest_independent_checks": {
+    "conclusion": "success",
+    "headSha": "5f901d52020fab32db450af1ed3d747b808e3ceb",
+    "jobs": [
+      {
+        "completedAt": "2026-12-13T04:32:24Z",
+        "conclusion": "success",
+        "databaseId": 150931788178,
+        "name": "checks",
+        "startedAt": "2026-12-13T04:32:08Z",
+        "status": "completed",
+        "steps": [
+          {
+            "completedAt": "2026-12-13T04:32:09Z",
+            "conclusion": "success",
+            "name": "Set up job",
+            "number": 1,
+            "startedAt": "2026-12-13T04:32:08Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-13T04:32:11Z",
+            "conclusion": "success",
+            "name": "Run actions/checkout@v4",
+            "number": 2,
+            "startedAt": "2026-12-13T04:32:09Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-13T04:32:12Z",
+            "conclusion": "success",
+            "name": "Run astral-sh/setup-uv@v6",
+            "number": 3,
+            "startedAt": "2026-12-13T04:32:11Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-13T04:32:20Z",
+            "conclusion": "success",
+            "name": "Run set -euo pipefail",
+            "number": 4,
+            "startedAt": "2026-12-13T04:32:12Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-13T04:32:21Z",
+            "conclusion": "success",
+            "name": "Run actions/upload-artifact@v4",
+            "number": 5,
+            "startedAt": "2026-12-13T04:32:20Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-13T04:32:21Z",
+            "conclusion": "success",
+            "name": "Post Run astral-sh/setup-uv@v6",
+            "number": 9,
+            "startedAt": "2026-12-13T04:32:21Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-13T04:32:21Z",
+            "conclusion": "success",
+            "name": "Post Run actions/checkout@v4",
+            "number": 10,
+            "startedAt": "2026-12-13T04:32:21Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-13T04:32:21Z",
+            "conclusion": "success",
+            "name": "Complete job",
+            "number": 11,
+            "startedAt": "2026-12-13T04:32:21Z",
+            "status": "completed"
+          }
+        ],
+        "url": "https://github.com/edidada/mit-65940-f26-notebooks/actions/runs/49067075161/job/150931788178"
+      }
+    ],
+    "status": "completed",
+    "url": "https://github.com/edidada/mit-65940-f26-notebooks/actions/runs/49067075161"
+  },
+  "all_current_notebook_code_cells_match_quantization_experiment_source": true,
+  "original_public_test_ASTs_unchanged": true,
+  "imported_notebook_git_blob_sha256": "e0307d10e642cb52449d265ae7d7fab748249da3e2862c3d0d3acf9456ae4180",
+  "public_self_study_scope_complete": true,
+  "formal_submission": false,
+  "limitations": [
+    "FP32 pseudo quantization does not demonstrate compressed low-bit storage or speed.",
+    "Functions named fp16 preserve original FP32 values in this CPU execution.",
+    "Salient PPL is17.143986, not rewritten to the handout reference17.15.",
+    "Uniform original3-bit estimator omits extra mixed-precision protection storage.",
+    "No invented notebook execution outputs, GPU latency claim, official score or formal submission."
+  ],
+  "requirements": [
+    {
+      "question": "Q1",
+      "requirement": "Scale, round, zero-point shift and saturation.",
+      "evidence_runs": [
+        49067075161,
+        49066598633
+      ],
+      "result": "Original linear fixture and independent scalar/saturation checks; original figure retained.",
+      "public_self_study_requirement_met": true
+    },
+    {
+      "question": "Q2.1-Q2.3",
+      "requirement": "Select scale and zero-point formulas; implement asymmetric quantization.",
+      "evidence_runs": [
+        49067075161
+      ],
+      "result": "Single correct scale/rounded-zero-point choices and independent asymmetric/constant-input checks.",
+      "public_self_study_requirement_met": true
+    },
+    {
+      "question": "Q3.1-Q3.2",
+      "requirement": "Implement symmetric per-channel weights; inspect original weight distributions.",
+      "evidence_runs": [
+        49067075161,
+        49066598633
+      ],
+      "result": "Original OPT layer10 six-matrix FP32/4-bit/2-bit figures, full sample ratio and exact restoration.",
+      "public_self_study_requirement_met": true
+    },
+    {
+      "question": "Q4",
+      "requirement": "Implement quantized linear inference.",
+      "evidence_runs": [
+        49067075161,
+        49066598633
+      ],
+      "result": "Unchanged original FC fixture and independent scalar oracle; original FC plot retained.",
+      "public_self_study_requirement_met": true
+    },
+    {
+      "question": "Baseline",
+      "requirement": "Evaluate original dense OPT perplexity and theoretical size.",
+      "evidence_runs": [
+        48994892910
+      ],
+      "result": "40 original windows, dense PPL 14.468928337097168 and original estimator/actual storage recorded.",
+      "public_self_study_requirement_met": true
+    },
+    {
+      "question": "Plain 3-bit",
+      "requirement": "Run group128 pseudo quantization and original perplexity evaluation.",
+      "evidence_runs": [
+        48997286033
+      ],
+      "result": "PPL 123.27608489990234; all forty windows retained.",
+      "public_self_study_requirement_met": true
+    },
+    {
+      "question": "Q5.1",
+      "requirement": "Protect top 1% activation-salient columns and measure PPL.",
+      "evidence_runs": [
+        49067075161,
+        48997286033
+      ],
+      "result": "PPL 17.143985748291016, near handout reference 17.15; original measured value preserved.",
+      "public_self_study_requirement_met": true
+    },
+    {
+      "question": "Q5.2",
+      "requirement": "Randomly protect 1% columns and measure PPL.",
+      "evidence_runs": [
+        49067075161,
+        48997286033
+      ],
+      "result": "PPL 120.05123138427734, above the reference 100 criterion.",
+      "public_self_study_requirement_met": true
+    },
+    {
+      "question": "Q5.3",
+      "requirement": "Explain activation salience.",
+      "evidence_runs": [
+        48997286033
+      ],
+      "result": "Written activation-weighted error explanation tied to measured salient/random ablation.",
+      "public_self_study_requirement_met": true
+    },
+    {
+      "question": "Q6.1-Q6.2",
+      "requirement": "Scale salient weights, quantize, scale back; compare factors1/2/3/4 and explain.",
+      "evidence_runs": [
+        49067075161,
+        48997286033
+      ],
+      "result": "PPL 123.276085/18.933119/19.228577/21.254631 and measured written tradeoff.",
+      "public_self_study_requirement_met": true
+    },
+    {
+      "question": "Q6.3",
+      "requirement": "Implement and run original automatic scale search.",
+      "evidence_runs": [
+        49067075161,
+        48997286033
+      ],
+      "result": "All original20 ratios, all original calibration features and all40 windows; PPL17.922624588012695 rounds to17.92.",
+      "public_self_study_requirement_met": true
+    }
+  ]
+}

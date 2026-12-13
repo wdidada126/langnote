@@ -41,3 +41,22 @@ Soccer 部分进度已由修正审计 48989137277 / f347fa1 远程确认：check
 原48954437862现已completed-failure，六个job全部结束；不再沿用上文IQL运行/FQL排队的历史状态。四组IQL/FQL各有12MB左右原工件，尚需区分实际训练步数、checkpoint状态及是否只是末尾系统python缺torch导致失败；job failure本身不证明百万步未运行，也不证明已完成。
 
 `763c996`新增专用四组只读工件审计，不重新训练：下载原48954437862各工件，在uv的torch环境重载原checkpoint，记录status/next_step/SHA256、optimizer/RNG、模型tensor形状、完整原eval.csv与命令。原六组训练workflow的末尾验收改用同一uv环境，修复已知系统python缺torch问题，并改为手动触发，避免修复本身自动重复六组训练。源码中的模型/损失/数据/预算没有改变；等待审计结果后仅恢复实际未完成项。正式全比较及额外alpha扫描仍待完成。
+
+审计 [49067559281](https://github.com/edidada/cs285-spring2026/actions/runs/49067559281) 已completed-success，四组均实际重载确认status=running，未达到原百万步。原命令、网络tensor形状、optimizer/RNG和完整评估行均[归档](CS285-hw5-evidence/49067559281/derived-partial-results.json)，四个完整审计工件的SHA256与API一致、全部CRC通过；审计成功仅表示状态读取/核对成功。
+
+| 原组 | checkpoint next_step | 最后评估步 | 最后部分成功率 | 部分最好 |
+|---|---:|---:|---:|---:|
+| IQL cube α3 | 600001 | 600000 | 80% | 80% |
+| IQL soccer α3 | 500001 | 500000 | 8% | 20% |
+| FQL cube α1 | 700001 | 700000 | 0% | 0% |
+| FQL soccer α1 | 700001 | 700000 | 0% | 0% |
+
+FQL两组到700k仍零成功率，不能用完成训练或低损失替代成功率达标。重新核对[官方HW5](https://rail.eecs.berkeley.edu/deeprlcourse/static/homeworks/hw5.pdf)：cube需要最终>80%、soccer需要百万步以内最好>30%，还需实际调参。现有公式/均值Bellman/10步Euler/共享噪声蒸馏按原题保留；没有仅凭零成功率便改算法或评估任务。后续SAC+BC/IQL的cube各至少三种alpha曲线、FQL调参及最终交付仍未满足。
+
+源码 `a148c7e218b0f3275fd57fc43f66392b957bae39` / [49067882061](https://github.com/edidada/cs285-spring2026/actions/runs/49067882061) 已开始仅这四组续训。先严格检查原checkpoint哈希及上述next_step，再从原optimizer/RNG恢复，保持256×4网络、batch256、seed0、25回合评估、原alpha及IQL expectile0.9，并继续到原1000000，不增加预算。当前IQL两job运行，FQL两job排队；原run及其训练日志保留，结束后仍须重载证明completed/1000001并检查实际成功率。a148c7e的49067881933八项独立检查success；763c996的49067559171检查亦success。
+
+四个原训练完整ZIP现均下载完成并逐包核对API SHA256/全部CRC，原checkpoint字节SHA与远程审计逐一一致。[原CSV、命令及无损gzip完整训练日志](CS285-hw5-evidence/48954437862/)已归档，权重留在已验证完整工件，逐文件原始哈希另存。四份原日志均以KeyboardInterrupt结束；实际最后训练日志步为IQL620k/530k、FQL730k/780k，但可恢复checkpoint仍分别600001/500001/700001/700001，不把CSV更后步数当成已保存状态。
+
+这也暴露后续恢复的日志一致性问题：旧Logger直接追加原train.csv，可能保留checkpoint之后已经回滚的记录。`6af92b150220d1fd867e4ff8298d1715dea10c57`已修复未来运行：开始恢复时按checkpoint next_step保留有效前缀、按步数去重，原CSV先另存备份，再原子更新日志；优化器、数据和学习步数未改。新增恢复/重新追加真实CSV的独立测试，连同原八项检查在 [49069072760](https://github.com/edidada/cs285-spring2026/actions/runs/49069072760) 全部success（九项）。完整884字节检查工件SHA256 `5f567df57e277907236bf4d0307e25048beb43930b810c567c2313ae4a53c6c5` 与API一致、CRC通过。
+
+正在运行的49067882061仍明确绑定a148c7e，没有被这次日志修正取消或重启；其未来train.csv需要按实际恢复来源审阅，不能称已经使用6af92b1新逻辑。原eval.csv各点与已保存checkpoint一致，最终成功率和完整预算仍以终态重新加载验证为准。

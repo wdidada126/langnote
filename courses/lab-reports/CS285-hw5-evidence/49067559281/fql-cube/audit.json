@@ -1,0 +1,266 @@
+{
+  "experiment": "fql-cube",
+  "audit_source_sha": "763c9965d44c7a182fe3438592be02bee9557505",
+  "training_source_sha": "18b920b1a9271b82b39dc4dbc3148243b2d7bc82",
+  "source_run": 48954437862,
+  "checkpoint_status": "running",
+  "next_step": 700001,
+  "checkpoint_sha256": "8ab9dedbcc11296ed78b56b91aa7eab609931f6535c26e8395f8e430567375e0",
+  "checkpoint_bytes": 11650881,
+  "optimizer_names": [
+    "bc_actor_optimizer",
+    "critic_optimizer",
+    "onestep_actor_optimizer"
+  ],
+  "agent_tensor_shapes": {
+    "bc_actor.net.0.weight": [
+      256,
+      34
+    ],
+    "bc_actor.net.0.bias": [
+      256
+    ],
+    "bc_actor.net.2.weight": [
+      256,
+      256
+    ],
+    "bc_actor.net.2.bias": [
+      256
+    ],
+    "bc_actor.net.4.weight": [
+      256,
+      256
+    ],
+    "bc_actor.net.4.bias": [
+      256
+    ],
+    "bc_actor.net.6.weight": [
+      256,
+      256
+    ],
+    "bc_actor.net.6.bias": [
+      256
+    ],
+    "bc_actor.net.8.weight": [
+      5,
+      256
+    ],
+    "bc_actor.net.8.bias": [
+      5
+    ],
+    "onestep_actor.net.0.weight": [
+      256,
+      34
+    ],
+    "onestep_actor.net.0.bias": [
+      256
+    ],
+    "onestep_actor.net.2.weight": [
+      256,
+      256
+    ],
+    "onestep_actor.net.2.bias": [
+      256
+    ],
+    "onestep_actor.net.4.weight": [
+      256,
+      256
+    ],
+    "onestep_actor.net.4.bias": [
+      256
+    ],
+    "onestep_actor.net.6.weight": [
+      256,
+      256
+    ],
+    "onestep_actor.net.6.bias": [
+      256
+    ],
+    "onestep_actor.net.8.weight": [
+      5,
+      256
+    ],
+    "onestep_actor.net.8.bias": [
+      5
+    ],
+    "critic.net.mlps.0.0.weight": [
+      256,
+      33
+    ],
+    "critic.net.mlps.0.0.bias": [
+      256
+    ],
+    "critic.net.mlps.0.2.weight": [
+      256,
+      256
+    ],
+    "critic.net.mlps.0.2.bias": [
+      256
+    ],
+    "critic.net.mlps.0.4.weight": [
+      256,
+      256
+    ],
+    "critic.net.mlps.0.4.bias": [
+      256
+    ],
+    "critic.net.mlps.0.6.weight": [
+      256,
+      256
+    ],
+    "critic.net.mlps.0.6.bias": [
+      256
+    ],
+    "critic.net.mlps.0.8.weight": [
+      1,
+      256
+    ],
+    "critic.net.mlps.0.8.bias": [
+      1
+    ],
+    "critic.net.mlps.1.0.weight": [
+      256,
+      33
+    ],
+    "critic.net.mlps.1.0.bias": [
+      256
+    ],
+    "critic.net.mlps.1.2.weight": [
+      256,
+      256
+    ],
+    "critic.net.mlps.1.2.bias": [
+      256
+    ],
+    "critic.net.mlps.1.4.weight": [
+      256,
+      256
+    ],
+    "critic.net.mlps.1.4.bias": [
+      256
+    ],
+    "critic.net.mlps.1.6.weight": [
+      256,
+      256
+    ],
+    "critic.net.mlps.1.6.bias": [
+      256
+    ],
+    "critic.net.mlps.1.8.weight": [
+      1,
+      256
+    ],
+    "critic.net.mlps.1.8.bias": [
+      1
+    ],
+    "target_critic.net.mlps.0.0.weight": [
+      256,
+      33
+    ],
+    "target_critic.net.mlps.0.0.bias": [
+      256
+    ],
+    "target_critic.net.mlps.0.2.weight": [
+      256,
+      256
+    ],
+    "target_critic.net.mlps.0.2.bias": [
+      256
+    ],
+    "target_critic.net.mlps.0.4.weight": [
+      256,
+      256
+    ],
+    "target_critic.net.mlps.0.4.bias": [
+      256
+    ],
+    "target_critic.net.mlps.0.6.weight": [
+      256,
+      256
+    ],
+    "target_critic.net.mlps.0.6.bias": [
+      256
+    ],
+    "target_critic.net.mlps.0.8.weight": [
+      1,
+      256
+    ],
+    "target_critic.net.mlps.0.8.bias": [
+      1
+    ],
+    "target_critic.net.mlps.1.0.weight": [
+      256,
+      33
+    ],
+    "target_critic.net.mlps.1.0.bias": [
+      256
+    ],
+    "target_critic.net.mlps.1.2.weight": [
+      256,
+      256
+    ],
+    "target_critic.net.mlps.1.2.bias": [
+      256
+    ],
+    "target_critic.net.mlps.1.4.weight": [
+      256,
+      256
+    ],
+    "target_critic.net.mlps.1.4.bias": [
+      256
+    ],
+    "target_critic.net.mlps.1.6.weight": [
+      256,
+      256
+    ],
+    "target_critic.net.mlps.1.6.bias": [
+      256
+    ],
+    "target_critic.net.mlps.1.8.weight": [
+      1,
+      256
+    ],
+    "target_critic.net.mlps.1.8.bias": [
+      1
+    ]
+  },
+  "numpy_rng_present": true,
+  "torch_rng_present": true,
+  "exact_original_command": "uv run src/scripts/run.py --base_config fql --env_name cube-single-play-singletask-task1-v0 --alpha 1 --training_steps 1000000 --num_eval_trajectories 25 --eval_interval 100000 --run_group fql-cube --seed 0 --no_gpu \n",
+  "flags": null,
+  "evaluations": [
+    {
+      "eval/success_rate": "0.0",
+      "step": "0"
+    },
+    {
+      "eval/success_rate": "0.0",
+      "step": "100000"
+    },
+    {
+      "eval/success_rate": "0.0",
+      "step": "200000"
+    },
+    {
+      "eval/success_rate": "0.0",
+      "step": "300000"
+    },
+    {
+      "eval/success_rate": "0.0",
+      "step": "400000"
+    },
+    {
+      "eval/success_rate": "0.0",
+      "step": "500000"
+    },
+    {
+      "eval/success_rate": "0.0",
+      "step": "600000"
+    },
+    {
+      "eval/success_rate": "0.0",
+      "step": "700000"
+    }
+  ],
+  "formal_submission": false
+}

@@ -1,0 +1,208 @@
+{
+  "scope": "Original public Q1-Q10 code, CPU-adapted original-budget experiments and written answers; no formal grade or submission.",
+  "answer_source_sha": "5f901d52020fab32db450af1ed3d747b808e3ceb",
+  "notebook_working_bytes_sha256": "647b84503dc27547e719f7939df01513a72e7670418b8b707a37992cb988836c",
+  "latest_independent_checks": {
+    "conclusion": "success",
+    "headSha": "5f901d52020fab32db450af1ed3d747b808e3ceb",
+    "jobs": [
+      {
+        "completedAt": "2026-12-13T04:32:22Z",
+        "conclusion": "success",
+        "databaseId": 150931787840,
+        "name": "checks",
+        "startedAt": "2026-12-13T04:32:07Z",
+        "status": "completed",
+        "steps": [
+          {
+            "completedAt": "2026-12-13T04:32:09Z",
+            "conclusion": "success",
+            "name": "Set up job",
+            "number": 1,
+            "startedAt": "2026-12-13T04:32:08Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-13T04:32:10Z",
+            "conclusion": "success",
+            "name": "Run actions/checkout@v4",
+            "number": 2,
+            "startedAt": "2026-12-13T04:32:09Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-13T04:32:12Z",
+            "conclusion": "success",
+            "name": "Run astral-sh/setup-uv@v6",
+            "number": 3,
+            "startedAt": "2026-12-13T04:32:10Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-13T04:32:19Z",
+            "conclusion": "success",
+            "name": "Run set -euo pipefail",
+            "number": 4,
+            "startedAt": "2026-12-13T04:32:12Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-13T04:32:19Z",
+            "conclusion": "success",
+            "name": "Run actions/upload-artifact@v4",
+            "number": 5,
+            "startedAt": "2026-12-13T04:32:19Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-13T04:32:20Z",
+            "conclusion": "success",
+            "name": "Post Run astral-sh/setup-uv@v6",
+            "number": 9,
+            "startedAt": "2026-12-13T04:32:19Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-13T04:32:20Z",
+            "conclusion": "success",
+            "name": "Post Run actions/checkout@v4",
+            "number": 10,
+            "startedAt": "2026-12-13T04:32:20Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-13T04:32:20Z",
+            "conclusion": "success",
+            "name": "Complete job",
+            "number": 11,
+            "startedAt": "2026-12-13T04:32:20Z",
+            "status": "completed"
+          }
+        ],
+        "url": "https://github.com/edidada/mit-65940-f26-notebooks/actions/runs/49067075152/job/150931787840"
+      }
+    ],
+    "status": "completed",
+    "url": "https://github.com/edidada/mit-65940-f26-notebooks/actions/runs/49067075152"
+  },
+  "all_notebook_function_and_class_ASTs_match_original_predictor_training_source": true,
+  "implementation_reference_sha": "80b29c406e488109089463d0ea0441590858d434",
+  "public_self_study_scope_complete": true,
+  "formal_submission": false,
+  "limitations": [
+    "CUDA/helper calls explicitly adapted to CPU; no MCU/GPU runtime claim.",
+    "Peak activation KB uses original one-byte analytical convention.",
+    "Search comparisons are single-seed observations, not universal or global-optimum proofs.",
+    "Complete architectures are preserved as JSON; notebook execution outputs are not fabricated."
+  ],
+  "requirements": [
+    {
+      "question": "Q1",
+      "requirement": "Explore sampled subnets and input resolution; discuss measured accuracy.",
+      "runs": [
+        49012598948
+      ],
+      "evidence": "49012598948/lab3-design-results/summary.json",
+      "result": "Eleven full original VWW cases and written controlled comparison.",
+      "public_self_study_requirement_met": true
+    },
+    {
+      "question": "Q2",
+      "requirement": "Implement analytical MAC and activation-memory predictor.",
+      "runs": [
+        49067075152,
+        49012705990
+      ],
+      "evidence": "49012705990/lab3-feasibility-results/summary.json",
+      "result": "Independent API/shape/unit checks plus actual original model profiles and all NAS constraints.",
+      "public_self_study_requirement_met": true
+    },
+    {
+      "question": "Q3",
+      "requirement": "Implement original accuracy-predictor MLP.",
+      "runs": [
+        49067075152,
+        48991553956
+      ],
+      "evidence": "48991553956/lab3-predictor-results/summary.json",
+      "result": "Original 400-wide three-layer network; full held-out evaluation and exact checkpoint round trip.",
+      "public_self_study_requirement_met": true
+    },
+    {
+      "question": "Q4",
+      "requirement": "Complete original predictor training loop.",
+      "runs": [
+        49067075152,
+        48991553956
+      ],
+      "evidence": "48991553956/lab3-predictor-results/summary.json",
+      "result": "Ten original epochs on 40000/10000 examples; train/validation gradient checks.",
+      "public_self_study_requirement_met": true
+    },
+    {
+      "question": "Q5",
+      "requirement": "Implement feasible random search.",
+      "runs": [
+        49067075152,
+        49067075208
+      ],
+      "evidence": "49067075208/lab3-random-results/summary.json",
+      "result": "Original four separate constraints and 300 feasible candidates each.",
+      "public_self_study_requirement_met": true
+    },
+    {
+      "question": "Q6",
+      "requirement": "Search, calibrate BN and measure original validation accuracy.",
+      "runs": [
+        49067075152,
+        49067075208
+      ],
+      "evidence": "49067075208/lab3-random-results/summary.json",
+      "result": "All four selected random subnets measured on all 4030 images after original BN calibration.",
+      "public_self_study_requirement_met": true
+    },
+    {
+      "question": "Q7",
+      "requirement": "Implement evolutionary selection, mutation and crossover.",
+      "runs": [
+        49067075152,
+        49013185415,
+        48993964834
+      ],
+      "evidence": "49013185415/lab3-q8-results/summary.json",
+      "result": "Independent elite/crossover/final-child checks and actual original evolutionary searches.",
+      "public_self_study_requirement_met": true
+    },
+    {
+      "question": "Q8",
+      "requirement": "Run and tune four-constraint evolutionary search; discuss findings.",
+      "runs": [
+        49013185415
+      ],
+      "evidence": "49013185415/lab3-q8-results/summary.json",
+      "result": "Eight full weak/tuned comparisons, measured written findings, adopted tuned parameters; one-seed limitation.",
+      "public_self_study_requirement_met": true
+    },
+    {
+      "question": "Q9",
+      "requirement": "Find a subnet with <=60M MACs, <=250KB activations and >=92% real accuracy.",
+      "runs": [
+        48993964834
+      ],
+      "evidence": "48993964834/lab3-nas-results/summary.json",
+      "result": "59.801952M, 250KB, 92.87841188795217% on all 4030 original images.",
+      "public_self_study_requirement_met": true
+    },
+    {
+      "question": "Q10",
+      "requirement": "Decide feasibility of A<=15M/256KB and B<=64KB.",
+      "runs": [
+        49012479826,
+        49012705990
+      ],
+      "evidence": "49012705990/source-reviewed-q10-proof.json",
+      "result": "A explicit 8.302128M/72KB witness; B impossible from source-reviewed mandatory-layer 72KB lower bound.",
+      "public_self_study_requirement_met": true
+    }
+  ]
+}

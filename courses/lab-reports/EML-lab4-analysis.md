@@ -1,6 +1,6 @@
-# EML Fall2026 Lab4：量化与AWQ（部分完成）
+# EML Fall2026 Lab4：量化与AWQ公开编号题通过
 
-最新结论：八项数值检查、原40窗口OPT基线和八组完整量化比较均成功；auto-scale PPL=17.922625。原两张夹具图及OPT第10层FP32/4bit/2bit三张图也已远程成功生成，书面答案同步c477b3c。量化完整大工件仍在下载核验，整份公开范围交付待最后审计；以下历史状态以末尾记录为准。
+最新结论：八项数值检查、原40窗口OPT基线、八组完整量化比较、五张原题图及完整书面答案均已逐项核对，公开编号题范围通过。181MB完整量化工件和实际校准特征哈希已验；auto-scale PPL=17.922625。最终答案源码5f901d5检查成功，原公开测试AST未改；无正式提交或官方评分。以下历史状态以末尾记录为准。
 
 原题为notebooks仓库SOURCE.json导入的官方Lab4；分支 `edidada/mit-65940-f26-notebooks-labs`。源码 `6ed80e382adac971a77b6b669c143c5c9b297399` 已补齐所有YOUR CODE实现区：线性scale/round/zero-point/clamp、非对称scale与zero-point、对称权重scale、逐输出通道权重量化、整数全连接的输入zero-point补偿和重缩放、1%显著通道/随机通道原精度保护、显著通道scale-up和scale-back，以及20点自动缩放网格搜索。
 
@@ -49,3 +49,15 @@
 源码 `c477b3ccabfd1344414419263ccfca492e779f1f` / [49066598633](https://github.com/edidada/mit-65940-f26-notebooks/actions/runs/49066598633) 已completed-success：原线性量化夹具图、原整数FC夹具图，以及实际OPT第10层六个矩阵全部50331648个权重的FP32/4bit/2bit直方图，共五张。调用原函数，sample_ratio=1.0，没有对子图权重抽样；仅缓存本次确实会改动的六个矩阵，原peek每次恢复后检查逐值一致。五图已渲染目视检查，[原summary与PNG](EML-lab4-evidence/49066598633/lab4-plot-results/summary.json)归档。完整artifact16656395974为585231字节，SHA256 `f4beba62ce7e7a82eb51fd98daa9dabac49c05dadff081c8b6faa4878c3adb3c` 与API一致、全部CRC通过。
 
 该源码补全Q2.1/Q2.2唯一正确选项、Q5.3/Q6.2解释及Q6.3实测结果。独立检查49066598530（Lab4八项）、49066598512（Lab3七项）和49066598648（Lab0/Lab2）均completed-success；模型实测继续分别绑定c3a56f4/c477b3c，不伪称答案后续SHA重新跑过全部模型。
+
+## 完整工件与公开范围终审
+
+完整artifact16635841406实际181279263字节，SHA256 `23e21cfa3c5bdf31d3cbe2a29a638d89a3c7d8e121e774ee7da358b60c5b21ca` 与GitHub API digest一致，所有ZIP entry CRC通过。[原summary/日志/下载核验](EML-lab4-evidence/48997286033/lab4-quantization-results/summary.json)已归档。完整原校准特征保存在本地已核验工件中，并重新逐字节计算SHA256匹配原summary的3c1aa942…；未向报告仓库加入大权重/特征文件，逐文件清单保留实际字节哈希。
+
+![原预算量化及缩放PPL比较](EML-lab4-evidence/48997286033/perplexity-comparisons.png)
+
+上图只从已归档原JSON作图，已目视检查；没有本地模型推理。可重跑的plot-comparisons.py也已保存。
+
+[逐项验收表](EML-lab4-evidence/public-requirement-audit.json)覆盖Q1、Q2.1–2.3、Q3.1–3.2、Q4、dense/普通3bit评价、Q5.1–5.3、Q6.1–6.3；分别核对代码、原测试、图表、校准预算、八组全40窗口PPL及书面答案。当前全部代码cell与原量化实验c3a56f4逐项相同；两个原公开测试的AST与最初导入6cc7178相同。当前5f901d5的49067075161八项检查completed-success，答案修改没有冒充新一轮模型实测。
+
+公开编号题范围完成，保留CPU适配、FP32伪量化及理论bit计数边界；不声称物理低bit压缩、GPU加速、正式评分或身份提交。原参考17.15对应实测17.143986的差异明确保留，未修改结果。

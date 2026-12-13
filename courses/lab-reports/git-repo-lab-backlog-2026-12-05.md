@@ -289,3 +289,8 @@ python "$env:TEMP\catalog-stats.py"
 - EML Lab5：c04dbaa / 49012373804六种完整聊天比较success、完整工件哈希CRC通过。同runner组合内核约6.286倍，整轮879.730→152.785秒；输出和步数不同，5.758仅记观察比。九页PDF和41文件ZIP已更新、渲染及逐文件核验，所选x86公开自学范围完成，无正式身份提交。详见[最终Lab5报告](EML-lab5-analysis.md)。
 - CS285 HW3：58b7eee完整checkpoint保存replay/Adam/target/LR/环境/RNG并通过实际Atari及训练循环split-resume逐值比较。49065342690恢复检查gate成功、segment1运行中，按原seed1及百万步预算从头训练；未冒充续接旧408k，1500门槛及PDF/ZIP待验。旧49065237274已确认cancelled，被修正版替代。
 - CS285 HW5：原六组工作流48954437862现全部终态failure，IQL/FQL不再标记运行或排队；须读取各自实际checkpoint/日志区分训练预算和后处理失败。已有SAC+BC cube审计及soccer成功续训证据保持有效，不把原失败workflow改写为成功。
+
+
+- EML Lab3最终补验：5f901d5 / 49067075208四约束×300候选及4030图像评价全部成功，完整16MB工件SHA256/API及CRC已验。Q1–Q10每项代码/原预算/书面答案已[终审](EML-lab3-evidence/public-requirement-audit.json)，公开自学范围完成；无正式评分。50M随机92.3573%略高于进化92.2829%，报告保留该结果，不宣称进化普遍占优。
+- CS285 HW5：763c996 / 49067559281四组只读审计成功，真实checkpoint均running：IQL cube600001/soccer500001，FQL两组700001；部分最好成功率80%/20%/0%/0%，不冒称正式预算或门槛完成。四个完整审计工件哈希/CRC通过。a148c7e / 49067882061已严格校验原SHA和步数后仅续训这四组，IQL两组运行/FQL排队；当前独立八项检查49067881933成功。原workflow后处理缺torch已修复且改手动触发，不重复原六组。
+- EML Lab4最终归档：181MB完整量化工件API SHA256/CRC及实际校准特征SHA通过，八组原预算PPL、五张原图、原公开测试及完整书面答案逐项终审通过，公开编号题范围完成；保持CPU FP32伪量化/无正式评分边界。

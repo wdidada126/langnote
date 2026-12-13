@@ -1,0 +1,62 @@
+[
+  {
+    "experiment": "iql-cube",
+    "last_logged_training_step": 620000,
+    "checkpoint_next_step": 600001,
+    "final_partial_success": 0.8,
+    "maximum_partial_success": 0.8,
+    "original_checkpoint_sha256": "a97d841974339538a5e6cdae6dd2aa776b951b0e6fd0062e3992e71293b26a89",
+    "original_training_log_ends_with_KeyboardInterrupt": true,
+    "last_logged_metrics": {
+      "critic/q_max": 0.15164051949977875,
+      "critic/q_min": -53.97052001953125,
+      "actor/mse": 0.03165213763713837
+    }
+  },
+  {
+    "experiment": "iql-soccer",
+    "last_logged_training_step": 530000,
+    "checkpoint_next_step": 500001,
+    "final_partial_success": 0.08,
+    "maximum_partial_success": 0.2,
+    "original_checkpoint_sha256": "ff74edc2ba7659f439a3f63cbb843197f6f990bce52f98dcf3d630ab88738dad",
+    "original_training_log_ends_with_KeyboardInterrupt": true,
+    "last_logged_metrics": {
+      "critic/q_max": 0.1411343216896057,
+      "critic/q_min": -99.18999481201172,
+      "actor/mse": 0.1546943336725235
+    }
+  },
+  {
+    "experiment": "fql-cube",
+    "last_logged_training_step": 730000,
+    "checkpoint_next_step": 700001,
+    "final_partial_success": 0.0,
+    "maximum_partial_success": 0.0,
+    "original_checkpoint_sha256": "8ab9dedbcc11296ed78b56b91aa7eab609931f6535c26e8395f8e430567375e0",
+    "original_training_log_ends_with_KeyboardInterrupt": true,
+    "last_logged_metrics": {
+      "critic/q_max": 0.008817017078399658,
+      "critic/q_min": -26.05281639099121,
+      "bc_actor/loss": 0.14835599064826965,
+      "onestep_actor/distill_loss": 0.25856244564056396,
+      "onestep_actor/mse": 0.2784840166568756
+    }
+  },
+  {
+    "experiment": "fql-soccer",
+    "last_logged_training_step": 780000,
+    "checkpoint_next_step": 700001,
+    "final_partial_success": 0.0,
+    "maximum_partial_success": 0.0,
+    "original_checkpoint_sha256": "53504cef187da244161cb768f3217538e31fe6453780fc0da63dd7b3154fbe4d",
+    "original_training_log_ends_with_KeyboardInterrupt": true,
+    "last_logged_metrics": {
+      "critic/q_max": 0.21961623430252075,
+      "critic/q_min": -89.7229995727539,
+      "bc_actor/loss": 0.46109646558761597,
+      "onestep_actor/distill_loss": 0.21219271421432495,
+      "onestep_actor/mse": 0.3472082018852234
+    }
+  }
+]

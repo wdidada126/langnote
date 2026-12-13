@@ -1,0 +1,319 @@
+{
+  "source_sha": "5f901d52020fab32db450af1ed3d747b808e3ceb",
+  "device": "cpu",
+  "seed": 1,
+  "formal_submission": false,
+  "results": [
+    {
+      "constraint_name": "macs_50",
+      "configuration": "original_random",
+      "constraint": {
+        "millionMACs": 50
+      },
+      "architecture": {
+        "ks": [
+          7,
+          5,
+          3,
+          7,
+          3,
+          5,
+          3,
+          7,
+          7,
+          5,
+          5,
+          5,
+          7,
+          5,
+          7,
+          3,
+          5,
+          5,
+          7,
+          5
+        ],
+        "e": [
+          4,
+          6,
+          4,
+          4,
+          3,
+          6,
+          3,
+          4,
+          6,
+          3,
+          6,
+          6,
+          6,
+          4,
+          4,
+          6,
+          4,
+          3,
+          6,
+          4
+        ],
+        "d": [
+          0,
+          2,
+          0,
+          0,
+          2,
+          2
+        ],
+        "image_size": 160,
+        "wid": 0
+      },
+      "efficiency": {
+        "millionMACs": 49.650304,
+        "KBPeakMemory": 250.0
+      },
+      "predicted_accuracy": 0.9187560081481934,
+      "measured_vww_accuracy_percent": 92.35732012954598,
+      "validation_examples": 4030,
+      "search_parameters": {
+        "n_subnets": 300
+      },
+      "search_seconds": 83.11251332
+    },
+    {
+      "constraint_name": "macs_100",
+      "configuration": "original_random",
+      "constraint": {
+        "millionMACs": 100
+      },
+      "architecture": {
+        "ks": [
+          3,
+          7,
+          3,
+          5,
+          5,
+          5,
+          7,
+          5,
+          3,
+          7,
+          7,
+          3,
+          3,
+          5,
+          7,
+          3,
+          3,
+          5,
+          3,
+          5
+        ],
+        "e": [
+          4,
+          4,
+          3,
+          4,
+          6,
+          3,
+          6,
+          4,
+          4,
+          3,
+          6,
+          6,
+          3,
+          6,
+          3,
+          6,
+          3,
+          6,
+          3,
+          6
+        ],
+        "d": [
+          0,
+          2,
+          0,
+          1,
+          1,
+          1
+        ],
+        "image_size": 160,
+        "wid": 1
+      },
+      "efficiency": {
+        "millionMACs": 97.747168,
+        "KBPeakMemory": 500.0
+      },
+      "predicted_accuracy": 0.9294860363006592,
+      "measured_vww_accuracy_percent": 92.85359804517874,
+      "validation_examples": 4030,
+      "search_parameters": {
+        "n_subnets": 300
+      },
+      "search_seconds": 38.880374949000014
+    },
+    {
+      "constraint_name": "memory_256",
+      "configuration": "original_random",
+      "constraint": {
+        "KBPeakMemory": 256
+      },
+      "architecture": {
+        "ks": [
+          3,
+          3,
+          3,
+          7,
+          5,
+          5,
+          7,
+          7,
+          5,
+          3,
+          3,
+          5,
+          5,
+          3,
+          5,
+          5,
+          3,
+          7,
+          7,
+          7
+        ],
+        "e": [
+          4,
+          4,
+          3,
+          3,
+          6,
+          3,
+          4,
+          6,
+          4,
+          4,
+          6,
+          6,
+          4,
+          6,
+          4,
+          3,
+          3,
+          3,
+          6,
+          4
+        ],
+        "d": [
+          2,
+          0,
+          0,
+          2,
+          2,
+          0
+        ],
+        "image_size": 160,
+        "wid": 0
+      },
+      "efficiency": {
+        "millionMACs": 53.769104,
+        "KBPeakMemory": 250.0
+      },
+      "predicted_accuracy": 0.9187885522842407,
+      "measured_vww_accuracy_percent": 92.13399501450304,
+      "validation_examples": 4030,
+      "search_parameters": {
+        "n_subnets": 300
+      },
+      "search_seconds": 65.79695611100004
+    },
+    {
+      "constraint_name": "memory_512",
+      "configuration": "original_random",
+      "constraint": {
+        "KBPeakMemory": 512
+      },
+      "architecture": {
+        "ks": [
+          5,
+          7,
+          5,
+          3,
+          3,
+          7,
+          5,
+          3,
+          7,
+          3,
+          3,
+          3,
+          7,
+          5,
+          5,
+          5,
+          7,
+          5,
+          3,
+          7
+        ],
+        "e": [
+          4,
+          3,
+          3,
+          6,
+          4,
+          3,
+          6,
+          6,
+          4,
+          3,
+          3,
+          4,
+          4,
+          6,
+          6,
+          4,
+          3,
+          4,
+          4,
+          3
+        ],
+        "d": [
+          2,
+          2,
+          1,
+          1,
+          2,
+          0
+        ],
+        "image_size": 160,
+        "wid": 1
+      },
+      "efficiency": {
+        "millionMACs": 121.45056,
+        "KBPeakMemory": 500.0
+      },
+      "predicted_accuracy": 0.9324843883514404,
+      "measured_vww_accuracy_percent": 93.30024816924822,
+      "validation_examples": 4030,
+      "search_parameters": {
+        "n_subnets": 300
+      },
+      "search_seconds": 35.422110238000016
+    }
+  ],
+  "device_adapter": "Original notebook device=cpu; helper Tensor/Module.cuda calls mapped to .to(cpu) at runtime. No CUDA performance claim.",
+  "dataset_url": "https://www.dropbox.com/s/169okcuuv64d4nn/data.zip?dl=1",
+  "dataset_zip_bytes": 375960448,
+  "dataset_zip_sha256": "623782584192360042be870381a4ab5a161c4b96a8005e1af8f75eae6507d5dc",
+  "dataset_zip_crc_pass": true,
+  "configurations": {
+    "original_random": {
+      "n_subnets": 300
+    }
+  },
+  "weak_configuration_source": "Original cell62 before tuning, verified in source 743b2e06a92ba267f0bbd4017e08a3a002663ab6.",
+  "scope": "Original cell57 four constraints, 300 random candidates each; full original VWW validation.",
+  "status": "four_original_random_search_validation_cases_completed",
+  "helper_cuda_adapter_calls": 256,
+  "limitation": "One seed. Search results are not proof of globally optimal tuning; joint parameter/budget comparisons cannot isolate a causal hyperparameter effect."
+}

@@ -1,4 +1,4 @@
-# EML Fall 2026 Lab3：预测器与神经架构搜索（部分完成）
+# EML Fall 2026 Lab3：Q1–Q10 公开自学范围通过
 
 原题来自 notebooks 仓库 SOURCE.json 中的[官方 Lab3 Colab](https://colab.research.google.com/drive/1g_o6v2EErRJKZx5pmX3r8dCsInVkVC7h)，官方导入笔记本和已提供测试均保留。独立分支为 `edidada/mit-65940-f26-notebooks-labs`。
 
@@ -8,7 +8,7 @@
 
 真实训练使用原Dropbox MCUNet代码/准确率数据包，下载后记录完整ZIP SHA256并做CRC校验；未用合成数据替代课程准确率数据。`9fd080c` / 48991339724原10epoch训练success。为确保产物一定对应刚训练模型，`80b29c4` 改为直接导出当前state_dict，并远程重新加载、比较相同输入的预测逐值一致；[48991553956](https://github.com/edidada/mit-65940-f26-notebooks/actions/runs/48991553956) 已completed-success。模型设备仅在runner中从原cuda:0适配为CPU，保留原数据划分/loader/400宽MLP/L1/Adam/10epochs，不声称原CUDA执行。最新同SHA独立检查48991553974也success；完整产物和误差指标已核验，见下文。
 
-最新进展：Q1十一组真实VWW设计空间评价、Q8四约束双配置比较、Q9联合约束搜索和Q10可行性推导已有完整证据，Q1/Q8/Q9/Q10答案已写入笔记本。Q8参数已采用实测调优配置。原cell57的四约束、每组300候选随机搜索另行补验中，整份Lab尚未宣称完成。本地未训练或执行课程模型；以下早期“待完成”记录按末尾终态更新。
+最新结论：原Q1–Q10的代码、完整原预算实验和书面答案均已逐项核对，公开自学范围通过。四约束随机300候选补验49067075208成功且完整工件已核验；最终答案源码5f901d5的七项独立检查也成功。CPU适配、单seed和解析内存约定明确记录，不声称正式提交或官方分数。以下早期“待完成”记录按末尾终态更新。
 
 ## 原始准确率数据训练结果
 
@@ -91,3 +91,20 @@ Q8原run [49013185415](https://github.com/edidada/mit-65940-f26-notebooks/action
 答案及cell62调优参数同步源码 `5f901d52020fab32db450af1ed3d747b808e3ceb`。Q8比较runner保留明确的历史弱配置及其来源SHA，避免答案更新后误把调优配置当成旧基线。已完成的长Q8比较改为手动触发，后续答案编辑不自动重复八次模型评价。
 
 完整性复查还识别到原cell57的四种独立随机约束未被Q9的联合约束运行覆盖，已启动 [49067075208](https://github.com/edidada/mit-65940-f26-notebooks/actions/runs/49067075208)：每组原300个可行候选、原BN校准和4030图像验证。当前运行中；不将Q8成功替代这四组原题要求。
+
+## 四约束随机补验与 Q1–Q10 终审
+
+`5f901d52020fab32db450af1ed3d747b808e3ceb` / [49067075208](https://github.com/edidada/mit-65940-f26-notebooks/actions/runs/49067075208) 已completed-success，每组原300个可行候选，所有选中子网原BN校准后在4030张图像测量。
+
+| 独立约束 | 真实准确率 | MACs | 峰值激活 |
+|---|---:|---:|---:|
+| ≤50M MACs | 92.3573% | 49.650304M | 250KB |
+| ≤100M MACs | 92.8536% | 97.747168M | 500KB |
+| ≤256KB | 92.1340% | 53.769104M | 250KB |
+| ≤512KB | 93.3002% | 121.450560M | 500KB |
+
+这里每个约束分别检查，不能给MACs≤100M那组强加250KB联合限制。50M随机结果略高于Q8调优进化结果92.2829%，故不宣称进化普遍优于随机；其余三约束进化观察值较高，仍受单seed及搜索预算不同的限制。[原summary及结构](EML-lab3-evidence/49067075208/lab3-random-results/summary.json)已归档。完整artifact16657150674为16242726字节，SHA256 `828d2a782345839adde7112a563ad1e3637f9df99f4b153fc38039bd306a30e7` 与API一致，全部CRC通过；四份子网权重保存在本地完整工件，报告仓库保留逐文件哈希。
+
+[逐题验收表](EML-lab3-evidence/public-requirement-audit.json)将Q1设计探索、Q2效率API、Q3预测器、Q4原10epoch训练、Q5随机搜索、Q6实际测量、Q7进化实现、Q8调参、Q9三条件、Q10可行性分别映射到原run/源码与具体工件。终审实际检查每个原资源约束、所有4030图像计数、40k/10k训练划分/10epoch、Q9三阈值及Q10源码下界。当前八个函数/类AST均与80b29c4原训练版本一致；所有代码cell仅62/64的调优参数相对该训练版本改变，其参数与已完成原实测相符。
+
+最终源码5f901d5的49067075152七项Lab3检查completed-success；同SHA49067075161的Lab4及49067075207的Lab0/Lab2检查也success。公开自学Q1–Q10完成；原正式身份提交/官方评分未做，不把CPU推理称为MCU部署。
