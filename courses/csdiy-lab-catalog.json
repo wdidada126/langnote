@@ -7479,8 +7479,8 @@
           "local_commit": "504732e0764aaf3445670e6e578edc61ff9f08fa"
         }
       ],
-      "status": "待核实最新期次",
-      "labs_status": "已 fork/clone 并建立实验分支；实验待逐项验收",
+      "status": "已核对2026作业规范；要求私有仓库，待私有验证渠道",
+      "labs_status": "只读核对；HW0五项C++练习及后续Homeworks未实现；不发布公开解答，不计完成",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/计算机图形学/USTC ComputerGraphics.md",
       "csdiy_source_blob": "ec5db7b5b286a75808a4740f751e8c474d8051ef",
@@ -7496,7 +7496,17 @@
           "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1028)>"
         }
       ],
-      "reviewed_course_urls": []
+      "reviewed_course_urls": [],
+      "private_solution_policy": {
+        "source": "https://github.com/USTC-CG/USTC_CG_26/blob/504732e0764aaf3445670e6e578edc61ff9f08fa/Homeworks/README.md",
+        "source_commit": "504732e0764aaf3445670e6e578edc61ff9f08fa",
+        "reviewed_at": "2026-12-13",
+        "requirements": [
+          "private fork",
+          "该 GitHub 项目作为本课程作业专用的，设为私有的，不要公开"
+        ],
+        "verification_status": "私有Actions免费额度待确认，尚未发起私有训练或构建"
+      }
     },
     {
       "id": "mitweb",
@@ -7524,7 +7534,14 @@
           "labs_status": "未实现；仅建立源码工作区",
           "work_branch": "edidada/mitweb-labs",
           "checkout_status": "已克隆并建立实验分支",
-          "local_commit": "2f62790ecc5feaf97600e94338ba3807982cdbd6"
+          "local_commit": "2f62790ecc5feaf97600e94338ba3807982cdbd6",
+          "execution_policy": {
+            "status": "skipped",
+            "reason": "user-request-ts-js-labs",
+            "effective_date": "2026-12-13",
+            "counts_as_completed": false,
+            "preserve_existing_code_and_evidence": true
+          }
         },
         {
           "course": "mitweb",
@@ -7542,11 +7559,18 @@
           "labs_status": "未实现；仅建立源码工作区",
           "work_branch": "edidada/mitweb-labs",
           "checkout_status": "已克隆并建立实验分支",
-          "local_commit": "89144b72ba5369da1edc5677eeb74dd4d7cec448"
+          "local_commit": "89144b72ba5369da1edc5677eeb74dd4d7cec448",
+          "execution_policy": {
+            "status": "skipped",
+            "reason": "user-request-ts-js-labs",
+            "effective_date": "2026-12-13",
+            "counts_as_completed": false,
+            "preserve_existing_code_and_evidence": true
+          }
         }
       ],
       "status": "待核实最新期次",
-      "labs_status": "已 fork/clone 并建立实验分支；实验待逐项验收",
+      "labs_status": "跳过（TS/JS）：剩余实现与补验不再推进，未完成项不计完成。既有记录：已 fork/clone 并建立实验分支；实验待逐项验收",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/Web开发/mitweb.md",
       "csdiy_source_blob": "6521546823dba71db922c9c176beeb858cd65a48",
@@ -7562,7 +7586,16 @@
           "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'webdevelopment.mit.edu'. (_ssl.c:1028)>"
         }
       ],
-      "reviewed_course_urls": []
+      "reviewed_course_urls": [],
+      "execution_policy": {
+        "status": "skipped",
+        "reason": "user-request-ts-js-labs",
+        "effective_date": "2026-12-13",
+        "scope": "剩余TS/JS主实现Lab、补验、重新运行CI",
+        "preserve_existing_code_and_evidence": true,
+        "counts_as_completed": false,
+        "note": "附带JS/TS页面、工具或依赖不自动排除其他语言主实现Lab"
+      }
     },
     {
       "id": "CS142",
@@ -7626,11 +7659,18 @@
           "local_commit": "5599afe68cf308ac2238fcdbe06deec21f9bc7e7",
           "verified_at": "2026-11-02",
           "checkout_status": "已导入官方发行包并建立实验分支",
-          "labs_status": "Project1–7公开自学范围已验收；Project8四故事14点功能已远端验证，带讲解视频及提交链接仍未完成"
+          "labs_status": "Project1–7公开自学范围已验收；Project8四故事14点功能已远端验证，带讲解视频及提交链接仍未完成",
+          "execution_policy": {
+            "status": "skipped",
+            "reason": "user-request-ts-js-labs",
+            "effective_date": "2026-12-13",
+            "counts_as_completed": false,
+            "preserve_existing_code_and_evidence": true
+          }
         }
       ],
       "status": "官网Spring2023公开starter已取得；未确证更新期次",
-      "labs_status": "Project1–7公开自学范围已验收；Project8四故事14点功能已远端验证，带讲解视频及提交链接仍未完成",
+      "labs_status": "跳过（TS/JS）：剩余实现与补验不再推进，未完成项不计完成。既有记录：Project1–7公开自学范围已验收；Project8四故事14点功能已远端验证，带讲解视频及提交链接仍未完成",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/Web开发/CS142.md",
       "csdiy_source_blob": "1b3ba91bfb89abccbe2c0213c8c1f125dbb28072",
@@ -7752,7 +7792,16 @@
           "report": "courses/lab-reports/CS142-project8-final-analysis.md",
           "run_url": "https://github.com/edidada/cs142-s23-starters/actions/runs/46269490199"
         }
-      ]
+      ],
+      "execution_policy": {
+        "status": "skipped",
+        "reason": "user-request-ts-js-labs",
+        "effective_date": "2026-12-13",
+        "scope": "剩余TS/JS主实现Lab、补验、重新运行CI",
+        "preserve_existing_code_and_evidence": true,
+        "counts_as_completed": false,
+        "note": "附带JS/TS页面、工具或依赖不自动排除其他语言主实现Lab"
+      }
     },
     {
       "id": "fullstackopen",
@@ -7779,11 +7828,18 @@
           "labs_status": "未实现；仅建立源码工作区",
           "work_branch": "edidada/fullstackopen-labs",
           "checkout_status": "已克隆并建立实验分支",
-          "local_commit": "cd4b46748ee2aff75fe7bbba6c5937be142a72e3"
+          "local_commit": "cd4b46748ee2aff75fe7bbba6c5937be142a72e3",
+          "execution_policy": {
+            "status": "skipped",
+            "reason": "user-request-ts-js-labs",
+            "effective_date": "2026-12-13",
+            "counts_as_completed": false,
+            "preserve_existing_code_and_evidence": true
+          }
         }
       ],
       "status": "待核实最新期次",
-      "labs_status": "已 fork/clone 并建立实验分支；实验待逐项验收",
+      "labs_status": "跳过（TS/JS）：剩余实现与补验不再推进，未完成项不计完成。既有记录：已 fork/clone 并建立实验分支；实验待逐项验收",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/Web开发/fullstackopen.md",
       "csdiy_source_blob": "f9ef333b17af2248105441bf4d90bfbaa16f672e",
@@ -7816,7 +7872,16 @@
       "reviewed_course_urls": [
         "https://fullstackopen.com/en/part0/general_info/"
       ],
-      "version_note": "滚动课程；官方已取消年度版本，2026部分扩展迁移courses.mooc.fi"
+      "version_note": "滚动课程；官方已取消年度版本，2026部分扩展迁移courses.mooc.fi",
+      "execution_policy": {
+        "status": "skipped",
+        "reason": "user-request-ts-js-labs",
+        "effective_date": "2026-12-13",
+        "scope": "剩余TS/JS主实现Lab、补验、重新运行CI",
+        "preserve_existing_code_and_evidence": true,
+        "counts_as_completed": false,
+        "note": "附带JS/TS页面、工具或依赖不自动排除其他语言主实现Lab"
+      }
     },
     {
       "id": "CS571",
@@ -7843,7 +7908,14 @@
           "labs_status": "HW0虚构练习介绍JSON与提交ZIP结构远程通过；未提交Gradescope",
           "work_branch": "edidada/cs571-hw0",
           "checkout_status": "已推送；最终HEAD独立README验证通过",
-          "local_commit": "175e0fb3e3563f35efcceab59195277c1a7ecb88"
+          "local_commit": "175e0fb3e3563f35efcceab59195277c1a7ecb88",
+          "execution_policy": {
+            "status": "skipped",
+            "reason": "user-request-ts-js-labs",
+            "effective_date": "2026-12-13",
+            "counts_as_completed": false,
+            "preserve_existing_code_and_evidence": true
+          }
         },
         {
           "course": "CS571",
@@ -7861,7 +7933,14 @@
           "labs_status": "公开页面与订单/申请功能完成；25项远程Chromium断言通过，真实ID/API/Gradescope未验收",
           "work_branch": "edidada/cs571-hw1",
           "checkout_status": "已推送；最终HEAD浏览器通过",
-          "local_commit": "a4fa344a91477475b98223f80137688171b6a32f"
+          "local_commit": "a4fa344a91477475b98223f80137688171b6a32f",
+          "execution_policy": {
+            "status": "skipped",
+            "reason": "user-request-ts-js-labs",
+            "effective_date": "2026-12-13",
+            "counts_as_completed": false,
+            "preserve_existing_code_and_evidence": true
+          }
         },
         {
           "course": "CS571",
@@ -7879,7 +7958,14 @@
           "labs_status": "六项公开功能完成；44项远程Chromium断言和五种响应式布局通过，真实ID/API/Gradescope未验收",
           "work_branch": "edidada/cs571-hw2",
           "checkout_status": "已推送；最终HEAD浏览器通过",
-          "local_commit": "c9358c556cd674964d35055aaa69184a7d4f25b1"
+          "local_commit": "c9358c556cd674964d35055aaa69184a7d4f25b1",
+          "execution_policy": {
+            "status": "skipped",
+            "reason": "user-request-ts-js-labs",
+            "effective_date": "2026-12-13",
+            "counts_as_completed": false,
+            "preserve_existing_code_and_evidence": true
+          }
         },
         {
           "course": "CS571",
@@ -7897,7 +7983,14 @@
           "labs_status": "五项公开功能完成；原生产构建、修改组件lint、79项Chromium断言通过；真实ID/API/Gradescope未验收",
           "work_branch": "edidada/cs571-hw3",
           "checkout_status": "已推送；最终HEAD生产构建及浏览器通过",
-          "local_commit": "05d26fb66c7091db8b8c9b5ac9868688fce07c16"
+          "local_commit": "05d26fb66c7091db8b8c9b5ac9868688fce07c16",
+          "execution_policy": {
+            "status": "skipped",
+            "reason": "user-request-ts-js-labs",
+            "effective_date": "2026-12-13",
+            "counts_as_completed": false,
+            "preserve_existing_code_and_evidence": true
+          }
         },
         {
           "course": "CS571",
@@ -7915,7 +8008,14 @@
           "labs_status": "HW4公开功能完成；原生产构建/任务组件lint/36项Chromium断言通过，真实ID/API/Gradescope未验收",
           "work_branch": "edidada/cs571-hw4",
           "checkout_status": "已推送；最终HEAD远程构建及浏览器验收成功",
-          "local_commit": "feb17b4c5dee5bd2bd3be5e4e997d9d8787f8ddf"
+          "local_commit": "feb17b4c5dee5bd2bd3be5e4e997d9d8787f8ddf",
+          "execution_policy": {
+            "status": "skipped",
+            "reason": "user-request-ts-js-labs",
+            "effective_date": "2026-12-13",
+            "counts_as_completed": false,
+            "preserve_existing_code_and_evidence": true
+          }
         },
         {
           "course": "CS571",
@@ -7933,7 +8033,14 @@
           "labs_status": "HW5公开功能完成；原生产构建/任务组件lint/24项Chromium断言通过，真实ID/API/Gradescope未验收",
           "work_branch": "edidada/cs571-hw5",
           "checkout_status": "已推送；最终HEAD远程构建及浏览器验收成功",
-          "local_commit": "5a4608fb88f127b1898b49d9b6f90be36e1bcd36"
+          "local_commit": "5a4608fb88f127b1898b49d9b6f90be36e1bcd36",
+          "execution_policy": {
+            "status": "skipped",
+            "reason": "user-request-ts-js-labs",
+            "effective_date": "2026-12-13",
+            "counts_as_completed": false,
+            "preserve_existing_code_and_evidence": true
+          }
         },
         {
           "course": "CS571",
@@ -7951,7 +8058,14 @@
           "labs_status": "HW6公开功能完成；原生产构建/任务组件lint/75项Chromium断言通过；显式API模拟，无真实论坛写操作，真实ID/API/Gradescope未验收",
           "work_branch": "edidada/cs571-hw6",
           "checkout_status": "已推送；最终HEAD远程构建及浏览器验收成功",
-          "local_commit": "e36c91658afa000bb2a3ead720ba1e93afea6728"
+          "local_commit": "e36c91658afa000bb2a3ead720ba1e93afea6728",
+          "execution_policy": {
+            "status": "skipped",
+            "reason": "user-request-ts-js-labs",
+            "effective_date": "2026-12-13",
+            "counts_as_completed": false,
+            "preserve_existing_code_and_evidence": true
+          }
         },
         {
           "course": "CS571",
@@ -7969,7 +8083,14 @@
           "labs_status": "五项公开功能完成；Android生产export与33项原生UI断言通过，截图/录屏归档；真实API及Canvas/Kaltura未验收",
           "work_branch": "edidada/cs571-hw7",
           "checkout_status": "已推送；最终HEAD原Android生产导出及原生模拟器验收成功",
-          "local_commit": "1de4f2885679c96d0ca0dbf3f408c559b45ae91c"
+          "local_commit": "1de4f2885679c96d0ca0dbf3f408c559b45ae91c",
+          "execution_policy": {
+            "status": "skipped",
+            "reason": "user-request-ts-js-labs",
+            "effective_date": "2026-12-13",
+            "counts_as_completed": false,
+            "preserve_existing_code_and_evidence": true
+          }
         },
         {
           "course": "CS571",
@@ -7987,7 +8108,14 @@
           "labs_status": "五项公开功能源码已实现；最终HEAD原生Android复验中，未计通过；真实API及正式提交未验收",
           "work_branch": "edidada/cs571-hw8",
           "checkout_status": "已提交推送；远程验收中",
-          "local_commit": "c804424d2bd0c8fb2369e70b75c6d283f7075b9c"
+          "local_commit": "c804424d2bd0c8fb2369e70b75c6d283f7075b9c",
+          "execution_policy": {
+            "status": "skipped",
+            "reason": "user-request-ts-js-labs",
+            "effective_date": "2026-12-13",
+            "counts_as_completed": false,
+            "preserve_existing_code_and_evidence": true
+          }
         },
         {
           "course": "CS571",
@@ -8005,7 +8133,14 @@
           "labs_status": "六项公开功能源码已实现；最终HEAD生产导出与原生Android验收中，未计通过；真实API及正式提交未验收",
           "work_branch": "edidada/cs571-hw9",
           "checkout_status": "已提交推送；远程验收中",
-          "local_commit": "24e5366bf4053ca42ee185be8d28686681a46253"
+          "local_commit": "24e5366bf4053ca42ee185be8d28686681a46253",
+          "execution_policy": {
+            "status": "skipped",
+            "reason": "user-request-ts-js-labs",
+            "effective_date": "2026-12-13",
+            "counts_as_completed": false,
+            "preserve_existing_code_and_evidence": true
+          }
         },
         {
           "course": "CS571",
@@ -8023,7 +8158,14 @@
           "labs_status": "四项公开功能已验收，61项浏览器断言；真实API及Gradescope未验收",
           "work_branch": "edidada/cs571-hw10",
           "checkout_status": "已推送；最终HEAD远程构建/lint/浏览器验收成功",
-          "local_commit": "e2a847864edbb89902ed7108f4bdf789996c30bc"
+          "local_commit": "e2a847864edbb89902ed7108f4bdf789996c30bc",
+          "execution_policy": {
+            "status": "skipped",
+            "reason": "user-request-ts-js-labs",
+            "effective_date": "2026-12-13",
+            "counts_as_completed": false,
+            "preserve_existing_code_and_evidence": true
+          }
         },
         {
           "course": "CS571",
@@ -8041,11 +8183,18 @@
           "labs_status": "五项工具与agent循环公开功能通过，342项浏览器断言/确认取消/28秒自动录屏；真实API及Canvas/Kaltura未验收",
           "work_branch": "edidada/cs571-hw11",
           "checkout_status": "已推送；最终HEAD远程构建/任务lint/浏览器通过",
-          "local_commit": "bc1dc3cc52d8ebfb4ff978509f98d091635a0d27"
+          "local_commit": "bc1dc3cc52d8ebfb4ff978509f98d091635a0d27",
+          "execution_policy": {
+            "status": "skipped",
+            "reason": "user-request-ts-js-labs",
+            "effective_date": "2026-12-13",
+            "counts_as_completed": false,
+            "preserve_existing_code_and_evidence": true
+          }
         }
       ],
       "status": "待核实最新期次",
-      "labs_status": "HW0–HW7公开功能完成；真实Badger ID/API/Gradescope/Canvas未验收，HW8–11继续",
+      "labs_status": "跳过（TS/JS）：剩余实现与补验不再推进，未完成项不计完成。既有记录：HW0–HW7、HW10–HW11公开功能已有证据；真实ID/API/课程形式提交未验收，HW8–HW9未完成；详细历史分数与运行见backlog",
       "verified_at": "2026-12-08",
       "csdiy_source_path": "docs/Web开发/CS571.md",
       "csdiy_source_blob": "e3a95bc080d21ab3e5e5ccd772f21acae71c5de5",
@@ -8234,7 +8383,16 @@
           "run_id": "48703354469",
           "report": "courses/lab-reports/CS571-hw11-analysis.md"
         }
-      ]
+      ],
+      "execution_policy": {
+        "status": "skipped",
+        "reason": "user-request-ts-js-labs",
+        "effective_date": "2026-12-13",
+        "scope": "剩余TS/JS主实现Lab、补验、重新运行CI",
+        "preserve_existing_code_and_evidence": true,
+        "counts_as_completed": false,
+        "note": "附带JS/TS页面、工具或依赖不自动排除其他语言主实现Lab"
+      }
     },
     {
       "id": "Data100",

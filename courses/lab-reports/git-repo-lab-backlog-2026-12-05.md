@@ -4,6 +4,8 @@
 
 执行范围更新（2026-12-13）：按用户要求，后续跳过 TypeScript（TS）/JavaScript（JS）相关 Lab，包括以 TS/JS、React、React Native、Node.js 为主要实现内容的作业；目前明确包括 CS571 HW0–HW11、mitweb Catbook/skeleton、fullstackopen，以及 CS142 的剩余 TS/JS 项目与补验。已有源码、报告和验收证据保留；未完成项标记为“跳过”，不计为完成，也不再推进实现、补验或重新运行 CI。其他课程仅因配套页面、工具或依赖使用 JS/TS，不自动排除；仍按 Lab 的主要实现内容判断。安全相关跳过及 Ruby/Java 顺延规则继续生效。
 
+上述四门课程及其仓库已同步写入 `courses/csdiy-lab-catalog.json` 的 `execution_policy.status=skipped`；台账的历史实现与验收记录保留，跳过不会改写为已完成。
+
 执行更新（2026-12-05）：按用户要求跳过安全相关 Lab（MIT6.1600、MIT6.858、CSE365、CSE466、SEEDLabs）。CA Lab1/Lab2 公开自学范围已实现并完成远程验收，详见 `CA-lab1-analysis.md`、`CA-lab2-analysis.md`；物理 UPMEM、私有 grader、bonus 未验收。DDCA Lab8/9 软件验证完成，FPGA/Vivado 另算。
 
 后续进展：CA Lab1 `06b9193` 已集成 L2/DRAM/写回/刷新，Actions `47518401274` 完成成功：四种宏组合各 95 个原输入架构回归，以及缓存/周期/刷新/MSHR 断言。对照数据已归档；独立时序终审和 PDF 报告尚未完成，继续保留未完成状态。
@@ -106,7 +108,7 @@ CS161、CS170、CS110、CS168、CS50AI、CS162、CMU 10-414、CS142、CS148、CS
 |---|---|---|
 | GAMES103 | `csharp\games103-official` | Unity `HW1` → `HW2` → `HW3` → `HW4` |
 | 15462 | `cpp\csdiy-scotty3d` | Scotty3D `assignments` 顺序推进 |
-| USTC-CG | `cpp\ustc-cg-2026` | `Homeworks` + Framework2D/3D/DDPM/Renderformer，先核对当期要求 |
+| USTC-CG | `cpp\ustc-cg-2026` | 已核对 2026 `Homeworks`：明确要求私有仓库；待私有验证渠道，不发布公开解答，未完成 |
 | mitweb | `js\mit-weblab-catbook` | **跳过（TS/JS）**：Catbook 系列 Lab |
 | mitweb | `js\mit-weblab-skeleton` | **跳过（TS/JS）**：课程 skeleton 基线，配合 Catbook |
 | fullstackopen | `js\fullstack-routed-anecdotes` | **跳过（TS/JS）**：routed anecdotes 及后续 part |
@@ -204,7 +206,7 @@ CS161、CS170、CS110、CS168、CS50AI、CS162、CMU 10-414、CS142、CS148、CS
 - [ ] CSE234：PA1
 - [ ] GAMES103：HW1–HW4及各bonus算法已实现；最终70ed6bd的HW1/HW2/HW3回归49088136073/49088177928/49088183378分别9/12/13项成功，HW4十四项49088136222成功，含四组原100×100网格各360帧；全部完整工件SHA256/API/CRC已验。保留HW1穿透、HW2较大应变、HW4双向下沉与大瞬态波幅限制；真实Unity场景导入/交互仍未验收，整套未完成。详见[HW1](GAMES103-HW1-analysis.md)、[HW2](GAMES103-HW2-analysis.md)、[HW3](GAMES103-HW3-analysis.md)、[HW4](GAMES103-HW4-analysis.md)
 - [ ] 15462：Scotty3D 第一个 assignment
-- [ ] USTC-CG：先核对 Homeworks 与框架对应关系
+- [ ] USTC-CG：2026 作业规范已核对；必须私有仓库，待私有验证渠道；HW0 五项 C++ 练习及后续 Homeworks 未实现
 
 ### P3：先补来源或环境，暂不作为代码 Lab
 
@@ -303,6 +305,7 @@ python "$env:TEMP\catalog-stats.py"
 - CS285 HW5：5f4ac79 / 49070186263配置八组原百万步alpha对照，SAC+BC cube30/300、IQL cube1/10、FQL cube30/100及soccer3/10，350k/270分钟分段但总预算仍原1M。十项检查及连续/分段实际FQL更新的checkpoint/Adam/RNG/CSV逐值比较成功；当前SAC+BC两组第一段运行，未宣称完整对照或达标。原HW3及HW5续训保持运行。
 - CSE234 PA1已实现本地代码；首轮53项51通过、2个原LayerNorm用例将3×4输出指定为normalized_shape=[3]，保持原测试和合法形状语义，不记全部通过；完整20epoch MNIST及原性能benchmark未启动。复核[官网](https://haoailab.com/cse234-w25/assignments/)发现明确不允许公开解答，已撤回本次新建公开实现分支/失败运行，本地源码和原证据保留。当前凭证无账单读取权限，私有验证等待免费额度确认；不是TS/JS跳过项，也不计完成。详见[CSE234 PA1进展](CSE234-PA1-analysis.md)。
 - 15462 Scotty3D的README同样明确要求私有仓库；目前仅只读核对，未修改或推送解答。其主实现是C++，配套Maekfile.js不触发TS/JS过滤；后续须使用合适私有验证渠道。
+- USTC-CG 2026：官方源码 `504732e0764aaf3445670e6e578edc61ff9f08fa` 的 [Homeworks 规范](https://github.com/USTC-CG/USTC_CG_26/blob/504732e0764aaf3445670e6e578edc61ff9f08fa/Homeworks/README.md) 要求 private fork，并明确“设为私有的，不要公开”。已确认 `project` 为起点、`documents` 为要求、`samples` 为参考；HW0 是五项依次完成的 C++ 练习，须先实现再读对应参考。本轮只读核对，未发布公开实现；私有 Actions 免费额度仍待确认，未使用付费资源。该限制不属于 TS/JS 跳过，不计完成。
 
 - GAMES103 HW1：b7f977a / 49073378717 completed-success，7项解析/机制检查和双算法各29416原OBJ顶点×360帧通过；完整artifact的API SHA256/CRC及仅替换两个脚本的Unity包已核验归档。形状匹配最低y=-0.09330657、最高x=2.1073022，保留实际离散穿透；适配器不执行Unity引擎，HW1不标完整完成。后续按官方2021 HW2讲义继续C#布料模拟，仍跳过安全和TS/JS主实现Lab。
 - GAMES103 HW2：6fbb058 / 49076243761 completed-success，8项独立解析/机制与4组原441顶点×360帧数值检查通过；保留原32迭代及所有控制参数，工件完整SHA256/API/CRC与仅双脚本替换包核验归档。固定点误差0，最小自由顶点球心距2.6999996；最大边长相对误差隐式0.6671、PBD1.5380，未冒称低应变或完整验收。原CSV/末帧网格图详见[HW2报告](GAMES103-HW2-analysis.md)。同SHA HW1回归49076243600成功，真实Unity交互/渲染仍待补。
