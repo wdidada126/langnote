@@ -60,3 +60,15 @@ FQL两组到700k仍零成功率，不能用完成训练或低损失替代成功�
 这也暴露后续恢复的日志一致性问题：旧Logger直接追加原train.csv，可能保留checkpoint之后已经回滚的记录。`6af92b150220d1fd867e4ff8298d1715dea10c57`已修复未来运行：开始恢复时按checkpoint next_step保留有效前缀、按步数去重，原CSV先另存备份，再原子更新日志；优化器、数据和学习步数未改。新增恢复/重新追加真实CSV的独立测试，连同原八项检查在 [49069072760](https://github.com/edidada/cs285-spring2026/actions/runs/49069072760) 全部success（九项）。完整884字节检查工件SHA256 `5f567df57e277907236bf4d0307e25048beb43930b810c567c2313ae4a53c6c5` 与API一致、CRC通过。
 
 正在运行的49067882061仍明确绑定a148c7e，没有被这次日志修正取消或重启；其未来train.csv需要按实际恢复来源审阅，不能称已经使用6af92b1新逻辑。原eval.csv各点与已保存checkpoint一致，最终成功率和完整预算仍以终态重新加载验证为准。
+
+## 原百万步 alpha 对照已启动
+
+源码 `5f4ac7997ddc75d9324cc6915a75952fc9afe8ab` / [49070186263](https://github.com/edidada/cs285-spring2026/actions/runs/49070186263)新增八组原预算实验：SAC+BC cube α30/300，与已完成α100组成三值比较；IQL cube α1/10，与正在续训的α3组成三值比较；FQL cube α30/100、soccer α3/10，针对原α1尚为零成功率补实测调参。每组保持原256×4网络、batch256、seed0、25回合评价及百万步预算，IQL expectile0.9、FQL原10步Euler；没有以小网络或少量步数替代对照。
+
+新增可选segment_steps/max_runtime_seconds只控制何时保存running状态并交接远程job，不修改training_steps=1000000或全局步数。每段最多350000次更新/270分钟，最多四段依次恢复原agent/optimizer/NumPy/Torch状态；完成时仍须证明completed/next_step=1000001及最终百万步评价。数据/源码/依赖哈希、实际运行库版本、参数和每段真实状态均记录；恢复前验证身份一致。日志按checkpoint有效前缀恢复，最终审计要求训练步数唯一有序且不超出保存状态。
+
+新十项独立检查在49070186202及该sweep的checks gate均success：除原九项外，实际离线FQL训练循环17次更新的连续运行与7次+恢复逐值比较agent、target、Adam、全局RNG和两个CSV完全一致。这是小夹具的恢复机制证据，不是百万步训练或OGBench环境状态逐位等价证明。正式分段使用原离线checkpoint语义，不声称重新构造的OGBench评价环境状态逐位一致。
+
+当前sweep仅SAC+BC α30/300第一段在运行，其余组合等待；没有完整alpha比较终态，不预写敏感性或FQL改进结论。原49067882061四组续训和HW3 Pacman运行没有被该新实验取消或替换。最终达标、三值完整曲线、PDF和小于100MB交付包仍待实际结果。
+
+十项检查的完整工件16657796458为1116字节，SHA256 `043bb6fbd31e523210dfb6611ffc45fad627849c873af0f8490490a217106d0c` 与API一致，所有ZIP CRC通过。[原日志](CS285-hw5-evidence/49070186202/hw5-checks.log)实际输出Ran10/OK，原run JSON绑定5f4ac79；不以较早九项检查代替新分段代码验收。
