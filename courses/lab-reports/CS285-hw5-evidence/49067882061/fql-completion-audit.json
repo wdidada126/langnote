@@ -1,0 +1,104 @@
+[
+  {
+    "task": "cube",
+    "commit": "a148c7e218b0f3275fd57fc43f66392b957bae39",
+    "run": 49067882061,
+    "job": 150934375258,
+    "job_conclusion": "success",
+    "resume_next_step": 700001,
+    "checkpoint": {
+      "status": "completed",
+      "next_step": 1000001,
+      "checkpoint_sha256": "4b9408dd9be0b1893ecae7fec4f4823c0ef5b412c8856bc93a3f8338ca75865b",
+      "final_eval_step": 1000000,
+      "final_success_rate": 0.0,
+      "maximum_success_rate": 0.0,
+      "original_training_steps": 1000000,
+      "evaluation_trajectories": 25,
+      "formal_submission": false
+    },
+    "official_fql_threshold": 0.8,
+    "threshold_uses": "final",
+    "threshold_met": false,
+    "raw_train_rows": 104,
+    "valid_unique_train_rows": 101,
+    "omitted_stale_rows": [
+      {
+        "row_index": 71,
+        "step": 710000
+      },
+      {
+        "row_index": 72,
+        "step": 720000
+      },
+      {
+        "row_index": 73,
+        "step": 730000
+      }
+    ],
+    "raw_eval_rows": 11,
+    "flags_log_name_is_original_config_label": true,
+    "local_torch_execution": false
+  },
+  {
+    "task": "soccer",
+    "commit": "a148c7e218b0f3275fd57fc43f66392b957bae39",
+    "run": 49067882061,
+    "job": 150934375187,
+    "job_conclusion": "success",
+    "resume_next_step": 700001,
+    "checkpoint": {
+      "status": "completed",
+      "next_step": 1000001,
+      "checkpoint_sha256": "2e59acc6973044fcf0309bd67071cfc94d28ba3266b6ff57ab8b5bce221317d3",
+      "final_eval_step": 1000000,
+      "final_success_rate": 0.04,
+      "maximum_success_rate": 0.04,
+      "original_training_steps": 1000000,
+      "evaluation_trajectories": 25,
+      "formal_submission": false
+    },
+    "official_fql_threshold": 0.3,
+    "threshold_uses": "maximum",
+    "threshold_met": false,
+    "raw_train_rows": 109,
+    "valid_unique_train_rows": 101,
+    "omitted_stale_rows": [
+      {
+        "row_index": 71,
+        "step": 710000
+      },
+      {
+        "row_index": 72,
+        "step": 720000
+      },
+      {
+        "row_index": 73,
+        "step": 730000
+      },
+      {
+        "row_index": 74,
+        "step": 740000
+      },
+      {
+        "row_index": 75,
+        "step": 750000
+      },
+      {
+        "row_index": 76,
+        "step": 760000
+      },
+      {
+        "row_index": 77,
+        "step": 770000
+      },
+      {
+        "row_index": 78,
+        "step": 780000
+      }
+    ],
+    "raw_eval_rows": 11,
+    "flags_log_name_is_original_config_label": true,
+    "local_torch_execution": false
+  }
+]

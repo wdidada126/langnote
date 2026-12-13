@@ -93,3 +93,18 @@ FQL两组到700k仍零成功率，不能用完成训练或低损失替代成功�
 完整 cube artifact `16663560171` 为17520620 bytes，SHA256 `2b57fdb602d6e18e4919cb24fd8916f12b04a05bb02ecf4b536fc7bc283b0332`；soccer artifact `16664206691` 为18103478 bytes，SHA256 `af1d2e3f25e63943f832ebaf08a14eeba4bbdecb0eac6fe150995b1c500aeb76`。两包均匹配 API digest，全部 ZIP CRC 通过；下载后的实际 checkpoint SHA 与远程重载摘要逐一一致：cube `896f5c0f48993d9b08d2d572c9c48533225e82c3b5ec1cae62ca37be63e3264c`，soccer `f872f21f94d8edb2de2fd198a0138c4bad60a19c9558acc26beb4212e3270154`。
 
 [两组终态审计](CS285-hw5-evidence/49067882061/iql-completion-audit.json)、每组原完成摘要/命令/flags/eval.csv、原始与派生 train.csv、训练日志无损 gzip 及逐文件哈希均归档。当前选定 alpha 下 SAC+BC 的 cube/soccer 最终成功率100%/16%，IQL 为84%/8%；这只是当前两对实际实验，至少三种 alpha 的完整敏感性曲线仍在训练，暂不能形成完整敏感性结论。IQL 第2题尚缺完整三值对照，FQL、全部比较、PDF与正式小于100MB交付包也未完成；不将两组预算达标冒充整份 HW5 完成。
+
+## FQL α=1 两组完成原百万步预算
+
+`a148c7e218b0f3275fd57fc43f66392b957bae39` 的 [49067882061](https://github.com/edidada/cs285-spring2026/actions/runs/49067882061) 四个 job 均已成功结束。两个 FQL job 分别为 cube `150934375258` 和 soccer `150934375187`。两组从各自审计过的 700001 步状态继续，使用同一配置的 256×4 网络、batch 256、seed 0、10 步 Euler 与每次 25 回合评估。远程工作流重新加载最终 checkpoint，确认 `completed`、`next_step=1000001`，以及最后评估步为 1000000。
+
+| FQL α=1 | 最终成功率 | 最好成功率 | 作业标准 | 判定 |
+| --- | ---: | ---: | --- | --- |
+| cube | 0% | 0% | 百万步最终 >80% | 未达到 |
+| soccer | 4%（1/25） | 4%（1/25） | 百万步内最好 >30% | 未达到 |
+
+原始 CSV 每组都有 11 个评估点。cube 全程为零，soccer 在最后一次评估才记录到一次成功。α 对照仍在同一百万步预算下运行，cube 为 30/100，soccer 为 3/10。[官方 HW5 4.4 节](https://rail.eecs.berkeley.edu/deeprlcourse/static/homeworks/hw5.pdf)
+
+cube 工件 `16672659393` 共 18061661 字节，SHA256 为 `64d8ece8b445e3c105b2893301d338132d9eaaddab9b6a856b4dfd4b8463cc1f`。soccer 工件 `16670060027` 共 17842711 字节，SHA256 为 `827d06e7537a0cfce22aa4ee988cd46d90b9c41a811ed102b5f198e2e36a6e5a`。两包整包 SHA256 与 API 一致、所有 ZIP 条目 CRC 通过，最终 checkpoint 的字节哈希与远程实际重载摘要一致。
+
+原 train.csv 保留 104/109 行，回滚前的重复点分别为 710k–730k 和 710k–780k。另存每步保留最后一条的 101 行派生视图。归档含原 CSV、配置、命令、完整训练日志的无损压缩、job 日志尾部与逐文件哈希。FQL 目标、三值对照、PDF 与提交 ZIP 仍待完成。[FQL 终态审计](CS285-hw5-evidence/49067882061/fql-completion-audit.json)
