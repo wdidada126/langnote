@@ -200,7 +200,7 @@ CS161、CS170、CS110、CS168、CS50AI、CS162、CMU 10-414、CS142、CS148、CS
 - [ ] CS285：HW1公开自学交付已验收，正式提交未做；HW2 40bc56a / 48948623395的18组训练、五项条件、PDF及89文件ZIP已验收；HW3 7409bb5 / 48950441394整体cancelled，11组完整训练及对照曲线已核验；HalfCheetah fixed/auto最高10389/9515、Hopper clip最高2156；Pacman因6小时上限取消，仅记录408k/最高平均评估1397，完整预算/PDF/ZIP待完成；HW4 2f8bd2b / 48951044847十项独立检查通过，完整模型训练及交付未验收；HW5原18b920b的cube alpha100百万步checkpoint经48988905148审计确认完成、最终成功率100%，soccer05eeac4 / 48989377163续训百万步成功，最终16%/最好28%，checkpoint completed/1000001且完整artifact哈希CRC已验，IQL/FQL及额外alpha扫描和完整交付未验收
 - [ ] EML：Lab1 → Lab0 → Lab2
 - [ ] CSE234：PA1
-- [ ] GAMES103：HW1
+- [ ] GAMES103：HW1基础刚体/形状匹配已实现；b7f977a / 49073378717远程9项数值检查及完整工件核验通过，真实Unity场景导入/交互仍未验收；HW2–HW4待推进，详见[GAMES103 HW1](GAMES103-HW1-analysis.md)
 - [ ] 15462：Scotty3D 第一个 assignment
 - [ ] USTC-CG：先核对 Homeworks 与框架对应关系
 
@@ -301,3 +301,5 @@ python "$env:TEMP\catalog-stats.py"
 - CS285 HW5：5f4ac79 / 49070186263配置八组原百万步alpha对照，SAC+BC cube30/300、IQL cube1/10、FQL cube30/100及soccer3/10，350k/270分钟分段但总预算仍原1M。十项检查及连续/分段实际FQL更新的checkpoint/Adam/RNG/CSV逐值比较成功；当前SAC+BC两组第一段运行，未宣称完整对照或达标。原HW3及HW5续训保持运行。
 - CSE234 PA1已实现本地代码；首轮53项51通过、2个原LayerNorm用例将3×4输出指定为normalized_shape=[3]，保持原测试和合法形状语义，不记全部通过；完整20epoch MNIST及原性能benchmark未启动。复核[官网](https://haoailab.com/cse234-w25/assignments/)发现明确不允许公开解答，已撤回本次新建公开实现分支/失败运行，本地源码和原证据保留。当前凭证无账单读取权限，私有验证等待免费额度确认；不是TS/JS跳过项，也不计完成。详见[CSE234 PA1进展](CSE234-PA1-analysis.md)。
 - 15462 Scotty3D的README同样明确要求私有仓库；目前仅只读核对，未修改或推送解答。其主实现是C++，配套Maekfile.js不触发TS/JS过滤；后续须使用合适私有验证渠道。
+
+- GAMES103 HW1：b7f977a / 49073378717 completed-success，7项解析/机制检查和双算法各29416原OBJ顶点×360帧通过；完整artifact的API SHA256/CRC及仅替换两个脚本的Unity包已核验归档。形状匹配最低y=-0.09330657、最高x=2.1073022，保留实际离散穿透；适配器不执行Unity引擎，HW1不标完整完成。后续按官方2021 HW2讲义继续C#布料模拟，仍跳过安全和TS/JS主实现Lab。
