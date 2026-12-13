@@ -3836,11 +3836,13 @@
           "labs_status": "历史Linux0.11系统调用iam/whoami已实现；202f5b1 / 49092182930 completed-success，完整内核编译、Bochs客体原C八用例50%+shell三用例30%及边界检查通过；两次环境/串口验收失败保留，最终整包API SHA256/CRC已核验。人工报告评分/正式提交及其余实验未完成；非2026当期发行",
           "work_branch": "edidada/hitos-labs",
           "checkout_status": "已克隆并建立实验分支",
-          "local_commit": "202f5b13a30e0f16f0508df3e71de0d09d89d4c8"
+          "local_commit": "202f5b13a30e0f16f0508df3e71de0d09d89d4c8",
+          "process_trace_branch": "edidada/hitos-process-trace",
+          "process_trace_commit": "51fed0c883fd3387ce7f4cdb9ef520ae7db56162"
         }
       ],
-      "status": "历史系统调用公开实验通过；其余实验继续，非整套完成",
-      "labs_status": "历史Linux0.11系统调用iam/whoami已实现；202f5b1 / 49092182930 completed-success，完整内核编译、Bochs客体原C八用例50%+shell三用例30%及边界检查通过；两次环境/串口验收失败保留，最终整包API SHA256/CRC已核验。人工报告评分/正式提交及其余实验未完成；非2026当期发行",
+      "status": "历史系统调用与进程轨迹公开实验通过，其余继续",
+      "labs_status": "历史Linux0.11系统调用iam/whoami已实现；202f5b1 / 49092182930 completed-success，完整内核编译、Bochs客体原C八用例50%+shell三用例30%及边界检查通过；两次环境/串口验收失败保留，最终整包API SHA256/CRC已核验。人工报告评分/正式提交及其余实验未完成；非2026当期发行 进程运行轨迹实验51fed0c / 49129957699 completed-success，原Bochs两种时间片、五子进程、N/J/R/W/E、磁盘日志与统计均通过，原系统调用评分回归通过。",
       "verified_at": "2026-11-03",
       "csdiy_source_path": "docs/操作系统/HITOS.md",
       "csdiy_source_blob": "5458cfd699d24657a277c700c827819033d2b9a7",
@@ -3896,6 +3898,27 @@
         "artifact_sha256": "c9af8b304a26b88cc52961bdee33fe2b09987fc7b5955c493361d49bf370eb5c",
         "whole_artifact_api_digest_and_crc_verified": true,
         "report": "courses/lab-reports/HITOS-syscalls-analysis.md"
+      },
+      "process_trace_evidence": {
+        "source_sha": "51fed0c883fd3387ce7f4cdb9ef520ae7db56162",
+        "branch": "edidada/hitos-process-trace",
+        "run_id": 49129957699,
+        "conclusion": "success",
+        "time_slice_ticks": [
+          15,
+          5
+        ],
+        "workload_children": 5,
+        "trace_records": [
+          1503,
+          1963
+        ],
+        "artifact_ids": [
+          16682751570,
+          16682851948
+        ],
+        "whole_artifact_api_digest_and_crc_verified": true,
+        "report": "courses/lab-reports/HITOS-process-trace-analysis.md"
       }
     },
     {

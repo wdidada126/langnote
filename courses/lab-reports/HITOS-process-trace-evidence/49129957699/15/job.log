@@ -1,0 +1,2955 @@
+﻿2026-12-13T15:48:13.9924703Z Current runner version: '2.338.2'
+2026-12-13T15:48:13.9951945Z ##[group]Runner Image Provisioner
+2026-12-13T15:48:13.9952894Z Hosted Compute Agent
+2026-12-13T15:48:13.9953663Z Version: 20261207.648
+2026-12-13T15:48:13.9954356Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+2026-12-13T15:48:13.9955125Z Build Date: 2026-12-07T12:11:09Z
+2026-12-13T15:48:13.9955943Z Worker ID: {1169ece4-b859-409a-b8ad-ed0e3d4373d5}
+2026-12-13T15:48:13.9956708Z Region: westus
+2026-12-13T15:48:13.9957297Z Cloud: Azure
+2026-12-13T15:48:13.9957948Z ##[endgroup]
+2026-12-13T15:48:13.9959896Z ##[group]Operating System
+2026-12-13T15:48:13.9960694Z Ubuntu
+2026-12-13T15:48:13.9961289Z 22.04.5
+2026-12-13T15:48:13.9961880Z LTS
+2026-12-13T15:48:13.9962506Z ##[endgroup]
+2026-12-13T15:48:13.9963121Z ##[group]Runner Image
+2026-12-13T15:48:13.9963802Z Image: ubuntu-22.04
+2026-12-13T15:48:13.9964441Z Version: 20261207.385.1
+2026-12-13T15:48:13.9965877Z Included Software: https://github.com/actions/runner-images/blob/ubuntu22/20261207.385/images/ubuntu/Ubuntu2204-Readme.md
+2026-12-13T15:48:13.9967536Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu22%2F20261207.385
+2026-12-13T15:48:13.9969315Z ##[endgroup]
+2026-12-13T15:48:13.9970597Z ##[group]GITHUB_TOKEN Permissions
+2026-12-13T15:48:13.9972898Z Contents: read
+2026-12-13T15:48:13.9973580Z Metadata: read
+2026-12-13T15:48:13.9974194Z ##[endgroup]
+2026-12-13T15:48:13.9976883Z Secret source: Actions
+2026-12-13T15:48:13.9977927Z Cache mode: write
+2026-12-13T15:48:13.9978970Z Prepare workflow directory
+2026-12-13T15:48:14.0385729Z Prepare all required actions
+2026-12-13T15:48:14.0475324Z Getting action download info
+2026-12-13T15:48:14.5136343Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-13T15:48:14.6204425Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-12-13T15:48:14.8503560Z Complete job name: observe-guest (15)
+2026-12-13T15:48:14.9489499Z ##[group]Run actions/checkout@v4
+2026-12-13T15:48:14.9490582Z with:
+2026-12-13T15:48:14.9491109Z   repository: edidada/hit-oslab-starter
+2026-12-13T15:48:14.9495330Z   token: ***
+2026-12-13T15:48:14.9495828Z   ssh-strict: true
+2026-12-13T15:48:14.9496319Z   ssh-user: git
+2026-12-13T15:48:14.9496821Z   persist-credentials: true
+2026-12-13T15:48:14.9497371Z   clean: true
+2026-12-13T15:48:14.9497870Z   sparse-checkout-cone-mode: true
+2026-12-13T15:48:14.9498628Z   fetch-depth: 1
+2026-12-13T15:48:14.9499124Z   fetch-tags: false
+2026-12-13T15:48:14.9499634Z   show-progress: true
+2026-12-13T15:48:14.9500157Z   lfs: false
+2026-12-13T15:48:14.9500634Z   submodules: false
+2026-12-13T15:48:14.9501139Z   set-safe-directory: true
+2026-12-13T15:48:14.9501725Z   allow-unsafe-pr-checkout: false
+2026-12-13T15:48:14.9502666Z ##[endgroup]
+2026-12-13T15:48:15.2470201Z Syncing repository: edidada/hit-oslab-starter
+2026-12-13T15:48:15.2473435Z ##[group]Getting Git version info
+2026-12-13T15:48:15.2475165Z Working directory is '/home/runner/work/hit-oslab-starter/hit-oslab-starter'
+2026-12-13T15:48:15.2477377Z [command]/usr/bin/git version
+2026-12-13T15:48:15.2581256Z git version 2.56.1
+2026-12-13T15:48:15.2609510Z ##[endgroup]
+2026-12-13T15:48:15.2650048Z Temporarily overriding HOME='/home/runner/work/_temp/6eadd754-fa4d-4734-915c-114515db199d' before making global git config changes
+2026-12-13T15:48:15.2652858Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-13T15:48:15.2655218Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/hit-oslab-starter/hit-oslab-starter
+2026-12-13T15:48:15.2699476Z Deleting the contents of '/home/runner/work/hit-oslab-starter/hit-oslab-starter'
+2026-12-13T15:48:15.2713196Z ##[group]Initializing the repository
+2026-12-13T15:48:15.2725851Z [command]/usr/bin/git init /home/runner/work/hit-oslab-starter/hit-oslab-starter
+2026-12-13T15:48:15.2908674Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-13T15:48:15.2911468Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-13T15:48:15.2913288Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-13T15:48:15.2915342Z hint: call:
+2026-12-13T15:48:15.2916645Z hint:
+2026-12-13T15:48:15.2918371Z hint: 	git config --global init.defaultBranch <name>
+2026-12-13T15:48:15.2920057Z hint:
+2026-12-13T15:48:15.2921648Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-13T15:48:15.2923810Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-13T15:48:15.2925685Z hint:
+2026-12-13T15:48:15.2928584Z hint: 	git branch -m <name>
+2026-12-13T15:48:15.2930051Z hint:
+2026-12-13T15:48:15.2931816Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-13T15:48:15.2934490Z Initialized empty Git repository in /home/runner/work/hit-oslab-starter/hit-oslab-starter/.git/
+2026-12-13T15:48:15.2939186Z [command]/usr/bin/git remote add origin https://github.com/edidada/hit-oslab-starter
+2026-12-13T15:48:15.2995411Z ##[endgroup]
+2026-12-13T15:48:15.2997064Z ##[group]Disabling automatic garbage collection
+2026-12-13T15:48:15.3001557Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-13T15:48:15.3060639Z ##[endgroup]
+2026-12-13T15:48:15.3062610Z ##[group]Setting up auth
+2026-12-13T15:48:15.3069250Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-13T15:48:15.3131780Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-13T15:48:15.3620179Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-13T15:48:15.3658901Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-13T15:48:15.3935863Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-13T15:48:15.3983703Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-13T15:48:15.4273614Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-13T15:48:15.4324871Z ##[endgroup]
+2026-12-13T15:48:15.4334631Z ##[group]Fetching the repository
+2026-12-13T15:48:15.4336583Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +51fed0c883fd3387ce7f4cdb9ef520ae7db56162:refs/remotes/origin/edidada/hitos-process-trace
+2026-12-13T15:48:16.3741818Z From https://github.com/edidada/hit-oslab-starter
+2026-12-13T15:48:16.3744249Z  * [new ref]         51fed0c883fd3387ce7f4cdb9ef520ae7db56162 -> origin/edidada/hitos-process-trace
+2026-12-13T15:48:16.3756471Z ##[endgroup]
+2026-12-13T15:48:16.3758412Z ##[group]Determining the checkout info
+2026-12-13T15:48:16.3759988Z ##[endgroup]
+2026-12-13T15:48:16.3764328Z [command]/usr/bin/git sparse-checkout disable
+2026-12-13T15:48:16.3824016Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-13T15:48:16.3871462Z ##[group]Checking out the ref
+2026-12-13T15:48:16.3873585Z [command]/usr/bin/git checkout --progress --force -B edidada/hitos-process-trace refs/remotes/origin/edidada/hitos-process-trace
+2026-12-13T15:48:16.5741000Z Switched to a new branch 'edidada/hitos-process-trace'
+2026-12-13T15:48:16.5744488Z branch 'edidada/hitos-process-trace' set up to track 'origin/edidada/hitos-process-trace'.
+2026-12-13T15:48:16.5772636Z ##[endgroup]
+2026-12-13T15:48:16.5829920Z [command]/usr/bin/git log -1 --format=%H
+2026-12-13T15:48:16.5876930Z 51fed0c883fd3387ce7f4cdb9ef520ae7db56162
+2026-12-13T15:48:16.6195063Z ##[group]Run sudo apt-get update -qq
+2026-12-13T15:48:16.6196634Z [36;1msudo apt-get update -qq[0m
+2026-12-13T15:48:16.6198799Z [36;1msudo apt-get install -y bin86 gcc-multilib bochs bochs-x xvfb ffmpeg[0m
+2026-12-13T15:48:16.6201328Z [36;1msudo dpkg --force-depends -i gcc-3.4/amd64/*.deb[0m
+2026-12-13T15:48:16.6480532Z shell: /usr/bin/bash -e {0}
+2026-12-13T15:48:16.6481811Z ##[endgroup]
+2026-12-13T15:48:28.0221616Z Reading package lists...
+2026-12-13T15:48:28.4646619Z Building dependency tree...
+2026-12-13T15:48:28.4666475Z Reading state information...
+2026-12-13T15:48:28.8916993Z xvfb is already the newest version (2:21.1.4-2ubuntu1.7~22.04.16).
+2026-12-13T15:48:28.8918451Z The following additional packages will be installed:
+2026-12-13T15:48:28.8919346Z   bochsbios bximage cpp-11 cpp-12 g++-11 g++-12 gcc-11 gcc-11-base
+2026-12-13T15:48:28.8920339Z   gcc-11-multilib gcc-12 gcc-12-base gfortran-11 gfortran-12 i965-va-driver
+2026-12-13T15:48:28.8921629Z   intel-media-va-driver lib32asan6 lib32atomic1 lib32gcc-11-dev lib32gcc-s1
+2026-12-13T15:48:28.8923098Z   lib32gomp1 lib32itm1 lib32quadmath0 lib32stdc++6 lib32ubsan1 libaacs0
+2026-12-13T15:48:28.8924554Z   libasan6 libasan8 libass9 libasyncns0 libatomic1 libavc1394-0 libavcodec58
+2026-12-13T15:48:28.8925707Z   libavdevice58 libavfilter7 libavformat58 libavutil56 libbdplus0 libbluray2
+2026-12-13T15:48:28.8926963Z   libbs2b0 libc-dev-bin libc6 libc6-dev libc6-dev-i386 libc6-dev-x32
+2026-12-13T15:48:28.8928396Z   libc6-i386 libc6-x32 libcaca0 libcc1-0 libcdio-cdda2 libcdio-paranoia2
+2026-12-13T15:48:28.8929499Z   libcdio19 libchromaprint1 libcodec2-1.0 libdc1394-25 libdecor-0-0
+2026-12-13T15:48:28.8930662Z   libdecor-0-plugin-1-cairo libflac8 libflite1 libgcc-11-dev libgcc-12-dev
+2026-12-13T15:48:28.8931872Z   libgcc-s1 libgfortran-11-dev libgfortran-12-dev libgfortran5 libgme0
+2026-12-13T15:48:28.8933168Z   libgomp1 libgsm1 libiec61883-0 libigdgmm12 libitm1 libjack-jackd2-0
+2026-12-13T15:48:28.8934344Z   liblilv-0-0 liblsan0 libmfx1 libmp3lame0 libmpg123-0 libmysofa1
+2026-12-13T15:48:28.8935520Z   libobjc-11-dev libobjc4 libopenal-data libopenal1 libopenmpt0 libopus0
+2026-12-13T15:48:28.8936585Z   libpocketsphinx3 libpostproc55 libpulse0 libquadmath0 libraw1394-11
+2026-12-13T15:48:28.8937650Z   librubberband2 libsamplerate0 libsdl2-2.0-0 libserd-0-0 libshine3
+2026-12-13T15:48:28.8938924Z   libsndfile1 libsndio7.0 libsord-0-0 libsoxr0 libspeex1 libsphinxbase3
+2026-12-13T15:48:28.8940291Z   libsratom-0-0 libsrt1.4-gnutls libssh-gcrypt-4 libstdc++-11-dev
+2026-12-13T15:48:28.8941093Z   libstdc++-12-dev libstdc++6 libswresample3 libswscale5 libtheora0 libtsan0
+2026-12-13T15:48:28.8941860Z   libtsan2 libtwolame0 libubsan1 libudfread0 libva-drm2 libva-x11-2 libva2
+2026-12-13T15:48:28.8942634Z   libvdpau1 libvidstab1.1 libvorbisenc2 libvpx7 libx264-163 libx32asan6
+2026-12-13T15:48:28.8943331Z   libx32atomic1 libx32gcc-11-dev libx32gcc-s1 libx32gomp1 libx32itm1
+2026-12-13T15:48:28.8944088Z   libx32quadmath0 libx32stdc++6 libx32ubsan1 libxcb-shape0 libxv1 libxvidcore4
+2026-12-13T15:48:28.8944840Z   libzimg2 libzvbi-common libzvbi0 mesa-va-drivers mesa-vdpau-drivers
+2026-12-13T15:48:28.8945638Z   ocl-icd-libopencl1 pocketsphinx-en-us va-driver-all vdpau-driver-all vgabios
+2026-12-13T15:48:28.8969270Z Suggested packages:
+2026-12-13T15:48:28.8969830Z   bochs-doc debootstrap grub-rescue-pc gcc-11-locales gcc-12-locales
+2026-12-13T15:48:28.8970753Z   cpp-12-doc ffmpeg-doc g++-11-multilib gcc-11-doc g++-12-multilib gcc-12-doc
+2026-12-13T15:48:28.8971428Z   gcc-12-multilib gfortran-11-multilib gfortran-11-doc libcoarrays-dev
+2026-12-13T15:48:28.8971933Z   gfortran-12-multilib gfortran-12-doc i965-va-driver-shaders libcuda1
+2026-12-13T15:48:28.8972446Z   libnvcuvid1 libnvidia-encode1 libbluray-bdj glibc-doc manpages-dev jackd2
+2026-12-13T15:48:28.8972978Z   libportaudio2 opus-tools pulseaudio libraw1394-doc serdi sndiod sordi speex
+2026-12-13T15:48:28.8973467Z   libstdc++-11-doc libstdc++-12-doc opencl-icd libvdpau-va-gl1
+2026-12-13T15:48:28.8974211Z Recommended packages:
+2026-12-13T15:48:28.8974527Z   manpages-dev libc-devtools libnss-nis libnss-nisplus
+2026-12-13T15:48:29.0209229Z The following NEW packages will be installed:
+2026-12-13T15:48:29.0211606Z   bin86 bochs bochs-x bochsbios bximage ffmpeg gcc-11-multilib gcc-multilib
+2026-12-13T15:48:29.0212768Z   i965-va-driver intel-media-va-driver lib32asan6 lib32atomic1 lib32gcc-11-dev
+2026-12-13T15:48:29.0213657Z   lib32gomp1 lib32itm1 lib32quadmath0 lib32ubsan1 libaacs0 libass9 libasyncns0
+2026-12-13T15:48:29.0214485Z   libavc1394-0 libavcodec58 libavdevice58 libavfilter7 libavformat58
+2026-12-13T15:48:29.0215284Z   libavutil56 libbdplus0 libbluray2 libbs2b0 libc6-dev-i386 libc6-dev-x32
+2026-12-13T15:48:29.0219472Z   libc6-x32 libcaca0 libcdio-cdda2 libcdio-paranoia2 libcdio19 libchromaprint1
+2026-12-13T15:48:29.0220379Z   libcodec2-1.0 libdc1394-25 libdecor-0-0 libdecor-0-plugin-1-cairo libflac8
+2026-12-13T15:48:29.0221247Z   libflite1 libgme0 libgsm1 libiec61883-0 libigdgmm12 libjack-jackd2-0
+2026-12-13T15:48:29.0222088Z   liblilv-0-0 libmfx1 libmp3lame0 libmpg123-0 libmysofa1 libopenal-data
+2026-12-13T15:48:29.0222943Z   libopenal1 libopenmpt0 libopus0 libpocketsphinx3 libpostproc55 libpulse0
+2026-12-13T15:48:29.0224032Z   libraw1394-11 librubberband2 libsamplerate0 libsdl2-2.0-0 libserd-0-0
+2026-12-13T15:48:29.0225044Z   libshine3 libsndfile1 libsndio7.0 libsord-0-0 libsoxr0 libspeex1
+2026-12-13T15:48:29.0226107Z   libsphinxbase3 libsratom-0-0 libsrt1.4-gnutls libssh-gcrypt-4 libswresample3
+2026-12-13T15:48:29.0226896Z   libswscale5 libtheora0 libtwolame0 libudfread0 libva-drm2 libva-x11-2 libva2
+2026-12-13T15:48:29.0227582Z   libvdpau1 libvidstab1.1 libvorbisenc2 libvpx7 libx264-163 libx32asan6
+2026-12-13T15:48:29.0228445Z   libx32atomic1 libx32gcc-11-dev libx32gcc-s1 libx32gomp1 libx32itm1
+2026-12-13T15:48:29.0228963Z   libx32quadmath0 libx32stdc++6 libx32ubsan1 libxcb-shape0 libxv1 libxvidcore4
+2026-12-13T15:48:29.0229500Z   libzimg2 libzvbi-common libzvbi0 mesa-va-drivers mesa-vdpau-drivers
+2026-12-13T15:48:29.0230024Z   ocl-icd-libopencl1 pocketsphinx-en-us va-driver-all vdpau-driver-all vgabios
+2026-12-13T15:48:29.0231332Z The following packages will be upgraded:
+2026-12-13T15:48:29.0232241Z   cpp-11 cpp-12 g++-11 g++-12 gcc-11 gcc-11-base gcc-12 gcc-12-base
+2026-12-13T15:48:29.0233631Z   gfortran-11 gfortran-12 lib32gcc-s1 lib32stdc++6 libasan6 libasan8
+2026-12-13T15:48:29.0234532Z   libatomic1 libc-dev-bin libc6 libc6-dev libc6-i386 libcc1-0 libgcc-11-dev
+2026-12-13T15:48:29.0235442Z   libgcc-12-dev libgcc-s1 libgfortran-11-dev libgfortran-12-dev libgfortran5
+2026-12-13T15:48:29.0259742Z   libgomp1 libitm1 liblsan0 libobjc-11-dev libobjc4 libquadmath0
+2026-12-13T15:48:29.0261278Z   libstdc++-11-dev libstdc++-12-dev libstdc++6 libtsan0 libtsan2 libubsan1
+2026-12-13T15:48:29.0569975Z 38 upgraded, 110 newly installed, 0 to remove and 37 not upgraded.
+2026-12-13T15:48:29.0571056Z Need to get 248 MB of archives.
+2026-12-13T15:48:29.0572081Z After this operation, 278 MB of additional disk space will be used.
+2026-12-13T15:48:29.0573023Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+2026-12-13T15:48:29.0807734Z Get:2 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 libc6-dev amd64 2.35-0ubuntu3.19 [2100 kB]
+2026-12-13T15:48:29.0942101Z Get:3 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 libc-dev-bin amd64 2.35-0ubuntu3.19 [20.3 kB]
+2026-12-13T15:48:29.0953344Z Get:4 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 libc6-i386 amd64 2.35-0ubuntu3.19 [2838 kB]
+2026-12-13T15:48:29.1125177Z Get:5 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 libcc1-0 amd64 12.3.0-1ubuntu1~22.04.4 [48.3 kB]
+2026-12-13T15:48:29.1137249Z Get:6 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 libgomp1 amd64 12.3.0-1ubuntu1~22.04.4 [127 kB]
+2026-12-13T15:48:29.1154598Z Get:7 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 libitm1 amd64 12.3.0-1ubuntu1~22.04.4 [30.2 kB]
+2026-12-13T15:48:29.1164735Z Get:8 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 libatomic1 amd64 12.3.0-1ubuntu1~22.04.4 [10.4 kB]
+2026-12-13T15:48:29.1175321Z Get:9 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 libasan8 amd64 12.3.0-1ubuntu1~22.04.4 [2442 kB]
+2026-12-13T15:48:29.1327307Z Get:10 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 liblsan0 amd64 12.3.0-1ubuntu1~22.04.4 [1069 kB]
+2026-12-13T15:48:29.1399351Z Get:11 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 libtsan2 amd64 12.3.0-1ubuntu1~22.04.4 [2477 kB]
+2026-12-13T15:48:29.1549492Z Get:12 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 libubsan1 amd64 12.3.0-1ubuntu1~22.04.4 [976 kB]
+2026-12-13T15:48:29.1612961Z Get:13 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 libquadmath0 amd64 12.3.0-1ubuntu1~22.04.4 [154 kB]
+2026-12-13T15:48:29.1628275Z Get:14 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 gcc-12-base amd64 12.3.0-1ubuntu1~22.04.4 [20.7 kB]
+2026-12-13T15:48:29.1635805Z Get:15 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 libstdc++6 amd64 12.3.0-1ubuntu1~22.04.4 [699 kB]
+2026-12-13T15:48:29.1692640Z Get:16 http://azure.archive.ubuntu.com/ubuntu jammy-security/universe amd64 g++-12 amd64 12.3.0-1ubuntu1~22.04.4 [12.2 MB]
+2026-12-13T15:48:29.2635077Z Get:17 http://azure.archive.ubuntu.com/ubuntu jammy-security/universe amd64 libstdc++-12-dev amd64 12.3.0-1ubuntu1~22.04.4 [2192 kB]
+2026-12-13T15:48:29.2874904Z Get:18 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 libgfortran5 amd64 12.3.0-1ubuntu1~22.04.4 [879 kB]
+2026-12-13T15:48:29.2967574Z Get:19 http://azure.archive.ubuntu.com/ubuntu jammy-security/universe amd64 gfortran-12 amd64 12.3.0-1ubuntu1~22.04.4 [11.3 MB]
+2026-12-13T15:48:29.4540131Z Get:20 http://azure.archive.ubuntu.com/ubuntu jammy-security/universe amd64 libgfortran-12-dev amd64 12.3.0-1ubuntu1~22.04.4 [928 kB]
+2026-12-13T15:48:29.4625899Z Get:21 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 libgcc-12-dev amd64 12.3.0-1ubuntu1~22.04.4 [2618 kB]
+2026-12-13T15:48:29.4856396Z Get:22 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 gcc-12 amd64 12.3.0-1ubuntu1~22.04.4 [21.7 MB]
+2026-12-13T15:48:29.8604088Z Get:23 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 cpp-12 amd64 12.3.0-1ubuntu1~22.04.4 [10.8 MB]
+2026-12-13T15:48:30.1222259Z Get:24 http://azure.archive.ubuntu.com/ubuntu jammy-security/universe amd64 libobjc4 amd64 12.3.0-1ubuntu1~22.04.4 [48.6 kB]
+2026-12-13T15:48:30.1234497Z Get:25 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 lib32gcc-s1 amd64 12.3.0-1ubuntu1~22.04.4 [63.9 kB]
+2026-12-13T15:48:30.1254830Z Get:26 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 lib32stdc++6 amd64 12.3.0-1ubuntu1~22.04.4 [739 kB]
+2026-12-13T15:48:30.1395600Z Get:27 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 libgcc-s1 amd64 12.3.0-1ubuntu1~22.04.4 [53.9 kB]
+2026-12-13T15:48:30.1411092Z Get:28 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 libc6 amd64 2.35-0ubuntu3.19 [3235 kB]
+2026-12-13T15:48:30.2664117Z Get:29 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 bin86 amd64 0.16.17-3.3 [81.2 kB]
+2026-12-13T15:48:30.4235259Z Get:30 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 g++-11 amd64 11.4.0-1ubuntu1~22.04.4 [11.4 MB]
+2026-12-13T15:48:30.5629641Z Get:31 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 libstdc++-11-dev amd64 11.4.0-1ubuntu1~22.04.4 [2101 kB]
+2026-12-13T15:48:30.5973732Z Get:32 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 gfortran-11 amd64 11.4.0-1ubuntu1~22.04.4 [11.2 MB]
+2026-12-13T15:48:30.8002858Z Get:33 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 libgfortran-11-dev amd64 11.4.0-1ubuntu1~22.04.4 [842 kB]
+2026-12-13T15:48:30.8105785Z Get:34 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 libasan6 amd64 11.4.0-1ubuntu1~22.04.4 [2283 kB]
+2026-12-13T15:48:30.8525253Z Get:35 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 gcc-11 amd64 11.4.0-1ubuntu1~22.04.4 [20.1 MB]
+2026-12-13T15:48:31.7485486Z Get:36 http://azure.archive.ubuntu.com/ubuntu jammy-security/universe amd64 libobjc-11-dev amd64 11.4.0-1ubuntu1~22.04.4 [196 kB]
+2026-12-13T15:48:31.7562810Z Get:37 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 libgcc-11-dev amd64 11.4.0-1ubuntu1~22.04.4 [2517 kB]
+2026-12-13T15:48:31.9142702Z Get:38 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 libtsan0 amd64 11.4.0-1ubuntu1~22.04.4 [2259 kB]
+2026-12-13T15:48:31.9578340Z Get:39 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 cpp-11 amd64 11.4.0-1ubuntu1~22.04.4 [10.0 MB]
+2026-12-13T15:48:32.1690228Z Get:40 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 gcc-11-base amd64 11.4.0-1ubuntu1~22.04.4 [20.4 kB]
+2026-12-13T15:48:32.1711652Z Get:41 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libva2 amd64 2.14.0-1 [65.0 kB]
+2026-12-13T15:48:32.1734763Z Get:42 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libmfx1 amd64 22.3.0-1 [3105 kB]
+2026-12-13T15:48:32.2793752Z Get:43 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libva-drm2 amd64 2.14.0-1 [7502 B]
+2026-12-13T15:48:32.2801831Z Get:44 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libva-x11-2 amd64 2.14.0-1 [12.6 kB]
+2026-12-13T15:48:32.2813311Z Get:45 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libvdpau1 amd64 1.4-3build2 [27.0 kB]
+2026-12-13T15:48:32.2831215Z Get:46 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 ocl-icd-libopencl1 amd64 2.2.14-3 [39.1 kB]
+2026-12-13T15:48:32.2850967Z Get:47 http://azure.archive.ubuntu.com/ubuntu jammy-updates/universe amd64 libavutil56 amd64 7:4.4.2-0ubuntu0.22.04.1 [290 kB]
+2026-12-13T15:48:32.2965216Z Get:48 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libcodec2-1.0 amd64 1.0.1-3 [8435 kB]
+2026-12-13T15:48:32.6146268Z Get:49 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libgsm1 amd64 1.0.19-1 [27.7 kB]
+2026-12-13T15:48:32.6160347Z Get:50 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libmp3lame0 amd64 3.100-3build2 [141 kB]
+2026-12-13T15:48:32.6219446Z Get:51 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libopus0 amd64 1.3.1-0.1build2 [203 kB]
+2026-12-13T15:48:32.6305894Z Get:52 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libshine3 amd64 3.1.1-2 [23.2 kB]
+2026-12-13T15:48:32.6337155Z Get:53 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 libspeex1 amd64 1.2~rc1.2-1.1ubuntu3.1 [58.0 kB]
+2026-12-13T15:48:32.6360384Z Get:54 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libsoxr0 amd64 0.1.3-4build2 [79.8 kB]
+2026-12-13T15:48:32.6389208Z Get:55 http://azure.archive.ubuntu.com/ubuntu jammy-updates/universe amd64 libswresample3 amd64 7:4.4.2-0ubuntu0.22.04.1 [62.2 kB]
+2026-12-13T15:48:32.6412383Z Get:56 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libtheora0 amd64 1.1.1+dfsg.1-15ubuntu4 [209 kB]
+2026-12-13T15:48:32.6900438Z Get:57 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libtwolame0 amd64 0.4.0-2build2 [52.5 kB]
+2026-12-13T15:48:32.6920901Z Get:58 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libvorbisenc2 amd64 1.3.7-1build2 [82.6 kB]
+2026-12-13T15:48:32.6949524Z Get:59 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 libvpx7 amd64 1.11.0-2ubuntu2.5 [1078 kB]
+2026-12-13T15:48:32.7241600Z Get:60 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libx264-163 amd64 2:0.163.3060+git5db6aa6-2build1 [591 kB]
+2026-12-13T15:48:32.7435994Z Get:61 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libxvidcore4 amd64 2:1.3.7-1 [201 kB]
+2026-12-13T15:48:32.7495482Z Get:62 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libzvbi-common all 0.2.35-19 [35.5 kB]
+2026-12-13T15:48:32.7511900Z Get:63 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libzvbi0 amd64 0.2.35-19 [262 kB]
+2026-12-13T15:48:32.7599301Z Get:64 http://azure.archive.ubuntu.com/ubuntu jammy-updates/universe amd64 libavcodec58 amd64 7:4.4.2-0ubuntu0.22.04.1 [5567 kB]
+2026-12-13T15:48:32.8982428Z Get:65 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libraw1394-11 amd64 2.1.2-2build2 [27.0 kB]
+2026-12-13T15:48:32.9002034Z Get:66 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libavc1394-0 amd64 0.5.4-5build2 [17.0 kB]
+2026-12-13T15:48:32.9020419Z Get:67 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libass9 amd64 1:0.15.2-1 [97.5 kB]
+2026-12-13T15:48:32.9057012Z Get:68 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libudfread0 amd64 1.1.2-1 [16.2 kB]
+2026-12-13T15:48:32.9070724Z Get:69 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libbluray2 amd64 1:1.3.1-1 [159 kB]
+2026-12-13T15:48:32.9125671Z Get:70 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libchromaprint1 amd64 1.5.1-2 [28.4 kB]
+2026-12-13T15:48:32.9141478Z Get:71 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libgme0 amd64 0.6.3-2 [127 kB]
+2026-12-13T15:48:32.9187903Z Get:72 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 libmpg123-0 amd64 1.29.3-1ubuntu0.1 [172 kB]
+2026-12-13T15:48:32.9245153Z Get:73 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libopenmpt0 amd64 0.6.1-1 [592 kB]
+2026-12-13T15:48:32.9415041Z Get:74 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libsrt1.4-gnutls amd64 1.4.4-4 [309 kB]
+2026-12-13T15:48:32.9497456Z Get:75 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 libssh-gcrypt-4 amd64 0.9.6-2ubuntu0.22.04.9 [225 kB]
+2026-12-13T15:48:32.9982563Z Get:76 http://azure.archive.ubuntu.com/ubuntu jammy-updates/universe amd64 libavformat58 amd64 7:4.4.2-0ubuntu0.22.04.1 [1103 kB]
+2026-12-13T15:48:33.0172754Z Get:77 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libbs2b0 amd64 3.1.0+dfsg-2.2build1 [10.2 kB]
+2026-12-13T15:48:33.0191036Z Get:78 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libflite1 amd64 2.2-3 [13.7 MB]
+2026-12-13T15:48:33.3675763Z Get:79 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libserd-0-0 amd64 0.30.10-2 [40.8 kB]
+2026-12-13T15:48:33.3696930Z Get:80 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libsord-0-0 amd64 0.16.8-2 [21.2 kB]
+2026-12-13T15:48:33.3711272Z Get:81 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libsratom-0-0 amd64 0.6.8-1 [17.0 kB]
+2026-12-13T15:48:33.3723354Z Get:82 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 liblilv-0-0 amd64 0.24.12-2 [42.8 kB]
+2026-12-13T15:48:33.3745968Z Get:83 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libmysofa1 amd64 1.2.1~dfsg0-1 [1157 kB]
+2026-12-13T15:48:33.4084710Z Get:84 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libasyncns0 amd64 0.8-6build2 [12.8 kB]
+2026-12-13T15:48:33.4093367Z Get:85 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 libflac8 amd64 1.3.3-2ubuntu0.2 [111 kB]
+2026-12-13T15:48:33.4128644Z Get:86 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 libsndfile1 amd64 1.0.31-2ubuntu0.4 [196 kB]
+2026-12-13T15:48:33.4186550Z Get:87 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 libpulse0 amd64 1:15.99.1+dfsg1-1ubuntu2.2 [298 kB]
+2026-12-13T15:48:33.4272124Z Get:88 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libsphinxbase3 amd64 0.8+5prealpha+1-13build1 [126 kB]
+2026-12-13T15:48:33.4311708Z Get:89 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libpocketsphinx3 amd64 0.8.0+real5prealpha+1-14ubuntu1 [132 kB]
+2026-12-13T15:48:33.4350618Z Get:90 http://azure.archive.ubuntu.com/ubuntu jammy-updates/universe amd64 libpostproc55 amd64 7:4.4.2-0ubuntu0.22.04.1 [60.1 kB]
+2026-12-13T15:48:33.4373646Z Get:91 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libsamplerate0 amd64 0.2.2-1build1 [1359 kB]
+2026-12-13T15:48:33.4694138Z Get:92 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 librubberband2 amd64 2.0.0-2 [90.0 kB]
+2026-12-13T15:48:33.4721291Z Get:93 http://azure.archive.ubuntu.com/ubuntu jammy-updates/universe amd64 libswscale5 amd64 7:4.4.2-0ubuntu0.22.04.1 [180 kB]
+2026-12-13T15:48:33.4767371Z Get:94 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libvidstab1.1 amd64 1.1.0-2 [35.0 kB]
+2026-12-13T15:48:33.5220248Z Get:95 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libzimg2 amd64 3.0.3+ds1-1 [241 kB]
+2026-12-13T15:48:33.5258573Z Get:96 http://azure.archive.ubuntu.com/ubuntu jammy-updates/universe amd64 libavfilter7 amd64 7:4.4.2-0ubuntu0.22.04.1 [1496 kB]
+2026-12-13T15:48:33.5584745Z Get:97 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 libcaca0 amd64 0.99.beta19-2.2ubuntu4.2 [224 kB]
+2026-12-13T15:48:33.5669573Z Get:98 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 libcdio19 amd64 2.1.0-3ubuntu0.2 [63.6 kB]
+2026-12-13T15:48:33.5689447Z Get:99 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libcdio-cdda2 amd64 10.2+2.0.0-1build3 [16.7 kB]
+2026-12-13T15:48:33.5701652Z Get:100 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libcdio-paranoia2 amd64 10.2+2.0.0-1build3 [15.9 kB]
+2026-12-13T15:48:33.5709381Z Get:101 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libdc1394-25 amd64 2.2.6-4 [88.8 kB]
+2026-12-13T15:48:33.5728908Z Get:102 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libiec61883-0 amd64 1.2.0-4build3 [25.9 kB]
+2026-12-13T15:48:33.5756480Z Get:103 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libjack-jackd2-0 amd64 1.9.20~dfsg-1 [293 kB]
+2026-12-13T15:48:33.5802197Z Get:104 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libopenal-data all 1:1.19.1-2build3 [164 kB]
+2026-12-13T15:48:33.5823711Z Get:105 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libsndio7.0 amd64 1.8.1-1.1 [29.3 kB]
+2026-12-13T15:48:33.5835258Z Get:106 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libopenal1 amd64 1:1.19.1-2build3 [535 kB]
+2026-12-13T15:48:33.5881122Z Get:107 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libdecor-0-0 amd64 0.1.0-3build1 [15.1 kB]
+2026-12-13T15:48:33.5891648Z Get:108 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 libsdl2-2.0-0 amd64 2.0.20+dfsg-2ubuntu1.22.04.2 [582 kB]
+2026-12-13T15:48:33.5949475Z Get:109 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libxcb-shape0 amd64 1.14-3ubuntu3 [6158 B]
+2026-12-13T15:48:33.5957884Z Get:110 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libxv1 amd64 2:1.0.11-1build2 [11.2 kB]
+2026-12-13T15:48:33.5967242Z Get:111 http://azure.archive.ubuntu.com/ubuntu jammy-updates/universe amd64 libavdevice58 amd64 7:4.4.2-0ubuntu0.22.04.1 [87.5 kB]
+2026-12-13T15:48:33.5981610Z Get:112 http://azure.archive.ubuntu.com/ubuntu jammy-updates/universe amd64 ffmpeg amd64 7:4.4.2-0ubuntu0.22.04.1 [1696 kB]
+2026-12-13T15:48:33.6097383Z Get:113 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 libc6-dev-i386 amd64 2.35-0ubuntu3.19 [1445 kB]
+2026-12-13T15:48:33.6195170Z Get:114 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 libc6-x32 amd64 2.35-0ubuntu3.19 [2978 kB]
+2026-12-13T15:48:33.6382684Z Get:115 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 libc6-dev-x32 amd64 2.35-0ubuntu3.19 [1631 kB]
+2026-12-13T15:48:33.6484782Z Get:116 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 libx32gcc-s1 amd64 12.3.0-1ubuntu1~22.04.4 [54.0 kB]
+2026-12-13T15:48:33.6494551Z Get:117 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 lib32gomp1 amd64 12.3.0-1ubuntu1~22.04.4 [133 kB]
+2026-12-13T15:48:33.6509935Z Get:118 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 libx32gomp1 amd64 12.3.0-1ubuntu1~22.04.4 [127 kB]
+2026-12-13T15:48:33.6524432Z Get:119 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 lib32itm1 amd64 12.3.0-1ubuntu1~22.04.4 [32.0 kB]
+2026-12-13T15:48:33.6533923Z Get:120 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 libx32itm1 amd64 12.3.0-1ubuntu1~22.04.4 [30.2 kB]
+2026-12-13T15:48:33.6978878Z Get:121 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 lib32atomic1 amd64 12.3.0-1ubuntu1~22.04.4 [8506 B]
+2026-12-13T15:48:33.6987280Z Get:122 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 libx32atomic1 amd64 12.3.0-1ubuntu1~22.04.4 [10.2 kB]
+2026-12-13T15:48:33.6996218Z Get:123 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 lib32asan6 amd64 11.4.0-1ubuntu1~22.04.4 [2154 kB]
+2026-12-13T15:48:33.7127928Z Get:124 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 libx32asan6 amd64 11.4.0-1ubuntu1~22.04.4 [2128 kB]
+2026-12-13T15:48:33.7255472Z Get:125 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 lib32ubsan1 amd64 12.3.0-1ubuntu1~22.04.4 [959 kB]
+2026-12-13T15:48:33.7319462Z Get:126 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 libx32stdc++6 amd64 12.3.0-1ubuntu1~22.04.4 [682 kB]
+2026-12-13T15:48:33.7367996Z Get:127 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 libx32ubsan1 amd64 12.3.0-1ubuntu1~22.04.4 [963 kB]
+2026-12-13T15:48:33.7432813Z Get:128 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 lib32quadmath0 amd64 12.3.0-1ubuntu1~22.04.4 [244 kB]
+2026-12-13T15:48:33.7454876Z Get:129 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 libx32quadmath0 amd64 12.3.0-1ubuntu1~22.04.4 [156 kB]
+2026-12-13T15:48:33.7472713Z Get:130 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 lib32gcc-11-dev amd64 11.4.0-1ubuntu1~22.04.4 [2339 kB]
+2026-12-13T15:48:33.7619217Z Get:131 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 libx32gcc-11-dev amd64 11.4.0-1ubuntu1~22.04.4 [2106 kB]
+2026-12-13T15:48:33.7748816Z Get:132 http://azure.archive.ubuntu.com/ubuntu jammy-security/main amd64 gcc-11-multilib amd64 11.4.0-1ubuntu1~22.04.4 [880 B]
+2026-12-13T15:48:33.7756050Z Get:133 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 gcc-multilib amd64 4:11.2.0-1ubuntu1 [1382 B]
+2026-12-13T15:48:33.7764789Z Get:134 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libigdgmm12 amd64 22.1.2+ds1-1 [139 kB]
+2026-12-13T15:48:33.7783857Z Get:135 http://azure.archive.ubuntu.com/ubuntu jammy-updates/universe amd64 intel-media-va-driver amd64 22.3.1+dfsg1-1ubuntu2 [2283 kB]
+2026-12-13T15:48:33.7990569Z Get:136 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libaacs0 amd64 0.11.1-1 [64.1 kB]
+2026-12-13T15:48:33.8002073Z Get:137 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 libbdplus0 amd64 0.2.0-1 [52.2 kB]
+2026-12-13T15:48:33.8013937Z Get:138 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 libdecor-0-plugin-1-cairo amd64 0.1.0-3build1 [20.4 kB]
+2026-12-13T15:48:33.8461010Z Get:139 http://azure.archive.ubuntu.com/ubuntu jammy-updates/universe amd64 mesa-va-drivers amd64 23.2.1-1ubuntu3.1~22.04.4 [4100 kB]
+2026-12-13T15:48:33.8934262Z Get:140 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 mesa-vdpau-drivers amd64 23.2.1-1ubuntu3.1~22.04.4 [3820 kB]
+2026-12-13T15:48:33.9325884Z Get:141 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 i965-va-driver amd64 2.4.1+dfsg1-1 [302 kB]
+2026-12-13T15:48:33.9364410Z Get:142 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 va-driver-all amd64 2.14.0-1 [3984 B]
+2026-12-13T15:48:33.9372264Z Get:143 http://azure.archive.ubuntu.com/ubuntu jammy/main amd64 vdpau-driver-all amd64 1.4-3build2 [4510 B]
+2026-12-13T15:48:33.9978345Z Get:144 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 bochs-x amd64 2.7+dfsg-2 [32.7 kB]
+2026-12-13T15:48:34.1362352Z Get:145 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 bochsbios all 2.7+dfsg-2 [46.8 kB]
+2026-12-13T15:48:34.1866194Z Get:146 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 vgabios all 0.8a+ds-2 [32.6 kB]
+2026-12-13T15:48:34.2476920Z Get:147 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 bochs amd64 2.7+dfsg-2 [1801 kB]
+2026-12-13T15:48:34.6209844Z Get:148 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 bximage amd64 2.7+dfsg-2 [39.8 kB]
+2026-12-13T15:48:34.6222016Z Get:149 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 pocketsphinx-en-us all 0.8.0+real5prealpha+1-14ubuntu1 [27.6 MB]
+2026-12-13T15:48:35.6783854Z Preconfiguring packages ...
+2026-12-13T15:48:35.7521668Z Fetched 248 MB in 6s (41.1 MB/s)
+2026-12-13T15:48:35.8218861Z (Reading database ... 
+2026-12-13T15:48:35.8219373Z (Reading database ... 5%
+2026-12-13T15:48:35.8219799Z (Reading database ... 10%
+2026-12-13T15:48:35.8220172Z (Reading database ... 15%
+2026-12-13T15:48:35.8220419Z (Reading database ... 20%
+2026-12-13T15:48:35.8220651Z (Reading database ... 25%
+2026-12-13T15:48:35.8221194Z (Reading database ... 30%
+2026-12-13T15:48:35.8221607Z (Reading database ... 35%
+2026-12-13T15:48:35.8221978Z (Reading database ... 40%
+2026-12-13T15:48:35.8222208Z (Reading database ... 45%
+2026-12-13T15:48:35.8222453Z (Reading database ... 50%
+2026-12-13T15:48:35.9807004Z (Reading database ... 55%
+2026-12-13T15:48:36.1811524Z (Reading database ... 60%
+2026-12-13T15:48:36.3868700Z (Reading database ... 65%
+2026-12-13T15:48:36.5834989Z (Reading database ... 70%
+2026-12-13T15:48:36.7162953Z (Reading database ... 75%
+2026-12-13T15:48:36.8319519Z (Reading database ... 80%
+2026-12-13T15:48:37.0118031Z (Reading database ... 85%
+2026-12-13T15:48:37.2281191Z (Reading database ... 90%
+2026-12-13T15:48:37.4207469Z (Reading database ... 95%
+2026-12-13T15:48:37.4207929Z (Reading database ... 100%
+2026-12-13T15:48:37.4208760Z (Reading database ... 263483 files and directories currently installed.)
+2026-12-13T15:48:37.4272349Z Preparing to unpack .../00-libc6-dev_2.35-0ubuntu3.19_amd64.deb ...
+2026-12-13T15:48:37.4327330Z Unpacking libc6-dev:amd64 (2.35-0ubuntu3.19) over (2.35-0ubuntu3.18) ...
+2026-12-13T15:48:37.6757107Z Preparing to unpack .../01-libc-dev-bin_2.35-0ubuntu3.19_amd64.deb ...
+2026-12-13T15:48:37.6783104Z Unpacking libc-dev-bin (2.35-0ubuntu3.19) over (2.35-0ubuntu3.18) ...
+2026-12-13T15:48:37.7334834Z Preparing to unpack .../02-libc6-i386_2.35-0ubuntu3.19_amd64.deb ...
+2026-12-13T15:48:37.7445447Z Unpacking libc6-i386 (2.35-0ubuntu3.19) over (2.35-0ubuntu3.18) ...
+2026-12-13T15:48:37.9163855Z Preparing to unpack .../03-libcc1-0_12.3.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:37.9193132Z Unpacking libcc1-0:amd64 (12.3.0-1ubuntu1~22.04.4) over (12.3.0-1ubuntu1~22.04.3) ...
+2026-12-13T15:48:37.9697427Z Preparing to unpack .../04-libgomp1_12.3.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:37.9727713Z Unpacking libgomp1:amd64 (12.3.0-1ubuntu1~22.04.4) over (12.3.0-1ubuntu1~22.04.3) ...
+2026-12-13T15:48:38.0241193Z Preparing to unpack .../05-libitm1_12.3.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:38.0314863Z Unpacking libitm1:amd64 (12.3.0-1ubuntu1~22.04.4) over (12.3.0-1ubuntu1~22.04.3) ...
+2026-12-13T15:48:38.0806619Z Preparing to unpack .../06-libatomic1_12.3.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:38.0835248Z Unpacking libatomic1:amd64 (12.3.0-1ubuntu1~22.04.4) over (12.3.0-1ubuntu1~22.04.3) ...
+2026-12-13T15:48:38.1322703Z Preparing to unpack .../07-libasan8_12.3.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:38.1354514Z Unpacking libasan8:amd64 (12.3.0-1ubuntu1~22.04.4) over (12.3.0-1ubuntu1~22.04.3) ...
+2026-12-13T15:48:38.2228383Z Preparing to unpack .../08-liblsan0_12.3.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:38.2306061Z Unpacking liblsan0:amd64 (12.3.0-1ubuntu1~22.04.4) over (12.3.0-1ubuntu1~22.04.3) ...
+2026-12-13T15:48:38.2917981Z Preparing to unpack .../09-libtsan2_12.3.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:38.2945196Z Unpacking libtsan2:amd64 (12.3.0-1ubuntu1~22.04.4) over (12.3.0-1ubuntu1~22.04.3) ...
+2026-12-13T15:48:38.3771446Z Preparing to unpack .../10-libubsan1_12.3.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:38.3802370Z Unpacking libubsan1:amd64 (12.3.0-1ubuntu1~22.04.4) over (12.3.0-1ubuntu1~22.04.3) ...
+2026-12-13T15:48:38.4419146Z Preparing to unpack .../11-libquadmath0_12.3.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:38.4449469Z Unpacking libquadmath0:amd64 (12.3.0-1ubuntu1~22.04.4) over (12.3.0-1ubuntu1~22.04.3) ...
+2026-12-13T15:48:38.4947920Z Preparing to unpack .../12-gcc-12-base_12.3.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:38.4971773Z Unpacking gcc-12-base:amd64 (12.3.0-1ubuntu1~22.04.4) over (12.3.0-1ubuntu1~22.04.3) ...
+2026-12-13T15:48:38.5566338Z Setting up gcc-12-base:amd64 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:38.6040432Z (Reading database ... 
+2026-12-13T15:48:38.6040774Z (Reading database ... 5%
+2026-12-13T15:48:38.6041065Z (Reading database ... 10%
+2026-12-13T15:48:38.6041509Z (Reading database ... 15%
+2026-12-13T15:48:38.6041838Z (Reading database ... 20%
+2026-12-13T15:48:38.6042154Z (Reading database ... 25%
+2026-12-13T15:48:38.6042418Z (Reading database ... 30%
+2026-12-13T15:48:38.6042698Z (Reading database ... 35%
+2026-12-13T15:48:38.6043057Z (Reading database ... 40%
+2026-12-13T15:48:38.6043322Z (Reading database ... 45%
+2026-12-13T15:48:38.6043592Z (Reading database ... 50%
+2026-12-13T15:48:38.6087330Z (Reading database ... 55%
+2026-12-13T15:48:38.6118785Z (Reading database ... 60%
+2026-12-13T15:48:38.6149093Z (Reading database ... 65%
+2026-12-13T15:48:38.6290615Z (Reading database ... 70%
+2026-12-13T15:48:38.6498730Z (Reading database ... 75%
+2026-12-13T15:48:38.6593240Z (Reading database ... 80%
+2026-12-13T15:48:38.6884920Z (Reading database ... 85%
+2026-12-13T15:48:38.6986140Z (Reading database ... 90%
+2026-12-13T15:48:38.7302788Z (Reading database ... 95%
+2026-12-13T15:48:38.7303363Z (Reading database ... 100%
+2026-12-13T15:48:38.7304119Z (Reading database ... 263483 files and directories currently installed.)
+2026-12-13T15:48:38.7362236Z Preparing to unpack .../libstdc++6_12.3.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:38.7835327Z Unpacking libstdc++6:amd64 (12.3.0-1ubuntu1~22.04.4) over (12.3.0-1ubuntu1~22.04.3) ...
+2026-12-13T15:48:38.8479375Z Setting up libstdc++6:amd64 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:38.8931959Z (Reading database ... 
+2026-12-13T15:48:38.8932777Z (Reading database ... 5%
+2026-12-13T15:48:38.8933441Z (Reading database ... 10%
+2026-12-13T15:48:38.8933915Z (Reading database ... 15%
+2026-12-13T15:48:38.8934347Z (Reading database ... 20%
+2026-12-13T15:48:38.8934789Z (Reading database ... 25%
+2026-12-13T15:48:38.8935199Z (Reading database ... 30%
+2026-12-13T15:48:38.8935613Z (Reading database ... 35%
+2026-12-13T15:48:38.8936015Z (Reading database ... 40%
+2026-12-13T15:48:38.8936441Z (Reading database ... 45%
+2026-12-13T15:48:38.8936854Z (Reading database ... 50%
+2026-12-13T15:48:38.8980649Z (Reading database ... 55%
+2026-12-13T15:48:38.9010925Z (Reading database ... 60%
+2026-12-13T15:48:38.9042003Z (Reading database ... 65%
+2026-12-13T15:48:38.9183635Z (Reading database ... 70%
+2026-12-13T15:48:38.9392811Z (Reading database ... 75%
+2026-12-13T15:48:38.9485672Z (Reading database ... 80%
+2026-12-13T15:48:38.9769606Z (Reading database ... 85%
+2026-12-13T15:48:38.9870025Z (Reading database ... 90%
+2026-12-13T15:48:39.0181558Z (Reading database ... 95%
+2026-12-13T15:48:39.0182038Z (Reading database ... 100%
+2026-12-13T15:48:39.0182526Z (Reading database ... 263483 files and directories currently installed.)
+2026-12-13T15:48:39.0239177Z Preparing to unpack .../00-g++-12_12.3.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:39.0269535Z Unpacking g++-12 (12.3.0-1ubuntu1~22.04.4) over (12.3.0-1ubuntu1~22.04.3) ...
+2026-12-13T15:48:39.2339160Z Preparing to unpack .../01-libstdc++-12-dev_12.3.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:39.2366054Z Unpacking libstdc++-12-dev:amd64 (12.3.0-1ubuntu1~22.04.4) over (12.3.0-1ubuntu1~22.04.3) ...
+2026-12-13T15:48:39.5421741Z Preparing to unpack .../02-libgfortran5_12.3.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:39.5452722Z Unpacking libgfortran5:amd64 (12.3.0-1ubuntu1~22.04.4) over (12.3.0-1ubuntu1~22.04.3) ...
+2026-12-13T15:48:39.6046925Z Preparing to unpack .../03-gfortran-12_12.3.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:39.6072193Z Unpacking gfortran-12 (12.3.0-1ubuntu1~22.04.4) over (12.3.0-1ubuntu1~22.04.3) ...
+2026-12-13T15:48:39.7977731Z Preparing to unpack .../04-libgfortran-12-dev_12.3.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:39.8001677Z Unpacking libgfortran-12-dev:amd64 (12.3.0-1ubuntu1~22.04.4) over (12.3.0-1ubuntu1~22.04.3) ...
+2026-12-13T15:48:39.8662208Z Preparing to unpack .../05-libgcc-12-dev_12.3.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:39.8687867Z Unpacking libgcc-12-dev:amd64 (12.3.0-1ubuntu1~22.04.4) over (12.3.0-1ubuntu1~22.04.3) ...
+2026-12-13T15:48:40.0088337Z Preparing to unpack .../06-gcc-12_12.3.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:40.0115855Z Unpacking gcc-12 (12.3.0-1ubuntu1~22.04.4) over (12.3.0-1ubuntu1~22.04.3) ...
+2026-12-13T15:48:40.3313814Z Preparing to unpack .../07-cpp-12_12.3.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:40.3338524Z Unpacking cpp-12 (12.3.0-1ubuntu1~22.04.4) over (12.3.0-1ubuntu1~22.04.3) ...
+2026-12-13T15:48:40.5124189Z Preparing to unpack .../08-libobjc4_12.3.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:40.5157283Z Unpacking libobjc4:amd64 (12.3.0-1ubuntu1~22.04.4) over (12.3.0-1ubuntu1~22.04.3) ...
+2026-12-13T15:48:40.5626828Z Preparing to unpack .../09-lib32gcc-s1_12.3.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:40.5658856Z Unpacking lib32gcc-s1 (12.3.0-1ubuntu1~22.04.4) over (12.3.0-1ubuntu1~22.04.3) ...
+2026-12-13T15:48:40.6151229Z Preparing to unpack .../10-lib32stdc++6_12.3.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:40.6226744Z Unpacking lib32stdc++6 (12.3.0-1ubuntu1~22.04.4) over (12.3.0-1ubuntu1~22.04.3) ...
+2026-12-13T15:48:40.6810801Z Preparing to unpack .../11-libgcc-s1_12.3.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:40.6838839Z Unpacking libgcc-s1:amd64 (12.3.0-1ubuntu1~22.04.4) over (12.3.0-1ubuntu1~22.04.3) ...
+2026-12-13T15:48:40.7423073Z Setting up libgcc-s1:amd64 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:40.7914653Z (Reading database ... 
+2026-12-13T15:48:40.7915348Z (Reading database ... 5%
+2026-12-13T15:48:40.7915813Z (Reading database ... 10%
+2026-12-13T15:48:40.7916230Z (Reading database ... 15%
+2026-12-13T15:48:40.7916651Z (Reading database ... 20%
+2026-12-13T15:48:40.7917077Z (Reading database ... 25%
+2026-12-13T15:48:40.7917489Z (Reading database ... 30%
+2026-12-13T15:48:40.7917934Z (Reading database ... 35%
+2026-12-13T15:48:40.7918721Z (Reading database ... 40%
+2026-12-13T15:48:40.7919136Z (Reading database ... 45%
+2026-12-13T15:48:40.7919534Z (Reading database ... 50%
+2026-12-13T15:48:40.7960346Z (Reading database ... 55%
+2026-12-13T15:48:40.7988588Z (Reading database ... 60%
+2026-12-13T15:48:40.8016762Z (Reading database ... 65%
+2026-12-13T15:48:40.8138529Z (Reading database ... 70%
+2026-12-13T15:48:40.8325243Z (Reading database ... 75%
+2026-12-13T15:48:40.8416361Z (Reading database ... 80%
+2026-12-13T15:48:40.8668497Z (Reading database ... 85%
+2026-12-13T15:48:40.8758536Z (Reading database ... 90%
+2026-12-13T15:48:40.9060231Z (Reading database ... 95%
+2026-12-13T15:48:40.9060724Z (Reading database ... 100%
+2026-12-13T15:48:40.9061306Z (Reading database ... 263483 files and directories currently installed.)
+2026-12-13T15:48:40.9123387Z Preparing to unpack .../libc6_2.35-0ubuntu3.19_amd64.deb ...
+2026-12-13T15:48:41.0422405Z Unpacking libc6:amd64 (2.35-0ubuntu3.19) over (2.35-0ubuntu3.18) ...
+2026-12-13T15:48:41.2224135Z Setting up libc6:amd64 (2.35-0ubuntu3.19) ...
+2026-12-13T15:48:41.6828882Z Selecting previously unselected package bin86.
+2026-12-13T15:48:41.6940659Z (Reading database ... 
+2026-12-13T15:48:41.6941164Z (Reading database ... 5%
+2026-12-13T15:48:41.6941541Z (Reading database ... 10%
+2026-12-13T15:48:41.6941970Z (Reading database ... 15%
+2026-12-13T15:48:41.6942330Z (Reading database ... 20%
+2026-12-13T15:48:41.6942569Z (Reading database ... 25%
+2026-12-13T15:48:41.6942798Z (Reading database ... 30%
+2026-12-13T15:48:41.6943041Z (Reading database ... 35%
+2026-12-13T15:48:41.6943266Z (Reading database ... 40%
+2026-12-13T15:48:41.6943493Z (Reading database ... 45%
+2026-12-13T15:48:41.6943723Z (Reading database ... 50%
+2026-12-13T15:48:41.6989897Z (Reading database ... 55%
+2026-12-13T15:48:41.7025600Z (Reading database ... 60%
+2026-12-13T15:48:41.7059391Z (Reading database ... 65%
+2026-12-13T15:48:41.7192687Z (Reading database ... 70%
+2026-12-13T15:48:41.7393298Z (Reading database ... 75%
+2026-12-13T15:48:41.7484343Z (Reading database ... 80%
+2026-12-13T15:48:41.7749598Z (Reading database ... 85%
+2026-12-13T15:48:41.7847416Z (Reading database ... 90%
+2026-12-13T15:48:41.8193832Z (Reading database ... 95%
+2026-12-13T15:48:41.8206451Z (Reading database ... 100%
+2026-12-13T15:48:41.8207127Z (Reading database ... 263483 files and directories currently installed.)
+2026-12-13T15:48:41.8260782Z Preparing to unpack .../000-bin86_0.16.17-3.3_amd64.deb ...
+2026-12-13T15:48:41.8271401Z Unpacking bin86 (0.16.17-3.3) ...
+2026-12-13T15:48:41.8856165Z Preparing to unpack .../001-g++-11_11.4.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:41.8893418Z Unpacking g++-11 (11.4.0-1ubuntu1~22.04.4) over (11.4.0-1ubuntu1~22.04.3) ...
+2026-12-13T15:48:42.0844136Z Preparing to unpack .../002-libstdc++-11-dev_11.4.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:42.0868593Z Unpacking libstdc++-11-dev:amd64 (11.4.0-1ubuntu1~22.04.4) over (11.4.0-1ubuntu1~22.04.3) ...
+2026-12-13T15:48:42.4079944Z Preparing to unpack .../003-gfortran-11_11.4.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:42.4104460Z Unpacking gfortran-11 (11.4.0-1ubuntu1~22.04.4) over (11.4.0-1ubuntu1~22.04.3) ...
+2026-12-13T15:48:42.5879798Z Preparing to unpack .../004-libgfortran-11-dev_11.4.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:42.5906977Z Unpacking libgfortran-11-dev:amd64 (11.4.0-1ubuntu1~22.04.4) over (11.4.0-1ubuntu1~22.04.3) ...
+2026-12-13T15:48:42.6598991Z Preparing to unpack .../005-libasan6_11.4.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:42.6627594Z Unpacking libasan6:amd64 (11.4.0-1ubuntu1~22.04.4) over (11.4.0-1ubuntu1~22.04.3) ...
+2026-12-13T15:48:42.7402721Z Preparing to unpack .../006-gcc-11_11.4.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:42.7426918Z Unpacking gcc-11 (11.4.0-1ubuntu1~22.04.4) over (11.4.0-1ubuntu1~22.04.3) ...
+2026-12-13T15:48:43.0297033Z Preparing to unpack .../007-libobjc-11-dev_11.4.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:43.0320301Z Unpacking libobjc-11-dev:amd64 (11.4.0-1ubuntu1~22.04.4) over (11.4.0-1ubuntu1~22.04.3) ...
+2026-12-13T15:48:43.0851171Z Preparing to unpack .../008-libgcc-11-dev_11.4.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:43.0878383Z Unpacking libgcc-11-dev:amd64 (11.4.0-1ubuntu1~22.04.4) over (11.4.0-1ubuntu1~22.04.3) ...
+2026-12-13T15:48:43.2197227Z Preparing to unpack .../009-libtsan0_11.4.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:43.2223859Z Unpacking libtsan0:amd64 (11.4.0-1ubuntu1~22.04.4) over (11.4.0-1ubuntu1~22.04.3) ...
+2026-12-13T15:48:43.2978673Z Preparing to unpack .../010-cpp-11_11.4.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:43.3003937Z Unpacking cpp-11 (11.4.0-1ubuntu1~22.04.4) over (11.4.0-1ubuntu1~22.04.3) ...
+2026-12-13T15:48:43.4553569Z Preparing to unpack .../011-gcc-11-base_11.4.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:43.4576548Z Unpacking gcc-11-base:amd64 (11.4.0-1ubuntu1~22.04.4) over (11.4.0-1ubuntu1~22.04.3) ...
+2026-12-13T15:48:43.4834347Z Selecting previously unselected package libva2:amd64.
+2026-12-13T15:48:43.5043717Z Preparing to unpack .../012-libva2_2.14.0-1_amd64.deb ...
+2026-12-13T15:48:43.5053083Z Unpacking libva2:amd64 (2.14.0-1) ...
+2026-12-13T15:48:43.5308385Z Selecting previously unselected package libmfx1:amd64.
+2026-12-13T15:48:43.5527119Z Preparing to unpack .../013-libmfx1_22.3.0-1_amd64.deb ...
+2026-12-13T15:48:43.5537105Z Unpacking libmfx1:amd64 (22.3.0-1) ...
+2026-12-13T15:48:43.6635953Z Selecting previously unselected package libva-drm2:amd64.
+2026-12-13T15:48:43.6848547Z Preparing to unpack .../014-libva-drm2_2.14.0-1_amd64.deb ...
+2026-12-13T15:48:43.6856723Z Unpacking libva-drm2:amd64 (2.14.0-1) ...
+2026-12-13T15:48:43.7104280Z Selecting previously unselected package libva-x11-2:amd64.
+2026-12-13T15:48:43.7316433Z Preparing to unpack .../015-libva-x11-2_2.14.0-1_amd64.deb ...
+2026-12-13T15:48:43.7326069Z Unpacking libva-x11-2:amd64 (2.14.0-1) ...
+2026-12-13T15:48:43.7574409Z Selecting previously unselected package libvdpau1:amd64.
+2026-12-13T15:48:43.7788547Z Preparing to unpack .../016-libvdpau1_1.4-3build2_amd64.deb ...
+2026-12-13T15:48:43.7798854Z Unpacking libvdpau1:amd64 (1.4-3build2) ...
+2026-12-13T15:48:43.8067048Z Selecting previously unselected package ocl-icd-libopencl1:amd64.
+2026-12-13T15:48:43.8277713Z Preparing to unpack .../017-ocl-icd-libopencl1_2.2.14-3_amd64.deb ...
+2026-12-13T15:48:43.8288878Z Unpacking ocl-icd-libopencl1:amd64 (2.2.14-3) ...
+2026-12-13T15:48:43.8578970Z Selecting previously unselected package libavutil56:amd64.
+2026-12-13T15:48:43.8786292Z Preparing to unpack .../018-libavutil56_7%3a4.4.2-0ubuntu0.22.04.1_amd64.deb ...
+2026-12-13T15:48:43.8797343Z Unpacking libavutil56:amd64 (7:4.4.2-0ubuntu0.22.04.1) ...
+2026-12-13T15:48:43.9081793Z Selecting previously unselected package libcodec2-1.0:amd64.
+2026-12-13T15:48:43.9295527Z Preparing to unpack .../019-libcodec2-1.0_1.0.1-3_amd64.deb ...
+2026-12-13T15:48:43.9305993Z Unpacking libcodec2-1.0:amd64 (1.0.1-3) ...
+2026-12-13T15:48:44.0114414Z Selecting previously unselected package libgsm1:amd64.
+2026-12-13T15:48:44.0321351Z Preparing to unpack .../020-libgsm1_1.0.19-1_amd64.deb ...
+2026-12-13T15:48:44.0330739Z Unpacking libgsm1:amd64 (1.0.19-1) ...
+2026-12-13T15:48:44.0585039Z Selecting previously unselected package libmp3lame0:amd64.
+2026-12-13T15:48:44.0790934Z Preparing to unpack .../021-libmp3lame0_3.100-3build2_amd64.deb ...
+2026-12-13T15:48:44.0800659Z Unpacking libmp3lame0:amd64 (3.100-3build2) ...
+2026-12-13T15:48:44.1064842Z Selecting previously unselected package libopus0:amd64.
+2026-12-13T15:48:44.1273350Z Preparing to unpack .../022-libopus0_1.3.1-0.1build2_amd64.deb ...
+2026-12-13T15:48:44.1282142Z Unpacking libopus0:amd64 (1.3.1-0.1build2) ...
+2026-12-13T15:48:44.1539969Z Selecting previously unselected package libshine3:amd64.
+2026-12-13T15:48:44.1749935Z Preparing to unpack .../023-libshine3_3.1.1-2_amd64.deb ...
+2026-12-13T15:48:44.1758436Z Unpacking libshine3:amd64 (3.1.1-2) ...
+2026-12-13T15:48:44.2005969Z Selecting previously unselected package libspeex1:amd64.
+2026-12-13T15:48:44.2218027Z Preparing to unpack .../024-libspeex1_1.2~rc1.2-1.1ubuntu3.1_amd64.deb ...
+2026-12-13T15:48:44.2226562Z Unpacking libspeex1:amd64 (1.2~rc1.2-1.1ubuntu3.1) ...
+2026-12-13T15:48:44.2467320Z Selecting previously unselected package libsoxr0:amd64.
+2026-12-13T15:48:44.2674696Z Preparing to unpack .../025-libsoxr0_0.1.3-4build2_amd64.deb ...
+2026-12-13T15:48:44.2682716Z Unpacking libsoxr0:amd64 (0.1.3-4build2) ...
+2026-12-13T15:48:44.2931655Z Selecting previously unselected package libswresample3:amd64.
+2026-12-13T15:48:44.3139498Z Preparing to unpack .../026-libswresample3_7%3a4.4.2-0ubuntu0.22.04.1_amd64.deb ...
+2026-12-13T15:48:44.3147201Z Unpacking libswresample3:amd64 (7:4.4.2-0ubuntu0.22.04.1) ...
+2026-12-13T15:48:44.3399090Z Selecting previously unselected package libtheora0:amd64.
+2026-12-13T15:48:44.3608524Z Preparing to unpack .../027-libtheora0_1.1.1+dfsg.1-15ubuntu4_amd64.deb ...
+2026-12-13T15:48:44.3616754Z Unpacking libtheora0:amd64 (1.1.1+dfsg.1-15ubuntu4) ...
+2026-12-13T15:48:44.3889575Z Selecting previously unselected package libtwolame0:amd64.
+2026-12-13T15:48:44.4107419Z Preparing to unpack .../028-libtwolame0_0.4.0-2build2_amd64.deb ...
+2026-12-13T15:48:44.4115979Z Unpacking libtwolame0:amd64 (0.4.0-2build2) ...
+2026-12-13T15:48:44.4362263Z Selecting previously unselected package libvorbisenc2:amd64.
+2026-12-13T15:48:44.4579625Z Preparing to unpack .../029-libvorbisenc2_1.3.7-1build2_amd64.deb ...
+2026-12-13T15:48:44.4587053Z Unpacking libvorbisenc2:amd64 (1.3.7-1build2) ...
+2026-12-13T15:48:44.4852515Z Selecting previously unselected package libvpx7:amd64.
+2026-12-13T15:48:44.5064143Z Preparing to unpack .../030-libvpx7_1.11.0-2ubuntu2.5_amd64.deb ...
+2026-12-13T15:48:44.5072725Z Unpacking libvpx7:amd64 (1.11.0-2ubuntu2.5) ...
+2026-12-13T15:48:44.5465155Z Selecting previously unselected package libx264-163:amd64.
+2026-12-13T15:48:44.5676262Z Preparing to unpack .../031-libx264-163_2%3a0.163.3060+git5db6aa6-2build1_amd64.deb ...
+2026-12-13T15:48:44.5684509Z Unpacking libx264-163:amd64 (2:0.163.3060+git5db6aa6-2build1) ...
+2026-12-13T15:48:44.6001204Z Selecting previously unselected package libxvidcore4:amd64.
+2026-12-13T15:48:44.6212292Z Preparing to unpack .../032-libxvidcore4_2%3a1.3.7-1_amd64.deb ...
+2026-12-13T15:48:44.6223278Z Unpacking libxvidcore4:amd64 (2:1.3.7-1) ...
+2026-12-13T15:48:44.6593947Z Selecting previously unselected package libzvbi-common.
+2026-12-13T15:48:44.6809374Z Preparing to unpack .../033-libzvbi-common_0.2.35-19_all.deb ...
+2026-12-13T15:48:44.6816604Z Unpacking libzvbi-common (0.2.35-19) ...
+2026-12-13T15:48:44.7155367Z Selecting previously unselected package libzvbi0:amd64.
+2026-12-13T15:48:44.7369634Z Preparing to unpack .../034-libzvbi0_0.2.35-19_amd64.deb ...
+2026-12-13T15:48:44.7378949Z Unpacking libzvbi0:amd64 (0.2.35-19) ...
+2026-12-13T15:48:44.7681242Z Selecting previously unselected package libavcodec58:amd64.
+2026-12-13T15:48:44.7894611Z Preparing to unpack .../035-libavcodec58_7%3a4.4.2-0ubuntu0.22.04.1_amd64.deb ...
+2026-12-13T15:48:44.7903340Z Unpacking libavcodec58:amd64 (7:4.4.2-0ubuntu0.22.04.1) ...
+2026-12-13T15:48:44.8754901Z Selecting previously unselected package libraw1394-11:amd64.
+2026-12-13T15:48:44.8971375Z Preparing to unpack .../036-libraw1394-11_2.1.2-2build2_amd64.deb ...
+2026-12-13T15:48:44.8979685Z Unpacking libraw1394-11:amd64 (2.1.2-2build2) ...
+2026-12-13T15:48:44.9221195Z Selecting previously unselected package libavc1394-0:amd64.
+2026-12-13T15:48:44.9432993Z Preparing to unpack .../037-libavc1394-0_0.5.4-5build2_amd64.deb ...
+2026-12-13T15:48:44.9440866Z Unpacking libavc1394-0:amd64 (0.5.4-5build2) ...
+2026-12-13T15:48:44.9685083Z Selecting previously unselected package libass9:amd64.
+2026-12-13T15:48:44.9896533Z Preparing to unpack .../038-libass9_1%3a0.15.2-1_amd64.deb ...
+2026-12-13T15:48:44.9904242Z Unpacking libass9:amd64 (1:0.15.2-1) ...
+2026-12-13T15:48:45.0152400Z Selecting previously unselected package libudfread0:amd64.
+2026-12-13T15:48:45.0359718Z Preparing to unpack .../039-libudfread0_1.1.2-1_amd64.deb ...
+2026-12-13T15:48:45.0366861Z Unpacking libudfread0:amd64 (1.1.2-1) ...
+2026-12-13T15:48:45.0611048Z Selecting previously unselected package libbluray2:amd64.
+2026-12-13T15:48:45.0817505Z Preparing to unpack .../040-libbluray2_1%3a1.3.1-1_amd64.deb ...
+2026-12-13T15:48:45.0826360Z Unpacking libbluray2:amd64 (1:1.3.1-1) ...
+2026-12-13T15:48:45.1088919Z Selecting previously unselected package libchromaprint1:amd64.
+2026-12-13T15:48:45.1298380Z Preparing to unpack .../041-libchromaprint1_1.5.1-2_amd64.deb ...
+2026-12-13T15:48:45.1306238Z Unpacking libchromaprint1:amd64 (1.5.1-2) ...
+2026-12-13T15:48:45.1549250Z Selecting previously unselected package libgme0:amd64.
+2026-12-13T15:48:45.1759291Z Preparing to unpack .../042-libgme0_0.6.3-2_amd64.deb ...
+2026-12-13T15:48:45.1770151Z Unpacking libgme0:amd64 (0.6.3-2) ...
+2026-12-13T15:48:45.2156534Z Selecting previously unselected package libmpg123-0:amd64.
+2026-12-13T15:48:45.2366470Z Preparing to unpack .../043-libmpg123-0_1.29.3-1ubuntu0.1_amd64.deb ...
+2026-12-13T15:48:45.2374809Z Unpacking libmpg123-0:amd64 (1.29.3-1ubuntu0.1) ...
+2026-12-13T15:48:45.2637431Z Selecting previously unselected package libopenmpt0:amd64.
+2026-12-13T15:48:45.2848669Z Preparing to unpack .../044-libopenmpt0_0.6.1-1_amd64.deb ...
+2026-12-13T15:48:45.2855965Z Unpacking libopenmpt0:amd64 (0.6.1-1) ...
+2026-12-13T15:48:45.3159508Z Selecting previously unselected package libsrt1.4-gnutls:amd64.
+2026-12-13T15:48:45.3366948Z Preparing to unpack .../045-libsrt1.4-gnutls_1.4.4-4_amd64.deb ...
+2026-12-13T15:48:45.3375134Z Unpacking libsrt1.4-gnutls:amd64 (1.4.4-4) ...
+2026-12-13T15:48:45.3654929Z Selecting previously unselected package libssh-gcrypt-4:amd64.
+2026-12-13T15:48:45.3867675Z Preparing to unpack .../046-libssh-gcrypt-4_0.9.6-2ubuntu0.22.04.9_amd64.deb ...
+2026-12-13T15:48:45.3875636Z Unpacking libssh-gcrypt-4:amd64 (0.9.6-2ubuntu0.22.04.9) ...
+2026-12-13T15:48:45.4149654Z Selecting previously unselected package libavformat58:amd64.
+2026-12-13T15:48:45.4362852Z Preparing to unpack .../047-libavformat58_7%3a4.4.2-0ubuntu0.22.04.1_amd64.deb ...
+2026-12-13T15:48:45.4370239Z Unpacking libavformat58:amd64 (7:4.4.2-0ubuntu0.22.04.1) ...
+2026-12-13T15:48:45.4726738Z Selecting previously unselected package libbs2b0:amd64.
+2026-12-13T15:48:45.4939956Z Preparing to unpack .../048-libbs2b0_3.1.0+dfsg-2.2build1_amd64.deb ...
+2026-12-13T15:48:45.4948571Z Unpacking libbs2b0:amd64 (3.1.0+dfsg-2.2build1) ...
+2026-12-13T15:48:45.5228479Z Selecting previously unselected package libflite1:amd64.
+2026-12-13T15:48:45.5456704Z Preparing to unpack .../049-libflite1_2.2-3_amd64.deb ...
+2026-12-13T15:48:45.5466309Z Unpacking libflite1:amd64 (2.2-3) ...
+2026-12-13T15:48:45.6790386Z Selecting previously unselected package libserd-0-0:amd64.
+2026-12-13T15:48:45.7001829Z Preparing to unpack .../050-libserd-0-0_0.30.10-2_amd64.deb ...
+2026-12-13T15:48:45.7010737Z Unpacking libserd-0-0:amd64 (0.30.10-2) ...
+2026-12-13T15:48:45.7281201Z Selecting previously unselected package libsord-0-0:amd64.
+2026-12-13T15:48:45.7498273Z Preparing to unpack .../051-libsord-0-0_0.16.8-2_amd64.deb ...
+2026-12-13T15:48:45.7507790Z Unpacking libsord-0-0:amd64 (0.16.8-2) ...
+2026-12-13T15:48:45.7778428Z Selecting previously unselected package libsratom-0-0:amd64.
+2026-12-13T15:48:45.7993551Z Preparing to unpack .../052-libsratom-0-0_0.6.8-1_amd64.deb ...
+2026-12-13T15:48:45.8002198Z Unpacking libsratom-0-0:amd64 (0.6.8-1) ...
+2026-12-13T15:48:45.8260811Z Selecting previously unselected package liblilv-0-0:amd64.
+2026-12-13T15:48:45.8469642Z Preparing to unpack .../053-liblilv-0-0_0.24.12-2_amd64.deb ...
+2026-12-13T15:48:45.8477860Z Unpacking liblilv-0-0:amd64 (0.24.12-2) ...
+2026-12-13T15:48:45.8754659Z Selecting previously unselected package libmysofa1:amd64.
+2026-12-13T15:48:45.8970556Z Preparing to unpack .../054-libmysofa1_1.2.1~dfsg0-1_amd64.deb ...
+2026-12-13T15:48:45.8978672Z Unpacking libmysofa1:amd64 (1.2.1~dfsg0-1) ...
+2026-12-13T15:48:45.9270385Z Selecting previously unselected package libasyncns0:amd64.
+2026-12-13T15:48:45.9476974Z Preparing to unpack .../055-libasyncns0_0.8-6build2_amd64.deb ...
+2026-12-13T15:48:45.9484625Z Unpacking libasyncns0:amd64 (0.8-6build2) ...
+2026-12-13T15:48:45.9724714Z Selecting previously unselected package libflac8:amd64.
+2026-12-13T15:48:45.9933534Z Preparing to unpack .../056-libflac8_1.3.3-2ubuntu0.2_amd64.deb ...
+2026-12-13T15:48:45.9941955Z Unpacking libflac8:amd64 (1.3.3-2ubuntu0.2) ...
+2026-12-13T15:48:46.0191699Z Selecting previously unselected package libsndfile1:amd64.
+2026-12-13T15:48:46.0399770Z Preparing to unpack .../057-libsndfile1_1.0.31-2ubuntu0.4_amd64.deb ...
+2026-12-13T15:48:46.0407845Z Unpacking libsndfile1:amd64 (1.0.31-2ubuntu0.4) ...
+2026-12-13T15:48:46.0692192Z Selecting previously unselected package libpulse0:amd64.
+2026-12-13T15:48:46.0899533Z Preparing to unpack .../058-libpulse0_1%3a15.99.1+dfsg1-1ubuntu2.2_amd64.deb ...
+2026-12-13T15:48:46.0993151Z Unpacking libpulse0:amd64 (1:15.99.1+dfsg1-1ubuntu2.2) ...
+2026-12-13T15:48:46.1294907Z Selecting previously unselected package libsphinxbase3:amd64.
+2026-12-13T15:48:46.1506896Z Preparing to unpack .../059-libsphinxbase3_0.8+5prealpha+1-13build1_amd64.deb ...
+2026-12-13T15:48:46.1515807Z Unpacking libsphinxbase3:amd64 (0.8+5prealpha+1-13build1) ...
+2026-12-13T15:48:46.1769092Z Selecting previously unselected package libpocketsphinx3:amd64.
+2026-12-13T15:48:46.1978586Z Preparing to unpack .../060-libpocketsphinx3_0.8.0+real5prealpha+1-14ubuntu1_amd64.deb ...
+2026-12-13T15:48:46.1986543Z Unpacking libpocketsphinx3:amd64 (0.8.0+real5prealpha+1-14ubuntu1) ...
+2026-12-13T15:48:46.2244634Z Selecting previously unselected package libpostproc55:amd64.
+2026-12-13T15:48:46.2456404Z Preparing to unpack .../061-libpostproc55_7%3a4.4.2-0ubuntu0.22.04.1_amd64.deb ...
+2026-12-13T15:48:46.2464642Z Unpacking libpostproc55:amd64 (7:4.4.2-0ubuntu0.22.04.1) ...
+2026-12-13T15:48:46.2718441Z Selecting previously unselected package libsamplerate0:amd64.
+2026-12-13T15:48:46.2928783Z Preparing to unpack .../062-libsamplerate0_0.2.2-1build1_amd64.deb ...
+2026-12-13T15:48:46.2937299Z Unpacking libsamplerate0:amd64 (0.2.2-1build1) ...
+2026-12-13T15:48:46.3262361Z Selecting previously unselected package librubberband2:amd64.
+2026-12-13T15:48:46.3473947Z Preparing to unpack .../063-librubberband2_2.0.0-2_amd64.deb ...
+2026-12-13T15:48:46.3481537Z Unpacking librubberband2:amd64 (2.0.0-2) ...
+2026-12-13T15:48:46.3730342Z Selecting previously unselected package libswscale5:amd64.
+2026-12-13T15:48:46.3940454Z Preparing to unpack .../064-libswscale5_7%3a4.4.2-0ubuntu0.22.04.1_amd64.deb ...
+2026-12-13T15:48:46.3948624Z Unpacking libswscale5:amd64 (7:4.4.2-0ubuntu0.22.04.1) ...
+2026-12-13T15:48:46.4218559Z Selecting previously unselected package libvidstab1.1:amd64.
+2026-12-13T15:48:46.4431385Z Preparing to unpack .../065-libvidstab1.1_1.1.0-2_amd64.deb ...
+2026-12-13T15:48:46.4439346Z Unpacking libvidstab1.1:amd64 (1.1.0-2) ...
+2026-12-13T15:48:46.4704305Z Selecting previously unselected package libzimg2:amd64.
+2026-12-13T15:48:46.4916243Z Preparing to unpack .../066-libzimg2_3.0.3+ds1-1_amd64.deb ...
+2026-12-13T15:48:46.4924665Z Unpacking libzimg2:amd64 (3.0.3+ds1-1) ...
+2026-12-13T15:48:46.5214331Z Selecting previously unselected package libavfilter7:amd64.
+2026-12-13T15:48:46.5431855Z Preparing to unpack .../067-libavfilter7_7%3a4.4.2-0ubuntu0.22.04.1_amd64.deb ...
+2026-12-13T15:48:46.5441140Z Unpacking libavfilter7:amd64 (7:4.4.2-0ubuntu0.22.04.1) ...
+2026-12-13T15:48:46.5881384Z Selecting previously unselected package libcaca0:amd64.
+2026-12-13T15:48:46.6094593Z Preparing to unpack .../068-libcaca0_0.99.beta19-2.2ubuntu4.2_amd64.deb ...
+2026-12-13T15:48:46.6102515Z Unpacking libcaca0:amd64 (0.99.beta19-2.2ubuntu4.2) ...
+2026-12-13T15:48:46.6392720Z Selecting previously unselected package libcdio19:amd64.
+2026-12-13T15:48:46.6611657Z Preparing to unpack .../069-libcdio19_2.1.0-3ubuntu0.2_amd64.deb ...
+2026-12-13T15:48:46.6620323Z Unpacking libcdio19:amd64 (2.1.0-3ubuntu0.2) ...
+2026-12-13T15:48:46.6879975Z Selecting previously unselected package libcdio-cdda2:amd64.
+2026-12-13T15:48:46.7093845Z Preparing to unpack .../070-libcdio-cdda2_10.2+2.0.0-1build3_amd64.deb ...
+2026-12-13T15:48:46.7102738Z Unpacking libcdio-cdda2:amd64 (10.2+2.0.0-1build3) ...
+2026-12-13T15:48:46.7346028Z Selecting previously unselected package libcdio-paranoia2:amd64.
+2026-12-13T15:48:46.7569216Z Preparing to unpack .../071-libcdio-paranoia2_10.2+2.0.0-1build3_amd64.deb ...
+2026-12-13T15:48:46.7577165Z Unpacking libcdio-paranoia2:amd64 (10.2+2.0.0-1build3) ...
+2026-12-13T15:48:46.7820073Z Selecting previously unselected package libdc1394-25:amd64.
+2026-12-13T15:48:46.8040570Z Preparing to unpack .../072-libdc1394-25_2.2.6-4_amd64.deb ...
+2026-12-13T15:48:46.8049454Z Unpacking libdc1394-25:amd64 (2.2.6-4) ...
+2026-12-13T15:48:46.8565603Z Selecting previously unselected package libiec61883-0:amd64.
+2026-12-13T15:48:46.8776990Z Preparing to unpack .../073-libiec61883-0_1.2.0-4build3_amd64.deb ...
+2026-12-13T15:48:46.8785976Z Unpacking libiec61883-0:amd64 (1.2.0-4build3) ...
+2026-12-13T15:48:46.9030070Z Selecting previously unselected package libjack-jackd2-0:amd64.
+2026-12-13T15:48:46.9244621Z Preparing to unpack .../074-libjack-jackd2-0_1.9.20~dfsg-1_amd64.deb ...
+2026-12-13T15:48:46.9252614Z Unpacking libjack-jackd2-0:amd64 (1.9.20~dfsg-1) ...
+2026-12-13T15:48:46.9534208Z Selecting previously unselected package libopenal-data.
+2026-12-13T15:48:46.9743585Z Preparing to unpack .../075-libopenal-data_1%3a1.19.1-2build3_all.deb ...
+2026-12-13T15:48:46.9752061Z Unpacking libopenal-data (1:1.19.1-2build3) ...
+2026-12-13T15:48:47.0007907Z Selecting previously unselected package libsndio7.0:amd64.
+2026-12-13T15:48:47.0215044Z Preparing to unpack .../076-libsndio7.0_1.8.1-1.1_amd64.deb ...
+2026-12-13T15:48:47.0223337Z Unpacking libsndio7.0:amd64 (1.8.1-1.1) ...
+2026-12-13T15:48:47.0470750Z Selecting previously unselected package libopenal1:amd64.
+2026-12-13T15:48:47.0683098Z Preparing to unpack .../077-libopenal1_1%3a1.19.1-2build3_amd64.deb ...
+2026-12-13T15:48:47.0691763Z Unpacking libopenal1:amd64 (1:1.19.1-2build3) ...
+2026-12-13T15:48:47.0984971Z Selecting previously unselected package libdecor-0-0:amd64.
+2026-12-13T15:48:47.1223245Z Preparing to unpack .../078-libdecor-0-0_0.1.0-3build1_amd64.deb ...
+2026-12-13T15:48:47.1234072Z Unpacking libdecor-0-0:amd64 (0.1.0-3build1) ...
+2026-12-13T15:48:47.1481475Z Selecting previously unselected package libsdl2-2.0-0:amd64.
+2026-12-13T15:48:47.1692553Z Preparing to unpack .../079-libsdl2-2.0-0_2.0.20+dfsg-2ubuntu1.22.04.2_amd64.deb ...
+2026-12-13T15:48:47.1700759Z Unpacking libsdl2-2.0-0:amd64 (2.0.20+dfsg-2ubuntu1.22.04.2) ...
+2026-12-13T15:48:47.2022656Z Selecting previously unselected package libxcb-shape0:amd64.
+2026-12-13T15:48:47.2234505Z Preparing to unpack .../080-libxcb-shape0_1.14-3ubuntu3_amd64.deb ...
+2026-12-13T15:48:47.2242683Z Unpacking libxcb-shape0:amd64 (1.14-3ubuntu3) ...
+2026-12-13T15:48:47.2487466Z Selecting previously unselected package libxv1:amd64.
+2026-12-13T15:48:47.2699614Z Preparing to unpack .../081-libxv1_2%3a1.0.11-1build2_amd64.deb ...
+2026-12-13T15:48:47.2708441Z Unpacking libxv1:amd64 (2:1.0.11-1build2) ...
+2026-12-13T15:48:47.2959729Z Selecting previously unselected package libavdevice58:amd64.
+2026-12-13T15:48:47.3170795Z Preparing to unpack .../082-libavdevice58_7%3a4.4.2-0ubuntu0.22.04.1_amd64.deb ...
+2026-12-13T15:48:47.3180084Z Unpacking libavdevice58:amd64 (7:4.4.2-0ubuntu0.22.04.1) ...
+2026-12-13T15:48:47.3423512Z Selecting previously unselected package ffmpeg.
+2026-12-13T15:48:47.3634770Z Preparing to unpack .../083-ffmpeg_7%3a4.4.2-0ubuntu0.22.04.1_amd64.deb ...
+2026-12-13T15:48:47.3642637Z Unpacking ffmpeg (7:4.4.2-0ubuntu0.22.04.1) ...
+2026-12-13T15:48:47.4001088Z Selecting previously unselected package libc6-dev-i386.
+2026-12-13T15:48:47.4212483Z Preparing to unpack .../084-libc6-dev-i386_2.35-0ubuntu3.19_amd64.deb ...
+2026-12-13T15:48:47.4220652Z Unpacking libc6-dev-i386 (2.35-0ubuntu3.19) ...
+2026-12-13T15:48:47.4826049Z Selecting previously unselected package libc6-x32.
+2026-12-13T15:48:47.5037839Z Preparing to unpack .../085-libc6-x32_2.35-0ubuntu3.19_amd64.deb ...
+2026-12-13T15:48:47.5045419Z Unpacking libc6-x32 (2.35-0ubuntu3.19) ...
+2026-12-13T15:48:47.6112018Z Selecting previously unselected package libc6-dev-x32.
+2026-12-13T15:48:47.6327625Z Preparing to unpack .../086-libc6-dev-x32_2.35-0ubuntu3.19_amd64.deb ...
+2026-12-13T15:48:47.6334477Z Unpacking libc6-dev-x32 (2.35-0ubuntu3.19) ...
+2026-12-13T15:48:47.6946506Z Selecting previously unselected package libx32gcc-s1.
+2026-12-13T15:48:47.7161442Z Preparing to unpack .../087-libx32gcc-s1_12.3.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:47.7169614Z Unpacking libx32gcc-s1 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:47.7412862Z Selecting previously unselected package lib32gomp1.
+2026-12-13T15:48:47.7627531Z Preparing to unpack .../088-lib32gomp1_12.3.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:47.7634999Z Unpacking lib32gomp1 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:47.7884569Z Selecting previously unselected package libx32gomp1.
+2026-12-13T15:48:47.8096743Z Preparing to unpack .../089-libx32gomp1_12.3.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:47.8104880Z Unpacking libx32gomp1 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:47.8359967Z Selecting previously unselected package lib32itm1.
+2026-12-13T15:48:47.8574554Z Preparing to unpack .../090-lib32itm1_12.3.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:47.8582202Z Unpacking lib32itm1 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:47.8843819Z Selecting previously unselected package libx32itm1.
+2026-12-13T15:48:47.9060909Z Preparing to unpack .../091-libx32itm1_12.3.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:47.9069121Z Unpacking libx32itm1 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:47.9320036Z Selecting previously unselected package lib32atomic1.
+2026-12-13T15:48:47.9534237Z Preparing to unpack .../092-lib32atomic1_12.3.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:47.9541692Z Unpacking lib32atomic1 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:47.9784370Z Selecting previously unselected package libx32atomic1.
+2026-12-13T15:48:48.0003451Z Preparing to unpack .../093-libx32atomic1_12.3.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:48.0010935Z Unpacking libx32atomic1 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:48.0255436Z Selecting previously unselected package lib32asan6.
+2026-12-13T15:48:48.0479317Z Preparing to unpack .../094-lib32asan6_11.4.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:48.0487645Z Unpacking lib32asan6 (11.4.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:48.1071127Z Selecting previously unselected package libx32asan6.
+2026-12-13T15:48:48.1297480Z Preparing to unpack .../095-libx32asan6_11.4.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:48.1305607Z Unpacking libx32asan6 (11.4.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:48.1879441Z Selecting previously unselected package lib32ubsan1.
+2026-12-13T15:48:48.2102251Z Preparing to unpack .../096-lib32ubsan1_12.3.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:48.2110938Z Unpacking lib32ubsan1 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:48.2509140Z Selecting previously unselected package libx32stdc++6.
+2026-12-13T15:48:48.2729604Z Preparing to unpack .../097-libx32stdc++6_12.3.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:48.2737952Z Unpacking libx32stdc++6 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:48.3072029Z Selecting previously unselected package libx32ubsan1.
+2026-12-13T15:48:48.3290024Z Preparing to unpack .../098-libx32ubsan1_12.3.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:48.3298026Z Unpacking libx32ubsan1 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:48.3673488Z Selecting previously unselected package lib32quadmath0.
+2026-12-13T15:48:48.3887291Z Preparing to unpack .../099-lib32quadmath0_12.3.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:48.3895602Z Unpacking lib32quadmath0 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:48.4171608Z Selecting previously unselected package libx32quadmath0.
+2026-12-13T15:48:48.4381568Z Preparing to unpack .../100-libx32quadmath0_12.3.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:48.4392630Z Unpacking libx32quadmath0 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:48.4636688Z Selecting previously unselected package lib32gcc-11-dev.
+2026-12-13T15:48:48.4850468Z Preparing to unpack .../101-lib32gcc-11-dev_11.4.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:48.4859057Z Unpacking lib32gcc-11-dev (11.4.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:48.5447242Z Selecting previously unselected package libx32gcc-11-dev.
+2026-12-13T15:48:48.5655676Z Preparing to unpack .../102-libx32gcc-11-dev_11.4.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:48.5664205Z Unpacking libx32gcc-11-dev (11.4.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:48.6203702Z Selecting previously unselected package gcc-11-multilib.
+2026-12-13T15:48:48.6419300Z Preparing to unpack .../103-gcc-11-multilib_11.4.0-1ubuntu1~22.04.4_amd64.deb ...
+2026-12-13T15:48:48.6426151Z Unpacking gcc-11-multilib (11.4.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:48.6684570Z Selecting previously unselected package gcc-multilib.
+2026-12-13T15:48:48.6882857Z Preparing to unpack .../104-gcc-multilib_4%3a11.2.0-1ubuntu1_amd64.deb ...
+2026-12-13T15:48:48.6890774Z Unpacking gcc-multilib (4:11.2.0-1ubuntu1) ...
+2026-12-13T15:48:48.7146661Z Selecting previously unselected package libigdgmm12:amd64.
+2026-12-13T15:48:48.7364348Z Preparing to unpack .../105-libigdgmm12_22.1.2+ds1-1_amd64.deb ...
+2026-12-13T15:48:48.7373068Z Unpacking libigdgmm12:amd64 (22.1.2+ds1-1) ...
+2026-12-13T15:48:48.7634754Z Selecting previously unselected package intel-media-va-driver:amd64.
+2026-12-13T15:48:48.7854687Z Preparing to unpack .../106-intel-media-va-driver_22.3.1+dfsg1-1ubuntu2_amd64.deb ...
+2026-12-13T15:48:48.7862408Z Unpacking intel-media-va-driver:amd64 (22.3.1+dfsg1-1ubuntu2) ...
+2026-12-13T15:48:48.8464482Z Selecting previously unselected package libaacs0:amd64.
+2026-12-13T15:48:48.8682773Z Preparing to unpack .../107-libaacs0_0.11.1-1_amd64.deb ...
+2026-12-13T15:48:48.8693607Z Unpacking libaacs0:amd64 (0.11.1-1) ...
+2026-12-13T15:48:48.8957748Z Selecting previously unselected package libbdplus0:amd64.
+2026-12-13T15:48:48.9172636Z Preparing to unpack .../108-libbdplus0_0.2.0-1_amd64.deb ...
+2026-12-13T15:48:48.9181613Z Unpacking libbdplus0:amd64 (0.2.0-1) ...
+2026-12-13T15:48:48.9425681Z Selecting previously unselected package libdecor-0-plugin-1-cairo:amd64.
+2026-12-13T15:48:48.9642440Z Preparing to unpack .../109-libdecor-0-plugin-1-cairo_0.1.0-3build1_amd64.deb ...
+2026-12-13T15:48:48.9650338Z Unpacking libdecor-0-plugin-1-cairo:amd64 (0.1.0-3build1) ...
+2026-12-13T15:48:48.9891649Z Selecting previously unselected package mesa-va-drivers:amd64.
+2026-12-13T15:48:49.0108431Z Preparing to unpack .../110-mesa-va-drivers_23.2.1-1ubuntu3.1~22.04.4_amd64.deb ...
+2026-12-13T15:48:49.0118275Z Unpacking mesa-va-drivers:amd64 (23.2.1-1ubuntu3.1~22.04.4) ...
+2026-12-13T15:48:49.0997584Z Selecting previously unselected package mesa-vdpau-drivers:amd64.
+2026-12-13T15:48:49.1215718Z Preparing to unpack .../111-mesa-vdpau-drivers_23.2.1-1ubuntu3.1~22.04.4_amd64.deb ...
+2026-12-13T15:48:49.1226093Z Unpacking mesa-vdpau-drivers:amd64 (23.2.1-1ubuntu3.1~22.04.4) ...
+2026-12-13T15:48:49.2084545Z Selecting previously unselected package i965-va-driver:amd64.
+2026-12-13T15:48:49.2297455Z Preparing to unpack .../112-i965-va-driver_2.4.1+dfsg1-1_amd64.deb ...
+2026-12-13T15:48:49.2304737Z Unpacking i965-va-driver:amd64 (2.4.1+dfsg1-1) ...
+2026-12-13T15:48:49.2824702Z Selecting previously unselected package va-driver-all:amd64.
+2026-12-13T15:48:49.3042356Z Preparing to unpack .../113-va-driver-all_2.14.0-1_amd64.deb ...
+2026-12-13T15:48:49.3051402Z Unpacking va-driver-all:amd64 (2.14.0-1) ...
+2026-12-13T15:48:49.3294751Z Selecting previously unselected package vdpau-driver-all:amd64.
+2026-12-13T15:48:49.3513084Z Preparing to unpack .../114-vdpau-driver-all_1.4-3build2_amd64.deb ...
+2026-12-13T15:48:49.3520999Z Unpacking vdpau-driver-all:amd64 (1.4-3build2) ...
+2026-12-13T15:48:49.3766629Z Selecting previously unselected package bochs-x.
+2026-12-13T15:48:49.3983502Z Preparing to unpack .../115-bochs-x_2.7+dfsg-2_amd64.deb ...
+2026-12-13T15:48:49.3991420Z Unpacking bochs-x (2.7+dfsg-2) ...
+2026-12-13T15:48:49.4245881Z Selecting previously unselected package bochsbios.
+2026-12-13T15:48:49.4469053Z Preparing to unpack .../116-bochsbios_2.7+dfsg-2_all.deb ...
+2026-12-13T15:48:49.4476481Z Unpacking bochsbios (2.7+dfsg-2) ...
+2026-12-13T15:48:49.4744602Z Selecting previously unselected package vgabios.
+2026-12-13T15:48:49.4979452Z Preparing to unpack .../117-vgabios_0.8a+ds-2_all.deb ...
+2026-12-13T15:48:49.4987320Z Unpacking vgabios (0.8a+ds-2) ...
+2026-12-13T15:48:49.5287163Z Selecting previously unselected package bochs.
+2026-12-13T15:48:49.5517148Z Preparing to unpack .../118-bochs_2.7+dfsg-2_amd64.deb ...
+2026-12-13T15:48:49.5525290Z Unpacking bochs (2.7+dfsg-2) ...
+2026-12-13T15:48:49.6335725Z Selecting previously unselected package bximage.
+2026-12-13T15:48:49.6558775Z Preparing to unpack .../119-bximage_2.7+dfsg-2_amd64.deb ...
+2026-12-13T15:48:49.6566731Z Unpacking bximage (2.7+dfsg-2) ...
+2026-12-13T15:48:49.6823989Z Selecting previously unselected package pocketsphinx-en-us.
+2026-12-13T15:48:49.7047829Z Preparing to unpack .../120-pocketsphinx-en-us_0.8.0+real5prealpha+1-14ubuntu1_all.deb ...
+2026-12-13T15:48:49.7055111Z Unpacking pocketsphinx-en-us (0.8.0+real5prealpha+1-14ubuntu1) ...
+2026-12-13T15:48:49.9412876Z Setting up libgme0:amd64 (0.6.3-2) ...
+2026-12-13T15:48:49.9439194Z Setting up libssh-gcrypt-4:amd64 (0.9.6-2ubuntu0.22.04.9) ...
+2026-12-13T15:48:49.9459845Z Setting up libsrt1.4-gnutls:amd64 (1.4.4-4) ...
+2026-12-13T15:48:49.9482745Z Setting up bin86 (0.16.17-3.3) ...
+2026-12-13T15:48:49.9501290Z Setting up libudfread0:amd64 (1.1.2-1) ...
+2026-12-13T15:48:49.9520439Z Setting up gcc-11-base:amd64 (11.4.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:49.9538881Z Setting up libraw1394-11:amd64 (2.1.2-2build2) ...
+2026-12-13T15:48:49.9556557Z Setting up cpp-12 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:49.9576999Z Setting up libcodec2-1.0:amd64 (1.0.1-3) ...
+2026-12-13T15:48:49.9596076Z Setting up libmpg123-0:amd64 (1.29.3-1ubuntu0.1) ...
+2026-12-13T15:48:49.9612680Z Setting up libspeex1:amd64 (1.2~rc1.2-1.1ubuntu3.1) ...
+2026-12-13T15:48:49.9680337Z Setting up libshine3:amd64 (3.1.1-2) ...
+2026-12-13T15:48:49.9698507Z Setting up libcaca0:amd64 (0.99.beta19-2.2ubuntu4.2) ...
+2026-12-13T15:48:49.9715952Z Setting up libtwolame0:amd64 (0.4.0-2build2) ...
+2026-12-13T15:48:49.9737445Z Setting up libgsm1:amd64 (1.0.19-1) ...
+2026-12-13T15:48:49.9756606Z Setting up libmysofa1:amd64 (1.2.1~dfsg0-1) ...
+2026-12-13T15:48:49.9775622Z Setting up libxcb-shape0:amd64 (1.14-3ubuntu3) ...
+2026-12-13T15:48:49.9796619Z Setting up bximage (2.7+dfsg-2) ...
+2026-12-13T15:48:49.9814510Z Setting up libobjc4:amd64 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:49.9833668Z Setting up libigdgmm12:amd64 (22.1.2+ds1-1) ...
+2026-12-13T15:48:49.9852424Z Setting up libgomp1:amd64 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:49.9870798Z Setting up libcdio19:amd64 (2.1.0-3ubuntu0.2) ...
+2026-12-13T15:48:49.9891112Z Setting up libxvidcore4:amd64 (2:1.3.7-1) ...
+2026-12-13T15:48:49.9909491Z Setting up libasan6:amd64 (11.4.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:49.9930524Z Setting up libflac8:amd64 (1.3.3-2ubuntu0.2) ...
+2026-12-13T15:48:49.9953287Z Setting up libc6-x32 (2.35-0ubuntu3.19) ...
+2026-12-13T15:48:49.9983460Z Setting up libass9:amd64 (1:0.15.2-1) ...
+2026-12-13T15:48:50.0000329Z Setting up libva2:amd64 (2.14.0-1) ...
+2026-12-13T15:48:50.0027798Z Setting up vgabios (0.8a+ds-2) ...
+2026-12-13T15:48:50.0046892Z Setting up libx264-163:amd64 (2:0.163.3060+git5db6aa6-2build1) ...
+2026-12-13T15:48:50.0065506Z Setting up libopus0:amd64 (1.3.1-0.1build2) ...
+2026-12-13T15:48:50.0087158Z Setting up libquadmath0:amd64 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:50.0106587Z Setting up libdc1394-25:amd64 (2.2.6-4) ...
+2026-12-13T15:48:50.0125250Z Setting up intel-media-va-driver:amd64 (22.3.1+dfsg1-1ubuntu2) ...
+2026-12-13T15:48:50.0144893Z Setting up libxv1:amd64 (2:1.0.11-1build2) ...
+2026-12-13T15:48:50.0166647Z Setting up libatomic1:amd64 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:50.0185130Z Setting up libaacs0:amd64 (0.11.1-1) ...
+2026-12-13T15:48:50.0206234Z Setting up pocketsphinx-en-us (0.8.0+real5prealpha+1-14ubuntu1) ...
+2026-12-13T15:48:50.0224317Z Setting up libx32gomp1 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:50.0242853Z Setting up libgfortran5:amd64 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:50.0263683Z Setting up libubsan1:amd64 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:50.0281268Z Setting up libsndio7.0:amd64 (1.8.1-1.1) ...
+2026-12-13T15:48:50.0300776Z Setting up libbdplus0:amd64 (0.2.0-1) ...
+2026-12-13T15:48:50.0320008Z Setting up libvidstab1.1:amd64 (1.1.0-2) ...
+2026-12-13T15:48:50.0337806Z Setting up libflite1:amd64 (2.2-3) ...
+2026-12-13T15:48:50.0358673Z Setting up libva-drm2:amd64 (2.14.0-1) ...
+2026-12-13T15:48:50.0376720Z Setting up ocl-icd-libopencl1:amd64 (2.2.14-3) ...
+2026-12-13T15:48:50.0396761Z Setting up libasyncns0:amd64 (0.8-6build2) ...
+2026-12-13T15:48:50.0420803Z Setting up libvdpau1:amd64 (1.4-3build2) ...
+2026-12-13T15:48:50.0447466Z Setting up libbs2b0:amd64 (3.1.0+dfsg-2.2build1) ...
+2026-12-13T15:48:50.0468526Z Setting up libasan8:amd64 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:50.0488244Z Setting up libtheora0:amd64 (1.1.1+dfsg.1-15ubuntu4) ...
+2026-12-13T15:48:50.0509072Z Setting up libdecor-0-0:amd64 (0.1.0-3build1) ...
+2026-12-13T15:48:50.0532210Z Setting up libc6-i386 (2.35-0ubuntu3.19) ...
+2026-12-13T15:48:50.0562523Z Setting up libzimg2:amd64 (3.0.3+ds1-1) ...
+2026-12-13T15:48:50.0587404Z Setting up libopenal-data (1:1.19.1-2build3) ...
+2026-12-13T15:48:50.0614564Z Setting up libx32quadmath0 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:50.0633912Z Setting up libvpx7:amd64 (1.11.0-2ubuntu2.5) ...
+2026-12-13T15:48:50.0652792Z Setting up mesa-va-drivers:amd64 (23.2.1-1ubuntu3.1~22.04.4) ...
+2026-12-13T15:48:50.0672185Z Setting up libtsan2:amd64 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:50.0689979Z Setting up libmfx1:amd64 (22.3.0-1) ...
+2026-12-13T15:48:50.0709951Z Setting up libbluray2:amd64 (1:1.3.1-1) ...
+2026-12-13T15:48:50.0728934Z Setting up libc-dev-bin (2.35-0ubuntu3.19) ...
+2026-12-13T15:48:50.0758599Z Setting up libsamplerate0:amd64 (0.2.2-1build1) ...
+2026-12-13T15:48:50.0781245Z Setting up libva-x11-2:amd64 (2.14.0-1) ...
+2026-12-13T15:48:50.0800326Z Setting up bochsbios (2.7+dfsg-2) ...
+2026-12-13T15:48:50.0819463Z Setting up libopenmpt0:amd64 (0.6.1-1) ...
+2026-12-13T15:48:50.0837860Z Setting up lib32atomic1 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:50.0855725Z Setting up libcc1-0:amd64 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:50.0873577Z Setting up libzvbi-common (0.2.35-19) ...
+2026-12-13T15:48:50.0894361Z Setting up liblsan0:amd64 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:50.0914659Z Setting up libmp3lame0:amd64 (3.100-3build2) ...
+2026-12-13T15:48:50.0932411Z Setting up libitm1:amd64 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:50.0952749Z Setting up i965-va-driver:amd64 (2.4.1+dfsg1-1) ...
+2026-12-13T15:48:50.0970459Z Setting up libvorbisenc2:amd64 (1.3.7-1build2) ...
+2026-12-13T15:48:50.0990685Z Setting up libiec61883-0:amd64 (1.2.0-4build3) ...
+2026-12-13T15:48:50.1009375Z Setting up libserd-0-0:amd64 (0.30.10-2) ...
+2026-12-13T15:48:50.1027774Z Setting up libtsan0:amd64 (11.4.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:50.1048391Z Setting up libx32atomic1 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:50.1068802Z Setting up libavc1394-0:amd64 (0.5.4-5build2) ...
+2026-12-13T15:48:50.1088329Z Setting up cpp-11 (11.4.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:50.1107840Z Setting up mesa-vdpau-drivers:amd64 (23.2.1-1ubuntu3.1~22.04.4) ...
+2026-12-13T15:48:50.1126479Z Setting up libzvbi0:amd64 (0.2.35-19) ...
+2026-12-13T15:48:50.1407618Z Setting up lib32itm1 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:50.1425847Z Setting up libsoxr0:amd64 (0.1.3-4build2) ...
+2026-12-13T15:48:50.1441889Z Setting up libcdio-cdda2:amd64 (10.2+2.0.0-1build3) ...
+2026-12-13T15:48:50.1460928Z Setting up libx32gcc-s1 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:50.1480916Z Setting up libcdio-paranoia2:amd64 (10.2+2.0.0-1build3) ...
+2026-12-13T15:48:50.1500023Z Setting up libx32itm1 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:50.1521000Z Setting up libopenal1:amd64 (1:1.19.1-2build3) ...
+2026-12-13T15:48:50.1545015Z Setting up libavutil56:amd64 (7:4.4.2-0ubuntu0.22.04.1) ...
+2026-12-13T15:48:50.1567061Z Setting up lib32gomp1 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:50.1587596Z Setting up libx32asan6 (11.4.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:50.1606302Z Setting up lib32gcc-s1 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:50.1624754Z Setting up lib32stdc++6 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:50.1657884Z Setting up va-driver-all:amd64 (2.14.0-1) ...
+2026-12-13T15:48:50.1678990Z Setting up libgcc-12-dev:amd64 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:50.1698900Z Setting up libdecor-0-plugin-1-cairo:amd64 (0.1.0-3build1) ...
+2026-12-13T15:48:50.1717602Z Setting up libpostproc55:amd64 (7:4.4.2-0ubuntu0.22.04.1) ...
+2026-12-13T15:48:50.1736520Z Setting up lib32asan6 (11.4.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:50.1759404Z Setting up librubberband2:amd64 (2.0.0-2) ...
+2026-12-13T15:48:50.1780113Z Setting up libjack-jackd2-0:amd64 (1.9.20~dfsg-1) ...
+2026-12-13T15:48:50.1798681Z Setting up libgcc-11-dev:amd64 (11.4.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:50.1818454Z Setting up vdpau-driver-all:amd64 (1.4-3build2) ...
+2026-12-13T15:48:50.1835330Z Setting up gcc-11 (11.4.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:50.1867422Z Setting up libsord-0-0:amd64 (0.16.8-2) ...
+2026-12-13T15:48:50.1886693Z Setting up libsratom-0-0:amd64 (0.6.8-1) ...
+2026-12-13T15:48:50.1907155Z Setting up lib32quadmath0 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:50.1926806Z Setting up libc6-dev:amd64 (2.35-0ubuntu3.19) ...
+2026-12-13T15:48:50.1943661Z Setting up libswscale5:amd64 (7:4.4.2-0ubuntu0.22.04.1) ...
+2026-12-13T15:48:50.1963655Z Setting up libsndfile1:amd64 (1.0.31-2ubuntu0.4) ...
+2026-12-13T15:48:50.1982940Z Setting up liblilv-0-0:amd64 (0.24.12-2) ...
+2026-12-13T15:48:50.2004553Z Setting up libx32stdc++6 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:50.2026249Z Setting up libc6-dev-i386 (2.35-0ubuntu3.19) ...
+2026-12-13T15:48:50.2043581Z Setting up libx32ubsan1 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:50.2063589Z Setting up libstdc++-12-dev:amd64 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:50.2082173Z Setting up libpulse0:amd64 (1:15.99.1+dfsg1-1ubuntu2.2) ...
+2026-12-13T15:48:50.2168322Z Setting up libgfortran-11-dev:amd64 (11.4.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:50.2191076Z Setting up libobjc-11-dev:amd64 (11.4.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:50.2213423Z Setting up libgfortran-12-dev:amd64 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:50.2239215Z Setting up libswresample3:amd64 (7:4.4.2-0ubuntu0.22.04.1) ...
+2026-12-13T15:48:50.2261328Z Setting up lib32ubsan1 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:50.2283757Z Setting up libc6-dev-x32 (2.35-0ubuntu3.19) ...
+2026-12-13T15:48:50.2309192Z Setting up libx32gcc-11-dev (11.4.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:50.2331245Z Setting up gcc-12 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:50.2352103Z Setting up gfortran-11 (11.4.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:50.2373109Z Setting up libstdc++-11-dev:amd64 (11.4.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:50.2392715Z Setting up libavcodec58:amd64 (7:4.4.2-0ubuntu0.22.04.1) ...
+2026-12-13T15:48:50.2413519Z Setting up libsdl2-2.0-0:amd64 (2.0.20+dfsg-2ubuntu1.22.04.2) ...
+2026-12-13T15:48:50.2432931Z Setting up lib32gcc-11-dev (11.4.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:50.2451655Z Setting up g++-12 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:50.2468601Z Setting up libchromaprint1:amd64 (1.5.1-2) ...
+2026-12-13T15:48:50.2490735Z Setting up libsphinxbase3:amd64 (0.8+5prealpha+1-13build1) ...
+2026-12-13T15:48:50.2507785Z Setting up g++-11 (11.4.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:50.2524706Z Setting up libavformat58:amd64 (7:4.4.2-0ubuntu0.22.04.1) ...
+2026-12-13T15:48:50.2546488Z Setting up libpocketsphinx3:amd64 (0.8.0+real5prealpha+1-14ubuntu1) ...
+2026-12-13T15:48:50.2565303Z Setting up gfortran-12 (12.3.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:50.2585624Z Setting up libavfilter7:amd64 (7:4.4.2-0ubuntu0.22.04.1) ...
+2026-12-13T15:48:50.2604559Z Setting up gcc-11-multilib (11.4.0-1ubuntu1~22.04.4) ...
+2026-12-13T15:48:50.2621752Z Setting up gcc-multilib (4:11.2.0-1ubuntu1) ...
+2026-12-13T15:48:50.2644472Z Setting up libavdevice58:amd64 (7:4.4.2-0ubuntu0.22.04.1) ...
+2026-12-13T15:48:50.2663256Z Setting up ffmpeg (7:4.4.2-0ubuntu0.22.04.1) ...
+2026-12-13T15:48:50.2686280Z Setting up bochs-x (2.7+dfsg-2) ...
+2026-12-13T15:48:50.2708750Z Setting up bochs (2.7+dfsg-2) ...
+2026-12-13T15:48:50.2776834Z Processing triggers for libc-bin (2.35-0ubuntu3.18) ...
+2026-12-13T15:48:50.3282032Z Processing triggers for man-db (2.10.2-1) ...
+2026-12-13T15:48:50.3308344Z Not building database; man-db/auto-update is not 'true'.
+2026-12-13T15:48:50.9433284Z 
+2026-12-13T15:48:50.9434146Z Running kernel seems to be up-to-date.
+2026-12-13T15:48:50.9434609Z 
+2026-12-13T15:48:50.9434847Z Services to be restarted:
+2026-12-13T15:48:50.9494139Z  systemctl restart chrony.service
+2026-12-13T15:48:50.9544452Z  systemctl restart containerd.service
+2026-12-13T15:48:50.9593525Z  systemctl restart cron.service
+2026-12-13T15:48:50.9788666Z  systemctl restart haveged.service
+2026-12-13T15:48:50.9886921Z  systemctl restart hv-kvp-daemon.service
+2026-12-13T15:48:50.9937196Z  systemctl restart irqbalance.service
+2026-12-13T15:48:50.9987377Z  systemctl restart mono-xsp4.service
+2026-12-13T15:48:51.0037840Z  systemctl restart multipathd.service
+2026-12-13T15:48:51.0140198Z  systemctl restart packagekit.service
+2026-12-13T15:48:51.0193250Z  systemctl restart php8.1-fpm.service
+2026-12-13T15:48:51.0247235Z  systemctl restart polkit.service
+2026-12-13T15:48:51.0301210Z  systemctl restart rsyslog.service
+2026-12-13T15:48:51.0353016Z  systemctl restart serial-getty@ttyS0.service
+2026-12-13T15:48:51.0404861Z  systemctl restart snapd.service
+2026-12-13T15:48:51.0457080Z  systemctl restart ssh.service
+2026-12-13T15:48:51.0511861Z  systemctl restart systemd-journald.service
+2026-12-13T15:48:51.0619394Z  systemctl restart systemd-networkd.service
+2026-12-13T15:48:51.0671629Z  systemctl restart systemd-resolved.service
+2026-12-13T15:48:51.0724824Z  systemctl restart systemd-udevd.service
+2026-12-13T15:48:51.0826791Z 
+2026-12-13T15:48:51.0828639Z Service restarts being deferred:
+2026-12-13T15:48:51.0829218Z  /etc/needrestart/restart.d/dbus.service
+2026-12-13T15:48:51.0829740Z  systemctl restart docker.service
+2026-12-13T15:48:51.0830230Z  systemctl restart getty@tty1.service
+2026-12-13T15:48:51.0830797Z  systemctl restart hosted-compute-agent.service
+2026-12-13T15:48:51.0831384Z  systemctl restart networkd-dispatcher.service
+2026-12-13T15:48:51.0831895Z  systemctl restart systemd-logind.service
+2026-12-13T15:48:51.0832424Z  systemctl restart user@1001.service
+2026-12-13T15:48:51.0832928Z  systemctl restart walinuxagent.service
+2026-12-13T15:48:51.0833267Z 
+2026-12-13T15:48:51.0833480Z No containers need to be restarted.
+2026-12-13T15:48:51.0833732Z 
+2026-12-13T15:48:51.0833865Z No user sessions are running outdated binaries.
+2026-12-13T15:48:51.0834081Z 
+2026-12-13T15:48:51.0834303Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+2026-12-13T15:48:53.2677311Z Selecting previously unselected package cpp-3.4.
+2026-12-13T15:48:53.3964544Z (Reading database ... 264939 files and directories currently installed.)
+2026-12-13T15:48:53.4024991Z Preparing to unpack .../cpp-3.4_3.4.6-8ubuntu2_amd64.deb ...
+2026-12-13T15:48:53.4033652Z Unpacking cpp-3.4 (3.4.6-8ubuntu2) ...
+2026-12-13T15:48:53.4551315Z Selecting previously unselected package gcc-3.4-base.
+2026-12-13T15:48:53.4767760Z Preparing to unpack .../gcc-3.4-base_3.4.6-8ubuntu2_amd64.deb ...
+2026-12-13T15:48:53.4774894Z Unpacking gcc-3.4-base (3.4.6-8ubuntu2) ...
+2026-12-13T15:48:53.5023110Z Selecting previously unselected package gcc-3.4.
+2026-12-13T15:48:53.5237328Z Preparing to unpack .../gcc-3.4_3.4.6-8ubuntu2_amd64.deb ...
+2026-12-13T15:48:53.5245122Z Unpacking gcc-3.4 (3.4.6-8ubuntu2) ...
+2026-12-13T15:48:53.5737712Z Setting up gcc-3.4-base (3.4.6-8ubuntu2) ...
+2026-12-13T15:48:53.5759769Z Setting up cpp-3.4 (3.4.6-8ubuntu2) ...
+2026-12-13T15:48:53.5777680Z Setting up gcc-3.4 (3.4.6-8ubuntu2) ...
+2026-12-13T15:48:53.5798549Z Processing triggers for man-db (2.10.2-1) ...
+2026-12-13T15:48:53.5831809Z Not building database; man-db/auto-update is not 'true'.
+2026-12-13T15:48:53.6173200Z ##[group]Run mkdir -p validation/output
+2026-12-13T15:48:53.6173625Z [36;1mmkdir -p validation/output[0m
+2026-12-13T15:48:53.6173926Z [36;1mset -o pipefail[0m
+2026-12-13T15:48:53.6174325Z [36;1mmake -C linux-0.11 -j1 TRACE_SLICE=15 2>&1 | tee validation/output/build.log[0m
+2026-12-13T15:48:53.6174881Z [36;1msha256sum linux-0.11/Image > validation/output/kernel.sha256[0m
+2026-12-13T15:48:53.6237182Z shell: /usr/bin/bash -e {0}
+2026-12-13T15:48:53.6237497Z ##[endgroup]
+2026-12-13T15:48:53.6369380Z make: Entering directory '/home/runner/work/hit-oslab-starter/hit-oslab-starter/linux-0.11'
+2026-12-13T15:48:53.6370364Z as86 -0 -a -o boot/bootsect.o boot/bootsect.s
+2026-12-13T15:48:53.6380207Z ld86 -0 -s -o boot/bootsect boot/bootsect.o
+2026-12-13T15:48:53.6389915Z as86 -0 -a -o boot/setup.o boot/setup.s
+2026-12-13T15:48:53.6399811Z ld86 -0 -s -o boot/setup boot/setup.o
+2026-12-13T15:48:53.6408654Z gcc-3.4 -m32 -g -I./include -traditional -c boot/head.s
+2026-12-13T15:48:53.6520098Z mv head.o boot/
+2026-12-13T15:48:53.6539932Z gcc-3.4 -march=i386  -m32 -g -Wall -O2 -fomit-frame-pointer  \
+2026-12-13T15:48:53.6540499Z -nostdinc -Iinclude -c -o init/main.o init/main.c
+2026-12-13T15:48:53.6599713Z init/main.c:23: warning: static declaration of 'fork' follows non-static declaration
+2026-12-13T15:48:53.6601178Z include/unistd.h:212: warning: previous declaration of 'fork' was here
+2026-12-13T15:48:53.6602502Z init/main.c:24: warning: static declaration of 'pause' follows non-static declaration
+2026-12-13T15:48:53.6603728Z include/unistd.h:226: warning: previous declaration of 'pause' was here
+2026-12-13T15:48:53.6604976Z init/main.c:26: warning: static declaration of 'sync' follows non-static declaration
+2026-12-13T15:48:53.6606646Z include/unistd.h:237: warning: previous declaration of 'sync' was here
+2026-12-13T15:48:53.6621576Z init/main.c:105: warning: return type of 'main' is not `int'
+2026-12-13T15:48:53.6812098Z (cd kernel; make)
+2026-12-13T15:48:53.6839057Z make[1]: Entering directory '/home/runner/work/hit-oslab-starter/hit-oslab-starter/linux-0.11/kernel'
+2026-12-13T15:48:53.6840076Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../include -DPROCESS_TRACE_SLICE=15 \
+2026-12-13T15:48:53.6840867Z -c -o sched.o sched.c
+2026-12-13T15:48:53.7196191Z as --32 -o system_call.o system_call.s
+2026-12-13T15:48:53.7220607Z system_call.s: Assembler messages:
+2026-12-13T15:48:53.7221368Z system_call.s:94: Warning: indirect call without `*'
+2026-12-13T15:48:53.7228651Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../include -DPROCESS_TRACE_SLICE=15 \
+2026-12-13T15:48:53.7229771Z -c -o traps.o traps.c
+2026-12-13T15:48:53.7282009Z In file included from traps.c:13:
+2026-12-13T15:48:53.7282797Z ../include/string.h:129: warning: conflicting types for built-in function 'strchr'
+2026-12-13T15:48:53.7283880Z ../include/string.h:146: warning: conflicting types for built-in function 'strrchr'
+2026-12-13T15:48:53.7288533Z ../include/string.h:401: warning: conflicting types for built-in function 'memset'
+2026-12-13T15:48:53.7466902Z as --32 -o asm.o asm.s
+2026-12-13T15:48:53.7499224Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../include -DPROCESS_TRACE_SLICE=15 \
+2026-12-13T15:48:53.7500034Z -c -o fork.o fork.c
+2026-12-13T15:48:53.7697752Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../include -DPROCESS_TRACE_SLICE=15 \
+2026-12-13T15:48:53.7698929Z -c -o panic.o panic.c
+2026-12-13T15:48:53.7816653Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../include -DPROCESS_TRACE_SLICE=15 \
+2026-12-13T15:48:53.7817608Z -c -o printk.o printk.c
+2026-12-13T15:48:53.7915237Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../include -DPROCESS_TRACE_SLICE=15 \
+2026-12-13T15:48:53.7916506Z -c -o vsprintf.o vsprintf.c
+2026-12-13T15:48:53.7968928Z In file included from vsprintf.c:13:
+2026-12-13T15:48:53.7969778Z ../include/string.h:129: warning: conflicting types for built-in function 'strchr'
+2026-12-13T15:48:53.7970819Z ../include/string.h:146: warning: conflicting types for built-in function 'strrchr'
+2026-12-13T15:48:53.7974929Z ../include/string.h:401: warning: conflicting types for built-in function 'memset'
+2026-12-13T15:48:53.8139150Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../include -DPROCESS_TRACE_SLICE=15 \
+2026-12-13T15:48:53.8139908Z -c -o sys.o sys.c
+2026-12-13T15:48:53.8383864Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../include -DPROCESS_TRACE_SLICE=15 \
+2026-12-13T15:48:53.8384668Z -c -o exit.o exit.c
+2026-12-13T15:48:53.8657734Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../include -DPROCESS_TRACE_SLICE=15 \
+2026-12-13T15:48:53.8658847Z -c -o signal.o signal.c
+2026-12-13T15:48:53.8843645Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../include -DPROCESS_TRACE_SLICE=15 \
+2026-12-13T15:48:53.8844884Z -c -o mktime.o mktime.c
+2026-12-13T15:48:53.8963496Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../include -DPROCESS_TRACE_SLICE=15 \
+2026-12-13T15:48:53.8964749Z -c -o who.o who.c
+2026-12-13T15:48:53.9088985Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../include -DPROCESS_TRACE_SLICE=15 \
+2026-12-13T15:48:53.9089786Z -c -o process_trace.o process_trace.c
+2026-12-13T15:48:53.9300379Z ld -m elf_i386 -r -o kernel.o sched.o system_call.o traps.o asm.o fork.o panic.o printk.o vsprintf.o sys.o exit.o signal.o mktime.o who.o process_trace.o
+2026-12-13T15:48:53.9404501Z sync
+2026-12-13T15:48:54.0335097Z make[1]: Leaving directory '/home/runner/work/hit-oslab-starter/hit-oslab-starter/linux-0.11/kernel'
+2026-12-13T15:48:54.0339443Z (cd mm; make)
+2026-12-13T15:48:54.0367981Z make[1]: Entering directory '/home/runner/work/hit-oslab-starter/hit-oslab-starter/linux-0.11/mm'
+2026-12-13T15:48:54.0369600Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../include \
+2026-12-13T15:48:54.0370593Z -c -o memory.o memory.c
+2026-12-13T15:48:54.0737958Z as --32 -o page.o page.s
+2026-12-13T15:48:54.0767361Z ld -m elf_i386 -r -o mm.o memory.o page.o
+2026-12-13T15:48:54.0792881Z make[1]: Leaving directory '/home/runner/work/hit-oslab-starter/hit-oslab-starter/linux-0.11/mm'
+2026-12-13T15:48:54.0796855Z (cd fs; make)
+2026-12-13T15:48:54.0824016Z make[1]: Entering directory '/home/runner/work/hit-oslab-starter/hit-oslab-starter/linux-0.11/fs'
+2026-12-13T15:48:54.0824936Z gcc-3.4 -march=i386 -m32 -g -Wall -fstrength-reduce -fomit-frame-pointer -nostdinc -I../include \
+2026-12-13T15:48:54.0825437Z -c -o open.o open.c
+2026-12-13T15:48:54.1005734Z gcc-3.4 -march=i386 -m32 -g -Wall -fstrength-reduce -fomit-frame-pointer -nostdinc -I../include \
+2026-12-13T15:48:54.1006647Z -c -o read_write.o read_write.c
+2026-12-13T15:48:54.1151507Z gcc-3.4 -march=i386 -m32 -g -Wall -fstrength-reduce -fomit-frame-pointer -nostdinc -I../include \
+2026-12-13T15:48:54.1152068Z -c -o inode.o inode.c
+2026-12-13T15:48:54.1204426Z In file included from inode.c:7:
+2026-12-13T15:48:54.1204951Z ../include/string.h:129: warning: conflicting types for built-in function 'strchr'
+2026-12-13T15:48:54.1205575Z ../include/string.h:146: warning: conflicting types for built-in function 'strrchr'
+2026-12-13T15:48:54.1210887Z ../include/string.h:401: warning: conflicting types for built-in function 'memset'
+2026-12-13T15:48:54.1384992Z gcc-3.4 -march=i386 -m32 -g -Wall -fstrength-reduce -fomit-frame-pointer -nostdinc -I../include \
+2026-12-13T15:48:54.1385951Z -c -o file_table.o file_table.c
+2026-12-13T15:48:54.1486664Z gcc-3.4 -march=i386 -m32 -g -Wall -fstrength-reduce -fomit-frame-pointer -nostdinc -I../include \
+2026-12-13T15:48:54.1487611Z -c -o buffer.o buffer.c
+2026-12-13T15:48:54.1705794Z gcc-3.4 -march=i386 -m32 -g -Wall -fstrength-reduce -fomit-frame-pointer -nostdinc -I../include \
+2026-12-13T15:48:54.1706794Z -c -o super.o super.c
+2026-12-13T15:48:54.1906805Z gcc-3.4 -march=i386 -m32 -g -Wall -fstrength-reduce -fomit-frame-pointer -nostdinc -I../include \
+2026-12-13T15:48:54.1907421Z -c -o block_dev.o block_dev.c
+2026-12-13T15:48:54.2049534Z gcc-3.4 -march=i386 -m32 -g -Wall -fstrength-reduce -fomit-frame-pointer -nostdinc -I../include \
+2026-12-13T15:48:54.2050525Z -c -o char_dev.o char_dev.c
+2026-12-13T15:48:54.2199350Z gcc-3.4 -march=i386 -m32 -g -Wall -fstrength-reduce -fomit-frame-pointer -nostdinc -I../include \
+2026-12-13T15:48:54.2200472Z -c -o file_dev.o file_dev.c
+2026-12-13T15:48:54.2352524Z gcc-3.4 -march=i386 -m32 -g -Wall -fstrength-reduce -fomit-frame-pointer -nostdinc -I../include \
+2026-12-13T15:48:54.2353491Z -c -o stat.o stat.c
+2026-12-13T15:48:54.2484797Z gcc-3.4 -march=i386 -m32 -g -Wall -fstrength-reduce -fomit-frame-pointer -nostdinc -I../include \
+2026-12-13T15:48:54.2485730Z -c -o exec.o exec.c
+2026-12-13T15:48:54.2539872Z In file included from exec.c:21:
+2026-12-13T15:48:54.2540697Z ../include/string.h:129: warning: conflicting types for built-in function 'strchr'
+2026-12-13T15:48:54.2549938Z ../include/string.h:146: warning: conflicting types for built-in function 'strrchr'
+2026-12-13T15:48:54.2551131Z ../include/string.h:401: warning: conflicting types for built-in function 'memset'
+2026-12-13T15:48:54.2585740Z exec.c: In function `copy_strings':
+2026-12-13T15:48:54.2586640Z exec.c:140: warning: use of cast expressions as lvalues is deprecated
+2026-12-13T15:48:54.2743109Z gcc-3.4 -march=i386 -m32 -g -Wall -fstrength-reduce -fomit-frame-pointer -nostdinc -I../include \
+2026-12-13T15:48:54.2744261Z -c -o pipe.o pipe.c
+2026-12-13T15:48:54.2909915Z gcc-3.4 -march=i386 -m32 -g -Wall -fstrength-reduce -fomit-frame-pointer -nostdinc -I../include \
+2026-12-13T15:48:54.2910862Z -c -o namei.o namei.c
+2026-12-13T15:48:54.2981434Z In file included from namei.c:15:
+2026-12-13T15:48:54.2982467Z ../include/string.h:129: warning: conflicting types for built-in function 'strchr'
+2026-12-13T15:48:54.2983791Z ../include/string.h:146: warning: conflicting types for built-in function 'strrchr'
+2026-12-13T15:48:54.2989276Z ../include/string.h:401: warning: conflicting types for built-in function 'memset'
+2026-12-13T15:48:54.3259409Z gcc-3.4 -march=i386 -m32 -g -Wall -fstrength-reduce -fomit-frame-pointer -nostdinc -I../include \
+2026-12-13T15:48:54.3260012Z -c -o bitmap.o bitmap.c
+2026-12-13T15:48:54.3317261Z In file included from bitmap.c:8:
+2026-12-13T15:48:54.3318523Z ../include/string.h:129: warning: conflicting types for built-in function 'strchr'
+2026-12-13T15:48:54.3329737Z ../include/string.h:146: warning: conflicting types for built-in function 'strrchr'
+2026-12-13T15:48:54.3330959Z ../include/string.h:401: warning: conflicting types for built-in function 'memset'
+2026-12-13T15:48:54.3453658Z gcc-3.4 -march=i386 -m32 -g -Wall -fstrength-reduce -fomit-frame-pointer -nostdinc -I../include \
+2026-12-13T15:48:54.3454596Z -c -o fcntl.o fcntl.c
+2026-12-13T15:48:54.3592704Z gcc-3.4 -march=i386 -m32 -g -Wall -fstrength-reduce -fomit-frame-pointer -nostdinc -I../include \
+2026-12-13T15:48:54.3593689Z -c -o ioctl.o ioctl.c
+2026-12-13T15:48:54.3711414Z gcc-3.4 -march=i386 -m32 -g -Wall -fstrength-reduce -fomit-frame-pointer -nostdinc -I../include \
+2026-12-13T15:48:54.3712389Z -c -o truncate.o truncate.c
+2026-12-13T15:48:54.3842674Z ld -m elf_i386 -r -o fs.o open.o read_write.o inode.o file_table.o buffer.o super.o block_dev.o char_dev.o file_dev.o stat.o exec.o pipe.o namei.o bitmap.o fcntl.o ioctl.o truncate.o
+2026-12-13T15:48:54.3898678Z make[1]: Leaving directory '/home/runner/work/hit-oslab-starter/hit-oslab-starter/linux-0.11/fs'
+2026-12-13T15:48:54.3902390Z (cd kernel/blk_drv; make)
+2026-12-13T15:48:54.3930140Z make[1]: Entering directory '/home/runner/work/hit-oslab-starter/hit-oslab-starter/linux-0.11/kernel/blk_drv'
+2026-12-13T15:48:54.3931097Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../../include \
+2026-12-13T15:48:54.3931791Z -c -o ll_rw_blk.o ll_rw_blk.c
+2026-12-13T15:48:54.4113100Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../../include \
+2026-12-13T15:48:54.4113846Z -c -o floppy.o floppy.c
+2026-12-13T15:48:54.4703863Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../../include \
+2026-12-13T15:48:54.4704998Z -c -o hd.o hd.c
+2026-12-13T15:48:54.5129181Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../../include \
+2026-12-13T15:48:54.5130315Z -c -o ramdisk.o ramdisk.c
+2026-12-13T15:48:54.5184444Z In file included from ramdisk.c:7:
+2026-12-13T15:48:54.5185288Z ../../include/string.h:129: warning: conflicting types for built-in function 'strchr'
+2026-12-13T15:48:54.5185962Z ../../include/string.h:146: warning: conflicting types for built-in function 'strrchr'
+2026-12-13T15:48:54.5189471Z ../../include/string.h:401: warning: conflicting types for built-in function 'memset'
+2026-12-13T15:48:54.5337855Z ar rcs blk_drv.a ll_rw_blk.o floppy.o hd.o ramdisk.o
+2026-12-13T15:48:55.0692847Z sync
+2026-12-13T15:48:55.0728365Z make[1]: Leaving directory '/home/runner/work/hit-oslab-starter/hit-oslab-starter/linux-0.11/kernel/blk_drv'
+2026-12-13T15:48:55.0732101Z (cd kernel/chr_drv; make)
+2026-12-13T15:48:55.0758497Z make[1]: Entering directory '/home/runner/work/hit-oslab-starter/hit-oslab-starter/linux-0.11/kernel/chr_drv'
+2026-12-13T15:48:55.0759650Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../../include \
+2026-12-13T15:48:55.0760210Z -c -o tty_io.o tty_io.c
+2026-12-13T15:48:55.0849469Z tty_io.c: In function `copy_to_cooked':
+2026-12-13T15:48:55.0849869Z tty_io.c:160: warning: subscript has type `char'
+2026-12-13T15:48:55.0969580Z tty_io.c: In function `tty_write':
+2026-12-13T15:48:55.0970077Z tty_io.c:316: warning: subscript has type `char'
+2026-12-13T15:48:55.1076659Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../../include \
+2026-12-13T15:48:55.1077368Z -c -o console.o console.c
+2026-12-13T15:48:55.1547571Z gcc-3.4 -m32 -g -E -nostdinc -I../../include -traditional keyboard.S -o keyboard.s
+2026-12-13T15:48:55.1589449Z as --32 -o keyboard.o keyboard.s
+2026-12-13T15:48:55.1613524Z keyboard.S: Assembler messages:
+2026-12-13T15:48:55.1614072Z keyboard.S:53: Warning: indirect call without `*'
+2026-12-13T15:48:55.1622598Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../../include \
+2026-12-13T15:48:55.1623406Z -c -o serial.o serial.c
+2026-12-13T15:48:55.1755123Z as --32 -o rs_io.o rs_io.s
+2026-12-13T15:48:55.1778937Z rs_io.s: Assembler messages:
+2026-12-13T15:48:55.1779459Z rs_io.s:65: Warning: indirect call without `*'
+2026-12-13T15:48:55.1785013Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../../include \
+2026-12-13T15:48:55.1785847Z -c -o tty_ioctl.o tty_ioctl.c
+2026-12-13T15:48:55.1978645Z ar rcs chr_drv.a tty_io.o console.o keyboard.o serial.o rs_io.o tty_ioctl.o
+2026-12-13T15:48:55.2461126Z sync
+2026-12-13T15:48:55.2485431Z make[1]: Leaving directory '/home/runner/work/hit-oslab-starter/hit-oslab-starter/linux-0.11/kernel/chr_drv'
+2026-12-13T15:48:55.2488797Z (cd kernel/math; make)
+2026-12-13T15:48:55.2512390Z make[1]: Entering directory '/home/runner/work/hit-oslab-starter/hit-oslab-starter/linux-0.11/kernel/math'
+2026-12-13T15:48:55.2513931Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../../include \
+2026-12-13T15:48:55.2515011Z -c -o math_emulate.o math_emulate.c
+2026-12-13T15:48:55.2640133Z ar rcs math.a math_emulate.o
+2026-12-13T15:48:55.3090021Z sync
+2026-12-13T15:48:55.3111631Z make[1]: Leaving directory '/home/runner/work/hit-oslab-starter/hit-oslab-starter/linux-0.11/kernel/math'
+2026-12-13T15:48:55.3114834Z (cd lib; make)
+2026-12-13T15:48:55.3140200Z make[1]: Entering directory '/home/runner/work/hit-oslab-starter/hit-oslab-starter/linux-0.11/lib'
+2026-12-13T15:48:55.3141205Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../include \
+2026-12-13T15:48:55.3141781Z -c -o ctype.o ctype.c
+2026-12-13T15:48:55.3234250Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../include \
+2026-12-13T15:48:55.3235314Z -c -o _exit.o _exit.c
+2026-12-13T15:48:55.3292821Z _exit.c: In function `_exit':
+2026-12-13T15:48:55.3293420Z _exit.c:13: warning: `noreturn' function does return
+2026-12-13T15:48:55.3337465Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../include \
+2026-12-13T15:48:55.3338345Z -c -o open.o open.c
+2026-12-13T15:48:55.3443234Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../include \
+2026-12-13T15:48:55.3444289Z -c -o close.o close.c
+2026-12-13T15:48:55.3546145Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../include \
+2026-12-13T15:48:55.3546797Z -c -o errno.o errno.c
+2026-12-13T15:48:55.3633319Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../include \
+2026-12-13T15:48:55.3633964Z -c -o write.o write.c
+2026-12-13T15:48:55.3736107Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../include \
+2026-12-13T15:48:55.3737076Z -c -o dup.o dup.c
+2026-12-13T15:48:55.3898300Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../include \
+2026-12-13T15:48:55.3899052Z -c -o setsid.o setsid.c
+2026-12-13T15:48:55.4003587Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../include \
+2026-12-13T15:48:55.4004236Z -c -o execve.o execve.c
+2026-12-13T15:48:55.4109755Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../include \
+2026-12-13T15:48:55.4110417Z -c -o wait.o wait.c
+2026-12-13T15:48:55.4219156Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../include \
+2026-12-13T15:48:55.4219812Z -c -o string.o string.c
+2026-12-13T15:48:55.4281417Z In file included from string.c:14:
+2026-12-13T15:48:55.4281987Z ../include/string.h:129: warning: conflicting types for built-in function 'strchr'
+2026-12-13T15:48:55.4282625Z ../include/string.h:146: warning: conflicting types for built-in function 'strrchr'
+2026-12-13T15:48:55.4316834Z ../include/string.h:401: warning: conflicting types for built-in function 'memset'
+2026-12-13T15:48:55.4317646Z ../include/string.h:39: warning: 'strncpy' defined but not used
+2026-12-13T15:48:55.4318369Z ../include/string.h:69: warning: 'strncat' defined but not used
+2026-12-13T15:48:55.4318885Z ../include/string.h:108: warning: 'strncmp' defined but not used
+2026-12-13T15:48:55.4319386Z ../include/string.h:129: warning: 'strchr' defined but not used
+2026-12-13T15:48:55.4319886Z ../include/string.h:146: warning: 'strrchr' defined but not used
+2026-12-13T15:48:55.4322163Z ../include/string.h:369: warning: 'memcmp' defined but not used
+2026-12-13T15:48:55.4322913Z ../include/string.h:401: warning: 'memset' defined but not used
+2026-12-13T15:48:55.4368001Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../include \
+2026-12-13T15:48:55.4369226Z -c -o malloc.o malloc.c
+2026-12-13T15:48:55.4423427Z malloc.c: In function `malloc':
+2026-12-13T15:48:55.4424119Z malloc.c:156: warning: use of cast expressions as lvalues is deprecated
+2026-12-13T15:48:55.4519277Z ar rcs lib.a ctype.o _exit.o open.o close.o errno.o write.o dup.o setsid.o execve.o wait.o string.o malloc.o
+2026-12-13T15:48:55.5041187Z sync
+2026-12-13T15:48:55.5067815Z make[1]: Leaving directory '/home/runner/work/hit-oslab-starter/hit-oslab-starter/linux-0.11/lib'
+2026-12-13T15:48:55.5071954Z ld -m elf_i386 -Ttext 0 -e startup_32 boot/head.o init/main.o \
+2026-12-13T15:48:55.5072625Z kernel/kernel.o mm/mm.o fs/fs.o \
+2026-12-13T15:48:55.5073099Z kernel/blk_drv/blk_drv.a kernel/chr_drv/chr_drv.a \
+2026-12-13T15:48:55.5073467Z kernel/math/math.a \
+2026-12-13T15:48:55.5073713Z lib/lib.a \
+2026-12-13T15:48:55.5073934Z -o tools/system 
+2026-12-13T15:48:55.5177779Z nm tools/system | grep -v '\(compiled\)\|\(\.o$\)\|\( [aU] \)\|\(\.\.ng$\)\|\(LASH[RL]DI\)'| sort > System.map 
+2026-12-13T15:48:55.5651170Z gcc -m32 -g -Wall -O2 -fomit-frame-pointer  \
+2026-12-13T15:48:55.5651798Z -o tools/build tools/build.c
+2026-12-13T15:48:55.6740116Z cp -f tools/system system.tmp
+2026-12-13T15:48:55.6760421Z strip system.tmp
+2026-12-13T15:48:55.6790566Z objcopy -O binary -R .note -R .comment system.tmp tools/kernel
+2026-12-13T15:48:55.6955591Z tools/build boot/bootsect boot/setup tools/kernel  > Image
+2026-12-13T15:48:55.6969256Z Root device is (3, 1)
+2026-12-13T15:48:55.6969721Z Boot sector 512 bytes.
+2026-12-13T15:48:55.6970012Z Setup is 312 bytes.
+2026-12-13T15:48:55.6975391Z System is 126817 bytes.
+2026-12-13T15:48:55.6978335Z rm system.tmp
+2026-12-13T15:48:55.6990698Z rm tools/kernel -f
+2026-12-13T15:48:55.7002140Z sync
+2026-12-13T15:48:55.7031817Z make: Leaving directory '/home/runner/work/hit-oslab-starter/hit-oslab-starter/linux-0.11'
+2026-12-13T15:48:55.7098934Z ##[group]Run python3 validation/prepare_syscalls.py --trace
+2026-12-13T15:48:55.7099655Z [36;1mpython3 validation/prepare_syscalls.py --trace[0m
+2026-12-13T15:48:55.7100049Z [36;1mpython3 validation/run_bochs_syscalls.py --trace[0m
+2026-12-13T15:48:55.7100443Z [36;1mpython3 validation/audit_process_trace.py 15[0m
+2026-12-13T15:48:55.7161551Z shell: /usr/bin/bash -e {0}
+2026-12-13T15:48:55.7161831Z ##[endgroup]
+2026-12-13T15:48:56.6205899Z Original grader payloads read back byte-for-byte; original disk preserved
+2026-12-13T15:49:05.0952108Z GUEST_GRADERS_BEGIN
+2026-12-13T15:49:05.0952739Z Test case 1:name = "x", length = 1...PASS
+2026-12-13T15:49:05.0953433Z Test case 2:name = "sunner", length = 6...PASS
+2026-12-13T15:49:05.0954384Z Test case 3:name = "Twenty-three characters", length = 23...PASS
+2026-12-13T15:49:05.0955451Z Test case 4:name = "123456789009876543211234", length = 24...PASS
+2026-12-13T15:49:05.0956387Z Test case 5:name = "abcdefghijklmnopqrstuvwxy...", length = 26...PASS
+2026-12-13T15:49:05.0957214Z Test case 6:name = "Linus Torvalds", length = 14...PASS
+2026-12-13T15:49:05.0957933Z Test case 7:name = "NULL", length = 0...PASS
+2026-12-13T15:49:05.0958882Z Test case 8:name = "whoami(0xbalabala, 10)", length = 22...PASS
+2026-12-13T15:49:05.0959567Z Final result: 50%
+2026-12-13T15:49:05.0959993Z Testing string:Sunner
+2026-12-13T15:49:05.0960425Z PASS.
+2026-12-13T15:49:05.0960796Z Testing string:Richard Stallman
+2026-12-13T15:49:05.0961283Z PASS.
+2026-12-13T15:49:05.0961699Z Testing string:This is a very very long string!
+2026-12-13T15:49:05.0962285Z iam: EINVAL
+2026-12-13T15:49:05.0962659Z PASS.
+2026-12-13T15:49:05.0963021Z Score: 10+10+10 = 30%
+2026-12-13T15:49:05.0963525Z BOUNDARY_PASS
+2026-12-13T15:49:05.0964007Z GUEST_GRADERS_END
+2026-12-13T15:49:05.0964410Z PROCESS_TRACE_BEGIN
+2026-12-13T15:49:05.0964815Z PARENT 44
+2026-12-13T15:49:05.0965192Z CHILD 0 45
+2026-12-13T15:49:05.0965564Z CHILD 1 46
+2026-12-13T15:49:05.0965949Z CHILD 2 47
+2026-12-13T15:49:05.0966351Z CHILD 3 48
+2026-12-13T15:49:05.0966749Z CHILD 4 49
+2026-12-13T15:49:05.0967122Z REAPED 47 0
+2026-12-13T15:49:05.0967516Z REAPED 49 0
+2026-12-13T15:49:05.0967880Z REAPED 48 0
+2026-12-13T15:49:05.0968445Z REAPED 46 0
+2026-12-13T15:49:05.0968822Z REAPED 45 0
+2026-12-13T15:49:05.0969185Z TRACE_FILE_BEGIN
+2026-12-13T15:49:05.0969532Z 0	N	1
+2026-12-13T15:49:05.0969830Z 0	J	1
+2026-12-13T15:49:05.0970373Z 0	R	1
+2026-12-13T15:49:05.0970656Z 1	N	1
+2026-12-13T15:49:05.0970954Z 1	J	1
+2026-12-13T15:49:05.0971262Z 0	J	1
+2026-12-13T15:49:05.0971557Z 1	R	1
+2026-12-13T15:49:05.0971845Z 1	W	1
+2026-12-13T15:49:05.0972140Z 0	R	1
+2026-12-13T15:49:05.0972443Z 1	J	2
+2026-12-13T15:49:05.0972750Z 0	J	2
+2026-12-13T15:49:05.0973058Z 1	R	2
+2026-12-13T15:49:05.0973361Z 1	W	2
+2026-12-13T15:49:05.0973656Z 0	R	2
+2026-12-13T15:49:05.0973950Z 1	J	2
+2026-12-13T15:49:05.0974245Z 0	J	2
+2026-12-13T15:49:05.0974551Z 1	R	2
+2026-12-13T15:49:05.0974856Z 1	W	2
+2026-12-13T15:49:05.0975163Z 0	R	2
+2026-12-13T15:49:05.0975465Z 1	J	2
+2026-12-13T15:49:05.0975783Z 0	J	2
+2026-12-13T15:49:05.0976080Z 1	R	2
+2026-12-13T15:49:05.0976379Z 1	W	2
+2026-12-13T15:49:05.0976684Z 0	R	2
+2026-12-13T15:49:05.0976984Z 1	J	2
+2026-12-13T15:49:05.0977286Z 0	J	2
+2026-12-13T15:49:05.0977586Z 1	R	2
+2026-12-13T15:49:05.0977896Z 1	W	2
+2026-12-13T15:49:05.0978423Z 0	R	2
+2026-12-13T15:49:05.0978726Z 1	J	2
+2026-12-13T15:49:05.0979031Z 0	J	2
+2026-12-13T15:49:05.0979411Z 1	R	2
+2026-12-13T15:49:05.0979732Z 1	W	2
+2026-12-13T15:49:05.0980046Z 0	R	2
+2026-12-13T15:49:05.0980344Z 1	J	2
+2026-12-13T15:49:05.0980638Z 0	J	2
+2026-12-13T15:49:05.0980940Z 1	R	2
+2026-12-13T15:49:05.0981233Z 1	W	2
+2026-12-13T15:49:05.0981523Z 0	R	2
+2026-12-13T15:49:05.0981818Z 1	J	2
+2026-12-13T15:49:05.0982119Z 0	J	2
+2026-12-13T15:49:05.0982414Z 1	R	2
+2026-12-13T15:49:05.0982710Z 1	W	2
+2026-12-13T15:49:05.0982889Z 0	R	2
+2026-12-13T15:49:05.0983058Z 1	J	2
+2026-12-13T15:49:05.0983227Z 0	J	2
+2026-12-13T15:49:05.0983405Z 1	R	2
+2026-12-13T15:49:05.0983579Z 1	W	2
+2026-12-13T15:49:05.0983749Z 0	R	2
+2026-12-13T15:49:05.0984315Z 1	J	2
+2026-12-13T15:49:05.0984668Z 0	J	2
+2026-12-13T15:49:05.0984852Z 1	R	2
+2026-12-13T15:49:05.0985029Z 1	W	2
+2026-12-13T15:49:05.0985201Z 0	R	2
+2026-12-13T15:49:05.0985371Z 1	J	2
+2026-12-13T15:49:05.0985543Z 0	J	2
+2026-12-13T15:49:05.0985717Z 1	R	2
+2026-12-13T15:49:05.0985888Z 1	W	2
+2026-12-13T15:49:05.0986058Z 0	R	2
+2026-12-13T15:49:05.0986234Z 1	J	2
+2026-12-13T15:49:05.0986404Z 0	J	2
+2026-12-13T15:49:05.0986579Z 1	R	2
+2026-12-13T15:49:05.0986750Z 1	W	2
+2026-12-13T15:49:05.0986922Z 0	R	2
+2026-12-13T15:49:05.0987092Z 1	J	3
+2026-12-13T15:49:05.0987272Z 0	J	3
+2026-12-13T15:49:05.0987445Z 1	R	3
+2026-12-13T15:49:05.0987615Z 1	W	3
+2026-12-13T15:49:05.0987787Z 0	R	3
+2026-12-13T15:49:05.0987958Z 1	J	3
+2026-12-13T15:49:05.0988404Z 0	J	3
+2026-12-13T15:49:05.0988710Z 1	R	3
+2026-12-13T15:49:05.0989015Z 1	W	3
+2026-12-13T15:49:05.0989323Z 0	R	3
+2026-12-13T15:49:05.0989622Z 1	J	3
+2026-12-13T15:49:05.0989930Z 0	J	3
+2026-12-13T15:49:05.0990136Z 1	R	3
+2026-12-13T15:49:05.0990310Z 1	W	49
+2026-12-13T15:49:05.0990519Z 0	R	49
+2026-12-13T15:49:05.0990709Z 1	J	49
+2026-12-13T15:49:05.0990891Z 0	J	49
+2026-12-13T15:49:05.0991066Z 1	R	49
+2026-12-13T15:49:05.0991244Z 1	W	49
+2026-12-13T15:49:05.0991418Z 0	R	49
+2026-12-13T15:49:05.0991594Z 1	J	49
+2026-12-13T15:49:05.0991767Z 0	J	49
+2026-12-13T15:49:05.0991944Z 1	R	49
+2026-12-13T15:49:05.0992118Z 1	W	49
+2026-12-13T15:49:05.0992289Z 0	R	49
+2026-12-13T15:49:05.0992464Z 1	J	49
+2026-12-13T15:49:05.0992636Z 0	J	49
+2026-12-13T15:49:05.0992816Z 1	R	49
+2026-12-13T15:49:05.0992991Z 1	W	49
+2026-12-13T15:49:05.0993166Z 0	R	49
+2026-12-13T15:49:05.0993335Z 1	J	49
+2026-12-13T15:49:05.0993504Z 0	J	49
+2026-12-13T15:49:05.0993784Z 1	R	49
+2026-12-13T15:49:05.0993971Z 1	W	49
+2026-12-13T15:49:05.0994145Z 0	R	49
+2026-12-13T15:49:05.0994316Z 1	J	49
+2026-12-13T15:49:05.0994489Z 0	J	49
+2026-12-13T15:49:05.0994661Z 1	R	49
+2026-12-13T15:49:05.0994834Z 1	W	49
+2026-12-13T15:49:05.0995007Z 0	R	49
+2026-12-13T15:49:05.0995179Z 1	J	49
+2026-12-13T15:49:05.0995466Z 0	J	49
+2026-12-13T15:49:05.0995639Z 1	R	49
+2026-12-13T15:49:05.0995815Z 1	W	50
+2026-12-13T15:49:05.0995995Z 0	R	50
+2026-12-13T15:49:05.0996167Z 1	J	50
+2026-12-13T15:49:05.0996341Z 0	J	50
+2026-12-13T15:49:05.0996523Z 1	R	50
+2026-12-13T15:49:05.0996697Z 2	N	53
+2026-12-13T15:49:05.0996870Z 2	J	53
+2026-12-13T15:49:05.0997043Z 1	W	53
+2026-12-13T15:49:05.0997217Z 2	R	53
+2026-12-13T15:49:05.0997389Z 2	W	53
+2026-12-13T15:49:05.0997566Z 0	R	53
+2026-12-13T15:49:05.0997735Z 2	J	53
+2026-12-13T15:49:05.0997904Z 0	J	53
+2026-12-13T15:49:05.0998289Z 2	R	53
+2026-12-13T15:49:05.0998485Z 2	W	53
+2026-12-13T15:49:05.0998658Z 0	R	53
+2026-12-13T15:49:05.0998833Z 2	J	53
+2026-12-13T15:49:05.0999011Z 0	J	53
+2026-12-13T15:49:05.0999180Z 2	R	53
+2026-12-13T15:49:05.0999351Z 2	W	53
+2026-12-13T15:49:05.0999519Z 0	R	53
+2026-12-13T15:49:05.0999691Z 2	J	53
+2026-12-13T15:49:05.0999860Z 0	J	53
+2026-12-13T15:49:05.1000031Z 2	R	53
+2026-12-13T15:49:05.1000200Z 2	W	54
+2026-12-13T15:49:05.1000369Z 0	R	54
+2026-12-13T15:49:05.1000537Z 2	J	54
+2026-12-13T15:49:05.1000708Z 0	J	54
+2026-12-13T15:49:05.1000888Z 2	R	54
+2026-12-13T15:49:05.1001060Z 2	W	59
+2026-12-13T15:49:05.1001243Z 0	R	59
+2026-12-13T15:49:05.1001421Z 2	J	59
+2026-12-13T15:49:05.1001591Z 0	J	60
+2026-12-13T15:49:05.1001762Z 2	R	60
+2026-12-13T15:49:05.1001934Z 2	W	65
+2026-12-13T15:49:05.1002105Z 0	R	65
+2026-12-13T15:49:05.1002284Z 2	J	65
+2026-12-13T15:49:05.1002455Z 0	J	65
+2026-12-13T15:49:05.1002623Z 2	R	65
+2026-12-13T15:49:05.1002792Z 3	N	68
+2026-12-13T15:49:05.1002966Z 3	J	68
+2026-12-13T15:49:05.1003139Z 2	J	69
+2026-12-13T15:49:05.1003313Z 3	R	69
+2026-12-13T15:49:05.1003485Z 3	W	69
+2026-12-13T15:49:05.1003661Z 2	R	69
+2026-12-13T15:49:05.1003830Z 3	J	69
+2026-12-13T15:49:05.1004003Z 4	N	74
+2026-12-13T15:49:05.1004175Z 4	J	74
+2026-12-13T15:49:05.1004348Z 2	W	74
+2026-12-13T15:49:05.1004520Z 3	R	74
+2026-12-13T15:49:05.1004694Z 3	W	75
+2026-12-13T15:49:05.1004866Z 4	R	75
+2026-12-13T15:49:05.1005033Z 3	J	75
+2026-12-13T15:49:05.1005207Z 4	W	81
+2026-12-13T15:49:05.1005377Z 3	R	81
+2026-12-13T15:49:05.1005548Z 4	J	81
+2026-12-13T15:49:05.1005720Z 3	W	82
+2026-12-13T15:49:05.1006111Z 4	R	82
+2026-12-13T15:49:05.1006429Z 3	J	82
+2026-12-13T15:49:05.1006608Z 4	W	82
+2026-12-13T15:49:05.1006785Z 3	R	82
+2026-12-13T15:49:05.1006956Z 4	J	83
+2026-12-13T15:49:05.1007125Z 3	W	86
+2026-12-13T15:49:05.1007294Z 4	R	86
+2026-12-13T15:49:05.1007468Z 4	W	86
+2026-12-13T15:49:05.1007636Z 0	R	86
+2026-12-13T15:49:05.1007806Z 4	J	87
+2026-12-13T15:49:05.1007975Z 0	J	87
+2026-12-13T15:49:05.1008436Z 4	R	87
+2026-12-13T15:49:05.1008623Z 4	W	87
+2026-12-13T15:49:05.1008797Z 0	R	87
+2026-12-13T15:49:05.1008972Z 4	J	87
+2026-12-13T15:49:05.1009142Z 0	J	87
+2026-12-13T15:49:05.1009312Z 4	R	87
+2026-12-13T15:49:05.1009483Z 4	W	87
+2026-12-13T15:49:05.1009655Z 0	R	87
+2026-12-13T15:49:05.1009826Z 4	J	87
+2026-12-13T15:49:05.1009995Z 0	J	87
+2026-12-13T15:49:05.1010168Z 4	R	87
+2026-12-13T15:49:05.1010337Z 4	W	87
+2026-12-13T15:49:05.1010509Z 0	R	87
+2026-12-13T15:49:05.1010680Z 4	J	87
+2026-12-13T15:49:05.1010850Z 0	J	87
+2026-12-13T15:49:05.1011022Z 4	R	87
+2026-12-13T15:49:05.1011193Z 4	W	91
+2026-12-13T15:49:05.1011377Z 0	R	91
+2026-12-13T15:49:05.1011559Z 4	J	91
+2026-12-13T15:49:05.1011729Z 0	J	91
+2026-12-13T15:49:05.1011901Z 4	R	91
+2026-12-13T15:49:05.1012074Z 4	W	96
+2026-12-13T15:49:05.1012257Z 0	R	96
+2026-12-13T15:49:05.1012431Z 4	J	96
+2026-12-13T15:49:05.1012603Z 0	J	96
+2026-12-13T15:49:05.1012774Z 4	R	96
+2026-12-13T15:49:05.1012947Z 4	W	96
+2026-12-13T15:49:05.1013118Z 0	R	96
+2026-12-13T15:49:05.1013292Z 4	J	96
+2026-12-13T15:49:05.1013464Z 0	J	96
+2026-12-13T15:49:05.1013650Z 4	R	96
+2026-12-13T15:49:05.1013827Z 4	W	96
+2026-12-13T15:49:05.1014000Z 0	R	96
+2026-12-13T15:49:05.1014169Z 4	J	96
+2026-12-13T15:49:05.1014340Z 0	J	96
+2026-12-13T15:49:05.1014510Z 4	R	96
+2026-12-13T15:49:05.1014683Z 4	W	96
+2026-12-13T15:49:05.1014859Z 0	R	96
+2026-12-13T15:49:05.1015028Z 4	J	96
+2026-12-13T15:49:05.1015199Z 0	J	96
+2026-12-13T15:49:05.1015371Z 4	R	96
+2026-12-13T15:49:05.1015536Z 4	W	96
+2026-12-13T15:49:05.1015708Z 0	R	96
+2026-12-13T15:49:05.1015880Z 4	J	96
+2026-12-13T15:49:05.1016057Z 0	J	96
+2026-12-13T15:49:05.1016225Z 4	R	96
+2026-12-13T15:49:05.1016402Z 5	N	97
+2026-12-13T15:49:05.1016575Z 5	J	97
+2026-12-13T15:49:05.1016746Z 4	W	98
+2026-12-13T15:49:05.1016915Z 5	R	98
+2026-12-13T15:49:05.1017087Z 5	W	98
+2026-12-13T15:49:05.1017259Z 0	R	98
+2026-12-13T15:49:05.1017429Z 5	J	98
+2026-12-13T15:49:05.1017602Z 0	J	98
+2026-12-13T15:49:05.1017773Z 5	R	98
+2026-12-13T15:49:05.1017944Z 5	W	99
+2026-12-13T15:49:05.1018335Z 0	R	99
+2026-12-13T15:49:05.1018532Z 5	J	99
+2026-12-13T15:49:05.1018708Z 0	J	99
+2026-12-13T15:49:05.1018880Z 5	R	99
+2026-12-13T15:49:05.1019053Z 5	W	102
+2026-12-13T15:49:05.1019231Z 0	R	102
+2026-12-13T15:49:05.1019408Z 5	J	102
+2026-12-13T15:49:05.1019583Z 0	J	102
+2026-12-13T15:49:05.1019756Z 5	R	102
+2026-12-13T15:49:05.1019924Z 6	N	102
+2026-12-13T15:49:05.1020095Z 6	J	102
+2026-12-13T15:49:05.1020263Z 5	W	103
+2026-12-13T15:49:05.1020442Z 6	R	103
+2026-12-13T15:49:05.1020624Z 6	W	103
+2026-12-13T15:49:05.1020803Z 0	R	103
+2026-12-13T15:49:05.1020985Z 6	J	103
+2026-12-13T15:49:05.1021167Z 0	J	103
+2026-12-13T15:49:05.1021338Z 6	R	103
+2026-12-13T15:49:05.1021521Z 6	W	104
+2026-12-13T15:49:05.1021703Z 0	R	104
+2026-12-13T15:49:05.1021878Z 6	J	104
+2026-12-13T15:49:05.1022050Z 0	J	104
+2026-12-13T15:49:05.1022226Z 6	R	104
+2026-12-13T15:49:05.1022400Z 6	W	107
+2026-12-13T15:49:05.1022570Z 0	R	107
+2026-12-13T15:49:05.1022738Z 6	J	107
+2026-12-13T15:49:05.1022908Z 0	J	107
+2026-12-13T15:49:05.1023079Z 6	R	107
+2026-12-13T15:49:05.1023255Z 6	W	107
+2026-12-13T15:49:05.1023426Z 0	R	107
+2026-12-13T15:49:05.1023597Z 6	J	107
+2026-12-13T15:49:05.1023771Z 0	J	107
+2026-12-13T15:49:05.1023943Z 6	R	107
+2026-12-13T15:49:05.1024113Z 6	W	108
+2026-12-13T15:49:05.1024282Z 0	R	108
+2026-12-13T15:49:05.1024453Z 6	J	108
+2026-12-13T15:49:05.1024624Z 0	J	108
+2026-12-13T15:49:05.1024796Z 6	R	108
+2026-12-13T15:49:05.1024975Z 6	W	109
+2026-12-13T15:49:05.1025150Z 0	R	109
+2026-12-13T15:49:05.1025329Z 6	J	109
+2026-12-13T15:49:05.1025504Z 0	J	109
+2026-12-13T15:49:05.1025686Z 6	R	109
+2026-12-13T15:49:05.1025861Z 6	W	110
+2026-12-13T15:49:05.1026038Z 0	R	110
+2026-12-13T15:49:05.1026218Z 6	J	110
+2026-12-13T15:49:05.1026580Z 0	J	110
+2026-12-13T15:49:05.1026933Z 6	R	110
+2026-12-13T15:49:05.1027107Z 6	W	110
+2026-12-13T15:49:05.1027283Z 0	R	110
+2026-12-13T15:49:05.1027460Z 6	J	110
+2026-12-13T15:49:05.1027636Z 0	J	111
+2026-12-13T15:49:05.1027809Z 6	R	111
+2026-12-13T15:49:05.1027983Z 6	W	111
+2026-12-13T15:49:05.1028429Z 0	R	111
+2026-12-13T15:49:05.1028621Z 6	J	111
+2026-12-13T15:49:05.1028798Z 0	J	111
+2026-12-13T15:49:05.1028973Z 6	R	111
+2026-12-13T15:49:05.1029150Z 6	W	111
+2026-12-13T15:49:05.1029322Z 0	R	111
+2026-12-13T15:49:05.1029495Z 6	J	111
+2026-12-13T15:49:05.1029667Z 0	J	111
+2026-12-13T15:49:05.1029841Z 6	R	111
+2026-12-13T15:49:05.1030013Z 6	W	112
+2026-12-13T15:49:05.1030184Z 0	R	112
+2026-12-13T15:49:05.1030355Z 6	J	112
+2026-12-13T15:49:05.1030528Z 0	J	112
+2026-12-13T15:49:05.1030698Z 6	R	112
+2026-12-13T15:49:05.1030869Z 6	W	112
+2026-12-13T15:49:05.1031047Z 0	R	112
+2026-12-13T15:49:05.1031223Z 6	J	112
+2026-12-13T15:49:05.1031391Z 0	J	112
+2026-12-13T15:49:05.1031560Z 6	R	112
+2026-12-13T15:49:05.1031742Z 6	W	112
+2026-12-13T15:49:05.1031923Z 0	R	112
+2026-12-13T15:49:05.1032095Z 6	J	113
+2026-12-13T15:49:05.1032266Z 0	J	113
+2026-12-13T15:49:05.1032439Z 6	R	113
+2026-12-13T15:49:05.1032610Z 6	W	113
+2026-12-13T15:49:05.1032780Z 0	R	113
+2026-12-13T15:49:05.1032951Z 6	J	113
+2026-12-13T15:49:05.1033122Z 0	J	113
+2026-12-13T15:49:05.1033303Z 6	R	113
+2026-12-13T15:49:05.1033479Z 6	W	114
+2026-12-13T15:49:05.1033650Z 0	R	114
+2026-12-13T15:49:05.1033821Z 6	J	114
+2026-12-13T15:49:05.1033999Z 0	J	114
+2026-12-13T15:49:05.1034171Z 6	R	114
+2026-12-13T15:49:05.1034344Z 6	W	114
+2026-12-13T15:49:05.1034517Z 0	R	114
+2026-12-13T15:49:05.1034694Z 6	J	114
+2026-12-13T15:49:05.1034868Z 0	J	114
+2026-12-13T15:49:05.1035042Z 6	R	114
+2026-12-13T15:49:05.1035225Z 6	W	115
+2026-12-13T15:49:05.1035397Z 0	R	115
+2026-12-13T15:49:05.1035572Z 6	J	115
+2026-12-13T15:49:05.1035757Z 0	J	115
+2026-12-13T15:49:05.1035931Z 6	R	115
+2026-12-13T15:49:05.1036111Z 6	W	116
+2026-12-13T15:49:05.1036287Z 0	R	116
+2026-12-13T15:49:05.1036459Z 6	J	116
+2026-12-13T15:49:05.1036641Z 0	J	116
+2026-12-13T15:49:05.1036825Z 6	R	116
+2026-12-13T15:49:05.1037003Z 6	W	117
+2026-12-13T15:49:05.1037175Z 0	R	117
+2026-12-13T15:49:05.1037353Z 6	J	117
+2026-12-13T15:49:05.1037526Z 0	J	117
+2026-12-13T15:49:05.1037697Z 6	R	117
+2026-12-13T15:49:05.1037865Z 6	W	117
+2026-12-13T15:49:05.1038044Z 0	R	117
+2026-12-13T15:49:05.1038432Z 6	J	117
+2026-12-13T15:49:05.1038610Z 0	J	117
+2026-12-13T15:49:05.1038784Z 6	R	117
+2026-12-13T15:49:05.1038956Z 6	W	118
+2026-12-13T15:49:05.1039128Z 0	R	118
+2026-12-13T15:49:05.1039301Z 6	J	118
+2026-12-13T15:49:05.1039472Z 0	J	118
+2026-12-13T15:49:05.1039646Z 6	R	118
+2026-12-13T15:49:05.1039820Z 6	W	118
+2026-12-13T15:49:05.1039993Z 0	R	118
+2026-12-13T15:49:05.1040164Z 6	J	118
+2026-12-13T15:49:05.1040368Z 0	J	118
+2026-12-13T15:49:05.1040551Z 6	R	118
+2026-12-13T15:49:05.1040723Z 6	W	122
+2026-12-13T15:49:05.1040895Z 0	R	122
+2026-12-13T15:49:05.1041072Z 6	J	122
+2026-12-13T15:49:05.1041247Z 0	J	122
+2026-12-13T15:49:05.1041420Z 6	R	122
+2026-12-13T15:49:05.1041594Z 6	W	124
+2026-12-13T15:49:05.1041785Z 0	R	124
+2026-12-13T15:49:05.1041967Z 6	J	124
+2026-12-13T15:49:05.1042145Z 0	J	124
+2026-12-13T15:49:05.1042324Z 6	R	124
+2026-12-13T15:49:05.1042507Z 6	W	125
+2026-12-13T15:49:05.1042681Z 0	R	125
+2026-12-13T15:49:05.1042857Z 6	J	125
+2026-12-13T15:49:05.1043035Z 0	J	125
+2026-12-13T15:49:05.1043215Z 6	R	125
+2026-12-13T15:49:05.1043390Z 6	W	126
+2026-12-13T15:49:05.1043565Z 0	R	126
+2026-12-13T15:49:05.1043745Z 6	J	126
+2026-12-13T15:49:05.1043928Z 0	J	126
+2026-12-13T15:49:05.1044104Z 6	R	126
+2026-12-13T15:49:05.1044280Z 6	W	127
+2026-12-13T15:49:05.1044454Z 0	R	127
+2026-12-13T15:49:05.1044630Z 6	J	127
+2026-12-13T15:49:05.1044806Z 0	J	127
+2026-12-13T15:49:05.1044982Z 6	R	127
+2026-12-13T15:49:05.1045157Z 6	W	127
+2026-12-13T15:49:05.1045334Z 0	R	127
+2026-12-13T15:49:05.1045509Z 6	J	127
+2026-12-13T15:49:05.1045680Z 0	J	127
+2026-12-13T15:49:05.1045854Z 6	R	127
+2026-12-13T15:49:05.1046025Z 6	W	128
+2026-12-13T15:49:05.1046195Z 0	R	128
+2026-12-13T15:49:05.1046368Z 6	J	128
+2026-12-13T15:49:05.1046696Z 0	J	128
+2026-12-13T15:49:05.1047022Z 6	R	128
+2026-12-13T15:49:05.1047196Z 6	W	129
+2026-12-13T15:49:05.1047367Z 0	R	129
+2026-12-13T15:49:05.1047539Z 6	J	129
+2026-12-13T15:49:05.1047710Z 0	J	129
+2026-12-13T15:49:05.1047882Z 6	R	129
+2026-12-13T15:49:05.1048272Z 6	W	130
+2026-12-13T15:49:05.1048469Z 0	R	130
+2026-12-13T15:49:05.1048643Z 6	J	130
+2026-12-13T15:49:05.1048814Z 0	J	130
+2026-12-13T15:49:05.1048990Z 6	R	130
+2026-12-13T15:49:05.1049166Z 6	W	130
+2026-12-13T15:49:05.1049341Z 0	R	130
+2026-12-13T15:49:05.1049518Z 6	J	130
+2026-12-13T15:49:05.1049691Z 0	J	130
+2026-12-13T15:49:05.1049862Z 6	R	130
+2026-12-13T15:49:05.1050036Z 6	W	139
+2026-12-13T15:49:05.1050208Z 0	R	139
+2026-12-13T15:49:05.1050383Z 6	J	139
+2026-12-13T15:49:05.1050562Z 0	J	139
+2026-12-13T15:49:05.1050738Z 6	R	139
+2026-12-13T15:49:05.1050927Z 6	W	139
+2026-12-13T15:49:05.1051103Z 0	R	139
+2026-12-13T15:49:05.1051279Z 6	J	139
+2026-12-13T15:49:05.1051452Z 0	J	139
+2026-12-13T15:49:05.1051629Z 6	R	139
+2026-12-13T15:49:05.1051809Z 6	W	140
+2026-12-13T15:49:05.1051995Z 0	R	140
+2026-12-13T15:49:05.1052181Z 6	J	140
+2026-12-13T15:49:05.1052364Z 0	J	140
+2026-12-13T15:49:05.1052541Z 6	R	140
+2026-12-13T15:49:05.1052717Z 6	W	142
+2026-12-13T15:49:05.1052899Z 0	R	142
+2026-12-13T15:49:05.1053072Z 6	J	142
+2026-12-13T15:49:05.1053244Z 0	J	142
+2026-12-13T15:49:05.1053415Z 6	R	142
+2026-12-13T15:49:05.1053584Z 6	W	143
+2026-12-13T15:49:05.1053756Z 0	R	143
+2026-12-13T15:49:05.1053934Z 6	J	143
+2026-12-13T15:49:05.1054106Z 0	J	143
+2026-12-13T15:49:05.1054276Z 6	R	143
+2026-12-13T15:49:05.1054452Z 6	W	143
+2026-12-13T15:49:05.1054629Z 0	R	143
+2026-12-13T15:49:05.1054800Z 6	J	143
+2026-12-13T15:49:05.1054972Z 0	J	143
+2026-12-13T15:49:05.1055146Z 6	R	143
+2026-12-13T15:49:05.1055325Z 6	W	144
+2026-12-13T15:49:05.1055499Z 0	R	144
+2026-12-13T15:49:05.1055671Z 6	J	144
+2026-12-13T15:49:05.1055844Z 0	J	144
+2026-12-13T15:49:05.1056022Z 6	R	144
+2026-12-13T15:49:05.1056196Z 6	W	146
+2026-12-13T15:49:05.1056369Z 0	R	146
+2026-12-13T15:49:05.1056543Z 6	J	147
+2026-12-13T15:49:05.1056721Z 0	J	147
+2026-12-13T15:49:05.1056904Z 6	R	147
+2026-12-13T15:49:05.1057082Z 6	W	147
+2026-12-13T15:49:05.1057256Z 0	R	147
+2026-12-13T15:49:05.1057432Z 6	J	147
+2026-12-13T15:49:05.1057612Z 0	J	147
+2026-12-13T15:49:05.1057788Z 6	R	147
+2026-12-13T15:49:05.1057965Z 6	W	148
+2026-12-13T15:49:05.1058412Z 0	R	148
+2026-12-13T15:49:05.1058595Z 6	J	148
+2026-12-13T15:49:05.1058775Z 0	J	148
+2026-12-13T15:49:05.1058955Z 6	R	148
+2026-12-13T15:49:05.1059132Z 6	W	149
+2026-12-13T15:49:05.1059309Z 0	R	149
+2026-12-13T15:49:05.1059490Z 6	J	149
+2026-12-13T15:49:05.1059668Z 0	J	149
+2026-12-13T15:49:05.1059846Z 6	R	149
+2026-12-13T15:49:05.1060023Z 6	W	149
+2026-12-13T15:49:05.1060196Z 0	R	149
+2026-12-13T15:49:05.1060376Z 6	J	149
+2026-12-13T15:49:05.1060547Z 0	J	150
+2026-12-13T15:49:05.1060717Z 6	R	150
+2026-12-13T15:49:05.1060888Z 6	W	150
+2026-12-13T15:49:05.1061059Z 0	R	150
+2026-12-13T15:49:05.1061229Z 6	J	150
+2026-12-13T15:49:05.1061398Z 0	J	150
+2026-12-13T15:49:05.1061571Z 6	R	150
+2026-12-13T15:49:05.1061745Z 6	W	151
+2026-12-13T15:49:05.1061926Z 0	R	151
+2026-12-13T15:49:05.1062106Z 6	J	151
+2026-12-13T15:49:05.1062279Z 0	J	151
+2026-12-13T15:49:05.1062450Z 6	R	151
+2026-12-13T15:49:05.1062626Z 6	W	153
+2026-12-13T15:49:05.1062802Z 0	R	153
+2026-12-13T15:49:05.1062975Z 6	J	153
+2026-12-13T15:49:05.1063148Z 0	J	153
+2026-12-13T15:49:05.1063319Z 6	R	153
+2026-12-13T15:49:05.1063493Z 6	W	154
+2026-12-13T15:49:05.1063666Z 0	R	154
+2026-12-13T15:49:05.1063838Z 6	J	154
+2026-12-13T15:49:05.1064011Z 0	J	154
+2026-12-13T15:49:05.1064183Z 6	R	154
+2026-12-13T15:49:05.1064356Z 6	W	157
+2026-12-13T15:49:05.1064529Z 0	R	157
+2026-12-13T15:49:05.1064701Z 6	J	157
+2026-12-13T15:49:05.1064878Z 0	J	157
+2026-12-13T15:49:05.1065060Z 6	R	157
+2026-12-13T15:49:05.1065239Z 6	W	160
+2026-12-13T15:49:05.1065413Z 0	R	160
+2026-12-13T15:49:05.1065586Z 6	J	160
+2026-12-13T15:49:05.1065760Z 0	J	160
+2026-12-13T15:49:05.1065936Z 6	R	160
+2026-12-13T15:49:05.1066112Z 6	W	162
+2026-12-13T15:49:05.1066286Z 0	R	162
+2026-12-13T15:49:05.1066466Z 6	J	162
+2026-12-13T15:49:05.1066641Z 0	J	162
+2026-12-13T15:49:05.1066963Z 6	R	162
+2026-12-13T15:49:05.1067263Z 6	E	188
+2026-12-13T15:49:05.1067441Z 5	J	188
+2026-12-13T15:49:05.1067629Z 5	R	188
+2026-12-13T15:49:05.1067805Z 7	N	189
+2026-12-13T15:49:05.1067978Z 7	J	189
+2026-12-13T15:49:05.1068426Z 5	W	190
+2026-12-13T15:49:05.1068609Z 7	R	190
+2026-12-13T15:49:05.1068781Z 7	W	190
+2026-12-13T15:49:05.1068953Z 0	R	190
+2026-12-13T15:49:05.1069128Z 7	J	190
+2026-12-13T15:49:05.1069298Z 0	J	190
+2026-12-13T15:49:05.1069472Z 7	R	190
+2026-12-13T15:49:05.1069645Z 7	W	191
+2026-12-13T15:49:05.1069818Z 0	R	191
+2026-12-13T15:49:05.1069989Z 7	J	191
+2026-12-13T15:49:05.1070165Z 0	J	191
+2026-12-13T15:49:05.1070342Z 7	R	191
+2026-12-13T15:49:05.1070513Z 7	E	411
+2026-12-13T15:49:05.1070692Z 5	J	411
+2026-12-13T15:49:05.1070868Z 5	R	411
+2026-12-13T15:49:05.1071043Z 8	N	412
+2026-12-13T15:49:05.1071214Z 8	J	412
+2026-12-13T15:49:05.1071386Z 5	W	413
+2026-12-13T15:49:05.1071556Z 8	R	413
+2026-12-13T15:49:05.1071728Z 8	W	413
+2026-12-13T15:49:05.1071902Z 0	R	413
+2026-12-13T15:49:05.1072076Z 8	J	413
+2026-12-13T15:49:05.1072260Z 0	J	413
+2026-12-13T15:49:05.1072439Z 8	R	413
+2026-12-13T15:49:05.1072619Z 8	W	414
+2026-12-13T15:49:05.1072792Z 0	R	414
+2026-12-13T15:49:05.1072966Z 8	J	414
+2026-12-13T15:49:05.1073137Z 0	J	414
+2026-12-13T15:49:05.1073308Z 8	R	414
+2026-12-13T15:49:05.1073480Z 8	E	476
+2026-12-13T15:49:05.1073657Z 5	J	476
+2026-12-13T15:49:05.1073827Z 5	R	476
+2026-12-13T15:49:05.1073997Z 9	N	479
+2026-12-13T15:49:05.1074174Z 9	J	479
+2026-12-13T15:49:05.1074351Z 5	W	479
+2026-12-13T15:49:05.1074523Z 9	R	479
+2026-12-13T15:49:05.1074700Z 9	W	479
+2026-12-13T15:49:05.1074877Z 0	R	479
+2026-12-13T15:49:05.1075058Z 9	J	479
+2026-12-13T15:49:05.1075233Z 0	J	479
+2026-12-13T15:49:05.1075405Z 9	R	479
+2026-12-13T15:49:05.1075577Z 9	W	480
+2026-12-13T15:49:05.1075750Z 0	R	480
+2026-12-13T15:49:05.1075921Z 9	J	480
+2026-12-13T15:49:05.1076094Z 0	J	480
+2026-12-13T15:49:05.1076267Z 9	R	480
+2026-12-13T15:49:05.1076436Z 9	W	483
+2026-12-13T15:49:05.1076609Z 0	R	483
+2026-12-13T15:49:05.1076779Z 9	J	483
+2026-12-13T15:49:05.1076960Z 0	J	483
+2026-12-13T15:49:05.1077150Z 9	R	483
+2026-12-13T15:49:05.1077336Z 9	W	485
+2026-12-13T15:49:05.1077510Z 0	R	485
+2026-12-13T15:49:05.1077679Z 9	J	485
+2026-12-13T15:49:05.1077852Z 0	J	485
+2026-12-13T15:49:05.1078023Z 9	R	485
+2026-12-13T15:49:05.1078331Z 9	W	486
+2026-12-13T15:49:05.1078505Z 0	R	486
+2026-12-13T15:49:05.1078674Z 9	J	486
+2026-12-13T15:49:05.1078846Z 0	J	486
+2026-12-13T15:49:05.1079015Z 9	R	486
+2026-12-13T15:49:05.1079189Z 9	W	486
+2026-12-13T15:49:05.1079389Z 0	R	486
+2026-12-13T15:49:05.1079567Z 9	J	486
+2026-12-13T15:49:05.1079740Z 0	J	486
+2026-12-13T15:49:05.1079918Z 9	R	486
+2026-12-13T15:49:05.1080089Z 9	W	487
+2026-12-13T15:49:05.1080261Z 0	R	487
+2026-12-13T15:49:05.1080429Z 9	J	487
+2026-12-13T15:49:05.1080601Z 0	J	487
+2026-12-13T15:49:05.1080772Z 9	R	487
+2026-12-13T15:49:05.1080957Z 9	W	488
+2026-12-13T15:49:05.1081251Z 0	R	488
+2026-12-13T15:49:05.1081569Z 9	J	488
+2026-12-13T15:49:05.1082020Z 0	J	488
+2026-12-13T15:49:05.1082332Z 9	R	488
+2026-12-13T15:49:05.1082630Z 9	W	489
+2026-12-13T15:49:05.1083016Z 0	R	489
+2026-12-13T15:49:05.1083333Z 9	J	489
+2026-12-13T15:49:05.1083662Z 0	J	489
+2026-12-13T15:49:05.1083976Z 9	R	489
+2026-12-13T15:49:05.1138431Z 9	W	490
+2026-12-13T15:49:05.1138787Z 0	R	490
+2026-12-13T15:49:05.1139069Z 9	J	490
+2026-12-13T15:49:05.1139247Z 0	J	490
+2026-12-13T15:49:05.1139410Z 9	R	490
+2026-12-13T15:49:05.1139574Z 9	W	490
+2026-12-13T15:49:05.1139736Z 0	R	490
+2026-12-13T15:49:05.1139902Z 9	J	490
+2026-12-13T15:49:05.1140067Z 0	J	490
+2026-12-13T15:49:05.1140249Z 9	R	490
+2026-12-13T15:49:05.1140428Z 9	W	491
+2026-12-13T15:49:05.1140602Z 0	R	491
+2026-12-13T15:49:05.1140779Z 9	J	491
+2026-12-13T15:49:05.1140955Z 0	J	491
+2026-12-13T15:49:05.1141123Z 9	R	491
+2026-12-13T15:49:05.1141291Z 9	W	492
+2026-12-13T15:49:05.1141470Z 0	R	492
+2026-12-13T15:49:05.1141641Z 9	J	492
+2026-12-13T15:49:05.1141811Z 0	J	492
+2026-12-13T15:49:05.1141983Z 9	R	492
+2026-12-13T15:49:05.1142155Z 9	W	493
+2026-12-13T15:49:05.1142327Z 0	R	493
+2026-12-13T15:49:05.1142500Z 9	J	493
+2026-12-13T15:49:05.1142678Z 0	J	493
+2026-12-13T15:49:05.1143181Z 9	R	493
+2026-12-13T15:49:05.1143502Z 9	W	493
+2026-12-13T15:49:05.1143675Z 0	R	493
+2026-12-13T15:49:05.1143848Z 9	J	493
+2026-12-13T15:49:05.1144022Z 0	J	493
+2026-12-13T15:49:05.1144195Z 9	R	493
+2026-12-13T15:49:05.1144366Z 9	W	493
+2026-12-13T15:49:05.1144538Z 0	R	493
+2026-12-13T15:49:05.1144710Z 9	J	493
+2026-12-13T15:49:05.1144873Z 0	J	493
+2026-12-13T15:49:05.1145047Z 9	R	493
+2026-12-13T15:49:05.1145215Z 9	W	494
+2026-12-13T15:49:05.1145393Z 0	R	494
+2026-12-13T15:49:05.1145573Z 9	J	494
+2026-12-13T15:49:05.1145749Z 0	J	494
+2026-12-13T15:49:05.1145920Z 9	R	494
+2026-12-13T15:49:05.1146094Z 9	W	494
+2026-12-13T15:49:05.1146264Z 0	R	494
+2026-12-13T15:49:05.1146437Z 9	J	494
+2026-12-13T15:49:05.1146610Z 0	J	495
+2026-12-13T15:49:05.1146777Z 9	R	495
+2026-12-13T15:49:05.1146944Z 9	W	495
+2026-12-13T15:49:05.1147112Z 0	R	495
+2026-12-13T15:49:05.1147279Z 9	J	495
+2026-12-13T15:49:05.1147448Z 0	J	495
+2026-12-13T15:49:05.1147615Z 9	R	495
+2026-12-13T15:49:05.1147792Z 9	W	495
+2026-12-13T15:49:05.1147970Z 0	R	495
+2026-12-13T15:49:05.1148457Z 9	J	495
+2026-12-13T15:49:05.1148659Z 0	J	495
+2026-12-13T15:49:05.1148836Z 9	R	495
+2026-12-13T15:49:05.1149010Z 9	W	496
+2026-12-13T15:49:05.1149182Z 0	R	496
+2026-12-13T15:49:05.1149349Z 9	J	496
+2026-12-13T15:49:05.1149513Z 0	J	496
+2026-12-13T15:49:05.1149680Z 9	R	496
+2026-12-13T15:49:05.1149848Z 9	W	496
+2026-12-13T15:49:05.1150012Z 0	R	496
+2026-12-13T15:49:05.1150180Z 9	J	496
+2026-12-13T15:49:05.1150344Z 0	J	496
+2026-12-13T15:49:05.1150518Z 9	R	496
+2026-12-13T15:49:05.1150686Z 9	W	496
+2026-12-13T15:49:05.1150852Z 0	R	496
+2026-12-13T15:49:05.1151016Z 9	J	496
+2026-12-13T15:49:05.1151189Z 0	J	496
+2026-12-13T15:49:05.1151361Z 9	R	496
+2026-12-13T15:49:05.1151533Z 9	W	497
+2026-12-13T15:49:05.1151709Z 0	R	497
+2026-12-13T15:49:05.1151879Z 9	J	497
+2026-12-13T15:49:05.1152050Z 0	J	497
+2026-12-13T15:49:05.1152223Z 9	R	497
+2026-12-13T15:49:05.1152399Z 9	W	497
+2026-12-13T15:49:05.1152572Z 0	R	497
+2026-12-13T15:49:05.1152753Z 9	J	497
+2026-12-13T15:49:05.1152927Z 0	J	497
+2026-12-13T15:49:05.1153107Z 9	R	497
+2026-12-13T15:49:05.1153287Z 9	W	497
+2026-12-13T15:49:05.1153460Z 0	R	497
+2026-12-13T15:49:05.1153635Z 9	J	497
+2026-12-13T15:49:05.1153808Z 0	J	497
+2026-12-13T15:49:05.1153978Z 9	R	497
+2026-12-13T15:49:05.1154147Z 9	W	498
+2026-12-13T15:49:05.1154314Z 0	R	498
+2026-12-13T15:49:05.1154482Z 9	J	498
+2026-12-13T15:49:05.1154649Z 0	J	498
+2026-12-13T15:49:05.1154820Z 9	R	498
+2026-12-13T15:49:05.1154991Z 9	W	499
+2026-12-13T15:49:05.1155169Z 0	R	499
+2026-12-13T15:49:05.1155339Z 9	J	499
+2026-12-13T15:49:05.1155506Z 0	J	499
+2026-12-13T15:49:05.1155676Z 9	R	499
+2026-12-13T15:49:05.1155847Z 9	W	499
+2026-12-13T15:49:05.1156017Z 0	R	499
+2026-12-13T15:49:05.1156190Z 9	J	499
+2026-12-13T15:49:05.1156359Z 0	J	499
+2026-12-13T15:49:05.1156529Z 9	R	499
+2026-12-13T15:49:05.1156700Z 9	W	499
+2026-12-13T15:49:05.1156875Z 0	R	499
+2026-12-13T15:49:05.1157046Z 9	J	499
+2026-12-13T15:49:05.1157218Z 0	J	499
+2026-12-13T15:49:05.1157396Z 9	R	499
+2026-12-13T15:49:05.1157574Z 9	W	501
+2026-12-13T15:49:05.1157747Z 0	R	501
+2026-12-13T15:49:05.1157923Z 9	J	501
+2026-12-13T15:49:05.1158461Z 0	J	501
+2026-12-13T15:49:05.1158651Z 9	R	501
+2026-12-13T15:49:05.1158826Z 9	W	502
+2026-12-13T15:49:05.1159001Z 0	R	502
+2026-12-13T15:49:05.1159174Z 9	J	502
+2026-12-13T15:49:05.1159347Z 0	J	502
+2026-12-13T15:49:05.1159517Z 9	R	502
+2026-12-13T15:49:05.1159693Z 9	W	502
+2026-12-13T15:49:05.1159871Z 0	R	502
+2026-12-13T15:49:05.1160045Z 9	J	502
+2026-12-13T15:49:05.1160230Z 0	J	502
+2026-12-13T15:49:05.1160400Z 9	R	502
+2026-12-13T15:49:05.1160570Z 9	W	503
+2026-12-13T15:49:05.1160742Z 0	R	503
+2026-12-13T15:49:05.1160914Z 9	J	503
+2026-12-13T15:49:05.1161087Z 0	J	503
+2026-12-13T15:49:05.1161264Z 9	R	503
+2026-12-13T15:49:05.1161435Z 9	W	503
+2026-12-13T15:49:05.1161608Z 0	R	503
+2026-12-13T15:49:05.1161779Z 9	J	503
+2026-12-13T15:49:05.1161951Z 0	J	503
+2026-12-13T15:49:05.1162121Z 9	R	503
+2026-12-13T15:49:05.1162293Z 9	W	504
+2026-12-13T15:49:05.1162477Z 0	R	504
+2026-12-13T15:49:05.1162650Z 9	J	504
+2026-12-13T15:49:05.1162822Z 0	J	504
+2026-12-13T15:49:05.1163158Z 9	R	504
+2026-12-13T15:49:05.1163465Z 9	W	507
+2026-12-13T15:49:05.1163641Z 0	R	507
+2026-12-13T15:49:05.1163816Z 9	J	507
+2026-12-13T15:49:05.1163991Z 0	J	507
+2026-12-13T15:49:05.1164160Z 9	R	507
+2026-12-13T15:49:05.1164332Z 9	W	507
+2026-12-13T15:49:05.1164502Z 0	R	507
+2026-12-13T15:49:05.1164673Z 9	J	507
+2026-12-13T15:49:05.1164844Z 0	J	507
+2026-12-13T15:49:05.1165017Z 9	R	507
+2026-12-13T15:49:05.1165196Z 9	W	508
+2026-12-13T15:49:05.1165366Z 0	R	508
+2026-12-13T15:49:05.1165535Z 9	J	508
+2026-12-13T15:49:05.1165703Z 0	J	508
+2026-12-13T15:49:05.1165873Z 9	R	508
+2026-12-13T15:49:05.1166047Z 9	W	508
+2026-12-13T15:49:05.1166224Z 0	R	508
+2026-12-13T15:49:05.1166393Z 9	J	508
+2026-12-13T15:49:05.1166562Z 0	J	508
+2026-12-13T15:49:05.1166730Z 9	R	508
+2026-12-13T15:49:05.1166902Z 9	W	510
+2026-12-13T15:49:05.1167073Z 0	R	510
+2026-12-13T15:49:05.1167248Z 9	J	510
+2026-12-13T15:49:05.1167429Z 0	J	510
+2026-12-13T15:49:05.1167603Z 9	R	510
+2026-12-13T15:49:05.1167777Z 9	W	510
+2026-12-13T15:49:05.1167957Z 0	R	510
+2026-12-13T15:49:05.1168274Z 9	J	510
+2026-12-13T15:49:05.1168601Z 0	J	510
+2026-12-13T15:49:05.1168786Z 9	R	510
+2026-12-13T15:49:05.1168969Z 9	W	511
+2026-12-13T15:49:05.1169145Z 0	R	511
+2026-12-13T15:49:05.1169320Z 9	J	511
+2026-12-13T15:49:05.1169496Z 0	J	511
+2026-12-13T15:49:05.1169676Z 9	R	511
+2026-12-13T15:49:05.1169858Z 9	W	512
+2026-12-13T15:49:05.1170035Z 0	R	512
+2026-12-13T15:49:05.1170208Z 9	J	512
+2026-12-13T15:49:05.1170381Z 0	J	512
+2026-12-13T15:49:05.1170555Z 9	R	512
+2026-12-13T15:49:05.1170727Z 9	W	512
+2026-12-13T15:49:05.1170896Z 0	R	512
+2026-12-13T15:49:05.1171066Z 9	J	512
+2026-12-13T15:49:05.1171234Z 0	J	512
+2026-12-13T15:49:05.1171405Z 9	R	512
+2026-12-13T15:49:05.1171577Z 9	W	515
+2026-12-13T15:49:05.1171748Z 0	R	515
+2026-12-13T15:49:05.1171919Z 9	J	515
+2026-12-13T15:49:05.1172093Z 0	J	515
+2026-12-13T15:49:05.1172264Z 9	R	515
+2026-12-13T15:49:05.1172433Z 9	W	528
+2026-12-13T15:49:05.1172601Z 0	R	528
+2026-12-13T15:49:05.1172776Z 9	J	528
+2026-12-13T15:49:05.1172945Z 0	J	529
+2026-12-13T15:49:05.1173119Z 9	R	529
+2026-12-13T15:49:05.1173298Z 9	W	530
+2026-12-13T15:49:05.1173481Z 0	R	530
+2026-12-13T15:49:05.1173659Z 9	J	530
+2026-12-13T15:49:05.1173832Z 0	J	530
+2026-12-13T15:49:05.1174002Z 9	R	530
+2026-12-13T15:49:05.1174176Z 9	W	530
+2026-12-13T15:49:05.1174352Z 0	R	530
+2026-12-13T15:49:05.1174534Z 9	J	530
+2026-12-13T15:49:05.1174706Z 0	J	530
+2026-12-13T15:49:05.1174876Z 9	R	530
+2026-12-13T15:49:05.1175046Z 9	W	534
+2026-12-13T15:49:05.1175223Z 0	R	534
+2026-12-13T15:49:05.1175395Z 9	J	535
+2026-12-13T15:49:05.1175567Z 0	J	535
+2026-12-13T15:49:05.1175740Z 9	R	535
+2026-12-13T15:49:05.1175914Z 9	W	536
+2026-12-13T15:49:05.1176085Z 0	R	536
+2026-12-13T15:49:05.1176259Z 9	J	536
+2026-12-13T15:49:05.1176437Z 0	J	536
+2026-12-13T15:49:05.1176612Z 9	R	536
+2026-12-13T15:49:05.1176797Z 9	W	536
+2026-12-13T15:49:05.1176974Z 0	R	536
+2026-12-13T15:49:05.1177144Z 9	J	536
+2026-12-13T15:49:05.1177317Z 0	J	536
+2026-12-13T15:49:05.1177489Z 9	R	536
+2026-12-13T15:49:05.1177664Z 9	W	541
+2026-12-13T15:49:05.1177838Z 0	R	541
+2026-12-13T15:49:05.1178015Z 9	J	541
+2026-12-13T15:49:05.1178430Z 0	J	541
+2026-12-13T15:49:05.1178608Z 9	R	541
+2026-12-13T15:49:05.1178786Z 9	W	548
+2026-12-13T15:49:05.1178956Z 0	R	548
+2026-12-13T15:49:05.1179126Z 9	J	548
+2026-12-13T15:49:05.1179326Z 0	J	548
+2026-12-13T15:49:05.1179511Z 9	R	548
+2026-12-13T15:49:05.1179685Z 9	W	549
+2026-12-13T15:49:05.1179854Z 0	R	549
+2026-12-13T15:49:05.1180023Z 9	J	549
+2026-12-13T15:49:05.1180195Z 0	J	549
+2026-12-13T15:49:05.1180366Z 9	R	549
+2026-12-13T15:49:05.1180535Z 9	W	550
+2026-12-13T15:49:05.1180709Z 0	R	550
+2026-12-13T15:49:05.1180881Z 9	J	550
+2026-12-13T15:49:05.1181054Z 0	J	550
+2026-12-13T15:49:05.1181233Z 9	R	550
+2026-12-13T15:49:05.1181406Z 9	E	570
+2026-12-13T15:49:05.1181576Z 5	J	570
+2026-12-13T15:49:05.1181754Z 5	R	570
+2026-12-13T15:49:05.1181927Z 5	E	573
+2026-12-13T15:49:05.1182098Z 4	J	573
+2026-12-13T15:49:05.1182274Z 4	R	573
+2026-12-13T15:49:05.1182448Z 10	N	575
+2026-12-13T15:49:05.1182628Z 10	J	575
+2026-12-13T15:49:05.1182813Z 4	W	575
+2026-12-13T15:49:05.1182991Z 10	R	575
+2026-12-13T15:49:05.1183322Z 11	N	579
+2026-12-13T15:49:05.1183628Z 11	J	579
+2026-12-13T15:49:05.1183807Z 10	W	579
+2026-12-13T15:49:05.1183985Z 11	R	579
+2026-12-13T15:49:05.1184162Z 11	W	582
+2026-12-13T15:49:05.1184339Z 0	R	582
+2026-12-13T15:49:05.1184524Z 11	J	582
+2026-12-13T15:49:05.1184701Z 0	J	582
+2026-12-13T15:49:05.1184876Z 11	R	582
+2026-12-13T15:49:05.1185052Z 11	E	626
+2026-12-13T15:49:05.1185228Z 10	J	626
+2026-12-13T15:49:05.1185403Z 10	R	627
+2026-12-13T15:49:05.1185578Z 12	N	628
+2026-12-13T15:49:05.1185756Z 12	J	628
+2026-12-13T15:49:05.1185926Z 10	W	628
+2026-12-13T15:49:05.1186102Z 12	R	628
+2026-12-13T15:49:05.1186274Z 12	E	698
+2026-12-13T15:49:05.1186450Z 10	J	698
+2026-12-13T15:49:05.1186620Z 10	R	698
+2026-12-13T15:49:05.1186796Z 13	N	699
+2026-12-13T15:49:05.1186969Z 13	J	699
+2026-12-13T15:49:05.1187142Z 10	W	699
+2026-12-13T15:49:05.1187316Z 13	R	699
+2026-12-13T15:49:05.1187490Z 13	E	715
+2026-12-13T15:49:05.1187663Z 10	J	715
+2026-12-13T15:49:05.1187838Z 10	R	715
+2026-12-13T15:49:05.1188011Z 14	N	718
+2026-12-13T15:49:05.1188504Z 14	J	718
+2026-12-13T15:49:05.1188700Z 10	W	718
+2026-12-13T15:49:05.1188877Z 14	R	718
+2026-12-13T15:49:05.1189052Z 14	W	731
+2026-12-13T15:49:05.1189232Z 0	R	731
+2026-12-13T15:49:05.1189403Z 14	J	731
+2026-12-13T15:49:05.1189580Z 0	J	732
+2026-12-13T15:49:05.1189823Z 14	R	732
+2026-12-13T15:49:05.1189993Z 14	W	734
+2026-12-13T15:49:05.1190168Z 0	R	734
+2026-12-13T15:49:05.1190341Z 14	J	734
+2026-12-13T15:49:05.1190517Z 0	J	734
+2026-12-13T15:49:05.1190692Z 14	R	734
+2026-12-13T15:49:05.1190868Z 14	E	790
+2026-12-13T15:49:05.1191045Z 10	J	790
+2026-12-13T15:49:05.1191218Z 10	R	790
+2026-12-13T15:49:05.1191392Z 10	E	792
+2026-12-13T15:49:05.1191565Z 4	J	792
+2026-12-13T15:49:05.1191736Z 4	R	792
+2026-12-13T15:49:05.1191918Z 15	N	794
+2026-12-13T15:49:05.1192098Z 15	J	794
+2026-12-13T15:49:05.1192276Z 4	W	795
+2026-12-13T15:49:05.1192452Z 15	R	795
+2026-12-13T15:49:05.1192631Z 16	N	799
+2026-12-13T15:49:05.1192812Z 16	J	799
+2026-12-13T15:49:05.1192989Z 15	W	799
+2026-12-13T15:49:05.1193165Z 16	R	799
+2026-12-13T15:49:05.1193347Z 16	W	802
+2026-12-13T15:49:05.1193528Z 0	R	802
+2026-12-13T15:49:05.1193703Z 16	J	802
+2026-12-13T15:49:05.1193875Z 0	J	802
+2026-12-13T15:49:05.1194049Z 16	R	802
+2026-12-13T15:49:05.1194231Z 16	E	846
+2026-12-13T15:49:05.1194404Z 15	J	846
+2026-12-13T15:49:05.1194575Z 15	R	846
+2026-12-13T15:49:05.1194747Z 17	N	848
+2026-12-13T15:49:05.1194916Z 17	J	848
+2026-12-13T15:49:05.1195091Z 15	W	848
+2026-12-13T15:49:05.1195268Z 17	R	848
+2026-12-13T15:49:05.1195443Z 17	E	917
+2026-12-13T15:49:05.1195617Z 15	J	917
+2026-12-13T15:49:05.1195790Z 15	R	917
+2026-12-13T15:49:05.1195962Z 18	N	918
+2026-12-13T15:49:05.1196138Z 18	J	918
+2026-12-13T15:49:05.1196310Z 15	W	918
+2026-12-13T15:49:05.1196487Z 18	R	918
+2026-12-13T15:49:05.1196667Z 18	E	934
+2026-12-13T15:49:05.1196839Z 15	J	934
+2026-12-13T15:49:05.1197011Z 15	R	934
+2026-12-13T15:49:05.1197186Z 19	N	936
+2026-12-13T15:49:05.1197365Z 19	J	936
+2026-12-13T15:49:05.1197540Z 15	W	937
+2026-12-13T15:49:05.1197716Z 19	R	937
+2026-12-13T15:49:05.1197889Z 19	W	949
+2026-12-13T15:49:05.1198277Z 0	R	949
+2026-12-13T15:49:05.1198487Z 19	J	949
+2026-12-13T15:49:05.1198665Z 0	J	949
+2026-12-13T15:49:05.1198842Z 19	R	949
+2026-12-13T15:49:05.1199024Z 19	W	954
+2026-12-13T15:49:05.1199215Z 0	R	954
+2026-12-13T15:49:05.1199392Z 19	J	954
+2026-12-13T15:49:05.1199567Z 0	J	954
+2026-12-13T15:49:05.1199745Z 19	R	954
+2026-12-13T15:49:05.1199920Z 19	W	954
+2026-12-13T15:49:05.1200096Z 0	R	954
+2026-12-13T15:49:05.1200273Z 19	J	954
+2026-12-13T15:49:05.1200451Z 0	J	954
+2026-12-13T15:49:05.1200630Z 19	R	954
+2026-12-13T15:49:05.1200808Z 19	E	986
+2026-12-13T15:49:05.1200979Z 15	J	986
+2026-12-13T15:49:05.1201151Z 15	R	986
+2026-12-13T15:49:05.1201328Z 15	E	988
+2026-12-13T15:49:05.1201506Z 4	J	988
+2026-12-13T15:49:05.1201686Z 4	R	988
+2026-12-13T15:49:05.1201862Z 20	N	990
+2026-12-13T15:49:05.1202035Z 20	J	990
+2026-12-13T15:49:05.1202211Z 4	W	990
+2026-12-13T15:49:05.1202384Z 20	R	990
+2026-12-13T15:49:05.1202556Z 21	N	994
+2026-12-13T15:49:05.1202738Z 21	J	994
+2026-12-13T15:49:05.1202914Z 20	W	995
+2026-12-13T15:49:05.1203240Z 21	R	995
+2026-12-13T15:49:05.1203563Z 21	W	998
+2026-12-13T15:49:05.1203738Z 0	R	998
+2026-12-13T15:49:05.1203912Z 21	J	998
+2026-12-13T15:49:05.1204088Z 0	J	998
+2026-12-13T15:49:05.1204273Z 21	R	998
+2026-12-13T15:49:05.1204451Z 21	W	998
+2026-12-13T15:49:05.1204631Z 0	R	998
+2026-12-13T15:49:05.1204807Z 21	J	998
+2026-12-13T15:49:05.1204983Z 0	J	998
+2026-12-13T15:49:05.1205160Z 21	R	998
+2026-12-13T15:49:05.1205351Z 21	E	1062
+2026-12-13T15:49:05.1205540Z 20	J	1062
+2026-12-13T15:49:05.1205723Z 20	R	1062
+2026-12-13T15:49:05.1205902Z 22	N	1064
+2026-12-13T15:49:05.1206080Z 22	J	1064
+2026-12-13T15:49:05.1206260Z 20	W	1064
+2026-12-13T15:49:05.1206441Z 22	R	1064
+2026-12-13T15:49:05.1206618Z 22	E	1216
+2026-12-13T15:49:05.1206805Z 20	J	1216
+2026-12-13T15:49:05.1206982Z 20	R	1216
+2026-12-13T15:49:05.1207163Z 23	N	1217
+2026-12-13T15:49:05.1207341Z 23	J	1217
+2026-12-13T15:49:05.1207518Z 20	W	1218
+2026-12-13T15:49:05.1207692Z 23	R	1218
+2026-12-13T15:49:05.1207870Z 23	E	1254
+2026-12-13T15:49:05.1208250Z 20	J	1254
+2026-12-13T15:49:05.1208475Z 20	R	1254
+2026-12-13T15:49:05.1208668Z 24	N	1256
+2026-12-13T15:49:05.1208846Z 24	J	1256
+2026-12-13T15:49:05.1209020Z 20	W	1257
+2026-12-13T15:49:05.1209195Z 24	R	1257
+2026-12-13T15:49:05.1209378Z 24	E	1329
+2026-12-13T15:49:05.1209553Z 20	J	1329
+2026-12-13T15:49:05.1209728Z 20	R	1329
+2026-12-13T15:49:05.1209899Z 20	E	1331
+2026-12-13T15:49:05.1210076Z 4	J	1331
+2026-12-13T15:49:05.1210255Z 4	R	1331
+2026-12-13T15:49:05.1210434Z 25	N	1332
+2026-12-13T15:49:05.1210614Z 25	J	1332
+2026-12-13T15:49:05.1210788Z 4	W	1333
+2026-12-13T15:49:05.1210963Z 25	R	1333
+2026-12-13T15:49:05.1211139Z 25	E	1337
+2026-12-13T15:49:05.1211318Z 4	J	1337
+2026-12-13T15:49:05.1211495Z 4	R	1337
+2026-12-13T15:49:05.1211678Z 26	N	1338
+2026-12-13T15:49:05.1211854Z 26	J	1338
+2026-12-13T15:49:05.1212033Z 4	W	1339
+2026-12-13T15:49:05.1212215Z 26	R	1339
+2026-12-13T15:49:05.1212393Z 26	W	1345
+2026-12-13T15:49:05.1212570Z 0	R	1345
+2026-12-13T15:49:05.1212747Z 26	J	1345
+2026-12-13T15:49:05.1212926Z 0	J	1345
+2026-12-13T15:49:05.1213109Z 26	R	1345
+2026-12-13T15:49:05.1213198Z 27	N	1356
+2026-12-13T15:49:05.1213274Z 27	J	1356
+2026-12-13T15:49:05.1213356Z 26	W	1356
+2026-12-13T15:49:05.1213433Z 27	R	1356
+2026-12-13T15:49:05.1213516Z 27	E	1358
+2026-12-13T15:49:05.1213592Z 26	J	1358
+2026-12-13T15:49:05.1213675Z 26	R	1358
+2026-12-13T15:49:05.1213755Z 28	N	1359
+2026-12-13T15:49:05.1213831Z 28	J	1359
+2026-12-13T15:49:05.1213914Z 26	W	1359
+2026-12-13T15:49:05.1213991Z 28	R	1359
+2026-12-13T15:49:05.1214073Z 29	N	1361
+2026-12-13T15:49:05.1214151Z 29	J	1361
+2026-12-13T15:49:05.1214235Z 28	W	1361
+2026-12-13T15:49:05.1214310Z 29	R	1361
+2026-12-13T15:49:05.1214394Z 26	J	1362
+2026-12-13T15:49:05.1214474Z 29	E	1363
+2026-12-13T15:49:05.1214559Z 28	J	1363
+2026-12-13T15:49:05.1214641Z 28	R	1363
+2026-12-13T15:49:05.1214719Z 28	E	1363
+2026-12-13T15:49:05.1214802Z 26	R	1363
+2026-12-13T15:49:05.1214881Z 26	W	1367
+2026-12-13T15:49:05.1214966Z 0	R	1367
+2026-12-13T15:49:05.1215044Z 26	J	1367
+2026-12-13T15:49:05.1215128Z 0	J	1367
+2026-12-13T15:49:05.1215204Z 26	R	1367
+2026-12-13T15:49:05.1215295Z 30	N	1371
+2026-12-13T15:49:05.1215386Z 30	J	1371
+2026-12-13T15:49:05.1215463Z 26	W	1372
+2026-12-13T15:49:05.1215546Z 30	R	1372
+2026-12-13T15:49:05.1215622Z 30	E	1373
+2026-12-13T15:49:05.1215707Z 26	J	1373
+2026-12-13T15:49:05.1215782Z 26	R	1373
+2026-12-13T15:49:05.1215865Z 31	N	1374
+2026-12-13T15:49:05.1215941Z 31	J	1374
+2026-12-13T15:49:05.1216027Z 26	W	1375
+2026-12-13T15:49:05.1216101Z 31	R	1375
+2026-12-13T15:49:05.1216186Z 32	N	1376
+2026-12-13T15:49:05.1216268Z 32	J	1376
+2026-12-13T15:49:05.1216343Z 31	W	1377
+2026-12-13T15:49:05.1216425Z 32	R	1377
+2026-12-13T15:49:05.1216506Z 26	J	1378
+2026-12-13T15:49:05.1216588Z 32	E	1378
+2026-12-13T15:49:05.1216667Z 31	J	1378
+2026-12-13T15:49:05.1216749Z 31	R	1378
+2026-12-13T15:49:05.1216827Z 31	E	1379
+2026-12-13T15:49:05.1216910Z 26	R	1379
+2026-12-13T15:49:05.1216998Z 33	N	1387
+2026-12-13T15:49:05.1217075Z 33	J	1387
+2026-12-13T15:49:05.1217157Z 26	W	1387
+2026-12-13T15:49:05.1217233Z 33	R	1387
+2026-12-13T15:49:05.1217313Z 33	E	1389
+2026-12-13T15:49:05.1217535Z 26	J	1389
+2026-12-13T15:49:05.1217733Z 26	R	1389
+2026-12-13T15:49:05.1217809Z 34	N	1391
+2026-12-13T15:49:05.1217892Z 34	J	1391
+2026-12-13T15:49:05.1217967Z 26	W	1391
+2026-12-13T15:49:05.1218047Z 34	R	1391
+2026-12-13T15:49:05.1218300Z 35	N	1392
+2026-12-13T15:49:05.1218446Z 35	J	1392
+2026-12-13T15:49:05.1218539Z 34	W	1393
+2026-12-13T15:49:05.1218617Z 35	R	1393
+2026-12-13T15:49:05.1218700Z 26	J	1394
+2026-12-13T15:49:05.1218776Z 35	E	1394
+2026-12-13T15:49:05.1218863Z 34	J	1394
+2026-12-13T15:49:05.1218938Z 34	R	1394
+2026-12-13T15:49:05.1219020Z 34	E	1395
+2026-12-13T15:49:05.1219103Z 26	R	1395
+2026-12-13T15:49:05.1219180Z 26	E	1403
+2026-12-13T15:49:05.1219262Z 4	J	1403
+2026-12-13T15:49:05.1219340Z 4	R	1403
+2026-12-13T15:49:05.1219426Z 36	N	1404
+2026-12-13T15:49:05.1219502Z 36	J	1405
+2026-12-13T15:49:05.1219583Z 4	W	1405
+2026-12-13T15:49:05.1219659Z 36	R	1405
+2026-12-13T15:49:05.1219741Z 36	E	1407
+2026-12-13T15:49:05.1219818Z 4	J	1407
+2026-12-13T15:49:05.1219901Z 4	R	1407
+2026-12-13T15:49:05.1219991Z 37	N	1408
+2026-12-13T15:49:05.1220072Z 37	J	1408
+2026-12-13T15:49:05.1220154Z 4	W	1408
+2026-12-13T15:49:05.1220231Z 37	R	1408
+2026-12-13T15:49:05.1220313Z 37	W	1409
+2026-12-13T15:49:05.1220389Z 0	R	1409
+2026-12-13T15:49:05.1220477Z 37	J	1409
+2026-12-13T15:49:05.1220552Z 0	J	1409
+2026-12-13T15:49:05.1220639Z 37	R	1409
+2026-12-13T15:49:05.1220722Z 37	W	1410
+2026-12-13T15:49:05.1220797Z 0	R	1410
+2026-12-13T15:49:05.1220882Z 37	J	1410
+2026-12-13T15:49:05.1220958Z 0	J	1410
+2026-12-13T15:49:05.1221044Z 37	R	1410
+2026-12-13T15:49:05.1221123Z 37	E	1423
+2026-12-13T15:49:05.1221206Z 4	J	1423
+2026-12-13T15:49:05.1221282Z 4	R	1423
+2026-12-13T15:49:05.1221371Z 4	E	1425
+2026-12-13T15:49:05.1221447Z 2	J	1425
+2026-12-13T15:49:05.1221533Z 2	R	1425
+2026-12-13T15:49:05.1221619Z 38	N	1427
+2026-12-13T15:49:05.1221695Z 38	J	1427
+2026-12-13T15:49:05.1221779Z 2	W	1428
+2026-12-13T15:49:05.1221855Z 38	R	1428
+2026-12-13T15:49:05.1221941Z 38	W	1433
+2026-12-13T15:49:05.1222018Z 0	R	1433
+2026-12-13T15:49:05.1222100Z 38	J	1433
+2026-12-13T15:49:05.1222187Z 0	J	1434
+2026-12-13T15:49:05.1222275Z 38	R	1434
+2026-12-13T15:49:05.1222358Z 39	N	1442
+2026-12-13T15:49:05.1222434Z 39	J	1442
+2026-12-13T15:49:05.1222518Z 38	W	1443
+2026-12-13T15:49:05.1222596Z 39	R	1443
+2026-12-13T15:49:05.1222682Z 40	N	1447
+2026-12-13T15:49:05.1222758Z 40	J	1447
+2026-12-13T15:49:05.1222842Z 39	W	1447
+2026-12-13T15:49:05.1222925Z 40	R	1447
+2026-12-13T15:49:05.1223010Z 40	W	1450
+2026-12-13T15:49:05.1223088Z 0	R	1450
+2026-12-13T15:49:05.1223173Z 40	J	1450
+2026-12-13T15:49:05.1223253Z 0	J	1450
+2026-12-13T15:49:05.1223329Z 40	R	1450
+2026-12-13T15:49:05.1223408Z 40	W	1451
+2026-12-13T15:49:05.1223484Z 0	R	1451
+2026-12-13T15:49:05.1223564Z 40	J	1451
+2026-12-13T15:49:05.1223640Z 0	J	1451
+2026-12-13T15:49:05.1223720Z 40	R	1451
+2026-12-13T15:49:05.1223796Z 40	W	1451
+2026-12-13T15:49:05.1223877Z 0	R	1451
+2026-12-13T15:49:05.1223961Z 40	J	1451
+2026-12-13T15:49:05.1224037Z 0	J	1451
+2026-12-13T15:49:05.1224116Z 40	R	1451
+2026-12-13T15:49:05.1224191Z 40	W	1470
+2026-12-13T15:49:05.1224275Z 0	R	1470
+2026-12-13T15:49:05.1224356Z 40	J	1470
+2026-12-13T15:49:05.1224439Z 0	J	1470
+2026-12-13T15:49:05.1224515Z 40	R	1470
+2026-12-13T15:49:05.1224598Z 40	W	1492
+2026-12-13T15:49:05.1224676Z 0	R	1492
+2026-12-13T15:49:05.1224761Z 40	J	1492
+2026-12-13T15:49:05.1224843Z 0	J	1492
+2026-12-13T15:49:05.1224921Z 40	R	1492
+2026-12-13T15:49:05.1225000Z 40	E	1503
+2026-12-13T15:49:05.1225077Z 39	J	1503
+2026-12-13T15:49:05.1225157Z 39	R	1503
+2026-12-13T15:49:05.1225232Z 41	N	1504
+2026-12-13T15:49:05.1225315Z 41	J	1504
+2026-12-13T15:49:05.1225391Z 39	W	1504
+2026-12-13T15:49:05.1225472Z 41	R	1504
+2026-12-13T15:49:05.1225553Z 41	E	1604
+2026-12-13T15:49:05.1225629Z 39	J	1604
+2026-12-13T15:49:05.1225710Z 39	R	1604
+2026-12-13T15:49:05.1225786Z 42	N	1605
+2026-12-13T15:49:05.1225869Z 42	J	1605
+2026-12-13T15:49:05.1225944Z 39	W	1605
+2026-12-13T15:49:05.1226028Z 42	R	1605
+2026-12-13T15:49:05.1226104Z 42	E	1634
+2026-12-13T15:49:05.1226187Z 39	J	1634
+2026-12-13T15:49:05.1226265Z 39	R	1634
+2026-12-13T15:49:05.1226349Z 43	N	1636
+2026-12-13T15:49:05.1226577Z 43	J	1636
+2026-12-13T15:49:05.1226773Z 39	W	1636
+2026-12-13T15:49:05.1226856Z 43	R	1636
+2026-12-13T15:49:05.1226933Z 43	W	1647
+2026-12-13T15:49:05.1227017Z 0	R	1647
+2026-12-13T15:49:05.1227093Z 43	J	1648
+2026-12-13T15:49:05.1227177Z 0	J	1648
+2026-12-13T15:49:05.1227254Z 43	R	1648
+2026-12-13T15:49:05.1227338Z 43	W	1648
+2026-12-13T15:49:05.1227421Z 0	R	1648
+2026-12-13T15:49:05.1227498Z 43	J	1648
+2026-12-13T15:49:05.1227582Z 0	J	1648
+2026-12-13T15:49:05.1227658Z 43	R	1648
+2026-12-13T15:49:05.1227739Z 43	W	1649
+2026-12-13T15:49:05.1227815Z 0	R	1649
+2026-12-13T15:49:05.1227901Z 43	J	1649
+2026-12-13T15:49:05.1227976Z 0	J	1649
+2026-12-13T15:49:05.1228256Z 43	R	1649
+2026-12-13T15:49:05.1228398Z 43	W	1650
+2026-12-13T15:49:05.1228501Z 0	R	1650
+2026-12-13T15:49:05.1228587Z 43	J	1650
+2026-12-13T15:49:05.1228667Z 0	J	1650
+2026-12-13T15:49:05.1228750Z 43	R	1650
+2026-12-13T15:49:05.1228832Z 43	W	1650
+2026-12-13T15:49:05.1228917Z 0	R	1650
+2026-12-13T15:49:05.1228995Z 43	J	1650
+2026-12-13T15:49:05.1229086Z 0	J	1650
+2026-12-13T15:49:05.1229169Z 43	R	1650
+2026-12-13T15:49:05.1229252Z 43	W	1653
+2026-12-13T15:49:05.1229335Z 0	R	1653
+2026-12-13T15:49:05.1229413Z 43	J	1653
+2026-12-13T15:49:05.1229498Z 0	J	1653
+2026-12-13T15:49:05.1229575Z 43	R	1653
+2026-12-13T15:49:05.1229657Z 43	W	1655
+2026-12-13T15:49:05.1229734Z 0	R	1655
+2026-12-13T15:49:05.1229817Z 43	J	1655
+2026-12-13T15:49:05.1229894Z 0	J	1655
+2026-12-13T15:49:05.1229979Z 43	R	1655
+2026-12-13T15:49:05.1230056Z 43	W	1656
+2026-12-13T15:49:05.1230139Z 0	R	1656
+2026-12-13T15:49:05.1230220Z 43	J	1656
+2026-12-13T15:49:05.1230296Z 0	J	1656
+2026-12-13T15:49:05.1230378Z 43	R	1656
+2026-12-13T15:49:05.1230454Z 43	E	1717
+2026-12-13T15:49:05.1230535Z 39	J	1717
+2026-12-13T15:49:05.1230610Z 39	R	1717
+2026-12-13T15:49:05.1230692Z 39	E	1719
+2026-12-13T15:49:05.1230769Z 38	J	1719
+2026-12-13T15:49:05.1230854Z 38	R	1720
+2026-12-13T15:49:05.1230935Z 44	N	1721
+2026-12-13T15:49:05.1231012Z 44	J	1721
+2026-12-13T15:49:05.1231093Z 38	W	1721
+2026-12-13T15:49:05.1231168Z 44	R	1721
+2026-12-13T15:49:05.1231254Z 45	N	1723
+2026-12-13T15:49:05.1231336Z 45	J	1723
+2026-12-13T15:49:05.1231417Z 46	N	1724
+2026-12-13T15:49:05.1231496Z 46	J	1724
+2026-12-13T15:49:05.1231576Z 47	N	1724
+2026-12-13T15:49:05.1231658Z 47	J	1724
+2026-12-13T15:49:05.1231742Z 48	N	1725
+2026-12-13T15:49:05.1231823Z 48	J	1725
+2026-12-13T15:49:05.1231899Z 49	N	1726
+2026-12-13T15:49:05.1231986Z 49	J	1726
+2026-12-13T15:49:05.1232061Z 44	W	1726
+2026-12-13T15:49:05.1232145Z 49	R	1726
+2026-12-13T15:49:05.1232223Z 49	J	1741
+2026-12-13T15:49:05.1232304Z 48	R	1741
+2026-12-13T15:49:05.1232381Z 48	J	1756
+2026-12-13T15:49:05.1232466Z 47	R	1756
+2026-12-13T15:49:05.1232545Z 47	W	1756
+2026-12-13T15:49:05.1232623Z 46	R	1756
+2026-12-13T15:49:05.1232712Z 46	J	1771
+2026-12-13T15:49:05.1232787Z 45	R	1771
+2026-12-13T15:49:05.1232869Z 45	J	1786
+2026-12-13T15:49:05.1232945Z 49	R	1786
+2026-12-13T15:49:05.1233028Z 49	J	1801
+2026-12-13T15:49:05.1233103Z 48	R	1801
+2026-12-13T15:49:05.1233186Z 48	J	1816
+2026-12-13T15:49:05.1233262Z 46	R	1816
+2026-12-13T15:49:05.1233351Z 46	J	1831
+2026-12-13T15:49:05.1233441Z 45	R	1831
+2026-12-13T15:49:05.1233524Z 45	J	1846
+2026-12-13T15:49:05.1233609Z 49	R	1846
+2026-12-13T15:49:05.1233686Z 47	J	1861
+2026-12-13T15:49:05.1233772Z 49	J	1861
+2026-12-13T15:49:05.1233849Z 47	R	1861
+2026-12-13T15:49:05.1233932Z 47	W	1861
+2026-12-13T15:49:05.1234008Z 48	R	1861
+2026-12-13T15:49:05.1234090Z 48	J	1876
+2026-12-13T15:49:05.1234173Z 46	R	1876
+2026-12-13T15:49:05.1234250Z 46	J	1891
+2026-12-13T15:49:05.1234333Z 45	R	1891
+2026-12-13T15:49:05.1234410Z 45	J	1906
+2026-12-13T15:49:05.1234493Z 49	R	1906
+2026-12-13T15:49:05.1234568Z 49	J	1921
+2026-12-13T15:49:05.1234649Z 48	R	1921
+2026-12-13T15:49:05.1234726Z 48	J	1936
+2026-12-13T15:49:05.1234808Z 46	R	1936
+2026-12-13T15:49:05.1234885Z 46	J	1951
+2026-12-13T15:49:05.1234968Z 45	R	1951
+2026-12-13T15:49:05.1235048Z 47	J	1966
+2026-12-13T15:49:05.1235124Z 45	J	1966
+2026-12-13T15:49:05.1235205Z 47	R	1966
+2026-12-13T15:49:05.1235282Z 47	W	1966
+2026-12-13T15:49:05.1235365Z 49	R	1966
+2026-12-13T15:49:05.1235583Z 49	J	1981
+2026-12-13T15:49:05.1235781Z 48	R	1981
+2026-12-13T15:49:05.1235857Z 48	J	1996
+2026-12-13T15:49:05.1235939Z 46	R	1996
+2026-12-13T15:49:05.1236021Z 46	J	2011
+2026-12-13T15:49:05.1236098Z 45	R	2011
+2026-12-13T15:49:05.1236180Z 45	J	2026
+2026-12-13T15:49:05.1236255Z 49	R	2026
+2026-12-13T15:49:05.1236338Z 49	J	2041
+2026-12-13T15:49:05.1236418Z 48	R	2041
+2026-12-13T15:49:05.1236499Z 48	J	2056
+2026-12-13T15:49:05.1236573Z 46	R	2056
+2026-12-13T15:49:05.1236659Z 47	J	2071
+2026-12-13T15:49:05.1236736Z 46	J	2071
+2026-12-13T15:49:05.1236819Z 47	R	2071
+2026-12-13T15:49:05.1236900Z 47	W	2071
+2026-12-13T15:49:05.1236977Z 45	R	2071
+2026-12-13T15:49:05.1237060Z 45	J	2086
+2026-12-13T15:49:05.1237136Z 49	R	2086
+2026-12-13T15:49:05.1237218Z 49	W	2096
+2026-12-13T15:49:05.1237298Z 48	R	2096
+2026-12-13T15:49:05.1237382Z 48	W	2106
+2026-12-13T15:49:05.1237461Z 46	R	2106
+2026-12-13T15:49:05.1237542Z 46	J	2121
+2026-12-13T15:49:05.1237622Z 45	R	2121
+2026-12-13T15:49:05.1237698Z 45	J	2136
+2026-12-13T15:49:05.1237793Z 46	R	2136
+2026-12-13T15:49:05.1237876Z 46	J	2151
+2026-12-13T15:49:05.1237957Z 45	R	2151
+2026-12-13T15:49:05.1238032Z 45	J	2166
+2026-12-13T15:49:05.1238364Z 46	R	2166
+2026-12-13T15:49:05.1238448Z 47	J	2181
+2026-12-13T15:49:05.1238531Z 46	J	2181
+2026-12-13T15:49:05.1238608Z 47	R	2181
+2026-12-13T15:49:05.1238691Z 47	W	2181
+2026-12-13T15:49:05.1238772Z 45	R	2181
+2026-12-13T15:49:05.1238849Z 45	J	2196
+2026-12-13T15:49:05.1238931Z 46	R	2196
+2026-12-13T15:49:05.1239006Z 49	J	2211
+2026-12-13T15:49:05.1239088Z 48	J	2211
+2026-12-13T15:49:05.1239164Z 46	J	2211
+2026-12-13T15:49:05.1239245Z 49	R	2211
+2026-12-13T15:49:05.1239324Z 49	W	2211
+2026-12-13T15:49:05.1239406Z 48	R	2211
+2026-12-13T15:49:05.1239487Z 48	J	2237
+2026-12-13T15:49:05.1239563Z 45	R	2237
+2026-12-13T15:49:05.1239642Z 45	J	2252
+2026-12-13T15:49:05.1239719Z 48	R	2252
+2026-12-13T15:49:05.1239801Z 48	J	2267
+2026-12-13T15:49:05.1239878Z 46	R	2267
+2026-12-13T15:49:05.1239963Z 47	J	2282
+2026-12-13T15:49:05.1240038Z 46	J	2282
+2026-12-13T15:49:05.1240126Z 47	R	2282
+2026-12-13T15:49:05.1240208Z 47	W	2282
+2026-12-13T15:49:05.1240297Z 45	R	2282
+2026-12-13T15:49:05.1240379Z 45	J	2297
+2026-12-13T15:49:05.1240456Z 48	R	2297
+2026-12-13T15:49:05.1240536Z 49	J	2312
+2026-12-13T15:49:05.1240613Z 48	J	2312
+2026-12-13T15:49:05.1240698Z 49	R	2312
+2026-12-13T15:49:05.1240774Z 49	J	2341
+2026-12-13T15:49:05.1240858Z 46	R	2341
+2026-12-13T15:49:05.1240934Z 46	J	2356
+2026-12-13T15:49:05.1241016Z 45	R	2356
+2026-12-13T15:49:05.1241099Z 45	J	2371
+2026-12-13T15:49:05.1241177Z 49	R	2371
+2026-12-13T15:49:05.1241260Z 47	J	2386
+2026-12-13T15:49:05.1241339Z 49	J	2386
+2026-12-13T15:49:05.1241421Z 47	R	2386
+2026-12-13T15:49:05.1241496Z 47	E	2386
+2026-12-13T15:49:05.1241578Z 44	J	2386
+2026-12-13T15:49:05.1241659Z 44	R	2386
+2026-12-13T15:49:05.1241742Z 44	W	2386
+2026-12-13T15:49:05.1241817Z 48	R	2386
+2026-12-13T15:49:05.1241900Z 48	J	2401
+2026-12-13T15:49:05.1241982Z 46	R	2401
+2026-12-13T15:49:05.1242058Z 46	J	2416
+2026-12-13T15:49:05.1242143Z 45	R	2416
+2026-12-13T15:49:05.1242218Z 45	J	2431
+2026-12-13T15:49:05.1242307Z 49	R	2431
+2026-12-13T15:49:05.1242388Z 49	J	2446
+2026-12-13T15:49:05.1242469Z 48	R	2446
+2026-12-13T15:49:05.1242547Z 48	J	2461
+2026-12-13T15:49:05.1242633Z 46	R	2461
+2026-12-13T15:49:05.1242716Z 46	J	2476
+2026-12-13T15:49:05.1242791Z 45	R	2476
+2026-12-13T15:49:05.1242875Z 45	J	2491
+2026-12-13T15:49:05.1242952Z 49	R	2491
+2026-12-13T15:49:05.1243037Z 49	J	2506
+2026-12-13T15:49:05.1243117Z 48	R	2506
+2026-12-13T15:49:05.1243198Z 48	W	2520
+2026-12-13T15:49:05.1243275Z 46	R	2520
+2026-12-13T15:49:05.1243360Z 46	J	2535
+2026-12-13T15:49:05.1243436Z 45	R	2535
+2026-12-13T15:49:05.1243519Z 45	J	2550
+2026-12-13T15:49:05.1243603Z 49	R	2550
+2026-12-13T15:49:05.1243680Z 49	J	2565
+2026-12-13T15:49:05.1243763Z 46	R	2565
+2026-12-13T15:49:05.1243841Z 46	J	2580
+2026-12-13T15:49:05.1243923Z 45	R	2580
+2026-12-13T15:49:05.1243999Z 45	J	2595
+2026-12-13T15:49:05.1244080Z 49	R	2595
+2026-12-13T15:49:05.1244156Z 49	W	2606
+2026-12-13T15:49:05.1244242Z 46	R	2606
+2026-12-13T15:49:05.1244326Z 48	J	2621
+2026-12-13T15:49:05.1244571Z 46	J	2621
+2026-12-13T15:49:05.1244802Z 48	R	2621
+2026-12-13T15:49:05.1244880Z 48	J	2643
+2026-12-13T15:49:05.1244961Z 45	R	2643
+2026-12-13T15:49:05.1245038Z 45	J	2658
+2026-12-13T15:49:05.1245120Z 48	R	2658
+2026-12-13T15:49:05.1245196Z 48	J	2673
+2026-12-13T15:49:05.1245286Z 46	R	2673
+2026-12-13T15:49:05.1245365Z 46	J	2688
+2026-12-13T15:49:05.1245447Z 45	R	2688
+2026-12-13T15:49:05.1245529Z 45	J	2703
+2026-12-13T15:49:05.1245608Z 48	R	2703
+2026-12-13T15:49:05.1245695Z 49	J	2718
+2026-12-13T15:49:05.1245770Z 48	J	2718
+2026-12-13T15:49:05.1245855Z 49	R	2718
+2026-12-13T15:49:05.1245932Z 49	W	2718
+2026-12-13T15:49:05.1246014Z 46	R	2718
+2026-12-13T15:49:05.1246091Z 46	J	2733
+2026-12-13T15:49:05.1246174Z 45	R	2733
+2026-12-13T15:49:05.1246256Z 45	J	2748
+2026-12-13T15:49:05.1246334Z 48	R	2748
+2026-12-13T15:49:05.1246415Z 48	J	2763
+2026-12-13T15:49:05.1246498Z 46	R	2763
+2026-12-13T15:49:05.1246581Z 46	J	2778
+2026-12-13T15:49:05.1246656Z 45	R	2778
+2026-12-13T15:49:05.1246741Z 45	J	2793
+2026-12-13T15:49:05.1246825Z 48	R	2793
+2026-12-13T15:49:05.1246914Z 48	J	2808
+2026-12-13T15:49:05.1246992Z 46	R	2808
+2026-12-13T15:49:05.1247075Z 49	J	2823
+2026-12-13T15:49:05.1247156Z 46	J	2823
+2026-12-13T15:49:05.1247231Z 49	R	2823
+2026-12-13T15:49:05.1247313Z 49	E	2823
+2026-12-13T15:49:05.1247391Z 44	J	2823
+2026-12-13T15:49:05.1247472Z 44	R	2823
+2026-12-13T15:49:05.1247548Z 44	W	2823
+2026-12-13T15:49:05.1247631Z 45	R	2823
+2026-12-13T15:49:05.1247708Z 45	J	2838
+2026-12-13T15:49:05.1247793Z 48	R	2838
+2026-12-13T15:49:05.1247878Z 48	J	2853
+2026-12-13T15:49:05.1247955Z 46	R	2853
+2026-12-13T15:49:05.1248038Z 46	J	2868
+2026-12-13T15:49:05.1248244Z 45	R	2868
+2026-12-13T15:49:05.1248330Z 45	J	2883
+2026-12-13T15:49:05.1248406Z 48	R	2883
+2026-12-13T15:49:05.1248489Z 48	W	2886
+2026-12-13T15:49:05.1248566Z 46	R	2886
+2026-12-13T15:49:05.1248649Z 46	J	2901
+2026-12-13T15:49:05.1248733Z 45	R	2901
+2026-12-13T15:49:05.1248810Z 45	J	2916
+2026-12-13T15:49:05.1248896Z 46	R	2916
+2026-12-13T15:49:05.1248971Z 46	J	2931
+2026-12-13T15:49:05.1249056Z 45	R	2931
+2026-12-13T15:49:05.1249139Z 45	J	2946
+2026-12-13T15:49:05.1249226Z 46	R	2946
+2026-12-13T15:49:05.1249301Z 46	J	2961
+2026-12-13T15:49:05.1249385Z 45	R	2961
+2026-12-13T15:49:05.1249462Z 45	J	2976
+2026-12-13T15:49:05.1249547Z 46	R	2976
+2026-12-13T15:49:05.1249630Z 48	J	2991
+2026-12-13T15:49:05.1249707Z 46	J	2991
+2026-12-13T15:49:05.1249790Z 48	R	2991
+2026-12-13T15:49:05.1249867Z 48	E	2991
+2026-12-13T15:49:05.1249950Z 44	J	2991
+2026-12-13T15:49:05.1250029Z 44	R	2991
+2026-12-13T15:49:05.1250114Z 44	W	2991
+2026-12-13T15:49:05.1250196Z 45	R	2991
+2026-12-13T15:49:05.1250278Z 45	J	3006
+2026-12-13T15:49:05.1250365Z 46	R	3006
+2026-12-13T15:49:05.1250443Z 46	J	3021
+2026-12-13T15:49:05.1250527Z 45	R	3021
+2026-12-13T15:49:05.1250604Z 45	J	3036
+2026-12-13T15:49:05.1250688Z 46	R	3036
+2026-12-13T15:49:05.1250765Z 46	J	3051
+2026-12-13T15:49:05.1250847Z 45	R	3051
+2026-12-13T15:49:05.1250924Z 45	J	3066
+2026-12-13T15:49:05.1251007Z 46	R	3066
+2026-12-13T15:49:05.1251084Z 46	J	3081
+2026-12-13T15:49:05.1251169Z 45	R	3081
+2026-12-13T15:49:05.1251259Z 3	J	3096
+2026-12-13T15:49:05.1251341Z 45	J	3096
+2026-12-13T15:49:05.1251422Z 3	R	3096
+2026-12-13T15:49:05.1251498Z 3	W	3096
+2026-12-13T15:49:05.1251581Z 46	R	3096
+2026-12-13T15:49:05.1251656Z 46	J	3111
+2026-12-13T15:49:05.1251738Z 45	R	3111
+2026-12-13T15:49:05.1251815Z 45	J	3126
+2026-12-13T15:49:05.1251898Z 46	R	3126
+2026-12-13T15:49:05.1251979Z 46	J	3141
+2026-12-13T15:49:05.1252060Z 45	R	3141
+2026-12-13T15:49:05.1252142Z 45	J	3156
+2026-12-13T15:49:05.1252218Z 46	R	3156
+2026-12-13T15:49:05.1252298Z 46	J	3171
+2026-12-13T15:49:05.1252375Z 45	R	3171
+2026-12-13T15:49:05.1252455Z 45	J	3186
+2026-12-13T15:49:05.1252530Z 46	R	3186
+2026-12-13T15:49:05.1252610Z 46	J	3201
+2026-12-13T15:49:05.1252684Z 45	R	3201
+2026-12-13T15:49:05.1252766Z 45	J	3216
+2026-12-13T15:49:05.1252848Z 46	R	3216
+2026-12-13T15:49:05.1252924Z 46	J	3231
+2026-12-13T15:49:05.1253008Z 45	R	3231
+2026-12-13T15:49:05.1253084Z 45	J	3246
+2026-12-13T15:49:05.1253167Z 46	R	3246
+2026-12-13T15:49:05.1253243Z 46	J	3261
+2026-12-13T15:49:05.1253457Z 45	R	3261
+2026-12-13T15:49:05.1253646Z 45	J	3276
+2026-12-13T15:49:05.1253730Z 46	R	3276
+2026-12-13T15:49:05.1253811Z 46	J	3291
+2026-12-13T15:49:05.1253888Z 45	R	3291
+2026-12-13T15:49:05.1253969Z 45	J	3306
+2026-12-13T15:49:05.1254044Z 46	R	3306
+2026-12-13T15:49:05.1254125Z 46	J	3321
+2026-12-13T15:49:05.1254201Z 45	R	3321
+2026-12-13T15:49:05.1254282Z 45	J	3336
+2026-12-13T15:49:05.1254360Z 46	R	3336
+2026-12-13T15:49:05.1254445Z 46	J	3351
+2026-12-13T15:49:05.1254521Z 45	R	3351
+2026-12-13T15:49:05.1254606Z 45	J	3366
+2026-12-13T15:49:05.1254689Z 46	R	3366
+2026-12-13T15:49:05.1254765Z 46	J	3381
+2026-12-13T15:49:05.1254846Z 45	R	3381
+2026-12-13T15:49:05.1254922Z 45	J	3396
+2026-12-13T15:49:05.1255004Z 46	R	3396
+2026-12-13T15:49:05.1255081Z 46	J	3411
+2026-12-13T15:49:05.1255162Z 45	R	3411
+2026-12-13T15:49:05.1255237Z 45	J	3426
+2026-12-13T15:49:05.1255321Z 46	R	3426
+2026-12-13T15:49:05.1255401Z 46	E	3426
+2026-12-13T15:49:05.1255477Z 44	J	3426
+2026-12-13T15:49:05.1255560Z 44	R	3426
+2026-12-13T15:49:05.1255640Z 44	W	3426
+2026-12-13T15:49:05.1255723Z 45	R	3426
+2026-12-13T15:49:05.1255805Z 45	E	3426
+2026-12-13T15:49:05.1255885Z 44	J	3426
+2026-12-13T15:49:05.1255960Z 44	R	3426
+2026-12-13T15:49:05.1256042Z 44	E	3435
+2026-12-13T15:49:05.1256120Z 38	J	3435
+2026-12-13T15:49:05.1256209Z 38	R	3435
+2026-12-13T15:49:05.1266533Z 50	N	3436
+2026-12-13T15:49:05.1266665Z 50	J	3436
+2026-12-13T15:49:05.1266760Z 38	W	3436
+2026-12-13T15:49:05.1266838Z 50	R	3436
+2026-12-13T15:49:05.1266935Z TRACE_FILE_END
+2026-12-13T15:49:05.1267033Z PROCESS_TRACE_END
+2026-12-13T15:49:05.1267059Z 
+2026-12-13T15:49:05.2118728Z {
+2026-12-13T15:49:05.2119245Z   "time_slice_ticks": 15,
+2026-12-13T15:49:05.2120189Z   "sample_sha256": "7f390d0cbdb9e9be59345704973eed7eb8ca2bec0d4a0ac5b0df9bbf03ae073c",
+2026-12-13T15:49:05.2120765Z   "state_count": 1503,
+2026-12-13T15:49:05.2121055Z   "tracked_processes": 51,
+2026-12-13T15:49:05.2121393Z   "serialized_trace_matches_disk_prefix": true,
+2026-12-13T15:49:05.2121775Z   "children": [
+2026-12-13T15:49:05.2122030Z     {
+2026-12-13T15:49:05.2122322Z       "pid": 45,
+2026-12-13T15:49:05.2122593Z       "index": 0,
+2026-12-13T15:49:05.2122851Z       "created_tick": 1723,
+2026-12-13T15:49:05.2123145Z       "exit_tick": 3426,
+2026-12-13T15:49:05.2123444Z       "turnaround_ticks": 1703,
+2026-12-13T15:49:05.2123757Z       "ready_ticks": 1103,
+2026-12-13T15:49:05.2124048Z       "running_ticks": 600,
+2026-12-13T15:49:05.2124378Z       "blocked_ticks": 0,
+2026-12-13T15:49:05.2124731Z       "dispatches": 41
+2026-12-13T15:49:05.2124994Z     },
+2026-12-13T15:49:05.2125214Z     {
+2026-12-13T15:49:05.2125443Z       "pid": 46,
+2026-12-13T15:49:05.2125688Z       "index": 1,
+2026-12-13T15:49:05.2125939Z       "created_tick": 1724,
+2026-12-13T15:49:05.2126219Z       "exit_tick": 3426,
+2026-12-13T15:49:05.2126496Z       "turnaround_ticks": 1702,
+2026-12-13T15:49:05.2126795Z       "ready_ticks": 1102,
+2026-12-13T15:49:05.2127078Z       "running_ticks": 600,
+2026-12-13T15:49:05.2127363Z       "blocked_ticks": 0,
+2026-12-13T15:49:05.2127647Z       "dispatches": 41
+2026-12-13T15:49:05.2127906Z     },
+2026-12-13T15:49:05.2128345Z     {
+2026-12-13T15:49:05.2128573Z       "pid": 47,
+2026-12-13T15:49:05.2128823Z       "index": 2,
+2026-12-13T15:49:05.2129070Z       "created_tick": 1724,
+2026-12-13T15:49:05.2129354Z       "exit_tick": 2386,
+2026-12-13T15:49:05.2129634Z       "turnaround_ticks": 662,
+2026-12-13T15:49:05.2129926Z       "ready_ticks": 32,
+2026-12-13T15:49:05.2130198Z       "running_ticks": 0,
+2026-12-13T15:49:05.2130475Z       "blocked_ticks": 630,
+2026-12-13T15:49:05.2130757Z       "dispatches": 7
+2026-12-13T15:49:05.2131005Z     },
+2026-12-13T15:49:05.2131216Z     {
+2026-12-13T15:49:05.2131435Z       "pid": 48,
+2026-12-13T15:49:05.2131674Z       "index": 3,
+2026-12-13T15:49:05.2131928Z       "created_tick": 1725,
+2026-12-13T15:49:05.2132207Z       "exit_tick": 2991,
+2026-12-13T15:49:05.2132485Z       "turnaround_ticks": 1266,
+2026-12-13T15:49:05.2132779Z       "ready_ticks": 655,
+2026-12-13T15:49:05.2133050Z       "running_ticks": 300,
+2026-12-13T15:49:05.2133598Z       "blocked_ticks": 311,
+2026-12-13T15:49:05.2134033Z       "dispatches": 21
+2026-12-13T15:49:05.2134284Z     },
+2026-12-13T15:49:05.2134504Z     {
+2026-12-13T15:49:05.2134717Z       "pid": 49,
+2026-12-13T15:49:05.2134959Z       "index": 4,
+2026-12-13T15:49:05.2135199Z       "created_tick": 1726,
+2026-12-13T15:49:05.2135427Z       "exit_tick": 2823,
+2026-12-13T15:49:05.2135652Z       "turnaround_ticks": 1097,
+2026-12-13T15:49:05.2135899Z       "ready_ticks": 464,
+2026-12-13T15:49:05.2136129Z       "running_ticks": 200,
+2026-12-13T15:49:05.2136359Z       "blocked_ticks": 433,
+2026-12-13T15:49:05.2136590Z       "dispatches": 16
+2026-12-13T15:49:05.2136800Z     }
+2026-12-13T15:49:05.2136980Z   ],
+2026-12-13T15:49:05.2137316Z   "average_wait_ticks": 671.2,
+2026-12-13T15:49:05.2137744Z   "average_turnaround_ticks": 1286.0,
+2026-12-13T15:49:05.2138359Z   "average_cpu_ticks": 340.0,
+2026-12-13T15:49:05.2138682Z   "throughput_children_per_second": 0.29359953024075164
+2026-12-13T15:49:05.2139000Z }
+2026-12-13T15:49:05.2277342Z ##[group]Run actions/upload-artifact@v4
+2026-12-13T15:49:05.2277688Z with:
+2026-12-13T15:49:05.2277910Z   name: hitos-process-trace-15
+2026-12-13T15:49:05.2278711Z   path: validation/output/*.log
+validation/output/*.json
+validation/output/*.sha256
+validation/output/*.txt
+validation/output/*.png
+linux-0.11/Image
+
+2026-12-13T15:49:05.2279375Z   if-no-files-found: warn
+2026-12-13T15:49:05.2279622Z   compression-level: 6
+2026-12-13T15:49:05.2279847Z   overwrite: false
+2026-12-13T15:49:05.2280066Z   include-hidden-files: false
+2026-12-13T15:49:05.2280310Z ##[endgroup]
+2026-12-13T15:49:05.4139821Z (node:4594) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-13T15:49:05.4140772Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-13T15:49:05.4272074Z Multiple search paths detected. Calculating the least common ancestor of all paths
+2026-12-13T15:49:05.4275530Z The least common ancestor is /home/runner/work/hit-oslab-starter/hit-oslab-starter. This will be the root directory of the artifact
+2026-12-13T15:49:05.4277030Z With the provided path, there will be 14 files uploaded
+2026-12-13T15:49:05.4283071Z Artifact name is valid!
+2026-12-13T15:49:05.4283865Z Root directory input is valid!
+2026-12-13T15:49:05.8014207Z Beginning upload of artifact content to blob storage
+2026-12-13T15:49:05.8500305Z (node:4594) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-13T15:49:06.2945923Z Uploaded bytes 67928
+2026-12-13T15:49:06.3780876Z Finished uploading artifact content to blob storage!
+2026-12-13T15:49:06.3782271Z SHA256 digest of uploaded artifact zip is 54694178da5b8e7420fad4da77fbf7e706960f03e9a2bf620d98683a9f3e84b8
+2026-12-13T15:49:06.3783644Z Finalizing artifact upload
+2026-12-13T15:49:06.7815853Z Artifact hitos-process-trace-15.zip successfully finalized. Artifact ID 16682751570
+2026-12-13T15:49:06.7817454Z Artifact hitos-process-trace-15 has been successfully uploaded! Final size is 67928 bytes. Artifact ID is 16682751570
+2026-12-13T15:49:06.7824958Z Artifact download URL: https://github.com/edidada/hit-oslab-starter/actions/runs/49129957699/artifacts/16682751570
+2026-12-13T15:49:06.8058910Z Post job cleanup.
+2026-12-13T15:49:06.9015588Z [command]/usr/bin/git version
+2026-12-13T15:49:06.9061489Z git version 2.56.1
+2026-12-13T15:49:06.9109753Z Temporarily overriding HOME='/home/runner/work/_temp/fbef18a3-5af1-4b6e-b3b4-ea4e1611db49' before making global git config changes
+2026-12-13T15:49:06.9111157Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-13T15:49:06.9117644Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/hit-oslab-starter/hit-oslab-starter
+2026-12-13T15:49:06.9174837Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-13T15:49:06.9224867Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-13T15:49:06.9548547Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-13T15:49:06.9583009Z http.https://github.com/.extraheader
+2026-12-13T15:49:06.9598380Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-13T15:49:06.9649600Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-13T15:49:06.9970578Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-13T15:49:07.0022884Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-13T15:49:07.0479345Z Cleaning up orphan processes
+2026-12-13T15:49:07.0947775Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
