@@ -1,0 +1,36 @@
+{
+  "task": "cube",
+  "commit": "a148c7e218b0f3275fd57fc43f66392b957bae39",
+  "run": 49067882061,
+  "job": 150934374996,
+  "job_conclusion": "success",
+  "resume_next_step": 600001,
+  "checkpoint": {
+    "status": "completed",
+    "next_step": 1000001,
+    "checkpoint_sha256": "896f5c0f48993d9b08d2d572c9c48533225e82c3b5ec1cae62ca37be63e3264c",
+    "final_eval_step": 1000000,
+    "final_success_rate": 0.84,
+    "maximum_success_rate": 0.96,
+    "original_training_steps": 1000000,
+    "evaluation_trajectories": 25,
+    "formal_submission": false
+  },
+  "official_iql_final_threshold": 0.6,
+  "final_threshold_met": true,
+  "raw_train_rows": 103,
+  "valid_unique_train_rows": 101,
+  "omitted_stale_rows": [
+    {
+      "row_index": 61,
+      "step": 610000
+    },
+    {
+      "row_index": 62,
+      "step": 620000
+    }
+  ],
+  "raw_eval_rows": 11,
+  "flags_log_name_is_original_config_label": true,
+  "local_torch_execution": false
+}

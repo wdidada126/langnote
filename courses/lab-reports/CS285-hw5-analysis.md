@@ -72,3 +72,24 @@ FQL两组到700k仍零成功率，不能用完成训练或低损失替代成功�
 当前sweep仅SAC+BC α30/300第一段在运行，其余组合等待；没有完整alpha比较终态，不预写敏感性或FQL改进结论。原49067882061四组续训和HW3 Pacman运行没有被该新实验取消或替换。最终达标、三值完整曲线、PDF和小于100MB交付包仍待实际结果。
 
 十项检查的完整工件16657796458为1116字节，SHA256 `043bb6fbd31e523210dfb6611ffc45fad627849c873af0f8490490a217106d0c` 与API一致，所有ZIP CRC通过。[原日志](CS285-hw5-evidence/49070186202/hw5-checks.log)实际输出Ran10/OK，原run JSON绑定5f4ac79；不以较早九项检查代替新分段代码验收。
+
+## IQL 两组原百万步续训完成（2026-12-13）
+
+原续训源码仍为 `a148c7e218b0f3275fd57fc43f66392b957bae39` / [49067882061](https://github.com/edidada/cs285-spring2026/actions/runs/49067882061)。其中 IQL cube job `150934374996` 和 soccer job `150934375270` 已 completed-success；FQL 两 job 仍运行，因此整个 workflow 尚未终态，不能把两个成功 job 写成整个 run 成功。
+
+两组分别从已审计的原 `600001`、`500001` checkpoint 恢复，保持原数据、256×4 网络、batch256、seed0、alpha3、expectile0.9、25 回合评价及总百万步预算。实际工作流在训练前严格匹配原 checkpoint SHA 和状态，结束后在同一 uv/torch 环境重新加载 checkpoint，确认 `status=completed`、`next_step=1000001`，并核对最后评价步/原预算均为 1000000。完成摘要、job 元数据及原命令已归档；本地仅计算字节哈希和读取 CSV/JSON，未执行 torch 或模型。
+
+| IQL α3 | 原保存步 | 最终 / 全程最好成功率 | 官方 IQL 最终目标 | 实际判定 |
+|---|---:|---:|---:|---|
+| cube | 600001 | 84%（21/25）/ 96%（24/25） | >60% | 本组原预算及门槛达到 |
+| soccer | 500001 | 8%（2/25）/ 20%（5/25） | >5% | 本组原预算及门槛达到 |
+
+目标来自[官方 HW5 第3.2节](https://rail.eecs.berkeley.edu/deeprlcourse/static/homeworks/hw5.pdf)，不能混用后面 FQL 的 >80% / 最好 >30% 目标。两组原 eval.csv 均严格保留 0–1000000、每100000步的11条记录。cube 700k/800k/900k/1000k 为 96%/84%/76%/84%；soccer 600k–1000k 为 12%/16%/12%/16%/8%，未超过恢复前400k的20%。单 seed 及每点25回合结果不证明稳定泛化或显著优于其他算法。
+
+![原始百万步 IQL 成功率](CS285-hw5-evidence/49067882061/iql-success.png)
+
+原始 flags 中 `log_name` 沿用配置创建时的 a10 字面标签，实际命令、`agent_kwargs.alpha`、`exp_name` 均明确为 alpha3；未按展示标签误报为 alpha10。当前续训确实使用旧 a148c7e 日志逻辑：cube 原 train.csv 有103行、610k/620k各出现两次；soccer 有104行、510k/520k/530k各出现两次。旧 checkpoint 之后的初次记录属于随后被回滚的更新。原文件以 `train-raw.csv` 保留；另存按每步最后一次记录生成的 `train-valid-last-per-step.csv`，两组均为101个唯一、有序的0–1000000步。删除的原行索引和步数写入审计，不改写或冒称原始日志已自动修复。未来 alpha 对照继续使用已验证的前缀恢复逻辑。
+
+完整 cube artifact `16663560171` 为17520620 bytes，SHA256 `2b57fdb602d6e18e4919cb24fd8916f12b04a05bb02ecf4b536fc7bc283b0332`；soccer artifact `16664206691` 为18103478 bytes，SHA256 `af1d2e3f25e63943f832ebaf08a14eeba4bbdecb0eac6fe150995b1c500aeb76`。两包均匹配 API digest，全部 ZIP CRC 通过；下载后的实际 checkpoint SHA 与远程重载摘要逐一一致：cube `896f5c0f48993d9b08d2d572c9c48533225e82c3b5ec1cae62ca37be63e3264c`，soccer `f872f21f94d8edb2de2fd198a0138c4bad60a19c9558acc26beb4212e3270154`。
+
+[两组终态审计](CS285-hw5-evidence/49067882061/iql-completion-audit.json)、每组原完成摘要/命令/flags/eval.csv、原始与派生 train.csv、训练日志无损 gzip 及逐文件哈希均归档。当前选定 alpha 下 SAC+BC 的 cube/soccer 最终成功率100%/16%，IQL 为84%/8%；这只是当前两对实际实验，至少三种 alpha 的完整敏感性曲线仍在训练，暂不能形成完整敏感性结论。IQL 第2题尚缺完整三值对照，FQL、全部比较、PDF与正式小于100MB交付包也未完成；不将两组预算达标冒充整份 HW5 完成。

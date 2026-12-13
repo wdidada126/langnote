@@ -1,0 +1,40 @@
+{
+  "task": "soccer",
+  "commit": "a148c7e218b0f3275fd57fc43f66392b957bae39",
+  "run": 49067882061,
+  "job": 150934375270,
+  "job_conclusion": "success",
+  "resume_next_step": 500001,
+  "checkpoint": {
+    "status": "completed",
+    "next_step": 1000001,
+    "checkpoint_sha256": "f872f21f94d8edb2de2fd198a0138c4bad60a19c9558acc26beb4212e3270154",
+    "final_eval_step": 1000000,
+    "final_success_rate": 0.08,
+    "maximum_success_rate": 0.2,
+    "original_training_steps": 1000000,
+    "evaluation_trajectories": 25,
+    "formal_submission": false
+  },
+  "official_iql_final_threshold": 0.05,
+  "final_threshold_met": true,
+  "raw_train_rows": 104,
+  "valid_unique_train_rows": 101,
+  "omitted_stale_rows": [
+    {
+      "row_index": 51,
+      "step": 510000
+    },
+    {
+      "row_index": 52,
+      "step": 520000
+    },
+    {
+      "row_index": 53,
+      "step": 530000
+    }
+  ],
+  "raw_eval_rows": 11,
+  "flags_log_name_is_original_config_label": true,
+  "local_torch_execution": false
+}
