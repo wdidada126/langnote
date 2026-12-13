@@ -1,0 +1,18 @@
+megs: 16
+romimage: file=/home/runner/work/hit-oslab-starter/hit-oslab-starter/validation/output/BIOS-bochs-latest
+vgaromimage: file=/home/runner/work/hit-oslab-starter/hit-oslab-starter/validation/output/vgabios.bin
+floppya: 1_44="/home/runner/work/hit-oslab-starter/hit-oslab-starter/validation/output/floppy.img", status=inserted
+ata0: enabled=1, ioaddr1=0x1f0, ioaddr2=0x3f0, irq=14
+ata0-master: type=disk, path="/home/runner/work/hit-oslab-starter/hit-oslab-starter/validation/output/hdc.img", mode=flat, cylinders=204, heads=16, spt=38
+boot: a
+log: /home/runner/work/hit-oslab-starter/hit-oslab-starter/validation/output/bochs.log
+panic: action=fatal
+error: action=report
+info: action=report
+debug: action=ignore
+display_library: x
+cpu: count=1, ips=4000000, reset_on_triple_fault=0
+clock: sync=none, time0=local
+mouse: enabled=0
+com1: enabled=1, mode=file, dev=/home/runner/work/hit-oslab-starter/hit-oslab-starter/validation/output/serial.log
+magic_break: enabled=1

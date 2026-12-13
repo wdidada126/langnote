@@ -1,0 +1,260 @@
+ude \
+2026-12-13T16:11:48.1220178Z -c -o mktime.o mktime.c
+2026-12-13T16:11:48.1311698Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../include \
+2026-12-13T16:11:48.1312168Z -c -o who.o who.c
+2026-12-13T16:11:48.1406515Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../include \
+2026-12-13T16:11:48.1407016Z -c -o process_trace.o process_trace.c
+2026-12-13T16:11:48.1565544Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../include \
+2026-12-13T16:11:48.1566020Z -c -o sem.o sem.c
+2026-12-13T16:11:48.1734136Z ld -m elf_i386 -r -o kernel.o sched.o system_call.o traps.o asm.o fork.o panic.o printk.o vsprintf.o sys.o exit.o signal.o mktime.o who.o process_trace.o sem.o
+2026-12-13T16:11:48.1775101Z sync
+2026-12-13T16:11:48.9687586Z make[1]: Leaving directory '/home/runner/work/hit-oslab-starter/hit-oslab-starter/linux-0.11/kernel'
+2026-12-13T16:11:48.9690494Z (cd mm; make)
+2026-12-13T16:11:48.9714142Z make[1]: Entering directory '/home/runner/work/hit-oslab-starter/hit-oslab-starter/linux-0.11/mm'
+2026-12-13T16:11:48.9715116Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../include \
+2026-12-13T16:11:48.9715803Z -c -o memory.o memory.c
+2026-12-13T16:11:49.0022784Z as --32 -o page.o page.s
+2026-12-13T16:11:49.0046565Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../include \
+2026-12-13T16:11:49.0047038Z -c -o shm.o shm.c
+2026-12-13T16:11:49.0153375Z ld -m elf_i386 -r -o mm.o memory.o page.o shm.o
+2026-12-13T16:11:49.0175493Z make[1]: Leaving directory '/home/runner/work/hit-oslab-starter/hit-oslab-starter/linux-0.11/mm'
+2026-12-13T16:11:49.0178104Z (cd fs; make)
+2026-12-13T16:11:49.0200199Z make[1]: Entering directory '/home/runner/work/hit-oslab-starter/hit-oslab-starter/linux-0.11/fs'
+2026-12-13T16:11:49.0200877Z gcc-3.4 -march=i386 -m32 -g -Wall -fstrength-reduce -fomit-frame-pointer -nostdinc -I../include \
+2026-12-13T16:11:49.0201258Z -c -o open.o open.c
+2026-12-13T16:11:49.0343078Z gcc-3.4 -march=i386 -m32 -g -Wall -fstrength-reduce -fomit-frame-pointer -nostdinc -I../include \
+2026-12-13T16:11:49.0343741Z -c -o read_write.o read_write.c
+2026-12-13T16:11:49.0456809Z gcc-3.4 -march=i386 -m32 -g -Wall -fstrength-reduce -fomit-frame-pointer -nostdinc -I../include \
+2026-12-13T16:11:49.0457433Z -c -o inode.o inode.c
+2026-12-13T16:11:49.0498635Z In file included from inode.c:7:
+2026-12-13T16:11:49.0499007Z ../include/string.h:129: warning: conflicting types for built-in function 'strchr'
+2026-12-13T16:11:49.0499442Z ../include/string.h:146: warning: conflicting types for built-in function 'strrchr'
+2026-12-13T16:11:49.0502236Z ../include/string.h:401: warning: conflicting types for built-in function 'memset'
+2026-12-13T16:11:49.0634642Z gcc-3.4 -march=i386 -m32 -g -Wall -fstrength-reduce -fomit-frame-pointer -nostdinc -I../include \
+2026-12-13T16:11:49.0635314Z -c -o file_table.o file_table.c
+2026-12-13T16:11:49.0710734Z gcc-3.4 -march=i386 -m32 -g -Wall -fstrength-reduce -fomit-frame-pointer -nostdinc -I../include \
+2026-12-13T16:11:49.0711378Z -c -o buffer.o buffer.c
+2026-12-13T16:11:49.0872756Z gcc-3.4 -march=i386 -m32 -g -Wall -fstrength-reduce -fomit-frame-pointer -nostdinc -I../include \
+2026-12-13T16:11:49.0873399Z -c -o super.o super.c
+2026-12-13T16:11:49.1024299Z gcc-3.4 -march=i386 -m32 -g -Wall -fstrength-reduce -fomit-frame-pointer -nostdinc -I../include \
+2026-12-13T16:11:49.1024936Z -c -o block_dev.o block_dev.c
+2026-12-13T16:11:49.1130033Z gcc-3.4 -march=i386 -m32 -g -Wall -fstrength-reduce -fomit-frame-pointer -nostdinc -I../include \
+2026-12-13T16:11:49.1130675Z -c -o char_dev.o char_dev.c
+2026-12-13T16:11:49.1242495Z gcc-3.4 -march=i386 -m32 -g -Wall -fstrength-reduce -fomit-frame-pointer -nostdinc -I../include \
+2026-12-13T16:11:49.1243293Z -c -o file_dev.o file_dev.c
+2026-12-13T16:11:49.1354938Z gcc-3.4 -march=i386 -m32 -g -Wall -fstrength-reduce -fomit-frame-pointer -nostdinc -I../include \
+2026-12-13T16:11:49.1355581Z -c -o stat.o stat.c
+2026-12-13T16:11:49.1453672Z gcc-3.4 -march=i386 -m32 -g -Wall -fstrength-reduce -fomit-frame-pointer -nostdinc -I../include \
+2026-12-13T16:11:49.1454305Z -c -o exec.o exec.c
+2026-12-13T16:11:49.1494935Z In file included from exec.c:21:
+2026-12-13T16:11:49.1495302Z ../include/string.h:129: warning: conflicting types for built-in function 'strchr'
+2026-12-13T16:11:49.1495743Z ../include/string.h:146: warning: conflicting types for built-in function 'strrchr'
+2026-12-13T16:11:49.1498645Z ../include/string.h:401: warning: conflicting types for built-in function 'memset'
+2026-12-13T16:11:49.1524443Z exec.c: In function `copy_strings':
+2026-12-13T16:11:49.1525044Z exec.c:140: warning: use of cast expressions as lvalues is deprecated
+2026-12-13T16:11:49.1636015Z gcc-3.4 -march=i386 -m32 -g -Wall -fstrength-reduce -fomit-frame-pointer -nostdinc -I../include \
+2026-12-13T16:11:49.1636670Z -c -o pipe.o pipe.c
+2026-12-13T16:11:49.1754239Z gcc-3.4 -march=i386 -m32 -g -Wall -fstrength-reduce -fomit-frame-pointer -nostdinc -I../include \
+2026-12-13T16:11:49.1754871Z -c -o namei.o namei.c
+2026-12-13T16:11:49.1804307Z In file included from namei.c:15:
+2026-12-13T16:11:49.1804672Z ../include/string.h:129: warning: conflicting types for built-in function 'strchr'
+2026-12-13T16:11:49.1805117Z ../include/string.h:146: warning: conflicting types for built-in function 'strrchr'
+2026-12-13T16:11:49.1807653Z ../include/string.h:401: warning: conflicting types for built-in function 'memset'
+2026-12-13T16:11:49.2014150Z gcc-3.4 -march=i386 -m32 -g -Wall -fstrength-reduce -fomit-frame-pointer -nostdinc -I../include \
+2026-12-13T16:11:49.2014783Z -c -o bitmap.o bitmap.c
+2026-12-13T16:11:49.2056244Z In file included from bitmap.c:8:
+2026-12-13T16:11:49.2056810Z ../include/string.h:129: warning: conflicting types for built-in function 'strchr'
+2026-12-13T16:11:49.2057530Z ../include/string.h:146: warning: conflicting types for built-in function 'strrchr'
+2026-12-13T16:11:49.2060783Z ../include/string.h:401: warning: conflicting types for built-in function 'memset'
+2026-12-13T16:11:49.2155173Z gcc-3.4 -march=i386 -m32 -g -Wall -fstrength-reduce -fomit-frame-pointer -nostdinc -I../include \
+2026-12-13T16:11:49.2155815Z -c -o fcntl.o fcntl.c
+2026-12-13T16:11:49.2257657Z gcc-3.4 -march=i386 -m32 -g -Wall -fstrength-reduce -fomit-frame-pointer -nostdinc -I../include \
+2026-12-13T16:11:49.2258410Z -c -o ioctl.o ioctl.c
+2026-12-13T16:11:49.2347469Z gcc-3.4 -march=i386 -m32 -g -Wall -fstrength-reduce -fomit-frame-pointer -nostdinc -I../include \
+2026-12-13T16:11:49.2348252Z -c -o truncate.o truncate.c
+2026-12-13T16:11:49.2448286Z ld -m elf_i386 -r -o fs.o open.o read_write.o inode.o file_table.o buffer.o super.o block_dev.o char_dev.o file_dev.o stat.o exec.o pipe.o namei.o bitmap.o fcntl.o ioctl.o truncate.o
+2026-12-13T16:11:49.2491748Z make[1]: Leaving directory '/home/runner/work/hit-oslab-starter/hit-oslab-starter/linux-0.11/fs'
+2026-12-13T16:11:49.2494612Z (cd kernel/blk_drv; make)
+2026-12-13T16:11:49.2516247Z make[1]: Entering directory '/home/runner/work/hit-oslab-starter/hit-oslab-starter/linux-0.11/kernel/blk_drv'
+2026-12-13T16:11:49.2516903Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../../include \
+2026-12-13T16:11:49.2517363Z -c -o ll_rw_blk.o ll_rw_blk.c
+2026-12-13T16:11:49.2654851Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../../include \
+2026-12-13T16:11:49.2655343Z -c -o floppy.o floppy.c
+2026-12-13T16:11:49.3107650Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../../include \
+2026-12-13T16:11:49.3108555Z -c -o hd.o hd.c
+2026-12-13T16:11:49.3428154Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../../include \
+2026-12-13T16:11:49.3429135Z -c -o ramdisk.o ramdisk.c
+2026-12-13T16:11:49.3469875Z In file included from ramdisk.c:7:
+2026-12-13T16:11:49.3470444Z ../../include/string.h:129: warning: conflicting types for built-in function 'strchr'
+2026-12-13T16:11:49.3471168Z ../../include/string.h:146: warning: conflicting types for built-in function 'strrchr'
+2026-12-13T16:11:49.3473980Z ../../include/string.h:401: warning: conflicting types for built-in function 'memset'
+2026-12-13T16:11:49.3585758Z ar rcs blk_drv.a ll_rw_blk.o floppy.o hd.o ramdisk.o
+2026-12-13T16:11:49.4174892Z sync
+2026-12-13T16:11:49.4215067Z make[1]: Leaving directory '/home/runner/work/hit-oslab-starter/hit-oslab-starter/linux-0.11/kernel/blk_drv'
+2026-12-13T16:11:49.4218197Z (cd kernel/chr_drv; make)
+2026-12-13T16:11:49.4240243Z make[1]: Entering directory '/home/runner/work/hit-oslab-starter/hit-oslab-starter/linux-0.11/kernel/chr_drv'
+2026-12-13T16:11:49.4240928Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../../include \
+2026-12-13T16:11:49.4241385Z -c -o tty_io.o tty_io.c
+2026-12-13T16:11:49.4315353Z tty_io.c: In function `copy_to_cooked':
+2026-12-13T16:11:49.4315817Z tty_io.c:160: warning: subscript has type `char'
+2026-12-13T16:11:49.4410549Z tty_io.c: In function `tty_write':
+2026-12-13T16:11:49.4410968Z tty_io.c:316: warning: subscript has type `char'
+2026-12-13T16:11:49.4498362Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../../include \
+2026-12-13T16:11:49.4864500Z -c -o console.o console.c
+2026-12-13T16:11:49.4865107Z gcc-3.4 -m32 -g -E -nostdinc -I../../include -traditional keyboard.S -o keyboard.s
+2026-12-13T16:11:49.4899184Z as --32 -o keyboard.o keyboard.s
+2026-12-13T16:11:49.4919795Z keyboard.S: Assembler messages:
+2026-12-13T16:11:49.4920102Z keyboard.S:53: Warning: indirect call without `*'
+2026-12-13T16:11:49.4927331Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../../include \
+2026-12-13T16:11:49.4928247Z -c -o serial.o serial.c
+2026-12-13T16:11:49.5034616Z as --32 -o rs_io.o rs_io.s
+2026-12-13T16:11:49.5054067Z rs_io.s: Assembler messages:
+2026-12-13T16:11:49.5054467Z rs_io.s:65: Warning: indirect call without `*'
+2026-12-13T16:11:49.5059768Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../../include \
+2026-12-13T16:11:49.5060249Z -c -o tty_ioctl.o tty_ioctl.c
+2026-12-13T16:11:49.5213323Z ar rcs chr_drv.a tty_io.o console.o keyboard.o serial.o rs_io.o tty_ioctl.o
+2026-12-13T16:11:49.5634077Z sync
+2026-12-13T16:11:49.5653647Z make[1]: Leaving directory '/home/runner/work/hit-oslab-starter/hit-oslab-starter/linux-0.11/kernel/chr_drv'
+2026-12-13T16:11:49.5656949Z (cd kernel/math; make)
+2026-12-13T16:11:49.5677113Z make[1]: Entering directory '/home/runner/work/hit-oslab-starter/hit-oslab-starter/linux-0.11/kernel/math'
+2026-12-13T16:11:49.5677820Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../../include \
+2026-12-13T16:11:49.5679433Z -c -o math_emulate.o math_emulate.c
+2026-12-13T16:11:49.5780911Z ar rcs math.a math_emulate.o
+2026-12-13T16:11:49.6185797Z sync
+2026-12-13T16:11:49.6201838Z make[1]: Leaving directory '/home/runner/work/hit-oslab-starter/hit-oslab-starter/linux-0.11/kernel/math'
+2026-12-13T16:11:49.6204962Z (cd lib; make)
+2026-12-13T16:11:49.6226380Z make[1]: Entering directory '/home/runner/work/hit-oslab-starter/hit-oslab-starter/linux-0.11/lib'
+2026-12-13T16:11:49.6227255Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../include \
+2026-12-13T16:11:49.6227720Z -c -o ctype.o ctype.c
+2026-12-13T16:11:49.6305657Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../include \
+2026-12-13T16:11:49.6306315Z -c -o _exit.o _exit.c
+2026-12-13T16:11:49.6351386Z _exit.c: In function `_exit':
+2026-12-13T16:11:49.6352083Z _exit.c:13: warning: `noreturn' function does return
+2026-12-13T16:11:49.6387209Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../include \
+2026-12-13T16:11:49.6388064Z -c -o open.o open.c
+2026-12-13T16:11:49.6474026Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../include \
+2026-12-13T16:11:49.6474776Z -c -o close.o close.c
+2026-12-13T16:11:49.6556555Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../include \
+2026-12-13T16:11:49.6557294Z -c -o errno.o errno.c
+2026-12-13T16:11:49.6627543Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../include \
+2026-12-13T16:11:49.6628362Z -c -o write.o write.c
+2026-12-13T16:11:49.6708838Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../include \
+2026-12-13T16:11:49.6709319Z -c -o dup.o dup.c
+2026-12-13T16:11:49.6789655Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../include \
+2026-12-13T16:11:49.6790402Z -c -o setsid.o setsid.c
+2026-12-13T16:11:49.6871160Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../include \
+2026-12-13T16:11:49.6871891Z -c -o execve.o execve.c
+2026-12-13T16:11:49.6953735Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../include \
+2026-12-13T16:11:49.6954204Z -c -o wait.o wait.c
+2026-12-13T16:11:49.7041729Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../include \
+2026-12-13T16:11:49.7042471Z -c -o string.o string.c
+2026-12-13T16:11:49.7092045Z In file included from string.c:14:
+2026-12-13T16:11:49.7092627Z ../include/string.h:129: warning: conflicting types for built-in function 'strchr'
+2026-12-13T16:11:49.7093207Z ../include/string.h:146: warning: conflicting types for built-in function 'strrchr'
+2026-12-13T16:11:49.7119696Z ../include/string.h:401: warning: conflicting types for built-in function 'memset'
+2026-12-13T16:11:49.7120307Z ../include/string.h:39: warning: 'strncpy' defined but not used
+2026-12-13T16:11:49.7120828Z ../include/string.h:69: warning: 'strncat' defined but not used
+2026-12-13T16:11:49.7121259Z ../include/string.h:108: warning: 'strncmp' defined but not used
+2026-12-13T16:11:49.7121582Z ../include/string.h:129: warning: 'strchr' defined but not used
+2026-12-13T16:11:49.7121901Z ../include/string.h:146: warning: 'strrchr' defined but not used
+2026-12-13T16:11:49.7125403Z ../include/string.h:369: warning: 'memcmp' defined but not used
+2026-12-13T16:11:49.7125910Z ../include/string.h:401: warning: 'memset' defined but not used
+2026-12-13T16:11:49.7159442Z gcc-3.4 -march=i386 -m32 -g -Wall -O -fstrength-reduce -fomit-frame-pointer -finline-functions -nostdinc -I../include \
+2026-12-13T16:11:49.7159916Z -c -o malloc.o malloc.c
+2026-12-13T16:11:49.7202223Z malloc.c: In function `malloc':
+2026-12-13T16:11:49.7202733Z malloc.c:156: warning: use of cast expressions as lvalues is deprecated
+2026-12-13T16:11:49.7276347Z ar rcs lib.a ctype.o _exit.o open.o close.o errno.o write.o dup.o setsid.o execve.o wait.o string.o malloc.o
+2026-12-13T16:11:49.7718784Z sync
+2026-12-13T16:11:49.7738367Z make[1]: Leaving directory '/home/runner/work/hit-oslab-starter/hit-oslab-starter/linux-0.11/lib'
+2026-12-13T16:11:49.7741681Z ld -m elf_i386 -Ttext 0 -e startup_32 boot/head.o init/main.o \
+2026-12-13T16:11:49.7742321Z kernel/kernel.o mm/mm.o fs/fs.o \
+2026-12-13T16:11:49.7742713Z kernel/blk_drv/blk_drv.a kernel/chr_drv/chr_drv.a \
+2026-12-13T16:11:49.7743112Z kernel/math/math.a \
+2026-12-13T16:11:49.7743378Z lib/lib.a \
+2026-12-13T16:11:49.7743619Z -o tools/system 
+2026-12-13T16:11:49.7825229Z nm tools/system | grep -v '\(compiled\)\|\(\.o$\)\|\( [aU] \)\|\(\.\.ng$\)\|\(LASH[RL]DI\)'| sort > System.map 
+2026-12-13T16:11:49.8239721Z gcc -m32 -g -Wall -O2 -fomit-frame-pointer  \
+2026-12-13T16:11:49.8240106Z -o tools/build tools/build.c
+2026-12-13T16:11:49.9001778Z cp -f tools/system system.tmp
+2026-12-13T16:11:49.9018496Z strip system.tmp
+2026-12-13T16:11:49.9042375Z objcopy -O binary -R .note -R .comment system.tmp tools/kernel
+2026-12-13T16:11:49.9061460Z tools/build boot/bootsect boot/setup tools/kernel  > Image
+2026-12-13T16:11:49.9072920Z Root device is (3, 1)
+2026-12-13T16:11:49.9073316Z Boot sector 512 bytes.
+2026-12-13T16:11:49.9073665Z Setup is 312 bytes.
+2026-12-13T16:11:49.9077256Z System is 126817 bytes.
+2026-12-13T16:11:49.9079646Z rm system.tmp
+2026-12-13T16:11:49.9090212Z rm tools/kernel -f
+2026-12-13T16:11:49.9099338Z sync
+2026-12-13T16:11:49.9154937Z make: Leaving directory '/home/runner/work/hit-oslab-starter/hit-oslab-starter/linux-0.11'
+2026-12-13T16:11:49.9209531Z ##[group]Run cc -std=gnu89 -O2 -Wall -pthread labs/semaphores/pc.c -o validation/output/pc-host
+2026-12-13T16:11:49.9210100Z [36;1mcc -std=gnu89 -O2 -Wall -pthread labs/semaphores/pc.c -o validation/output/pc-host[0m
+2026-12-13T16:11:49.9210597Z [36;1mcc -std=gnu89 -O2 -DPC_UNSYNC -pthread labs/semaphores/pc.c -o validation/output/pc-host-unsync[0m
+2026-12-13T16:11:49.9211067Z [36;1mtimeout 45 validation/output/pc-host >validation/output/pc-host.log 2>&1[0m
+2026-12-13T16:11:49.9211388Z [36;1mstatus=0[0m
+2026-12-13T16:11:49.9211901Z [36;1mtimeout 45 validation/output/pc-host-unsync >validation/output/pc-host-unsync.log 2>&1 || status=$?[0m
+2026-12-13T16:11:49.9219692Z [36;1mtest "$status" -eq 1[0m
+2026-12-13T16:11:49.9220031Z [36;1mpython3 validation/prepare_syscalls.py --trace --semaphore --shm[0m
+2026-12-13T16:11:49.9220435Z [36;1mpython3 validation/run_bochs_syscalls.py --trace --semaphore --shm[0m
+2026-12-13T16:11:49.9220817Z [36;1mpython3 validation/audit_process_trace.py 15[0m
+2026-12-13T16:11:49.9221104Z [36;1mpython3 validation/audit_semaphores.py[0m
+2026-12-13T16:11:49.9221384Z [36;1mpython3 validation/audit_shared_memory.py[0m
+2026-12-13T16:11:49.9273515Z shell: /usr/bin/bash -e {0}
+2026-12-13T16:11:49.9273735Z ##[endgroup]
+2026-12-13T16:11:51.1694953Z Original grader payloads read back byte-for-byte; original disk preserved
+2026-12-13T16:13:23.4218164Z Traceback (most recent call last):
+2026-12-13T16:13:23.4218980Z   File "/home/runner/work/hit-oslab-starter/hit-oslab-starter/validation/run_bochs_syscalls.py", line 56, in <module>
+2026-12-13T16:13:23.4219665Z     probe_addresses(process, out, serial)
+2026-12-13T16:13:23.4220370Z   File "/home/runner/work/hit-oslab-starter/hit-oslab-starter/validation/bochs_address_probe.py", line 51, in probe_addresses
+2026-12-13T16:13:23.4221094Z     prompt()
+2026-12-13T16:13:23.4221677Z   File "/home/runner/work/hit-oslab-starter/hit-oslab-starter/validation/bochs_address_probe.py", line 25, in prompt
+2026-12-13T16:13:23.4228792Z     raise RuntimeError('Bochs debugger prompt missing: ' + repr(pending[-1200:]))
+2026-12-13T16:13:23.4229402Z RuntimeError: Bochs debugger prompt missing: b'c\n'
+2026-12-13T16:13:23.4309774Z ##[error]Process completed with exit code 1.
+2026-12-13T16:13:23.4374581Z ##[group]Run actions/upload-artifact@v4
+2026-12-13T16:13:23.4374856Z with:
+2026-12-13T16:13:23.4375040Z   name: hitos-shared-memory-evidence
+2026-12-13T16:13:23.4375538Z   path: validation/output/*.log
+validation/output/*.json
+validation/output/*.sha256
+validation/output/*.txt
+validation/output/*.png
+linux-0.11/Image
+
+2026-12-13T16:13:23.4376050Z   if-no-files-found: warn
+2026-12-13T16:13:23.4376251Z   compression-level: 6
+2026-12-13T16:13:23.4376436Z   overwrite: false
+2026-12-13T16:13:23.4376618Z   include-hidden-files: false
+2026-12-13T16:13:23.4376826Z ##[endgroup]
+2026-12-13T16:13:23.5758773Z (node:4389) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-13T16:13:23.5759559Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-13T16:13:23.5890623Z Multiple search paths detected. Calculating the least common ancestor of all paths
+2026-12-13T16:13:23.5892445Z The least common ancestor is /home/runner/work/hit-oslab-starter/hit-oslab-starter. This will be the root directory of the artifact
+2026-12-13T16:13:23.5893259Z With the provided path, there will be 12 files uploaded
+2026-12-13T16:13:23.5893877Z Artifact name is valid!
+2026-12-13T16:13:23.5894182Z Root directory input is valid!
+2026-12-13T16:13:23.7946375Z Beginning upload of artifact content to blob storage
+2026-12-13T16:13:23.8240470Z (node:4389) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-13T16:13:23.8531613Z Uploaded bytes 48855
+2026-12-13T16:13:23.8675649Z Finished uploading artifact content to blob storage!
+2026-12-13T16:13:23.8676702Z SHA256 digest of uploaded artifact zip is 94d5ac13cdfa9638a0e71d9b1e93a65dadc35447f5a74c2914f172613e624972
+2026-12-13T16:13:23.8677674Z Finalizing artifact upload
+2026-12-13T16:13:24.1874098Z Artifact hitos-shared-memory-evidence.zip successfully finalized. Artifact ID 16684067100
+2026-12-13T16:13:24.1874831Z Artifact hitos-shared-memory-evidence has been successfully uploaded! Final size is 48855 bytes. Artifact ID is 16684067100
+2026-12-13T16:13:24.1879755Z Artifact download URL: https://github.com/edidada/hit-oslab-starter/actions/runs/49132390638/artifacts/16684067100
+2026-12-13T16:13:24.2065446Z Post job cleanup.
+2026-12-13T16:13:24.2782236Z [command]/usr/bin/git version
+2026-12-13T16:13:24.2817533Z git version 2.56.1
+2026-12-13T16:13:24.2846640Z Temporarily overriding HOME='/home/runner/work/_temp/25505f26-ba2b-4efa-9318-e70371a7433b' before making global git config changes
+2026-12-13T16:13:24.2847866Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-13T16:13:24.2850865Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/hit-oslab-starter/hit-oslab-starter
+2026-12-13T16:13:24.2885147Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-13T16:13:24.2916557Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-13T16:13:24.3185498Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-13T16:13:24.3208497Z http.https://github.com/.extraheader
+2026-12-13T16:13:24.3218561Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-13T16:13:24.3250285Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-13T16:13:24.3526674Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-13T16:13:24.3567704Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-13T16:13:24.3988466Z Cleaning up orphan processes
+2026-12-13T16:13:24.4306141Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
