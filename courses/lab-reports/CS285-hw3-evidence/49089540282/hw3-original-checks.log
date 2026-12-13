@@ -1,0 +1,111 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+test_clipped_backup_and_polyak (__main__.Checks) ... ok
+test_double_target_and_terminal (__main__.Checks) ... ok
+test_dqn_target_period_and_fit (__main__.Checks) ... ok
+test_entropy_and_reparam_gradient (__main__.Checks) ... ok
+test_epsilon_greedy (__main__.Checks) ... ok
+test_multiple_updates_and_finite_metrics (__main__.Checks) ... ok
+test_real_training_loops_and_logger (__main__.Checks) ... /home/runner/work/_temp/setup-uv-cache/archive-v0/fNndlD2AxQsCy6yJ/lib/python3.10/site-packages/wandb/analytics/opentelemetry/opentelemetry_proxy.py:14: DeprecationWarning: The opentelemetry._logs module is deprecated since version 1.46.0 and will be removed in a future release. Use opentelemetry.logs instead.
+  from opentelemetry._logs import SeverityNumber
+wandb: Tracking run with wandb version 0.31.3
+wandb: W&B syncing is set to `offline` in this directory. Run `wandb online` or set WANDB_MODE=online to enable cloud syncing.
+wandb: Run data is saved locally in /tmp/tmp9u3_cdpv/wandb/offline-run-20261213_085420-7wi8g7fa
+wandb: View this run in the terminal with `wandb leet`
+wandb: Detected [agents] in use.
+wandb: Use W&B Weave for improved LLM call tracing. Install Weave with `pip install weave` then add `import weave` to the top of your script.
+wandb: For more information, check out the docs at: https://weave-docs.wandb.ai
+/home/runner/work/_temp/setup-uv-cache/archive-v0/fNndlD2AxQsCy6yJ/lib/python3.10/site-packages/gym/core.py:317: DeprecationWarning: [33mWARN: Initializing wrapper in old step API which returns one bool instead of two. It is recommended to set `new_step_api=True` to use new step API. This will be the default behaviour in future.[0m
+  deprecation(
+/home/runner/work/_temp/setup-uv-cache/archive-v0/fNndlD2AxQsCy6yJ/lib/python3.10/site-packages/gym/wrappers/step_api_compatibility.py:39: DeprecationWarning: [33mWARN: Initializing environment in old step API which returns one bool instead of two. It is recommended to set `new_step_api=True` to use new step API. This will be the default behaviour in future.[0m
+  deprecation(
+/home/runner/work/_temp/setup-uv-cache/archive-v0/fNndlD2AxQsCy6yJ/lib/python3.10/site-packages/gym/core.py:256: DeprecationWarning: [33mWARN: Function `env.seed(seed)` is marked as deprecated and will be removed in the future. Please use `env.reset(seed=seed)` instead.[0m
+  deprecation(
+Using CPU.
+Using CPU.
+  0%|          | 0/12 [00:00<?, ?it/s]/home/runner/work/_temp/setup-uv-cache/archive-v0/fNndlD2AxQsCy6yJ/lib/python3.10/site-packages/gym/utils/passive_env_checker.py:241: DeprecationWarning: `np.bool8` is a deprecated alias for `np.bool_`.  (Deprecated NumPy 1.24)
+  if not isinstance(terminated, (bool, np.bool8)):
+100%|██████████| 12/12 [00:00<00:00, 319.39it/s]
+wandb: 
+wandb: Run history:
+wandb:  Eval_AverageEpLen █▁▆
+wandb: Eval_AverageReturn █▁▆
+wandb:     Eval_MaxReturn █▁▆
+wandb:     Eval_MinReturn █▁▆
+wandb:     Eval_StdReturn ▁▁▁
+wandb:        critic_loss ██▃▃▄▁
+wandb:            epsilon █▂▂▁▁▁
+wandb:          grad_norm ▁█▄▃▅▁
+wandb:                 lr ▁▁▁▁▁▁
+wandb:           q_values ▁▂▆▆▅█
+wandb:                 +2 ...
+wandb: 
+wandb: Run summary:
+wandb:  Eval_AverageEpLen 40
+wandb: Eval_AverageReturn 40
+wandb:     Eval_MaxReturn 40
+wandb:     Eval_MinReturn 40
+wandb:     Eval_StdReturn 0
+wandb:        critic_loss 0.42761
+wandb:            epsilon 0.02
+wandb:          grad_norm 2.87061
+wandb:                 lr 0.001
+wandb:           q_values 0.39524
+wandb:                 +2 ...
+wandb: 
+wandb: You can sync this run to the cloud by running:
+wandb: wandb sync /tmp/tmp9u3_cdpv/wandb/offline-run-20261213_085420-7wi8g7fa
+wandb: Find logs at: /tmp/tmp9u3_cdpv/wandb/offline-run-20261213_085420-7wi8g7fa/logs
+wandb: Tracking run with wandb version 0.31.3
+wandb: W&B syncing is set to `offline` in this directory. Run `wandb online` or set WANDB_MODE=online to enable cloud syncing.
+wandb: Run data is saved locally in /tmp/tmpw_mzywg3/wandb/offline-run-20261213_085420-jy5siqf6
+wandb: View this run in the terminal with `wandb leet`
+/home/runner/work/_temp/setup-uv-cache/archive-v0/fNndlD2AxQsCy6yJ/lib/python3.10/site-packages/gym/core.py:317: DeprecationWarning: [33mWARN: Initializing wrapper in old step API which returns one bool instead of two. It is recommended to set `new_step_api=True` to use new step API. This will be the default behaviour in future.[0m
+  deprecation(
+/home/runner/work/_temp/setup-uv-cache/archive-v0/fNndlD2AxQsCy6yJ/lib/python3.10/site-packages/gym/wrappers/step_api_compatibility.py:39: DeprecationWarning: [33mWARN: Initializing environment in old step API which returns one bool instead of two. It is recommended to set `new_step_api=True` to use new step API. This will be the default behaviour in future.[0m
+  deprecation(
+/home/runner/work/_temp/setup-uv-cache/archive-v0/fNndlD2AxQsCy6yJ/lib/python3.10/site-packages/gym/core.py:256: DeprecationWarning: [33mWARN: Function `env.seed(seed)` is marked as deprecated and will be removed in the future. Please use `env.reset(seed=seed)` instead.[0m
+  deprecation(
+Using CPU.
+  0%|          | 0/12 [00:00<?, ?it/s]/home/runner/work/_temp/setup-uv-cache/archive-v0/fNndlD2AxQsCy6yJ/lib/python3.10/site-packages/gym/utils/passive_env_checker.py:241: DeprecationWarning: `np.bool8` is a deprecated alias for `np.bool_`.  (Deprecated NumPy 1.24)
+  if not isinstance(terminated, (bool, np.bool8)):
+100%|██████████| 12/12 [00:00<00:00, 219.12it/s]
+wandb: 
+wandb: Run history:
+wandb:   Eval_AverageEpLen ▁██
+wandb:  Eval_AverageReturn ▁██
+wandb:      Eval_MaxReturn ▁██
+wandb:      Eval_MinReturn ▁██
+wandb:      Eval_StdReturn ▁▁▁
+wandb:    Train_EpisodeLen ▁
+wandb: Train_EpisodeReturn ▁
+wandb:          actor_loss █▆▄▆▃▁
+wandb:            actor_lr ▁▁▁▁▁▁
+wandb:         critic_loss ██▁▄▁▃
+wandb:                  +6 ...
+wandb: 
+wandb: Run summary:
+wandb:   Eval_AverageEpLen 10
+wandb:  Eval_AverageReturn 10
+wandb:      Eval_MaxReturn 10
+wandb:      Eval_MinReturn 10
+wandb:      Eval_StdReturn 0
+wandb:    Train_EpisodeLen 10
+wandb: Train_EpisodeReturn 10
+wandb:          actor_loss -0.39879
+wandb:            actor_lr 0.0003
+wandb:         critic_loss 0.96173
+wandb:                  +6 ...
+wandb: 
+wandb: You can sync this run to the cloud by running:
+wandb: wandb sync /tmp/tmpw_mzywg3/wandb/offline-run-20261213_085420-jy5siqf6
+wandb: Find logs at: /tmp/tmpw_mzywg3/wandb/offline-run-20261213_085420-jy5siqf6/logs
+ok
+test_sac_target_mask (__main__.Checks) ... ok
+test_temperature_dual_direction (__main__.Checks) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.504s
+
+OK

@@ -83,3 +83,13 @@ Pacman取消原因已由job annotations确认：`The job has exceeded the maximu
 旧408k产物缺失完整状态，因此本次从头开始一条新轨迹，不能称无损接续旧408k。旧a3dc47b的49065237274已确认completed-cancelled，被修正依赖记录方式的58b7eee版本替代；没有因观察超时重启训练。最终PDF、完整ZIP和Pacman正式预算/门槛仍待完成。
 
 恢复检查的完整artifact16655094738为3384字节，SHA256 `f62488cc9c4fc4be6ac033bacd567806c513b31bedb9dd13e7aeeec2b3f4d0f4` 与API digest一致、全部CRC通过；[原五项checkpoint日志](CS285-hw3-evidence/49065008578/hw3-checkpoint-checks.log)和原九项HW3检查日志已归档，均实际输出Ran/OK。
+
+## 第一段审计失败后的原状态续接
+
+上述49065342690已于2026-12-13终态failure，后续三段skipped，不再标记运行中。第一段按270分钟限制正常保存完整状态至 next_step=279406、status=running；随后 `audit_hw3_pacman_segment.py` 调用 Python 3.11 才提供的 `hashlib.file_digest`，与原 Python3.10 运行环境不兼容。日志明确在保存后报 AttributeError，原失败保持原样。[原终态运行](CS285-hw3-evidence/49065342690/terminal-run.json)和[原job日志末24000字节](CS285-hw3-evidence/49065342690/segment-1-job-log-tail.txt)已归档，后者只是12922632-byte完整job日志的尾部，不冒充完整日志。
+
+原artifact16665850284为182432420 bytes，API digest为 `be959d388ba360f642823b5201ecf086eedae4b695bc5029564ab39abf22e43a`。完整包下载仍在进行，尚未宣称本地整包SHA256核验。已通过ZIP中央目录/字节范围读取并逐条CRC核对[小记录](CS285-hw3-evidence/49065342690/selected-entry-verification.json)：checkpoint sidecar确认279406、原seed1、百万步、batch32和原依赖身份；原log.csv共785行、最大记录279144，28个评估点，最高平均回报860、最后270000步684，未达到1500。不能将sidecar代替远程重载checkpoint，也不与旧408k的1397混成同一训练轨迹。
+
+修复源码 `a6280383d2c19120ecea41aa40a0e88bc77f679a` 改为分块SHA256，兼容Python3.10。第一段入口显式绑定旧run49065342690的原artifact名，并要求恢复next_step恰为279406；各后续段也在训练前执行checkpoint CRC、原配置/身份、replay容量、三个环境与导出agent一致性审计。保留原恢复加载器、优化器、replay、环境/RNG与全局步数调度；未从零重启，也未改原训练脚本/模型/数据或总预算。
+
+新 [49089540282](https://github.com/edidada/cs285-spring2026/actions/runs/49089540282) 的实际Atari恢复gate已success，五项完整checkpoint及原HW3检查通过；segment1训练运行中，尚不把启动当作恢复后训练完成。检查artifact16666241438为3419 bytes，完整SHA256 `fc94f373fcfb08dc827dea5027e802dd14b52a60b719dc5b5f6109cab786e021` 匹配API，全部CRC通过。[五个训练源文件的身份哈希](CS285-hw3-evidence/49089540282/training-source-identity-comparison.json)与原checkpoint记录一致；[恢复审计记录](CS285-hw3-evidence/49089540282/recovery-audit.json)区分小记录CRC、完整工件待验、恢复gate成功与长训练未完成。仍须跑满原百万步、实际重载终态并核对平均评估门槛，PDF/ZIP与整份HW3未完成。
