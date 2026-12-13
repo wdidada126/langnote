@@ -1,0 +1,24 @@
+PASS edge_column_convention_inverse_and_signed_reference_volume
+PASS original_400_nodes_1389_tetrahedra_reference_and_render_mapping
+FAIL direct_and_signed_stretch_stress_vs_independent_energy_derivatives System.Exception: principal stress energy derivative: NaN != 1.500001789440858E-06
+   at Program.Assert(Boolean condition, String message) in /home/runner/work/games103-official/games103-official/validation/hw3/Program.cs:line 44
+   at Program.Near(Double actual, Double expected, Double tolerance, String message) in /home/runner/work/games103-official/games103-official/validation/hw3/Program.cs:line 46
+   at Program.StressOracle() in /home/runner/work/games103-official/games103-official/validation/hw3/Program.cs:line 166
+   at Program.Check(String name, Action action) in /home/runner/work/games103-official/games103-official/validation/hw3/Program.cs:line 41
+PASS tetrahedral_forces_vs_double_energy_gradient_balance_and_torque
+PASS tetrahedral_laplacian_incidence_weighting_simultaneous_update_and_isolated_node
+PASS gravity_mass_damping_symplectic_step_and_original_ten_substep_jump
+PASS floor_restitution_coulomb_tangent_sticking_and_departing_contact
+PASS full_house_affine_force_equivalence_direct_and_original_svd_bonus
+PASS direct_full_house_drop_360_frames
+PASS direct_full_house_jump_360_frames
+FAIL principal_full_house_drop_360_frames System.Exception: nonfinite full house state
+   at Program.Assert(Boolean condition, String message) in /home/runner/work/games103-official/games103-official/validation/hw3/Program.cs:line 44
+   at Program.Simulate(Boolean principal, Boolean jump) in /home/runner/work/games103-official/games103-official/validation/hw3/Program.cs:line 235
+   at Program.<>c__DisplayClass6_1.<Main>b__0() in /home/runner/work/games103-official/games103-official/validation/hw3/Program.cs:line 30
+   at Program.Check(String name, Action action) in /home/runner/work/games103-official/games103-official/validation/hw3/Program.cs:line 41
+FAIL principal_full_house_jump_360_frames System.Exception: nonfinite full house state
+   at Program.Assert(Boolean condition, String message) in /home/runner/work/games103-official/games103-official/validation/hw3/Program.cs:line 44
+   at Program.Simulate(Boolean principal, Boolean jump) in /home/runner/work/games103-official/games103-official/validation/hw3/Program.cs:line 235
+   at Program.<>c__DisplayClass6_1.<Main>b__0() in /home/runner/work/games103-official/games103-official/validation/hw3/Program.cs:line 30
+   at Program.Check(String name, Action action) in /home/runner/work/games103-official/games103-official/validation/hw3/Program.cs:line 41

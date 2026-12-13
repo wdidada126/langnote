@@ -4,7 +4,9 @@
 
 范围来自[官方 HW2](https://github.com/games-webinar/GAMES103/tree/main/HW2)附带的 2021 两页 `lab2.pdf`。讲义允许任选一种方法，也鼓励两者都做。原包取自该目录 README 的[cloth.unitypackage 链接](https://community-1252524126.file.myqcloud.com/file/ecommunity-50569124.unitypackage)，不是社区答案；未改原 PDF、原包、场景、材质、球体/摄像机交互脚本。
 
-实现分支 `edidada/games103-labs`，源码 `6fbb058b8c1696bc89eaa05e994ee0048c55a1a3`。[Actions 49076243761](https://github.com/edidada/games103-official/actions/runs/49076243761) 已 completed-success，headSha 与远程分支一致；编译/模拟仅在 Actions 执行，本地仅资源核对和绘制原始工件。
+实现分支 `edidada/games103-labs`，本次原始数值运行源码 `6fbb058b8c1696bc89eaa05e994ee0048c55a1a3`。[Actions 49076243761](https://github.com/edidada/games103-official/actions/runs/49076243761) 已 completed-success，headSha 为上述 SHA；编译/模拟仅在 Actions 执行，本地仅资源核对和绘制原始工件。
+
+后续分支更新到 `cd863c32adb9b3a188fd466362951ce03ed7eb9c` 加入 HW3，并修复数值适配器的 Unity Max NaN 行为；同 SHA 的 [HW2 回归 49077464215](https://github.com/edidada/games103-official/actions/runs/49077464215) completed-success、12 项通过，四组模拟指标与下列原始运行逐字段相同，HW2 两份组件不变。[回归摘要](GAMES103-hw2-evidence/49077464215/numerical-summary.json)及运行元数据归档。完整工件 `16660334463`，158546 bytes，SHA256 `eaf14311c8af82d02f1f7145cc8bc950193cc0c3c2154af3a85a2edf35e9899e`，API digest/CRC 通过；下列 CSV/交付包仍对应原 `6fbb058` 运行。
 
 | 原讲义要求 | 已实现与数值证据 | 尚未证明 |
 |---|---|---|

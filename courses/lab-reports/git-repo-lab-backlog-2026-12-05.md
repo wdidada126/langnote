@@ -200,7 +200,7 @@ CS161、CS170、CS110、CS168、CS50AI、CS162、CMU 10-414、CS142、CS148、CS
 - [ ] CS285：HW1公开自学交付已验收，正式提交未做；HW2 40bc56a / 48948623395的18组训练、五项条件、PDF及89文件ZIP已验收；HW3 7409bb5 / 48950441394整体cancelled，11组完整训练及对照曲线已核验；HalfCheetah fixed/auto最高10389/9515、Hopper clip最高2156；Pacman因6小时上限取消，仅记录408k/最高平均评估1397，完整预算/PDF/ZIP待完成；HW4 2f8bd2b / 48951044847十项独立检查通过，完整模型训练及交付未验收；HW5原18b920b的cube alpha100百万步checkpoint经48988905148审计确认完成、最终成功率100%，soccer05eeac4 / 48989377163续训百万步成功，最终16%/最好28%，checkpoint completed/1000001且完整artifact哈希CRC已验，IQL/FQL及额外alpha扫描和完整交付未验收
 - [ ] EML：Lab1 → Lab0 → Lab2
 - [ ] CSE234：PA1
-- [ ] GAMES103：HW1基础刚体/形状匹配、HW2隐式/Chebyshev/PBD已实现；6fbb058的HW1回归49076243600、HW2十二项数值检查49076243761成功；保留穿透/较大应变限制，真实Unity场景导入/交互仍未验收，HW3–HW4待推进；详见[HW1](GAMES103-HW1-analysis.md)、[HW2](GAMES103-HW2-analysis.md)
+- [ ] GAMES103：HW1–HW3及各bonus算法已实现；cd863c3的HW1/HW2回归49077464245/49077464215和HW3十三项数值49077464237成功；保留HW1穿透/HW2较大应变限制，真实Unity场景导入/交互仍未验收，HW4待推进；详见[HW1](GAMES103-HW1-analysis.md)、[HW2](GAMES103-HW2-analysis.md)、[HW3](GAMES103-HW3-analysis.md)
 - [ ] 15462：Scotty3D 第一个 assignment
 - [ ] USTC-CG：先核对 Homeworks 与框架对应关系
 
@@ -304,3 +304,4 @@ python "$env:TEMP\catalog-stats.py"
 
 - GAMES103 HW1：b7f977a / 49073378717 completed-success，7项解析/机制检查和双算法各29416原OBJ顶点×360帧通过；完整artifact的API SHA256/CRC及仅替换两个脚本的Unity包已核验归档。形状匹配最低y=-0.09330657、最高x=2.1073022，保留实际离散穿透；适配器不执行Unity引擎，HW1不标完整完成。后续按官方2021 HW2讲义继续C#布料模拟，仍跳过安全和TS/JS主实现Lab。
 - GAMES103 HW2：6fbb058 / 49076243761 completed-success，8项独立解析/机制与4组原441顶点×360帧数值检查通过；保留原32迭代及所有控制参数，工件完整SHA256/API/CRC与仅双脚本替换包核验归档。固定点误差0，最小自由顶点球心距2.6999996；最大边长相对误差隐式0.6671、PBD1.5380，未冒称低应变或完整验收。原CSV/末帧网格图详见[HW2报告](GAMES103-HW2-analysis.md)。同SHA HW1回归49076243600成功，真实Unity交互/渲染仍待补。
+- GAMES103 HW3：cd863c3 / 49077464237 completed-success，13项涵盖独立能量梯度、力/力矩、平滑/积分/摩擦及原400节点1389单元×360帧的双应力落下/Space四轨迹。基本StVK与原SVD signed-stretch bonus均实现，原参数/10子步及原SVD不改；四轨迹最小det(F)约0.75437、翻转0，完整工件SHA256/API/CRC通过。首轮5261e55 / 49077249181为9通过3失败，根因测试适配器Max NaN语义，按Unity官方源码修复且失败证据保留。同最终SHA的HW1/HW2回归成功，指标与原运行相同；三份原场景引擎验收仍未完成。详见[HW3报告](GAMES103-HW3-analysis.md)，下一个为HW4。

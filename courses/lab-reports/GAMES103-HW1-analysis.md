@@ -18,6 +18,8 @@
 
 后续分支更新到 `6fbb058b8c1696bc89eaa05e994ee0048c55a1a3` 加入 HW2 并扩展测试适配器；同 SHA 的 [HW1 回归 49076243600](https://github.com/edidada/games103-official/actions/runs/49076243600) 仍为 completed-success、9 项通过，两个 HW1 脚本 SHA256 与本次原实现一致。[回归摘要](GAMES103-hw1-evidence/49076243600/numerical-summary.json)和[运行元数据](GAMES103-hw1-evidence/49076243600/run.json)已归档；其完整工件 `16660038219` 为 1499689 bytes，API digest `a6a46443b1b2c8c8e8ea362635ee09281fd620a4e9f5e2294c526864af721a36`，下载全包 SHA256/CRC 通过。下列 CSV 与交付包仍明确对应原 `b7f977a` 运行，不混用历史 SHA。
 
+最新分支 `cd863c32adb9b3a188fd466362951ce03ed7eb9c` 补入 HW3，并按 Unity 官方参考源码修复测试适配器的 Max NaN 语义；[HW1 回归 49077464245](https://github.com/edidada/games103-official/actions/runs/49077464245) completed-success、9 项通过，模拟指标与原运行逐字段相同。[摘要](GAMES103-hw1-evidence/49077464245/numerical-summary.json)、运行及下载元数据已归档。工件 `16660254756` 完整 SHA256 `85026aeb0e76028a3498e783fb0bc1752ec391994dbb3bdee366ae706851f8c9`，1499690 bytes，API digest/CRC 通过；HW1 两份组件不变。
+
 | 实际模拟指标 | 基础刚体 | 形状匹配 |
 |---|---:|---:|
 | 原 OBJ 位置顶点数 | 29416 | 29416 |

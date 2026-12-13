@@ -1,0 +1,123 @@
+{
+  "source_sha": "5261e55873a3a8c2cc587514450deb40d9cdded8",
+  "passed": 9,
+  "failed": 3,
+  "outcomes": [
+    {
+      "name": "edge_column_convention_inverse_and_signed_reference_volume",
+      "passed": true
+    },
+    {
+      "name": "original_400_nodes_1389_tetrahedra_reference_and_render_mapping",
+      "passed": true
+    },
+    {
+      "name": "direct_and_signed_stretch_stress_vs_independent_energy_derivatives",
+      "passed": false,
+      "error": "System.Exception: principal stress energy derivative: NaN != 1.500001789440858E-06\n   at Program.Assert(Boolean condition, String message) in /home/runner/work/games103-official/games103-official/validation/hw3/Program.cs:line 44\n   at Program.Near(Double actual, Double expected, Double tolerance, String message) in /home/runner/work/games103-official/games103-official/validation/hw3/Program.cs:line 46\n   at Program.StressOracle() in /home/runner/work/games103-official/games103-official/validation/hw3/Program.cs:line 166\n   at Program.Check(String name, Action action) in /home/runner/work/games103-official/games103-official/validation/hw3/Program.cs:line 41"
+    },
+    {
+      "name": "tetrahedral_forces_vs_double_energy_gradient_balance_and_torque",
+      "passed": true
+    },
+    {
+      "name": "tetrahedral_laplacian_incidence_weighting_simultaneous_update_and_isolated_node",
+      "passed": true
+    },
+    {
+      "name": "gravity_mass_damping_symplectic_step_and_original_ten_substep_jump",
+      "passed": true
+    },
+    {
+      "name": "floor_restitution_coulomb_tangent_sticking_and_departing_contact",
+      "passed": true
+    },
+    {
+      "name": "full_house_affine_force_equivalence_direct_and_original_svd_bonus",
+      "passed": true
+    },
+    {
+      "name": "direct_full_house_drop_360_frames",
+      "passed": true
+    },
+    {
+      "name": "direct_full_house_jump_360_frames",
+      "passed": true
+    },
+    {
+      "name": "principal_full_house_drop_360_frames",
+      "passed": false,
+      "error": "System.Exception: nonfinite full house state\n   at Program.Assert(Boolean condition, String message) in /home/runner/work/games103-official/games103-official/validation/hw3/Program.cs:line 44\n   at Program.Simulate(Boolean principal, Boolean jump) in /home/runner/work/games103-official/games103-official/validation/hw3/Program.cs:line 235\n   at Program.\u003C\u003Ec__DisplayClass6_1.\u003CMain\u003Eb__0() in /home/runner/work/games103-official/games103-official/validation/hw3/Program.cs:line 30\n   at Program.Check(String name, Action action) in /home/runner/work/games103-official/games103-official/validation/hw3/Program.cs:line 41"
+    },
+    {
+      "name": "principal_full_house_jump_360_frames",
+      "passed": false,
+      "error": "System.Exception: nonfinite full house state\n   at Program.Assert(Boolean condition, String message) in /home/runner/work/games103-official/games103-official/validation/hw3/Program.cs:line 44\n   at Program.Simulate(Boolean principal, Boolean jump) in /home/runner/work/games103-official/games103-official/validation/hw3/Program.cs:line 235\n   at Program.\u003C\u003Ec__DisplayClass6_1.\u003CMain\u003Eb__0() in /home/runner/work/games103-official/games103-official/validation/hw3/Program.cs:line 30\n   at Program.Check(String name, Action action) in /home/runner/work/games103-official/games103-official/validation/hw3/Program.cs:line 41"
+    }
+  ],
+  "diagnostics": {
+    "original_reference": {
+      "nodes": 400,
+      "tetrahedra": 1389,
+      "render_vertices": 16668,
+      "maximum_inverse_residual": 3.814697265625E-06,
+      "maximum_rest_elastic_force": 0.0030477766,
+      "total_reference_volume": 34.99733438511612
+    },
+    "force_derivatives": {
+      "vertices": 5,
+      "tetrahedra": 2,
+      "orientations": "both signs",
+      "maximum_absolute_error": 0.006081222581997281
+    },
+    "full_house_force_equivalence": {
+      "nodes": 400,
+      "tetrahedra": 1389,
+      "maximum_force_difference": 0.0060190074145793915,
+      "maximum_direct_force": 3221.871337890625
+    }
+  },
+  "simulations": {
+    "direct-drop": {
+      "frames": 360,
+      "substeps_per_frame": 10,
+      "substep_dt": 0.003,
+      "nodes": 400,
+      "tetrahedra": 1389,
+      "render_vertices": 16668,
+      "minimum_y": -3,
+      "maximum_speed": 4.336145401000977,
+      "minimum_J": 0.7543714577841663,
+      "maximum_J": 1.1116771189762766,
+      "maximum_inverted_tetrahedra": 0,
+      "maximum_elastic_energy": 2873.192811411472,
+      "contact_frames": 337,
+      "principal_stretch_bonus": false,
+      "space_pressed_at_frame": 0,
+      "note": "Original ten _Update calls each observe the one-frame Space key-down and add 0.2 to vy; no real Unity input dispatch."
+    },
+    "direct-jump": {
+      "frames": 360,
+      "substeps_per_frame": 10,
+      "substep_dt": 0.003,
+      "nodes": 400,
+      "tetrahedra": 1389,
+      "render_vertices": 16668,
+      "minimum_y": -3,
+      "maximum_speed": 4.336145401000977,
+      "minimum_J": 0.7543714577841663,
+      "maximum_J": 1.1116771189762766,
+      "maximum_inverted_tetrahedra": 0,
+      "maximum_elastic_energy": 2873.192811411472,
+      "contact_frames": 326,
+      "principal_stretch_bonus": false,
+      "space_pressed_at_frame": 120,
+      "note": "Original ten _Update calls each observe the one-frame Space key-down and add 0.2 to vy; no real Unity input dispatch."
+    }
+  },
+  "execution_backend": ".NET8 compiles exact FVM.cs and the unmodified original package SVD.cs, with an explicitly separate Unity adapter.",
+  "unity_engine_executed": false,
+  "unity_editor_import_verified": false,
+  "formal_submission": false,
+  "limitation": "No Unity rendering, import, normals/bounds validation or real event dispatch; Space is an explicit test input. StVK and smoothing do not guarantee inversion prevention or momentum conservation of the damped trajectory."
+}
