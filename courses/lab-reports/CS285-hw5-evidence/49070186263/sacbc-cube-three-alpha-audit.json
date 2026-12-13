@@ -1,0 +1,117 @@
+[
+  {
+    "alpha": 30,
+    "source_sha": "5f4ac7997ddc75d9324cc6915a75952fc9afe8ab",
+    "training_run": 49070186263,
+    "completed_segment_jobs": [
+      150941976770,
+      150993882358,
+      151023757242,
+      151074341167
+    ],
+    "segment_next_steps": [
+      350000,
+      700000,
+      1000001,
+      1000001
+    ],
+    "checkpoint_sha256": "1657942142a1ba788fa650fb554d50c50ba06e024f404ae423eee23e4872d0cc",
+    "artifact": {
+      "repo": "edidada/cs285-spring2026",
+      "artifact_id": "16675336697",
+      "bytes": 14185572,
+      "sha256": "3298e1f0cee128c396a1f6ff8581e2a7a22e48fcb3c01298278d8dd3e614bfe2",
+      "api_digest_matches": true,
+      "zip_crc_pass": true
+    },
+    "rates": [
+      0.0,
+      0.2,
+      0.08,
+      0.0,
+      0.24,
+      0.72,
+      0.6,
+      0.52,
+      0.32,
+      0.4,
+      0.04
+    ],
+    "final_rate": 0.04,
+    "best_rate": 0.72,
+    "meets_final_target": false,
+    "final_actor_mse": 0.050357088446617126,
+    "mean_actor_mse_last_100k": 0.0492364259606058,
+    "eval_csv": "49070186263/sacbc-cube-a30/eval.csv"
+  },
+  {
+    "alpha": 100,
+    "source_sha": "18b920b1a9271b82b39dc4dbc3148243b2d7bc82",
+    "training_run": 48954437862,
+    "checkpoint_audit_run": 48988905148,
+    "rates": [
+      0.0,
+      0.92,
+      0.88,
+      0.92,
+      0.96,
+      0.92,
+      0.96,
+      0.88,
+      0.88,
+      0.88,
+      1.0
+    ],
+    "final_rate": 1.0,
+    "best_rate": 1.0,
+    "meets_final_target": true,
+    "final_actor_mse": 0.040610186755657196,
+    "mean_actor_mse_last_100k": 0.040951605547558174,
+    "eval_csv": "48954437862/sacbc-cube/exp/sacbc-cube/sd0_sacbc_cube-single-play-singletask-task1-v0_a100.0/eval.csv"
+  },
+  {
+    "alpha": 300,
+    "source_sha": "5f4ac7997ddc75d9324cc6915a75952fc9afe8ab",
+    "training_run": 49070186263,
+    "completed_segment_jobs": [
+      150941976719,
+      150999182113,
+      151048729701,
+      151074834936
+    ],
+    "segment_next_steps": [
+      350000,
+      700000,
+      1000001,
+      1000001
+    ],
+    "checkpoint_sha256": "4c922c488199e97c684d845c701ab54e599833dc9e40b169625a2e4a6b7b6a0c",
+    "artifact": {
+      "repo": "edidada/cs285-spring2026",
+      "artifact_id": "16675502309",
+      "bytes": 14539771,
+      "sha256": "e05b34f94b9a4a271764c08fd71753551ad8ceb8d722f13dd694b164573c758d",
+      "api_digest_matches": true,
+      "zip_crc_pass": true
+    },
+    "rates": [
+      0.0,
+      1.0,
+      1.0,
+      0.88,
+      0.96,
+      0.96,
+      1.0,
+      0.84,
+      0.88,
+      0.76,
+      0.92
+    ],
+    "final_rate": 0.92,
+    "best_rate": 1.0,
+    "meets_final_target": true,
+    "final_actor_mse": 0.03813530132174492,
+    "mean_actor_mse_last_100k": 0.03823366219347173,
+    "eval_csv": "49070186263/sacbc-cube-a300/eval.csv"
+  }
+]

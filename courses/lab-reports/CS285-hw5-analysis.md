@@ -108,3 +108,19 @@ FQL两组到700k仍零成功率，不能用完成训练或低损失替代成功�
 cube 工件 `16672659393` 共 18061661 字节，SHA256 为 `64d8ece8b445e3c105b2893301d338132d9eaaddab9b6a856b4dfd4b8463cc1f`。soccer 工件 `16670060027` 共 17842711 字节，SHA256 为 `827d06e7537a0cfce22aa4ee988cd46d90b9c41a811ed102b5f198e2e36a6e5a`。两包整包 SHA256 与 API 一致、所有 ZIP 条目 CRC 通过，最终 checkpoint 的字节哈希与远程实际重载摘要一致。
 
 原 train.csv 保留 104/109 行，回滚前的重复点分别为 710k–730k 和 710k–780k。另存每步保留最后一条的 101 行派生视图。归档含原 CSV、配置、命令、完整训练日志的无损压缩、job 日志尾部与逐文件哈希。FQL 目标、三值对照、PDF 与提交 ZIP 仍待完成。[FQL 终态审计](CS285-hw5-evidence/49067882061/fql-completion-audit.json)
+
+## SAC+BC cube 三组 α 对照
+
+α=30 和 α=300 的四个分段 job 均成功结束，实际更新在第三段达到百万步。第四段重载已有终态并再次核对哈希，两个 checkpoint 均保持 `completed/1000001`。与此前通过独立实载审计的 α=100 合并，三组均为 seed 0、同一 cube 任务、25 回合评估。两代提交之间，SAC+BC agent、配置和 `uv.lock` 内容一致，训练入口增加了分段和恢复功能。[分段 Actions](https://github.com/edidada/cs285-spring2026/actions/runs/49070186263) · [三组审计](CS285-hw5-evidence/49070186263/sacbc-cube-three-alpha-audit.json)
+
+| α | 最终成功率 | 最好成功率 | 末 100k 训练记录的平均 actor MSE |
+| ---: | ---: | ---: | ---: |
+| 30 | 4%（1/25） | 72%（18/25） | 0.049236 |
+| 100 | 100%（25/25） | 100%（25/25） | 0.040952 |
+| 300 | 92%（23/25） | 100%（25/25） | 0.038234 |
+
+α=100 和 300 达到百万步最终 >75% 的要求，α=30 在 500k 达到其最高点后回落。随 α 增加，末段记录的 actor MSE 下降。α=300 在 100k 时已达到 100%，α=100 的最终成功率最高。三条曲线来自一次 seed 0 对照。[官方 HW5 SAC+BC 要求](https://rail.eecs.berkeley.edu/deeprlcourse/static/homeworks/hw5.pdf)
+
+![cube 三组 α 的成功率和 actor MSE](CS285-hw5-evidence/49070186263/sacbc-cube-alpha-comparison.png)
+
+两个新工件 `16675336697` 和 `16675502309` 的整包 SHA256 均与 API 一致，全部 ZIP 条目 CRC 通过，checkpoint 实际字节哈希匹配远程终态摘要。原 eval/train CSV、四段命令、摘要和训练日志归档。IQL 与 FQL 的后续组合仍在同一工作流执行，完整 HW5 PDF 和提交 ZIP 待完成。
