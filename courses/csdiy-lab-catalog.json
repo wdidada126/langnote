@@ -3838,11 +3838,13 @@
           "checkout_status": "已克隆并建立实验分支",
           "local_commit": "202f5b13a30e0f16f0508df3e71de0d09d89d4c8",
           "process_trace_branch": "edidada/hitos-process-trace",
-          "process_trace_commit": "51fed0c883fd3387ce7f4cdb9ef520ae7db56162"
+          "process_trace_commit": "51fed0c883fd3387ce7f4cdb9ef520ae7db56162",
+          "semaphore_branch": "edidada/hitos-semaphores",
+          "semaphore_commit": "e2a0774bfdd12e065153012c799d26bccdc79194"
         }
       ],
-      "status": "历史系统调用与进程轨迹公开实验通过，其余继续",
-      "labs_status": "历史Linux0.11系统调用iam/whoami已实现；202f5b1 / 49092182930 completed-success，完整内核编译、Bochs客体原C八用例50%+shell三用例30%及边界检查通过；两次环境/串口验收失败保留，最终整包API SHA256/CRC已核验。人工报告评分/正式提交及其余实验未完成；非2026当期发行 进程运行轨迹实验51fed0c / 49129957699 completed-success，原Bochs两种时间片、五子进程、N/J/R/W/E、磁盘日志与统计均通过，原系统调用评分回归通过。",
+      "status": "历史系统调用、进程轨迹、信号量公开实验通过，其余继续",
+      "labs_status": "历史Linux0.11系统调用iam/whoami已实现；202f5b1 / 49092182930 completed-success，完整内核编译、Bochs客体原C八用例50%+shell三用例30%及边界检查通过；两次环境/串口验收失败保留，最终整包API SHA256/CRC已核验。人工报告评分/正式提交及其余实验未完成；非2026当期发行 进程运行轨迹实验51fed0c / 49129957699 completed-success，原Bochs两种时间片、五子进程、N/J/R/W/E、磁盘日志与统计均通过，原系统调用评分回归通过。 信号量 e2a0774 / 49131517726 completed-success。Ubuntu POSIX 与 Bochs 0.11 各按序消费501项，峰值5/10，缓冲区清空，FIFO、单唤醒、删除唤醒、容量，以及原系统调用与进程轨迹回归通过，三轮工件整包核验。",
       "verified_at": "2026-11-03",
       "csdiy_source_path": "docs/操作系统/HITOS.md",
       "csdiy_source_blob": "5458cfd699d24657a277c700c827819033d2b9a7",
@@ -3919,6 +3921,22 @@
         ],
         "whole_artifact_api_digest_and_crc_verified": true,
         "report": "courses/lab-reports/HITOS-process-trace-analysis.md"
+      },
+      "semaphore_evidence": {
+        "source_sha": "e2a0774bfdd12e065153012c799d26bccdc79194",
+        "branch": "edidada/hitos-semaphores",
+        "run_id": 49131517726,
+        "conclusion": "success",
+        "workload_items_per_environment": 501,
+        "consumers_per_environment": 4,
+        "peak_items": [
+          5,
+          10
+        ],
+        "artifact_id": 16683452136,
+        "artifact_sha256": "add4067f582d2021245b95755ccb877fa96147021c2da670f382bb712ce0c1d2",
+        "whole_artifact_api_digest_and_crc_verified": true,
+        "report": "courses/lab-reports/HITOS-semaphores-analysis.md"
       }
     },
     {
