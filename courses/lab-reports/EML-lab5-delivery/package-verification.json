@@ -1,13 +1,13 @@
 {
   "package": "EML-lab5-public-self-study.zip",
-  "package_bytes": 46282,
-  "package_sha256": "f6692c5847b3a697a9c8ed6853e1ed62a20fb9342ea8e24f368115483f3ae75d",
+  "package_bytes": 56476,
+  "package_sha256": "17ba1634b32828cbcbbd4a1d24a5ddb7dffc333a8fad5e4af089f72dd5d49772",
   "zip_crc_pass": true,
   "every_entry_hash_verified": true,
-  "entry_count": 26,
-  "pdf_pages": 8,
-  "pdf_visual_review": "All eight final pages rendered and inspected; no clipping, overlap or missing glyphs observed.",
-  "patch_check": "Applied to clean f241215 starter; all five staged Git blobs match verified d913da8 source bytes.",
+  "entry_count": 41,
+  "pdf_pages": 9,
+  "pdf_visual_review": "All nine final pages rendered and inspected; no clipping, overlap or missing glyphs observed.",
+  "patch_check": "Applied to clean f241215 starter; all five staged Git blobs match verified d913da8/c04dbaa kernel source bytes.",
   "files": [
     {
       "file": "EML-lab5-delivery/.gitattributes",
@@ -16,13 +16,13 @@
     },
     {
       "file": "EML-lab5-delivery/README.md",
-      "bytes": 2476,
-      "sha256": "a59c28ad4216d9122e0bff3a288335f93f4ca730fcb769bb6e91cdd3000fe14b"
+      "bytes": 2808,
+      "sha256": "b9cd88ba9bb99537a74f4f8d3a9f6c259aee6b4a6372adff899020f265a4c391"
     },
     {
       "file": "EML-lab5-delivery/build-report.py",
-      "bytes": 9788,
-      "sha256": "5aea3d5e16d5e1b4e9ab0b26a4fa5d504c40874058e0b724741781764dfd3b2c"
+      "bytes": 11652,
+      "sha256": "d881a39cdfbf290f21837c571bf8f8b690d66f997866ca5f3f042556df5edd44"
     },
     {
       "file": "EML-lab5-delivery/self-study-x86.patch",
@@ -31,8 +31,8 @@
     },
     {
       "file": "EML-lab5-delivery/output/pdf/EML-lab5-report.pdf",
-      "bytes": 15888,
-      "sha256": "8a7c7360a7e749a41b93fdffef2d20409ced2f120aee6dcefbf60b3152d9b430"
+      "bytes": 17540,
+      "sha256": "a57acc714f70de04174e960bfc88d10d3b8d75f8f2246385a87247d47a1e29da"
     },
     {
       "file": "EML-lab5-delivery/source/kernels/starter_code/all_techniques.cc",
@@ -60,84 +60,159 @@
       "sha256": "0c157cc796e161c63ca52b9b8fe585658386030420fbd09a2a009d29e9af3791"
     },
     {
-      "file": "EML-lab5-evidence/48996840002/artifact-metadata.json",
-      "bytes": 824,
-      "sha256": "594a92e960c96d253b17dab0cbb2f38f65b006304ddc18a5f9bb828562c695e4"
+      "file": "EML-lab5-evidence/49012373804/all_techniques-chat-summary.json",
+      "bytes": 723,
+      "sha256": "090fd6d82ac6e95e423d8a9ffa0347ee4fcf33b62b9eb99669cf2059df52a829"
     },
     {
-      "file": "EML-lab5-evidence/48996840002/build-environment.txt",
-      "bytes": 86,
-      "sha256": "bca879bcab0e60387488cfde0830de6de256a48a36cfc373520dfc66eec019c4"
-    },
-    {
-      "file": "EML-lab5-evidence/48996840002/chat-summary.json",
-      "bytes": 724,
-      "sha256": "b0d3ac562b6637ba72338f17e76db6832d964c579c0a397bd618356e9520117e"
-    },
-    {
-      "file": "EML-lab5-evidence/48996840002/chat-transcript.log",
+      "file": "EML-lab5-evidence/49012373804/all_techniques-chat-transcript.log",
       "bytes": 258,
-      "sha256": "935ac06b0d1b918fdc20ac9b072636f234d9c5d61c2edac6d1ee64fdd66a0d12"
+      "sha256": "41649980817295dc0eca64e3aba9172c79cab15480bbc62b3ffc05408732c1e7"
     },
     {
-      "file": "EML-lab5-evidence/48996840002/compiler.txt",
+      "file": "EML-lab5-evidence/49012373804/all_techniques-evaluation.log",
+      "bytes": 238,
+      "sha256": "e4f190d0b88b980aa24416323edbf016e6586333e103d528b13c3b8df3f77781"
+    },
+    {
+      "file": "EML-lab5-evidence/49012373804/artifact-metadata.json",
+      "bytes": 830,
+      "sha256": "c32a0d4e4930e66c9a8fb4fb1c958ab44ab060671e040b73cb907d55ec60a6b0"
+    },
+    {
+      "file": "EML-lab5-evidence/49012373804/chat-comparison-summary.json",
+      "bytes": 6590,
+      "sha256": "6e18d80253b22c2dfe95ede0c4155bb27e5ade98106bb939683674c7f4735acf"
+    },
+    {
+      "file": "EML-lab5-evidence/49012373804/compiler.txt",
       "bytes": 246,
       "sha256": "59d1cbef41d4ae78d5063d525b7aa13d18dc0493ea00537efc19b2ee398cb5a8"
     },
     {
-      "file": "EML-lab5-evidence/48996840002/download-verification.json",
+      "file": "EML-lab5-evidence/49012373804/derived-kernel-summary.json",
+      "bytes": 1015,
+      "sha256": "e97094ed52facf787562f2616ca9d7b55b3c7b89c0cea5fa94f8c30475eb7b96"
+    },
+    {
+      "file": "EML-lab5-evidence/49012373804/download-verification.json",
       "bytes": 234,
-      "sha256": "fa379d08286f4c76729db5582077898e94a20906a6a65f2bd2a7f3294987c4db"
+      "sha256": "9cb2af4c84b28401f9b4b59ba64ffa49f2475dabcdbf4a58c21fc34f3d4fcf26"
     },
     {
-      "file": "EML-lab5-evidence/48996840002/downloaded-file-hashes.json",
-      "bytes": 2209,
-      "sha256": "402ef2d4a4d1029b6e77fcd35bd1092ed7cadac74f1d61e0989b18d251bb84ab"
+      "file": "EML-lab5-evidence/49012373804/downloaded-file-hashes.json",
+      "bytes": 5252,
+      "sha256": "494e4aca9968409c64596c746b2770f5892f12ab6ae9e6d63e0da34d1bdfc8a0"
     },
     {
-      "file": "EML-lab5-evidence/48996840002/evaluation.log",
-      "bytes": 1215,
-      "sha256": "91d51da2fb533ca576ff9cc6ba11f970629cc439da0cbb24db0fffa73450b4fe"
-    },
-    {
-      "file": "EML-lab5-evidence/48996840002/implementation-x86.patch",
+      "file": "EML-lab5-evidence/49012373804/implementation-x86.patch",
       "bytes": 11786,
       "sha256": "2f39174e830b1c7868e3b4513c38f0ce7cb9667157d1ad2766e4f651e037f6ad"
     },
     {
-      "file": "EML-lab5-evidence/48996840002/lscpu.txt",
+      "file": "EML-lab5-evidence/49012373804/loop_unrolling-chat-summary.json",
+      "bytes": 716,
+      "sha256": "ea2f1715ec8a70f698b1d85225f618992a6abde7ddecfa066a0ff2979133c38c"
+    },
+    {
+      "file": "EML-lab5-evidence/49012373804/loop_unrolling-chat-transcript.log",
+      "bytes": 255,
+      "sha256": "8824f7de84b7a897b5586c422a4d1689c99f8d668af35e8cb4dba081a840c4c4"
+    },
+    {
+      "file": "EML-lab5-evidence/49012373804/loop_unrolling-evaluation.log",
+      "bytes": 240,
+      "sha256": "09cf2dc4ed99dd10bd49e8feadf22e250448422738cdac2c7c2be61676c8ba1b"
+    },
+    {
+      "file": "EML-lab5-evidence/49012373804/lscpu.txt",
       "bytes": 3189,
-      "sha256": "d893a2e1fe38c883e9c6304826742490a3e71cb4324cac80c4809870147219b4"
+      "sha256": "7630af067e8703adb64f6501b9ec80e82044e70f37a3df588a41eedc86b6ca24"
     },
     {
-      "file": "EML-lab5-evidence/48996840002/model-download.log",
-      "bytes": 24700,
-      "sha256": "cfbc94941fb821258813e26006684c38f40ae4835fb3ce1cb41978dff5d4bd4a"
+      "file": "EML-lab5-evidence/49012373804/model-download.log",
+      "bytes": 23323,
+      "sha256": "bdd477e1bbeead2c14079264eb88c3978e1da8b84b3a89df8dd4c12e1d2260d7"
     },
     {
-      "file": "EML-lab5-evidence/48996840002/original-Makefile",
+      "file": "EML-lab5-evidence/49012373804/multithreading-chat-summary.json",
+      "bytes": 719,
+      "sha256": "d98a5b66140d1c6cf1c32ab6730e7b6c68f50e91ac04f3c5e100d825b98aed89"
+    },
+    {
+      "file": "EML-lab5-evidence/49012373804/multithreading-chat-transcript.log",
+      "bytes": 253,
+      "sha256": "a24accb05f58e9f75ff4f68700b63b38624b24bf8ae7c123fb56e5cdbd251cd1"
+    },
+    {
+      "file": "EML-lab5-evidence/49012373804/multithreading-evaluation.log",
+      "bytes": 240,
+      "sha256": "1af7b9fede87fd577d944f8ac8ef8eb5ce9b67749aeba3b13d1b22ae16030750"
+    },
+    {
+      "file": "EML-lab5-evidence/49012373804/multithreading_loop_unrolling-chat-summary.json",
+      "bytes": 734,
+      "sha256": "6e3b69465cab4d4125766792a40958bd500534979c3e6208ce3306beae901084"
+    },
+    {
+      "file": "EML-lab5-evidence/49012373804/multithreading_loop_unrolling-chat-transcript.log",
+      "bytes": 253,
+      "sha256": "42ca5297d41f4312cc8ad1554d61442cbce36f3f2455795ea25aa605b53797e9"
+    },
+    {
+      "file": "EML-lab5-evidence/49012373804/multithreading_loop_unrolling-evaluation.log",
+      "bytes": 268,
+      "sha256": "fd2a43f3a1ee9a927952fe7b3fd1082ae4825e62692f4723a66b230f8a5d8dd9"
+    },
+    {
+      "file": "EML-lab5-evidence/49012373804/original-Makefile",
       "bytes": 2272,
       "sha256": "97484f367d7b5b16d664e3d228c8a315b74b0973dcd976f150154b7eb1908f22"
     },
     {
-      "file": "EML-lab5-evidence/48996840002/run.json",
-      "bytes": 2159,
-      "sha256": "c4baeed521f3fde3ca881debc110718a2f8893b21d129539b8deea52df6c133a"
+      "file": "EML-lab5-evidence/49012373804/reference-chat-summary.json",
+      "bytes": 709,
+      "sha256": "3459e7383e7f268900194d7349f46bc9584cbb523964327e66b0126c711a09b3"
     },
     {
-      "file": "EML-lab5-evidence/48996840002/source-sha.txt",
+      "file": "EML-lab5-evidence/49012373804/reference-chat-transcript.log",
+      "bytes": 255,
+      "sha256": "c00287e5cd01405e4c9854a53f43494db5f1d330650bda8bed7e8252747d82ee"
+    },
+    {
+      "file": "EML-lab5-evidence/49012373804/reference-evaluation.log",
+      "bytes": 230,
+      "sha256": "c2ed3cc1c22f8175b8a503409818c33c71c995e6fbedb6dedf37e24eaca08bad"
+    },
+    {
+      "file": "EML-lab5-evidence/49012373804/run.json",
+      "bytes": 1958,
+      "sha256": "5be56c457b37eafafa93a436d1365a5bd13451c00862ae11c96f148db8d5912b"
+    },
+    {
+      "file": "EML-lab5-evidence/49012373804/simd_programming-chat-summary.json",
+      "bytes": 727,
+      "sha256": "e9dade25ff56570cedf9ed12d9c95b7c2ac1667b5dad60a353ebe10fb90f327a"
+    },
+    {
+      "file": "EML-lab5-evidence/49012373804/simd_programming-chat-transcript.log",
+      "bytes": 260,
+      "sha256": "136e2b0d3f90c5574bff326e756baad39aa345f7458bbdf1f1368d9e290b039b"
+    },
+    {
+      "file": "EML-lab5-evidence/49012373804/simd_programming-evaluation.log",
+      "bytes": 244,
+      "sha256": "10e26b1cefbfc6e538c22fb8ff4aa6240402cfadf717de21012b077269c3c7c1"
+    },
+    {
+      "file": "EML-lab5-evidence/49012373804/source-sha.txt",
       "bytes": 41,
-      "sha256": "f2ae4890592bf02809df570141dcfd1ee54a30f51343da2809e510615f7568c7"
+      "sha256": "28577103c57f7ba9c36c091f82ccbe1653064c32d2464f74f15bf3a804b4506a"
     },
     {
-      "file": "EML-lab5-evidence/48996840002/submodules.txt",
+      "file": "EML-lab5-evidence/49012373804/submodules.txt",
       "bytes": 69,
       "sha256": "1a346fea5c392e3c0745481570ee767b5684f3c03306a117bed88928079b09e4"
-    },
-    {
-      "file": "EML-lab5-evidence/48996840002/summary.json",
-      "bytes": 1343,
-      "sha256": "8133a1449ebb13f52a2187a41cc88a2423a7835816077faa0d98b43aa690fd9c"
     }
   ]
 }

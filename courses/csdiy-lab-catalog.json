@@ -9473,7 +9473,7 @@
         }
       ],
       "status": "Fall2026公开材料已核实；实现未完成",
-      "labs_status": "Lab0原20epoch训练92.83%；Lab1数学/理论检查通过但GPU性能未验收；Lab2实现检查通过、真实Gemma401受限；Lab3原数据预测器训练/7项检查通过，真实VWW随机92.134%/进化92.878%，60M/250KB/92%三条件通过；Q10 A可行/B必经72KB下界已证明，Q1/Q8未完成；Lab4量化/通道保护/自动缩放代码已实现，7edbf02 / 48994626203八项检查及原公开测试通过，真实OPT原40窗口基线48994892910通过，PPL14.468928；完整八组量化比较48997087713缺zstandard失败，c3a56f4补依赖，48997286033运行中。2026-11-06未见Lab5链接为历史快照；2026-12-13已核验Lab5两份官方DOCX完整artifact哈希/CRC；tinychat-tutorial五项x86内核48996382323原始评价全通过，组合加速7.15倍；原聊天48996840002成功，8页PDF/26文件ZIP已验；各技术端到端聊天性能对比待做",
+      "labs_status": "Lab0原20epoch训练92.83%；Lab1数学/理论检查通过但GPU性能未验收；Lab2实现检查通过、真实Gemma401受限；Lab3原预测器训练及Q9真实NAS通过，Q1十一组完整4030图像评价49012598948成功，Q8四约束双配置八次评价49013185415成功，Q10 A可行/B必经72KB下界已证明，答案及调优参数5f901d5；原四约束300候选随机搜索49067075208运行中；Lab4八项检查、原40窗口基线PPL14.468928及八组原量化比较48997286033成功，auto-scale PPL17.922625；c477b3c五张原题图49066598633成功且完整artifact哈希CRC已验，书面答案补齐，量化大工件仍下载核验，公开交付审计待完成；Lab5 c04dbaa / 49012373804六项原内核及六种完整聊天成功，输出12/13步不同，整轮观察比5.758不称等token加速；九页PDF及41文件ZIP已渲染/哈希CRC校验，所选x86公开自学范围完成，无正式提交",
       "verified_at": "2026-11-06",
       "csdiy_source_path": "docs/机器学习系统/EML.md",
       "csdiy_source_blob": "b31c33e1dff01906701113142efc779ae20a8208",
@@ -10603,14 +10603,14 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/cs285-spring2026",
           "local_path": "D:\\develops\\git\\github\\py\\cs285-spring2026",
-          "labs_status": "HW1公开自学交付已验收，正式提交未做；HW2 40bc56a / 48948623395的18组训练、五项条件、PDF及89文件ZIP已验收；HW3 7409bb5 / 48950441394整体cancelled，11组完整训练及对照曲线已核验；HalfCheetah fixed/auto最高10389/9515、Hopper clip最高2156；Pacman因6小时上限取消，仅记录408k/最高平均评估1397，完整预算/PDF/ZIP待完成；HW4 2f8bd2b / 48951044847十项独立检查通过，完整模型训练及交付未验收；HW5原18b920b的cube alpha100百万步checkpoint经48988905148审计确认完成、最终成功率100%，soccer05eeac4 / 48989377163续训百万步成功，最终16%/最好28%，checkpoint completed/1000001且完整artifact哈希CRC已验，IQL/FQL及额外alpha扫描和完整交付未验收",
+          "labs_status": "HW1公开自学交付已验收，正式提交未做；HW2 40bc56a / 48948623395的18组训练、五项条件、PDF及89文件ZIP已验收；HW3 7409bb5 / 48950441394整体cancelled，11组完整训练及对照曲线已核验；HalfCheetah fixed/auto最高10389/9515、Hopper clip最高2156；旧Pacman因6小时上限取消，仅记录408k/最高平均评估1397；新58b7eee完整checkpoint通过五项实际Atari/训练循环恢复检查，49065342690按原百万步预算从头新训练，segment1运行中，完整预算/1500门槛/PDF/ZIP待完成；HW4 2f8bd2b / 48951044847十项独立检查通过，完整模型训练及交付未验收；HW5原18b920b的cube alpha100百万步checkpoint经48988905148审计确认完成、最终成功率100%，soccer05eeac4 / 48989377163续训百万步成功，最终16%/最好28%，checkpoint completed/1000001且完整artifact哈希CRC已验，IQL/FQL及额外alpha扫描和完整交付未验收",
           "work_branch": "edidada/hw5",
           "checkout_status": "HW5 cube alpha100完整训练已核验，soccer从600001续训至百万步已核验、最终16%/最好28%；其他实验及整份作业未完成",
           "local_commit": "05eeac4a6f0d6ab8ad15dad00fe2d124fe3d77d8"
         }
       ],
       "status": "公开源码已核实；期次以各仓库说明为准",
-      "labs_status": "HW1公开自学交付已验收，正式提交未做；HW2 40bc56a / 48948623395的18组训练、五项条件、PDF及89文件ZIP已验收；HW3 7409bb5 / 48950441394整体cancelled，11组完整训练及对照曲线已核验；HalfCheetah fixed/auto最高10389/9515、Hopper clip最高2156；Pacman因6小时上限取消，仅记录408k/最高平均评估1397，完整预算/PDF/ZIP待完成；HW4 2f8bd2b / 48951044847十项独立检查通过，完整模型训练及交付未验收；HW5原18b920b的cube alpha100百万步checkpoint经48988905148审计确认完成、最终成功率100%，soccer05eeac4 / 48989377163续训百万步成功，最终16%/最好28%，checkpoint completed/1000001且完整artifact哈希CRC已验，IQL/FQL及额外alpha扫描和完整交付未验收",
+      "labs_status": "HW1公开自学交付已验收，正式提交未做；HW2 40bc56a / 48948623395的18组训练、五项条件、PDF及89文件ZIP已验收；HW3 7409bb5 / 48950441394整体cancelled，11组完整训练及对照曲线已核验；HalfCheetah fixed/auto最高10389/9515、Hopper clip最高2156；旧Pacman因6小时上限取消，仅记录408k/最高平均评估1397；新58b7eee完整checkpoint通过五项实际Atari/训练循环恢复检查，49065342690按原百万步预算从头新训练，segment1运行中，完整预算/1500门槛/PDF/ZIP待完成；HW4 2f8bd2b / 48951044847十项独立检查通过，完整模型训练及交付未验收；HW5原18b920b的cube alpha100百万步checkpoint经48988905148审计确认完成、最终成功率100%，soccer05eeac4 / 48989377163续训百万步成功，最终16%/最好28%，checkpoint completed/1000001且完整artifact哈希CRC已验，IQL/FQL及额外alpha扫描和完整交付未验收",
       "verified_at": "2026-11-02",
       "csdiy_source_path": "docs/深度学习/CS285.md",
       "csdiy_source_blob": "435ed15a3c3ae85485a48512da2e86db04854438",

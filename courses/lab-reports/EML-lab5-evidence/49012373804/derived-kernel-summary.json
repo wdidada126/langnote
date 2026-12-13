@@ -1,0 +1,36 @@
+{
+  "source_sha": "c04dbaa300b316d991f508776894de70f2b7bf9d",
+  "measurements": {
+    "reference": {
+      "average_ms": 335.207001,
+      "gops": 0.782034,
+      "speedup_vs_reference": 1.0
+    },
+    "loop_unrolling": {
+      "average_ms": 193.897995,
+      "gops": 1.351963,
+      "speedup_vs_reference": 1.7287801299853565
+    },
+    "multithreading": {
+      "average_ms": 142.330994,
+      "gops": 1.841785,
+      "speedup_vs_reference": 2.355123024012605
+    },
+    "simd_programming": {
+      "average_ms": 200.576996,
+      "gops": 1.306949,
+      "speedup_vs_reference": 1.671213587225127
+    },
+    "multithreading_loop_unrolling": {
+      "average_ms": 90.688004,
+      "gops": 2.890592,
+      "speedup_vs_reference": 3.696266167684096
+    },
+    "all_techniques": {
+      "average_ms": 53.324001,
+      "gops": 4.915996,
+      "speedup_vs_reference": 6.2862312413504
+    }
+  },
+  "scope": "Parsed from unchanged original evaluation logs in the same six-chat run."
+}

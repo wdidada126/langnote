@@ -1,6 +1,6 @@
-# EML Fall2026 Lab5：原始 x86 内核、单轮聊天与公开交付通过
+# EML Fall2026 Lab5：x86 内核、六种完整聊天比较与公开交付通过
 
-最新结论：最终源码 d913da8 / 48996840002 原六项评价与原始单轮聊天均成功，8页PDF和26文件ZIP已校验。各技术的完整端到端聊天性能对比尚未执行；以下早期状态以末尾终态为准。
+最新结论：c04dbaa / 49012373804 原六项评价及六种实现的完整聊天比较均成功，九页PDF和41文件ZIP已更新校验。原题所选x86公开自学范围已完成；无正式身份提交或官方评分。以下早期“待做”记录按末尾终态更新。
 
 [官方课程页面](https://hanlab.mit.edu/courses/2026-fall-65940)的Lab5链接指向[lab5_release文件夹](https://drive.google.com/drive/folders/1ZA9ZpLFHnEXr8sJ-e4lkJyMGvtoQ55A0)。公开文件夹HTML已实际读取，列出实验说明 `MIT_Efficient_AI_Lab_5_Optimize_LLM_on_Edge.docx`（file ID 1yquttSVqB-h_v1nL3AlRkc7QuPdcnavs）和报告模板（1t04rVyodmLKp53rZpq8mmZjdG12sjjGF）。文档预览页面也可读取；文件夹清单归档EML-lab5-evidence/public-folder-inventory.json。
 
@@ -66,5 +66,28 @@
 `c04dbaa300b316d991f508776894de70f2b7bf9d` / [49012373804](https://github.com/edidada/tinychat-tutorial/actions/runs/49012373804) 正在同一runner上按reference、loop、thread、SIMD、thread+loop、all顺序，分别执行原evaluate.sh单项检查并运行一轮原chat。模型只下载一次，保留原prompt、512生成上限和采样参数；归档每次完整响应、原decode profiler与进程启动至下一USER提示的整轮耗时。summary将检查六轮均完成并披露响应/步数是否一致，单次顺序观测不提供置信区间或普遍加速结论。尚未取得比较终态；原d913da8的报告和单轮结果仍保留原源码绑定。
 
 同一c04dbaa的原六项完整评价和单轮聊天回归49012373684现已completed-success；只改harness参数化及新增比较工作流，五个内核未改动。以上任务不取消或替换正在运行的Lab4量化比较。
+
+## 六种完整聊天终态与最终公开交付
+
+`c04dbaa300b316d991f508776894de70f2b7bf9d` / [49012373804](https://github.com/edidada/tinychat-tutorial/actions/runs/49012373804) 已completed-success。同一AMD EPYC7763、4逻辑CPU runner顺序执行原reference与五种优化，每种先通过原m1/n32000/k4096、10次计时的内核正确性检查，再使用原QM_x86模型完成一整轮聊天。原模型MD5、O0/AVX2/FMA编译选项、512生成上限和采样配置保留；六种都返回下一个USER提示后才由harness停止交互循环。
+
+| 实现 | 内核均值ms | 内核GOPs | 完整轮次秒 | decode均值ms / 步数 | 观察到的整轮时间比 |
+|---|---:|---:|---:|---:|---:|
+| reference | 335.207001 | 0.782034 | 879.730 | 16866.980 / 12 | 1.000 |
+| loop unrolling | 193.897995 | 1.351963 | 525.222 | 10054.620 / 12 | 1.675 |
+| multithreading | 142.330994 | 1.841785 | 401.899 | 7938.631 / 12 | 2.189 |
+| SIMD | 200.576996 | 1.306949 | 542.769 | 10192.583 / 13 | 1.621 |
+| thread+loop | 90.688004 | 2.890592 | 254.438 | 5023.132 / 12 | 3.458 |
+| all techniques | 53.324001 | 4.915996 | 152.785 | 3139.867 / 13 | 5.758 |
+
+本次同runner组合**线性内核**加速约6.286倍，不能混用旧Intel7.15或旧AMD6.23基线。整轮包括进程/模型初始化、prompt处理、采样、decode及返回下一提示，原decode profiler不含初始prompt处理，二者计时范围不同。
+
+全部使用同一问题，但输出略有不同：reference/loop/thread/thread+loop为“The answer to 2+2 is 4.”，SIMD/all为“The answer to 2 plus 2 is 4.”，对应12/13个profile步骤。因此5.758等整轮比值是不同实际生成工作的观察值，**不是等token工作量的受控加速比**。每种仅一次顺序观察，无随机顺序控制或置信区间；不声称普遍性能。原summary的responses_identical=false和decode_counts_identical=false原样保留。
+
+完整artifact16635226907为18743字节，SHA256 `12f40474f59a7d59a9c010c29c832244ca278513c763e63e1068beb146e4635c` 与API digest一致，全部ZIP CRC通过。[六次原summary](EML-lab5-evidence/49012373804/chat-comparison-summary.json)、每次原评价日志/聊天记录、环境、模型校验和完整下载验证均归档。`derived-kernel-summary.json`明确标为从同run原日志解析；没有改写下载结果。
+
+最新[九页PDF](EML-lab5-delivery/output/pdf/EML-lab5-report.pdf)已补齐六次聊天表和上述限制，九页全部渲染检查，SHA256 `a57acc714f70de04174e960bfc88d10d3b8d75f8f2246385a87247d47a1e29da`。最新[41文件ZIP](EML-lab5-delivery/output/EML-lab5-public-self-study.zip)为56476字节，SHA256 `17ba1634b32828cbcbbd4a1d24a5ddb7dffc333a8fad5e4af089f72dd5d49772`，全部CRC及逐文件SHA通过，[清单](EML-lab5-delivery/package-verification.json)记录实际字节。此版本替代当前交付路径的旧八页版本，旧哈希仅为上文历史快照。补丁仍逐字节相同，另经git diff确认d913da8→c04dbaa五个内核没有变化；已实际应用的官方starter审计继续有效。
+
+逐项核对官方公开要求：所选x86五项优化实现、原正确性与GOPs、每项机制解释、原模型聊天部署、各技术端到端观察、含代码PDF和可应用patch均具备证据。故所选x86公开自学范围完成；不虚构学生ID、Canvas提交、官方分数、ARM结果或个人物理设备性能。
 
 当前提交回归工件16633202309已完整核验：10701 bytes，SHA256 `bc699aa4013748e3467548f1a947871c717130282a891c4548ff7fdbbdca9ce0` 与API digest一致，全部ZIP CRC通过。六项Count=10、原单轮chat completed_turn=true，两个summary均指向c04dbaa；当前内核patch与已交付d913da8补丁逐字节相同。[原始日志与summary](EML-lab5-evidence/49012373684/chat-summary.json)已归档，不改写先前PDF或混合不同runner的性能值。六种完整聊天比较49012373804仍在运行，未以本次单轮回归代验。

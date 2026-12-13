@@ -35,3 +35,9 @@ Soccer 部分进度已由修正审计 48989137277 / f347fa1 远程确认：check
 图按原CSV绘制并已目视检查，虚线标记原600001 checkpoint的续训位置。完整Actions artifact16628053337为13035291 bytes，SHA256 `0c40fc1f85a53ab9eebbbc152dbe9a6b806428ab70f6506cd6c88ea9bdcc7fe0` 与API digest一致，所有ZIP entry CRC通过。最终checkpoint9346489 bytes、SHA256 `a637bf1b28679ac6c7d8d2cee79b72e93b3c32fc6329b23ff0e8da787ddc8c41`。完整包已下载至本地Temp，报告仓库保留checkpoint哈希、原CSV/flags/命令/续训来源，以及无损gzip压缩的完整5003631-byte训练日志；解压后的日志SHA256 `1ec694083d276dd6dbf0143d883c9f0a0f12477372c9933f5a10debf10b4899f`。
 
 原六组工作流48954437862中，IQL cube/soccer仍in_progress、FQL cube/soccer仍queued；未重启现有队列，也未把原失败的SAC+BC jobs改记为成功。cube已完成的独立审计证据与本次soccer成功续训分别保留。
+
+## IQL/FQL 原队列终态复查（2026-12-13）
+
+原48954437862现已completed-failure，六个job全部结束；不再沿用上文IQL运行/FQL排队的历史状态。四组IQL/FQL各有12MB左右原工件，尚需区分实际训练步数、checkpoint状态及是否只是末尾系统python缺torch导致失败；job failure本身不证明百万步未运行，也不证明已完成。
+
+`763c996`新增专用四组只读工件审计，不重新训练：下载原48954437862各工件，在uv的torch环境重载原checkpoint，记录status/next_step/SHA256、optimizer/RNG、模型tensor形状、完整原eval.csv与命令。原六组训练workflow的末尾验收改用同一uv环境，修复已知系统python缺torch问题，并改为手动触发，避免修复本身自动重复六组训练。源码中的模型/损失/数据/预算没有改变；等待审计结果后仅恢复实际未完成项。正式全比较及额外alpha扫描仍待完成。

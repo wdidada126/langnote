@@ -1,0 +1,73 @@
+{
+  "source_sha": "c477b3ccabfd1344414419263ccfca492e779f1f",
+  "model_id": "facebook/opt-1.3b",
+  "model_revision": "3f5c25d0bc631cb57ac65913f76e22c2dfb61d62",
+  "device": "cpu",
+  "dtype": "float32",
+  "layer_index": 10,
+  "sample_ratio": 1.0,
+  "figures": [
+    {
+      "name": "original-linear-fixture",
+      "file": "original-linear-fixture.png",
+      "axes": 3,
+      "sha256": "2b7b0798c2363156f41716451702047973d08af1154c949c0b67ff405ff3f716"
+    },
+    {
+      "name": "original-fc-fixture",
+      "file": "original-fc-fixture.png",
+      "axes": 9,
+      "sha256": "c1cc301b560cb3fb2139f63ff3093c600b1829e25ccbbae31a3cec56e9188637"
+    },
+    {
+      "name": "opt-layer10-fp32",
+      "file": "opt-layer10-fp32.png",
+      "axes": 6,
+      "sha256": "1d53b7c36831e9cea3b213a3895ccfa3f4d4bb27d2e4c17fc2d19b80abd6069b"
+    },
+    {
+      "name": "opt-layer10-4bit",
+      "file": "opt-layer10-4bit.png",
+      "axes": 6,
+      "sha256": "ee9abcbbf23fb460879a0a7ac2104a234a565511867393003c24e1b6e38f464e"
+    },
+    {
+      "name": "opt-layer10-2bit",
+      "file": "opt-layer10-2bit.png",
+      "axes": 6,
+      "sha256": "1074dde3e1acb3b7d4d26a2515f71b2776f342561173ea586375e6caaf50747f"
+    }
+  ],
+  "formal_submission": false,
+  "target_weight_shapes": {
+    "model.decoder.layers.10.self_attn.k_proj.weight": [
+      2048,
+      2048
+    ],
+    "model.decoder.layers.10.self_attn.v_proj.weight": [
+      2048,
+      2048
+    ],
+    "model.decoder.layers.10.self_attn.q_proj.weight": [
+      2048,
+      2048
+    ],
+    "model.decoder.layers.10.self_attn.out_proj.weight": [
+      2048,
+      2048
+    ],
+    "model.decoder.layers.10.fc1.weight": [
+      8192,
+      2048
+    ],
+    "model.decoder.layers.10.fc2.weight": [
+      2048,
+      8192
+    ]
+  },
+  "target_weight_elements": 50331648,
+  "recovery_scope": "Exact clones of all six layer-10 matrices; these are the only parameters changed by the original peek function.",
+  "status": "five_original_figures_completed",
+  "original_weights_restored": true,
+  "limitation": "CPU pseudo quantization histograms and original fixture checks; no packed low-bit storage or speed claim."
+}

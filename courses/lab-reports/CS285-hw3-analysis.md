@@ -71,3 +71,15 @@ clipped double-Q最高回报2155.79满足至少一次1500的要求；末次1488.
 对照图由 `CS285-hw3-evidence/48950441394/plot-comparisons.py` 从归档CSV生成，统计在 `comparisons/comparison-summary.json`；三图已目视检查。本地只读取原始数据并绘图，未执行模型或训练。
 
 Pacman取消原因已由job annotations确认：`The job has exceeded the maximum execution time of 6h0m0s`，不是观察端超时，也不是已完成原百万步。原注释JSON已归档。
+
+## Pacman 完整状态恢复与原预算新训练（2026-12-13）
+
+独立worktree/分支 `edidada/hw3-pacman-resume` 当前源码 `58b7eee1a9b426736b67c632d48226a013bb5601`。新增checkpoint同时保存在线/目标网络、Adam、LR scheduler、原replay的有效前缀及全部索引、三个实际ALE/Gym环境与wrapper状态、当前观察/步数/logger、Python/NumPy/Torch RNG。ALE使用原0.7.5的clone_state(include_rng=True)/restore_state；完整ZIP原子写入，恢复结束后再恢复全局RNG。replay保留原百万transition容量，按有效前缀流式写读，未缩小正式训练配置。
+
+首次b12b05a / 49014126693失败：Gym0.25旧RandomNumberGenerator的deepcopy reducer与NumPy1.26构造器签名不兼容。6766ac0显式保存bit-generator状态并保留Gym类接口，49014327062四项实际Atari检查通过。554031d / [49065008578](https://github.com/edidada/cs285-spring2026/actions/runs/49065008578)进一步通过五项checkpoint测试和原HW3数学/集成检查：空buffer恢复、实际观测/动作/更新/optimizer/RNG逐值一致、TimeLimit强制终止后reset、失败写入保留旧ZIP、身份不符拒绝，以及实际训练循环16步连续运行对比8+恢复到16步。这些小夹具只证明恢复机制，不替代百万步训练。
+
+当前完整训练 [49065342690](https://github.com/edidada/cs285-spring2026/actions/runs/49065342690) 已启动，同SHA恢复检查gate成功，segment1运行中。原mspacman.yaml、总1,000,000步、seed1、batch32、doubleQ、target周期2000、每10000步10回合评价均保留；四段远程job每段最多280000步/270分钟，跨job恢复完整状态，epsilon和LR仍按全局百万步调度。最终审计必须实际重载checkpoint证明completed/next_step=1000000，并核对最高平均评估≥1500；当前不宣称达到。
+
+旧408k产物缺失完整状态，因此本次从头开始一条新轨迹，不能称无损接续旧408k。旧a3dc47b的49065237274已确认completed-cancelled，被修正依赖记录方式的58b7eee版本替代；没有因观察超时重启训练。最终PDF、完整ZIP和Pacman正式预算/门槛仍待完成。
+
+恢复检查的完整artifact16655094738为3384字节，SHA256 `f62488cc9c4fc4be6ac033bacd567806c513b31bedb9dd13e7aeeec2b3f4d0f4` 与API digest一致、全部CRC通过；[原五项checkpoint日志](CS285-hw3-evidence/49065008578/hw3-checkpoint-checks.log)和原九项HW3检查日志已归档，均实际输出Ran/OK。

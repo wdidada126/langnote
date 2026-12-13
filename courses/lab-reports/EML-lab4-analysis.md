@@ -1,6 +1,6 @@
 # EML Fall2026 Lab4：量化与AWQ（部分完成）
 
-最新结论：八项数值检查及原40窗口OPT基线通过，dense PPL=14.468928；完整量化比较首次因解压依赖失败，已补依赖重跑。以下历史检查状态以末尾终态记录为准。
+最新结论：八项数值检查、原40窗口OPT基线和八组完整量化比较均成功；auto-scale PPL=17.922625。原两张夹具图及OPT第10层FP32/4bit/2bit三张图也已远程成功生成，书面答案同步c477b3c。量化完整大工件仍在下载核验，整份公开范围交付待最后审计；以下历史状态以末尾记录为准。
 
 原题为notebooks仓库SOURCE.json导入的官方Lab4；分支 `edidada/mit-65940-f26-notebooks-labs`。源码 `6ed80e382adac971a77b6b669c143c5c9b297399` 已补齐所有YOUR CODE实现区：线性scale/round/zero-point/clamp、非对称scale与zero-point、对称权重scale、逐输出通道权重量化、整数全连接的输入zero-point补偿和重缩放、1%显著通道/随机通道原精度保护、显著通道scale-up和scale-back，以及20点自动缩放网格搜索。
 
@@ -23,3 +23,29 @@
 已继续推送 `fa0ce6d1bf79d25e2a606ebe2077a5b654787710` / [48997087713](https://github.com/edidada/mit-65940-f26-notebooks/actions/runs/48997087713)，运行原 Pile 校准默认256个有效文本、512-token切块，以及八组原40窗口评价：普通3bit/group128、显著1%保护、随机1%保护、scale=1/2/3/4、原20点自动缩放。每组重新加载同revision原模型，导出实际校准特征、token哈希、逐组PPL和summary；不降低窗口或校准预算。首次该 run 已 failure：原 Pile 数据使用 zstd 压缩，环境缺少可选解压依赖，报 Compression type zstd not supported，尚未执行量化PPL。失败日志已归档；`c3a56f4` 只增加 `zstandard==0.25.0` 依赖后重跑，保留原数据与预算。对应可选依赖机制见 [fsspec 官方源码](https://github.com/fsspec/filesystem_spec/blob/master/fsspec/compression.py)。
 
 这些仍是 FP32 伪量化实验；函数名中的 fp16 指保护策略，CPU执行时实际保护原FP32权重。原 get_model_size 的统一3bit估计不含混合精度保护额外开销，亦非真实压缩文件大小。真实低比特部署、GPU时延、全部图表与书面答案仍未完成。
+
+## 八组原预算量化比较终态
+
+源码 `c3a56f4fe1947630b53cab2221a67eb987cc8425` / [48997286033](https://github.com/edidada/mit-65940-f26-notebooks/actions/runs/48997286033) 已completed-success。每组重新加载原facebook/opt-1.3b revision `3f5c25d0bc631cb57ac65913f76e22c2dfb61d62`，CPU FP32执行，原WikiText 40×2048窗口、81880个因果预测位置；没有缩减预算。
+
+| 方法 | PPL |
+|---|---:|
+| 原dense基线（独立run48994892910） | 14.468928 |
+| 普通3bit/group128 | 123.276085 |
+| 保护1%显著通道原精度 | 17.143986 |
+| 随机保护1%通道 | 120.051231 |
+| scale1 | 123.276085 |
+| scale2 | 18.933119 |
+| scale3 | 19.228577 |
+| scale4 | 21.254631 |
+| 原20点auto-scale | 17.922625 |
+
+显著通道保护接近原17.15参考值（实测四舍五入为17.14，未改写成17.15）；随机保护超过100，scale2和auto分别四舍五入为18.93、17.92。scale先降低后升高，书面答案解释显著激活放大权重误差、适度缩放减少其有效误差，以及过大组极值/量化步长伤害其他通道的权衡。原默认校准采集256个合格短文本，拼接形成127个512-token块、65024 tokens，不能误写成256个完整块；145个线性模块特征已导出。token SHA256 `a1138c29fee975ee33e12b86d54e94243b137fead56e5c48fc78c30cfea65fe3`，特征文件SHA256 `3c1aa94209a5b283b8af94fdb5ea61bf0fe06c14671c4938536c9c44ba2c6197`。
+
+每组原统一3bit估计4152861440 bits，实际参数仍5263032320字节FP32；不能由伪量化得出实际压缩文件或加速结论。公开编号题不要求实际GPU时延或packed低bit部署，不把这些额外工程目标虚构为必交项。当前已提取原summary并验证该ZIP条目CRC；181279263字节完整工件16635841406仍在下载，待全包SHA256/CRC核对后归档。
+
+## 原题图表和答案
+
+源码 `c477b3ccabfd1344414419263ccfca492e779f1f` / [49066598633](https://github.com/edidada/mit-65940-f26-notebooks/actions/runs/49066598633) 已completed-success：原线性量化夹具图、原整数FC夹具图，以及实际OPT第10层六个矩阵全部50331648个权重的FP32/4bit/2bit直方图，共五张。调用原函数，sample_ratio=1.0，没有对子图权重抽样；仅缓存本次确实会改动的六个矩阵，原peek每次恢复后检查逐值一致。五图已渲染目视检查，[原summary与PNG](EML-lab4-evidence/49066598633/lab4-plot-results/summary.json)归档。完整artifact16656395974为585231字节，SHA256 `f4beba62ce7e7a82eb51fd98daa9dabac49c05dadff081c8b6faa4878c3adb3c` 与API一致、全部CRC通过。
+
+该源码补全Q2.1/Q2.2唯一正确选项、Q5.3/Q6.2解释及Q6.3实测结果。独立检查49066598530（Lab4八项）、49066598512（Lab3七项）和49066598648（Lab0/Lab2）均completed-success；模型实测继续分别绑定c3a56f4/c477b3c，不伪称答案后续SHA重新跑过全部模型。

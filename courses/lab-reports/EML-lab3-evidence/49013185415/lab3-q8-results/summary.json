@@ -1,0 +1,667 @@
+{
+  "source_sha": "743b2e06a92ba267f0bbd4017e08a3a002663ab6",
+  "device": "cpu",
+  "seed": 1,
+  "formal_submission": false,
+  "results": [
+    {
+      "constraint_name": "macs_50",
+      "configuration": "original_weak",
+      "constraint": {
+        "millionMACs": 50
+      },
+      "architecture": {
+        "ks": [
+          7,
+          7,
+          3,
+          7,
+          5,
+          7,
+          3,
+          5,
+          7,
+          3,
+          5,
+          7,
+          3,
+          5,
+          7,
+          5,
+          5,
+          5,
+          5,
+          7
+        ],
+        "e": [
+          4,
+          4,
+          4,
+          3,
+          6,
+          6,
+          4,
+          4,
+          3,
+          3,
+          4,
+          6,
+          6,
+          4,
+          6,
+          3,
+          4,
+          3,
+          4,
+          4
+        ],
+        "d": [
+          0,
+          1,
+          2,
+          0,
+          1,
+          2
+        ],
+        "image_size": 160,
+        "wid": 0
+      },
+      "efficiency": {
+        "millionMACs": 46.9884,
+        "KBPeakMemory": 250.0
+      },
+      "predicted_accuracy": 0.9142965078353882,
+      "measured_vww_accuracy_percent": 92.13399506751125,
+      "validation_examples": 4030,
+      "search_parameters": {
+        "arch_mutate_prob": 0.1,
+        "resolution_mutate_prob": 0.1,
+        "population_size": 10,
+        "max_time_budget": 10,
+        "parent_ratio": 0.1,
+        "mutation_ratio": 0.1
+      },
+      "search_seconds": 11.322800588000007
+    },
+    {
+      "constraint_name": "macs_50",
+      "configuration": "q9_tuned",
+      "constraint": {
+        "millionMACs": 50
+      },
+      "architecture": {
+        "ks": [
+          3,
+          3,
+          3,
+          3,
+          7,
+          3,
+          3,
+          7,
+          5,
+          7,
+          5,
+          7,
+          5,
+          7,
+          3,
+          7,
+          7,
+          3,
+          5,
+          5
+        ],
+        "e": [
+          4,
+          3,
+          6,
+          6,
+          4,
+          4,
+          3,
+          4,
+          6,
+          3,
+          4,
+          6,
+          6,
+          3,
+          6,
+          6,
+          3,
+          3,
+          3,
+          4
+        ],
+        "d": [
+          1,
+          2,
+          0,
+          1,
+          1,
+          0
+        ],
+        "image_size": 160,
+        "wid": 0
+      },
+      "efficiency": {
+        "millionMACs": 49.644416,
+        "KBPeakMemory": 250.0
+      },
+      "predicted_accuracy": 0.9285014867782593,
+      "measured_vww_accuracy_percent": 92.28287844220107,
+      "validation_examples": 4030,
+      "search_parameters": {
+        "arch_mutate_prob": 0.1,
+        "resolution_mutate_prob": 0.5,
+        "population_size": 100,
+        "max_time_budget": 50,
+        "parent_ratio": 0.25,
+        "mutation_ratio": 0.5
+      },
+      "search_seconds": 621.5622631800001
+    },
+    {
+      "constraint_name": "macs_100",
+      "configuration": "original_weak",
+      "constraint": {
+        "millionMACs": 100
+      },
+      "architecture": {
+        "ks": [
+          3,
+          7,
+          7,
+          7,
+          5,
+          5,
+          7,
+          7,
+          5,
+          3,
+          3,
+          5,
+          7,
+          5,
+          7,
+          7,
+          3,
+          7,
+          7,
+          3
+        ],
+        "e": [
+          6,
+          6,
+          3,
+          6,
+          3,
+          3,
+          6,
+          6,
+          3,
+          3,
+          3,
+          6,
+          3,
+          6,
+          4,
+          6,
+          6,
+          3,
+          3,
+          4
+        ],
+        "d": [
+          0,
+          1,
+          0,
+          0,
+          2,
+          0
+        ],
+        "image_size": 160,
+        "wid": 1
+      },
+      "efficiency": {
+        "millionMACs": 91.568688,
+        "KBPeakMemory": 750.0
+      },
+      "predicted_accuracy": 0.9304736852645874,
+      "measured_vww_accuracy_percent": 92.8287841493971,
+      "validation_examples": 4030,
+      "search_parameters": {
+        "arch_mutate_prob": 0.1,
+        "resolution_mutate_prob": 0.1,
+        "population_size": 10,
+        "max_time_budget": 10,
+        "parent_ratio": 0.1,
+        "mutation_ratio": 0.1
+      },
+      "search_seconds": 10.034300984000083
+    },
+    {
+      "constraint_name": "macs_100",
+      "configuration": "q9_tuned",
+      "constraint": {
+        "millionMACs": 100
+      },
+      "architecture": {
+        "ks": [
+          5,
+          7,
+          7,
+          7,
+          5,
+          3,
+          7,
+          7,
+          7,
+          3,
+          5,
+          3,
+          5,
+          3,
+          7,
+          5,
+          7,
+          7,
+          7,
+          7
+        ],
+        "e": [
+          6,
+          3,
+          4,
+          4,
+          4,
+          3,
+          3,
+          6,
+          3,
+          6,
+          4,
+          3,
+          6,
+          3,
+          6,
+          6,
+          3,
+          4,
+          3,
+          4
+        ],
+        "d": [
+          0,
+          2,
+          1,
+          1,
+          1,
+          2
+        ],
+        "image_size": 160,
+        "wid": 1
+      },
+      "efficiency": {
+        "millionMACs": 99.810592,
+        "KBPeakMemory": 750.0
+      },
+      "predicted_accuracy": 0.9375978708267212,
+      "measured_vww_accuracy_percent": 93.12655089877676,
+      "validation_examples": 4030,
+      "search_parameters": {
+        "arch_mutate_prob": 0.1,
+        "resolution_mutate_prob": 0.5,
+        "population_size": 100,
+        "max_time_budget": 50,
+        "parent_ratio": 0.25,
+        "mutation_ratio": 0.5
+      },
+      "search_seconds": 604.9258065219999
+    },
+    {
+      "constraint_name": "memory_256",
+      "configuration": "original_weak",
+      "constraint": {
+        "KBPeakMemory": 256
+      },
+      "architecture": {
+        "ks": [
+          7,
+          7,
+          3,
+          5,
+          7,
+          7,
+          5,
+          5,
+          3,
+          3,
+          7,
+          5,
+          3,
+          5,
+          7,
+          7,
+          5,
+          5,
+          5,
+          3
+        ],
+        "e": [
+          4,
+          4,
+          3,
+          3,
+          3,
+          6,
+          6,
+          4,
+          4,
+          3,
+          4,
+          6,
+          6,
+          4,
+          6,
+          3,
+          4,
+          6,
+          4,
+          6
+        ],
+        "d": [
+          2,
+          1,
+          2,
+          0,
+          2,
+          2
+        ],
+        "image_size": 160,
+        "wid": 0
+      },
+      "efficiency": {
+        "millionMACs": 62.518192,
+        "KBPeakMemory": 250.0
+      },
+      "predicted_accuracy": 0.9179014563560486,
+      "measured_vww_accuracy_percent": 92.30769228497451,
+      "validation_examples": 4030,
+      "search_parameters": {
+        "arch_mutate_prob": 0.1,
+        "resolution_mutate_prob": 0.1,
+        "population_size": 10,
+        "max_time_budget": 10,
+        "parent_ratio": 0.1,
+        "mutation_ratio": 0.1
+      },
+      "search_seconds": 12.762460792999946
+    },
+    {
+      "constraint_name": "memory_256",
+      "configuration": "q9_tuned",
+      "constraint": {
+        "KBPeakMemory": 256
+      },
+      "architecture": {
+        "ks": [
+          3,
+          5,
+          7,
+          7,
+          5,
+          3,
+          5,
+          5,
+          5,
+          5,
+          7,
+          7,
+          3,
+          3,
+          5,
+          7,
+          7,
+          5,
+          7,
+          5
+        ],
+        "e": [
+          4,
+          4,
+          3,
+          6,
+          4,
+          4,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          4,
+          6,
+          4,
+          6,
+          6,
+          6,
+          6,
+          4
+        ],
+        "d": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "image_size": 160,
+        "wid": 0
+      },
+      "efficiency": {
+        "millionMACs": 78.750112,
+        "KBPeakMemory": 250.0
+      },
+      "predicted_accuracy": 0.9325651526451111,
+      "measured_vww_accuracy_percent": 92.48138960845417,
+      "validation_examples": 4030,
+      "search_parameters": {
+        "arch_mutate_prob": 0.1,
+        "resolution_mutate_prob": 0.5,
+        "population_size": 100,
+        "max_time_budget": 50,
+        "parent_ratio": 0.25,
+        "mutation_ratio": 0.5
+      },
+      "search_seconds": 661.107802085
+    },
+    {
+      "constraint_name": "memory_512",
+      "configuration": "original_weak",
+      "constraint": {
+        "KBPeakMemory": 512
+      },
+      "architecture": {
+        "ks": [
+          7,
+          7,
+          3,
+          3,
+          7,
+          7,
+          5,
+          7,
+          3,
+          3,
+          7,
+          5,
+          7,
+          5,
+          7,
+          7,
+          5,
+          5,
+          5,
+          7
+        ],
+        "e": [
+          4,
+          6,
+          4,
+          4,
+          3,
+          6,
+          6,
+          6,
+          4,
+          3,
+          4,
+          6,
+          4,
+          4,
+          6,
+          3,
+          4,
+          6,
+          4,
+          4
+        ],
+        "d": [
+          1,
+          1,
+          2,
+          1,
+          2,
+          1
+        ],
+        "image_size": 160,
+        "wid": 0
+      },
+      "efficiency": {
+        "millionMACs": 66.121072,
+        "KBPeakMemory": 325.0
+      },
+      "predicted_accuracy": 0.920461118221283,
+      "measured_vww_accuracy_percent": 92.45657565966434,
+      "validation_examples": 4030,
+      "search_parameters": {
+        "arch_mutate_prob": 0.1,
+        "resolution_mutate_prob": 0.1,
+        "population_size": 10,
+        "max_time_budget": 10,
+        "parent_ratio": 0.1,
+        "mutation_ratio": 0.1
+      },
+      "search_seconds": 10.775645054000051
+    },
+    {
+      "constraint_name": "memory_512",
+      "configuration": "q9_tuned",
+      "constraint": {
+        "KBPeakMemory": 512
+      },
+      "architecture": {
+        "ks": [
+          5,
+          3,
+          5,
+          7,
+          5,
+          3,
+          7,
+          5,
+          7,
+          5,
+          3,
+          3,
+          5,
+          3,
+          5,
+          5,
+          7,
+          7,
+          7,
+          5
+        ],
+        "e": [
+          4,
+          4,
+          3,
+          6,
+          4,
+          6,
+          3,
+          6,
+          6,
+          6,
+          4,
+          3,
+          6,
+          4,
+          4,
+          4,
+          6,
+          4,
+          4,
+          4
+        ],
+        "d": [
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "image_size": 160,
+        "wid": 1
+      },
+      "efficiency": {
+        "millionMACs": 130.502016,
+        "KBPeakMemory": 500.0
+      },
+      "predicted_accuracy": 0.9400783181190491,
+      "measured_vww_accuracy_percent": 93.47394543971969,
+      "validation_examples": 4030,
+      "search_parameters": {
+        "arch_mutate_prob": 0.1,
+        "resolution_mutate_prob": 0.5,
+        "population_size": 100,
+        "max_time_budget": 50,
+        "parent_ratio": 0.25,
+        "mutation_ratio": 0.5
+      },
+      "search_seconds": 610.6090656420001
+    }
+  ],
+  "device_adapter": "Original notebook device=cpu; helper Tensor/Module.cuda calls mapped to .to(cpu) at runtime. No CUDA performance claim.",
+  "dataset_url": "https://www.dropbox.com/s/169okcuuv64d4nn/data.zip?dl=1",
+  "dataset_zip_bytes": 375960448,
+  "dataset_zip_sha256": "623782584192360042be870381a4ab5a161c4b96a8005e1af8f75eae6507d5dc",
+  "dataset_zip_crc_pass": true,
+  "configurations": {
+    "original_weak": {
+      "arch_mutate_prob": 0.1,
+      "resolution_mutate_prob": 0.1,
+      "population_size": 10,
+      "max_time_budget": 10,
+      "parent_ratio": 0.1,
+      "mutation_ratio": 0.1
+    },
+    "q9_tuned": {
+      "arch_mutate_prob": 0.1,
+      "resolution_mutate_prob": 0.5,
+      "population_size": 100,
+      "max_time_budget": 50,
+      "parent_ratio": 0.25,
+      "mutation_ratio": 0.5
+    }
+  },
+  "scope": "Q8 original four constraints, weak and Q9-tuned configurations; full original VWW validation for every selected subnet.",
+  "status": "eight_original_q8_search_validation_cases_completed",
+  "helper_cuda_adapter_calls": 512,
+  "limitation": "One seed. Joint budget/parameter changes are a configuration comparison, not isolated causal attribution to one hyperparameter or proof of globally optimal tuning."
+}
