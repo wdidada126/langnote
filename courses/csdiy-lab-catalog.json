@@ -3833,14 +3833,14 @@
           "verified_at": "2026-11-03",
           "fork": "https://github.com/edidada/hit-oslab-starter",
           "local_path": "D:\\develops\\git\\github\\c\\hit-oslab-starter",
-          "labs_status": "未实现；仅建立源码工作区",
+          "labs_status": "历史Linux0.11系统调用iam/whoami已实现；202f5b1 / 49092182930 completed-success，完整内核编译、Bochs客体原C八用例50%+shell三用例30%及边界检查通过；两次环境/串口验收失败保留，最终整包API SHA256/CRC已核验。人工报告评分/正式提交及其余实验未完成；非2026当期发行",
           "work_branch": "edidada/hitos-labs",
           "checkout_status": "已克隆并建立实验分支",
-          "local_commit": "f604b8ee5fe416b180d37185c13498343465d55a"
+          "local_commit": "202f5b13a30e0f16f0508df3e71de0d09d89d4c8"
         }
       ],
-      "status": "历史实验起点已核实；非当期官方发行",
-      "labs_status": "仅fork/clone历史Linux0.11基线，未实现实验或运行旧安装脚本",
+      "status": "历史系统调用公开实验通过；其余实验继续，非整套完成",
+      "labs_status": "历史Linux0.11系统调用iam/whoami已实现；202f5b1 / 49092182930 completed-success，完整内核编译、Bochs客体原C八用例50%+shell三用例30%及边界检查通过；两次环境/串口验收失败保留，最终整包API SHA256/CRC已核验。人工报告评分/正式提交及其余实验未完成；非2026当期发行",
       "verified_at": "2026-11-03",
       "csdiy_source_path": "docs/操作系统/HITOS.md",
       "csdiy_source_blob": "5458cfd699d24657a277c700c827819033d2b9a7",
@@ -3881,7 +3881,22 @@
           "lab_pages": []
         }
       ],
-      "repository_note": "保留归档版环境与原始内核起点，不将社区完整答案当作starter；当前MOOC/Lanqiao内容仍需另行核实"
+      "repository_note": "保留归档版环境与原始内核起点，不将社区完整答案当作starter；当前MOOC/Lanqiao内容仍需另行核实",
+      "system_calls_evidence": {
+        "source_sha": "202f5b13a30e0f16f0508df3e71de0d09d89d4c8",
+        "run_id": 49092182930,
+        "conclusion": "success",
+        "original_c_score_percent": 50,
+        "original_shell_score_percent": 30,
+        "original_c_cases_passed": 8,
+        "original_shell_cases_passed": 3,
+        "emulator": "Bochs 2.7",
+        "report_human_score_verified": false,
+        "artifact_id": 16667201744,
+        "artifact_sha256": "c9af8b304a26b88cc52961bdee33fe2b09987fc7b5955c493361d49bf370eb5c",
+        "whole_artifact_api_digest_and_crc_verified": true,
+        "report": "courses/lab-reports/HITOS-syscalls-analysis.md"
+      }
     },
     {
       "id": "CS149",

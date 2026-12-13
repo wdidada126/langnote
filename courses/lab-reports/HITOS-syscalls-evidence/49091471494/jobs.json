@@ -1,0 +1,97 @@
+{
+  "total_count": 1,
+  "jobs": [
+    {
+      "id": 151008748052,
+      "run_id": 49091471494,
+      "workflow_name": "HITOS Linux 0.11 system calls",
+      "head_branch": "edidada/hitos-labs",
+      "run_url": "https://api.github.com/repos/edidada/hit-oslab-starter/actions/runs/49091471494",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOVham788AAAAjKNKiFA",
+      "head_sha": "93f8782e6532aa9b294f6557c0fe2de77ed17735",
+      "url": "https://api.github.com/repos/edidada/hit-oslab-starter/actions/jobs/151008748052",
+      "html_url": "https://github.com/edidada/hit-oslab-starter/actions/runs/49091471494/job/151008748052",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-13T09:14:12Z",
+      "started_at": "2026-12-13T09:14:15Z",
+      "completed_at": "2026-12-13T09:20:02Z",
+      "name": "original-guest-graders",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-13T09:14:16Z",
+          "completed_at": "2026-12-13T09:14:16Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-13T09:14:16Z",
+          "completed_at": "2026-12-13T09:14:18Z"
+        },
+        {
+          "name": "Install original GCC 3.4 and emulator",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-13T09:14:18Z",
+          "completed_at": "2026-12-13T09:14:54Z"
+        },
+        {
+          "name": "Compile the complete Linux 0.11 kernel",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-13T09:14:54Z",
+          "completed_at": "2026-12-13T09:14:57Z"
+        },
+        {
+          "name": "Prepare original course disk and run both original graders in guest",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 5,
+          "started_at": "2026-12-13T09:14:57Z",
+          "completed_at": "2026-12-13T09:19:58Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-13T09:19:58Z",
+          "completed_at": "2026-12-13T09:20:00Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-13T09:20:00Z",
+          "completed_at": "2026-12-13T09:20:00Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-13T09:20:00Z",
+          "completed_at": "2026-12-13T09:20:00Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/edidada/hit-oslab-starter/check-runs/151008748052",
+      "labels": [
+        "ubuntu-22.04"
+      ],
+      "runner_id": 1000023554,
+      "runner_name": "GitHub Actions 1000023554",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    }
+  ]
+}

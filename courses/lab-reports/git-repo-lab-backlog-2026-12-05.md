@@ -67,7 +67,7 @@ CS161、CS170、CS110、CS168、CS50AI、CS162、CMU 10-414、CS142、CS148、CS
 | 课程 | 仓库 | 下一批 Lab（按仓库目录/官方结构） |
 |---|---|---|
 | CA | `c\eth-ca-f26` | Lab1 Memory Hierarchy → Lab2 Processing-in-Memory |
-| HITOS | `c\hit-oslab-starter` | 历史 OS Lab；仓库仅 Linux0.11 基线，先核对官方 oslab 实验 1–4 |
+| HITOS | `c\hit-oslab-starter` | 历史 Linux0.11 系统调用已实现；`202f5b1` / `49092182930` Bochs 原 C 50% + shell 30% 与边界检查通过；其余实验未完成，详见 [报告](HITOS-syscalls-analysis.md) |
 | MIT6.1600 | `py\mit-61600-labs` | `bad-random` → `escape` → `fuzz` → `hash` → `merkle` → `ssh` → `timing` → `wasm` |
 | MIT6.858 | `py\mit-6566-lab-2026` | 官方 Lab1–5，代码在 `zoobar` |
 | CSE365 | `c\cse365-dojo` | `access-control`、`binary-exploitation`、`cryptography`、`intercepting-communication`、`reverse-engineering`、`web-security`、`integrated-security` |
@@ -210,7 +210,7 @@ CS161、CS170、CS110、CS168、CS50AI、CS162、CMU 10-414、CS142、CS148、CS
 
 ### P3：先补来源或环境，暂不作为代码 Lab
 
-- [ ] HITOS：确认 Linux0.11 实验环境与官方实验编号
+- [ ] HITOS：历史环境/编号已核对，系统调用公开原评分通过；继续取得引导完整原要求及其余进程/内存/设备/文件系统实验，不能混同 2026 当期 MOOC
 - [ ] USTC-Compilers：取得主体 starter 后再开工
 - [ ] CS168 2026 transport：确认仓库/分支
 - [ ] NYU-DLSP21：补 notebook
