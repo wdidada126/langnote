@@ -90,6 +90,16 @@ Pacman取消原因已由job annotations确认：`The job has exceeded the maximu
 
 原artifact16665850284为182432420 bytes，API digest为 `be959d388ba360f642823b5201ecf086eedae4b695bc5029564ab39abf22e43a`。完整包下载仍在进行，尚未宣称本地整包SHA256核验。已通过ZIP中央目录/字节范围读取并逐条CRC核对[小记录](CS285-hw3-evidence/49065342690/selected-entry-verification.json)：checkpoint sidecar确认279406、原seed1、百万步、batch32和原依赖身份；原log.csv共785行、最大记录279144，28个评估点，最高平均回报860、最后270000步684，未达到1500。不能将sidecar代替远程重载checkpoint，也不与旧408k的1397混成同一训练轨迹。
 
+后续整包核验已完成：182432420-byte ZIP 的实际 SHA256 与上述 API digest 一致，全部外层条目 CRC 通过。内部 checkpoint 为159731478 bytes、SHA256 `d3da2eb2468e147558e6ad98845eb18b3dfd72deeedba676bf657721b5f0a92b`，八个内部条目 CRC 全通过，且与远程恢复前实际重载审计的字节数和哈希相同。本地没有执行 torch、模型或反序列化 `state.pt`；只扫描 ZIP 与字节哈希。完整原训练日志无损 gzip 归档，原 job 日志仍只有尾部，二者不混称。[完整核验](CS285-hw3-evidence/49065342690/whole-artifact-and-checkpoint-audit.json)。
+
 修复源码 `a6280383d2c19120ecea41aa40a0e88bc77f679a` 改为分块SHA256，兼容Python3.10。第一段入口显式绑定旧run49065342690的原artifact名，并要求恢复next_step恰为279406；各后续段也在训练前执行checkpoint CRC、原配置/身份、replay容量、三个环境与导出agent一致性审计。保留原恢复加载器、优化器、replay、环境/RNG与全局步数调度；未从零重启，也未改原训练脚本/模型/数据或总预算。
 
 新 [49089540282](https://github.com/edidada/cs285-spring2026/actions/runs/49089540282) 的实际Atari恢复gate已success，五项完整checkpoint及原HW3检查通过；segment1训练运行中，尚不把启动当作恢复后训练完成。检查artifact16666241438为3419 bytes，完整SHA256 `fc94f373fcfb08dc827dea5027e802dd14b52a60b719dc5b5f6109cab786e021` 匹配API，全部CRC通过。[五个训练源文件的身份哈希](CS285-hw3-evidence/49089540282/training-source-identity-comparison.json)与原checkpoint记录一致；[恢复审计记录](CS285-hw3-evidence/49089540282/recovery-audit.json)区分小记录CRC、完整工件待验、恢复gate成功与长训练未完成。仍须跑满原百万步、实际重载终态并核对平均评估门槛，PDF/ZIP与整份HW3未完成。
+
+## 恢复后的第一段完成，第二段运行中
+
+同一 `a628038` 运行的 segment-1 job `151002963759` 已 completed-success，原 checkpoint 从279406续接到559406，未重置 replay、Adam、环境/RNG或全局调度。训练前实际重载审计确认原 checkpoint 上述 d3da2eb 哈希、running/279406/原百万容量；训练后审计确认新 checkpoint running/559406，301020841 bytes、SHA256 `588cb5d34a2eab73e50dbce5b0c71e6569bf6a87143e7c9f99357c8627ff132b`，并在远程扫描全部内部 CRC 和实际加载完整状态。第二段 job `151074465568` 当前运行，整个 workflow 尚未终态。
+
+该段新 artifact `16675336660` 为322749071 bytes，API digest为 `d13e49d43165bd7e1ae2b20d903a367d5e84040afa98a6227f82bbd9fccd1fd8`；目前只取得9项小记录并逐条CRC通过，尚未下载核验这一新整包，不把前一182MB整包的核验转用到新包。原1476行 CSV 最大记录559273，56个评估点，平均回报最高1397（360000步）、最后917（550000步），仍未达到1500；这里1397来自本条新训练实际 CSV，不是混入旧 cancelled 轨迹。
+
+[第一段审计](CS285-hw3-evidence/49089540282/segment-1-progress-audit.json)及原CSV、前后实际重载摘要、配置/命令/依赖/sidecar、成功job和当前run元数据已归档。该段 success 证明原状态续训和产物检查通过，不代表百万步已结束或奖励门槛已过。正式预算、最终实载门槛、PDF和完整交付仍待完成。

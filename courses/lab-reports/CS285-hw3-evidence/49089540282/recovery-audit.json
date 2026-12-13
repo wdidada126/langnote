@@ -6,8 +6,8 @@
   "full_log_bytes": 12922632,
   "complete_job_log": false,
   "failure": "Python 3.10 hashlib.file_digest unavailable in post-training audit",
-  "selected_entry_crc_only": true,
-  "whole_old_artifact_digest_verified": false,
+  "selected_entry_crc_only": false,
+  "whole_old_artifact_digest_verified": true,
   "continuation_run": 49089540282,
   "continuation_commit": "a6280383d2c19120ecea41aa40a0e88bc77f679a",
   "exact_resume_gate": "success",
@@ -16,5 +16,7 @@
   "original_budget": 1000000,
   "threshold": 1500,
   "partial_best_eval": 860,
-  "partial_last_eval": 684
+  "partial_last_eval": 684,
+  "old_checkpoint_sha256": "d3da2eb2468e147558e6ad98845eb18b3dfd72deeedba676bf657721b5f0a92b",
+  "inner_checkpoint_all_crc_pass": true
 }
