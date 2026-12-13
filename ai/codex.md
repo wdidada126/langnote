@@ -133,3 +133,118 @@ GPT-5.6 系列采用了新的命名体系，分为三个能力档位。可以按
 *   追求速度和低成本：Luna + Low / Medium
 
 你在使用 Codex 时主要是处理什么类型的任务？如果告诉我你的具体使用场景，我可以给你更具体的模型和参数搭配建议。
+
+## 模型列表里看不到新模型（6.2 / 6.3）怎么排查
+
+### 先分清三个层次的版本
+
+| 层次 | 指什么 | 查看方式 |
+| :--- | :--- | :--- |
+| CLI 程序版本 | npm 安装的 `@openai/codex` | `codex --version` |
+| 后台 daemon 版本 | 真正拉模型目录、承载会话的常驻进程 | `codex app-server daemon version` |
+| 模型目录缓存 | 服务端按"客户端身份版本"下发的清单 | `~/.codex/models_cache.json` |
+
+三者互相独立。只核对第一个，容易得出"版本已达标却看不到模型"的错误结论。
+
+### 版本硬门槛
+
+| 目标模型 | Codex CLI 最低版本 |
+| :--- | :--- |
+| 6.2 Astra / Sol | ≥ 0.166.0 |
+| 6.3 Astra | ≥ 0.177.1 |
+
+CLI 不会自己升级：`npm install -g @openai/codex@latest` 装完就固定，之后不会自动往上跑；固定版本、企业策略锁定都会导致收不到新模型。
+
+### 最容易踩的坑：daemon 是独立版本
+
+```
+{"managedCodexPath":"...\\packages/app-server-daemon\\current\\bin\\codex.exe",
+ "managedCodexVersion":"0.163.0",
+ "appServerVersion":"0.163.0",
+ "cliVersion":"0.177.4"}
+```
+
+`cliVersion` 只是"执行这条命令的那个 CLI"，`managedCodexVersion` 和 `appServerVersion` 才是 daemon 本体。后者偏旧时，服务端按旧的 `client_version` 下发目录，新模型进不来，表现就是 CLI 已经是最新版、选择器里却没有 6.2/6.3。
+
+验证办法：看 `models_cache.json` 里的 `client_version`。它记录的是拉取目录时的身份版本，不等于 `codex --version` 的输出。若 CLI 是 0.177 而 `client_version` 是 0.163，问题就定位了。
+
+### daemon 不会自己跟上 CLI
+
+- `codex app-server daemon start` 只是把 `packages/app-server-daemon/current` 这个 junction 指向的既有包拉起来，本身不含升级逻辑；
+- 用哪个版本取决于 `releases` 目录里已存在哪些包；
+- `packages/app-server-daemon/auto-update-version` 记录上次自动升级到的版本号。长期不变、且 `app-server-daemon/daemon-updater.pid` 里的 PID 在系统里已不存在，就说明自动更新循环早就停了。
+
+手动把它对齐到 CLI：
+
+```powershell
+codex app-server daemon stop
+codex app-server daemon update --from-cli -y
+Remove-Item "$env:USERPROFILE\.codex\models_cache.json" -Force
+codex app-server daemon start
+codex app-server daemon version
+```
+
+`--from-cli` 是把当前 CLI 包复制过去并固定，纯本地操作、不联网，所以升级这一步不需要代理。真正需要代理的是**启动 daemon 的那个 shell**。
+
+### daemon 拉目录必须继承代理环境变量
+
+daemon 继承启动它的进程的环境。启动它的 shell 没有代理时，`app-server-daemon/daemon.stderr.log` 会周期性地刷：
+
+```
+failed to refresh available models: request timed out
+```
+
+所以要在同一个终端会话里先设好代理再启动：
+
+```powershell
+$env:HTTP_PROXY="http://127.0.0.1:7899"
+$env:HTTPS_PROXY="http://127.0.0.1:7899"
+$env:NO_PROXY="127.0.0.1,localhost"
+codex app-server daemon start
+```
+
+`codex doctor` 的 `Network` 段若显示 `respect system proxy: disabled`，就说明它只认 `HTTP_PROXY` / `HTTPS_PROXY` 这类环境变量，不读 Windows 系统代理设置。改系统代理没用，必须落到环境变量。
+
+### 一次性自检
+
+```
+codex doctor
+```
+
+看这几处：
+
+- `Updates` 段的 `startup update check` 应为 true；若为 false，说明 `check_for_update_on_startup = false` 关掉了更新检查；
+- `Configuration` 段的模型应为 `<default> · openai`；
+- `Auth` 段 `stored API key false` + `stored ChatGPT tokens true`，表示走的是纯 ChatGPT 订阅登录，没有 API Key 与登录并存造成的认证冲突；
+- `Reachability` 若报 CDN 不可达（`persistent.oaistatic.com`），只影响桌面 App 的更新与运行时，不影响 CLI 的模型目录；
+- `runtime` 段的 `install method` 能确认当前 CLI 是 npm 托管还是别的来源。
+
+### 已被排除的配置类原因
+
+以下几条在本机实测均为否，可作为对照清单：
+
+- `config.toml` 里没有 `check_for_update_on_startup = false`；
+- 没有 `model_catalog_json`，目录不是写死的本地清单；
+- `auth_mode = "chatgpt"` 且未存 API Key，不存在认证冲突；
+- `version.json` 的 `latest_version` 与 npm 已装版本一致，CLI 不落后；
+- `chatgpt.com` 后端可达（websocket 返回 101）。
+
+### 配置片段备忘
+
+```toml
+# 完全访问（旧式写法）
+sandbox_mode = "danger-full-access"
+approval_policy = "never"
+```
+
+```toml
+# 新版权限 profile 写法，二者不要混用
+default_permissions = ":danger-full-access"
+```
+
+### 常见误区
+
+- 看到 `cliVersion` 是最新就以为 daemon 也新，实际是两个独立版本号；
+- 重启 daemon 只刷新状态，不会改变版本，重启后 `models_cache.json` 仍是旧身份拉回来的；
+- "程序更新"和"模型列表出现 6.2/6.3"是两件事：后者 = 模型准入（套餐/灰度/地区） + 客户端最低版本 + 目录同步，三者任一不满足都不会出现；
+- 旧会话可能继续沿用创建时的模型，验证新模型要新开一个会话再看选择器。
