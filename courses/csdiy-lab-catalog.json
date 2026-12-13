@@ -7144,15 +7144,57 @@
           "verified_at": "2026-11-02",
           "fork": "https://github.com/edidada/games103-official",
           "local_path": "D:\\develops\\git\\github\\csharp\\games103-official",
-          "labs_status": "HW1-HW3算法已实现，含形状匹配、双布料求解器及StVK主伸长bonus；cd863c3的HW1/HW2回归49077464245/49077464215和HW3十三项49077464237成功，原400节点1389单元四轨迹无翻转；保留HW1穿透/HW2较大应变限制，Unity场景均未验收，HW4待实现",
+          "labs_status": "HW1-HW4及bonus算法已实现；70ed6bd的HW1/HW2/HW3回归49088136073/49088177928/49088183378与HW4十四项49088136222成功，四个完整工件SHA256/API/CRC已验；HW4原100x100四轨迹各360帧，最大总高度漂移1.8161e-6。保留穿透/应变/双向下沉波幅限制，真实Unity场景均未验，整套未完成",
           "work_branch": "edidada/games103-labs",
           "checkout_status": "已克隆并建立实验分支",
-          "local_commit": "cd863c32adb9b3a188fd466362951ce03ed7eb9c"
+          "local_commit": "70ed6bdcb41435bdddbfabcd94f1495474816a6d"
         }
       ],
       "status": "待核实最新期次",
-      "labs_status": "HW1-HW3算法及远程数值检查/原资源保持包已归档，含主伸长bonus；保留HW1穿透/HW2应变限制，真实Unity场景导入交互均未验收，HW4待实现，整套未完成",
+      "labs_status": "HW1-HW4及bonus算法、远程数值检查和原资源保持包已归档；70ed6bd全部四项工作流成功，HW4原100x100四组360帧及14项检查通过；保留HW1穿透/HW2应变/HW4双向下沉与大波幅限制，真实Unity场景均未验，整套未完成",
       "verified_at": null,
+      "lab_results": [
+        {
+          "lab": "HW1",
+          "repository": "edidada/games103-official",
+          "branch": "edidada/games103-labs",
+          "commit": "70ed6bdcb41435bdddbfabcd94f1495474816a6d",
+          "run_url": "https://github.com/edidada/games103-official/actions/runs/49088136073",
+          "status": "部分完成：刚体/形状匹配及原29416顶点双360帧已验，9项回归通过；保留离散穿透，真实Unity场景和正式评分未验",
+          "report": "courses/lab-reports/GAMES103-HW1-analysis.md",
+          "evidence": "courses/lab-reports/GAMES103-hw4-evidence/49088136073/numerical-summary.json"
+        },
+        {
+          "lab": "HW2",
+          "repository": "edidada/games103-official",
+          "branch": "edidada/games103-labs",
+          "commit": "70ed6bdcb41435bdddbfabcd94f1495474816a6d",
+          "run_url": "https://github.com/edidada/games103-official/actions/runs/49088177928",
+          "status": "部分完成：原441顶点隐式/Chebyshev/PBD及四360帧已验，12项回归通过；保留原32迭代和较大应变，真实Unity场景未验",
+          "report": "courses/lab-reports/GAMES103-HW2-analysis.md",
+          "evidence": "courses/lab-reports/GAMES103-hw4-evidence/49088177928/numerical-summary.json"
+        },
+        {
+          "lab": "HW3",
+          "repository": "edidada/games103-official",
+          "branch": "edidada/games103-labs",
+          "commit": "70ed6bdcb41435bdddbfabcd94f1495474816a6d",
+          "run_url": "https://github.com/edidada/games103-official/actions/runs/49088183378",
+          "status": "部分完成：原400节点1389四面体StVK/原SVD主伸长bonus及四360帧已验，13项回归通过；真实Unity场景及正式评分未验",
+          "report": "courses/lab-reports/GAMES103-HW3-analysis.md",
+          "evidence": "courses/lab-reports/GAMES103-hw4-evidence/49088183378/numerical-summary.json"
+        },
+        {
+          "lab": "HW4",
+          "repository": "edidada/games103-official",
+          "branch": "edidada/games103-labs",
+          "commit": "70ed6bdcb41435bdddbfabcd94f1495474816a6d",
+          "run_url": "https://github.com/edidada/games103-official/actions/runs/49088136222",
+          "status": "部分完成：原100x100网格守恒波动/双方块压力及双向bonus实现，14项含四360帧通过；工件/保持原资源包完整核验，保留下沉/大波幅，真实Unity场景未验",
+          "report": "courses/lab-reports/GAMES103-HW4-analysis.md",
+          "evidence": "courses/lab-reports/GAMES103-hw4-evidence/49088136222/numerical-summary.json"
+        }
+      ],
       "csdiy_source_path": "docs/计算机图形学/GAMES103.md",
       "csdiy_source_blob": "6ae938e1a99b7c9d2b4f1a5d147fe02309058963",
       "current_document_github_links": [

@@ -2,7 +2,7 @@
 
 生成日期：2026-12-05
 
-执行范围更新（2026-12-12）：按用户要求，后续跳过 TypeScript（TS）/JavaScript（JS）相关 Lab，包括以 TS/JS、React、React Native、Node.js 为主要实现内容的作业；目前明确包括 CS571 HW0–HW11、mitweb Catbook/skeleton、fullstackopen。已有源码、报告和验收证据保留；未完成项标记为“跳过”，不计为完成，也不再推进实现、补验或重新运行 CI。其他课程仅因配套页面、工具或依赖使用 JS/TS，不自动排除；仍按 Lab 的主要实现内容判断。安全相关跳过及 Ruby/Java 顺延规则继续生效。
+执行范围更新（2026-12-13）：按用户要求，后续跳过 TypeScript（TS）/JavaScript（JS）相关 Lab，包括以 TS/JS、React、React Native、Node.js 为主要实现内容的作业；目前明确包括 CS571 HW0–HW11、mitweb Catbook/skeleton、fullstackopen，以及 CS142 的剩余 TS/JS 项目与补验。已有源码、报告和验收证据保留；未完成项标记为“跳过”，不计为完成，也不再推进实现、补验或重新运行 CI。其他课程仅因配套页面、工具或依赖使用 JS/TS，不自动排除；仍按 Lab 的主要实现内容判断。安全相关跳过及 Ruby/Java 顺延规则继续生效。
 
 执行更新（2026-12-05）：按用户要求跳过安全相关 Lab（MIT6.1600、MIT6.858、CSE365、CSE466、SEEDLabs）。CA Lab1/Lab2 公开自学范围已实现并完成远程验收，详见 `CA-lab1-analysis.md`、`CA-lab2-analysis.md`；物理 UPMEM、私有 grader、bonus 未验收。DDCA Lab8/9 软件验证完成，FPGA/Vivado 另算。
 
@@ -30,6 +30,7 @@
 | 未做 | 仓库已 clone/fork/导入 starter，但课程 `lab_results` 为空 |
 | 部分完成 | 课程有结果，但 `labs_status` 明确仍有“待/未/其余”项，或同课程存在零结果仓库 |
 | 不可做/受限 | 无公开 starter、需校内身份、需专用硬件或课程平台发放 |
+| 跳过 | 按用户要求排除的安全或 TS/JS 相关 Lab；保留历史记录，不进入执行队列，不计为完成 |
 | 完成边界 | 只代表公开源码与公开测试范围；不代表私有 grader、校内提交、正式 DUE 或课程学分 |
 
 ## 3. Codex 提交记录审计
@@ -145,7 +146,7 @@ CS161、CS170、CS110、CS168、CS50AI、CS162、CMU 10-414、CS142、CS148、CS
 | CS144 | check0–3、5–7 单机 | Checkpoint4 完整测量；Check7 真实多人/大拓扑/PDF；Check0 最终 SHA 独立 HTTP 验证 |
 | topdown | RDT 模拟器 | 其余网络实验尚未导入；先补官方 lab 包 |
 | CS122 | HW1–7、Challenge1/2 SF0.01 | 更大 SF；私有评分/TPC 认证不冒充 |
-| CS142 | Project1–8 功能 | Project8 讲解视频、提交链接；其余为课程形式/校内提交 |
+| CS142 | Project1–8 功能 | **跳过（TS/JS）**：剩余项目与补验不再推进；保留历史证据，Project8 讲解视频、提交链接及课程形式/校内提交仍未完成 |
 | CS148 | HW3/5/6/7/8 自学范围 | HW1/HW2/HW4、最终项目、现场问答；无官方 fork，使用自建 `cs148-labs` |
 | CMU10-414 | HW0–HW4 CPU/notebook | HW3 GPU 运行与性能；HW4 真实 GPU；私有评分 |
 | CS224n | W26 A1/A2/A3 | A4 真实 Vertex 评测/人工审查/红队；GPT2 Quora、完整分类评估与消融 |
@@ -192,6 +193,7 @@ CS161、CS170、CS110、CS168、CS50AI、CS162、CMU 10-414、CS142、CS148、CS
 ### P2：Web/图形/ML 大批量仓库，按课程批量推进
 
 - **跳过（TS/JS）mitweb / fullstackopen**：Catbook、skeleton、routed anecdotes 及相关后续 Lab 不再进入执行队列。
+- **跳过（TS/JS）CS142**：已有 Project1–8 功能证据保留，剩余项目与补验不再进入执行队列，不将未完成项改记为完成。
 
 - **跳过（TS/JS）CS571 HW0–HW11**：以下仅保留历史验收记录；HW0 `175e0fb` / `47852339081` JSON字段与hw0/me.json提交ZIP已验收；HW2 `c9358c5` / `47853854548` 六项功能及44项浏览器断言通过；HW1 `a4fa344` / `47933778242` 25项浏览器断言通过；HW3 `05d26fb` / `47934476983` 生产构建/组件lint/79项浏览器断言通过；HW4 `feb17b4` / `47936049218` 36项浏览器断言、HW5 `5a4608f` / `47936062178` 24项浏览器断言及各生产构建通过；HW6 `e36c916` / `47939593826` 原生产构建/任务组件lint/75项浏览器断言通过（显式模拟接口，无真实论坛写操作）；HW7 `1de4f28` / `48600173474` 原Android生产导出及33项原生UI断言通过，四图/演示录屏归档；HW0–7公开功能已有证据，真实ID/API/Gradescope/Canvas未验收，HW10 e2a8478 / 48702168480 生产构建/lint/61项浏览器断言已通过并归档；HW11 bc1dc3c / 48703354469 构建/任务lint/342项浏览器断言、截图/28秒录屏已归档；HW8–9未完成，按新范围跳过，不再继续原生验收
 - [ ] CMU15-442：Assignment1 `64e9b9f` / `47847133672` 七项必做、原28+独立13、原100轮digits准确率96.1111%已归档；Assignment2、TIRx GEMM和分布式训练继续；分布式task01–11最终`5e8a708`/`47850966309`原33+独立7、ZeRO训练90.5%及三种全量训练通过；A2 `f7dc387` / `47934579766` 手工结构等价与64 trace/12配置通过，GPU数值/调优/性能/最佳trace仍待验收
@@ -200,7 +202,7 @@ CS161、CS170、CS110、CS168、CS50AI、CS162、CMU 10-414、CS142、CS148、CS
 - [ ] CS285：HW1公开自学交付已验收，正式提交未做；HW2 40bc56a / 48948623395的18组训练、五项条件、PDF及89文件ZIP已验收；HW3 7409bb5 / 48950441394整体cancelled，11组完整训练及对照曲线已核验；HalfCheetah fixed/auto最高10389/9515、Hopper clip最高2156；Pacman因6小时上限取消，仅记录408k/最高平均评估1397，完整预算/PDF/ZIP待完成；HW4 2f8bd2b / 48951044847十项独立检查通过，完整模型训练及交付未验收；HW5原18b920b的cube alpha100百万步checkpoint经48988905148审计确认完成、最终成功率100%，soccer05eeac4 / 48989377163续训百万步成功，最终16%/最好28%，checkpoint completed/1000001且完整artifact哈希CRC已验，IQL/FQL及额外alpha扫描和完整交付未验收
 - [ ] EML：Lab1 → Lab0 → Lab2
 - [ ] CSE234：PA1
-- [ ] GAMES103：HW1–HW3及各bonus算法已实现；cd863c3的HW1/HW2回归49077464245/49077464215和HW3十三项数值49077464237成功；保留HW1穿透/HW2较大应变限制，真实Unity场景导入/交互仍未验收，HW4待推进；详见[HW1](GAMES103-HW1-analysis.md)、[HW2](GAMES103-HW2-analysis.md)、[HW3](GAMES103-HW3-analysis.md)
+- [ ] GAMES103：HW1–HW4及各bonus算法已实现；最终70ed6bd的HW1/HW2/HW3回归49088136073/49088177928/49088183378分别9/12/13项成功，HW4十四项49088136222成功，含四组原100×100网格各360帧；全部完整工件SHA256/API/CRC已验。保留HW1穿透、HW2较大应变、HW4双向下沉与大瞬态波幅限制；真实Unity场景导入/交互仍未验收，整套未完成。详见[HW1](GAMES103-HW1-analysis.md)、[HW2](GAMES103-HW2-analysis.md)、[HW3](GAMES103-HW3-analysis.md)、[HW4](GAMES103-HW4-analysis.md)
 - [ ] 15462：Scotty3D 第一个 assignment
 - [ ] USTC-CG：先核对 Homeworks 与框架对应关系
 
@@ -305,3 +307,4 @@ python "$env:TEMP\catalog-stats.py"
 - GAMES103 HW1：b7f977a / 49073378717 completed-success，7项解析/机制检查和双算法各29416原OBJ顶点×360帧通过；完整artifact的API SHA256/CRC及仅替换两个脚本的Unity包已核验归档。形状匹配最低y=-0.09330657、最高x=2.1073022，保留实际离散穿透；适配器不执行Unity引擎，HW1不标完整完成。后续按官方2021 HW2讲义继续C#布料模拟，仍跳过安全和TS/JS主实现Lab。
 - GAMES103 HW2：6fbb058 / 49076243761 completed-success，8项独立解析/机制与4组原441顶点×360帧数值检查通过；保留原32迭代及所有控制参数，工件完整SHA256/API/CRC与仅双脚本替换包核验归档。固定点误差0，最小自由顶点球心距2.6999996；最大边长相对误差隐式0.6671、PBD1.5380，未冒称低应变或完整验收。原CSV/末帧网格图详见[HW2报告](GAMES103-HW2-analysis.md)。同SHA HW1回归49076243600成功，真实Unity交互/渲染仍待补。
 - GAMES103 HW3：cd863c3 / 49077464237 completed-success，13项涵盖独立能量梯度、力/力矩、平滑/积分/摩擦及原400节点1389单元×360帧的双应力落下/Space四轨迹。基本StVK与原SVD signed-stretch bonus均实现，原参数/10子步及原SVD不改；四轨迹最小det(F)约0.75437、翻转0，完整工件SHA256/API/CRC通过。首轮5261e55 / 49077249181为9通过3失败，根因测试适配器Max NaN语义，按Unity官方源码修复且失败证据保留。同最终SHA的HW1/HW2回归成功，指标与原运行相同；三份原场景引擎验收仍未完成。详见[HW3报告](GAMES103-HW3-analysis.md)，下一个为HW4。
+- GAMES103 HW4：70ed6bd / 49088136222 completed-success，10项解析/机制和四组原100×100网格×360帧共14项通过；保留原CG、rate/damping/gamma及八子步，必做和可切换双向bonus均实现。前三轮8/13、11/13、10/13失败已归档；修正导出并按Neumann总量恒等式补偿float量化，未放宽原水量门槛，最终最大总高度漂移1.8161e-6、最大单列补偿2.7338e-6。完整工件和仅单脚本替换Unity包的SHA256/API/CRC已核验；同SHA HW1–HW3回归全部成功。双向仍有较大下沉/波幅，真实Unity与正式提交均未验，不标整套完成；详见[HW4报告](GAMES103-HW4-analysis.md)。安全和TS/JS跳过规则持续生效。

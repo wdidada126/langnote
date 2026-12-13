@@ -1,0 +1,135 @@
+{
+  "source_sha": "70ed6bdcb41435bdddbfabcd94f1495474816a6d",
+  "passed": 12,
+  "failed": 0,
+  "outcomes": [
+    {
+      "name": "original_grid_topology_rest_lengths_and_zero_velocity",
+      "passed": true
+    },
+    {
+      "name": "implicit_gradient_independent_double_energy_finite_differences",
+      "passed": true
+    },
+    {
+      "name": "implicit_free_fall_damping_velocity_correction_and_fixed_vertices",
+      "passed": true
+    },
+    {
+      "name": "chebyshev_and_plain_32_iteration_objective_reduction",
+      "passed": true
+    },
+    {
+      "name": "pbd_jacobi_simultaneous_projection_and_velocity_correction",
+      "passed": true
+    },
+    {
+      "name": "pbd_damping_gravity_and_fixed_vertices",
+      "passed": true
+    },
+    {
+      "name": "both_sphere_projection_impulse_center_fallback_and_fixed_vertices",
+      "passed": true
+    },
+    {
+      "name": "collapsed_edges_remain_finite_in_both_solvers",
+      "passed": true
+    },
+    {
+      "name": "implicit_model_original_scene_sphere_360_frames",
+      "passed": true
+    },
+    {
+      "name": "implicit_model_moving_sphere_360_frames",
+      "passed": true
+    },
+    {
+      "name": "PBD_model_original_scene_sphere_360_frames",
+      "passed": true
+    },
+    {
+      "name": "PBD_model_moving_sphere_360_frames",
+      "passed": true
+    }
+  ],
+  "simulations": {
+    "implicit_model-original-sphere": {
+      "frames": 360,
+      "vertices": 441,
+      "triangles": 800,
+      "edges": 1240,
+      "iterations_per_frame": 32,
+      "timestep": 0.0333,
+      "maximum_edge_relative_error": 0.6670629,
+      "maximum_speed": 18.433914,
+      "minimum_free_vertex_sphere_distance": 2.6999996,
+      "maximum_pin_error": 0,
+      "contact_frames": 9,
+      "original_scene_sphere": true,
+      "sphere_path": "Original cloth.unity sphere center (4.5,-5.4133186,13.875066)"
+    },
+    "implicit_model-moving-sphere": {
+      "frames": 360,
+      "vertices": 441,
+      "triangles": 800,
+      "edges": 1240,
+      "iterations_per_frame": 32,
+      "timestep": 0.0333,
+      "maximum_edge_relative_error": 0.57890046,
+      "maximum_speed": 21.164398,
+      "minimum_free_vertex_sphere_distance": 2.6999996,
+      "maximum_pin_error": 0,
+      "contact_frames": 107,
+      "original_scene_sphere": false,
+      "sphere_path": "Synthetic deterministic sinusoidal center, no Unity mouse/input validation"
+    },
+    "PBD_model-original-sphere": {
+      "frames": 360,
+      "vertices": 441,
+      "triangles": 800,
+      "edges": 1240,
+      "iterations_per_frame": 32,
+      "timestep": 0.0333,
+      "maximum_edge_relative_error": 1.5380166,
+      "maximum_speed": 20.85122,
+      "minimum_free_vertex_sphere_distance": 2.6999996,
+      "maximum_pin_error": 0,
+      "contact_frames": 9,
+      "original_scene_sphere": true,
+      "sphere_path": "Original cloth.unity sphere center (4.5,-5.4133186,13.875066)"
+    },
+    "PBD_model-moving-sphere": {
+      "frames": 360,
+      "vertices": 441,
+      "triangles": 800,
+      "edges": 1240,
+      "iterations_per_frame": 32,
+      "timestep": 0.0333,
+      "maximum_edge_relative_error": 1.4173481,
+      "maximum_speed": 21.164396,
+      "minimum_free_vertex_sphere_distance": 2.6999996,
+      "maximum_pin_error": 0,
+      "contact_frames": 118,
+      "original_scene_sphere": false,
+      "sphere_path": "Synthetic deterministic sinusoidal center, no Unity mouse/input validation"
+    }
+  },
+  "diagnostics": {
+    "gradient": {
+      "coordinates": 33,
+      "max_absolute_error": 0.0032970576522544093,
+      "max_relative_error": 0.00033818899958511684
+    },
+    "chebyshev_32_iterations": {
+      "initial_objective": 2.3431862034130804E-10,
+      "accelerated_objective": -23.261236935849574,
+      "plain_objective": -19.428821100625065,
+      "note": "One original-grid first-step comparison; no universal convergence/speedup claim."
+    }
+  },
+  "execution_backend": ".NET8 compiles the exact submitted C# components with the explicitly separate Unity math/component adapter.",
+  "unity_engine_executed": false,
+  "unity_editor_import_verified": false,
+  "formal_submission": false,
+  "limitation": "Does not validate Unity mesh upload, event dispatch, rendering, camera/mouse dragging or resource import; moving-sphere path is a deterministic numerical test input."
+}

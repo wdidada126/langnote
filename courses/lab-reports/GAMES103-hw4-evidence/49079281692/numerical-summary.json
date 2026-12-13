@@ -1,0 +1,178 @@
+{
+  "checks": 13,
+  "passed": 11,
+  "failed": 2,
+  "unity_engine_executed": false,
+  "adapter": "System.Numerics plus analytic oriented-box geometry; no renderer, PhysX or mouse/camera execution",
+  "results": [
+    {
+      "name": "original 100x100 grid and parameters",
+      "status": "passed",
+      "detail": {
+        "vertices": 10000,
+        "triangles": 19602,
+        "grid": 100,
+        "rate": 0.005,
+        "damping": 0.996,
+        "gamma": 0.004
+      }
+    },
+    {
+      "name": "interior edge corner conservative drops",
+      "status": "passed",
+      "detail": {
+        "locations": 4,
+        "maximum_sum_error": 0
+      }
+    },
+    {
+      "name": "Neumann eigenmode eight updates and previous height",
+      "status": "passed",
+      "detail": {
+        "steps": 8,
+        "cosine_eigenvalue": -0.4346212697320597,
+        "maximum_height_error": 3.056813845603301E-06,
+        "maximum_previous_height_error": 2.295205693059188E-06,
+        "constant_field": true
+      }
+    },
+    {
+      "name": "original CG against independent dense solve and boundary islands",
+      "status": "passed",
+      "detail": {
+        "unknowns": 24,
+        "disconnected_regions": 2,
+        "pool_boundary_included": true,
+        "maximum_dense_solution_error": 5.571975698615006E-07,
+        "maximum_residual": 2.0712614059448242E-06
+      }
+    },
+    {
+      "name": "analytic rotated underside and scaled ray geometry",
+      "status": "passed",
+      "detail": {
+        "rotations": 2,
+        "interior_columns": 226,
+        "maximum_lower_height_error": 2.3859926723268643E-07,
+        "scaled_box": true,
+        "engine_physics_executed": false
+      }
+    },
+    {
+      "name": "both original boxes overlap and moved pressure clearing",
+      "status": "passed",
+      "detail": {
+        "cube_columns": 121,
+        "block_columns": 110,
+        "overlap": true,
+        "above_water": true,
+        "stale_search_and_pressure_cleared": true
+      }
+    },
+    {
+      "name": "masked coupling identity and volume conservation",
+      "status": "passed",
+      "detail": {
+        "contact_columns": 231,
+        "maximum_correction_error": 2.0023435354232788E-08,
+        "maximum_true_cg_residual": 0.0009941868012077748,
+        "residual_based_error_bound": 2.188373733026533E-08,
+        "total_height": -1.1641532182693481E-09,
+        "maximum_virtual_height": 4.220462322235107
+      }
+    },
+    {
+      "name": "pressure force torque world inertia and drag",
+      "status": "passed",
+      "detail": {
+        "force_y": 3,
+        "torque_z": 0.099999905,
+        "velocity_y": 0.0207792,
+        "angular_z": 0.0023759974,
+        "quaternion_norm": 1.000000059604643,
+        "drag_respected": true
+      }
+    },
+    {
+      "name": "actual r key load writeback against scalar oracle",
+      "status": "passed",
+      "detail": {
+        "row": 4,
+        "column": 0,
+        "amplitude": 0.06464599,
+        "maximum_height_error": 3.806650476778639E-08,
+        "unity_rng_identity_claimed": false
+      }
+    },
+    {
+      "name": "full 100x100 360-frame free",
+      "status": "passed",
+      "detail": {
+        "mode": "free",
+        "frames": 360,
+        "substeps": 2880,
+        "vertices": 10000,
+        "minimum_height": -0.4038461148738861,
+        "maximum_height": 0.7442973256111145,
+        "maximum_sum_height_drift": 0.00029909261900229467,
+        "maximum_virtual_height": 0,
+        "maximum_relative_cg_residual": 0,
+        "cube_contact_frames": 0,
+        "block_contact_frames": 0,
+        "maximum_body_speed": 0,
+        "maximum_angular_speed": 0,
+        "maximum_quaternion_norm_error": 0,
+        "final_cube_position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "final_block_position": {
+          "x": -2.12,
+          "y": 0,
+          "z": 0
+        }
+      }
+    },
+    {
+      "name": "full 100x100 360-frame static",
+      "status": "passed",
+      "detail": {
+        "mode": "static",
+        "frames": 360,
+        "substeps": 2880,
+        "vertices": 10000,
+        "minimum_height": -1.5028979778289795,
+        "maximum_height": 0.9792954921722412,
+        "maximum_sum_height_drift": 0.001319404022069648,
+        "maximum_virtual_height": 3.6587696075439453,
+        "maximum_relative_cg_residual": 4.207177982684007E-06,
+        "cube_contact_frames": 360,
+        "block_contact_frames": 360,
+        "maximum_body_speed": 0,
+        "maximum_angular_speed": 0,
+        "maximum_quaternion_norm_error": 0,
+        "final_cube_position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "final_block_position": {
+          "x": -2.12,
+          "y": 0,
+          "z": 0
+        }
+      }
+    },
+    {
+      "name": "full 100x100 360-frame moving",
+      "status": "failed",
+      "error": "System.Exception: conservation of total column height over 2880 steps: actual=0.0031402140211866936, expected=0, tolerance=0.002\n   at Program.Require(Boolean condition, String message) in /home/runner/work/games103-official/games103-official/validation/hw4/Program.cs:line 57\n   at Program.Near(Double actual, Double expected, Double tolerance, String message) in /home/runner/work/games103-official/games103-official/validation/hw4/Program.cs:line 60\n   at Program.FullTrajectory(String mode) in /home/runner/work/games103-official/games103-official/validation/hw4/Program.cs:line 357\n   at Program.\u003C\u003Ec__DisplayClass28_0.\u003CMain\u003Eb__0() in /home/runner/work/games103-official/games103-official/validation/hw4/Program.cs:line 376\n   at Program.Check(String name, Func\u00601 test) in /home/runner/work/games103-official/games103-official/validation/hw4/Program.cs:line 65"
+    },
+    {
+      "name": "full 100x100 360-frame two-way",
+      "status": "failed",
+      "error": "System.Exception: conservation of total column height over 2880 steps: actual=0.022982308641076088, expected=0, tolerance=0.002\n   at Program.Require(Boolean condition, String message) in /home/runner/work/games103-official/games103-official/validation/hw4/Program.cs:line 57\n   at Program.Near(Double actual, Double expected, Double tolerance, String message) in /home/runner/work/games103-official/games103-official/validation/hw4/Program.cs:line 60\n   at Program.FullTrajectory(String mode) in /home/runner/work/games103-official/games103-official/validation/hw4/Program.cs:line 357\n   at Program.\u003C\u003Ec__DisplayClass28_0.\u003CMain\u003Eb__0() in /home/runner/work/games103-official/games103-official/validation/hw4/Program.cs:line 376\n   at Program.Check(String name, Func\u00601 test) in /home/runner/work/games103-official/games103-official/validation/hw4/Program.cs:line 65"
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+/home/runner/work/games103-official/games103-official/HW4/Scripts/wave_motion.cs(20,14): warning CS0414: The field 'wave_motion.tag' is assigned but its value is never used [/home/runner/work/games103-official/games103-official/validation/hw4/Hw4Numerics.csproj]
+PASS original 100x100 grid and parameters: {
+  "vertices": 10000,
+  "triangles": 19602,
+  "grid": 100,
+  "rate": 0.005,
+  "damping": 0.996,
+  "gamma": 0.004
+}
+PASS interior edge corner conservative drops: {
+  "locations": 4,
+  "maximum_sum_error": 0
+}
+PASS Neumann eigenmode eight updates and previous height: {
+  "steps": 8,
+  "cosine_eigenvalue": -0.4346212697320597,
+  "maximum_height_error": 2.201934090173552E-06,
+  "maximum_previous_height_error": 1.7614802398924212E-06,
+  "constant_field": true
+}
+PASS original CG against independent dense solve and boundary islands: {
+  "unknowns": 24,
+  "disconnected_regions": 2,
+  "pool_boundary_included": true,
+  "maximum_dense_solution_error": 5.571975698615006E-07,
+  "maximum_residual": 2.0712614059448242E-06
+}
+PASS analytic rotated underside and scaled ray geometry: {
+  "rotations": 2,
+  "interior_columns": 226,
+  "maximum_lower_height_error": 2.3859926723268643E-07,
+  "scaled_box": true,
+  "engine_physics_executed": false
+}
+PASS both original boxes overlap and moved pressure clearing: {
+  "cube_columns": 121,
+  "block_columns": 110,
+  "overlap": true,
+  "above_water": true,
+  "stale_search_and_pressure_cleared": true
+}
+PASS masked coupling identity and volume conservation: {
+  "contact_columns": 231,
+  "maximum_correction_error": 2.0023435354232788E-08,
+  "maximum_true_cg_residual": 0.0009941868012077748,
+  "residual_based_error_bound": 2.188373733026533E-08,
+  "total_height": -5.637851296924623E-18,
+  "maximum_virtual_height": 4.220462322235107
+}
+PASS pressure force torque world inertia and drag: {
+  "force_y": 3,
+  "torque_z": 0.099999905,
+  "velocity_y": 0.0207792,
+  "angular_z": 0.0023759974,
+  "quaternion_norm": 1.000000059604643,
+  "drag_respected": true
+}
+PASS actual r key load writeback against scalar oracle: {
+  "row": 4,
+  "column": 0,
+  "amplitude": 0.06464599,
+  "maximum_height_error": 7.360302545222908E-08,
+  "unity_rng_identity_claimed": false
+}
+PASS float roundoff restoration preserves nonzero mean velocity: {
+  "substeps": 256,
+  "nonzero_mean_velocity": true,
+  "maximum_zero_mode_error": 1.4865207731418195E-08,
+  "maximum_point_roundoff_correction": 5.364418029785156E-07
+}
+PASS full 100x100 360-frame free: {
+  "mode": "free",
+  "frames": 360,
+  "substeps": 2880,
+  "vertices": 10000,
+  "minimum_height": -0.40384459495544434,
+  "maximum_height": 0.7442976832389832,
+  "maximum_sum_height_drift": 7.567202473524048E-07,
+  "maximum_point_roundoff_correction": 3.039996876452733E-08,
+  "maximum_virtual_height": 0,
+  "maximum_relative_cg_residual": 0,
+  "cube_contact_frames": 0,
+  "block_contact_frames": 0,
+  "maximum_body_speed": 0,
+  "maximum_angular_speed": 0,
+  "maximum_quaternion_norm_error": 0,
+  "final_cube_position": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "final_block_position": {
+    "x": -2.12,
+    "y": 0,
+    "z": 0
+  }
+}
+PASS full 100x100 360-frame static: {
+  "mode": "static",
+  "frames": 360,
+  "substeps": 2880,
+  "vertices": 10000,
+  "minimum_height": -1.5028972625732422,
+  "maximum_height": 0.9792950749397278,
+  "maximum_sum_height_drift": 6.254995241761208E-07,
+  "maximum_point_roundoff_correction": 6.100162863731384E-07,
+  "maximum_virtual_height": 3.6587696075439453,
+  "maximum_relative_cg_residual": 4.382783663039877E-06,
+  "cube_contact_frames": 360,
+  "block_contact_frames": 360,
+  "maximum_body_speed": 0,
+  "maximum_angular_speed": 0,
+  "maximum_quaternion_norm_error": 0,
+  "final_cube_position": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "final_block_position": {
+    "x": -2.12,
+    "y": 0,
+    "z": 0
+  }
+}
+PASS full 100x100 360-frame moving: {
+  "mode": "moving",
+  "frames": 360,
+  "substeps": 2880,
+  "vertices": 10000,
+  "minimum_height": -1.4611091613769531,
+  "maximum_height": 1.0211026668548584,
+  "maximum_sum_height_drift": 4.306098162487615E-07,
+  "maximum_point_roundoff_correction": 6.45775571683771E-07,
+  "maximum_virtual_height": 3.6587696075439453,
+  "maximum_relative_cg_residual": 3.848398014652835E-06,
+  "cube_contact_frames": 360,
+  "block_contact_frames": 360,
+  "maximum_body_speed": 0,
+  "maximum_angular_speed": 0,
+  "maximum_quaternion_norm_error": 5.960464655174746E-08,
+  "final_cube_position": {
+    "x": -0.19199622,
+    "y": 0,
+    "z": 0.299142
+  },
+  "final_block_position": {
+    "x": -2.6186213,
+    "y": 0,
+    "z": -0.10338257
+  }
+}
+PASS full 100x100 360-frame two-way: {
+  "mode": "two-way",
+  "frames": 360,
+  "substeps": 2880,
+  "vertices": 10000,
+  "minimum_height": -3.7251291275024414,
+  "maximum_height": 1.6803100109100342,
+  "maximum_sum_height_drift": 1.816079020500183E-06,
+  "maximum_point_roundoff_correction": 2.7338476116245403E-06,
+  "maximum_virtual_height": 5.731595993041992,
+  "maximum_relative_cg_residual": 4.838427753289039E-06,
+  "cube_contact_frames": 360,
+  "block_contact_frames": 360,
+  "maximum_body_speed": 2.9158921241760254,
+  "maximum_angular_speed": 0.2312999665737152,
+  "maximum_quaternion_norm_error": 5.960464655174746E-08,
+  "final_cube_position": {
+    "x": 0,
+    "y": -1.274709,
+    "z": 0
+  },
+  "final_block_position": {
+    "x": -2.12,
+    "y": -1.732877,
+    "z": 0
+  }
+}
+14/14 checks passed; Unity engine not executed.
