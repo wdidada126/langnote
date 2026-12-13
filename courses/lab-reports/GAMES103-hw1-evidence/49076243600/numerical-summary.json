@@ -1,0 +1,69 @@
+{
+  "source_sha": "6fbb058b8c1696bc89eaa05e994ee0048c55a1a3",
+  "passed": 9,
+  "failed": 0,
+  "outcomes": [
+    {
+      "name": "adapter_column_rotation_inverse_and_mesh_value_semantics",
+      "passed": true
+    },
+    {
+      "name": "unit_vertex_mass_and_anisotropic_reference_inertia",
+      "passed": true
+    },
+    {
+      "name": "unlaunched_spin_launch_gravity_and_reset",
+      "passed": true
+    },
+    {
+      "name": "floor_impulse_restitution_and_angular_momentum",
+      "passed": true
+    },
+    {
+      "name": "wall_response_and_departing_contacts",
+      "passed": true
+    },
+    {
+      "name": "friction_sticking_and_zero_tangent_finiteness",
+      "passed": true
+    },
+    {
+      "name": "provided_polar_rotation_and_shape_projection_velocity",
+      "passed": true
+    },
+    {
+      "name": "full_original_obj_rigid_360_frames",
+      "passed": true
+    },
+    {
+      "name": "full_original_obj_shape_matching_360_frames",
+      "passed": true
+    }
+  ],
+  "simulations": {
+    "rigid": {
+      "frames": 360,
+      "timestep": 0.015,
+      "input_vertices": 29416,
+      "minimum_vertex_y": -0.011798061,
+      "maximum_vertex_x": 2.0000696,
+      "maximum_pair_distance_error": 1.4901161E-07,
+      "input_interpretation": "All raw original OBJ positions; this is not Unity importer coordinate conversion or vertex splitting."
+    },
+    "shape-matching": {
+      "frames": 360,
+      "timestep": 0.015,
+      "input_vertices": 29416,
+      "minimum_vertex_y": -0.09330657,
+      "maximum_vertex_x": 2.1073022,
+      "maximum_pair_distance_error": 3.543496E-05,
+      "input_interpretation": "All raw original OBJ positions; this is not Unity importer coordinate conversion or vertex splitting."
+    }
+  },
+  "original_obj_sha256": "17f2a8fbb8bca6bd42638f860fc2e4ccdb4940c27c2eb0d172460ba382a96ddd",
+  "execution_backend": ".NET8 with an explicit Unity math/component test adapter; the exact submitted C# component files are compiled.",
+  "unity_engine_executed": false,
+  "unity_editor_import_verified": false,
+  "formal_submission": false,
+  "limitation": "The adapter does not render, import Unity assets, or validate Unity event dispatch, mesh normals, bounds or scene interaction."
+}

@@ -14,7 +14,9 @@
 | bonus 形状匹配 | 粒子积分、平面投影、质心/协方差、原 polar decomposition、速度修正 | 拟合后可重新穿透；原场景需单独启用 bonus 组件 |
 | 含场景、脚本的导出包 | 工件含 self-study-lab1.unitypackage；49 个 tar 成员、仅两个脚本 payload 改变，其他资源/场景/GUID 保留 | 未经 Unity 编辑器导入或重新导出；未正式提交 |
 
-本次 [Actions 49073378717](https://github.com/edidada/games103-official/actions/runs/49073378717) 已 completed-success，headSha 与上述实现 SHA、远程分支一致。9 项检查包括 7 项解析/机制检查和两种算法的完整原 OBJ 数值运行。编译和模拟只在 GitHub Actions 进行；本地仅检查工件、源码和绘制真实 CSV。
+本次 [Actions 49073378717](https://github.com/edidada/games103-official/actions/runs/49073378717) 已 completed-success，headSha 为上述实现 SHA。9 项检查包括 7 项解析/机制检查和两种算法的完整原 OBJ 数值运行。编译和模拟只在 GitHub Actions 进行；本地仅检查工件、源码和绘制真实 CSV。
+
+后续分支更新到 `6fbb058b8c1696bc89eaa05e994ee0048c55a1a3` 加入 HW2 并扩展测试适配器；同 SHA 的 [HW1 回归 49076243600](https://github.com/edidada/games103-official/actions/runs/49076243600) 仍为 completed-success、9 项通过，两个 HW1 脚本 SHA256 与本次原实现一致。[回归摘要](GAMES103-hw1-evidence/49076243600/numerical-summary.json)和[运行元数据](GAMES103-hw1-evidence/49076243600/run.json)已归档；其完整工件 `16660038219` 为 1499689 bytes，API digest `a6a46443b1b2c8c8e8ea362635ee09281fd620a4e9f5e2294c526864af721a36`，下载全包 SHA256/CRC 通过。下列 CSV 与交付包仍明确对应原 `b7f977a` 运行，不混用历史 SHA。
 
 | 实际模拟指标 | 基础刚体 | 形状匹配 |
 |---|---:|---:|
