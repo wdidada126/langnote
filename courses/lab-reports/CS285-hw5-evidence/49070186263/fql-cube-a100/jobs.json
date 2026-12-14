@@ -1,0 +1,466 @@
+[
+  {
+    "id": 151249183572,
+    "run_id": 49070186263,
+    "workflow_name": "CS285 HW5 original-budget alpha comparisons",
+    "head_branch": "edidada/hw5",
+    "run_url": "https://api.github.com/repos/edidada/cs285-spring2026/actions/runs/49070186263",
+    "run_attempt": 1,
+    "node_id": "CR_kwDOVgEaNc8AAAAjNydjVA",
+    "head_sha": "5f4ac7997ddc75d9324cc6915a75952fc9afe8ab",
+    "url": "https://api.github.com/repos/edidada/cs285-spring2026/actions/jobs/151249183572",
+    "html_url": "https://github.com/edidada/cs285-spring2026/actions/runs/49070186263/job/151249183572",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-13T21:36:52Z",
+    "started_at": "2026-12-13T21:36:55Z",
+    "completed_at": "2026-12-14T00:08:27Z",
+    "name": "experiment (fql-cube-a100, fql, cube-single-play, 100) / segment-1 / train",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 1,
+        "started_at": "2026-12-13T21:36:56Z",
+        "completed_at": "2026-12-13T21:36:59Z"
+      },
+      {
+        "name": "Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 2,
+        "started_at": "2026-12-13T21:36:59Z",
+        "completed_at": "2026-12-13T21:37:03Z"
+      },
+      {
+        "name": "Run astral-sh/setup-uv@v6",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 3,
+        "started_at": "2026-12-13T21:37:03Z",
+        "completed_at": "2026-12-13T21:37:07Z"
+      },
+      {
+        "name": "Identify preceding segment",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 4,
+        "started_at": "2026-12-13T21:37:07Z",
+        "completed_at": "2026-12-13T21:37:07Z"
+      },
+      {
+        "name": "Run actions/download-artifact@v4",
+        "status": "completed",
+        "conclusion": "skipped",
+        "number": 5,
+        "started_at": "2026-12-13T21:37:07Z",
+        "completed_at": "2026-12-13T21:37:07Z"
+      },
+      {
+        "name": "Run sudo apt-get update -qq && sudo apt-get install -y libgl1 libosmesa6 libglfw3",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 6,
+        "started_at": "2026-12-13T21:37:07Z",
+        "completed_at": "2026-12-13T21:37:39Z"
+      },
+      {
+        "name": "Original model and data with audited full-state offline checkpoint",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 7,
+        "started_at": "2026-12-13T21:37:39Z",
+        "completed_at": "2026-12-14T00:08:20Z"
+      },
+      {
+        "name": "Run actions/upload-artifact@v4",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 8,
+        "started_at": "2026-12-14T00:08:20Z",
+        "completed_at": "2026-12-14T00:08:23Z"
+      },
+      {
+        "name": "Post Run astral-sh/setup-uv@v6",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 15,
+        "started_at": "2026-12-14T00:08:23Z",
+        "completed_at": "2026-12-14T00:08:23Z"
+      },
+      {
+        "name": "Post Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 16,
+        "started_at": "2026-12-14T00:08:23Z",
+        "completed_at": "2026-12-14T00:08:23Z"
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 17,
+        "started_at": "2026-12-14T00:08:23Z",
+        "completed_at": "2026-12-14T00:08:23Z"
+      }
+    ],
+    "check_run_url": "https://api.github.com/repos/edidada/cs285-spring2026/check-runs/151249183572",
+    "labels": [
+      "ubuntu-24.04"
+    ],
+    "runner_id": 1000023776,
+    "runner_name": "GitHub Actions 1000023776",
+    "runner_group_id": 0,
+    "runner_group_name": "GitHub Actions"
+  },
+  {
+    "id": 151300076765,
+    "run_id": 49070186263,
+    "workflow_name": "CS285 HW5 original-budget alpha comparisons",
+    "head_branch": "edidada/hw5",
+    "run_url": "https://api.github.com/repos/edidada/cs285-spring2026/actions/runs/49070186263",
+    "run_attempt": 1,
+    "node_id": "CR_kwDOVgEaNc8AAAAjOi_03Q",
+    "head_sha": "5f4ac7997ddc75d9324cc6915a75952fc9afe8ab",
+    "url": "https://api.github.com/repos/edidada/cs285-spring2026/actions/jobs/151300076765",
+    "html_url": "https://github.com/edidada/cs285-spring2026/actions/runs/49070186263/job/151300076765",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-14T00:08:27Z",
+    "started_at": "2026-12-14T00:08:30Z",
+    "completed_at": "2026-12-14T04:39:27Z",
+    "name": "experiment (fql-cube-a100, fql, cube-single-play, 100) / segment-2 / train",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 1,
+        "started_at": "2026-12-14T00:08:31Z",
+        "completed_at": "2026-12-14T00:08:33Z"
+      },
+      {
+        "name": "Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 2,
+        "started_at": "2026-12-14T00:08:33Z",
+        "completed_at": "2026-12-14T00:08:34Z"
+      },
+      {
+        "name": "Run astral-sh/setup-uv@v6",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 3,
+        "started_at": "2026-12-14T00:08:34Z",
+        "completed_at": "2026-12-14T00:08:38Z"
+      },
+      {
+        "name": "Identify preceding segment",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 4,
+        "started_at": "2026-12-14T00:08:38Z",
+        "completed_at": "2026-12-14T00:08:38Z"
+      },
+      {
+        "name": "Run actions/download-artifact@v4",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 5,
+        "started_at": "2026-12-14T00:08:38Z",
+        "completed_at": "2026-12-14T00:08:40Z"
+      },
+      {
+        "name": "Run sudo apt-get update -qq && sudo apt-get install -y libgl1 libosmesa6 libglfw3",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 6,
+        "started_at": "2026-12-14T00:08:40Z",
+        "completed_at": "2026-12-14T00:08:51Z"
+      },
+      {
+        "name": "Original model and data with audited full-state offline checkpoint",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 7,
+        "started_at": "2026-12-14T00:08:51Z",
+        "completed_at": "2026-12-14T04:39:20Z"
+      },
+      {
+        "name": "Run actions/upload-artifact@v4",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 8,
+        "started_at": "2026-12-14T04:39:20Z",
+        "completed_at": "2026-12-14T04:39:22Z"
+      },
+      {
+        "name": "Post Run astral-sh/setup-uv@v6",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 15,
+        "started_at": "2026-12-14T04:39:22Z",
+        "completed_at": "2026-12-14T04:39:22Z"
+      },
+      {
+        "name": "Post Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 16,
+        "started_at": "2026-12-14T04:39:22Z",
+        "completed_at": "2026-12-14T04:39:22Z"
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 17,
+        "started_at": "2026-12-14T04:39:22Z",
+        "completed_at": "2026-12-14T04:39:22Z"
+      }
+    ],
+    "check_run_url": "https://api.github.com/repos/edidada/cs285-spring2026/check-runs/151300076765",
+    "labels": [
+      "ubuntu-24.04"
+    ],
+    "runner_id": 1000023778,
+    "runner_name": "GitHub Actions 1000023778",
+    "runner_group_id": 0,
+    "runner_group_name": "GitHub Actions"
+  },
+  {
+    "id": 151399495338,
+    "run_id": 49070186263,
+    "workflow_name": "CS285 HW5 original-budget alpha comparisons",
+    "head_branch": "edidada/hw5",
+    "run_url": "https://api.github.com/repos/edidada/cs285-spring2026/actions/runs/49070186263",
+    "run_attempt": 1,
+    "node_id": "CR_kwDOVgEaNc8AAAAjQBz2qg",
+    "head_sha": "5f4ac7997ddc75d9324cc6915a75952fc9afe8ab",
+    "url": "https://api.github.com/repos/edidada/cs285-spring2026/actions/jobs/151399495338",
+    "html_url": "https://github.com/edidada/cs285-spring2026/actions/runs/49070186263/job/151399495338",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-14T04:39:27Z",
+    "started_at": "2026-12-14T04:39:30Z",
+    "completed_at": "2026-12-14T07:08:50Z",
+    "name": "experiment (fql-cube-a100, fql, cube-single-play, 100) / segment-3 / train",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 1,
+        "started_at": "2026-12-14T04:39:31Z",
+        "completed_at": "2026-12-14T04:39:34Z"
+      },
+      {
+        "name": "Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 2,
+        "started_at": "2026-12-14T04:39:34Z",
+        "completed_at": "2026-12-14T04:39:38Z"
+      },
+      {
+        "name": "Run astral-sh/setup-uv@v6",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 3,
+        "started_at": "2026-12-14T04:39:38Z",
+        "completed_at": "2026-12-14T04:39:42Z"
+      },
+      {
+        "name": "Identify preceding segment",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 4,
+        "started_at": "2026-12-14T04:39:42Z",
+        "completed_at": "2026-12-14T04:39:42Z"
+      },
+      {
+        "name": "Run actions/download-artifact@v4",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 5,
+        "started_at": "2026-12-14T04:39:42Z",
+        "completed_at": "2026-12-14T04:39:45Z"
+      },
+      {
+        "name": "Run sudo apt-get update -qq && sudo apt-get install -y libgl1 libosmesa6 libglfw3",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 6,
+        "started_at": "2026-12-14T04:39:45Z",
+        "completed_at": "2026-12-14T04:40:07Z"
+      },
+      {
+        "name": "Original model and data with audited full-state offline checkpoint",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 7,
+        "started_at": "2026-12-14T04:40:07Z",
+        "completed_at": "2026-12-14T07:08:43Z"
+      },
+      {
+        "name": "Run actions/upload-artifact@v4",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 8,
+        "started_at": "2026-12-14T07:08:43Z",
+        "completed_at": "2026-12-14T07:08:46Z"
+      },
+      {
+        "name": "Post Run astral-sh/setup-uv@v6",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 15,
+        "started_at": "2026-12-14T07:08:46Z",
+        "completed_at": "2026-12-14T07:08:46Z"
+      },
+      {
+        "name": "Post Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 16,
+        "started_at": "2026-12-14T07:08:46Z",
+        "completed_at": "2026-12-14T07:08:46Z"
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 17,
+        "started_at": "2026-12-14T07:08:46Z",
+        "completed_at": "2026-12-14T07:08:46Z"
+      }
+    ],
+    "check_run_url": "https://api.github.com/repos/edidada/cs285-spring2026/check-runs/151399495338",
+    "labels": [
+      "ubuntu-24.04"
+    ],
+    "runner_id": 1000023786,
+    "runner_name": "GitHub Actions 1000023786",
+    "runner_group_id": 0,
+    "runner_group_name": "GitHub Actions"
+  },
+  {
+    "id": 151460305585,
+    "run_id": 49070186263,
+    "workflow_name": "CS285 HW5 original-budget alpha comparisons",
+    "head_branch": "edidada/hw5",
+    "run_url": "https://api.github.com/repos/edidada/cs285-spring2026/actions/runs/49070186263",
+    "run_attempt": 1,
+    "node_id": "CR_kwDOVgEaNc8AAAAjQ7zasQ",
+    "head_sha": "5f4ac7997ddc75d9324cc6915a75952fc9afe8ab",
+    "url": "https://api.github.com/repos/edidada/cs285-spring2026/actions/jobs/151460305585",
+    "html_url": "https://github.com/edidada/cs285-spring2026/actions/runs/49070186263/job/151460305585",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-14T07:08:50Z",
+    "started_at": "2026-12-14T07:08:53Z",
+    "completed_at": "2026-12-14T07:32:08Z",
+    "name": "experiment (fql-cube-a100, fql, cube-single-play, 100) / segment-4 / train",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 1,
+        "started_at": "2026-12-14T07:08:54Z",
+        "completed_at": "2026-12-14T07:08:56Z"
+      },
+      {
+        "name": "Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 2,
+        "started_at": "2026-12-14T07:08:56Z",
+        "completed_at": "2026-12-14T07:08:57Z"
+      },
+      {
+        "name": "Run astral-sh/setup-uv@v6",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 3,
+        "started_at": "2026-12-14T07:08:57Z",
+        "completed_at": "2026-12-14T07:09:00Z"
+      },
+      {
+        "name": "Identify preceding segment",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 4,
+        "started_at": "2026-12-14T07:09:00Z",
+        "completed_at": "2026-12-14T07:09:00Z"
+      },
+      {
+        "name": "Run actions/download-artifact@v4",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 5,
+        "started_at": "2026-12-14T07:09:00Z",
+        "completed_at": "2026-12-14T07:09:01Z"
+      },
+      {
+        "name": "Run sudo apt-get update -qq && sudo apt-get install -y libgl1 libosmesa6 libglfw3",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 6,
+        "started_at": "2026-12-14T07:09:01Z",
+        "completed_at": "2026-12-14T07:09:13Z"
+      },
+      {
+        "name": "Original model and data with audited full-state offline checkpoint",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 7,
+        "started_at": "2026-12-14T07:09:13Z",
+        "completed_at": "2026-12-14T07:32:02Z"
+      },
+      {
+        "name": "Run actions/upload-artifact@v4",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 8,
+        "started_at": "2026-12-14T07:32:02Z",
+        "completed_at": "2026-12-14T07:32:04Z"
+      },
+      {
+        "name": "Post Run astral-sh/setup-uv@v6",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 15,
+        "started_at": "2026-12-14T07:32:04Z",
+        "completed_at": "2026-12-14T07:32:05Z"
+      },
+      {
+        "name": "Post Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 16,
+        "started_at": "2026-12-14T07:32:05Z",
+        "completed_at": "2026-12-14T07:32:05Z"
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 17,
+        "started_at": "2026-12-14T07:32:05Z",
+        "completed_at": "2026-12-14T07:32:05Z"
+      }
+    ],
+    "check_run_url": "https://api.github.com/repos/edidada/cs285-spring2026/check-runs/151460305585",
+    "labels": [
+      "ubuntu-24.04"
+    ],
+    "runner_id": 1000023883,
+    "runner_name": "GitHub Actions 1000023883",
+    "runner_group_id": 0,
+    "runner_group_name": "GitHub Actions"
+  }
+]

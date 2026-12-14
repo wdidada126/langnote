@@ -1,5 +1,7 @@
 # CS285 Spring 2026 HW5：离线RL（远程验收中）
 
+SAC+BC 与 IQL 在两项 OGBench 任务均达到各自要求，FQL cube 的 α=100 在百万步达到 96%。FQL soccer 调参继续运行，完整报告和作业 ZIP 待交付。
+
 独立分支 `edidada/hw5`，源码 `8f97417c418e0fbef627717613caf13422deb9f1` 与远端一致；[Actions 48953116730](https://github.com/edidada/cs285-spring2026/actions/runs/48953116730) 8项新增独立数值检查已completed-success，完整日志Ran 8 tests / OK且无traceback；不代表真实OGBench训练或整份作业完成。
 
 已实现SAC+BC的双Q均值无熵Bellman备份、终止掩码、重参数策略/Q/按动作维度均值BC/熵项，以及Polyak同步；IQL实现人口expectile回归、V备份、按优势加权log-prob并把权重上限设100；FQL实现BC流匹配、10步Euler、共享噪声蒸馏、one-step策略评估与备份。蒸馏不裁剪学生动作且教师无梯度，送入critic才裁剪；双Q损失按每个critic的batch均值求和。保留原网络、任务配置、数据加载、pyproject及lock，只移除新版W&B不支持的start_method并允许离线日志。
@@ -138,5 +140,19 @@ cube 工件 `16672659393` 共 18061661 字节，SHA256 为 `64d8ece8b445e3c105b2
 三组均达到官方最终 >60% 的 cube 要求。α=1 在 600k 和 700k 达到 100% 后回落，α=10 在本次对照中最终最高。已有 soccer α=3 的最终成功率为 8%，满足该任务 >5% 的终点要求。FQL 对照、最终 PDF 和提交 ZIP 仍待完成。[官方 HW5 IQL 要求](https://rail.eecs.berkeley.edu/deeprlcourse/static/homeworks/hw5.pdf)
 
 ![IQL cube 三组 α 的真实评估曲线](CS285-hw5-evidence/49070186263/iql-cube-alpha-comparison.png)
+
+## FQL cube 百万步 α 对照
+
+同一 `5f4ac79` 分段运行中，FQL cube 的 α=30 和 α=100 各有四个 job 终态成功，均于第四段达到 `completed/1000001`。两份终态 checkpoint 的实际字节数和 SHA256 与远程摘要一致，两份原 Actions 工件的 API SHA256 和全部 ZIP 条目 CRC 通过。训练使用原 256×4 网络、batch 256、seed 0、10 步 Euler 与每次 25 回合评估。[分段 Actions](https://github.com/edidada/cs285-spring2026/actions/runs/49070186263) · [完整对照审计](CS285-hw5-evidence/49070186263/fql-cube-three-alpha-audit.json)
+
+| FQL cube α | 百万步最终成功率 | 最高成功率 |
+| --- | ---: | ---: |
+| 1 | 0% | 0% |
+| 30 | 40% | 56% |
+| 100 | 96% | 100% |
+
+α=100 在 400k 达到 100%，百万步为 24/25，满足官方最终 >80% 的要求。α=30 在 400k 达到 56% 后波动，百万步为 10/25。数据来自同一 seed 的三组对照。soccer 的 α=3/10 仍在原分段任务中运行，最终报告和交付 ZIP 待整理。[官方 HW5 §4.4](https://rail.eecs.berkeley.edu/deeprlcourse/static/homeworks/hw5.pdf)
+
+![FQL cube 三组 α 的评估成功率](CS285-hw5-evidence/49070186263/fql-cube-alpha-comparison.png)
 
 两个新增工件 `16698970050` 和 `16692308240` 的整包 SHA256 均匹配 API，全部 ZIP 条目 CRC 通过。终态 checkpoint 的实际字节 SHA256 与远程重载摘要一致。归档保存原 CSV、逐段命令和审计、训练日志的无损压缩，α=1 依实际参数记录，配置默认的 `log_name` 仍带 a10 字样。
