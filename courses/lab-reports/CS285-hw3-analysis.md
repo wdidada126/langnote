@@ -1,6 +1,6 @@
 # CS285 Spring 2026 HW3：DQN 与 SAC
 
-最新进展：12 组原预算实验的远程结果已取得。MsPacman 从完整状态续训至 1,000,000 步，最高十回合平均回报 2615，达到 1500 门槛。提交用 PDF 与 ZIP 仍待整理。
+公开自学交付已完成。12 组原预算实验、六页报告和 22.75 MB 作业 ZIP 已归档。MsPacman 从完整状态续训至 1,000,000 步，最高十回合平均回报 2615，达到 1500 门槛。正式 Gradescope 提交未做。[PDF](CS285-hw3-evidence/delivery/CS285-hw3-report.pdf) · [submit.zip](CS285-hw3-evidence/delivery/submit.zip) · [打包 Actions](https://github.com/edidada/cs285-spring2026/actions/runs/49220728479)
 
 独立分支 `edidada/hw3`，源码 `7409bb58d558e5b4556b01a971ecd25ac3214038`，远端SHA一致；[Actions 48950441394](https://github.com/edidada/cs285-spring2026/actions/runs/48950441394) 的9项新增独立检查已成功，下载完整日志含Ran 9 tests / OK且无traceback；12组完整实验运行/排队，实际奖励尚未验收。
 
@@ -114,4 +114,14 @@ Pacman取消原因已由job annotations确认：`The job has exceeded the maximu
 
 ![Pacman 一百万步的原平均评估回报](CS285-hw3-evidence/49089540282/terminal-segment-4/pacman-full-evaluation.png)
 
-恢复第一段的 322749071 字节整包及内层 checkpoint 已完成 SHA256 和 CRC 核验，内层哈希与实际重载记录一致。最终 553419898 字节工件 `16691703620` 的本地整包下载仍在进行，现已逐项核对选定的 CSV、JSON 和配置条目 CRC，完整 checkpoint 的重新加载及内部 CRC 来自远程 job。最终 PDF 和作业格式 ZIP 待完成。[第一段整包核验](CS285-hw3-evidence/49089540282/segment-1-whole-artifact-verification.json) · [最终选定条目核验](CS285-hw3-evidence/49089540282/terminal-segment-4/selected-entry-verification.json)
+恢复第一段的 322749071 字节整包及内层 checkpoint 已完成 SHA256 和 CRC 核验，内层哈希与实际重载记录一致。最终 553419898 字节工件 `16691703620` 先逐项核对所选 CSV、JSON 和配置条目的 CRC，随后通过下文的远程打包流程完成整包核验。[第一段整包核验](CS285-hw3-evidence/49089540282/segment-1-whole-artifact-verification.json) · [最终选定条目核验](CS285-hw3-evidence/49089540282/terminal-segment-4/selected-entry-verification.json)
+
+## 六页报告与作业 ZIP
+
+按[官方 HW3 说明](https://rail.eecs.berkeley.edu/deeprlcourse/static/homeworks/hw3.pdf)完成报告。CartPole 与 LunarLander 使用原始评估均值，LunarLander 叠加四个 target 周期。MsPacman 同图显示原始训练回合、尾随 30 回合训练均值和每次十回合贪心评估均值。HalfCheetah 比较回报及温度，Hopper 比较回报及记录的批均 Q 值，另附两组 InvertedPendulum。六页均已渲染目视检查。报告中用单种子数据回答现象和机制，保留最终评估低于门槛的实际结果。[PDF](CS285-hw3-evidence/delivery/CS285-hw3-report.pdf) · [报告生成脚本](CS285-hw3-evidence/delivery/build-report.py)
+
+打包分支 `edidada/hw3-delivery` 的远端 SHA `868586d401ce4d60b5bc67c6fa71c293cd2e5da1` 与 [49220728479](https://github.com/edidada/cs285-spring2026/actions/runs/49220728479) 的终态成功 SHA 相同。远程 job `151421516308` 完整下载 12 个原始训练工件，全部通过 API 字节数、SHA256 和外层 CRC 核验，包括 Pacman 最终 553419898 字节整包。本轮整包核验在 Actions 执行，终态 checkpoint 的内部 CRC 和实际模型状态重载由原续训 job 证实。原 cancelled 的 408k Pacman 工件未入包。
+
+`submit.zip` 为 22746796 字节，SHA256 `47a27e2247c18a30fb6c1fd58e4fdb5b9d02429117c321b37bd8954cdec10097`。根目录为 `exp/`、`src/`、`README.md`、`pyproject.toml`、`uv.lock`，共 74 项。七个指定实验目录加三组 Lunar 对照和两组 Pendulum，共 12 组，各含 `agent.pt`、`flags.json`、`log.csv` 和 `log.pkl`。源码取自 `a6280383` 的 Git blobs。恢复任务用固定 `experiment/` 名，包内按官方前缀和原始 run 的 UTC 起始时刻命名为 `MsPacman_dqn_sd1_20261213_041130`。包内 74 项逐个比对大小和 SHA256 并通过 CRC，正式提交未做。[ZIP](CS285-hw3-evidence/delivery/submit.zip) · [逐项校验](CS285-hw3-evidence/delivery/verification.json) · [Actions 工件](https://github.com/edidada/cs285-spring2026/actions/runs/49220728479/artifacts/16720203551)
+
+本地分块取得完整 Actions 外层工件，22752383 字节，SHA256 `80375f1e58854a359d8fe8af7c8875db9e349cb47b92c858ef3d174f75282b1d` 与 API 相同，CRC 通过。解出作业 ZIP 后复核 74 项哈希与 CRC、26 个 Git 源文件原始字节、12 组目录组成。另由 [49221915661](https://github.com/edidada/cs285-spring2026/actions/runs/49221915661) 在 Git 中固定同一交付包，归档分支 `edidada/hw3-artifacts` 的提交为 `cac387d39b027d3441060705a22645a539d45383`。[本地下载核验](CS285-hw3-evidence/delivery/download-verification.json) · [固定版本](https://github.com/edidada/cs285-spring2026/tree/cac387d39b027d3441060705a22645a539d45383)
