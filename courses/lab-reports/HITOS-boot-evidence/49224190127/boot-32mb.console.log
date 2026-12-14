@@ -1,0 +1,74 @@
+00000000000i[      ] LTDL_LIBRARY_PATH not set. using compile time default '/usr/lib/x86_64-linux-gnu/bochs/plugins'
+00000000000i[      ] BXSHARE not set. using compile time default '/usr/share/bochs'
+00000000000i[      ] lt_dlhandle is 0x564d129f7bb0
+00000000000i[PLUGIN] loaded plugin libbx_biosdev.so
+00000000000i[      ] lt_dlhandle is 0x564d129f8700
+00000000000i[PLUGIN] loaded plugin libbx_speaker.so
+00000000000i[      ] lt_dlhandle is 0x564d129fa770
+00000000000i[PLUGIN] loaded plugin libbx_parallel.so
+00000000000i[      ] lt_dlhandle is 0x564d129fc3c0
+00000000000i[PLUGIN] loaded plugin libbx_extfpuirq.so
+00000000000i[      ] lt_dlhandle is 0x564d129fcc70
+00000000000i[PLUGIN] loaded plugin libbx_gameport.so
+00000000000i[      ] lt_dlhandle is 0x564d129fd4f0
+00000000000i[PLUGIN] loaded plugin libbx_unmapped.so
+00000000000i[      ] lt_dlhandle is 0x564d129fdd60
+00000000000i[PLUGIN] loaded plugin libbx_serial.so
+00000000000i[      ] lt_dlhandle is 0x564d12a01f40
+00000000000i[PLUGIN] loaded plugin libbx_iodebug.so
+00000000000i[      ] reading configuration from /home/runner/work/hit-oslab-starter/hit-oslab-starter/validation/output/boot-32mb.bochsrc
+00000000000i[      ] Stopping on magic break points
+00000000000i[      ] lt_dlhandle is 0x564d12a03a30
+00000000000i[PLUGIN] loaded plugin libbx_textconfig.so
+00000000000i[      ] lt_dlhandle is 0x564d12a03150
+00000000000i[PLUGIN] loaded plugin libbx_x_gui.so
+00000000000i[      ] installing x module as the Bochs GUI
+00000000000i[      ] using log file /home/runner/work/hit-oslab-starter/hit-oslab-starter/validation/output/boot-32mb.log
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5182:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5182:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1334:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5182:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5705:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2664:(snd_pcm_open_noupdate) Unknown PCM default
+========================================================================
+                        Bochs x86 Emulator 2.7
+              Built from SVN snapshot on August  1, 2021
+                Timestamp: Sun Aug  1 10:07:00 CEST 2021
+========================================================================
+Next at t=0
+(0) [0x0000fffffff0] f000:fff0 (unk. ctxt): jmpf 0xf000:e05b          ; ea5be000f0
+<bochs:1> c
+(0) Magic breakpoint
+Next at t=2203596
+(0) [0x000000007e79] 07e0:0079 (unk. ctxt): hlt                       ; f4
+<bochs:2> sreg
+es:0x9000, dh=0x00009309, dl=0x0000ffff, valid=1
+	Data segment, base=0x00090000, limit=0x0000ffff, Read/Write, Accessed
+cs:0x07e0, dh=0x00009300, dl=0x7e00ffff, valid=1
+	Data segment, base=0x00007e00, limit=0x0000ffff, Read/Write, Accessed
+ss:0x0000, dh=0x00009300, dl=0x0000ffff, valid=7
+	Data segment, base=0x00000000, limit=0x0000ffff, Read/Write, Accessed
+ds:0x07e0, dh=0x00009300, dl=0x7e00ffff, valid=3
+	Data segment, base=0x00007e00, limit=0x0000ffff, Read/Write, Accessed
+fs:0x0000, dh=0x00009300, dl=0x0000ffff, valid=1
+	Data segment, base=0x00000000, limit=0x0000ffff, Read/Write, Accessed
+gs:0x0000, dh=0x00009300, dl=0x0000ffff, valid=1
+	Data segment, base=0x00000000, limit=0x0000ffff, Read/Write, Accessed
+ldtr:0x0000, dh=0x00008200, dl=0x0000ffff, valid=1
+tr:0x0000, dh=0x00008b00, dl=0x0000ffff, valid=1
+gdtr:base=0x00000000000faeb2, limit=0x30
+idtr:base=0x0000000000000000, limit=0x3ff
+<bochs:3> creg
+CR0=0x60000010: pg CD NW ac wp ne ET ts em mp pe
+CR2=page fault laddr=0x0000000000000000
+CR3=0x000000000000
+    PCD=page-level cache disable=0
+    PWT=page-level write-through=0
+CR4=0x00000000: pks cet pke smap smep keylock osxsave pcid fsgsbase smx vmx la57 umip osxmmexcpt osfxsr pce pge mce pae pse de tsd pvi vme
+CR8: 0x0
+EFER=0x00000000: ffxsr nxe lma lme sce
+<bochs:4> <r/validation/output/boot-32mb.vga.bin" 0xb8000 4000
+<bochs:5> <r/validation/output/boot-32mb.params.bin" 0x90000 8
+<bochs:6> 

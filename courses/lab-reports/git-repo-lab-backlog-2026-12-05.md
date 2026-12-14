@@ -210,7 +210,7 @@ CS161、CS170、CS110、CS168、CS50AI、CS162、CMU 10-414、CS142、CS148、CS
 
 ### P3：先补来源或环境，暂不作为代码 Lab
 
-- [ ] HITOS：历史系统调用、进程轨迹、信号量、地址映射与共享内存、终端设备控制已验收。引导、基于内核栈的切换、proc 文件系统及当前 MOOC 验收仍待完成。[终端实验](HITOS-terminal-analysis.md)
+- [ ] HITOS：历史 BIOS 引导、系统调用、进程轨迹、信号量、地址映射与共享内存、终端设备控制已验收。基于内核栈的切换、proc 文件系统最终验收、历史指导的交换分区与页面置换及当前 MOOC 验收仍待完成。[引导实验](HITOS-boot-analysis.md) · [终端实验](HITOS-terminal-analysis.md)
 - [ ] USTC-Compilers：取得主体 starter 后再开工
 - [ ] CS168 2026 transport：确认仓库/分支
 - [ ] NYU-DLSP21：补 notebook
@@ -315,3 +315,4 @@ python "$env:TEMP\catalog-stats.py"
 - CS285 HW3 Pacman：a628038 / 49089540282 已终态成功，四段从279406续训到原百万步，最终远程重载 completed/1000000。840000步最高十回合平均2615，通过1500门槛，990000步最后平均1186。第一段322MB整包及内层checkpoint已验，最终553MB工件的小记录已逐项CRC核对，整包下载及PDF/ZIP待完成。详见[HW3报告](CS285-hw3-analysis.md)。
 - CS285 HW3 已完成公开自学交付：`868586d` / `49220728479` 成功核验原12组工件全部字节数、SHA256和CRC，包含最终553 MB Pacman整包。六页PDF已逐页目视检查，22.75 MB ZIP含74项，均与工件或源码字节匹配。Pacman训练图使用明确标注的30回合训练均值及原十回合评估均值。正式提交未做，安全及TS/JS Lab继续跳过。[PDF](CS285-hw3-evidence/delivery/CS285-hw3-report.pdf) · [ZIP](CS285-hw3-evidence/delivery/submit.zip)
 - HITOS 终端设备控制 `8c7954d` / `49223011904` 已通过原 Bochs 内核与客体验收。三次 F12 切换覆盖四屏原 VGA 和截图，输入字节、反色、标点、数字、串口和普通文件均核验，工件 SHA256/API/CRC 通过。同 SHA 回归 `49223197619` 成功，当前 MOOC 正式提交待验。[终端报告](HITOS-terminal-analysis.md)
+- HITOS 历史 BIOS 引导 `81536a2` / `49224190127` 已通过 16/32 MiB Bochs 验收。独立软盘镜像从启动扇区进入 SETUP 并停在实模式，实际 BIOS 参数与 VGA 显示逐项一致。整包 SHA256/API/CRC、两张截图和可启动镜像已归档。[引导报告](HITOS-boot-analysis.md)

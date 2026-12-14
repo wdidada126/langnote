@@ -3845,7 +3845,7 @@
           "shared_memory_commit": "371d44bd8de41805cc052aec00047c5738a45457"
         }
       ],
-      "status": "历史系统调用、进程轨迹、信号量、地址映射与共享内存、终端设备控制公开实验通过，其余继续",
+      "status": "历史 BIOS 引导、系统调用、进程轨迹、信号量、地址映射与共享内存、终端设备控制公开实验通过，其余继续",
       "labs_status": "历史Linux0.11系统调用iam/whoami已实现；202f5b1 / 49092182930 completed-success，完整内核编译、Bochs客体原C八用例50%+shell三用例30%及边界检查通过；两次环境/串口验收失败保留，最终整包API SHA256/CRC已核验。人工报告评分/正式提交及其余实验未完成；非2026当期发行 进程运行轨迹实验51fed0c / 49129957699 completed-success，原Bochs两种时间片、五子进程、N/J/R/W/E、磁盘日志与统计均通过，原系统调用评分回归通过。 信号量 e2a0774 / 49131517726 completed-success。Ubuntu POSIX 与 Bochs 0.11 各按序消费501项，峰值5/10，缓冲区清空，FIFO、单唤醒、删除唤醒、容量，以及原系统调用与进程轨迹回归通过，三轮工件整包核验。 地址映射与共享内存 371d44b / 49219422560 completed-success，两次Bochs物理翻译置零和Ubuntu、Bochs各501项独立生产者消费者验收通过。",
       "verified_at": "2026-11-03",
       "csdiy_source_path": "docs/操作系统/HITOS.md",
@@ -3951,6 +3951,17 @@
         "artifact_sha256": "e1a1ff35beb02e8ae1a62df105751d0410e7b9d53b0be8b57f57358135270099",
         "whole_artifact_api_digest_and_crc_verified": true,
         "report": "courses/lab-reports/HITOS-shared-memory-analysis.md"
+      },
+      "boot_evidence": {
+        "branch": "edidada/hitos-boot",
+        "source_sha": "81536a24ee2299533ba50d042ac66774c460fb50",
+        "run_id": 49224190127,
+        "conclusion": "success",
+        "bochs_memory_mib": [16, 32],
+        "artifact_id": 16721193859,
+        "artifact_sha256": "dbc7a98b3b9681d706ad390c9eefdc88f907bd600d920facd71260aad7ccc705",
+        "whole_artifact_api_digest_and_crc_verified": true,
+        "report": "courses/lab-reports/HITOS-boot-analysis.md"
       },
       "terminal_evidence": {
         "branch": "edidada/hitos-terminal",

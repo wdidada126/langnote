@@ -1,0 +1,44 @@
+{
+  "commit": "81536a24ee2299533ba50d042ac66774c460fb50",
+  "boot_image_sha256": "9f0c796800098a906d62ef716efea776e3e49ed7e1d167371cb52ef62c9e12a4",
+  "runs": [
+    {
+      "memory_mib": 16,
+      "setup_cs": "0x07e0",
+      "cpu_mode": "real",
+      "parameter_address": "0x90000",
+      "cursor": 512,
+      "conventional_kib": 639,
+      "extended_kib": 15360,
+      "video_columns_mode": 20483,
+      "vga_rows": [
+        "HITOS Lab is booting...",
+        "Now we are in SETUP",
+        "Cursor row/column: 0x0200",
+        "Conventional memory KiB: 0x027F",
+        "Extended memory KiB: 0x3C00",
+        "Video columns/mode: 0x5003",
+        "SETUP halted in real mode"
+      ]
+    },
+    {
+      "memory_mib": 32,
+      "setup_cs": "0x07e0",
+      "cpu_mode": "real",
+      "parameter_address": "0x90000",
+      "cursor": 512,
+      "conventional_kib": 639,
+      "extended_kib": 31744,
+      "video_columns_mode": 20483,
+      "vga_rows": [
+        "HITOS Lab is booting...",
+        "Now we are in SETUP",
+        "Cursor row/column: 0x0200",
+        "Conventional memory KiB: 0x027F",
+        "Extended memory KiB: 0x7C00",
+        "Video columns/mode: 0x5003",
+        "SETUP halted in real mode"
+      ]
+    }
+  ]
+}
