@@ -210,7 +210,7 @@ CS161、CS170、CS110、CS168、CS50AI、CS162、CMU 10-414、CS142、CS148、CS
 
 ### P3：先补来源或环境，暂不作为代码 Lab
 
-- [ ] HITOS：历史系统调用、进程轨迹、信号量、地址映射与共享内存已验收。引导完整要求、设备、文件系统及当前 MOOC 验收仍待完成。
+- [ ] HITOS：历史系统调用、进程轨迹、信号量、地址映射与共享内存、终端设备控制已验收。引导、基于内核栈的切换、proc 文件系统及当前 MOOC 验收仍待完成。[终端实验](HITOS-terminal-analysis.md)
 - [ ] USTC-Compilers：取得主体 starter 后再开工
 - [ ] CS168 2026 transport：确认仓库/分支
 - [ ] NYU-DLSP21：补 notebook
@@ -314,3 +314,4 @@ python "$env:TEMP\catalog-stats.py"
 - CS285 HW5 IQL：a148c7e / 49067882061的两个IQL job已success，远程重载均completed/1000001；cube最终84%/最好96%、soccer最终8%/最好20%，达到各自原60%/5%最终门槛。两个完整工件SHA256/API/CRC及checkpoint字节SHA通过；保留旧CSV重复610k/620k与510k/520k/530k，另存101行有效视图。FQL α1 两 job 已在远程重载完成，各跑满百万步，cube 最终 0%、soccer 最好 4%，均未过原门槛。FQL 两完整工件的 SHA256/API/CRC 已验，49067882061 整体成功。α 对照、PDF/ZIP 和整份 HW5 仍未完成，详见[HW5报告](CS285-hw5-analysis.md)。
 - CS285 HW3 Pacman：a628038 / 49089540282 已终态成功，四段从279406续训到原百万步，最终远程重载 completed/1000000。840000步最高十回合平均2615，通过1500门槛，990000步最后平均1186。第一段322MB整包及内层checkpoint已验，最终553MB工件的小记录已逐项CRC核对，整包下载及PDF/ZIP待完成。详见[HW3报告](CS285-hw3-analysis.md)。
 - CS285 HW3 已完成公开自学交付：`868586d` / `49220728479` 成功核验原12组工件全部字节数、SHA256和CRC，包含最终553 MB Pacman整包。六页PDF已逐页目视检查，22.75 MB ZIP含74项，均与工件或源码字节匹配。Pacman训练图使用明确标注的30回合训练均值及原十回合评估均值。正式提交未做，安全及TS/JS Lab继续跳过。[PDF](CS285-hw3-evidence/delivery/CS285-hw3-report.pdf) · [ZIP](CS285-hw3-evidence/delivery/submit.zip)
+- HITOS 终端设备控制 `8c7954d` / `49223011904` 已通过原 Bochs 内核与客体验收。三次 F12 切换覆盖四屏原 VGA 和截图，输入字节、反色、标点、数字、串口和普通文件均核验，工件 SHA256/API/CRC 通过。同 SHA 回归 `49223197619` 成功，当前 MOOC 正式提交待验。[终端报告](HITOS-terminal-analysis.md)
