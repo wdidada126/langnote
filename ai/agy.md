@@ -394,3 +394,79 @@ agy
 - 只设置 `GEMINI_API_KEY` 却不配 `modelProvider`：CLI 不会自动切到 API Key 模式，必须在 `settings.json` 设置 `"modelProvider": "gemini"`。
 - 在 Windows PowerShell / CMD 下写命令前缀规则：Windows Shell 因引号和语句链规则与 POSIX 不同，命令权限要求精确匹配，需改用 `regex:` 规则（例如 `command(regex:git( .*)?)`），否则仍会每次弹窗确认。
 - 在 `settings.json` 里写了 `hooks` 键：`agy` 不会从 `settings.json` 加载 hooks，hooks 必须放在 `~/.gemini/config/hooks.json` 或 `<workspace>/.agents/hooks.json`。
+
+## Windows 安装 Antigravity 桌面客户端并配置独立代理
+
+2026-12-14 在 Windows x64 上安装的是 [Google Antigravity 独立桌面客户端](https://www.antigravity.google/blog/introducing-google-antigravity-2) 2.40.0。WinGet 中三个包分别是桌面客户端 `Google.Antigravity`、编辑器 `Google.AntigravityIDE` 和命令行工具 `Google.AntigravityCLI`。下面的步骤只安装桌面客户端，沿用本机 Shadowsocks 的 HTTP 代理端口 20800。
+
+### 1. 查找、安装和核验
+
+在 PowerShell 中执行以下命令。先核对包 ID、版本、下载地址和 SHA-256，再执行安装。未指定版本时，WinGet 会选择软件源当前提供的适用版本。
+
+```powershell
+winget search Antigravity --source winget --accept-source-agreements
+winget show --id Google.Antigravity -e --source winget
+winget install --id Google.Antigravity -e --source winget --silent --disable-interactivity --accept-package-agreements
+winget list --id Google.Antigravity -e
+```
+
+本次使用 [Google 托管的 2.40.0 Windows x64 安装包](https://storage.googleapis.com/antigravity-public/antigravity-hub/2.40.0-5902526466359296/windows-x64/Antigravity-x64.exe)。WinGet 已校验安装包 SHA-256 为 `303a0ba884ff7d4ca9b286f792e52b1a0a31cbf2da6389f5d50301f6ef24cd40`。此值仅适用于该安装包。安装后另查主程序的版本和签名。
+
+```powershell
+$exe = Join-Path $env:LOCALAPPDATA 'Programs\antigravity\Antigravity.exe'
+(Get-Item -LiteralPath $exe).VersionInfo.ProductVersion
+$sig = Get-AuthenticodeSignature -FilePath $exe
+$sig.Status
+$sig.SignerCertificate.Subject
+```
+
+本机输出为 `2.40.0.0`、`Valid`，签名者为 Google LLC。若程序路径不同，先从原桌面快捷方式的“属性 → 目标”确认路径，再调整下方脚本里的 `$exe`。
+
+### 2. 创建带官方图标的 Antigravity_proxy.lnk
+
+先启动 Shadowsocks，确认 HTTP 代理可用。端口测试只检查 TCP 监听，第二条命令通过代理请求 Google 网站。
+
+```powershell
+Test-NetConnection 127.0.0.1 -Port 20800
+curl.exe -I --max-time 15 -x http://127.0.0.1:20800 https://antigravity.google/
+```
+
+复制以下整段到 PowerShell 执行。脚本保留安装器创建的 `Antigravity.lnk`，重复执行会更新同名代理快捷方式。以后更换端口只需修改 `$proxy` 并重新执行。
+
+```powershell
+$exe = Join-Path $env:LOCALAPPDATA 'Programs\antigravity\Antigravity.exe'
+$proxy = 'http://127.0.0.1:20800'
+if (!(Test-Path -LiteralPath $exe -PathType Leaf)) { throw "找不到 $exe" }
+
+$desktop = [Environment]::GetFolderPath('Desktop')
+$path = Join-Path $desktop 'Antigravity_proxy.lnk'
+$shell = New-Object -ComObject WScript.Shell
+$link = $shell.CreateShortcut($path)
+$link.TargetPath = "$env:SystemRoot\System32\WindowsPowerShell\v1.0\powershell.exe"
+$link.WorkingDirectory = Split-Path $exe
+$link.IconLocation = "$exe,0"
+$link.WindowStyle = 7
+$command = '$env:HTTP_PROXY=$env:HTTPS_PROXY=$env:ALL_PROXY=''{0}''; $env:NO_PROXY=''localhost,127.0.0.1,::1''; Start-Process -FilePath ''{1}'' -ArgumentList ''--proxy-server={0}''' -f $proxy, $exe.Replace("'", "''")
+$link.Arguments = '-NoProfile -Command "' + $command + '"'
+$link.Save()
+$shell.CreateShortcut($path) | Format-List TargetPath,Arguments,WorkingDirectory,IconLocation
+```
+
+双击图标时，Windows 最小化启动 PowerShell，执行 `-Command` 后的命令。外层单引号让 `$env:` 变量留到双击时再求值。子进程继承临时代理变量，支持 `NO_PROXY` 的网络库会绕过本机回环地址。另传 `--proxy-server` 给 Chromium 网络栈。两处代理共用一个地址，不修改 Windows 系统代理或永久环境变量。
+
+### 3. 验证客户端连接和切换启动方式
+
+先保存工作并完全退出已有实例，再双击 `Antigravity_proxy`。在窗口加载或发起请求时运行以下命令，按进程 ID 排除其他共用 20800 端口的软件。
+
+```powershell
+$ids = (Get-Process -Name Antigravity -ErrorAction Stop).Id
+Get-NetTCPConnection -RemoteAddress 127.0.0.1 -RemotePort 20800 -State Established |
+    Where-Object { $_.OwningProcess -in $ids } |
+    Select-Object OwningProcess, RemoteAddress, RemotePort, State
+```
+
+本次启动后窗口正常显示，观察到 Antigravity 进程与 `127.0.0.1:20800` 建立了两条 TCP 连接。该结果仅证明客户端有流量经过代理，未验证账号登录和模型调用。
+
+- 没有连接时，先确认代理端口及协议，再检查托盘是否有旧实例。短连接可能已结束，可在加载页面时重试。
+- 若登录跳转到外部浏览器，单独检查浏览器的网络设置。
+- 恢复默认启动方式时，完全退出客户端后双击原来的 `Antigravity`。删除代理快捷方式即可移除这套启动配置。
