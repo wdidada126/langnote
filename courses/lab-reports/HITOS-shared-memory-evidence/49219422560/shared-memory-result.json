@@ -1,0 +1,88 @@
+{
+  "source_sha": "371d44bd8de41805cc052aec00047c5738a45457",
+  "file_hashes": {
+    "producer.c": "e4e59466e5a90d28d2230c433e9fb9370d34d5f72454273368cb7ddeecf92cb1",
+    "consumer.c": "25dce3bb870c96559ac439bda7f133def31b5ee9f39990f656f17a885240300d",
+    "maptest.c": "750dae2c07321bd989c086b5c3462bbd7446fbf1fe54c24bda81590266445b34",
+    "channel.h": "5997aaa23242f2d3f9cce99bb73605610fccc6571650f6c72c817f98c1ea2105"
+  },
+  "ubuntu_sysv": {
+    "producer_pid": 2053,
+    "consumer_pid": 2052,
+    "key": 2038,
+    "segment_id": 0,
+    "consumed": 501,
+    "peak_items": 10,
+    "remaining_items": 0
+  },
+  "linux_011": {
+    "producer_pid": 108,
+    "consumer_pid": 107,
+    "key": 7321,
+    "segment_id": 0,
+    "consumed": 501,
+    "peak_items": 10,
+    "remaining_items": 0
+  },
+  "api_and_fork_pass": true,
+  "bochs_probes": [
+    {
+      "pid": 105,
+      "cs": 15,
+      "ds": 23,
+      "ldtr": 120,
+      "gdtr": 23736,
+      "cr3": 0,
+      "ldt_descriptor": 23856,
+      "ldt_words": [
+        47186024,
+        33532
+      ],
+      "ldt": 16515792,
+      "data_descriptor": 16515808,
+      "data_words": [
+        16383,
+        348189440
+      ],
+      "data_base": 335544320,
+      "logical": 16388,
+      "linear": 335560708,
+      "directory_entry": 320,
+      "pde": 16494631,
+      "table_entry": 16494608,
+      "pte": 16437351,
+      "physical": 16437252,
+      "initial_value": 305419896,
+      "written_value": 0
+    },
+    {
+      "pid": 106,
+      "cs": 15,
+      "ds": 23,
+      "ldtr": 120,
+      "gdtr": 23736,
+      "cr3": 0,
+      "ldt_descriptor": 23856,
+      "ldt_words": [
+        47186024,
+        33532
+      ],
+      "ldt": 16515792,
+      "data_descriptor": 16515808,
+      "data_words": [
+        16383,
+        348189440
+      ],
+      "data_base": 335544320,
+      "logical": 16388,
+      "linear": 335560708,
+      "directory_entry": 320,
+      "pde": 16384039,
+      "table_entry": 16384016,
+      "pte": 16380007,
+      "physical": 16379908,
+      "initial_value": 305419896,
+      "written_value": 0
+    }
+  ]
+}

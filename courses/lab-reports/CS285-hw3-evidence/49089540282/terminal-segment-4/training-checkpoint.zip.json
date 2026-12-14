@@ -1,0 +1,28 @@
+{
+  "status": "completed",
+  "next_step": 1000000,
+  "total_steps": 1000000,
+  "segment_started_at_step": 839406,
+  "identity": {
+    "config_sha256": "1de542c5d73654f1a9410a40c9275a9b081ff9254938caa5cb972010bdebde9a",
+    "total_steps": 1000000,
+    "seed": 1,
+    "eval_interval": 10000,
+    "num_eval_trajectories": 10,
+    "num_render_trajectories": 0,
+    "log_interval": 1000,
+    "runtime": {
+      "torch": "2.9.1+cpu",
+      "numpy": "1.26.4",
+      "gym": "0.25.2",
+      "ale-py": "0.7.5"
+    },
+    "source_files": {
+      "scripts/run_dqn.py": "8a0928c9cc4bee502733eee5a11f7e66f9e5af2919bb5fa2563a67bb0434b98d",
+      "agents/dqn_agent.py": "4ff31821c983474d193110464f17952c1bd5ebe8bd332ee066b6f53999103ad3",
+      "configs/dqn_config.py": "639b949f47d3401dbc62495ab120b292ca54bfdee12c4d8e80325b0859fecc0b",
+      "infrastructure/replay_buffer.py": "4c4bb14b56e08b45acea367c363408f92b1e3ebd15d576b2e59f90c6809cbeaf",
+      "infrastructure/atari_wrappers.py": "e6dc8ef97c2bc1f04aa2f50f5ef4ecabe75d56422fbc57bd935c178f837718bd"
+    }
+  }
+}

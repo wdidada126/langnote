@@ -1,4 +1,6 @@
-# CS285 Spring 2026 HW3：DQN 与 SAC（远程验收中）
+# CS285 Spring 2026 HW3：DQN 与 SAC
+
+最新进展：12 组原预算实验的远程结果已取得。MsPacman 从完整状态续训至 1,000,000 步，最高十回合平均回报 2615，达到 1500 门槛。提交用 PDF 与 ZIP 仍待整理。
 
 独立分支 `edidada/hw3`，源码 `7409bb58d558e5b4556b01a971ecd25ac3214038`，远端SHA一致；[Actions 48950441394](https://github.com/edidada/cs285-spring2026/actions/runs/48950441394) 的9项新增独立检查已成功，下载完整日志含Ran 9 tests / OK且无traceback；12组完整实验运行/排队，实际奖励尚未验收。
 
@@ -103,3 +105,13 @@ Pacman取消原因已由job annotations确认：`The job has exceeded the maximu
 该段新 artifact `16675336660` 为322749071 bytes，API digest为 `d13e49d43165bd7e1ae2b20d903a367d5e84040afa98a6227f82bbd9fccd1fd8`；目前只取得9项小记录并逐条CRC通过，尚未下载核验这一新整包，不把前一182MB整包的核验转用到新包。原1476行 CSV 最大记录559273，56个评估点，平均回报最高1397（360000步）、最后917（550000步），仍未达到1500；这里1397来自本条新训练实际 CSV，不是混入旧 cancelled 轨迹。
 
 [第一段审计](CS285-hw3-evidence/49089540282/segment-1-progress-audit.json)及原CSV、前后实际重载摘要、配置/命令/依赖/sidecar、成功job和当前run元数据已归档。该段 success 证明原状态续训和产物检查通过，不代表百万步已结束或奖励门槛已过。正式预算、最终实载门槛、PDF和完整交付仍待完成。
+
+## Pacman 原百万步续训终态
+
+提交 `a6280383d2c19120ecea41aa40a0e88bc77f679a` 的续训运行已终态成功，恢复检查与四段 job 均成功。各段保存步数为 559406、839406、1000000、1000000。第三段完成全部更新，第四段重载同一个终态 checkpoint，SHA256 均为 `2d18c35dbbb7b11513a1852f54fd6199dd3ee974e9d06c043edd95bd221153ba`。每段恢复前的步数与哈希均与上一段保存记录一致，初次恢复点为 279406。[续训 Actions](https://github.com/edidada/cs285-spring2026/actions/runs/49089540282) · [最终审计](CS285-hw3-evidence/49089540282/terminal-segment-4/final-audit.json)
+
+原 CSV 含 2470 条记录及 100 个十回合评估点。570000 步首次超过门槛，平均回报 1788。840000 步达到最高平均回报 2615。最后一个评估点为 990000 步，平均回报 1186。总训练步数由远程重载的 `completed/1000000` 证实，最后评估按原 10000 步间隔发生在训练结束前。[原始 CSV](CS285-hw3-evidence/49089540282/terminal-segment-4/experiment/log.csv)
+
+![Pacman 一百万步的原平均评估回报](CS285-hw3-evidence/49089540282/terminal-segment-4/pacman-full-evaluation.png)
+
+恢复第一段的 322749071 字节整包及内层 checkpoint 已完成 SHA256 和 CRC 核验，内层哈希与实际重载记录一致。最终 553419898 字节工件 `16691703620` 的本地整包下载仍在进行，现已逐项核对选定的 CSV、JSON 和配置条目 CRC，完整 checkpoint 的重新加载及内部 CRC 来自远程 job。最终 PDF 和作业格式 ZIP 待完成。[第一段整包核验](CS285-hw3-evidence/49089540282/segment-1-whole-artifact-verification.json) · [最终选定条目核验](CS285-hw3-evidence/49089540282/terminal-segment-4/selected-entry-verification.json)

@@ -1,0 +1,37 @@
+{
+  "source_sha": "371d44bd8de41805cc052aec00047c5738a45457",
+  "pc_source_sha256": "8f1dac1dc5e4e8fdbdab38daf58d952bd786b7fb82b3c830f2223d159e9c0e5b",
+  "ubuntu_posix": {
+    "items_in_order": 501,
+    "producer_pid": 4434,
+    "items_per_consumer": {
+      "4430": 133,
+      "4431": 132,
+      "4432": 118,
+      "4433": 118
+    },
+    "peak_items": 5,
+    "remaining_items": 0
+  },
+  "linux_011_bochs": {
+    "items_in_order": 501,
+    "producer_pid": 76,
+    "items_per_consumer": {
+      "72": 126,
+      "73": 126,
+      "74": 125,
+      "75": 124
+    },
+    "peak_items": 10,
+    "remaining_items": 0
+  },
+  "fifo_one_wake_and_unlink_wakeup": true,
+  "guest_api_validation_and_capacity": true,
+  "ubuntu_unsynchronized": [
+    "BUFFER_UNDERFLOW"
+  ],
+  "guest_unsynchronized": [
+    "BUFFER_OVERFLOW",
+    "BUFFER_UNDERFLOW"
+  ]
+}

@@ -67,7 +67,7 @@ CS161、CS170、CS110、CS168、CS50AI、CS162、CMU 10-414、CS142、CS148、CS
 | 课程 | 仓库 | 下一批 Lab（按仓库目录/官方结构） |
 |---|---|---|
 | CA | `c\eth-ca-f26` | Lab1 Memory Hierarchy → Lab2 Processing-in-Memory |
-| HITOS | `c\hit-oslab-starter` | 历史 Linux 0.11 的[系统调用](HITOS-syscalls-analysis.md)、[进程运行轨迹](HITOS-process-trace-analysis.md)和[信号量](HITOS-semaphores-analysis.md)已通过远程验收。信号量 `e2a0774` / `49131517726` 在 Ubuntu 与 Bochs 各按序处理 501 项。其余实验待完成 |
+| HITOS | `c\hit-oslab-starter` | 历史 Linux 0.11 的[系统调用](HITOS-syscalls-analysis.md)、[进程运行轨迹](HITOS-process-trace-analysis.md)、[信号量](HITOS-semaphores-analysis.md)和[地址映射与共享内存](HITOS-shared-memory-analysis.md)已通过远程验收。共享内存 `371d44b` / `49219422560` 完成两次物理翻译和 Ubuntu、Bochs 各 501 项。其余实验待完成 |
 | MIT6.1600 | `py\mit-61600-labs` | `bad-random` → `escape` → `fuzz` → `hash` → `merkle` → `ssh` → `timing` → `wasm` |
 | MIT6.858 | `py\mit-6566-lab-2026` | 官方 Lab1–5，代码在 `zoobar` |
 | CSE365 | `c\cse365-dojo` | `access-control`、`binary-exploitation`、`cryptography`、`intercepting-communication`、`reverse-engineering`、`web-security`、`integrated-security` |
@@ -210,7 +210,7 @@ CS161、CS170、CS110、CS168、CS50AI、CS162、CMU 10-414、CS142、CS148、CS
 
 ### P3：先补来源或环境，暂不作为代码 Lab
 
-- [ ] HITOS：历史系统调用、进程轨迹和信号量实验已验收。引导完整要求、地址映射与内存共享、设备、文件系统及当前 MOOC 验收仍待完成。
+- [ ] HITOS：历史系统调用、进程轨迹、信号量、地址映射与共享内存已验收。引导完整要求、设备、文件系统及当前 MOOC 验收仍待完成。
 - [ ] USTC-Compilers：取得主体 starter 后再开工
 - [ ] CS168 2026 transport：确认仓库/分支
 - [ ] NYU-DLSP21：补 notebook
@@ -312,4 +312,4 @@ python "$env:TEMP\catalog-stats.py"
 - GAMES103 HW3：cd863c3 / 49077464237 completed-success，13项涵盖独立能量梯度、力/力矩、平滑/积分/摩擦及原400节点1389单元×360帧的双应力落下/Space四轨迹。基本StVK与原SVD signed-stretch bonus均实现，原参数/10子步及原SVD不改；四轨迹最小det(F)约0.75437、翻转0，完整工件SHA256/API/CRC通过。首轮5261e55 / 49077249181为9通过3失败，根因测试适配器Max NaN语义，按Unity官方源码修复且失败证据保留。同最终SHA的HW1/HW2回归成功，指标与原运行相同；三份原场景引擎验收仍未完成。详见[HW3报告](GAMES103-HW3-analysis.md)，下一个为HW4。
 - GAMES103 HW4：70ed6bd / 49088136222 completed-success，10项解析/机制和四组原100×100网格×360帧共14项通过；保留原CG、rate/damping/gamma及八子步，必做和可切换双向bonus均实现。前三轮8/13、11/13、10/13失败已归档；修正导出并按Neumann总量恒等式补偿float量化，未放宽原水量门槛，最终最大总高度漂移1.8161e-6、最大单列补偿2.7338e-6。完整工件和仅单脚本替换Unity包的SHA256/API/CRC已核验；同SHA HW1–HW3回归全部成功。双向仍有较大下沉/波幅，真实Unity与正式提交均未验，不标整套完成；详见[HW4报告](GAMES103-HW4-analysis.md)。安全和TS/JS跳过规则持续生效。
 - CS285 HW5 IQL：a148c7e / 49067882061的两个IQL job已success，远程重载均completed/1000001；cube最终84%/最好96%、soccer最终8%/最好20%，达到各自原60%/5%最终门槛。两个完整工件SHA256/API/CRC及checkpoint字节SHA通过；保留旧CSV重复610k/620k与510k/520k/530k，另存101行有效视图。FQL α1 两 job 已在远程重载完成，各跑满百万步，cube 最终 0%、soccer 最好 4%，均未过原门槛。FQL 两完整工件的 SHA256/API/CRC 已验，49067882061 整体成功。α 对照、PDF/ZIP 和整份 HW5 仍未完成，详见[HW5报告](CS285-hw5-analysis.md)。
-- CS285 HW3 Pacman：49065342690第一段保存完整状态279406后，审计因Python3.10不支持hashlib.file_digest失败，后续段skipped，旧run不再运行。a628038 / 49089540282修复分块哈希并显式从该原工件279406续接，实际Atari五项恢复gate成功，长训练运行中；原log.csv小记录逐条CRC通过，最高平均860、最后684，未过1500。182MB整包及内部checkpoint SHA256/API/全部CRC已完成核验，并匹配远程实载；恢复第一段success至559406，原CSV最高平均1397/最后917，第二段运行，新322MB包目前仅小记录CRC通过。原模型/源文件身份与总百万步预算不改，1500门槛及完整预算仍未完成。
+- CS285 HW3 Pacman：a628038 / 49089540282 已终态成功，四段从279406续训到原百万步，最终远程重载 completed/1000000。840000步最高十回合平均2615，通过1500门槛，990000步最后平均1186。第一段322MB整包及内层checkpoint已验，最终553MB工件的小记录已逐项CRC核对，整包下载及PDF/ZIP待完成。详见[HW3报告](CS285-hw3-analysis.md)。
