@@ -124,3 +124,19 @@ cube 工件 `16672659393` 共 18061661 字节，SHA256 为 `64d8ece8b445e3c105b2
 ![cube 三组 α 的成功率和 actor MSE](CS285-hw5-evidence/49070186263/sacbc-cube-alpha-comparison.png)
 
 两个新工件 `16675336697` 和 `16675502309` 的整包 SHA256 均与 API 一致，全部 ZIP 条目 CRC 通过，checkpoint 实际字节哈希匹配远程终态摘要。原 eval/train CSV、四段命令、摘要和训练日志归档。IQL 与 FQL 的后续组合仍在同一工作流执行，完整 HW5 PDF 和提交 ZIP 待完成。
+
+## IQL cube 三组 α 对照
+
+α=1 和 α=10 的分段训练均在第三段完成百万步，第四段重载相同的终态 checkpoint。和此前的 α=3 续训一起，三组均用 seed 0、expectile 0.9、同一 256×4 网络和每点 25 回合。两份训练源码之间，IQL agent、配置及 `uv.lock` 一致，训练入口的恢复与日志实现不同。[分段 Actions](https://github.com/edidada/cs285-spring2026/actions/runs/49070186263) · [三组审计](CS285-hw5-evidence/49070186263/iql-cube-three-alpha-audit.json)
+
+| α | 百万步最终成功率 | 全程最好 |
+| ---: | ---: | ---: |
+| 1 | 72%（18/25） | 100% |
+| 3 | 84%（21/25） | 96% |
+| 10 | 92%（23/25） | 100% |
+
+三组均达到官方最终 >60% 的 cube 要求。α=1 在 600k 和 700k 达到 100% 后回落，α=10 在本次对照中最终最高。已有 soccer α=3 的最终成功率为 8%，满足该任务 >5% 的终点要求。FQL 对照、最终 PDF 和提交 ZIP 仍待完成。[官方 HW5 IQL 要求](https://rail.eecs.berkeley.edu/deeprlcourse/static/homeworks/hw5.pdf)
+
+![IQL cube 三组 α 的真实评估曲线](CS285-hw5-evidence/49070186263/iql-cube-alpha-comparison.png)
+
+两个新增工件 `16698970050` 和 `16692308240` 的整包 SHA256 均匹配 API，全部 ZIP 条目 CRC 通过。终态 checkpoint 的实际字节 SHA256 与远程重载摘要一致。归档保存原 CSV、逐段命令和审计、训练日志的无损压缩，α=1 依实际参数记录，配置默认的 `log_name` 仍带 a10 字样。

@@ -302,7 +302,7 @@ python "$env:TEMP\catalog-stats.py"
 
 ### 2026-12-13 HW5完整对照与CSE234执行渠道
 
-- CS285 HW5：5f4ac79 / 49070186263配置八组原百万步alpha对照，SAC+BC cube30/300、IQL cube1/10、FQL cube30/100及soccer3/10，350k/270分钟分段但总预算仍原1M。十项检查及连续/分段实际FQL更新的checkpoint/Adam/RNG/CSV逐值比较成功；SAC+BC cube 三值对照已核验，α30/100/300 最终4%/100%/92%，后两组过75%门槛。两个新百万步工件整包已验，IQL、FQL 的其余组合仍待收尾。原HW3及HW5续训保持运行。
+- CS285 HW5：5f4ac79 / 49070186263配置八组原百万步alpha对照，SAC+BC cube30/300、IQL cube1/10、FQL cube30/100及soccer3/10，350k/270分钟分段但总预算仍原1M。十项检查及连续/分段实际FQL更新的checkpoint/Adam/RNG/CSV逐值比较成功；SAC+BC cube 三值对照已核验，α30/100/300 最终4%/100%/92%，后两组过75%门槛。两个新百万步工件整包已验，IQL cube α1/3/10 的百万步最终72%/84%/92%，均过60%，两个新增工件均已整包核验。FQL 的其余组合和交付包待完成。原HW3及HW5续训保持运行。
 - CSE234 PA1已实现本地代码；首轮53项51通过、2个原LayerNorm用例将3×4输出指定为normalized_shape=[3]，保持原测试和合法形状语义，不记全部通过；完整20epoch MNIST及原性能benchmark未启动。复核[官网](https://haoailab.com/cse234-w25/assignments/)发现明确不允许公开解答，已撤回本次新建公开实现分支/失败运行，本地源码和原证据保留。当前凭证无账单读取权限，私有验证等待免费额度确认；不是TS/JS跳过项，也不计完成。详见[CSE234 PA1进展](CSE234-PA1-analysis.md)。
 - 15462 Scotty3D的README同样明确要求私有仓库；目前仅只读核对，未修改或推送解答。其主实现是C++，配套Maekfile.js不触发TS/JS过滤；后续须使用合适私有验证渠道。
 - USTC-CG 2026：官方源码 `504732e0764aaf3445670e6e578edc61ff9f08fa` 的 [Homeworks 规范](https://github.com/USTC-CG/USTC_CG_26/blob/504732e0764aaf3445670e6e578edc61ff9f08fa/Homeworks/README.md) 要求 private fork，并明确“设为私有的，不要公开”。已确认 `project` 为起点、`documents` 为要求、`samples` 为参考；HW0 是五项依次完成的 C++ 练习，须先实现再读对应参考。本轮只读核对，未发布公开实现；私有 Actions 免费额度仍待确认，未使用付费资源。该限制不属于 TS/JS 跳过，不计完成。
