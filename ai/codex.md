@@ -1,4 +1,4 @@
-# codex
+## codex
 当前 Codex CLI 里，“完全访问”对应 `danger-full-access` + `never`：文件系统不受 workspace 沙盒限制，并且执行时不再逐次请求批准。OpenAI 官方文档也是这样定义 Full access 的。[OpenAI Developers](https://developers.openai.com/zh-Hans/docs/config-file/config-basic?utm_source=chatgpt.com)
 
 ### 临时开启：当前这次 Codex

@@ -1,4 +1,4 @@
-# Git 仓库代码 Lab 后续清单（Codex 提交审计）
+# Git 仓库代码 Lab 后续清单（Codex/agy 提交审计）
 
 生成日期：2026-12-05
 
@@ -14,7 +14,7 @@
 
 ## 1. 结论摘要
 
-- **Codex 归档阶段提交**：作者 `aaabbbcc`，`2026-11-06` 至 `2026-12-05` 共 **444** 个提交；最新提交 `561bd29a Correct CS161 archived run count to include internal suite rerun`。
+- **Codex/agy 归档阶段提交**：作者 `aaabbbcc`，`2026-11-06` 至 `2026-12-05` 共 **444** 个提交；最新提交 `561bd29a Correct CS161 archived run count to include internal suite rerun`。
 - **课程台账规模**：83 门课程，**107 个已验证 Git 仓库/实验起点**，**241 条课程 Lab 结果**，另有 4 个附加项目（rCore、cs224n_gpt、ECNU-Tiger26、CS148 自学库）。
 - **已有远程验收证据**：**28 门课 / 52 个仓库**有 `lab_results`；其中 CS61B、Algo、6.006、CS110、N2T、CS61C、CS162、MIT6.824、CS50AI、PKU-Compilers 等已形成较完整证据链。
 - **完全未做**：**35 门课 / 55 个仓库**已克隆或已导入 starter，但 `lab_results` 为 0。
@@ -35,7 +35,7 @@
 | 跳过 | 按用户要求排除的安全或 TS/JS 相关 Lab；保留历史记录，不进入执行队列，不计为完成 |
 | 完成边界 | 只代表公开源码与公开测试范围；不代表私有 grader、校内提交、正式 DUE 或课程学分 |
 
-## 3. Codex 提交记录审计
+## 3. Codex/agy 提交记录审计
 
 ### 3.1 最近 10 条归档提交
 
@@ -56,7 +56,7 @@
 
 CS161、CS170、CS110、CS168、CS50AI、CS162、CMU 10-414、CS142、CS148、CS224n、PKU 编译、GAMES101/202、NJUOS、CS61C、CS61B、N2T、CS144、MIT 6.824、CS149、CS122、CMU 11-785 等。
 
-结论：Codex 近期主要在做 **已有 starter 的收尾与证据归档**，而不是新仓库开工；因此下一阶段的主要增量在“完全未做”的 55 个仓库，以及部分完成课程的剩余 Lab。
+结论：Codex/agy 近期主要在做 **已有 starter 的收尾与证据归档**，而不是新仓库开工；因此下一阶段的主要增量在“完全未做”的 55 个仓库，以及部分完成课程的剩余 Lab。
 
 ## 4. 完全未做的 Git 仓库（35 门课 / 55 个仓库）
 
@@ -234,7 +234,7 @@ CS161、CS170、CS110、CS168、CS50AI、CS162、CMU 10-414、CS142、CS148、CS
 ## 9. 复现审计命令
 
 ```powershell
-# Codex 阶段提交范围
+# Codex/agy 阶段提交范围
 git log --author='aaabbbcc' --format='%ad' --date=short | Sort-Object | Select-Object -First 1
 git log --author='aaabbbcc' --format='%ad' --date=short | Sort-Object | Select-Object -Last 1
 git rev-list --count --author='aaabbbcc' HEAD

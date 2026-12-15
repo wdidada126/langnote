@@ -1,16 +1,30 @@
 # agy
+当前账号 `edidada555@gmail.com`，只加载了 **Gemini 4 Hydrogen** 这一组模型配额，没有出现 Carbon、Neon、Claude 的配额分组。
+
+核心两点：
+
+1. 套餐 tier 判定为仅开放 Hydrogen 所在模型组，其余模型归属更高付费 tier，所以置灰不可选。面板文字也说明：同组模型共享周限额，配额消耗和 token 成本挂钩，上限绑定你的账号等级。
+2. 不是额度用完（这里显示 100% 剩余），是权限层面没有开通这些模型组。
 
 plus pro ultra
-hxxx neon carbo
+Hydrogen Neon Carbo
 
 agy login --no-browser
 需要美国手机号发送短信去验证verify
 
 ios genimi app可以用
-$env:HTTP_PROXY="http://127.0.0.1:7899"
-$env:HTTPS_PROXY="http://127.0.0.1:7899"
+$env:HTTP_PROXY="http://127.0.0.1:20800"
+$env:HTTPS_PROXY="http://127.0.0.1:20800"
 agy login --no-browser
 agy acp --login
+
+agy login --no-browser成功，为什么下面报错
+PS C:\Users\wdidada> agy acp --login
+unified Google session is active; run 'agy login' to sign in again
+PS C:\Users\wdidada>
+
+在 `agy` 交互提示符输入：`/usage`（别名 `/quota`）回车，弹出面板，按模型分组（Gemini 一组、Claude+GPT 一组）展示 **Five Hour Limit（5 小时限额）、剩余比例、重置时间 + 周限额**。
+一次性输出：`agy -p "/usage"`，终端直接打印；加 `--json` 拿到结构化数据。
 
 网络代理是日本，google one账号是美国
 FAILED_PRECONDITION (code 400): User location is not supported for the API use.
